@@ -1,6 +1,6 @@
 # Support-worker manual review
 
-feed_date: 2026-11-28
+feed_date: 2026-11-29
 
 Edit only the `action:` line in each block:
 
@@ -645,6 +645,12 @@ SELECTED | Sussex | Hove | £13.45 - £14.75 per hour | Female Community Care As
 job_id: 23643_225883715
 ---
 
+---
+action:
+SELECTED | Sussex | Hailsham | £33000 per year | Support Worker Children and Young Persons
+job_id: 108379148
+---
+
 ## SUSSEX — POSSIBLES
 
 ---
@@ -865,6 +871,12 @@ SELECTED | Hampshire | Hampshire | £12.9 - £14 per hour (Pension , Mileage) | 
 job_id: 23643_225797789
 ---
 
+---
+action:
+SELECTED | Hampshire | Hedge End | £30000 per year | Support Worker Children's Residential Home
+job_id: 108264628
+---
+
 ## HAMPSHIRE — POSSIBLES
 
 ---
@@ -919,20 +931,8 @@ job_id: 23643_221686664
 
 ---
 action:
-SELECTED | Berkshire | Reading | £12.75 - £13.15 per hour (holiday) | Residential Childcare Worker
-job_id: 23643_225781316
----
-
----
-action:
 SELECTED | Berkshire | Maidenhead | £90 - £105 per daily | Classroom Support Worker - Maidenhead
 job_id: 23643_225880393
----
-
----
-action:
-SELECTED | Berkshire | Reading | £90 - £100 per daily | Youth Support Worker - Reading
-job_id: 23643_225780558
 ---
 
 ## BERKSHIRE — POSSIBLES
@@ -2059,13 +2059,13 @@ SELECTED | London | City | £17.93 - £23.62 per hour | Healthcare Assistant
 job_id: 23643_225883889
 ---
 
-## LONDON — POSSIBLES
-
 ---
 action:
-POSS - LONDON | London | London | £30 - £40 per hour | Communication Support Worker
-job_id: 23643_225784099
+SELECTED | London | City | £93 - £110 per daily | Behaviour Support Assistant
+job_id: 23643_225884027
 ---
+
+## LONDON — POSSIBLES
 
 ---
 action:
@@ -2327,12 +2327,6 @@ SELECTED | Nottinghamshire | Mansfield | £13.45 per hour | Outreach Rehabilitat
 job_id: 23643_225872824
 ---
 
----
-action:
-SELECTED | Nottinghamshire | Nottingham | £26437 per year | Childrens Support Worker
-job_id: 23643_225780755
----
-
 ## NOTTINGHAMSHIRE — POSSIBLES
 
 ---
@@ -2401,12 +2395,6 @@ job_id: 23643_225728855
 action:
 SELECTED | Oxfordshire | Oxford | £15.24 per hour | Care Assistant
 job_id: 23643_225871281
----
-
----
-action:
-SELECTED | Oxfordshire | Oxford | £90 - £100 per daily | Youth Support Worker - Oxford
-job_id: 23643_225780564
 ---
 
 ---
