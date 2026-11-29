@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 17
 - automatic review: 4
-- automatic exclude: 53
+- automatic exclude: 52
 - effective include: 17
 - effective review: 4
-- effective exclude: 53
+- effective exclude: 52
 
 ## INCLUDE (17)
 
@@ -278,7 +278,7 @@ job_id: jobg8-23643_225872949
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (53)
+## EXCLUDE (52)
 
 ---
 action: 
@@ -301,18 +301,6 @@ company: Inform Recruitment Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225860548
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Activities Coordinator - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225756406
 reason: Separate employment market.
 ---
 

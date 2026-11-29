@@ -4,7 +4,7 @@
 - Live route: `/eastbourne/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 5
+- Effective included jobs: 4
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
+- automatic include: 4
 - automatic review: 63
 - automatic exclude: 34
-- effective include: 5
+- effective include: 4
 - effective review: 63
 - effective exclude: 34
 
-## INCLUDE (5)
+## INCLUDE (4)
 
 ---
 action: 
@@ -72,18 +72,6 @@ job_id: jobg8-23643_225827467
 reason: Exact approved Eastbourne workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Recruitment Admin (Part-Time) Temp
-company: Pertemps Crawley - Agency - Temporary
-location: Eastbourne
-source: JobG8
-job_id: jobg8-23643_225782744
-reason: Exact approved Eastbourne workplace.
----
-
 ## REVIEW (63)
 
 ---
@@ -114,24 +102,24 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: Admin
-company: The Best Connection - Agency - Permanent
-location: Heathfield
+title: Activities Coordinator
+company: Operations Resources Limited - Agency - Permanent
+location: Sussex
 source: JobG8
-job_id: jobg8-23643_225799667
-reason: No approved Eastbourne employment-market rule matched the stated location; local geographic review is required.
+job_id: jobg8-108019280
+reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: First Recruitment Services - Agency - Temporary
-location: Sussex
+title: Admin
+company: The Best Connection - Agency - Permanent
+location: Heathfield
 source: JobG8
-job_id: jobg8-23643_225781377
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
+job_id: jobg8-23643_225799667
+reason: No approved Eastbourne employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

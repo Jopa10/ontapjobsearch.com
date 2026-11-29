@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 10
 - automatic review: 64
-- automatic exclude: 28
+- automatic exclude: 27
 - effective include: 10
 - effective review: 64
-- effective exclude: 28
+- effective exclude: 27
 
 ## INCLUDE (10)
 
@@ -174,24 +174,24 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Admin
-company: The Best Connection - Agency - Permanent
-location: Heathfield
+title: Activities Coordinator
+company: Operations Resources Limited - Agency - Permanent
+location: Sussex
 source: JobG8
-job_id: jobg8-23643_225799667
-reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
+job_id: jobg8-108019280
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: First Recruitment Services - Agency - Temporary
-location: Sussex
+title: Admin
+company: The Best Connection - Agency - Permanent
+location: Heathfield
 source: JobG8
-job_id: jobg8-23643_225781377
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+job_id: jobg8-23643_225799667
+reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -914,7 +914,7 @@ job_id: jobg8-23643_225806110
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
-## EXCLUDE (28)
+## EXCLUDE (27)
 
 ---
 action: 
@@ -1165,18 +1165,6 @@ company: Office Angels - Agency - Contract
 location: Hove
 source: JobG8
 job_id: jobg8-23643_225819101
-reason: The stated workplace belongs outside the approved Crawley employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Recruitment Admin (Part-Time) Temp
-company: Pertemps Crawley - Agency - Temporary
-location: Eastbourne
-source: JobG8
-job_id: jobg8-23643_225782744
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

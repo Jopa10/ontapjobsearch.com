@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 23
-- automatic review: 5
+- automatic review: 4
 - automatic exclude: 0
 - effective include: 23
-- effective review: 5
+- effective review: 4
 - effective exclude: 0
 
 ## INCLUDE (23)
@@ -300,7 +300,7 @@ job_id: jobg8-23643_225826088
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (5)
+## REVIEW (4)
 
 ---
 action: 
@@ -311,18 +311,6 @@ company: Saica Group - Agency - Permanent
 location: Livingston
 source: JobG8
 job_id: jobg8-23643_225862992
-reason: No approved Edinburgh catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: JGA Recruitment - Agency - Permanent
-location: Livingston
-source: JobG8
-job_id: jobg8-23643_225781120
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

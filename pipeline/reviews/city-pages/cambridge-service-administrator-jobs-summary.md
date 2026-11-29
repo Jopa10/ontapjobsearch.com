@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 15
 - automatic review: 7
-- automatic exclude: 15
+- automatic exclude: 17
 - effective include: 15
 - effective review: 7
-- effective exclude: 15
+- effective exclude: 17
 
 ## INCLUDE (15)
 
@@ -290,7 +290,19 @@ job_id: jobg8-23643_225792962
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (15)
+## EXCLUDE (17)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Assistant
+company: Hays Accounts and Finance - Agency - Temporary
+location: Peterborough
+source: JobG8
+job_id: jobg8-23643_225883775
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -325,6 +337,18 @@ company: The Collective Network Limited - Agency - Temporary
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225807363
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Anne Corder Recruitment - Agency - Temporary
+location: Peterborough
+source: JobG8
+job_id: jobg8-23643_225883562
 reason: Separate employment market.
 ---
 

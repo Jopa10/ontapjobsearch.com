@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 14
+- automatic review: 15
 - automatic exclude: 7
 - effective include: 8
-- effective review: 14
+- effective review: 15
 - effective exclude: 7
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (14)
+## REVIEW (15)
 
 ---
 action: 
@@ -275,6 +275,18 @@ company: Key Health - Agency - Permanent
 location: Tadley
 source: JobG8
 job_id: jobg8-23643_225880731
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Support Worker Children's Residential Home
+company: S.N.G Recruitment Solutions Limited - Agency - Permanent
+location: Hedge End
+source: JobG8
+job_id: jobg8-108264628
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 

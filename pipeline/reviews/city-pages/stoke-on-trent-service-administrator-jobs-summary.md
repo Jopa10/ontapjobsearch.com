@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 63
+- automatic review: 62
 - automatic exclude: 0
 - effective include: 8
-- effective review: 63
+- effective review: 62
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225810447
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (63)
+## REVIEW (62)
 
 ---
 action: 
@@ -155,18 +155,6 @@ company: Gleeson Recruitment Group - Agency - Permanent
 location: Tamworth
 source: JobG8
 job_id: jobg8-23643_225813498
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-23643_225853539
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -419,18 +407,6 @@ company: Brampton Recruitment Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225827330
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Housing Co-ordinator
-company: MY Trust - Agency - Permanent
-location: Rugeley
-source: JobG8
-job_id: jobg8-23643_225781392
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -791,6 +767,18 @@ company: Adullam Homes - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-108330971
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sheltered Housing Scheme Coordinator
+company: MY Trust - Agency - Permanent
+location: Rugeley
+source: JobG8
+job_id: jobg8-108332203
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 4
 - automatic review: 7
-- automatic exclude: 13
+- automatic exclude: 12
 - effective include: 4
 - effective review: 7
-- effective exclude: 13
+- effective exclude: 12
 
 ## INCLUDE (4)
 
@@ -158,7 +158,7 @@ job_id: jobg8-23643_225825906
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (13)
+## EXCLUDE (12)
 
 ---
 action: 
@@ -277,18 +277,6 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225847720
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Provisioning Coordinator
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2471566
 reason: Separate employment market.
 ---
 

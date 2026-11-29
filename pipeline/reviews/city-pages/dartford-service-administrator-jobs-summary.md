@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 59
+- automatic review: 58
 - automatic exclude: 17
 - effective include: 10
-- effective review: 59
+- effective review: 58
 - effective exclude: 17
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225798756
 reason: Exact approved Dartford workplace.
 ---
 
-## REVIEW (59)
+## REVIEW (58)
 
 ---
 action: 
@@ -510,6 +510,18 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
+title: Legal Secretary
+company: Brachers - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225883334
+reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Lettings Administrator
 company: Paul Roberts Development (St Peters) Ltd - Agency - Permanent
 location: Kent
@@ -666,18 +678,6 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist - Bank
-company: Hamberley Care Management Limited - Company - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225783935
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Receptionist/Telephonist
 company: Bethesda Medical Centre
 location: Margate, CT9 3NR
@@ -827,18 +827,6 @@ company: New Appointments Group - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225872372
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Works Planner/ Co-ordinator
-company: RG Setsquare - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225780694
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 

@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 12
 - automatic review: 63
-- automatic exclude: 27
+- automatic exclude: 26
 - effective include: 12
 - effective review: 63
-- effective exclude: 27
+- effective exclude: 26
 
 ## INCLUDE (12)
 
@@ -198,24 +198,24 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Admin
-company: The Best Connection - Agency - Permanent
-location: Heathfield
+title: Activities Coordinator
+company: Operations Resources Limited - Agency - Permanent
+location: Sussex
 source: JobG8
-job_id: jobg8-23643_225799667
-reason: No approved Brighton & Hove catchment rule matched; local review required.
+job_id: jobg8-108019280
+reason: Broad location; review before city inclusion.
 ---
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: First Recruitment Services - Agency - Temporary
-location: Sussex
+title: Admin
+company: The Best Connection - Agency - Permanent
+location: Heathfield
 source: JobG8
-job_id: jobg8-23643_225781377
-reason: Broad location; review before city inclusion.
+job_id: jobg8-23643_225799667
+reason: No approved Brighton & Hove catchment rule matched; local review required.
 ---
 
 ---
@@ -926,7 +926,7 @@ job_id: jobg8-23643_225806110
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (27)
+## EXCLUDE (26)
 
 ---
 action: 
@@ -1129,18 +1129,6 @@ company: Operose Health
 location: Horsham, RH12 1BG
 source: NHS Jobs
 job_id: nhs-5752599
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Recruitment Admin (Part-Time) Temp
-company: Pertemps Crawley - Agency - Temporary
-location: Eastbourne
-source: JobG8
-job_id: jobg8-23643_225782744
 reason: Separate employment market.
 ---
 

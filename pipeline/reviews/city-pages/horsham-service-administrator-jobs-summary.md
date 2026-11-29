@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 6
 - automatic review: 63
-- automatic exclude: 33
+- automatic exclude: 32
 - effective include: 6
 - effective review: 63
-- effective exclude: 33
+- effective exclude: 32
 
 ## INCLUDE (6)
 
@@ -126,24 +126,24 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Admin
-company: The Best Connection - Agency - Permanent
-location: Heathfield
+title: Activities Coordinator
+company: Operations Resources Limited - Agency - Permanent
+location: Sussex
 source: JobG8
-job_id: jobg8-23643_225799667
-reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
+job_id: jobg8-108019280
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: First Recruitment Services - Agency - Temporary
-location: Sussex
+title: Admin
+company: The Best Connection - Agency - Permanent
+location: Heathfield
 source: JobG8
-job_id: jobg8-23643_225781377
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+job_id: jobg8-23643_225799667
+reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -854,7 +854,7 @@ job_id: jobg8-23643_225806110
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
-## EXCLUDE (33)
+## EXCLUDE (32)
 
 ---
 action: 
@@ -1105,18 +1105,6 @@ company: Office Angels - Agency - Contract
 location: Hove
 source: JobG8
 job_id: jobg8-23643_225819101
-reason: The stated workplace belongs outside the approved Horsham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Recruitment Admin (Part-Time) Temp
-company: Pertemps Crawley - Agency - Temporary
-location: Eastbourne
-source: JobG8
-job_id: jobg8-23643_225782744
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 

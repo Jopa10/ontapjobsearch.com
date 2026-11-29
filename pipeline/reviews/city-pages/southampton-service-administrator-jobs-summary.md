@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 81
-- automatic exclude: 29
+- automatic review: 80
+- automatic exclude: 31
 - effective include: 12
-- effective review: 81
-- effective exclude: 29
+- effective review: 80
+- effective exclude: 31
 
 ## INCLUDE (12)
 
@@ -168,7 +168,7 @@ job_id: nhs-5730215
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (81)
+## REVIEW (80)
 
 ---
 action: 
@@ -492,18 +492,6 @@ location: Cosham
 source: JobG8
 job_id: jobg8-23643_225787594
 reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Representative - Call Centre - Banking
-company: Global Technology Solutions Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2467022
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -1142,7 +1130,7 @@ job_id: jobg8-23643_225810727
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (29)
+## EXCLUDE (31)
 
 ---
 action: 
@@ -1244,6 +1232,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Customer Service Administrator
+company: Office Angels - Agency - Temporary
+location: Farnborough
+source: JobG8
+job_id: jobg8-23643_225883670
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Customer Service Advisor
 company: BRC - Agency - Contract
 location: Eastleigh
@@ -1285,6 +1285,18 @@ company: Morris Crocker - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225853739
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Administrator- Sage 200
+company: Office Angels - Agency - Temporary
+location: Andover
+source: JobG8
+job_id: jobg8-23643_225883101
 reason: Separate employment market.
 ---
 

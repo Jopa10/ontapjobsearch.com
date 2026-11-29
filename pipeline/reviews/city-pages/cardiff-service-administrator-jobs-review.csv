@@ -1,4 +1,5 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
+include,jobg8-23643_225882692,Administrator,Pertemps SSDC DDT - Agency - Temporary,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-23643_225870095,Bank Imaging Administrator,Spire Healthcare - Company - Contract,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-23643_225805187,Business Planner,PPM Recruitment - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-108158391,Credit Controller,7 Steel UK - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs

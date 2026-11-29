@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 81
-- automatic exclude: 39
+- automatic review: 80
+- automatic exclude: 41
 - effective include: 2
-- effective review: 81
-- effective exclude: 39
+- effective review: 80
+- effective exclude: 41
 
 ## INCLUDE (2)
 
@@ -48,7 +48,7 @@ job_id: jobg8-23643_225810949
 reason: Exact approved Eastleigh workplace.
 ---
 
-## REVIEW (81)
+## REVIEW (80)
 
 ---
 action: 
@@ -372,18 +372,6 @@ location: Cosham
 source: JobG8
 job_id: jobg8-23643_225787594
 reason: No approved Eastleigh employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Representative - Call Centre - Banking
-company: Global Technology Solutions Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2467022
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
 ---
@@ -1022,7 +1010,7 @@ job_id: jobg8-23643_225810727
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
-## EXCLUDE (39)
+## EXCLUDE (41)
 
 ---
 action: 
@@ -1184,6 +1172,18 @@ reason: The stated workplace belongs outside the approved Eastleigh employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Customer Service Administrator
+company: Office Angels - Agency - Temporary
+location: Farnborough
+source: JobG8
+job_id: jobg8-23643_225883670
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Customer Service Advisor
 company: Personnel Selection - Agency - Temporary
 location: Andover
@@ -1237,6 +1237,18 @@ company: Morris Crocker - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225853739
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Administrator- Sage 200
+company: Office Angels - Agency - Temporary
+location: Andover
+source: JobG8
+job_id: jobg8-23643_225883101
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 

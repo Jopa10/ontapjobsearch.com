@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 62
+- Effective included jobs: 63
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 62
+- automatic include: 63
 - automatic review: 14
 - automatic exclude: 4
-- effective include: 62
+- effective include: 63
 - effective review: 14
 - effective exclude: 4
 
-## INCLUDE (62)
+## INCLUDE (63)
 
 ---
 action: 
@@ -81,6 +81,18 @@ company: Four Squared Recruitment Ltd - Agency - Contract
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225849714
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Receivable Clerk (6-month FTC)
+company: Fisher German - Agency - Contract
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225867536
 reason: Approved conservative Birmingham launch catchment.
 ---
 

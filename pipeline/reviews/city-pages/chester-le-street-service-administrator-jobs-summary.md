@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 74
+- automatic review: 73
 - automatic exclude: 0
 - effective include: 0
-- effective review: 74
+- effective review: 73
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (74)
+## REVIEW (73)
 
 ---
 action: 
@@ -462,6 +462,18 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
+title: Housing Management Coordinator
+company: Home Group Limited - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-108391945
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: HR Administrator
 company: Baltic Recruitment Services Ltd - Agency - Permanent
 location: Tyne And Wear
@@ -822,18 +834,6 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Telesales / Business Developer
-company: Howdens Joinery - Company - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-23643_225875757
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Temporary Administrator - Part - Time - Sunderland
 company: Office Angels - Agency - Temporary
 location: Sunderland
@@ -887,18 +887,6 @@ company: Office Angels - Agency - Temporary
 location: Sunderland
 source: JobG8
 job_id: jobg8-23643_225814580
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Typing Coordinator
-company: Spire Healthcare - Company - Permanent
-location: Washington
-source: JobG8
-job_id: jobg8-23643_225781278
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 

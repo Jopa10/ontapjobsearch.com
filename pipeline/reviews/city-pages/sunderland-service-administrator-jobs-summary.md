@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 71
+- automatic review: 70
 - automatic exclude: 0
 - effective include: 3
-- effective review: 71
+- effective review: 70
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225814580
 reason: Exact approved Sunderland workplace.
 ---
 
-## REVIEW (71)
+## REVIEW (70)
 
 ---
 action: 
@@ -498,6 +498,18 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Housing Management Coordinator
+company: Home Group Limited - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-108391945
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: HR Administrator
 company: Baltic Recruitment Services Ltd - Agency - Permanent
 location: Tyne And Wear
@@ -846,18 +858,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Telesales / Business Developer
-company: Howdens Joinery - Company - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-23643_225875757
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Temporary ECO Administrator - Newcastle
 company: Office Angels - Agency - Temporary
 location: Tyne And Wear
@@ -887,18 +887,6 @@ company: Office Angels - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225876812
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Typing Coordinator
-company: Spire Healthcare - Company - Permanent
-location: Washington
-source: JobG8
-job_id: jobg8-23643_225781278
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

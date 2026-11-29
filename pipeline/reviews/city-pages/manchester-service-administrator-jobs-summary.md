@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 91
+- Effective included jobs: 92
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 91
+- automatic include: 92
 - automatic review: 3
 - automatic exclude: 4
-- effective include: 91
+- effective include: 92
 - effective review: 3
 - effective exclude: 4
 
-## INCLUDE (91)
+## INCLUDE (92)
 
 ---
 action: 
@@ -585,6 +585,18 @@ company: The Limes Medical Centre
 location: Manchester, M28 3AT
 source: NHS Jobs
 job_id: nhs-5736645
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Graduate Finance Assistant
+company: Forrest Recruitment - Agency - Contract
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225883720
 reason: Approved conservative Manchester launch catchment.
 ---
 

@@ -354,18 +354,6 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Maintenance and Repairs Coordinator
-company: Think Specialist Recruitment - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-2471475
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Maintenance Planning Administrator
 company: Michael Page - Agency - Permanent
 location: Bedfordshire
@@ -503,6 +491,18 @@ company: Watton Recruitment Ltd - Agency - Permanent
 location: Shefford
 source: JobG8
 job_id: jobg8-23643_225813635
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Site Administrator
+company: Harvey Jacob Ltd - Agency - Contract
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_225705667
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

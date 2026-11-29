@@ -76,18 +76,6 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
-title: O&M Coordinator - Part-time
-company: K4 Recruitment Ltd - Agency - Permanent
-location: Northampton
-source: JobG8
-job_id: jobg8-23643_225783988
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Receptionist
 company: County Surgery
 location: Northampton, NN1 4QA, Rushden, NN10 9TR
@@ -141,6 +129,18 @@ company: St Thomas Becket Catholic School
 location: Northampton
 source: Teaching Vacancies
 job_id: teaching-vacancies-school-office-administrator-cover-coordinator-st-thomas-becket-catholic-school-northampton-northamptonshire
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Coordinator
+company: Veolia - Agency - Permanent
+location: Northampton
+source: JobG8
+job_id: jobg8-23643_225883306
 reason: Exact approved Northampton workplace.
 ---
 

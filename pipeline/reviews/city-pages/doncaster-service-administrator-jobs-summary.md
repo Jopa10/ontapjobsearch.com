@@ -4,8 +4,8 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 9
-- Threshold currently met: yes
+- Effective included jobs: 5
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,62 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
+- automatic include: 5
 - automatic review: 5
-- automatic exclude: 26
-- effective include: 9
+- automatic exclude: 25
+- effective include: 5
 - effective review: 5
-- effective exclude: 26
+- effective exclude: 25
 
-## INCLUDE (9)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-20279_63174-89740a075c6163b74ea2c52702062e5d
-reason: Approved Doncaster catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-20279_63174-73862c8b83139033e4e4a8b6efca9a33
-reason: Approved Doncaster catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-20279_63174-d24d3d6916a209e15b1680693740da2f
-reason: Approved Doncaster catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: EE - Company - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-20279_63174-153faf593eb64b88272f45adeaa28d87
-reason: Approved Doncaster catchment.
----
+## INCLUDE (5)
 
 ---
 action: 
@@ -194,7 +146,7 @@ job_id: jobg8-23643_225808488
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
-## EXCLUDE (26)
+## EXCLUDE (25)
 
 ---
 action: 
@@ -409,18 +361,6 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225825341
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: Beauchief Medical Practice
-location: Sheffield, S8 0BJ, Sheffield, S174DQ
-source: NHS Jobs
-job_id: nhs-5706331
 reason: Separate employment market.
 ---
 

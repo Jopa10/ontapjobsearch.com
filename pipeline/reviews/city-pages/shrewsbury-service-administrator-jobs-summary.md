@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 17
+- automatic review: 16
 - automatic exclude: 0
 - effective include: 7
-- effective review: 17
+- effective review: 16
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225794761
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (17)
+## REVIEW (16)
 
 ---
 action: 
@@ -239,18 +239,6 @@ company: KAG Recruitment Consultancy - Agency - Permanent
 location: Oswestry
 source: JobG8
 job_id: jobg8-23643_225870083
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Logistics Co-Ordinator
-company: KAG Recruitment Consultancy Ltd - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-108378511
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

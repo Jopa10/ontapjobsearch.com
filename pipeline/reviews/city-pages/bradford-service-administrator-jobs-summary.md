@@ -4,7 +4,7 @@
 - Live route: `/bradford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 19
-- automatic exclude: 75
-- effective include: 17
-- effective review: 19
-- effective exclude: 75
+- automatic include: 16
+- automatic review: 18
+- automatic exclude: 73
+- effective include: 16
+- effective review: 18
+- effective exclude: 73
 
-## INCLUDE (17)
+## INCLUDE (16)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Concept Recruitment Group Ltd - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-23643_225859007
-reason: Approved Bradford catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administration Assistant
-company: Bradford District Care NHS Foundation Trust
-location: Bradford, BD18 3LD
-source: NHS Jobs
-job_id: nhs-5750799
 reason: Approved Bradford catchment.
 ---
 
@@ -228,7 +216,7 @@ job_id: jobg8-23643_225868674
 reason: Approved Bradford catchment.
 ---
 
-## REVIEW (19)
+## REVIEW (18)
 
 ---
 action: 
@@ -378,18 +366,6 @@ reason: No approved Bradford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: HR Coordinator
-company: Evolution Technical Services - Agency - Permanent
-location: Elland
-source: JobG8
-job_id: jobg8-2406262
-reason: No approved Bradford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager
 company: Hays Business Support - Agency - Permanent
 location: Yorkshire
@@ -458,7 +434,7 @@ job_id: jobg8-23643_225823224
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (75)
+## EXCLUDE (73)
 
 ---
 action: 
@@ -469,18 +445,6 @@ company: Cameron James Professional Recruitment - Agency - Permanent
 location: Wakefield
 source: JobG8
 job_id: jobg8-23643_225401635
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Bennett and Game Recruitment LTD - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225771482
 reason: Separate employment market.
 ---
 
@@ -541,6 +505,18 @@ company: Ambitions Personnel - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225801332
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
+company: Concept Recruitment Group Ltd - Agency - Temporary
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225883418
 reason: Separate employment market.
 ---
 
@@ -817,18 +793,6 @@ company: Ambitions Personnel - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225883958
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Specialist Sales Administrator B2B
-company: Asset Appointments - Agency - Contract
-location: Huddersfield
-source: JobG8
-job_id: jobg8-23643_225812143
 reason: Separate employment market.
 ---
 
@@ -1237,18 +1201,6 @@ company: Social Personnel - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225878885
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Recruitment Associate
-company: Evolve Selection - Agency - Permanent
-location: Wakefield
-source: JobG8
-job_id: jobg8-23643_225004750
 reason: Separate employment market.
 ---
 

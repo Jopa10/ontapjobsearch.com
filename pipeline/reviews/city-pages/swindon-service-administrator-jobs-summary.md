@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 20
+- automatic review: 21
 - automatic exclude: 0
 - effective include: 7
-- effective review: 20
+- effective review: 21
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (20)
+## REVIEW (21)
 
 ---
 action: 
@@ -132,6 +132,18 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225802381
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Administrator - Part Time
+company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
+location: Chippenham
+source: JobG8
+job_id: jobg8-23643_225883937
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

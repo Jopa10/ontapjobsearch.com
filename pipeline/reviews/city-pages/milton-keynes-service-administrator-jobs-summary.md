@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 15
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 37
+- automatic include: 16
+- automatic review: 38
 - automatic exclude: 0
-- effective include: 15
-- effective review: 37
+- effective include: 16
+- effective review: 38
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (16)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225883863
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Afternoon Receptionist
+company: Osborne Appointments - Agency - Temporary
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-23643_225884291
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -204,7 +216,7 @@ job_id: jobg8-23643_225796161
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (37)
+## REVIEW (38)
 
 ---
 action: 
@@ -467,6 +479,18 @@ company: Primary Care Management Solutions Ltd
 location: High Wycombe, HP135DN
 source: NHS Jobs
 job_id: nhs-5717373
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Administrator
+company: Osborne Appointments - Agency - Temporary
+location: Buckingham
+source: JobG8
+job_id: jobg8-23643_225884290
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

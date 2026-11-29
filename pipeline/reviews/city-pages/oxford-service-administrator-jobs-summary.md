@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
+- automatic include: 10
 - automatic review: 13
-- automatic exclude: 33
-- effective include: 11
+- automatic exclude: 34
+- effective include: 10
 - effective review: 13
-- effective exclude: 33
+- effective exclude: 34
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Permanent
 location: Oxford
 source: JobG8
 job_id: jobg8-23643_225817277
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Business Support Officer
-company: Oxfordshire County Council
-location: Oxford , OX1 1ND
-source: NHS Jobs
-job_id: nhs-5733125
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -314,7 +302,7 @@ job_id: jobg8-23643_225825328
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (33)
+## EXCLUDE (34)
 
 ---
 action: 
@@ -397,6 +385,18 @@ company: Headliners Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225876924
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Administrator
+company: Tech Professionals - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-23643_222392350
 reason: Broad county location; not Oxford-city evidence.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 47
+- automatic review: 49
 - automatic exclude: 0
 - effective include: 5
-- effective review: 47
+- effective review: 49
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5738551
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (47)
+## REVIEW (49)
 
 ---
 action: 
@@ -131,6 +131,18 @@ company: Equation Recruitment - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225506226
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Afternoon Receptionist
+company: Osborne Appointments - Agency - Temporary
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-23643_225884291
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -395,6 +407,18 @@ company: Primary Care Management Solutions Ltd
 location: High Wycombe, HP135DN
 source: NHS Jobs
 job_id: nhs-5717373
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Administrator
+company: Osborne Appointments - Agency - Temporary
+location: Buckingham
+source: JobG8
+job_id: jobg8-23643_225884290
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

@@ -52,6 +52,18 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Bid Coordinator
+company: Elvet Recruitment Limited - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-108375391
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Business Support Administrator
 company: Blue Moon Recruitment - Agency - Permanent
 location: Lincolnshire
@@ -69,18 +81,6 @@ company: Round Peg Solutions - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225876297
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Haig Legal Group Limited - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-108359525
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 

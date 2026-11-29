@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 44
+- Effective included jobs: 42
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 44
+- automatic include: 42
 - automatic review: 4
 - automatic exclude: 2
-- effective include: 44
+- effective include: 42
 - effective review: 4
 - effective exclude: 2
 
-## INCLUDE (44)
+## INCLUDE (42)
 
 ---
 action: 
@@ -129,18 +129,6 @@ company: Morgan McKinley (South West) - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225841763
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller/Finance Assistant
-company: Morgan McKinley (South West) - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225783416
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -357,18 +345,6 @@ company: Bristol NHS Foundation Trust
 location: Bristol, BS10 5NB
 source: NHS Jobs
 job_id: nhs-5755999
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Personal Injury Paralegal
-company: Yolk Recruitment - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225783004
 reason: Approved conservative Bristol launch catchment.
 ---
 

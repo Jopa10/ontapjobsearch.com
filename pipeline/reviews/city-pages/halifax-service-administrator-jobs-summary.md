@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 17
-- automatic exclude: 89
+- automatic review: 16
+- automatic exclude: 86
 - effective include: 5
-- effective review: 17
-- effective exclude: 89
+- effective review: 16
+- effective exclude: 86
 
 ## INCLUDE (5)
 
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225772737
 reason: Exact approved Halifax workplace.
 ---
 
-## REVIEW (17)
+## REVIEW (16)
 
 ---
 action: 
@@ -210,18 +210,6 @@ reason: No approved Halifax employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: HR Coordinator
-company: Evolution Technical Services - Agency - Permanent
-location: Elland
-source: JobG8
-job_id: jobg8-2406262
-reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager
 company: Hays Business Support - Agency - Permanent
 location: Yorkshire
@@ -290,7 +278,7 @@ job_id: jobg8-23643_225823224
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (89)
+## EXCLUDE (86)
 
 ---
 action: 
@@ -321,18 +309,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Accounts Assistant
-company: Bennett and Game Recruitment LTD - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225771482
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
 company: H-Seventeen - Agency - Permanent
 location: Leeds
 source: JobG8
@@ -349,18 +325,6 @@ company: Michael Page - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225827045
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administration Assistant
-company: Bradford District Care NHS Foundation Trust
-location: Bradford, BD18 3LD
-source: NHS Jobs
-job_id: nhs-5750799
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -409,6 +373,18 @@ company: Ambitions Personnel - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225801332
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
+company: Concept Recruitment Group Ltd - Agency - Temporary
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225883418
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -697,18 +673,6 @@ company: Ambitions Personnel - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225883958
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Specialist Sales Administrator B2B
-company: Asset Appointments - Agency - Contract
-location: Huddersfield
-source: JobG8
-job_id: jobg8-23643_225812143
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -1225,18 +1189,6 @@ company: Social Personnel - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225878885
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Recruitment Associate
-company: Evolve Selection - Agency - Permanent
-location: Wakefield
-source: JobG8
-job_id: jobg8-23643_225004750
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 

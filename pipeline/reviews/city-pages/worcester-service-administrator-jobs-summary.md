@@ -4,7 +4,7 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 23
+- automatic include: 7
+- automatic review: 25
 - automatic exclude: 0
-- effective include: 6
-- effective review: 23
+- effective include: 7
+- effective review: 25
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (7)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Herefordshire and Worcestershire Health and Care NHS Trust
+location: Worcester, WR4 9PA
+source: NHS Jobs
+job_id: nhs-5735198
+reason: Exact approved Worcester workplace.
+---
 
 ---
 action: 
@@ -96,7 +108,7 @@ job_id: nhs-5742633
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (23)
+## REVIEW (25)
 
 ---
 action: 
@@ -215,6 +227,18 @@ company: Workforce Staffing Ltd - Agency - Permanent
 location: Bromsgrove
 source: JobG8
 job_id: jobg8-23643_225844877
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service & Sales Support
+company: Jonathan Lee Recruitment Ltd - Agency - Contract
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225883516
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -371,6 +395,18 @@ company: Build Recruitment - Agency - Permanent
 location: Evesham
 source: JobG8
 job_id: jobg8-23643_225876169
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Operations Administrator
+company: Office Angels - Agency - Temporary
+location: Redditch
+source: JobG8
+job_id: jobg8-23643_225884052
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 76
+- automatic review: 77
 - automatic exclude: 0
 - effective include: 5
-- effective review: 76
+- effective review: 77
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225870401
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (76)
+## REVIEW (77)
 
 ---
 action: 
@@ -131,18 +131,6 @@ company: Adecco - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225853074
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Admin Assistant
-company: Fisher Jones Greenwood - Agency - Temporary
-location: Essex
-source: JobG8
-job_id: jobg8-23643_225780904
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -258,6 +246,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Base Maintenance Co-ordinator
+company: Harrods Aviation - Agency - Permanent
+location: Stansted
+source: JobG8
+job_id: jobg8-23643_225883007
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Booking Coordinator
 company: Lloyd Recruitment - Epsom - Agency - Temporary
 location: Essex
@@ -311,18 +311,6 @@ company: Reed Specialist Recruitment - Agency - Temporary
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225867673
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Legal Secretary
-company: JS Legal Recruitment Ltd - Agency - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-23643_224943203
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -690,6 +678,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Receptionist - School
+company: Tradewind Recruitment - Agency - Permanent
+location: Colchester
+source: JobG8
+job_id: jobg8-23643_225883818
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist/Administrator
 company: Operose Health
 location: Essex, SS1 2TH
@@ -707,6 +707,18 @@ company: Primary Care Careers
 location: Basildon, SS16 6SA
 source: NHS Jobs
 job_id: nhs-5730220
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Recovery Coordinator
+company: Phoenix Futures - Agency - Temporary
+location: Essex
+source: JobG8
+job_id: jobg8-108372985
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

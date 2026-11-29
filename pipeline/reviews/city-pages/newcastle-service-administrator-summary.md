@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 44
-- automatic exclude: 16
-- effective include: 14
-- effective review: 44
-- effective exclude: 16
+- automatic include: 13
+- automatic review: 43
+- automatic exclude: 17
+- effective include: 13
+- effective review: 43
+- effective exclude: 17
 
-## INCLUDE (14)
+## INCLUDE (13)
 
 ---
 action: 
@@ -180,19 +180,7 @@ job_id: jobg8-23643_225879777
 reason: Approved Newcastle catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Telesales / Business Developer
-company: Howdens Joinery - Company - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-23643_225875757
-reason: Approved Newcastle catchment.
----
-
-## REVIEW (44)
+## REVIEW (43)
 
 ---
 action: 
@@ -706,23 +694,11 @@ title: Typing Coordinator
 company: Spire Healthcare - Company - Permanent
 location: Washington
 source: JobG8
-job_id: jobg8-23643_225781278
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Typing Coordinator
-company: Spire Healthcare - Company - Permanent
-location: Washington
-source: JobG8
 job_id: jobg8-23643_225825664
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
-## EXCLUDE (16)
+## EXCLUDE (17)
 
 ---
 action: 
@@ -805,6 +781,18 @@ company: SRG - Agency - Contract
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225867486
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Housing Management Coordinator
+company: Home Group Limited - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-108391945
 reason: Separate employment market.
 ---
 

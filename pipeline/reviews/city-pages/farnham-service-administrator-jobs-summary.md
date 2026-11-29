@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 109
+- automatic review: 112
 - automatic exclude: 0
 - effective include: 4
-- effective review: 109
+- effective review: 112
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225825665
 reason: Exact approved Farnham workplace.
 ---
 
-## REVIEW (109)
+## REVIEW (112)
 
 ---
 action: 
@@ -167,6 +167,18 @@ company: Barchester Healthcare
 location: Oxted, RH8 9BD
 source: NHS Jobs
 job_id: nhs-5758023
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrative Officer Clinical Placement
+company: University of Surrey - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-417956
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -347,18 +359,6 @@ company: Starting Off Ltd - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225877260
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Administrator
-company: Hamberley Care Management Limited - Company - Permanent
-location: Dorking
-source: JobG8
-job_id: jobg8-23643_225783939
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -846,11 +846,11 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Operational Planner
-company: Daniel Owen Ltd - Agency - Permanent
-location: Leatherhead
+title: Office Administrator (Back Office Support for Tradesmen)
+company: Multicore Management Ltd - Agency - Permanent
+location: Surrey
 source: JobG8
-job_id: jobg8-23643_225852595
+job_id: jobg8-23643_225884233
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -858,11 +858,11 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Operations Assistant
-company: Charterhouse - Agency - Permanent
-location: Godalming
+title: Operational Planner
+company: Daniel Owen Ltd - Agency - Permanent
+location: Leatherhead
 source: JobG8
-job_id: jobg8-23643_225823347
+job_id: jobg8-23643_225852595
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -887,6 +887,18 @@ company: 2i Recruit Ltd - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225788953
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Patient Services Administrator
+company: Pertemps Crawley Perms - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-23643_225883654
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1055,6 +1067,18 @@ company: Hamberley Care Management Limited - Company - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225846994
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist - Egham: Temporary
+company: OSS - Agency - Temporary
+location: Surrey
+source: JobG8
+job_id: jobg8-23643_210816736
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1331,6 +1355,18 @@ company: March Personnel - Agency - Temporary
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225867149
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Education HR Administrator - Enhanced DBS Req
+company: Michael Page - Agency - Temporary
+location: Surrey
+source: JobG8
+job_id: jobg8-23643_225882789
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

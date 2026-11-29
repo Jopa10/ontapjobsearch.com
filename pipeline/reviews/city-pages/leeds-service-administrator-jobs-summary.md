@@ -16,25 +16,13 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 49
-- automatic review: 20
-- automatic exclude: 42
+- automatic review: 19
+- automatic exclude: 39
 - effective include: 49
-- effective review: 20
-- effective exclude: 42
+- effective review: 19
+- effective exclude: 39
 
 ## INCLUDE (49)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Bennett and Game Recruitment LTD - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225771482
-reason: Approved Leeds catchment.
----
 
 ---
 action: 
@@ -81,6 +69,18 @@ company: Ambitions Personnel - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225801332
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Concept Recruitment Group Ltd - Agency - Temporary
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225883418
 reason: Approved Leeds catchment.
 ---
 
@@ -612,7 +612,7 @@ job_id: nhs-5745869
 reason: Approved Leeds catchment.
 ---
 
-## REVIEW (20)
+## REVIEW (19)
 
 ---
 action: 
@@ -774,18 +774,6 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: HR Coordinator
-company: Evolution Technical Services - Agency - Permanent
-location: Elland
-source: JobG8
-job_id: jobg8-2406262
-reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager
 company: Hays Business Support - Agency - Permanent
 location: Yorkshire
@@ -854,7 +842,7 @@ job_id: jobg8-23643_225823224
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
-## EXCLUDE (42)
+## EXCLUDE (39)
 
 ---
 action: 
@@ -877,18 +865,6 @@ company: Concept Recruitment Group Ltd - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-23643_225859007
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administration Assistant
-company: Bradford District Care NHS Foundation Trust
-location: Bradford, BD18 3LD
-source: NHS Jobs
-job_id: nhs-5750799
 reason: Separate employment market.
 ---
 
@@ -1009,18 +985,6 @@ company: Hawk 3 Talent Solutions - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-23643_225814847
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Specialist Sales Administrator B2B
-company: Asset Appointments - Agency - Contract
-location: Huddersfield
-source: JobG8
-job_id: jobg8-23643_225812143
 reason: Separate employment market.
 ---
 
@@ -1285,18 +1249,6 @@ company: Manor Medical Practice
 location: Bradford, BD8 9PB, Bradford, BD15 7WA
 source: NHS Jobs
 job_id: nhs-5733310
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Recruitment Associate
-company: Evolve Selection - Agency - Permanent
-location: Wakefield
-source: JobG8
-job_id: jobg8-23643_225004750
 reason: Separate employment market.
 ---
 

@@ -1,6 +1,5 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-23643_225859007,Accounts Administrator,Concept Recruitment Group Ltd - Agency - Permanent,Bradford,JobG8,include,include,Approved Bradford catchment.,bradford,bradford-service-administrator-jobs
-include,nhs-5750799,Administration Assistant,Bradford District Care NHS Foundation Trust,"Bradford, BD18 3LD",NHS Jobs,include,include,Approved Bradford catchment.,bradford,bradford-service-administrator-jobs
 include,jobg8-23643_225826698,Administrator / Sales Order Processing Assistant,Huntress - Leeds - Agency - Permanent,Bradford,JobG8,include,include,Approved Bradford catchment.,bradford,bradford-service-administrator-jobs
 include,nhs-5741077,Business Support Assistant,NHS West Yorkshire Integrated Care Board,"BRADFORD, BD1 4AS",NHS Jobs,include,include,Approved Bradford catchment.,bradford,bradford-service-administrator-jobs
 include,jobg8-23643_225818778,Credit Controller - Bradford BD4,Concept Recruitment Group Ltd - Agency - Permanent,Bradford,JobG8,include,include,Approved Bradford catchment.,bradford,bradford-service-administrator-jobs
@@ -28,7 +27,6 @@ review,jobg8-23643_225824023,Customer service administrator,Stafforce Recruitmen
 review,jobg8-23643_225634196,Customer Service Representative,Kingdom People - Agency - Permanent,Batley,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
 review,jobg8-23643_225826903,"Finance Assistant, temp - perm",Michael Page - Agency - Temporary,Normanton,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
 review,jobg8-23643_225803524,Fleet Administrator,Bespoke Recruitment - Agency - Permanent,Elland,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
-review,jobg8-2406262,HR Coordinator,Evolution Technical Services - Agency - Permanent,Elland,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
 review,jobg8-23643_225810035,Marketing Manager,Hays Business Support - Agency - Permanent,Yorkshire,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
 review,jobg8-23643_225505996,Office Admin,Concept Recruitment Group Ltd - Agency - Temporary,Brighouse,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
 review,jobg8-23643_225849329,Purchase Ledger Clerk,IPS Finance - Agency - Permanent,Yorkshire,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
@@ -36,12 +34,12 @@ review,jobg8-23643_225884120,Sales Administrator,Highbridge Talent - Agency - Pe
 review,jobg8-23643_225846220,Sales Ledger Clerk,IPS Finance - Agency - Permanent,Yorkshire,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
 review,jobg8-23643_225823224,Service Admin,Kemp Recruitment Ltd - Agency - Permanent,Silsden,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
 exclude,jobg8-23643_225401635,Accounts Administrator,Cameron James Professional Recruitment - Agency - Permanent,Wakefield,JobG8,exclude,exclude,Separate employment market.,wakefield,bradford-service-administrator-jobs
-exclude,jobg8-23643_225771482,Accounts Assistant,Bennett and Game Recruitment LTD - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225876582,Accounts Assistant,H-Seventeen - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225827045,Accounts Assistant,Michael Page - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225868390,Administrative Assistant,Talent-UK Ltd - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,nhs-5752537,Administrative Assistant,The Mid Yorkshire Teaching NHS Trust,"Dewsbury, WF13 4HS",NHS Jobs,exclude,exclude,Separate employment market.,dewsbury,bradford-service-administrator-jobs
 exclude,jobg8-23643_225801332,Administrator,Ambitions Personnel - Agency - Temporary,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
+exclude,jobg8-23643_225883418,Administrator,Concept Recruitment Group Ltd - Agency - Temporary,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225867292,Administrator,Lucy Walker Recruitment - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,nhs-5730496,Administrator,Northpoint Wellbeing Ltd,"Halifax, HX1 1TA",NHS Jobs,exclude,exclude,Separate employment market.,halifax,bradford-service-administrator-jobs
 exclude,jobg8-23643_225880585,Administrator with Reception duties,Michael Page - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
@@ -65,7 +63,6 @@ exclude,jobg8-23643_225867169,Customer Service Administrator,Huntress - Leeds - 
 exclude,jobg8-23643_225812904,Customer Service Administrator,Loom Talent - Agency - Permanent,Huddersfield,JobG8,exclude,exclude,Separate employment market.,huddersfield,bradford-service-administrator-jobs
 exclude,jobg8-23643_225817189,Customer Service Advisor,Pyramid8 - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225883958,Customer Service Assistant,Ambitions Personnel - Agency - Temporary,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
-exclude,jobg8-23643_225812143,Customer Specialist Sales Administrator B2B,Asset Appointments - Agency - Contract,Huddersfield,JobG8,exclude,exclude,Separate employment market.,huddersfield,bradford-service-administrator-jobs
 exclude,jobg8-23643_225786547,Data Administrator / Systems Data Coordinator,Huntress - Leeds - Agency - Temporary,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225863633,EFW Financial Analyst,SUEZ UK - Agency - Permanent,Huddersfield,JobG8,exclude,exclude,Separate employment market.,huddersfield,bradford-service-administrator-jobs
 exclude,jobg8-23643_225872173,Executive Assistant,Bell Cornwall Recruitment - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
@@ -100,7 +97,6 @@ exclude,nhs-5728967,Receptionist,Lepton & Kirkheaton Surgeries,"Huddersfield, HD
 exclude,jobg8-23643_225858452,Receptionist / Administrator,Coleman James - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225802241,Receptionist/ Front of House,Search Consultancy Ltd - Agency - Contract,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225878885,Recruitment Administrator / Personal Assistant,Social Personnel - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
-exclude,jobg8-23643_225004750,Recruitment Associate,Evolve Selection - Agency - Permanent,Wakefield,JobG8,exclude,exclude,Separate employment market.,wakefield,bradford-service-administrator-jobs
 exclude,jobg8-23643_225861266,Recruitment Compliance Manager,Michelle Waterworth Recruitment - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225844921,Responsible Financial Officer,Saddleworth Parish Council - Agency - Permanent,Huddersfield,JobG8,exclude,exclude,Separate employment market.,huddersfield,bradford-service-administrator-jobs
 exclude,jobg8-23643_225809977,Sales Administrator,West Riding Recruitment - Agency - Permanent,Dewsbury,JobG8,exclude,exclude,Separate employment market.,dewsbury,bradford-service-administrator-jobs

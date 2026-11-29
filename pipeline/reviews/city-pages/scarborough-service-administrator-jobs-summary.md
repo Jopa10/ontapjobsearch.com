@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 21
+- automatic review: 20
 - automatic exclude: 0
 - effective include: 3
-- effective review: 21
+- effective review: 20
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225879510
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (21)
+## REVIEW (20)
 
 ---
 action: 
@@ -251,18 +251,6 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225847720
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Provisioning Coordinator
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2471566
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

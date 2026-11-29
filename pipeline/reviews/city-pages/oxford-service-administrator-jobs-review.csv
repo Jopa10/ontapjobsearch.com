@@ -1,6 +1,5 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-23643_225817277,Administrator,Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Permanent,Oxford,JobG8,include,include,Approved conservative Oxford launch catchment.,oxford,oxford-service-administrator-jobs
-include,nhs-5733125,Business Support Officer,Oxfordshire County Council,"Oxford , OX1 1ND",NHS Jobs,include,include,Approved conservative Oxford launch catchment.,oxford,oxford-service-administrator-jobs
 include,jobg8-23643_225851295,Customer Service Administrator,Planet Recruitment - Agency - Temporary,Oxford,JobG8,include,include,Approved conservative Oxford launch catchment.,oxford,oxford-service-administrator-jobs
 include,jobg8-2250906,Digital Platform and Website Executive,"Oxfam, GB - Agency - Permanent",Oxford,JobG8,include,include,Approved conservative Oxford launch catchment.,oxford,oxford-service-administrator-jobs
 include,jobg8-23643_225851331,Graduate Finance Assistant,Morgan McKinley (Milton Keynes) - Agency - Permanent,Oxford,JobG8,include,include,Approved conservative Oxford launch catchment.,oxford,oxford-service-administrator-jobs
@@ -30,6 +29,7 @@ exclude,jobg8-23643_225844699,Credit Controller,Gigaclear - Agency - Permanent,O
 exclude,jobg8-23643_225874306,Customer Service Advisor,Planet Recruitment - Agency - Permanent,Oxfordshire,JobG8,exclude,exclude,Broad county location; not Oxford-city evidence.,oxfordshire,oxford-service-administrator-jobs
 exclude,jobg8-23643_225791120,Direct Despatch Administrator - E-Commerce Team,MP Jobs Ltd t/a MP Recruitment Group - Agency - Permanent,Oxfordshire,JobG8,exclude,exclude,Broad county location; not Oxford-city evidence.,oxfordshire,oxford-service-administrator-jobs
 exclude,jobg8-23643_225876924,Events & Marketing Executive,Headliners Recruitment - Agency - Permanent,Oxfordshire,JobG8,exclude,exclude,Broad county location; not Oxford-city evidence.,oxfordshire,oxford-service-administrator-jobs
+exclude,jobg8-23643_222392350,Finance Administrator,Tech Professionals - Agency - Permanent,Oxfordshire,JobG8,exclude,exclude,Broad county location; not Oxford-city evidence.,oxfordshire,oxford-service-administrator-jobs
 exclude,jobg8-23643_214543074,Finance Administrator,Whiteoak Associates - Agency - Permanent,Oxfordshire,JobG8,exclude,exclude,Broad county location; not Oxford-city evidence.,oxfordshire,oxford-service-administrator-jobs
 exclude,jobg8-23643_225792217,Finance Assistant,Philosophy Education - Agency - Contract,Oxfordshire,JobG8,exclude,exclude,Broad county location; not Oxford-city evidence.,oxfordshire,oxford-service-administrator-jobs
 exclude,jobg8-2174234,HR and Payroll Officer,Not For Profit People - Agency - Permanent,Oxfordshire,JobG8,exclude,exclude,Broad county location; not Oxford-city evidence.,oxfordshire,oxford-service-administrator-jobs

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 50
+- automatic review: 49
 - automatic exclude: 0
 - effective include: 10
-- effective review: 50
+- effective review: 49
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -52,18 +52,6 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Bookkeeper
-company: Jobsworth Recruitment Solutions LTD - Agency - Permanent
-location: Gloucester
-source: JobG8
-job_id: jobg8-23643_225781807
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Credit Controller
 company: Morgan McKinley (South West) - Agency - Contract
 location: Gloucester
@@ -81,6 +69,18 @@ company: Morgan McKinley (South West) - Agency - Temporary
 location: Gloucester
 source: JobG8
 job_id: jobg8-23643_225803896
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Morson Edge - Agency - Temporary
+location: Gloucester
+source: JobG8
+job_id: jobg8-108387933
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225790550
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (50)
+## REVIEW (49)
 
 ---
 action: 
@@ -167,18 +167,6 @@ company: Morson Edge - Agency - Contract
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225821344
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225759490
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

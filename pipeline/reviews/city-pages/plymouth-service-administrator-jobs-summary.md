@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 41
+- automatic review: 40
 - automatic exclude: 0
 - effective include: 9
-- effective review: 41
+- effective review: 40
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225855447
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (40)
 
 ---
 action: 
@@ -275,18 +275,6 @@ company: Amour Recruitment - Agency - Permanent
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225823946
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Data Administrator
-company: NHS Professionals - Company - Temporary
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225780482
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

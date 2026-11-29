@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 82
+- automatic review: 81
 - automatic exclude: 0
 - effective include: 4
-- effective review: 82
+- effective review: 81
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: nhs-5755486
 reason: Exact approved Maidstone workplace.
 ---
 
-## REVIEW (82)
+## REVIEW (81)
 
 ---
 action: 
@@ -582,6 +582,18 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Legal Secretary
+company: Brachers - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225883334
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Lettings Administrator
 company: Paul Roberts Development (St Peters) Ltd - Agency - Permanent
 location: Kent
@@ -834,18 +846,6 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist - Bank
-company: Hamberley Care Management Limited - Company - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225783935
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Receptionist/Administrator
 company: Pilgrims Way Surgery
 location: Dartford, DA1 1QY
@@ -1031,18 +1031,6 @@ company: New Appointments Group - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225872372
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Works Planner/ Co-ordinator
-company: RG Setsquare - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225780694
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 

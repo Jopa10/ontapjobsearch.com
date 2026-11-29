@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 112
+- automatic review: 113
 - automatic exclude: 0
 - effective include: 10
-- effective review: 112
+- effective review: 113
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225856938
 reason: Exact approved Portsmouth workplace.
 ---
 
-## REVIEW (112)
+## REVIEW (113)
 
 ---
 action: 
@@ -535,6 +535,18 @@ action:
 decision: review
 automatic_decision: review
 title: Customer Service Administrator
+company: Office Angels - Agency - Temporary
+location: Farnborough
+source: JobG8
+job_id: jobg8-23643_225883670
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Administrator
 company: Wild Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -623,18 +635,6 @@ company: Dynamite Recruitment - Agency - Permanent
 location: Cosham
 source: JobG8
 job_id: jobg8-23643_225787594
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Representative - Call Centre - Banking
-company: Global Technology Solutions Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2467022
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -743,6 +743,18 @@ company: Dynamite Recruitment - Agency - Contract
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225849967
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Administrator- Sage 200
+company: Office Angels - Agency - Temporary
+location: Andover
+source: JobG8
+job_id: jobg8-23643_225883101
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 

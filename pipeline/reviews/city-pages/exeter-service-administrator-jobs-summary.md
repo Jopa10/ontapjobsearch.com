@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 34
+- automatic review: 33
 - automatic exclude: 0
 - effective include: 16
-- effective review: 34
+- effective review: 33
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -216,7 +216,7 @@ job_id: jobg8-23643_225876608
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (34)
+## REVIEW (33)
 
 ---
 action: 
@@ -383,18 +383,6 @@ company: Acorn by Synergie - Agency - Temporary
 location: Plymouth
 source: JobG8
 job_id: jobg8-23643_225818503
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Data Administrator
-company: NHS Professionals - Company - Temporary
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225780482
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
