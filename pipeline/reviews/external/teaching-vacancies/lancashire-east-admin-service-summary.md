@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - East
 
-review_date: 2026-11-28
-review_fingerprint: 9701596095c2e7bff2bb5e31ed841b2cba89128752fd97fd81dd8304a4b93ba4
-routing_manifest_sha256: abf938ea610792a4ba1efc8b1245a3a72af10f1ae0ae699b29ff09c69f165d77
+review_date: 2026-11-29
+review_fingerprint: 62dac0f292b1dd5bac6ed0dee09acb2e3d5b8a6aa9f11ca802831837283b0fbb
+routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
 ontap_region: Lancashire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 5
+- Records: 8
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 4
@@ -34,36 +34,6 @@ factual_fingerprint: ab27c9f86db0621f4716fae3585685f966c990e2adcd7770b4487955f88
 source: Teaching Vacancies
 source_job_id: administration-assistant-attendance-and-general-office
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-attendance-and-general-office
----
-
----
-action: 
-SELECTED | Lancashire - East | Accrington, North West, BB5 4FF | £27,270.00 Annually (FTE) 8 INSET days per year / term time only /26 days annual leave / excellent family friendly policies / use of onsite gym and pool | Attendance Administrator
-employer: Accrington Academy
-closing_date: 2026-11-28T17:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a9f48299cfc36dad0d16e6c8bdab3a28f9256d5ec3b390640b55a6ca6bcf1985
-source: Teaching Vacancies
-source_job_id: attendance-administrator-accrington-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-accrington-academy
----
-
----
-action: 
-SELECTED | Lancashire - East | Nelson, North West, BB9 0PR | £25,852.00 Annually (FTE) | Business Support Officer
-employer: Marsden Heights Community College
-closing_date: 2026-11-28T17:00:00+00:00
-reason: Clear admin/service title: business support officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c9ffebc5db31cf201133765ed5f37a4db1cbc0f9d97a51f3d55dcc623a394423
-source: Teaching Vacancies
-source_job_id: business-support-officer-marsden-heights-community-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-marsden-heights-community-college
 ---
 
 ---

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-11-28
-review_fingerprint: 5b88011b9746213c7c7a9b2483a3cefb274e79412388c1eba79be7f18e993ce2
-routing_manifest_sha256: abf938ea610792a4ba1efc8b1245a3a72af10f1ae0ae699b29ff09c69f165d77
+review_date: 2026-11-29
+review_fingerprint: 97ee9e43ae231b79f284cc4b1372d73cb25d64cdd934f096388f1f013a0d0baa
+routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -182,10 +182,10 @@ reason: Borderline school administration title: data officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 27e29f2ac9a043a488cb075cd195fbf192a782531482890d6425c21510cbfe77
+factual_fingerprint: fcc85957cb589170f10ebc60038ee53ba12db6510ecabcf6da3e68a598c21347
 source: Teaching Vacancies
-source_job_id: data-officer-6d6bd5f7-9e30-4dea-b051-4926a559e12a
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-6d6bd5f7-9e30-4dea-b051-4926a559e12a
+source_job_id: data-officer-b606d5f8-c2ca-4c85-b1a5-918b569c4299
+source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-b606d5f8-c2ca-4c85-b1a5-918b569c4299
 ---
 
 ---

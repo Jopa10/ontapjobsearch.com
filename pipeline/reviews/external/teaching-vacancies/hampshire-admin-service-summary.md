@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-11-28
-review_fingerprint: f1656b5a99a040cc789bbbdb277ed3fe7d7fb08c5af3edf485e0f0ee6a7d2386
-routing_manifest_sha256: abf938ea610792a4ba1efc8b1245a3a72af10f1ae0ae699b29ff09c69f165d77
+review_date: 2026-11-29
+review_fingerprint: 6fb3c43d758ffe3f1d57823e35f0ca72ceedfcb670a7b4f4ad3c1baa3397e047
+routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -15,9 +15,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 - Records: 9
 - Selected: 3
-- POSS awaiting decision: 2
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -70,21 +70,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-blue
 
 ---
 action: 
-POSS | Hampshire | Portsmouth, South East, PO1 1FG | £23,567.00 - £25,544.00 Annually (Actual) | Administrative Officer
-employer: Arundel Court Primary Academy and Nursery
-closing_date: 2026-11-28T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: d3bb72ffb72d8a29c63f58a065cce5d5e2c7f30357b3cb4a6514f6a93b4430ad
-source: Teaching Vacancies
-source_job_id: administrative-officer-6f5b3994-a8dd-421a-bcd8-4822e0fb211d
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-officer-6f5b3994-a8dd-421a-bcd8-4822e0fb211d
----
-
----
-action: 
 POSS | Hampshire | Southampton, South East, SO19 9NA | £30,023 - £32,046 FTE / £25,753 - £28,234 | Cover Coordinator & Business Administration Assistant
 employer: Oasis Academy Mayfield
 closing_date: 2026-12-10T12:00:59+00:00
@@ -104,6 +89,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/cover-coordinator-bus
 
 ## HARD_PASS
 
+- [Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-medina-primary-school) — No usable numeric salary.
 - [Apprentice Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/apprentice-admin-assistant-penbridge-junior-school-portsmouth-hampshire) — No usable numeric salary.
 - [Assistant Examination Officer](https://teaching-vacancies.service.gov.uk/jobs/assistant-examination-officer-brighton-hill-community-school) — Insufficient admin/service evidence.
 - [People Partner](https://teaching-vacancies.service.gov.uk/jobs/people-partner-hisp-multi-academy-trust-ltd) — Insufficient admin/service evidence.

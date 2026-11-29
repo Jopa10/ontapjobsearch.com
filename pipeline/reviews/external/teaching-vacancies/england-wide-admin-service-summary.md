@@ -12,14 +12,14 @@ Edit only the `action:` line in each unresolved block:
 
 ## TOTALS
 
-- All routed roles: **592**
-- REVIEW NOW (LIVE regions): **574**
-- EDITABLE NOW (no remembered action): **574**
+- All routed roles: **586**
+- REVIEW NOW (LIVE regions): **568**
+- EDITABLE NOW (no remembered action): **568**
 - REMEMBERED / RESOLVED: **0**
 - DEFERRED - REGION NOT LIVE: **18**
-- SELECTED: **168**
-- POSS: **81**
-- HARD PASS / EXCLUDED: **325**
+- SELECTED: **165**
+- POSS: **79**
+- HARD PASS / EXCLUDED: **324**
 
 ## BEDFORDSHIRE — SELECTED
 
@@ -538,23 +538,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/apprentice-business-a
 
 _No jobs in this group._
 
-## CUMBRIA - SOUTH — SELECTED
-
----
-action:
-SELECTED | Cumbria - South | Kirkby Stephen, North West, CA17 4HA | £27,274.00 - £30,515.00 Annually (FTE) Grade 6 - 7 dependent on experience | Attendance/Office Administrator
-employer: Kirkby Stephen Grammar School
-closing_date: 2026-11-28T23:59:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-factual_fingerprint: c2b42660bab5f73ebe90dc5ed24decdc6a45e2de55c439a739fbb680943b0b0a
-source_job_id: attendance-office-administrator-kirkby-stephen-grammar-school-kirkby-stephen-cumbria
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-office-administrator-kirkby-stephen-grammar-school-kirkby-stephen-cumbria
----
-
-## CUMBRIA - SOUTH — POSSIBLES
-
-_No jobs in this group._
-
 ## DERBYSHIRE — SELECTED
 
 ---
@@ -694,6 +677,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-bou
 
 ---
 action:
+SELECTED | Essex | Southend-on-Sea, East of England, SS1 2NS | £24,165.00 - £26,175.00 Annually (Actual) Level 5 Points 7 to 12 | Admin Assistant
+employer: Porters Grange Primary School and Nursery
+closing_date: 2026-12-04T12:00:00+00:00
+reason: Clear admin/service title: admin assistant
+factual_fingerprint: 04d7801e2478729ba290f6dea801ac474e020409579b1adb256e8e5bb8cd9e7e
+source_job_id: admin-assistant-porters-grange-primary-school-and-nursery
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-porters-grange-primary-school-and-nursery
+---
+
+---
+action:
 SELECTED | Essex | Chelmsford, CM2 9DZ | £26,017.00 - £26,429.00 Annually (Actual) | General Administrator
 employer: Bridge Academy Trust
 closing_date: 2026-11-29T23:59:00+00:00
@@ -726,17 +720,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-co-educator-one-
 ---
 
 ## ESSEX — POSSIBLES
-
----
-action:
-POSS | Essex | Southend-on-Sea, East of England, SS1 2NS | £24,165.00 - £26,175.00 Annually (Actual) Level 5 Points 7 to 12 | Admin Assistant
-employer: Porters Grange Primary School and Nursery
-closing_date: 2026-12-04T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: 04d7801e2478729ba290f6dea801ac474e020409579b1adb256e8e5bb8cd9e7e
-source_job_id: admin-assistant-porters-grange-primary-school-and-nursery
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-porters-grange-primary-school-and-nursery
----
 
 ---
 action:
@@ -961,17 +944,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-blue
 
 ---
 action:
-POSS | Hampshire | Portsmouth, South East, PO1 1FG | £23,567.00 - £25,544.00 Annually (Actual) | Administrative Officer
-employer: Arundel Court Primary Academy and Nursery
-closing_date: 2026-11-28T23:59:00+00:00
-reason: Administrative duties evidenced in description
-factual_fingerprint: d3bb72ffb72d8a29c63f58a065cce5d5e2c7f30357b3cb4a6514f6a93b4430ad
-source_job_id: administrative-officer-6f5b3994-a8dd-421a-bcd8-4822e0fb211d
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-officer-6f5b3994-a8dd-421a-bcd8-4822e0fb211d
----
-
----
-action:
 POSS | Hampshire | Southampton, South East, SO19 9NA | £30,023 - £32,046 FTE / £25,753 - £28,234 | Cover Coordinator & Business Administration Assistant
 employer: Oasis Academy Mayfield
 closing_date: 2026-12-10T12:00:59+00:00
@@ -1174,28 +1146,6 @@ reason: Clear admin/service title: administration assistant
 factual_fingerprint: ab27c9f86db0621f4716fae3585685f966c990e2adcd7770b4487955f88782c3
 source_job_id: administration-assistant-attendance-and-general-office
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-attendance-and-general-office
----
-
----
-action:
-SELECTED | Lancashire - East | Accrington, North West, BB5 4FF | £27,270.00 Annually (FTE) 8 INSET days per year / term time only /26 days annual leave / excellent family friendly policies / use of onsite gym and pool | Attendance Administrator
-employer: Accrington Academy
-closing_date: 2026-11-28T17:00:00+00:00
-reason: Clear admin/service title: administrator
-factual_fingerprint: a9f48299cfc36dad0d16e6c8bdab3a28f9256d5ec3b390640b55a6ca6bcf1985
-source_job_id: attendance-administrator-accrington-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-accrington-academy
----
-
----
-action:
-SELECTED | Lancashire - East | Nelson, North West, BB9 0PR | £25,852.00 Annually (FTE) | Business Support Officer
-employer: Marsden Heights Community College
-closing_date: 2026-11-28T17:00:00+00:00
-reason: Clear admin/service title: business support officer
-factual_fingerprint: c9ffebc5db31cf201133765ed5f37a4db1cbc0f9d97a51f3d55dcc623a394423
-source_job_id: business-support-officer-marsden-heights-community-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-marsden-heights-community-college
 ---
 
 ---
@@ -2359,9 +2309,9 @@ POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B38 9D
 employer: Ark Kings Academy
 closing_date: 2026-12-08T00:00:00+00:00
 reason: Borderline school administration title: data officer
-factual_fingerprint: 27e29f2ac9a043a488cb075cd195fbf192a782531482890d6425c21510cbfe77
-source_job_id: data-officer-6d6bd5f7-9e30-4dea-b051-4926a559e12a
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-6d6bd5f7-9e30-4dea-b051-4926a559e12a
+factual_fingerprint: fcc85957cb589170f10ebc60038ee53ba12db6510ecabcf6da3e68a598c21347
+source_job_id: data-officer-b606d5f8-c2ca-4c85-b1a5-918b569c4299
+source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-b606d5f8-c2ca-4c85-b1a5-918b569c4299
 ---
 
 ---
@@ -2467,17 +2417,6 @@ reason: Clear admin/service title: admin assistant
 factual_fingerprint: 74dc4ab189589d9c82fe21061e16818908080a9c4cdd89346f93d4c033d2f882
 source_job_id: admin-assistant-woodside-cofe-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-woodside-cofe-primary-school
----
-
----
-action:
-SELECTED | West Midlands - Coventry & Warwickshire | Coventry, West Midlands, CV2 1PP | £26,427.00 - £27,274.00 Annually (FTE) (Grade 4 may be considered depending on experience £27,709 - £30,515 FTE) | Administration Assistant
-employer: Alderman's Green Primary School
-closing_date: 2026-11-29T12:00:00+00:00
-reason: Clear admin/service title: administration assistant
-factual_fingerprint: 2bdc248d14ee7f8a794fa8359433a2f4c23addf14706293c4907ac98dfaa1cdd
-source_job_id: administration-assistant-alderman-s-green-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-alderman-s-green-primary-school
 ---
 
 ---

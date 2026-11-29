@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-11-28
+review_date: 2026-11-29
 review_fingerprint: 757ec7eba667f27ded13cbfbac5296a330b0dc024c28526018f2fecb6e31d449
-routing_manifest_sha256: abf938ea610792a4ba1efc8b1245a3a72af10f1ae0ae699b29ff09c69f165d77
+routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE

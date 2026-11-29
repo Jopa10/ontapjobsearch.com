@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-11-28
-review_fingerprint: cccbda617c5da1c8a41235f65310e44525e1e09de0c67f4e782f026b1737c606
-routing_manifest_sha256: abf938ea610792a4ba1efc8b1245a3a72af10f1ae0ae699b29ff09c69f165d77
+review_date: 2026-11-29
+review_fingerprint: 8f4745cfd75c035ec9d0941fb59898475b4d31bc36947008e5ee12fa092a40f1
+routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 5
+- Records: 12
+- Selected: 4
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 6
 
 ## SELECTED
 
@@ -34,21 +34,6 @@ factual_fingerprint: 74dc4ab189589d9c82fe21061e16818908080a9c4cdd89346f93d4c033d
 source: Teaching Vacancies
 source_job_id: admin-assistant-woodside-cofe-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-woodside-cofe-primary-school
----
-
----
-action: 
-SELECTED | West Midlands - Coventry & Warwickshire | Coventry, West Midlands, CV2 1PP | £26,427.00 - £27,274.00 Annually (FTE) (Grade 4 may be considered depending on experience £27,709 - £30,515 FTE) | Administration Assistant
-employer: Alderman's Green Primary School
-closing_date: 2026-11-29T12:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2bdc248d14ee7f8a794fa8359433a2f4c23addf14706293c4907ac98dfaa1cdd
-source: Teaching Vacancies
-source_job_id: administration-assistant-alderman-s-green-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-alderman-s-green-primary-school
 ---
 
 ---
@@ -134,7 +119,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-s
 
 ## HARD_PASS
 
-- [Examinations Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/examinations-co-ordinator) — Insufficient admin/service evidence.
 - [Finance Apprentice](https://teaching-vacancies.service.gov.uk/jobs/finance-apprentice-harris-church-of-england-academy-rugby-warwickshire) — Insufficient admin/service evidence.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-aylesford-school-warwick) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-corpus-christi-catholic-school-coventry-west-midlands) — Excluded senior/management title.

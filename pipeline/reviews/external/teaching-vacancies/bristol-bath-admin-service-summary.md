@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bristol & Bath
 
-review_date: 2026-11-28
+review_date: 2026-11-29
 review_fingerprint: ba499b48cf186e864d4a829de3802871e5867db093dc2c08cb20723dde672e89
-routing_manifest_sha256: abf938ea610792a4ba1efc8b1245a3a72af10f1ae0ae699b29ff09c69f165d77
+routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
 ontap_region: Bristol & Bath
 slice_category: admin_service
 slice_status: LIVE

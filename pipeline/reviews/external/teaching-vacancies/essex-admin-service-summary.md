@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-11-28
-review_fingerprint: 392396e27341d7f1a658c5c5f1da4efac6b7871620e5c69de451daff89f67363
-routing_manifest_sha256: abf938ea610792a4ba1efc8b1245a3a72af10f1ae0ae699b29ff09c69f165d77
+review_date: 2026-11-29
+review_fingerprint: 1de17fa06bbefd2039eccf0f740c1596b627f8fa5755b01d8c42916c6db449db
+routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -14,12 +14,27 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 20
-- Selected: 3
-- POSS awaiting decision: 6
+- Selected: 4
+- POSS awaiting decision: 5
 - Excluded: 0
 - Hard pass: 11
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Essex | Southend-on-Sea, East of England, SS1 2NS | £24,165.00 - £26,175.00 Annually (Actual) Level 5 Points 7 to 12 | Admin Assistant
+employer: Porters Grange Primary School and Nursery
+closing_date: 2026-12-04T12:00:00+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 04d7801e2478729ba290f6dea801ac474e020409579b1adb256e8e5bb8cd9e7e
+source: Teaching Vacancies
+source_job_id: admin-assistant-porters-grange-primary-school-and-nursery
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-porters-grange-primary-school-and-nursery
+---
 
 ---
 action: 
@@ -67,21 +82,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-co-educator-one-
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Essex | Southend-on-Sea, East of England, SS1 2NS | £24,165.00 - £26,175.00 Annually (Actual) Level 5 Points 7 to 12 | Admin Assistant
-employer: Porters Grange Primary School and Nursery
-closing_date: 2026-12-04T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 04d7801e2478729ba290f6dea801ac474e020409579b1adb256e8e5bb8cd9e7e
-source: Teaching Vacancies
-source_job_id: admin-assistant-porters-grange-primary-school-and-nursery
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-porters-grange-primary-school-and-nursery
----
 
 ---
 action: 

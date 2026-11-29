@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-11-28
+review_date: 2026-11-29
 review_fingerprint: 34ed1ae1190c57251441d552d6c43153cd73e253070a5c363d2a85e7fc4a3ec7
-routing_manifest_sha256: abf938ea610792a4ba1efc8b1245a3a72af10f1ae0ae699b29ff09c69f165d77
+routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
