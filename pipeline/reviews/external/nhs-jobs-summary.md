@@ -2,11 +2,11 @@
 
 review_date: 2026-11-29
 
-- Open Administrative & Clerical rows reviewed: 2131
-- Auto/remembered selected: 335
-- Selected HC Tier A: 170
+- Open Administrative & Clerical rows reviewed: 2121
+- Auto/remembered selected: 331
+- Selected HC Tier A: 166
 - Selected HC Tier B: 165
-- POSS awaiting decision: 1695
+- POSS awaiting decision: 1689
 - Excluded: 0
 - HARD_PASS: 101
 
@@ -4778,18 +4778,6 @@ factual_fingerprint: b5841e7449fd9a05acc031cce0c125cbda33956226b2dd37d76a2c9bf3e
 
 ---
 action:
-POSS | NHS Jobs | Greater Manchester - Manchester & Salford | Manchester, M21 9UN | £39959.00 to £48117.00 | Service Information Analyst
-source_job_id: 5750217
-title: Service Information Analyst
-employer: Greater Manchester Mental Health NHS Foundation Trust
-region: Greater Manchester - Manchester & Salford
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9437-26-00029
-factual_fingerprint: 2afa35c72399f9666c3c48232b05a00c0efe34f39d92aece9399835dded3e3a3
----
-
----
-action:
 POSS | NHS Jobs | Cumbria - North | Carlisle, CA3 0HA | £25760.00 to £27476.00 | Service Desk Assistant
 source_job_id: 5751790
 title: Service Desk Assistant
@@ -4930,18 +4918,6 @@ region: Essex
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00083
 factual_fingerprint: 26023b7365c4dbd07c5e60f90c20b252cf77bccd291b3caccab40ed6742ab8e4
----
-
----
-action:
-POSS | NHS Jobs | Essex | Basildon, SS16 5NL | £28392.00 | (**) Management Accounts Assistant
-source_job_id: 5746060
-title: (**) Management Accounts Assistant
-employer: Mid and South Essex NHS Foundation Trust
-region: Essex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00081
-factual_fingerprint: c02ab5d1d3f0297e27f70f96058a342599edcc32f0e70c43d2fc39ccac74d5e5
 ---
 
 ---
@@ -7214,18 +7190,6 @@ factual_fingerprint: c072c6d60ae670d77f56d62c31c492c5a92c13a0df4ceb033a364f0caaf
 
 ---
 action:
-POSS | NHS Jobs | Merseyside - Liverpool | Liverpool, L7 8YE | £28392.00 to £31157.00 | Cancer MDT Co-Ordinator
-source_job_id: 5746539
-title: Cancer MDT Co-Ordinator
-employer: Liverpool University Hospitals NHS Foundation Trust
-region: Merseyside - Liverpool
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9287-26-00044
-factual_fingerprint: f28a29430b601095c5c09d614241016c7be1482c74b58d80e3d951b6a6d95ba1
----
-
----
-action:
 POSS | NHS Jobs | Nottinghamshire | Nottingham, NG16 3BH | £13.00 | Medical Secretary & Medico-Legal Administrator - GP Surgery
 source_job_id: 5748287
 title: Medical Secretary & Medico-Legal Administrator - GP Surgery
@@ -8654,18 +8618,6 @@ factual_fingerprint: 12d1a07f27c00e706b63465067c5ff82380deecd750c9ab67d32d798c31
 
 ---
 action:
-POSS | NHS Jobs | London | Isleworth, TW7 6AF | £30630.00 to £32346.00 | Patient Administrator - Call Centre
-source_job_id: 5745329
-title: Patient Administrator - Call Centre
-employer: Chelsea and Westminster Hospital NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9289-CS-560-A
-factual_fingerprint: 05cf6139d11e1cfdb4c0b19d9909d19c89aedd65e02525b2ca1ad7ec63775a1c
----
-
----
-action:
 POSS | NHS Jobs | Sussex | Crowborough, TN6 1XP | £12.80 to £13.00 | Patient Services Advisor - Bank
 source_job_id: 5746329
 title: Patient Services Advisor - Bank
@@ -9658,18 +9610,6 @@ region: Leicestershire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2486-26-00000
 factual_fingerprint: f21d29fb56f5d62faead04c6f2b7541e5b2f1d2ce3b81d0cb191abc3674bf8f2
----
-
----
-action:
-POSS | NHS Jobs | Berkshire | Reading, RG6 6BZ | £27106.00 to £28850.00 | Neurodiversity Triage Administrator
-source_job_id: 5744487
-title: Neurodiversity Triage Administrator
-employer: Berkshire Healthcare Foundation Trust
-region: Berkshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9371-26-00016
-factual_fingerprint: 7a7b97c1246c1dfb3a17e32e34dca4f131d4fce0be7ed25df267b7c458cfcc6f
 ---
 
 ---
@@ -13042,18 +12982,6 @@ region: Leicestershire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9086-26-00000
 factual_fingerprint: 5a041667e7085eb849db4c720bb81f6bc7b39ef3e8ec82add092f190f775e4d2
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - Manchester & Salford | Manchester, M20 4BX | £49387.00 to £56515.00 | Research Quality Assurance Manager
-source_job_id: 5737687
-title: Research Quality Assurance Manager
-employer: The Christie NHS FT
-region: Greater Manchester - Manchester & Salford
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9413-26-00004
-factual_fingerprint: 6063ffe833cdb8b1d78e52448991db356999bee9045bc25b9d3d11242751686d
 ---
 
 ---
