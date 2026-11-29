@@ -375,31 +375,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225780808",
-    "title": "Finance Officer",
-    "company": "Sellick Partnership - Agency - Permanent",
-    "location": "Liverpool",
-    "region": "Merseyside - Liverpool",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "26000",
-    "salary_max": "31000",
-    "salary_text": "£26000 - £31000 per year",
-    "posted_date": "",
-    "description": "Finance Officer\n\nPermanent\n\nLiverpool\n\nHybrid\n\n26k - 31k\n\nSellick Partnership are delighted to be recruiting for a Finance Officer on of our charities based in Liverpool. This is an exciting opportunity to join a purpose-driven organisation that makes a real difference across the region while developing a broad range of finance skills within a supportive and collaborative team.\n\nThe Opportunity\n\nReporting to the Head of Finance, the Finance Officer will play a key role in supporting the effective delivery of day-to-day financial operations across the charity and its trading subsidiary. This is an excellent opportunity for an ambitious finance professional looking to gain exposure to a varied finance function and further develop their skills in a rewarding environment.\n\nKey Responsibilities\n- Processing purchase and sales invoices accurately and efficiently\n- Maintaining financial records and supporting ledger management\n- Performing supplier statement reconciliations and resolving queries\n- Supporting credit control and monitoring outstanding balances\n- Assisting with weekly payment runs and bank reconciliations\n- Processing staff and volunteer expenses\n- Supporting Gift Aid administration and restricted fund accounting\n- Assisting with month-end processes, reconciliations and reporting\n- Maintaining robust financial controls and audit trails\n- Building effective working relationships across Finance, Fundraising and Operations teams\n\nThe Successful Candidate\n\nYou will be an organised and proactive individual with a keen eye for detail and a genuine interest in developing your finance career.\n\nYou will ideally have:\n- Strong numerical and analytical skills\n- Excellent organisational skills and the ability to prioritise workload effectively\n- Good working knowledge of Microsoft Excel and the wider Microsoft Office suite\n- Strong communication and interpersonal skills\n- The ability to work both independently and collaboratively within a team\n- A positive attitude and willingness to learn\n- Experience using a finance system would be advantageous\n- Previous charity sector experience would be beneficial but is not essential\n\nWhat's On Offer?\n- Salary of 26,848 - 31,439\n- Flexible working opportunities\n- Potential support towards an AAT qualification\n- A supportive and values-led working environment\n\nApply Now\n\nIf you're looking for a finance role where your work will genuinely make a difference and you'd like to join a highly respected charity I would love to hear from you.\n\nFor more information or to apply, please contact Lindsay Richey at Sellick Partnership (phone number removed) (url removed).\n\nSellick Partnership is proud to be an inclusive and accessible recruitment business and we support applications from candidates of all backgrounds and circumstances. Please note, our advertisements use years' experience, hourly rates, and salary levels purely as a guide and we assess applications based on the experience and skills evidenced on the CV. For information on how your personal details may be used by Sellick Partnership, please review our data processing notice on our website.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?GtUSkRX75DxmZ%2fnXA5w%2fwTrGlnd%2fF0%2bgb",
-    "source": "JobG8",
-    "working_arrangement": "hybrid",
-    "working_arrangement_text": "Hybrid working",
-    "working_arrangement_evidence": "Finance Officer Finance Officer Permanent Liverpool Hybrid 26k - 31k Sellick Partnership are delighted to be recruiting for a Finance Officer on of our charities based in Liverpool.",
-    "advertiser_name": "Sellick Partnership",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225884047",
     "title": "Loss Prevention Administrator",
     "company": "Michael Page - Agency - Temporary",
@@ -515,7 +490,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4774-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4774-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5733093",
@@ -533,7 +512,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1812-26-0029",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1812-26-0029",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5620107",
@@ -551,6 +534,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5219-26-0004",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5219-26-0004",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

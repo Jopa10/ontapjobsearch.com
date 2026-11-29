@@ -1478,31 +1478,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225781377",
-    "title": "Administrator",
-    "company": "First Recruitment Services - Agency - Temporary",
-    "location": "Sussex",
-    "region": "Sussex",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Temporary",
-    "salary_min": "12.82",
-    "salary_max": "13.33",
-    "salary_text": "£12.82 - £13.33 per hour",
-    "posted_date": "",
-    "description": "We are looking for a proactive and organised Office Administrator to support the day-to-day running of the office and assist management with a variety of administrative tasks, on a temporary basis.\n\nHours: 37.5 hours per week, Monday to Friday.\nRate of Pay: £12.82-£13.33 per hour\n\nKey Duties\n- General office administration\n- Answering incoming calls and enquiries\n- Scanning and distributing documents\n- Arranging deliveries, collections, and tracking shipments\n- Preparing packing lists and invoices\n- Ordering materials, supplies, and office consumables\n- Monitoring holiday and sickness records\n- Supporting Directors with administrative tasks\n- Liaising with recruitment agencies when required\n- Maintaining confidential employee and company records\n- Processing new starter and leaver administration\n\nSkills & Experience\n- 1 year previous administration experience preferred\n- Good communication and organisational skills\n- Confident working independently\n- Proficient in Microsoft Excel and general computer systems\n- Ability to liaise with suppliers and external contacts\n- Good attention to detail and accuracy\n- Basic numerical skills\n- Full clean driving licence preferred\n\nThis is a varied role suited to someone who is reliable, organised, and comfortable managing multiple tasks in a busy office environment.\n\nBerry Recruitment Ltd T/A First Recruitment Services are acting as an employment business in relation to this assignment",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?NBiVg7Zq%2b0m66DGDZ%2bEqpPzipHYysJP%2fe",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "First Recruitment Services",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Hourly",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225853065",
     "title": "Order processing Administrator",
     "company": "Gi Group - Agency - Temporary",
@@ -1853,6 +1828,31 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "108019280",
+    "title": "Activities Coordinator",
+    "company": "Operations Resources Limited - Agency - Permanent",
+    "location": "Sussex",
+    "region": "Sussex",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "13",
+    "salary_max": "14",
+    "salary_text": "£13 - £14 per hour",
+    "posted_date": "",
+    "description": "Job Type: Full-time\n\nAbout the Role\n\nWe are seeking an enthusiastic, creative, and compassionate Activities Co-ordinator to join our clients team. The successful candidate will be responsible for planning, organising, and delivering engaging activities that promote the physical, emotional, and social wellbeing of our residents click apply for full job details",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?qqQnHHpb7CnR4wJO2GzdlFNfmmxMxEays",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Operations Resources Limited",
+    "advertiser_type": "Agency",
+    "work_pattern": "Full Time",
+    "salary_period": "Hourly",
+    "posted_date_basis": ""
+  },
+  {
     "job_id": "nhs-5752599",
     "source": "NHS Jobs",
     "title": "Receptionist/Administrator",
@@ -1868,7 +1868,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0327-26-00014",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0327-26-00014",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5741111",
@@ -1886,7 +1890,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-00019",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-00019",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5737256",
@@ -1904,7 +1912,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0164-26-00004",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0164-26-00004",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5727750",
@@ -1922,7 +1934,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-1335",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-1335",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5715234",
@@ -1940,7 +1956,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3016-26-0006",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3016-26-0006",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5756698",
@@ -1958,7 +1978,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1026-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1026-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5740365",
@@ -1976,7 +2000,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0722-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0722-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5734103",
@@ -1994,6 +2022,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4293-26-0032",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4293-26-0032",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

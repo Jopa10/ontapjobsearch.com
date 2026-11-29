@@ -875,56 +875,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "2467939",
-    "title": "Lettings Coordinator",
-    "company": "Reed - Agency - Permanent",
-    "location": "Nottinghamshire",
-    "region": "Nottinghamshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£18.72 per hour",
-    "posted_date": "",
-    "description": "Lettings Coordinator\n\nBeeston, Nottingham (Hybrid Working)\n\n£18.72 per hour PAYE (£24.86 per hour Umbrella)\n\nFull-Time Temporary Contract 3 Months\n\nAn excellent opportunity has arisen for an experienced Lettings Coordinator to join a well-established housing organisation on a temporary basis. Based in Beeston, Nottingham, this hybrid role offers the chance to play a key part in ensuring homes are allocated efficiently, void periods are minimised, and customers receive an excellent lettings experience. The role is suitable for agile working and sits within a Lettings & Commercial team.\n\nThe successful candidate will manage the end-to-end lettings process, working closely with internal teams, local authorities, housing colleagues and prospective residents to ensure properties are let quickly and compliantly.\n\nKey Responsibilities\n- Manage the full lettings process from property availability through to tenancy sign-up.\n- Coordinate void properties and work to minimise rent loss.\n- Process tenancy terminations, mutual exchanges and tenancy changes.\n- Liaise with local authorities, nomination partners and internal stakeholders regarding available homes.\n- Complete pre-tenancy assessments, affordability checks and Right to Rent checks.\n- Prepare tenancy agreements and sign-up documentation.\n- Ensure compliance with Local Lettings Plans, nomination agreements and regulatory requirements.\n- Maintain accurate records and update housing management systems.\n- Provide excellent customer service to applicants and residents throughout the lettings journey.\n\nAbout You\n\nWe would welcome applications from candidates with:\n- Experience within social housing lettings, allocations, housing management or tenancy administration.\n- Strong administrative and organisational skills.\n- Experience working with housing management systems, databases and spreadsheets.\n- Knowledge of lettings processes, allocations, voids or tenancy management.\n- Excellent communication and stakeholder engagement skills.\n- A proactive and customer-focused approach to work.\n- An understanding of welfare benefits, affordability assessments or housing legislation would be advantageous.\n\nWhat's on Offer?\n\n£18.72 per hour PAYE\n\n£24.86 per hour Umbrella\n\nHybrid working\n\nImmediate start available\n\nValuable housing sector experience\n\nOpportunity to work within a busy and supportive team",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?qqQnHHpb7ClKiprzlZSUIFYxegdG2JB1s",
-    "source": "JobG8",
-    "working_arrangement": "hybrid",
-    "working_arrangement_text": "Hybrid working",
-    "working_arrangement_evidence": "Lettings Coordinator Lettings Coordinator Beeston, Nottingham (Hybrid Working) £18.72 per hour PAYE (£24.86 per hour Umbrella) Full-Time Temporary Contract 3 Months An excellent opportunity has arisen for an experienced Lettings Coordinator to join a well-established housing organisation on a temporary basis.",
-    "advertiser_name": "Reed",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Hourly",
-    "posted_date_basis": ""
-  },
-  {
-    "job_id": "23643_225783061",
-    "title": "Account Coordinator -3PL / Ecommerce",
-    "company": "TurnerFox Recruitment - Agency - Permanent",
-    "location": "Nottinghamshire",
-    "region": "Nottinghamshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "28000",
-    "salary_max": "32000",
-    "salary_text": "£28000 - £32000 per year",
-    "posted_date": "",
-    "description": "Account Coordinator -3 PL / Ecommerce\nLocation: Mansfield\nSalary: 28,000 - 32,000 DOE\nFull Time, Permanent\n\nTurnerFox Recruitment are currently recruiting for several 3 PL / Ecommerce Account Coordinators to join growing businesses within the Mansfield area.\n\nWe are keen to hear from candidates who have previous experience within 3 PL, ecommerce, fulfilment, logistics or distribution environments and enjoy working in a customer-focused role.\n\nThese are non-sales positions, where you will be responsible for managing existing customer accounts, coordinating day-to-day requirements and working closely with internal warehouse, fulfilment and operational teams to ensure a high level of service is delivered.\n\nThe Role:\n- Managing and developing relationships with existing customer accounts\n- Acting as the main point of contact for customer enquiries and requests\n- Liaising with warehouse, fulfilment and logistics teams to ensure customer requirements are met\n- Coordinating orders, deliveries and fulfilment requirements\n- Managing customer queries relating to stock, orders and deliveries\n- Providing regular updates to customers and resolving any service issues\n- Supporting quotations, pricing, reporting and general account administration\n- Ensuring customer records and account information are kept up to date\n- Working closely with internal departments to ensure the smooth running of customer accounts\n\nThe Ideal Candidate:\n- Previous experience within 3 PL, ecommerce, fulfilment, logistics, warehousing or distribution would be highly desirable\n- Experience in account coordination, customer service, client services or account management\n- Confident communicating with customers and internal teams\n- Strong organisational skills with the ability to manage multiple accounts and priorities\n- Good attention to detail and a proactive approach to problem solving\n- Comfortable working within a fast-paced operational environment\n- A team player with a flexible and hands-on approach\n\nThis opportunity would suit candidates currently working as an Account Executive, Account Coordinator, Client Services Executive, Fulfilment Coordinator, Logistics Coordinator or Customer Service Executive within a 3 PL, ecommerce or fulfilment environment.\n\nTo apply, please send your CV to TurnerFox Recruitment or contact us on (phone number removed) for further information.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?EI3oDmW0F6nuVwNlJ70dju93Shg5fbXbp",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "TurnerFox Recruitment",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "nhs-5749298",
     "source": "NHS Jobs",
     "title": "Receptionist",
@@ -940,7 +890,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5326-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5326-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5756718",
@@ -958,7 +912,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9335-26-00010",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9335-26-00010",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5753762",
@@ -976,7 +934,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0327-26-00015",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0327-26-00015",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5754474",
@@ -994,7 +956,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1310-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1310-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5749617",
@@ -1012,7 +978,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00025",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00025",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5740189",
@@ -1030,7 +1000,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9186-26-00009",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9186-26-00009",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5740690",
@@ -1048,7 +1022,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5724-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5724-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5723967",
@@ -1066,24 +1044,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0220-26-0018",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0220-26-0018",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
-  },
-  {
-    "job_id": "nhs-5730729",
-    "source": "NHS Jobs",
-    "title": "Medical Receptionist",
-    "company": "Abbey Medical Group",
-    "advertiser_name": "Abbey Medical Group",
-    "location": "Mansfield, NG21 0RB",
-    "region": "Nottinghamshire",
-    "salary": "£12.71",
-    "employment_type": "Permanent",
-    "posted_date": "2026-11-16T15:00:25.477846583",
-    "closing_date": "2026-11-30",
-    "description": "We are a very busy GP practice so this role would be ideal for someone likes to be constantly on the go. We are a large team, and we work across 2 sites so being able to drive is essential. Our standard opening hours are 8am - 6pm but we are open some evenings until 8pm and some Saturdays 9am-5pm. And the successful applicate would be expected to work these on a rotation. The main role as a receptionist in a GP practice is to receive, assist and direct patients in accessing the appropriate service or healthcare professional in a courteous, efficient and effective way. Provide general assistance to the practice team and project a positive and friendly image to patients and other visitors, either in person or via the telephone. To be responsible for undertaking a wide range of reception duties and the provision of general support to the multidisciplinary team. Duties can include, but are not limited to, greeting and directing patients, effective use of the appointment system, booking appointments, the processing of information and assisting patients as required. To act as the central point of contact for patients, the distribution of information, messages and enquiries for the clinical team, liaising with multi-disciplinary team members and external agencies such as secondary care and community service providers. Job Responsibilities: Administration To have a thorough knowledge of all Practice procedures To work in accordance of written protocols Open mail and send to appropriate designation Scanning of patient correspondence Repeat Prescription processing New patient registration Tasks/ Pathology admin Reception Receiving patients consulting with members of practice team Handing completed repeat prescriptions to patient and checking names and address Be able to cover all reception positions as necessary Advise patients of any charges payable for non NHS services, accept payments and issue receipts Explain procedures to patients i.e. how to register, Immediate & Necessary Treatment etc Action special requests to out of hours service Pass on outstanding issues to colleagues coming on duty Report computer breakdowns to the IT lead or Health informatics helpdesk Liaise with other external members of the primary health care team Appointments Process appointment requests from patients by telephone and in person Deal with visits requests Computer Process patients change of address computer data and medical records (have knowledge of practice area Process repeat prescription requests in accordance with practice guidelines, including on-line requests. Monitor the work list on the Appointments screen Ensure the self check-in screen is operational Ensure the Patient Call system is operational Enter patient encounters onto the journal if necessary Make effective use of the email system Assist colleagues with Docman workflow and Path Lab Links and domiciliary. Telephone Have working knowledge of telephone, during and after hours. Take messages and pass them on in a timely manner if appropriate Other Tasks Clear and tidy rooms before/after surgeries Ensure building security have thorough knowledge of doors/windows/alarm Any other tasks allocated by managers Leave machinery operational i.e. change the cartridge, fill with paper etc This is not an exhaustive list and the employee will be required to undertake any other duties as required by senior management Confidentiality: In the course of seeking treatment, patients entrust us with, or allow us to gather, sensitive information in relation to their health and other matters. They do so in confidence and have the right to expect that staff will respect their privacy and act appropriately In the performance of the duties outlined in this Job Description, the post-holder may have access to confidential information relating to patients and their carers, practice staff and other healthcare workers. They may also have access to information relating to the practice as a business organisation. All such information from any source is to be regarded as strictly confidential Information relating to patients, carers, colleagues, other healthcare workers or the business of the practice may only be divulged to authorised persons in accordance with the practice policies and procedures relating to confidentiality and the protection of personal and sensitive data Health & Safety: The post-holder will assist in promoting and maintaining their own and others health, safety and security as defined in the practice Health & Safety Policy, to include: Using personal security systems within the workplace according to practice guidelines Identifying the risks involved in work activities and undertaking such activities in a way that manages those risks Making effective use of training to update knowledge and skills Using appropriate infection control procedures, maintaining work areas in a tidy and safe way and free from hazards Reporting potential risks identified Equality and Diversity: The post-holder will support the equality, diversity and rights of patients, carers and colleagues, to include: Acting in a way that recognizes the importance of peoples rights, interpreting them in a way that is consistent with practice procedures and policies, and current legislation Respecting the privacy, dignity, needs and beliefs of patients, carers and colleagues Behaving in a manner which is welcoming to and of the individual, is non-judgmental and respects their circumstances, feelings priorities and rights Personal/Professional Development: The post-holder will participate in any training programme implemented by the practice as part of this employment, such training to include: Participation in an annual individual performance review, including taking responsibility for maintaining a record of own personal and/or professional development Taking responsibility for own development, learning and performance and demonstrating skills and activities to others who are undertaking similar work Quality: The post-holder will strive to maintain quality within the practice, and will: Alert other team members to issues of quality and risk Assess own performance and take accountability for own actions, either directly or under supervision Contribute to the effectiveness of the team by reflecting on own and team activities and making suggestions on ways to improve and enhance the teams performance Work effectively with individuals in other agencies to meet patients needs Effectively manage own time, workload and resources Communication: The post-holder should recognize the importance of effective communication within the team and will strive to: Communicate effectively with other team members Communicate effectively with patients and carers Recognize peoples needs for alternative methods of communication and respond accordingly Contribution to the Implementation of Services: The post-holder will: Apply practice policies, standards and guidance Discuss with other members of the team how the policies, standards and guidelines will affect own work Participate in audit where appropriate",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1818-26-0005",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1818-26-0005",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

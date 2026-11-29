@@ -875,31 +875,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225781278",
-    "title": "Typing Coordinator",
-    "company": "Spire Healthcare - Company - Permanent",
-    "location": "Tyne And Wear",
-    "region": "North East - Tyneside, Wearside & Northumberland",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "competitive",
-    "posted_date": "",
-    "description": "Typing Coordinator Washington Part time or Full-time hours available Permanent\n\nSpire Washington have a great opportunity for the Typing Coordinator/Administrator to join the great team at Washington\n\nJOB PURPOSE\n\nTo provide comprehensive administrative support to the NHS patient pathway, ensuring the accurate processing, formatting and distribution of patient correspondence. To act as a key point of contact for patients, GP practices and consultants, maintaining high standards of customer service and ensuring patient information is handled efficiently, accurately and confidentially.\n\nACCOUNTABILITIES AND ACTIVITIES\n- Format, quality check and input patient and GP details onto clinical correspondence returned from outsourced medical typists.\n- Ensure all patient letters are accurate, complete and compliant with Trust and hospital standards before processing.\n- Handle NHS patient enquiries received via telephone and email in a professional, courteous and timely manner.\n- Liaise with consultants and clinical teams to obtain sign-off and approval of patient correspondence where required.\n- Print, prepare and post patient and GP letters within agreed timescales.\n- Process onward referrals and ensure all supporting documentation is completed and forwarded appropriately.\n- Upload patient letters and correspondence to HMS2 accurately and in a timely manner.\n- Maintain accurate patient records and update information systems as required.\n- Escalate urgent patient or clinical issues to the appropriate consultant or manager.\n- Ensure all patient information is handled in accordance with GDPR, NHS confidentiality requirements and hospital policies.\n- Work closely with colleagues across departments to support efficient patient administration processes.\n- Contribute to maintaining departmental service standards and performance targets.\n- Attend relevant training sessions and meetings as required.\n- Carry out any other duties that reasonably fall within the scope and responsibility of the post.\n\nQUALIFICATIONS, TRAINING AND EXPERIENCE\n- Good standard of general education, including GCSEs (or equivalent) in English and Mathematics.\n- Previous administrative experience in a healthcare, NHS, medical or customer service environment is desirable.\n- Experience of handling confidential and sensitive information.\n- Good working knowledge of Microsoft Office applications including Word, Outlook and Excel.\n- Experience of patient administration systems would be advantageous.\n\nBenefits\n\nWe offer employees a competitive salary as well as a comprehensive benefits package which includes:\n- 35 days annual leave inclusive of bank holidays\n- Employer and employee contributory pension with flexible retirement options\n- Flexibility to maximise your work life balance\n- 'Spire for you' reward platform - discount and cashback for over 1000 retailers\n- Free Bupa wellness screening\n- Private medical insurance\n- Life assurance\n- A great team, all dedicated to being the best\n\nWe're committed to people, both patients and staff. Join us, and you'll receive a warm welcome.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?sRc1aB%2brxivPuInAdzEH%2bYN1nQHFX40zi",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Spire Healthcare",
-    "advertiser_type": "Company",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225801188",
     "title": "Activities Coordinator - Care Home",
     "company": "Barchester Healthcare - Company - Permanent",
@@ -1025,6 +1000,31 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "108391945",
+    "title": "Housing Management Coordinator",
+    "company": "Home Group Limited - Agency - Permanent",
+    "location": "County Durham",
+    "region": "North East - County Durham & Darlington/Hartlepool",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "27500",
+    "salary_max": "27500",
+    "salary_text": "£27500 per year",
+    "posted_date": "",
+    "description": "About the role\nSalary £27,500 per annum and great benefits including Health Cash Plan\nHome, a place where you belong\nThis is a great opportunity to join our team. As our Housing and Property Lead, you'll focus on tenancy support for our customers, ensuring their homes are safe and well maintained click apply for full job details",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?mOAT%2fTh%2bM1OODlzruCrwiqHJSFXHKFDiu",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Home Group Limited",
+    "advertiser_type": "Agency",
+    "work_pattern": "Not Specified",
+    "salary_period": "Annual",
+    "posted_date_basis": ""
+  },
+  {
     "job_id": "nhs-5748186",
     "source": "NHS Jobs",
     "title": "Clerical Assistant",
@@ -1040,7 +1040,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9297-26-00005",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9297-26-00005",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5735187",
@@ -1058,7 +1062,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/U0102-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/U0102-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5731642",
@@ -1076,7 +1084,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9319-26-1089",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9319-26-1089",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5728477",
@@ -1094,7 +1106,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9155-CSAC-1126-46",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9155-CSAC-1126-46",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5730751",
@@ -1112,7 +1128,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-1468",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-1468",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5729011",
@@ -1130,7 +1150,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-1465",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-1465",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5757279",
@@ -1148,7 +1172,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0557-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0557-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5751941",
@@ -1166,7 +1194,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3410-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3410-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5738288",
@@ -1184,6 +1216,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-00021",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-00021",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

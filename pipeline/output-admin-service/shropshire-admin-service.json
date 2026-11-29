@@ -450,31 +450,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "108378511",
-    "title": "Logistics Co-Ordinator",
-    "company": "KAG Recruitment Consultancy Ltd - Agency - Permanent",
-    "location": "Shropshire",
-    "region": "Shropshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "",
-    "posted_date": "",
-    "description": "K.A.G. Recruitment is delighted to be working exclusively with our client, one of Europe's leading privately owned food processors, to recruit a Logistics Co-Ordinator for their operation in Oswestry.\n\nThis is an excellent opportunity for an experienced logistics professional to play a key role in coordinating international exports, ensuring the efficient movement of goods, accurate documentation click apply for full job details",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?cX4FfrpDXg255Afv3nSvwPm%2f0UDKEzaga",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "KAG Recruitment Consultancy Ltd",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "nhs-5737716",
     "source": "NHS Jobs",
     "title": "Medical and Clinical Administrator",
@@ -490,6 +465,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9301-26-00010",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9301-26-00010",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

@@ -1,16 +1,28 @@
 # NHS Jobs admin/service review
 
-review_date: 2026-11-28
+review_date: 2026-11-29
 
-- Open Administrative & Clerical rows reviewed: 2140
-- Auto/remembered selected: 337
+- Open Administrative & Clerical rows reviewed: 2131
+- Auto/remembered selected: 335
 - Selected HC Tier A: 170
-- Selected HC Tier B: 167
-- POSS awaiting decision: 1701
+- Selected HC Tier B: 165
+- POSS awaiting decision: 1695
 - Excluded: 0
-- HARD_PASS: 102
+- HARD_PASS: 101
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | Worcestershire | Redditch, B97 5JX | £76872.02 to £86625.46 | Head of Neurodevelopmental Services
+source_job_id: 5758199
+title: Head of Neurodevelopmental Services
+employer: Vertis Health
+region: Worcestershire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0158-26-00008
+factual_fingerprint: c467e4b61a317215cb728009be6638a3f82df5ac4ceb8aacc87046f3319103d9
+---
 
 ---
 action:
@@ -2618,18 +2630,6 @@ factual_fingerprint: c1a3b80a5184c2c5f98e3206b36667a9b84baa638324123b1002a630786
 
 ---
 action:
-POSS | NHS Jobs | — | Hampstead, NW3 2QG | £31554.00 to £33270.00 | Band 3-Imaging Admin & Clerical Officer
-source_job_id: 5754157
-title: Band 3-Imaging Admin & Clerical Officer
-employer: Royal Free London NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9391-26-00085
-factual_fingerprint: f252b263101d9e3d5fcac5ed6a2f6c10e493c966815288bbbe34bc4be9405291
----
-
----
-action:
 POSS | NHS Jobs | — | Sussex and Wessex, SO16 6YD | £66582.00 to £77368.00 | Sussex & Wessex Major Trauma Operational Delivery Network Manager
 source_job_id: 5754385
 title: Sussex & Wessex Major Trauma Operational Delivery Network Manager
@@ -4786,18 +4786,6 @@ region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9437-26-00029
 factual_fingerprint: 2afa35c72399f9666c3c48232b05a00c0efe34f39d92aece9399835dded3e3a3
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - Manchester & Salford | Northampton Road, Manchester, M40 5BP | £28392.00 to £31157.00 | Assistant Clinical Research Practitioner
-source_job_id: 5750162
-title: Assistant Clinical Research Practitioner
-employer: Greater Manchester Mental Health NHS Foundation Trust
-region: Greater Manchester - Manchester & Salford
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9437-26-00028
-factual_fingerprint: d35f00780770fdc73399440662e2da85667495b744d2aa463f085d8b7bd9034e
 ---
 
 ---
@@ -8126,18 +8114,6 @@ factual_fingerprint: 459c5c61037c5f17bd7e55d18ef8ede39476be5f673e5d5583987a77a76
 
 ---
 action:
-POSS | NHS Jobs | East Midlands | Burton-on-Trent, DE15 0RB | £25760.00 to £27476.00 | Ophthalmology Admin Assistant
-source_job_id: 5746896
-title: Ophthalmology Admin Assistant
-employer: University Hospitals of Derby and Burton NHS Foundation Trust
-region: East Midlands
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9320-26-00030
-factual_fingerprint: dce3dc53d7abe086ee987431d5d08779b1380a1d3991e610ba22df5dd05dac34
----
-
----
-action:
 POSS | NHS Jobs | Norfolk | Norwich, NR1 2DH, Ipswich, IP1 2BX | £57528.00 to £64750.00 | Estates Manager
 source_job_id: 5740031
 title: Estates Manager
@@ -8890,18 +8866,6 @@ region: Yorkshire - West
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9298-26-00033
 factual_fingerprint: bfc9d7110b9305c41b41800a14d44e946b9bea4d9dbf7c01f7056c986aaf7e0e
----
-
----
-action:
-POSS | NHS Jobs | West Midlands - Black Country | West Bromwich, B71 4HJ | £25760.00 to £27476.00 | Administrative Assistant- Fixed Term
-source_job_id: 5743902
-title: Administrative Assistant- Fixed Term
-employer: Sandwell and West Birmingham NHS Trust
-region: West Midlands - Black Country
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9381-26-00004
-factual_fingerprint: 6d414cdf13f80776ee5ea7d8fcb4a15ec36b0c6bb94d6879d36d4da52d8598f0
 ---
 
 ---
@@ -12470,18 +12434,6 @@ factual_fingerprint: 61f2fda6e801bd283a8d56521e74f1ad56117903c20bfa3505e6f70defa
 
 ---
 action:
-POSS | NHS Jobs | Northamptonshire | Northampton, NN1 5BD | £25272.00 | Telephonist
-source_job_id: 5739040
-title: Telephonist
-employer: Northampton General Hospital
-region: Northamptonshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9265-26-00001
-factual_fingerprint: 55713b035b4974945127f8c3a29fdee68f678a45be8446a8003136be32c2e71f
----
-
----
-action:
 POSS | NHS Jobs | Gloucestershire | Gloucester, GL1 2TZ | £50000.00 | Practice Operations Manager (Maternity Cover)
 source_job_id: 5738129
 title: Practice Operations Manager (Maternity Cover)
@@ -13834,18 +13786,6 @@ region: Derbyshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5155-26-0002
 factual_fingerprint: 3f54a4a42ffb373b920e7b1654305aceb507b3c450a3282d69bd42e649110dd5
----
-
----
-action:
-POSS | NHS Jobs | — | Tooley Street, SE1 2TZ | £66274.00 to £73496.00 | CESEL Senior Data Lead
-source_job_id: 5736330
-title: CESEL Senior Data Lead
-employer: NHS South East London Integrated Care Board
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9487-26-00001
-factual_fingerprint: 5cdd8d1367cc9abc0fcd50c55c3a242a6f15e07d0b283d93009607efcc0bc708
 ---
 
 ---
@@ -19930,18 +19870,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0212-26-0051
 factual_fingerprint: 7bf84543be79cc7b584b4703f7af1f0e93b94580699c3c066e84b6b8a4cf6465
----
-
----
-action:
-POSS | NHS Jobs | Worcestershire | Worcester, DY13 9BZ | Negotiable | Care Coordinator
-source_job_id: 5695202
-title: Care Coordinator
-employer: Agincare
-region: Worcestershire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/L0014-26-2050
-factual_fingerprint: 475d24a9c136c009675faa41dffedc1521f26c5be946b9973414153e8834f49c
 ---
 
 ---

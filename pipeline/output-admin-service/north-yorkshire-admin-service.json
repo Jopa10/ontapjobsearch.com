@@ -425,31 +425,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "2471566",
-    "title": "Provisioning Coordinator",
-    "company": "IMPRESSION RECRUITMENT LIMITED - Agency - Permanent",
-    "location": "Harrogate",
-    "region": "Yorkshire - North",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "30000",
-    "salary_max": "35000",
-    "salary_text": "£30000 - £35000 per year",
-    "posted_date": "",
-    "description": "Job Title: Provisioning Coordinator\nLocation: Harrogate\nSalary: £30,000 - £35,000 per annum\nHours: Monday - Friday 9:00am - 5:30pm\nHybrid: 3 days per week working from home\n\nWe are seeking a proactive Provisioning Coordinator to support the end to end delivery of telecommunications circuits and services. This role is key to ensuring accurate, timely provisioning across multiple customer projects while maintaining strong supplier and stakeholder relationships.\n\nKey Responsibilities of Provisioning Coordinator:\n- Manage end to end provisioning of circuits and services (Ethernet, FTTC, SD-WAN, VoIP, Porting, etc.)\n- Track orders, manage supplier communication and handle escalations\n- Ensure delivery within SLAs and internal KPIs\n- Update systems and maintain accurate records\n- Communicate progress and issues to customers and stakeholders\n- Support reporting and data accuracy requirements\n- Identify and escalate risks or delays early\n- Follow internal processes and regulatory guidelines (e.g. Ofcom)\n- Support continuous improvement initiatives\n\nExperience Required:\n- Experience in provisioning, telecoms, service delivery or coordination role\n- Strong communication and stakeholder management skills\n- Excellent organisation and ability to manage multiple tasks\n- High attention to detail and accuracy\n- Proactive, customer focused and self motivated\n- Competent in Microsoft Office and internal systems\n\nIn return, the successful Provisioning Coordinator will benefit from a competitive salary of £30,000 - £35,000 per annum, Hybrid Working, excellent company benefits, ongoing training and development opportunities, a supportive working environment and the opportunity to build a long term career within a growing business. If this sounds like the opportunity you've been looking for, APPLY TODAY!\n\nOur GuaranteeThank you for your initial expression of interest in our available vacancy. If we have not contacted you within 5 working days of your application, please understand that the CV received, and the information provided does not meet the requirements of the current vacancy. However, we will consider all applications for any available opportunity, present or future, and proactively contact you should we deem there to be a suitable match.\n\nHere at Impression we are committed to supporting the principles of equal opportunities and prohibit discrimination/ harassment of any kind based on race, colour religion, sexual orientation, national origin, disability, genetic information, pregnancy, or any other protected characteristic",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?sRc1aB%2brxiss5VcHgiRIKoie9hCDl4mxi",
-    "source": "JobG8",
-    "working_arrangement": "hybrid",
-    "working_arrangement_text": "Hybrid working",
-    "working_arrangement_evidence": "Provisioning Coordinator Job Title: Provisioning Coordinator Location: Harrogate Salary: £30,000 - £35,000 per annum Hours: Monday - Friday 9:00am - 5:30pm Hybrid: 3 days per week working from home We are seeking a proactive Provisioning Coordinator to support the end to end delivery of telecommunications circuits and services.",
-    "advertiser_name": "IMPRESSION RECRUITMENT LIMITED",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225848550",
     "title": "Admin Purchasing Assistant",
     "company": "Michael Page - Agency - Temporary",
@@ -490,7 +465,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0112-77",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0112-77",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5740921",
@@ -508,7 +487,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-00029",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-00029",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5756027",
@@ -526,7 +509,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4482-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4482-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5758061",
@@ -544,6 +531,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5035-26-00003",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5035-26-00003",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
