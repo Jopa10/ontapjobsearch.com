@@ -1,6 +1,6 @@
 # Ontap System Map
 
-**Last updated:** 26 November 2026
+**Last updated:** 30 November 2026
 **Status:** Production architecture reconciled on 31 October 2026; activation register updated through 26 November 2026; Neon Preview verification updated through 21 November 2026. Production vacancy publishing remains file-based. External service settings and current live deployment require separate verification. Google Indexing API's 25/day JobG8 part-time priority is active on main. The daily Google Job Listing performance capture runs at 18:15 UTC and stores settled URL-level clicks and impressions in Production Neon.
 
 - 21 September 2026 — **Nearby-location analytics now explains incomplete location attempts and reliably measures restored preferences:** client events that occur before GA4 initialises wait for the shared analytics-ready signal instead of being dropped. Unsuccessful geolocation attempts now distinguish unsupported browsers, permission denial, unavailable positions, timeouts and nearby-API failures; manual-town attempts and saved-location refresh failures are measured separately. Existing `saved_location_return` and `saved_location_results_loaded` events remain the proof of remembered-location reuse.
@@ -8,6 +8,8 @@
 This is the authoritative technical map of the persistent Ontap system. It is organised into five canonical buckets. Facts not verified from the repository are marked `UNKNOWN / NEEDS AUDIT` rather than inferred from chat history.
 
 ## Recent canonical changes
+
+- 30 November 2026 — **GitHub repository retention decision (Operations / infrastructure):** defer the proposed three-feed-date deletion and Git history rewrite. GitHub reported repository size 1,199,293 KB (about 1.2 GB) on 30 November. Monitor repository size monthly and revisit cleanup at about 3 GB or earlier if growth or checkout performance becomes problematic. Design future supplier integrations to avoid unnecessary GitHub payload copies and use Neon for verified publication snapshots, while GitHub remains the selection/matching authority and existing file fallback is preserved. No history rewrite, file deletion or publish-path change is authorized by this decision. Neon payload retention is a separate policy under review; no Production cleanup is authorized.
 
 - 26 November 2026 — **Three ready Service Admin city pages approved and generated:** Eastbourne, Fareham and Halifax met the existing six-job and three-of-seven-run qualification, with seven qualifying runs each. The city approval workflow passed its approval, derivation and active-page persistence checks and created the permanent routes. The other nine new exact-town markets remain tracked; they still need to meet the same history rule and receive approval. Production inventory for all new regional and city routes will refresh through the next verified publish and deployment.
 
