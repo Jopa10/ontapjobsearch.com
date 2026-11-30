@@ -2,15 +2,39 @@
 
 review_date: 2026-11-30
 
-- Open Administrative & Clerical rows reviewed: 1928
+- Open Administrative & Clerical rows reviewed: 1926
 - Auto/remembered selected: 312
 - Selected HC Tier A: 155
 - Selected HC Tier B: 157
-- POSS awaiting decision: 1524
+- POSS awaiting decision: 1523
 - Excluded: 0
-- HARD_PASS: 92
+- HARD_PASS: 91
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | Shropshire | Telford, TF3 4LY | £12.92 | Part Time Call Handler
+source_job_id: 5758376
+title: Part Time Call Handler
+employer: Teldoc
+region: Shropshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1923-26-00002
+factual_fingerprint: 1af130af3e8642696eb9f29a1a47d0c3a69d552be4facbcd9bec921c6cf181bd
+---
+
+---
+action:
+POSS | NHS Jobs | London | London, W9 2BA | £31554.00 to £33270.00 | Peer Support Worker
+source_job_id: 5758074
+title: Peer Support Worker
+employer: Central and North West London NHS Foundation Trust
+region: London
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9333-26-00055
+factual_fingerprint: 9b03feddc0813ad0f72a40f9d038c1e76e7ba9e287c713a2716cd0a32ab9c9b9
+---
 
 ---
 action:
@@ -225,7 +249,7 @@ employer: Manchester University NHS Foundation Trust
 region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00167
-factual_fingerprint: 8a47e6717f26a220aa341d6f8559ddaee9542ea0e6c3e71894126219af1ee931
+factual_fingerprint: fae84a9b65b2236c2f8a2ce2629b79fa965fc50787eb0b3072b982160ea879a6
 ---
 
 ---
@@ -237,7 +261,7 @@ employer: Manchester University NHS Foundation Trust
 region: 
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00166
-factual_fingerprint: 54393f067cfd8a79f0f37f2600195cbf2d3c6832d7f31c881f7dd3d2ef49fe10
+factual_fingerprint: c406cc4584776061b2deaf0bf96135b31e7bfb1126c7d6ed647523021a8a24a9
 ---
 
 ---
@@ -3542,18 +3566,6 @@ factual_fingerprint: c6b5d56ecc87f0ae8df362ab14c72014f8bc6f90abd473d1b162761f481
 
 ---
 action:
-POSS | NHS Jobs | Shropshire | Telford, TF3 4LY | £12.92 | Part Time Call Handler
-source_job_id: 5752990
-title: Part Time Call Handler
-employer: Teldoc
-region: Shropshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1923-26-00001
-factual_fingerprint: 5f7a92e50671c962c34e814c156033a94f7e0c34408eda10e47cc43dd655f825
----
-
----
-action:
 POSS | NHS Jobs | Northamptonshire | Northampton, NN1 3EB | £25760.00 to £27476.00 | Learning and Development Administrator
 source_job_id: 5752964
 title: Learning and Development Administrator
@@ -4594,30 +4606,6 @@ region: Buckinghamshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9434-26-00024
 factual_fingerprint: 7b461e04419bb373c3582f5cf956ce7a025c6888efea652c12835716287ac401
----
-
----
-action:
-POSS | NHS Jobs | Berkshire | Slough, SL2 4HL | £27106.00 to £28850.00 | Elective Bookings Officer
-source_job_id: 5751908
-title: Elective Bookings Officer
-employer: Frimley Health NHS Foundation Trust
-region: Berkshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9151-26-00042
-factual_fingerprint: 7277b5ff677593750de89aa54a20a7d1a7620feaf91b17f512235549348f91de
----
-
----
-action:
-POSS | NHS Jobs | Berkshire | Slough, SL2 4HL | £10842.00 to £11540.00 | Outpatient Booking Officer
-source_job_id: 5751884
-title: Outpatient Booking Officer
-employer: Frimley Health NHS Foundation Trust
-region: Berkshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9151-26-00040
-factual_fingerprint: b30093a02f462b9ebd01fd1e07ff5e2221def060077f3d3fb97ad77ddb93d1af
 ---
 
 ---
@@ -5745,7 +5733,7 @@ employer: University Hospitals of Leicester NHS Trust
 region: Leicestershire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9358-26-00020
-factual_fingerprint: 51d50da9f89bcc001ef8790059c845c644f8e64c8b85856e75cc4770df08d134
+factual_fingerprint: 06cb6ebaafd12ac5b8031f822dcb3a668316c0a7d19646970d88ec3e293d796a
 ---
 
 ---
