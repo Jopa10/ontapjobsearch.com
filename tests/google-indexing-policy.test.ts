@@ -4,6 +4,7 @@ import {
   createDeletionCandidate,
   pacificDate,
   selectIndexingCandidates,
+  isCoreIndexingFamily,
   type IndexingCandidate,
   type IndexingLane,
 } from '../lib/google-indexing-policy';
@@ -226,4 +227,14 @@ test('uses overflow part-time JobG8 only after ordinary allocations, preserving 
     selectIndexingCandidates(partTime, [], config).map((item) => item.url));
   assert.equal(selected.slice(0, 45).filter((item) => item.partTimeJobG8Priority).length, 25);
   assert.equal(selected.slice(171).filter((item) => item.partTimeJobG8Priority).length, 22);
+});
+
+test('only the approved four families are eligible for indexing updates', () => {
+  for (const family of ['Admin/Service – Office Support', 'Finance / Accounts', 'Legal Assistant / Paralegal', 'Marketing']) {
+    assert.equal(isCoreIndexingFamily(family), true);
+  }
+  for (const family of ['Support Worker – Wide', 'Customer Sales / Sales Advisor', 'Customer Service / Contact Centre', 'HR / Recruitment', 'Warehouse / Logistics', 'Unspecified', '']) {
+    assert.equal(isCoreIndexingFamily(family), false);
+  }
+  assert.equal(isCoreIndexingFamily(' ADMIN/SERVICE - Office Support '), true);
 });
