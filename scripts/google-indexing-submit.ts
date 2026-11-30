@@ -10,6 +10,7 @@ import {
   daysAgo,
   pacificDate,
   selectIndexingCandidates,
+  isCoreIndexingFamily,
   type AttemptSummary,
   type IndexingCandidate,
   type IndexingLane,
@@ -361,6 +362,10 @@ function buildCandidates(
     candidates.push(deletion.candidate);
   }
   for (const [url, item] of current) {
+    if (!isCoreIndexingFamily(item.job.category)) {
+      delete state.skipped[url];
+      continue;
+    }
     const observed = state.observed[url];
     const isNew = !observed || migrationFresh.has(url);
     if (isNew && !state.submitted[url]) {
@@ -407,6 +412,7 @@ function buildCandidates(
     );
     if (
       !item ||
+      !isCoreIndexingFamily(item.job.category) ||
       item.fingerprint !== skipped.fingerprint ||
       (!queuedPartTimeJobG8 && skipped.firstSkippedDate < oldestAllowed) ||
       state.submitted[url]
