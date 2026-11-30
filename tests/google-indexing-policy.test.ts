@@ -157,8 +157,9 @@ test('prioritises up to 25 part-time JobG8 URLs without exceeding the daily quot
   assert.equal(selected.filter((item) => item.source !== 'jobg8' && item.type === 'URL_UPDATED').length, 0);
 });
 
-test('processes older part-time batches first, then popular markets and newest jobs', () => {
+test('processes fresh and newer part-time batches first, then popular markets and newest jobs', () => {
   const partTime = [
+    { ...candidates('new_jobg8', 1)[0], url: 'https://example.com/fresh', partTimeJobG8Priority: true, popularPartTimeMarket: false },
     { ...candidates('new_jobg8', 1)[0], url: 'https://example.com/older-batch-popular-newest', partTimeJobG8Priority: true, popularPartTimeMarket: true, partTimeQueueDate: '2026-11-20', postedDate: '2026-11-19' },
     { ...candidates('new_jobg8', 1)[0], url: 'https://example.com/older-batch-popular-older', partTimeJobG8Priority: true, popularPartTimeMarket: true, partTimeQueueDate: '2026-11-20', postedDate: '2026-11-18' },
     { ...candidates('new_jobg8', 1)[0], url: 'https://example.com/older-batch-other-market', partTimeJobG8Priority: true, popularPartTimeMarket: false, partTimeQueueDate: '2026-11-20', postedDate: '2026-11-25' },
@@ -166,12 +167,14 @@ test('processes older part-time batches first, then popular markets and newest j
   ];
   const selected = selectIndexingCandidates(partTime, [], {
     ...config,
-    dailyQuota: 2,
+    dailyQuota: 4,
     deletionReserve: 0,
-    partTimeJobG8DailyLimit: 2,
+    partTimeJobG8DailyLimit: 4,
   });
 
   assert.deepEqual(selected.map((item) => item.url), [
+    'https://example.com/fresh',
+    'https://example.com/new-batch-popular',
     'https://example.com/older-batch-popular-newest',
     'https://example.com/older-batch-popular-older',
   ]);
