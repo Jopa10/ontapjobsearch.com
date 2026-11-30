@@ -176,7 +176,7 @@ test('processes older part-time batches first, then popular markets and newest j
   ]);
 });
 
-test('counts earlier part-time submissions against the Pacific-day cap', () => {
+test('counts earlier part-time submissions against priority but allows unused quota overflow', () => {
   const previouslySubmitted = Array.from({ length: 25 }, (_, index) => ({
     url: `https://www.ontapjobsearch.com/jobs/already-sent-${index}`,
     type: 'URL_UPDATED' as const,
@@ -197,6 +197,33 @@ test('counts earlier part-time submissions against the Pacific-day cap', () => {
     { ...config, dailyQuota: 30 }
   );
 
-  assert.equal(selected.filter((item) => item.partTimeJobG8Priority).length, 0);
-  assert.equal(selected.length, 3);
+  assert.equal(selected.filter((item) => item.partTimeJobG8Priority).length, 2);
+  assert.equal(selected.length, 5);
+  assert.equal(selected.filter((item) => !item.partTimeJobG8Priority).length, 3);
+});
+
+test('uses overflow part-time JobG8 only after ordinary allocations, preserving queue order and caps', () => {
+  const partTime = candidates('recent_skipped', 47).map((item, index) => ({
+    ...item,
+    partTimeJobG8Priority: true,
+    popularPartTimeMarket: index % 2 === 0,
+    partTimeQueueDate: index < 30 ? '2026-11-25' : '2026-11-26',
+  }));
+  const selected = selectIndexingCandidates([
+    ...partTime,
+    ...candidates('new_jobg8', 106),
+    ...candidates('new_non_jobg8', 40),
+    ...candidates('deletion', 40),
+  ], [], config);
+  assert.equal(selected.length, 193);
+  assert.equal(selected.filter((item) => item.partTimeJobG8Priority).length, 47);
+  assert.equal(selected.filter((item) => item.type === 'URL_DELETED').length, 20);
+  assert.equal(selected.filter((item) => item.source === 'nhs').length, 20);
+  assert.equal(selected.filter((item) => item.lane === 'new_jobg8').length, 106);
+  assert.equal(new Set(selected.map((item) => item.url)).size, selected.length);
+  const priorityAndOverflow = selected.filter((item) => item.partTimeJobG8Priority);
+  assert.deepEqual(priorityAndOverflow.map((item) => item.url),
+    selectIndexingCandidates(partTime, [], config).map((item) => item.url));
+  assert.equal(selected.slice(0, 45).filter((item) => item.partTimeJobG8Priority).length, 25);
+  assert.equal(selected.slice(171).filter((item) => item.partTimeJobG8Priority).length, 22);
 });
