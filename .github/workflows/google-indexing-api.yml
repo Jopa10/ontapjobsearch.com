@@ -69,11 +69,14 @@ jobs:
           pacific = ZoneInfo("America/Los_Angeles")
           completed = datetime.datetime.fromisoformat(run["updatedAt"].replace("Z", "+00:00"))
           today = datetime.datetime.now(pacific).date()
-          skip = completed.astimezone(pacific).date() != today
+          london = ZoneInfo("Europe/London")
+          now = datetime.datetime.now(pacific)
+          skip = (completed.astimezone(pacific).date() != today
+                  and completed.astimezone(london).date() != now.astimezone(london).date())
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
               out.write(f"skip={str(skip).lower()}\n")
           if skip:
-              print("Deployment belongs to an earlier Pacific quota day; leave today's quota for the next verified publication.")
+              print("Deployment belongs to an earlier Pacific and UK day; leave today\'s quota for the next verified publication.")
           PY
           if grep -qx "skip=true" "$GITHUB_OUTPUT"; then
             exit 0
@@ -93,6 +96,7 @@ jobs:
               raise SystemExit("Production moved since deployment receipt; no notifications sent")
           print("Verified live inventory:", live)
           PY
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
 
       - name: Set up Node
         if: steps.receipt.outputs.skip != 'true'
@@ -112,6 +116,21 @@ jobs:
           # Indexing needs the two runtime inventories, not a search-index writeback.
           # Keep tracked build output clean so state-only rebases remain safe.
           git restore -- generated/published-jobs-search.json
+
+      - name: Recheck Production before authentication
+        id: recheck
+        if: github.event_name != 'workflow_dispatch' && steps.receipt.outputs.skip != 'true'
+        env:
+          VERIFIED_SHA: ${{ steps.receipt.outputs.sha }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          req = urllib.request.Request("https://www.ontapjobsearch.com/api/deployment-version?indexing-final=" + os.environ["GITHUB_RUN_ID"], headers={"Cache-Control": "no-cache"})
+          with urllib.request.urlopen(req, timeout=20) as response:
+              live = json.load(response).get("version")
+          if live != os.environ["VERIFIED_SHA"]:
+              raise SystemExit("Production changed during preparation; no notifications sent")
+          PY
 
       - name: Resolve run mode
         if: steps.receipt.outputs.skip != 'true'
@@ -200,6 +219,7 @@ jobs:
         env:
           RUN_REPORT_PATH: ${{ runner.temp }}/google-indexing-run.json
           MODE: ${{ steps.mode.outputs.mode }}
+          RECHECK_OUTCOME: ${{ steps.recheck.outcome }}
           RECEIPT_OUTCOME: ${{ steps.receipt.outcome }}
           MODE_OUTCOME: ${{ steps.mode.outcome }}
           AUTH_OUTCOME: ${{ steps.auth.outcome }}
@@ -224,6 +244,7 @@ jobs:
 
             const outcomes = {
               receipt: process.env.RECEIPT_OUTCOME || '',
+              recheck: process.env.RECHECK_OUTCOME || '',
               mode: process.env.MODE_OUTCOME || '',
               auth: process.env.AUTH_OUTCOME || '',
               submit: process.env.SUBMIT_OUTCOME || '',
