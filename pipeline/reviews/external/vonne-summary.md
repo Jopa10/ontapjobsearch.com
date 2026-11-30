@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-11-29
-review_fingerprint: 68ad846becb72fa0f5dc107b5056fbb05f38ffc09adcca46a3478ce1431503fe
+review_date: 2026-11-30
+review_fingerprint: 1f7136e469a65a117658946963bfa17723f7df49abd8c498cc6ce940c31a5aa9
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,26 +10,26 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-11-29T15:47:35+00:00
+Run generated: 2026-11-30T19:39:02+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 653
+JobG8 comparison rows: 539
 Approved NEJobs comparison rows: 0
 
 ## Funnel
 - VONNE listings read: 15
-- Detail-page candidates: 2
-- Detail pages fetched successfully: 2
+- Detail-page candidates: 4
+- Detail pages fetched successfully: 4
 - Detail failures/listing fallbacks: 0
-- Obvious hard passes not detail-fetched: 13
+- Obvious hard passes not detail-fetched: 11
 - Tees Valley explicitly excluded: 3
-- Outside or unmapped geography excluded: 0
+- Outside or unmapped geography excluded: 2
 - Generic/derived geography rows requiring review: 2
-- Retained target candidates: 12
+- Retained target candidates: 10
 
 ## Outcomes
 - HC: 0
 - POSS: 5
-- HARD_PASS: 7
+- HARD_PASS: 5
 - Final selected after remembered/manual actions: 0
 - Final POSS awaiting decision: 5
 - Manually excluded: 0
@@ -44,29 +44,29 @@ Approved NEJobs comparison rows: 0
 
 ---
 action:
-POSS | North East | Hybrid | £31,000 Per Annum | Sunderland Good Food Partnership Co-Ordinator
-employer: OASES
-closing_date: 08 December 2026
+POSS | North East | Regionwide | £30,150 Per Annum | HR Administrator
+employer: Handcrafted
+closing_date: Wednesday, December 9, 2026 - 17:00
 geography: GENERIC_REVIEW — generic VONNE location requires manual North East check
-reason: North East geography is generic or derived and requires review
+reason: possible cross-source duplicate requires review
 source: VONNE
-tracking_key: vonne-173769
-vacancy_fingerprint: 1f72c572a5045f884a0b2f097607feadc19219fccfe4fc27d5fc8b92d274b3d0
-source_job_id: 173769
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173769
+tracking_key: vonne-173816
+vacancy_fingerprint: 5f82338fd74308d405602761c9c9cdb0095869aa2a9d39c874e63e2556c562d4
+source_job_id: 173816
+source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173816
 ---
 ---
 action:
-POSS | North East - County Durham & Darlington/Hartlepool | Hybrid | £ Pro Rata | Independent Sexual Violence Advisor (ISVA)
-employer: Rape and Sexual Abuse Counselling Centre (Darlington and County Durham)
-closing_date: 07 December 2026
-geography: DERIVED_REVIEW — employer-derived geography: area found in address: darlington
+POSS | North East | Hybrid. Home based and quarterly at The Copthorne Hotel. | £3,000 Per Annum | Trust Administrator (Freelance)
+employer: St Nicholas' Educational Trust
+closing_date: Friday, January 8, 2027 - 09:00
+geography: GENERIC_REVIEW — generic VONNE location requires manual North East check
 reason: North East geography is generic or derived and requires review
 source: VONNE
-tracking_key: vonne-173736
-vacancy_fingerprint: 7f6b1cc06aa7b624ef8729732e782384d57ac6bb9660b64803b1291ce9c96c91
-source_job_id: 173736
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173736
+tracking_key: vonne-173824
+vacancy_fingerprint: 5b2f2362891a67af7b5767bee69b3b6db79bd9975f2a27410f5f64da4c6a15e9
+source_job_id: 173824
+source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173824
 ---
 ---
 action:
@@ -116,8 +116,6 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173793
 - [Dementia Support Worker (20hours)](https://www.vonne.org.uk/vonne-jobs-details?cid=172791) — out-of-scope VONNE occupation.
 - [Mentor Advocacy](https://www.vonne.org.uk/vonne-jobs-details?cid=173802) — insufficient service-admin evidence.
 - [Service Manager - Durham and Darlington Women’s Diversion Service](https://www.vonne.org.uk/vonne-jobs-details?cid=173787) — out-of-scope VONNE occupation.
-- [South Tyneside Child and Young Person Mental Health Service Counsellor](https://www.vonne.org.uk/vonne-jobs-details?cid=173730) — insufficient service-admin evidence.
-- [Support and Development Officer](https://www.vonne.org.uk/vonne-jobs-details?cid=173784) — insufficient service-admin evidence.
 - [Trainee Debt Adviser](https://www.vonne.org.uk/vonne-jobs-details?cid=173801) — insufficient service-admin evidence.
 - [Women’s Support and Engagement Practitioner](https://www.vonne.org.uk/vonne-jobs-details?cid=173797) — out-of-scope VONNE occupation.
 
