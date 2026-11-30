@@ -150,31 +150,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "107954411",
-    "title": "HR Administrator",
-    "company": "Potential Recruitment - Agency - Permanent",
-    "location": "Blackburn",
-    "region": "Lancashire - East",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "30000",
-    "salary_max": "30000",
-    "salary_text": "£30000 per year",
-    "posted_date": "",
-    "description": "Are you an HR Administrator - ideally CIPD Level 3 - who wants to be part of a large successful company where you will be able to develop and grow yourself and your career?Then this is the role for you.\n\nYou will have a positive and proactive approach and ideally worked in the manufacturing sector but any good commercial HR background will stand you in good stead here click apply for full job details",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?EkTGaFxfSTXCMEw8k53GjS7zKW66sU9Wg",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Potential Recruitment",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225829923",
     "title": "Goods In Co-ordinator",
     "company": "Neo Recruitment Ltd - Agency - Permanent",
@@ -415,7 +390,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2336-26-0003",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2336-26-0003",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5108547",
@@ -433,6 +412,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3891-26-0000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3891-26-0000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

@@ -350,31 +350,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "108258797",
-    "title": "Service Advisor",
-    "company": "The Solution Automotive Limited - Agency - Permanent",
-    "location": "Wiltshire",
-    "region": "Wiltshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "35000",
-    "salary_max": "35000",
-    "salary_text": "£35000 per year",
-    "posted_date": "",
-    "description": "Service Advisor\n\nFranchised Motor Dealership - Salisbury\n\nWe're looking for a customer-focused Service Advisor to join a busy automotive dealership in Salisbury. This is a great opportunity for someone who enjoys working with people, delivering excellent customer service and being part of a fast-paced aftersales team click apply for full job details",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?sRc1aB%2brxisF2MthOusRjPrv%2bnnqnkcAi",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "The Solution Automotive Limited",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225862130",
     "title": "Service Advisor",
     "company": "Tru Talent - Agency - Permanent",
@@ -615,7 +590,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0837-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0837-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5757120",
@@ -633,6 +612,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0997-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0997-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

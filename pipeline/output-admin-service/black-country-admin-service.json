@@ -100,31 +100,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "108307716",
-    "title": "Social Housing Repairs Planner - Awaab's Law",
-    "company": "Niyaa People - Agency - Temporary",
-    "location": "Wolverhampton",
-    "region": "West Midlands - Black Country",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Temporary",
-    "salary_min": "17",
-    "salary_max": "18",
-    "salary_text": "£17 - £18 per hour",
-    "posted_date": "",
-    "description": "Join an established local authority in a key role supporting the delivery of an efficient and customer-focused housing repairs and maintenance service.\nWe are looking for an experienced Social Housing Repairs & Voids Planner to coordinate responsive repairs, manage voids scheduling and oversee the allocation of work to in-house maintenance operatives and external contractors click apply for full job details",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?mOAT%2fTh%2bM1OvAsPVPAWwEqdWkcJA3y14u",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Niyaa People",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Hourly",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225867777",
     "title": "Technical Customer Service & Project Coordinator",
     "company": "SF Partners - Agency - Permanent",
@@ -940,7 +915,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9225-26-00024",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9225-26-00024",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5734313",
@@ -958,7 +937,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9253-26-0603",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9253-26-0603",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5730022",
@@ -976,7 +959,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9285-26-0800",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9285-26-0800",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5730000",
@@ -994,7 +981,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9285-26-0799",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9285-26-0799",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5754080",
@@ -1012,7 +1003,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00376",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00376",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5751403",
@@ -1030,7 +1025,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00322",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00322",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5743880",
@@ -1048,6 +1047,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4252-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4252-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

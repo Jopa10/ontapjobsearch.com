@@ -250,31 +250,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "108383064",
-    "title": "Technology Supplier & Contracts Coordinator",
-    "company": "Centrica - CHP - Agency - Permanent",
-    "location": "Denbigh",
-    "region": "North Wales - East",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "",
-    "posted_date": "",
-    "description": "Description\nJoin us, be part of more.\nWe're so much more than an energy company. We're a family of brands revolutionising how we power the planet. We're energisers. One team of 21,000 colleagues that's energising a greener, fairer future by creating an energy system that doesn't rely on fossil fuels, whilst living our powerful commitment to igniting positive change in our communities click apply for full job details",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?mOAT%2fTh%2bM1OubGUwt3tI5iIAL%2fBY7%2f38u",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Centrica - CHP",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "nhs-5723244",
     "source": "NHS Jobs",
     "title": "Receptionist",
@@ -290,7 +265,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1955-26-0000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1955-26-0000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5754776",
@@ -308,6 +287,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00080",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00080",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

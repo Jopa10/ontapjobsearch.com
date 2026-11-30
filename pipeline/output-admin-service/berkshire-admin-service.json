@@ -1078,31 +1078,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "108388288",
-    "title": "Audio Visual Internal Sales Support Executive",
-    "company": "Unified Support Ltd - Agency - Permanent",
-    "location": "Berkshire",
-    "region": "Berkshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "32000",
-    "salary_max": "32000",
-    "salary_text": "£32000 per year",
-    "posted_date": "",
-    "description": "Audio Visual Internal Sales Support Executive (ISE)\n\nBrief Overview of Role:\n\nTo provide high-quality sales operational and administrative support to an Audio-Visual Integrator's customers and internal business functions. Owner of the internal sales process, ensuring orders are delivered within agreed timescales click apply for full job details",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?8QJ4AeKfiXf%2bZ4UBSiHPT8MBf1vNTqS9x",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Unified Support Ltd",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "nhs-5750839",
     "source": "NHS Jobs",
     "title": "Business Support Administrator",
@@ -1118,7 +1093,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9371-26-00030",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9371-26-00030",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5749898",
@@ -1136,7 +1115,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9193-26-00030",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9193-26-00030",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5746547",
@@ -1154,6 +1137,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1476-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1476-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

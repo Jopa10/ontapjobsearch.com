@@ -1,16 +1,28 @@
 # NHS Jobs admin/service review
 
-review_date: 2026-11-29
+review_date: 2026-11-30
 
-- Open Administrative & Clerical rows reviewed: 2121
-- Auto/remembered selected: 331
-- Selected HC Tier A: 166
-- Selected HC Tier B: 165
-- POSS awaiting decision: 1689
+- Open Administrative & Clerical rows reviewed: 1928
+- Auto/remembered selected: 312
+- Selected HC Tier A: 155
+- Selected HC Tier B: 157
+- POSS awaiting decision: 1524
 - Excluded: 0
-- HARD_PASS: 101
+- HARD_PASS: 92
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | — | Aston, B7 5TE | £28392.00 to £31157.00 | Band 4 Logistics Inventory Co-ordinator
+source_job_id: 5751549
+title: Band 4 Logistics Inventory Co-ordinator
+employer: University Hospitals Birmingham NHS Foundation Trust
+region: 
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C0020-26-00052
+factual_fingerprint: 390450740f470a2a27c4a3d5d6fd4207639fd9c2279f0d0a7f2388fc8efe3015
+---
 
 ---
 action:
@@ -70,18 +82,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9289-26-00015
 factual_fingerprint: 2e21a189de8cdae70879ca4bf7bae4609e55dd80095022c395af33e768e80777
----
-
----
-action:
-POSS | NHS Jobs | London | London, W12 0HS | £31066.00 | Ward Clerk - Renal
-source_job_id: 5758038
-title: Ward Clerk - Renal
-employer: Imperial College Healthcare NHS Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9290-26-00043
-factual_fingerprint: 2157bfd9dd0e2f3212d34557c29a00c1fce07ec4392f2752661cc735d46f19f4
 ---
 
 ---
@@ -2954,18 +2954,6 @@ factual_fingerprint: 52496bcd70d33d186b6090f244d1ed59586ba406c42594dbb709bdb63f9
 
 ---
 action:
-POSS | NHS Jobs | Yorkshire - West | Huddersfield, HD3 3EB | £25272.00 | Assistant Buyer - Full Time Six Months Contract
-source_job_id: 5753792
-title: Assistant Buyer - Full Time Six Months Contract
-employer: Calderdale and Huddersfield Solutions
-region: Yorkshire - West
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M9372-26-00003
-factual_fingerprint: e9b96bfbb7bc2ec8b01ec51fb1452db9518e1bed513b1e22c08b6acd0bdefb78
----
-
----
-action:
 POSS | NHS Jobs | Oxfordshire | Oxford, OX3 9DU | £28392.00 to £31157.00 | Waiting List Officer
 source_job_id: 5753758
 title: Waiting List Officer
@@ -3170,18 +3158,6 @@ factual_fingerprint: ca8776ace6332d205cc460ec6e0d62fc1a9d54d188efcb1954fe91ab40b
 
 ---
 action:
-POSS | NHS Jobs | Yorkshire - South | Doncaster, DN4 8QN | £32073.00 to £39043.00 | Information Quality Officer
-source_job_id: 5753319
-title: Information Quality Officer
-employer: Rotherham Doncaster and South Humber NHSFT
-region: Yorkshire - South
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9376-26-00020
-factual_fingerprint: 5f1e928a1d932c40e6bb324249ed25a3f57862090f3c3f4980859f4e8c005a22
----
-
----
-action:
 POSS | NHS Jobs | Yorkshire - West | Leeds, LS9 7TF | £79504.00 to £91609.00 | General Manager - Operations Centre
 source_job_id: 5735125
 title: General Manager - Operations Centre
@@ -3310,18 +3286,6 @@ region: Hampshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A3614-26-00000
 factual_fingerprint: fe1c0723e45fe44099ce0474b9357e343c3b9e51d00874f545482e5507a7bfc6
----
-
----
-action:
-POSS | NHS Jobs | — | Chelsea, SW3 6JJ | £31554.00 to £33270.00 | Medical Secretary
-source_job_id: 5753188
-title: Medical Secretary
-employer: The Royal Marsden NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9282-26-00029
-factual_fingerprint: c35f9e6dc614e11cfbc350fb1f791d9246b4cffe7f42c8b61c56f94e59467891
 ---
 
 ---
@@ -3574,18 +3538,6 @@ region: Wiltshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9269-26-00009
 factual_fingerprint: c6b5d56ecc87f0ae8df362ab14c72014f8bc6f90abd473d1b162761f4810c533
----
-
----
-action:
-POSS | NHS Jobs | Norfolk | Norwich, NR4 7UY | £28392.00 to £31157.00 | Research data administrator
-source_job_id: 5753004
-title: Research data administrator
-employer: Norfolk and Norwich University Hospital
-region: Norfolk
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9234-26-00015
-factual_fingerprint: 1f7ed433abb8a2b256f6945191a6d686e8cd8d417c029abc48785e6bd3008ed2
 ---
 
 ---
@@ -3862,18 +3814,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9857-26-00007
 factual_fingerprint: c95171916104316587a68663b99d9828b53cb1d63b06496d7a195ed544070f2f
----
-
----
-action:
-POSS | NHS Jobs | Merseyside - Liverpool | Liverpool, L7 8YE | £25272.00 | Ward Clerk - Ward 8B
-source_job_id: 5752731
-title: Ward Clerk - Ward 8B
-employer: Liverpool University Hospitals NHS Foundation Trust
-region: Merseyside - Liverpool
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9287-26-00067
-factual_fingerprint: 828a52031e182a579be102b533d646ba3a1d1465f35ab53b965b9e7a39a7e933
 ---
 
 ---
@@ -4670,18 +4610,6 @@ factual_fingerprint: 7277b5ff677593750de89aa54a20a7d1a7620feaf91b17f512235549348
 
 ---
 action:
-POSS | NHS Jobs | Hampshire | Fleet, GU51 4LZ | £29812.00 to £32715.00 | Community Admin Team Lead
-source_job_id: 5751902
-title: Community Admin Team Lead
-employer: Frimley Health NHS Foundation Trust
-region: Hampshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9151-26-00041
-factual_fingerprint: 9e1802a0d7ef04e75bc25a1e4ac470c4f7a1e61a22834ed81bffb747e001e3c5
----
-
----
-action:
 POSS | NHS Jobs | Berkshire | Slough, SL2 4HL | £10842.00 to £11540.00 | Outpatient Booking Officer
 source_job_id: 5751884
 title: Outpatient Booking Officer
@@ -4894,30 +4822,6 @@ region: Lincolnshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9208-26-00019
 factual_fingerprint: 9b4707a8ab29db5d0cd547b2f66d8bb3e9a5dc8627ed244e2d2534d61e481c27
----
-
----
-action:
-POSS | NHS Jobs | Essex | Chelmsford, CM1 7ET | £28392.00 | (**) Medical Staffing Rota Co-ordinator - Women and Children's Health
-source_job_id: 5746449
-title: (**) Medical Staffing Rota Co-ordinator - Women and Children's Health
-employer: Mid and South Essex NHS Foundation Trust
-region: Essex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00086
-factual_fingerprint: d00c7c8d75b162856019a4b7599f83f7ae667a93cd095f496263ed729e5c672c
----
-
----
-action:
-POSS | NHS Jobs | Essex | Chelmsford, CM1 7ET | £28392.00 | (**) Theatre Secretary
-source_job_id: 5746207
-title: (**) Theatre Secretary
-employer: Mid and South Essex NHS Foundation Trust
-region: Essex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00083
-factual_fingerprint: 26023b7365c4dbd07c5e60f90c20b252cf77bccd291b3caccab40ed6742ab8e4
 ---
 
 ---
@@ -6482,18 +6386,6 @@ factual_fingerprint: fff323c4e355c2f64e34a75ebab31a41e1ade2d68957fea7b8b90b8fa12
 
 ---
 action:
-POSS | NHS Jobs | — | Brynmawr, NP23 4BR | £26300.00 | GP Receptionist/ Admininstrator
-source_job_id: 5748358
-title: GP Receptionist/ Admininstrator
-employer: Aneurin Bevan University Health Board
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9040-26-00018
-factual_fingerprint: a5a4ac42f638a236e9b6e953337291b6ca819975a4af508596ef83025442f182
----
-
----
-action:
 POSS | NHS Jobs | Nottinghamshire | Nottingham, NG51PB | £32073.00 to £39043.00 | Safety and Learning Systems Officer
 source_job_id: 5749302
 title: Safety and Learning Systems Officer
@@ -6586,18 +6478,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9290-26-00022
 factual_fingerprint: 3cecec9845f9f0b30c499894279e546f206a248990c021a049c5c915018f165b
----
-
----
-action:
-POSS | NHS Jobs | — | Brynmawr, NP23 4BR | £26300.00 | GP Receptionist/ Admininstrator
-source_job_id: 5748389
-title: GP Receptionist/ Admininstrator
-employer: Aneurin Bevan University Health Board
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9040-26-00019
-factual_fingerprint: 4209db090210ff8215f02dc1e5d555bae6dedc6d9668b7c398231c053d8b2366
 ---
 
 ---
@@ -6754,18 +6634,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A0604-26-00001
 factual_fingerprint: 601104f6645865db35902cff9533a084d6154c084b3f0a8d9fc75b9dc1d513e5
----
-
----
-action:
-POSS | NHS Jobs | North East - Tees Valley | Middlesbrough, TS4 3BW | £39959.00 to £48117.00 | Corporate Management Accountant
-source_job_id: 5748653
-title: Corporate Management Accountant
-employer: South Tees Hospitals NHS Foundation Trust
-region: North East - Tees Valley
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9328-26-00034
-factual_fingerprint: 9202d093de333338e31107a00a6cb47c5751cd6fd33e78191142afbad8db7ab2
 ---
 
 ---
@@ -7114,18 +6982,6 @@ region: Suffolk
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9179-26-00012
 factual_fingerprint: 81b1eaa728a6fb8cb23b5299977bbeb0e740beb85d46623316197a6e984f62e5
----
-
----
-action:
-POSS | NHS Jobs | Cambridgeshire | Cambridge, CB2 0QQ | £28392.00 to £31157.00 | Patient Pathway Coordinator
-source_job_id: 5748538
-title: Patient Pathway Coordinator
-employer: Cambridge University Hospital NHS Foundation Trust
-region: Cambridgeshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9180-26-00030
-factual_fingerprint: 9f535b2819866a4cfe9e6dc79c36bf3b408779dd7fd3b5ba7d1363b31068bf5b
 ---
 
 ---
@@ -7886,30 +7742,6 @@ factual_fingerprint: b5cb92a68976bed3deeae7d532ac9b39f8ab597d8813795711cc8cd0876
 
 ---
 action:
-POSS | NHS Jobs | Cheshire - Warrington & Halton | Warrington, WA33GS | £12.71 | GP Reception Care Navigator
-source_job_id: 5747286
-title: GP Reception Care Navigator
-employer: SSP Health
-region: Cheshire - Warrington & Halton
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5035-26-00001
-factual_fingerprint: e53c7ea9493273da86c3c2a682d02bc39089e425e6209723a8d06fd8b97b9d14
----
-
----
-action:
-POSS | NHS Jobs | Yorkshire - South | Sheffield, S5 7AU | £25760.00 to £27476.00 | Procurement Assistant
-source_job_id: 5747295
-title: Procurement Assistant
-employer: Sheffield Teaching Hospitals NHS Foundation Trust
-region: Yorkshire - South
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00032
-factual_fingerprint: c4de5b90c271473453bb8fc9039da9df0c60d18977299f69148e1bd1d080ce78
----
-
----
-action:
 POSS | NHS Jobs | Worcestershire | Redditch, B97 5JX | Negotiable | HR Recruitment and Onboarding Administrator
 source_job_id: 5747165
 title: HR Recruitment and Onboarding Administrator
@@ -8294,18 +8126,6 @@ factual_fingerprint: 32fe0a40d0bb94bee02272fc1ebb155792458515e9ab653bd552025eb24
 
 ---
 action:
-POSS | NHS Jobs | Cambridgeshire | Cambridge, CB2 0QQ | £28392.00 to £31157.00 | Breast CNS PA/Administrator
-source_job_id: 5744164
-title: Breast CNS PA/Administrator
-employer: Cambridge University Hospital NHS Foundation Trust
-region: Cambridgeshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9180-26-00022
-factual_fingerprint: 90c66bb0db823baf560dd83033de6c38cbf815f64ab4703b52dbae7efca03d85
----
-
----
-action:
 POSS | NHS Jobs | Berkshire | Berkshire, WD6 1JN | £37740.00 | Personal Assistant -Operations Director
 source_job_id: 5746521
 title: Personal Assistant -Operations Director
@@ -8390,54 +8210,6 @@ factual_fingerprint: 4087da02042f81fa0978f2992c0e0e2c4f093b5a37988413fbe0f7d6004
 
 ---
 action:
-POSS | NHS Jobs | Hampshire | Winchester, SO21 2RU | £25760.00 to £27476.00 | Emergency Call Taker - Full-time - Otterbourne
-source_job_id: 5745279
-title: Emergency Call Taker - Full-time - Otterbourne
-employer: South Central Ambulance Service NHS Foundation Trust
-region: Hampshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9195-26-00010
-factual_fingerprint: 749f142a3182fe81e8879e11ba8a211f27635a3a72836c93e2680b5270f8f7d9
----
-
----
-action:
-POSS | NHS Jobs | Hampshire | Winchester, SO21 2RU | £25760.00 to £27476.00 | Emergency Call Taker - Part-time - Otterbourne
-source_job_id: 5745258
-title: Emergency Call Taker - Part-time - Otterbourne
-employer: South Central Ambulance Service NHS Foundation Trust
-region: Hampshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9195-26-00009
-factual_fingerprint: 7756c389a25dd2038497fb650bcd36868f568ff6bec14bc13d4f9f35c0dd2bc5
----
-
----
-action:
-POSS | NHS Jobs | Oxfordshire | Bicester, OX26 6HR | £25760.00 to £27476.00 | Emergency Call Taker - Full-time - Bicester
-source_job_id: 5745244
-title: Emergency Call Taker - Full-time - Bicester
-employer: South Central Ambulance Service NHS Foundation Trust
-region: Oxfordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9195-26-00008
-factual_fingerprint: b0f0462b7adf43e04c188302f7b6f20f02d7b41ca7655f62cd29bb14f2a8b94a
----
-
----
-action:
-POSS | NHS Jobs | Oxfordshire | Bicester, OX26 6HR | £25760.00 to £27476.00 | Emergency Call Taker - Part-time - Bicester
-source_job_id: 5745241
-title: Emergency Call Taker - Part-time - Bicester
-employer: South Central Ambulance Service NHS Foundation Trust
-region: Oxfordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9195-26-00007
-factual_fingerprint: 7ef22b6eafe515e4d2c8c81aa72c12311d2e4c9bd4fe0d55f7f8b89077153d13
----
-
----
-action:
 POSS | NHS Jobs | Yorkshire - West | Huddersfield, HD5 8BE | £14.00 to £15.00 | Patient Services Manager
 source_job_id: 5746049
 title: Patient Services Manager
@@ -8482,18 +8254,6 @@ region: Yorkshire - South
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9378-B2371B
 factual_fingerprint: cd108f3bf0744338bb260bc603ffe3441298320f6c8b9acedfda96222403fe51
----
-
----
-action:
-POSS | NHS Jobs | Cheshire - East | Crewe, CW1 4QJ | £25760.00 to £27476.00 | Assistant Personal Assistant - APA - Urology
-source_job_id: 5741554
-title: Assistant Personal Assistant - APA - Urology
-employer: Mid Cheshire Hospitals NHS Foundation Trust
-region: Cheshire - East
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9412-26-00003
-factual_fingerprint: cbd3002d8881f497999e66f95615d9fe05aea1444db25bed437eeefdbc1b876f
 ---
 
 ---
@@ -9098,18 +8858,6 @@ factual_fingerprint: 420fda7de24fa2d7b8523b71e70ae6ec4034ffaab34205e6d8691af594b
 
 ---
 action:
-POSS | NHS Jobs | Greater Manchester - South | Trafford, M16 9NW | £25272.00 | Clinic Support Officer
-source_job_id: 5744813
-title: Clinic Support Officer
-employer: Manchester University NHS Foundation Trust
-region: Greater Manchester - South
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00071
-factual_fingerprint: 2a2730e0468eafca7d1bddc9c66e9f561e1d34316b2fe30c304b07abb35e73f9
----
-
----
-action:
 POSS | NHS Jobs | Bristol & Bath | Yate, BS37 5AF | Negotiable | Chief Finance Officer
 source_job_id: 5745379
 title: Chief Finance Officer
@@ -9178,30 +8926,6 @@ region: Bristol & Bath
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9342-26-00028
 factual_fingerprint: b244a79d4fb1f84714153032342cc24866c0c7a0cbaa568f8f340c8f4764122b
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - Wigan & Bolton | Wigan, WN1 1XX | £57528.00 to £64750.00 | Senior Business Analyst
-source_job_id: 5745226
-title: Senior Business Analyst
-employer: Wrightington Wigan & Leigh Teaching Hospitals NHS Foundation Trust
-region: Greater Manchester - Wigan & Bolton
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9302-26-00002
-factual_fingerprint: c48b18f5ddd7837b6b217428df4f3fbb2e89dcf94d0da661502d3e0867ea6bf9
----
-
----
-action:
-POSS | NHS Jobs | — | 317 02 Royal Victoria Infirmary, NE1 4LP | £25272.00 | Receptionist/Admissions Clerk
-source_job_id: 5744708
-title: Receptionist/Admissions Clerk
-employer: The Newcastle upon Tyne Hospitals NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9317-26-00010
-factual_fingerprint: e6fcaf0c5335475b078bf0b8bd49d479a5a34b9014fb601ce59ce21237926c5b
 ---
 
 ---
@@ -9470,18 +9194,6 @@ factual_fingerprint: 40e2828db8311e54f8676744ef628b3d73e4ed1f563efe214a269843003
 
 ---
 action:
-POSS | NHS Jobs | West Midlands - Birmingham & Solihull | Birmingham, B15 2TH | £25760.00 to £27476.00 | Band 3 Endocrine Administrator
-source_job_id: 5742776
-title: Band 3 Endocrine Administrator
-employer: University Hospitals Birmingham NHS Foundation Trust
-region: West Midlands - Birmingham & Solihull
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C0020-26-00025
-factual_fingerprint: 2bafd04215d8c38cb7a023b7026bd5fb66e274ddab6fe32fce4af60098d18d0c
----
-
----
-action:
 POSS | NHS Jobs | Devon | Exeter, EX2 5AZ | £57528.00 to £64750.00 | Accountant (Technical)
 source_job_id: 5744684
 title: Accountant (Technical)
@@ -9614,18 +9326,6 @@ factual_fingerprint: f21d29fb56f5d62faead04c6f2b7541e5b2f1d2ce3b81d0cb191abc3674
 
 ---
 action:
-POSS | NHS Jobs | — | 317 01 Freeman Hospital, NE7 7DN | £24169.00 | Retail Assistant
-source_job_id: 5744231
-title: Retail Assistant
-employer: The Newcastle upon Tyne Hospitals NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9317-26-00009
-factual_fingerprint: ba7214800e979857022d627cb4016f9d0e34764f3efbacee3097c6c3a406b0ef
----
-
----
-action:
 POSS | NHS Jobs | — | Bradley Stoke, BS32 4JT | £42213.23 to £47488.40 | Clinical Team Manager (Bristol)
 source_job_id: 5744421
 title: Clinical Team Manager (Bristol)
@@ -9674,18 +9374,6 @@ factual_fingerprint: 13c31e5d14fbe044e38d549fa28b82f51b663c6896b34dcad01b55422d3
 
 ---
 action:
-POSS | NHS Jobs | — | Medway, ME7 5NY | £25760.00 to £27476.00 | ED Flow Coordinator
-source_job_id: 5741335
-title: ED Flow Coordinator
-employer: Medway NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9275-26-00002
-factual_fingerprint: f4b753e5221229ad66ea16efe2e6f51f54ee08b4a9d2ef6d06704b6171e67dde
----
-
----
-action:
 POSS | NHS Jobs | Yorkshire - West | Elland, HX5 0SQ | £27300.00 | PCN Administrator
 source_job_id: 5742541
 title: PCN Administrator
@@ -9722,18 +9410,6 @@ factual_fingerprint: 6296db2f8d81f54d7fc3c648c2f27acdbce265a342e8718d08709ccecc5
 
 ---
 action:
-POSS | NHS Jobs | Yorkshire - South | Sheffield, S5 7AU | £25760.00 to £27476.00 | Food Service Supervisor
-source_job_id: 5743961
-title: Food Service Supervisor
-employer: Sheffield Teaching Hospitals NHS Foundation Trust
-region: Yorkshire - South
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00020
-factual_fingerprint: 817bfc598a9da87529eec28da4c3338d0cfba59c4e6bde2762b44a5f2866e6ff
----
-
----
-action:
 POSS | NHS Jobs | Berkshire | Reading, RG1 5AN | £112782.00 to £129783.00 | Director of Transformation and Improvement
 source_job_id: 5744145
 title: Director of Transformation and Improvement
@@ -9754,18 +9430,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9308-26-00005
 factual_fingerprint: 8e792fa3aa6e7b7b889bb4a180f56006c004e34ab3da072f58e4339eb6ff3d8b
----
-
----
-action:
-POSS | NHS Jobs | Cheshire - Warrington & Halton | Warrington, WA2 8WA | £25760.00 to £27476.00 | Subject Access Officer
-source_job_id: 5744013
-title: Subject Access Officer
-employer: Mersey Care NHS Foundation Trust
-region: Cheshire - Warrington & Halton
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9350-26-00023
-factual_fingerprint: 3b3c3403040dc0455fe816d4711c11d8f69dc406b001acdc793a1675d3a559f7
 ---
 
 ---
@@ -9814,30 +9478,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2253-26-00000
 factual_fingerprint: 7ac575b515b9bf49b58a39872ca975bdeb118c3c102d7368add9c4a561c42bda
----
-
----
-action:
-POSS | NHS Jobs | London | London, SE18 4QH | £34000.00 | Salaried Out of Hours Weekend Supervisor and Lead Driver
-source_job_id: 5744091
-title: Salaried Out of Hours Weekend Supervisor and Lead Driver
-employer: Greenwich Health Ltd
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/U0055-26-00006
-factual_fingerprint: cfa1fbfd3d1f43520bf434a0f8af0170e51a6cc9eaf03eaff17e59289cae2ec0
----
-
----
-action:
-POSS | NHS Jobs | Kent | Dartford, DA2 7WG | £45953.00 to £54254.00 | Senior Medical Education Officer
-source_job_id: 5742044
-title: Senior Medical Education Officer
-employer: Oxleas NHS Foundation Trust
-region: Kent
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9277-26-00013
-factual_fingerprint: 99e933014997dd9f2a2ac7ac9da01360c503449477857ece69a9b8a6f0884aa5
 ---
 
 ---
@@ -10622,18 +10262,6 @@ factual_fingerprint: 510a7a30807f92ebb9b1bcd887ad087deb3c0f88645d3bea7c711e51496
 
 ---
 action:
-POSS | NHS Jobs | Yorkshire - South | Sheffield, S5 7AU | £25272.00 | Administration Officer
-source_job_id: 5740602
-title: Administration Officer
-employer: Sheffield Teaching Hospitals NHS Foundation Trust
-region: Yorkshire - South
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00014
-factual_fingerprint: 318a35b58808bdf9651a772f7d519ffda4a1c7636109a22f598f1e7022b0c14f
----
-
----
-action:
 POSS | NHS Jobs | Hertfordshire | Watford, WD17 4NT | £30000.00 to £36000.00 | Admin Manager
 source_job_id: 5740503
 title: Admin Manager
@@ -10970,18 +10598,6 @@ factual_fingerprint: 982131030502aaca5ec2fc1f2182801cf46c5a6cad19a2e3a2c2be8960c
 
 ---
 action:
-POSS | NHS Jobs | Norfolk | Norwich, NR2 3TU | £25760.00 to £27476.00 | MSK Administration Assistant
-source_job_id: 5741986
-title: MSK Administration Assistant
-employer: East of England Community Health and Care NHS Trust
-region: Norfolk
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9839-26-00011
-factual_fingerprint: 06439783beb40086222a35c975bb9a6701186e7f7b6613854877261e17872e23
----
-
----
-action:
 POSS | NHS Jobs | London | Ilford, IG1 2AT | £25284.00 | Patient Coordinator
 source_job_id: 5741748
 title: Patient Coordinator
@@ -11030,18 +10646,6 @@ factual_fingerprint: 0ebe50531aba4f4ed358fb56b108b3bcd83abec6c284d0aa90f6af6856a
 
 ---
 action:
-POSS | NHS Jobs | Greater Manchester - Manchester & Salford | Manchester, M20 4BX | £28392.00 to £31157.00 | Cancer Pathway Navigator
-source_job_id: 5741818
-title: Cancer Pathway Navigator
-employer: The Christie NHS FT
-region: Greater Manchester - Manchester & Salford
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9413-26-00013
-factual_fingerprint: f8ce35219c43c2269ee0906d9ff209aeb121831042386a6dbb49b0a8d6023495
----
-
----
-action:
 POSS | NHS Jobs | Hampshire | Southampton, SO40 2RZ | £25272.00 to £27476.00 | Secretary
 source_job_id: 5741915
 title: Secretary
@@ -11050,18 +10654,6 @@ region: Hampshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9348-26-00040
 factual_fingerprint: 089d5880ccd0cad847e9cda5c07b88d5c7c43e6f782e987db003b0d309664389
----
-
----
-action:
-POSS | NHS Jobs | — | Bodelwyddan, LL18 5UJ | £26300.00 | Office Clerk
-source_job_id: 5741822
-title: Office Clerk
-employer: Betsi Cadwaladr University Health Board
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00040
-factual_fingerprint: 518e49cefb20515675b9ad18abe1b35cd916ec171c4c1583dccb21e494d1161b
 ---
 
 ---
@@ -11206,18 +10798,6 @@ region: Cambridgeshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A4998-26-00000
 factual_fingerprint: 66dd5d2e20f78707c28332b6b859c0ed57681071e1419b1746359407e547b42e
----
-
----
-action:
-POSS | NHS Jobs | West Midlands - Coventry & Warwickshire | Warwick, CV34 6SR | £28392.00 to £31157.00 | Physiotherapy Team Coordinator
-source_job_id: 5741685
-title: Physiotherapy Team Coordinator
-employer: South Warwickshire University NHS Foundation Trust
-region: West Midlands - Coventry & Warwickshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9203-26-00006
-factual_fingerprint: 202f957e659ef7f1cb0334043bee99d3b000838783ed37331a3425d20d731355
 ---
 
 ---
@@ -11446,18 +11026,6 @@ region: Dorset
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9405-26-00005
 factual_fingerprint: fa4e856829d94b5e766a674a07059ab0a97dd70e2711de7ead5128d3f47c714b
----
-
----
-action:
-POSS | NHS Jobs | Hampshire | Southampton, SO16 5AF | £25760.00 to £27476.00 | Facilities Administrator
-source_job_id: 5741256
-title: Facilities Administrator
-employer: NHS Blood and Transplant
-region: Hampshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M0048-26-00007
-factual_fingerprint: b7aa4fa8239dab75101fa929dc90df9a50428f8a1acaa9c96fcd343a9e1c6766
 ---
 
 ---
@@ -12218,18 +11786,6 @@ factual_fingerprint: 8401de8224c54648dfd14ddad1893a4d32333057a65a2aafb93c9b6127f
 
 ---
 action:
-POSS | NHS Jobs | Cambridgeshire | Cambridge, CB2 0QQ | £57528.00 to £64750.00 | Large Scale Change Senior Analytics Manager
-source_job_id: 5739737
-title: Large Scale Change Senior Analytics Manager
-employer: Cambridge University Hospital NHS Foundation Trust
-region: Cambridgeshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9180-26-00011
-factual_fingerprint: c79756dc643593cf9996ec6b7835ca51c6645f328e85dbebcf00a3eb9e12b13f
----
-
----
-action:
 POSS | NHS Jobs | Norfolk | Downham Market, PE389LJ | Negotiable | Care Home General Manager
 source_job_id: 5739496
 title: Care Home General Manager
@@ -12454,18 +12010,6 @@ region: Wales South - Cardiff & Vale
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9001-26-00004
 factual_fingerprint: f265a6ca36ed974cc573c7bcad50fdd067cd073c115edcddcf8aba1668166b29
----
-
----
-action:
-POSS | NHS Jobs | Dorset | Dorchester, DT1 1XJ, Yeovil, BA22 8HR, Chippenham, SN15 1GG | £39959.00 to £48117.00 | Commissioning & Payments Lead Officer
-source_job_id: 5738320
-title: Commissioning & Payments Lead Officer
-employer: NHS Dorset
-region: Dorset
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9467-JD134
-factual_fingerprint: 0869b1589c6bd51df6c23b1cbf36cb2db55bb9d4954699d60d0b0687b16c314a
 ---
 
 ---
@@ -12734,18 +12278,6 @@ factual_fingerprint: 409e59649c9239eec759ade7c3013da4b3271d0dfaf511ff2114e323c41
 
 ---
 action:
-POSS | NHS Jobs | Nottinghamshire | Nottingham, NG5 1PB | £79504.00 to £91609.00 | Head of Digital People and Helpdesk
-source_job_id: 5738478
-title: Head of Digital People and Helpdesk
-employer: Nottingham University Hospitals NHS Trusts
-region: Nottinghamshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9164-26-00006
-factual_fingerprint: f71441ac3967012f34799c9b5d933c36160e60e5be8d8e67ac9dd0c9b09c0605
----
-
----
-action:
 POSS | NHS Jobs | Lancashire - Central | Preston, PR3 3JJ | £12.92 to £14.05 | Medical Receptionist / Patient Co-Ordinator
 source_job_id: 5738530
 title: Medical Receptionist / Patient Co-Ordinator
@@ -12778,18 +12310,6 @@ region: Wales South - Cardiff & Vale
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9028-26-00003
 factual_fingerprint: 7fa87219edbfe6d7849a0dc962a7c9d6edf466534c253b30f952d96c309171fa
----
-
----
-action:
-POSS | NHS Jobs | Surrey | Guildford, GU2 7XX | £29812.00 to £32715.00 | Letter Room Team Leader
-source_job_id: 5738287
-title: Letter Room Team Leader
-employer: Royal Surrey NHS Foundation Trust
-region: Surrey
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9384-26-00007
-factual_fingerprint: 1251b001e2f84c6242d5f63a76fffb7435be6d66d9b9e2a32573c9f22051077e
 ---
 
 ---
@@ -12914,18 +12434,6 @@ factual_fingerprint: 46f1371aa8725692f08354ff3bb8aa781286f3ccfc13d10e641e4f2e2c8
 
 ---
 action:
-POSS | NHS Jobs | Dorset | Dorchester, DT1 1XJ, Chippenham, SN15 1GG, Yeovil, BA22 8HR | £32073.00 to £39043.00 | Contracts & Placements Officer
-source_job_id: 5737955
-title: Contracts & Placements Officer
-employer: NHS Dorset
-region: Dorset
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9467-JD
-factual_fingerprint: 42fe14b97a863bcf45215c430c46ea44f5afc9687cea649cb0f966c9f2d0bf00
----
-
----
-action:
 POSS | NHS Jobs | Cambridgeshire | Peterborough, PE3 9GZ | £79504.00 to £91609.00 | Head of Income
 source_job_id: 5738094
 title: Head of Income
@@ -13010,18 +12518,6 @@ factual_fingerprint: 91a2e9bdb109d73a76f20bbcc304e85ae3dac2973d8b8a23fffe1511a47
 
 ---
 action:
-POSS | NHS Jobs | London | London, NW3 2QG | £66274.00 to £73496.00 | Band 8A Senior Information Governance Manager
-source_job_id: 5721177
-title: Band 8A Senior Information Governance Manager
-employer: Royal Free London NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9391-26-2013
-factual_fingerprint: 9fc56765adab5253259d9c472556aecf64a1fa996d409674b7a8b2e9544602b0
----
-
----
-action:
 POSS | NHS Jobs | Cornwall | Bodmin, PL31 2QN | £32073.00 to £39043.00 | Executive Assistant
 source_job_id: 5736559
 title: Executive Assistant
@@ -13042,18 +12538,6 @@ region: Berkshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0505-26-00008
 factual_fingerprint: 965dcb7eb2f4767fce51d185d1652f9f963f7f1322e2049bc67ee158a36ca6eb
----
-
----
-action:
-POSS | NHS Jobs | Cheshire - West | Chester, CH2 1UL | £25760.00 to £27476.00 | Medical Secretary and Diabetes Administrator
-source_job_id: 5737631
-title: Medical Secretary and Diabetes Administrator
-employer: Countess of Chester Hospital NHS Foundation Trust
-region: Cheshire - West
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9210-26-00001
-factual_fingerprint: 827fccb2ad944423e10475e1a34eddaafa0a554f88068e3e96909fb6a2e7475f
 ---
 
 ---
@@ -13162,18 +12646,6 @@ region: Derbyshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A4958-26-0012
 factual_fingerprint: f9a8881b72bf21fc2d059bb54ebcc6b47b149a75cc485cb65bee8f18699a8e2b
----
-
----
-action:
-POSS | NHS Jobs | Norfolk | Gorleston-on-Sea, Great Yarmouth, NR31 6LA | £28392.00 to £31157.00 | Overseas Visitors Officer
-source_job_id: 5730944
-title: Overseas Visitors Officer
-employer: James Paget University Hospitals NHS Foundation Trust
-region: Norfolk
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9177-26-0475
-factual_fingerprint: c313a1f6101fba2609cbafddd879317c9cbf7259497177a0956a72ddd1b6f868
 ---
 
 ---
@@ -13454,30 +12926,6 @@ factual_fingerprint: d1e5430f6304d3108e404aceb3bd0bfa96ad757202894d21f554a6b9533
 
 ---
 action:
-POSS | NHS Jobs | Lancashire - Blackpool & Fylde | Lytham St Annes, FY8 2EP | Negotiable | Trainee Workflow Coordinator
-source_job_id: 5736868
-title: Trainee Workflow Coordinator
-employer: Parcliffe Medical Centre
-region: Lancashire - Blackpool & Fylde
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1794-26-00000
-factual_fingerprint: d4e5ba65bf8767998ccd96e345083c33b8f007e78edfb0048c9d25036bb14aa5
----
-
----
-action:
-POSS | NHS Jobs | Sussex | Brighton, BN2 5BE | £57528.00 to £64750.00 | Integrated Front Door Lead
-source_job_id: 5736837
-title: Integrated Front Door Lead
-employer: Sussex Community NHS Foundation Trust
-region: Sussex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9150-26-00002
-factual_fingerprint: df263f7557dfbfe86a79f0cf4b5edb195a0df49197ae26297f7977b1b1d8a90b
----
-
----
-action:
 POSS | NHS Jobs | — | Willerby, HU10 6DT | £66582.00 to £77368.00 | HR Lead
 source_job_id: 5735119
 title: HR Lead
@@ -13670,30 +13118,6 @@ factual_fingerprint: deca740f22af2eb1c97c4480823dd4188dcdab6f7d6caf7df0e063de920
 
 ---
 action:
-POSS | NHS Jobs | — | Steeton, BD20 6TD | £25760.00 to £27476.00 | Medical Secretary - Medicine (Band 3)
-source_job_id: 5735822
-title: Medical Secretary - Medicine (Band 3)
-employer: Airedale NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9423-26-00002
-factual_fingerprint: 936fa08d687ac8be58212c96d7ca945890d4470684d94fe5758365281c741d40
----
-
----
-action:
-POSS | NHS Jobs | North Wales - West | Penrhosgarnedd, Bangor, LL57 2PW | £26813.00 to £27890.00 | Appointment Clerk - Endocrinology, COTE & Neurology
-source_job_id: 5736447
-title: Appointment Clerk - Endocrinology, COTE & Neurology
-employer: Betsi Cadwaladr University Health Board
-region: North Wales - West
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00012
-factual_fingerprint: d9994b6a46b8198d7ca3f960888b3fd3980d067e2040c5814705ea27ed59be7a
----
-
----
-action:
 POSS | NHS Jobs | Worcestershire | Worcester, WR5 1JR | £28392.00 to £31157.00 | Finance Officer (Accounts Payable)
 source_job_id: 5736219
 title: Finance Officer (Accounts Payable)
@@ -13750,18 +13174,6 @@ region: Yorkshire - South
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9378-QA01535
 factual_fingerprint: 2fb5d6aeaf31ce2595e98f6d4c9ca79b7a82761f12e1264db0804328f7d3ab9c
----
-
----
-action:
-POSS | NHS Jobs | Yorkshire - South | Sheffield, S10 2TH | £25272.00 | Outpatient Clerk
-source_job_id: 5735436
-title: Outpatient Clerk
-employer: Sheffield Children’s NHS Foundation Trust
-region: Yorkshire - South
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9425-26-00004
-factual_fingerprint: 5cce05aabe2042c722e4d0796cd1faadf9dc1e86511d8cdfef020b5829eff58c
 ---
 
 ---
@@ -13886,18 +13298,6 @@ factual_fingerprint: 208e489fc45e4491bc048c83abc70bf72a61218753e0cee0cc71bd65126
 
 ---
 action:
-POSS | NHS Jobs | North East | Sunderland, SR3 3XN | £25760.00 to £27476.00 | Administration Officer/Safeguarding Admin Officer
-source_job_id: 5735537
-title: Administration Officer/Safeguarding Admin Officer
-employer: Harrogate and District NHS Foundation Trust
-region: North East
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9421-26-00000
-factual_fingerprint: 46cc10dc6447d0624a8726cf3fc14750d54b4118b08b6788766647512dad5153
----
-
----
-action:
 POSS | NHS Jobs | Devon | Barnstaple, EX31 4JB | £28392.00 to £31157.00 | Rota Co-Ordinator (Anaesthetics)
 source_job_id: 5735874
 title: Rota Co-Ordinator (Anaesthetics)
@@ -13982,18 +13382,6 @@ factual_fingerprint: 09dd801552582270ea58b29b5f418a3d3636598b1a988d27b04deabdb0a
 
 ---
 action:
-POSS | NHS Jobs | West Midlands - Black Country | Dudley, DY1 2HQ | £25760.00 to £27476.00 | Postgraduate co-ordinator
-source_job_id: 5735729
-title: Postgraduate co-ordinator
-employer: The Dudley Group NHS Foundation Trust
-region: West Midlands - Black Country
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9253-26-00004
-factual_fingerprint: 2ecac11ec51650cdf0b62eb8795ae13236d21aeb59a1e741b48b7f9e98a2cb38
----
-
----
-action:
 POSS | NHS Jobs | Worcestershire | Kidderminster, DY11 6SF, Kidderminster, DY10 3TA | Negotiable | Medical Receptionist 16.5 hrs p/w
 source_job_id: 5735511
 title: Medical Receptionist 16.5 hrs p/w
@@ -14030,18 +13418,6 @@ factual_fingerprint: 6c442e760f9716ae79ffc1f86c10f9366b1bc8d01a0541f5937ffd08c4d
 
 ---
 action:
-POSS | NHS Jobs | Norfolk | North Walsham, NR28 9AP | £25760.00 to £27476.00 | Peripatetic Administration Coordinator
-source_job_id: 5733432
-title: Peripatetic Administration Coordinator
-employer: East of England Community Health and Care NHS Trust
-region: Norfolk
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9839-26-0474
-factual_fingerprint: 47f46c7439ff4053ee7fb171f5a037d12c4d03221d82ef902a974064fd454b2d
----
-
----
-action:
 POSS | NHS Jobs | — | East Twickenham, TW1 2AR | £28648.00 to £31747.00 | Admin Assistant - 36 hours (12 months Mat Cover)
 source_job_id: 5734647
 title: Admin Assistant - 36 hours (12 months Mat Cover)
@@ -14062,30 +13438,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9070-26-00000
 factual_fingerprint: 626c7523dbd5ac1330d9775f133f61f225cfb2b4e586e6d91e3a1e1e13811fbd
----
-
----
-action:
-POSS | NHS Jobs | North East | Alnwick, NE662NL | £12.71 to £13.00 | Patient Support Team Receptionist
-source_job_id: 4576768
-title: Patient Support Team Receptionist
-employer: Alnwick Medical Group
-region: North East
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A0001-25-0003
-factual_fingerprint: 7f7457eb25d3b1bc1568fc72c59329f065f0ac739a0c1ace897b0714d7784299
----
-
----
-action:
-POSS | NHS Jobs | Hampshire | Basingstoke, RG24 9NB | £42209.00 | Spiritual Support Lead
-source_job_id: 5732852
-title: Spiritual Support Lead
-employer: St Michael's Hospice (North Hampshire)
-region: Hampshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0460-26-0032
-factual_fingerprint: a914e0b62384ef127a889d28159f03ed61d952f7bb5f3e52d89567c17b718d2a
 ---
 
 ---
@@ -14222,18 +13574,6 @@ factual_fingerprint: a5f442052e059dfe9378115944a725e9c296c7c6dcb6b00ba40b272a279
 
 ---
 action:
-POSS | NHS Jobs | Essex | Colchester, CO4 5JL | £49387.00 to £56515.00 | Service Manager – Complex Obesity Service
-source_job_id: 5735136
-title: Service Manager – Complex Obesity Service
-employer: East Suffolk and North Essex NHS Foundation Trust
-region: Essex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9432-26-00001
-factual_fingerprint: 112f1a8934c2cc075381cc9d8107c5dfdd99833919b21a7600ab3b6a8d74a2d0
----
-
----
-action:
 POSS | NHS Jobs | Devon | Exeter, EX2 5DW | £25272.00 | Switchboard Operator
 source_job_id: 5734965
 title: Switchboard Operator
@@ -14278,18 +13618,6 @@ region: Oxfordshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9482-26-00001
 factual_fingerprint: 2a22c1787d8ec3fcc3d9a7dc91386f04fb4af0c564e68df9728115c92e138e1f
----
-
----
-action:
-POSS | NHS Jobs | Nottinghamshire | Stapleford, NG9 8DA | £13.48 | Reception Supervisor
-source_job_id: 5727027
-title: Reception Supervisor
-employer: Primary Integrated Community Services
-region: Nottinghamshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0220-26-0021SC
-factual_fingerprint: 312660871786d7d38201de50099a1d58c202ff5dea39ccd9608187a206b66485
 ---
 
 ---
@@ -14410,18 +13738,6 @@ region: West Midlands - Coventry & Warwickshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0314-26-3060
 factual_fingerprint: 11b7ce46790c8979d7ea489ae9757ce71d6856bbf5c47fde59dc7bdce7ea5b04
----
-
----
-action:
-POSS | NHS Jobs | Yorkshire - South | Sheffield, S5 6NU | £25760.00 to £27476.00 | Dental Receptionist/Administrator
-source_job_id: 5734442
-title: Dental Receptionist/Administrator
-employer: Sheffield Teaching Hospitals NHS Foundation Trust
-region: Yorkshire - South
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00002
-factual_fingerprint: e077706d4d4eaacf64154024ddfe54af5dc070f64b7b3c08e8bb311f82f7c221
 ---
 
 ---
@@ -14642,18 +13958,6 @@ factual_fingerprint: 8be57ef046cb2059d7292b9e89df872ddd2831186261a630a390a48a39c
 
 ---
 action:
-POSS | NHS Jobs | West Midlands - Coventry & Warwickshire | Stratford-upon-avon, CV37 9UL | £23200.00 | Finance Assistant
-source_job_id: 5733707
-title: Finance Assistant
-employer: The Shakespeare Hospice
-region: West Midlands - Coventry & Warwickshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0005-26-0002
-factual_fingerprint: 295bc41df14a5d531a74fb2d112fb0f3a896cf718739672c2655e3680bfa818b
----
-
----
-action:
 POSS | NHS Jobs | Worcestershire | Kidderminster, DY10 1PG | £25272.00 | CAMHS Administrator / Receptionist
 source_job_id: 5734106
 title: CAMHS Administrator / Receptionist
@@ -14810,30 +14114,6 @@ factual_fingerprint: 9e08c504c0dcca37226c6ca646c54148b07957dc411f2305e83e2ec18bb
 
 ---
 action:
-POSS | NHS Jobs | — | England, BS34 7QH | £49387.00 to £56515.00 | Inclusive Culture Lead
-source_job_id: 5733863
-title: Inclusive Culture Lead
-employer: NHS Blood and Transplant
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M0048-26-0562
-factual_fingerprint: 221408d25a5b73f09f11a49af294fef372f0835eeec30784d1df6d734bfd29cf
----
-
----
-action:
-POSS | NHS Jobs | Sussex | Eastbourne, BN21 3UU | £25760.00 to £27476.00 | Multi Agency Safeguarding Hub (MASH) Health Administrator
-source_job_id: 5732846
-title: Multi Agency Safeguarding Hub (MASH) Health Administrator
-employer: Sussex Community NHS Foundation Trust
-region: Sussex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9150-26-0642
-factual_fingerprint: 4af19d5bb51c2524eab92ba61d7fa4d48d9f6c25ec9c579ba7140cc9261b7dc4
----
-
----
-action:
 POSS | NHS Jobs | West Midlands - Coventry & Warwickshire | Coventry, CV2 2DX | £39959.00 to £48117.00 | LMS eDeveloper
 source_job_id: 5732540
 title: LMS eDeveloper
@@ -14842,18 +14122,6 @@ region: West Midlands - Coventry & Warwickshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9218-26-1428
 factual_fingerprint: 3aab4c6f5018338e0880b80c6e5fea0a74f51fef530ca64a8f4d9e41aa0f0ef0
----
-
----
-action:
-POSS | NHS Jobs | London | LONDON, SE5 9RS | £47951.00 to £56863.00 | Trial Manager - BCIS-AMICS
-source_job_id: 5733590
-title: Trial Manager - BCIS-AMICS
-employer: King's College Hospital NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9213-26-0995
-factual_fingerprint: d2a3261d57d24327cd5d632357782c9016770fbb596f80c40604ed7c6cff14ce
 ---
 
 ---
@@ -14974,18 +14242,6 @@ region: Lancashire - Central
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1759-26-0003
 factual_fingerprint: d8f2dde22bd6e8d94a52fb5e558244ae389679846eecbfc0d69ae3b9fd0111b8
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - South | Stockport, SK2 7JE | £25760.00 to £27476.00 | Secretary
-source_job_id: 5730865
-title: Secretary
-employer: Stockport NHS Foundation Trust
-region: Greater Manchester - South
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9362-26-0864
-factual_fingerprint: faccdae37b756168d0dddcf3f5a3c96d980220c38f9c2a73d8dd2f970449d39f
 ---
 
 ---
@@ -15122,18 +14378,6 @@ factual_fingerprint: 721f6a2ec114d1204dcd93fef9431fa645561c96114377a80c7f9b2090e
 
 ---
 action:
-POSS | NHS Jobs | Norfolk | North Walsham, NR28 9AP | £25760.00 to £27476.00 | Therapy Administration Assistant
-source_job_id: 5732938
-title: Therapy Administration Assistant
-employer: East of England Community Health and Care NHS Trust
-region: Norfolk
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9839-26-0472
-factual_fingerprint: ac68ac7a33346cc1be58a1d2060baddead901c4046514140a1993c8e6bbf860b
----
-
----
-action:
 POSS | NHS Jobs | Herefordshire | Hereford, HR1 2ER | £32073.00 to £39043.00 | Administration Manager - Surgical Specialities (INTERNAL)
 source_job_id: 5731677
 title: Administration Manager - Surgical Specialities (INTERNAL)
@@ -15254,30 +14498,6 @@ factual_fingerprint: abee19a0af3bfa3c8ff8969d018994e1aa02cfe4032a127ece298235ae3
 
 ---
 action:
-POSS | NHS Jobs | Cheshire - Warrington & Halton | Warrington, WA2 8WA | £25760.00 to £27476.00 | Switchboard Operator
-source_job_id: 5732894
-title: Switchboard Operator
-employer: Mersey Care NHS Foundation Trust
-region: Cheshire - Warrington & Halton
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9350-26-1068
-factual_fingerprint: 970ad5e734319506ebe75955b57bd5420075ba99f140d8d3f5ce3fe6dd840ad2
----
-
----
-action:
-POSS | NHS Jobs | Bristol & Bath | Bristol, BS10 5NB | £25760.00 to £27476.00 | Patient Pathway Navigator
-source_job_id: 5728188
-title: Patient Pathway Navigator
-employer: Bristol NHS Foundation Trust
-region: Bristol & Bath
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9387-26-2391
-factual_fingerprint: 81e24204f6ebbc78a9962cdb924ddda181f2b9da67f47b61cc0777dd1d58289d
----
-
----
-action:
 POSS | NHS Jobs | Surrey | Redhill, RH1 5RH | £32073.00 to £39043.00 | Medical Examiner Officer
 source_job_id: 5732317
 title: Medical Examiner Officer
@@ -15286,18 +14506,6 @@ region: Surrey
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9326-26-0742
 factual_fingerprint: 15a02285d9f122c31e38d1893d70ad8aa992d219f0fcb8af1cbdea2592529c35
----
-
----
-action:
-POSS | NHS Jobs | Hertfordshire | ST ALBANS, AL3 5TL | £41957.00 to £50387.00 | Health and safety officer
-source_job_id: 5732885
-title: Health and safety officer
-employer: Hertfordshire Partnership University NHS Foundation Trust
-region: Hertfordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9367-26-1064
-factual_fingerprint: c1e449695d592385d7b7cc4ac4f0ab017274b2357911d4c4cf29830c76f6071a
 ---
 
 ---
@@ -15422,18 +14630,6 @@ factual_fingerprint: e054471e4d46195fd4f5d1007e5cc75fd595acdc33604fafbd01c9d2a02
 
 ---
 action:
-POSS | NHS Jobs | Staffordshire | Stoke-on-trent, ST3 6AB, Stoke-on-trent, ST3 7TW | £12.71 | Medical Receptionist - Meir Park and Weston Coyney Medical Practice
-source_job_id: 5732405
-title: Medical Receptionist - Meir Park and Weston Coyney Medical Practice
-employer: North Staffordshire GP Federation
-region: Staffordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0070-26-0035
-factual_fingerprint: 00ab103276143d1af1efd998b64b0c1e4beda438d2afd027c2ad892ec8ff1c89
----
-
----
-action:
 POSS | NHS Jobs | Kent | Gillingham, ME7 5NY | £112782.00 to £129783.00 | Deputy Chief Finance Officer
 source_job_id: 5726654
 title: Deputy Chief Finance Officer
@@ -15550,18 +14746,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-2730
 factual_fingerprint: b66da3f15517e2d65e9be25139d90abe3175a444ec0e5ff4d96edc247e1ac15f
----
-
----
-action:
-POSS | NHS Jobs | Wiltshire | Swindon, SN3 6BB | £49387.00 to £56515.00 | Patient Safety Quality Governance Lead
-source_job_id: 5732149
-title: Patient Safety Quality Governance Lead
-employer: Great Western Hospitals NHS Foundation Trust
-region: Wiltshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9249-26-0671
-factual_fingerprint: 4619f4a472cdf141ab12b31a5ae0e2e33cfc3592b92c4382fb49b3e113cca7c3
 ---
 
 ---
@@ -15734,18 +14918,6 @@ factual_fingerprint: 0a3ba05ef2083cfecb707baf9f2f09bd07a56191197d45941fdf59c7d6c
 
 ---
 action:
-POSS | NHS Jobs | — | Tyne & Wear, NE15 8NY | £39959.00 to £48117.00 | Senior Digital & Communications Officer
-source_job_id: 5731712
-title: Senior Digital & Communications Officer
-employer: North East Ambulance Service NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9340-SDC-11-26
-factual_fingerprint: 0658d00bc093ba50ad5fef5f49c14cc10778598733b052b1ef27e127934683c2
----
-
----
-action:
 POSS | NHS Jobs | Cumbria - North | Carlisle, CA1 3SX | £28392.00 to £31157.00 | Mental Health Legislation Administrator
 source_job_id: 5731716
 title: Mental Health Legislation Administrator
@@ -15766,18 +14938,6 @@ region: Derbyshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5287-26-0043
 factual_fingerprint: 248ed4446f8c85bb002624ca702e13a58895ed63dc9b8cd97d86ed94f5c05837
----
-
----
-action:
-POSS | NHS Jobs | Cambridgeshire | Ely, CB7 4EA | £32073.00 to £39043.00 | Senior Assistant
-source_job_id: 5726841
-title: Senior Assistant
-employer: NHS Central East ICB
-region: Cambridgeshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9644-26-0098
-factual_fingerprint: c591cc81821620597f55a6b37db14dfed709304c56fbcb16f1033f618bf01ab1
 ---
 
 ---
@@ -15890,18 +15050,6 @@ factual_fingerprint: daef7e2328e956a11db7fe4976dfd43b3143e372051b13b76602b589136
 
 ---
 action:
-POSS | NHS Jobs | London | Isleworth, TW7 6AF | £30630.00 to £32346.00 | Patient Administrator (Outpatients)
-source_job_id: 5727716
-title: Patient Administrator (Outpatients)
-employer: Chelsea and Westminster Hospital NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9289-CS-607
-factual_fingerprint: de80d706e12984b7865797e94026224d2ee307f2d882b5b9d5cbd15289d415a4
----
-
----
-action:
 POSS | NHS Jobs | London | Sutton, Surrey, SM2 5PD | £30630.00 to £32346.00 | Healthcare Administrator – HMP Downview
 source_job_id: 5730851
 title: Healthcare Administrator – HMP Downview
@@ -15934,18 +15082,6 @@ region: Cumbria - West
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0554-26-0127
 factual_fingerprint: 7a77417b1d0de92694b9aaa648f9fa8fd1ab4615856d659ef5a5d784cad4c49b
----
-
----
-action:
-POSS | NHS Jobs | West Midlands - Coventry & Warwickshire | Coventry, CV2 2DX | £25760.00 to £27476.00 | Support Secretary, General Surgery
-source_job_id: 5730236
-title: Support Secretary, General Surgery
-employer: University Hospitals Coventry and Warwickshire NHS Trust
-region: West Midlands - Coventry & Warwickshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9218-26-1424
-factual_fingerprint: f5dd74d16068552d404864d2e4bbcaaadef241c36669ed51db1cdf02ebacbf97
 ---
 
 ---
@@ -16046,18 +15182,6 @@ factual_fingerprint: 343d49c923e10b024bff0eaac2f91e5539c149af8eab2f4d498f1e9e023
 
 ---
 action:
-POSS | NHS Jobs | West Midlands - Birmingham & Solihull | Birmingham, B13 8JL | £28392.00 to £31157.00 | Band 4 Personal Assistant/Management Administrator
-source_job_id: 5728623
-title: Band 4 Personal Assistant/Management Administrator
-employer: Birmingham and Solihull Mental Health NHS Foundation Trust
-region: West Midlands - Birmingham & Solihull
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9436-26-0765
-factual_fingerprint: 83a76aba6b3151d391f5014c967de87a2638798f3a0bed984a763caa3f03bfb4
----
-
----
-action:
 POSS | NHS Jobs | Staffordshire | Lichfield, WS13 6EF | £25760.00 to £27476.00 | SWLA Business Support Assistant
 source_job_id: 5730749
 title: SWLA Business Support Assistant
@@ -16130,30 +15254,6 @@ factual_fingerprint: fcc71794699c2752655a37514bbbfd52a0110ed834a53ad35475023574e
 
 ---
 action:
-POSS | NHS Jobs | Hampshire | Portsmouth, PO2 0TA | £32073.00 to £39043.00 | Clinical Effectiveness and Quality Governance Coordinator
-source_job_id: 5731008
-title: Clinical Effectiveness and Quality Governance Coordinator
-employer: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-region: Hampshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9348-26-2548
-factual_fingerprint: 3259fa1fd224d7f89cbaff510dad5244210ad524cc196afc2b860731c59ef7c2
----
-
----
-action:
-POSS | NHS Jobs | Suffolk | Newmarket, Suffolk, CB8 7XN | £25760.00 to £27476.00 | Customer Service Assistant
-source_job_id: 5728545
-title: Customer Service Assistant
-employer: Cambridge University Hospital NHS Foundation Trust
-region: Suffolk
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9180-26-1432
-factual_fingerprint: 747ef27b5d6ba3848eb9ec234362fd2f336764324698971bfb371f31bac7e9e9
----
-
----
-action:
 POSS | NHS Jobs | Cambridgeshire | Cambridge, CB2 0QQ | £49387.00 to £56515.00 | Infrastructure Manager
 source_job_id: 5728523
 title: Infrastructure Manager
@@ -16162,18 +15262,6 @@ region: Cambridgeshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9180-26-1431
 factual_fingerprint: 2495065a506d6aa797ffac7915705bd6b6cfcb366807842d88c316f3e239670b
----
-
----
-action:
-POSS | NHS Jobs | Wales South -gwent | Newport, PO30 5WB | £25272.00 | Business Support Admin Assistant IOW
-source_job_id: 5730913
-title: Business Support Admin Assistant IOW
-employer: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-region: Wales South -gwent
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9348-26-2545
-factual_fingerprint: 18a79fe15632d099015e43e9045c7477bfb3ce4ce5ea8f356e6bb8bec7213c73
 ---
 
 ---
@@ -16394,18 +15482,6 @@ factual_fingerprint: 240923a0377466c9d9665f8757dec075a76515b0e6b004da8177b9e2048
 
 ---
 action:
-POSS | NHS Jobs | London | London, E1 8DE | £66274.00 to £73496.00 | Mandatory Training and Learning Systems Lead
-source_job_id: 5721043
-title: Mandatory Training and Learning Systems Lead
-employer: East London NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9363-26-1320
-factual_fingerprint: c79ade894dcb5568bd8518d1b2baef70e3629f2bac0ab0c770a5bf37059a7ba9
----
-
----
-action:
 POSS | NHS Jobs | London | Harrow, HA1 3UJ | Negotiable | Clinic Clerk
 source_job_id: 5730480
 title: Clinic Clerk
@@ -16442,18 +15518,6 @@ factual_fingerprint: 8f7c444e0db43221cb6b34366ef5530c645c6a79750a805854291e85b09
 
 ---
 action:
-POSS | NHS Jobs | Cambridgeshire | Huntingdon, PE29 6FH, Cambridge Bio Medical Campus, CB2 0AY | £25760.00 to £27476.00 | Medical Secretary - part-time
-source_job_id: 5730431
-title: Medical Secretary - part-time
-employer: Royal Papworth Hospital NHS Foundation Trust
-region: Cambridgeshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9175-26-0346
-factual_fingerprint: eb86112f6e74d38f9b0afea7b1aa67e8b6e40871b7db3f71ce96520250142465
----
-
----
-action:
 POSS | NHS Jobs | North East | Newcastle, NE2 4NQ | £57528.00 to £64750.00 | Senior Test Engineer
 source_job_id: 5730392
 title: Senior Test Engineer
@@ -16462,18 +15526,6 @@ region: North East
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M9980-26-0145
 factual_fingerprint: 75ccdbc7c34ff8877bc2ee0b7b0437335ac18cf3be7bab1859157e99cd780e42
----
-
----
-action:
-POSS | NHS Jobs | — | 317 Regent Point, NE3 3HD | £49387.00 to £56515.00 | Industry Manager
-source_job_id: 5729752
-title: Industry Manager
-employer: The Newcastle upon Tyne Hospitals NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9317-26-0959
-factual_fingerprint: cdbf6360e79afd550ed03b3ec87ad71714fd32e9f097d85246fb1ae381990aa6
 ---
 
 ---
@@ -16522,18 +15574,6 @@ region: Herefordshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9229-26-1020
 factual_fingerprint: 91c7f19095dcebcd1b10aae518947b67d69b2ad244cc47b3c62fd170a20c6857
----
-
----
-action:
-POSS | NHS Jobs | — | Rugby - with occasional travel across local sites, CV21 3EB | £24853.00 to £26627.00 | Administrator - Sexual Health
-source_job_id: 5728929
-title: Administrator - Sexual Health
-employer: HCRG Care Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3139
-factual_fingerprint: 840049501f27c32764ff4277df5856db3a403dd0321cabc107603f87d8bd6c87
 ---
 
 ---
@@ -16610,18 +15650,6 @@ factual_fingerprint: 46bd3ae4a0210bb7ad63ec515a8d1f00f37854fabedfe905cbdfa6dce72
 
 ---
 action:
-POSS | NHS Jobs | Wales South -gwent | Newport, PO30 5TG, Southampton, SO40 2RZ | £39959.00 to £48117.00 | TDU Digital Change Agent
-source_job_id: 5730060
-title: TDU Digital Change Agent
-employer: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-region: Wales South -gwent
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9348-26-2533
-factual_fingerprint: 97b6130003b26fc1c468d9dbc9c5240b88f8b32b52dd1e4b93efd75bf01085e1
----
-
----
-action:
 POSS | NHS Jobs | West Midlands - Birmingham & Solihull | Birmingham, B20 2QR | Negotiable | Assistant Manager
 source_job_id: 5729921
 title: Assistant Manager
@@ -16642,18 +15670,6 @@ region: Lincolnshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A4015-26-0004
 factual_fingerprint: 3cc965e44fe7b09c442d2f0d4ab4ccee4bdaff43280c7de216334b77a737cbe1
----
-
----
-action:
-POSS | NHS Jobs | Wales South -gwent | Newport, PO30 5TG | £39959.00 to £48117.00 | TDU Project Manager
-source_job_id: 5729978
-title: TDU Project Manager
-employer: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-region: Wales South -gwent
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9348-26-2529
-factual_fingerprint: 711645d46750926d4c05fcffc8fd5ed7dd77f82bab1ab67f341fceeaecb4300c
 ---
 
 ---
@@ -16754,30 +15770,6 @@ factual_fingerprint: 4cbc6bc5d64ad0ff58c56f8aaf9e7d427239fb4e509d306498c14ef2222
 
 ---
 action:
-POSS | NHS Jobs | Cambridgeshire | Huntingdon, PE29 6FH, Cambridge Bio Medical Campus, CB2 0AY | £39959.00 to £48117.00 | Deputy Service Manager
-source_job_id: 5729691
-title: Deputy Service Manager
-employer: Royal Papworth Hospital NHS Foundation Trust
-region: Cambridgeshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9175-26-0345
-factual_fingerprint: 0c1caebab62f849d04428476f4b3e10f97caf51edd273a305fac494d2e52f11d
----
-
----
-action:
-POSS | NHS Jobs | Somerset | Taunton, TA1 5DA | £32073.00 to £39043.00 | Operational Support Manager
-source_job_id: 5729824
-title: Operational Support Manager
-employer: Somerset NHS Foundation Trust
-region: Somerset
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9184-26-1644
-factual_fingerprint: dcf77ae6496b992daa7d6992659a664825aa128cf0cef6ee6315338b120345ea
----
-
----
-action:
 POSS | NHS Jobs | — | Farnworth, BL4 0JR | £25272.00 | Urgent Care Clerical Officer
 source_job_id: 5729454
 title: Urgent Care Clerical Officer
@@ -16798,30 +15790,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-2716
 factual_fingerprint: 13c5ac3a12cfc794a6f0ed41f75ad70b789e51bea66792a4f943bd995d22ee58
----
-
----
-action:
-POSS | NHS Jobs | Cambridgeshire | Cambridge, CB2 0QQ | £112782.00 to £129783.00 | Director of Operations and Performance
-source_job_id: 5729621
-title: Director of Operations and Performance
-employer: Cambridge University Hospital NHS Foundation Trust
-region: Cambridgeshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9180-26-1435
-factual_fingerprint: 9ca42ae04d86e89210b4910377bff116f2dd39f15a2985a21eac54c3bf10ac28
----
-
----
-action:
-POSS | NHS Jobs | Hampshire | Northway, Filton, BS34 7QH, Southampton, SO16 5AF, Colindale, NW9 5BG, The Estuary Commerce Park, L24 8RB, Newcastle upon Tyne, NE2 4NQ, Edgbaston, B15 2SG, Tooting, SW17 0RB, Manchester, M13 9LL, Derriford Road, PL6 8DH, Dodworth, Barnsley, S75 3FG | £79504.00 to £91609.00 | Deputy Programme Director
-source_job_id: 5729470
-title: Deputy Programme Director
-employer: NHS Blood and Transplant
-region: Hampshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M0048-26-0558
-factual_fingerprint: 1984c423cbc2666fa3a8d7c8ce876fa77411920d2a2b25ba967c3ce304f6b16e
 ---
 
 ---
@@ -16862,18 +15830,6 @@ factual_fingerprint: 3a50c8067f6c73745113b6fdaebf9a3a4c9f6c2ec9cdf672951c6062de5
 
 ---
 action:
-POSS | NHS Jobs | Surrey | Camberley, GU16 7UJ | £13.17 | Receptionist - Urgent Treatment Centre
-source_job_id: 5729424
-title: Receptionist - Urgent Treatment Centre
-employer: North Hampshire Urgent Care
-region: Surrey
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/U0077-26-0030
-factual_fingerprint: 56669a9600da1ebefe7c7745bfa62445650dfba479f650ecd4601a8a9ac9a28f
----
-
----
-action:
 POSS | NHS Jobs | London | London, E20 1JQ | £57528.00 to £64750.00 | Senior Test Engineer
 source_job_id: 5729484
 title: Senior Test Engineer
@@ -16882,18 +15838,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M9980-26-0142
 factual_fingerprint: b7489136e4cce66f7c07815a48665e6a6ee452bfcd6b47df078184c154c7ebe9
----
-
----
-action:
-POSS | NHS Jobs | West Midlands - Birmingham & Solihull | Solihull, B91 2JL | £28392.00 to £31157.00 | Band 4 Medical Secretary Supervisor - Gastroenterology
-source_job_id: 5729500
-title: Band 4 Medical Secretary Supervisor - Gastroenterology
-employer: University Hospitals Birmingham NHS Foundation Trust
-region: West Midlands - Birmingham & Solihull
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C0020-26-1777
-factual_fingerprint: e2671d9bbaf70dddb7eedc8e9789f4a37188ab3524df910d2188868952900844
 ---
 
 ---
@@ -16910,18 +15854,6 @@ factual_fingerprint: b9a694ac5781b979c80e2918a6d3e4bb018a1c08f18b88c0eff7c9b89a2
 
 ---
 action:
-POSS | NHS Jobs | London | London, SE1 7EH | £31554.00 to £33270.00 | Retail Chef
-source_job_id: 5729409
-title: Retail Chef
-employer: Guy's and St Thomas' NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9196-26-1255
-factual_fingerprint: 2b2ee72c3c5f55a5fc77651fbeffafaf256fafec66e32d983534c1abc9362b22
----
-
----
-action:
 POSS | NHS Jobs | North Wales - East | Wrexham, LL13 7TD | £26300.00 | Relief Clerk / Clerical Officer
 source_job_id: 5729426
 title: Relief Clerk / Clerical Officer
@@ -16930,18 +15862,6 @@ region: North Wales - East
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-2709
 factual_fingerprint: da0eea6e17570fca62c05f21e4968406672a5ed46315138e6dcc8c4bf8231d6a
----
-
----
-action:
-POSS | NHS Jobs | Yorkshire - West | Leeds, LS1 3EX | £25272.00 | Clerical Officer - Outpatients
-source_job_id: 5729397
-title: Clerical Officer - Outpatients
-employer: Leeds Teaching Hospitals
-region: Yorkshire - West
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9298-26-1284
-factual_fingerprint: 3a20aee9a1166a8971b8767c92f38610e2881fd4b891a1f8cf144ac0b8816a46
 ---
 
 ---
@@ -17006,42 +15926,6 @@ factual_fingerprint: c46fb4ff0f43e54241e1d7939e73814a63be465547ba6c9a58edd71551b
 
 ---
 action:
-POSS | NHS Jobs | Yorkshire - South | Northway, Filton, BS34 7QH, Dodworth, Barnsley, S75 3FG, Derriford Road, PL6 8DH, Colindale, NW9 5BG, Newcastle upon Tyne, NE2 4NQ, Speke, Liverpool, L24 8RB, Edgbaston, B15 2SG, Tooting, SW17 0RB, Manchester, M13 9LL, Southampton, SO16 5AF | £79504.00 to £91609.00 | Head of Change Management
-source_job_id: 5728664
-title: Head of Change Management
-employer: NHS Blood and Transplant
-region: Yorkshire - South
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M0048-26-0557
-factual_fingerprint: 94668e50327706f7393191d9bf6c1db9c0c9ff774830dc4db705b0a95af1436d
----
-
----
-action:
-POSS | NHS Jobs | West Midlands - Birmingham & Solihull | Birmingham, B15 1NT | £66582.00 to £77368.00 | Band 8b Deputy Head of Finance
-source_job_id: 5721585
-title: Band 8b Deputy Head of Finance
-employer: University Hospitals Birmingham NHS Foundation Trust
-region: West Midlands - Birmingham & Solihull
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C0020-26-1751
-factual_fingerprint: 0760c6f1e53a8ad50e6360c9cc1f4b374b8e64e75e5505cbde41ebefa8594c3b
----
-
----
-action:
-POSS | NHS Jobs | Lancashire - Blackpool & Fylde | Blackpool, FY3 8NR | £57528.00 to £64750.00 | Data Architect
-source_job_id: 5728304
-title: Data Architect
-employer: East Lancashire Hospitals NHS Trust
-region: Lancashire - Blackpool & Fylde
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9435-26-0660
-factual_fingerprint: 67a44123ebd5e243401b95b284b821551fdacd108d8d1a49b11cb35026e0905e
----
-
----
-action:
 POSS | NHS Jobs | West Midlands - Birmingham & Solihull | Birmingham, B9 5SS | £32073.00 to £39043.00 | Band 5 Clinical Trial Co-ordinator
 source_job_id: 5726365
 title: Band 5 Clinical Trial Co-ordinator
@@ -17086,18 +15970,6 @@ region: Dorset
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9405-26-0544
 factual_fingerprint: e6bf7364774e11442a23c80ecac535f36ffbdf564781a96514cedd7259ab628e
----
-
----
-action:
-POSS | NHS Jobs | Cornwall | Truro, TR1 3LJ | £57528.00 to £64750.00 | EPR Integration Architect
-source_job_id: 5728572
-title: EPR Integration Architect
-employer: Royal Cornwall Hospitals Trust
-region: Cornwall
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9156-26-0591
-factual_fingerprint: 8740b0baefd5dba0e8127096d0c4e09549afe6617c0d2403616d7c6b53451e86
 ---
 
 ---
@@ -17150,30 +16022,6 @@ factual_fingerprint: 32a22cc1eaeb832e0cfc769a1e4b98c8cca0062675ae44df22bfdb1cae0
 
 ---
 action:
-POSS | NHS Jobs | Hampshire | Petersfield, GU32 3LB | £25760.00 to £27476.00 | Receptionist / Administrator - Urgent Treatment Centre
-source_job_id: 5728481
-title: Receptionist / Administrator - Urgent Treatment Centre
-employer: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-region: Hampshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9348-26-2524
-factual_fingerprint: fad2eb27b245e9401a7168da624f21e5e894fa7f5dd846928426714bfdd453e4
----
-
----
-action:
-POSS | NHS Jobs | Cambridgeshire | Peterborough, PE2 8AL | £25000.00 to £26500.00 | Service Coordinator- Hospital at home
-source_job_id: 5728276
-title: Service Coordinator- Hospital at home
-employer: Greater Peterborough Network
-region: Cambridgeshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/U0088-26-0028
-factual_fingerprint: 44457f98b6b7d315bc8f7591336f26bfb83b3b5865ad951a09d553fb8210f2be
----
-
----
-action:
 POSS | NHS Jobs | — | Portland, DT5 1BB | £27295.00 | Recruitment Coordinator
 source_job_id: 5728203
 title: Recruitment Coordinator
@@ -17194,150 +16042,6 @@ region: Somerset
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/L0014-26-2221
 factual_fingerprint: 0818b779ec49685b4773a339db0b39f708daea41794edd23c32419e27695f06e
----
-
----
-action:
-POSS | NHS Jobs | Derbyshire | Chesterfield, S43 4PL | £13.05 | Administrator / Receptionist (part time)
-source_job_id: 5728147
-title: Administrator / Receptionist (part time)
-employer: The Springs Health Centre
-region: Derbyshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1312-26-0002
-factual_fingerprint: 5f34246fcf792cb1396016b15a695b4855b893eb1be8e22d935426fac06823f8
----
-
----
-action:
-POSS | NHS Jobs | Sussex | Worthing, BN13 3EP | £25760.00 to £27476.00 | Team Secretary
-source_job_id: 5727990
-title: Team Secretary
-employer: Sussex Partnership NHS Foundation Trust
-region: Sussex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-1342
-factual_fingerprint: 0212d6c2de0fb6140237b1ce276c7bb4502c1f600a70ea76c944c65a99522910
----
-
----
-action:
-POSS | NHS Jobs | Sussex | Haywards Heath, RH16 4NQ | £28392.00 to £31157.00 | Flow Coordinator - COAST
-source_job_id: 5727815
-title: Flow Coordinator - COAST
-employer: Sussex Partnership NHS Foundation Trust
-region: Sussex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-1337
-factual_fingerprint: 941853342ab9b411a784f4ad8a6703fb844604b51490c3e4ae9d0a32b0a64881
----
-
----
-action:
-POSS | NHS Jobs | Sussex | Brighton, BN2 3EW | £28392.00 to £31157.00 | Medical PA
-source_job_id: 5727500
-title: Medical PA
-employer: Sussex Partnership NHS Foundation Trust
-region: Sussex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-1327
-factual_fingerprint: e80e6b07be8621f966072af36ef00ff0e18f8fa74866e29487d0815ceeb9adce
----
-
----
-action:
-POSS | NHS Jobs | Sussex | Worthing, BN11 1HS | £39959.00 to £48117.00 | Finance Specialist – Provider Collaboratives
-source_job_id: 5727883
-title: Finance Specialist – Provider Collaboratives
-employer: Sussex Partnership NHS Foundation Trust
-region: Sussex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-1340
-factual_fingerprint: bbf654c7260a7972776af023c7b7bfa8d40ba70b5a1d94b2526602d395e0aa42
----
-
----
-action:
-POSS | NHS Jobs | — | Chester (home-based with occasional travel), CH1 1AB | Negotiable | Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-source_job_id: 5727858
-title: Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-employer: HCRG Care Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3134
-factual_fingerprint: 3f1264a4f45eb1d8daa2d9651635f7c0b1d96bd99aee5e2de2a414d55971dfa0
----
-
----
-action:
-POSS | NHS Jobs | — | Liverpool (home-based with occasional travel), L3 8JA | Negotiable | Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-source_job_id: 5727857
-title: Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-employer: HCRG Care Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3133
-factual_fingerprint: 2d429b58494e1cb6033419b4fc6b52b1ae30c2fd7774db667a65737c39b26c7a
----
-
----
-action:
-POSS | NHS Jobs | — | Manchester (home-based with occasional travel), M2 1BB | Negotiable | Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-source_job_id: 5727856
-title: Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-employer: HCRG Care Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3132
-factual_fingerprint: 1c1fc6ab75940aff5246725688073704fa12a85e8dac66c792c560bc5c57bd8b
----
-
----
-action:
-POSS | NHS Jobs | — | Chelmsford (home-based with occasional travel), CM1 1BE | Negotiable | Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-source_job_id: 5727855
-title: Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-employer: HCRG Care Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3131
-factual_fingerprint: 5bbcf9b451e8a63710dcfdca405a01423ba80b12f921e602dbdd45881dc9b3c0
----
-
----
-action:
-POSS | NHS Jobs | — | Colchester (home-based with occasional travel), CO1 1DH | Negotiable | Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-source_job_id: 5727847
-title: Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-employer: HCRG Care Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3130
-factual_fingerprint: f51ff3f7f9b645a2df3a782a55fd34c8e3a409e5d0cc8edced0df04f3867e9b0
----
-
----
-action:
-POSS | NHS Jobs | — | London (home-based with occasional travel), E15 1AJ | Negotiable | Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-source_job_id: 5727839
-title: Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-employer: HCRG Care Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3129
-factual_fingerprint: e7e893571c1250c34d7a81d082254fe61eacf3c73c4fc66bee23bc4650cc88c2
----
-
----
-action:
-POSS | NHS Jobs | Cheshire - Warrington & Halton | Runcorn, WA7 4QX | Negotiable | Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-source_job_id: 5727126
-title: Finance Business Partner: 9-12 Month FTC (Maternity Cover)
-employer: HCRG Care Group
-region: Cheshire - Warrington & Halton
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3128
-factual_fingerprint: ec3fe6e93fc434609e58bf98fa667aca39cd0abca1d79277b5de57509d440579
 ---
 
 ---
@@ -17378,18 +16082,6 @@ factual_fingerprint: afb311457b22f4dd8c95e84066f0a7453ae9b3209151fc83c4f83c65d08
 
 ---
 action:
-POSS | NHS Jobs | Norfolk | Gorleston, Great Yarmouth, NR31 6LA | £32073.00 to £39043.00 | Community Diagnostic Center Business Support Manager
-source_job_id: 5727916
-title: Community Diagnostic Center Business Support Manager
-employer: James Paget University Hospitals NHS Foundation Trust
-region: Norfolk
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9177-26-0472
-factual_fingerprint: 8ee70c639fb6c9a780955abcd009c663292f858bce7f1601fc98eb391ed935ce
----
-
----
-action:
 POSS | NHS Jobs | London | Sidcup, DA14 6LT, Erith, DA8 3EE | £14.93 | Bank Health Care Assistant (HCA
 source_job_id: 5727618
 title: Bank Health Care Assistant (HCA
@@ -17426,18 +16118,6 @@ factual_fingerprint: f1835ca4d082f5d41868137b98d505de47acd1ab5811a16b462f4307f73
 
 ---
 action:
-POSS | NHS Jobs | — | Pool, BH15 2JB | £28392.00 to £31157.00 | MDT Coordinator
-source_job_id: 5727657
-title: MDT Coordinator
-employer: University Hospitals Dorset NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9153-26-1007
-factual_fingerprint: 6f1cc2644e5a9b26c983a7a1f99bb097bffb256aab3caca198ffa796dfd00d86
----
-
----
-action:
 POSS | NHS Jobs | Yorkshire - South | Sheffield, S9 3TU | £32722.00 to £39560.00 | Physical Activity Clinical Champions Engagement Officer
 source_job_id: 5727503
 title: Physical Activity Clinical Champions Engagement Officer
@@ -17446,30 +16126,6 @@ region: Yorkshire - South
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/N0013-121288
 factual_fingerprint: 6423f8ee7f74e6944900e2e93b22a3036f8fa538bbe9377323385c25755ca578
----
-
----
-action:
-POSS | NHS Jobs | Gloucestershire | Gloucester, GL3 4AW | £25760.00 to £27476.00 | Administrative Support Officer (Interpretation & Translation Service)
-source_job_id: 5726256
-title: Administrative Support Officer (Interpretation & Translation Service)
-employer: Gloucestershire Health and Care NHS Foundation Trust
-region: Gloucestershire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9327-26-0965
-factual_fingerprint: 1b95d7a47a7e484c3d1daa299c0139a019bf3f9a74e55948a5fbb8a3d15baade
----
-
----
-action:
-POSS | NHS Jobs | London | London, E20 1JQ | £41250.00 | Policy Manager (Maternity Cover)
-source_job_id: 5727532
-title: Policy Manager (Maternity Cover)
-employer: Human Fertilisation & Embryology Authority
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/G0002-26-0012
-factual_fingerprint: c5f41f438b42b051e4f7f06e0e778e3e0f7207a00fa795b4daf65cd1b50f555c
 ---
 
 ---
@@ -17486,30 +16142,6 @@ factual_fingerprint: 6ddcd7f9cb9379f47d42e88c9901a5e71af3b7d34e14c0a8422dc08d161
 
 ---
 action:
-POSS | NHS Jobs | London | London, WC1N 3BG | £103102.00 to £117560.00 | Clinical Trials Delivery Unit (CTDU) Programme Transformation Manager
-source_job_id: 5727450
-title: Clinical Trials Delivery Unit (CTDU) Programme Transformation Manager
-employer: University College London Hospitals NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9309-26-1110
-factual_fingerprint: e840bb723a87e1af74627f97434a69cfd60f7bfb724ea03e1ca372eecd6484ca
----
-
----
-action:
-POSS | NHS Jobs | Gloucestershire | Gloucester, GL1 3NN | £25760.00 to £27476.00 | Vascular Secretary, Band 3
-source_job_id: 5727368
-title: Vascular Secretary, Band 3
-employer: Gloucestershire Hospitals NHS Foundation Trust
-region: Gloucestershire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9318-26-0961
-factual_fingerprint: b994c45d1f73a2101d547ff85db5ec83591a9ebd91b03496b8c90d0842687d6c
----
-
----
-action:
 POSS | NHS Jobs | London | London, SE8 5DA, London, SE14 6TJ, London, SE27 0DF | £28000.00 to £30000.00 | Front of House Lead - GP Practice
 source_job_id: 5727342
 title: Front of House Lead - GP Practice
@@ -17522,18 +16154,6 @@ factual_fingerprint: e7855858645ac024634d537df70728bbd7ff2eb2fe8ea73991ff99f8860
 
 ---
 action:
-POSS | NHS Jobs | — | Otterbourne, SO21 2RU | £25760.00 to £27476.00 | Non Emergency Patient Transport Dispatcher
-source_job_id: 5727309
-title: Non Emergency Patient Transport Dispatcher
-employer: South Central Ambulance Service NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9195-26-0742
-factual_fingerprint: b61028574e092e88c1597355e4eb08661c3d69dc5e30607072ca673729fec477
----
-
----
-action:
 POSS | NHS Jobs | Sussex | St Leonards on Sea, TN38 0LB | £29967.72 to £33069.78 | Clinical Improvement Coordinator
 source_job_id: 5727149
 title: Clinical Improvement Coordinator
@@ -17542,66 +16162,6 @@ region: Sussex
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0518-26-0028
 factual_fingerprint: ab9a76364d318f9244607997cad13154091e578299aebfdd4ffc6e1d88e1a6ec
----
-
----
-action:
-POSS | NHS Jobs | Herefordshire | Hereford, HR1 2ER | £25272.00 | Ward Clerk - AMU (Internal)
-source_job_id: 5727089
-title: Ward Clerk - AMU (Internal)
-employer: Wye Valley NHS Trust
-region: Herefordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9229-26-1006
-factual_fingerprint: eb4a7eee953acd122b84c209597ef3809cee383957b657961fbcab86d52bdd73
----
-
----
-action:
-POSS | NHS Jobs | Yorkshire - North | Selby, YO8 9BX | £25760.00 to £27476.00 | Team Administrator- SW CMHT
-source_job_id: 5726899
-title: Team Administrator- SW CMHT
-employer: Tees Esk and Wear Valleys NHS Foundation Trust
-region: Yorkshire - North
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-1457
-factual_fingerprint: e2ee8e027f14dc03d3bd774ddf2241c362da7547e793aa157d4b4767db6aab6d
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - Manchester & Salford | England, S75 3FG, Manchester, M13 9LL, Barnsley, S75 3FG, London, SW17 0RB, London, NW9 5BG, Birmingham, B15 2SG, Bristol, BS34 7QH, Liverpool, L24 8RB | £94356.00 to £108814.00 | Chief Information Security Officer
-source_job_id: 5726935
-title: Chief Information Security Officer
-employer: NHS Blood and Transplant
-region: Greater Manchester - Manchester & Salford
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M0048-26-0554
-factual_fingerprint: a8f52a546f439a6cbf1c4434203496318bca96d1d443098a17397a1ac32a1938
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - North | Oldham, OL1 2JH | £25760.00 to £27476.00 | Colposcopy Clerk
-source_job_id: 5726892
-title: Colposcopy Clerk
-employer: Northern Care Alliance NHS Foundation Trust
-region: Greater Manchester - North
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9236-26-1568
-factual_fingerprint: fb98764258e0ab113da121d87d15482f43188afca7b05aa50bbea333390b595d
----
-
----
-action:
-POSS | NHS Jobs | Nottinghamshire | Nottingham, NG8 6PY | £28392.00 to £31157.00 | Dispatch Coordinator - Nottinghamshire
-source_job_id: 5726862
-title: Dispatch Coordinator - Nottinghamshire
-employer: East Midlands Ambulance Service NHS Trust
-region: Nottinghamshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9335-26-0175
-factual_fingerprint: 48f87f1c3fdbc2d05afa2b17c672661908abae255c341737b8f83a9af5b15969
 ---
 
 ---
@@ -17654,18 +16214,6 @@ factual_fingerprint: 9a159a7e4aaaa3714fec843d65bd61de3ef6941a300292fa7f40369285f
 
 ---
 action:
-POSS | NHS Jobs | Kent | Tunbridge Wells, TN2 4TA, TONBRIDGE, TN11 0ET, TONBRIDGE, TN10 3ET, TONBRIDGE, TN12 6AX, TONBRIDGE, TN11 8BP, TONBRIDGE, TN9 1LA | £13.21 to £14.09 | Healthcare Support Worker - Tonbridge Primary Care Network
-source_job_id: 5726555
-title: Healthcare Support Worker - Tonbridge Primary Care Network
-employer: West Kent Primary Care
-region: Kent
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0008-WKF300
-factual_fingerprint: 8c357b702d244a4825dd94142680241dec14aed09dcf233986b153959757231b
----
-
----
-action:
 POSS | NHS Jobs | Bristol & Bath | Bristol, BS30 9QQ, BRISTOL, BS15 3HY | £13.07 | Medical Secretary
 source_job_id: 5726605
 title: Medical Secretary
@@ -17690,42 +16238,6 @@ factual_fingerprint: dd4e9a6cd756dde5ec86af6f38e85a4861a996bb4c7d6d2546b41717565
 
 ---
 action:
-POSS | NHS Jobs | Kent | Tonbridge, TN10 3ET, Tunbridge Wells, TN2 4TA | £13.00 to £14.50 | Care Coordinator - Tonbridge Primary Care Network
-source_job_id: 5726564
-title: Care Coordinator - Tonbridge Primary Care Network
-employer: West Kent Primary Care
-region: Kent
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0008-WKF299
-factual_fingerprint: 51476409eded6d4b250c6e572fc6ac28e846123fc8902db9000dee52d75adddb
----
-
----
-action:
-POSS | NHS Jobs | Somerset | Bridgwater, TA6 3LS | £49387.00 to £56515.00 | Workforce Development Manager
-source_job_id: 5726520
-title: Workforce Development Manager
-employer: Somerset NHS Foundation Trust
-region: Somerset
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9184-26-1595
-factual_fingerprint: 7d9ca94f6bb017b102f15c3b20671c1f92990eb90fe45cef3305fc4c3d704a27
----
-
----
-action:
-POSS | NHS Jobs | West Sussex | Hassocks, BN6 9UQ, HASSOCKS, BN6 8LY, HASSOCKS, BN6 8TT, Burgess Hill, RH15 9BS | £28046.83 to £34872.71 | CYP Social Prescriber Burgess Hill PCN
-source_job_id: 5726471
-title: CYP Social Prescriber Burgess Hill PCN
-employer: Alliance for Better Care CIC
-region: West Sussex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0141-26-0104
-factual_fingerprint: 0fcd4802fbef5fbe2124fa8b12b93eba124b4a967a4b01fcfcb1ea33e663c7cd
----
-
----
-action:
 POSS | NHS Jobs | Hampshire | Portsmouth, PO2 8AL | £40000.00 | Business Intelligence Analyst
 source_job_id: 5726356
 title: Business Intelligence Analyst
@@ -17746,18 +16258,6 @@ region: Oxfordshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5409-25-0002
 factual_fingerprint: 8806375b9f5b4f5471030cfa78ba5ff1b12b317aff95ce2bf2ed38094278a4a9
----
-
----
-action:
-POSS | NHS Jobs | Northamptonshire | Moulton, Northampton, NN3 7QP | £12.90 to £13.72 | GP Receptionist/Patient Service Advisor
-source_job_id: 5726157
-title: GP Receptionist/Patient Service Advisor
-employer: Moulton Surgery
-region: Northamptonshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A4486-26-0012
-factual_fingerprint: 7f562a4597d82ac3c96a217d12750f6519b6f7f91ca86b479e77e17bf82d7f72
 ---
 
 ---
@@ -17846,18 +16346,6 @@ factual_fingerprint: 0f695fdff55bbff86d4fbf5a35d92c19d9451e1a679702c5c3cc8fccb1a
 
 ---
 action:
-POSS | NHS Jobs | Yorkshire - North | Harrogate, HG2 7SX | £39959.00 to £48117.00 | Legal Services Coordinator
-source_job_id: 5724009
-title: Legal Services Coordinator
-employer: Harrogate and District NHS Foundation Trust
-region: Yorkshire - North
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9421-26-0568
-factual_fingerprint: 37e15861e3acdb8a6906a78c4b2d33e542629890cd2e62fd21a6ea23eaf1dd0c
----
-
----
-action:
 POSS | NHS Jobs | Cornwall | ST. AUSTELL, PL26 7RL | Negotiable | Care Coordinator
 source_job_id: 5725337
 title: Care Coordinator
@@ -17866,30 +16354,6 @@ region: Cornwall
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5259-26-0014
 factual_fingerprint: f9e661355191014a10792f7fe510758227d48f917906c9712f4e6ed211222df5
----
-
----
-action:
-POSS | NHS Jobs | — | Bodelwyddan, LL18 5UJ | £26813.00 to £27890.00 | Support Medical Secretary
-source_job_id: 5725392
-title: Support Medical Secretary
-employer: Betsi Cadwaladr University Health Board
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-2701
-factual_fingerprint: 14ae29d69c220d92d05aff6e4289231ace29bb429a2a27fdb1bee3de1e980d89
----
-
----
-action:
-POSS | NHS Jobs | Surrey | Redhill, RH1 5GG | £26250.00 to £30000.00 | Business Support Team Leader
-source_job_id: 5725221
-title: Business Support Team Leader
-employer: HCRG Care Group
-region: Surrey
-reason: BRIDGEABLE: NHS admin/service title registry
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3112
-factual_fingerprint: 9c095b36a21038997fea687156c0329bc5677339c5cb67d668c2196626a2ea5b
 ---
 
 ---
@@ -17930,18 +16394,6 @@ factual_fingerprint: 268f9ac3f812fe6b88f6d083d8fde9273a94136d3fb05f492b358e8c480
 
 ---
 action:
-POSS | NHS Jobs | — | Yaxley, PE7 3JL | £12.71 | Patient Services Advisor
-source_job_id: 5724732
-title: Patient Services Advisor
-employer: Lakeside Healthcare Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A3007-26-0135
-factual_fingerprint: accc6bbe4ff80330117cd5c6e857b6029ce511b943f0915b5fce8b4d39e6f660
----
-
----
-action:
 POSS | NHS Jobs | Devon | Plymouth, PL7 1AD | £12.71 | Front of House Patient Advisor
 source_job_id: 5724647
 title: Front of House Patient Advisor
@@ -17950,18 +16402,6 @@ region: Devon
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1739-26-0055
 factual_fingerprint: f086faf15bffd9d729a6f176aed320ad14e304dc39091fe6212494c47be5525b
----
-
----
-action:
-POSS | NHS Jobs | — | Broadland Business Park, NR7 0WF | £45000.00 | PCN and Neighbourhood Development Manager
-source_job_id: 5724371
-title: PCN and Neighbourhood Development Manager
-employer: Norfolk Primary Care C.I.C.
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0179-2005
-factual_fingerprint: bb43ecf6c7cf8339b6270352031ad6ae345de874e4b7b0b088d2e50bed6cd391
 ---
 
 ---
@@ -18014,18 +16454,6 @@ factual_fingerprint: e976251c5ade38cb0f322486f31a2850a39866638e9396d8bb713efc2a6
 
 ---
 action:
-POSS | NHS Jobs | West Midlands - Birmingham & Solihull | Birmingham, B30 2XR | £26750.00 | Clinical Secretary
-source_job_id: 5724066
-title: Clinical Secretary
-employer: St Andrew’s Healthcare
-region: West Midlands - Birmingham & Solihull
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0354-26-0065
-factual_fingerprint: 3773fd282efadd8a3eaca17a75d8dbd7571af9774b98e83b65d94c50ddd0a53c
----
-
----
-action:
 POSS | NHS Jobs | Northamptonshire | Kettering, NN15 7PW | Negotiable | Inquests and Claims Manager
 source_job_id: 5723666
 title: Inquests and Claims Manager
@@ -18062,18 +16490,6 @@ factual_fingerprint: 54a76f8923812dbd7b0b73cc5e78bf5aa92fdcb54f2f65cd48d215071f9
 
 ---
 action:
-POSS | NHS Jobs | Gloucestershire | Gloucester, GL1 2DB | £24625.00 to £25674.00 | Respiratory Service Administrator
-source_job_id: 5723408
-title: Respiratory Service Administrator
-employer: Gloucestershire Health and Care NHS Foundation Trust
-region: Gloucestershire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9327-26-0963
-factual_fingerprint: 3c9f73d38d0924740891c2735f4c3dcd405dadc584a737fae6e36039e3e02d36
----
-
----
-action:
 POSS | NHS Jobs | Yorkshire - North | Filey , YO14 0NN | £12.71 | Patient Services Team Member
 source_job_id: 5723399
 title: Patient Services Team Member
@@ -18082,18 +16498,6 @@ region: Yorkshire - North
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1849-26-0000
 factual_fingerprint: ae9e3b47f56644c513d40480f9072c5f7ee1ac7128d532e4711e88c8cf5dfa41
----
-
----
-action:
-POSS | NHS Jobs | Norfolk | Norwich, NR3 2HW | £27000.00 to £30000.00 | Reception Team Leader / Safeguarding Administrator
-source_job_id: 5723160
-title: Reception Team Leader / Safeguarding Administrator
-employer: Prospect Medical Practice
-region: Norfolk
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1644-26-0007
-factual_fingerprint: 80a58fdc27953f273a4b04c1d7f81309949a7fcdd8af8951baacca8675499009
 ---
 
 ---
@@ -18158,30 +16562,6 @@ factual_fingerprint: 1260f4ac6793d6e4acb6c7441dc47905ee9ce62b2a620123f2591b136e6
 
 ---
 action:
-POSS | NHS Jobs | Cheshire - East | Crewe, CW1 3AW | Negotiable | Pharmacy Team Administrator
-source_job_id: 1165729
-title: Pharmacy Team Administrator
-employer: Millcroft Medical Centre
-region: Cheshire - East
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2377-22-7464
-factual_fingerprint: 2d3e6e7e91673d6c5fc94c6268ed2d80f4065a10854e09c787db867194f9ec15
----
-
----
-action:
-POSS | NHS Jobs | Oxfordshire | Kidlington, OX5 1AP, KIDLINGTON, OX5 1LT | £50000.00 to £70000.00 | Practice Operations Manager - Practice Manager
-source_job_id: 5722419
-title: Practice Operations Manager - Practice Manager
-employer: The Key Medical Practice
-region: Oxfordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1968-26-0021
-factual_fingerprint: 4f34d4ce1093995278b16f9507b8faa271cafe5dddf1644bdf85fcf1a4a9263e
----
-
----
-action:
 POSS | NHS Jobs | London | London , SE8 5DA | £25000.00 to £28500.00 | Clinical Administrator - GP Practice
 source_job_id: 5722346
 title: Clinical Administrator - GP Practice
@@ -18190,18 +16570,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5321-26-0070
 factual_fingerprint: adacf8e7573e25bc21abb07fbdf89b0284db0e41b4109fda3b0bf6f22cddcd8a
----
-
----
-action:
-POSS | NHS Jobs | — | Gobowen, SY107AG | £25760.00 to £27476.00 | Inpatient booking co-ordinator
-source_job_id: 5721987
-title: Inpatient booking co-ordinator
-employer: Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9224-26-0395
-factual_fingerprint: 6f8baf736169a8c7546b79c8f7cbb16570519f059a152056441bea8879916974
 ---
 
 ---
@@ -18290,18 +16658,6 @@ factual_fingerprint: b332f1083137a210397adfaa65a9a2dfa75bc57df719fb5bafe548f043e
 
 ---
 action:
-POSS | NHS Jobs | Surrey | Epsom, KT19 8NX | £27106.00 to £28850.00 | Training Administrator
-source_job_id: 5720921
-title: Training Administrator
-employer: Surrey and Borders Partnership NHS Foundation Trust
-region: Surrey
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9325-26-0922
-factual_fingerprint: b0e22f500de0a5f03d4c397869edd1c1db020056428a8662576d6e03b38936ea
----
-
----
-action:
 POSS | NHS Jobs | London | Borehamwood, WD6 1PR | £12.71 | Housekeeper
 source_job_id: 5720896
 title: Housekeeper
@@ -18326,18 +16682,6 @@ factual_fingerprint: 1c9dbe1f230829761cd4a49379d8cc22c82315999f24004a24bb018e8e6
 
 ---
 action:
-POSS | NHS Jobs | Surrey | Leatherhead, KT22 7AD | £51657.00 to £58785.00 | CYPS Data Insights Business Partner
-source_job_id: 5720544
-title: CYPS Data Insights Business Partner
-employer: Surrey and Borders Partnership NHS Foundation Trust
-region: Surrey
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9325-26-0921
-factual_fingerprint: 6118bb1c4224b395c059dab6cfeb84d83988f0ba789d9c9a27d4306ddd2eb4e1
----
-
----
-action:
 POSS | NHS Jobs | Cambridgeshire | Cambridge, CB2 0QQ | £112782.00 to £129783.00 | Director of Quality Governance & Compliance
 source_job_id: 5720478
 title: Director of Quality Governance & Compliance
@@ -18346,18 +16690,6 @@ region: Cambridgeshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9180-26-1417
 factual_fingerprint: 478fc7e249964b275a2ca92e9ec3b8393d4126f8fe0c88935b83f836b4b5f207
----
-
----
-action:
-POSS | NHS Jobs | Surrey | Leatherhead, KT22 7AD | £59798.00 to £67020.00 | Senior Project Manager (Digital Infrastructure)
-source_job_id: 5720446
-title: Senior Project Manager (Digital Infrastructure)
-employer: Surrey and Borders Partnership NHS Foundation Trust
-region: Surrey
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9325-26-0920
-factual_fingerprint: 3f32af8f1e6e137302d227bda04ab095e00dc38b2314da9d10d7e49cd29b71dd
 ---
 
 ---
@@ -18410,42 +16742,6 @@ factual_fingerprint: 185cf528682ddf47d4961f78b4bbaf1fbe0dd56fefab2ec51cdf4f08788
 
 ---
 action:
-POSS | NHS Jobs | Somerset | Clevedon, BS21 7TA | £32380.00 to £43193.00 | Surgery Manager
-source_job_id: 5720286
-title: Surgery Manager
-employer: Mendip Vale Medical Group
-region: Somerset
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A0219-26-0069
-factual_fingerprint: 05c6d414279c40e0a438a5fd2b7a117fe8f6f5f9090844014d004cad05112a4a
----
-
----
-action:
-POSS | NHS Jobs | — | Langford, BS40 5EL | £32380.00 to £54046.00 | Surgery Manager
-source_job_id: 5720274
-title: Surgery Manager
-employer: Mendip Vale Medical Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A0219-26-0068
-factual_fingerprint: d86064d35ff80be93a3e0e8f99b32d43762018da653c4358bb2d680c77fe1ec2
----
-
----
-action:
-POSS | NHS Jobs | Bristol & Bath | Bristol, BS140BB | £40000.00 | Non-Executive Chair of the Board and Trust Director
-source_job_id: 5720145
-title: Non-Executive Chair of the Board and Trust Director
-employer: BrisDoc Healthcare Services
-region: Bristol & Bath
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/U0019-26-0106
-factual_fingerprint: a6849e3e71de0b0ba35863d6a569814bfe3374f065499fd6d5b45f4c8015bcbe
----
-
----
-action:
 POSS | NHS Jobs | North East | Blyth, NE24 1DX | £15.50 | Pharmacy Technician
 source_job_id: 5716863
 title: Pharmacy Technician
@@ -18454,18 +16750,6 @@ region: North East
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/I9869-2664
 factual_fingerprint: 187fa0243966037b7776ea6e3cf47195dc322056e162da8d02f9207b550b370b
----
-
----
-action:
-POSS | NHS Jobs | Yorkshire - West | Brighouse, HD6 1AT | £15532.00 | Receptionist / Care Coordinator
-source_job_id: 5719724
-title: Receptionist / Care Coordinator
-employer: Pennine GP Alliance
-region: Yorkshire - West
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0468-26-0015
-factual_fingerprint: aa1d5373a094b834947b87fca40fa35b99fae0594bd6857094d9e8cad7a884bf
 ---
 
 ---
@@ -18542,18 +16826,6 @@ factual_fingerprint: c723b418fd730b991b69449171c47650d61dcfea2f18e66824ed7e1275d
 
 ---
 action:
-POSS | NHS Jobs | Surrey | Farnham, GU9 9QS | £24853.00 | Administrator Specialist Nurses
-source_job_id: 5718574
-title: Administrator Specialist Nurses
-employer: HCRG Care Group
-region: Surrey
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3087
-factual_fingerprint: 522ce9dfed702100d48b4bf6c73fff5a13e45f28d2cfc03a334923f966b822eb
----
-
----
-action:
 POSS | NHS Jobs | Kent | Maidstone, ME15 6NB | £94356.00 to £108814.00 | Deputy Director - Neighbourhood Health
 source_job_id: 5718564
 title: Deputy Director - Neighbourhood Health
@@ -18562,18 +16834,6 @@ region: Kent
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9095-26-0095
 factual_fingerprint: 68893588ba360c0476c4dc2a8b9f81f285e6b5717bf56425040989e61507c3dc
----
-
----
-action:
-POSS | NHS Jobs | — | Saltaire, BD183LD | £57528.00 to £64750.00 | CYP Keyworker Statutory Lead
-source_job_id: 5718537
-title: CYP Keyworker Statutory Lead
-employer: Bradford District Care NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9453-26-0389
-factual_fingerprint: 519517a61e05137f528e6ab32030182cd7591d0b268aad91d26083eb43433f7b
 ---
 
 ---
@@ -18662,18 +16922,6 @@ factual_fingerprint: 3ada51931c6a452b01cdde88bc527607fa3b62f6194daf18e18653afd0d
 
 ---
 action:
-POSS | NHS Jobs | West Midlands - Coventry & Warwickshire | Warwick, CV34 5BW | £25760.00 to £27476.00 | Team Secretary
-source_job_id: 5717600
-title: Team Secretary
-employer: South Warwickshire University NHS Foundation Trust
-region: West Midlands - Coventry & Warwickshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9203-26-0681
-factual_fingerprint: 5f3160ebee7bfeaa5446492d7556fd980e3f4958fd191e3b614f0e957193455a
----
-
----
-action:
 POSS | NHS Jobs | Buckinghamshire | High Wycombe, HP12 3UT | £30555.00 | Education and Wellbeing Coordinator
 source_job_id: 5714100
 title: Education and Wellbeing Coordinator
@@ -18682,18 +16930,6 @@ region: Buckinghamshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0332-26-0056
 factual_fingerprint: 81b40991db716b49b79744c30a878d73900a2391eadc45f18cbe9a341e6a70e4
----
-
----
-action:
-POSS | NHS Jobs | West Midlands - Black Country | Brierley Hill, DY5 1LX | £49387.00 to £56515.00 | Senior IT Server Specialist
-source_job_id: 5715011
-title: Senior IT Server Specialist
-employer: West Midlands Ambulance Service University NHS Foundation Trust
-region: West Midlands - Black Country
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9217-136-26-27
-factual_fingerprint: 0a8c6defad16d5dc4291986d2ae7c6146aa73942faf959e18ecc103cf9a92119
 ---
 
 ---
@@ -18718,18 +16954,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9363-26-1316
 factual_fingerprint: dbbbabfda9413c330d0d5884f7fb6edc770f2545491582d238ef27f106c7fa4c
----
-
----
-action:
-POSS | NHS Jobs | Gloucestershire | Gloucestershire, GL1 3NN | £66582.00 to £77368.00 | Senior Finance Manager - Managed Services and Commercial Finance
-source_job_id: 5716838
-title: Senior Finance Manager - Managed Services and Commercial Finance
-employer: Gloucestershire Hospitals NHS Foundation Trust
-region: Gloucestershire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9318-26-0948
-factual_fingerprint: da8db8eb57ca388ae86e4f126ad76be93b9af964f1644e28fba491f75e0542cb
 ---
 
 ---
@@ -18778,42 +17002,6 @@ region: Kent
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5072-26-0010
 factual_fingerprint: 57d74d836e84ef04ab490ac5401e6b51c0b90cc65c4dfd9b3c99bb2b07a422d9
----
-
----
-action:
-POSS | NHS Jobs | — | Willerby, HU10 6DT | £159681.00 to £189831.00 | Executive Director of Nursing
-source_job_id: 5711480
-title: Executive Director of Nursing
-employer: Humber and North Yorkshire Integrated Care Board (857)
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9857-26-00014
-factual_fingerprint: ebce879e5aeedbc307f1ac273674f0e08746459d9d702b681356c066b0d6d3df
----
-
----
-action:
-POSS | NHS Jobs | Derbyshire | Chesterfield, S42 6PX | £12.71 | Clinical Coder
-source_job_id: 5715954
-title: Clinical Coder
-employer: Wingerworth Medical Centre
-region: Derbyshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2832-26-0006
-factual_fingerprint: 608e28e4a64ed78bbfd11028fd413c50edfa6f0f0183d1346643b96caad7139d
----
-
----
-action:
-POSS | NHS Jobs | West Midlands - Black Country | Brierley Hill, DY5 1LX | £32073.00 to £39043.00 | Senior IT Service Desk Engineer
-source_job_id: 5711678
-title: Senior IT Service Desk Engineer
-employer: West Midlands Ambulance Service University NHS Foundation Trust
-region: West Midlands - Black Country
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9217-135-26-27
-factual_fingerprint: 2c51a75ba457d696d2d2e81e9052bbb6f229b26ff03f6453b274211a201fa9a0
 ---
 
 ---
@@ -18886,18 +17074,6 @@ region: Dorset
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9153-26-0992
 factual_fingerprint: a91a66003a6afa1db9ef13d23b7a8e468ce11c368e91bfdbde36429fcd7bfab4
----
-
----
-action:
-POSS | NHS Jobs | Shropshire | Shrewsbury, SY3 5LZ | £13.15 | Care Navigator
-source_job_id: 5714497
-title: Care Navigator
-employer: Mytton Oak Surgery
-region: Shropshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1448-26-0004
-factual_fingerprint: 6185c6df0eff2bda52b51f58c762ef5e323bbba35b901a20cf48bd562e07e1cc
 ---
 
 ---
@@ -19130,18 +17306,6 @@ factual_fingerprint: 3b0f5d2bea6dcca7f6eebd898a6a7d966ad98cecb8fe0d7da65cde5c69e
 
 ---
 action:
-POSS | NHS Jobs | — | Bronllys, LD3 0LY | £58379.00 to £65723.00 | Assistant Finance Business Partner
-source_job_id: 5710531
-title: Assistant Finance Business Partner
-employer: Powys Teaching Health Board
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9070-26-0543
-factual_fingerprint: cb462d96b15af6b2f2d7e230b40a98bacd4aa91dfd23a77795577f9995e69910
----
-
----
-action:
 POSS | NHS Jobs | London | Twickenham, TW1 1PS | Negotiable | Reception Supervisor
 source_job_id: 5708096
 title: Reception Supervisor
@@ -19154,54 +17318,6 @@ factual_fingerprint: 81b673ed65d3a7c2cdafe2d9e2fe3ebebda93944528804614e31a9e6977
 
 ---
 action:
-POSS | NHS Jobs | — | Leeds (remote with occasional travel), LS1 4DY | £55000.00 to £60000.00 | Principal Bid Manager
-source_job_id: 5710219
-title: Principal Bid Manager
-employer: HCRG Care Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3064
-factual_fingerprint: 13c3e7fb42130cc8ff6057a0789ce05f3dbea37cdb39a267e735ec6089e03fd6
----
-
----
-action:
-POSS | NHS Jobs | — | Runcorn (remote with occasional travel), WA7 4QX | £55000.00 to £60000.00 | Principal Bid Manager
-source_job_id: 5710217
-title: Principal Bid Manager
-employer: HCRG Care Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3062
-factual_fingerprint: c1481e4009619d9122a2270d423af96ccfee351d9d8937563a88faf97f3c8aa7
----
-
----
-action:
-POSS | NHS Jobs | — | Liverpool (remote with occasional travel), L3 8JA | £55000.00 to £60000.00 | Principal Bid Manager
-source_job_id: 5710215
-title: Principal Bid Manager
-employer: HCRG Care Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3060
-factual_fingerprint: dee0d9d4b92498af59da24dbbf4eea9cec34c61d9eca1786bf42539293693e32
----
-
----
-action:
-POSS | NHS Jobs | — | Manchester (remote with occasional travel), M2 1BB | £55000.00 to £60000.00 | Principal Bid Manager
-source_job_id: 5710214
-title: Principal Bid Manager
-employer: HCRG Care Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-3059
-factual_fingerprint: f16b2d80d92379b29f9b19379a6dd816d69c0f0336f4b808b7781b3724d48103
----
-
----
-action:
 POSS | NHS Jobs | Hampshire | Fareham, PO16 7AF | Negotiable | Class Teacher and Senco
 source_job_id: 5709271
 title: Class Teacher and Senco
@@ -19210,18 +17326,6 @@ region: Hampshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/L0014-26-2127
 factual_fingerprint: ee16d13cef8e5296da49a575792f61adbbc6a705cbc207f3ebf238a5289db02a
----
-
----
-action:
-POSS | NHS Jobs | Cheshire - East | Crewe, CW1 4QJ | £57528.00 to £64750.00 | Senior Risk & Assurance Manager
-source_job_id: 5710081
-title: Senior Risk & Assurance Manager
-employer: Mid Cheshire Hospitals NHS Foundation Trust
-region: Cheshire - East
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9412-26-0615
-factual_fingerprint: 1aae8ed944cb3e9b53c09fbaa5c4a3d7b53e08a526622e22561436e9eb597d3c
 ---
 
 ---
@@ -19342,18 +17446,6 @@ region: Cheshire - East
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M0035-26-0528
 factual_fingerprint: 0d480c704812d4696a2d8a673bb9be735d3563931d5afa1f8adba84ec20885ee
----
-
----
-action:
-POSS | NHS Jobs | Hertfordshire | Radlett, WD7 9HQ | £107507.00 to £123393.00 | Divisional Director - Learning Disabilities and Forensics
-source_job_id: 5706295
-title: Divisional Director - Learning Disabilities and Forensics
-employer: Hertfordshire Partnership University NHS Foundation Trust
-region: Hertfordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9367-26-1028
-factual_fingerprint: 8f393d96fee3ae4d43abd81cd6b71e09a1d0dfa877ac0d021f30b1b9e22ebf1a
 ---
 
 ---
@@ -19510,18 +17602,6 @@ region: Suffolk
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A3332-26-0006
 factual_fingerprint: 051f1e63d261e796a3ff9bcf9b0610701e3f09ab19194cbf72373f7dc8bfd479
----
-
----
-action:
-POSS | NHS Jobs | Hertfordshire | Rickmansworth, WD3 1RL | £26000.00 | Patient Coordinator (ADHD Team)
-source_job_id: 5695821
-title: Patient Coordinator (ADHD Team)
-employer: Harrow Health CIC
-region: Hertfordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0480-26-0029
-factual_fingerprint: 1805424d8ce5e0b85d905fd04629bef664ffb00b4ea297c0bb2a24d4fa2bbc0f
 ---
 
 ---
@@ -19706,18 +17786,6 @@ factual_fingerprint: 1714cfe56a1807506318034152a4ae97722334859f06ace4cc2f04c598c
 
 ---
 action:
-POSS | NHS Jobs | Devon | Exeter, EX1 2LU | £67144.00 to £84594.00 | University of Exeter - Head of Joint Strategic Partnership Office
-source_job_id: 5697670
-title: University of Exeter - Head of Joint Strategic Partnership Office
-employer: Royal Devon University Healthcare NHS Foundation Trust
-region: Devon
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C0023-26-1340
-factual_fingerprint: 2d5711baf307c2a36aa0bd518c28f4ed182fe0afc158dc63bf0568f382ea9405
----
-
----
-action:
 POSS | NHS Jobs | Yorkshire - East | Hull, HU5 2ST, Hull, HU5 3TJ, Hull, HU52EG, Hull, HU9 5HH | £13.39 | Care Coordinator
 source_job_id: 5697546
 title: Care Coordinator
@@ -19766,18 +17834,6 @@ factual_fingerprint: 7effa74d19e86469774f07b8e712b10e3a7aedc4780e8f60857d798f716
 
 ---
 action:
-POSS | NHS Jobs | Merseyside - St Helens & Knowsley | Prescot, L35 5DR | £32073.00 to £39043.00 | Clinical Coding Specialist
-source_job_id: 5694865
-title: Clinical Coding Specialist
-employer: Mersey and West Lancashire Teaching Hospitals NHS Trust
-region: Merseyside - St Helens & Knowsley
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9409-26-1104
-factual_fingerprint: 6720baa66ef28394f55229f44ed6923abcfd73f663978cbb97131296c5866940
----
-
----
-action:
 POSS | NHS Jobs | Somerset | Axbridge,, BS26 2BJ, HIGHBRIDGE, TA9 3YA, BURNHAM-ON-SEA, TA8 1EU, BURNHAM-ON-SEA, TA8 2JU, Cheddar, BS27 3NZ, HIGHBRIDGE, TA9 4JD | £25800.00 | PCN Care Co-ordinator
 source_job_id: 5696132
 title: PCN Care Co-ordinator
@@ -19786,30 +17842,6 @@ region: Somerset
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A3949-26-0022
 factual_fingerprint: cf923adde97a0e670fa5b48cc128331f08264fba5037fabb76b551c93f751acf
----
-
----
-action:
-POSS | NHS Jobs | — | Kirkholt, OL11 2JG | £26000.00 to £28500.00 | Experienced Clinical Coder
-source_job_id: 5695489
-title: Experienced Clinical Coder
-employer: Hope Citadel Healthcare CIC
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0212-26-0051
-factual_fingerprint: 7bf84543be79cc7b584b4703f7af1f0e93b94580699c3c066e84b6b8a4cf6465
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - Manchester & Salford | Salford, M6 7NJ | £12.71 | Care Navigator
-source_job_id: 5631977
-title: Care Navigator
-employer: SSP Health
-region: Greater Manchester - Manchester & Salford
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5035-26-0081
-factual_fingerprint: d90fbd04eb94219ec5fbfb75286c64c92c651e7e699f266dc66859f5c5d37514
 ---
 
 ---
@@ -19858,18 +17890,6 @@ region: Leicestershire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5941-26-0010
 factual_fingerprint: c7c49a4927169cdd855c8840d40ea66ec9f08b32e36fcca04c94f9f74276594e
----
-
----
-action:
-POSS | NHS Jobs | — | Langford, BS40 5EL | £27922.00 to £33456.00 | Patient Services Manager
-source_job_id: 5688940
-title: Patient Services Manager
-employer: Mendip Vale Medical Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A0219-26-0059
-factual_fingerprint: cfd0747cd884af8850fa846734da3f9745c8470e33a94da04c4b198c4ebe8ef1
 ---
 
 ---
