@@ -1240,11 +1240,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9367-26-00016",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9367-26-00016",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5740447",
@@ -1262,11 +1258,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00023",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00023",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5747905",
@@ -1284,11 +1276,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5191-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5191-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   },
   {
     "job_id": "nhs-5737554",
@@ -1306,11 +1294,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9812-26-00002",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9812-26-00002",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   },
   {
     "job_id": "nhs-5702069",
@@ -1328,10 +1312,6 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-2575",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-2575",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   }
 ]
