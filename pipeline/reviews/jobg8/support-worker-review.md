@@ -1,6 +1,6 @@
 # Support-worker manual review
 
-feed_date: 2026-11-29
+feed_date: 2026-11-30
 
 Edit only the `action:` line in each block:
 
@@ -53,6 +53,12 @@ job_id: 23643_225869764
 action:
 POSS - YORKSHIRE - WEST | Yorkshire - West | Bradford | £18 - £19 per hour | Housing Support Officer
 job_id: 23643_225817936
+---
+
+---
+action:
+POSS - YORKSHIRE - WEST | Yorkshire - West | Wakefield | £95 - £110 per daily | Learning Support Assistant
+job_id: 23643_225884504
 ---
 
 ## SOUTH YORKSHIRE — SELECTED
@@ -149,12 +155,6 @@ job_id: 23643_225801184
 action:
 SELECTED | North East - Tyneside, Wearside & Northumberland | Ashington | £13.21 per hour | Night Care Assistant
 job_id: 23643_225801614
----
-
----
-action:
-SELECTED | North East - Tyneside, Wearside & Northumberland | Cramlington | £13.5 per hour | Childrens Residential Support Worker
-job_id: 108087762
 ---
 
 ---
@@ -267,12 +267,6 @@ SELECTED | North East - County Durham & Darlington/Hartlepool | Darlington | £9
 job_id: 23643_225873176
 ---
 
----
-action:
-SELECTED | North East - County Durham & Darlington/Hartlepool | Durham | £12.85 per hour | Peripatetic Support Worker
-job_id: 108359830
----
-
 ## NORTH EAST - TYNESIDE, WEARSIDE & NORTHUMBERLAND — POSSIBLES
 
 ---
@@ -332,12 +326,6 @@ job_id: 23643_225817899
 ---
 
 ## SUSSEX — SELECTED
-
----
-action:
-SELECTED | Sussex | Sussex | £15.5 per hour | Care Assistant - Care Home
-job_id: 23643_225739546
----
 
 ---
 action:
@@ -575,12 +563,6 @@ job_id: 23643_225861139
 
 ---
 action:
-SELECTED | Sussex | Sussex | £14.8 per hour | Night Care Assistant - Bank
-job_id: 23643_225769816
----
-
----
-action:
 SELECTED | Sussex | Sussex | £12.71 - £12.8 per hour (Support Worker) | Support Worker
 job_id: 23643_225868524
 ---
@@ -647,8 +629,8 @@ job_id: 23643_225883715
 
 ---
 action:
-SELECTED | Sussex | Hailsham | £33000 per year | Support Worker Children and Young Persons
-job_id: 108379148
+SELECTED | Sussex | Sussex | £14.79 per hour | Care Assistant - Care Home
+job_id: 23643_225884536
 ---
 
 ## SUSSEX — POSSIBLES
@@ -667,41 +649,13 @@ job_id: 23643_225804070
 
 ## CUMBRIA SOUTH — SELECTED
 
----
-action:
-SELECTED | Cumbria - South | Barrow-in-furness | £12.85 per hour | Waking Night Extra Care Support Worker
-job_id: 108336320
----
-
----
-action:
-SELECTED | Cumbria - South | Ulverston | £12.85 per hour (plus rolled up holiday pay) | Relief Support Worker
-job_id: 108378912
----
-
----
-action:
-SELECTED | Cumbria - South | Appleby-in-westmorland | £ | Childrens Residential Support Worker
-job_id: 108385466
----
-
----
-action:
-SELECTED | Cumbria - South | Kirkby Stephen | £ | Childrens Residential Support Worker
-job_id: 108385470
----
+_No jobs in this group._
 
 ## CUMBRIA SOUTH — POSSIBLES
 
 _No jobs in this group._
 
 ## HAMPSHIRE — SELECTED
-
----
-action:
-SELECTED | Hampshire | Hampshire | £15.35 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225745178
----
 
 ---
 action:
@@ -713,18 +667,6 @@ job_id: 23643_225790173
 action:
 SELECTED | Hampshire | Colden Common | £27500 per year | Therapeutic Children's Support Worker
 job_id: 23643_225653471
----
-
----
-action:
-SELECTED | Hampshire | Hedge End | £31000 per year | Night Support Worker Children's Residential Home
-job_id: 108264620
----
-
----
-action:
-SELECTED | Hampshire | Winchester | £13.2 - £14.75 per hour | Specialist Care Support Worker
-job_id: 108298282
 ---
 
 ---
@@ -773,12 +715,6 @@ job_id: 23643_225825929
 action:
 SELECTED | Hampshire | Andover | £13.06 per hour | Care Assistant
 job_id: 23643_225827174
----
-
----
-action:
-SELECTED | Hampshire | New Milton | £12.8 - £15.75 per hour | Extra Care Support Worker
-job_id: 108321029
 ---
 
 ---
@@ -869,12 +805,6 @@ job_id: 23643_225881662
 action:
 SELECTED | Hampshire | Hampshire | £12.9 - £14 per hour (Pension , Mileage) | Support Care Worker
 job_id: 23643_225797789
----
-
----
-action:
-SELECTED | Hampshire | Hedge End | £30000 per year | Support Worker Children's Residential Home
-job_id: 108264628
 ---
 
 ## HAMPSHIRE — POSSIBLES
@@ -1037,18 +967,6 @@ job_id: 23643_225817410
 
 ---
 action:
-SELECTED | Dorset | Dorchester | £12.79 - £14.5 per hour | Residential Childcare Support Worker
-job_id: 108284034
----
-
----
-action:
-SELECTED | Dorset | Poole | £12.7 - £14.5 per hour | Residential Childcare Support Worker
-job_id: 108356418
----
-
----
-action:
 SELECTED | Dorset | Verwood | £13.8 per hour | Care Assistant
 job_id: 23643_225861148
 ---
@@ -1119,12 +1037,6 @@ job_id: 23643_225882037
 action:
 POSS - DORSET | Dorset | Bournemouth | £21 - £23 per hour | Recovery Worker
 job_id: 23643_225810515
----
-
----
-action:
-POSS - DORSET | Dorset | Ferndown | £15.47 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225754044
 ---
 
 ---
@@ -1380,12 +1292,6 @@ job_id: 23643_225869855
 ---
 
 ## GREATER MANCHESTER - MANCHESTER & SALFORD — POSSIBLES
-
----
-action:
-POSS - GREATER MANCHESTER - MANCHESTER & SALFORD | Greater Manchester - Manchester & Salford | Salford | £15.47 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225813732
----
 
 ---
 action:
@@ -2331,12 +2237,6 @@ job_id: 23643_225872824
 
 ---
 action:
-POSS - NOTTINGHAMSHIRE | Nottinghamshire | Nottingham | £18.91 per hour (Rate is for self-employed PAs.) | Self-Employed Personal Assistant
-job_id: 108339781
----
-
----
-action:
 POSS - NOTTINGHAMSHIRE | Nottinghamshire | Nottingham | £15.5 - £16.75 per hour (Weekly) | Support Worker Supported Living
 job_id: 23643_225881949
 ---
@@ -2403,12 +2303,6 @@ SELECTED | Oxfordshire | Hook Norton | £13 per hour | Healthcare Assistant
 job_id: 23643_225883472
 ---
 
----
-action:
-SELECTED | Oxfordshire | Oxford | £93 - £110 per daily | Mental Health Support Worker- Oxford
-job_id: 108375085
----
-
 ## OXFORDSHIRE — POSSIBLES
 
 ---
@@ -2430,12 +2324,6 @@ job_id: 23643_225795205
 ---
 
 ## SURREY — SELECTED
-
----
-action:
-SELECTED | Surrey | Horley | £14.8 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225756404
----
 
 ---
 action:
@@ -2489,18 +2377,6 @@ job_id: 23643_225867217
 action:
 SELECTED | Surrey | Fetcham | £14 - £16 per hour | Female Support Worker
 job_id: 23643_225879517
----
-
----
-action:
-SELECTED | Surrey | Cranleigh | £32624 per year | Residential Childcare Support Worker
-job_id: 108372711
----
-
----
-action:
-SELECTED | Surrey | Redhill | £13 per hour | Female Night Care Assistant
-job_id: 108383848
 ---
 
 ---
@@ -2560,12 +2436,6 @@ job_id: 23643_225869755
 ---
 
 ## WILTSHIRE — SELECTED
-
----
-action:
-SELECTED | Wiltshire | Trowbridge | £14.46 per hour | Care Assistant - Care Home
-job_id: 23643_225710191
----
 
 ---
 action:
