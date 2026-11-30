@@ -194,5 +194,16 @@ export function selectIndexingCandidates(
     selectedKeys.add(attemptKey(candidate.type, candidate.url));
   }
 
+  // The 25-slot part-time slice is a priority, not a hard ceiling when
+  // the ordinary allocations leave quota unused. Preserve queue ordering
+  // and never displace any candidate selected by the existing rules.
+  for (const candidate of partTimeCandidates) {
+    if (remainingDaily() <= 0) break;
+    const key = attemptKey(candidate.type, candidate.url);
+    if (selectedKeys.has(key)) continue;
+    selected.push(candidate);
+    selectedKeys.add(key);
+  }
+
   return selected;
 }
