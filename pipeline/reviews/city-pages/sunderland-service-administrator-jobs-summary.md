@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 70
+- automatic review: 68
 - automatic exclude: 0
 - effective include: 3
-- effective review: 70
+- effective review: 68
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225814580
 reason: Exact approved Sunderland workplace.
 ---
 
-## REVIEW (70)
+## REVIEW (68)
 
 ---
 action: 
@@ -191,18 +191,6 @@ company: Tyneside Surgical Services
 location: Gateshead, NE11 0HF
 source: NHS Jobs
 job_id: nhs-5735187
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assessor in Accounting
-company: Newcastle and Stafford Colleges Group - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-108343221
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -491,18 +479,6 @@ company: Gillespie Recruitment Ltd - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225813242
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Housing Management Coordinator
-company: Home Group Limited - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-108391945
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

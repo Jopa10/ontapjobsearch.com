@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 64
-- automatic exclude: 27
+- automatic review: 61
+- automatic exclude: 25
 - effective include: 10
-- effective review: 64
-- effective exclude: 27
+- effective review: 61
+- effective exclude: 25
 
 ## INCLUDE (10)
 
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225864082
 reason: Exact approved Crawley workplace.
 ---
 
-## REVIEW (64)
+## REVIEW (61)
 
 ---
 action: 
@@ -167,18 +167,6 @@ company: Alexander Lloyd - Agency - Contract
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225847624
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Operations Resources Limited - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108019280
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -390,18 +378,6 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Field Care Coordinator
-company: Care Outlook Ltd - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108352685
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Administrator
 company: Alexander Lloyd - Agency - Permanent
 location: Sussex
@@ -455,18 +431,6 @@ company: Lloyd Recruitment - East Grinstead - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225883935
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Administrative Assistant (Secondment Cover)
-company: Chichester College Group - Company - Temporary
-location: Sussex
-source: JobG8
-job_id: jobg8-108336357
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -914,7 +878,7 @@ job_id: jobg8-23643_225806110
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
-## EXCLUDE (27)
+## EXCLUDE (25)
 
 ---
 action: 
@@ -992,18 +956,6 @@ reason: The stated workplace belongs outside the approved Crawley employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Business Administrator
-company: Sussex Partnership NHS Foundation Trust
-location: Worthing, BN11 1HS
-source: NHS Jobs
-job_id: nhs-5727750
-reason: The stated workplace belongs outside the approved Crawley employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Contracts Administrator
 company: Matchtech - Agency - Contract
 location: Brighton
@@ -1045,18 +997,6 @@ company: Office Angels - Agency - Temporary
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225858715
-reason: The stated workplace belongs outside the approved Crawley employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Order processing Administrator
-company: Gi Group - Agency - Temporary
-location: Horsham
-source: JobG8
-job_id: jobg8-23643_225853065
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

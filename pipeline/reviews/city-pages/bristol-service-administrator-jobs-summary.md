@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 42
+- Effective included jobs: 40
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 42
+- automatic include: 40
 - automatic review: 4
 - automatic exclude: 2
-- effective include: 42
+- effective include: 40
 - effective review: 4
 - effective exclude: 2
 
-## INCLUDE (42)
+## INCLUDE (40)
 
 ---
 action: 
@@ -424,18 +424,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Salesforce & Sales Pipeline Coordinator
-company: Adria Solutions - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-108225065
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Advisor
 company: The Solution Auto - Agency - Permanent
 location: Bristol
@@ -501,18 +489,6 @@ company: CCA Recruitment Group - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225826098
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Temporary Recruitment Account Coordinator
-company: Staffline Divisions - Agency - Temporary
-location: Bristol
-source: JobG8
-job_id: jobg8-108277024
 reason: Approved conservative Bristol launch catchment.
 ---
 

@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 16
-- automatic exclude: 86
+- automatic review: 15
+- automatic exclude: 84
 - effective include: 5
-- effective review: 16
-- effective exclude: 86
+- effective review: 15
+- effective exclude: 84
 
 ## INCLUDE (5)
 
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225772737
 reason: Exact approved Halifax workplace.
 ---
 
-## REVIEW (16)
+## REVIEW (15)
 
 ---
 action: 
@@ -119,18 +119,6 @@ company: Arc Recruitment - Agency - Temporary
 location: Brighouse
 source: JobG8
 job_id: jobg8-23643_225860285
-reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit controller
-company: Robert Walters - Agency - Permanent
-location: Sowerby Bridge
-source: JobG8
-job_id: jobg8-108325768
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -278,7 +266,7 @@ job_id: jobg8-23643_225823224
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (86)
+## EXCLUDE (84)
 
 ---
 action: 
@@ -764,18 +752,6 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: GP Receptionist/Care Navigator
-company: City View Medical Practice
-location: Leeds, LS11 8LH, LEEDS, LS11 9RE
-source: NHS Jobs
-job_id: nhs-5731966
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Housing Customer Service Advisor
 company: Hamilton Woods - Agency - Temporary
 location: Leeds
@@ -937,18 +913,6 @@ company: Dalton Surgery
 location: Huddersfield, HD5 8DY
 source: NHS Jobs
 job_id: nhs-5741378
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Medical Receptionist
-company: Outwood Park Medical Centre
-location: Wakefield, WF1 2PE
-source: NHS Jobs
-job_id: nhs-5730676
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 

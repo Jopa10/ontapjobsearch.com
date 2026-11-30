@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 81
+- automatic review: 79
 - automatic exclude: 0
 - effective include: 4
-- effective review: 81
+- effective review: 79
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: nhs-5755486
 reason: Exact approved Maidstone workplace.
 ---
 
-## REVIEW (81)
+## REVIEW (79)
 
 ---
 action: 
@@ -167,18 +167,6 @@ company: Kent and Medway Mental Health NHS Trust
 location: Ashford, Kent, TN25 4BY
 source: NHS Jobs
 job_id: nhs-5733521
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Kent and Medway Mental Health NHS Trust
-location: Canterbury, CT1 1AZ
-source: NHS Jobs
-job_id: nhs-5744406
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -719,18 +707,6 @@ company: Office Angels - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225872977
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Bennett and Game Recruitment LTD - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225774240
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 

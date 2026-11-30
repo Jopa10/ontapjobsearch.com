@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 15
-- automatic exclude: 7
+- automatic review: 11
+- automatic exclude: 6
 - effective include: 8
-- effective review: 15
-- effective exclude: 7
+- effective review: 11
+- effective exclude: 6
 
 ## INCLUDE (8)
 
@@ -120,19 +120,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (15)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Care Assistant - Bank - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225745178
-reason: Broad location; review before city inclusion.
----
+## REVIEW (11)
 
 ---
 action: 
@@ -156,18 +144,6 @@ location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225874474
 reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Extra Care Support Worker
-company: SCA Care - Agency - Temporary
-location: New Milton
-source: JobG8
-job_id: jobg8-108321029
-reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ---
@@ -246,18 +222,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Night Support Worker Children's Residential Home
-company: S.N.G Recruitment Solutions Limited - Agency - Permanent
-location: Hedge End
-source: JobG8
-job_id: jobg8-108264620
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part Time Care Assistant
 company: Barchester Healthcare - Company - Permanent
 location: Hedge End
@@ -282,18 +246,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Support Worker Children's Residential Home
-company: S.N.G Recruitment Solutions Limited - Agency - Permanent
-location: Hedge End
-source: JobG8
-job_id: jobg8-108264628
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Therapeutic Children's Support Worker
 company: The Tiger Group Consultancy Ltd - Agency - Permanent
 location: Colden Common
@@ -302,7 +254,7 @@ job_id: jobg8-23643_225653471
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (7)
+## EXCLUDE (6)
 
 ---
 action: 
@@ -349,18 +301,6 @@ company: Hamberley Care Management Limited - Company - Permanent
 location: Eastleigh
 source: JobG8
 job_id: jobg8-23643_225861138
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Specialist Care Support Worker
-company: SCA Care - Agency - Permanent
-location: Winchester
-source: JobG8
-job_id: jobg8-108298282
 reason: Separate employment market.
 ---
 

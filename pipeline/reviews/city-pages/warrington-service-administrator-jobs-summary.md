@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 14
 - automatic review: 4
-- automatic exclude: 5
+- automatic exclude: 4
 - effective include: 14
 - effective review: 4
-- effective exclude: 5
+- effective exclude: 4
 
 ## INCLUDE (14)
 
@@ -242,7 +242,7 @@ job_id: jobg8-23643_225876843
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (5)
+## EXCLUDE (4)
 
 ---
 action: 
@@ -253,18 +253,6 @@ company: Bis Henderson - Agency - Permanent
 location: Runcorn
 source: JobG8
 job_id: jobg8-23643_225863088
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Fleet Coordinator
-company: BIS Henderson Limited - Agency - Permanent
-location: Runcorn
-source: JobG8
-job_id: jobg8-108383467
 reason: Separate employment market.
 ---
 

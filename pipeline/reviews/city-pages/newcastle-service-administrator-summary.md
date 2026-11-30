@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 12
 - automatic review: 43
-- automatic exclude: 17
-- effective include: 13
+- automatic exclude: 16
+- effective include: 12
 - effective review: 43
-- effective exclude: 17
+- effective exclude: 16
 
-## INCLUDE (13)
+## INCLUDE (12)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Tyneside Surgical Services
 location: Gateshead, NE11 0HF
 source: NHS Jobs
 job_id: nhs-5735187
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assessor in Accounting
-company: Newcastle and Stafford Colleges Group - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-108343221
 reason: Approved Newcastle catchment.
 ---
 
@@ -698,7 +686,7 @@ job_id: jobg8-23643_225825664
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
-## EXCLUDE (17)
+## EXCLUDE (16)
 
 ---
 action: 
@@ -781,18 +769,6 @@ company: SRG - Agency - Contract
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225867486
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Housing Management Coordinator
-company: Home Group Limited - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-108391945
 reason: Separate employment market.
 ---
 

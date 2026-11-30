@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 34
+- automatic review: 31
 - automatic exclude: 0
 - effective include: 10
-- effective review: 34
+- effective review: 31
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225832167
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (34)
+## REVIEW (31)
 
 ---
 action: 
@@ -390,18 +390,6 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Patient Co-ordinator, Langford, North Somerset
-company: Menlo Park - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225784688
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Procurement Assistant
 company: Rise 10 Talent Ltd - Agency - Permanent
 location: Bedfordshire
@@ -527,30 +515,6 @@ company: SUEZ UK - Agency - Permanent
 location: Luton
 source: JobG8
 job_id: jobg8-23643_225863307
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trust Finance Assistant
-company: St Thomas Catholic Academies Trust
-location: Luton
-source: Teaching Vacancies
-job_id: teaching-vacancies-trust-finance-assistant-st-thomas-catholic-academies-trust
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Warehouse Operations Administrator
-company: Menzies Distribution Solutions - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-29049_job.3MeZSU5dLyG67KLBoSM3lvUR7md
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

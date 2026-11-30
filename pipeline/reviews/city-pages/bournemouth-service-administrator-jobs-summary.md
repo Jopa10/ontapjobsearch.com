@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 25
+- automatic review: 23
 - automatic exclude: 0
 - effective include: 7
-- effective review: 25
+- effective review: 23
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225818968
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (25)
+## REVIEW (23)
 
 ---
 action: 
@@ -131,18 +131,6 @@ company: HSB Technical - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225821709
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrative Assistant
-company: Dorset HealthCare University NHS Foundation Trust
-location: Wareham, BH20 4PP
-source: NHS Jobs
-job_id: nhs-5726997
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -251,18 +239,6 @@ company: Mosaic - Supporting Bereaved Children - Agency - Permanent
 location: Dorchester
 source: JobG8
 job_id: jobg8-2162517
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Internal Sales Executive
-company: Effective Recruitment Solutions Ltd - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225785254
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

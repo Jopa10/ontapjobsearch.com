@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 24
+- automatic include: 7
+- automatic review: 23
 - automatic exclude: 0
-- effective include: 8
-- effective review: 24
+- effective include: 7
+- effective review: 23
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Dorset HealthCare University NHS Foundation Trust
 location: Poole, BH17 0RB
 source: NHS Jobs
 job_id: nhs-5753064
-reason: Exact approved Poole workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Internal Sales Executive
-company: Effective Recruitment Solutions Ltd - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225785254
 reason: Exact approved Poole workplace.
 ---
 
@@ -120,7 +108,7 @@ job_id: jobg8-23643_225817065
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (24)
+## REVIEW (23)
 
 ---
 action: 
@@ -143,18 +131,6 @@ company: HSB Technical - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225821709
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrative Assistant
-company: Dorset HealthCare University NHS Foundation Trust
-location: Wareham, BH20 4PP
-source: NHS Jobs
-job_id: nhs-5726997
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

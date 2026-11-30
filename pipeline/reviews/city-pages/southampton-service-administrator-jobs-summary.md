@@ -4,7 +4,7 @@
 - Live route: `/southampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 80
-- automatic exclude: 31
-- effective include: 12
-- effective review: 80
-- effective exclude: 31
+- automatic include: 10
+- automatic review: 79
+- automatic exclude: 30
+- effective include: 10
+- effective review: 79
+- effective exclude: 30
 
-## INCLUDE (12)
+## INCLUDE (10)
 
 ---
 action: 
@@ -69,18 +69,6 @@ company: CMA Recruitment Group - Agency - Temporary
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225798833
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Administrator
-company: Adecco - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225785343
 reason: Approved Southampton catchment.
 ---
 
@@ -156,19 +144,7 @@ job_id: jobg8-23643_225865157
 reason: Approved Southampton catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Team Administrator
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Southampton, SO16 4GX
-source: NHS Jobs
-job_id: nhs-5730215
-reason: Approved Southampton catchment.
----
-
-## REVIEW (80)
+## REVIEW (79)
 
 ---
 action: 
@@ -215,18 +191,6 @@ company: Pinpoint Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225786797
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Agincare Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108278716
 reason: Broad location; review before city inclusion.
 ---
 
@@ -702,18 +666,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Network Scheduler
-company: Eaton - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108318556
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Office Administrator
 company: Wallace Hind Selection LTD - Agency - Permanent
 location: Alton
@@ -804,6 +756,18 @@ location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225867826
 reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Assistant
+company: CMA Recruitment Group - Agency - Permanent
+location: Havant
+source: JobG8
+job_id: jobg8-23643_225884566
+reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ---
@@ -954,11 +918,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Gosport, PO12 3PW
-source: NHS Jobs
-job_id: nhs-5730086
+title: Resourcer
+company: Prospero Group Internal - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225867439
 reason: Broad location; review before city inclusion.
 ---
 
@@ -966,11 +930,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Resourcer
-company: Prospero Group Internal - Agency - Permanent
+title: Sales Administrator
+company: Liberty CL Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-23643_225867439
+job_id: jobg8-23643_225883052
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1130,7 +1094,7 @@ job_id: jobg8-23643_225810727
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (31)
+## EXCLUDE (30)
 
 ---
 action: 
@@ -1453,18 +1417,6 @@ company: Tate - Agency - Temporary
 location: Eastleigh
 source: JobG8
 job_id: jobg8-23643_225810949
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Team Administrator
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Winchester, SO23 7BT, Southampton, SO40 2RZ
-source: NHS Jobs
-job_id: nhs-5726607
 reason: Separate employment market.
 ---
 

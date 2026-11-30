@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 58
-- automatic exclude: 17
+- automatic review: 57
+- automatic exclude: 16
 - effective include: 10
-- effective review: 58
-- effective exclude: 17
+- effective review: 57
+- effective exclude: 16
 
 ## INCLUDE (10)
 
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225798756
 reason: Exact approved Dartford workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (57)
 
 ---
 action: 
@@ -582,18 +582,6 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: Bennett and Game Recruitment LTD - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225774240
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Polish Speaking Credit Controller
 company: PSM recruitment Ltd - Agency - Permanent
 location: Dover
@@ -842,7 +830,7 @@ job_id: jobg8-23643_225850698
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
-## EXCLUDE (17)
+## EXCLUDE (16)
 
 ---
 action: 
@@ -853,18 +841,6 @@ company: Kent and Medway Mental Health NHS Trust
 location: Ashford, Kent, TN25 4BY
 source: NHS Jobs
 job_id: nhs-5733521
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: Kent and Medway Mental Health NHS Trust
-location: Canterbury, CT1 1AZ
-source: NHS Jobs
-job_id: nhs-5744406
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 

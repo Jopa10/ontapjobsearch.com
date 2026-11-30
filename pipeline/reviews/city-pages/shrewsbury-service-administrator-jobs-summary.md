@@ -222,6 +222,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Legal Administrator
+company: Adecco - Agency - Temporary
+location: Shropshire
+source: JobG8
+job_id: jobg8-23643_225882649
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Logistics & Shipping Administrator
 company: Jonathan Lee Recruitment Ltd - Agency - Permanent
 location: Shropshire
@@ -275,18 +287,6 @@ company: Proactive Personnel Ltd - Agency - Permanent
 location: Shropshire
 source: JobG8
 job_id: jobg8-23643_225798314
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Co-Ordinator
-company: Oliver Rae - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-23643_225785236
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

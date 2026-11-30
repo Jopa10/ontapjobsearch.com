@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 15
 - automatic review: 7
-- automatic exclude: 17
+- automatic exclude: 15
 - effective include: 15
 - effective review: 7
-- effective exclude: 17
+- effective exclude: 15
 
 ## INCLUDE (15)
 
@@ -290,7 +290,7 @@ job_id: jobg8-23643_225792962
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (17)
+## EXCLUDE (15)
 
 ---
 action: 
@@ -357,18 +357,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Credit Controller
-company: Outsource - Agency - Temporary
-location: Peterborough
-source: JobG8
-job_id: jobg8-108389887
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Credit Controller
 company: Seismic Recruitment - Agency - Contract
 location: Peterborough
 source: JobG8
@@ -385,18 +373,6 @@ company: Entech Technical Solutions Limited - Agency - Contract
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225831803
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Deputy Special Educational Needs Coordinator
-company: Inspire Education Group - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-108340821
 reason: Separate employment market.
 ---
 

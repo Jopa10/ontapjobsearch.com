@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 92
+- Effective included jobs: 91
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 92
+- automatic include: 91
 - automatic review: 3
 - automatic exclude: 4
-- effective include: 92
+- effective include: 91
 - effective review: 3
 - effective exclude: 4
 
-## INCLUDE (92)
+## INCLUDE (91)
 
 ---
 action: 
@@ -105,18 +105,6 @@ company: Jobwise Ltd - Agency - Temporary
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225813330
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Manchester University NHS Foundation Trust
-location: Manchester, M14 5NP
-source: NHS Jobs
-job_id: nhs-5748109
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -628,6 +616,18 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Insolvency Administrator
+company: ECS RECRUITMENT LIMITED - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225665857
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Insolvency Case Administrator
 company: Dickson O'Brien - Agency - Permanent
 location: Manchester
@@ -1089,18 +1089,6 @@ company: Michael Page - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225882357
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Team Administrator
-company: Greater Manchester Mental Health NHS Foundation Trust
-location: Manchester, M22 4DB
-source: NHS Jobs
-job_id: nhs-5757062
 reason: Approved conservative Manchester launch catchment.
 ---
 

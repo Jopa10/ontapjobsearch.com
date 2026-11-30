@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 71
+- automatic review: 69
 - automatic exclude: 0
 - effective include: 0
-- effective review: 71
+- effective review: 69
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (71)
+## REVIEW (69)
 
 ---
 action: 
@@ -215,18 +215,6 @@ company: Sytner - Company - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225875696
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Commercial Brand Manager
-company: Refresco Drinks UK Limited - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-108387621
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -863,18 +851,6 @@ company: Gleeson Recruitment Group - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225811080
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Wellbeing Coordinator
-company: emh group - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-108377501
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

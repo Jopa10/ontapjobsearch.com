@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
+- automatic include: 14
 - automatic review: 6
 - automatic exclude: 17
-- effective include: 16
+- effective include: 14
 - effective review: 6
 - effective exclude: 17
 
-## INCLUDE (16)
+## INCLUDE (14)
 
 ---
 action: 
@@ -89,18 +89,6 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: Outsource - Agency - Temporary
-location: Peterborough
-source: JobG8
-job_id: jobg8-108389887
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
 company: Seismic Recruitment - Agency - Contract
 location: Peterborough
 source: JobG8
@@ -117,18 +105,6 @@ company: Entech Technical Solutions Limited - Agency - Contract
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225831803
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Deputy Special Educational Needs Coordinator
-company: Inspire Education Group - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-108340821
 reason: Approved conservative Peterborough launch catchment.
 ---
 

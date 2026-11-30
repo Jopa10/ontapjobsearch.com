@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 15
-- automatic review: 56
+- automatic review: 54
 - automatic exclude: 0
 - effective include: 15
-- effective review: 56
+- effective review: 54
 - effective exclude: 0
 
 ## INCLUDE (15)
@@ -204,7 +204,7 @@ job_id: jobg8-23643_225822093
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (56)
+## REVIEW (54)
 
 ---
 action: 
@@ -383,18 +383,6 @@ company: Sytner - Company - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225875696
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Commercial Brand Manager
-company: Refresco Drinks UK Limited - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-108387621
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -863,18 +851,6 @@ company: Gleeson Recruitment Group - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225811080
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Wellbeing Coordinator
-company: emh group - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-108377501
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 40
+- automatic review: 39
 - automatic exclude: 0
 - effective include: 12
-- effective review: 40
+- effective review: 39
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225863811
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (40)
+## REVIEW (39)
 
 ---
 action: 
@@ -575,18 +575,6 @@ company: We Are Footprint - Agency - Contract
 location: Oldbury
 source: JobG8
 job_id: jobg8-23643_225816227
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Social Housing Repairs Planner - Awaab's Law
-company: Niyaa People - Agency - Temporary
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-108307716
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

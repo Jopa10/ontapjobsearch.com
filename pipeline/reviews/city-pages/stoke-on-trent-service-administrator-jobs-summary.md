@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 62
+- automatic review: 58
 - automatic exclude: 0
 - effective include: 8
-- effective review: 62
+- effective review: 58
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225810447
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (62)
+## REVIEW (58)
 
 ---
 action: 
@@ -702,18 +702,6 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist
-company: Aelfgar Surgery
-location: Rugeley, WS15 2AB
-source: NHS Jobs
-job_id: nhs-5705920
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Remote HR Administrator
 company: Jelly Technical - Agency - Permanent
 location: Stafford
@@ -762,47 +750,11 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Service Coordinator
-company: Adullam Homes - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-108330971
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sheltered Housing Scheme Coordinator
-company: MY Trust - Agency - Permanent
-location: Rugeley
-source: JobG8
-job_id: jobg8-108332203
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Shipping Coordinator
 company: Morson Edge - Agency - Contract
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225842910
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Social Housing Repairs Planner - Awaab's Law
-company: Niyaa People - Agency - Temporary
-location: Staffordshire
-source: JobG8
-job_id: jobg8-108237525
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

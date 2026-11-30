@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 39
+- automatic review: 37
 - automatic exclude: 0
 - effective include: 12
-- effective review: 39
+- effective review: 37
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225841092
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (39)
+## REVIEW (37)
 
 ---
 action: 
@@ -354,18 +354,6 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: E-Commerce Warehouse Team Leader
-company: Insight Employment Ltd - Agency - Temporary
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-108241880
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Administrator - Payroll
 company: Interaction Recruitment - Agency - Permanent
 location: Northamptonshire
@@ -491,18 +479,6 @@ company: Michael Page - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225847360
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Assistant
-company: Commercial - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-108378839
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

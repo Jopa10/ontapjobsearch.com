@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 80
-- automatic exclude: 41
+- automatic review: 79
+- automatic exclude: 38
 - effective include: 2
-- effective review: 80
-- effective exclude: 41
+- effective review: 79
+- effective exclude: 38
 
 ## INCLUDE (2)
 
@@ -48,7 +48,7 @@ job_id: jobg8-23643_225810949
 reason: Exact approved Eastleigh workplace.
 ---
 
-## REVIEW (80)
+## REVIEW (79)
 
 ---
 action: 
@@ -95,18 +95,6 @@ company: Pinpoint Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225786797
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Agincare Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108278716
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -582,18 +570,6 @@ reason: No approved Eastleigh employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Network Scheduler
-company: Eaton - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108318556
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Office Administrator
 company: Wallace Hind Selection LTD - Agency - Permanent
 location: Alton
@@ -684,6 +660,18 @@ location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225867826
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Assistant
+company: CMA Recruitment Group - Agency - Permanent
+location: Havant
+source: JobG8
+job_id: jobg8-23643_225884566
+reason: No approved Eastleigh employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -834,11 +822,11 @@ reason: The stated location is broader or less specific than the approved Eastle
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Gosport, PO12 3PW
-source: NHS Jobs
-job_id: nhs-5730086
+title: Resourcer
+company: Prospero Group Internal - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225867439
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -846,11 +834,11 @@ reason: The stated location is broader or less specific than the approved Eastle
 action: 
 decision: review
 automatic_decision: review
-title: Resourcer
-company: Prospero Group Internal - Agency - Permanent
+title: Sales Administrator
+company: Liberty CL Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-23643_225867439
+job_id: jobg8-23643_225883052
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -1010,7 +998,7 @@ job_id: jobg8-23643_225810727
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
-## EXCLUDE (41)
+## EXCLUDE (38)
 
 ---
 action: 
@@ -1153,18 +1141,6 @@ company: CMA Recruitment Group - Agency - Temporary
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225798833
-reason: The stated workplace belongs outside the approved Eastleigh employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Administrator
-company: Adecco - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225785343
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1441,30 +1417,6 @@ company: WR Logistics - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225800494
-reason: The stated workplace belongs outside the approved Eastleigh employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Team Administrator
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Winchester, SO23 7BT, Southampton, SO40 2RZ
-source: NHS Jobs
-job_id: nhs-5726607
-reason: The stated workplace belongs outside the approved Eastleigh employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Team Administrator
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Southampton, SO16 4GX
-source: NHS Jobs
-job_id: nhs-5730215
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 

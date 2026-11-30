@@ -20,7 +20,6 @@ review,jobg8-23643_225854890,Administrator,E3 Recruitment - Agency - Permanent,L
 review,jobg8-23643_225877114,Billing Administrator,Axon Moore - Agency - Temporary,Yorkshire,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
 review,jobg8-23643_225860285,Call Handler,Arc Recruitment - Agency - Temporary,Brighouse,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
 review,jobg8-23643_225795777,Credit Controller,Lucy Walker Recruitment - Agency - Temporary,Castleford,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
-review,jobg8-108325768,Credit controller,Robert Walters - Agency - Permanent,Sowerby Bridge,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
 review,jobg8-23643_225859001,Credit Controller,Search Consultancy Ltd - Agency - Permanent,Sowerby Bridge,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
 review,jobg8-23643_225798083,Credit Controller- Cleckheaton Immediate Start Available,Office Angels - Agency - Permanent,Cleckheaton,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
 review,jobg8-23643_225824023,Customer service administrator,Stafforce Recruitment - Agency - Temporary,Silsden,JobG8,review,review,No approved Bradford catchment rule matched; local review required.,fallback,bradford-service-administrator-jobs
@@ -69,7 +68,6 @@ exclude,jobg8-23643_225872173,Executive Assistant,Bell Cornwall Recruitment - Ag
 exclude,jobg8-23643_225844703,Finance Administrator,Saddleworth Parish Council - Agency - Permanent,Huddersfield,JobG8,exclude,exclude,Separate employment market.,huddersfield,bradford-service-administrator-jobs
 exclude,jobg8-23643_225869562,Finance Assistant - Reduced Hours,Fin Search - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225845513,Front of House Administrator,SF Partners - Agency - Temporary,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
-exclude,nhs-5731966,GP Receptionist/Care Navigator,City View Medical Practice,"Leeds, LS11 8LH, LEEDS, LS11 9RE",NHS Jobs,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225808065,Housing Customer Service Advisor,Hamilton Woods - Agency - Temporary,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225864760,HR Administrator,Lucy Walker Recruitment - Agency - Temporary,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225826726,HR Officer,Michael Page - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
@@ -81,7 +79,6 @@ exclude,jobg8-23643_225825801,Lettings Co-ordinator,TSA Surveying Ltd - Agency -
 exclude,jobg8-23643_225772737,Load Planner,Arc Recruitment - Agency - Permanent,Halifax,JobG8,exclude,exclude,Separate employment market.,halifax,bradford-service-administrator-jobs
 exclude,jobg8-23643_225794077,Marketing & Design Assistant,Lucy Walker Recruitment - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,nhs-5741378,Medical Receptionist,Dalton Surgery,"Huddersfield, HD5 8DY",NHS Jobs,exclude,exclude,Separate employment market.,huddersfield,bradford-service-administrator-jobs
-exclude,nhs-5730676,Medical Receptionist,Outwood Park Medical Centre,"Wakefield, WF1 2PE",NHS Jobs,exclude,exclude,Separate employment market.,wakefield,bradford-service-administrator-jobs
 exclude,nhs-5717875,Medical Receptionist,Rose Medical Practice,"Huddersfield, HD1 5PU",NHS Jobs,exclude,exclude,Separate employment market.,huddersfield,bradford-service-administrator-jobs
 exclude,nhs-5752167,Medical Receptionist,Woodhouse Medical Practice,"Leeds, LS6 2SF",NHS Jobs,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs
 exclude,jobg8-23643_225661219,Office Administrator,Logical Personnel Solutions - Agency - Permanent,Leeds,JobG8,exclude,exclude,Separate employment market.,leeds,bradford-service-administrator-jobs

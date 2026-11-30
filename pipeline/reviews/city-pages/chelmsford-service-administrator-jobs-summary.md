@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 77
+- automatic review: 73
 - automatic exclude: 0
 - effective include: 5
-- effective review: 77
+- effective review: 73
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225870401
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (77)
+## REVIEW (73)
 
 ---
 action: 
@@ -282,6 +282,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Business Services Administrator
+company: Alecto Recruitment - Agency - Permanent
+location: Harlow
+source: JobG8
+job_id: jobg8-23643_225882543
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Care Coordinator
 company: Clover care group limited - Agency - Permanent
 location: Essex
@@ -402,18 +414,6 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Employer Engagement Coordinator
-company: Colchester Institute - Agency - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-108353268
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Executive Assistant
 company: Pure Resourcing Solutions Limited - Agency - Permanent
 location: Essex
@@ -467,18 +467,6 @@ company: Prism 7 Resourcing - Agency - Temporary
 location: Maldon
 source: JobG8
 job_id: jobg8-23643_225799673
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Internal Sales Executive
-company: Effective Recruitment Solutions Ltd - Agency - Permanent
-location: Basildon
-source: JobG8
-job_id: jobg8-23643_225785255
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -707,42 +695,6 @@ company: Primary Care Careers
 location: Basildon, SS16 6SA
 source: NHS Jobs
 job_id: nhs-5730220
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recovery Coordinator
-company: Phoenix Futures - Agency - Temporary
-location: Essex
-source: JobG8
-job_id: jobg8-108372985
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recovery Coordinator
-company: Phoenix Futures - Agency - Temporary
-location: Essex
-source: JobG8
-job_id: jobg8-108372997
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recovery Coordinator
-company: Phoenix Futures - Agency - Temporary
-location: Essex
-source: JobG8
-job_id: jobg8-108373084
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

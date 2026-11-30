@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 40
+- automatic review: 39
 - automatic exclude: 0
 - effective include: 9
-- effective review: 40
+- effective review: 39
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225855447
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (40)
+## REVIEW (39)
 
 ---
 action: 
@@ -234,11 +234,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: DK Recruitment Ltd - Agency - Permanent
+title: Credit Controller - Part Time
+company: Mego Employment - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-108375734
+job_id: jobg8-23643_225857690
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -246,11 +246,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller - Part Time
-company: Mego Employment - Agency - Permanent
-location: Devon
+title: Customer Service & Account Support Administrator
+company: Pivotal Partnerships - Agency - Permanent
+location: Exeter
 source: JobG8
-job_id: jobg8-23643_225857690
+job_id: jobg8-23643_225884605
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -323,18 +323,6 @@ company: Sellick Partnership - Agency - Temporary
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225799479
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Hire Desk & Service Coordinator
-company: Recruitment Helpline Ltd - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-108378792
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 63
-- automatic exclude: 34
+- automatic review: 60
+- automatic exclude: 32
 - effective include: 4
-- effective review: 63
-- effective exclude: 34
+- effective review: 60
+- effective exclude: 32
 
 ## INCLUDE (4)
 
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225827467
 reason: Exact approved Eastbourne workplace.
 ---
 
-## REVIEW (63)
+## REVIEW (60)
 
 ---
 action: 
@@ -95,18 +95,6 @@ company: Alexander Lloyd - Agency - Contract
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225847624
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Operations Resources Limited - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108019280
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -318,18 +306,6 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: Field Care Coordinator
-company: Care Outlook Ltd - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108352685
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Administrator
 company: Alexander Lloyd - Agency - Permanent
 location: Sussex
@@ -383,18 +359,6 @@ company: Lloyd Recruitment - East Grinstead - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225883935
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Administrative Assistant (Secondment Cover)
-company: Chichester College Group - Company - Temporary
-location: Sussex
-source: JobG8
-job_id: jobg8-108336357
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -830,7 +794,7 @@ job_id: jobg8-23643_225806110
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
-## EXCLUDE (34)
+## EXCLUDE (32)
 
 ---
 action: 
@@ -889,18 +853,6 @@ company: Daniel Owen Ltd - Agency - Temporary
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225830867
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Business Administrator
-company: Sussex Partnership NHS Foundation Trust
-location: Worthing, BN11 1HS
-source: NHS Jobs
-job_id: nhs-5727750
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 
@@ -973,18 +925,6 @@ company: Get-Recruited (UK) Ltd - Agency - Permanent
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225841200
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Order processing Administrator
-company: Gi Group - Agency - Temporary
-location: Horsham
-source: JobG8
-job_id: jobg8-23643_225853065
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 

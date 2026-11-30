@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 80
+- automatic review: 78
 - automatic exclude: 0
 - effective include: 5
-- effective review: 80
+- effective review: 78
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225689196
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (80)
+## REVIEW (78)
 
 ---
 action: 
@@ -167,18 +167,6 @@ company: Right Match Recruitment Group Limited - Agency - Contract
 location: Dartford
 source: JobG8
 job_id: jobg8-23643_225873952
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Kent and Medway Mental Health NHS Trust
-location: Canterbury, CT1 1AZ
-source: NHS Jobs
-job_id: nhs-5744406
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -719,18 +707,6 @@ company: Office Angels - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225872977
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Bennett and Game Recruitment LTD - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225774240
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 

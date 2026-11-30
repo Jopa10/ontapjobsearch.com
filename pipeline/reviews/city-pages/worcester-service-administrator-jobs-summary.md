@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 25
+- automatic review: 24
 - automatic exclude: 0
 - effective include: 7
-- effective review: 25
+- effective review: 24
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: nhs-5742633
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (25)
+## REVIEW (24)
 
 ---
 action: 
@@ -335,18 +335,6 @@ company: Workforce Staffing Ltd - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225799806
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Administrator
-company: Adecco - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225785359
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 59
+- automatic review: 58
 - automatic exclude: 0
 - effective include: 6
-- effective review: 59
+- effective review: 58
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: nhs-5737554
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (59)
+## REVIEW (58)
 
 ---
 action: 
@@ -252,18 +252,6 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225805463
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service & Logistics Coordinator
-company: Gi Group - Agency - Temporary
-location: Hemel Hempstead
-source: JobG8
-job_id: jobg8-23643_225852984
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

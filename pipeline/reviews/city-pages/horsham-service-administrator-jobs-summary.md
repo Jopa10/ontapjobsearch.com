@@ -4,8 +4,8 @@
 - Live route: `/horsham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 6
-- Threshold currently met: yes
+- Effective included jobs: 5
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 63
-- automatic exclude: 32
-- effective include: 6
-- effective review: 63
-- effective exclude: 32
+- automatic include: 5
+- automatic review: 60
+- automatic exclude: 31
+- effective include: 5
+- effective review: 60
+- effective exclude: 31
 
-## INCLUDE (6)
+## INCLUDE (5)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: Horsham
 source: JobG8
 job_id: jobg8-23643_225813158
-reason: Exact approved Horsham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Order processing Administrator
-company: Gi Group - Agency - Temporary
-location: Horsham
-source: JobG8
-job_id: jobg8-23643_225853065
 reason: Exact approved Horsham workplace.
 ---
 
@@ -96,7 +84,7 @@ job_id: jobg8-23643_225825157
 reason: Exact approved Horsham workplace.
 ---
 
-## REVIEW (63)
+## REVIEW (60)
 
 ---
 action: 
@@ -119,18 +107,6 @@ company: Alexander Lloyd - Agency - Contract
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225847624
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Operations Resources Limited - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108019280
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -342,18 +318,6 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Field Care Coordinator
-company: Care Outlook Ltd - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108352685
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Administrator
 company: Alexander Lloyd - Agency - Permanent
 location: Sussex
@@ -407,18 +371,6 @@ company: Lloyd Recruitment - East Grinstead - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225883935
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Administrative Assistant (Secondment Cover)
-company: Chichester College Group - Company - Temporary
-location: Sussex
-source: JobG8
-job_id: jobg8-108336357
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -854,7 +806,7 @@ job_id: jobg8-23643_225806110
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
-## EXCLUDE (32)
+## EXCLUDE (31)
 
 ---
 action: 
@@ -925,18 +877,6 @@ company: Daniel Owen Ltd - Agency - Temporary
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225830867
-reason: The stated workplace belongs outside the approved Horsham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Business Administrator
-company: Sussex Partnership NHS Foundation Trust
-location: Worthing, BN11 1HS
-source: NHS Jobs
-job_id: nhs-5727750
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 

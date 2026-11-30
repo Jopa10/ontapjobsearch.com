@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 18
-- automatic exclude: 79
+- automatic review: 17
+- automatic exclude: 77
 - effective include: 10
-- effective review: 18
-- effective exclude: 79
+- effective review: 17
+- effective exclude: 77
 
 ## INCLUDE (10)
 
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225844921
 reason: Approved Huddersfield catchment.
 ---
 
-## REVIEW (18)
+## REVIEW (17)
 
 ---
 action: 
@@ -203,18 +203,6 @@ company: Lucy Walker Recruitment - Agency - Temporary
 location: Castleford
 source: JobG8
 job_id: jobg8-23643_225795777
-reason: No approved Huddersfield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit controller
-company: Robert Walters - Agency - Permanent
-location: Sowerby Bridge
-source: JobG8
-job_id: jobg8-108325768
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
@@ -362,7 +350,7 @@ job_id: jobg8-23643_225823224
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (79)
+## EXCLUDE (77)
 
 ---
 action: 
@@ -836,18 +824,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: GP Receptionist/Care Navigator
-company: City View Medical Practice
-location: Leeds, LS11 8LH, LEEDS, LS11 9RE
-source: NHS Jobs
-job_id: nhs-5731966
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Housing Customer Service Advisor
 company: Hamilton Woods - Agency - Temporary
 location: Leeds
@@ -985,18 +961,6 @@ company: Lucy Walker Recruitment - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225794077
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Medical Receptionist
-company: Outwood Park Medical Centre
-location: Wakefield, WF1 2PE
-source: NHS Jobs
-job_id: nhs-5730676
 reason: Separate employment market.
 ---
 

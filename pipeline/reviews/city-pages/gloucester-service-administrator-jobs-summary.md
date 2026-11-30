@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 49
+- automatic include: 8
+- automatic review: 47
 - automatic exclude: 0
-- effective include: 10
-- effective review: 49
+- effective include: 8
+- effective review: 47
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (8)
 
 ---
 action: 
@@ -76,35 +76,11 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller
-company: Morson Edge - Agency - Temporary
-location: Gloucester
-source: JobG8
-job_id: jobg8-108387933
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Purchase Ledger Administrator
 company: Morgan McKinley (South West) - Agency - Permanent
 location: Gloucester
 source: JobG8
 job_id: jobg8-23643_225821619
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist/Telephonist
-company: Gloucestershire Health and Care NHS Foundation Trust
-location: Gloucester, GL1 4RU
-source: NHS Jobs
-job_id: nhs-5719154
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -144,7 +120,7 @@ job_id: jobg8-23643_225790550
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (49)
+## REVIEW (47)
 
 ---
 action: 
@@ -463,18 +439,6 @@ action:
 decision: review
 automatic_decision: review
 title: Office Administrator
-company: Adecco - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225785346
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Office Administrator
 company: i2i Recruitment - Agency - Contract
 location: Gloucestershire
 source: JobG8
@@ -599,18 +563,6 @@ company: Autograph Specialist Recruitment - Agency - Permanent
 location: Lydney
 source: JobG8
 job_id: jobg8-23643_225837697
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Support Executive - Luxury Brand!
-company: Anderson Recruitment - Agency - Permanent
-location: Stroud
-source: JobG8
-job_id: jobg8-108328336
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

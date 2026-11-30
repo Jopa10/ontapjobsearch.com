@@ -1,7 +1,6 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-23643_225822053,Account Manager - Customer Retention & Renewals,Office Angels - Agency - Permanent,Gateshead,JobG8,include,include,Approved Newcastle catchment.,gateshead,newcastle-service-administrator
 include,nhs-5735187,Administrator,Tyneside Surgical Services,"Gateshead, NE11 0HF",NHS Jobs,include,include,Approved Newcastle catchment.,gateshead,newcastle-service-administrator
-include,jobg8-108343221,Assessor in Accounting,Newcastle and Stafford Colleges Group - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-23643_225880436,Business Development Executive,CCA Recruitment Group - Agency - Permanent,Gateshead,JobG8,include,include,Approved Newcastle catchment.,gateshead,newcastle-service-administrator
 include,jobg8-23643_225822039,Business Development Executive,Glen Callum Associates Ltd - Agency - Permanent,Newcastle Upon Tyne,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,nhs-5748186,Clerical Assistant,Gateshead Health NHS Foundation Trust,"Gateshead, NE9 6SX",NHS Jobs,include,include,Approved Newcastle catchment.,gateshead,newcastle-service-administrator
@@ -62,7 +61,6 @@ exclude,jobg8-23643_225853462,Customer Service Assistant at Darlington Station (
 exclude,jobg8-23643_225853797,Customer Service Assistant at Durham Station (Christmas Campaign),Ganymede Solutions - Agency - Contract,Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-23643_225825706,Digital Communications and Marketing Officer,CAV Ice Protection Ltd - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-23643_225867486,Digital Marketing Officer,SRG - Agency - Contract,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
-exclude,jobg8-108391945,Housing Management Coordinator,Home Group Limited - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-23643_225831279,Internal Sales Executive,Effective Recruitment Solutions Ltd - Agency - Permanent,Sunderland,JobG8,exclude,exclude,Separate employment market.,sunderland,newcastle-service-administrator
 exclude,jobg8-23643_225871090,Internal Sales Support,Blue Moon Recruitment - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-23643_225803938,Materials & Inventory Planner,Seismic Recruitment - Agency - Contract,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator

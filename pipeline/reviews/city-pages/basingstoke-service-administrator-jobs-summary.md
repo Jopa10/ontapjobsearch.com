@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 118
+- automatic review: 114
 - automatic exclude: 0
 - effective include: 5
-- effective review: 118
+- effective review: 114
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225805266
 reason: Exact approved Basingstoke workplace.
 ---
 
-## REVIEW (118)
+## REVIEW (114)
 
 ---
 action: 
@@ -167,18 +167,6 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Fareham
 source: JobG8
 job_id: jobg8-23643_225878507
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Agincare Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108278716
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -431,18 +419,6 @@ company: CMA Recruitment Group - Agency - Temporary
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225798833
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Administrator
-company: Adecco - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225785343
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -894,18 +870,6 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Network Scheduler
-company: Eaton - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108318556
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Office Administrator
 company: Wallace Hind Selection LTD - Agency - Permanent
 location: Alton
@@ -1019,6 +983,18 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225867826
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Assistant
+company: CMA Recruitment Group - Agency - Permanent
+location: Havant
+source: JobG8
+job_id: jobg8-23643_225884566
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1218,11 +1194,11 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Gosport, PO12 3PW
-source: NHS Jobs
-job_id: nhs-5730086
+title: Resourcer
+company: Prospero Group Internal - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225867439
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1230,11 +1206,11 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Resourcer
-company: Prospero Group Internal - Agency - Permanent
+title: Sales Administrator
+company: Liberty CL Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-23643_225867439
+job_id: jobg8-23643_225883052
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1403,30 +1379,6 @@ company: Tate - Agency - Temporary
 location: Eastleigh
 source: JobG8
 job_id: jobg8-23643_225810949
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Team Administrator
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Winchester, SO23 7BT, Southampton, SO40 2RZ
-source: NHS Jobs
-job_id: nhs-5726607
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Team Administrator
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Southampton, SO16 4GX
-source: NHS Jobs
-job_id: nhs-5730215
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 

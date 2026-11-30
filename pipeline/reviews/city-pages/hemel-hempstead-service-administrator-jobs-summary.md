@@ -4,7 +4,7 @@
 - Live route: `/hemel-hempstead/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 1
+- Effective included jobs: 0
 - Threshold currently met: no
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 1
+- automatic include: 0
 - automatic review: 64
 - automatic exclude: 0
-- effective include: 1
+- effective include: 0
 - effective review: 64
 - effective exclude: 0
 
-## INCLUDE (1)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service & Logistics Coordinator
-company: Gi Group - Agency - Temporary
-location: Hemel Hempstead
-source: JobG8
-job_id: jobg8-23643_225852984
-reason: Exact approved Hemel Hempstead workplace.
----
+## INCLUDE (0)
 
 ## REVIEW (64)
 

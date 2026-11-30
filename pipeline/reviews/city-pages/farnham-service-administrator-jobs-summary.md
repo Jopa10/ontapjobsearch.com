@@ -319,18 +319,6 @@ action:
 decision: review
 automatic_decision: review
 title: Bookkeeper
-company: Bennett and Game Recruitment LTD - Agency - Permanent
-location: Woking
-source: JobG8
-job_id: jobg8-23643_225773787
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
 company: Fletcher George - Agency - Permanent
 location: Camberley
 source: JobG8
@@ -791,6 +779,18 @@ company: Office Angels - Agency - Permanent
 location: Godalming
 source: JobG8
 job_id: jobg8-23643_225789942
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Manager
+company: Ingenium Search - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-23643_225884478
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

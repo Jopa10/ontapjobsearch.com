@@ -4,7 +4,7 @@
 - Live route: `/leeds/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 49
+- Effective included jobs: 48
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 49
-- automatic review: 19
-- automatic exclude: 39
-- effective include: 49
-- effective review: 19
-- effective exclude: 39
+- automatic include: 48
+- automatic review: 18
+- automatic exclude: 38
+- effective include: 48
+- effective review: 18
+- effective exclude: 38
 
-## INCLUDE (49)
+## INCLUDE (48)
 
 ---
 action: 
@@ -340,18 +340,6 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: GP Receptionist/Care Navigator
-company: City View Medical Practice
-location: Leeds, LS11 8LH, LEEDS, LS11 9RE
-source: NHS Jobs
-job_id: nhs-5731966
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Housing Customer Service Advisor
 company: Hamilton Woods - Agency - Temporary
 location: Leeds
@@ -612,7 +600,7 @@ job_id: nhs-5745869
 reason: Approved Leeds catchment.
 ---
 
-## REVIEW (19)
+## REVIEW (18)
 
 ---
 action: 
@@ -683,18 +671,6 @@ company: Lucy Walker Recruitment - Agency - Temporary
 location: Castleford
 source: JobG8
 job_id: jobg8-23643_225795777
-reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit controller
-company: Robert Walters - Agency - Permanent
-location: Sowerby Bridge
-source: JobG8
-job_id: jobg8-108325768
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -842,7 +818,7 @@ job_id: jobg8-23643_225823224
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
-## EXCLUDE (39)
+## EXCLUDE (38)
 
 ---
 action: 
@@ -1129,18 +1105,6 @@ company: Dalton Surgery
 location: Huddersfield, HD5 8DY
 source: NHS Jobs
 job_id: nhs-5741378
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Medical Receptionist
-company: Outwood Park Medical Centre
-location: Wakefield, WF1 2PE
-source: NHS Jobs
-job_id: nhs-5730676
 reason: Separate employment market.
 ---
 

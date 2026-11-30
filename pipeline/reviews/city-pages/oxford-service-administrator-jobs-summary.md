@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 10
 - automatic review: 13
-- automatic exclude: 34
+- automatic exclude: 33
 - effective include: 10
 - effective review: 13
-- effective exclude: 34
+- effective exclude: 33
 
 ## INCLUDE (10)
 
@@ -302,7 +302,7 @@ job_id: jobg8-23643_225825328
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (34)
+## EXCLUDE (33)
 
 ---
 action: 
@@ -673,18 +673,6 @@ company: Performance Resourcing - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225819914
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Service Delivery Campaign Coordinator
-company: RABI - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-108356675
 reason: Broad county location; not Oxford-city evidence.
 ---
 
