@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-11-29
-review_fingerprint: 49d4e3c994f5d2604a0ac609fc397aaca802cc9af42efc74e2b44116a342b833
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: b674dbb374dec4e9ba923627270cfa145a249c2d3e2b9e2084e3426d0e3b8da4
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 9
 - Selected: 2
-- POSS awaiting decision: 1
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 7
 
@@ -53,20 +53,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-school-o
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Bedfordshire | Luton, LU4 0PF | £26,847.00 - £27,709.00 Annually (Actual) | Trust Finance Assistant
-employer: St Thomas Catholic Academies Trust
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 825bb9b56310210d71e8b1f09dfb13a26741a260151106146ce6808b3cace93a
-source: Teaching Vacancies
-source_job_id: trust-finance-assistant-st-thomas-catholic-academies-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-assistant-st-thomas-catholic-academies-trust
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -75,9 +62,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-assista
 ## HARD_PASS
 
 - [Attendance Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-0aafd306-24bd-4142-babf-029988a737dd) — No usable numeric salary.
+- [Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/cover-manager-bedford-academy-bedford-bedfordshire) — Excluded senior/management title.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-houstone-school-dunstable) — Excluded senior/management title.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-bedford-inclusive-learning-and-training-trust-bedford-not-recorded) — Excluded senior/management title.
-- [Finance manager - Job Share](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-job-share) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-parklea-primary-school) — Excluded senior/management title.
 - [Science Technician](https://teaching-vacancies.service.gov.uk/jobs/science-technician-7f3a1012-40b4-49d6-8a1b-c9113f13a18a) — Out-of-scope occupation: technician.
 - [Trust Governance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-governance-manager-bedfordshire-schools-trust-limited) — Excluded senior/management title.

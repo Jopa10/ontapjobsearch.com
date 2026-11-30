@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-11-29
-review_fingerprint: 0bd940240e84a6ad3f10e6abb87be00486505584b749b4f49830346293dfef3b
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 257850eab09071742b0549c11b08e2b017f40a5aeb58f09cd32ff82fc2c71b1c
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 30
-- Selected: 9
-- POSS awaiting decision: 3
+- Records: 25
+- Selected: 8
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 18
+- Hard pass: 16
 
 ## SELECTED
 
@@ -113,21 +113,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administrator
 
 ---
 action: 
-SELECTED | Yorkshire - South | Rotherham, S60 2EN | £26,427.00 - £26,847.00 Annually (FTE) Band D Points 5-6 | Office Administrator
-employer: St Francis Catholic Multi Academy Trust
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f939f33b6eade2849668c51bef14ae7a3a0412848e635b3518bd927987829fee
-source: Teaching Vacancies
-source_job_id: office-administrator-st-francis-catholic-multi-academy-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-francis-catholic-multi-academy-trust
----
-
----
-action: 
 SELECTED | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN8 5BY | £12,970.00 - £16,058.00 Annually (Actual) Scale 4 | Receptionist
 employer: Trinity Academy
 closing_date: 2026-12-09T09:00:00+00:00
@@ -160,36 +145,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-as
 
 ---
 action: 
-POSS | Yorkshire - South | Sheffield, S9 4LR | £31,015.00 - £33,673.00 Annually (Actual) | HR Administrator
-employer: Chorus Education Trust
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c5c626cd51632a3f761bef38095cd5db60ab68b8229dd63f54e49344c8a118ce
-source: Teaching Vacancies
-source_job_id: hr-administrator-chorus-education-trust-sheffield-not-recorded
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-chorus-education-trust-sheffield-not-recorded
----
-
----
-action: 
-POSS | Yorkshire - South | Sheffield, Yorkshire and the Humber, S4 8GB | £37,384.00 Annually (FTE) | Operations Officer
-employer: Fir Vale Academy
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Borderline school administration title: operations officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 98403a5a1ba5175129a5344accbab9dc3baec77a1dbe4484121bd9917cc57c8e
-source: Teaching Vacancies
-source_job_id: operations-officer-fir-vale-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-officer-fir-vale-academy
----
-
----
-action: 
 POSS | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN12 3LZ | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £22,215.66. | SEN Support Officer (SENSO) (7956)
 employer: Morley Place Academy
 closing_date: 2026-12-03T23:59:00+00:00
@@ -209,8 +164,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 
 ## HARD_PASS
 
-- [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-beck-primary-school) — No usable numeric salary.
-- [Assistant Financial Accountant](https://teaching-vacancies.service.gov.uk/jobs/assistant-financial-accountant-place-partnership-a-multi-academy-trust) — Insufficient admin/service evidence.
 - [Data, Exams & Academic Operations Assistant](https://teaching-vacancies.service.gov.uk/jobs/data-exams-academic-operations-assistant) — Insufficient admin/service evidence.
 - [Exams & Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-cover-manager-fir-vale-academy) — Excluded senior/management title.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-place-partnership-a-multi-academy-trust) — Insufficient admin/service evidence.
@@ -218,14 +171,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [HR Business Partner](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-cascade-multi-academy-trust) — Salary over £50k.
 - [Information Advice and Guidance Officer - Employability](https://teaching-vacancies.service.gov.uk/jobs/information-advice-and-guidance-officer-employability) — No usable numeric salary.
 - [KS5 Attendance and Inclusion Lead](https://teaching-vacancies.service.gov.uk/jobs/ks5-attendance-and-inclusion-lead) — Excluded senior/management title.
+- [Multi-Site Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/multi-site-operations-manager) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-helen-s-catholic-primary-school) — Excluded senior/management title.
-- [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-00b0c539-077f-4b9e-9221-61a2e6da29c8) — Insufficient admin/service evidence.
 - [Personal Care Support Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-support-assistant) — Insufficient admin/service evidence.
 - [Pupil Premium Extra Curricular Visits Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/pupil-premium-extra-curricular-visits-co-ordinator) — No usable numeric salary.
 - [School Resource Business Partner](https://teaching-vacancies.service.gov.uk/jobs/school-resource-business-partner-nexus-multi-academy-trust) — Salary over £50k.
 - [Senior Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-manager-minerva-learning-trust-sheffield-not-recorded) — Excluded senior/management title.
 - [Sports Centre and Lettings Supervisor](https://teaching-vacancies.service.gov.uk/jobs/sports-centre-and-lettings-supervisor-forge-valley-school-sixth-form) — No usable numeric salary.
-- [Transactional Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/transactional-finance-manager-minerva-learning-trust) — Excluded senior/management title.
+- [Strategic Attendance and Family Engagement Lead](https://teaching-vacancies.service.gov.uk/jobs/strategic-attendance-and-family-engagement-lead-holy-trinity-catholic-and-church-of-england-school) — Excluded senior/management title.
 - [Trust Insights and Governance Lead](https://teaching-vacancies.service.gov.uk/jobs/trust-insights-and-governance-lead) — Excluded senior/management title.
 
 ## Safety boundary

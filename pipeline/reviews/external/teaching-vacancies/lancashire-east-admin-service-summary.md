@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - East
 
-review_date: 2026-11-29
-review_fingerprint: 62dac0f292b1dd5bac6ed0dee09acb2e3d5b8a6aa9f11ca802831837283b0fbb
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 3f0f3c8c995f542646237279754d639621e00a0029531790e24c0c2544e53af4
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Lancashire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
+- Records: 5
 - Selected: 3
-- POSS awaiting decision: 1
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 2
 
 ## SELECTED
 
@@ -68,20 +68,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-business-offic
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Lancashire - East | Blackburn, North West, BB2 2JR | £26,427 - £28,153 pro rata, Actual salary £23,595 - £25,136 | Receptionist
-employer: St Wilfrid's Church of England Academy
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a04ac4997b5b9aea93d5481c546e5594379b4195f46f008381ab76d09fbd421b
-source: Teaching Vacancies
-source_job_id: receptionist-st-wilfrid-s-church-of-england-academy-blackburn-lancashire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-wilfrid-s-church-of-england-academy-blackburn-lancashire
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -89,8 +76,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-wilfr
 
 ## HARD_PASS
 
-- [Casual Internal Quality Assurer - Health & Social Care](https://teaching-vacancies.service.gov.uk/jobs/casual-internal-quality-assurer-health-social-care) — No usable numeric salary.
-- [Examinations and Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/examinations-and-administration-officer-e5f66a6e-ef50-497e-9ee8-9ef39fa4acd0) — Insufficient admin/service evidence.
 - [General School Administrator](https://teaching-vacancies.service.gov.uk/jobs/general-school-administrator-pendle-education-trust) — No usable numeric salary.
 - [Talent Systems Manager](https://teaching-vacancies.service.gov.uk/jobs/talent-systems-manager) — Excluded senior/management title.
 

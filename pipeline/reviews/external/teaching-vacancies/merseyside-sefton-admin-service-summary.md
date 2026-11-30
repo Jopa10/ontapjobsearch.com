@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Merseyside - Sefton
 
-review_date: 2026-11-29
+review_date: 2026-11-30
 review_fingerprint: 614f4178c282771f7668a3c5cc834bc3aec312b8309fee4ce5c7ccbb45aec6ae
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Merseyside - Sefton
 slice_category: admin_service
 slice_status: UNREGISTERED

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Shropshire
 
-review_date: 2026-11-29
-review_fingerprint: 6fc971fd9e9fef33780aacd905b0cfb7484181d4e56f9f897cd4dab4169810a2
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 8d933debd0249fcd695c6d6745df95f35f12b25f717e0f6f28073b4b18b2238b
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Shropshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,15 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 1
+- Records: 2
+- Selected: 0
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 1
 
 ## SELECTED
 
----
-action: 
-SELECTED | Shropshire | Church Stretton, West Midlands, SY6 6EX | £27,709 - £29071 pro rata | Data & Exams Officer
-employer: Church Stretton School
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Clear admin/service title: exams officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2cdbfaacbc07b235daf8b381b569d37c313a133fc1f357d271f5a4342199e673
-source: Teaching Vacancies
-source_job_id: data-exams-officer-church-stretton-school-church-stretton-shropshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-exams-officer-church-stretton-school-church-stretton-shropshire
----
+- None.
 
 ## POSS — choose SELECT or EXCLUDE
 

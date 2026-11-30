@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-11-29
-review_fingerprint: 20f3b04c90947e74656e949236db9280fb3a02db61fa86a75fac194680111343
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 4c3685c27ad122137ed6d110fb53d420f14113739e3ac8949538d7d2fc643bc7
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 36
-- Selected: 7
-- POSS awaiting decision: 6
+- Records: 33
+- Selected: 6
+- POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 23
+- Hard pass: 22
 
 ## SELECTED
-
----
-action: 
-SELECTED | Yorkshire - West | Dewsbury, Yorkshire and the Humber, WF12 0HE | £20,222.00 - £20,543.00 Annually (Actual) Band C SCP 5-6 | Admin Assistant
-employer: Thornhill Community Academy, A Share Academy
-closing_date: 2026-11-29T23:00:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: f81f4e6ec4f542568465a87eb62a9c685b9b334d6f25808c3f285edea08f6bd1
-source: Teaching Vacancies
-source_job_id: admin-assistant-thornhill-community-academy-a-share-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-thornhill-community-academy-a-share-academy
----
 
 ---
 action: 
@@ -175,21 +160,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action: 
-POSS | Yorkshire - West | Wakefield, WF1 2PF | £28,153 - £29,071 | Administrative Assistant
-employer: Outwood Grange Academies Trust
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 31fcb51682213b83a0c2f293f751315f6aeed11907435038195f642921c037d7
-source: Teaching Vacancies
-source_job_id: administrative-assistant-outwood-grange-academies-trust-wakefield-not-recorded
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-outwood-grange-academies-trust-wakefield-not-recorded
----
-
----
-action: 
 POSS | Yorkshire - West | Bradford, Yorkshire and the Humber, BD4 7QS | £22,192.00 - £24,402.00 Annually (Actual) SCP 4-10 | Administrator
 employer: Bradford Academy
 closing_date: 2026-12-06T23:59:00+00:00
@@ -225,10 +195,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-beckfoot
 ## HARD_PASS
 
 - [Academy Compliance and Premises Manager](https://teaching-vacancies.service.gov.uk/jobs/academy-compliance-and-premises-manager) — Out-of-scope occupation: premises manager.
-- [Admin and Reprographics Assistant](https://teaching-vacancies.service.gov.uk/jobs/admin-and-reprographics-assistant-18575951-37f7-4cf2-88ec-92eda75445ad) — No usable numeric salary.
-- [Administration Officer - SEND & Pastoral](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-send-pastoral) — Insufficient admin/service evidence.
 - [Attendance and Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-and-welfare-officer-leeds-city-academy) — Insufficient admin/service evidence.
 - [Chief Financial Officer (CFO)](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-cfo-owlcotes-multi-academy-trust) — Excluded senior/management title.
+- [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-north-rigton-church-of-england-primary-school) — Insufficient admin/service evidence.
 - [Clerical Officer](https://teaching-vacancies.service.gov.uk/jobs/clerical-officer-wakefield-snapethorpe-primary-school-wakefield) — Insufficient admin/service evidence.
 - [Data Protection Officer](https://teaching-vacancies.service.gov.uk/jobs/data-protection-officer-waterton-academy-trust) — Salary over £50k.
 - [Director of People & Culture](https://teaching-vacancies.service.gov.uk/jobs/director-of-people-culture-shipley-college) — Excluded senior/management title.
@@ -241,12 +210,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-beckfoot
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-crawshaw-academy) — Insufficient admin/service evidence.
 - [Human Resources Business Partner (Central HR Team)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-central-hr-team-b55206d0-76f0-4888-a689-a37af52e0913) — Salary over £50k.
 - [Inclusion Lead (Primary Phase)](https://teaching-vacancies.service.gov.uk/jobs/inclusion-lead-primary-phase) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-beckfoot-priestthorpe-primary-school-nursery) — Excluded senior/management title.
 - [PA to Principal & Office Manager](https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-office-manager-outwood-academy-freeston) — Excluded senior/management title.
-- [PA to Principal and Senior Leadership Team](https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-and-senior-leadership-team-temple-learning-academy) — Excluded senior/management title.
 - [Reprographics and Resources Technician](https://teaching-vacancies.service.gov.uk/jobs/reprographics-and-resources-technician) — Out-of-scope occupation: technician.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-tong-leadership-academy-bradford-west-yorkshire) — Excluded senior/management title.
 - [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-leodis-academies-trust) — Excluded senior/management title.
 - [Senior Operations Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-operations-administrator) — Excluded senior/management title.
-- [Trust Service Officer - Governance, Assurance and Compliance](https://teaching-vacancies.service.gov.uk/jobs/trust-service-officer-governance-assurance-and-compliance) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

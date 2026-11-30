@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-11-29
-review_fingerprint: fad22ec3d7a34148b67c26f60cd434213d9c6dd6c9ba921483c0d7ff9ac1cd50
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 247d481e1d31d288deeb06b4b607d97d1221e06e874b02d89fffb0defab786bb
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 6
-- POSS awaiting decision: 2
+- Records: 13
+- Selected: 4
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 8
 
@@ -38,21 +38,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator
 
 ---
 action: 
-SELECTED | Lincolnshire | Lincoln, East Midlands, LN3 4JP | PPS4 £26,016 per annum, pro rata to £19,621 | Administrative Assistant
-employer: The Priory Pembroke Academy
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: cae4330596f257dbea9679adca5f312cf3010bd585a7ed2d06efc71fa90cf08e
-source: Teaching Vacancies
-source_job_id: administrative-assistant-the-priory-pembroke-academy-lincoln-lincolnshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-the-priory-pembroke-academy-lincoln-lincolnshire
----
-
----
-action: 
 SELECTED | Lincolnshire | Spalding, East Midlands, PE11 3RP | £11,876.98 - £12,455.21 Annually (Actual) | Administrator
 employer: The Pinchbeck East Church of England Primary Academy
 closing_date: 2026-12-13T23:59:00+00:00
@@ -64,21 +49,6 @@ factual_fingerprint: 88d29e07150346dde8ecf9bad7d1736c0dc105789195364674da654407b
 source: Teaching Vacancies
 source_job_id: administrator-the-pinchbeck-east-church-of-england-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-the-pinchbeck-east-church-of-england-primary-academy
----
-
----
-action: 
-SELECTED | Lincolnshire | Lincoln, East Midlands, LN3 4JP | PPS6 £26,847 per annum, pro rata to £23,052 per annum | Administrator
-employer: The Priory Pembroke Academy
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 9baf217d6595d3283ec26352ad1c689ba279a677d27d51da19258dbe45f95d1e
-source: Teaching Vacancies
-source_job_id: administrator-the-priory-pembroke-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-the-priory-pembroke-academy
 ---
 
 ---
@@ -115,21 +85,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-welcome-
 
 ---
 action: 
-POSS | Lincolnshire | Grimsby, Yorkshire and the Humber, DN31 1TX | £22,377.00 - £22,731.00 Annually (Actual) OAT Grade 2, Scale Point 4 - 5 | Administration Assistant
-employer: Ormiston South Parade Academy
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: caf6acbd481f59a78028ba6b4e14dd32c3cd9cd3bf751a7c17b45bcda0662d8e
-source: Teaching Vacancies
-source_job_id: administration-assistant-ormiston-south-parade-academy-grimsby
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ormiston-south-parade-academy-grimsby
----
-
----
-action: 
 POSS | Lincolnshire | Spalding, PE12 7PU | £33,673.00 - £36,571.00 Annually (FTE) | Governance Professional & Trust Administration
 employer: University Of Lincoln Academy Trust
 closing_date: 2026-12-01T09:00:00+00:00
@@ -149,13 +104,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-profession
 
 ## HARD_PASS
 
+- [Clerical Assistant & Opal Playleader MSA – linked role](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-opal-playleader-msa-linked-role-welton-st-mary-s-church-of-england-primary-academy) — Insufficient admin/service evidence.
 - [Finance Business Partner Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-assistant-lincoln-college) — Insufficient admin/service evidence.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-e6664367-3eb0-42c0-9724-283bf6ac70a0) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-voyage-education-partnership-boston-not-recorded) — Insufficient admin/service evidence.
 - [Level 3 Apprentice Business Administrator](https://teaching-vacancies.service.gov.uk/jobs/level-3-apprentice-business-administrator) — No usable numeric salary.
 - [School Bursar](https://teaching-vacancies.service.gov.uk/jobs/school-bursar-cliffedale-primary-school-grantham-lincolnshire) — No usable numeric salary.
 - [School Business Manager & Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-chief-financial-officer-kesteven-and-grantham-girls-school) — Excluded senior/management title.
-- [School Business Manager (CFO)](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-cfo) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-thomas-middlecott-academy-boston-lincolnshire) — Excluded senior/management title.
 
 ## Safety boundary

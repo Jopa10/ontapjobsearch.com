@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-11-29
-review_fingerprint: a95acfdf518194037cdd7a9db9b745da4e9b96424b0f0145ac7056ba3e92bcae
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 91785b308282fe893fe7fa6150449c723ba3df8c241596fd90fdb2a4aab54a23
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
+- Records: 12
 - Selected: 2
-- POSS awaiting decision: 1
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 7
 
 ## SELECTED
 
@@ -38,20 +38,35 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
-SELECTED | Greater Manchester - Manchester & Salford | Manchester, M22 4FL | £34,237 - £37,563 | Finance Officer
-employer: Connect Alliance Trust
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
+SELECTED | Greater Manchester - Manchester & Salford | Manchester, North West, M40 9GJ | The starting pro rata salary is £30,203 and the full time equivalent is £34,237. | School Data Administrator
+employer: Camberwell Park Specialist Support School
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Clear admin/service title: administrator, data administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: d0d1237ee8f0e479afd344cd6015231956f3b91b4b69d3931dda88b89c9507a3
+factual_fingerprint: dc93b2eb3d46d93b34daad67ce644a14783d5ef874e9da99421899a946b0253a
 source: Teaching Vacancies
-source_job_id: finance-officer-connect-alliance-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-connect-alliance-trust
+source_job_id: school-data-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-data-administrator
 ---
 
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Greater Manchester - Manchester & Salford | Manchester, North West, M28 0SY | £25,820.00 - £28,323.00 Annually (FTE) United Learning Band 2 Vocational Payscale points 1 - 5 | Business Admin Apprentice - Data & Exams
+employer: The Lowry Academy
+closing_date: 2026-12-14T09:00:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 51702665f8293b72e270974d4f5c6951a5f39a2a21822e082c1ebd807854ad1e
+source: Teaching Vacancies
+source_job_id: business-admin-apprentice-data-exams-the-lowry-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-admin-apprentice-data-exams-the-lowry-academy
+---
 
 ---
 action: 
@@ -68,6 +83,21 @@ source_job_id: hr-administrator-piper-hill-high-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-piper-hill-high-school
 ---
 
+---
+action: 
+POSS | Greater Manchester - Manchester & Salford | Manchester, North West, M18 7TN | £27,274.00 - £33,119.00 Annually (FTE) Actual Salary £23,459-£25,004 | Receptionist
+employer: Rushbrook Primary Academy
+closing_date: 2026-12-03T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a423733b388a8ddd94c832a6f24b860627dc7fdc3496babdac3c276c1aa34be6
+source: Teaching Vacancies
+source_job_id: receptionist-rushbrook-primary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-rushbrook-primary-academy
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -79,9 +109,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-pipe
 - [Employee Relations Lead](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-lead-57b52671-5866-471a-8be0-8d506d6078e0) — Excluded senior/management title.
 - [First Aid, Medical and Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/first-aid-medical-and-administration-assistant-the-east-manchester-academy) — Insufficient admin/service evidence.
 - [Governance and Compliance Professional](https://teaching-vacancies.service.gov.uk/jobs/governance-and-compliance-professional-greater-manchester-academies-trust-manchester-not-recorded) — Insufficient admin/service evidence.
-- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-3d87884e-d7d8-49bb-ac76-95af803b7698) — Insufficient admin/service evidence.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-loreto-college) — Insufficient admin/service evidence.
-- [Lead Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/lead-exam-invigilator-abraham-moss-community-school) — Excluded senior/management title.
+- [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-consilium-academies) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

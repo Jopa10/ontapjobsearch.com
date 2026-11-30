@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-11-29
-review_fingerprint: 8c24b96eb55a8a8935b92c4f002a9cec9763ec86476c0018edfef808b75e247a
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 4d3c8e43b2696c51e878aa46ff99c5d648665f6336efdc71bfb2f4666c39ae5c
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 4
+- Records: 14
+- Selected: 3
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 9
 
 ## SELECTED
 
@@ -49,21 +49,6 @@ factual_fingerprint: 2fb3a1f7fae592b1e3d5c3ee43895e3e8d41243f3c37f01febb11343c1b
 source: Teaching Vacancies
 source_job_id: admissions-officer-united-learning-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admissions-officer-united-learning-trust
----
-
----
-action: 
-SELECTED | Cambridgeshire | Huntingdon, East of England, PE26 2NJ | Point 3 (£25,614 FTE) | Office Administrator
-employer: Bury CofE Primary School
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 7967fd57d291ff2817006dc3ac03592e852fb7bd9aae7be46ae55c6e40669f53
-source: Teaching Vacancies
-source_job_id: office-administrator-cbd6c43f-57ab-4772-adb4-47b38750d543
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-cbd6c43f-57ab-4772-adb4-47b38750d543
 ---
 
 ---
@@ -121,7 +106,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/legal-support-officer
 
 - [Administration Assistant Intern (6-weeks)](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-intern-6-weeks) — No usable numeric salary.
 - [Assistant Finance Associate](https://teaching-vacancies.service.gov.uk/jobs/assistant-finance-associate-grace-schools) — Insufficient admin/service evidence.
-- [Corporate Administrator](https://teaching-vacancies.service.gov.uk/jobs/corporate-administrator) — No usable numeric salary.
 - [Exams and Data Intern (6-weeks)](https://teaching-vacancies.service.gov.uk/jobs/exams-and-data-intern-6-weeks) — No usable numeric salary.
 - [Information Governance Officer](https://teaching-vacancies.service.gov.uk/jobs/information-governance-officer-grace-schools) — Insufficient admin/service evidence.
 - [Internal Scrutiny Officer](https://teaching-vacancies.service.gov.uk/jobs/internal-scrutiny-officer) — Insufficient admin/service evidence.

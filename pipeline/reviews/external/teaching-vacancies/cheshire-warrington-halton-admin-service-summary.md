@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - Warrington & Halton
 
-review_date: 2026-11-29
+review_date: 2026-11-30
 review_fingerprint: cbfc64ff683bb51281692cad835595fb29cd9000e9f5f70d07d0f5aa2c753648
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Cheshire - Warrington & Halton
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 5
 - Selected: 0
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
 
@@ -47,6 +47,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-fi
 ## HARD_PASS
 
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-the-great-schools-trust-warrington-not-recorded) — Excluded senior/management title.
+- [EHCP Caseworker (S300)](https://teaching-vacancies.service.gov.uk/jobs/ehcp-caseworker-s300) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-bradshaw-primary-school) — Excluded senior/management title.
 - [Work Placement Officer Full Time, Term Time only plus 2 weeks (S299)](https://teaching-vacancies.service.gov.uk/jobs/work-placement-officer-full-time-term-time-only-plus-2-weeks-s299) — Insufficient admin/service evidence.
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-11-29
-review_fingerprint: 757ec7eba667f27ded13cbfbac5296a330b0dc024c28526018f2fecb6e31d449
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 1b2cc22f39a0214ace4574f05706624231bc7e6a04ec1204e01f4d02fd8ec6ea
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 22
-- Selected: 6
-- POSS awaiting decision: 6
+- Records: 24
+- Selected: 7
+- POSS awaiting decision: 7
 - Excluded: 0
 - Hard pass: 10
 
@@ -34,6 +34,21 @@ factual_fingerprint: 27420dd2463ce7102664d0c94ad85c27dab6dec4786fd3bd04ad99680cb
 source: Teaching Vacancies
 source_job_id: administrative-assistant-required-from-january-2027
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-required-from-january-2027
+---
+
+---
+action: 
+SELECTED | Berkshire | WINDSOR, South East, SL4 3RU | £18,445.00 - £18,479.00 Annually (Actual) Hours 8.30-2.30 Mon-Thurs 8.15-3.45 Fri. Half hour lunch | Office Assistant
+employer: Oakfield First School
+closing_date: 2026-12-31T23:59:00+00:00
+reason: Clear admin/service title: office assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a775bcffed75f9a6290089d5dee919c3693761eb9946cc0b220d3e10cbbdb36e
+source: Teaching Vacancies
+source_job_id: office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca
 ---
 
 ---
@@ -68,6 +83,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ---
 action: 
+SELECTED | Berkshire | Ascot, South East, SL5 9QY | £20,105.00 Annually (Actual) Scale 4 Point 7, FTE £29,318 | Student Wellbeing Support and Safeguarding Administrator
+employer: Charters School
+closing_date: 2026-12-11T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 3d82736393db26c943f25941a1a23045fb30524082c47eeaefb9a0cc8d47e935
+source: Teaching Vacancies
+source_job_id: student-wellbeing-support-and-safeguarding-administrator-charters-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/student-wellbeing-support-and-safeguarding-administrator-charters-school
+---
+
+---
+action: 
 SELECTED | Berkshire | Reading, RG6 7HS | £19,339.00 Annually (FTE) Grade 4 SCP 7 - 30 hours per week TTO plus 2 weeks during the Summer Holidays - FTE Salary £27,274 | Trust Data Administrator
 employer: Maiden Erlegh Trust
 closing_date: 2026-12-03T23:59:00+00:00
@@ -79,21 +109,6 @@ factual_fingerprint: afaa78c4d453c339d1fc4b2fef970bb1825849c51f8782423d4a18590d9
 source: Teaching Vacancies
 source_job_id: trust-data-administrator-28fe9c81-ffb6-46e6-8110-6841eaf6af75
 source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-data-administrator-28fe9c81-ffb6-46e6-8110-6841eaf6af75
----
-
----
-action: 
-SELECTED | Berkshire | Wokingham, RG40 1SS | £27,274-£29,071 per annum | Trust Operations Administrator
-employer: The Circle Trust
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 31e129f93e4691b6a55a7c1abbf494bf096714e746547f9a68c42f178d54e887
-source: Teaching Vacancies
-source_job_id: trust-operations-administrator-the-circle-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-operations-administrator-the-circle-trust
 ---
 
 ---
@@ -145,21 +160,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/data-exams-assistant-
 
 ---
 action: 
-POSS | Berkshire | Reading, South East, RG1 7HL | £25,614.00 - £26,847.00 Annually (FTE) NJC England & Wales, SCP 3-6, REAch2 Ts&Cs | Office Administrator
-employer: Civitas Academy
-closing_date: 2026-11-30T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2c272fcc2793f06ef9560792dcf305702f78eaccee4428a23fae7c05ac963a6e
-source: Teaching Vacancies
-source_job_id: office-administrator-civitas-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-civitas-academy
----
-
----
-action: 
 POSS | Berkshire | Newbury, South East, RG14 6ES | £8,476.00 Annually (Actual) Grade 3 / SCP 5-6 Term Time Only plus 3 INSET days. Working 14 hours 2 days a week 8.30 am - 4pm | Receptionist
 employer: John Rankin Junior School
 closing_date: 2026-12-09T23:59:00+00:00
@@ -190,6 +190,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration
 
 ---
 action: 
+POSS | Berkshire | Bracknell, South East, RG12 2JG | £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum | SENDCO Administration Assistant
+employer: Sandy Lane Primary School
+closing_date: 2026-12-16T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 8bdf3f20dcaf098d1f98119ef852edf1d4c1bf216efc6d69d4cd8b9a1e460b27
+source: Teaching Vacancies
+source_job_id: sendco-administration-assistant-sandy-lane-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration-assistant-sandy-lane-primary-school
+---
+
+---
+action: 
 POSS | Berkshire | Bracknell, South East, RG45 7HD | £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum | SENDCO Administration Assistant
 employer: Wildmoor Heath School
 closing_date: 2026-12-16T23:59:00+00:00
@@ -203,6 +218,21 @@ source_job_id: sendco-administration-assistant-wildmoor-heath-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration-assistant-wildmoor-heath-school
 ---
 
+---
+action: 
+POSS | Berkshire | Bracknell, South East, RG12 8DB | £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum | SENDCO Administration Assistant
+employer: Wooden Hill Primary and Nursery School
+closing_date: 2026-12-16T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e63808462f09aabcb64c324da213d79fe0a5c094aed5dd3054bccebbfb0bcd7e
+source: Teaching Vacancies
+source_job_id: sendco-administration-assistant-wooden-hill-primary-and-nursery-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration-assistant-wooden-hill-primary-and-nursery-school
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -213,12 +243,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration
 - [Health Safety & Welfare Manager](https://teaching-vacancies.service.gov.uk/jobs/health-safety-welfare-manager) — Excluded senior/management title.
 - [Level 3 School Administrator Apprenticeship](https://teaching-vacancies.service.gov.uk/jobs/level-3-school-administrator-apprenticeship) — No usable numeric salary.
 - [Medical Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/medical-administrative-assistant-castleview-primary-school) — No usable numeric salary.
-- [Office Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/office-co-ordinator-civitas-academy) — Insufficient admin/service evidence.
 - [Office Manager & Attendance or Admissions Lead](https://teaching-vacancies.service.gov.uk/jobs/office-manager-attendance-or-admissions-lead) — Excluded senior/management title.
 - [Project Manager - Systems Implementation (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/project-manager-systems-implementation-maternity-cover-maiden-erlegh-trust) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-chilton-foliat-church-of-england-primary-school) — Excluded senior/management title.
 - [School Business Manager required for January 2027](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-required-for-january-2027) — Excluded senior/management title.
 - [School Development Officer](https://teaching-vacancies.service.gov.uk/jobs/school-development-officer) — Salary over £50k.
+- [Talent Acquisition Coordinator](https://teaching-vacancies.service.gov.uk/jobs/talent-acquisition-coordinator-maiden-erlegh-trust) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

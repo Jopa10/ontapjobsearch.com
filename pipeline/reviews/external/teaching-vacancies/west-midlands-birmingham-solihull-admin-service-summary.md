@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-11-29
-review_fingerprint: 97ee9e43ae231b79f284cc4b1372d73cb25d64cdd934f096388f1f013a0d0baa
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: bc1e74297d4bda052f51cfb7a3429cdb626d13c118d0b07ce7825bb3c9e3ff83
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 27
-- Selected: 10
+- Records: 26
+- Selected: 8
 - POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 13
+- Hard pass: 14
 
 ## SELECTED
 
@@ -38,21 +38,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator
 
 ---
 action: 
-SELECTED | West Midlands - Birmingham & Solihull | Sutton Coldfield, West Midlands, B75 5BL | £25,614 - £27,709, actual salary £12,122 - £13,113 per annum | Administration Assistant
-employer: Mere Green Primary School
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a51265b6a15691c46cdf02e097e547019590ac83b4aa46aa60895e9b501880f8
-source: Teaching Vacancies
-source_job_id: administration-assistant-mere-green-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-mere-green-primary-school
----
-
----
-action: 
 SELECTED | West Midlands - Birmingham & Solihull | Sutton Coldfield, West Midlands, B75 7DY | £25,614 - £27,709 FTE, actual salary £22,426 - £24,260 per annum | Administration Assistant
 employer: The Royal Sutton School
 closing_date: 2026-12-11T09:00:00+00:00
@@ -64,6 +49,21 @@ factual_fingerprint: e1f042e191dcb153f1beb19a265571f198a49a82df0b8194b6d5c2b2562
 source: Teaching Vacancies
 source_job_id: administration-assistant-the-royal-sutton-school-sutton-coldfield-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-the-royal-sutton-school-sutton-coldfield-west-midlands
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B92 8RZ | £25,185.00 - £27,254.00 Annually (FTE) | Administration Assistant
+employer: Ulverley School
+closing_date: 2026-12-04T23:59:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1f098b037abd06afe3eb89019a5cdf80978c6458157ecc2f2b3babc571d7fe96
+source: Teaching Vacancies
+source_job_id: administration-assistant-ulverley-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ulverley-school
 ---
 
 ---
@@ -128,21 +128,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-ci
 
 ---
 action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B10 0EG | £27,709.00 to £29,071.00 per annum (pro rata £19,555.67 to £20,516.90 per annum) | Business Support Officer - Finance
-employer: The Olive School, Small Heath
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Clear admin/service title: business support officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c317a7615cb9bd3ee7f9a1a78cdad4dfae06633dc1d04b8e0fa8a0efe7dd3466
-source: Teaching Vacancies
-source_job_id: business-support-officer-finance-the-olive-school-small-heath-birmingham
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-finance-the-olive-school-small-heath-birmingham
----
-
----
-action: 
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, B15 2AF | £25,721.00 - £27,709.00 Annually (FTE) | Finance Assistant
 employer: Think Differently Education Trust
 closing_date: 2026-12-06T20:00:00+00:00
@@ -156,21 +141,6 @@ source_job_id: finance-assistant-think-differently-education-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-think-differently-education-trust
 ---
 
----
-action: 
-SELECTED | West Midlands - Birmingham & Solihull | Sutton Coldfield, West Midlands, B75 5BL | £25,614 - £27,709 FTE, actual salary £22,426 - £24,260 per annum | Receptionist / Admin Assistant
-employer: Mere Green Primary School
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 7f40f71ca01ad45b7800482d3f2e329d5bd93555a2c908d3f29a3d76d3f5696f
-source: Teaching Vacancies
-source_job_id: receptionist-admin-assistant-mere-green-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-mere-green-primary-school
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -182,10 +152,10 @@ reason: Borderline school administration title: data officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: fcc85957cb589170f10ebc60038ee53ba12db6510ecabcf6da3e68a598c21347
+factual_fingerprint: 54781e14f6ef1b476de6ee2cf12b4cef774b266806615a6d884905b3e117f3b9
 source: Teaching Vacancies
-source_job_id: data-officer-b606d5f8-c2ca-4c85-b1a5-918b569c4299
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-b606d5f8-c2ca-4c85-b1a5-918b569c4299
+source_job_id: data-officer-3e78edb4-b860-445e-a001-368f5da77fc0
+source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-3e78edb4-b860-445e-a001-368f5da77fc0
 ---
 
 ---
@@ -243,6 +213,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 - [Attendance Manager](https://teaching-vacancies.service.gov.uk/jobs/attendance-manager-e-act-shenley-academy) — Excluded senior/management title.
 - [Attendance Welfare Officer - Term Time Plus 2 Weeks / 37 Hours per week](https://teaching-vacancies.service.gov.uk/jobs/attendance-welfare-officer-term-time-plus-2-weeks-37-hours-per-week-tudor-grange-academy-kingshurst-birmingham) — Insufficient admin/service evidence.
 - [Communication and Engagement Officer (Fixed term Maternity cover)](https://teaching-vacancies.service.gov.uk/jobs/communication-and-engagement-officer-fixed-term-maternity-cover) — Insufficient admin/service evidence.
+- [Cover Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/cover-co-ordinator-langley-school) — Insufficient admin/service evidence.
 - [Data Manager – Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/data-manager-maternity-cover-king-edward-vi-camp-hill-school-for-girls) — Excluded senior/management title.
 - [Exam Access Arrangement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/exam-access-arrangement-coordinator) — Insufficient admin/service evidence.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-leigh-trust-birmingham-not-recorded) — Excluded senior/management title.

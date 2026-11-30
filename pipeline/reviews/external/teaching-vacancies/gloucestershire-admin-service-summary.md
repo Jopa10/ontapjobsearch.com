@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Gloucestershire
 
-review_date: 2026-11-29
-review_fingerprint: baea75353876f4cc2fcbdbc1fe065c65b9ed04e47269c1de1b9778adb6d8d236
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 7bdd2e9e86b284f74061f47f1293d978f30c64315bdca74a3075d14923b5a108
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Gloucestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 2
+- Records: 3
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
@@ -23,32 +23,17 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ---
 action: 
-SELECTED | Gloucestershire | Cheltenham, South West, GL51 0WH | £27,274.00 - £28,608.00 Annually (FTE) Actual pro-rata salary range £12,653 - £13,272 per annum | Academy Administrator and Receptionist
-employer: All Saints' Academy, Cheltenham
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
+SELECTED | Gloucestershire | Gloucester, South West, GL2 2FX | £26,247.00 - £28,153.00 Annually (FTE) Actual Salary £13,458 - £14,435 per annum. | HR Admin Assistant
+employer: Waterwells Primary Academy
+closing_date: 2026-12-09T23:59:00+00:00
+reason: Clear admin/service title: admin assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 0a7a53d78dd18e12cdc0285fb99299bce3376d5bfbf02ba12ba4aa6e68e96954
+factual_fingerprint: 62d946491f193a515ff2360bceaa92514cbceb4556257b3d47df9a8fd883f3b3
 source: Teaching Vacancies
-source_job_id: academy-administrator-and-receptionist-all-saints-academy-cheltenham
-source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-and-receptionist-all-saints-academy-cheltenham
----
-
----
-action: 
-SELECTED | Gloucestershire | Gloucester, South West, GL3 2PL | Salary: Grade 4, points 6 - 8, Actual Salary: £22,551 - £23,275 | Inclusion Administrator
-employer: Chosen Hill School
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 25e720c38f7bc58ac251e2e5814791f9e0c2cba4f10cd9875463d3d9aab3ddbc
-source: Teaching Vacancies
-source_job_id: inclusion-administrator-chosen-hill-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-chosen-hill-school
+source_job_id: hr-admin-assistant-waterwells-primary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-admin-assistant-waterwells-primary-academy
 ---
 
 ## POSS — choose SELECT or EXCLUDE

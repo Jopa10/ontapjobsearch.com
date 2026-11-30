@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East - Tees Valley
 
-review_date: 2026-11-29
-review_fingerprint: 358edd24129758dda27598b962064a5adf54c03dd2edea52de819f99b05a4cbe
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 1aef11af52211ca000c9be3b1f5aec49b976911495b2befa40f98a817b14b0c8
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: North East - Tees Valley
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 5
-- Selected: 1
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
@@ -36,6 +36,21 @@ source_job_id: business-support-assistant-sacred-heart-catholic-secondary
 source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-assistant-sacred-heart-catholic-secondary
 ---
 
+---
+action: 
+SELECTED | North East - Tees Valley | Middlesbrough, North East, TS1 2AD | £22,680 to £23,040 | School Administrator - Attedance Assistant
+employer: Outwood Academy Riverside
+closing_date: 2026-12-13T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: UNREGISTERED
+migration_status: 
+factual_fingerprint: 12e8ab0bc1f901ee936884f05ce010e74770487d4e7edcc384ac7fd3ed82c5b7
+source: Teaching Vacancies
+source_job_id: school-administrator-attedance-assistant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-attedance-assistant
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 - None.
@@ -46,7 +61,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-assi
 
 ## HARD_PASS
 
-- [Attendance Assistant](https://teaching-vacancies.service.gov.uk/jobs/attendance-assistant-fecc3916-9c14-434c-9e0b-d39660391a02) — Insufficient admin/service evidence.
 - [HR Business Partner](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-nicholas-postgate-catholic-academy-trust-middlesbrough-not-recorded) — No usable numeric salary.
 - [Trust Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-business-manager-0059e65f-970d-422a-9b7d-94a093a318d4) — Excluded senior/management title.
 - [Trust HR Officer](https://teaching-vacancies.service.gov.uk/jobs/trust-hr-officer-spark-education-trust) — Insufficient admin/service evidence.

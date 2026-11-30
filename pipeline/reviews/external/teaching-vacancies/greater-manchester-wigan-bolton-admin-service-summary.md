@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Wigan & Bolton
 
-review_date: 2026-11-29
+review_date: 2026-11-30
 review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Greater Manchester - Wigan & Bolton
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 3
 - Selected: 0
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
@@ -36,7 +36,6 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 - [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-st-joseph-s-rc-high-school) — Insufficient admin/service evidence.
 - [Data and MIS Manager](https://teaching-vacancies.service.gov.uk/jobs/data-and-mis-manager-harper-green-school) — Excluded senior/management title.
 - [Management Information Systems (MIS) & Data Manager](https://teaching-vacancies.service.gov.uk/jobs/management-information-systems-mis-data-manager) — Excluded senior/management title.
-- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-joseph-s-rc-high-school) — Excluded senior/management title.
 
 ## Safety boundary
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - Central
 
-review_date: 2026-11-29
-review_fingerprint: 03af6733675516e2562aa081ec01e53b84dc765d8fc45c6849089fad4a803e61
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 6f322b27cdfc630afa56a1a99d66792d5ebb7ab7fe93332be5a2abd03287d8fd
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Lancashire - Central
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
-- Selected: 2
+- Records: 1
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 0
 
 ## SELECTED
-
----
-action: 
-SELECTED | Lancashire - Central | Preston, North West, PR1 4BD | £27,709.00 to £29,071.00 per annum (pro rata equivalent £25,666.81 - £26,928.43 per annum) | Business Support Officer (Fixed Term from January 2027 until 20/08/2027)
-employer: Eden Boys' School, Preston
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Clear admin/service title: business support officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: bd60e7d263cf35c72a37c546288c45fedcc0426b373a960b44ad7e3b1cffe524
-source: Teaching Vacancies
-source_job_id: business-support-officer-fixed-term-from-january-2027-until-20-08-2027
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-fixed-term-from-january-2027-until-20-08-2027
----
 
 ---
 action: 

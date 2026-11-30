@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-11-29
-review_fingerprint: 1de17fa06bbefd2039eccf0f740c1596b627f8fa5755b01d8c42916c6db449db
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: ed03126866deab1a1b642fe27d5d50fa2567594cc77a1024c054d79decfddb8f
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 20
-- Selected: 4
-- POSS awaiting decision: 5
+- Records: 9
+- Selected: 3
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 5
 
 ## SELECTED
 
@@ -34,21 +34,6 @@ factual_fingerprint: 04d7801e2478729ba290f6dea801ac474e020409579b1adb256e8e5bb8c
 source: Teaching Vacancies
 source_job_id: admin-assistant-porters-grange-primary-school-and-nursery
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-porters-grange-primary-school-and-nursery
----
-
----
-action: 
-SELECTED | Essex | Chelmsford, CM2 9DZ | £26,017.00 - £26,429.00 Annually (Actual) | General Administrator
-employer: Bridge Academy Trust
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 1844089b523d8c095dc707cb3716046283f1c76848fa9eba9f84036e6bc974cf
-source: Teaching Vacancies
-source_job_id: general-administrator-bridge-academy-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/general-administrator-bridge-academy-trust
 ---
 
 ---
@@ -85,51 +70,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-co-educator-one-
 
 ---
 action: 
-POSS | Essex | Stanford-le-Hope, East of England, SS17 8JT | C13-C18 (FTE £28,923 - £33,137) Actual Pay £25,848.37 - £29,614.41 | Administrator
-employer: Mossbourne Fobbing Academy
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6b42f6a568c6be112188cd9b09d84dfd8ec25939e0183e262dbd3d9521c8a312
-source: Teaching Vacancies
-source_job_id: administrator-mossbourne-fobbing-academy-stanford-le-hope
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-mossbourne-fobbing-academy-stanford-le-hope
----
-
----
-action: 
-POSS | Essex | Brentwood, CM13 2HG | £18,272.00 - £19,646.00 Annually (Actual) Includes Fringe Allowance | Governance Professional
-employer: Discovery Educational Trust
-closing_date: 2026-11-30T12:00:00+00:00
-reason: Borderline school administration title: governance professional
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f63dbaa666611ddf7d2b1f65e9e27ae37d3346cc489947ca07defbc50d276ea8
-source: Teaching Vacancies
-source_job_id: governance-professional-discovery-educational-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-professional-discovery-educational-trust
----
-
----
-action: 
-POSS | Essex | Westcliff-on-Sea, East of England, SS0 7JS | 38-42 | Part-Time Finance Manager - 4 days per week, 52 weeks a year
-employer: St Bernard's High School
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Part-time finance requires actual earnings/hours and qualification checks
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 5e744d7bc408b28584b81a16dd5c8a0aa9089aea8302569a9577c88c0540fd3e
-source: Teaching Vacancies
-source_job_id: part-time-finance-manager-4-days-per-week-52-weeks-a-year
-source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-finance-manager-4-days-per-week-52-weeks-a-year
----
-
----
-action: 
 POSS | Essex | Clacton On Sea, CO15 6DZ | £28,608.00 - £30,023.00 Annually (Actual) Local Government Scale 5, Point 10-13 | People Operations Officer
 employer: The Sigma Trust
 closing_date: 2026-12-01T23:59:00+00:00
@@ -143,21 +83,6 @@ source_job_id: people-operations-officer-the-sigma-trust-clacton-on-sea-not-reco
 source_url: https://teaching-vacancies.service.gov.uk/jobs/people-operations-officer-the-sigma-trust-clacton-on-sea-not-recorded
 ---
 
----
-action: 
-POSS | Essex | Brentwood, East of England, CM13 2HG | £25,171.00 - £26,384.00 Annually (Actual) | SEND Administrator
-employer: St Martin's School Brentwood
-closing_date: 2026-11-30T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ba933990988139deb9f69b4bb79dd083509855e32c5615020e836c111cb726f7
-source: Teaching Vacancies
-source_job_id: send-administrator-st-martin-s-school-brentwood
-source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-st-martin-s-school-brentwood
----
-
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -165,15 +90,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-st
 ## HARD_PASS
 
 - [Attendance Assistant - 1 Year Fixed](https://teaching-vacancies.service.gov.uk/jobs/attendance-assistant-1-year-fixed) — Insufficient admin/service evidence.
-- [Deputy Head of Year (Student Services)](https://teaching-vacancies.service.gov.uk/jobs/deputy-head-of-year-student-services-st-martin-s-school-brentwood) — Out-of-scope occupation: deputy head.
 - [Director of Human Resources and Operations](https://teaching-vacancies.service.gov.uk/jobs/director-of-human-resources-and-operations) — Excluded senior/management title.
 - [Examinations Manager](https://teaching-vacancies.service.gov.uk/jobs/examinations-manager-brentwood-county-high-school-brentwood-essex) — Excluded senior/management title.
-- [HEARTS Community Ambassador](https://teaching-vacancies.service.gov.uk/jobs/hearts-community-ambassador-hearts-academy-trust) — Insufficient admin/service evidence.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-the-diocese-of-chelmsford-vine-schools-trust-chelmsford-not-recorded) — Insufficient admin/service evidence.
-- [Human Resources Business Partner (L&D/Projects)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-l-d-projects) — Salary over £50k.
-- [Midday Assistant](https://teaching-vacancies.service.gov.uk/jobs/midday-assistant-the-fitzwimarc-school) — Insufficient admin/service evidence.
-- [Senior Cover Supervisor](https://teaching-vacancies.service.gov.uk/jobs/senior-cover-supervisor-st-john-payne-catholic-school-chelmsford) — Excluded senior/management title.
-- [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-plume-school) — Excluded senior/management title.
 - [Senior PA to Leadership Team and Inclusion Coordinator](https://teaching-vacancies.service.gov.uk/jobs/senior-pa-to-leadership-team-and-inclusion-coordinator-anglo-european-school) — Excluded senior/management title.
 
 ## Safety boundary

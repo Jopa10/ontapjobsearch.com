@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Herefordshire
 
-review_date: 2026-11-29
+review_date: 2026-11-30
 review_fingerprint: 70d6bbab2896abb5a5e91d0740d1b830a9b12b3667654f3c7d88cf3bce76dd72
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Herefordshire
 slice_category: admin_service
 slice_status: LIVE

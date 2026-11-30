@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-11-29
-review_fingerprint: 4961e690d7bc1eadb200bef8eed09bb20b8f467f8d87a7e4a620db74e8e9e286
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 3305b2ae010b3800878fc5423dcce43606d1c234fa0778cb593d5da85d42f0e5
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,43 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 68
-- Selected: 9
+- Records: 70
+- Selected: 8
 - POSS awaiting decision: 10
 - Excluded: 0
-- Hard pass: 49
+- Hard pass: 52
 
 ## SELECTED
-
----
-action: 
-SELECTED | London | Romford, London, RM6 4TR | £31,284.00 - £32,653.00 Annually (FTE) OUTL4 (SCP 7–10) Actual Salary: £8,891.62 | Administrative Assistant (part time)
-employer: Newbridge School
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: da723b4722d2782a3f8ce43ab3aae60633fd24f0e415d4da406462340cc0b28b
-source: Teaching Vacancies
-source_job_id: administrative-assistant-part-time-newbridge-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-part-time-newbridge-school
----
-
----
-action: 
-SELECTED | London | Wallington, London, SM6 7PH | £34,104.00 - £37,794.00 Annually (FTE) Actual salary (£26,301.98 - £29,271.03 per annum pro-rated). Salary will be determined subject to experience and qualifications. Term time plus 4 weeks. | Admissions Officer
-employer: Wallington County Grammar School
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Clear admin/service title: admissions officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 89ffa5b4314203090264567301b99667a1fc5a4d39984e150b9cc88e652784aa
-source: Teaching Vacancies
-source_job_id: admissions-officer-8487a9d6-e7b9-46ca-a705-8c0a51c097f2
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admissions-officer-8487a9d6-e7b9-46ca-a705-8c0a51c097f2
----
 
 ---
 action: 
@@ -94,6 +64,21 @@ factual_fingerprint: e26ca131eccfbf8394808c5355681fee2e5412574628c97723ba0f06c03
 source: Teaching Vacancies
 source_job_id: exams-online-administrator-invigilator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-online-administrator-invigilator
+---
+
+---
+action: 
+SELECTED | London | Croydon, CR0 2RD | £30,500 - £34,000 | Health and Safety and Estates Administrator
+employer: Harris Federation
+closing_date: 2026-12-07T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5c08ecb93dc8b4828604a86d35e9b4246df0e5eb190b5c3adcc5c074f7ce18f7
+source: Teaching Vacancies
+source_job_id: health-and-safety-and-estates-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/health-and-safety-and-estates-administrator
 ---
 
 ---
@@ -265,6 +250,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-lift-kin
 
 ---
 action: 
+POSS | London | Harrow, London, HA1 3SB | £30,600.00 - £31,929.00 Annually (FTE) G4 13 £30,600.00 35hrs FTE £25,557.12 (actual) – G4 16 £31,929 35 35hrs FTE £26,667.10 (actual) | School Welfare, Inclusion & Administrative Support Officer
+employer: St George's Primary Catholic Voluntary Academy
+closing_date: 2026-12-08T12:00:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 764718135bcaefd727e11b21bd79ef0832609076888d1beea0362ab3aaaded1b
+source: Teaching Vacancies
+source_job_id: school-welfare-inclusion-administrative-support-officer
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-welfare-inclusion-administrative-support-officer
+---
+
+---
+action: 
 POSS | London | Croydon, London, CR0 9AZ | Grade 4/5 (FTE SP18 £31,281– SP 25 £35,106) Actual: 28,849.57 – 32,377.26 | SEN Administrator
 employer: Addington Valley Academy
 closing_date: 2026-12-03T23:59:00+00:00
@@ -276,21 +276,6 @@ factual_fingerprint: aae2e98ff780434afbbe9d0aa9561e8b12a8b43ad3e296f64b435707a12
 source: Teaching Vacancies
 source_job_id: sen-administrator-addington-valley-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administrator-addington-valley-academy
----
-
----
-action: 
-POSS | London | Bushey, East of England, WD23 4PA | £23,699.00 - £25,267.00 Annually (Actual) APT&C points 8 - 12 plus London Fringe | SEND Administrator
-employer: Bushey Meads School
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 43243893f4c7395846d7c58867c2ff77d378680c9904c465a26b1335da13b4a6
-source: Teaching Vacancies
-source_job_id: send-administrator-bushey-meads-school-bushey-hertfordshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-bushey-meads-school-bushey-hertfordshire
 ---
 
 ---
@@ -321,22 +306,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Business Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-haberdashers-hatcham-college) — Insufficient admin/service evidence.
 - [Careers & Work Experience Co-Ordinator](https://teaching-vacancies.service.gov.uk/jobs/careers-work-experience-co-ordinator-davenant-foundation-school-loughton-essex) — No usable numeric salary.
 - [Careers Advisor](https://teaching-vacancies.service.gov.uk/jobs/careers-advisor-d3832393-b8f3-4a1d-8cbe-91ddb29187bd) — No usable numeric salary.
-- [Casual Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/casual-administrative-assistant) — No usable numeric salary.
 - [Chief Financial Officer and Business Manager](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-and-business-manager-davenant-foundation-school) — Excluded senior/management title.
 - [Communications & Digital Media Intern](https://teaching-vacancies.service.gov.uk/jobs/communications-digital-media-intern) — No usable numeric salary.
 - [Communications and Events Assistant](https://teaching-vacancies.service.gov.uk/jobs/communications-and-events-assistant) — Insufficient admin/service evidence.
-- [Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/cover-manager-wallington-county-grammar-school) — Excluded senior/management title.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-winchmore-school) — Excluded senior/management title.
 - [EA to the Principal](https://teaching-vacancies.service.gov.uk/jobs/ea-to-the-principal-haberdashers-borough-academy-london) — Out-of-scope occupation: principal.
 - [Employee Relations Specialist (x2)](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-specialist-x2) — Salary over £50k.
 - [Federation Senior Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-senior-administration-officer) — Excluded senior/management title.
 - [Finance and Admissions Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-and-admissions-assistant) — Insufficient admin/service evidence.
-- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-feec0708-8cac-454f-8890-7daafb1d5429) — Salary over £50k.
-- [Fixed Term Employability Coach](https://teaching-vacancies.service.gov.uk/jobs/fixed-term-employability-coach) — Out-of-scope occupation: coach.
+- [Framework Manager](https://teaching-vacancies.service.gov.uk/jobs/framework-manager) — Excluded senior/management title.
 - [Head of Communications](https://teaching-vacancies.service.gov.uk/jobs/head-of-communications) — Excluded senior/management title.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-8fc0a6b4-5e0b-4d7f-b5d4-016bc3b41dab) — Excluded senior/management title.
 - [Headteacher's PA](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-3b557eb1-7a10-4812-808f-391bae9d2eb8) — Out-of-scope occupation: teacher, headteacher.
 - [Headteacher's PA and Office Manager](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-and-office-manager-carshalton-high-school-for-girls) — Out-of-scope occupation: teacher, headteacher.
+- [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-harris-federation) — Insufficient admin/service evidence.
 - [HR and Recruitment co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/hr-and-recruitment-co-ordinator) — Insufficient admin/service evidence.
 - [HR and Recruitment Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-and-recruitment-officer-barking-abbey-school-a-specialist-sports-and-humanities-college) — Insufficient admin/service evidence.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-paddock-school) — No usable numeric salary.
@@ -344,11 +327,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR/Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-officer-hasmonean-multi-academy-trust) — Insufficient admin/service evidence.
 - [Inclusion Senior Learning Support Practitioner](https://teaching-vacancies.service.gov.uk/jobs/inclusion-senior-learning-support-practitioner) — Excluded senior/management title.
 - [Lead Attendance Officer/Receptionist](https://teaching-vacancies.service.gov.uk/jobs/lead-attendance-officer-receptionist) — Excluded senior/management title.
+- [Learner Progress Coach - Construction](https://teaching-vacancies.service.gov.uk/jobs/learner-progress-coach-construction) — Out-of-scope occupation: coach.
 - [Multisite HR Manager](https://teaching-vacancies.service.gov.uk/jobs/multisite-hr-manager) — Excluded senior/management title.
 - [Multisite HR Manager](https://teaching-vacancies.service.gov.uk/jobs/multisite-hr-manager-coombe-wood-school) — Excluded senior/management title.
 - [Music Department Administrator](https://teaching-vacancies.service.gov.uk/jobs/music-department-administrator) — No usable numeric salary.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-ark-evelyn-grace-academy-london) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-haberdashers-hatcham-college) — Excluded senior/management title.
+- [Office Manager and PA to Principal](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-pa-to-principal) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
 - [PA to Principal and Office Manager](https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-and-office-manager-the-quest-academy) — Excluded senior/management title.
@@ -362,7 +347,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Senior People Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/senior-people-operations-manager) — Excluded senior/management title.
 - [Sixth Form Learning Mentor - Academic & Pastoral](https://teaching-vacancies.service.gov.uk/jobs/sixth-form-learning-mentor-academic-pastoral-wren-academy-finchley) — Insufficient admin/service evidence.
 - [Student Engagement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/student-engagement-coordinator-croydon-college) — No usable numeric salary.
+- [Student Support Team Leader](https://teaching-vacancies.service.gov.uk/jobs/student-support-team-leader-riddlesdown-collegiate) — Excluded senior/management title.
+- [Trainee School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trainee-school-business-manager-parkside-community-primary-school) — Excluded senior/management title.
 - [Trust Wide Admissions Officer and Executive Assistant](https://teaching-vacancies.service.gov.uk/jobs/trust-wide-admissions-officer-and-executive-assistant) — No usable numeric salary.
+- [Website Content and Communications Manager](https://teaching-vacancies.service.gov.uk/jobs/website-content-and-communications-manager) — Excluded senior/management title.
 
 ## Safety boundary
 

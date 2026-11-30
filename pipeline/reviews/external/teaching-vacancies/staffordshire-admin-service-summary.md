@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Staffordshire
 
-review_date: 2026-11-29
-review_fingerprint: 5d36e68f2c0dfc49489dd4d17097fb1da39490b0c4cd7246275175c64683ec6f
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: a41d4141d215532e7717013504366444f14609c83a185b635a37e96a77597704
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Staffordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
-- Selected: 3
+- Records: 7
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 5
 
 ## SELECTED
-
----
-action: 
-SELECTED | Staffordshire | Stafford, West Midlands, ST19 9DS | £24,218.00 Annually (FTE) LA Grade SCP 5 (Term Time Only - TTF 46.3) 37 hours per week | Administrator Assistant with Responsibility for First Aid
-employer: Brewood Middle CofE Academy
-closing_date: 2026-11-30T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 44bf85db6a26b316692b5dcdb775d0bb0dd29077ab504b1c5bd4bba0c4111381
-source: Teaching Vacancies
-source_job_id: administrator-assistant-with-responsibility-for-first-aid
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-assistant-with-responsibility-for-first-aid
----
 
 ---
 action: 
@@ -78,7 +63,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-t
 
 - [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-tynsel-parkes-cofe-primary-academy) — No usable numeric salary.
 - [EHCP Case Coordinator](https://teaching-vacancies.service.gov.uk/jobs/ehcp-case-coordinator) — Insufficient admin/service evidence.
-- [Leadership Support Officer (Part-time)](https://teaching-vacancies.service.gov.uk/jobs/leadership-support-officer-part-time) — No usable numeric salary.
+- [Maths Hub Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/maths-hub-co-ordinator) — Insufficient admin/service evidence.
 - [Office Services Manager](https://teaching-vacancies.service.gov.uk/jobs/office-services-manager-c5097f99-f759-4016-a6d6-8328ff8d771a) — Excluded senior/management title.
 - [Senior Administration and Finance Assistant - Level 5](https://teaching-vacancies.service.gov.uk/jobs/senior-administration-and-finance-assistant-level-5-abbey-hill-academy-college-stoke-on-trent-staffordshire) — Excluded senior/management title.
 

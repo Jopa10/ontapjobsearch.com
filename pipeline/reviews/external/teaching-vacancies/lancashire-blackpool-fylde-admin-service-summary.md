@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - Blackpool & Fylde
 
-review_date: 2026-11-29
+review_date: 2026-11-30
 review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Lancashire - Blackpool & Fylde
 slice_category: admin_service
 slice_status: LIVE
@@ -33,7 +33,7 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## HARD_PASS
 
-- [Pupil & Wellbeing Officer](https://teaching-vacancies.service.gov.uk/jobs/pupil-wellbeing-officer-st-bede-s-catholic-high-school-lytham) — No usable numeric salary.
+- [Administrator - Montgomery Academy](https://teaching-vacancies.service.gov.uk/jobs/administrator-montgomery-academy-montgomery-academy-blackpool-lancashire) — No usable numeric salary.
 
 ## Safety boundary
 

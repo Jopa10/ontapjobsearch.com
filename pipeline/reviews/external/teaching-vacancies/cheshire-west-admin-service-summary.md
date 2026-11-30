@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - West
 
-review_date: 2026-11-29
-review_fingerprint: c41cf34d8ac73558f6d2ccb9d5d8058e21a213ca271224234d44e20ddf83317a
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: acd7163ac8002cc0580cb8bd77d9760af9f4f03fd82d5d61e69438456a480f78
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Cheshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 3
+- Records: 2
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 1
@@ -34,36 +34,6 @@ factual_fingerprint: 8b4200e08c5c24719e7a6fa483c786eeee508b7d21b1e37e834a2e47b15
 source: Teaching Vacancies
 source_job_id: 6th-form-administrator-ellesmere-port-catholic-high-school-a-voluntary-academy-ellesmere-port-cheshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/6th-form-administrator-ellesmere-port-catholic-high-school-a-voluntary-academy-ellesmere-port-cheshire
----
-
----
-action: 
-SELECTED | Cheshire - West | Northwich, North West, CW8 4RN | £21,380.16 - £23,304.53 Annually (Actual) Grade 5, SCP 7-11. 34.5 hours per week, term-time only (38 weeks per year) | Administration Assistant
-employer: Little Leigh Primary School
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2ddab28f67f21741cd2a299da0ee6efe50ff88f0c1164fe7646998d5b250632a
-source: Teaching Vacancies
-source_job_id: administration-assistant-little-leigh-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-little-leigh-primary-school
----
-
----
-action: 
-SELECTED | Cheshire - West | Chester, North West, CH3 8LS | £26,016.00 Annually (FTE) See Main Advert | General Administrative Assistant
-employer: Tarvin Primary School
-closing_date: 2026-11-30T12:00:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 01b25bb5a6db7da7f8e0617651713187e22d36c1668f06727bb1f706aacf2d57
-source: Teaching Vacancies
-source_job_id: general-administrative-assistant
-source_url: https://teaching-vacancies.service.gov.uk/jobs/general-administrative-assistant
 ---
 
 ## POSS — choose SELECT or EXCLUDE

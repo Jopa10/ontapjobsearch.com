@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-11-29
-review_fingerprint: d379ae25cf6a15b8396e41ad4d0f65e03cbc4ddab83c37bf3d2c384035a3f47e
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: cedaa3ba7f551ecf46df544b8feb1a52894a1427e9de488a91d1298ac3dbd986
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 20
+- Records: 19
 - Selected: 1
-- POSS awaiting decision: 5
+- POSS awaiting decision: 6
 - Excluded: 0
-- Hard pass: 14
+- Hard pass: 12
 
 ## SELECTED
 
@@ -100,17 +100,32 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-96f5
 
 ---
 action: 
-POSS | Devon | Torquay, South West, TQ1 4QH | £7,594.00 Annually (Actual) | Pupil Services Officer
-employer: St Marychurch Church of England Primary and Nursery School
-closing_date: 2026-11-30T09:00:00+00:00
+POSS | Devon | Okehampton, EX20 1PU | £25,614.00 Annually (Actual) NJC Grade A3 | People Apprentice
+employer: Dartmoor Multi Academy Trust
+closing_date: 2026-12-06T23:59:00+00:00
 reason: Administrative duties evidenced in description
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 23189389d94c620df22651fcef75f0dd2f71739d4fc6a83f957f87cc01058f4b
+factual_fingerprint: c1af20e2b0cc75e2ea4780c6be702448c016b0c4e094c9f8455ca4d3c95d0cfa
 source: Teaching Vacancies
-source_job_id: pupil-services-officer-st-marychurch-church-of-england-primary-and-nursery-school-torquay-devon
-source_url: https://teaching-vacancies.service.gov.uk/jobs/pupil-services-officer-st-marychurch-church-of-england-primary-and-nursery-school-torquay-devon
+source_job_id: people-apprentice
+source_url: https://teaching-vacancies.service.gov.uk/jobs/people-apprentice
+---
+
+---
+action: 
+POSS | Devon | Plymouth, South West, PL7 4HJ | £26,427.00 - £27,274.00 Annually (FTE) Actual salary £5959.90 - £6150.92 | Preschool Administrator
+employer: Boringdon Primary School
+closing_date: 2026-12-11T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: deaba82efd1cc352a63efde2083bdecdc1e366b16b71910fb08fd6d95ed944b7
+source: Teaching Vacancies
+source_job_id: preschool-administrator-boringdon-primary-school-plymouth-devon
+source_url: https://teaching-vacancies.service.gov.uk/jobs/preschool-administrator-boringdon-primary-school-plymouth-devon
 ---
 
 ## EXCLUDED BY REVIEW
@@ -123,7 +138,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/pupil-services-office
 - [Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-southmead-school) — No usable numeric salary.
 - [Assessor - Health](https://teaching-vacancies.service.gov.uk/jobs/assessor-health) — Insufficient admin/service evidence.
 - [Attendance Support Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-support-officer-holsworthy-community-college) — Insufficient admin/service evidence.
-- [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-woodlands-school) — No usable numeric salary.
 - [Cover Supervisor](https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-67779956-2535-4646-92e2-ef6bf563a877) — No usable numeric salary.
 - [Events & Lettings Officer (weekends)](https://teaching-vacancies.service.gov.uk/jobs/events-lettings-officer-weekends) — No usable numeric salary.
 - [Finance Business Partner - Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-maternity-cover) — Insufficient admin/service evidence.
@@ -132,7 +146,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/pupil-services-office
 - [Permanent Pupil Support Administrator](https://teaching-vacancies.service.gov.uk/jobs/permanent-pupil-support-administrator) — No usable numeric salary.
 - [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-f0cae92f-fab5-4d71-9217-1ffc67fdf32d) — No usable numeric salary.
 - [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-stockland-church-of-england-primary-academy-honiton-devon) — No usable numeric salary.
-- [Technician - Automotive](https://teaching-vacancies.service.gov.uk/jobs/technician-automotive) — Out-of-scope occupation: technician.
 
 ## Safety boundary
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-11-29
-review_fingerprint: 14a5ad7a63febee6f32170623066e2d22d350c30c8c8692b8dd5ca08e10dae4e
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 577f1bc18a0cf1de6826a78c4ba983f417918b6df647e2a614689ea682d2df07
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 7
+- Records: 9
+- Selected: 5
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 4
 
 ## SELECTED
-
----
-action: 
-SELECTED | Wiltshire | Salisbury, South West, SP4 8FB | £13.48 per hour (£26,016 pro rata per annum) | Admin Assistant
-employer: St Michael's Church of England Primary School
-closing_date: 2026-11-30T12:00:59+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 72f2cac22e24bdc5d8edb0faa4674e030805cbaafe28ce4c5a7049ea41a5b472
-source: Teaching Vacancies
-source_job_id: admin-assistant-st-michael-s-church-of-england-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-st-michael-s-church-of-england-primary-school
----
 
 ---
 action: 
@@ -53,17 +38,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-administ
 
 ---
 action: 
-SELECTED | Wiltshire | Swindon, South West, SN2 5DE | £20,297.00 - £21,663.00 Annually (Actual) | Finance and HR Administrator
-employer: Seven Fields Primary School
-closing_date: 2026-11-30T12:00:00+00:00
+SELECTED | Wiltshire | Salisbury, SP2 0FG | £25,989.00 - £26,824.00 Annually (FTE) £13.47 - £13.90 per hour | Governance Administrator
+employer: Diocese Of Salisbury Academy Trust
+closing_date: 2026-12-08T09:00:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 8328d819eea8649c95dabc0f8dfedd263a1dc431ae1274170c335a34897e66c9
+factual_fingerprint: e595b5e480fac77dbdc2a5904365e02ad60d4b67b44a6086023f2b05c69c403c
 source: Teaching Vacancies
-source_job_id: finance-and-hr-administrator-seven-fields-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-and-hr-administrator-seven-fields-primary-school
+source_job_id: governance-administrator-60104363-d4fe-4dc1-8e3f-9f3df0a8f0bb
+source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-administrator-60104363-d4fe-4dc1-8e3f-9f3df0a8f0bb
 ---
 
 ---
@@ -94,21 +79,6 @@ factual_fingerprint: e11779434caafed1aa69618bfbc1690a1d88b262aba0ec00a4e1fa9be4e
 source: Teaching Vacancies
 source_job_id: receptionist-bishop-wordsworth-s-church-of-england-grammar-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-bishop-wordsworth-s-church-of-england-grammar-school
----
-
----
-action: 
-SELECTED | Wiltshire | Chippenham, South West, SN14 6RJ | £22,415.00 - £23,617.00 Annually (Actual) | Receptionist
-employer: Hardenhuish School
-closing_date: 2026-11-30T08:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 1eed06555b2503e17617ce392b2cf2ff5162a0cc736d5c4c524792cf971fa179
-source: Teaching Vacancies
-source_job_id: receptionist-hardenhuish-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-hardenhuish-school
 ---
 
 ---

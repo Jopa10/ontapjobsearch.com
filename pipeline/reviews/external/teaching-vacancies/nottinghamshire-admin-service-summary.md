@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-11-29
-review_fingerprint: 34ed1ae1190c57251441d552d6c43153cd73e253070a5c363d2a85e7fc4a3ec7
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 71ff52234a12f7db79f5ebae9c78e8a320e46d9151269fee1b94b8d226b77edd
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,27 +14,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 15
-- Selected: 4
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 12
 
 ## SELECTED
-
----
-action: 
-SELECTED | Nottinghamshire | Nottingham, East Midlands, NG17 7HZ | £22,726.00 - £23,454.00 Annually (Actual) Support Pay Scale - Grade 3 (Points 5-7), FTE Salary £26,428 - £27,274 per annum | Administration Assistant
-employer: Bracken Hill School
-closing_date: 2026-11-30T10:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e698ff845ead9b31d239bb975d6f70e4e78951e404151662d455d6e6aa814500
-source: Teaching Vacancies
-source_job_id: administration-assistant-bracken-hill-school-nottingham-nottinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-bracken-hill-school-nottingham-nottinghamshire
----
 
 ---
 action: 
@@ -53,17 +38,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action: 
-SELECTED | Nottinghamshire | Nottingham, East Midlands, NG8 2FT | £28,276.00 - £30,423.00 Annually (FTE) | Finance Officer
-employer: Fernwood School
-closing_date: 2026-11-30T09:00:00+00:00
+SELECTED | Nottinghamshire | Retford, East Midlands, DN22 7PY | NJC Grade 4 (Point 8-14 – £27,709–£30,515 pro rata) | Finance Assistant
+employer: The Elizabethan Academy
+closing_date: 2026-12-10T09:00:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: b1eb00ad2cd1eaf7adf3cbb43a0614699650360ad351e449b7ea1c4f16af481a
+factual_fingerprint: 785215e32be50fb3e0aa52e8abe562173ae33ab932a0d2de437fd9689835cba7
 source: Teaching Vacancies
-source_job_id: finance-officer-fernwood-school-nottingham-nottinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-fernwood-school-nottingham-nottinghamshire
+source_job_id: finance-assistant-the-elizabethan-academy-retford-nottinghamshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-the-elizabethan-academy-retford-nottinghamshire
 ---
 
 ---
@@ -91,17 +76,18 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-services-admi
 
 ## HARD_PASS
 
+- [Academy Operations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/academy-operations-coordinator) — Insufficient admin/service evidence.
 - [Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-king-edward-primary-school-nursery) — No usable numeric salary.
-- [Attendance & Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-welfare-officer-archway-learning-trust) — Insufficient admin/service evidence.
 - [Attendance Officer/Administrator](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-administrator-jubilee-l-e-a-d-academy) — No usable numeric salary.
-- [Business Team Leader](https://teaching-vacancies.service.gov.uk/jobs/business-team-leader) — Excluded senior/management title.
+- [Business Team Leader](https://teaching-vacancies.service.gov.uk/jobs/business-team-leader-horizons-academy) — Excluded senior/management title.
 - [Commercial Manager](https://teaching-vacancies.service.gov.uk/jobs/commercial-manager-community-inclusive-trust) — Excluded senior/management title.
 - [Data, Timetable and Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/data-timetable-and-cover-manager) — Excluded senior/management title.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-east-midlands-education-trust) — Excluded senior/management title.
 - [Healthcare Assistant / Administrator](https://teaching-vacancies.service.gov.uk/jobs/healthcare-assistant-administrator-b6dad597-ef3e-406f-a693-7ada1eddda55) — No usable numeric salary.
+- [Personal Development Tutor (Term Time Only)](https://teaching-vacancies.service.gov.uk/jobs/personal-development-tutor-term-time-only) — Insufficient admin/service evidence.
+- [Personal Development Tutor (Term Time Only) Fixed Term](https://teaching-vacancies.service.gov.uk/jobs/personal-development-tutor-term-time-only-fixed-term) — Insufficient admin/service evidence.
 - [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-hawthorne-primary-and-nursery-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-hucknall-national-church-of-england-primary-school) — Excluded senior/management title.
-- [Senior Administrator (Governance)](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-governance) — Excluded senior/management title.
 
 ## Safety boundary
 

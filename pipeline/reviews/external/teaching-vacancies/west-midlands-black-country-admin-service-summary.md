@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-11-29
-review_fingerprint: 53380aa07d16d9c31cb2436806af0c82779d8cb07136ae36b92e9f464309cc3f
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 597bab6809df0730e1f347fe19fa855dfbd5d3d0ef13e76925aaff3746e3fd3d
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 13
-- Selected: 3
-- POSS awaiting decision: 2
+- Selected: 4
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 09d56cb3354465c9830c217ab892cb131d12072d2cb5685b8f66c9c7500
 source: Teaching Vacancies
 source_job_id: administration-assistant-level-2-huntingtree-primary-school-halesowen-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-level-2-huntingtree-primary-school-halesowen-west-midlands
+---
+
+---
+action: 
+SELECTED | West Midlands - Black Country | Dudley, West Midlands, DY2 0SN | £10,790.00 - £11,209.00 Annually (Actual) Grade 4 | Attendance Officer and Administrator
+employer: Woodside Primary School and Nursery
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Clear admin/service title: administrator, attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ec5d43a97834760e63693e2cc013802c7d5ad9048cb5a78b40d5fc72e7ebf93b
+source: Teaching Vacancies
+source_job_id: attendance-officer-and-administrator-woodside-primary-school-and-nursery
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-and-administrator-woodside-primary-school-and-nursery
 ---
 
 ---
@@ -68,35 +83,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-with-adm
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | West Midlands - Black Country | Walsall, West Midlands, WS6 7JQ | £24,553.90 - £25,759.90 Annually (Actual) | Administration Assistant
-employer: Cheslyn Hay Academy
-closing_date: 2026-12-01T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e627d322c6db5989964b25e9a1c999600bf8ca36db89ec0184f4c7ca307973c6
-source: Teaching Vacancies
-source_job_id: administration-assistant-cheslyn-hay-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-cheslyn-hay-academy
----
-
----
-action: 
-POSS | West Midlands - Black Country | Stourbridge, West Midlands, DY7 6AA | Grade 7 SCP 18 - 23 (£32,578 - £35,570 FTE) | HR Support Officer
-employer: Kinver High School and Sixth Form
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a36a9a95326e2d6e21c93added3bb2bcef3ef834fd9768c91810a4bb28829144
-source: Teaching Vacancies
-source_job_id: hr-support-officer-kinver-high-school-and-sixth-form
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-support-officer-kinver-high-school-and-sixth-form
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -104,6 +91,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-support-officer-ki
 
 ## HARD_PASS
 
+- [Compliance Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/compliance-administration-manager) — Excluded senior/management title.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-st-francis-of-assisi-catholic-college) — Excluded senior/management title.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-hales-valley-trust) — Excluded senior/management title.
 - [HR Advisor - Senior](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-senior) — Excluded senior/management title.

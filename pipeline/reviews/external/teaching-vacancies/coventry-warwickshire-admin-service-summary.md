@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-11-29
-review_fingerprint: 8f4745cfd75c035ec9d0941fb59898475b4d31bc36947008e5ee12fa092a40f1
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: dd3a567513858d4423097a0d8a5bc99cad0159a33fac7a025f6594af317dd9a6
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 4
-- POSS awaiting decision: 2
+- Records: 9
+- Selected: 3
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 5
 
 ## SELECTED
 
@@ -53,21 +53,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
-SELECTED | West Midlands - Coventry & Warwickshire | Rugby, East Midlands, CV23 8TR | £26,846.00 - £27,274.00 Annually (FTE) £10,044.12 - £10,450.38 | Administrator 16.5 hours (2.5 days a week)
-employer: Barby Church of England Primary School
-closing_date: 2026-11-30T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 8e30ca7a03f9f36a271262c23fc701b32ce8509292551419d8bd57f4c276a6f6
-source: Teaching Vacancies
-source_job_id: administrator-16-5-hours-2-5-days-a-week
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-16-5-hours-2-5-days-a-week
----
-
----
-action: 
 SELECTED | West Midlands - Coventry & Warwickshire | Rugby, West Midlands, CV22 7HN | NJC05 to NJC06 £26,427.00 to £26,847.00 FTE £13,745.72 to £13,964.18 Actual | Receptionist
 employer: Henry Hinde School
 closing_date: 2026-12-07T00:00:00+00:00
@@ -98,21 +83,6 @@ source_job_id: administrator-henry-hinde-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-henry-hinde-school
 ---
 
----
-action: 
-POSS | West Midlands - Coventry & Warwickshire | Shipston-on-Stour, West Midlands, CV36 4DY | Grade G £29,071 to £32,046 pro rata (£20,161 to £22,224) actual salary based on 30 hours) | Inclusion Assistant
-employer: Shipston High School
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: dff7f45317f629e4f2fa04b84ecc4419a6f22b3fd5ac4f9a801f2901a6bdb02c
-source: Teaching Vacancies
-source_job_id: inclusion-assistant-shipston-high-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-shipston-high-school
----
-
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -124,7 +94,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-s
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-corpus-christi-catholic-school-coventry-west-midlands) — Excluded senior/management title.
 - [Office Manager and HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-hr-assistant) — Excluded senior/management title.
 - [Office Manager and PA to Leadership Team](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-pa-to-leadership-team) — Excluded senior/management title.
-- [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-rugby-free-primary-school) — Excluded senior/management title.
 
 ## Safety boundary
 

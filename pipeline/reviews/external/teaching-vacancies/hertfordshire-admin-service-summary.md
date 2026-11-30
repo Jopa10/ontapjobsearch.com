@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-11-29
-review_fingerprint: 8aa411344ee664913f1d1810356267c5619eb0f8c12ddc59fc1f7c4d175ad580
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 08c926e2b0887759cce4afdbe114b7b22f114eaaa8f667986ee750864e07c664
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 3
-- POSS awaiting decision: 1
+- Records: 4
+- Selected: 1
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 3
 
 ## SELECTED
-
----
-action: 
-SELECTED | Hertfordshire | Ware, East of England, SG12 9NX | £15,170.00 - £15,908.00 Annually (Actual) H4 | Administration Assistant / Cover Receptionist
-employer: Presdales School
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 068b073fdfef65fbcbc5b1bc321789424854159f1dea44de3bb848c2708f1e68
-source: Teaching Vacancies
-source_job_id: administration-assistant-cover-receptionist
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-cover-receptionist
----
 
 ---
 action: 
@@ -51,37 +36,9 @@ source_job_id: attendance-officer-king-james-academy-royston-royston-hertfordshi
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-king-james-academy-royston-royston-hertfordshire
 ---
 
----
-action: 
-SELECTED | Hertfordshire | Bishop's Stortford, East of England, CM23 5BD | £31,268.00 - £33,872.00 Annually (FTE) Actual pro rata salary approximately from £28,004 per annum | Personal Assistant to the Principal & HR Support
-employer: Birchwood High School
-closing_date: 2026-11-30T10:00:00+00:00
-reason: Clear admin/service title: personal assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 06f889fe6bd022b53ecfb22218323c02bf8b969d5c47b4ee9d9ab1ec48c48ffd
-source: Teaching Vacancies
-source_job_id: personal-assistant-to-the-principal-hr-support
-source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-the-principal-hr-support
----
-
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Hertfordshire | Chorleywood, WD3 6EW | £30,515.00 Annually (FTE) | HR Advisor
-employer: Danes Educational Trust
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: be9e273e96ee84205178d03882427067f63a463d12645538ac1729a1eca4d3f6
-source: Teaching Vacancies
-source_job_id: hr-advisor-cb6272e2-ba31-4c89-b8a9-37a8f96cd3b1
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-cb6272e2-ba31-4c89-b8a9-37a8f96cd3b1
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -89,11 +46,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-cb6272e2-b
 
 ## HARD_PASS
 
-- [Administrative and Data Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-and-data-assistant) — Insufficient admin/service evidence.
-- [Behaviour Improvement Officer (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/behaviour-improvement-officer-maternity-cover-ridgeway-academy) — Insufficient admin/service evidence.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-st-george-s-school) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-albans-girls-school) — Excluded senior/management title.
-- [Trips and Activities Coordinator](https://teaching-vacancies.service.gov.uk/jobs/trips-and-activities-coordinator) — Insufficient admin/service evidence.
 - [Trust Estates Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-estates-manager-st-francis-of-assisi-catholic-academy-trust) — Excluded senior/management title.
 
 ## Safety boundary

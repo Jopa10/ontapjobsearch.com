@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-11-29
-review_fingerprint: 5d27bbb77efa667e6d77f546b2e1fe3c6e2ecc4cb6304f516b32c38afad25860
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 6c602f0d9090abe8125e4b371f34c72cd34ef202d1642d1eeeaa5339aecce294
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 7
-- POSS awaiting decision: 1
+- Records: 12
+- Selected: 5
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 7
 
 ## SELECTED
-
----
-action: 
-SELECTED | Suffolk | Bury St Edmunds, East of England, IP32 7BH | £26,017 per annum - £26,847 per annum (Dependent on qualifications and experience) | Admin assistant
-employer: Priory School
-closing_date: 2026-11-30T08:00:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 4f9b31ec4abc4ce7a01be9d7d9c59f0811f9f99af560d1721cca196546776348
-source: Teaching Vacancies
-source_job_id: admin-assistant-priory-school-bury-st-edmunds-suffolk
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-priory-school-bury-st-edmunds-suffolk
----
 
 ---
 action: 
@@ -98,21 +83,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-
 
 ---
 action: 
-SELECTED | Suffolk | Bury St. Edmunds, IP33 3RL | £27,639 - £30,078 per annum (Dependent on qualifications and experience) | Executive Personal Assistant
-employer: Eastern Education Group Trust
-closing_date: 2026-11-30T08:00:00+00:00
-reason: Clear admin/service title: personal assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 809eca44502d6d1b5619a4a02df4f11f0b360a0ba7ea202f25681dfd3a0ac573
-source: Teaching Vacancies
-source_job_id: executive-personal-assistant-eastern-education-group-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/executive-personal-assistant-eastern-education-group-trust
----
-
----
-action: 
 SELECTED | Suffolk | Ipswich, East of England, IP2 0NR | £26,016.00 - £26,847.00 Annually (FTE) Grade 3, Point 4 to Point 6 | School Administrator Maternity cover
 employer: The Oaks Primary School
 closing_date: 2026-12-31T23:59:00+00:00
@@ -128,20 +98,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Suffolk | Beccles, East of England, NR34 7BQ | £19,350- £22,735 actual pa | Finance Officer
-employer: Beccles High School
-closing_date: 2026-12-20T00:00:00+00:00
-reason: Part-time finance requires actual earnings/hours and qualification checks
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: df0a1bf2719198612e34494b397c10a8080c3cab964f56de4ae8702adb4e0feb
-source: Teaching Vacancies
-source_job_id: finance-officer-beccles-high-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-beccles-high-school
----
+- None.
 
 ## EXCLUDED BY REVIEW
 

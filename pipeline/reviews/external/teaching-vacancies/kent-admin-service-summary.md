@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-11-29
+review_date: 2026-11-30
 review_fingerprint: fcc99b03b91804fb941b019ab1dc27f467720035d4a6ff999a36a85f6437568d
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 9
 - Selected: 3
 - POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 2
 
 ## SELECTED
 
@@ -134,7 +134,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-wrotham-
 
 ## HARD_PASS
 
-- [Deputy Attendance Improvement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/deputy-attendance-improvement-coordinator-maritime-academy-rochester-kent) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-staplehurst-school-tonbridge-kent) — Excluded senior/management title.
 - [Payroll & HR Officer](https://teaching-vacancies.service.gov.uk/jobs/payroll-hr-officer-the-howard-academy-trust) — Insufficient admin/service evidence.
 

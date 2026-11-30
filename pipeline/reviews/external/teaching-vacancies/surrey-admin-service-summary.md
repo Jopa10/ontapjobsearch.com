@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-11-29
-review_fingerprint: 9bfada831d535998d381327431b410557de3773aa40b4a328010564d5e9fac95
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: a1267f82c8dc19dd1c30dd8364370064499039e8104c5295692067d9bef836d4
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 4
-- POSS awaiting decision: 2
+- Records: 11
+- Selected: 3
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 7
 
@@ -34,21 +34,6 @@ factual_fingerprint: d47e01fe034aa4d4da7e83af4e88eae66eca3b790f2e06968feaaacd8de
 source: Teaching Vacancies
 source_job_id: administrative-assistant-16c8625c-72c7-47d8-8165-4971e3683c7f
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-16c8625c-72c7-47d8-8165-4971e3683c7f
----
-
----
-action: 
-SELECTED | Surrey | Redhill, South East, RH1 3PU | Actual Salary: £21,293.13 | Administrative Assistant
-employer: Merstham Park School
-closing_date: 2026-11-29T23:59:59+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: b9603fd8e9662bfeb666dc12eda5c1bfb2dbadf5b663565a9eaaf8e5e90fc905
-source: Teaching Vacancies
-source_job_id: administrative-assistant-merstham-park-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-merstham-park-school
 ---
 
 ---
@@ -82,21 +67,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-admin-assistan
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Surrey | Godalming, South East, GU8 4DX | S3, scale points 20.1 – 23, depending on experience. FTE: £29,583 - £31,491; Actual: £24,628.23 - £26,216.66 | SEN Administrator
-employer: St Dominic's School
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a279019f9becd361c96d55015825c444373113cbb9274da09cdc783f48a01652
-source: Teaching Vacancies
-source_job_id: sen-administrator-1b1c73e5-4e8e-49ee-8b2a-4e536b9524c9
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administrator-1b1c73e5-4e8e-49ee-8b2a-4e536b9524c9
----
 
 ---
 action: 

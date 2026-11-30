@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
-review_date: 2026-11-29
+review_date: 2026-11-30
 review_fingerprint: 7ba0e26e90db9df64b52105b071f4165a19bdde7ae9c5eda3f8ecf584a7fbc1c
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE
@@ -46,8 +46,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/special-educational-n
 
 ## HARD_PASS
 
-- [Head of Governance](https://teaching-vacancies.service.gov.uk/jobs/head-of-governance-varndean-college) — Excluded senior/management title.
-- [MIS Officer](https://teaching-vacancies.service.gov.uk/jobs/mis-officer-plumpton-college) — Insufficient admin/service evidence.
+- [Exams Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-officer-oriel-high-school) — No usable numeric salary.
+- [Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-officer-oriel-high-school) — No usable numeric salary.
 - [Nursery Manager](https://teaching-vacancies.service.gov.uk/jobs/nursery-manager-desmond-anderson-primary-academy) — Out-of-scope occupation: nurse.
 
 ## Safety boundary

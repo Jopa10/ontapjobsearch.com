@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-11-29
-review_fingerprint: 6fb3c43d758ffe3f1d57823e35f0ca72ceedfcb670a7b4f4ad3c1baa3397e047
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 7e7459a35366af81707788c2bc01f55ea2d3d0724ae29c5d0012f8b0976ca37a
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 3
+- Records: 7
+- Selected: 1
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 5
@@ -34,36 +34,6 @@ factual_fingerprint: fe58d1b8e4d4e7ac277bb5bfdbb9e7d4e78728a86404f679f8f56fdea04
 source: Teaching Vacancies
 source_job_id: admin-assistant-hounsdown-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-hounsdown-school
----
-
----
-action: 
-SELECTED | Hampshire | Fareham, South East, PO16 8AH | £26,017.00 - £27,110.00 Annually (FTE) Actual Salary £18,092 - £18,853 per annum | Pastoral Administrator
-employer: Cams Hill School
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6ccdc07365e87581f93a8d7a3eb1037911fe93d9e68dcb4691d6710c5e019c43
-source: Teaching Vacancies
-source_job_id: pastoral-administrator-cams-hill-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-administrator-cams-hill-school
----
-
----
-action: 
-SELECTED | Hampshire | Basingstoke, South East, RG22 6HA | £12,975.00 - £14,267.00 Annually (Actual) | Receptionist
-employer: The Blue Coat School Basingstoke
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 75220bd5ea55edefcb55a95c04f078c2a6b84f7762930cce409c62827462e4e5
-source: Teaching Vacancies
-source_job_id: receptionist-the-blue-coat-school-basingstoke
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-blue-coat-school-basingstoke
 ---
 
 ## POSS — choose SELECT or EXCLUDE

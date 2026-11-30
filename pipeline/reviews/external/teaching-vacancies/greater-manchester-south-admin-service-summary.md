@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - South
 
-review_date: 2026-11-29
+review_date: 2026-11-30
 review_fingerprint: 34e220f424ecc9c19f346e3145ad0642611f08824bff8d66112c042a6acb16d0
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Greater Manchester - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
+- Records: 3
 - Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 1
 
 ## SELECTED
 
@@ -61,9 +61,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 
 ## HARD_PASS
 
-- [Academy Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/academy-administration-manager-dixons-ashton-academy) — Excluded senior/management title.
 - [Personal Care Assistant (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-maternity-cover) — Insufficient admin/service evidence.
-- [School Receptionist](https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-gatley-primary-school) — No usable numeric salary.
 
 ## Safety boundary
 

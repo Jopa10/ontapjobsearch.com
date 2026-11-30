@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bristol & Bath
 
-review_date: 2026-11-29
-review_fingerprint: ba499b48cf186e864d4a829de3802871e5867db093dc2c08cb20723dde672e89
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 00f5ccda2c18199941b78ce1466f987b8a752c29d40a167a61e31cbd8b6252ed
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Bristol & Bath
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 7
-- Selected: 4
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 1
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 91e65dc447009a23de15d5a3684bca2bb63d2f6b52b0cbc1f304e4419d0
 source: Teaching Vacancies
 source_job_id: admin-and-attendance-officer-avanti-gardens-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-and-attendance-officer-avanti-gardens-school
+---
+
+---
+action: 
+SELECTED | Bristol & Bath | Bristol, South West, BS31 1PH | Actual salary: £9,988 - £10,657 | Cover Administrator
+employer: Wellsway School
+closing_date: 2026-12-13T23:59:59+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 83082577df7e942b0ec90accef19214fe7eabca481656354e31b8f03170d372c
+source: Teaching Vacancies
+source_job_id: cover-administrator-wellsway-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/cover-administrator-wellsway-school
 ---
 
 ---
@@ -104,7 +119,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-elm
 
 ## HARD_PASS
 
-- [Behaviour Support Administrator](https://teaching-vacancies.service.gov.uk/jobs/behaviour-support-administrator-sir-bernard-lovell-academy-bristol) — No usable numeric salary.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-pauls-nursery-school-children-s-centre) — Excluded senior/management title.
 
 ## Safety boundary

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-11-29
-review_fingerprint: ce8e73665d54179d742d758ca19ff999a97e547e26aae3aa07bf08f550988fcf
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 2dd457c1a11447f8ea6d116a85bda55b823b0d74364ea964db50d76c0b9c8320
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,43 +13,15 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 2
+- Records: 4
+- Selected: 0
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 2
 
 ## SELECTED
 
----
-action: 
-SELECTED | Derbyshire | Belper, East Midlands, DE56 0DA | £20,193.00 - £20,557.00 Annually (Actual) DCC Grade 6: Pay Point Range 6-7: £20,193 - £20,557, Actual Salary including Holiday and bank holiday entitlement (Actual salary shown includes holiday and bank holiday entitlement. Candidates with more than five years' continuous service may be entitled to additional holiday pay in line with NJC terms and conditions, which is not included in the quoted figure). | Attendance Officer
-employer: Belper School and Sixth Form Centre
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Clear admin/service title: attendance officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 0fb7446ffb323aca2d45c8c3dcde8e77f6bb6934245065bb34c77f492519a02a
-source: Teaching Vacancies
-source_job_id: attendance-officer-belper-school-and-sixth-form-centre
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-belper-school-and-sixth-form-centre
----
-
----
-action: 
-SELECTED | Derbyshire | Derby, East Midlands, DE24 0BR | SCP 15 - SCP20 FTE £31,025 - £33,673 (Actual £26,875.15 - £29,178.36) | PA to Headteacher
-employer: Noel-Baker Academy
-closing_date: 2026-11-29T23:00:00+00:00
-reason: Clear admin/service title: pa to
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: b0a36582603f8740fb99da043f4d072b792f37afea7e80703c31db0314d27cef
-source: Teaching Vacancies
-source_job_id: pa-to-headteacher-noel-baker-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-headteacher-noel-baker-academy
----
+- None.
 
 ## POSS — choose SELECT or EXCLUDE
 
@@ -90,11 +62,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-ping
 ## HARD_PASS
 
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-ashwood-spencer-academy) — Excluded senior/management title.
-- [PA to SLT & Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/pa-to-slt-cover-manager) — Excluded senior/management title.
-- [Pastoral Support Officer](https://teaching-vacancies.service.gov.uk/jobs/pastoral-support-officer-93d815b7-0e82-49a1-9ded-1395abd2f79a) — No usable numeric salary.
 - [Primary Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/primary-operations-manager-duckmanton-primary-school) — Excluded senior/management title.
-- [School Business Assistant- Attendance](https://teaching-vacancies.service.gov.uk/jobs/school-business-assistant-attendance-buxton-community-school-buxton-derbyshire) — Insufficient admin/service evidence.
-- [SEND Admin Assistant Derby](https://teaching-vacancies.service.gov.uk/jobs/send-admin-assistant-derby) — No usable numeric salary.
 
 ## Safety boundary
 

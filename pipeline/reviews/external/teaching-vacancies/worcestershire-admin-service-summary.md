@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Worcestershire
 
-review_date: 2026-11-29
-review_fingerprint: 647044376055ad00fd5b0a2cd516cb2d3004fd829a2aeebb02f0ef1cb419e9cc
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 87063ea978d9a9b13db1005257f693be6bea583777970dfcf85ec5f029abaa3a
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Worcestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -23,17 +23,17 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ---
 action: 
-SELECTED | Worcestershire | Kidderminster, West Midlands, DY10 1XA | £27,274-£29,071 | People Administrator
-employer: King Charles I School
-closing_date: 2026-11-30T08:00:00+00:00
-reason: Clear admin/service title: administrator
+SELECTED | Worcestershire | Pershore, West Midlands, WR10 2AW | £27,274.00 - £29,071.00 Annually (Actual) Salary will be pro rata for school holidays and working hours. | Admin/Finance Assistant
+employer: St Barnabas CofE Primary Drakes Broughton
+closing_date: 2026-12-09T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 031caafcf6fafaf5759c99e004000635c0a889b92e78cb7e0b2060c7c2ada87f
+factual_fingerprint: 91c1bad62a9729e22775a5a4a5739cb32866bfa8364491bccb6fba213bcd7f80
 source: Teaching Vacancies
-source_job_id: people-administrator-king-charles-i-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/people-administrator-king-charles-i-school
+source_job_id: admin-finance-assistant-st-barnabas-cofe-primary-drakes-broughton
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-finance-assistant-st-barnabas-cofe-primary-drakes-broughton
 ---
 
 ---

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-11-29
-review_fingerprint: 3dc4f67b11bc6b4498c54b398c2ab4c69d719942425b48f17cfe2f694ca04453
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: d045109831eed2f7af3994d747eeda0f6fed66a2032043193c8d2cdce0f0ad4e
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 17
-- Selected: 8
+- Records: 15
+- Selected: 6
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 7
 
 ## SELECTED
-
----
-action: 
-SELECTED | Northamptonshire | Northampton, East Midlands, NN3 7SD | £26,016.00 - £26,427.00 Annually (FTE) | Administration Assistant (with responsibility for Exams)
-employer: Moulton School and Science College
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 8abb2d387354cb260cef523bfada5a344d87eaf4c7ca82e2b396e983f6c76588
-source: Teaching Vacancies
-source_job_id: administration-assistant-with-responsibility-for-exams
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-with-responsibility-for-exams
----
 
 ---
 action: 
@@ -53,21 +38,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-pastora
 
 ---
 action: 
-SELECTED | Northamptonshire | Northampton, East Midlands, NN3 7SD | £26,016.00 - £26,427.00 Annually (FTE) | Attendance Officer
-employer: Moulton School and Science College
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Clear admin/service title: attendance officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 077ecb8d32676ced128355eb5fdd1352b0280afb0fc2506093071a0f6f96bdd0
-source: Teaching Vacancies
-source_job_id: attendance-officer-moulton-school-and-science-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-moulton-school-and-science-college
----
-
----
-action: 
 SELECTED | Northamptonshire | Daventry, East Midlands, NN11 0QE | £28,653.12 - £30,617.10 Annually (Actual) NJC SCP 18-22 | Attendance Officer
 employer: The Parker E-ACT Academy
 closing_date: 2026-12-07T09:00:00+00:00
@@ -79,6 +49,21 @@ factual_fingerprint: 9a8eceffd38dcb843aedadea931ebe4be777c308723af7c57d86c53ac88
 source: Teaching Vacancies
 source_job_id: attendance-officer-the-parker-e-act-academy-daventry-northamptonshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-the-parker-e-act-academy-daventry-northamptonshire
+---
+
+---
+action: 
+SELECTED | Northamptonshire | Northampton, East Midlands, NN2 6LR | £27,709.00 Annually (FTE) | EHCP and Student Services Administrator
+employer: Northgate School Academy Trust
+closing_date: 2026-12-11T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0be003e3c5d8aa92256a8a3086f6ee16c080fe48738e64e578a5dce552855af8
+source: Teaching Vacancies
+source_job_id: ehcp-and-student-services-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/ehcp-and-student-services-administrator
 ---
 
 ---
@@ -109,21 +94,6 @@ factual_fingerprint: 47489181704cf72a08b4b81b9a99c956366efb750baf76ebe5479aef4b6
 source: Teaching Vacancies
 source_job_id: safeguarding-administrator-wootton-park-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-administrator-wootton-park-school
----
-
----
-action: 
-SELECTED | Northamptonshire | Northampton, East Midlands, NN3 6HT | £26,016.00 Annually (FTE) Grade D point 4 | School Office Administrator - Cover Coordinator
-employer: St Thomas Becket Catholic School
-closing_date: 2026-11-30T12:00:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 41341b0e2fcb62220c927f4bfa21d14da325800396bbe8685d933eb4073e3a02
-source: Teaching Vacancies
-source_job_id: school-office-administrator-cover-coordinator-st-thomas-becket-catholic-school-northampton-northamptonshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-administrator-cover-coordinator-st-thomas-becket-catholic-school-northampton-northamptonshire
 ---
 
 ---
@@ -179,13 +149,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-administr
 
 ## HARD_PASS
 
-- [Admissions & Attendance Manager](https://teaching-vacancies.service.gov.uk/jobs/admissions-attendance-manager-moulton-school-and-science-college) — Excluded senior/management title.
 - [Casual Mini Bus Driver](https://teaching-vacancies.service.gov.uk/jobs/casual-mini-bus-driver-kingswood-secondary-academy) — No usable numeric salary.
 - [Data Apprentice](https://teaching-vacancies.service.gov.uk/jobs/data-apprentice-fc338d4c-5ff4-4177-bfa6-fee890e9c710) — Insufficient admin/service evidence.
 - [Finance and Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-and-administration-officer-gloucester-nursery-school) — Insufficient admin/service evidence.
 - [Head of Marketing, Engagement & Communications](https://teaching-vacancies.service.gov.uk/jobs/head-of-marketing-engagement-communications) — Excluded senior/management title.
 - [Headteacher's PA, Operations & Communications Manager](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-operations-communications-manager) — Out-of-scope occupation: teacher, headteacher.
 - [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-76534355-af89-45a3-936c-3fdc5fe94bd4) — Salary over £50k.
+- [Office Manager / PA to the Headteacher](https://teaching-vacancies.service.gov.uk/jobs/office-manager-pa-to-the-headteacher-moulton-school-and-science-college-northampton-northamptonshire) — Excluded senior/management title.
 
 ## Safety boundary
 

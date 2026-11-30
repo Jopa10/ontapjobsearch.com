@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-11-29
-review_fingerprint: d36d05028e1cc56d7840bbf7137b4967fb5c9d6790eb98cbd54299b29bca32a1
-routing_manifest_sha256: df071adfc6a7c88d40aa493f74b360b26c8eefe0e7f90d7548010f1cd43a22fd
+review_date: 2026-11-30
+review_fingerprint: 7e5dfd8b0b0ee1353eec1f4bed759467eda6a62ca93075190593d0b7d464e2d4
+routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 12
-- Selected: 4
-- POSS awaiting decision: 2
+- Selected: 3
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 8
 
 ## SELECTED
 
@@ -34,21 +34,6 @@ factual_fingerprint: 87cc95e81cf44577daff19619175c674aed4ab03d503845a444431ec023
 source: Teaching Vacancies
 source_job_id: administration-assistant-d77a2a21-c180-4182-8eaa-99917b7f2038
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-d77a2a21-c180-4182-8eaa-99917b7f2038
----
-
----
-action: 
-SELECTED | North East | Sunderland, North East, SR2 7JN | £26,427.00 - £26,847.00 Annually (Actual) | Administration Assistant
-employer: St Anthony's Girls' Catholic Academy
-closing_date: 2026-11-30T09:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2d870adc6bb8aa06adcc1296d08091134b907f87d68fa003683287df9a71d48f
-source: Teaching Vacancies
-source_job_id: administration-assistant-st-anthony-s-girls-catholic-academy-sunderland-tyne-and-wear
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-st-anthony-s-girls-catholic-academy-sunderland-tyne-and-wear
 ---
 
 ---
@@ -85,21 +70,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-
 
 ---
 action: 
-POSS | North East | Bishop Auckland, North East, DL14 6JZ | harmonised pay scale 10-12 (£25,812.38-£26,412.67 pro rata) | Finance Administration Assistant
-employer: Bishop Auckland College
-closing_date: 2026-11-29T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 9bd2073ff6ca63f1a74ac09add9b35bde97b9bf023c221489ec32bd5d39edc4b
-source: Teaching Vacancies
-source_job_id: finance-administration-assistant-bishop-auckland-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administration-assistant-bishop-auckland-college
----
-
----
-action: 
 POSS | North East | Stanley, North East, DH9 0TW | £24,583.00 - £26,628.00 Annually (Actual) | SEND Administrative Officer
 employer: North Durham Academy
 closing_date: 2026-12-07T12:00:00+00:00
@@ -121,10 +91,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrative-o
 
 - [Dual School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/dual-school-business-manager-bishop-wilkinson-catholic-education-trust) — Excluded senior/management title.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-kings-priory-school) — Insufficient admin/service evidence.
-- [Human Resources Advisor](https://teaching-vacancies.service.gov.uk/jobs/human-resources-advisor-bishop-auckland-college) — Insufficient admin/service evidence.
 - [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-centurion-multi-academy-trust) — Insufficient admin/service evidence.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-af43e27f-b30c-4ed7-9581-5362fb482ff1) — Excluded senior/management title.
-- [Payroll Partner](https://teaching-vacancies.service.gov.uk/jobs/payroll-partner) — Insufficient admin/service evidence.
+- [Personal Care Assistant (x3 Vacancies)](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-x3-vacancies) — Insufficient admin/service evidence.
+- [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-heworth-grange-school) — Insufficient admin/service evidence.
+- [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-thornhill-academy) — Insufficient admin/service evidence.
+- [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-washington-academy) — Insufficient admin/service evidence.
+- [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-wyvern-academy) — Insufficient admin/service evidence.
 
 ## Safety boundary
 
