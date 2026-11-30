@@ -15,15 +15,15 @@ on:
         type: boolean
   schedule:
     - cron: '30 19 * * *'
-  push:
-    branches:
-      - main
-    paths:
-      - 'app/**/*.json'
+  workflow_run:
+    workflows: ['Deploy Ontap production after publish']
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: write
   issues: write
+  actions: read
 
 concurrency:
   group: google-indexing-api
@@ -32,6 +32,7 @@ concurrency:
 jobs:
   submit-job-urls:
     name: Submit eligible job URLs to Google
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
 
     steps:
@@ -40,23 +41,99 @@ jobs:
         with:
           ref: main
 
+      - name: Verify deployed inventory before automatic submissions
+        id: receipt
+        if: github.event_name != 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          EVENT_NAME: ${{ github.event_name }}
+          DEPLOYMENT_RUN_ID: ${{ github.event.workflow_run.id }}
+        run: |
+          set -euo pipefail
+          run_id="$DEPLOYMENT_RUN_ID"
+          if [ -z "$run_id" ]; then
+            run_id="$(gh run list --workflow deploy-vercel-after-publish.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')"
+          fi
+          [[ "$run_id" =~ ^[0-9]+$ ]] || { echo "::error::No successful Production deployment receipt"; exit 1; }
+          gh run view "$run_id" --json name,headBranch,conclusion,status,updatedAt > "$RUNNER_TEMP/indexing-deployment.json"
+          python - <<'PY'
+          import datetime, json, os
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          run = json.loads((Path(os.environ["RUNNER_TEMP"]) / "indexing-deployment.json").read_text())
+          if (run.get("name") != "Deploy Ontap production after publish"
+                  or run.get("headBranch") != "main" or run.get("conclusion") != "success"
+                  or run.get("status") != "completed"):
+              raise SystemExit("Indexing requires a completed successful Production deployment on main")
+          pacific = ZoneInfo("America/Los_Angeles")
+          completed = datetime.datetime.fromisoformat(run["updatedAt"].replace("Z", "+00:00"))
+          today = datetime.datetime.now(pacific).date()
+          london = ZoneInfo("Europe/London")
+          now = datetime.datetime.now(pacific)
+          skip = (completed.astimezone(pacific).date() != today
+                  and completed.astimezone(london).date() != now.astimezone(london).date())
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"skip={str(skip).lower()}\n")
+          if skip:
+              print("Deployment belongs to an earlier Pacific and UK day; leave today\'s quota for the next verified publication.")
+          PY
+          if grep -qx "skip=true" "$GITHUB_OUTPUT"; then
+            exit 0
+          fi
+          gh run download "$run_id" --name verified-production-sha --dir "$RUNNER_TEMP/indexing-receipt"
+          sha="$(cat "$RUNNER_TEMP/indexing-receipt/verified-production-sha.txt")"
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::Invalid Production SHA"; exit 1; }
+          git fetch --no-tags --depth=1 origin "$sha"
+          git diff --quiet "$sha" HEAD -- app || { echo "::error::Main app inventory differs from verified Production; no notifications sent"; exit 1; }
+          export VERIFIED_SHA="$sha"
+          python - <<'PY'
+          import json, os, urllib.request
+          req = urllib.request.Request("https://www.ontapjobsearch.com/api/deployment-version?indexing=" + os.environ["GITHUB_RUN_ID"], headers={"Cache-Control": "no-cache"})
+          with urllib.request.urlopen(req, timeout=20) as response:
+              live = json.load(response).get("version")
+          if live != os.environ["VERIFIED_SHA"]:
+              raise SystemExit("Production moved since deployment receipt; no notifications sent")
+          print("Verified live inventory:", live)
+          PY
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
       - name: Set up Node
+        if: steps.receipt.outputs.skip != 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '20'
           cache: npm
 
       - name: Install dependencies
+        if: steps.receipt.outputs.skip != 'true'
         run: npm ci
 
       - name: Generate published job indexes
+        if: steps.receipt.outputs.skip != 'true'
         run: |
           npx tsx scripts/generate-search-index.ts
           # Indexing needs the two runtime inventories, not a search-index writeback.
           # Keep tracked build output clean so state-only rebases remain safe.
           git restore -- generated/published-jobs-search.json
 
+      - name: Recheck Production before authentication
+        id: recheck
+        if: github.event_name != 'workflow_dispatch' && steps.receipt.outputs.skip != 'true'
+        env:
+          VERIFIED_SHA: ${{ steps.receipt.outputs.sha }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request
+          req = urllib.request.Request("https://www.ontapjobsearch.com/api/deployment-version?indexing-final=" + os.environ["GITHUB_RUN_ID"], headers={"Cache-Control": "no-cache"})
+          with urllib.request.urlopen(req, timeout=20) as response:
+              live = json.load(response).get("version")
+          if live != os.environ["VERIFIED_SHA"]:
+              raise SystemExit("Production changed during preparation; no notifications sent")
+          PY
+
       - name: Resolve run mode
+        if: steps.receipt.outputs.skip != 'true'
         id: mode
         env:
           GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_INDEXING_SERVICE_ACCOUNT_JSON }}
@@ -137,11 +214,13 @@ jobs:
           echo "Google Indexing API state committed: $(git rev-parse --short HEAD)" | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Surface Indexing API operational status
-        if: always()
+        if: always() && steps.receipt.outputs.skip != 'true'
         uses: actions/github-script@v7
         env:
           RUN_REPORT_PATH: ${{ runner.temp }}/google-indexing-run.json
           MODE: ${{ steps.mode.outputs.mode }}
+          RECHECK_OUTCOME: ${{ steps.recheck.outcome }}
+          RECEIPT_OUTCOME: ${{ steps.receipt.outcome }}
           MODE_OUTCOME: ${{ steps.mode.outcome }}
           AUTH_OUTCOME: ${{ steps.auth.outcome }}
           SUBMIT_OUTCOME: ${{ steps.submit.outcome }}
@@ -164,6 +243,8 @@ jobs:
             }
 
             const outcomes = {
+              receipt: process.env.RECEIPT_OUTCOME || '',
+              recheck: process.env.RECHECK_OUTCOME || '',
               mode: process.env.MODE_OUTCOME || '',
               auth: process.env.AUTH_OUTCOME || '',
               submit: process.env.SUBMIT_OUTCOME || '',
