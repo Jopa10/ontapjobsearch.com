@@ -137,7 +137,7 @@ export function selectIndexingCandidates(
   takeLane('deletion', Math.max(0, config.deletionReserve - previousDeletions));
 
   // Give the part-time JobG8 daily slice first claim after deletions. Within
-  // the pending queue, process earlier skipped batches first; within a batch,
+  // the pending queue, process fresh candidates first, then newest skipped batches first; within a batch,
   // popular markets come first, then the newest posted jobs.
   const isPartTimeJobG8 = (candidate: IndexingCandidate) =>
     candidate.source === 'jobg8' &&
@@ -154,8 +154,8 @@ export function selectIndexingCandidates(
       const leftQueueDate = left.partTimeQueueDate ?? '';
       const rightQueueDate = right.partTimeQueueDate ?? '';
       if (leftQueueDate && rightQueueDate && leftQueueDate !== rightQueueDate)
-        return leftQueueDate.localeCompare(rightQueueDate);
-      if (leftQueueDate !== rightQueueDate) return leftQueueDate ? -1 : 1;
+        return rightQueueDate.localeCompare(leftQueueDate);
+      if (leftQueueDate !== rightQueueDate) return leftQueueDate ? 1 : -1;
       const market = Number(right.popularPartTimeMarket === true) - Number(left.popularPartTimeMarket === true);
       if (market) return market;
       return compareCandidates(left, right);
