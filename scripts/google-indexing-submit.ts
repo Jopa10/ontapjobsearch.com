@@ -469,7 +469,7 @@ function reportAndLog(report: RunReport) {
   console.log(`Candidates by source: ${JSON.stringify(report.candidateSources)}`);
   console.log(`Selected by source: ${JSON.stringify(report.selectedSources)}`);
   console.log('Part-time JobG8 candidates: ' + report.partTimeJobG8Candidates);
-  console.log('Part-time JobG8 selected this run: ' + report.selectedPartTimeJobG8 + '/' + report.partTimeJobG8DailyLimit);
+  console.log('Part-time JobG8 selected this run: ' + report.selectedPartTimeJobG8 + ' (daily priority: ' + report.partTimeJobG8DailyLimit + '; overflow allowed)');
   console.log('Popular-market part-time selected: ' + report.selectedPopularPartTimeJobG8);
   console.log(report.message);
 }
@@ -480,7 +480,7 @@ async function main() {
   if (NEW_NON_JOBG8_RESERVE > DAILY_QUOTA)
     throw new Error('Non-JobG8 Google Indexing cap exceeds the daily quota');
   if (PART_TIME_JOBG8_DAILY_LIMIT > DAILY_QUOTA)
-    throw new Error('Part-time JobG8 Indexing cap exceeds the daily quota');
+    throw new Error('Part-time JobG8 Indexing priority exceeds the daily quota');
   if (DAILY_QUOTA < 1) throw new Error('GOOGLE_INDEXING_DAILY_QUOTA must be at least 1');
   const current = currentJobs();
   const prepared = prepareState(readRawState(), current, date);
