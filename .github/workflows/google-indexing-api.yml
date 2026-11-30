@@ -189,7 +189,7 @@ jobs:
               [{data: 'Allowance remaining', header: true}, String(report?.allowanceRemaining ?? 'unknown')],
               [{data: 'Selected lanes', header: true}, report?.selected ? JSON.stringify(report.selected) : 'unknown'],
               [{data: 'New part-time JobG8 candidates', header: true}, String(report?.partTimeJobG8Candidates ?? 'unknown')],
-              [{data: 'Part-time JobG8 selected this run / daily cap', header: true}, report ? String(report.selectedPartTimeJobG8) + '/' + String(report.partTimeJobG8DailyLimit) : 'unknown'],
+              [{data: 'Part-time JobG8 selected this run / daily priority (overflow allowed)', header: true}, report ? String(report.selectedPartTimeJobG8) + '/' + String(report.partTimeJobG8DailyLimit) : 'unknown'],
               [{data: 'Popular-market part-time selected', header: true}, String(report?.selectedPopularPartTimeJobG8 ?? 'unknown')],
               [{data: 'Live by source', header: true}, report?.liveBySource ? JSON.stringify(report.liveBySource) : 'unknown'],
               [{data: 'Candidates by source', header: true}, report?.candidateSources ? JSON.stringify(report.candidateSources) : 'unknown'],
