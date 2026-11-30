@@ -207,3 +207,14 @@ export function selectIndexingCandidates(
 
   return selected;
 }
+
+// Only the four owner-approved office-job families qualify for URL_UPDATED.
+// Keep deletion eligibility independent of family and retain the full live inventory.
+export function isCoreIndexingFamily(category: string): boolean {
+  return new Set([
+    'admin/service – office support',
+    'finance / accounts',
+    'legal assistant / paralegal',
+    'marketing',
+  ]).has(category.trim().toLowerCase().replace(/\s+/g, ' ').replace(/[—-]/g, '–'));
+}
