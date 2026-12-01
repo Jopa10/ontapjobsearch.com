@@ -20,13 +20,13 @@ export default function Header() {
 
     return (
         <header className="bg-white shadow-sm border-b border-gray-200">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="flex min-h-16 items-center justify-between gap-3 py-3">
+            <div className="max-w-[960px] mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="flex min-h-14 items-center justify-between gap-3 py-3">
                     {/* Logo */}
                     <Link href={homeLink} className="shrink-0">
                         <div className="leading-tight">
   <div className="text-[19px] font-medium tracking-tight text-gray-900">
-    Ontap Job Search
+    Ontap Jobs
   </div>
   <div className="mt-1 text-[11px] text-slate-500">
     Updated daily • No sign-up
