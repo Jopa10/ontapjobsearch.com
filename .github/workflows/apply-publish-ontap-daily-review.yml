@@ -62,39 +62,83 @@ jobs:
             echo "Authenticated automatic-fallback mode selected."
           fi
 
-          runs_json="$(gh run list \
-            --workflow apply-publish-ontap-daily-review.yml \
+          daily_runs_json="$(gh run list \
+            --workflow run-full-jobg8-daily-process.yml \
+            --branch main \
+            --limit 50 \
+            --json databaseId,createdAt,updatedAt,status,conclusion,url)"
+          page_runs_json="$(gh run list \
+            --workflow publish-verified-pages.yml \
+            --branch main \
+            --limit 50 \
+            --json databaseId,createdAt,updatedAt,status,conclusion,url)"
+          deploy_runs_json="$(gh run list \
+            --workflow deploy-vercel-after-publish.yml \
             --branch main \
             --limit 50 \
             --json databaseId,createdAt,status,conclusion,url)"
-          successful_run="$(RUNS_JSON="$runs_json" python - <<'PY'
+          successful_deployment="$(DAILY_RUNS_JSON="$daily_runs_json" PAGE_RUNS_JSON="$page_runs_json" DEPLOY_RUNS_JSON="$deploy_runs_json" python - <<'PY'
           import datetime as dt
           import json
           import os
           from zoneinfo import ZoneInfo
 
           london = ZoneInfo("Europe/London")
-          today = dt.datetime.now(dt.timezone.utc).astimezone(london).date()
-          matches = []
-          for row in json.loads(os.environ["RUNS_JSON"]):
-              created = dt.datetime.fromisoformat(
-                  row["createdAt"].replace("Z", "+00:00")
-              ).astimezone(london)
-              if created.date() == today and row.get("conclusion") == "success":
-                  matches.append((created, row))
-          if matches:
-              print(max(matches, key=lambda item: item[0])[1]["url"])
+          today = dt.datetime.now(london).date()
+          start_of_day = dt.datetime.combine(today, dt.time.min, tzinfo=london)
+
+          def parse_time(value):
+              return dt.datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(london)
+
+          # A successful orchestrator run is not proof of publication: it may
+          # have found an empty publish plan and dispatched no page/deploy jobs.
+          # Require a real page-publish run and its subsequent Production deploy,
+          # both after the latest completed JobG8 cycle for this London date.
+          daily_runs = json.loads(os.environ["DAILY_RUNS_JSON"])
+          page_runs = json.loads(os.environ["PAGE_RUNS_JSON"])
+          deployments = json.loads(os.environ["DEPLOY_RUNS_JSON"])
+
+          today_cycles = [
+              parse_time(row["updatedAt"])
+              for row in daily_runs
+              if parse_time(row["createdAt"]).date() == today
+              and row.get("conclusion") == "success"
+          ]
+          latest_cycle_completed = max(today_cycles) if today_cycles else start_of_day
+          cutoff = max(start_of_day, latest_cycle_completed)
+
+          successful_pages = [
+              row for row in page_runs
+              if parse_time(row["createdAt"]).date() == today
+              and parse_time(row["createdAt"]) >= cutoff
+              and row.get("conclusion") == "success"
+          ]
+          completed_pages = max(successful_pages, key=lambda row: parse_time(row["updatedAt"])) if successful_pages else None
+
+          matching_deployments = []
+          if completed_pages:
+              page_completed = parse_time(completed_pages["updatedAt"])
+              for row in deployments:
+                  if (
+                      parse_time(row["createdAt"]).date() == today
+                      and parse_time(row["createdAt"]) >= page_completed
+                      and row.get("conclusion") == "success"
+                  ):
+                      matching_deployments.append((parse_time(row["createdAt"]), row))
+
+          if matching_deployments:
+              print(max(matching_deployments, key=lambda item: item[0])[1]["url"])
           PY
           )"
 
           echo "unresolved_policy=withhold" >> "$GITHUB_OUTPUT"
-          if [ -n "$successful_run" ]; then
+          if [ -n "$successful_deployment" ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
-            echo "manual_run_url=$successful_run" >> "$GITHUB_OUTPUT"
-            echo "A successful publication dispatch already completed today: $successful_run"
+            echo "production_run_url=$successful_deployment" >> "$GITHUB_OUTPUT"
+            echo "A successful page publish and Production deployment after today's JobG8 cycle already completed: $successful_deployment"
           else
             echo "skip=false" >> "$GITHUB_OUTPUT"
-            echo "No successful publication dispatch found today; starting the automatic safety-net publish."
+            echo "No successful page publish and Production deployment after today's JobG8 cycle; starting the automatic safety-net publish."
           fi
 
       - name: Check out main
