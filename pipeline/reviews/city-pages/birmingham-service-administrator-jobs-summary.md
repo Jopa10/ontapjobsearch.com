@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 63
+- Effective included jobs: 100
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 63
-- automatic review: 14
-- automatic exclude: 4
-- effective include: 63
-- effective review: 14
-- effective exclude: 4
+- automatic include: 100
+- automatic review: 13
+- automatic exclude: 5
+- effective include: 100
+- effective review: 13
+- effective exclude: 5
 
-## INCLUDE (63)
+## INCLUDE (100)
 
 ---
 action: 
@@ -45,6 +45,30 @@ company: Four Squared Recruitment Ltd - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225865127
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225838295
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Mitchell Adam - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2438310
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -76,11 +100,35 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Receivable Administrator
-company: Four Squared Recruitment Ltd - Agency - Contract
+title: Accounts Payable Clerk
+company: Flora Partners - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_225849714
+job_id: jobg8-2423139
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable Officer
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2378973
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable/Accounts Receivable- Interim
+company: Gleeson Recruitment Group - Agency - Temporary
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225886172
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -100,11 +148,11 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Admin/Co-ordinator
-company: RG Setsquare - Agency - Contract
+title: Ad Hoc Corporate Receptionist
+company: Search Consultancy Ltd - Agency - Temporary
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_225879792
+job_id: jobg8-23643_225885701
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -161,18 +209,6 @@ action:
 decision: include
 automatic_decision: include
 title: Administrator
-company: Michael Page - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225830072
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
 company: SF Partners - Agency - Permanent
 location: Birmingham
 source: JobG8
@@ -208,11 +244,11 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Band 4 Personal Assistant / Senior Administrator - General Management
-company: Birmingham Community Healthcare NHS FT
-location: Birmingham, B5 7EG
-source: NHS Jobs
-job_id: nhs-5740567
+title: Band 6 CAMHS Care Co-Ordinator
+company: Eden Brown Synergy - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2447659
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -280,6 +316,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Change and Communications Lead
+company: Michael Page Marketing - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2441792
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Contract Compliance Officer
 company: Birmingham Settlement - Agency - Permanent
 location: Birmingham
@@ -292,11 +340,95 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Credit Control
+company: Consula Group LTD - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2424017
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Control - interim
+company: Gleeson Recruitment Group - Agency - Temporary
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225841598
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: James Andrew Recruitment Solutions (JAR Solutions) - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2419689
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: CRM Executive
+company: Jenkins Recruitment Solutions Ltd - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2423334
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor
+company: Teleperformance Ltd - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2509876
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor - Working from Home
+company: Adecco - Agency - Temporary
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225843162
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Coordinator
 company: EA Recruitment - Agency - Contract
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225767727
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Representative - Administrator
+company: Adecco - Agency - Temporary
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225833475
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -333,6 +465,54 @@ company: Smile Education Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225816655
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Digital Marketing Manager
+company: Kairos Recruitment - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225888074
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Employment Paralegal, Birmingham, &;24,000 - &;28,000 DOE, Excellent training, Legal 500
+company: qed legal - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2423124
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Event Administrator
+company: Morgan Parkes Recruitment Limited - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2441775
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Events & Marketing Exceutive
+company: Katie Bard (Angela Mortimer Plc) - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2364235
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -400,6 +580,30 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Interim Credit Controller
+company: TAILORED SEARCH RECRUITMENT LIMITED - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2450644
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Interim Head of Tenant & Community Engagement
+company: Hays Social Care - Agency - Temporary
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225886085
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Internal Communication Executive
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Birmingham
@@ -417,6 +621,42 @@ company: Bennett and Game Recruitment LTD - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225802528
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: IP Administrator - Birmingham
+company: Dawn Ellmore Employment Agency - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2438366
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: IP Records Administrator
+company: The Law Support Group - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2377972
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Junior Purchasing Assistant
+company: TMR Group Ltd - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2424391
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -460,11 +700,59 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Legal Secretary
+company: Bell Cornwall Recruitment - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225846289
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Local Offer Website Coordinator
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2379190
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Logistics Administrator
 company: The Best Connection - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225788063
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Marketing and Communications Assistant
+company: PYVITAL LTD - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2419663
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Marketing Assistant
+company: Robert Walters - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2419681
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -508,6 +796,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: PA / Administrator
+company: Think Recruitment - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225834720
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Paid Media Executive
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Birmingham
@@ -520,11 +820,59 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Paid Media Executive
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2449303
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal - Family
+company: Robert Walters - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2374609
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Part Time Payroll Administrator
+company: Butler Rose - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2393169
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Part-Time Senior Digital Marketing Executive
 company: Smile Education Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225830724
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: PPC Executive - German Speaking
+company: Advancing People - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2364136
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -568,6 +916,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Project Coordinator - 15 month contract
+company: Akkodis - Agency - Temporary
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225839545
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Property Coordinator
 company: Joshua Robert Recruitment - Agency - Permanent
 location: Birmingham
@@ -580,11 +940,23 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist
-company: Dove Medical Practice
-location: Birmingham, B23 5DD
-source: NHS Jobs
-job_id: nhs-5640679
+title: Property Credit Controller
+company: Mitchell Adam - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2446710
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Pupil Referral School Attendance & Welfare Officer
+company: Academics - Agency - Temporary
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225886635
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -652,6 +1024,30 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Sales Administrator
+company: Involve Recruitment - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225635231
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales Administrator
+company: Stellantis &You - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2458520
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales Administrator / Customer Service Administrator
 company: Corus Consultancy - Agency - Permanent
 location: Birmingham
@@ -688,11 +1084,23 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: School Receptionist
-company: Aspire People - Agency - Temporary
+title: School Attendance Officer
+company: TeacherActive - Agency - Temporary
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_225785638
+job_id: jobg8-23643_225887247
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: School Attendance Officer - Pupil Referral Unit
+company: Academics - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225885919
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -705,6 +1113,18 @@ company: Smile Education Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225816586
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: SEO Manager
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225841449
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -729,6 +1149,30 @@ company: Carter Thermal Industries Group Ltd - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225883642
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Social Media Executive
+company: Totum - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2443937
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Social Media Manager
+company: SF Partners - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2433094
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -780,7 +1224,19 @@ job_id: jobg8-23643_225795367
 reason: Approved conservative Birmingham launch catchment.
 ---
 
-## REVIEW (14)
+## REVIEW (13)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Assistant - Immediate Start
+company: Mitchell Adam - Agency - Permanent
+location: West Midlands
+source: JobG8
+job_id: jobg8-2448199
+reason: Broad regional location; review before Birmingham inclusion.
+---
 
 ---
 action: 
@@ -822,18 +1278,6 @@ reason: Broad regional location; review before Birmingham inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Business Support Officer
-company: Belmont Recruitment - Agency - Contract
-location: Shirley
-source: JobG8
-job_id: jobg8-23643_225852003
-reason: No approved Birmingham catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Controller
 company: SF Partners - Agency - Contract
 location: Shirley
@@ -851,18 +1295,6 @@ company: Map Talent - Agency - Permanent
 location: Shirley
 source: JobG8
 job_id: jobg8-23643_225872375
-reason: No approved Birmingham catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Fusion People Ltd - Agency - Permanent
-location: Shirley
-source: JobG8
-job_id: jobg8-23643_225866898
 reason: No approved Birmingham catchment rule matched; local review required.
 ---
 
@@ -906,12 +1338,12 @@ reason: No approved Birmingham catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Manager (12 month maternity cover)
-company: Auriga Services - Agency - Permanent
-location: Staffordshire
+title: Immediate Start Accounts Payable Clerk
+company: Mitchell Adam - Agency - Permanent
+location: West Midlands
 source: JobG8
-job_id: jobg8-2236820
-reason: No approved Birmingham catchment rule matched; local review required.
+job_id: jobg8-2429499
+reason: Broad regional location; review before Birmingham inclusion.
 ---
 
 ---
@@ -950,7 +1382,7 @@ job_id: jobg8-23643_225868059
 reason: Broad regional location; review before Birmingham inclusion.
 ---
 
-## EXCLUDE (4)
+## EXCLUDE (5)
 
 ---
 action: 
@@ -961,6 +1393,18 @@ company: ASC Connections - Agency - Permanent
 location: Solihull
 source: JobG8
 job_id: jobg8-23643_225820220
+reason: Separate exact-city market at launch.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Immediate Start Payroll Assistant
+company: Mitchell Adam - Agency - Permanent
+location: Solihull
+source: JobG8
+job_id: jobg8-2426935
 reason: Separate exact-city market at launch.
 ---
 

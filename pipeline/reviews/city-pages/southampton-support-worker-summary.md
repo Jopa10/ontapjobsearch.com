@@ -4,7 +4,7 @@
 - Live route: `/southampton/support-worker`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 8
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 11
-- automatic exclude: 6
-- effective include: 8
-- effective review: 11
-- effective exclude: 6
+- automatic include: 10
+- automatic review: 23
+- automatic exclude: 16
+- effective include: 10
+- effective review: 23
+- effective exclude: 16
 
-## INCLUDE (8)
+## INCLUDE (10)
 
 ---
 action: 
@@ -45,6 +45,30 @@ company: Vetro Recruitment - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225670771
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Community Care Worker
+company: SCA Care - Agency - Temporary
+location: Southampton
+source: JobG8
+job_id: jobg8-108382696
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Community Care Worker - Southampton
+company: Nurseplus UK Ltd - Agency - Temporary
+location: Southampton
+source: JobG8
+job_id: jobg8-23643_225858191
 reason: Approved Southampton catchment.
 ---
 
@@ -120,7 +144,19 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (11)
+## REVIEW (23)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Assistant
+company: Hampshire County Council - Company - Permanent
+location: Alton
+source: JobG8
+job_id: jobg8-1401786463
+reason: Broad location; review before city inclusion.
+---
 
 ---
 action: 
@@ -131,6 +167,30 @@ company: Barchester Healthcare - Company - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225815477
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Casual Care Assistant
+company: Hampshire County Council - Company - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-1401786775
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Children's Residential Support Worker
+company: Get Staffed - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225850050
 reason: Broad location; review before city inclusion.
 ---
 
@@ -150,11 +210,47 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Extra Care Support Worker
+company: SCA Care - Agency - Temporary
+location: New Milton
+source: JobG8
+job_id: jobg8-108321029
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Female Support Worker
 company: Choice Support - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225819638
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Health Asst/Support Worker Portchester
+company: Nurseplus UK Ltd - Agency - Temporary
+location: Cosham
+source: JobG8
+job_id: jobg8-23643_225834671
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Healthcare Assistant
+company: Connect2Hampshire - Agency - Temporary
+location: Alton
+source: JobG8
+job_id: jobg8-23643_225842652
 reason: Broad location; review before city inclusion.
 ---
 
@@ -198,6 +294,66 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Healthcare Asst/Support Worker
+company: Nurseplus UK Ltd - Agency - Temporary
+location: Havant
+source: JobG8
+job_id: jobg8-23643_225834359
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Healthcare Asst/Support Worker Cosham
+company: Nurseplus UK Ltd - Agency - Temporary
+location: Cosham
+source: JobG8
+job_id: jobg8-23643_225834609
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Healthcare Asst/Support worker Emsworth
+company: Nurseplus UK Ltd - Agency - Temporary
+location: Emsworth
+source: JobG8
+job_id: jobg8-23643_225834773
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Healthcare Asst/Support Worker Waterlooville
+company: Nurseplus UK Ltd - Agency - Temporary
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225833894
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Healthcare Asst/Support Worker Worthing
+company: Nurseplus UK Ltd - Agency - Temporary
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225833719
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Homecare Assistant
 company: Nurseplus UK Ltd - Agency - Temporary
 location: Hampshire
@@ -216,6 +372,18 @@ location: Fordingbridge
 source: JobG8
 job_id: jobg8-23643_225636734
 reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Night Care Assistant
+company: Hampshire County Council - Company - Permanent
+location: Hayling Island
+source: JobG8
+job_id: jobg8-1401786814
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -254,7 +422,19 @@ job_id: jobg8-23643_225653471
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (6)
+## EXCLUDE (16)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: ASD Support Worker
+company: Academics - Agency - Temporary
+location: Aldershot
+source: JobG8
+job_id: jobg8-23643_225834424
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -265,6 +445,66 @@ company: Enham Trust - Agency - Permanent
 location: Andover
 source: JobG8
 job_id: jobg8-23643_225827174
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Care Assistant
+company: Hampshire County Council - Company - Permanent
+location: Andover
+source: JobG8
+job_id: jobg8-1401786682
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Care Assistant
+company: S.N.G Healthcare Group Ltd - Agency - Temporary
+location: Portsmouth
+source: JobG8
+job_id: jobg8-23643_225838028
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Care Assistant - Bank - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Basingstoke
+source: JobG8
+job_id: jobg8-23643_225846756
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Care Assistant - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Basingstoke
+source: JobG8
+job_id: jobg8-23643_225853662
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Day Opportunities Support Worker (Adults)
+company: Hampshire County Council - Company - Permanent
+location: Eastleigh
+source: JobG8
+job_id: jobg8-1401786749
 reason: Separate employment market.
 ---
 
@@ -297,10 +537,46 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Night Care Assistant
+company: Barchester Healthcare - Company - Permanent
+location: Basingstoke
+source: JobG8
+job_id: jobg8-23643_225853653
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Night Care Assistant
 company: Hamberley Care Management Limited - Company - Permanent
 location: Eastleigh
 source: JobG8
 job_id: jobg8-23643_225861138
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Secure Children's Home Support Worker
+company: Hampshire County Council - Company - Permanent
+location: Eastleigh
+source: JobG8
+job_id: jobg8-1401786734
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Specialist Care Support Worker
+company: SCA Care - Agency - Permanent
+location: Winchester
+source: JobG8
+job_id: jobg8-108298282
 reason: Separate employment market.
 ---
 
@@ -325,5 +601,17 @@ company: Enham Trust - Agency - Permanent
 location: Andover
 source: JobG8
 job_id: jobg8-23643_225881662
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Support Worker - Part Time Hours
+company: Enham Trust - Agency - Permanent
+location: Andover
+source: JobG8
+job_id: jobg8-23643_225841506
 reason: Separate employment market.
 ---

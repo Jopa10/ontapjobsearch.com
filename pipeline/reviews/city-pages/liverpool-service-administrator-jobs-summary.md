@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 24
+- Effective included jobs: 36
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,50 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 24
-- automatic review: 0
+- automatic include: 36
+- automatic review: 2
 - automatic exclude: 0
-- effective include: 24
-- effective review: 0
+- effective include: 36
+- effective review: 2
 - effective exclude: 0
 
-## INCLUDE (24)
+## INCLUDE (36)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Accountable Recruitment - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2371944
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Beam Recruit - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2422435
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bookkeeper
+company: Reed - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2359778
+reason: Approved conservative Liverpool launch catchment.
+---
 
 ---
 action: 
@@ -33,6 +69,54 @@ company: Belmont Recruitment - Agency - Contract
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225821886
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Calibration Coordinator
+company: Carbon 60 - Agency - Contract
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225854065
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Care Coordinator
+company: Coburg Banks Limited - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225843452
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Clerical Officer
+company: Adecco - Agency - Temporary
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225840779
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Corporate Paralegal
+company: LJ Recruitment - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225852020
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -69,6 +153,18 @@ company: Office Angels - Agency - Temporary
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225805705
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor - Working from Home
+company: Adecco - Agency - Temporary
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225843152
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -136,11 +232,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Loss Prevention Administrator
-company: Michael Page - Agency - Temporary
+title: Junior SEO Data Assistant
+company: Back TO Work - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-23643_225884047
+job_id: jobg8-23643_225808600
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -172,11 +268,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Medical Receptionist
-company: Dunstan Village Group Practice
-location: Liverpool, L7 6HD
-source: NHS Jobs
-job_id: nhs-5620107
+title: Office Coordinator
+company: Northreach - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225795075
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -184,11 +280,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Office Coordinator
-company: Northreach - Agency - Permanent
+title: Operations Administrator
+company: Stafforce Ports - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-23643_225795075
+job_id: jobg8-23643_225843535
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -256,6 +352,30 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Purchase Ledger
+company: Adecco - Agency - Temporary
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225881909
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Purchase Ledger Clerk
+company: Michael Page - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225886915
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist
 company: Daniel Owen Ltd - Agency - Permanent
 location: Liverpool
@@ -280,11 +400,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Recovery Coordinator (Young Persons)- Liverpool
-company: LGBT Foundation - Agency - Permanent
+title: Recruitment & Onboarding Administrator
+company: Jane Lewis Health & Social Care - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2244587
+job_id: jobg8-23643_225885311
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -304,6 +424,18 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Supply Chain Administrator
+company: S&B Herba Foods Ltd - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225836454
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Temporary Receptionist
 company: CCA Recruitment Group - Agency - Contract
 location: Liverpool
@@ -312,6 +444,42 @@ job_id: jobg8-23643_225872107
 reason: Approved conservative Liverpool launch catchment.
 ---
 
-## REVIEW (0)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Ward Administrator
+company: Mersey Care NHS Foundation Trust
+location: Liverpool, L9 1EP
+source: NHS Jobs
+job_id: nhs-5758352
+reason: Approved conservative Liverpool launch catchment.
+---
+
+## REVIEW (2)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Clinical Negligence Paralegal
+company: eNL Legal Recruitment - Agency - Permanent
+location: Merseyside
+source: JobG8
+job_id: jobg8-2441802
+reason: Broad county location; review before Liverpool inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Housing Disrepair Paralegal
+company: G2 Legal Limited - Agency - Permanent
+location: Merseyside
+source: JobG8
+job_id: jobg8-2413938
+reason: Broad county location; review before Liverpool inclusion.
+---
 
 ## EXCLUDE (0)

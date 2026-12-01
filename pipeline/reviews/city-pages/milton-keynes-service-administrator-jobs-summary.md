@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 16
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 38
+- automatic include: 20
+- automatic review: 67
 - automatic exclude: 0
-- effective include: 16
-- effective review: 38
+- effective include: 20
+- effective review: 67
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (20)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Osborne Appointments - Agency - Temporary
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225884291
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Campaign Manager
+company: VIA MATCH LIMITED - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-2459052
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -88,11 +100,23 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Advisor
-company: Pro Staff Recruitment Ltd - Agency - Temporary
+title: Credit Controller (Part Time Hours)
+company: Marstep Resourcing Solutions - Agency - Permanent
 location: Milton Keynes
 source: JobG8
-job_id: jobg8-23643_225789640
+job_id: jobg8-2374757
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: CREDIT CONTROLLER - PART-TIME
+company: Maze Recruitment Services Limited - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-2427774
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -117,6 +141,18 @@ company: Tate - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225823550
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Marketing and Content Coordinator
+company: MFK Recruitment - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-23643_225776201
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -208,6 +244,18 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Team Assistant
+company: Allstaff Recruitment - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-2444286
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Technical Administrator
 company: TXM Recruit - Agency - Permanent
 location: Milton Keynes
@@ -216,7 +264,7 @@ job_id: jobg8-23643_225796161
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (38)
+## REVIEW (67)
 
 ---
 action: 
@@ -227,6 +275,18 @@ company: Adecco - Agency - Permanent
 location: Aylesbury
 source: JobG8
 job_id: jobg8-23643_225826322
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Adecco - Agency - Permanent
+location: Aylesbury
+source: JobG8
+job_id: jobg8-2436946
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -246,11 +306,59 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Payable
+company: Michael Page - Agency - Temporary
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225795008
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Payable Assistant
 company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225787317
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Assistant
+company: Techtronic Industries UK (TTI) - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2393323
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk
+company: In2 Consult - Agency - Permanent
+location: High Wycombe
+source: JobG8
+job_id: jobg8-2382851
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk
+company: Morgan McKinley (Milton Keynes) - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225880906
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -270,11 +378,35 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Automotive Sales Administrator
+company: Local Car and Van Rental Ltd - Agency - Permanent
+location: Princes Risborough
+source: JobG8
+job_id: jobg8-23643_225833476
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Brand & Marketing Executive
 company: Agria Pet Insurance - Agency - Contract
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225882926
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Support Assistant
+company: Opus People Solutions Ltd - Agency - Temporary
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225836384
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -318,6 +450,54 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Contact Centre Membership Renewal Advisor
+company: Berry Recruitment - Agency - Temporary
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225887208
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Conveyancing Paralegal
+company: Reed - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2435854
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Conveyancing Paralegal
+company: Thompson & Terry - Agency - Permanent
+location: Beaconsfield
+source: JobG8
+job_id: jobg8-2453098
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Corporate Credit Controller
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225886128
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Control
 company: Michael Page - Agency - Temporary
 location: Buckinghamshire
@@ -346,7 +526,43 @@ title: Credit Controller
 company: Marc Daniels - Agency - Permanent
 location: High Wycombe
 source: JobG8
+job_id: jobg8-2363996
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Marc Daniels - Agency - Permanent
+location: High Wycombe
+source: JobG8
 job_id: jobg8-23643_225792910
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Woodfines Solicitors - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2424531
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: CRM Lead
+company: Agria Pet Insurance - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2385902
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -426,11 +642,47 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Family Legal Secretary
+company: Reed - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2436441
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Administrator
 company: Pro Staff Recruitment Ltd - Agency - Permanent
 location: Olney
 source: JobG8
 job_id: jobg8-23643_225798208
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Administrator
+company: Pro Staff Recruitment Ltd - Agency - Permanent
+location: Olney
+source: JobG8
+job_id: jobg8-2382380
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: STORMX RECRUITMENT LIMITED - Agency - Permanent
+location: High Wycombe
+source: JobG8
+job_id: jobg8-2383397
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -462,6 +714,54 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Marketing Coordinator
+company: Reed - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2359680
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Executive
+company: Brand Recruitment - Agency - Permanent
+location: Buckingham
+source: JobG8
+job_id: jobg8-2463953
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Executive
+company: Headliners Recruitment - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225849293
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Manager
+company: Connells Group HQ - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2390108
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Medical Receptionist
 company: Primary Care Management Solutions Ltd
 location: Aylesbury, HP21 8TR
@@ -486,11 +786,47 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Mortgage Administrator
+company: Premier Jobs UK Limited - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2378811
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Mortgage Administrator
+company: TALENT TREND RECRUITMENT LTD - Agency - Permanent
+location: Gerrards Cross
+source: JobG8
+job_id: jobg8-2395994
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Operations Administrator
 company: Osborne Appointments - Agency - Temporary
 location: Buckingham
 source: JobG8
 job_id: jobg8-23643_225884290
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: PARALEGAL
+company: Maze Recruitment Services Limited - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2448402
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -510,6 +846,18 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Part Time Credit Controller
+company: STORMX RECRUITMENT LIMITED - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2382514
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part-Time Office Administrator
 company: Risby Air Conditioning Co Ltd - Agency - Permanent
 location: Bourne End
@@ -522,11 +870,35 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Partner Marketing Manager (9 Month FTC)
+company: Softcat - Company - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-8148_4187
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225855606
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: PPC Executive - German Speaking
+company: Advancing People - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2364135
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -551,18 +923,6 @@ company: Proactive Global - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225812084
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist / Administrator
-company: Equals One - Agency - Permanent
-location: High Wycombe
-source: JobG8
-job_id: jobg8-23643_225807713
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -606,6 +966,30 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: School Administrator
+company: Tradewind Recruitment - Agency - Temporary
+location: Aylesbury
+source: JobG8
+job_id: jobg8-23643_225842810
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Administrator
+company: ACS Executive Recruitment - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2468969
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Administrator
 company: Berry Recruitment - Agency - Permanent
 location: Buckinghamshire
@@ -630,11 +1014,11 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
-title: Temporary Purchase Ledger Clerk
-company: Morgan McKinley (Milton Keynes) - Agency - Temporary
+title: Service Advisor
+company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-23643_225831978
+job_id: jobg8-2413918
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -642,11 +1026,23 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
-title: Trustee - Communications, Marketing and PR
-company: Hope After Harm - Agency - Permanent
+title: SJP Financial Administrator, Woburn, Circa &;35,000
+company: Financial Divisions - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2106884
+job_id: jobg8-2359646
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Purchase Ledger Clerk
+company: Morgan McKinley (Milton Keynes) - Agency - Temporary
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225831978
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

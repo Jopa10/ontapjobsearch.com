@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 23
+- Effective included jobs: 30
 - Threshold currently met: yes
 
 ## How to review
@@ -15,24 +15,24 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 23
-- automatic review: 4
+- automatic include: 30
+- automatic review: 7
 - automatic exclude: 0
-- effective include: 23
-- effective review: 4
+- effective include: 30
+- effective review: 7
 - effective exclude: 0
 
-## INCLUDE (23)
+## INCLUDE (30)
 
 ---
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Receivable Administrator
-company: Gillespie People Solutions - Agency - Permanent
+title: Accounts Assistant
+company: Three Bridges Recruitment LTD - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-23643_225786572
+job_id: jobg8-2390224
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -69,6 +69,78 @@ company: Office Angels - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225816537
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Control
+company: Consula Group LTD - Agency - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-2444302
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Anderson Knight - Agency - Contract
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225211705
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Pertemps Glasgow Perms - Agency - Temporary
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225841280
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Three Bridges Recruitment LTD - Agency - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-2464612
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller / Billing Assistant
+company: Michael Page - Agency - Temporary
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225834224
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller / Billing Assistant
+company: Michael Page Business Support - Agency - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-2459049
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -256,6 +328,18 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Service Administrator
+company: Simpson Recruitment Services - Agency - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225840300
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Temporary Estimator Administrator - West Edinburgh
 company: Office Angels - Agency - Temporary
 location: Edinburgh
@@ -300,7 +384,7 @@ job_id: jobg8-23643_225826088
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (4)
+## REVIEW (7)
 
 ---
 action: 
@@ -318,11 +402,35 @@ reason: No approved Edinburgh catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Assistant
-company: Hays Accounts and Finance - Agency - Temporary
+title: Finance Assistant
+company: Ezeflow UK Ltd (FKA Munro Miller) - Agency - Permanent
+location: West Lothian
+source: JobG8
+job_id: jobg8-23643_225821186
+reason: No approved Edinburgh catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal PA - Corporate and Employment
+company: Creideas - Agency - Permanent
+location: Midlothian
+source: JobG8
+job_id: jobg8-2396144
+reason: No approved Edinburgh catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Three Bridges Recruitment LTD - Agency - Permanent
 location: Livingston
 source: JobG8
-job_id: jobg8-23643_225877437
+job_id: jobg8-2390191
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 
@@ -347,6 +455,18 @@ company: Questech Recruitment Ltd - Agency - Temporary
 location: Dalkeith
 source: JobG8
 job_id: jobg8-23643_225793155
+reason: No approved Edinburgh catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Talent Acquisition Co-ordinator
+company: Stem Recruitment - Agency - Contract
+location: Livingston
+source: JobG8
+job_id: jobg8-23643_225837687
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

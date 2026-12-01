@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 4
-- automatic exclude: 52
-- effective include: 17
-- effective review: 4
-- effective exclude: 52
+- automatic include: 20
+- automatic review: 7
+- automatic exclude: 74
+- effective include: 20
+- effective review: 7
+- effective exclude: 74
 
-## INCLUDE (17)
+## INCLUDE (20)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Coventry
+source: JobG8
+job_id: jobg8-2470174
+reason: Approved Coventry catchment.
+---
 
 ---
 action: 
@@ -76,6 +88,18 @@ reason: Approved Coventry catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Bookkeeper
+company: Reed - Agency - Permanent
+location: Coventry
+source: JobG8
+job_id: jobg8-2470173
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Conveyancing Paralegal/Fee Earner - Leasehold Purchases
 company: Talentwise Solutions Legal Recruitment Ltd - Agency - Permanent
 location: Coventry
@@ -93,6 +117,18 @@ company: SF Partners - Agency - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225868628
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor
+company: Oakley Recruitment Limited - Agency - Contract
+location: Coventry
+source: JobG8
+job_id: jobg8-23643_225836428
 reason: Approved Coventry catchment.
 ---
 
@@ -124,11 +160,11 @@ reason: Approved Coventry catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Image Verification Administrator
-company: Guidant Global - Agency - Temporary
+title: Payroll Officer
+company: Transaction Recruitment - Agency - Temporary
 location: Coventry
 source: JobG8
-job_id: jobg8-23643_225805750
+job_id: jobg8-23643_225799792
 reason: Approved Coventry catchment.
 ---
 
@@ -136,11 +172,11 @@ reason: Approved Coventry catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Officer
-company: Transaction Recruitment - Agency - Temporary
+title: Purchase Ledger Clerk
+company: SF Partners - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-23643_225799792
+job_id: jobg8-2458206
 reason: Approved Coventry catchment.
 ---
 
@@ -228,7 +264,19 @@ job_id: jobg8-23643_225876808
 reason: Approved Coventry catchment.
 ---
 
-## REVIEW (4)
+## REVIEW (7)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Administrator
+company: FindCore - Agency - Permanent
+location: Studley
+source: JobG8
+job_id: jobg8-2395951
+reason: No approved Coventry catchment rule matched; local review required.
+---
 
 ---
 action: 
@@ -239,6 +287,18 @@ company: Workforce Staffing Ltd - Agency - Permanent
 location: Studley
 source: JobG8
 job_id: jobg8-23643_225799801
+reason: No approved Coventry catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator - Purchasing
+company: Options Resourcing Ltd - Agency - Permanent
+location: Southam
+source: JobG8
+job_id: jobg8-23643_225798822
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
@@ -270,6 +330,18 @@ reason: No approved Coventry catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Recruitment Administrator
+company: Provit Recruitment - Agency - Permanent
+location: Southam
+source: JobG8
+job_id: jobg8-23643_225843325
+reason: No approved Coventry catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Trainee Accounts Administrator
 company: SF Partners - Agency - Permanent
 location: Bidford-On-Avon
@@ -278,7 +350,7 @@ job_id: jobg8-23643_225872949
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (52)
+## EXCLUDE (74)
 
 ---
 action: 
@@ -296,11 +368,83 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Accounts Assistant
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225837792
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Mitchell Adam - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2428374
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Stratford-Upon-Avon
+source: JobG8
+job_id: jobg8-2427398
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: TMR Group Ltd - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2382259
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Accounts Clerk
 company: Inform Recruitment Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225860548
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Assistant
+company: Michael Page - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225838157
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Activities Coordinator - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225885999
 reason: Separate employment market.
 ---
 
@@ -337,6 +481,18 @@ company: Personnel Solutions (Midlands) Ltd - Agency - Temporary
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225869327
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
+company: Randstad Construction and Property - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225840354
 reason: Separate employment market.
 ---
 
@@ -428,11 +584,59 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Commercial Property Paralegal
+company: Talentwise Solutions Legal Recruitment Ltd - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225857910
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Commercial Property Paralegal
+company: The Eventus Recruitment Group - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2419363
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Conveyancing Paralegal
+company: Reed - Agency - Permanent
+location: Leamington Spa
+source: JobG8
+job_id: jobg8-2436426
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Credit Controller
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225813599
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2414056
 reason: Separate employment market.
 ---
 
@@ -476,6 +680,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Employment Law Paralegal
+company: Talentwise Solutions Legal Recruitment Ltd - Agency - Permanent
+location: Leamington Spa
+source: JobG8
+job_id: jobg8-23643_225833347
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Employment Law Secretary or Paralegal
 company: Talentwise Solutions Legal Recruitment Ltd - Agency - Permanent
 location: Leamington Spa
@@ -500,11 +716,23 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Finance Assistant
-company: Four Squared Recruitment Ltd - Agency - Permanent
+title: Finance Administrator
+company: 3 Point Recruitment - Agency - Permanent
+location: Rugby
+source: JobG8
+job_id: jobg8-2396029
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance administrator
+company: Michael Page - Agency - Temporary
 location: Warwickshire
 source: JobG8
-job_id: jobg8-23643_225799804
+job_id: jobg8-23643_225885779
 reason: Separate employment market.
 ---
 
@@ -517,6 +745,18 @@ company: The Shakespeare Hospice - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225846065
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Financial Services Administrator
+company: Recruit UK - Agency - Permanent
+location: Warwick
+source: JobG8
+job_id: jobg8-2429730
 reason: Separate employment market.
 ---
 
@@ -561,10 +801,34 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Internal Sales Executive
+company: Reed - Agency - Permanent
+location: Nuneaton
+source: JobG8
+job_id: jobg8-2436425
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Internal Sales Executive
 company: Reed Specialist Recruitment - Agency - Permanent
 location: Nuneaton
 source: JobG8
 job_id: jobg8-23643_225826414
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Legal Secretary - Commercial Property
+company: Talentwise Solutions Legal Recruitment Ltd - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225857893
 reason: Separate employment market.
 ---
 
@@ -620,11 +884,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Office Administrator
+title: Office & Facilities Coordinator
 company: Edwards Employment Solutions Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-23643_225856045
+job_id: jobg8-23643_225856094
 reason: Separate employment market.
 ---
 
@@ -632,11 +896,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Office Administrator with Communications and Stewardship
-company: Friends of the Holy Land - Agency - Permanent
+title: Office Administrator
+company: Edwards Employment Solutions Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2236794
+job_id: jobg8-23643_225856045
 reason: Separate employment market.
 ---
 
@@ -692,11 +956,35 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Payroll Administrator
+company: Four Squared Recruitment Ltd - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225843412
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Payroll Administrator - Part Time
 company: Orbit Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225826435
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: 3 Point Recruitment - Agency - Permanent
+location: Warwick
+source: JobG8
+job_id: jobg8-2395222
 reason: Separate employment market.
 ---
 
@@ -716,11 +1004,35 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Purchase Ledger Coordinator
+company: Rise Technical Recruitment - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225886503
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Quality Administrator
 company: Fawkes & Reece London - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225814981
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Quality Administrator
+company: Genesis Employment Services Ltd - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225838960
 reason: Separate employment market.
 ---
 
@@ -776,6 +1088,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Sales Administrator
+company: Plus One Recruitment - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225867904
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Sales Administrator - Building Products
 company: Provit Recruitment - Agency - Permanent
 location: Warwickshire
@@ -788,11 +1112,23 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Sales Ledger
-company: Four Squared Recruitment Ltd - Agency - Permanent
-location: Warwick
+title: Sales Development Representative
+company: Plus One Recruitment - Agency - Permanent
+location: Stratford-Upon-Avon
 source: JobG8
-job_id: jobg8-23643_225852190
+job_id: jobg8-23643_225886600
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Sales Ledger Clerk
+company: Mitchell Adam - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2423251
 reason: Separate employment market.
 ---
 
@@ -812,35 +1148,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: School Receptionist
-company: Aspire People - Agency - Temporary
+title: School Administrator
+company: Lotus Recruitment Ltd - Agency - Contract
 location: Warwickshire
 source: JobG8
-job_id: jobg8-23643_225785636
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: School Receptionist
-company: Aspire People - Agency - Temporary
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225785644
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: School Receptionist
-company: Aspire People - Agency - Temporary
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225785648
+job_id: jobg8-23643_225841480
 reason: Separate employment market.
 ---
 
@@ -861,10 +1173,34 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Senior Marketing Executive
+company: TalentTech Recruitment - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2384725
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior Marketing Executive
 company: TalentTech Recruitment Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225828180
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior Marketing Executive (12-Month Fixed-Term Contract)
+company: Universal Business Team - Agency - Contract
+location: Leamington Spa
+source: JobG8
+job_id: jobg8-23643_225854979
 reason: Separate employment market.
 ---
 
@@ -884,11 +1220,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Technical Coordinator
-company: Morson Edge - Agency - Contract
+title: Strategic Accounts Coordinator
+company: Siamo Recruitment a division of Siamo Group - Agency - Temporary
 location: Warwickshire
 source: JobG8
-job_id: jobg8-23643_225790991
+job_id: jobg8-23643_225885624
 reason: Separate employment market.
 ---
 

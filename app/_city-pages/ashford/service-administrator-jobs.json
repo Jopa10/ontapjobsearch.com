@@ -50,6 +50,31 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
+    "job_id": "23643_225852348",
+    "title": "Sales Executive",
+    "company": "Netbox Recruitment - Agency - Permanent",
+    "advertiser_name": "Netbox Recruitment",
+    "advertiser_type": "Agency",
+    "location": "Ashford",
+    "region": "Kent",
+    "country": "UK",
+    "category": "Customer Sales / Sales Advisor",
+    "employment_type": "Permanent",
+    "salary_min": "27000",
+    "salary_max": "35000",
+    "salary_text": "£27000 - £35000 per year (+ Uncapped commission)",
+    "posted_date": "2026-12-01",
+    "description": "Sales Executive - Technology and software sales\n\n30- 36,000, Uncapped Commission\n\nLocation: Ashford, Kent\n\nMonday-Friday, 9am-5.30pm\n\nPermanent, Full-Time\n\nAre you looking for a new sales opportunity? Love talking to people? Competitive, ambitious and motivated by earning potential? This is your opportunity to build a long-term career in sales with an established software business.\n\nWe're looking for a confident, driven individual to join the team, starting with outbound sales calls and appointment setting before progressing towards running your own sales calls and meeting customers face-to-face.\n\nWhat's on offer?\n- upto 35k basic salary\n- Uncapped sales commission\n- Full training and daily coaching\n- Supportive, experienced sales team\n- Structured development over 12-18 months\n- Genuine opportunity to progress into field sales\n- Long-term career opportunities in software and technology sales\n\nWhat will you be doing?\n- Making high-volume outbound sales calls to prospective business customers.\n- Booking quality appointments for the sales team.\n- Learning the software, products and solutions you'll be selling.\n- Developing your sales skills through real customer conversations.\n- Understanding customer challenges and identifying sales opportunities.\n- Keeping CRM records accurate and following up with prospects.\n- Taking part in daily coaching, call reviews and ongoing sales training.\n- Your route into field sales\n\nOver your first 12-18 months, you'll learn the product, understand customer needs and hone your sales skills with hands-on training and regular coaching.\n\nAs your confidence and experience grow, you'll have the opportunity to take ownership of your own sales calls, build customer relationships and progress towards face-to-face field sales.\n\nWhat we're looking for\n- A confident communicator who enjoys talking to people.\n- Ambition, resilience and a strong work ethic.\n- Motivation to achieve targets and earn commission.\n- A willingness to learn, take feedback and improve.\n- An interest in sales, technology and helping businesses find solutions.\n- Previous telesales, outbound calling or customer-facing experience is beneficial.\n\nYou don't need field sales experience. We'll teach you the product and sales techniques. We want someone with the drive to succeed and the ambition to build a career.\n\nReady to take the next step? - If you're looking for more than just a job and want to develop into a field sales professional, earn uncapped commission and build a long-term career, apply today!\n\nLearn. Earn. Develop. Build your future in sales. APPLY TODAY - Interviews starting 19.10.2026",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?55nS72RR%2bGf6S84%2fF9YuTy6hlPlYw35cf",
+    "source": "JobG8",
+    "customer_sales_classification": "DIRECT_SALES",
+    "customer_sales_reason": "sales-led title: sales executive",
+    "customer_sales_overlap_policy": "non-exclusive",
+    "work_pattern": "Full Time",
+    "salary_period": "Annual",
+    "posted_date_basis": "ontap_first_published"
+  },
+  {
     "job_id": "23643_225689196",
     "title": "Sales Support Executive",
     "company": "Diamond Search Recruitment Ltd - Agency - Permanent",
@@ -75,25 +100,6 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
-    "job_id": "nhs-5733521",
-    "source": "NHS Jobs",
-    "title": "Administrator",
-    "company": "Kent and Medway Mental Health NHS Trust",
-    "advertiser_name": "Kent and Medway Mental Health NHS Trust",
-    "location": "Ashford, Kent, TN25 4BY",
-    "region": "Kent",
-    "salary": "£25760.00 to £27476.00",
-    "employment_type": "Fixed-Term",
-    "posted_date": "2026-11-17T15:02:53.111233820",
-    "closing_date": "2026-12-01",
-    "description": "Exciting opportunity has arisen in the Ashford & Canterbury Mental Health Service Administration Team. Calling all organised and motivated individuals! This role offers you the chance to be part of a supportive team providing crucial support to a dedicated clinical team. You'll work alongside supporting the Team Manager and Team Lead as well as providing Administrative support to the team clinicians and Duty Team. Who You Are: A self-starter with a go-getter attitude and a forward-thinking approach. Flexible and adaptable, thriving in a fast-paced environment. Exceptionally organised with a keen eye for detail. Proficient in Microsoft Office applications with strong IT skills. The successful applicant must exhibit empathy and compassion, have a professional and flexible attitude, work well as part of a Team, have initiative, good communication, and interpersonal skills, can prioritize workloads, deal with challenging situations and can work under pressure at times to agreed timescales. An effective approach is required to ensure an efficient and high standard of service to our patients. Supporting the team including the processing of referrals on the patient administration system (RiO) Having contact with patients, carers, relatives, and other external stakeholders. Typing letters and reports. Using the patient record system RIO ( training provided ). Taking and screening phone calls and managing the mailboxes. Ordering of stationery and other items as required via our SBS system ( training provided ). Please refer to the attached job description for the full details on the responsibilities and person specification",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-0921",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9380-26-0921",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "posted_date_basis": "source"
-  },
-  {
     "job_id": "nhs-5756680",
     "source": "NHS Jobs",
     "title": "Medical Receptionist (Care Navigator)",
@@ -110,6 +116,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1340-26-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

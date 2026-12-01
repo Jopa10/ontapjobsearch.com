@@ -4,8 +4,8 @@
 - Live route: `/macclesfield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
-- Threshold currently met: no
+- Effective included jobs: 5
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
-- automatic review: 8
+- automatic include: 5
+- automatic review: 16
 - automatic exclude: 0
-- effective include: 3
-- effective review: 8
+- effective include: 5
+- effective review: 16
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (5)
 
 ---
 action: 
@@ -53,14 +53,50 @@ action:
 decision: include
 automatic_decision: include
 title: HR Administrator
-company: Hays Business Support - Agency - Permanent
+company: Hays Business Support - Agency - Contract
 location: Macclesfield
 source: JobG8
-job_id: jobg8-23643_225884122
+job_id: jobg8-23643_225888025
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (8)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Administrator
+company: McLennan Knight Recruitment Limited - Agency - Permanent
+location: Macclesfield
+source: JobG8
+job_id: jobg8-2420257
+reason: Exact approved Macclesfield workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Advisor - Audi Macclesfield
+company: Group 1 Automotive - Company - Permanent
+location: Macclesfield
+source: JobG8
+job_id: jobg8-2379182
+reason: Exact approved Macclesfield workplace.
+---
+
+## REVIEW (16)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Acorn by Synergie - Agency - Permanent
+location: Crewe
+source: JobG8
+job_id: jobg8-23643_225839807
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -90,11 +126,83 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant
+company: Platinum Recruitment Group - Agency - Permanent
+location: Wilmslow
+source: JobG8
+job_id: jobg8-2448744
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Clerk
+company: Dickson O&;Brien Associates - Agency - Permanent
+location: Middlewich
+source: JobG8
+job_id: jobg8-2374800
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Clerk
+company: System Recruitment - Agency - Permanent
+location: Middlewich
+source: JobG8
+job_id: jobg8-23643_225801237
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Assistant
+company: VRS-UK - Agency - Contract
+location: Cheshire
+source: JobG8
+job_id: jobg8-23643_225867140
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Officer
+company: Michael Page Finance - Agency - Permanent
+location: Cheshire
+source: JobG8
+job_id: jobg8-2461288
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator
 company: ctrg - Agency - Permanent
 location: Crewe
 source: JobG8
 job_id: jobg8-23643_225794778
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Administrator
+company: KPI Recruiting - Agency - Permanent
+location: Crewe
+source: JobG8
+job_id: jobg8-23643_225843139
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -126,18 +234,6 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: MARAC & DAFSU Co-ordinator
-company: Belmont Recruitment - Agency - Contract
-location: Crewe
-source: JobG8
-job_id: jobg8-23643_225850618
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Operations Administrator - Part Time
 company: Hawk 3 Talent Solutions - Agency - Permanent
 location: Crewe
@@ -150,11 +246,35 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
+title: Purchase Ledger Clerk
+company: Michael Page Finance - Agency - Permanent
+location: Crewe
+source: JobG8
+job_id: jobg8-2373099
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist
 company: Kenmore Medical Centre
 location: Wilmslow, SK9 1PA
 source: NHS Jobs
 job_id: nhs-5705068
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Advisor
+company: CCA Recruitment Group - Agency - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-23643_225844578
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

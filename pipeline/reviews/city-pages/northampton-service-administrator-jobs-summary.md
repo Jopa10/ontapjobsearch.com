@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 37
+- automatic include: 13
+- automatic review: 53
 - automatic exclude: 0
-- effective include: 12
-- effective review: 37
+- effective include: 13
+- effective review: 53
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -76,11 +76,11 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist
-company: County Surgery
-location: Northampton, NN1 4QA, Rushden, NN10 9TR
-source: NHS Jobs
-job_id: nhs-5672247
+title: Internal Sales Account Manager
+company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
+location: Northampton
+source: JobG8
+job_id: jobg8-23643_225833346
 reason: Exact approved Northampton workplace.
 ---
 
@@ -88,11 +88,11 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
-title: receptionist
-company: Weston Favell Primary Care Centre - Favell Plus GP Surgery
-location: Northampton, NN3 8DW
-source: NHS Jobs
-job_id: nhs-5744095
+title: Lead Generator (Progression to Sales Executive)
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Northampton
+source: JobG8
+job_id: jobg8-23643_225835195
 reason: Exact approved Northampton workplace.
 ---
 
@@ -124,11 +124,11 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
-title: School Office Administrator - Cover Coordinator
-company: St Thomas Becket Catholic School
+title: School Administrator
+company: Tradewind Recruitment - Agency - Permanent
 location: Northampton
-source: Teaching Vacancies
-job_id: teaching-vacancies-school-office-administrator-cover-coordinator-st-thomas-becket-catholic-school-northampton-northamptonshire
+source: JobG8
+job_id: jobg8-23643_225889175
 reason: Exact approved Northampton workplace.
 ---
 
@@ -160,6 +160,18 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Temporary Purchase Ledger Clerk
+company: Morgan McKinley - Agency - Permanent
+location: Northampton
+source: JobG8
+job_id: jobg8-2451308
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Warehouse Administrator - Immediate Start
 company: Impact Recruitment Services - Agency - Temporary
 location: Northampton
@@ -168,7 +180,7 @@ job_id: jobg8-23643_225841092
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (37)
+## REVIEW (53)
 
 ---
 action: 
@@ -179,6 +191,30 @@ company: RECfinancial - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225879839
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Assistant
+company: Broster Buchanan - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2378967
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin and Accounts Assistant
+company: Robert Half - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2459541
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -234,6 +270,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Business Administrator
+company: Debbie Burbage Recruitment - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225843293
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Operations Coordinator
 company: ACS Staffing Solutions - Agency - Permanent
 location: Northamptonshire
@@ -275,6 +323,18 @@ company: Hays Business Support - Agency - Temporary
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225817430
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Company Secretarial Assistant
+company: GWR Legal Recruitment Ltd - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2428015
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -354,6 +414,54 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Digital Marketing Executive
+company: Osborne Appointments - Agency - Permanent
+location: Kettering
+source: JobG8
+job_id: jobg8-23643_225850763
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: E-Commerce Warehouse Team Leader
+company: Insight Employment Ltd - Agency - Temporary
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-108241880
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Events & Digital Marketing Coordinator
+company: HYERED LIMITED - Agency - Permanent
+location: Daventry
+source: JobG8
+job_id: jobg8-2393010
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance & Administration Coordinator
+company: Axil - Agency - Permanent
+location: Corby
+source: JobG8
+job_id: jobg8-2437251
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Administrator - Payroll
 company: Interaction Recruitment - Agency - Permanent
 location: Northamptonshire
@@ -366,11 +474,35 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Finance Officer
+company: Virtuoso Recruitment Limited - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2449311
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: HR Administrator
 company: Impact Recruitment Services - Agency - Temporary
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225874975
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Coordinator
+company: Perfect Placement - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225850489
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -426,6 +558,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Op Beaconport Office Assistant
+company: Adecco - Agency - Temporary
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225888072
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Operations Assistant
 company: ACS Staffing Solutions - Agency - Permanent
 location: Northamptonshire
@@ -462,11 +606,35 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Part-Time Office and Facilities Administrator
+company: JM&Co Recruitment Ltd - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225854497
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll & HR Administrator
 company: SF Partners - Agency - Permanent
 location: Corby
 source: JobG8
 job_id: jobg8-23643_225863239
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator - 6 months fixed-term
+company: RS Components Holdings Limited - Agency - Permanent
+location: Corby
+source: JobG8
+job_id: jobg8-2395320
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -510,6 +678,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Clerk
+company: Michael Page Finance - Agency - Permanent
+location: Corby
+source: JobG8
+job_id: jobg8-2443697
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: People and Culture Administrator
 company: Aspire People - Agency - Permanent
 location: Northamptonshire
@@ -546,6 +726,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Receptionist
+company: Northamptonshire Healthcare Foundation Trust
+location: Rushden, NN10 0AE
+source: NHS Jobs
+job_id: nhs-5755237
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Recruitment Operations Coordinator
 company: R&V Recruitment Ltd - Agency - Permanent
 location: Northamptonshire
@@ -559,10 +751,22 @@ action:
 decision: review
 automatic_decision: review
 title: Sales Support Administrator
-company: ACS Staffing Solutions - Agency - Permanent
-location: Wellingborough
+company: Martin Veasey Talent Solutions - Agency - Permanent
+location: Northamptonshire
 source: JobG8
-job_id: jobg8-23643_225793629
+job_id: jobg8-23643_225888735
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Support Administrator
+company: Travail Employment Group - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225885402
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

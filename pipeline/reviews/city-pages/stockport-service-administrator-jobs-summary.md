@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 9
+- automatic include: 12
+- automatic review: 13
 - automatic exclude: 0
-- effective include: 8
-- effective review: 9
+- effective include: 12
+- effective review: 13
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (12)
 
 ---
 action: 
@@ -88,11 +88,35 @@ reason: Exact approved Stockport workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Lettings Coordinator
+company: The People Pod - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-2375572
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Pallet Network & Customer Service Coordinator
 company: Kinaxia Logistics Limited - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225859441
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Administrator
+company: Portfolio Payroll - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-2359783
 reason: Exact approved Stockport workplace.
 ---
 
@@ -112,6 +136,30 @@ reason: Exact approved Stockport workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Post Appointment Insolvency Administrator
+company: Imperium Financial Recruitment - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-2360165
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Reception
+company: Jobwise Ltd - Agency - Temporary
+location: Stockport
+source: JobG8
+job_id: jobg8-23643_225814368
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Service & Installations Coordinator
 company: Barlow Wood Ltd - Agency - Permanent
 location: Stockport
@@ -120,7 +168,7 @@ job_id: jobg8-23643_225850411
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (9)
+## REVIEW (13)
 
 ---
 action: 
@@ -138,11 +186,47 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant
+company: Halecroft Recruitment - Agency - Permanent
+location: Trafford
+source: JobG8
+job_id: jobg8-2419851
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
+location: Altrincham
+source: JobG8
+job_id: jobg8-2443612
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator
 company: Pennine Care NHS FT
 location: Stalybridge, SK15 2AU
 source: NHS Jobs
 job_id: nhs-5753685
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Trafford
+source: JobG8
+job_id: jobg8-2431867
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -186,18 +270,6 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: Pickles Recruitment - Agency - Permanent
-location: Denton
-source: JobG8
-job_id: jobg8-23643_225790447
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Executive
 company: Greys Specialist Recruitment - Agency - Permanent
 location: Manchester
@@ -215,6 +287,30 @@ company: Hiringpeople.co.uk - Agency - Permanent
 location: Urmston
 source: JobG8
 job_id: jobg8-23643_225855896
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger/Accounts Assistant
+company: Adele Carr Recruitment Limited - Agency - Permanent
+location: Trafford
+source: JobG8
+job_id: jobg8-2445710
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Scheme Coordinator
+company: Irwell Valley Homes - Agency - Permanent
+location: Sale
+source: JobG8
+job_id: jobg8-23643_225840417
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

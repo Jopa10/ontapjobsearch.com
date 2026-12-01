@@ -4,7 +4,7 @@
 - Live route: `/stoke-on-trent/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 58
+- automatic include: 9
+- automatic review: 79
 - automatic exclude: 0
-- effective include: 8
-- effective review: 58
+- effective include: 9
+- effective review: 79
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (9)
 
 ---
 action: 
@@ -100,6 +100,18 @@ reason: Exact approved Stoke-on-trent workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Payroll Project consutlant - Interim - Part time o Full Time
+company: Gleeson Recruitment Group - Agency - Temporary
+location: Stoke-On-Trent
+source: JobG8
+job_id: jobg8-23643_225840432
+reason: Exact approved Stoke-on-trent workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist
 company: Adecco - Agency - Temporary
 location: Stoke-On-Trent
@@ -120,7 +132,7 @@ job_id: jobg8-23643_225810447
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (79)
 
 ---
 action: 
@@ -162,11 +174,23 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Administration Project Coordinator
-company: Berry Recruitment - Agency - Permanent
+title: Accounts Assistant
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Tamworth
+source: JobG8
+job_id: jobg8-2443440
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activity Coordinator
+company: Housing Plus Group - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-23643_225849725
+job_id: jobg8-23643_225842207
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -318,6 +342,30 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Contact Centre Advisor - Working from Home
+company: Adecco - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225888404
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Contact Centre Advisor - Working from Home
+company: Adecco - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225888405
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Contact Centre Agent
 company: Safer Hand Solutions - Agency - Permanent
 location: Staffordshire
@@ -335,6 +383,18 @@ company: PSR Solutions - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225862186
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer & Sales Coordinator
+company: Escape - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225846092
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -366,6 +426,30 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Customer Service Advisor
+company: The Best Connection - Agency - Permanent
+location: Tamworth
+source: JobG8
+job_id: jobg8-23643_225887633
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor - Working from Home
+company: Adecco - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225843246
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Distribution & Logistics Coordinator
 company: The Best Connection - Agency - Permanent
 location: Tamworth
@@ -378,11 +462,35 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Document Controller
+company: 4M floors - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225839384
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: E-Commerce Executive
 company: Anderson Scott Solutions - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225820180
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Officer
+company: Trinity House Group - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2409929
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -438,6 +546,30 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: HubSpot Marketing Manager
+company: Workstreet - Agency - Permanent
+location: Tamworth
+source: JobG8
+job_id: jobg8-2453490
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Internal Account Manager
+company: Pertemps North Midlands - Agency - Permanent
+location: Tamworth
+source: JobG8
+job_id: jobg8-23643_225839409
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Internal Recruiter / Talent Acquisition
 company: Ruth Wagstaff Recruitment - Agency - Permanent
 location: Staffordshire
@@ -467,6 +599,30 @@ company: BD Plastics - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225799920
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Internal Sales Coordinator
+company: ST Selection - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225866921
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Internal Sales Executive
+company: Adecco - Agency - Permanent
+location: Tamworth
+source: JobG8
+job_id: jobg8-23643_225845307
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -631,6 +787,18 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Assistant
+company: Huntress - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2393218
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Assistant
 company: Huntress - Maidstone - Agency - Temporary
 location: Staffordshire
 source: JobG8
@@ -642,11 +810,11 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Officer
-company: SF Partners - Agency - Temporary
-location: Staffordshire
+title: Procurement Assistant
+company: Nicholas Associates - Agency - Permanent
+location: Tamworth
 source: JobG8
-job_id: jobg8-23643_225820654
+job_id: jobg8-23643_225838042
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -714,11 +882,47 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Repairs Scheduler
+company: Sellick Partnership - Agency - Contract
+location: Cannock
+source: JobG8
+job_id: jobg8-23643_225852489
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Returns Coordinator / Receptionist
 company: Proprec - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225803342
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Returns Coordinator / Receptionist
+company: Proprec - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2378997
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: Brampton Recruitment Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225858704
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -750,11 +954,71 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Service Coordinator
+company: Adullam Homes - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-108330971
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Coordinator
+company: Adullam Homes Housing Association - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225843235
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sheltered Housing Scheme Coordinator
+company: MY Trust - Agency - Permanent
+location: Rugeley
+source: JobG8
+job_id: jobg8-108332203
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sheltered Housing Scheme Coordinator
+company: MY Trust - Agency - Permanent
+location: Rugeley
+source: JobG8
+job_id: jobg8-23643_225843297
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Shipping Coordinator
 company: Morson Edge - Agency - Contract
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225842910
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Social Housing Repairs Planner - Awaab's Law
+company: Niyaa People - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-108237525
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

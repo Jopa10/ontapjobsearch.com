@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 18
 - automatic review: 0
 - automatic exclude: 0
-- effective include: 13
+- effective include: 18
 - effective review: 0
 - effective exclude: 0
 
-## INCLUDE (13)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Pertemps SSDC DDT - Agency - Temporary
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225882692
-reason: Approved conservative Cardiff launch catchment.
----
+## INCLUDE (18)
 
 ---
 action: 
@@ -57,6 +45,30 @@ company: PPM Recruitment - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225805187
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: 7 Steel UK - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-108158391
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Robert Half - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-2449604
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -100,11 +112,47 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service Advisor - Aftersales
+company: Birchwood Motors - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-23643_225834891
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor - Working from Home
+company: Adecco - Agency - Temporary
+location: Cardiff
+source: JobG8
+job_id: jobg8-23643_225843206
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Finance Assistant
 company: Yolk Recruitment - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225864828
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Graduate Accounts Assistant
+company: Robert Half - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-2450313
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -124,6 +172,18 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: One Stop - Customer Service Assistant
+company: Tesco - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-2506647
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Part-Time Finance Administrator
 company: Môrwell Talent Solutions Ltd - Agency - Permanent
 location: Cardiff
@@ -136,11 +196,11 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: School Administrator / Office Assistant - Primary Schools
-company: Aspire People - Agency - Temporary
+title: Practice Bookkeeper
+company: Bowen Eldridge Recruitment - Agency - Permanent
 location: Cardiff
 source: JobG8
-job_id: jobg8-23643_225880362
+job_id: jobg8-108165955
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -148,11 +208,11 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Service Administrator
-company: Logical Personnel Solutions - Agency - Permanent
+title: School Administrator / Office Assistant - Primary Schools
+company: Aspire People - Agency - Temporary
 location: Cardiff
 source: JobG8
-job_id: jobg8-23643_225809835
+job_id: jobg8-23643_225880362
 reason: Approved conservative Cardiff launch catchment.
 ---
 

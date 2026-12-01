@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 48
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 43
-- automatic exclude: 16
-- effective include: 12
-- effective review: 43
-- effective exclude: 16
+- automatic include: 48
+- automatic review: 72
+- automatic exclude: 29
+- effective include: 48
+- effective review: 72
+- effective exclude: 29
 
-## INCLUDE (12)
+## INCLUDE (48)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Tyneside Surgical Services
 location: Gateshead, NE11 0HF
 source: NHS Jobs
 job_id: nhs-5735187
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assessor in Accounting
+company: Newcastle and Stafford Colleges Group - Agency - Permanent
+location: Newcastle
+source: JobG8
+job_id: jobg8-108343221
 reason: Approved Newcastle catchment.
 ---
 
@@ -76,6 +88,246 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-14ed80d091f0fb71e92c86010d5a3182
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-20fc350b6789c39cd18ccac91ac57148
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-33210dbc92626a35bffe42114b330ff3
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-3c79e0d2d8b9dc829f1439ebfbd69827
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-5e8fd437c2acaed207d238cf1b10801c
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-698a92f99cf89eb23ba18f264114428f
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-89740a075c6163b74ea2c52702062e5d
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-8a1a3115f2a3a8d81cb3d4b82beceb79
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-8bb4b73a68aaaf346f4a919e26e44f12
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-deab967b99c6e63d0dd459a12179664a
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-0dc834e990c9af3799011e2ebb0fc687
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-5eabb6aaa6c5dac84023535f868d0408
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-66639f8323c007f7dc9fbe6bba756b48
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-73862c8b83139033e4e4a8b6efca9a33
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-9e0925ea7011aabd1d54e5dea129a8dc
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-a2e2a028139730a5ef289161f72b755f
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-bbd8f3ecb6935e720a2d5c3d16688989
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-c1a6ac509cb9c4268f3a1776a95bcbae
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-d981bcbe71d3685b877d6079499a3efa
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-e4ee71039bd31be98b939fb7f674e2f2
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Clerical Assistant
 company: Gateshead Health NHS Foundation Trust
 location: Gateshead, NE9 6SX
@@ -88,11 +340,167 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Client Administrator
+company: IDEX Consulting Ltd - Agency - Permanent
+location: Newcastle
+source: JobG8
+job_id: jobg8-2374382
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Client Retention & Renewals Executive Permanent - Gateshead
 company: Office Angels - Agency - Permanent
 location: Gateshead
 source: JobG8
 job_id: jobg8-23643_225798287
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-274537a8c8f64b291278ed309ad39199
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-33ae573bb155210411f372c9d91f6158
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-3718a736a0687d2f5641b4cf254429ac
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-7a7e76d52c9040e914f50eb1adbbf613
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-97145bde79d4715fedcbeec5440b2d7f
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-b63960d4b5dd52aa15bb6dd10e1e6082
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-b84827dfe56f1cdb62c773823ebeb739
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-d24d3d6916a209e15b1680693740da2f
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-d4d35e2bbb6c679f616e4c8b02eb2ef5
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-20279_64242-fe2d4c4f1fcad2f2bfa762c2a07144fd
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Forrest Recruitment - Agency - Permanent
+location: Newcastle
+source: JobG8
+job_id: jobg8-23643_225838262
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Assistant (Christmas Campaign) at Newcastle Station
+company: Ganymede Solutions - Agency - Contract
+location: Newcastle
+source: JobG8
+job_id: jobg8-23643_225838014
 reason: Approved Newcastle catchment.
 ---
 
@@ -148,6 +556,30 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Purchase Ledger Clerk
+company: Paul Card Recruitment Ltd - Agency - Permanent
+location: Gateshead
+source: JobG8
+job_id: jobg8-2374665
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Quality & Operational Support Coordinator
+company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-23643_225791626
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Scheduler/ Planner
 company: Adecco - Agency - Permanent
 location: Newcastle
@@ -168,7 +600,7 @@ job_id: jobg8-23643_225879777
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (43)
+## REVIEW (72)
 
 ---
 action: 
@@ -199,6 +631,30 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: KCR Solutions - Agency - Permanent
+location: Blyth
+source: JobG8
+job_id: jobg8-2363402
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: KCR Solutions - Agency - Permanent
+location: Washington
+source: JobG8
+job_id: jobg8-2436684
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: Paul Card Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
@@ -210,11 +666,35 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Payable Clerk
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2378782
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Activities Coordinator - Care Home
 company: Barchester Healthcare - Company - Permanent
 location: Washington
 source: JobG8
 job_id: jobg8-23643_225801188
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities/ Therapy Co-ordinator
+company: Cygnet - Agency - Permanent
+location: Northumberland
+source: JobG8
+job_id: jobg8-2456392
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -270,6 +750,30 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Bookkeeper
+company: TC Group - Agency - Permanent
+location: Hexham
+source: JobG8
+job_id: jobg8-2461545
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Development Executive
+company: Ronald James - Agency - Permanent
+location: Stockton-on-tees
+source: JobG8
+job_id: jobg8-2443097
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Development Executives
 company: CKB Recruitment Ltd - Agency - Permanent
 location: Not Specified
@@ -294,11 +798,47 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Conveyancing Assistant
-company: Adkins & Cheurfi Recruitment - Agency - Permanent
+title: Communications and Engagement Coordinator
+company: Jackson Hogg - Agency - Permanent
+location: Northumberland
+source: JobG8
+job_id: jobg8-2448756
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Content Editor (3 months)
+company: Reed - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-23643_225785715
+job_id: jobg8-2434302
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Control
+company: Consula Group LTD - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2423982
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: CRM Executive
+company: Nigel Wright Group - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2442774
 reason: Broad location; review before city inclusion.
 ---
 
@@ -311,6 +851,18 @@ company: We Are Zenith - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225808707
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor - Working from Home
+company: Adecco - Agency - Temporary
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225843269
 reason: Broad location; review before city inclusion.
 ---
 
@@ -354,6 +906,30 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Customer Service Representative
+company: MTrec Recruitment - Agency - Permanent
+location: Washington
+source: JobG8
+job_id: jobg8-2413474
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Document Controller
+company: Proactive Global - Agency - Permanent
+location: Cramlington
+source: JobG8
+job_id: jobg8-23643_225840564
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Executive Assistant / Office Administrator 18.5 hrs
 company: LaunchPad Associates Ltd - Agency - Permanent
 location: Tyne And Wear
@@ -378,12 +954,72 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Finance Administrator (Contractor payroll)
+company: Tenth Revolution Group - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2449062
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Bernicia - Agency - Permanent
 location: Ashington
 source: JobG8
 job_id: jobg8-23643_225859244
 reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: KCR Solutions - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2364101
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Coordinator
+company: Si Recruitment - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2358461
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Coordinator (Part-Time)
+company: Si Recruitment - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2358679
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Officer
+company: Parkdean Resorts - Company - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-29110_22120
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -426,6 +1062,54 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Interim Finance Assistant
+company: Jackson Hogg Ltd - Agency - Temporary
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225833635
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Invoicing Administrator Gateshead
+company: Office Angels - Agency - Contract
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225842069
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior Warehouse Administrator
+company: MTrec Recruitment - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2436673
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Secretary - Healthcare & Clinical Negligence - Newcastle upon Tyne
+company: qed legal - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2371940
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: SRG - Agency - Contract
 location: Sedgefield
@@ -443,6 +1127,66 @@ company: We Are Zenith - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225808674
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll & Accounts Payable
+company: Portfolio Payroll - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2461272
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: RW TALENT SOLUTIONS LTD - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2396152
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2374752
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: PPC Manager
+company: Jackson Hogg - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2449962
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: PR & Communications Specialist
+company: BMC Recruitment Group Ltd - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225885790
 reason: Broad location; review before city inclusion.
 ---
 
@@ -547,6 +1291,18 @@ action:
 decision: review
 automatic_decision: review
 title: Sales Advisor
+company: EE - Company - Permanent
+location: Cramlington
+source: JobG8
+job_id: jobg8-20279_64242-8a947d76c6803dd88116d68f668dce22
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Advisor
 company: Red Recruitment - Agency - Permanent
 location: Not Specified
 source: JobG8
@@ -564,6 +1320,18 @@ location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225879908
 reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Executive
+company: Linear Recruitment Ltd - Agency - Permanent
+location: Cramlington
+source: JobG8
+job_id: jobg8-23643_225834249
+reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
 ---
@@ -630,12 +1398,12 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Team Administrator
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Bishop Auckland, DL14 6AE
-source: NHS Jobs
-job_id: nhs-5729011
-reason: No approved Newcastle catchment rule matched; local review required.
+title: Temporary Administrator - Gosforth
+company: Office Angels - Agency - Temporary
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225885517
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -686,7 +1454,55 @@ job_id: jobg8-23643_225825664
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
-## EXCLUDE (16)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Workplace Operations Coordinator
+company: Premier Jobs UK Limited - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2379186
+reason: Broad location; review before city inclusion.
+---
+
+## EXCLUDE (29)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Assistant
+company: Reed - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2359589
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Assistant
+company: Si Recruitment - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2359477
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administration Assistant
+company: Hawkes Fire - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-23643_225887652
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -704,11 +1520,47 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Clerical Officer
-company: South Tyneside and Sunderland NHS Foundation Trust
-location: South Shields, NE34 0PL, SUNDERLAND, SR4 7TP
+title: Administrator
+company: Moorlands Surgery
+location: Darlington, DL3 9JP
 source: NHS Jobs
-job_id: nhs-5728477
+job_id: nhs-5760306
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent
+company: EE - Company - Permanent
+location: Sunderland
+source: JobG8
+job_id: jobg8-20279_64242-2d6e64b23b0ce48f6b159ac15e45402e
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator
+company: EE - Company - Permanent
+location: Sunderland
+source: JobG8
+job_id: jobg8-20279_64242-a6e2ad7cee3c43ab7465fc57eabd4302
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent
+company: EE - Company - Permanent
+location: Sunderland
+source: JobG8
+job_id: jobg8-20279_64242-87702a1e673975e9bbf89c3879ce0d96
 reason: Separate employment market.
 ---
 
@@ -776,6 +1628,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Housing Management Coordinator
+company: Home Group Limited - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-108391945
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Internal Sales Executive
 company: Effective Recruitment Solutions Ltd - Agency - Permanent
 location: Sunderland
@@ -800,11 +1664,59 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Legal Administrator - Commercial Property - Stockton-on-Tees
+company: qed legal - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2423060
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Legal Administrator - Residential Property - Stockton-on Tees
+company: qed legal - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2423141
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Legal Secretary - Dispute Resolution - Stockton-on-Tees
+company: qed legal - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2423047
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Materials & Inventory Planner
 company: Seismic Recruitment - Agency - Contract
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225803938
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Clerk
+company: Baltic Recruitment Limited - Agency - Permanent
+location: Darlington
+source: JobG8
+job_id: jobg8-2374793
 reason: Separate employment market.
 ---
 
@@ -836,6 +1748,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Purchase Ledger Assistant
+company: Reed - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2358346
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Recovery Co-ordinator (Housing)
 company: Belmont Recruitment - Agency - Contract
 location: County Durham
@@ -848,12 +1772,24 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Team Administrator
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Darlington, DL2 2TS
-source: NHS Jobs
-job_id: nhs-5730751
+title: Retail Property Operations Coordinator
+company: Joshua Robert Recruitment - Agency - Permanent
+location: Sunderland
+source: JobG8
+job_id: jobg8-23643_225828754
 reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Technical Document Controller
+company: Wolviston Management Services - Agency - Contract
+location: Hartlepool
+source: JobG8
+job_id: jobg8-23643_225880998
+reason: Outside Newcastle catchment.
 ---
 
 ---

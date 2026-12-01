@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 8
+- automatic include: 18
+- automatic review: 11
 - automatic exclude: 0
-- effective include: 14
-- effective review: 8
+- effective include: 18
+- effective review: 11
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (18)
 
 ---
 action: 
@@ -52,6 +52,18 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Bid Coordinator
+company: Elvet Recruitment Limited - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-108375391
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Business Support Administrator
 company: Blue Moon Recruitment - Agency - Permanent
 location: Lincolnshire
@@ -64,11 +76,59 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Contact Centre Advisor - Working from Home
+company: Adecco - Agency - Temporary
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-23643_225888377
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contract Administrator
+company: Sureserve Group - Company - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-23643_225835176
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Administrator
 company: Round Peg Solutions - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225876297
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor
+company: Haig Legal Group Limited - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-108359549
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Assistant
+company: Compass UK & Ireland - Company - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-108255899
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -106,18 +166,6 @@ location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225871599
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Specialist
-company: Marble Mayne Recruitment - Agency - Permanent
-location: Lincoln
-source: JobG8
-job_id: jobg8-2233430
-reason: Exact approved Lincoln workplace.
 ---
 
 ---
@@ -192,7 +240,19 @@ job_id: jobg8-23643_225808865
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
-## REVIEW (8)
+## REVIEW (11)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Account Coordinator
+company: Gi Group - Agency - Permanent
+location: Scunthorpe
+source: JobG8
+job_id: jobg8-23643_225843380
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
 
 ---
 action: 
@@ -203,6 +263,18 @@ company: Avon Search & Selection - Agency - Permanent
 location: Gainsborough
 source: JobG8
 job_id: jobg8-23643_225801252
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Avon Search & Selection Ltd - Agency - Permanent
+location: Gainsborough
+source: JobG8
+job_id: jobg8-2385975
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -222,11 +294,11 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: Future Prospects Group Ltd - Agency - Permanent
-location: Grantham
+title: Care Home Administrator
+company: Avon Search & Selection Ltd - Agency - Permanent
+location: Gainsborough
 source: JobG8
-job_id: jobg8-23643_225819688
+job_id: jobg8-2385977
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -234,11 +306,23 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist
-company: Sleaford Medical Group
-location: Sleaford, NG34 7HD
-source: NHS Jobs
-job_id: nhs-5715632
+title: Finance Administrator
+company: Future Prospects - Agency - Permanent
+location: Grantham
+source: JobG8
+job_id: jobg8-2424632
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Administrator
+company: Future Prospects Group Ltd - Agency - Permanent
+location: Grantham
+source: JobG8
+job_id: jobg8-23643_225819688
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

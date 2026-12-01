@@ -4,8 +4,8 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 4
-- Threshold currently met: no
+- Effective included jobs: 7
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 3
+- automatic include: 7
+- automatic review: 5
 - automatic exclude: 0
-- effective include: 4
-- effective review: 3
+- effective include: 7
+- effective review: 5
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (7)
 
 ---
 action: 
@@ -52,6 +52,42 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Administrator
+company: Hull University Teaching Hospitals NHS Trust
+location: Hull, HU16 5JQ
+source: NHS Jobs
+job_id: nhs-5759536
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor - Working from Home
+company: Adecco - Agency - Temporary
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225843236
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: IT Asset Coordinator
+company: Deerfoot Recruitment Solutions Limited - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225803688
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Office Coordinator
 company: Adecco - Agency - Permanent
 location: Hull
@@ -72,7 +108,19 @@ job_id: jobg8-23643_225818060
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (3)
+## REVIEW (5)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: AAT Accounts Assistant - Practice
+company: Si Recruitment - Agency - Permanent
+location: Goole
+source: JobG8
+job_id: jobg8-2435818
+reason: No approved Hull catchment rule matched; local review required.
+---
 
 ---
 action: 
@@ -83,6 +131,18 @@ company: Consortium Professional Recruitment Ltd - Agency - Permanent
 location: Hessle
 source: JobG8
 job_id: jobg8-23643_225848634
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Material & Logistics Planner
+company: Rullion Limited - Agency - Temporary
+location: Goole
+source: JobG8
+job_id: jobg8-108339348
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 24
+- automatic include: 8
+- automatic review: 32
 - automatic exclude: 0
-- effective include: 7
-- effective review: 24
+- effective include: 8
+- effective review: 32
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (8)
 
 ---
 action: 
@@ -108,7 +108,19 @@ job_id: nhs-5742633
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (24)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Supply Chain Administrator
+company: Pertemps Worcester - Agency - Permanent
+location: Worcester
+source: JobG8
+job_id: jobg8-23643_225888173
+reason: Exact approved Worcester workplace.
+---
+
+## REVIEW (32)
 
 ---
 action: 
@@ -126,11 +138,59 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant
+company: TMR Group Ltd - Agency - Permanent
+location: Droitwich
+source: JobG8
+job_id: jobg8-2450622
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Workforce Staffing Ltd - Agency - Permanent
+location: Droitwich
+source: JobG8
+job_id: jobg8-23643_225835737
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Payable Administrator
 company: Flora Partners - Agency - Permanent
 location: Redditch
 source: JobG8
 job_id: jobg8-23643_225796734
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Administrator
+company: Flora Partners - Agency - Permanent
+location: Redditch
+source: JobG8
+job_id: jobg8-2389841
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Receivable Co-ordinator
+company: Four Squared Recruitment Ltd - Agency - Contract
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225838733
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -198,6 +258,18 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Annual Review Administrator (IFA)
+company: NJR Recruitment - Agency - Permanent
+location: Bromsgrove
+source: JobG8
+job_id: jobg8-2450293
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Support Co-ordinator
 company: VolkerWessels UK Ltd - Company - Permanent
 location: Worcestershire
@@ -258,18 +330,6 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Advisor
-company: Winsearch - Agency - Temporary
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225786355
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Document Controller
 company: Linear Recruitment Ltd - Agency - Permanent
 location: Worcestershire
@@ -306,6 +366,18 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Finance Assistant
+company: Alliance Personnel - Agency - Contract
+location: Redditch
+source: JobG8
+job_id: jobg8-23643_225887078
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: General Administrator
 company: Workforce Staffing Ltd - Agency - Permanent
 location: Worcestershire
@@ -330,6 +402,18 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Mortgage Administrator
+company: Eden Rose - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-2359754
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Night Transport Office Administrator
 company: Workforce Staffing Ltd - Agency - Permanent
 location: Worcestershire
@@ -347,6 +431,18 @@ company: Four Squared Recruitment Ltd - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225797421
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Officer
+company: Hawk 3 Talent Solutions - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-2450300
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -383,6 +479,18 @@ company: Build Recruitment - Agency - Permanent
 location: Evesham
 source: JobG8
 job_id: jobg8-23643_225876169
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Technical Administrator
+company: Adecco - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225888678
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

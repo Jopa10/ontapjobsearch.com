@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 28
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,86 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 4
-- automatic exclude: 4
-- effective include: 14
-- effective review: 4
-- effective exclude: 4
+- automatic include: 28
+- automatic review: 8
+- automatic exclude: 6
+- effective include: 28
+- effective review: 8
+- effective exclude: 6
 
-## INCLUDE (14)
+## INCLUDE (28)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Adele Carr Recruitment Limited - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2430812
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Pertemps North West and North Wales - Agency - Temporary
+location: Warrington
+source: JobG8
+job_id: jobg8-23643_225838315
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2360175
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant - Temp to Perm
+company: Adele Carr Recruitment Limited - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2451331
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Corporate Insolvency Administrator
+company: Imperium Financial Recruitment - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2360157
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Adecco - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2421608
+reason: Approved conservative Warrington launch catchment.
+---
 
 ---
 action: 
@@ -64,6 +136,30 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: eCommerce Co-Ordinator
+company: The Solution Auto - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-23643_225844068
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Assistant
+company: Adele Carr Recruitment Limited - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2449273
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Finance Assistant
 company: RK Accountancy - Agency - Permanent
 location: Warrington
@@ -76,11 +172,47 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Marketing and Business Development Executive
+company: Hoot Recruit LTD - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2446448
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Medical Receptionist
+company: The Surgery
+location: Warrington, WA1 3RB
+source: NHS Jobs
+job_id: nhs-5761058
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Operations Coordinator
 company: Dynamic Resourcing - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225808410
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paid Media Manager
+company: Zachary Daniels Recruitment - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-23643_225844724
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -105,6 +237,30 @@ company: JGA Recruitment - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225824091
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Officer
+company: Accountable Recruitment - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2443406
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Presenter and Content Creator
+company: Reed - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2424156
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -192,7 +348,55 @@ job_id: jobg8-23643_225793459
 reason: Approved conservative Warrington launch catchment.
 ---
 
-## REVIEW (4)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Ward Administrator
+company: Elysium Healthcare
+location: Warrington, WA2 8DB
+source: NHS Jobs
+job_id: nhs-5759517
+reason: Approved conservative Warrington launch catchment.
+---
+
+## REVIEW (8)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk
+company: Michael Page - Agency - Temporary
+location: Widnes
+source: JobG8
+job_id: jobg8-23643_225887667
+reason: No approved Warrington catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Booking Administrator
+company: Recruit4staff LTD - Agency - Temporary
+location: Widnes
+source: JobG8
+job_id: jobg8-23643_225841036
+reason: No approved Warrington catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Breakdown & Recovery Co-ordinator
+company: Hough Green - Agency - Permanent
+location: Widnes
+source: JobG8
+job_id: jobg8-2395978
+reason: No approved Warrington catchment rule matched; local review required.
+---
 
 ---
 action: 
@@ -203,6 +407,18 @@ company: Hough Green Garage Ltd - Agency - Permanent
 location: Widnes
 source: JobG8
 job_id: jobg8-23643_225882119
+reason: No approved Warrington catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Administrator
+company: Reed - Agency - Permanent
+location: Cheshire
+source: JobG8
+job_id: jobg8-2421224
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
@@ -242,7 +458,19 @@ job_id: jobg8-23643_225876843
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (4)
+## EXCLUDE (6)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
+company: Staff Selection UK Ltd - Agency - Temporary
+location: Runcorn
+source: JobG8
+job_id: jobg8-23643_225843375
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -253,6 +481,18 @@ company: Bis Henderson - Agency - Permanent
 location: Runcorn
 source: JobG8
 job_id: jobg8-23643_225863088
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Account Manager
+company: Meriden Media - Agency - Permanent
+location: Runcorn
+source: JobG8
+job_id: jobg8-2386001
 reason: Separate employment market.
 ---
 

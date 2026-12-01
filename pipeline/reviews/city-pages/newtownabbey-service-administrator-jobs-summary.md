@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 8
+- automatic review: 10
 - automatic exclude: 0
 - effective include: 0
-- effective review: 8
+- effective review: 10
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (8)
+## REVIEW (10)
 
 ---
 action: 
@@ -66,11 +66,35 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
+title: Customer Service Assistant
+company: Hatched Recruitment Group - Agency - Temporary
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225842545
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Ernest Gordon Recruitment Limited - Agency - Permanent
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225830618
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Financial Services Administrator
+company: Brook Street - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2452604
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

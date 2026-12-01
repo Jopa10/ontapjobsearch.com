@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 2
+- Effective included jobs: 3
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
-- automatic review: 15
+- automatic include: 3
+- automatic review: 22
 - automatic exclude: 0
-- effective include: 2
-- effective review: 15
+- effective include: 3
+- effective review: 22
 - effective exclude: 0
 
-## INCLUDE (2)
+## INCLUDE (3)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
+location: Altrincham
+source: JobG8
+job_id: jobg8-2443612
+reason: Exact approved Altrincham workplace.
+---
 
 ---
 action: 
@@ -48,7 +60,7 @@ job_id: jobg8-23643_225795761
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (15)
+## REVIEW (22)
 
 ---
 action: 
@@ -71,6 +83,18 @@ company: Halecroft Recruitment - Agency - Permanent
 location: Trafford
 source: JobG8
 job_id: jobg8-23643_225815533
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Halecroft Recruitment - Agency - Permanent
+location: Trafford
+source: JobG8
+job_id: jobg8-2419851
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -114,6 +138,18 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Trafford
+source: JobG8
+job_id: jobg8-2431867
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Advisor
 company: Search Consultancy Ltd - Agency - Contract
 location: Hyde
@@ -138,11 +174,11 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: Pickles Recruitment - Agency - Permanent
-location: Denton
+title: Lettings Coordinator
+company: The People Pod - Agency - Permanent
+location: Stockport
 source: JobG8
-job_id: jobg8-23643_225790447
+job_id: jobg8-23643_225809769
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -154,7 +190,7 @@ title: Lettings Coordinator
 company: The People Pod - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-23643_225809769
+job_id: jobg8-2375572
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -199,10 +235,70 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
+company: Portfolio Payroll - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-2359783
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225801269
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Post Appointment Insolvency Administrator
+company: Imperium Financial Recruitment - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-2360165
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger/Accounts Assistant
+company: Adele Carr Recruitment Limited - Agency - Permanent
+location: Trafford
+source: JobG8
+job_id: jobg8-2445710
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Reception
+company: Jobwise Ltd - Agency - Temporary
+location: Stockport
+source: JobG8
+job_id: jobg8-23643_225814368
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Scheme Coordinator
+company: Irwell Valley Homes - Agency - Permanent
+location: Sale
+source: JobG8
+job_id: jobg8-23643_225840417
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
