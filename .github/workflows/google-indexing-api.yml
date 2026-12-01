@@ -185,6 +185,7 @@ jobs:
           # newest posted/first-seen dates are selected. Overflow stays queued.
           # Non-JobG8 new URLs remain capped at 20 submissions/day.
           GOOGLE_INDEXING_RUN_REPORT: ${{ runner.temp }}/google-indexing-run.json
+          GOOGLE_INDEXING_ANALYTICS_PATH: ${{ runner.temp }}/google-indexing-attempts.jsonl
         run: |
           set -euo pipefail
           if [ "${{ steps.mode.outputs.mode }}" = "dry-run" ]; then
@@ -367,3 +368,40 @@ jobs:
                 state: 'closed',
               });
             }
+
+      - name: Preserve indexing analytics journal for replay
+        id: analytics-journal
+        if: always() && steps.mode.outputs.mode == 'live'
+        uses: actions/upload-artifact@v4
+        with:
+          name: google-indexing-attempts-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/google-indexing-attempts.jsonl
+          if-no-files-found: ignore
+          retention-days: 30
+
+    outputs:
+      analytics_artifact: ${{ steps.analytics-journal.outputs.artifact-id }}
+
+  archive-indexing-analytics:
+    name: Archive submission analytics in Production Neon
+    needs: submit-job-urls
+    if: always() && needs.submit-job-urls.outputs.analytics_artifact != ''
+    runs-on: ubuntu-latest
+    environment: neon-prod-daily-shadow
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ needs.submit-job-urls.outputs.analytics_artifact }}
+          path: ${{ runner.temp }}/indexing-analytics
+      - name: Write analytical records without changing quota state
+        env:
+          GOOGLE_INDEXING_ANALYTICS_PATH: ${{ runner.temp }}/indexing-analytics/google-indexing-attempts.jsonl
+          ONTAP_NEON_PROD_DAILY_WRITE_URL: ${{ secrets.ONTAP_NEON_PROD_DAILY_WRITE_URL }}
+        run: npx tsx scripts/google-indexing-analytics.ts

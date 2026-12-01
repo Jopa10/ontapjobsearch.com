@@ -602,6 +602,7 @@ async function main() {
   let failed = 0;
   let attempted = 0;
   let terminalFailure = '';
+  const analyticsFirstSeen = firstSeenDates();
   for (const candidate of selected) {
     const attempt: AttemptRecord = {
       url: candidate.url,
@@ -613,8 +614,34 @@ async function main() {
       status: 'started',
     };
     state.day.attempts.push(attempt);
+    // Separate analytical journal; never affects the authoritative quota ledger.
+    const journalPath = process.env.GOOGLE_INDEXING_ANALYTICS_PATH;
+    const job = current.get(candidate.url)?.job;
+    const journal = () => {
+      if (!journalPath) return;
+      try {
+        fs.appendFileSync(journalPath, JSON.stringify({
+          ...attempt,
+          pacificDate: state.day.date,
+          jobId: job?.job_id ?? decodeURIComponent(candidate.url.split('/').pop() || ''),
+          title: job?.title || null,
+          family: job?.category || null,
+          region: job?.region || null,
+          supplier: job?.source || null,
+          employmentType: job?.employment_type || null,
+          workPattern: job?.work_pattern || null,
+          partTime: job ? isPartTimeJob(job) : null,
+          postedDate: job?.posted_date || null,
+          firstSeenDate: analyticsFirstSeen.get(candidate.url) || null,
+          runId: process.env.GITHUB_RUN_ID || null,
+        }) + '\n', 'utf8');
+      } catch {
+        console.warn('::warning::Could not write indexing analytics journal; quota ledger remains authoritative.');
+      }
+    };
     attempted += 1;
     writeState(state);
+    journal();
     try {
       await submit(candidate, token);
       attempt.status = 'success';
@@ -641,10 +668,12 @@ async function main() {
       console.error(terminalFailure);
       if (attempt.httpStatus === 429 || attempt.httpStatus === 403) {
         writeState(state);
+        journal();
         break;
       }
     }
     writeState(state);
+    journal();
   }
   writeState(state);
   const allowanceRemaining = DAILY_QUOTA - state.day.attempts.length;
