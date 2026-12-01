@@ -1,0 +1,65 @@
+name: Test Google indexing analytics
+on:
+  pull_request:
+    paths:
+      - 'scripts/google-indexing-*.ts'
+      - '.github/workflows/google-indexing-api.yml'
+      - '.github/workflows/test-google-indexing-analytics.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: test
+          POSTGRES_DB: analytics_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      ONTAP_NEON_PROD_DAILY_WRITE_URL: postgresql://postgres:test@localhost:5432/analytics_test
+      GOOGLE_INDEXING_ANALYTICS_PATH: /tmp/indexing-test.jsonl
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - run: npm ci
+      - run: npx tsx --test tests/google-indexing-policy.test.ts
+      - name: Create isolated schema and synthetic journal
+        run: |
+          node <<'JS'
+          const {Client} = require('pg');
+          const fs = require('fs');
+          (async () => {
+            const c = new Client({connectionString:process.env.ONTAP_NEON_PROD_DAILY_WRITE_URL});
+            await c.connect(); await c.query('CREATE SCHEMA ontap_shadow'); await c.end();
+            const base = {pacificDate:'2026-12-01',url:'https://example.test/jobs/1',type:'URL_UPDATED',attemptedAt:'2026-12-01T10:00:00Z',jobId:'1',title:'Accounts Assistant',family:'Finance / Accounts',region:'London',supplier:'JobG8',source:'jobg8',partTime:true,partTimeJobG8Priority:true,lane:'new_jobg8',postedDate:'2026-12-01',firstSeenDate:'2026-12-01',runId:'fixture'};
+            const rows = [{...base,status:'started'},{...base,status:'success'},{...base,url:'https://example.test/jobs/2',jobId:'2',type:'URL_DELETED',lane:'deletion',title:null,family:null,status:'failure',httpStatus:403}];
+            fs.writeFileSync(process.env.GOOGLE_INDEXING_ANALYTICS_PATH, rows.map(x=>JSON.stringify(x)).join('\n')+'\n');
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+      - name: Write and replay journal
+        run: |
+          npx tsx scripts/google-indexing-analytics.ts
+          npx tsx scripts/google-indexing-analytics.ts
+      - name: Verify exactly two records and metadata
+        run: |
+          node <<'JS'
+          const {Client}=require('pg');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const c=new Client({connectionString:process.env.ONTAP_NEON_PROD_DAILY_WRITE_URL});await c.connect();
+            const {rows}=await c.query('SELECT job_id, outcome, title, family, part_time, http_status FROM ontap_shadow.google_indexing_submissions ORDER BY job_id');
+            await c.end();
+            assert.equal(rows.length,2);
+            assert.equal(rows[0].outcome,'success');assert.equal(rows[0].title,'Accounts Assistant');assert.equal(rows[0].family,'Finance / Accounts');assert.equal(rows[0].part_time,true);
+            assert.equal(rows[1].outcome,'failure');assert.equal(rows[1].http_status,403);assert.equal(rows[1].title,null);
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
