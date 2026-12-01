@@ -1,36 +1,21 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import SavedLocationJobs from '@/components/SavedLocationJobs';
-import {
-  cityPageDefinitions,
-  isCityPageActive,
-} from '@/lib/city-page-data';
 import { getPublishedDynamicSlices } from '@/lib/configured-job-slices';
 import { broadCityDefinitions, getBroadCityJobs } from '@/lib/broad-city-pages';
 import { getJobPath } from '@/lib/job-path';
 import { getJobSliceJobs } from '@/lib/job-slice-jobs';
 import { isLondonJob } from '@/lib/london-job-area';
-import {
-  getPublishedJobs,
-  type PublishedJob,
-} from '@/lib/published-jobs';
+import { getPublishedJobs, type PublishedJob } from '@/lib/published-jobs';
 import { formatHomepageSalary, selectHomepageRecentJobs } from '@/lib/homepage-recent-jobs';
 
-const canonicalUrl = 'https://www.ontapjobsearch.com/';
-const homepageCityMinimumJobs = 4;
-
 export const metadata: Metadata = {
-  title: 'UK Jobs by Role and Region | Ontap Job Search',
-  description:
-    'Search and browse current UK admin, office support, customer service, sales advisor, marketing, HR, recruitment, legal assistant, paralegal and support worker jobs by role and region. Updated daily with direct application links.',
-  alternates: { canonical: canonicalUrl },
+  title: 'Ontap Jobs – Specialist UK Office & Business Support Jobs',
+  description: 'Find Admin & Business Support, Finance & Accounts, Legal Assistant & Paralegal and Marketing jobs across the UK. Updated daily. Apply direct, no registration required.',
+  alternates: { canonical: 'https://www.ontapjobsearch.com/' },
 };
 
-type RegionLink = {
-  label: string;
-  href: string;
-  count: number;
-};
+type RegionLink = { label: string; href: string; count: number };
 
 const adminRegionRoutes = [
   { label: 'North East', href: '/north-east/service-administrator-jobs' },
@@ -45,20 +30,6 @@ const adminRegionRoutes = [
   { label: 'London', href: '/london/service-administrator-jobs' },
 ];
 
-const supportWorkerRoutes = [
-  { label: 'North East', href: '/north-east/support-worker', jsonPath: ['app', 'north-east', 'support-worker-jobs.json'] },
-  { label: 'Hampshire', href: '/hampshire/support-worker' },
-  { label: 'Sussex', href: '/sussex/support-worker' },
-  { label: 'West Yorkshire', href: '/west-yorkshire/support-worker' },
-  { label: 'South Yorkshire', href: '/south-yorkshire/support-worker' },
-  { label: 'South Cumbria', href: '/cumbria-south/support-worker' },
-];
-
-const customerSalesHomepageLabels: Record<string, string> = {
-  London: 'London',
-  'Greater Manchester - Manchester & Salford': 'Manchester & Salford',
-  'Yorkshire - West': 'West Yorkshire',
-};
 
 function withCounts(
   routes: Array<{ label: string; href: string; jsonPath?: string[] }>
@@ -72,112 +43,36 @@ function withCounts(
     .filter((route) => route.count > 0);
 }
 
-function publishedDynamicAdminLinks(): RegionLink[] {
-  return getPublishedDynamicSlices()
-    .filter((slice) => slice.category === 'admin_service')
-    .map((slice) => ({
-      label: slice.region,
-      href: slice.route,
-      count: getJobSliceJobs(
-        ['app', '_city-pages', 'configured-slices', slice.regionSlug, `${slice.categorySlug}.json`],
-        slice.region
-      ).length,
-    }))
-    .filter((route) => route.count > 0)
-    .sort((left, right) => left.label.localeCompare(right.label, 'en-GB'));
+
+const families = [
+  { id: 'admin_service', label: 'Admin & Business Support', icon: 'briefcase' },
+  { id: 'finance_accounts', label: 'Finance & Accounts', icon: 'coins' },
+  { id: 'legal_assistant_paralegal', label: 'Legal Assistant & Paralegal', icon: 'scale' },
+  { id: 'marketing', label: 'Marketing', icon: 'megaphone' },
+] as const;
+
+const popularCities = ['London', 'Manchester', 'Leeds', 'Newcastle', 'Birmingham', 'Bristol'];
+// Optional seasonal photo, supplied later. It occupies no additional layout space.
+const seasonalHeroImage: string | undefined = undefined;
+
+function FamilyIcon({ name }: { name: string }) {
+  return (
+    <svg aria-hidden="true" className="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+      {name === 'briefcase' ? <><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 13h18M10 13v2h4v-2"/></> :
+        name === 'coins' ? <><ellipse cx="9" cy="6" rx="6" ry="3"/><path d="M3 6v4c0 4 12 4 12 0V6M3 10v4c0 4 12 4 12 0v-4M3 14v4c0 4 12 4 12 0v-4M17 10c5 0 5 4 0 5m0 0c5 0 5 4 0 5"/></> :
+        name === 'scale' ? <><path d="M12 3v18M5 21h14M4 7h16M5 7l-3 8h6L5 7zm14 0-3 8h6l-3-8z"/></> :
+        <><path d="M3 10v5h4l12 5V5L7 10H3zm4 5 2 6h3l-2-5M22 9v6"/></>}
+    </svg>
+  );
 }
 
-function publishedDynamicCustomerSalesLinks(): RegionLink[] {
-  return getPublishedDynamicSlices()
-    .filter((slice) => slice.category === 'customer_sales')
-    .map((slice) => ({
-      label: customerSalesHomepageLabels[slice.region] ?? slice.region,
-      href: slice.route,
-      count: getJobSliceJobs(
-        ['app', '_city-pages', 'configured-slices', slice.regionSlug, `${slice.categorySlug}.json`],
-        slice.region
-      ).length,
-    }))
-    .filter((route) => route.count > 0)
-    .sort((left, right) => left.label.localeCompare(right.label, 'en-GB'));
-}
-
-function publishedDynamicLegalLinks(): RegionLink[] {
-  return getPublishedDynamicSlices()
-    .filter((slice) => slice.category === 'legal_assistant_paralegal')
-    .map((slice) => ({
-      label: slice.region,
-      href: slice.route,
-      count: getJobSliceJobs(
-        ['app', '_city-pages', 'configured-slices', slice.regionSlug, `${slice.categorySlug}.json`],
-        slice.region
-      ).length,
-    }))
-    .filter((route) => route.count > 0)
-    .sort((left, right) => left.label.localeCompare(right.label, 'en-GB'));
-}
-
-function publishedDynamicMarketingLinks(): RegionLink[] {
-  return getPublishedDynamicSlices()
-    .filter((slice) => slice.category === 'marketing')
-    .map((slice) => ({
-      label: slice.region,
-      href: slice.route,
-      count: getJobSliceJobs(
-        ['app', '_city-pages', 'configured-slices', slice.regionSlug, `${slice.categorySlug}.json`],
-        slice.region
-      ).length,
-    }))
-    .filter((route) => route.count > 0)
-    .sort((left, right) => left.label.localeCompare(right.label, 'en-GB'));
-}
-
-function publishedDynamicHrRecruitmentLinks(): RegionLink[] {
-  return getPublishedDynamicSlices()
-    .filter((slice) => slice.category === 'hr_recruitment')
-    .map((slice) => ({
-      label: slice.region,
-      href: slice.route,
-      count: getJobSliceJobs(
-        ['app', '_city-pages', 'configured-slices', slice.regionSlug, `${slice.categorySlug}.json`],
-        slice.region
-      ).length,
-    }))
-    .filter((route) => route.count > 0)
-    .sort((left, right) => left.label.localeCompare(right.label, 'en-GB'));
-}
-
-function activeCityLinks(kind: 'admin' | 'support'): RegionLink[] {
-  return cityPageDefinitions
-    .filter((definition) => isCityPageActive(definition))
-    .filter((definition) =>
-      kind === 'admin'
-        ? definition.parentRoute.endsWith('/service-administrator-jobs')
-        : definition.parentRoute.endsWith('/support-worker')
-    )
-    .map((definition) => ({
-      label: definition.displayName,
-      href: definition.route,
-      count: getJobSliceJobs(definition.jsonPath, definition.displayName).length,
-    }))
-    .filter((route) => route.count >= homepageCityMinimumJobs)
-    .sort((left, right) => left.label.localeCompare(right.label, 'en-GB'));
-}
-
-function activeBroadCityLinks(): RegionLink[] {
-  return broadCityDefinitions
-    .map((city) => ({ label: city.display_name, href: city.route, count: getBroadCityJobs(city).exact.length }))
-    .filter((route) => route.count >= homepageCityMinimumJobs)
-    .sort((left, right) => left.label.localeCompare(right.label, 'en-GB'));
-}
-
-function SearchPanel({ totalJobs }: { totalJobs: number }) {
+function SearchPanel() {
   return (
     <section
       aria-labelledby="homepage-search-heading"
-      className="rounded-2xl border border-white/70 bg-white p-5 shadow-2xl shadow-blue-950/20 sm:p-6"
+      className="min-w-0"
     >
-      <h2 id="homepage-search-heading" className="text-xl font-bold text-gray-950">
+      <h2 id="homepage-search-heading" className="sr-only">
         Search by role or keyword
       </h2>
 
@@ -204,7 +99,7 @@ function SearchPanel({ totalJobs }: { totalJobs: number }) {
             id="homepage-job-query"
             name="q"
             type="search"
-            placeholder="e.g. Administrator, Paralegal, Sales Advisor"
+            placeholder="Job title or keyword"
             className="w-full rounded-xl border border-gray-300 bg-white py-3 pl-11 pr-4 text-base text-gray-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
           />
         </div>
@@ -239,7 +134,7 @@ function SearchPanel({ totalJobs }: { totalJobs: number }) {
 
       </form>
 
-      <div className="mt-2.5 sm:hidden [&>section]:!mb-0">
+      <div className="mt-2.5 [&>section]:!mb-0">
         <SavedLocationJobs />
       </div>
 
@@ -251,269 +146,88 @@ function SearchPanel({ totalJobs }: { totalJobs: number }) {
         Search jobs →
       </button>
 
-      <p className="mt-2 text-center text-xs text-gray-500">
-        {totalJobs.toLocaleString('en-GB')} current jobs • No account needed
-      </p>
+      <p className="mt-3 text-center text-sm text-white">Apply direct. No registration required.</p>
     </section>
   );
 }
 
-function RegionGrid({ regions }: { regions: RegionLink[] }) {
-  return (
-    <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-      {regions.map((region) => (
-        <Link
-          key={region.href}
-          href={region.href}
-          className="group flex min-h-16 items-center justify-between gap-3 rounded-lg border border-gray-200 bg-white px-3 py-2 transition hover:border-blue-300 hover:bg-blue-50"
-        >
-          <span>
-            <span className="block text-sm font-semibold leading-snug text-gray-900 group-hover:text-blue-800">
-              {region.label}
-            </span>
-            <span className="mt-0.5 block text-xs text-gray-500">
-              {region.count} current job{region.count === 1 ? '' : 's'}
-            </span>
-          </span>
-          <span aria-hidden="true" className="text-blue-600">
-            →
-          </span>
-        </Link>
-      ))}
-    </div>
-  );
-}
-
-function CompactRegionLinks({ regions }: { regions: RegionLink[] }) {
-  return (
-    <div className="mt-3 grid gap-1.5">
-      {regions.map((region) => (
-        <Link
-          key={region.href}
-          href={region.href}
-          className="flex items-center justify-between rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm transition hover:border-blue-300 hover:bg-blue-50"
-        >
-          <span>
-            <span className="font-semibold text-gray-900">{region.label}</span>
-            <span className="ml-2 text-xs text-gray-500">{region.count}</span>
-          </span>
-          <span aria-hidden="true" className="text-blue-600">→</span>
-        </Link>
-      ))}
-    </div>
-  );
-}
 
 function RecentJobCard({ job }: { job: PublishedJob }) {
-  const company = job.company || job.advertiser_name;
-
   return (
-    <article className="h-full rounded-xl border border-gray-200 bg-white p-4 shadow-sm transition hover:-translate-y-0.5 hover:border-blue-300 hover:shadow-md">
-      <Link href={getJobPath(job.job_id)} className="group flex h-full flex-col">
-        <div className="mb-3 flex items-center justify-between gap-3">
-          <span className="rounded-md bg-amber-100 px-2 py-1 text-xs font-bold text-amber-800">New</span>
-          <span className="text-xs text-gray-500">View job →</span>
-        </div>
-        <h3 className="font-bold leading-snug text-gray-950 group-hover:text-blue-700">{job.title}</h3>
-        <p className="mt-2 text-sm leading-snug text-gray-600">{company}</p>
-        <p className="mt-1 text-sm text-gray-500">{job.location}</p>
-        {job.salary_text ? (
-          <p className="mt-auto pt-3 text-sm font-bold text-amber-700">
-            {formatHomepageSalary(job.salary_text)}
-          </p>
-        ) : null}
-      </Link>
-    </article>
+    <Link href={getJobPath(job.job_id)} className="flex min-w-0 items-center justify-between gap-3 rounded-xl border border-gray-200 bg-white p-3 hover:border-blue-400">
+      <div className="min-w-0">
+        <h3 className="font-semibold leading-snug text-slate-950">{job.title}</h3>
+        <p className="mt-1 text-sm text-slate-600">{job.location}{job.salary_text ? ' · ' + formatHomepageSalary(job.salary_text) : ''}</p>
+      </div>
+      <span className="shrink-0 text-xs font-semibold text-blue-700 sm:text-sm">View job →</span>
+    </Link>
   );
 }
 
 export default function Page() {
   const jobs = getPublishedJobs();
-  const adminRegions = [
-    ...withCounts(adminRegionRoutes),
-    ...publishedDynamicAdminLinks(),
-    ...activeCityLinks('admin'),
-  ];
-  const customerSalesRegions = publishedDynamicCustomerSalesLinks();
-  const legalRegions = publishedDynamicLegalLinks();
-  const marketingRegions = publishedDynamicMarketingLinks();
-  const hrRecruitmentRegions = publishedDynamicHrRecruitmentLinks();
-  const supportWorkerRegions = [
-    ...withCounts(supportWorkerRoutes),
-    ...activeCityLinks('support'),
-  ];
-  const currentJobs = selectHomepageRecentJobs(jobs, 4);
-  const broadCities = activeBroadCityLinks();
+  const slices = getPublishedDynamicSlices();
+  const recent = selectHomepageRecentJobs(jobs, 4);
+  const cities = popularCities.flatMap((name) => {
+    const city = broadCityDefinitions.find((item) => item.display_name === name);
+    return city && getBroadCityJobs(city).exact.length >= 4 ? [{ label: name, href: city.route }] : [];
+  });
+  const adminLinks = withCounts(adminRegionRoutes);
 
   return (
-    <>
-      <style>{`
-        body:has(main[data-homepage]) footer > div {
-          padding-top: 1.75rem;
-          padding-bottom: 1.75rem;
-        }
-
-        body:has(main[data-homepage]) footer > div > div:first-child {
-          gap: 1rem;
-        }
-
-        body:has(main[data-homepage]) footer h3,
-        body:has(main[data-homepage]) footer h4 {
-          margin-bottom: 0.5rem;
-        }
-
-        body:has(main[data-homepage]) footer > div > div:last-child {
-          margin-top: 1.25rem;
-          padding-top: 1rem;
-        }
-      `}</style>
-
-      <main data-homepage>
-        <section className="relative overflow-hidden bg-gradient-to-br from-blue-950 via-blue-800 to-blue-600 text-white">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 opacity-20"
-            style={{
-              backgroundImage: 'radial-gradient(rgba(255,255,255,0.65) 1px, transparent 1px)',
-              backgroundSize: '26px 26px',
-              maskImage: 'linear-gradient(to bottom, black, transparent)',
-            }}
-          />
-          <div className="relative mx-auto grid max-w-7xl gap-8 px-4 py-9 sm:px-6 sm:py-11 lg:grid-cols-[1.15fr_0.85fr] lg:items-center lg:px-8 lg:py-12">
-            <div>
-              <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-sm font-semibold text-blue-50">
-                <span className="h-2 w-2 rounded-full bg-emerald-400" />
-                {jobs.length.toLocaleString('en-GB')} jobs live today
-              </div>
-              <h1 className="mt-5 max-w-3xl text-4xl font-black leading-[0.98] tracking-tight text-white sm:text-5xl lg:text-6xl">
-                Find work that fits.
-                <span className="mt-1 block text-blue-200">Apply direct.</span>
-              </h1>
-              <p className="mt-5 max-w-2xl text-base leading-7 text-blue-100 sm:text-lg">
-                Curated UK jobs across admin, service and support roles — updated daily.
-              </p>
-              <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-white">
-                {['Apply direct', 'No signup', 'Updated daily'].map((promise) => (
-                  <span key={promise} className="inline-flex items-center gap-2">
-                    <span aria-hidden="true" className="grid h-5 w-5 place-items-center rounded-full border border-blue-300 text-xs">✓</span>
-                    {promise}
-                  </span>
-                ))}
-              </div>
-            </div>
-
-            <SearchPanel totalJobs={jobs.length} />
+    <main data-homepage>
+      <section className="relative isolate overflow-hidden rounded-b-[2rem] bg-gradient-to-br from-blue-950 via-blue-800 to-blue-600 text-white">
+        {seasonalHeroImage ? <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-cover bg-right" style={{ backgroundImage: `linear-gradient(90deg, rgba(8,30,75,.96), rgba(8,30,75,.52)), url("${seasonalHeroImage}")` }} /> : null}
+        <div className="mx-auto grid max-w-6xl gap-4 px-4 py-6 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-12 lg:py-12">
+          <div>
+            <p className="inline-flex items-center gap-2 rounded-full border border-white/40 px-3 py-1 text-xs font-semibold"><span aria-hidden="true" className="h-2 w-2 rounded-full bg-emerald-300"/>{jobs.length.toLocaleString('en-GB')} live vacancies · Updated daily</p>
+            <h1 className="mt-3 text-3xl font-black tracking-tight sm:text-5xl">Find work that fits.</h1>
+            <p className="mt-2 max-w-xl text-base leading-snug text-blue-50 sm:text-lg">Specialist UK office and business support jobs. Typically £25,000–£42,000.</p>
           </div>
-        </section>
-
-        <section className="hidden border-b border-gray-200 bg-white sm:block">
-          <div className="mx-auto max-w-7xl px-4 pt-4 sm:px-6 lg:px-8">
-            <SavedLocationJobs />
-          </div>
-        </section>
-
-        <section className="border-b border-gray-200 bg-gray-50" aria-labelledby="recent-jobs-heading">
-          <div className="mx-auto max-w-7xl px-4 py-5 sm:px-6 lg:px-8">
-            <div className="flex items-center justify-between gap-3">
-              <h2 id="recent-jobs-heading" className="text-xl font-bold text-gray-950">
-                Recently added
-              </h2>
-              <Link href="/jobs/search?q=&location=" className="text-sm font-semibold text-blue-700 hover:text-blue-900">
-                View all jobs →
-              </Link>
-            </div>
-            <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {currentJobs.map((job) => (
-                <RecentJobCard key={job.job_id} job={job} />
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <div className="mx-auto max-w-7xl px-4 py-5 sm:px-6 lg:px-8">
-          <section aria-labelledby="browse-role-heading">
-            <div className="flex flex-wrap items-end justify-between gap-2">
-              <div>
-                <h2 id="browse-role-heading" className="text-2xl font-bold tracking-tight text-gray-900">
-                  Browse by role and region
-                </h2>
-                <p className="mt-0.5 text-sm text-gray-600">
-                  Regional pages stay compact here as Ontap adds more coverage.
-                </p>
-              </div>
-              <Link href="/browse-jobs" className="text-sm font-semibold text-blue-700 hover:text-blue-900">
-                View all job pages →
-              </Link>
-            </div>
-
-            <div className="mt-3 grid gap-3 lg:grid-cols-[1fr_270px]">
-              <div id="admin-regions" className="rounded-xl border border-gray-200 bg-gray-50 p-3.5 sm:p-4">
-                <div className="mb-3">
-                  <h3 className="text-lg font-semibold text-gray-900">
-                    Admin, office support & customer service
-                  </h3>
-                  <p className="mt-0.5 text-sm text-gray-600">Current regional and city job pages</p>
-                </div>
-                {adminRegions.length > 0 ? <RegionGrid regions={adminRegions} /> : null}
-              </div>
-
-              <div className="grid content-start gap-3">
-                {hrRecruitmentRegions.length > 0 ? (
-                  <div id="hr-recruitment-regions" className="rounded-xl border border-blue-100 bg-blue-50 p-3.5 sm:p-4">
-                    <h3 className="text-lg font-semibold text-gray-900">HR & Recruitment</h3>
-                    <p className="mt-0.5 text-sm text-gray-600">Current live regional pages</p>
-                    <CompactRegionLinks regions={hrRecruitmentRegions} />
-                  </div>
-                ) : null}
-
-                {marketingRegions.length > 0 ? (
-                  <div id="marketing-regions" className="rounded-xl border border-blue-100 bg-blue-50 p-3.5 sm:p-4">
-                    <h3 className="text-lg font-semibold text-gray-900">Marketing</h3>
-                    <p className="mt-0.5 text-sm text-gray-600">Current live regional pages</p>
-                    <CompactRegionLinks regions={marketingRegions} />
-                  </div>
-                ) : null}
-
-                {legalRegions.length > 0 ? (
-                  <div id="legal-regions" className="rounded-xl border border-blue-100 bg-blue-50 p-3.5 sm:p-4">
-                    <h3 className="text-lg font-semibold text-gray-900">Legal Assistant & Paralegal</h3>
-                    <p className="mt-0.5 text-sm text-gray-600">Current live regional pages</p>
-                    <CompactRegionLinks regions={legalRegions} />
-                  </div>
-                ) : null}
-
-                {customerSalesRegions.length > 0 ? (
-                  <div id="customer-sales-regions" className="rounded-xl border border-blue-100 bg-blue-50 p-3.5 sm:p-4">
-                    <h3 className="text-lg font-semibold text-gray-900">Customer Sales & Sales Advisor</h3>
-                    <p className="mt-0.5 text-sm text-gray-600">Current live regional pages</p>
-                    <CompactRegionLinks regions={customerSalesRegions} />
-                  </div>
-                ) : null}
-
-                <div id="support-worker-regions" className="rounded-xl border border-gray-200 bg-white p-3.5 sm:p-4">
-                  <h3 className="text-lg font-semibold text-gray-900">Support worker jobs</h3>
-                  <p className="mt-0.5 text-sm text-gray-600">Current regional and city supply</p>
-                  <CompactRegionLinks regions={supportWorkerRegions} />
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {broadCities.length ? (
-            <section aria-labelledby="browse-city-heading" className="mt-5 rounded-xl border border-gray-200 bg-white p-3.5 sm:p-4">
-              <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
-                <div>
-                  <h2 id="browse-city-heading" className="text-xl font-bold text-gray-900">Browse all jobs by town or city</h2>
-                  <p className="mt-0.5 text-sm text-gray-600">Local pages covering every current role and provider.</p>
-                </div>
-                <Link href="/browse-jobs#town-city-jobs" className="text-sm font-semibold text-blue-700">View all town and city pages →</Link>
-              </div>
-              <RegionGrid regions={broadCities} />
-            </section>
-          ) : null}
-
+          <SearchPanel />
         </div>
-      </main>
-    </>
+      </section>
+      <div className="mx-auto max-w-6xl space-y-7 px-4 py-6 sm:px-6">
+        <section aria-labelledby="occupation-heading">
+          <h2 id="occupation-heading" className="mb-3 text-xl font-bold text-slate-950 sm:text-2xl">Browse by occupation</h2>
+          <div className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4">
+            {families.map((family) => {
+              const regional = slices.filter((slice) => slice.category === family.id).map((slice) => ({ label: slice.region, href: slice.route }));
+              const links = [...new Map([...(family.id === 'admin_service' ? adminLinks : []), ...regional].map((link) => [link.href, link])).values()].sort((a,b) => a.label.localeCompare(b.label, 'en-GB'));
+              return (
+                <details key={family.id} id={family.id} className="group min-w-0 rounded-xl border border-gray-200 bg-white">
+                  <summary className="flex min-h-24 cursor-pointer list-none items-start gap-2 p-3 marker:content-none sm:gap-3">
+                    <span className="rounded-lg bg-blue-50 p-2 text-blue-700"><FamilyIcon name={family.icon}/></span>
+                    <span className="min-w-0"><span className="block text-sm font-bold leading-snug text-slate-950 sm:text-base">{family.label}</span><span className="mt-2 block text-xs font-semibold text-blue-700 sm:text-sm">Browse jobs <span aria-hidden="true">↓</span></span></span>
+                  </summary>
+                  <ul className="space-y-1 border-t border-gray-100 p-3 text-sm">
+                    {links.map((link) => <li key={link.href}><Link className="block rounded px-1 py-2 text-blue-700 hover:bg-blue-50" href={link.href}>{link.label} →</Link></li>)}
+                    {links.length === 0 ? <li>No current regional pages. <Link href="/browse-jobs" className="underline">Browse all jobs</Link>.</li> : null}
+                  </ul>
+                </details>
+              );
+            })}
+          </div>
+        </section>
+        <section aria-labelledby="location-heading">
+          <h2 id="location-heading" className="mb-3 text-xl font-bold text-slate-950 sm:text-2xl">Browse by location</h2>
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
+            {cities.map((city) => <Link key={city.href} href={city.href} className="flex min-h-11 items-center gap-2 rounded-xl border border-gray-200 px-3 py-2 text-sm font-semibold text-slate-900 hover:border-blue-400"><svg aria-hidden="true" className="h-4 w-4 shrink-0 text-blue-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s7-7 7-13a7 7 0 1 0-14 0c0 6 7 13 7 13z"/><circle cx="12" cy="9" r="2"/></svg>{city.label}</Link>)}
+          </div>
+          <Link href="/browse-jobs#town-city-jobs" className="mt-2 block rounded-lg bg-blue-50 p-3 text-center text-sm font-semibold text-blue-700">View all locations →</Link>
+        </section>
+        {recent.length > 0 ? <section aria-labelledby="recent-jobs-heading">
+          <h2 id="recent-jobs-heading" className="mb-3 text-xl font-bold text-slate-950 sm:text-2xl">Recently added jobs</h2>
+          <div className="grid gap-2 sm:grid-cols-2">
+            {recent.map((job, index) => <div key={job.job_id} className={index >= 2 ? 'hidden sm:block' : ''}><RecentJobCard job={job}/></div>)}
+          </div>
+        </section> : null}
+        <section className="rounded-xl bg-blue-50 p-4 sm:p-5" aria-labelledby="about-heading">
+          <h2 id="about-heading" className="text-xl font-bold text-slate-950">About Ontap Jobs</h2>
+          <p className="mt-2 text-sm leading-relaxed text-slate-700">Independent UK job search. Carefully selected vacancies. Always free to jobseekers.</p>
+          <Link href="/about" className="mt-2 inline-block text-sm font-semibold text-blue-700">About us →</Link>
+        </section>
+      </div>
+    </main>
   );
 }
