@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import SavedLocationJobs from '@/components/SavedLocationJobs';
 import { getPublishedDynamicSlices } from '@/lib/configured-job-slices';
-import { broadCityDefinitions, getBroadCityJobs } from '@/lib/broad-city-pages';
+import { broadCityDefinitions } from '@/lib/broad-city-pages';
 import { getJobPath } from '@/lib/job-path';
 import { getJobSliceJobs } from '@/lib/job-slice-jobs';
 import { isLondonJob } from '@/lib/london-job-area';
@@ -76,7 +76,7 @@ function SearchPanel() {
         Search by role or keyword
       </h2>
 
-      <form id="homepage-job-search" method="get" action="/jobs/search" className="mt-3 grid gap-2.5">
+      <form id="homepage-job-search" method="get" action="/jobs/search" className="mt-1 grid gap-2">
         <label className="sr-only" htmlFor="homepage-job-query">
           Role or keyword
         </label>
@@ -100,7 +100,7 @@ function SearchPanel() {
             name="q"
             type="search"
             placeholder="Job title or keyword"
-            className="w-full rounded-xl border border-gray-300 bg-white py-3 pl-11 pr-4 text-base text-gray-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+            className="w-full rounded-xl border border-gray-300 bg-white py-2.5 pl-11 pr-4 text-base text-gray-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
           />
         </div>
 
@@ -128,25 +128,25 @@ function SearchPanel() {
             name="location"
             type="search"
             placeholder="Town, city or region"
-            className="w-full rounded-xl border border-gray-300 bg-white py-3 pl-11 pr-4 text-base text-gray-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+            className="w-full rounded-xl border border-gray-300 bg-white py-2.5 pl-11 pr-4 text-base text-gray-900 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
           />
         </div>
 
       </form>
 
-      <div className="mt-2.5 [&>section]:!mb-0">
+      <div className="mt-2 [&>section]:!mb-0">
         <SavedLocationJobs />
       </div>
 
       <button
         type="submit"
         form="homepage-job-search"
-        className="mt-2.5 w-full rounded-xl bg-blue-600 px-5 py-3 font-semibold text-white transition hover:bg-blue-700"
+        className="mt-2 w-full rounded-xl bg-blue-600 px-5 py-2.5 font-semibold text-white transition hover:bg-blue-700"
       >
         Search jobs →
       </button>
 
-      <p className="mt-3 text-center text-sm text-white">Apply direct. No registration required.</p>
+      <p className="mt-2 text-center text-sm text-white">Apply direct. No registration required.</p>
     </section>
   );
 }
@@ -167,10 +167,12 @@ function RecentJobCard({ job }: { job: PublishedJob }) {
 export default function Page() {
   const jobs = getPublishedJobs();
   const slices = getPublishedDynamicSlices();
-  const recent = selectHomepageRecentJobs(jobs, 4);
+  const coreCategories = new Set(['admin/service – office support', 'finance / accounts', 'legal assistant / paralegal', 'marketing', 'admin_service', 'finance_accounts', 'legal_assistant_paralegal']);
+  const coreJobs = jobs.filter((job) => coreCategories.has(job.category.trim().toLowerCase()) || /\/(service-administrator-jobs|finance-accounts-jobs|paralegal-jobs|marketing-jobs)$/.test(job.slice_path));
+  const recent = selectHomepageRecentJobs(coreJobs, 4);
   const cities = popularCities.flatMap((name) => {
     const city = broadCityDefinitions.find((item) => item.display_name === name);
-    return city && getBroadCityJobs(city).exact.length >= 4 ? [{ label: name, href: city.route }] : [];
+    return [{ label: name, href: city?.route ?? `/jobs/search?location=${encodeURIComponent(name)}` }];
   });
   const adminLinks = withCounts(adminRegionRoutes);
 
@@ -178,7 +180,7 @@ export default function Page() {
     <main data-homepage>
       <section className="relative isolate overflow-hidden rounded-b-[2rem] bg-gradient-to-br from-blue-950 via-blue-800 to-blue-600 text-white">
         {seasonalHeroImage ? <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-cover bg-right" style={{ backgroundImage: `linear-gradient(90deg, rgba(8,30,75,.96), rgba(8,30,75,.52)), url("${seasonalHeroImage}")` }} /> : null}
-        <div className="mx-auto grid max-w-6xl gap-4 px-4 py-6 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-12 lg:py-12">
+        <div className="mx-auto grid max-w-[960px] gap-2 px-4 py-4 sm:px-6 lg:grid-cols-[1fr_380px] lg:items-center lg:gap-7 lg:py-5">
           <div>
             <p className="inline-flex items-center gap-2 rounded-full border border-white/40 px-3 py-1 text-xs font-semibold"><span aria-hidden="true" className="h-2 w-2 rounded-full bg-emerald-300"/>{jobs.length.toLocaleString('en-GB')} live vacancies · Updated daily</p>
             <h1 className="mt-3 text-3xl font-black tracking-tight sm:text-5xl">Find work that fits.</h1>
@@ -187,18 +189,18 @@ export default function Page() {
           <SearchPanel />
         </div>
       </section>
-      <div className="mx-auto max-w-6xl space-y-7 px-4 py-6 sm:px-6">
+      <div className="mx-auto max-w-[960px] space-y-4 px-4 py-4 sm:px-6">
         <section aria-labelledby="occupation-heading">
-          <h2 id="occupation-heading" className="mb-3 text-xl font-bold text-slate-950 sm:text-2xl">Browse by occupation</h2>
+          <h2 id="occupation-heading" className="mb-2 text-xl font-bold text-slate-950 sm:text-2xl">Browse by occupation</h2>
           <div className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4">
             {families.map((family) => {
               const regional = slices.filter((slice) => slice.category === family.id).map((slice) => ({ label: slice.region, href: slice.route }));
               const links = [...new Map([...(family.id === 'admin_service' ? adminLinks : []), ...regional].map((link) => [link.href, link])).values()].sort((a,b) => a.label.localeCompare(b.label, 'en-GB'));
               return (
                 <details key={family.id} id={family.id} className="group min-w-0 rounded-xl border border-gray-200 bg-white">
-                  <summary className="flex min-h-24 cursor-pointer list-none items-start gap-2 p-3 marker:content-none sm:gap-3">
-                    <span className="rounded-lg bg-blue-50 p-2 text-blue-700"><FamilyIcon name={family.icon}/></span>
-                    <span className="min-w-0"><span className="block text-sm font-bold leading-snug text-slate-950 sm:text-base">{family.label}</span><span className="mt-2 block text-xs font-semibold text-blue-700 sm:text-sm">Browse jobs <span aria-hidden="true">↓</span></span></span>
+                  <summary className="flex min-h-20 cursor-pointer list-none items-start gap-2 p-2.5 marker:content-none sm:gap-3">
+                    <span className="rounded-lg bg-blue-50 p-1.5 text-blue-700"><FamilyIcon name={family.icon}/></span>
+                    <span className="min-w-0"><span className="block text-sm font-bold leading-snug text-slate-950 sm:text-base">{family.label}</span><span className="mt-1 block text-xs font-semibold text-blue-700 sm:text-sm">Browse jobs <span aria-hidden="true">↓</span></span></span>
                   </summary>
                   <ul className="space-y-1 border-t border-gray-100 p-3 text-sm">
                     {links.map((link) => <li key={link.href}><Link className="block rounded px-1 py-2 text-blue-700 hover:bg-blue-50" href={link.href}>{link.label} →</Link></li>)}
@@ -210,14 +212,14 @@ export default function Page() {
           </div>
         </section>
         <section aria-labelledby="location-heading">
-          <h2 id="location-heading" className="mb-3 text-xl font-bold text-slate-950 sm:text-2xl">Browse by location</h2>
-          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
+          <h2 id="location-heading" className="mb-2 text-xl font-bold text-slate-950 sm:text-2xl">Browse by location</h2>
+          <div className="grid grid-cols-3 gap-2 lg:grid-cols-6">
             {cities.map((city) => <Link key={city.href} href={city.href} className="flex min-h-11 items-center gap-2 rounded-xl border border-gray-200 px-3 py-2 text-sm font-semibold text-slate-900 hover:border-blue-400"><svg aria-hidden="true" className="h-4 w-4 shrink-0 text-blue-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s7-7 7-13a7 7 0 1 0-14 0c0 6 7 13 7 13z"/><circle cx="12" cy="9" r="2"/></svg>{city.label}</Link>)}
           </div>
           <Link href="/browse-jobs#town-city-jobs" className="mt-2 block rounded-lg bg-blue-50 p-3 text-center text-sm font-semibold text-blue-700">View all locations →</Link>
         </section>
         {recent.length > 0 ? <section aria-labelledby="recent-jobs-heading">
-          <h2 id="recent-jobs-heading" className="mb-3 text-xl font-bold text-slate-950 sm:text-2xl">Recently added jobs</h2>
+          <h2 id="recent-jobs-heading" className="mb-2 text-xl font-bold text-slate-950 sm:text-2xl">Recently added jobs</h2>
           <div className="grid gap-2 sm:grid-cols-2">
             {recent.map((job, index) => <div key={job.job_id} className={index >= 2 ? 'hidden sm:block' : ''}><RecentJobCard job={job}/></div>)}
           </div>
