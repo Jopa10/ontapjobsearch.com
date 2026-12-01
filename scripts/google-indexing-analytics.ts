@@ -4,8 +4,7 @@ import { Pool } from 'pg';
 async function main() {
   const journal = process.env.GOOGLE_INDEXING_ANALYTICS_PATH;
   if (!journal || !fs.existsSync(journal)) {
-    console.log('No indexing attempts to archive.');
-    return;
+    throw new Error('Expected indexing journal is missing');
   }
   const url = process.env.ONTAP_NEON_PROD_DAILY_WRITE_URL;
   if (!url) throw new Error('Production Neon writer is unavailable');
@@ -40,6 +39,13 @@ async function main() {
       ON CONFLICT (pacific_date, page_url, notification_type, attempted_at) DO UPDATE SET
       outcome = EXCLUDED.outcome, http_status = EXCLUDED.http_status
       WHERE google_indexing_submissions.outcome = 'started' OR EXCLUDED.outcome <> 'started'`, [JSON.stringify(rows)]);
+    const verified = await pool.query(`SELECT count(*)::int AS matched
+      FROM ontap_shadow.google_indexing_submissions t
+      JOIN jsonb_populate_recordset(NULL::ontap_shadow.google_indexing_submissions, $1::jsonb) r
+      USING (pacific_date, page_url, notification_type, attempted_at)
+      WHERE t.outcome = r.outcome OR r.outcome = 'started'`, [JSON.stringify(rows)]);
+    if (verified.rows[0]?.matched !== rows.length) throw new Error('Neon analytics readback mismatch');
+    console.log('Verified Neon analytics readback: ' + verified.rows[0].matched + ' attempts.');
     console.log('Neon indexing analytics: ' + rows.length + ' unique attempts; ' + result.rowCount + ' rows written or updated.');
     const summary = new Map<string, number>();
     for (const row of rows) {
