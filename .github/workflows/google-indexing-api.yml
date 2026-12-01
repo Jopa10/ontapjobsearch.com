@@ -3,6 +3,10 @@ name: Google Indexing API
 on:
   workflow_dispatch:
     inputs:
+      deployment_run_id:
+        description: 'Verified Production deployment run ID (optional; latest successful deployment if omitted)'
+        required: false
+        type: string
       dry_run:
         description: 'Preview notifications without calling Google'
         required: true
@@ -43,12 +47,12 @@ jobs:
 
       - name: Verify deployed inventory before automatic submissions
         id: receipt
-        if: github.event_name != 'workflow_dispatch'
+        if: github.event_name != 'workflow_dispatch' || inputs.deployment_run_id != '' || !inputs.dry_run
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           EVENT_NAME: ${{ github.event_name }}
-          DEPLOYMENT_RUN_ID: ${{ github.event.workflow_run.id }}
+          DEPLOYMENT_RUN_ID: ${{ inputs.deployment_run_id || github.event.workflow_run.id }}
         run: |
           set -euo pipefail
           run_id="$DEPLOYMENT_RUN_ID"
@@ -119,7 +123,7 @@ jobs:
 
       - name: Recheck Production before authentication
         id: recheck
-        if: github.event_name != 'workflow_dispatch' && steps.receipt.outputs.skip != 'true'
+        if: steps.receipt.outputs.sha != '' && steps.receipt.outputs.skip != 'true'
         env:
           VERIFIED_SHA: ${{ steps.receipt.outputs.sha }}
         run: |
