@@ -483,6 +483,12 @@ jobs:
             dispatch_one "shared verified pages" "publish-verified-pages.yml" "false"
             dispatch_one "production deployment" "deploy-vercel-after-publish.yml" "false"
             deployment_run_id="$LAST_RUN_ID"
+            if gh workflow run google-indexing-api.yml --ref main -f "deployment_run_id=$deployment_run_id" -f dry_run=false -f smoke_test=false; then
+              echo "Dispatched Google Indexing API after verified Production deployment $deployment_run_id."
+            else
+              echo "::warning::Google Indexing API could not be dispatched; published jobs remain live and evening safety net remains available."
+              echo "- Google Indexing API dispatch failed after deployment $deployment_run_id." >> "$GITHUB_STEP_SUMMARY"
+            fi
             private_alert_started_epoch="$(date -u +%s)"
             if gh workflow run send-private-cpc-job-alerts.yml --ref main -f "deployment_run_id=$deployment_run_id"; then
               if wait_for_dispatched_run "send-private-cpc-job-alerts.yml" "$private_alert_started_epoch"; then
