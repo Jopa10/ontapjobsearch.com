@@ -1,11 +1,13 @@
 # Ontap System Overview
 
-**Last updated:** 26 November 2026
+**Last updated:** 30 November 2026
 **Status:** Production/site baseline reconciled on 31 October 2026; activation register updated through 26 November 2026; Neon Preview verification updated through 21 November 2026. Production publishing remains file-based; no cutover has occurred. External service settings and current live deployment require separate verification. The 25/day JobG8 part-time Indexing API priority is active on main. Daily Job Listing URL performance is collected automatically for the weekly Google report.
 
 This is the short owner view of how Ontap is organised. It mirrors the five canonical system buckets in `SYSTEM_MAP.md`.
 
 ## Recent canonical changes
+
+- 30 November 2026 — **GitHub repository retention decision (Operations / infrastructure):** defer the proposed three-feed-date deletion and Git history rewrite. GitHub reported repository size 1,199,293 KB (about 1.2 GB) on 30 November. Monitor repository size monthly and revisit cleanup at about 3 GB or earlier if growth or checkout performance becomes problematic. Design future supplier integrations to avoid unnecessary GitHub payload copies and use Neon for verified publication snapshots, while GitHub remains the selection/matching authority and existing file fallback is preserved. No history rewrite, file deletion or publish-path change is authorized by this decision. Neon payload retention is a separate policy under review; no Production cleanup is authorized.
 
 - 26 November 2026 — **Three qualified Service Admin city pages approved:** Eastbourne, Fareham and Halifax each had at least six current Service Admin jobs in all seven tracked runs. The existing approval workflow passed and generated permanent city routes. The other nine towns are registered for opportunity tracking and will be considered when they meet the normal history rule.
 
