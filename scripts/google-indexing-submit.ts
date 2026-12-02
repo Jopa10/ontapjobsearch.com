@@ -10,7 +10,8 @@ import {
   daysAgo,
   pacificDate,
   selectIndexingCandidates,
-  isCoreIndexingFamily,
+  primaryIndexingFamily,
+  indexingPublishedFamilies,
   type AttemptSummary,
   type IndexingCandidate,
   type IndexingLane,
@@ -362,7 +363,7 @@ function buildCandidates(
     candidates.push(deletion.candidate);
   }
   for (const [url, item] of current) {
-    if (!isCoreIndexingFamily(item.job.category)) {
+    if (!primaryIndexingFamily(item.job)) {
       delete state.skipped[url];
       continue;
     }
@@ -412,7 +413,7 @@ function buildCandidates(
     );
     if (
       !item ||
-      !isCoreIndexingFamily(item.job.category) ||
+      !primaryIndexingFamily(item.job) ||
       item.fingerprint !== skipped.fingerprint ||
       (!queuedPartTimeJobG8 && skipped.firstSkippedDate < oldestAllowed) ||
       state.submitted[url]
@@ -625,7 +626,8 @@ async function main() {
           pacificDate: state.day.date,
           jobId: job?.job_id ?? decodeURIComponent(candidate.url.split('/').pop() || ''),
           title: job?.title || null,
-          family: job?.category || null,
+          family: job ? primaryIndexingFamily(job) : null,
+          publishedFamilies: job ? indexingPublishedFamilies(job) : null,
           region: job?.region || null,
           supplier: job?.source || null,
           employmentType: job?.employment_type || null,
