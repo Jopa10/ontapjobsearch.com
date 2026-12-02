@@ -1,22 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:56+00:00",
+  "generated_at": "2026-12-02T09:53:39+00:00",
   "source": "Teaching Vacancies",
   "region": "Nottinghamshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "53a6706577b3899a4eaf4e244c1fc4c4b685b12835da13c33672744cd7cc89dd",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "30ed34b33794c0cb62a6e163b457332d379fde2f88d0c5b6c73ce1670f923c4a",
-  "summary_md_sha256": "c7c9f1f915796fbf65d4f12e7c7b2d0cd54f8fabdee0d57ba97317fe52319672",
-  "approved_snapshot_sha256": "e936be402f8f10c00b0dffc8b12a1fce94543985774a1921779347086514ae96",
-  "approved_rows": 5,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "56bf2bfd9c8bd6004c0dc9edab0fc13c9f0b85b79f88d04d1e2d53c9e5646559",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "02f496e0d212573984a26ee8b9ff4d1f8bb1f56cd932781731ad9fcca99d8817",
+  "summary_md_sha256": "e940f360a858cd3bd82f9c349a1867695cc778d3e99f9759a6d818f1aae37cf0",
+  "approved_snapshot_sha256": "30c4d652f2e33bd47a475520d6dd3d540cceac74d87ce4b9c5be247084fd83e6",
+  "approved_rows": 1,
   "approved_job_ids": [
-    "teaching-vacancies-administrative-assistant-netherfield-primary-school",
-    "teaching-vacancies-administrator-receptionist-bramcote-college",
-    "teaching-vacancies-administrative-assistant-our-lady-of-lourdes-catholic-multi-academy-trust-nottingham-not-recorded",
-    "teaching-vacancies-administrator-secondary-site",
-    "teaching-vacancies-finance-administrator-including-trips-and-visits-arnold-hill-spencer-academy"
+    "teaching-vacancies-student-services-administrator-aldercar-high-school"
   ]
 }

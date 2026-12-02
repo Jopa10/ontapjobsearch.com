@@ -1,16 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:56+00:00",
+  "generated_at": "2026-12-02T09:53:40+00:00",
   "source": "Teaching Vacancies",
   "region": "Surrey",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "c36ff3096955628ac3c8b1618c8019d99bf71ddf6ca3474e053676f742902617",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "4dc51ce19e2d01ef8fa55bd6b589ec0f497757c2a39b8e561c5461d4f62a318f",
-  "summary_md_sha256": "80d8dbbbba1717a33cff2c1d06b74b6fb11111c4fbe7466c3951586cb3c5c923",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-02",
+  "review_fingerprint": "9e0def6af4ac2b9d20b9df711d5b6a3364454b5e9ff7894f3aea544de762100e",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "725daf99c1d8d916eb3187e103c5776bebf00ee59dee4d66c46eab06a9822a93",
+  "summary_md_sha256": "e8787907bd8bf52bea5416dfe7f07112c86074736ef9fef8cfa5178c4d43fa83",
+  "approved_snapshot_sha256": "895e4908727011215bdd1ece6acfb797cfe6021351eb3836cb6cb6d0082a2797",
+  "approved_rows": 2,
+  "approved_job_ids": [
+    "teaching-vacancies-office-admin-assistant-kingfield-primary-school",
+    "teaching-vacancies-admin-assistant-barnsbury-primary-school-and-nursery"
+  ]
 }

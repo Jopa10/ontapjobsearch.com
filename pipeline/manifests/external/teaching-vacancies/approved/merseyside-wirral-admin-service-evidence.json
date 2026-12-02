@@ -1,0 +1,16 @@
+{
+  "contract_version": "teaching-vacancies-regional-approved-v1",
+  "generated_at": "2026-12-02T09:53:38+00:00",
+  "source": "Teaching Vacancies",
+  "region": "Merseyside - Wirral",
+  "category": "admin_service",
+  "slice_status": "LIVE",
+  "review_date": "2026-12-02",
+  "review_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "87fc4854832eb320bf8de632fed86184e7fd9cae0dbc78008f761b80ec6b8197",
+  "summary_md_sha256": "51a41022102a7be1ff4676119a26d0ce5e70369c4ad25500ab0114bad3cc4a01",
+  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "approved_rows": 0,
+  "approved_job_ids": []
+}

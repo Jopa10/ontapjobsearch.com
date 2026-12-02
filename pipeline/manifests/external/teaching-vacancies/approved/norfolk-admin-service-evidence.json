@@ -1,22 +1,16 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:55+00:00",
+  "generated_at": "2026-12-02T09:53:38+00:00",
   "source": "Teaching Vacancies",
   "region": "Norfolk",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "a06f805b880d552c9c82a9f3fe789693d1ed02b30a95204284bf8330adadfc01",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "4dc782defebfc8178e0677f6c96b02d0c735da99d0f2fd401fd13c5f9324557d",
-  "summary_md_sha256": "9342cb51d686a7244791aeea572cf075f22e97da1b28dc5120f0b351031cc106",
-  "approved_snapshot_sha256": "fe21c7844927dd43822cfc2685e78d116828859360e3423bff9d97130fe3623a",
-  "approved_rows": 5,
-  "approved_job_ids": [
-    "teaching-vacancies-administration-assistant-the-bishop-s-church-of-england-primary-academy",
-    "teaching-vacancies-attendance-officer-the-bishop-s-church-of-england-primary-academy",
-    "teaching-vacancies-exams-officer-litcham-school",
-    "teaching-vacancies-personal-assistant-to-the-headteacher-old-buckenham-high-school",
-    "teaching-vacancies-school-administrator-costessey-primary-school"
-  ]
+  "review_date": "2026-12-02",
+  "review_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "ae5a0c605c78079e30dc9676837fc7d9a487d6816cd8fa67494a1bd2085e1c4b",
+  "summary_md_sha256": "ee2b139d2dd4b0cb1bf6c24cbe9ea9176c14eb53e48ead003f5c20a90efaa39a",
+  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "approved_rows": 0,
+  "approved_job_ids": []
 }

@@ -1,16 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:53+00:00",
+  "generated_at": "2026-12-02T09:53:34+00:00",
   "source": "Teaching Vacancies",
   "region": "Cheshire - West",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "9064b6a03d6a779606087051f8ba4c996adbf17e58ca7ae013de6b50118a77a1",
-  "summary_md_sha256": "b736f55e21a7df5d6cb021b2db82bc4483534bcbcebcd92a3ef06b85cd8232cb",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-02",
+  "review_fingerprint": "acd7163ac8002cc0580cb8bd77d9760af9f4f03fd82d5d61e69438456a480f78",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "bdcb295538f7e79fcb0df9c5a82c39959b094062012f336d305c1ac8de2fbfcf",
+  "summary_md_sha256": "3978bafbbe2c5d8ea7be0f4ef3b2059139583d67cf9aff752b4c41311a062f8d",
+  "approved_snapshot_sha256": "c8147a91c778e10c56d2b5a2ee54fe780330a6ebfd7c3fa8e2e4842a67872b7a",
+  "approved_rows": 1,
+  "approved_job_ids": [
+    "teaching-vacancies-6th-form-administrator-ellesmere-port-catholic-high-school-a-voluntary-academy-ellesmere-port-cheshire"
+  ]
 }

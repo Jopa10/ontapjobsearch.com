@@ -16,13 +16,25 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 14
-- automatic exclude: 19
+- automatic review: 18
+- automatic exclude: 21
 - effective include: 14
-- effective review: 14
-- effective exclude: 19
+- effective review: 18
+- effective exclude: 21
 
 ## INCLUDE (14)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Si Recruitment - Agency - Permanent
+location: Harrogate
+source: JobG8
+job_id: jobg8-2507482
+reason: Exact approved Harrogate workplace.
+---
 
 ---
 action: 
@@ -93,18 +105,6 @@ company: Clear Legal & Financial Recruitment - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-2420835
-reason: Exact approved Harrogate workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Legal Secretary & Office Coordinator
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2382799
 reason: Exact approved Harrogate workplace.
 ---
 
@@ -192,7 +192,19 @@ job_id: nhs-5740133
 reason: Exact approved Harrogate workplace.
 ---
 
-## REVIEW (14)
+## REVIEW (18)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Castle Employment - Agency - Permanent
+location: Malton
+source: JobG8
+job_id: jobg8-23643_225892946
+reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
+---
 
 ---
 action: 
@@ -234,6 +246,18 @@ reason: No approved Harrogate employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: Bedale
+source: JobG8
+job_id: jobg8-20279_63331-002a3d68d1ccfcef2ea5de713d71ff34
+reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Orange Cat Recruitment - Agency - Permanent
 location: Richmond
@@ -263,6 +287,30 @@ company: Reed - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-2458207
+reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Assistant / Secretary
+company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
+location: Bedale
+source: JobG8
+job_id: jobg8-2508022
+reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing & Communications Assistant
+company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
+location: Knaresborough
+source: JobG8
+job_id: jobg8-2507317
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -362,7 +410,7 @@ job_id: jobg8-23643_225825906
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (19)
+## EXCLUDE (21)
 
 ---
 action: 
@@ -428,11 +476,35 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Content Manager
+company: Elevation Recruitment Group - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2508058
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Credit Control
 company: Reed - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2419317
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: Northallerton
+source: JobG8
+job_id: jobg8-20279_63331-5b8c65a16e74a9f9ccfca20e1c562ac6
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -536,11 +608,11 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Part Time Administrator
-company: KD Recruitment - Agency - Permanent
-location: Scarborough
+title: Part Time Finance Assistant
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: York
 source: JobG8
-job_id: jobg8-23643_225788225
+job_id: jobg8-2456110
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -548,11 +620,23 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Part Time Finance Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: York
+title: People Operations Coordinator
+company: KD Recruitment - Agency - Permanent
+location: Scarborough
 source: JobG8
-job_id: jobg8-2456110
+job_id: jobg8-23643_225892984
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist Administrator
+company: Braeburn Primary and Nursery Academy
+location: Scarborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-59e3d5e7-ef73-4d9a-828b-dc3548b32d35
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -577,17 +661,5 @@ company: SI RECRUITMENT LIMITED - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-108388417
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Ward Clerk
-company: South Tees Hospitals NHS Foundation Trust
-location: Northallerton, DL6 1JG
-source: NHS Jobs
-job_id: nhs-5749014
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---

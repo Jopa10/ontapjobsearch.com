@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-11-30
-review_fingerprint: 247d481e1d31d288deeb06b4b607d97d1221e06e874b02d89fffb0defab786bb
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 6b8cd3a450495cd5d5fd495c9fbda423dde8b2711e58f4e40fc1367c7749acad
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -15,9 +15,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 - Records: 13
 - Selected: 4
-- POSS awaiting decision: 1
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -83,20 +83,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-welcome-
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Lincolnshire | Spalding, PE12 7PU | £33,673.00 - £36,571.00 Annually (FTE) | Governance Professional & Trust Administration
-employer: University Of Lincoln Academy Trust
-closing_date: 2026-12-01T09:00:00+00:00
-reason: Borderline school administration title: governance professional
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 32fc38382ad46617342d3daf7b277d9737659a0ac8b844d546ada1e7555cde71
-source: Teaching Vacancies
-source_job_id: governance-professional-trust-administration-a9e7c8cc-5f08-47c7-aa1b-4f5e50c5d343
-source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-professional-trust-administration-a9e7c8cc-5f08-47c7-aa1b-4f5e50c5d343
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -104,6 +91,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-profession
 
 ## HARD_PASS
 
+- [Business Service Partner](https://teaching-vacancies.service.gov.uk/jobs/business-service-partner) — Insufficient admin/service evidence.
 - [Clerical Assistant & Opal Playleader MSA – linked role](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-opal-playleader-msa-linked-role-welton-st-mary-s-church-of-england-primary-academy) — Insufficient admin/service evidence.
 - [Finance Business Partner Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-assistant-lincoln-college) — Insufficient admin/service evidence.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-e6664367-3eb0-42c0-9724-283bf6ac70a0) — Excluded senior/management title.

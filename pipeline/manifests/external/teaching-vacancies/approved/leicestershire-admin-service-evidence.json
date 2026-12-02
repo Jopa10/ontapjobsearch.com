@@ -1,19 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:55+00:00",
+  "generated_at": "2026-12-02T09:53:38+00:00",
   "source": "Teaching Vacancies",
   "region": "Leicestershire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "70e48e0a641c27a1b6b782cce8f6e7d13474f237bd4f386bd64089d4aa1aff4d",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "2526ee90d2a71205bf0fead455046b9dc9589c4520b2fa7b19363c100731c890",
-  "summary_md_sha256": "64c828780cc1252af855d11747ad801a6138d5f9002eb6d5c69f928d0d6f7af2",
-  "approved_snapshot_sha256": "43ee79f85954e0be06199f3714ca40965fb359bd07c20175435008d1722a9dde",
-  "approved_rows": 2,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "c26409d9b161787ca68162fcedcbd8b26fa58e229c6c50cbbdcc69d00048d65e",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "ea80399b0cc5f5fca7a54c6134ef53dac23ad5f74b66294284fb1822ac493782",
+  "summary_md_sha256": "b2ab5e6185aaa0461b17c5388f36e148525010421285d4a00c44b881556966ad",
+  "approved_snapshot_sha256": "4f63dd27b44c8c27bafba9fd82cad9f63e334326595d1ceab13d3bf2d373d38e",
+  "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-administrative-assistant-st-joseph-s-catholic-academy",
-    "teaching-vacancies-recruitment-administrator-loughborough-college"
+    "teaching-vacancies-receptionist-administrator-heath-lane-academy",
+    "teaching-vacancies-administration-assistant-part-time-iveshead-school",
+    "teaching-vacancies-inclusion-administrator-send"
   ]
 }

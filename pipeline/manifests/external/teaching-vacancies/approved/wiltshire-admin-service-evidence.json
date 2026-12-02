@@ -1,21 +1,22 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:57+00:00",
+  "generated_at": "2026-12-02T09:53:41+00:00",
   "source": "Teaching Vacancies",
   "region": "Wiltshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "586d7c9ec00b2b3e2ec9550d753b7453e9f58edade7be58aed92365134354b2a",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "f3b333911e8f7f6bdb671ec6de0dcdcda64fd2431d94a223b691879d0cd1b479",
-  "summary_md_sha256": "4f4d996b6c80e22dbf9ecd2fb3a27c29606f399d1be3c1d3aad0a910e8cdf14d",
-  "approved_snapshot_sha256": "fe60c48cbf7ed276105e7c025069c6db416fc6cf8984e9b2cb3f44da50151e44",
-  "approved_rows": 4,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "577f1bc18a0cf1de6826a78c4ba983f417918b6df647e2a614689ea682d2df07",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "6aa98340ba9dafd43cff9579b0514b4eb939c3437fad31d23a84134ef4568a4c",
+  "summary_md_sha256": "a6aa63a182197f486db3a3321023557a45186819cd8a0eeefe4ec304cec5b44d",
+  "approved_snapshot_sha256": "94bfef0f480b14a1c31cad6c895677dd84e4c7c5f8f294844669e70a3bada4b4",
+  "approved_rows": 5,
   "approved_job_ids": [
-    "teaching-vacancies-pupil-services-administrator-oakhurst-community-primary-school-swindon-wiltshire",
-    "teaching-vacancies-attendance-officer-south-wilts-grammar-school",
-    "teaching-vacancies-receptionist-first-aider-south-wilts-grammar-school",
-    "teaching-vacancies-pastoral-administrator-melksham-oak-community-school-melksham-wiltshire"
+    "teaching-vacancies-part-time-receptionist-mat-cover-12-months-ftc-swindon-academy",
+    "teaching-vacancies-receptionist-bishop-wordsworth-s-church-of-england-grammar-school",
+    "teaching-vacancies-school-administrative-assistant-charter-primary-school",
+    "teaching-vacancies-examinations-administrator-hardenhuish-school",
+    "teaching-vacancies-governance-administrator-60104363-d4fe-4dc1-8e3f-9f3df0a8f0bb"
   ]
 }

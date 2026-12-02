@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — South West
 
-review_date: 2026-11-30
-review_fingerprint: 9a0f5cb0d0e5e1200b823121483a4373015a0ecda53ce642f59cdbe15ab6109c
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 68b6ddcb88e326468a09439f356c55044f278241cabd7f9f374ad40a44d84181
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: South West
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 2
+- Records: 2
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 1
@@ -34,21 +34,6 @@ factual_fingerprint: 4640f8ae9044bec925b4421e902d848e52049e3bcbbf7603915799e0764
 source: Teaching Vacancies
 source_job_id: admin-assistant-st-francis-catholic-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-st-francis-catholic-primary-school
----
-
----
-action: 
-SELECTED | South West | Ludgershall, South West, SP11 9RR | £30,023.00 - £32,046.00 Annually (FTE) | PA to the Headteacher
-employer: The Wellington Academy
-closing_date: 2026-11-30T23:59:00+00:00
-reason: Clear admin/service title: pa to
-jobg8_check: NO_MATCH
-slice_status: UNREGISTERED
-migration_status: 
-factual_fingerprint: c54e30df0f1a6ea3875ab9d5a4e85c60e577189e5a6dcae733009b45bbdc808c
-source: Teaching Vacancies
-source_job_id: pa-to-the-headteacher-the-wellington-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-the-headteacher-the-wellington-academy
 ---
 
 ## POSS — choose SELECT or EXCLUDE

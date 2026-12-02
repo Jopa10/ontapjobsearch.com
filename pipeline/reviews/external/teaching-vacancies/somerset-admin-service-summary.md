@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Somerset
 
-review_date: 2026-11-30
-review_fingerprint: 894a83fbdb2f91c50ee79c1b7f1b5cd1c2ac91e2a830dc6c821699f0667a0f6b
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 74a43113d1be5449d9877da394c63f09de9d090600ac13d3f8d2193ac2b2098d
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 4
+- Records: 6
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 2
 
 ## SELECTED
-
----
-action: 
-SELECTED | Somerset | Weston-Super-Mare, South West, BS23 3TZ | £14,504.36 (actual salary) | Office Administrator
-employer: Windwhistle Primary School
-closing_date: 2026-12-01T23:59:59+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ba271eb4b94d6bcd5d162f992596685f4b7ee824dfe1bb6d7cd9f7de0bacab87
-source: Teaching Vacancies
-source_job_id: office-administrator-windwhistle-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-windwhistle-primary-school
----
 
 ---
 action: 

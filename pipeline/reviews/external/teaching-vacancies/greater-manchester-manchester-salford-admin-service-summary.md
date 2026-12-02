@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-11-30
-review_fingerprint: 91785b308282fe893fe7fa6150449c723ba3df8c241596fd90fdb2a4aab54a23
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 17a1e2f6bf548febebcbba52c77524aa9e2db2442def319820ead16069c99457
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 12
-- Selected: 2
-- POSS awaiting decision: 3
+- Selected: 3
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 7
 
@@ -34,6 +34,21 @@ factual_fingerprint: 20968fbaf8ee4bd07000dfbef8c20bd3826a22af05d779b2776eea65361
 source: Teaching Vacancies
 source_job_id: administration-assistant-piper-hill-high-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-piper-hill-high-school
+---
+
+---
+action: 
+SELECTED | Greater Manchester - Manchester & Salford | Manchester, North West, M8 0DF | £27,709.00 to £29,071.00 per annum (pro rata £12,222.29 to £12,823.06 per annum) | Business Support Officer - Attendance & Admissions
+employer: The Olive School, Manchester
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Clear admin/service title: business support officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9798ea926ebefe9e88fbe7278edd5902e0983e8cff52251011e111b2a5e7d21a
+source: Teaching Vacancies
+source_job_id: business-support-officer-attendance-admissions-the-olive-school-manchester
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-attendance-admissions-the-olive-school-manchester
 ---
 
 ---
@@ -70,21 +85,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/business-admin-appren
 
 ---
 action: 
-POSS | Greater Manchester - Manchester & Salford | Manchester, North West, M23 2YS | Grade 4 - £27,274 - £29,071 | HR Administrator
-employer: Piper Hill High School
-closing_date: 2026-11-30T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6e42aa692b8a5d9bc588f93acd44eab0115cc487e61f7e42aa3f32c51284059e
-source: Teaching Vacancies
-source_job_id: hr-administrator-piper-hill-high-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-piper-hill-high-school
----
-
----
-action: 
 POSS | Greater Manchester - Manchester & Salford | Manchester, North West, M18 7TN | £27,274.00 - £33,119.00 Annually (FTE) Actual Salary £23,459-£25,004 | Receptionist
 employer: Rushbrook Primary Academy
 closing_date: 2026-12-03T12:00:00+00:00
@@ -106,11 +106,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-rushbroo
 
 - [Assistant Headteacher – Pastoral, Attendance and Personal Development](https://teaching-vacancies.service.gov.uk/jobs/assistant-headteacher-pastoral-attendance-and-personal-development) — Out-of-scope occupation: teacher, headteacher.
 - [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-bb507464-eaeb-495d-966e-b72ec4e31ecf) — Excluded senior/management title.
-- [Employee Relations Lead](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-lead-57b52671-5866-471a-8be0-8d506d6078e0) — Excluded senior/management title.
 - [First Aid, Medical and Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/first-aid-medical-and-administration-assistant-the-east-manchester-academy) — Insufficient admin/service evidence.
 - [Governance and Compliance Professional](https://teaching-vacancies.service.gov.uk/jobs/governance-and-compliance-professional-greater-manchester-academies-trust-manchester-not-recorded) — Insufficient admin/service evidence.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-loreto-college) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-consilium-academies) — Insufficient admin/service evidence.
+- [Senior Administration Lead](https://teaching-vacancies.service.gov.uk/jobs/senior-administration-lead) — Excluded senior/management title.
 
 ## Safety boundary
 

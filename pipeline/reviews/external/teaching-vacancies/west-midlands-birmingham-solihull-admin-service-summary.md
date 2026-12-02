@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-11-30
-review_fingerprint: bc1e74297d4bda052f51cfb7a3429cdb626d13c118d0b07ce7825bb3c9e3ff83
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 03505436a0292b0d2582d31dd8ad5a213d221e75f1497a5a3d6ac60ce7887a63
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 26
-- Selected: 8
-- POSS awaiting decision: 4
+- Records: 29
+- Selected: 9
+- POSS awaiting decision: 6
 - Excluded: 0
 - Hard pass: 14
 
@@ -34,6 +34,21 @@ factual_fingerprint: 2607c55edc8a5caee416d4ee8d0ae12842848440c53b7cbd63093e2a11e
 source: Teaching Vacancies
 source_job_id: academy-administrator-boa-stage-and-screen-production-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-boa-stage-and-screen-production-academy
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B36 0SZ | £27,709 - £30,515 | Administration Assistant
+employer: Smith's Wood Primary Academy
+closing_date: 2026-12-15T12:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9e29cf499a37f0614e74e56b01a437e20c066a06c3a8c4a74ed74d0607510e8c
+source: Teaching Vacancies
+source_job_id: administration-assistant-032fa836-4e74-4225-82eb-18c54820a0b9
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-032fa836-4e74-4225-82eb-18c54820a0b9
 ---
 
 ---
@@ -113,21 +128,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-and-admin-
 
 ---
 action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B15 2EF | £24,620.00 - £27,122.00 Hourly GR3a PT9-15 (Salary Information Pro Rata) | Attendance Officer
-employer: City Academy
-closing_date: 2026-12-02T23:59:00+00:00
-reason: Clear admin/service title: attendance officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 3f3947a1bce782955d790c73e64cf6d2d60636ae74aee62889fc597aa6c87e00
-source: Teaching Vacancies
-source_job_id: attendance-officer-city-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-city-academy
----
-
----
-action: 
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, B15 2AF | £25,721.00 - £27,709.00 Annually (FTE) | Finance Assistant
 employer: Think Differently Education Trust
 closing_date: 2026-12-06T20:00:00+00:00
@@ -141,7 +141,37 @@ source_job_id: finance-assistant-think-differently-education-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-think-differently-education-trust
 ---
 
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B27 7XY | £24,724.00 - £30,571.00 Annually (Actual) | School Administrator with Cover Responsibilities
+employer: Archbishop Ilsley Catholic School
+closing_date: 2026-12-16T17:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9ef1256a6eea4faf6eb8b66995dd3a7bf3b389467a09fc0651832f68715ec993
+source: Teaching Vacancies
+source_job_id: school-administrator-with-cover-responsibilities
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-with-cover-responsibilities
+---
+
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B15 2EF | £24,620.00 - £27,122.00 Hourly GR3a PT9-15 (Salary Information Pro Rata) | Attendance Officer
+employer: City Academy
+closing_date: 2026-12-02T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 3f3947a1bce782955d790c73e64cf6d2d60636ae74aee62889fc597aa6c87e00
+source: Teaching Vacancies
+source_job_id: attendance-officer-city-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-city-academy
+---
 
 ---
 action: 
@@ -152,10 +182,10 @@ reason: Borderline school administration title: data officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 54781e14f6ef1b476de6ee2cf12b4cef774b266806615a6d884905b3e117f3b9
+factual_fingerprint: 2d6dbed278aa47f296806546cd03963f75b01806bffffc53a5960964b275e5aa
 source: Teaching Vacancies
-source_job_id: data-officer-3e78edb4-b860-445e-a001-368f5da77fc0
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-3e78edb4-b860-445e-a001-368f5da77fc0
+source_job_id: data-officer-7937c212-d091-41fa-be58-e924212dc869
+source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-7937c212-d091-41fa-be58-e924212dc869
 ---
 
 ---
@@ -171,6 +201,21 @@ factual_fingerprint: 1d4525e6a077021ba523bdaafadfefbf29a20b9107629009292235f6ec5
 source: Teaching Vacancies
 source_job_id: office-administrator-little-sutton-primary-school-sutton-coldfield-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-little-sutton-primary-school-sutton-coldfield-west-midlands
+---
+
+---
+action: 
+POSS | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B91 3NZ | £25,614.00 - £26,427.00 Annually (FTE) | Office Administrator
+employer: St Augustine's Catholic Primary School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ad842329ec8848b7053b3f447fbae8476cda6fdbf678343cdc6a42de9a70018a
+source: Teaching Vacancies
+source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
 ---
 
 ---

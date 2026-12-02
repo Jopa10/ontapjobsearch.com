@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 30
+- Effective included jobs: 26
 - Threshold currently met: yes
 
 ## How to review
@@ -15,38 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 30
-- automatic review: 7
+- automatic include: 26
+- automatic review: 8
 - automatic exclude: 0
-- effective include: 30
-- effective review: 7
+- effective include: 26
+- effective review: 8
 - effective exclude: 0
 
-## INCLUDE (30)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Three Bridges Recruitment LTD - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2390224
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Pertemps Scotland - Agency - Temporary
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225864425
-reason: Approved conservative Edinburgh launch catchment.
----
+## INCLUDE (26)
 
 ---
 action: 
@@ -189,18 +165,6 @@ company: Search Consultancy Ltd - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225810889
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Financial & Procurement Administrator
-company: Construction & Property Recruitment - Agency - Temporary
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225788274
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -364,18 +328,6 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Temporary Project Coordinator - Full Time or Part Time
-company: Office Angels - Agency - Temporary
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225848951
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Temporary Receptionist & Administration Assistant
 company: Office Angels - Agency - Temporary
 location: Edinburgh
@@ -384,7 +336,19 @@ job_id: jobg8-23643_225826088
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (7)
+## REVIEW (8)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: West Lothian
+source: JobG8
+job_id: jobg8-2507585
+reason: No approved Edinburgh catchment rule matched; local review required.
+---
 
 ---
 action: 

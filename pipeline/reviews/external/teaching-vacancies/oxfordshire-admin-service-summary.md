@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-11-30
-review_fingerprint: 05487e38a17cac2ed7a5a0b26ea92b98aba3b1b77e284ef3bed9b61f5ab2ee76
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: ad8a4397aa608440c1825b91c6a9912d9d120ea4a1392a9e1ea09a4ea0cfebbd
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -55,17 +55,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administra
 
 ---
 action: 
-POSS | Oxfordshire | Abingdon, South East, OX14 5NL | £27,709.00 - £30,023.00 Annually (FTE) Grade 6, SCP 8 - 13. Actual salary - £19,783.71 - £21,435.86 | Office Administrator
-employer: Thameside Primary School
-closing_date: 2026-11-30T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
+POSS | Oxfordshire | Witney, South East, OX28 4AX | £27,709.00 - £29,542.00 Annually (FTE) | School Administration Officer
+employer: The Henry Box School
+closing_date: 2026-12-14T09:00:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 4459d393fa4b73b60d8ff52cea3c72628f64315978dab56f236cdd3111b47205
+factual_fingerprint: b29c168b4b8ad2b3115c10e0de9d071d9b5ef386ee25ab0fe0ed96b1bf1ce365
 source: Teaching Vacancies
-source_job_id: office-administrator-90a33dd1-b9f7-42da-901e-966e5f21e04c
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-90a33dd1-b9f7-42da-901e-966e5f21e04c
+source_job_id: school-administration-officer-the-henry-box-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administration-officer-the-henry-box-school
 ---
 
 ## EXCLUDED BY REVIEW

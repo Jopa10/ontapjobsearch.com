@@ -4,7 +4,7 @@
 - Live route: `/stoke-on-trent/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 79
+- automatic include: 10
+- automatic review: 89
 - automatic exclude: 0
-- effective include: 9
-- effective review: 79
+- effective include: 10
+- effective review: 89
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (10)
 
 ---
 action: 
@@ -100,6 +100,18 @@ reason: Exact approved Stoke-on-trent workplace.
 action: 
 decision: include
 automatic_decision: include
+title: FNOL Claims Handler
+company: Davies Group - Agency - Permanent
+location: Stoke-On-Trent
+source: JobG8
+job_id: jobg8-2510149
+reason: Exact approved Stoke-on-trent workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Project consutlant - Interim - Part time o Full Time
 company: Gleeson Recruitment Group - Agency - Temporary
 location: Stoke-On-Trent
@@ -132,7 +144,7 @@ job_id: jobg8-23643_225810447
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (79)
+## REVIEW (89)
 
 ---
 action: 
@@ -191,6 +203,18 @@ company: Housing Plus Group - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225842207
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant for SEND
+company: Kingsmead School
+location: Cannock
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-for-send
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -330,11 +354,35 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: BMW Service Advisor
+company: Sytner Group - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2515704
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Support Administrator
 company: Berry Recruitment - Agency - Permanent
 location: Stafford
 source: JobG8
 job_id: jobg8-23643_225861923
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Home Administrator
+company: Avery Healthcare Group Ltd.
+location: Stafford, ST17 9BA
+source: NHS Jobs
+job_id: nhs-5764252
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -383,6 +431,18 @@ company: PSR Solutions - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225862186
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Michael Page Finance - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2517436
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -479,6 +539,18 @@ company: Anderson Scott Solutions - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225820180
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: The Friary School
+location: Lichfield
+source: Teaching Vacancies
+job_id: teaching-vacancies-finance-assistant-the-friary-school
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -671,6 +743,30 @@ company: Adullam Homes Housing Association - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225864351
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Manufacturing Project Administrator
+company: Reevr Talent Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225895292
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Executive
+company: Forward Role - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-1704748
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -947,6 +1043,42 @@ company: Brampton Recruitment Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225825031
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Administrator
+company: The Supply Register - Agency - Temporary
+location: Cannock
+source: JobG8
+job_id: jobg8-23643_225894216
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Receptionist
+company: The Polesworth School
+location: Tamworth
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-receptionist-the-polesworth-school-tamworth-staffordshire
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Controller
+company: Kemp Recruitment Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225889910
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-11-30
-review_fingerprint: cedaa3ba7f551ecf46df544b8feb1a52894a1427e9de488a91d1298ac3dbd986
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: de765b2a0909df5b3b46e64e89c4bd893a87b18ec21f0933dd0cf1e44fa6a147
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 19
-- Selected: 1
-- POSS awaiting decision: 6
+- Records: 21
+- Selected: 3
+- POSS awaiting decision: 7
 - Excluded: 0
-- Hard pass: 12
+- Hard pass: 11
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Devon | Plymouth, South West, PL5 4AA | £27,514.56 - £29,871.68 Annually (Actual) | Attendance Officer
+employer: Sir John Hunt Community Sports College
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f45a0b43e0a876482399dc3cd26c6b99d459661509d432a42106692412757f37
+source: Teaching Vacancies
+source_job_id: attendance-officer-0e5d31f2-67c3-41f3-9789-ad44364e871d
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-0e5d31f2-67c3-41f3-9789-ad44364e871d
+---
 
 ---
 action: 
@@ -34,6 +49,21 @@ factual_fingerprint: ddcf6f66fe7a88c9d1238ee09128aaa91c3bb20b67b23cf1a94abf42a66
 source: Teaching Vacancies
 source_job_id: receptionist-longcause-community-special-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-longcause-community-special-school
+---
+
+---
+action: 
+SELECTED | Devon | Plymouth, South West, PL9 9AZ | £22,634.48 - £23,359.93 Annually (Actual) WeST Payscale Grade C SCP 5 - 7 FTE £26,427 - £27,274 | Receptionist / Administrator / First Aid
+employer: Plymstock School
+closing_date: 2026-12-10T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6453737abc0ae5cae752227ae592f3158ea1a4d22b7f4fa89cb68de57710526b
+source: Teaching Vacancies
+source_job_id: receptionist-administrator-first-aid-68bce7c1-612b-4cc3-8291-484af6de553d
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-first-aid-68bce7c1-612b-4cc3-8291-484af6de553d
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -51,6 +81,21 @@ factual_fingerprint: d51dfa74cc5b0c74f940cc42d434053b29cd71e7b733458dfab8f6fe7a8
 source: Teaching Vacancies
 source_job_id: administrator-dartmoor-multi-academy-trust-okehampton-not-recorded
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-dartmoor-multi-academy-trust-okehampton-not-recorded
+---
+
+---
+action: 
+POSS | Devon | Plymouth, South West, PL5 4AA | £24,478.59 - £26,957.46 Annually (Actual) | Administrator
+employer: Sir John Hunt Community Sports College
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: dfa6baab2bba06597a0c54ef9bfada9b2fe1c4b8fbcc46bfc474baa59b72c34f
+source: Teaching Vacancies
+source_job_id: administrator-sir-john-hunt-community-sports-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-sir-john-hunt-community-sports-college
 ---
 
 ---
@@ -136,16 +181,15 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/preschool-administrat
 
 - [[261124A] Marketing & Events Coordinator](https://teaching-vacancies.service.gov.uk/jobs/261124a-marketing-events-coordinator) — Insufficient admin/service evidence.
 - [Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-southmead-school) — No usable numeric salary.
-- [Assessor - Health](https://teaching-vacancies.service.gov.uk/jobs/assessor-health) — Insufficient admin/service evidence.
 - [Attendance Support Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-support-officer-holsworthy-community-college) — Insufficient admin/service evidence.
 - [Cover Supervisor](https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-67779956-2535-4646-92e2-ef6bf563a877) — No usable numeric salary.
 - [Events & Lettings Officer (weekends)](https://teaching-vacancies.service.gov.uk/jobs/events-lettings-officer-weekends) — No usable numeric salary.
-- [Finance Business Partner - Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-maternity-cover) — Insufficient admin/service evidence.
 - [Governance and Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/governance-and-administrative-assistant) — No usable numeric salary.
 - [HR Recruitment Coordinator](https://teaching-vacancies.service.gov.uk/jobs/hr-recruitment-coordinator-the-academies-for-character-and-excellence) — Insufficient admin/service evidence.
 - [Permanent Pupil Support Administrator](https://teaching-vacancies.service.gov.uk/jobs/permanent-pupil-support-administrator) — No usable numeric salary.
 - [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-f0cae92f-fab5-4d71-9217-1ffc67fdf32d) — No usable numeric salary.
 - [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-stockland-church-of-england-primary-academy-honiton-devon) — No usable numeric salary.
+- [Technician - Automotive](https://teaching-vacancies.service.gov.uk/jobs/technician-automotive) — Out-of-scope occupation: technician.
 
 ## Safety boundary
 

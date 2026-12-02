@@ -1,24 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:56+00:00",
+  "generated_at": "2026-12-02T09:53:39+00:00",
   "source": "Teaching Vacancies",
   "region": "Oxfordshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "6a8a35440f10afa29a15f50d60b46eafde3d583240efc6824d287f3fc4d7beb4",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "e42e0f8b3ba13a4e56a5355c9e1b434639713ee8e9b0afe73108bdc034818073",
-  "summary_md_sha256": "fed0f2e0eef498ed0fcc260df14db4e04dcc554e0fcf9b4f40720ffb03c164f4",
-  "approved_snapshot_sha256": "bf1704e58015794a89ecb0f0982471e2d729e96aa35de3294e6413f87574f77d",
-  "approved_rows": 7,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "ad8a4397aa608440c1825b91c6a9912d9d120ea4a1392a9e1ea09a4ea0cfebbd",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "29cbca4e76dbbe815be2b98dd47dcc028bc683cf8f1baf01c11ce83e4ccf23bb",
+  "summary_md_sha256": "8ba1cf9c782b83dc9c91f21ad0e4a3766e16715c15b1798e32a7801fd77b6ccb",
+  "approved_snapshot_sha256": "977b209a500d2b9fe298d0ad5717c88ab569bf6a39bff2930185c7227117585b",
+  "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-attendance-officer-d54c1efe-4fd8-4cc4-a0a6-62106b181556",
-    "teaching-vacancies-procurement-administrator-hybrid-role-river-learning-trust",
-    "teaching-vacancies-student-services-administrator-faringdon-community-college",
-    "teaching-vacancies-administrator-and-finance-assistant-rush-common-school",
-    "teaching-vacancies-finance-officer-acer-trust-oxford-not-recorded",
-    "teaching-vacancies-administrative-assistant-windrush-church-of-england-primary-school",
-    "teaching-vacancies-finance-and-health-and-safety-admin-assistant"
+    "teaching-vacancies-administrator-and-receptionist-didcot-girls-school",
+    "teaching-vacancies-attendance-administrator-larkmead-school"
   ]
 }

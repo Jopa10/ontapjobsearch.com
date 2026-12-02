@@ -1,19 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:53+00:00",
+  "generated_at": "2026-12-02T09:53:35+00:00",
   "source": "Teaching Vacancies",
   "region": "Devon",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "ed171b443224d9d8863b71952de2e49f8c4e9ea2be2ee8a3b65ad2e00da4395a",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "c4ca6066e408bfff6c3a18db9b358c513ea8a623fe43981cc3ed3d51775f7031",
-  "summary_md_sha256": "5c94d9c93882ff5f7a62be8fa8a862b02195575c197dd7ee39e0778bc3c0067f",
-  "approved_snapshot_sha256": "0d4e6ab12043e7fbb5e4b4b3371cd1573e32144542c774662c8c729a62120c12",
-  "approved_rows": 2,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "de765b2a0909df5b3b46e64e89c4bd893a87b18ec21f0933dd0cf1e44fa6a147",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "c6696a81280f092dbce599673a975787d0bf7612bab0dc61d047bf7dcbbbaed1",
+  "summary_md_sha256": "1df8891b8e607c12265fdb8445dbe9cfcaf8e9e07c09567a838a8ba4631c16a6",
+  "approved_snapshot_sha256": "7250349b5712bf4cb6bacef7ba9e86d22fc1b736cef13dff15b8c86aef32f43c",
+  "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-nursery-administrator-31464adb-0c58-44e0-b86c-35e420fdd035",
-    "teaching-vacancies-school-receptionist-stoke-damerel-community-college"
+    "teaching-vacancies-receptionist-longcause-community-special-school",
+    "teaching-vacancies-receptionist-administrator-first-aid-68bce7c1-612b-4cc3-8291-484af6de553d",
+    "teaching-vacancies-attendance-officer-0e5d31f2-67c3-41f3-9789-ad44364e871d"
   ]
 }

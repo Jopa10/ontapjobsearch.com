@@ -1,25 +1,21 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:55+00:00",
+  "generated_at": "2026-12-02T09:53:38+00:00",
   "source": "Teaching Vacancies",
   "region": "Lincolnshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "acaf6fe5034d0d82d5537daeaadf977e4531c264a9e275c1a30880308b0d04be",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "d30f966bd6be41c6a390c17350bb0bc86e80fb7bfef88f47a467a5378791cabc",
-  "summary_md_sha256": "da209e962b734b026959b06356f01551106adda330b9151a4d44f01e89209c74",
-  "approved_snapshot_sha256": "050be37a91e45f57366ddc8e8076ca375d68efab5477a34a0974d4b386f07680",
-  "approved_rows": 8,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "6b8cd3a450495cd5d5fd495c9fbda423dde8b2711e58f4e40fc1367c7749acad",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "0415cdaeca7c7b84808f0b4e372c7c97b703736a08f03b5d6a127126d0f907ed",
+  "summary_md_sha256": "cfe29a46765eead31de193e99b0b13293f93c62f03dfdae2376a2bfebb5dd552",
+  "approved_snapshot_sha256": "c5e48396582abbbaa698c8334cc7216f7ef549388f3399df2af01a9a8e71dd56",
+  "approved_rows": 4,
   "approved_job_ids": [
-    "teaching-vacancies-pupil-receptionist-administrator-d44ce344-7740-41cd-9180-1240273f0189",
-    "teaching-vacancies-send-administrator-stamford-welland-academy",
-    "teaching-vacancies-personal-assistant-the-barnes-wallis-academy",
-    "teaching-vacancies-office-operations-administrator-healing-primary-academy",
-    "teaching-vacancies-attendance-officer-waltham-toll-bar-academy-grimsby-lincolnshire",
-    "teaching-vacancies-academy-administrator-d3226de1-4ec2-436e-a6d8-67c72b5831ef",
-    "teaching-vacancies-admin-assistant-william-farr-cofe-comprehensive-school",
-    "teaching-vacancies-receptionist-sir-robert-pattinson-academy-lincoln-lincolnshire"
+    "teaching-vacancies-receptionist-welcome-ambassador",
+    "teaching-vacancies-finance-assistant-outwood-academy-brumby-scunthorpe-north-lincolnshire",
+    "teaching-vacancies-academy-administrator-70aa2090-4f96-4f2d-a3a8-04143fd883ee",
+    "teaching-vacancies-administrator-the-pinchbeck-east-church-of-england-primary-academy"
   ]
 }

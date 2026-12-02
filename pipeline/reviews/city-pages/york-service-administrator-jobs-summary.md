@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 14
-- automatic exclude: 27
+- automatic review: 18
+- automatic exclude: 29
 - effective include: 6
-- effective review: 14
-- effective exclude: 27
+- effective review: 18
+- effective exclude: 29
 
 ## INCLUDE (6)
 
@@ -96,7 +96,19 @@ job_id: jobg8-2456110
 reason: Approved York catchment.
 ---
 
-## REVIEW (14)
+## REVIEW (18)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Castle Employment - Agency - Permanent
+location: Malton
+source: JobG8
+job_id: jobg8-23643_225892946
+reason: No approved York catchment rule matched; local review required.
+---
 
 ---
 action: 
@@ -138,6 +150,18 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: Bedale
+source: JobG8
+job_id: jobg8-20279_63331-002a3d68d1ccfcef2ea5de713d71ff34
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Orange Cat Recruitment - Agency - Permanent
 location: Richmond
@@ -167,6 +191,30 @@ company: Reed - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-2458207
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Assistant / Secretary
+company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
+location: Bedale
+source: JobG8
+job_id: jobg8-2508022
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing & Communications Assistant
+company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
+location: Knaresborough
+source: JobG8
+job_id: jobg8-2507317
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -266,7 +314,7 @@ job_id: jobg8-23643_225825906
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (27)
+## EXCLUDE (29)
 
 ---
 action: 
@@ -277,6 +325,18 @@ company: Si Recruitment - Agency - Permanent
 location: Northallerton
 source: JobG8
 job_id: jobg8-2462442
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Si Recruitment - Agency - Permanent
+location: Harrogate
+source: JobG8
+job_id: jobg8-2507482
 reason: Separate employment market.
 ---
 
@@ -392,6 +452,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Content Manager
+company: Elevation Recruitment Group - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2508058
+reason: Broad regional label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: Northallerton
+source: JobG8
+job_id: jobg8-20279_63331-5b8c65a16e74a9f9ccfca20e1c562ac6
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Ecommerce Website Specialist
 company: Hawk 3 Talent Solutions - Agency - Permanent
 location: Yorkshire
@@ -410,18 +494,6 @@ location: Yorkshire
 source: JobG8
 job_id: jobg8-2360289
 reason: Broad regional label; not York-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Legal Secretary & Office Coordinator
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2382799
-reason: Separate employment market.
 ---
 
 ---
@@ -476,18 +548,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Part Time Administrator
-company: KD Recruitment - Agency - Permanent
-location: Scarborough
-source: JobG8
-job_id: jobg8-23643_225788225
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Harrogate
@@ -524,6 +584,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: People Operations Coordinator
+company: KD Recruitment - Agency - Permanent
+location: Scarborough
+source: JobG8
+job_id: jobg8-23643_225892984
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Provisioning Coordinator
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
@@ -541,6 +613,18 @@ company: Yorkshire Health Network
 location: Harrogate, HG1 4DP
 source: NHS Jobs
 job_id: nhs-5745151
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist Administrator
+company: Braeburn Primary and Nursery Academy
+location: Scarborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-59e3d5e7-ef73-4d9a-828b-dc3548b32d35
 reason: Separate employment market.
 ---
 
@@ -577,17 +661,5 @@ company: Harrogate and District NHS Foundation Trust
 location: Harrogate, HG2 7SX
 source: NHS Jobs
 job_id: nhs-5740133
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Ward Clerk
-company: South Tees Hospitals NHS Foundation Trust
-location: Northallerton, DL6 1JG
-source: NHS Jobs
-job_id: nhs-5749014
 reason: Separate employment market.
 ---

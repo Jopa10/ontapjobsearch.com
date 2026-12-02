@@ -62,11 +62,14 @@ jobs:
             echo "Authenticated automatic-fallback mode selected."
           fi
 
+          daily_cycle_state_json="$(gh api \
+            "repos/$GH_REPO/contents/pipeline/reports-daily/jobg8-daily-cycle-state.json?ref=main" \
+            --jq '.content' | base64 --decode)"
           daily_runs_json="$(gh run list \
             --workflow run-full-jobg8-daily-process.yml \
             --branch main \
             --limit 50 \
-            --json databaseId,createdAt,updatedAt,status,conclusion,url)"
+            --json databaseId,updatedAt,conclusion)"
           page_runs_json="$(gh run list \
             --workflow publish-verified-pages.yml \
             --branch main \
@@ -77,7 +80,7 @@ jobs:
             --branch main \
             --limit 50 \
             --json databaseId,createdAt,status,conclusion,url)"
-          successful_deployment="$(DAILY_RUNS_JSON="$daily_runs_json" PAGE_RUNS_JSON="$page_runs_json" DEPLOY_RUNS_JSON="$deploy_runs_json" python - <<'PY'
+          successful_deployment="$(DAILY_CYCLE_STATE_JSON="$daily_cycle_state_json" DAILY_RUNS_JSON="$daily_runs_json" PAGE_RUNS_JSON="$page_runs_json" DEPLOY_RUNS_JSON="$deploy_runs_json" python - <<'PY'
           import datetime as dt
           import json
           import os
@@ -94,6 +97,23 @@ jobs:
           # have found an empty publish plan and dispatched no page/deploy jobs.
           # Require a real page-publish run and its subsequent Production deploy,
           # both after the latest completed JobG8 cycle for this London date.
+          daily_cycle_state = json.loads(os.environ["DAILY_CYCLE_STATE_JSON"])
+          if daily_cycle_state["schema_version"] != 1:
+              raise SystemExit("Unsupported JobG8 daily cycle state schema.")
+
+          # Only actual feed processing writes its run ID to this state on main.
+          # A successful duplicate check has no completion record.
+          today_key = today.isoformat()
+          completed_run_ids = {
+              str(cycle["run_id"])
+              for cycle in daily_cycle_state["completed_cycles"].get(today_key, {}).values()
+          }
+          completed_run_ids.update(
+              str(recovery["run_id"])
+              for recovery in daily_cycle_state.get("recovery_runs", {}).values()
+              if recovery["date"] == today_key
+          )
+
           daily_runs = json.loads(os.environ["DAILY_RUNS_JSON"])
           page_runs = json.loads(os.environ["PAGE_RUNS_JSON"])
           deployments = json.loads(os.environ["DEPLOY_RUNS_JSON"])
@@ -101,7 +121,7 @@ jobs:
           today_cycles = [
               parse_time(row["updatedAt"])
               for row in daily_runs
-              if parse_time(row["createdAt"]).date() == today
+              if str(row["databaseId"]) in completed_run_ids
               and row.get("conclusion") == "success"
           ]
           latest_cycle_completed = max(today_cycles) if today_cycles else start_of_day
@@ -553,10 +573,12 @@ jobs:
 
       - name: Already published today summary
         if: steps.mode.outputs.skip == 'true'
+        env:
+          PRODUCTION_RUN_URL: ${{ steps.mode.outputs.production_run_url }}
         run: |
           {
             echo "## Ontap 11:45 publication safety net"
             echo
-            echo "No automatic publication was needed because a successful manual Apply and publish run already completed today."
-            echo "Manual run: ${{ steps.mode.outputs.manual_run_url }}"
+            echo "Verified pages and a successful Production deployment already cover today's latest completed JobG8 cycle."
+            printf 'Production run: %s\n' "$PRODUCTION_RUN_URL"
           } >> "$GITHUB_STEP_SUMMARY"

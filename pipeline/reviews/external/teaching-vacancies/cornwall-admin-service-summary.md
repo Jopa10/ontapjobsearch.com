@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-11-30
-review_fingerprint: 9def5c78041fabc12c2161f345ec0c5b00682aae46b8061ce7db69ea94704229
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: e455e19d29f2150c0f00788ef5bdc672808452cfd8a51c231fd688de11f223bd
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -14,26 +14,41 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 4
-- Selected: 1
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 2
 
 ## SELECTED
 
 ---
 action: 
-SELECTED | Cornwall | St Austell, PL26 7RN | £15,433.44 Annually (Actual) National Minimum Wage for Apprentices | Apprentice Business Administrator
-employer: Cornwall Education Learning Trust
-closing_date: 2026-11-30T23:59:00+00:00
+SELECTED | Cornwall | Truro, TR1 1TE | £26,830.00 Annually (FTE) £14,222 Actual Salary | Trust Administrator
+employer: Special Partnership Trust
+closing_date: 2027-01-03T23:59:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 9a7cc05347d1e8ee2b3c93ef584c70ed49e0ac9f94d9efc2ceb90c1cee2e91e7
+factual_fingerprint: 4eff4477a9d5db2de0fa5fcf52cc4f0bc9c56614656d1301730dc7502e6bc80b
 source: Teaching Vacancies
-source_job_id: apprentice-business-administrator-cornwall-education-learning-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/apprentice-business-administrator-cornwall-education-learning-trust
+source_job_id: trust-administrator-special-partnership-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-administrator-special-partnership-trust
+---
+
+---
+action: 
+SELECTED | Cornwall | Truro, TR1 1TE | £32,894.00 Annually (Actual) | Trust Governance Administrator
+employer: Special Partnership Trust
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 439c44734463e51f9282f96798660521b19b408dbe0284bbdda7ab9326bafa5d
+source: Teaching Vacancies
+source_job_id: trust-governance-administrator-special-partnership-trust-truro-not-recorded
+source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-governance-administrator-special-partnership-trust-truro-not-recorded
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -46,7 +61,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/apprentice-business-a
 
 ## HARD_PASS
 
-- [Business Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-brannel-school) — Insufficient admin/service evidence.
 - [Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/minibus-driver-104babdb-863b-4900-8121-25129beb540f) — No usable numeric salary.
 - [Trust People and HR Lead](https://teaching-vacancies.service.gov.uk/jobs/trust-people-and-hr-lead) — Excluded senior/management title.
 

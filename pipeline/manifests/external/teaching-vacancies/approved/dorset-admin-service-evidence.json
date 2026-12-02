@@ -1,19 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:53+00:00",
+  "generated_at": "2026-12-02T09:53:35+00:00",
   "source": "Teaching Vacancies",
   "region": "Dorset",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "9beb286ddc064d5645f4b247cd67a4a3f476d2c1b0db1e555caae9e4e44b3309",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "5ef019bfcabceaa3d8956ab41a2cc5b779e9c0036a30c4b8d4bb2a8a61799ac7",
-  "summary_md_sha256": "75b0e6d8eee477f399d74ecbcb3cf068a7a37fae8beffacae33eb4264818c4c7",
-  "approved_snapshot_sha256": "fc7ce95eefabe15465a9a70d7d7a3a7fe65d0516dd0d2de90e5876cba5d404a2",
+  "review_date": "2026-12-02",
+  "review_fingerprint": "8f2f168fa696182bce3ef1f14c3be241a6ecf391daa2254150a30abe95a68a9a",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "cc9736a4ad143e17895b47353edf7a0f2fdd621b831fa094617216a435c52b5a",
+  "summary_md_sha256": "1b5e30fb8325e240e8b53cca73d91c97fcfcc9950b12b22f42b89ea59697166c",
+  "approved_snapshot_sha256": "190b58fdd58e22d4ceb00c06f5a3b2ca2436d5ae864ce1f39aa35a2cd1c9ab65",
   "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-send-admin-assistant-ferndown-middle-school",
-    "teaching-vacancies-pa-to-leadership-team-43554862-09f3-4c18-971e-b22b13d85dce"
+    "teaching-vacancies-261201b-administrator",
+    "teaching-vacancies-administrator-castleman-learning-network"
   ]
 }

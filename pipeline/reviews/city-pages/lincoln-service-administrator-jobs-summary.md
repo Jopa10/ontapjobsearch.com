@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 25
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 11
+- automatic include: 25
+- automatic review: 16
 - automatic exclude: 0
-- effective include: 18
-- effective review: 11
+- effective include: 25
+- effective review: 16
 - effective exclude: 0
 
-## INCLUDE (18)
+## INCLUDE (25)
 
 ---
 action: 
@@ -100,11 +100,47 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Credit Controller
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2522660
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Account Coordinator
+company: RMS Recruitment - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-23643_225891273
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Administrator
 company: Round Peg Solutions - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225876297
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-20279_64721-75eb2d6d3a9cf2a646b85dba47edfb43
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -129,6 +165,18 @@ company: Compass UK & Ireland - Company - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-108255899
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Fleet Account Coordinator
+company: Listers - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-108220157
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -208,11 +256,47 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Sales Ledger Controller
+company: PRATAP PARTNERSHIP LTD - Agency - Permanent
+location: Lincoln
+source: JobG8
+job_id: jobg8-2518102
+reason: Exact approved Lincoln workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales Ledger Controller
+company: Pratap Partnership Ltd - Agency - Temporary
+location: Lincoln
+source: JobG8
+job_id: jobg8-108392819
+reason: Exact approved Lincoln workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Scrutiny Support Officer Co-Ordinator
 company: Adecco - Agency - Temporary
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225813604
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Advisor - BYD
+company: Stoneacre Motor Group. - Company - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-108389502
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -240,7 +324,19 @@ job_id: jobg8-23643_225808865
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
-## REVIEW (11)
+## REVIEW (16)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Academy Administrator
+company: Thomas Middlecott Academy
+location: Boston
+source: Teaching Vacancies
+job_id: teaching-vacancies-academy-administrator-70aa2090-4f96-4f2d-a3a8-04143fd883ee
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
 
 ---
 action: 
@@ -275,6 +371,30 @@ company: Avon Search & Selection Ltd - Agency - Permanent
 location: Gainsborough
 source: JobG8
 job_id: jobg8-2385975
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrative Assistant
+company: Safecare Network Ltd
+location: Scunthorpe, DN16 2SZ
+source: NHS Jobs
+job_id: nhs-5759081
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: The Pinchbeck East Church of England Primary Academy
+location: Spalding
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrator-the-pinchbeck-east-church-of-england-primary-academy
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -330,6 +450,18 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Finance Assistant
+company: Outwood Academy Brumby
+location: Scunthorpe
+source: Teaching Vacancies
+job_id: teaching-vacancies-finance-assistant-outwood-academy-brumby-scunthorpe-north-lincolnshire
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Primary School Attendance Officer - Waltham Forest, London
 company: Academics - Agency - Permanent
 location: Waltham
@@ -347,6 +479,18 @@ company: Future Prospects Group Ltd - Agency - Permanent
 location: Grantham
 source: JobG8
 job_id: jobg8-23643_225821990
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist & Welcome Ambassador
+company: Franklin Sixth Form College
+location: Grimsby
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-welcome-ambassador
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

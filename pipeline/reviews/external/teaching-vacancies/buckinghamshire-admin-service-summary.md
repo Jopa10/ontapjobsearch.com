@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-11-30
-review_fingerprint: f9b57c6dece3e2ea83334af2874fb4f480f4a8aea2a0050d7237eab759bec93c
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 30e2e0b6fd49642605c83666ba90211f54d4620860bc26191f6a053555305cd7
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 6
-- POSS awaiting decision: 2
+- Records: 13
+- Selected: 7
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 6
 
@@ -34,6 +34,21 @@ factual_fingerprint: 04951b8187688769c96e7ef6157311d224b1580f70417f97f0942935fa1
 source: Teaching Vacancies
 source_job_id: administrative-assistant-brill-church-of-england-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-brill-church-of-england-school
+---
+
+---
+action: 
+SELECTED | Buckinghamshire | Milton Keynes, South East, MK7 6BZ | £32,046.00 Annually (FTE) | Exams Officer
+employer: Kents Hill Park all-through school
+closing_date: 2027-01-06T12:00:00+00:00
+reason: Clear admin/service title: exams officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 3eaf76acf7f2f061f6db31a7b02f02f46936c69af43aa0f4ace6e30ad2f5f085
+source: Teaching Vacancies
+source_job_id: exams-officer-kents-hill-park-all-through-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-kents-hill-park-all-through-school
 ---
 
 ---
@@ -113,35 +128,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Buckinghamshire | Milton Keynes, MK6 5LA | £30,864.00 - £30,864.00 Annually (FTE) Up to £30,864 FTE (up to £16,745.19 actual) | Governance Professional (Clerk to the Academy Council)
-employer: Creative Education Trust
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Borderline school administration title: governance professional
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6dbe98202bbe3a39547bbb4f8cd727852c068395174967bab43982ebc68f6880
-source: Teaching Vacancies
-source_job_id: governance-professional-clerk-to-the-academy-council
-source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-professional-clerk-to-the-academy-council
----
-
----
-action: 
-POSS | Buckinghamshire | High Wycombe, South East, HP15 6AH | £26,522.00 - £28,742.00 Annually (FTE) | Receptionist / Administrator
-employer: Widmer End Community Combined School
-closing_date: 2026-11-30T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 1ac225eed834c15558d7babe437fba0a61a961e1bf3fd4978b27e073988a56ad
-source: Teaching Vacancies
-source_job_id: receptionist-administrator-widmer-end-community-combined-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-widmer-end-community-combined-school
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -149,11 +136,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ## HARD_PASS
 
-- [Curriculum Administrator Apprentice](https://teaching-vacancies.service.gov.uk/jobs/curriculum-administrator-apprentice-buckinghamshire-college-group) — No usable numeric salary.
 - [Examination Manager](https://teaching-vacancies.service.gov.uk/jobs/examination-manager-holmer-green-senior-school) — Excluded senior/management title.
 - [Finance Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-administration-assistant-the-woodlands-school) — Insufficient admin/service evidence.
 - [Governance & Compliance Officer](https://teaching-vacancies.service.gov.uk/jobs/governance-compliance-officer-5-dimensions-trust) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-broughton-fields-primary-school) — Excluded senior/management title.
+- [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-loughton-school) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-stocklake-park-community-school) — Excluded senior/management title.
 
 ## Safety boundary

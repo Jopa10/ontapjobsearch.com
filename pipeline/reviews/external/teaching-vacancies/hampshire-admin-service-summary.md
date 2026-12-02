@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-11-30
+review_date: 2026-12-02
 review_fingerprint: 7e7459a35366af81707788c2bc01f55ea2d3d0724ae29c5d0012f8b0976ca37a
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE

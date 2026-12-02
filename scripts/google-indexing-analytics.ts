@@ -16,34 +16,27 @@ async function main() {
   }
   const pool = new Pool({ connectionString: url, max: 1, connectionTimeoutMillis: 10000, statement_timeout: 30000 });
   try {
-    await pool.query(`CREATE TABLE IF NOT EXISTS ontap_shadow.google_indexing_submissions (
-      pacific_date date NOT NULL, page_url text NOT NULL, notification_type text NOT NULL,
-      attempted_at timestamptz NOT NULL, job_id text NOT NULL, title text, family text, region text,
-      supplier text, source_group text NOT NULL, employment_type text, work_pattern text, part_time boolean,
-      part_time_priority boolean, posted_date text, first_seen_date text, lane text NOT NULL,
-      outcome text NOT NULL, http_status integer, workflow_run_id text,
-      PRIMARY KEY (pacific_date, page_url, notification_type, attempted_at)
-    )`);
-    await pool.query(`CREATE INDEX IF NOT EXISTS google_indexing_submissions_page_date_idx
-      ON ontap_shadow.google_indexing_submissions (page_url, pacific_date)`);
     const rows = [...records.values()].map(r => ({
       pacific_date: r.pacificDate, page_url: r.url, notification_type: r.type, attempted_at: r.attemptedAt,
       job_id: r.jobId, title: r.title, family: r.family, region: r.region, supplier: r.supplier,
       source_group: r.source, employment_type: r.employmentType, work_pattern: r.workPattern,
       part_time: r.partTime, part_time_priority: r.partTimeJobG8Priority, posted_date: r.postedDate,
       first_seen_date: r.firstSeenDate, lane: r.lane, outcome: r.status,
-      http_status: r.httpStatus ?? null, workflow_run_id: r.runId
+      http_status: r.httpStatus ?? null, workflow_run_id: r.runId,
+      published_families: r.publishedFamilies ?? null
     }));
     const result = await pool.query(`INSERT INTO ontap_shadow.google_indexing_submissions
       SELECT * FROM jsonb_populate_recordset(NULL::ontap_shadow.google_indexing_submissions, $1::jsonb)
       ON CONFLICT (pacific_date, page_url, notification_type, attempted_at) DO UPDATE SET
-      outcome = EXCLUDED.outcome, http_status = EXCLUDED.http_status
+      outcome = EXCLUDED.outcome, http_status = EXCLUDED.http_status,
+      published_families = COALESCE(EXCLUDED.published_families, google_indexing_submissions.published_families)
       WHERE google_indexing_submissions.outcome = 'started' OR EXCLUDED.outcome <> 'started'`, [JSON.stringify(rows)]);
     const verified = await pool.query(`SELECT count(*)::int AS matched
       FROM ontap_shadow.google_indexing_submissions t
       JOIN jsonb_populate_recordset(NULL::ontap_shadow.google_indexing_submissions, $1::jsonb) r
       USING (pacific_date, page_url, notification_type, attempted_at)
-      WHERE t.outcome = r.outcome OR r.outcome = 'started'`, [JSON.stringify(rows)]);
+      WHERE (t.outcome = r.outcome OR r.outcome = 'started')
+      AND (r.published_families IS NULL OR t.published_families = r.published_families)`, [JSON.stringify(rows)]);
     if (verified.rows[0]?.matched !== rows.length) throw new Error('Neon analytics readback mismatch');
     console.log('Verified Neon analytics readback: ' + verified.rows[0].matched + ' attempts.');
     console.log('Neon indexing analytics: ' + rows.length + ' unique attempts; ' + result.rowCount + ' rows written or updated.');
@@ -55,4 +48,13 @@ async function main() {
     for (const [key, count] of summary) console.log(count + ' | ' + key);
   } finally { await pool.end(); }
 }
-main().catch(() => { console.error('Production Neon indexing analytics write failed; replay the saved journal artifact.'); process.exitCode = 1; });
+main().catch((error: unknown) => {
+  // Never print a connection string, SQL parameter, or arbitrary driver detail.
+  const code = typeof error === 'object' && error !== null && 'code' in error
+    ? String(error.code) : '';
+  const safeCode = /^[A-Z0-9_]{2,20}$/.test(code) ? code : 'unavailable';
+  const known = ['Expected indexing journal is missing', 'Production Neon writer is unavailable', 'Invalid indexing analytics row', 'Neon analytics readback mismatch'];
+  const reason = error instanceof Error && known.includes(error.message) ? error.message : code === '42501' ? 'Insufficient database privileges; verify owner migration and table grants' : code === '42P01' ? 'Analytics table missing; apply owner migration' : 'Database, journal parsing or archive error';
+  console.error('Production Neon indexing analytics write failed: ' + reason + ' (code: ' + safeCode + '). Replay the saved journal artifact.');
+  process.exitCode = 1;
+});

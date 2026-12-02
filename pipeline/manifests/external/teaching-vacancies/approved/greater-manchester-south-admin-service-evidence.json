@@ -1,16 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:54+00:00",
+  "generated_at": "2026-12-02T09:53:36+00:00",
   "source": "Teaching Vacancies",
   "region": "Greater Manchester - South",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "87cc843ecc58c8417254daccfcd7f88f3ef4f02ee5f5b717309f420a75bbf8ea",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "90f5979a489dee6f26dbe4edc14770b9b000316cec330e226b7235f9fffb0650",
-  "summary_md_sha256": "9c6480c12f6843cb49d444adc03b6e3c72c584f3705a3f70457486a4b9d80242",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-02",
+  "review_fingerprint": "34e220f424ecc9c19f346e3145ad0642611f08824bff8d66112c042a6acb16d0",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "93d93f8ccd272de5d33f4c402d581e4fa48c701604fe1deb20737e6259bf3ab6",
+  "summary_md_sha256": "96ddfa1b7d5fd2cb9e1fcf9cd796ba7b24799daadcb06a5f4d26a7ff2a6b8e1e",
+  "approved_snapshot_sha256": "899e4e2ee008c0df378522e97d66125b594df8999c6ff2cd152e75921b202104",
+  "approved_rows": 2,
+  "approved_job_ids": [
+    "teaching-vacancies-student-services-administrator-hyde-high-school-hyde-cheshire",
+    "teaching-vacancies-trust-finance-officer-term-time-plus-1-week"
+  ]
 }

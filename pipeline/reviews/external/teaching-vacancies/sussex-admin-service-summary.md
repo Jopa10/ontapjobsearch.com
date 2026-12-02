@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
-review_date: 2026-11-30
+review_date: 2026-12-02
 review_fingerprint: 7ba0e26e90db9df64b52105b071f4165a19bdde7ae9c5eda3f8ecf584a7fbc1c
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 3
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 2
 
 ## SELECTED
 
@@ -47,7 +47,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/special-educational-n
 ## HARD_PASS
 
 - [Exams Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-officer-oriel-high-school) — No usable numeric salary.
-- [Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-officer-oriel-high-school) — No usable numeric salary.
 - [Nursery Manager](https://teaching-vacancies.service.gov.uk/jobs/nursery-manager-desmond-anderson-primary-academy) — Out-of-scope occupation: nurse.
 
 ## Safety boundary

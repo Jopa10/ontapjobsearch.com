@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 13
+- automatic include: 13
+- automatic review: 17
 - automatic exclude: 0
-- effective include: 12
-- effective review: 13
+- effective include: 13
+- effective review: 17
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: Alliance Personnel - Agency - Temporary
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225808358
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Financial Services Administrator
+company: Blakemore Recruitment - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-2506863
 reason: Exact approved Stockport workplace.
 ---
 
@@ -168,7 +180,7 @@ job_id: jobg8-23643_225850411
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (13)
+## REVIEW (17)
 
 ---
 action: 
@@ -283,6 +295,18 @@ action:
 decision: review
 automatic_decision: review
 title: Part-Time Bookkeeper
+company: Hiring People - Agency - Permanent
+location: Urmston
+source: JobG8
+job_id: jobg8-2521923
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part-Time Bookkeeper
 company: Hiringpeople.co.uk - Agency - Permanent
 location: Urmston
 source: JobG8
@@ -318,11 +342,47 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
+title: School Administrator
+company: Tradewind Recruitment - Agency - Temporary
+location: Tameside
+source: JobG8
+job_id: jobg8-23643_225890040
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Student Services Administrator
+company: Hyde High School
+location: Hyde
+source: Teaching Vacancies
+job_id: teaching-vacancies-student-services-administrator-hyde-high-school-hyde-cheshire
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Team Administrator
 company: Pennine Care NHS FT
 location: Ashton-Under-Lyne, OL6 7SR
 source: NHS Jobs
 job_id: nhs-5746924
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trust Finance Officer - Term Time plus 1 week
+company: Achieve And Learn Trust
+location: Altrincham
+source: Teaching Vacancies
+job_id: teaching-vacancies-trust-finance-officer-term-time-plus-1-week
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -1,16 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:57+00:00",
+  "generated_at": "2026-12-02T09:53:41+00:00",
   "source": "Teaching Vacancies",
   "region": "Yorkshire - East",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "9e148de7bc0e145d1b7a180edfdf7b8702b8fbb17570f06226fb941a04d85fc3",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "9f78172788dc1969a785ffd0e965e70fb94d828712539716b4742683373edb61",
-  "summary_md_sha256": "f780c0ece1a630e7417cd0f80d6f23bee05d43dc865e5ab743b982adfe206a23",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-02",
+  "review_fingerprint": "ebd9332779e4a333920e87a1fa25a30ec9d32006102fda47a8c81d8a72a2de91",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "0666a3f41ac24306b72b68bd1ac1c5b5e66f63af989bb676ca458137aebd6195",
+  "summary_md_sha256": "9f2f477a1ec46fd084b6cc212e9bd87c829fe968b4e129c9938cd3ce2e976e8d",
+  "approved_snapshot_sha256": "d19fc81b25d531500535e252184d0aeeb3ba20298c89dc173bd4b4d85163e866",
+  "approved_rows": 3,
+  "approved_job_ids": [
+    "teaching-vacancies-exams-officer-holderness-academy",
+    "teaching-vacancies-exams-officer-7940-goole-academy",
+    "teaching-vacancies-receptionist-administrator-msa"
+  ]
 }

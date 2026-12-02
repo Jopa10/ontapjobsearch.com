@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - South
 
-review_date: 2026-11-30
+review_date: 2026-12-02
 review_fingerprint: 34e220f424ecc9c19f346e3145ad0642611f08824bff8d66112c042a6acb16d0
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Greater Manchester - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
+- Records: 4
 - Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 2
 
 ## SELECTED
 
@@ -61,6 +61,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 
 ## HARD_PASS
 
+- [Exams, Data & Admissions Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-data-admissions-manager) — Excluded senior/management title.
 - [Personal Care Assistant (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-maternity-cover) — Insufficient admin/service evidence.
 
 ## Safety boundary

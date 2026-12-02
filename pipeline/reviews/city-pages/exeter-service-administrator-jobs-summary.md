@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 20
-- automatic review: 44
+- automatic review: 51
 - automatic exclude: 0
 - effective include: 20
-- effective review: 44
+- effective review: 51
 - effective exclude: 0
 
 ## INCLUDE (20)
@@ -148,6 +148,18 @@ reason: Exact approved Exeter workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Finance Clerk
+company: Office Angels - Agency - Temporary
+location: Exeter
+source: JobG8
+job_id: jobg8-23643_225893118
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: HR Operations Administrator
 company: Portfolio HR & Reward - Agency - Temporary
 location: Exeter
@@ -221,18 +233,6 @@ action:
 decision: include
 automatic_decision: include
 title: Sales Administrator
-company: Contract Staffing Solutions Ltd - Agency - Permanent
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225786768
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Administrator
 company: Office Angels - Agency - Permanent
 location: Exeter
 source: JobG8
@@ -264,7 +264,7 @@ job_id: jobg8-23643_225885502
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (44)
+## REVIEW (51)
 
 ---
 action: 
@@ -306,11 +306,11 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Administration Assistant
-company: ITS (Exeter) Ltd - Agency - Temporary
-location: Devon
+title: Accounts Assistant (30 Hours)
+company: Office Angels - Agency - Permanent
+location: Cullompton
 source: JobG8
-job_id: jobg8-23643_225656895
+job_id: jobg8-23643_225894794
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -359,6 +359,18 @@ company: Build Recruitment - Agency - Temporary
 location: Plymouth
 source: JobG8
 job_id: jobg8-23643_225872817
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Attendance Officer
+company: Sir John Hunt Community Sports College
+location: Plymouth
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-0e5d31f2-67c3-41f3-9789-ad44364e871d
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -678,6 +690,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Part Time Accounts Assistant
+company: Office Angels - Agency - Permanent
+location: Cullompton
+source: JobG8
+job_id: jobg8-2506801
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Time Finance Administrator
 company: Office Angels - Agency - Permanent
 location: Cullompton
@@ -702,11 +726,35 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Private Client Paralegal
+company: G2 Legal Limited - Agency - Permanent
+location: Tiverton
+source: JobG8
+job_id: jobg8-2369045
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Procurement Coordinator
 company: DK Recruitment - Agency - Permanent
 location: Plymouth
 source: JobG8
 job_id: jobg8-23643_225855447
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Project Coordinator
+company: Cooper Golding - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225890598
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -750,6 +798,30 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Receptionist
+company: Longcause Community Special School
+location: Plymouth
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-longcause-community-special-school
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist / Administrator / First Aid
+company: Plymstock School
+location: Plymouth
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-first-aid-68bce7c1-612b-4cc3-8291-484af6de553d
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales & Operations Administrator
 company: Pertemps Plymouth - Agency - Temporary
 location: Devon
@@ -779,6 +851,18 @@ company: Lockhart Recruitment - Agency - Contract
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225829719
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Auto Skills UK - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225893609
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

@@ -5,6 +5,8 @@ import {
   pacificDate,
   selectIndexingCandidates,
   isCoreIndexingFamily,
+  primaryIndexingFamily,
+  indexingPublishedFamilies,
   type IndexingCandidate,
   type IndexingLane,
 } from '../lib/google-indexing-policy';
@@ -240,4 +242,19 @@ test('only the approved four families are eligible for indexing updates', () => 
     assert.equal(isCoreIndexingFamily(family), false);
   }
   assert.equal(isCoreIndexingFamily(' ADMIN/SERVICE - Office Support '), true);
+});
+
+test('primary occupational family is independent of page reading order', () => {
+  const admin = 'Admin/Service – Office Support';
+  const finance = 'Finance / Accounts';
+  for (const title of ['Credit Controller','Accounts Assistant','Payroll Administrator','Bookkeeper']) {
+    assert.equal(primaryIndexingFamily({title,category:admin,published_families:[admin,finance]}),finance);
+    assert.equal(primaryIndexingFamily({title,category:finance,published_families:[finance,admin]}),finance);
+  }
+  assert.equal(primaryIndexingFamily({title:'Legal Secretary',category:admin,published_families:[admin,'Legal Assistant / Paralegal']}),'Legal Assistant / Paralegal');
+  assert.equal(primaryIndexingFamily({title:'Marketing Assistant',category:admin,published_families:[admin,'Marketing']}),'Marketing');
+  assert.equal(primaryIndexingFamily({title:'Office Administrator',category:admin}),admin);
+  assert.equal(primaryIndexingFamily({title:'Payroll Administrator',category:admin}),finance);
+  assert.equal(primaryIndexingFamily({title:'Payroll Administrator',category:'Support Worker – Wide'}),null);
+  assert.deepEqual(indexingPublishedFamilies({category:admin,published_families:[finance,admin,finance]}),[admin,finance]);
 });

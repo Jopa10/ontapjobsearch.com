@@ -17,6 +17,7 @@ export type PublishedJob = {
   region: string;
   country: string;
   category: string;
+  published_families?: string[];
   employment_type: string;
   salary_min: string;
   salary_max: string;
@@ -185,7 +186,13 @@ function addPublishedFile(filePath: string, byId: Map<string, PublishedJob>) {
     if (job.region.toLowerCase() === "london" && !isLondonJob(job)) {
       continue;
     }
-    if (!byId.has(job.job_id)) byId.set(job.job_id, job);
+    const existing = byId.get(job.job_id);
+    if (!existing) {
+      job.published_families = job.category ? [job.category] : [];
+      byId.set(job.job_id, job);
+    } else {
+      existing.published_families = [...new Set([...(existing.published_families ?? [existing.category]), job.category].filter(Boolean))].sort();
+    }
   }
 }
 
@@ -241,7 +248,7 @@ export function deduplicatePublishedJobs(jobs: PublishedJob[]): {
   for (const group of groups.values()) {
     const ordered = [...group].sort(canonicalOrder);
     const canonical = ordered[0];
-    canonicalJobs.push(canonical);
+    canonicalJobs.push({ ...canonical, published_families: [...new Set(ordered.flatMap(job => job.published_families ?? [job.category]).filter(Boolean))].sort() });
     for (const job of ordered) canonicalIds.set(job.job_id, canonical.job_id);
   }
 

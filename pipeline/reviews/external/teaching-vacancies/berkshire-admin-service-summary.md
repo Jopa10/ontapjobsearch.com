@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-11-30
-review_fingerprint: 1b2cc22f39a0214ace4574f05706624231bc7e6a04ec1204e01f4d02fd8ec6ea
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 6a8b31dbf505464f619dbad69febb8a656fc0e4a4f8aabec4dd023bf939ec459
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 24
-- Selected: 7
-- POSS awaiting decision: 7
+- Records: 26
+- Selected: 8
+- POSS awaiting decision: 6
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 12
 
 ## SELECTED
 
@@ -38,6 +38,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action: 
+SELECTED | Berkshire | Wokingham, RG40 1SS | £29,542- £32,046 | Finance Assistant
+employer: The Circle Trust
+closing_date: 2026-12-07T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 48820715c3763ada17df93dd459e2443732b57662dcb512de79ce851645c2f4e
+source: Teaching Vacancies
+source_job_id: finance-assistant-the-circle-trust-wokingham-not-recorded
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-the-circle-trust-wokingham-not-recorded
+---
+
+---
+action: 
 SELECTED | Berkshire | WINDSOR, South East, SL4 3RU | £18,445.00 - £18,479.00 Annually (Actual) Hours 8.30-2.30 Mon-Thurs 8.15-3.45 Fri. Half hour lunch | Office Assistant
 employer: Oakfield First School
 closing_date: 2026-12-31T23:59:00+00:00
@@ -53,32 +68,32 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-assistant-58f4
 
 ---
 action: 
-SELECTED | Berkshire | Bracknell, South East, RG45 7HD | £26,367.00 - £27,600.00 Annually (FTE) Actual annual salary £19,583.33- £20499.10 | Receptionist/ Administrator
-employer: Wildmoor Heath School
-closing_date: 2026-11-30T23:59:00+00:00
+SELECTED | Berkshire | Reading, South East, RG10 8LY | £26,427.00 - £26,847.00 Annually (FTE) Actual Annual Salary: £7,951.33 to £8,077.70 | School Receptionist/Administrator
+employer: Crazies Hill Church of England Primary School
+closing_date: 2026-12-11T23:59:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 46df077a6db3502c444141bd7a732fe2ddea85aacf10878fc8b1e40602bcc284
+factual_fingerprint: ae92207b888d85f103656a2b7dc8c45414180c430cb55e85b82da2b69a64852d
 source: Teaching Vacancies
-source_job_id: receptionist-administrator-wildmoor-heath-school-bracknell-berkshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-wildmoor-heath-school-bracknell-berkshire
+source_job_id: school-receptionist-administrator-crazies-hill-church-of-england-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-administrator-crazies-hill-church-of-england-primary-school
 ---
 
 ---
 action: 
-SELECTED | Berkshire | Windsor, South East, SL4 5EH | Full or part time would be considered, term time only Salary for full time (37 hours per week), term time only is £24,235 which can be pro-rated for part time, depending on hours. Start: ASAP | School Administrator
-employer: The Windsor Boys' School
-closing_date: 2026-11-30T23:59:00+00:00
+SELECTED | Berkshire | Slough, South East, SL1 2PU | £16,686.42 - £17,747.00 Annually (Actual) | SEND Administrator
+employer: Slough and Eton Church of England Business and Enterprise College
+closing_date: 2026-12-08T09:00:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: c16814a9fe45b8fc48338b5e5b2ae365ae15c27decae8bc9b3bc33c88f3ffca0
+factual_fingerprint: 8777d7fee278ea0a87b26ca2104453af7de55a99e19d19e2881242ef2bdbcae9
 source: Teaching Vacancies
-source_job_id: school-administrator-the-windsor-boys-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-the-windsor-boys-school
+source_job_id: send-administrator-slough-and-eton-church-of-england-business-and-enterprise-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-slough-and-eton-church-of-england-business-and-enterprise-college
 ---
 
 ---
@@ -141,21 +156,6 @@ factual_fingerprint: f87c4fdc10db777b4eb7ed99a48ebbf84a6a235e367b1aadba34f8a506f
 source: Teaching Vacancies
 source_job_id: administration-officer-king-s-academy-meadow-vale
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-officer-king-s-academy-meadow-vale
----
-
----
-action: 
-POSS | Berkshire | Reading, South East, RG5 4RF | £15,377.30 - £16,389.90 Annually (Actual) Grade 4 SCP 7 to 11 | Data & Exams Assistant
-employer: Waingels
-closing_date: 2026-12-04T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 1f95582be6692f3ed08418e12989e2bb8dc44de0cedf2164df57bd99f0011fc8
-source: Teaching Vacancies
-source_job_id: data-exams-assistant-waingels-reading-berkshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-exams-assistant-waingels-reading-berkshire
 ---
 
 ---
@@ -244,8 +244,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration
 - [Level 3 School Administrator Apprenticeship](https://teaching-vacancies.service.gov.uk/jobs/level-3-school-administrator-apprenticeship) — No usable numeric salary.
 - [Medical Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/medical-administrative-assistant-castleview-primary-school) — No usable numeric salary.
 - [Office Manager & Attendance or Admissions Lead](https://teaching-vacancies.service.gov.uk/jobs/office-manager-attendance-or-admissions-lead) — Excluded senior/management title.
+- [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-earley-st-peter-s-church-of-england-primary-school) — Excluded senior/management title.
 - [Project Manager - Systems Implementation (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/project-manager-systems-implementation-maternity-cover-maiden-erlegh-trust) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-chilton-foliat-church-of-england-primary-school) — Excluded senior/management title.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-eden-girls-school-slough-slough-berkshire) — Excluded senior/management title.
 - [School Business Manager required for January 2027](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-required-for-january-2027) — Excluded senior/management title.
 - [School Development Officer](https://teaching-vacancies.service.gov.uk/jobs/school-development-officer) — Salary over £50k.
 - [Talent Acquisition Coordinator](https://teaching-vacancies.service.gov.uk/jobs/talent-acquisition-coordinator-maiden-erlegh-trust) — Insufficient admin/service evidence.

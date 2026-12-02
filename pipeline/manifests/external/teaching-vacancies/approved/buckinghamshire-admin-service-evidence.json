@@ -1,20 +1,24 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:52+00:00",
+  "generated_at": "2026-12-02T09:53:33+00:00",
   "source": "Teaching Vacancies",
   "region": "Buckinghamshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "edfecc12cb0311cda3ec5487cd14d2446940f1dad36d611b15924f5cd054704f",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "03006a184e4c78f2de652db5b65b0509ecce552bcc42b84d4d4c7e636c8de85e",
-  "summary_md_sha256": "308db6de86d8b25de9c8d5ce8f350897aedd019dc79608bed5660ad1eead4ef3",
-  "approved_snapshot_sha256": "dd594f0f9da1ab82bb60fd59a25788e892e202f1d228775a7a62f93b7db387e8",
-  "approved_rows": 3,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "30e2e0b6fd49642605c83666ba90211f54d4620860bc26191f6a053555305cd7",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "8dfb56b924ec192fd1da5923b8bdcd14bef21ed0c53970cce55afefa8436d27f",
+  "summary_md_sha256": "35412514872938fe6f33d9af709970b26c4968c68f6652ad7f927650c637a206",
+  "approved_snapshot_sha256": "04d8a508b795b50c29b2d0b7e2a7f8d6a4cc2051084abbf2e2b95dc4c72bc6ee",
+  "approved_rows": 7,
   "approved_job_ids": [
-    "teaching-vacancies-school-administrator-chiltern-way-academy-trust-aylesbury-not-recorded",
-    "teaching-vacancies-exams-officer-e-act-ousedale-school",
-    "teaching-vacancies-receptionist-stephenson-academy-milton-keynes-buckinghamshire"
+    "teaching-vacancies-pa-to-headteacher-2-days-per-week",
+    "teaching-vacancies-reprographics-technician-and-office-administrator",
+    "teaching-vacancies-governance-compliance-administrator",
+    "teaching-vacancies-administrative-assistant-brill-church-of-england-school",
+    "teaching-vacancies-school-administrator-part-time-oakley-church-of-england-combined-school",
+    "teaching-vacancies-school-administrator-part-time-oakley-church-of-england-combined-school-aylesbury-buckinghamshire",
+    "teaching-vacancies-exams-officer-kents-hill-park-all-through-school"
   ]
 }

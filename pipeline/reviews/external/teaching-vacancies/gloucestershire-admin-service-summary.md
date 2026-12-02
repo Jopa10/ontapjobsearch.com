@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Gloucestershire
 
-review_date: 2026-11-30
+review_date: 2026-12-02
 review_fingerprint: 7bdd2e9e86b284f74061f47f1293d978f30c64315bdca74a3075d14923b5a108
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Gloucestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -47,7 +47,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-admin-assistant-wa
 ## HARD_PASS
 
 - [B000a People (HR) Advisor](https://teaching-vacancies.service.gov.uk/jobs/b000a-people-hr-advisor) — Insufficient admin/service evidence.
-- [B038 Student Data Supervisor](https://teaching-vacancies.service.gov.uk/jobs/b038-student-data-supervisor) — Insufficient admin/service evidence.
+- [Finance Officer - Accounting Technician](https://teaching-vacancies.service.gov.uk/jobs/finance-officer-accounting-technician-corinium-education-trust) — Out-of-scope occupation: technician.
 
 ## Safety boundary
 

@@ -1,0 +1,18 @@
+{
+  "contract_version": "teaching-vacancies-regional-approved-v1",
+  "generated_at": "2026-12-02T09:53:35+00:00",
+  "source": "Teaching Vacancies",
+  "region": "Cumbria - South",
+  "category": "admin_service",
+  "slice_status": "LIVE",
+  "review_date": "2026-12-02",
+  "review_fingerprint": "940fc76b117663f0b3f349766c31a98f2d3b942884d21985ea0693736a841186",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "6de5426ee4b7582c8c8c7278defe3fd49c5f1eca02e6dd66d531563108fbc8ad",
+  "summary_md_sha256": "5cab92232edf8693219449be3525ffa6842230949c4d463ca9f6858a4c2fda62",
+  "approved_snapshot_sha256": "758534fd46bc16cee61ce13e69178f811ff10aabde752fd071f6dee80dc30131",
+  "approved_rows": 1,
+  "approved_job_ids": [
+    "teaching-vacancies-sixth-form-administrator-the-queen-katherine-school"
+  ]
+}

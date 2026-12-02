@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 36
+- automatic include: 16
+- automatic review: 46
 - automatic exclude: 0
-- effective include: 14
-- effective review: 36
+- effective include: 16
+- effective review: 46
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (16)
 
 ---
 action: 
@@ -172,6 +172,30 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Part-Time Receptionist (Mat Cover 12 months FTC)
+company: Swindon Academy
+location: Swindon
+source: Teaching Vacancies
+job_id: teaching-vacancies-part-time-receptionist-mat-cover-12-months-ftc-swindon-academy
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Purchase Ledger Clerk
+company: Robert Half - Agency - Permanent
+location: Swindon
+source: JobG8
+job_id: jobg8-2502840
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Technical Sales Administrator
 company: Pangea Recruitment Ltd - Agency - Permanent
 location: Swindon
@@ -192,7 +216,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (36)
+## REVIEW (46)
 
 ---
 action: 
@@ -204,6 +228,18 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-2393152
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant / Office Administrator
+company: Accountability Recruitment - Agency - Permanent
+location: Salisbury
+source: JobG8
+job_id: jobg8-2504515
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -294,6 +330,30 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: Robert Half - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-2501865
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller - Accounts Receivable
+company: ISQ Recruitment - Agency - Permanent
+location: Westbury
+source: JobG8
+job_id: jobg8-2506843
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer & Sales Coordinator
 company: CMD Recruitment - Agency - Permanent
 location: Melksham
@@ -312,6 +372,18 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225848736
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Examinations Administrator
+company: Hardenhuish School
+location: Chippenham
+source: Teaching Vacancies
+job_id: teaching-vacancies-examinations-administrator-hardenhuish-school
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -366,6 +438,18 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
+title: Governance Administrator
+company: Diocese Of Salisbury Academy Trust
+location: Salisbury
+source: Teaching Vacancies
+job_id: teaching-vacancies-governance-administrator-60104363-d4fe-4dc1-8e3f-9f3df0a8f0bb
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Housing Administrator
 company: Salisbury Trust for the Homeless Ltd - Agency - Permanent
 location: Wiltshire
@@ -384,6 +468,18 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225872186
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Inventory Finance Officer
+company: Public Sector Resourcing CWS - Agency - Temporary
+location: Corsham
+source: JobG8
+job_id: jobg8-108388929
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -462,6 +558,42 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
+title: Purchase Ledger
+company: CMA Recruitment Group - Agency - Permanent
+location: Salisbury
+source: JobG8
+job_id: jobg8-23643_225812184
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk / Finance Administrator
+company: Casali Recruitment - Agency - Permanent
+location: Chippenham
+source: JobG8
+job_id: jobg8-2460874
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Bishop Wordsworth's Church of England Grammar School
+location: Salisbury
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-bishop-wordsworth-s-church-of-england-grammar-school
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist
 company: ST Melor House Surgery
 location: Salisbury, SP4 7LT
@@ -510,6 +642,18 @@ reason: No approved Swindon employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: School Administrative Assistant
+company: Charter Primary School
+location: Chippenham
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrative-assistant-charter-primary-school
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor
 company: Ascend Talent - Agency - Permanent
 location: Chippenham
@@ -539,18 +683,6 @@ company: Pembrook Resourcing - Agency - Permanent
 location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225795775
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: Pembrook Resourcing - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2381221
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -624,6 +756,18 @@ location: Trowbridge
 source: JobG8
 job_id: jobg8-23643_225871947
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Wellbeing Coordinator
+company: Caring Homes Group - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-2504806
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
 ## EXCLUDE (0)
