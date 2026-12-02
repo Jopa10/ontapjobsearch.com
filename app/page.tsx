@@ -180,7 +180,7 @@ export default function Page() {
     <main data-homepage>
       <section className="relative isolate overflow-hidden rounded-b-[2rem] bg-gradient-to-br from-blue-950 via-blue-800 to-blue-600 text-white">
         {seasonalHeroImage ? <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-cover bg-right" style={{ backgroundImage: `linear-gradient(90deg, rgba(8,30,75,.96), rgba(8,30,75,.52)), url("${seasonalHeroImage}")` }} /> : null}
-        <div className="mx-auto grid max-w-[960px] gap-2 px-4 py-4 sm:px-6 lg:grid-cols-[1fr_380px] lg:items-center lg:gap-7 lg:py-5">
+        <div className="mx-auto grid max-w-[960px] lg:max-w-[1120px] gap-2 px-4 py-4 sm:px-6 lg:grid-cols-[1fr_380px] lg:items-center lg:gap-7 lg:py-5">
           <div>
             <p className="inline-flex items-center gap-2 rounded-full border border-white/40 px-3 py-1 text-xs font-semibold"><span aria-hidden="true" className="h-2 w-2 rounded-full bg-emerald-300"/>{jobs.length.toLocaleString('en-GB')} live vacancies · Updated daily</p>
             <h1 className="mt-3 text-3xl font-black tracking-tight sm:text-5xl">Find work that fits.</h1>
@@ -189,7 +189,7 @@ export default function Page() {
           <SearchPanel />
         </div>
       </section>
-      <div className="mx-auto max-w-[960px] space-y-4 px-4 py-4 sm:px-6">
+      <div className="mx-auto max-w-[960px] lg:max-w-[1120px] space-y-4 px-4 py-4 sm:px-6">
         <section aria-labelledby="occupation-heading">
           <h2 id="occupation-heading" className="mb-2 text-xl font-bold text-slate-950 sm:text-2xl">Browse by occupation</h2>
           <div className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4">
