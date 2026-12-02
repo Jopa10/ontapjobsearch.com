@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 20
+- automatic review: 21
 - automatic exclude: 0
 - effective include: 7
-- effective review: 20
+- effective review: 21
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225894787
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (20)
+## REVIEW (21)
 
 ---
 action: 
@@ -215,6 +215,18 @@ company: Michael Page Finance - Agency - Permanent
 location: Cheshire
 source: JobG8
 job_id: jobg8-2461288
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant
+company: East Cheshire NHS Trust
+location: Victoria Road, Macclesfield, SK10 3BL
+source: NHS Jobs
+job_id: nhs-5764513
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

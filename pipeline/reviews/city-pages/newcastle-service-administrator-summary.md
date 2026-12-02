@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 51
 - automatic review: 72
-- automatic exclude: 39
+- automatic exclude: 40
 - effective include: 51
 - effective review: 72
-- effective exclude: 39
+- effective exclude: 40
 
 ## INCLUDE (51)
 
@@ -1502,7 +1502,7 @@ job_id: jobg8-2379186
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (39)
+## EXCLUDE (40)
 
 ---
 action: 
@@ -1537,6 +1537,18 @@ company: Hawkes Fire - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225887652
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrative Assistant
+company: South Tyneside and Sunderland NHS Foundation Trust
+location: Sunderland, SR4 7TP, South Shields,, NE34 0PL, DURHAM, DH1 1HP
+source: NHS Jobs
+job_id: nhs-5763721
 reason: Separate employment market.
 ---
 

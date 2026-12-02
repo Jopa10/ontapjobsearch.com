@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 162
+- automatic review: 163
 - automatic exclude: 0
 - effective include: 0
-- effective review: 162
+- effective review: 163
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (162)
+## REVIEW (163)
 
 ---
 action: 
@@ -191,6 +191,18 @@ company: Hawkes Fire - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225887652
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrative Assistant
+company: South Tyneside and Sunderland NHS Foundation Trust
+location: Sunderland, SR4 7TP, South Shields,, NE34 0PL, DURHAM, DH1 1HP
+source: NHS Jobs
+job_id: nhs-5763721
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 

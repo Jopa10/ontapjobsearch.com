@@ -1,4 +1,5 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
+include,nhs-5763721,Administrative Assistant,South Tyneside and Sunderland NHS Foundation Trust,"Sunderland, SR4 7TP, South Shields,, NE34 0PL, DURHAM, DH1 1HP",NHS Jobs,include,include,Exact approved Sunderland workplace.,exact:sunderland,sunderland-service-administrator-jobs
 include,jobg8-20279_64242-2d6e64b23b0ce48f6b159ac15e45402e,Call Centre Agent,EE - Company - Permanent,Sunderland,JobG8,include,include,Exact approved Sunderland workplace.,exact:sunderland,sunderland-service-administrator-jobs
 include,jobg8-20279_64242-a6e2ad7cee3c43ab7465fc57eabd4302,Call Centre Operator,EE - Company - Permanent,Sunderland,JobG8,include,include,Exact approved Sunderland workplace.,exact:sunderland,sunderland-service-administrator-jobs
 include,jobg8-20279_64242-87702a1e673975e9bbf89c3879ce0d96,Contact Centre Agent,EE - Company - Permanent,Sunderland,JobG8,include,include,Exact approved Sunderland workplace.,exact:sunderland,sunderland-service-administrator-jobs

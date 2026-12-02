@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 101
+- automatic review: 102
 - automatic exclude: 37
 - effective include: 12
-- effective review: 101
+- effective review: 102
 - effective exclude: 37
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225852881
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (101)
+## REVIEW (102)
 
 ---
 action: 
@@ -336,6 +336,18 @@ location: Sussex
 source: JobG8
 job_id: jobg8-23643_225887691
 reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Practice Plus Group - Health in Justice
+location: Lewes, BN7 1EA
+source: NHS Jobs
+job_id: nhs-5764153
+reason: No approved Brighton & Hove catchment rule matched; local review required.
 ---
 
 ---

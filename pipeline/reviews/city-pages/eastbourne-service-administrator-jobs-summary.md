@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 100
+- automatic review: 101
 - automatic exclude: 40
 - effective include: 10
-- effective review: 100
+- effective review: 101
 - effective exclude: 40
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-2364206
 reason: Exact approved Eastbourne workplace.
 ---
 
-## REVIEW (100)
+## REVIEW (101)
 
 ---
 action: 
@@ -312,6 +312,18 @@ location: Sussex
 source: JobG8
 job_id: jobg8-23643_225887691
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Practice Plus Group - Health in Justice
+location: Lewes, BN7 1EA
+source: NHS Jobs
+job_id: nhs-5764153
+reason: No approved Eastbourne employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
