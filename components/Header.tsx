@@ -25,7 +25,7 @@ export default function Header() {
                     {/* Logo */}
                     <Link href={homeLink} className="shrink-0">
                         <div className="leading-tight">
-  <div className="text-[19px] font-medium tracking-tight text-gray-900">
+  <div className="text-[19px] font-medium tracking-tight text-gray-900 lg:text-[23px] lg:font-semibold">
     Ontap Jobs
   </div>
   <div className="mt-1 text-[11px] text-slate-500">
@@ -38,14 +38,14 @@ export default function Header() {
                     <nav className="ml-auto flex flex-wrap items-center justify-end gap-x-4 gap-y-1 text-sm sm:gap-x-6">
                         <Link
                             href="/ai-at-work"
-                            className={`text-gray-700 hover:text-blue-600 font-normal transition-colors ${isHome ? '' : 'hidden sm:inline'}`}
+                            className={`text-gray-700 hover:text-blue-600 font-normal transition-colors lg:font-semibold ${isHome ? '' : 'hidden sm:inline'}`}
                         >
                             AI at work
                         </Link>
                         {!isHome && (
                             <Link
                                href="/"
-                                className="text-gray-700 hover:text-blue-600 font-normal transition-colors"
+                                className="text-gray-700 hover:text-blue-600 font-normal transition-colors lg:font-semibold"
                             >
                                 Home
                             </Link>
@@ -53,15 +53,16 @@ export default function Header() {
                         {!isAdmin && (
                             <Link
                                 href="/browse-jobs"
-                                className={`text-gray-700 hover:text-blue-600 font-normal transition-colors ${isHome ? '' : 'hidden sm:inline'}`}
+                                className={`text-gray-700 hover:text-blue-600 font-normal transition-colors lg:font-semibold ${isHome ? '' : 'hidden sm:inline'}`}
                             >
                                 Browse Jobs
                             </Link>
                         )}
+                        <Link href="/about" className="hidden text-gray-700 hover:text-blue-600 lg:inline lg:font-semibold">About Us</Link>
                         {session && !isHome && !isAdmin && (
                             <Link
                                 href="/admin/jobs"
-                                className="text-gray-700 hover:text-blue-600 font-normal transition-colors"
+                                className="text-gray-700 hover:text-blue-600 font-normal transition-colors lg:font-semibold"
                             >
                                 Admin
                             </Link>
