@@ -1,13 +1,15 @@
 # Ontap System Map
 
-**Last updated:** 26 November 2026
-**Status:** Production architecture reconciled on 31 October 2026; activation register updated through 26 November 2026; Neon Preview verification updated through 21 November 2026. Production vacancy publishing remains file-based. External service settings and current live deployment require separate verification. Google Indexing API's 25/day JobG8 part-time priority is active on main. The daily Google Job Listing performance capture runs at 18:15 UTC and stores settled URL-level clicks and impressions in Production Neon.
+**Last updated:** 2 December 2026
+**Status:** Production architecture reconciled on 31 October 2026; activation register updated through 26 November 2026; Neon Preview verification updated through 21 November 2026. Production publishing normally rebuilds from a verified Neon snapshot and can fall back to the committed GitHub files. External service settings and current live deployment require separate verification. Google Indexing API's 25/day JobG8 part-time priority is active on main. The daily Google Job Listing performance capture runs at 18:15 UTC and stores settled URL-level clicks and impressions in Production Neon.
 
 - 21 September 2026 — **Nearby-location analytics now explains incomplete location attempts and reliably measures restored preferences:** client events that occur before GA4 initialises wait for the shared analytics-ready signal instead of being dropped. Unsuccessful geolocation attempts now distinguish unsupported browsers, permission denial, unavailable positions, timeouts and nearby-API failures; manual-town attempts and saved-location refresh failures are measured separately. Existing `saved_location_return` and `saved_location_results_loaded` events remain the proof of remembered-location reuse.
 
 This is the authoritative technical map of the persistent Ontap system. It is organised into five canonical buckets. Facts not verified from the repository are marked `UNKNOWN / NEEDS AUDIT` rather than inferred from chat history.
 
 ## Recent canonical changes
+
+- 2 December 2026 — **Daily publish backup recognises skipped feed runs:** the 07:31 duplicate check cannot make an already verified Production publish look out of date. The backup checks the latest JobG8 run that completed actual feed processing and verifies that the pages and Production deployment followed it.
 
 - 26 November 2026 — **Three ready Service Admin city pages approved and generated:** Eastbourne, Fareham and Halifax met the existing six-job and three-of-seven-run qualification, with seven qualifying runs each. The city approval workflow passed its approval, derivation and active-page persistence checks and created the permanent routes. The other nine new exact-town markets remain tracked; they still need to meet the same history rule and receive approval. Production inventory for all new regional and city routes will refresh through the next verified publish and deployment.
 
@@ -224,7 +226,7 @@ The expanded-feed source and approved Service Admin title, factual geography and
 
 Core scheduled workflows include:
 
-- `run-full-jobg8-daily-process.yml` — the GitHub morning schedule runs at 07:30 Europe/London. A separate `changeover` dispatch provides the expanded-feed second run without resetting or mislabeling the morning marker. The same-date marker and workflow concurrency lock keep retries idempotent; after changeover, any evening retry skips. The external cron-job.org fallback configuration is UNKNOWN / NEEDS AUDIT; the repository alone cannot confirm that it has been disabled. After a successful morning or changeover run, `ontap-daily-review.yml` completes review and automatic publication. The existing 11:45 publish schedule remains as recovery fallback, with the same-day success guard. The workflow includes fresh transactional NHS Service Admin composition, generation of all currently LIVE Customer Sales slices, same-feed 78-market diagnostic coverage and rolling 14-feed-date history maintenance;
+- `run-full-jobg8-daily-process.yml` — the GitHub morning schedule runs at 07:30 Europe/London. A separate `changeover` dispatch provides the expanded-feed second run without resetting or mislabeling the morning marker. The same-date marker and workflow concurrency lock keep retries idempotent; after changeover, any evening retry skips. The external cron-job.org fallback configuration is UNKNOWN / NEEDS AUDIT; the repository alone cannot confirm that it has been disabled. After a successful morning or changeover run, `ontap-daily-review.yml` completes review and automatic publication. The existing 11:45 publish schedule remains as a recovery fallback. The workflow includes fresh transactional NHS Service Admin composition, generation of all currently LIVE Customer Sales slices, same-feed 78-market diagnostic coverage and rolling 14-feed-date history maintenance;
 - `run-nejobs-review.yml` — 06:15 daily;
 - `run-vonne-review.yml` — 06:35 daily;
 - `run-teaching-vacancies-regional-review.yml` — 06:55 daily; final review/manifests commit is protected by full-history checkout plus up to three pull-rebase/push attempts so concurrent `main` writes do not strand fresh TV state;
@@ -244,6 +246,8 @@ The owner-facing publication entry point is `apply-publish-ontap-daily-review.ym
 `npm run build` regenerates the published-job search index before `prisma generate` and `next build`. The generated artifact contains the current published result-card fields plus precomputed `_search` metadata and omits the raw advert description/full-description payload from the runtime search bundle. Every Vercel deployment therefore searches the published supply represented by that deployment without reconstructing the source tree or repeatedly normalising/tokenising stable job fields on each request.
 
 ### Post-publish production deployment
+
+The scheduled safety net and `AUTOMATIC_FALLBACK` require successful same-day `publish-verified-pages.yml` and `deploy-vercel-after-publish.yml` runs in sequence after the latest successful JobG8 run recorded for that London date in `pipeline/reports-daily/jobg8-daily-cycle-state.json`. Both normal cycle and explicit recovery markers qualify. A duplicate dispatch that only completes the cycle check writes no marker and cannot advance the cutoff. The skip summary links to the verified Production run.
 
 The apply/publish orchestrator polls the dispatched run endpoint every 15 seconds instead of using `gh run watch` (whose jobs-list HTTP 500 interrupted the 2 November handoff). It tolerates up to 12 consecutive unreadable/invalid responses, resets that count on readable active status, and waits at most three hours per run. Only `completed/success` opens the next shared release gate. Confirmed failure/cancellation and exhausted status/timeout bounds fail closed. Source publishers retain the existing fail-soft isolation boundary; shared verified-page publishing and deployment remain blocking gates.
 
