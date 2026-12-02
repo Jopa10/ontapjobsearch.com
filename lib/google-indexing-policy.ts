@@ -218,3 +218,28 @@ export function isCoreIndexingFamily(category: string): boolean {
     'marketing',
   ]).has(category.trim().toLowerCase().replace(/\s+/g, ' ').replace(/[—-]/g, '–'));
 }
+
+export function indexingPublishedFamilies(job: { category: string; published_families?: string[] }): string[] {
+  return [...new Set(job.published_families ?? [job.category])].filter(Boolean).sort();
+}
+
+// Occupational classification for the API only. Do not change page membership.
+export function primaryIndexingFamily(job: { title: string; category: string; published_families?: string[] }): string | null {
+  const families = indexingPublishedFamilies(job).filter(isCoreIndexingFamily);
+  if (!families.length) return null;
+  const title = job.title.toLowerCase();
+  const finance = 'Finance / Accounts';
+  const legal = 'Legal Assistant / Paralegal';
+  const marketing = 'Marketing';
+  const matches = [
+    [finance, /\b(accounts? (?:assistant|administrator|clerk|payable|receivable|semi senior)|assistant accountant|junior accountant|credit control(?:ler)?|bookkeep(?:er|ing)|payroll|purchase ledger|sales ledger|finance (?:assistant|administrator|officer|clerk))\b/],
+    [legal, /\b(paralegal|legal (?:assistant|secretary|administrator)|conveyancing assistant)\b/],
+    [marketing, /\b(marketing|brand manager|social media|digital design executive)\b/],
+  ] as const;
+  const titleMatches = matches.filter(([, pattern]) => pattern.test(title));
+  if (titleMatches.length === 1) return titleMatches[0][0];
+  const specialists = families.filter(f => !/^admin/i.test(f));
+  if (specialists.length === 1) return specialists[0];
+  // Ambiguous specialist overlap: stable lexical tie-break, independent of file order.
+  return specialists[0] ?? families[0];
+}
