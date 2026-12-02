@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 22
+- Effective included jobs: 27
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 22
-- automatic review: 9
-- automatic exclude: 25
-- effective include: 22
-- effective review: 9
-- effective exclude: 25
+- automatic include: 27
+- automatic review: 10
+- automatic exclude: 30
+- effective include: 27
+- effective review: 10
+- effective exclude: 30
 
-## INCLUDE (22)
+## INCLUDE (27)
 
 ---
 action: 
@@ -88,6 +88,18 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Digital Design Executive
+company: Cambridge Education Group - Agency - Contract
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-23643_225881385
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Finance Assistant
 company: Pure Resourcing Solutions Limited - Agency - Permanent
 location: Cambridge
@@ -105,6 +117,30 @@ company: Reed - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-2450321
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: German Speaking Marketing Executive
+company: Euro London - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2508843
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Housing Maintenance Administration Officer
+company: 4Recruitment Services - Agency - Contract
+location: Cambridge
+source: JobG8
+job_id: jobg8-23643_225894166
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -148,6 +184,18 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Legal PA
+company: Owen Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2368887
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Maintenance Administrator
 company: Curve Recruitment - Agency - Permanent
 location: Cambridge
@@ -172,6 +220,18 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Marketing Executive
+company: Ascend Consulting - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2522603
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Marketing Manager
 company: Infinity Recruitment Consultancy Limited - Agency - Permanent
 location: Cambridgeshire
@@ -184,11 +244,11 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time - Interim Finance Assistant
-company: Michael Page - Agency - Temporary
+title: Office Administrator
+company: Swaffham Prior Church of England Primary School
 location: Cambridge
-source: JobG8
-job_id: jobg8-23643_225863544
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-6bbd8b34-e657-4eca-8ed8-31f0e14419f7
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -201,6 +261,18 @@ company: Butler Rose - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-2393511
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll & Finance Administrator
+company: Pure Resourcing Solutions - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2508834
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -225,18 +297,6 @@ company: Pure Resourcing Solutions Limited - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-23643_225855908
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchasing Assistant
-company: Liz Orpwood Recruitment Ltd - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-23643_225787136
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -280,15 +340,15 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Senior Marketing Executive/Marketing Manager
-company: Pure Resourcing Solutions Limited - Agency - Permanent
-location: Cambridgeshire
+title: Supply Chain Administrator
+company: S&B Herba Foods Ltd - Agency - Permanent
+location: Cambridge
 source: JobG8
-job_id: jobg8-23643_225830190
+job_id: jobg8-23643_225895211
 reason: Approved conservative Cambridge launch catchment.
 ---
 
-## REVIEW (9)
+## REVIEW (10)
 
 ---
 action: 
@@ -318,11 +378,23 @@ reason: No approved Cambridge catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Booking Administrator
-company: Cambridge University Hospital NHS Foundation Trust
-location: Ely, CB6 1DN
-source: NHS Jobs
-job_id: nhs-5748697
+title: Accounts Assistant
+company: Pure Resourcing Solutions - Agency - Permanent
+location: Ely
+source: JobG8
+job_id: jobg8-2507806
+reason: No approved Cambridge catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator / Receptionist
+company: MASS - Agency - Permanent
+location: Little Paxton
+source: JobG8
+job_id: jobg8-23643_225895212
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
@@ -398,7 +470,7 @@ job_id: jobg8-23643_225792962
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (25)
+## EXCLUDE (30)
 
 ---
 action: 
@@ -428,11 +500,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Administrator
-company: Cambridgeshire and Peterborough NHS Foundation Trust
-location: Peterborough, PE3 6DB
-source: NHS Jobs
-job_id: nhs-5747823
+title: Administrative Assistant
+company: Orton Wistow Primary School
+location: Peterborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-orton-wistow-primary-school-peterborough-cambridgeshire
 reason: Separate employment market.
 ---
 
@@ -445,6 +517,18 @@ company: Cambridgeshire and Peterborough NHS Foundation Trust
 location: Peterborough, PE2 8TY
 source: NHS Jobs
 job_id: nhs-5759420
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Admissions Officer
+company: United Learning Trust
+location: Peterborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-admissions-officer-united-learning-trust
 reason: Separate employment market.
 ---
 
@@ -500,6 +584,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Credit Controller
+company: Infinity Recruitment Consultancy Limited - Agency - Permanent
+location: Peterborough
+source: JobG8
+job_id: jobg8-23643_225893690
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Infinity Recruitment Consultancy Ltd - Agency - Permanent
+location: Peterborough
+source: JobG8
+job_id: jobg8-2518202
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: credit controller
 company: Michael Page - Agency - Permanent
 location: Peterborough
@@ -525,10 +633,34 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Credit Controller
+company: Outsource UK - Agency - Permanent
+location: Peterborough
+source: JobG8
+job_id: jobg8-2508758
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
 company: Seismic Recruitment - Agency - Contract
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225831687
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Seismic Recruitment - Agency - Permanent
+location: Peterborough
+source: JobG8
+job_id: jobg8-2505699
 reason: Separate employment market.
 ---
 

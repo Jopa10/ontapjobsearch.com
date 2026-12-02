@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 64
+- automatic include: 15
+- automatic review: 67
 - automatic exclude: 0
-- effective include: 11
-- effective review: 64
+- effective include: 15
+- effective review: 67
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (15)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Elysium Healthcare
+location: Gloucester, GL2 9EE
+source: NHS Jobs
+job_id: nhs-5764216
+reason: Exact approved Gloucester workplace.
+---
 
 ---
 action: 
@@ -45,6 +57,18 @@ company: Pertemps Gloucester - Agency - Permanent
 location: Gloucester
 source: JobG8
 job_id: jobg8-2393096
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Conveyancing Paralegal
+company: Clear Legal & Financial Recruitment - Agency - Permanent
+location: Gloucester
+source: JobG8
+job_id: jobg8-2369003
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -81,6 +105,42 @@ company: Morgan McKinley - Agency - Permanent
 location: Gloucester
 source: JobG8
 job_id: jobg8-2359876
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Morgan McKinley - Agency - Permanent
+location: Gloucester
+source: JobG8
+job_id: jobg8-2507936
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: HR Admin Assistant
+company: Waterwells Primary Academy
+location: Gloucester
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-admin-assistant-waterwells-primary-academy
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal - Personal Injury/Clinical Negligence
+company: Clear Legal & Financial Recruitment - Agency - Permanent
+location: Gloucester
+source: JobG8
+job_id: jobg8-2369004
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -144,19 +204,7 @@ job_id: jobg8-23643_225820783
 reason: Exact approved Gloucester workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Advisor
-company: Tru Talent - Agency - Permanent
-location: Gloucester
-source: JobG8
-job_id: jobg8-23643_225790550
-reason: Exact approved Gloucester workplace.
----
-
-## REVIEW (64)
+## REVIEW (67)
 
 ---
 action: 
@@ -210,11 +258,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Administration Officer
-company: Gov Facility Services Ltd (GFSL - Agency - Permanent
+title: Activities Coordinator - Care Home
+company: Barchester Healthcare - Company - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-108336073
+job_id: jobg8-23643_225895025
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -263,6 +311,18 @@ company: Matchtech - Agency - Contract
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225326656
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Jeffries Recruitment - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2508175
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -343,6 +403,18 @@ action:
 decision: review
 automatic_decision: review
 title: Client Servicing Administrator (SJP)
+company: Ellis James Partners Limited - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2506129
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Client Servicing Administrator (SJP)
 company: Ellis James Partners Ltd - Agency - Permanent
 location: Gloucestershire
 source: JobG8
@@ -367,6 +439,30 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
+company: Anderson Recruitment Ltd - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2517533
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Four Squared Recruitment Ltd - Agency - Temporary
+location: Cheltenham
+source: JobG8
+job_id: jobg8-23643_225892182
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
 company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
 source: JobG8
@@ -378,11 +474,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller (contract to perm)
-company: CWC Recruitment Ltd - Agency - Permanent
+title: Credit Controller
+company: Robert Half - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2374438
+job_id: jobg8-2506093
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -450,11 +546,35 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Finance Administrator
+company: i2i Recruitment Consultancy - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2501437
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Hays Senior Finance - Agency - Permanent
 location: Cheltenham
 source: JobG8
 job_id: jobg8-23643_225812712
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Pertemps Gloucester - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2515717
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -666,30 +786,6 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Project Co-Ordinator
-company: RE Recruitment - Agency - Permanent
-location: Cheltenham
-source: JobG8
-job_id: jobg8-23643_225834298
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Project Coordinator
-company: RE Recruitment - Agency - Permanent
-location: Cheltenham
-source: JobG8
-job_id: jobg8-23643_225838357
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchasing and supply chain coordinator
 company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
 location: Gloucestershire
@@ -839,18 +935,6 @@ company: Morson Edge - Agency - Contract
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225813404
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temp Ad hoc receptionist
-company: i2i Recruitment - Agency - Temporary
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225787521
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

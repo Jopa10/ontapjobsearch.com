@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 23
-- automatic exclude: 16
+- automatic review: 26
+- automatic exclude: 15
 - effective include: 10
-- effective review: 23
-- effective exclude: 16
+- effective review: 26
+- effective exclude: 15
 
 ## INCLUDE (10)
 
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (23)
+## REVIEW (26)
 
 ---
 action: 
@@ -155,6 +155,30 @@ company: Hampshire County Council - Company - Permanent
 location: Alton
 source: JobG8
 job_id: jobg8-1401786463
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Assistant
+company: Hampshire County Council - Company - Permanent
+location: Ringwood
+source: JobG8
+job_id: jobg8-1401786832
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Assistant - Bank - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225889368
 reason: Broad location; review before city inclusion.
 ---
 
@@ -379,6 +403,18 @@ action:
 decision: review
 automatic_decision: review
 title: Night Care Assistant
+company: Barchester Healthcare - Company - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225889369
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Night Care Assistant
 company: Hampshire County Council - Company - Permanent
 location: Hayling Island
 source: JobG8
@@ -422,7 +458,7 @@ job_id: jobg8-23643_225653471
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (16)
+## EXCLUDE (15)
 
 ---
 action: 
@@ -505,18 +541,6 @@ company: Hampshire County Council - Company - Permanent
 location: Eastleigh
 source: JobG8
 job_id: jobg8-1401786749
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Female Healthcare Assistant & Support Worker
-company: Bluelight Healthcare - Agency - Permanent
-location: Farnborough
-source: JobG8
-job_id: jobg8-23643_225790173
 reason: Separate employment market.
 ---
 

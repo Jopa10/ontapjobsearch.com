@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 36
+- Effective included jobs: 40
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 36
-- automatic review: 2
+- automatic include: 40
+- automatic review: 6
 - automatic exclude: 0
-- effective include: 36
-- effective review: 2
+- effective include: 40
+- effective review: 6
 - effective exclude: 0
 
-## INCLUDE (36)
+## INCLUDE (40)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Academy Administrator L3
+company: Dixons Broadgreen Academy
+location: Liverpool
+source: Teaching Vacancies
+job_id: teaching-vacancies-academy-administrator-l3-dixons-broadgreen-academy
+reason: Approved conservative Liverpool launch catchment.
+---
 
 ---
 action: 
@@ -45,6 +57,18 @@ company: Beam Recruit - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-2422435
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable Assistant
+company: Resourcery Group - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2522559
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -112,6 +136,18 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Clinical Administrator
+company: NHS Blood and Transplant
+location: Liverpool, L24 8RB
+source: NHS Jobs
+job_id: nhs-5760492
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Corporate Paralegal
 company: LJ Recruitment - Agency - Permanent
 location: Liverpool
@@ -129,6 +165,18 @@ company: Invictus Group - Agency - Contract
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225810508
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Adaptable Recruitment - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2516492
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -249,18 +297,6 @@ company: Matchtech - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225818476
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Medical Receptionist
-company: Brownlow Group Practice
-location: Liverpool, L69 3GF
-source: NHS Jobs
-job_id: nhs-5733093
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -400,6 +436,18 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Receptionist / Administrator
+company: Deyes High School
+location: Liverpool
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-deyes-high-school
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Recruitment & Onboarding Administrator
 company: Jane Lewis Health & Social Care - Agency - Permanent
 location: Liverpool
@@ -456,7 +504,7 @@ job_id: nhs-5758352
 reason: Approved conservative Liverpool launch catchment.
 ---
 
-## REVIEW (2)
+## REVIEW (6)
 
 ---
 action: 
@@ -474,11 +522,59 @@ reason: Broad county location; review before Liverpool inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Corporate Paralegal (Liverpool)
+company: Larbey Evans - Agency - Permanent
+location: Merseyside
+source: JobG8
+job_id: jobg8-2507463
+reason: Broad county location; review before Liverpool inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Housing Disrepair Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Merseyside
 source: JobG8
 job_id: jobg8-2413938
+reason: Broad county location; review before Liverpool inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Paralegal
+company: Bond Turner - Agency - Permanent
+location: Merseyside
+source: JobG8
+job_id: jobg8-2515768
+reason: Broad county location; review before Liverpool inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: Michael Page Finance - Agency - Permanent
+location: Merseyside
+source: JobG8
+job_id: jobg8-2504543
+reason: Broad county location; review before Liverpool inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Merseyside
+source: JobG8
+job_id: jobg8-2510752
 reason: Broad county location; review before Liverpool inclusion.
 ---
 

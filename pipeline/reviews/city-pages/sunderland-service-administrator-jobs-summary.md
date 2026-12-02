@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 142
+- automatic review: 155
 - automatic exclude: 0
 - effective include: 7
-- effective review: 142
+- effective review: 155
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225814580
 reason: Exact approved Sunderland workplace.
 ---
 
-## REVIEW (142)
+## REVIEW (155)
 
 ---
 action: 
@@ -187,10 +187,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
-company: Reed - Agency - Permanent
+company: RW TALENT SOLUTIONS LTD - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2359589
+job_id: jobg8-2504283
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -203,18 +203,6 @@ company: Si Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2359477
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Clerk
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2378782
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -258,18 +246,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Admin Assistant
-company: Northumbria Healthcare NHS Foundation Trust
-location: North Shields, NE29 8NH
-source: NHS Jobs
-job_id: nhs-5731642
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administration Assistant
 company: CKB Recruitment Ltd - Agency - Permanent
 location: Tyne And Wear
@@ -283,10 +259,34 @@ action:
 decision: review
 automatic_decision: review
 title: Administration Assistant
+company: Cumbria, Northumberland, Tyne and wear (CNTW) NHS Foundation Trust
+location: Gateshead, NE10 8DX
+source: NHS Jobs
+job_id: nhs-5761737
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant
 company: Hawkes Fire - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225887652
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrative Assistant
+company: St Joseph's Catholic Primary School, Hartlepool
+location: Hartlepool
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-st-joseph-s-catholic-primary-school-hartlepool
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -335,6 +335,18 @@ company: Tyneside Surgical Services
 location: Gateshead, NE11 0HF
 source: NHS Jobs
 job_id: nhs-5735187
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Apprentice Customer Service Advisor
+company: EE - Company - Permanent
+location: Newcastle upon Tyne
+source: JobG8
+job_id: jobg8-20279_64626
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -666,23 +678,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Clerical Assistant
-company: Gateshead Health NHS Foundation Trust
-location: Gateshead, NE9 6SX
-source: NHS Jobs
-job_id: nhs-5748186
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Client Administrator
-company: IDEX Consulting Ltd - Agency - Permanent
-location: Newcastle
+title: Client Administrator - Financial Services
+company: Reed - Agency - Permanent
+location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2374382
+job_id: jobg8-2502755
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -870,6 +870,30 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Credit Control
+company: Nigel Wright Group - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2503898
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Control
+company: Nigel Wright Group - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2509182
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Controller
 company: Forrest Recruitment - Agency - Permanent
 location: Newcastle
@@ -887,6 +911,78 @@ company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2442774
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_63331
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_63331-0af9c2e8d2d82340abbf62ff40a2f5dd
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_63331-19835ab1d656d69a1f79609d1c83277c
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_63331-3a1858bed5535f486b1681e7511a6d87
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_63331-7991282252becae2afbbfa69ff6f6496
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_63331-f9b090443205fe9b0adaf2aa5700e2c0
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1014,6 +1110,18 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Customer Service Representative
+company: MTrec Recruitment - Agency - Permanent
+location: Wallsend
+source: JobG8
+job_id: jobg8-2502673
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Digital Communications and Marketing Officer
 company: CAV Ice Protection Ltd - Agency - Permanent
 location: County Durham
@@ -1031,6 +1139,30 @@ company: SRG - Agency - Contract
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225867486
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Digital PR Consultant
+company: BMC Recruitment Group - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2506796
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Document Controller
+company: CDM Recruitment - Agency - Contract
+location: Cramlington
+source: JobG8
+job_id: jobg8-23643_225892081
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1062,11 +1194,23 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Executive Assistant / Office Administrator 18.5 hrs
-company: LaunchPad Associates Ltd - Agency - Permanent
-location: Tyne And Wear
+title: Examinations Officer
+company: Whickham School
+location: Newcastle-upon-Tyne
+source: Teaching Vacancies
+job_id: teaching-vacancies-examinations-officer-whickham-school
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance & Operations Assistant
+company: Halcion Express Ltd - Agency - Permanent
+location: Newcastle
 source: JobG8
-job_id: jobg8-23643_225858431
+job_id: jobg8-23643_225892365
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1110,18 +1254,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: KCR Solutions - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2364101
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Coordinator
 company: Si Recruitment - Agency - Permanent
 location: Yorkshire
@@ -1158,11 +1290,35 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Financial Services Administrator
+company: Reed - Agency - Permanent
+location: Durham
+source: JobG8
+job_id: jobg8-2501818
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Full Time Customer Service Advisor
 company: We Are Zenith - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225808743
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Home Administrator
+company: Akari Care Limited
+location: Newcastle, NE3 4NB
+source: NHS Jobs
+job_id: nhs-5764108
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1295,6 +1451,18 @@ company: qed legal - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2371940
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Executive
+company: Kevin Edward Consultancy - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2506544
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1506,18 +1674,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Assistant
-company: Reed - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2358346
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Clerk
 company: Coleman James - Agency - Permanent
 location: Yorkshire
@@ -1530,35 +1686,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Clerk
-company: Paul Card Recruitment Ltd - Agency - Permanent
-location: Gateshead
-source: JobG8
-job_id: jobg8-2374665
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Quality & Operational Support Coordinator
 company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
 location: Newcastle Upon Tyne
 source: JobG8
 job_id: jobg8-23643_225791626
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist/ Front of House
-company: Search Consultancy Ltd - Agency - Contract
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225790430
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1723,6 +1855,18 @@ action:
 decision: review
 automatic_decision: review
 title: Strategic Planner
+company: BMC Recruitment Group - Agency - Permanent
+location: Newcastle
+source: JobG8
+job_id: jobg8-2508273
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Strategic Planner
 company: BMC Recruitment Group Ltd - Agency - Permanent
 location: Newcastle
 source: JobG8
@@ -1787,6 +1931,18 @@ company: Office Angels - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225876812
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2510754
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

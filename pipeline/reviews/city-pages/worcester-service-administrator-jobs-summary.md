@@ -4,7 +4,7 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,24 +15,24 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 32
+- automatic include: 9
+- automatic review: 36
 - automatic exclude: 0
-- effective include: 8
-- effective review: 32
+- effective include: 9
+- effective review: 36
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (9)
 
 ---
 action: 
 decision: include
 automatic_decision: include
-title: Administrator
+title: Administration Assistant
 company: Herefordshire and Worcestershire Health and Care NHS Trust
-location: Worcester, WR4 9PA
+location: Worcester, WR4 9NX
 source: NHS Jobs
-job_id: nhs-5735198
+job_id: nhs-5762874
 reason: Exact approved Worcester workplace.
 ---
 
@@ -100,6 +100,18 @@ reason: Exact approved Worcester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Receptionist
+company: The Aspire Academy
+location: Worcester
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-the-aspire-academy
+reason: Exact approved Worcester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist/Admin Assistant
 company: Worcestershire Acute Hospitals NHS Trust
 location: Worcester, WR5 1DD, REDDITCH, B98 7UB, KIDDERMINSTER, DY11 6RJ
@@ -120,7 +132,19 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (32)
+## REVIEW (36)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: 3x Planner/Scheduler
+company: RG Setsquare - Agency - Temporary
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225890304
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -174,11 +198,11 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Administrator
-company: Flora Partners - Agency - Permanent
-location: Redditch
+title: Accounts Receivable Co-ordinator
+company: Four Squared Recruitment Ltd - Agency - Contract
+location: Worcestershire
 source: JobG8
-job_id: jobg8-2389841
+job_id: jobg8-23643_225838733
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -186,11 +210,11 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Receivable Co-ordinator
-company: Four Squared Recruitment Ltd - Agency - Contract
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225838733
+title: Admin/Finance Assistant
+company: St Barnabas CofE Primary Drakes Broughton
+location: Pershore
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-finance-assistant-st-barnabas-cofe-primary-drakes-broughton
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -427,6 +451,18 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
+company: Four Squared - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-2310294
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
 company: Four Squared Recruitment Ltd - Agency - Permanent
 location: Worcestershire
 source: JobG8
@@ -462,11 +498,23 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Retail Marketing Coordinator
-company: Zachary Daniels Recruitment - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225786729
+title: Receptionist
+company: Herefordshire and Worcestershire Health and Care NHS Trust
+location: Evesham, WR11 1JT
+source: NHS Jobs
+job_id: nhs-5763445
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist/Admin
+company: Crabbs Cross Surgery
+location: Redditch, B97 5JX
+source: NHS Jobs
+job_id: nhs-5760698
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -491,6 +539,18 @@ company: Adecco - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225888678
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Technical Administrator
+company: Adecco - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-2508543
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

@@ -10,6 +10,8 @@ include,jobg8-23643_225797789,Support Care Worker,Sunnylives support ltd - Agenc
 include,jobg8-23643_225815366,Support Worker,Nurseplus UK Ltd - Agency - Temporary,Southampton,JobG8,include,include,Approved Southampton catchment.,southampton,southampton-support-worker
 include,jobg8-23643_225864158,Support Worker - Help People Live More Independently,Nurseplus UK Ltd - Agency - Temporary,Southampton,JobG8,include,include,Approved Southampton catchment.,southampton,southampton-support-worker
 review,jobg8-1401786463,Care Assistant,Hampshire County Council - Company - Permanent,Alton,JobG8,review,review,Broad location; review before city inclusion.,context:hampshire,southampton-support-worker
+review,jobg8-1401786832,Care Assistant,Hampshire County Council - Company - Permanent,Ringwood,JobG8,review,review,Broad location; review before city inclusion.,context:hampshire,southampton-support-worker
+review,jobg8-23643_225889368,Care Assistant - Bank - Care Home,Barchester Healthcare - Company - Permanent,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-support-worker
 review,jobg8-23643_225815477,Care Assistant - Care Home,Barchester Healthcare - Company - Permanent,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-support-worker
 review,jobg8-1401786775,Casual Care Assistant,Hampshire County Council - Company - Permanent,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-support-worker
 review,jobg8-23643_225850050,Children's Residential Support Worker,Get Staffed - Agency - Permanent,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-support-worker
@@ -28,6 +30,7 @@ review,jobg8-23643_225833894,Healthcare Asst/Support Worker Waterlooville,Nursep
 review,jobg8-23643_225833719,Healthcare Asst/Support Worker Worthing,Nurseplus UK Ltd - Agency - Temporary,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-support-worker
 review,jobg8-23643_225874405,Homecare Assistant,Nurseplus UK Ltd - Agency - Temporary,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-support-worker
 review,jobg8-23643_225636734,Mental Healthcare Assistant,MCS Healthcare - Agency - Contract,Fordingbridge,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
+review,jobg8-23643_225889369,Night Care Assistant,Barchester Healthcare - Company - Permanent,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-support-worker
 review,jobg8-1401786814,Night Care Assistant,Hampshire County Council - Company - Permanent,Hayling Island,JobG8,review,review,Broad location; review before city inclusion.,context:hampshire,southampton-support-worker
 review,jobg8-23643_225825929,Part Time Care Assistant,Barchester Healthcare - Company - Permanent,Hedge End,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
 review,jobg8-23643_225880731,Support Worker,Key Health - Agency - Permanent,Tadley,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
@@ -39,7 +42,6 @@ exclude,jobg8-23643_225838028,Care Assistant,S.N.G Healthcare Group Ltd - Agency
 exclude,jobg8-23643_225846756,Care Assistant - Bank - Care Home,Barchester Healthcare - Company - Permanent,Basingstoke,JobG8,exclude,exclude,Separate employment market.,basingstoke,southampton-support-worker
 exclude,jobg8-23643_225853662,Care Assistant - Care Home,Barchester Healthcare - Company - Permanent,Basingstoke,JobG8,exclude,exclude,Separate employment market.,basingstoke,southampton-support-worker
 exclude,jobg8-1401786749,Day Opportunities Support Worker (Adults),Hampshire County Council - Company - Permanent,Eastleigh,JobG8,exclude,exclude,Separate employment market.,eastleigh,southampton-support-worker
-exclude,jobg8-23643_225790173,Female Healthcare Assistant & Support Worker,Bluelight Healthcare - Agency - Permanent,Farnborough,JobG8,exclude,exclude,Separate employment market.,farnborough,southampton-support-worker
 exclude,jobg8-23643_225874318,Homecare Assistant,Nurseplus UK Ltd - Agency - Temporary,Fareham,JobG8,exclude,exclude,Separate employment market.,fareham,southampton-support-worker
 exclude,jobg8-23643_225853653,Night Care Assistant,Barchester Healthcare - Company - Permanent,Basingstoke,JobG8,exclude,exclude,Separate employment market.,basingstoke,southampton-support-worker
 exclude,jobg8-23643_225861138,Night Care Assistant,Hamberley Care Management Limited - Company - Permanent,Eastleigh,JobG8,exclude,exclude,Separate employment market.,eastleigh,southampton-support-worker

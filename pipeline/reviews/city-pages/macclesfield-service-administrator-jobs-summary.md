@@ -4,7 +4,7 @@
 - Live route: `/macclesfield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 16
+- automatic include: 7
+- automatic review: 20
 - automatic exclude: 0
-- effective include: 5
-- effective review: 16
+- effective include: 7
+- effective review: 20
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (7)
 
 ---
 action: 
@@ -76,6 +76,18 @@ reason: Exact approved Macclesfield workplace.
 action: 
 decision: include
 automatic_decision: include
+title: School Administrator
+company: Gawsworth Primary School
+location: Macclesfield
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-gawsworth-primary-school
+reason: Exact approved Macclesfield workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Service Advisor - Audi Macclesfield
 company: Group 1 Automotive - Company - Permanent
 location: Macclesfield
@@ -84,7 +96,19 @@ job_id: jobg8-2379182
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (16)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sharepoint Administrator
+company: Belcan - Agency - Permanent
+location: Macclesfield
+source: JobG8
+job_id: jobg8-23643_225894787
+reason: Exact approved Macclesfield workplace.
+---
+
+## REVIEW (20)
 
 ---
 action: 
@@ -107,6 +131,18 @@ company: Adecco - Agency - Permanent
 location: Middlewich
 source: JobG8
 job_id: jobg8-23643_225849436
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Adecco - Agency - Permanent
+location: Middlewich
+source: JobG8
+job_id: jobg8-2504565
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -210,6 +246,18 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: Time Recruitment - Agency - Permanent
+location: Wilmslow
+source: JobG8
+job_id: jobg8-2506516
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Advisor
 company: Solus Accident Repair Centres - Company - Permanent
 location: Middlewich
@@ -227,6 +275,30 @@ company: Forrest Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-23643_225871932
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant - Sales Ledger
+company: Axon Moore Group Ltd - Agency - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-2507786
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Receptionist
+company: Hungerford Medical Centre
+location: Crewe, CW15HA
+source: NHS Jobs
+job_id: nhs-5763681
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

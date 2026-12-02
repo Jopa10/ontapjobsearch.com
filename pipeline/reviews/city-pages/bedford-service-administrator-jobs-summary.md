@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 15
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 40
+- automatic include: 16
+- automatic review: 43
 - automatic exclude: 0
-- effective include: 15
-- effective review: 40
+- effective include: 16
+- effective review: 43
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (16)
 
 ---
 action: 
@@ -148,6 +148,30 @@ reason: Exact approved Bedford workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Procurement Assistant
+company: Osborne Appointments - Agency - Permanent
+location: Bedford
+source: JobG8
+job_id: jobg8-23643_225894267
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Purchase Ledger Expenses Clerk
+company: Allstaff Recruitment - Agency - Permanent
+location: Bedford
+source: JobG8
+job_id: jobg8-2517812
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist
 company: BMSL Group Ltd - Agency - Contract
 location: Bedford
@@ -184,18 +208,6 @@ reason: Exact approved Bedford workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Sales Support / Client Services
-company: Allstaff - Agency - Permanent
-location: Bedford
-source: JobG8
-job_id: jobg8-23643_225782845
-reason: Exact approved Bedford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Telesales Executive
 company: Universal Business Team - Agency - Permanent
 location: Bedford
@@ -204,7 +216,7 @@ job_id: jobg8-23643_225851894
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (40)
+## REVIEW (43)
 
 ---
 action: 
@@ -318,11 +330,23 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Care Administrator
-company: Elysium Healthcare
-location: Luton, LU13NB
-source: NHS Jobs
-job_id: nhs-5752548
+title: Community Engagement Coordinator
+company: Social Interest Group - Agency - Contract
+location: Luton
+source: JobG8
+job_id: jobg8-23643_225891177
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Control
+company: Reed - Agency - Permanent
+location: Luton
+source: JobG8
+job_id: jobg8-2508642
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -426,6 +450,18 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Finance Officer
+company: Venn Group - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-2504619
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Secretary
 company: Additional Resources - Agency - Permanent
 location: Bedfordshire
@@ -455,6 +491,18 @@ company: Hello Recruitment Associates - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_212942802
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Secretary
+company: Hello Recruitment Associates Ltd - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-2504435
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -503,18 +551,6 @@ company: Connect2Luton - Agency - Temporary
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_225869657
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Patient Co-ordinator, Langford, North Somerset
-company: Menlo Park - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225884985
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -611,6 +647,18 @@ company: Leighton Forest - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_225855383
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist/School Office Administrator – Term Time Only
+company: Harlington Upper School
+location: Dunstable
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-school-office-administrator-term-time-only-harlington-upper-school-dunstable-bedfordshire
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 50
+- automatic review: 59
 - automatic exclude: 0
 - effective include: 13
-- effective review: 50
+- effective review: 59
 - effective exclude: 0
 
 ## INCLUDE (13)
@@ -180,7 +180,7 @@ job_id: jobg8-23643_225863811
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (50)
+## REVIEW (59)
 
 ---
 action: 
@@ -246,6 +246,18 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Payable
+company: Mitchell Adam - Agency - Permanent
+location: West Midlands
+source: JobG8
+job_id: jobg8-2369339
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Payable Assistant
 company: Mitchell Adam - Agency - Permanent
 location: West Midlands
@@ -294,6 +306,30 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Administration Assistant
+company: Rufford Primary School
+location: Stourbridge
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-rufford-primary-school
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant - Level 2
+company: Huntingtree Primary School
+location: Halesowen
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-level-2-huntingtree-primary-school-halesowen-west-midlands
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrative Assistant
 company: Connect2Dudley - Agency - Temporary
 location: Dudley
@@ -306,11 +342,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Adecco - Agency - Permanent
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-23643_225790350
+title: Administrative Assistant
+company: Sandwell and West Birmingham NHS Trust
+location: West Bromwich, B71 4HJ
+source: NHS Jobs
+job_id: nhs-5762694
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -354,12 +390,36 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Attendance Officer and Administrator
+company: Woodside Primary School and Nursery
+location: Dudley
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-and-administrator-woodside-primary-school-and-nursery
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Billing Administrator
 company: Pertemps Black Country Perms - Agency - Contract
 location: West Midlands
 source: JobG8
 job_id: jobg8-23643_225792067
 reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Fortis Recruitment Solutions Ltd - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-2369477
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -415,6 +475,30 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
+company: AD Finance - Agency - Permanent
+location: Dudley
+source: JobG8
+job_id: jobg8-2516404
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Michael Page Finance - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-2518376
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
 company: Robert Walters - Agency - Permanent
 location: Wolverhampton
 source: JobG8
@@ -455,6 +539,18 @@ company: Office Angels - Agency - Permanent
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225860188
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Officer
+company: Windsor Academy Trust
+location: Halesowen
+source: Teaching Vacancies
+job_id: teaching-vacancies-finance-officer-windsor-academy-trust
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -503,18 +599,6 @@ company: Nova Training - Company - Permanent
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225845326
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Reed - Agency - Permanent
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-2359585
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -630,6 +714,18 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Receptionist
+company: Alma Personnel - Agency - Temporary
+location: Oldbury
+source: JobG8
+job_id: jobg8-23643_225895127
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist - Bank - Care Home
 company: Barchester Healthcare
 location: Dudley, DY1 3EA
@@ -642,11 +738,35 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Receptionist with Administration
+company: St Edmund's Catholic Academy
+location: Wolverhampton
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-with-administration
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Regional Business Administrator
 company: Edge Careers - Agency - Permanent
 location: Halesowen
 source: JobG8
 job_id: jobg8-23643_225853241
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Repairs Planner - Planning & Operations Coordinator
+company: Think Recruitment - Agency - Temporary
+location: Dudley
+source: JobG8
+job_id: jobg8-23643_225894878
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -731,18 +851,6 @@ company: We Are Footprint - Agency - Contract
 location: Oldbury
 source: JobG8
 job_id: jobg8-23643_225816227
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Social Housing Repairs Planner - Awaab's Law
-company: Niyaa People - Agency - Temporary
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-108307716
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
