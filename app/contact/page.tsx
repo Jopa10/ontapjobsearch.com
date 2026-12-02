@@ -4,7 +4,7 @@ export default function Contact() {
       <h1 className="text-2xl font-semibold mb-6">Contact</h1>
 
       <p className="mb-4">
-        Ontap Job Search is an independent job discovery platform focused on
+        Ontap Jobs is an independent job discovery platform focused on
         helping professionals find relevant opportunities quickly and easily.
       </p>
 
@@ -15,7 +15,7 @@ export default function Contact() {
       </p>
 
       <p className="mb-4">
-        For general enquiries regarding the Ontap Job Search platform you can
+        For general enquiries regarding the Ontap Jobs platform you can
         contact us via email:
       </p>
 

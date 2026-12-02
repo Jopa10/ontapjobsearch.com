@@ -2,88 +2,90 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'About Ontap and How We Select Jobs | Ontap Job Search',
+  title: 'About Ontap Jobs',
   description:
-    'Learn how Ontap curates current UK vacancies by role and region, removes expired jobs and links jobseekers directly to employers and original job providers.',
+    'Ontap Jobs is an independent UK job-search service specialising in Admin & Business Support, Finance & Accounts, Legal Assistant & Paralegal and Marketing. Updated daily, free to jobseekers.',
+  alternates: { canonical: 'https://www.ontapjobsearch.com/about' },
 }
+
+const specialisms = [
+  { label: 'Admin & Business Support', href: '/jobs/search?q=admin', description: 'administrators, receptionists, service administrators, office coordinators and business support roles.' },
+  { label: 'Finance & Accounts', href: '/jobs/search?q=accounts', description: 'accounts assistants, assistant accountants, bookkeepers, credit controllers and payroll roles, generally without a requirement for professional accountancy qualifications.' },
+  { label: 'Legal Assistant & Paralegal', href: '/jobs/search?q=paralegal', description: 'legal assistants, paralegals, legal secretaries and legal support roles.' },
+  { label: 'Marketing', href: '/jobs/search?q=marketing', description: 'marketing assistants, executives, coordinators and related roles.' },
+]
 
 export default function AboutPage() {
   return (
-    <main className="max-w-3xl mx-auto px-6 py-10">
-      <h1 className="text-3xl font-semibold mb-6">About Ontap</h1>
-
-      <p className="mb-5">
-        Ontap is a UK job-search service that curates current vacancies by
-        occupation and region. We focus on making it easier for jobseekers to
-        find relevant roles without working through large numbers of unsuitable
-        results.
-      </p>
-
-      <p className="mb-8">
-        Jobs are checked regularly, irrelevant roles are filtered out and
-        expired vacancies are removed from our live job pages. No signup is
-        required. When you choose to apply, Ontap sends you directly to the
-        employer, recruitment agency or original job provider handling the
-        application.
-      </p>
-
-      <h2 className="text-2xl font-semibold mb-4">The jobs we cover</h2>
-
-      <p className="mb-5">
-        Ontap currently specialises in admin, office support, customer service
-        and support-worker vacancies. Coverage is organised into clear regional
-        pages so jobseekers can browse roles that are relevant to both the work
-        they want and the area in which they are looking.
-      </p>
-
-      <p className="mb-8">
-        Current coverage includes parts of London, the North East, Yorkshire,
-        Cumbria, Hampshire, Surrey, Kent and Sussex. The exact combination of
-        occupations and locations available changes as Ontap expands and as
-        suitable live vacancies become available. Our{' '}
-        <Link href="/browse-jobs" className="underline hover:no-underline">
-          Browse Jobs
-        </Link>{' '}
-        page shows the job areas currently live.
-      </p>
-
-      <h2 className="text-2xl font-semibold mb-4">How we select jobs</h2>
-
-      <p className="mb-5">
-        Ontap reviews vacancies against the occupation and location of each job
-        page. Roles that are clearly outside that page&apos;s purpose are not
-        included. We also check for duplicate vacancies and remove jobs when
-        they are no longer current.
-      </p>
-
-      <p className="mb-5">
-        Vacancies may come directly from employers, through recruitment
-        agencies, or from established public-sector and charity-sector job
-        providers. Whatever the source, the aim is the same: to show suitable,
-        current opportunities in a simple and consistent format while keeping
-        the original application route clear.
-      </p>
-
-      <p className="mb-8">
-        Ontap does not employ candidates, make hiring decisions or accept job
-        applications. Questions about a vacancy or application should be sent
-        to the employer or job provider shown on the job listing.
-      </p>
-
-      <h2 className="text-2xl font-semibold mb-4">Who operates Ontap</h2>
-
-      <p className="mb-5">
-        Ontap Job Search is operated by Ontap Learning Ltd, a UK-registered
-        company.
-      </p>
-
-      <p>
-        For general enquiries, visit our{' '}
-        <Link href="/contact" className="underline hover:no-underline">
-          Contact page
-        </Link>
-        .
-      </p>
+    <main className="mx-auto max-w-3xl px-4 py-10 sm:px-6">
+      <h1 className="mb-6 text-3xl font-semibold">About Ontap Jobs</h1>
+      <div className="space-y-8 leading-7">
+        <section>
+          <h2 className="mb-3 text-2xl font-semibold">What is Ontap Jobs?</h2>
+          <p>Ontap Jobs (the everyday name for Ontap Job Search) is an independent UK job-search service specialising in office-based and business support careers, with salaries typically between £25,000 and £42,000.</p>
+          <p className="mt-3">Unlike general job boards, Ontap Jobs focuses on four core occupational areas, helping jobseekers find relevant opportunities without searching through thousands of unrelated vacancies.</p>
+        </section>
+        <section>
+          <h2 className="mb-3 text-2xl font-semibold">Which jobs does Ontap Jobs specialise in?</h2>
+          <p>We focus on four core occupational areas:</p>
+          <ul className="my-3 list-disc space-y-2 pl-6">
+            {specialisms.map(({ label, href, description }) => (
+              <li key={label}>
+                <Link href={href} className="font-semibold text-blue-700 underline hover:no-underline">{label}</Link>
+                {' – '}{description}
+              </li>
+            ))}
+          </ul>
+          <p>Both full-time and part-time opportunities are included.</p>
+        </section>
+        <section>
+          <h2 className="mb-3 text-2xl font-semibold">Where does Ontap Jobs operate?</h2>
+          <p>Ontap Jobs focuses exclusively on the UK employment market.</p>
+          <p className="mt-3">Vacancies are organised by occupation, region, town and city, making it easier for jobseekers to find relevant opportunities in their preferred locations. <Link href="/browse-jobs" className="text-blue-700 underline hover:no-underline">Browse current job pages</Link>.</p>
+        </section>
+        <section>
+          <h2 className="mb-3 text-2xl font-semibold">Where do our vacancies come from?</h2>
+          <p>Vacancies are sourced from established recruitment networks, employers, recruitment agencies and public-sector vacancy providers.</p>
+          <p className="mt-3">Ontap Jobs applies its own selection criteria, taking account of job responsibilities, salary, qualifications and location.</p>
+        </section>
+        <section>
+          <h2 className="mb-3 text-2xl font-semibold">How frequently are vacancies updated?</h2>
+          <p>Job listings are updated daily.</p>
+          <p className="mt-3">Vacancies are checked against the latest available supplier information, with duplicate, unsuitable and no-longer-current listings removed from our published selection.</p>
+        </section>
+        <section>
+          <h2 className="mb-3 text-2xl font-semibold">Is Ontap Jobs free to use?</h2>
+          <p>Yes. Ontap Jobs is completely free for jobseekers. There is no charge to search, view vacancies or follow application links.</p>
+        </section>
+        <section>
+          <h2 className="mb-3 text-2xl font-semibold">Do I need to register?</h2>
+          <p>No. Jobseekers can browse vacancies and follow application links without creating an account or registering their personal details.</p>
+          {/* Add the approved optional email alerts paragraph once alerts are publicly available. */}
+        </section>
+        <section>
+          <h2 className="mb-3 text-2xl font-semibold">How do I apply for a job?</h2>
+          <p className="font-semibold">Two clicks to apply. No registration required.</p>
+          <p className="mt-3">Ontap Jobs is designed to get you from finding a vacancy to its external application page in no more than two clicks.</p>
+          <p className="mt-3">We avoid unnecessary registration, intermediate pages and application barriers.</p>
+          <p className="mt-3">Each vacancy directs jobseekers to the employer, recruitment agency or original vacancy provider. Ontap Jobs does not process applications or make recruitment decisions.</p>
+        </section>
+        <section>
+          <h2 className="mb-3 text-2xl font-semibold">How is Ontap Jobs funded?</h2>
+          <p>Ontap Jobs is privately owned and commercially funded. We receive revenue from some vacancy providers for referring jobseekers to their advertised opportunities.</p>
+          <p className="mt-3">The service remains free to jobseekers.</p>
+        </section>
+        <section>
+          <h2 className="mb-3 text-2xl font-semibold">Who operates Ontap Jobs?</h2>
+          <p>Ontap Jobs is owned and operated by Ontap Learning Ltd, a UK-registered company.</p>
+          <dl className="my-3">
+            <div><dt className="inline font-semibold">Registered company: </dt><dd className="inline">Ontap Learning Ltd</dd></div>
+            <div><dt className="inline font-semibold">Company number: </dt><dd className="inline">15996381</dd></div>
+            <div><dt className="inline font-semibold">Incorporated: </dt><dd className="inline">3 October 2024</dd></div>
+            <div><dt className="inline font-semibold">Website: </dt><dd className="inline"><Link href="/" className="text-blue-700 underline hover:no-underline">www.ontapjobsearch.com</Link></dd></div>
+          </dl>
+          <p>For general enquiries, please visit our <Link href="/contact" className="text-blue-700 underline hover:no-underline">Contact page</Link>.</p>
+        </section>
+      </div>
     </main>
   )
 }

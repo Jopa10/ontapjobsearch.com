@@ -7,19 +7,13 @@ import {
 } from '@/lib/city-page-data';
 import { getPublishedDynamicSlices } from '@/lib/configured-job-slices';
 import { broadCityDefinitions, getBroadCityJobs } from '@/lib/broad-city-pages';
-import westYorkshireSupportWorkerJobs from '../west-yorkshire/support-worker.json';
-import southYorkshireSupportWorkerJobs from '../south-yorkshire/support-worker.json';
-import northEastSupportWorkerJobs from '../north-east/support-worker-jobs.json';
-import sussexSupportWorkerJobs from '../sussex/support-worker.json';
-import cumbriaSouthSupportWorkerJobs from '../cumbria-south/support-worker.json';
-import hampshireSupportWorkerJobs from '../hampshire/support-worker.json';
 
 const canonicalUrl = 'https://www.ontapjobsearch.com/browse-jobs';
 
 export const metadata: Metadata = {
-  title: 'Browse UK Jobs by Role and Region | Ontap Job Search',
+  title: 'Browse UK Jobs by Role and Region | Ontap Jobs',
   description:
-    'Browse current UK admin, office support, customer service and support worker job pages by role and region.',
+    'Browse current UK jobs in Admin & Business Support, Finance & Accounts, Legal Assistant & Paralegal and Marketing by role and location.',
   alternates: { canonical: canonicalUrl },
 };
 
@@ -48,41 +42,37 @@ type BrowseSection = {
 const activeStatusClassName = 'border-green-200 bg-green-50 text-green-700';
 const pausedStatusClassName = 'border-amber-200 bg-amber-50 text-amber-700';
 
-const configuredSliceCards: BrowseCard[] = getPublishedDynamicSlices().map((slice) => ({
-  title: slice.title,
-  href: slice.route,
-  description: `Current ${slice.displayLabel.toLowerCase()} roles across ${slice.region}, with employer-site application links.`,
-  status: 'Active current supply',
-  statusClassName: activeStatusClassName,
-}));
+const coreFamilies = [
+  { id: 'admin_service', label: 'Admin & Business Support' },
+  { id: 'finance_accounts', label: 'Finance & Accounts' },
+  { id: 'legal_assistant_paralegal', label: 'Legal Assistant & Paralegal' },
+  { id: 'marketing', label: 'Marketing' },
+];
 
-const activeCityCards = (kind: 'admin' | 'support'): BrowseCard[] =>
-  cityPageDefinitions
-    .filter((definition) => isCityPageActive(definition))
-    .filter((definition) =>
-      kind === 'admin'
-        ? definition.parentRoute.endsWith('/service-administrator-jobs')
-        : definition.parentRoute.endsWith('/support-worker')
-    )
-    .map((definition) => {
-      const jobs = getCityPageJobs(definition);
-      const roleLabel = kind === 'admin' ? 'Admin & Customer Service Jobs' : 'Support Worker Jobs';
-      const roleDescription =
-        kind === 'admin'
-          ? 'admin, office support and customer-service roles'
-          : 'support-worker roles';
-      return {
-        title: `${definition.displayName} ${roleLabel}`,
-        href: definition.route,
-        description: `Current ${roleDescription} across ${definition.displayName} and its approved local employment market.`,
-        status: `${jobs.length} current job${jobs.length === 1 ? '' : 's'}`,
-        statusClassName: jobs.length > 0 ? activeStatusClassName : pausedStatusClassName,
-      };
-    })
-    .sort((left, right) => left.title.localeCompare(right.title, 'en-GB'));
+const configuredSlices = getPublishedDynamicSlices();
+const cardsForFamily = (family: typeof coreFamilies[number]): BrowseCard[] => configuredSlices
+  .filter((slice) => slice.category === family.id)
+  .map((slice) => ({
+    title: `${slice.region} ${family.label} Jobs`,
+    href: slice.route,
+    description: `Current ${family.label.toLowerCase()} roles across ${slice.region}, with employer-site application links.`,
+    status: 'Active current supply',
+    statusClassName: activeStatusClassName,
+  }));
 
-const adminCityCards = activeCityCards('admin');
-const supportCityCards = activeCityCards('support');
+const adminCityCards: BrowseCard[] = cityPageDefinitions
+  .filter((definition) => isCityPageActive(definition) && definition.parentRoute.endsWith('/service-administrator-jobs'))
+  .map((definition) => {
+    const jobs = getCityPageJobs(definition);
+    return {
+      title: `${definition.displayName} Admin & Business Support Jobs`,
+      href: definition.route,
+      description: `Current admin and business support roles across ${definition.displayName}.`,
+      status: `${jobs.length} current job${jobs.length === 1 ? '' : 's'}`,
+      statusClassName: jobs.length > 0 ? activeStatusClassName : pausedStatusClassName,
+    };
+  })
+  .sort((left, right) => left.title.localeCompare(right.title, 'en-GB'));
 
 const broadCityCards: BrowseCard[] = broadCityDefinitions
   .map((city) => {
@@ -97,47 +87,6 @@ const broadCityCards: BrowseCard[] = broadCityDefinitions
   })
   .sort((left, right) => left.title.localeCompare(right.title, 'en-GB'));
 
-const getSupportWorkerStatus = (
-  jobs: unknown[],
-  region: string
-): Pick<BrowseCard, 'description' | 'status' | 'statusClassName'> => {
-  if (jobs.length > 0) {
-    return {
-      description: `Current support-worker roles are available across ${region}, with employer-site application links.`,
-      status: 'Active current supply',
-      statusClassName: activeStatusClassName,
-    };
-  }
-
-  return {
-    description: `Support-worker page retained for ${region}. Current support-worker JSON is empty, so supply is paused or limited.`,
-    status: 'Paused / limited current supply',
-    statusClassName: pausedStatusClassName,
-  };
-};
-
-const westYorkshireSupportWorkerStatus = getSupportWorkerStatus(
-  westYorkshireSupportWorkerJobs,
-  'West Yorkshire'
-);
-const southYorkshireSupportWorkerStatus = getSupportWorkerStatus(
-  southYorkshireSupportWorkerJobs,
-  'South Yorkshire'
-);
-const northEastSupportWorkerStatus = getSupportWorkerStatus(
-  northEastSupportWorkerJobs,
-  'North East'
-);
-const sussexSupportWorkerStatus = getSupportWorkerStatus(sussexSupportWorkerJobs, 'Sussex');
-const southCumbriaSupportWorkerStatus = getSupportWorkerStatus(
-  cumbriaSouthSupportWorkerJobs,
-  'South Cumbria'
-);
-const hampshireSupportWorkerStatus = getSupportWorkerStatus(
-  hampshireSupportWorkerJobs,
-  'Hampshire'
-);
-
 const jobSections: BrowseSection[] = [
   {
     id: 'town-city-jobs',
@@ -147,102 +96,103 @@ const jobSections: BrowseSection[] = [
   },
   {
     id: 'admin-service-jobs',
-    heading: 'Active admin, service administrator and customer-service jobs',
-    intro: 'These pages are the current active offer and contain live admin-service job supply.',
+    heading: 'Admin & Business Support Jobs',
+    intro: 'Browse current admin and business support jobs by region and city.',
     cards: [
       ...adminCityCards,
+      ...cardsForFamily(coreFamilies[0]),
       {
-        title: 'Hampshire Admin & Customer Service Jobs',
+        title: 'Hampshire Admin & Business Support Jobs',
         href: '/hampshire/service-administrator-jobs',
         description:
-          'Service administrator, customer service administrator and office support roles across Hampshire.',
+          'Administration, reception and business support roles across Hampshire.',
         status: 'Active current supply',
         statusClassName: activeStatusClassName,
       },
       {
-        title: 'Coventry & Warwickshire Admin & Customer Service Jobs',
+        title: 'Coventry & Warwickshire Admin & Business Support Jobs',
         href: '/coventry-warwickshire/service-administrator-jobs',
         description:
-          'Service administrator, customer service administrator and office support roles across Coventry and Warwickshire.',
+          'Administration, reception and business support roles across Coventry and Warwickshire.',
         status: 'Active current supply',
         statusClassName: activeStatusClassName,
       },
       {
-        title: 'North East Admin & Customer Service Jobs',
+        title: 'North East Admin & Business Support Jobs',
         href: '/north-east/service-administrator-jobs',
         description:
-          'Service administrator, customer service administrator and office support roles across Newcastle and the North East.',
+          'Administration, reception and business support roles across Newcastle and the North East.',
         status: 'Active current supply',
         statusClassName: activeStatusClassName,
       },
     ],
     groups: [
       {
-        label: 'South East admin & customer-service jobs',
+        label: 'South East admin & business support jobs',
         cards: [
           {
-            title: 'Sussex Admin & Customer Service Jobs',
+            title: 'Sussex Admin & Business Support Jobs',
             href: '/sussex/service-administrator-jobs',
             description:
-              'Service administrator, customer service administrator and office support roles across Brighton and Sussex.',
+              'Administration, reception and business support roles across Brighton and Sussex.',
             status: 'Active current supply',
             statusClassName: activeStatusClassName,
           },
           {
-            title: 'Surrey Admin & Customer Service Jobs',
+            title: 'Surrey Admin & Business Support Jobs',
             href: '/surrey/service-administrator-jobs',
             description:
-              'Service administrator, customer service administrator and office support roles across Surrey.',
+              'Administration, reception and business support roles across Surrey.',
             status: 'Active current supply',
             statusClassName: activeStatusClassName,
           },
           {
-            title: 'Kent Admin & Customer Service Jobs',
+            title: 'Kent Admin & Business Support Jobs',
             href: '/kent/service-administrator-jobs',
             description:
-              'Service administrator, customer service administrator and office support roles across Kent.',
+              'Administration, reception and business support roles across Kent.',
             status: 'Active current supply',
             statusClassName: activeStatusClassName,
           },
         ],
       },
       {
-        label: 'Yorkshire admin & customer-service jobs',
+        label: 'Yorkshire admin & business support jobs',
         cards: [
           {
-            title: 'West Yorkshire Admin & Customer Service Jobs',
+            title: 'West Yorkshire Admin & Business Support Jobs',
             href: '/west-yorkshire/service-administrator-jobs',
             description:
-              'Service administrator, customer service administrator and office support roles across Leeds and West Yorkshire.',
+              'Administration, reception and business support roles across Leeds and West Yorkshire.',
             status: 'Active current supply',
             statusClassName: activeStatusClassName,
           },
           {
-            title: 'South Yorkshire Admin & Customer Service Jobs',
+            title: 'South Yorkshire Admin & Business Support Jobs',
             href: '/south-yorkshire/service-administrator-jobs',
             description:
-              'Service administrator, customer service administrator and office support roles across Sheffield and South Yorkshire.',
+              'Administration, reception and business support roles across Sheffield and South Yorkshire.',
             status: 'Active current supply',
             statusClassName: activeStatusClassName,
           },
           {
-            title: 'North Yorkshire Admin & Customer Service Jobs',
+            title: 'North Yorkshire Admin & Business Support Jobs',
             href: '/north-yorkshire/service-administrator-jobs',
             description:
-              'Service administrator, customer service administrator and office support roles across York and North Yorkshire.',
+              'Administration, reception and business support roles across York and North Yorkshire.',
             status: 'Active current supply',
             statusClassName: activeStatusClassName,
           },
         ],
       },
       {
-        label: 'London admin & customer-service jobs',
+        label: 'London admin & business support jobs',
         cards: [
           {
-            title: 'London Admin & Customer Service Jobs',
+            title: 'London Admin & Business Support Jobs',
             href: '/london/service-administrator-jobs',
             description:
-              'Service administrator, customer service administrator and office support roles across London, with area filters for Central, North, East, South and West London.',
+              'Administration, reception and business support roles across London, with area filters for Central, North, East, South and West London.',
             status: 'Active current supply',
             statusClassName: activeStatusClassName,
           },
@@ -250,64 +200,12 @@ const jobSections: BrowseSection[] = [
       },
     ],
   },
-  ...(configuredSliceCards.length
-    ? [
-        {
-          heading: 'More live job pages',
-          intro:
-            'Additional region and role pages activated from current JobG8 supply and the Ontap slice register.',
-          cards: configuredSliceCards,
-        },
-      ]
-    : []),
-  {
-    id: 'support-worker-jobs',
-    heading: 'Support worker jobs',
-    intro:
-      'Current support-worker pages are listed below. Individual pages show whether supply is active or temporarily limited.',
-    cards: [
-      ...supportCityCards,
-      {
-        title: 'North East Support Worker Jobs',
-        href: '/north-east/support-worker',
-        ...northEastSupportWorkerStatus,
-      },
-      {
-        title: 'Sussex Support Worker Jobs',
-        href: '/sussex/support-worker',
-        ...sussexSupportWorkerStatus,
-      },
-    ],
-    groups: [
-      {
-        label: 'Yorkshire support-worker jobs',
-        cards: [
-          {
-            title: 'West Yorkshire Support Worker Jobs',
-            href: '/west-yorkshire/support-worker',
-            ...westYorkshireSupportWorkerStatus,
-          },
-          {
-            title: 'South Yorkshire Support Worker Jobs',
-            href: '/south-yorkshire/support-worker',
-            ...southYorkshireSupportWorkerStatus,
-          },
-        ],
-      },
-    ],
-    trailingCards: [
-      {
-        title: 'Hampshire Support Worker Jobs',
-        href: '/hampshire/support-worker',
-        ...hampshireSupportWorkerStatus,
-      },
-      {
-        title: 'South Cumbria Support Worker Jobs',
-        href: '/cumbria-south/support-worker',
-        ...southCumbriaSupportWorkerStatus,
-      },
-    ],
-  },
+  ...coreFamilies.slice(1).map((family) => ({
+    id: family.id,
+    heading: `${family.label} Jobs`,
+    intro: `Browse current regional ${family.label.toLowerCase()} jobs.`,
+    cards: cardsForFamily(family),
+  })),
 ];
 
 function BrowseCardLink({ card }: { card: BrowseCard }) {
@@ -338,8 +236,7 @@ export default function Page() {
       <h1 className="mb-3 text-3xl font-bold tracking-tight text-gray-900">Browse Jobs</h1>
 
       <p className="mb-8 max-w-3xl text-base text-gray-600">
-        Browse current job pages. Admin, service administrator and customer-service pages are listed
-        first because they are the main active offer right now.
+        Browse current UK jobs by town, city, region and our four core occupation families.
       </p>
 
       <SavedLocationJobs />

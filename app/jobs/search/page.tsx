@@ -8,7 +8,7 @@ import { searchJobs } from '@/lib/job-search';
 import type { PublishedJob } from '@/lib/published-jobs';
 
 export const metadata: Metadata = {
-  title: 'Search UK Jobs | Ontap Job Search',
+  title: 'Search UK Jobs | Ontap Jobs',
   description:
     'Search current Ontap jobs by role, keyword and location. Results are generated from the current published job supply.',
   robots: {
