@@ -2,15 +2,63 @@
 
 review_date: 2026-12-02
 
-- Open Administrative & Clerical rows reviewed: 1883
+- Open Administrative & Clerical rows reviewed: 1887
 - Auto/remembered selected: 305
 - Selected HC Tier A: 151
 - Selected HC Tier B: 154
-- POSS awaiting decision: 1476
+- POSS awaiting decision: 1480
 - Excluded: 0
 - HARD_PASS: 102
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | Leicestershire | Leicester, LE3 8RN | £25760.00 to £27476.00 | Business Assistant - Central Access Point
+source_job_id: 5764700
+title: Business Assistant - Central Access Point
+employer: Leicestershire Partnership NHS Trust
+region: Leicestershire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9313-26-00031
+factual_fingerprint: c1b3fc5c5fad1a4d14461a00069c3cb46190325f165071fa20e9e2eb2a55d7c7
+---
+
+---
+action:
+POSS | NHS Jobs | Merseyside - Liverpool | Liverpool, L7 8YE | £25760.00 to £27476.00 | Senior Clerical Officer - Gastroenterology
+source_job_id: 5764666
+title: Senior Clerical Officer - Gastroenterology
+employer: Liverpool University Hospitals NHS Foundation Trust
+region: Merseyside - Liverpool
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9287-26-00103
+factual_fingerprint: 12889225983e4d7ea0825ba84c5fadce80e4ba97a1df4241f63e3f02e2eb74d3
+---
+
+---
+action:
+POSS | NHS Jobs | — | Porton, SP4 0JG | £49387.00 to £56515.00 | Senior Biomedical Scientist – Safety & Training Lead
+source_job_id: 5764672
+title: Senior Biomedical Scientist – Safety & Training Lead
+employer: UK Health Security Agency
+region: 
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/K9919-26-00019
+factual_fingerprint: eb46cae2f19a347b20676b2fa27a55b65b9e7b1efa357b6b7a1b4fd608860f90
+---
+
+---
+action:
+POSS | NHS Jobs | London | Uxbridge, UB8 3WS | £36943.00 to £44900.00 | Radiology Admin Team Lead
+source_job_id: 5764673
+title: Radiology Admin Team Lead
+employer: The Hillingdon Hospital NHS Foundation Trust
+region: London
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9394-26-00033
+factual_fingerprint: fac9e622b757dbca871991f4876f116cd01b5d6463a82756ced7cbeb9ecd1475
+---
 
 ---
 action:
