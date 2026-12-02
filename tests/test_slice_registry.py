@@ -116,6 +116,8 @@ class SliceRegistryTests(unittest.TestCase):
         self.assertEqual(
             sales_regions,
             {
+                "Shropshire",
+                "Staffordshire",
                 "Cheshire - East",
                 "Gloucestershire",
                 "Leicestershire",
@@ -161,6 +163,7 @@ class SliceRegistryTests(unittest.TestCase):
         self.assertEqual(
             customer_service_regions,
             {
+                "Dorset",
                 "Buckinghamshire",
                 "Hampshire",
                 "London",
@@ -195,6 +198,8 @@ class SliceRegistryTests(unittest.TestCase):
         self.assertEqual(
             marketing_regions,
             {
+                "Derbyshire",
+                "Suffolk",
                 "Yorkshire - South",
                 "Dorset",
                 "Leicestershire",
@@ -319,6 +324,7 @@ class SliceRegistryTests(unittest.TestCase):
         self.assertEqual(
             hr_regions,
             {
+                "Oxfordshire",
                 "Leicestershire",
                 "Suffolk",
                 "London",
