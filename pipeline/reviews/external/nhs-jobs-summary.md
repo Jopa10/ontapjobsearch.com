@@ -2,13 +2,13 @@
 
 review_date: 2026-12-02
 
-- Open Administrative & Clerical rows reviewed: 1848
-- Auto/remembered selected: 295
-- Selected HC Tier A: 145
-- Selected HC Tier B: 150
+- Open Administrative & Clerical rows reviewed: 1855
+- Auto/remembered selected: 300
+- Selected HC Tier A: 148
+- Selected HC Tier B: 152
 - POSS awaiting decision: 1455
 - Excluded: 0
-- HARD_PASS: 98
+- HARD_PASS: 100
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
 
