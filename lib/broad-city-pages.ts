@@ -14,6 +14,15 @@ export type BroadCityDefinition = {
 
 export const broadCityDefinitions = register as BroadCityDefinition[];
 
+// Public positioning only; never use these labels to change route or inventory eligibility.
+export function getBroadCityPositioning(location: string) {
+  return {
+    heading: `Office Jobs in ${location}`,
+    title: `Office, Admin & Finance Jobs in ${location} | Ontap`,
+    description: `Browse office jobs in ${location}, including admin, reception, accounts, legal assistant and marketing vacancies. Updated daily.`,
+  };
+}
+
 function normalisePlace(value: string): string {
   return value.replace(/\s+/g, ' ').trim().toLocaleLowerCase('en-GB');
 }

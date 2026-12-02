@@ -6,7 +6,7 @@ import {
   isCityPageActive,
 } from '@/lib/city-page-data';
 import { getPublishedDynamicSlices } from '@/lib/configured-job-slices';
-import { broadCityDefinitions, getBroadCityJobs } from '@/lib/broad-city-pages';
+import { broadCityDefinitions, getBroadCityJobs, getBroadCityPositioning } from '@/lib/broad-city-pages';
 
 const canonicalUrl = 'https://www.ontapjobsearch.com/browse-jobs';
 
@@ -78,9 +78,9 @@ const broadCityCards: BrowseCard[] = broadCityDefinitions
   .map((city) => {
     const count = getBroadCityJobs(city).exact.length;
     return {
-      title: `${city.display_name} Jobs`,
+      title: getBroadCityPositioning(city.display_name).heading,
       href: city.route,
-      description: `Current vacancies across all live job categories in ${city.display_name}, ${city.region}.`,
+      description: getBroadCityPositioning(city.display_name).description,
       status: `${count} current job${count === 1 ? '' : 's'}`,
       statusClassName: count > 0 ? activeStatusClassName : pausedStatusClassName,
     };
@@ -90,8 +90,8 @@ const broadCityCards: BrowseCard[] = broadCityDefinitions
 const jobSections: BrowseSection[] = [
   {
     id: 'town-city-jobs',
-    heading: 'Jobs by town or city',
-    intro: 'Broad local pages covering every live Ontap job category, refreshed with the current published inventory.',
+    heading: 'Office jobs by town or city',
+    intro: 'Browse local office, admin, reception, accounts, legal assistant and marketing vacancies, updated daily.',
     cards: broadCityCards,
   },
   {
