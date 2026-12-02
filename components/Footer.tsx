@@ -19,7 +19,7 @@ export default function Footer() {
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-5 md:gap-8">
                     {/* Company Info */}
                     <div className="col-span-2 md:col-span-2">
-                        <h3 className="text-white text-lg font-bold mb-2 md:mb-4">Ontap Job Search</h3>
+                        <h3 className="text-white text-lg font-bold mb-2 md:mb-4">Ontap Jobs</h3>
                         <p className="text-sm mb-0 md:mb-4">
                             Curated UK jobs by role and region, checked regularly and available without signup.
                         </p>
@@ -48,7 +48,7 @@ export default function Footer() {
                             </li>
                             <li>
                                 <Link href="/about" className="text-sm hover:text-white transition-colors">
-                                    About Ontap
+                                    About Us
                                 </Link>
                             </li>
                         </ul>
@@ -82,7 +82,7 @@ export default function Footer() {
                 {/* Copyright */}
                 <div className="mt-5 pt-5 md:mt-8 md:pt-8 border-t border-gray-800 text-center">
                     <p className="text-sm">
-                        © {currentYear} Ontap Job Search. All rights reserved.
+                        © {currentYear} Ontap Jobs. All rights reserved.
                     </p>
                 </div>
             </div>
