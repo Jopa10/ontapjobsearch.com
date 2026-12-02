@@ -22,18 +22,21 @@ async function main() {
       source_group: r.source, employment_type: r.employmentType, work_pattern: r.workPattern,
       part_time: r.partTime, part_time_priority: r.partTimeJobG8Priority, posted_date: r.postedDate,
       first_seen_date: r.firstSeenDate, lane: r.lane, outcome: r.status,
-      http_status: r.httpStatus ?? null, workflow_run_id: r.runId
+      http_status: r.httpStatus ?? null, workflow_run_id: r.runId,
+      published_families: r.publishedFamilies ?? null
     }));
     const result = await pool.query(`INSERT INTO ontap_shadow.google_indexing_submissions
       SELECT * FROM jsonb_populate_recordset(NULL::ontap_shadow.google_indexing_submissions, $1::jsonb)
       ON CONFLICT (pacific_date, page_url, notification_type, attempted_at) DO UPDATE SET
-      outcome = EXCLUDED.outcome, http_status = EXCLUDED.http_status
+      outcome = EXCLUDED.outcome, http_status = EXCLUDED.http_status,
+      published_families = COALESCE(EXCLUDED.published_families, google_indexing_submissions.published_families)
       WHERE google_indexing_submissions.outcome = 'started' OR EXCLUDED.outcome <> 'started'`, [JSON.stringify(rows)]);
     const verified = await pool.query(`SELECT count(*)::int AS matched
       FROM ontap_shadow.google_indexing_submissions t
       JOIN jsonb_populate_recordset(NULL::ontap_shadow.google_indexing_submissions, $1::jsonb) r
       USING (pacific_date, page_url, notification_type, attempted_at)
-      WHERE t.outcome = r.outcome OR r.outcome = 'started'`, [JSON.stringify(rows)]);
+      WHERE (t.outcome = r.outcome OR r.outcome = 'started')
+      AND (r.published_families IS NULL OR t.published_families = r.published_families)`, [JSON.stringify(rows)]);
     if (verified.rows[0]?.matched !== rows.length) throw new Error('Neon analytics readback mismatch');
     console.log('Verified Neon analytics readback: ' + verified.rows[0].matched + ' attempts.');
     console.log('Neon indexing analytics: ' + rows.length + ' unique attempts; ' + result.rowCount + ' rows written or updated.');

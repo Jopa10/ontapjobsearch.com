@@ -58,3 +58,16 @@ test("similar adverts are retained when material content differs", () => {
 
   assert.deepEqual(result.jobs.map(({ job_id }) => job_id), ["first", "second"]);
 });
+
+test("canonical jobs retain every published family without changing canonical identity", () => {
+  const admin = "Admin/Service – Office Support";
+  const finance = "Finance / Accounts";
+  const result = deduplicatePublishedJobs([
+    job("old-id", { category: admin, published_families: [admin], posted_date: "2026-09-01" }),
+    job("new-id", { category: finance, posted_date: "2026-09-02" }),
+  ]);
+  assert.equal(result.jobs.length, 1);
+  assert.equal(result.jobs[0].job_id, "old-id");
+  assert.equal(result.jobs[0].category, admin);
+  assert.deepEqual(result.jobs[0].published_families, [admin, finance]);
+});
