@@ -3,6 +3,10 @@ on:
   pull_request:
     paths:
       - 'scripts/google-indexing-*.ts'
+      - 'lib/google-indexing-policy.ts'
+      - 'lib/published-jobs-source.ts'
+      - 'tests/google-indexing-policy.test.ts'
+      - 'database/shadow/006_google_indexing_published_families.sql'
       - 'database/shadow/005_google_indexing_submissions.sql'
       - '.github/workflows/google-indexing-api.yml'
       - '.github/workflows/replay-google-indexing-analytics.yml'
@@ -44,11 +48,12 @@ jobs:
             await c.connect();
             await c.query("CREATE SCHEMA ontap_shadow; CREATE ROLE ontap_prod_daily_writer LOGIN PASSWORD 'writer_test'; GRANT USAGE ON SCHEMA ontap_shadow TO ontap_prod_daily_writer");
             await c.query(fs.readFileSync('database/shadow/005_google_indexing_submissions.sql','utf8'));
+            await c.query(fs.readFileSync('database/shadow/006_google_indexing_published_families.sql','utf8'));
             const {rows: grants} = await c.query("SELECT has_schema_privilege('ontap_prod_daily_writer','ontap_shadow','CREATE') AS schema_create, has_table_privilege('ontap_prod_daily_writer','ontap_shadow.google_indexing_submissions','DELETE') AS table_delete");
             if (grants[0].schema_create || grants[0].table_delete) throw new Error('Writer must not have CREATE or DELETE privileges');
             await c.end();
-            const base = {pacificDate:'2026-12-01',url:'https://example.test/jobs/1',type:'URL_UPDATED',attemptedAt:'2026-12-01T10:00:00Z',jobId:'1',title:'Accounts Assistant',family:'Finance / Accounts',region:'London',supplier:'JobG8',source:'jobg8',partTime:true,partTimeJobG8Priority:true,lane:'new_jobg8',postedDate:'2026-12-01',firstSeenDate:'2026-12-01',runId:'fixture'};
-            const rows = [{...base,status:'started'},{...base,status:'success'},{...base,url:'https://example.test/jobs/2',jobId:'2',type:'URL_DELETED',lane:'deletion',title:null,family:null,status:'failure',httpStatus:403}];
+            const base = {pacificDate:'2026-12-01',url:'https://example.test/jobs/1',type:'URL_UPDATED',attemptedAt:'2026-12-01T10:00:00Z',jobId:'1',title:'Accounts Assistant',family:'Finance / Accounts',publishedFamilies:['Admin/Service – Office Support','Finance / Accounts'],region:'London',supplier:'JobG8',source:'jobg8',partTime:true,partTimeJobG8Priority:true,lane:'new_jobg8',postedDate:'2026-12-01',firstSeenDate:'2026-12-01',runId:'fixture'};
+            const rows = [{...base,status:'started'},{...base,status:'success'},{...base,url:'https://example.test/jobs/2',jobId:'2',type:'URL_DELETED',lane:'deletion',title:null,family:null,publishedFamilies:null,status:'failure',httpStatus:403}];
             fs.writeFileSync(process.env.GOOGLE_INDEXING_ANALYTICS_PATH, rows.map(x=>JSON.stringify(x)).join('\n')+'\n');
           })().catch(e=>{console.error(e);process.exitCode=1});
           JS
@@ -78,10 +83,12 @@ jobs:
           const assert=require('node:assert/strict');
           (async()=>{
             const c=new Client({connectionString:process.env.ONTAP_NEON_PROD_DAILY_WRITE_URL});await c.connect();
-            const {rows}=await c.query('SELECT job_id, outcome, title, family, part_time, http_status FROM ontap_shadow.google_indexing_submissions ORDER BY job_id');
+            const {rows}=await c.query('SELECT job_id, outcome, title, family, part_time, http_status, published_families FROM ontap_shadow.google_indexing_submissions ORDER BY job_id');
             await c.end();
             assert.equal(rows.length,2);
             assert.equal(rows[0].outcome,'success');assert.equal(rows[0].title,'Accounts Assistant');assert.equal(rows[0].family,'Finance / Accounts');assert.equal(rows[0].part_time,true);
+            assert.deepEqual(rows[0].published_families,['Admin/Service – Office Support','Finance / Accounts']);
+            assert.equal(rows[1].published_families,null);
             assert.equal(rows[1].outcome,'failure');assert.equal(rows[1].http_status,403);assert.equal(rows[1].title,null);
           })().catch(e=>{console.error(e);process.exitCode=1});
           JS
