@@ -1,6 +1,6 @@
 export const jobPageStatus = {
   defaultStatus: "Updated",
-  defaultDate: "Tue 1st Dec, AM",
+  defaultDate: "Wed 2nd Dec, AM",
 
   routeStatus: {
     "west-yorkshire/support-worker": "Updated",
