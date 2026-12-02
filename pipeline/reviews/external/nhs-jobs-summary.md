@@ -2,15 +2,51 @@
 
 review_date: 2026-12-02
 
-- Open Administrative & Clerical rows reviewed: 1855
-- Auto/remembered selected: 300
+- Open Administrative & Clerical rows reviewed: 1861
+- Auto/remembered selected: 303
 - Selected HC Tier A: 148
-- Selected HC Tier B: 152
-- POSS awaiting decision: 1455
+- Selected HC Tier B: 155
+- POSS awaiting decision: 1457
 - Excluded: 0
-- HARD_PASS: 100
+- HARD_PASS: 101
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | Bristol & Bath | Bristol, BS1 2LY | £25760.00 to £27476.00 | Admissions Coordinator
+source_job_id: 5761105
+title: Admissions Coordinator
+employer: Bristol NHS Foundation Trust
+region: Bristol & Bath
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9387-26-00164
+factual_fingerprint: 9b0a8c69de499aa84fc919ed1e875aa0d9d15d1fc6f7c2668c939214b058e71e
+---
+
+---
+action:
+POSS | NHS Jobs | Bristol & Bath | Bristol, BS2 8HW | £25760.00 to £27476.00 | Radiology Clinic Co-ordinator
+source_job_id: 5761103
+title: Radiology Clinic Co-ordinator
+employer: Bristol NHS Foundation Trust
+region: Bristol & Bath
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9387-26-00163
+factual_fingerprint: 0e181a47077e5dd1b74dd66103b37e333743e7b7a919989420bf205da800d9f6
+---
+
+---
+action:
+POSS | NHS Jobs | West Midlands - Birmingham & Solihull | Birmingham, B15 2TH | £39959.00 to £48117.00 | Band 6 Neurosurgery Service Manager
+source_job_id: 5760675
+title: Band 6 Neurosurgery Service Manager
+employer: University Hospitals Birmingham NHS Foundation Trust
+region: West Midlands - Birmingham & Solihull
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C0020-26-00067
+factual_fingerprint: 65e1907f2ead01860b083501be55ebfc8fae3a68df3215f5e60863bd6b989782
+---
 
 ---
 action:
@@ -3550,18 +3586,6 @@ region: Oxfordshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9195-26-00016
 factual_fingerprint: d120c4a0162f8a1af09e3998227cd87697730e0e5bea680c4ec5034725046aad
----
-
----
-action:
-POSS | NHS Jobs | London | London, SW17 0QT | £31066.00 | Admin & Clerical Assistant
-source_job_id: 5759188
-title: Admin & Clerical Assistant
-employer: St George's University Hospitals NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9200-26-00043
-factual_fingerprint: d25b15a7c318886f4e27c8d13f8590cef566e7e472671fa1992378d8b641eb78
 ---
 
 ---
