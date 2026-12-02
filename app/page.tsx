@@ -53,7 +53,7 @@ const families = [
 
 const popularCities = ['London', 'Manchester', 'Leeds', 'Newcastle', 'Birmingham', 'Bristol'];
 // Optional seasonal photo, supplied later. It occupies no additional layout space.
-const seasonalHeroImage: string | undefined = undefined;
+const seasonalHeroImage = '/assets/seasonal-hero.webp';
 
 function FamilyIcon({ name }: { name: string }) {
   return (
@@ -179,7 +179,7 @@ export default function Page() {
   return (
     <main data-homepage>
       <section className="relative isolate overflow-hidden rounded-b-[2rem] bg-gradient-to-br from-blue-950 via-blue-800 to-blue-600 text-white">
-        {seasonalHeroImage ? <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-cover bg-right" style={{ backgroundImage: `linear-gradient(90deg, rgba(8,30,75,.96), rgba(8,30,75,.52)), url("${seasonalHeroImage}")` }} /> : null}
+        {seasonalHeroImage ? <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-cover bg-right" style={{ backgroundImage: `linear-gradient(90deg, rgba(8,30,75,.96) 0%, rgba(8,30,75,.76) 45%, rgba(8,30,75,.48) 100%), url("${seasonalHeroImage}")` }} /> : null}
         <div className="mx-auto grid max-w-[960px] lg:max-w-[1120px] gap-2 px-4 py-4 sm:px-6 lg:grid-cols-[1fr_380px] lg:items-center lg:gap-7 lg:py-5">
           <div>
             <p className="inline-flex items-center gap-2 rounded-full border border-white/40 px-3 py-1 text-xs font-semibold"><span aria-hidden="true" className="h-2 w-2 rounded-full bg-emerald-300"/>{jobs.length.toLocaleString('en-GB')} live vacancies · Updated daily</p>
