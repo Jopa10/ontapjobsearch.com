@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-11-30
-review_fingerprint: 1f7136e469a65a117658946963bfa17723f7df49abd8c498cc6ce940c31a5aa9
+review_date: 2026-12-02
+review_fingerprint: 72e0988e76c7d4676792461e7e165d72d8a609268641082aaff43fd7a99587b9
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,9 +10,9 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-11-30T19:39:02+00:00
+Run generated: 2026-12-02T03:21:49+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 539
+JobG8 comparison rows: 1136
 Approved NEJobs comparison rows: 0
 
 ## Funnel
@@ -21,8 +21,8 @@ Approved NEJobs comparison rows: 0
 - Detail pages fetched successfully: 4
 - Detail failures/listing fallbacks: 0
 - Obvious hard passes not detail-fetched: 11
-- Tees Valley explicitly excluded: 3
-- Outside or unmapped geography excluded: 2
+- Tees Valley explicitly excluded: 2
+- Outside or unmapped geography excluded: 3
 - Generic/derived geography rows requiring review: 2
 - Retained target candidates: 10
 
@@ -96,16 +96,16 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173799
 ---
 ---
 action:
-POSS | North East - Tyneside, Wearside & Northumberland | Northumberland | £24,000 Per Annum | Strategic Network Lead
-employer: Northumberland Youth Work Network (NYWN)
-closing_date: 08 January 2027
-geography: CONFIRMED — location: approved location fallback
-reason: transferable title with specialist or borderline wording: lead
+POSS | North East - Tyneside, Wearside & Northumberland | Gateshead | £33,323 Per Annum | Team Leader
+employer: Team Leader
+closing_date: 09 December 2026
+geography: CONFIRMED — location: exact area
+reason: possible cross-source duplicate requires review
 source: VONNE
-tracking_key: vonne-173793
-vacancy_fingerprint: 84f590da44e53115376d842e9f242c9e380b58a9b0cbc25612b621dae0e2b447
-source_job_id: 173793
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173793
+tracking_key: vonne-173828
+vacancy_fingerprint: b3c5fed175752092197d0cbce0772ebff3672f0c1affe9230b1fc0552d42b72e
+source_job_id: 173828
+source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173828
 ---
 ## EXCLUDED BY REVIEW
 
@@ -113,11 +113,11 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173793
 
 ## HARD_PASS
 
+- [Chief Executive](https://www.vonne.org.uk/vonne-jobs-details?cid=173826) — out-of-scope VONNE occupation.
+- [Community Cohesion Manager (Premier League Programmes)](https://www.vonne.org.uk/vonne-jobs-details?cid=173833) — out-of-scope VONNE occupation.
 - [Dementia Support Worker (20hours)](https://www.vonne.org.uk/vonne-jobs-details?cid=172791) — out-of-scope VONNE occupation.
 - [Mentor Advocacy](https://www.vonne.org.uk/vonne-jobs-details?cid=173802) — insufficient service-admin evidence.
-- [Service Manager - Durham and Darlington Women’s Diversion Service](https://www.vonne.org.uk/vonne-jobs-details?cid=173787) — out-of-scope VONNE occupation.
 - [Trainee Debt Adviser](https://www.vonne.org.uk/vonne-jobs-details?cid=173801) — insufficient service-admin evidence.
-- [Women’s Support and Engagement Practitioner](https://www.vonne.org.uk/vonne-jobs-details?cid=173797) — out-of-scope VONNE occupation.
 
 ## Safety boundary
 - The script writes CSV and Markdown review outputs only.
