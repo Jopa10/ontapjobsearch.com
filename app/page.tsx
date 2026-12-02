@@ -51,7 +51,7 @@ const families = [
   { id: 'marketing', label: 'Marketing', icon: 'megaphone' },
 ] as const;
 
-const popularCities = ['London', 'Manchester', 'Leeds', 'Newcastle', 'Birmingham', 'Bristol'];
+const popularCities = ['London', 'Manchester', 'Leeds', 'Newcastle', 'Birmingham', 'Bristol', 'Liverpool', 'Sheffield', 'Nottingham', 'Reading', 'Northampton'];
 // Optional seasonal photo, supplied later. It occupies no additional layout space.
 const seasonalHeroImage = '/assets/seasonal-hero.webp';
 
@@ -179,7 +179,8 @@ export default function Page() {
   return (
     <main data-homepage>
       <section className="relative isolate overflow-hidden rounded-b-[2rem] bg-gradient-to-br from-blue-950 via-blue-800 to-blue-600 text-white">
-        {seasonalHeroImage ? <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-cover bg-right" style={{ backgroundImage: `linear-gradient(90deg, rgba(8,30,75,.96) 0%, rgba(8,30,75,.76) 45%, rgba(8,30,75,.48) 100%), url("${seasonalHeroImage}")` }} /> : null}
+        {seasonalHeroImage ? <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-cover bg-right lg:hidden" style={{ backgroundImage: `linear-gradient(90deg, rgba(8,30,75,.96) 0%, rgba(8,30,75,.76) 45%, rgba(8,30,75,.48) 100%), url("${seasonalHeroImage}")` }} /> : null}
+        {seasonalHeroImage ? <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 hidden bg-cover bg-center lg:block" style={{ backgroundImage: `linear-gradient(90deg, rgba(8,30,75,.88) 0%, rgba(8,30,75,.57) 45%, rgba(8,30,75,.28) 100%), url("${seasonalHeroImage}")` }} /> : null}
         <div className="mx-auto grid max-w-[960px] lg:max-w-[1120px] gap-2 px-4 py-4 sm:px-6 lg:grid-cols-[1fr_380px] lg:items-center lg:gap-7 lg:py-5">
           <div>
             <p className="inline-flex items-center gap-2 rounded-full border border-white/40 px-3 py-1 text-xs font-semibold"><span aria-hidden="true" className="h-2 w-2 rounded-full bg-emerald-300"/>{jobs.length.toLocaleString('en-GB')} live vacancies · Updated daily</p>
@@ -214,9 +215,10 @@ export default function Page() {
         <section aria-labelledby="location-heading">
           <h2 id="location-heading" className="mb-2 text-xl font-bold text-slate-950 sm:text-2xl">Browse by location</h2>
           <div className="grid grid-cols-3 gap-2 lg:grid-cols-6">
-            {cities.map((city) => <Link key={city.href} href={city.href} className="flex min-h-11 items-center gap-2 rounded-xl border border-gray-200 px-3 py-2 text-sm font-semibold text-slate-900 hover:border-blue-400"><svg aria-hidden="true" className="h-4 w-4 shrink-0 text-blue-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s7-7 7-13a7 7 0 1 0-14 0c0 6 7 13 7 13z"/><circle cx="12" cy="9" r="2"/></svg>{city.label}</Link>)}
+            {cities.map((city, index) => <Link key={city.href} href={city.href} className={`${index >= 6 ? "hidden lg:flex" : "flex"} min-h-11 items-center gap-2 rounded-xl border border-gray-200 px-3 py-2 text-sm font-semibold text-slate-900 hover:border-blue-400`}><svg aria-hidden="true" className="h-4 w-4 shrink-0 text-blue-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s7-7 7-13a7 7 0 1 0-14 0c0 6 7 13 7 13z"/><circle cx="12" cy="9" r="2"/></svg>{city.label}</Link>)}
+            <Link href="/browse-jobs#town-city-jobs" className="hidden min-h-11 items-center justify-center rounded-lg bg-blue-50 px-2 py-2 text-center text-sm font-semibold text-blue-700 lg:flex">View all locations →</Link>
           </div>
-          <Link href="/browse-jobs#town-city-jobs" className="mt-2 block rounded-lg bg-blue-50 p-3 text-center text-sm font-semibold text-blue-700">View all locations →</Link>
+          <Link href="/browse-jobs#town-city-jobs" className="mt-2 block rounded-lg bg-blue-50 p-3 text-center text-sm font-semibold text-blue-700 lg:hidden">View all locations →</Link>
         </section>
         {recent.length > 0 ? <section aria-labelledby="recent-jobs-heading">
           <h2 id="recent-jobs-heading" className="mb-2 text-xl font-bold text-slate-950 sm:text-2xl">Recently added jobs</h2>
