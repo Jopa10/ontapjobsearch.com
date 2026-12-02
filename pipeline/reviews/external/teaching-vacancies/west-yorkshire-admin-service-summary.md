@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-11-30
-review_fingerprint: 4c3685c27ad122137ed6d110fb53d420f14113739e3ac8949538d7d2fc643bc7
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 63fc2c66d9c287c057038956e3170314a18a218788168fc90aad919938d5ca0a
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 33
-- Selected: 6
+- Records: 37
+- Selected: 9
 - POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 22
+- Hard pass: 23
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Yorkshire - West | Huddersfield, Yorkshire and the Humber, HD1 4ES | £32,420.00 per annum FTE | Examinations Officer
+employer: Greenhead College
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: examinations officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 38e1955bac53fceaf60b988adb1809c5105966f19c218f50647dc63e697132fb
+source: Teaching Vacancies
+source_job_id: examinations-officer-greenhead-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-greenhead-college
+---
 
 ---
 action: 
@@ -38,6 +53,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-7934
 
 ---
 action: 
+SELECTED | Yorkshire - West | Wakefield, Yorkshire and the Humber, WF1 2DH | £33,202 to £35,224 per annum | PA to the Executive Team
+employer: Heart of Yorkshire Education Group
+closing_date: 2027-01-07T23:59:00+00:00
+reason: Clear admin/service title: pa to
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 2ccca792fb287c46dbe90ea63264cb79cff30655290fb7d6307b58ee59bdcf01
+source: Teaching Vacancies
+source_job_id: pa-to-the-executive-team-heart-of-yorkshire-education-group
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-the-executive-team-heart-of-yorkshire-education-group
+---
+
+---
+action: 
 SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD8 9AR | £36,581 to £40,444 per annum (pro rata £33,884 to £37,463 per annum) | Personal Assistant to SLT
 employer: Eden Boys' Leadership Academy, Bradford
 closing_date: 2026-12-18T23:59:00+00:00
@@ -49,6 +79,21 @@ factual_fingerprint: 68370d0b58c94a043221137b48a49ab4fa7e56974624ae4d802d6cb4be7
 source: Teaching Vacancies
 source_job_id: personal-assistant-to-slt-eden-boys-leadership-academy-bradford
 source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-slt-eden-boys-leadership-academy-bradford
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Ilkley, Yorkshire and the Humber, LS29 8TR | £22,855.00 - £24,797.00 Annually (Actual) Term time only | Post 16 Attendance Officer
+employer: Ilkley Grammar School
+closing_date: 2026-12-14T08:00:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 3d8da3834c4ae6a6db635e17692627c3f9111467a12bbf784a7d4efb6041461f
+source: Teaching Vacancies
+source_job_id: post-16-attendance-officer-9d4f60d7-37cc-4d53-a15e-0734e2ff4994
+source_url: https://teaching-vacancies.service.gov.uk/jobs/post-16-attendance-officer-9d4f60d7-37cc-4d53-a15e-0734e2ff4994
 ---
 
 ---
@@ -199,6 +244,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-beckfoot
 - [Chief Financial Officer (CFO)](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-cfo-owlcotes-multi-academy-trust) — Excluded senior/management title.
 - [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-north-rigton-church-of-england-primary-school) — Insufficient admin/service evidence.
 - [Clerical Officer](https://teaching-vacancies.service.gov.uk/jobs/clerical-officer-wakefield-snapethorpe-primary-school-wakefield) — Insufficient admin/service evidence.
+- [Data Compliance Officer (8043)](https://teaching-vacancies.service.gov.uk/jobs/data-compliance-officer-8043) — Insufficient admin/service evidence.
 - [Data Protection Officer](https://teaching-vacancies.service.gov.uk/jobs/data-protection-officer-waterton-academy-trust) — Salary over £50k.
 - [Director of People & Culture](https://teaching-vacancies.service.gov.uk/jobs/director-of-people-culture-shipley-college) — Excluded senior/management title.
 - [Employee Relations (ER) Advisor - Fixed Term until 17th December 2027](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-er-advisor-fixed-term-until-17th-december-2027) — No usable numeric salary.

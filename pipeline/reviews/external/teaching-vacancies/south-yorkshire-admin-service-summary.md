@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-11-30
-review_fingerprint: 257850eab09071742b0549c11b08e2b017f40a5aeb58f09cd32ff82fc2c71b1c
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 18b014edeadae71366dc8fc4f82c1ab0bfc5351607b21b1587462f20ce1d6c0a
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 25
-- Selected: 8
+- Records: 21
+- Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 16
+- Hard pass: 14
 
 ## SELECTED
 
@@ -68,21 +68,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
-SELECTED | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN9 1BY | £25,269.00 Annually (FTE) £21,150 Actual salary - 190 days (37 hours per week). | Administrative Assistant - SEND
-employer: South Axholme Academy
-closing_date: 2026-12-01T09:00:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c14a24eb621fe3faecad82ff67f2c7162cd4643091ceb46a287b123706f83de3
-source: Teaching Vacancies
-source_job_id: administrative-assistant-send-south-axholme-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-send-south-axholme-academy
----
-
----
-action: 
 SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S25 2QD | £13,097.00 - £13,959.00 Annually (Actual) Band E Point 7 - 11 | Finance & Admin Assistant
 employer: St Joseph's Catholic Primary School
 closing_date: 2026-12-14T23:59:00+00:00
@@ -126,21 +111,6 @@ source_job_id: receptionist-trinity-academy-doncaster-south-yorkshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-trinity-academy-doncaster-south-yorkshire
 ---
 
----
-action: 
-SELECTED | Yorkshire - South | Rotherham, S65 2JW | £22,971.00 - £23,336.00 Annually (Actual) Temporary with a view to permanent following successful probation period | Receptionist & Admin Assistant
-employer: Willow Tree Academy
-closing_date: 2026-12-01T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c8838d3e98edfe7fbde807c54ac6c9af1712fe44bb8801be476f290b73310d54
-source: Teaching Vacancies
-source_job_id: receptionist-admin-assistant-willow-tree-academy-rotherham-not-recorded
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-willow-tree-academy-rotherham-not-recorded
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -167,9 +137,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [Data, Exams & Academic Operations Assistant](https://teaching-vacancies.service.gov.uk/jobs/data-exams-academic-operations-assistant) — Insufficient admin/service evidence.
 - [Exams & Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-cover-manager-fir-vale-academy) — Excluded senior/management title.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-place-partnership-a-multi-academy-trust) — Insufficient admin/service evidence.
-- [Head of Business Development (VRN000003)](https://teaching-vacancies.service.gov.uk/jobs/head-of-business-development-vrn000003) — Excluded senior/management title.
+- [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-mercia-learning-trust) — No usable numeric salary.
 - [HR Business Partner](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-cascade-multi-academy-trust) — Salary over £50k.
-- [Information Advice and Guidance Officer - Employability](https://teaching-vacancies.service.gov.uk/jobs/information-advice-and-guidance-officer-employability) — No usable numeric salary.
 - [KS5 Attendance and Inclusion Lead](https://teaching-vacancies.service.gov.uk/jobs/ks5-attendance-and-inclusion-lead) — Excluded senior/management title.
 - [Multi-Site Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/multi-site-operations-manager) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-helen-s-catholic-primary-school) — Excluded senior/management title.
@@ -177,7 +146,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [Pupil Premium Extra Curricular Visits Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/pupil-premium-extra-curricular-visits-co-ordinator) — No usable numeric salary.
 - [School Resource Business Partner](https://teaching-vacancies.service.gov.uk/jobs/school-resource-business-partner-nexus-multi-academy-trust) — Salary over £50k.
 - [Senior Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-manager-minerva-learning-trust-sheffield-not-recorded) — Excluded senior/management title.
-- [Sports Centre and Lettings Supervisor](https://teaching-vacancies.service.gov.uk/jobs/sports-centre-and-lettings-supervisor-forge-valley-school-sixth-form) — No usable numeric salary.
 - [Strategic Attendance and Family Engagement Lead](https://teaching-vacancies.service.gov.uk/jobs/strategic-attendance-and-family-engagement-lead-holy-trinity-catholic-and-church-of-england-school) — Excluded senior/management title.
 - [Trust Insights and Governance Lead](https://teaching-vacancies.service.gov.uk/jobs/trust-insights-and-governance-lead) — Excluded senior/management title.
 

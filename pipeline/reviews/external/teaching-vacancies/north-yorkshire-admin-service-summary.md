@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - North
 
-review_date: 2026-11-30
-review_fingerprint: 2a033579456f2b1a3912d0747b58bf4d7b03b31964b53246febc83f59cb6988d
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: ab8b2b52a585eb3f6f83d221b53f6d1f489ddbf3c1e46cae2790bcf06ad8a0c3
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Yorkshire - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 5
 - Selected: 1
-- POSS awaiting decision: 1
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 2
 
@@ -51,6 +51,21 @@ factual_fingerprint: 7fe1426bd4a98fd58a68887149de74b81c9e09b9195f9df7dab93daaa39
 source: Teaching Vacancies
 source_job_id: finance-manager-7993
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-manager-7993
+---
+
+---
+action: 
+POSS | Yorkshire - North | York, YO10 3PR | £28,153.00 - £29,542.00 Monthly | Governance Assistant
+employer: Ebor Academy Trust
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 01d16bbefc8f606835f067bf1dc9b56369ec830b842107d870e0b0f4c0a14882
+source: Teaching Vacancies
+source_job_id: governance-assistant-ebor-academy-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-assistant-ebor-academy-trust
 ---
 
 ## EXCLUDED BY REVIEW

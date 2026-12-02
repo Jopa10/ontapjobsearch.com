@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-11-30
-review_fingerprint: ed03126866deab1a1b642fe27d5d50fa2567594cc77a1024c054d79decfddb8f
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 56241db8233f635ae0ac36a7e804c4e5672e82c921282329c7427043614cb43a
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -15,9 +15,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 - Records: 9
 - Selected: 3
-- POSS awaiting decision: 1
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 6
 
 ## SELECTED
 
@@ -68,20 +68,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-co-educator-one-
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Essex | Clacton On Sea, CO15 6DZ | £28,608.00 - £30,023.00 Annually (Actual) Local Government Scale 5, Point 10-13 | People Operations Officer
-employer: The Sigma Trust
-closing_date: 2026-12-01T23:59:00+00:00
-reason: Borderline school administration title: operations officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 538e21ea1e65310ac8ffa7e5e72b95d2f71d3e9e95b0230eb0d2b8a27c0517b2
-source: Teaching Vacancies
-source_job_id: people-operations-officer-the-sigma-trust-clacton-on-sea-not-recorded
-source_url: https://teaching-vacancies.service.gov.uk/jobs/people-operations-officer-the-sigma-trust-clacton-on-sea-not-recorded
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -93,6 +80,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/people-operations-off
 - [Director of Human Resources and Operations](https://teaching-vacancies.service.gov.uk/jobs/director-of-human-resources-and-operations) — Excluded senior/management title.
 - [Examinations Manager](https://teaching-vacancies.service.gov.uk/jobs/examinations-manager-brentwood-county-high-school-brentwood-essex) — Excluded senior/management title.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-the-diocese-of-chelmsford-vine-schools-trust-chelmsford-not-recorded) — Insufficient admin/service evidence.
+- [HR Manager (fixed term contract from 01.04.27)](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-fixed-term-contract-from-01-04-27) — Excluded senior/management title.
 - [Senior PA to Leadership Team and Inclusion Coordinator](https://teaching-vacancies.service.gov.uk/jobs/senior-pa-to-leadership-team-and-inclusion-coordinator-anglo-european-school) — Excluded senior/management title.
 
 ## Safety boundary

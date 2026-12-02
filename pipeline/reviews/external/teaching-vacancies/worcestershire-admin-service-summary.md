@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Worcestershire
 
-review_date: 2026-11-30
-review_fingerprint: 87063ea978d9a9b13db1005257f693be6bea583777970dfcf85ec5f029abaa3a
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: fdee891b8b0b697179cc81fb6cd0b118deff10cfff086705092dd771849fb24e
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Worcestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
+- Records: 2
 - Selected: 2
-- POSS awaiting decision: 1
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 0
 
@@ -53,20 +53,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-aspi
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Worcestershire | Pershore, West Midlands, WR10 2ER | £21,938.00 Annually (FTE) SC4 | Finance Assistant
-employer: Pinvin CofE Academy
-closing_date: 2026-11-30T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 288a591b61601ffd57d5e8fe5a8a9bb14c26d01ddf09072178f4fff0134c6275
-source: Teaching Vacancies
-source_job_id: finance-assistant-pinvin-cofe-academy-pershore-worcestershire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-pinvin-cofe-academy-pershore-worcestershire
----
+- None.
 
 ## EXCLUDED BY REVIEW
 

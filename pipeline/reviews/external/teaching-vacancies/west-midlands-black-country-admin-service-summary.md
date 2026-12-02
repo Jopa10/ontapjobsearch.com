@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-11-30
-review_fingerprint: 597bab6809df0730e1f347fe19fa855dfbd5d3d0ef13e76925aaff3746e3fd3d
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 6a740d0d2db5402afbecdf67f36a89afdace590005b8472254dae4e41cc529fa
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -14,12 +14,27 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 13
-- Selected: 4
+- Selected: 5
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 8
 
 ## SELECTED
+
+---
+action: 
+SELECTED | West Midlands - Black Country | Stourbridge, West Midlands, DY9 7NR | £24,147 - £26,320 | Administration Assistant
+employer: Rufford Primary School
+closing_date: 2026-12-09T09:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6b8d7f092c8b7943eba870a7ed1361c20cc6dbbcc3cc4e63fe26ab8ca25d8722
+source: Teaching Vacancies
+source_job_id: administration-assistant-rufford-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-rufford-primary-school
+---
 
 ---
 action: 
@@ -94,7 +109,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-with-adm
 - [Compliance Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/compliance-administration-manager) — Excluded senior/management title.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-st-francis-of-assisi-catholic-college) — Excluded senior/management title.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-hales-valley-trust) — Excluded senior/management title.
-- [HR Advisor - Senior](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-senior) — Excluded senior/management title.
 - [Office Manager/PA](https://teaching-vacancies.service.gov.uk/jobs/office-manager-pa) — Excluded senior/management title.
 - [Resources Manager](https://teaching-vacancies.service.gov.uk/jobs/resources-manager-queen-mary-s-grammar-school) — Excluded senior/management title.
 - [School Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/school-operations-manager-priory-primary-school) — Excluded senior/management title.

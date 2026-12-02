@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bristol & Bath
 
-review_date: 2026-11-30
-review_fingerprint: 00f5ccda2c18199941b78ce1466f987b8a752c29d40a167a61e31cbd8b6252ed
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 80b975b1bed3d9dd26e201bf6b733fd9c916d7541afb2a26197fbde25608e813
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Bristol & Bath
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 5
+- Records: 8
+- Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 1
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Bristol & Bath | Bristol, South West, BS11 9NG | £14,277.28 - £14,504.36 Annually (FTE) | *Officer Administrator (FTC)
+employer: Nova Primary School
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 987f7d9638be2d9980f82ed764a9ed9120117c332f203d2ab9fa1a060157dec0
+source: Teaching Vacancies
+source_job_id: officer-administrator-ftc
+source_url: https://teaching-vacancies.service.gov.uk/jobs/officer-administrator-ftc
+---
 
 ---
 action: 
@@ -103,8 +118,8 @@ action:
 POSS | Bristol & Bath | Bristol, South West, BS9 3UF | £22,708.00 - £24,237.00 Annually (Actual) BG8 SCP12 to 16, salary shown based on 32hpw | Finance Assistant
 employer: Elmlea Junior School
 closing_date: 2026-12-07T09:00:00+00:00
-reason: Part-time finance requires actual earnings/hours and qualification checks
-jobg8_check: NO_MATCH
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
 factual_fingerprint: d7d52462fe7447286963e17143af0a50abcdc5720a350797122ea107edbb150a

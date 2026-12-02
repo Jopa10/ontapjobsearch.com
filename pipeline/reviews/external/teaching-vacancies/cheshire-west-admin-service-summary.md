@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - West
 
-review_date: 2026-11-30
+review_date: 2026-12-02
 review_fingerprint: acd7163ac8002cc0580cb8bd77d9760af9f4f03fd82d5d61e69438456a480f78
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Cheshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
+- Records: 1
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 0
 
 ## SELECTED
 
@@ -46,7 +46,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/6th-form-administrato
 
 ## HARD_PASS
 
-- [Strategic School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/strategic-school-business-manager-the-whitby-high-school) — Excluded senior/management title.
+- None.
 
 ## Safety boundary
 

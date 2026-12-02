@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-11-30
+review_date: 2026-12-02
 review_fingerprint: 08c926e2b0887759cce4afdbe114b7b22f114eaaa8f667986ee750864e07c664
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 5
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
 
@@ -48,7 +48,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-ki
 
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-st-george-s-school) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-albans-girls-school) — Excluded senior/management title.
-- [Trust Estates Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-estates-manager-st-francis-of-assisi-catholic-academy-trust) — Excluded senior/management title.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-e492ede7-e250-456a-9d09-51aea8112397) — Excluded senior/management title.
+- [SEN Support Worker](https://teaching-vacancies.service.gov.uk/jobs/sen-support-worker-nicholas-breakspear-catholic-school) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

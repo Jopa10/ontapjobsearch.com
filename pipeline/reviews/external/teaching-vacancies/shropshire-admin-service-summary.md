@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Shropshire
 
-review_date: 2026-11-30
-review_fingerprint: 8d933debd0249fcd695c6d6745df95f35f12b25f717e0f6f28073b4b18b2238b
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 185bc583564f1dadb5135a9f049ed254efe3f2603aa07c2adae0489c39807a09
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Shropshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,15 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
-- Selected: 0
+- Records: 4
+- Selected: 1
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 2
 
 ## SELECTED
 
-- None.
+---
+action: 
+SELECTED | Shropshire | Shrewsbury, West Midlands, SY1 2AH | £17,619.00 - £17,899.00 Annually (Actual) | Administrative Assistant
+employer: Greenfields Primary School
+closing_date: 2026-12-16T12:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 668b9537c6de6980210f10bf6a67aab34ef24381dd50ca654df1b36a0c30aecb
+source: Teaching Vacancies
+source_job_id: administrative-assistant-greenfields-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-greenfields-primary-school
+---
 
 ## POSS — choose SELECT or EXCLUDE
 
@@ -46,7 +59,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/librarian-and-school-
 
 ## HARD_PASS
 
-- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-beech-grove-primary-school-wellington-somerset) — Excluded senior/management title.
+- [Administrative Officer](https://teaching-vacancies.service.gov.uk/jobs/administrative-officer-greenfields-primary-school) — Insufficient admin/service evidence.
+- [Administrator](https://teaching-vacancies.service.gov.uk/jobs/administrator-eebd71d6-3243-430d-978b-7b7532585801) — No usable numeric salary.
 
 ## Safety boundary
 

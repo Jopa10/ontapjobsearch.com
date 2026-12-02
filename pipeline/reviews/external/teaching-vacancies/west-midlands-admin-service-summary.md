@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands
 
-review_date: 2026-11-30
-review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: e249b60f78be0d5b3551735d3daf43d4cbc8eb274ce05cb5ce23eba1888bf6c3
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: West Midlands
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,15 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 0
+- Records: 4
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
 
 ## SELECTED
 
-- None.
+---
+action: 
+SELECTED | West Midlands | Burntwood, West Midlands, WS7 2DB | £34,811.00 - £39,481.00 Annually (FTE) Actual Salary : Grade 8 (22-27) £30,299 - £34,284 per annum | PA to Headteacher
+employer: Chase Terrace Academy
+closing_date: 2026-12-14T09:00:00+00:00
+reason: Clear admin/service title: pa to
+jobg8_check: NO_MATCH
+slice_status: UNREGISTERED
+migration_status: 
+factual_fingerprint: ea37a2a91cb5c3dc4cad695312f9d8c8202c56348ac059c6caef595212ac536d
+source: Teaching Vacancies
+source_job_id: pa-to-headteacher-chase-terrace-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-headteacher-chase-terrace-academy
+---
 
 ## POSS — choose SELECT or EXCLUDE
 

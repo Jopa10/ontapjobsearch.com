@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-11-30
-review_fingerprint: 6c602f0d9090abe8125e4b371f34c72cd34ef202d1642d1eeeaa5339aecce294
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: df0a3ced4a4a4408d9586121d14bbeef091588b5aeb9cb97d2ebe270836f8dca
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 13
 - Selected: 5
-- POSS awaiting decision: 0
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 7
 
 ## SELECTED
-
----
-action: 
-SELECTED | Suffolk | Woodbridge, East of England, IP12 4JX | £11,989.74 Annually (Actual) | Administrator
-employer: Farlingaye High School
-closing_date: 2026-12-07T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 1a57fcb85c5e0124a92e5a137cf194cf4d556ad5db4be8467f842ae52231816d
-source: Teaching Vacancies
-source_job_id: administrator-84264767-b92b-40ee-9ba7-79e7a88a4302
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-84264767-b92b-40ee-9ba7-79e7a88a4302
----
 
 ---
 action: 
@@ -70,15 +55,15 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-
 action: 
 SELECTED | Suffolk | Ipswich, East of England, IP1 6SG | £26,677.00 Annually (Actual) | Examinations Officer
 employer: Ormiston Endeavour Academy
-closing_date: 2026-11-30T23:59:00+00:00
+closing_date: 2026-12-15T23:59:00+00:00
 reason: Clear admin/service title: examinations officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 17f6af7165da3d0dd7c8ba3ec49f85d576fefc2e3aec3ac828b710e68d62584b
+factual_fingerprint: e1a010d170c7842112c75fcf22984978161fc79b7527ce7614813b7ea2511d3e
 source: Teaching Vacancies
-source_job_id: examinations-officer-ormiston-endeavour-academy-ipswich-suffolk
-source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-ormiston-endeavour-academy-ipswich-suffolk
+source_job_id: examinations-officer-dca5b21d-7b1f-4d7e-8523-3add04ee1d6f
+source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-dca5b21d-7b1f-4d7e-8523-3add04ee1d6f
 ---
 
 ---
@@ -96,9 +81,37 @@ source_job_id: school-administrator-maternity-cover-the-oaks-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-maternity-cover-the-oaks-primary-school
 ---
 
+---
+action: 
+SELECTED | Suffolk | Bury St Edmunds, East of England, IP32 6RH | £26,016.00 - £26,847.00 Annually (FTE) | Sixth Form and SEND Administrator
+employer: St Benedict's Catholic School
+closing_date: 2026-12-14T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b81bb82ce613e6ad649d2911c2483b8686c0ba152673862960c8b8d91feee92e
+source: Teaching Vacancies
+source_job_id: sixth-form-and-send-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-and-send-administrator
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Suffolk | Woodbridge, East of England, IP12 4JX | £11,989.74 Annually (Actual) | Administrator
+employer: Farlingaye High School
+closing_date: 2026-12-07T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1a57fcb85c5e0124a92e5a137cf194cf4d556ad5db4be8467f842ae52231816d
+source: Teaching Vacancies
+source_job_id: administrator-84264767-b92b-40ee-9ba7-79e7a88a4302
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-84264767-b92b-40ee-9ba7-79e7a88a4302
+---
 
 ## EXCLUDED BY REVIEW
 

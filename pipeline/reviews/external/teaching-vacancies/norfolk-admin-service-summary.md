@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-11-30
-review_fingerprint: 32c8a2d1ae01802ac072785e0fcf30b49183b969127fc92a1c52923d6d077510
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,45 +13,19 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 1
-- POSS awaiting decision: 1
+- Records: 3
+- Selected: 0
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
 
 ## SELECTED
 
----
-action: 
-SELECTED | Norfolk | Thetford, East of England, IP26 4PE | £25,682.00 - £27,329.00 Annually (Actual) NJC 7-11 | Exams Officer
-employer: Iceni Secondary Academy
-closing_date: 2026-12-01T09:00:00+00:00
-reason: Clear admin/service title: exams officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 5c940adeae89a9549bcacca71f57605d8e93c4bdf928e7ad646ff6082e78b0e7
-source: Teaching Vacancies
-source_job_id: exams-officer-iceni-secondary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-iceni-secondary-academy
----
+- None.
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Norfolk | Wymondham, East of England, NR18 9SZ | £21,329- £23,144 | HR Administrator
-employer: Wymondham College
-closing_date: 2027-01-17T00:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6b0b77349a5d5a5c97433b71a082bdd2c07616915dbb86673132bf6435945cbb
-source: Teaching Vacancies
-source_job_id: hr-administrator-wymondham-college-wymondham-norfolk
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-wymondham-college-wymondham-norfolk
----
+- None.
 
 ## EXCLUDED BY REVIEW
 

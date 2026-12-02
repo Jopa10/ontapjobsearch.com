@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-11-30
-review_fingerprint: 4d3c8e43b2696c51e878aa46ff99c5d648665f6336efdc71bfb2f4666c39ae5c
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 11b8bfbf2decd89082d62ea9668dea734fb1cbc2f1d538c7a03d0240cf7243a5
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
+- Records: 13
 - Selected: 3
-- POSS awaiting decision: 2
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 9
 
@@ -53,17 +53,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admissions-officer-un
 
 ---
 action: 
-SELECTED | Cambridgeshire | Cambridge, East of England, CB2 9FS | £26,427.00 - £26,847.00 Annually (FTE) | Receptionist/Administrator
-employer: Fawcett Primary School
-closing_date: 2026-11-30T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
+SELECTED | Cambridgeshire | Cambridge, East of England, CB25 0LG | Point 3 (£25,614 FTE) | Office Administrator
+employer: Swaffham Prior Church of England Primary School
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Clear admin/service title: administrator, office administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 7c532c62c1f01216864d48e397301713f5a2ed20e864955578472e09aeaf7b95
+factual_fingerprint: 10e9641e5ad9ea77c72d34848f24b38ea9963a7c52827ebe067337719572d5b8
 source: Teaching Vacancies
-source_job_id: receptionist-administrator-fawcett-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-fawcett-primary-school
+source_job_id: office-administrator-6bbd8b34-e657-4eca-8ed8-31f0e14419f7
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-6bbd8b34-e657-4eca-8ed8-31f0e14419f7
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -81,21 +81,6 @@ factual_fingerprint: 5f1916996ecd3ce48d1fe6fde5980ab31538a2536c2d6caf5ce5d7ec9be
 source: Teaching Vacancies
 source_job_id: administration-assistant-hardwick-and-cambourne-community-primary-school-cambridge-cambridgeshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-hardwick-and-cambourne-community-primary-school-cambridge-cambridgeshire
----
-
----
-action: 
-POSS | Cambridgeshire | Huntingdon, PE28 5TQ | £29,176.57 - £32,226.45 Annually (Actual) | Legal Support Officer
-employer: Meridian Trust
-closing_date: 2026-12-01T08:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ad5ceae0306ed038205d13df8eb14547543cfbda732cbb491608d9dd6924eb2b
-source: Teaching Vacancies
-source_job_id: legal-support-officer
-source_url: https://teaching-vacancies.service.gov.uk/jobs/legal-support-officer
 ---
 
 ## EXCLUDED BY REVIEW

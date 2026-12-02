@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Merseyside - Liverpool
 
-review_date: 2026-11-30
-review_fingerprint: caf7545c50389d38d1600b4bc96c9d346a65998cda80869bad40a1b3ab1423a8
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: e75d7410f221328ceaf5c01aa18feaf396b2e9095c820a5a222c46da454827e9
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: Merseyside - Liverpool
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
+- Records: 4
 - Selected: 2
-- POSS awaiting decision: 1
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
 
@@ -53,20 +53,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Merseyside - Liverpool | Liverpool, North West, L12 1LF | £24,106.00 Annually (Actual) 28153 FTE | Student Services Assistant
-employer: St Edward's College
-closing_date: 2026-12-01T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 79a8ec9a52662302e4300f24bb4f833833cec36e6badaac64fb892cfb9eb7032
-source: Teaching Vacancies
-source_job_id: student-services-assistant-st-edward-s-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/student-services-assistant-st-edward-s-college
----
+- None.
 
 ## EXCLUDED BY REVIEW
 

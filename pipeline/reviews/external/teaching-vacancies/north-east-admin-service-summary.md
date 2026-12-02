@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-11-30
-review_fingerprint: 7e5dfd8b0b0ee1353eec1f4bed759467eda6a62ca93075190593d0b7d464e2d4
-routing_manifest_sha256: cc928cb3abdc417c14e14587ddfcd7788f88ad1101a05398856cf06644893886
+review_date: 2026-12-02
+review_fingerprint: 59f83a8e13cc6cf2396acb26052334874155aeeeb078e3065c86493f460095e4
+routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 3
+- Records: 11
+- Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 8
 
 ## SELECTED
-
----
-action: 
-SELECTED | North East | Sunderland, North East, SR5 3NF | £27,274.00 - £28,153.00 Annually (FTE) | Administration Assistant
-employer: Trinity Academy New Bridge
-closing_date: 2026-12-01T12:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 87cc95e81cf44577daff19619175c674aed4ab03d503845a444431ec023f28be
-source: Teaching Vacancies
-source_job_id: administration-assistant-d77a2a21-c180-4182-8eaa-99917b7f2038
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-d77a2a21-c180-4182-8eaa-99917b7f2038
----
 
 ---
 action: 
@@ -90,8 +75,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrative-o
 ## HARD_PASS
 
 - [Dual School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/dual-school-business-manager-bishop-wilkinson-catholic-education-trust) — Excluded senior/management title.
+- [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-hurworth-school-darlington-county-durham) — No usable numeric salary.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-kings-priory-school) — Insufficient admin/service evidence.
-- [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-centurion-multi-academy-trust) — Insufficient admin/service evidence.
 - [Personal Care Assistant (x3 Vacancies)](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-x3-vacancies) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-heworth-grange-school) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-thornhill-academy) — Insufficient admin/service evidence.
