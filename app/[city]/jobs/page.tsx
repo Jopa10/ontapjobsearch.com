@@ -7,6 +7,7 @@ import {
   broadCityDefinitions,
   getBroadCityDefinition,
   getBroadCityJobs,
+  getBroadCityPositioning,
   getRegionSearchPath,
 } from '@/lib/broad-city-pages';
 import { getJobPath } from '@/lib/job-path';
@@ -25,9 +26,10 @@ export async function generateMetadata({ params }: { params: Promise<{ city: str
   const city = getBroadCityDefinition(slug);
   if (!city) return {};
   const canonical = `${siteUrl}${city.route}`;
+  const positioning = getBroadCityPositioning(city.display_name);
   return {
-    title: `Jobs in ${city.display_name} | Current Vacancies | Ontap`,
-    description: `Browse current jobs in ${city.display_name}.`,
+    title: positioning.title,
+    description: positioning.description,
     alternates: { canonical },
   };
 }
@@ -36,6 +38,7 @@ export default async function BroadCityPage({ params }: { params: Promise<{ city
   const { city: slug } = await params;
   const city = getBroadCityDefinition(slug);
   if (!city) notFound();
+  const positioning = getBroadCityPositioning(city.display_name);
   const { exact, nearby } = getBroadCityJobs(city);
   const regionPath = getRegionSearchPath(city.region);
   const latestUpdate = getJobPageStatus(city.route.slice(1));
@@ -55,10 +58,10 @@ export default async function BroadCityPage({ params }: { params: Promise<{ city
     {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
-      name: `Jobs in ${city.display_name}`,
+      name: positioning.heading,
       url: `${siteUrl}${city.route}`,
-      description: `Browse current jobs in ${city.display_name}.`,
-      isPartOf: { '@type': 'WebSite', name: 'Ontap Job Search', url: siteUrl },
+      description: positioning.description,
+      isPartOf: { '@id': `${siteUrl}/#website` },
     },
     {
       '@context': 'https://schema.org',
@@ -80,9 +83,9 @@ export default async function BroadCityPage({ params }: { params: Promise<{ city
         <span aria-current="page">{city.display_name}</span>
       </nav>
 
-      <h1 className="text-3xl font-bold tracking-tight text-gray-950 sm:text-4xl">Jobs in {city.display_name}</h1>
+      <h1 className="text-3xl font-bold tracking-tight text-gray-950 sm:text-4xl">{positioning.heading}</h1>
       <p className="mt-3 max-w-3xl text-base leading-7 text-gray-600">
-        Browse current jobs in {city.display_name}.
+        {positioning.description}
       </p>
 
       <p className="mt-2 text-sm text-gray-500">{latestUpdate}</p>
@@ -96,7 +99,7 @@ export default async function BroadCityPage({ params }: { params: Promise<{ city
 
       <section aria-labelledby="city-jobs-heading">
         <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
-          <h2 id="city-jobs-heading" className="text-2xl font-semibold text-gray-950">Jobs in {city.display_name}</h2>
+          <h2 id="city-jobs-heading" className="text-2xl font-semibold text-gray-950">Current office vacancies in {city.display_name}</h2>
           <span className="text-sm text-gray-600">{exact.length} current job{exact.length === 1 ? '' : 's'}</span>
         </div>
         {exact.length ? <QuickJobList jobs={exact} sectorFilterEnabled /> : <p className="rounded-xl border border-gray-200 bg-gray-50 p-5 text-gray-700">There are no exact-{city.display_name} vacancies today. This permanent page will update automatically when new jobs arrive.</p>}

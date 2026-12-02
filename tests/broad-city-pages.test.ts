@@ -4,13 +4,14 @@ import {
   broadCityDefinitions,
   distanceMiles,
   getBroadCityDefinition,
+  getBroadCityPositioning,
   getRegionSearchPath,
   isExactCityJob,
   locationCandidates,
 } from '../lib/broad-city-pages';
 
-test('registers the forty-one approved permanent broad city routes', () => {
-  assert.equal(broadCityDefinitions.length, 41);
+test('registers the forty-eight approved permanent broad city routes', () => {
+  assert.equal(broadCityDefinitions.length, 48);
   assert.deepEqual(
     broadCityDefinitions.map((city) => city.route),
     [
@@ -54,7 +55,14 @@ test('registers the forty-one approved permanent broad city routes', () => {
       "/oldham/jobs",
       "/redhill/jobs",
       "/sittingbourne/jobs",
-      "/wrexham/jobs"
+      "/wrexham/jobs",
+      "/kettering/jobs",
+      "/high-wycombe/jobs",
+      "/dudley/jobs",
+      "/dundee/jobs",
+      "/wirral/jobs",
+      "/luton/jobs",
+      "/trafford/jobs"
     ]
   );
   assert.ok(broadCityDefinitions.every((city) => city.lifecycle_state === 'active'));
@@ -79,4 +87,15 @@ test('regional breadcrumb target preserves the governed region label', () => {
 test('nearby distance enforcement uses a fifteen-mile straight-line ceiling', () => {
   assert.ok(distanceMiles({ latitude: 51.5074, longitude: -0.1278 }, { latitude: 51.5155, longitude: -0.0922 }) < 15);
   assert.ok(distanceMiles({ latitude: 51.5074, longitude: -0.1278 }, { latitude: 51.752, longitude: -1.2577 }) > 15);
+});
+
+
+test('every general town/city page uses the permanent office positioning without changing its route', () => {
+  for (const city of broadCityDefinitions) {
+    const positioning = getBroadCityPositioning(city.display_name);
+    assert.equal(positioning.heading, `Office Jobs in ${city.display_name}`);
+    assert.equal(positioning.title, `Office, Admin & Finance Jobs in ${city.display_name} | Ontap`);
+    assert.equal(positioning.description, `Browse office jobs in ${city.display_name}, including admin, reception, accounts, legal assistant and marketing vacancies. Updated daily.`);
+    assert.equal(city.route, `/${city.slug}/jobs`);
+  }
 });
