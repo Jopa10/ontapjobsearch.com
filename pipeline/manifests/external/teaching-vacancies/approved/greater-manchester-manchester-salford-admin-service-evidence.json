@@ -1,19 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:54+00:00",
+  "generated_at": "2026-12-02T06:29:53+00:00",
   "source": "Teaching Vacancies",
   "region": "Greater Manchester - Manchester & Salford",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "9d68767adf69125d0ccf2e94f0b8839ced0d1043d3cadcab6ce29a2a273e880b",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "23a979a86ea2342e0f0fda144371d0b942918136c38d9665e5b9ec049f8a8019",
-  "summary_md_sha256": "bdf072a0ba65ffcfd8db13ed3c78b595d2f11eb74f3aac76addfa47bb8364300",
-  "approved_snapshot_sha256": "38a51f4d294b7337b9b08aa104833bd2445917eb96d8b5e357539e43dfae4bfd",
-  "approved_rows": 2,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "17a1e2f6bf548febebcbba52c77524aa9e2db2442def319820ead16069c99457",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "a77602e4a73542b6c10239e3db356ce55e51d71102bbeea52f48c2baaa1d3818",
+  "summary_md_sha256": "66c80ad69a1a5de68707598a575ba22a4e49d525b117ffe94a5abc3d148ce657",
+  "approved_snapshot_sha256": "5971f4af92d58e034ad70453db8c9082ec2eb08b06ff5556453d0ee0c27a4556",
+  "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-administrative-assistant-piper-hill-high-school-manchester",
-    "teaching-vacancies-administrative-assistant-the-deans-primary-school"
+    "teaching-vacancies-administration-assistant-piper-hill-high-school",
+    "teaching-vacancies-business-support-officer-attendance-admissions-the-olive-school-manchester",
+    "teaching-vacancies-school-data-administrator"
   ]
 }

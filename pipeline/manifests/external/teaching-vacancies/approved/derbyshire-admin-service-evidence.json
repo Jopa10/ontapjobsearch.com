@@ -1,19 +1,16 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:53+00:00",
+  "generated_at": "2026-12-02T06:29:52+00:00",
   "source": "Teaching Vacancies",
   "region": "Derbyshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "750230def758456d9703f80a5a9200834f0b394a5f4a8f599202f63c9abd1b87",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "23fa76d9c36f5970d46ed7b9ae92410c422373d500d40284e135d3aab50f459b",
-  "summary_md_sha256": "d458cc961a2f1745c04f7a691c4bada81e0c49b68a40dc88fecbb9a1612ec332",
-  "approved_snapshot_sha256": "a846962f0bfa7662a680633f527ef7712e5edfd62e54c801a508e5697ce1bb54",
-  "approved_rows": 2,
-  "approved_job_ids": [
-    "teaching-vacancies-admin-assistant-student-services-reception-support-murray-park-community-school",
-    "teaching-vacancies-pa-to-headteacher-noel-baker-academy"
-  ]
+  "review_date": "2026-12-02",
+  "review_fingerprint": "2dd457c1a11447f8ea6d116a85bda55b823b0d74364ea964db50d76c0b9c8320",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "eb95d2cab428162bfe1261b19c4ddee437d6cdd83824b844f62c0bf370e5a0c5",
+  "summary_md_sha256": "e9288bb5e7eb6e451ecee3461f055972992c1745aabe2dd953d23d09d9d7f387",
+  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "approved_rows": 0,
+  "approved_job_ids": []
 }

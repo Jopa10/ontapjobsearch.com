@@ -1,18 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:57+00:00",
+  "generated_at": "2026-12-02T06:29:59+00:00",
   "source": "Teaching Vacancies",
   "region": "Worcestershire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "19713924b244ea46c9df7feacb2643c7203d5b0a284ef7622dac17c37e2e3810",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "db2d1855ffe9d1bc8b8ead5c5ae5ba61803a60790b188abe5f2695146742a535",
-  "summary_md_sha256": "67b4786323ee8ed0147b666981c2cf82335c73af7257188e18ac019b056aaf0a",
-  "approved_snapshot_sha256": "e71032dddd0fb66b6741a85e2f5e018ca414040541c7c30134c6ad67fd0b1936",
-  "approved_rows": 1,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "fdee891b8b0b697179cc81fb6cd0b118deff10cfff086705092dd771849fb24e",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "b125c29b6fbfd65b5240f273a4bd4eaad694bae7f234890f8b1d7f2f2b0b908c",
+  "summary_md_sha256": "33ed4330b222de06ae557085d93f5da36867200ba83c2873fbc961ca63da119d",
+  "approved_snapshot_sha256": "2a508767853f4249d9e55b7efe30b9e0ce5cf20be9f348a0151cea20b46596d6",
+  "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-administrative-finance-assistant-hollymount-school"
+    "teaching-vacancies-receptionist-the-aspire-academy",
+    "teaching-vacancies-admin-finance-assistant-st-barnabas-cofe-primary-drakes-broughton"
   ]
 }

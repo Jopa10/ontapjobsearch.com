@@ -1,16 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-10-25T13:16:03+00:00",
+  "generated_at": "2026-12-02T06:29:55+00:00",
   "source": "Teaching Vacancies",
   "region": "Lancashire - Central",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-10-25",
-  "review_fingerprint": "ac530d4f5959215287e6aceb46e83545745231564af7714dc78a6d9f74084447",
-  "routing_manifest_sha256": "59970683ebb9803128e6c57d30098fe5d328b1f58975932dac0e2b872e8d5cb5",
-  "review_csv_sha256": "c54c829d1ed3348e7cc0c3723f946dec98d12813d6627889b44b3955befb26dc",
-  "summary_md_sha256": "726b129edc61cce6b3306ef73b67351d4487d97cbce08439a4e9f52964165adf",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-02",
+  "review_fingerprint": "6f322b27cdfc630afa56a1a99d66792d5ebb7ab7fe93332be5a2abd03287d8fd",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "68fd79970616e0b624038ed339cc9e3e39f510c68c30f308fae1d7f735c62ab2",
+  "summary_md_sha256": "a8b9ad1f2ff0569821435491bb182893f46e50c34fa286640bc829b47d4843f9",
+  "approved_snapshot_sha256": "0cce719782baaf083f00dfecd61f05491ae8f88a247c718639b937642f1e566c",
+  "approved_rows": 1,
+  "approved_job_ids": [
+    "teaching-vacancies-finance-officer-mater-ecclesiae-catholic-multi-academy-trust"
+  ]
 }

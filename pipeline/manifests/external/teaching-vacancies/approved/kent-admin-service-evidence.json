@@ -1,19 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:54+00:00",
+  "generated_at": "2026-12-02T06:29:54+00:00",
   "source": "Teaching Vacancies",
   "region": "Kent",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "160af29425b5eb1de8c5bf15b11dd09edfed1138ac5bb78bf34425d1343f73a4",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "7eb5e0b2193d745764213f7e1fa94a364ac066db8d73d598564481a620698f4a",
-  "summary_md_sha256": "cc3df72e48462ed10451dda7f39772c345e32e16da11eb7412f7a47ccdf96530",
-  "approved_snapshot_sha256": "168bb0e0209970eb0b49145aa2fbe5e4a23be272c4b8d0cb0a83c1186f5b201d",
+  "review_date": "2026-12-02",
+  "review_fingerprint": "c4719791a5252826a01fab833499f5c3fb568277fbd87e78ffc02a4a1c7dbb4b",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "03a1ad10d8de5d3b9f9b4f892eaef653c34814300f32de4fa5a48992a14f7cf2",
+  "summary_md_sha256": "992cb1fe415db2f2f9670e5fcd85c7fe7ea61b77a9426857ca817954761dc41e",
+  "approved_snapshot_sha256": "74a26c6f61dc5fb6ce6682ad03711dd47f55c17b8311a3607505abd23619fceb",
   "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-admissions-officer-stone-lodge-school",
-    "teaching-vacancies-part-time-music-school-administrator"
+    "teaching-vacancies-safeguarding-administrator-highworth-grammar-school",
+    "teaching-vacancies-reprographics-and-admin-assistant-st-john-fisher-catholic-comprehensive-school"
   ]
 }

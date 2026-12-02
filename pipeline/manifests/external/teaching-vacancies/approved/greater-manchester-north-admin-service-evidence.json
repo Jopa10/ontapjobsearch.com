@@ -1,21 +1,16 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:54+00:00",
+  "generated_at": "2026-12-02T06:29:53+00:00",
   "source": "Teaching Vacancies",
   "region": "Greater Manchester - North",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "f909fa00b68698339b66f7cf71fa79bddcdb20390e6bdfac99c43a0532285a07",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "d6532126ed6eb6b481152bc0b3d6bd922a977890db199321a9ed892092ae102c",
-  "summary_md_sha256": "621749f4b91168b534d4cc7751788101af975ef3f3fd2595d25a1b9f8267d230",
-  "approved_snapshot_sha256": "59bfe2414a8c3c5a64e56bee112d450bc8d74726ce48793f37e5170f7cbdaa4e",
-  "approved_rows": 4,
-  "approved_job_ids": [
-    "teaching-vacancies-attendance-officer-star-radcliffe-academy",
-    "teaching-vacancies-receptionist-broadfield-primary-school",
-    "teaching-vacancies-administration-and-finance-assistant-the-hathershaw-college-oldham-greater-manchester",
-    "teaching-vacancies-receptionist-oulder-hill-leadership-academy-rochdale-lancashire"
-  ]
+  "review_date": "2026-12-02",
+  "review_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "0be7efa68519201482fc95c6e972b6ed869e80410b51feebe1cab3dda2e6c2fa",
+  "summary_md_sha256": "bc09f804b1ff322ae8789dbd01294eca764e1a999ebd59d71f4e59328436d957",
+  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "approved_rows": 0,
+  "approved_job_ids": []
 }

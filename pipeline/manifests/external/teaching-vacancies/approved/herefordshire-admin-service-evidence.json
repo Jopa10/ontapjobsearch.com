@@ -1,0 +1,18 @@
+{
+  "contract_version": "teaching-vacancies-regional-approved-v1",
+  "generated_at": "2026-12-02T06:29:54+00:00",
+  "source": "Teaching Vacancies",
+  "region": "Herefordshire",
+  "category": "admin_service",
+  "slice_status": "LIVE",
+  "review_date": "2026-12-02",
+  "review_fingerprint": "70d6bbab2896abb5a5e91d0740d1b830a9b12b3667654f3c7d88cf3bce76dd72",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "570a09859810b11d81fc60643e89841fea704c0a0e911b10478245e7bc72d31b",
+  "summary_md_sha256": "c680bb762e4834cecc9d4d21dfd9c663c7e7afd0221428dd14aa98bc422796e8",
+  "approved_snapshot_sha256": "45ec5cdc3c4c9ee8a0ea8bc8164f53796fb202dadb173e30bc42badd81a870dd",
+  "approved_rows": 1,
+  "approved_job_ids": [
+    "teaching-vacancies-admin-assistant-wigmore-school"
+  ]
+}

@@ -1,18 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:55+00:00",
+  "generated_at": "2026-12-02T06:29:55+00:00",
   "source": "Teaching Vacancies",
   "region": "Merseyside - Liverpool",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "6e00758861227b6817c1f5d9c75e9ed18c275b6bc2f341403ff41d3bc874dd10",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "59d251559cec9d5bab45842aa317918db7a7332a303c6e7a90faadccf8f4cc6c",
-  "summary_md_sha256": "035f5a1c52af05aa6ec207f31d76bfad0044caafba59c5505dae9c05737d4b86",
-  "approved_snapshot_sha256": "68472c12bc119c81af2d4b0d6295a82031804f2a2511589803d335c9785f260f",
-  "approved_rows": 1,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "e75d7410f221328ceaf5c01aa18feaf396b2e9095c820a5a222c46da454827e9",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "5dd9c770499780cd7a99fc31d38a9fe9bb8e395db2e62366122538b5aa7347ea",
+  "summary_md_sha256": "3519616a8588164b396dcf4edec3e41c80ad48b75465816661dbfefb829aa935",
+  "approved_snapshot_sha256": "efc3cbeb14608171b8dfb88ed78d9ec4da6e5c781c2271f8730896bff9d5082f",
+  "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-business-support-assistant-st-nicholas-catholic-academy"
+    "teaching-vacancies-academy-administrator-l3-dixons-broadgreen-academy",
+    "teaching-vacancies-receptionist-administrator-deyes-high-school"
   ]
 }

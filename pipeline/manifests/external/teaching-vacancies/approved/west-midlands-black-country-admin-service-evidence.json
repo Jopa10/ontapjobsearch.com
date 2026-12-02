@@ -1,19 +1,22 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:56+00:00",
+  "generated_at": "2026-12-02T06:29:58+00:00",
   "source": "Teaching Vacancies",
   "region": "West Midlands - Black Country",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "24c3dfbceb18385681a79441c0c28d94a5eea544ae3b5d14f9a9cfc993db13a4",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "41c0a527a7cb6e9e518cc944c58c99658ce6da02c718ea5ebf7c12f853579f6e",
-  "summary_md_sha256": "6369b049104e866086b60673dd917b770fa563153cf6353b8c73f2507507ca29",
-  "approved_snapshot_sha256": "9d36f9550d3e842d0f0f9f240ade79702bc20325b9b4868b18969a195d893f89",
-  "approved_rows": 2,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "6a740d0d2db5402afbecdf67f36a89afdace590005b8472254dae4e41cc529fa",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "71684335dfaa40176fd200a706943dd6650e4aea5ecf4e62cfab7ec98da35aff",
+  "summary_md_sha256": "704803a3e97bd6069916403b6e29527a6795b8ff0b98145e7345cdec4610651d",
+  "approved_snapshot_sha256": "387b392d01e137e8a5187a7bb8fc193d384bb278a53748b7915b6f4768be4ade",
+  "approved_rows": 5,
   "approved_job_ids": [
-    "teaching-vacancies-administrative-assistant-fallings-park-primary-school",
-    "teaching-vacancies-it-systems-administrator-bishop-milner-catholic-college"
+    "teaching-vacancies-receptionist-with-administration",
+    "teaching-vacancies-administration-assistant-rufford-primary-school",
+    "teaching-vacancies-administration-assistant-level-2-huntingtree-primary-school-halesowen-west-midlands",
+    "teaching-vacancies-finance-officer-windsor-academy-trust",
+    "teaching-vacancies-attendance-officer-and-administrator-woodside-primary-school-and-nursery"
   ]
 }

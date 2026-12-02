@@ -1,18 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:53+00:00",
+  "generated_at": "2026-12-02T06:29:51+00:00",
   "source": "Teaching Vacancies",
   "region": "Cheshire - East",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "a9af882c1d66555f67a12039035eaed28f28fdbeba2621803fb1bd9dfad05eec",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "29737ccd09603a006eaaf86adc93d98b50f4369d8f22c44b084a6eab4ed18ece",
-  "summary_md_sha256": "9da1407f577f6b6ae8c67f428a2debba5e913e86ad061b1b1d31c6fea2ba6aed",
-  "approved_snapshot_sha256": "565104a25fbadebf4e5ba883f23b2d0377f0bc2ea39c69a55eb0010a586d5ffd",
+  "review_date": "2026-12-02",
+  "review_fingerprint": "b45f0ddc95d01cce82c3e3d53fe9d90685475a85330e59d7d44646f806019d11",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "1ecb94271ee6151bbe2cfa8b12319779cfff1e17c0763d6d60403939a7b293be",
+  "summary_md_sha256": "2ea1f27d88e0e36ab0a9e1b2edde77861278a193165143c8bfc290ca5973386b",
+  "approved_snapshot_sha256": "f78497ca3ad004909563f4b5bb3f9dd33499ddd35e10126945b731e4ce60db8c",
   "approved_rows": 1,
   "approved_job_ids": [
-    "teaching-vacancies-receptionist-and-admin-assistant-maternity-cover"
+    "teaching-vacancies-school-administrator-gawsworth-primary-school"
   ]
 }

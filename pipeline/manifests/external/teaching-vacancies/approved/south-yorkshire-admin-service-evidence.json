@@ -1,20 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:57+00:00",
+  "generated_at": "2026-12-02T06:29:59+00:00",
   "source": "Teaching Vacancies",
   "region": "Yorkshire - South",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "61976ee31257f7e039086afefe77d2557651139b24acdcfc168484da1f58ec5f",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "333c6afccbb8da9bb597f9a4f2bce894a50f92dca92fff21f4bd578622d3ace1",
-  "summary_md_sha256": "40e12f41f6dc4e6bf6ef38fe4670862e053075dcdbe978e596217f0d8542e016",
-  "approved_snapshot_sha256": "60a2ec1ac26dcb3da57fda7f6a4b48c43031ab93b593c7f88d942d3242f4f22d",
-  "approved_rows": 3,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "18b014edeadae71366dc8fc4f82c1ab0bfc5351607b21b1587462f20ce1d6c0a",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "b918ca31ebebaca671f468e8d951ada42801bea77d14120f0fad41931e16f867",
+  "summary_md_sha256": "2579650dfd4271391e455a7587ff79ad0f85475e07156c1b69674dd5621b0f0e",
+  "approved_snapshot_sha256": "5db552fa4320513d65f190245f8c76bc9abd7dc82785d354c96def1cc72cf991",
+  "approved_rows": 6,
   "approved_job_ids": [
-    "teaching-vacancies-receptionist-admin-assistant-willow-tree-academy",
-    "teaching-vacancies-school-admin-assistant-anston-park-infant-school",
-    "teaching-vacancies-send-administrator-adcabd9c-b940-45d0-a8f0-52fec00f63a2"
+    "teaching-vacancies-admin-assistant-at-brampton-cortonwood-infant-school",
+    "teaching-vacancies-administration-assistant-astrea-academy-woodfields",
+    "teaching-vacancies-finance-administrator-sheffield-park-academy-sheffield-south-yorkshire",
+    "teaching-vacancies-receptionist-trinity-academy-doncaster-south-yorkshire",
+    "teaching-vacancies-administration-assistant-bradfield-dungworth-primary-school",
+    "teaching-vacancies-finance-admin-assistant-st-joseph-s-catholic-primary-school-sheffield-south-yorkshire"
   ]
 }

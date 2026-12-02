@@ -1,18 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:57+00:00",
+  "generated_at": "2026-12-02T06:29:58+00:00",
   "source": "Teaching Vacancies",
   "region": "West Midlands - Coventry & Warwickshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "d94ec8fcd212a50c08b7cd0d70b6185585540ac28bc7ecbbf360a2db0641677b",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "dbbca115b259ceba493ea470e52cd9a89ad4e320e2fac426b7652f49bec38373",
-  "summary_md_sha256": "eb425cdadb3d89da88730a38f9706624e2f74774fffc765a514861c265797de8",
-  "approved_snapshot_sha256": "877cf095060498e18c69b998b22e6d35a4c51e1267b3b1b8e70a9910d11c61ac",
-  "approved_rows": 1,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "dd3a567513858d4423097a0d8a5bc99cad0159a33fac7a025f6594af317dd9a6",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "d378e711432923d6fe2ad76c38a3d7293f99953f7658efdc2d5125f5b9f2a3a1",
+  "summary_md_sha256": "3b2a2638e18d5aa271cf512c12c0cdf71ff1413f508cb3569530c78a9ee0f0f7",
+  "approved_snapshot_sha256": "5456a8daaa02a9e07ed84b347e3d42c1c05df5cf3ee29921a935574a5e6b1b5b",
+  "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-receptionist-finham-park-2-coventry-west-midlands"
+    "teaching-vacancies-administration-assistant-etone-college-nuneaton-warwickshire",
+    "teaching-vacancies-receptionist-henry-hinde-school",
+    "teaching-vacancies-admin-assistant-woodside-cofe-primary-school"
   ]
 }

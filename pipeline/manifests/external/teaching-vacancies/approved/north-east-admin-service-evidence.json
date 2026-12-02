@@ -1,21 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:55+00:00",
+  "generated_at": "2026-12-02T06:29:56+00:00",
   "source": "Teaching Vacancies",
   "region": "North East",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "e51544c3b4ab4719b69035bc4527a71fc1793c053648fd5d659041a12b01567f",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "c1cbbfb347c3dd90eff7d448f4a14cd068ec3a38f6ec82a0dd7673425a7cead8",
-  "summary_md_sha256": "f418c9f51d92694e9935ce6425cf860cbf3837be9e24eb4b3956fe93f5f1896a",
-  "approved_snapshot_sha256": "48972408f3d48613dfa163abc4a106dabb0430e63501a6d7cc2e7490467b824c",
-  "approved_rows": 4,
+  "review_date": "2026-12-02",
+  "review_fingerprint": "59f83a8e13cc6cf2396acb26052334874155aeeeb078e3065c86493f460095e4",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "6c2ad8d9edd8e9444371dc63215b41697843b5a9d29f4304c6fb55b2e395b72c",
+  "summary_md_sha256": "4aa2792d884dcee1a333e1d94cf481a2fcf7eb3ce7b2f0e4de73f8d6e72f64c0",
+  "approved_snapshot_sha256": "6cda64faa65a7d25c473d0af4d616e26916e009175dda9e62a39bf03b03a073a",
+  "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-administration-assistant-north-durham-academy-stanley-county-durham",
-    "teaching-vacancies-admin-assistant-n4",
-    "teaching-vacancies-exams-officer-english-martyrs-catholic-school-and-sixth-form-college",
-    "teaching-vacancies-school-business-support-officer-4f666a22-4f7e-406a-a455-26990b223448"
+    "teaching-vacancies-administrative-assistant-st-joseph-s-catholic-primary-school-hartlepool",
+    "teaching-vacancies-examinations-officer-whickham-school"
   ]
 }

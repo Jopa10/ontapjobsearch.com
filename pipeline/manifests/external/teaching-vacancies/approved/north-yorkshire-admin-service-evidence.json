@@ -1,18 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:57+00:00",
+  "generated_at": "2026-12-02T06:29:59+00:00",
   "source": "Teaching Vacancies",
   "region": "Yorkshire - North",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "2c976eae0a3152f35d099a306e8f5d9b0e507fe6a1a530e2f078793a7f4eabd0",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "f108b916f3b53f4c9051a89e28f951a6ec6ffd29a15d2d4e41ae20ec1af8735f",
-  "summary_md_sha256": "cc4df183595f1efdfd57918a813118119b898322fe4214fa598cb9341c774188",
-  "approved_snapshot_sha256": "211e7bd78c26c8d5efa6f07c891920a398e75adc07bcd9f17f8741f08ddf1cc9",
+  "review_date": "2026-12-02",
+  "review_fingerprint": "ab8b2b52a585eb3f6f83d221b53f6d1f489ddbf3c1e46cae2790bcf06ad8a0c3",
+  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
+  "review_csv_sha256": "9a9110aefd93e032403946c507f3c6fae4689d296d00effbef833289ce2808d2",
+  "summary_md_sha256": "39c4680547b02ecdc300fba7b02c3347d5ff8db70b3d109708239bdd85eea924",
+  "approved_snapshot_sha256": "746980242140b0cb8bd06c48ab38a4ab8fc1cd99394dd5913fbe2a908f5a026f",
   "approved_rows": 1,
   "approved_job_ids": [
-    "teaching-vacancies-receptionist-administrator-ebor-academy-trust"
+    "teaching-vacancies-receptionist-administrator-59e3d5e7-ef73-4d9a-828b-dc3548b32d35"
   ]
 }
