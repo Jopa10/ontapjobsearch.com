@@ -4,6 +4,7 @@ on:
     paths:
       - 'scripts/google-indexing-*.ts'
       - '.github/workflows/google-indexing-api.yml'
+      - '.github/workflows/replay-google-indexing-analytics.yml'
       - '.github/workflows/test-google-indexing-analytics.yml'
 permissions:
   contents: read
@@ -45,7 +46,21 @@ jobs:
             fs.writeFileSync(process.env.GOOGLE_INDEXING_ANALYTICS_PATH, rows.map(x=>JSON.stringify(x)).join('\n')+'\n');
           })().catch(e=>{console.error(e);process.exitCode=1});
           JS
+      - uses: actions/upload-artifact@v4
+        id: fixture
+        with:
+          name: indexing-path-fixture
+          path: /tmp/indexing-test.jsonl
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ steps.fixture.outputs.artifact-id }}
+          path: ${{ runner.temp }}/indexing-path-test
+          merge-multiple: true
+      - name: Verify actual artifact extraction path
+        run: test -f "${{ runner.temp }}/indexing-path-test/indexing-test.jsonl"
       - name: Write and replay journal
+        env:
+          GOOGLE_INDEXING_ANALYTICS_PATH: ${{ runner.temp }}/indexing-path-test/indexing-test.jsonl
         run: |
           npx tsx scripts/google-indexing-analytics.ts
           npx tsx scripts/google-indexing-analytics.ts

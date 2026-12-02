@@ -1,0 +1,50 @@
+name: Replay Google indexing analytics
+on:
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: 'Original Google Indexing API workflow run ID'
+        required: true
+        type: string
+      artifact_id:
+        description: 'Original attempt journal artifact ID'
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    environment: neon-prod-daily-shadow
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify source run and artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_RUN: ${{ inputs.source_run_id }}
+          ARTIFACT_ID: ${{ inputs.artifact_id }}
+        run: |
+          set -euo pipefail
+          [[ "$SOURCE_RUN" =~ ^[0-9]+$ && "$ARTIFACT_ID" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN" | jq -e '.name == "Google Indexing API" and .head_branch == "main" and .status == "completed"'
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT_ID" | jq -e --arg run "$SOURCE_RUN" '.expired == false and (.name | startswith("google-indexing-attempts-")) and (.workflow_run.id | tostring) == $run'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.source_run_id }}
+          artifact-ids: ${{ inputs.artifact_id }}
+          path: ${{ runner.temp }}/indexing-analytics
+          merge-multiple: true
+      - name: Replay journal to Neon and verify readback
+        env:
+          GOOGLE_INDEXING_ANALYTICS_PATH: ${{ runner.temp }}/indexing-analytics/google-indexing-attempts.jsonl
+          ONTAP_NEON_PROD_DAILY_WRITE_URL: ${{ secrets.ONTAP_NEON_PROD_DAILY_WRITE_URL }}
+        run: npx tsx scripts/google-indexing-analytics.ts

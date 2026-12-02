@@ -400,6 +400,7 @@ jobs:
         with:
           artifact-ids: ${{ needs.submit-job-urls.outputs.analytics_artifact }}
           path: ${{ runner.temp }}/indexing-analytics
+          merge-multiple: true
       - name: Write analytical records without changing quota state
         env:
           GOOGLE_INDEXING_ANALYTICS_PATH: ${{ runner.temp }}/indexing-analytics/google-indexing-attempts.jsonl
