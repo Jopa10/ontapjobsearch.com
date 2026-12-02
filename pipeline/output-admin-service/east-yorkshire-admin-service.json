@@ -337,11 +337,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9356-26-00037",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9356-26-00037",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5756114",
@@ -359,10 +355,24 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9356-26-00031",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9356-26-00031",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
+  },
+  {
+    "job_id": "nhs-5752933",
+    "source": "NHS Jobs",
+    "title": "Administrative Assistant",
+    "company": "Humber Teaching NHS Foundation Trust",
+    "advertiser_name": "Humber Teaching NHS Foundation Trust",
+    "location": "Hull, HU2 9AY",
+    "region": "Yorkshire - East",
+    "salary": "£25272.00",
+    "employment_type": "Permanent",
+    "posted_date": "2026-11-26T11:00:41.880762",
+    "closing_date": "2026-12-02",
+    "description": "Hull West & Central Locality Team are looking to recruit a highly motivated Band 2 Administration Assistant. They will be primarily based within the Hull Community Mental Health Team in Hull East but may be required to work at West on occasions. Will be required to deal with calls and enquiries from service users, staff and other agencies on a daily basis. They will be expected to support the team with general administrative issues and support the senior band 3 administrators with their role as necessary. Applicants will be expected to have previous experience of working in a busy office environment and be able to display a high standard of communication, organisational and interpersonal skills. Applicants should be self-motivated and a committed team player with the ability to work both individually and as part of a team. The ability to prioritise workloads, maintain flexibility in response to change and have a proactive approach to work is important; as is the ability to maintain a calm, positive attitude and use of initiative when dealing with unexpected situations. The post holder will receive regular supervision and attend relevant training identified through Knowledge and Skills Framework processes and their Appraisal review. Please note that this advertised vacancy does not meet the UKVI eligibility requirements for a Skilled Worker Visa and therefore HTFT would not be able to issue a Certificate of Sponsorship for this role. Answering phone calls and taking and passing of messages to relevant clinicians. Preparing and editing letters and emails. Maintaining the storage of files/folders on servers. Covering reception. Inputting on Lorenzo System. Adding/Closing of CPA's, Clusters, Access Plans and referralsDiary management. General Office Duties. For further information for this vacancy please see the attached Job Description and Person Specification.",
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9338-26-00026",
+    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9338-26-00026",
+    "switchability": "OPEN_SWITCH",
+    "hc_tier": "A"
   }
 ]

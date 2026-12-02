@@ -214,10 +214,24 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/S0001-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/S0001-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
+  },
+  {
+    "job_id": "nhs-5746070",
+    "source": "NHS Jobs",
+    "title": "HR Administrator",
+    "company": "Hereford Medical Group",
+    "advertiser_name": "Hereford Medical Group",
+    "location": "Hereford, HR1 1BB",
+    "region": "Herefordshire",
+    "salary": "£26064.98",
+    "employment_type": "Permanent",
+    "posted_date": "2026-11-23T15:38:50.304382",
+    "closing_date": "2026-12-10",
+    "description": "Are you a people focused person? We are looking for an enthusiastic and highly organized, compassionate friendly person to join our HR team as an administrator. This is a fantastic opportunity for someone who enjoys working with people, has excellent attention to detail and wants to play an important part in supporting the employee journey from recruitment and onboarding through to employee development and providing general advice and support. You will work as part of a small HR team in a large organisation, providing HR administration support to both the HR team and managers. We welcome applicants who have completed a CIPD qualification Level 3 or above , but equally we can provide sponsorship on the course for the right person. This is an opportunity for someone who would like a career in HR, as we can support your personal growth and development. Please read the job description for completeness Provide day-to-day administrative support to the HR team. Assist with recruitment, including advertising vacancies, arranging interviews and communicating with candidates. Coordinate new starter processes, including contracts, offer letters and onboarding documentation. Maintain accurate and up-to-date employee records and HR systems. Prepare HR letters, documentation and reports. Support the administration of holidays, sickness absence and employee changes. Respond to employee queries in a professional and confidential manner Ensure all HR records and processes comply with company policies and relevant employment Please see the attached job description and person specification for details of role requirements of the HR Administrator.",
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0871-26-00000",
+    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0871-26-00000",
+    "switchability": "OPEN_SWITCH",
+    "hc_tier": "B"
   }
 ]
