@@ -21,7 +21,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Piper Hill High School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-business-support-officer-attendance-admissions-the-olive-school-manchester",
@@ -45,7 +49,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "The Olive School, Manchester",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-school-data-administrator",
@@ -69,7 +77,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Camberwell Park Specialist Support School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "23643_225799099",
@@ -2912,7 +2924,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0432-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0432-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5761855",
@@ -2930,7 +2946,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2981-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2981-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5757570",
@@ -2948,7 +2968,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0335-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0335-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5757089",
@@ -2966,7 +2990,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1532-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1532-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5736645",
@@ -2984,6 +3012,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1232-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1232-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

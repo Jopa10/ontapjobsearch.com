@@ -21,7 +21,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Hyde High School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-trust-finance-officer-term-time-plus-1-week",
@@ -45,7 +49,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Achieve And Learn Trust",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "23643_225801269",
@@ -663,7 +671,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9311-26-00020",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9311-26-00020",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5746924",
@@ -681,7 +693,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9311-26-00013",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9311-26-00013",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5737590",
@@ -699,6 +715,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9311-26-00002",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9311-26-00002",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
