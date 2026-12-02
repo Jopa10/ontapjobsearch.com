@@ -17,9 +17,9 @@ import hampshireSupportWorkerJobs from '../hampshire/support-worker.json';
 const canonicalUrl = 'https://www.ontapjobsearch.com/browse-jobs';
 
 export const metadata: Metadata = {
-  title: 'Browse UK Jobs by Role and Region | Ontap Job Search',
+  title: 'Browse UK Jobs by Role and Region | Ontap Jobs',
   description:
-    'Browse current UK admin, office support, customer service and support worker job pages by role and region.',
+    'Browse current UK jobs in Admin & Business Support, Finance & Accounts, Legal Assistant & Paralegal and Marketing by role and location.',
   alternates: { canonical: canonicalUrl },
 };
 
