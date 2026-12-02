@@ -55,4 +55,13 @@ async function main() {
     for (const [key, count] of summary) console.log(count + ' | ' + key);
   } finally { await pool.end(); }
 }
-main().catch(() => { console.error('Production Neon indexing analytics write failed; replay the saved journal artifact.'); process.exitCode = 1; });
+main().catch((error: unknown) => {
+  // Never print a connection string, SQL parameter, or arbitrary driver detail.
+  const code = typeof error === 'object' && error !== null && 'code' in error
+    ? String(error.code) : '';
+  const safeCode = /^[A-Z0-9_]{2,20}$/.test(code) ? code : 'unavailable';
+  const known = ['Expected indexing journal is missing', 'Production Neon writer is unavailable', 'Invalid indexing analytics row', 'Neon analytics readback mismatch'];
+  const reason = error instanceof Error && known.includes(error.message) ? error.message : 'Database, journal parsing or archive error';
+  console.error('Production Neon indexing analytics write failed: ' + reason + ' (code: ' + safeCode + '). Replay the saved journal artifact.');
+  process.exitCode = 1;
+});
