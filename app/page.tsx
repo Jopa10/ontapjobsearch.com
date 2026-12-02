@@ -51,7 +51,7 @@ const families = [
   { id: 'marketing', label: 'Marketing', icon: 'megaphone' },
 ] as const;
 
-const popularCities = ['London', 'Manchester', 'Leeds', 'Newcastle', 'Birmingham', 'Bristol', 'Liverpool', 'Sheffield', 'Nottingham', 'Reading', 'Northampton'];
+const popularCities = ['London', 'Manchester', 'Leeds', 'Newcastle', 'Birmingham', 'Bristol', 'Liverpool', 'Sheffield', 'Bradford', 'Stoke-on-Trent', 'Northampton'];
 // Optional seasonal photo, supplied later. It occupies no additional layout space.
 const seasonalHeroImage = '/assets/seasonal-hero.webp';
 
