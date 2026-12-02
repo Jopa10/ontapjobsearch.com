@@ -22,7 +22,7 @@ export default function AboutPage() {
       <div className="space-y-8 leading-7">
         <section>
           <h2 className="mb-3 text-2xl font-semibold">What is Ontap Jobs?</h2>
-          <p>Ontap Jobs is an independent UK job-search service specialising in office-based and business support careers, with salaries typically between £25,000 and £42,000.</p>
+          <p>Ontap Jobs (the everyday name for Ontap Job Search) is an independent UK job-search service specialising in office-based and business support careers, with salaries typically between £25,000 and £42,000.</p>
           <p className="mt-3">Unlike general job boards, Ontap Jobs focuses on four core occupational areas, helping jobseekers find relevant opportunities without searching through thousands of unrelated vacancies.</p>
         </section>
         <section>
