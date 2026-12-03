@@ -2,7 +2,7 @@
   "threshold": 6,
   "near_threshold": 4,
   "published_slices_scanned": 16,
-  "jobs_scanned": 1567,
+  "jobs_scanned": 1483,
   "regional_markets_defined": 81,
   "market_rows_monitored": 99,
   "opportunities": [
@@ -228,6 +228,19 @@
       "registered_market": true
     },
     {
+      "region": "north-east",
+      "slice": "service-administrator-jobs",
+      "locality": "Sunderland",
+      "jobs": 8,
+      "threshold": 6,
+      "status": "LIVE",
+      "basis": "configured-catchment",
+      "parent_json": "app/north-east/service-administrator-jobs.json",
+      "existing_route": "/sunderland/service-administrator-jobs",
+      "active": true,
+      "registered_market": true
+    },
+    {
       "region": "sussex",
       "slice": "service-administrator-jobs",
       "locality": "Horsham",
@@ -276,19 +289,6 @@
       "basis": "configured-catchment",
       "parent_json": "app/kent/service-administrator-jobs.json",
       "existing_route": "/maidstone/service-administrator-jobs",
-      "active": true,
-      "registered_market": true
-    },
-    {
-      "region": "north-east",
-      "slice": "service-administrator-jobs",
-      "locality": "Sunderland",
-      "jobs": 7,
-      "threshold": 6,
-      "status": "LIVE",
-      "basis": "configured-catchment",
-      "parent_json": "app/north-east/service-administrator-jobs.json",
-      "existing_route": "/sunderland/service-administrator-jobs",
       "active": true,
       "registered_market": true
     },
@@ -400,7 +400,7 @@
       "region": "coventry-warwickshire",
       "slice": "service-administrator-jobs",
       "locality": "Warwickshire",
-      "jobs": 38,
+      "jobs": 37,
       "threshold": 6,
       "status": "QUALIFIES",
       "basis": "exact-location-unregistered",
@@ -413,7 +413,7 @@
       "region": "north-east",
       "slice": "service-administrator-jobs",
       "locality": "Tyne And Wear",
-      "jobs": 23,
+      "jobs": 19,
       "threshold": 6,
       "status": "QUALIFIES",
       "basis": "exact-location-unregistered",
@@ -423,17 +423,30 @@
       "registered_market": false
     },
     {
-      "region": "north-east",
+      "region": "west-yorkshire",
       "slice": "service-administrator-jobs",
-      "locality": "County Durham",
-      "jobs": 12,
+      "locality": "Wakefield",
+      "jobs": 14,
       "threshold": 6,
       "status": "QUALIFIES",
-      "basis": "exact-location-unregistered",
-      "parent_json": "app/north-east/service-administrator-jobs.json",
+      "basis": "regional-market",
+      "parent_json": "app/west-yorkshire/service-administrator-jobs.json",
       "existing_route": "",
       "active": false,
-      "registered_market": false
+      "registered_market": true
+    },
+    {
+      "region": "surrey",
+      "slice": "service-administrator-jobs",
+      "locality": "Woking",
+      "jobs": 11,
+      "threshold": 6,
+      "status": "QUALIFIES",
+      "basis": "regional-market",
+      "parent_json": "app/surrey/service-administrator-jobs.json",
+      "existing_route": "",
+      "active": false,
+      "registered_market": true
     },
     {
       "region": "sussex",
@@ -444,19 +457,6 @@
       "status": "QUALIFIES",
       "basis": "regional-market",
       "parent_json": "app/sussex/support-worker.json",
-      "existing_route": "",
-      "active": false,
-      "registered_market": true
-    },
-    {
-      "region": "west-yorkshire",
-      "slice": "service-administrator-jobs",
-      "locality": "Wakefield",
-      "jobs": 11,
-      "threshold": 6,
-      "status": "QUALIFIES",
-      "basis": "regional-market",
-      "parent_json": "app/west-yorkshire/service-administrator-jobs.json",
       "existing_route": "",
       "active": false,
       "registered_market": true
@@ -491,7 +491,7 @@
       "region": "surrey",
       "slice": "service-administrator-jobs",
       "locality": "Guildford",
-      "jobs": 10,
+      "jobs": 9,
       "threshold": 6,
       "status": "QUALIFIES",
       "basis": "regional-market",
@@ -501,17 +501,17 @@
       "registered_market": true
     },
     {
-      "region": "surrey",
+      "region": "north-east",
       "slice": "service-administrator-jobs",
-      "locality": "Woking",
-      "jobs": 10,
+      "locality": "County Durham",
+      "jobs": 8,
       "threshold": 6,
       "status": "QUALIFIES",
-      "basis": "regional-market",
-      "parent_json": "app/surrey/service-administrator-jobs.json",
+      "basis": "exact-location-unregistered",
+      "parent_json": "app/north-east/service-administrator-jobs.json",
       "existing_route": "",
       "active": false,
-      "registered_market": true
+      "registered_market": false
     },
     {
       "region": "surrey",
@@ -522,19 +522,6 @@
       "status": "QUALIFIES",
       "basis": "regional-market",
       "parent_json": "app/surrey/service-administrator-jobs.json",
-      "existing_route": "",
-      "active": false,
-      "registered_market": true
-    },
-    {
-      "region": "sussex",
-      "slice": "support-worker",
-      "locality": "Brighton & Hove",
-      "jobs": 8,
-      "threshold": 6,
-      "status": "QUALIFIES",
-      "basis": "regional-market",
-      "parent_json": "app/sussex/support-worker.json",
       "existing_route": "",
       "active": false,
       "registered_market": true
@@ -553,27 +540,40 @@
       "registered_market": true
     },
     {
-      "region": "north-east",
-      "slice": "support-worker-jobs",
-      "locality": "Newcastle",
-      "jobs": 6,
+      "region": "sussex",
+      "slice": "support-worker",
+      "locality": "Brighton & Hove",
+      "jobs": 7,
       "threshold": 6,
       "status": "QUALIFIES",
       "basis": "regional-market",
-      "parent_json": "app/north-east/support-worker-jobs.json",
+      "parent_json": "app/sussex/support-worker.json",
       "existing_route": "",
       "active": false,
       "registered_market": true
     },
     {
-      "region": "north-yorkshire",
+      "region": "coventry-warwickshire",
       "slice": "service-administrator-jobs",
-      "locality": "Northallerton",
-      "jobs": 6,
+      "locality": "Nuneaton",
+      "jobs": 5,
       "threshold": 6,
-      "status": "QUALIFIES",
+      "status": "NEAR",
       "basis": "regional-market",
-      "parent_json": "app/north-yorkshire/service-administrator-jobs.json",
+      "parent_json": "app/coventry-warwickshire/service-administrator-jobs.json",
+      "existing_route": "",
+      "active": false,
+      "registered_market": true
+    },
+    {
+      "region": "kent",
+      "slice": "service-administrator-jobs",
+      "locality": "Medway",
+      "jobs": 5,
+      "threshold": 6,
+      "status": "NEAR",
+      "basis": "regional-market",
+      "parent_json": "app/kent/service-administrator-jobs.json",
       "existing_route": "",
       "active": false,
       "registered_market": true
@@ -607,6 +607,19 @@
     {
       "region": "london",
       "slice": "service-administrator-jobs",
+      "locality": "Kingston Upon Thames",
+      "jobs": 5,
+      "threshold": 6,
+      "status": "NEAR",
+      "basis": "exact-location-unregistered",
+      "parent_json": "app/london/service-administrator-jobs.json",
+      "existing_route": "",
+      "active": false,
+      "registered_market": false
+    },
+    {
+      "region": "london",
+      "slice": "service-administrator-jobs",
       "locality": "Romford",
       "jobs": 5,
       "threshold": 6,
@@ -616,6 +629,58 @@
       "existing_route": "",
       "active": false,
       "registered_market": false
+    },
+    {
+      "region": "north-east",
+      "slice": "support-worker-jobs",
+      "locality": "Newcastle",
+      "jobs": 5,
+      "threshold": 6,
+      "status": "NEAR",
+      "basis": "regional-market",
+      "parent_json": "app/north-east/support-worker-jobs.json",
+      "existing_route": "",
+      "active": false,
+      "registered_market": true
+    },
+    {
+      "region": "north-east",
+      "slice": "support-worker-jobs",
+      "locality": "Washington",
+      "jobs": 5,
+      "threshold": 6,
+      "status": "NEAR",
+      "basis": "exact-location-unregistered",
+      "parent_json": "app/north-east/support-worker-jobs.json",
+      "existing_route": "",
+      "active": false,
+      "registered_market": false
+    },
+    {
+      "region": "north-yorkshire",
+      "slice": "service-administrator-jobs",
+      "locality": "Northallerton",
+      "jobs": 5,
+      "threshold": 6,
+      "status": "NEAR",
+      "basis": "regional-market",
+      "parent_json": "app/north-yorkshire/service-administrator-jobs.json",
+      "existing_route": "",
+      "active": false,
+      "registered_market": true
+    },
+    {
+      "region": "surrey",
+      "slice": "service-administrator-jobs",
+      "locality": "Camberley",
+      "jobs": 5,
+      "threshold": 6,
+      "status": "NEAR",
+      "basis": "regional-market",
+      "parent_json": "app/surrey/service-administrator-jobs.json",
+      "existing_route": "",
+      "active": false,
+      "registered_market": true
     },
     {
       "region": "surrey",
@@ -657,19 +722,6 @@
       "registered_market": false
     },
     {
-      "region": "west-yorkshire",
-      "slice": "service-administrator-jobs",
-      "locality": "Castleford",
-      "jobs": 5,
-      "threshold": 6,
-      "status": "NEAR",
-      "basis": "regional-market",
-      "parent_json": "app/west-yorkshire/service-administrator-jobs.json",
-      "existing_route": "",
-      "active": false,
-      "registered_market": true
-    },
-    {
       "region": "coventry-warwickshire",
       "slice": "service-administrator-jobs",
       "locality": "Rugby",
@@ -696,6 +748,19 @@
       "registered_market": true
     },
     {
+      "region": "hampshire",
+      "slice": "support-worker",
+      "locality": "Portsmouth",
+      "jobs": 4,
+      "threshold": 6,
+      "status": "NEAR",
+      "basis": "regional-market",
+      "parent_json": "app/hampshire/support-worker.json",
+      "existing_route": "",
+      "active": false,
+      "registered_market": true
+    },
+    {
       "region": "kent",
       "slice": "service-administrator-jobs",
       "locality": "Dover",
@@ -707,19 +772,6 @@
       "existing_route": "",
       "active": false,
       "registered_market": false
-    },
-    {
-      "region": "kent",
-      "slice": "service-administrator-jobs",
-      "locality": "Medway",
-      "jobs": 4,
-      "threshold": 6,
-      "status": "NEAR",
-      "basis": "regional-market",
-      "parent_json": "app/kent/service-administrator-jobs.json",
-      "existing_route": "",
-      "active": false,
-      "registered_market": true
     },
     {
       "region": "london",
@@ -750,7 +802,7 @@
     {
       "region": "london",
       "slice": "service-administrator-jobs",
-      "locality": "Kingston Upon Thames",
+      "locality": "Islington",
       "jobs": 4,
       "threshold": 6,
       "status": "NEAR",
@@ -852,19 +904,6 @@
       "registered_market": false
     },
     {
-      "region": "north-east",
-      "slice": "support-worker-jobs",
-      "locality": "Washington",
-      "jobs": 4,
-      "threshold": 6,
-      "status": "NEAR",
-      "basis": "exact-location-unregistered",
-      "parent_json": "app/north-east/support-worker-jobs.json",
-      "existing_route": "",
-      "active": false,
-      "registered_market": false
-    },
-    {
       "region": "north-yorkshire",
       "slice": "service-administrator-jobs",
       "locality": "Malton",
@@ -873,19 +912,6 @@
       "status": "NEAR",
       "basis": "exact-location-unregistered",
       "parent_json": "app/north-yorkshire/service-administrator-jobs.json",
-      "existing_route": "",
-      "active": false,
-      "registered_market": false
-    },
-    {
-      "region": "south-yorkshire",
-      "slice": "service-administrator-jobs",
-      "locality": "Brinsworth",
-      "jobs": 4,
-      "threshold": 6,
-      "status": "NEAR",
-      "basis": "exact-location-unregistered",
-      "parent_json": "app/south-yorkshire/service-administrator-jobs.json",
       "existing_route": "",
       "active": false,
       "registered_market": false
@@ -930,14 +956,14 @@
       "registered_market": false
     },
     {
-      "region": "sussex",
-      "slice": "support-worker",
-      "locality": "Eastbourne",
+      "region": "west-yorkshire",
+      "slice": "service-administrator-jobs",
+      "locality": "Castleford",
       "jobs": 4,
       "threshold": 6,
       "status": "NEAR",
       "basis": "regional-market",
-      "parent_json": "app/sussex/support-worker.json",
+      "parent_json": "app/west-yorkshire/service-administrator-jobs.json",
       "existing_route": "",
       "active": false,
       "registered_market": true
@@ -956,17 +982,17 @@
       "registered_market": false
     },
     {
-      "region": "coventry-warwickshire",
+      "region": "west-yorkshire",
       "slice": "service-administrator-jobs",
-      "locality": "Nuneaton",
-      "jobs": 3,
+      "locality": "Sowerby Bridge",
+      "jobs": 4,
       "threshold": 6,
-      "status": "BUILDING",
-      "basis": "regional-market",
-      "parent_json": "app/coventry-warwickshire/service-administrator-jobs.json",
+      "status": "NEAR",
+      "basis": "exact-location-unregistered",
+      "parent_json": "app/west-yorkshire/service-administrator-jobs.json",
       "existing_route": "",
       "active": false,
-      "registered_market": true
+      "registered_market": false
     },
     {
       "region": "hampshire",
@@ -995,14 +1021,14 @@
       "registered_market": true
     },
     {
-      "region": "hampshire",
-      "slice": "support-worker",
-      "locality": "Eastleigh",
+      "region": "kent",
+      "slice": "service-administrator-jobs",
+      "locality": "Canterbury",
       "jobs": 3,
       "threshold": 6,
       "status": "BUILDING",
       "basis": "regional-market",
-      "parent_json": "app/hampshire/support-worker.json",
+      "parent_json": "app/kent/service-administrator-jobs.json",
       "existing_route": "",
       "active": false,
       "registered_market": true
@@ -1034,27 +1060,14 @@
       "registered_market": true
     },
     {
-      "region": "north-east",
-      "slice": "support-worker-jobs",
-      "locality": "Sunderland",
+      "region": "sussex",
+      "slice": "support-worker",
+      "locality": "Eastbourne",
       "jobs": 3,
       "threshold": 6,
       "status": "BUILDING",
       "basis": "regional-market",
-      "parent_json": "app/north-east/support-worker-jobs.json",
-      "existing_route": "",
-      "active": false,
-      "registered_market": true
-    },
-    {
-      "region": "surrey",
-      "slice": "service-administrator-jobs",
-      "locality": "Camberley",
-      "jobs": 3,
-      "threshold": 6,
-      "status": "BUILDING",
-      "basis": "regional-market",
-      "parent_json": "app/surrey/service-administrator-jobs.json",
+      "parent_json": "app/sussex/support-worker.json",
       "existing_route": "",
       "active": false,
       "registered_market": true
@@ -1088,25 +1101,12 @@
     {
       "region": "hampshire",
       "slice": "support-worker",
-      "locality": "Portsmouth",
+      "locality": "Eastleigh",
       "jobs": 2,
       "threshold": 6,
       "status": "BUILDING",
       "basis": "regional-market",
       "parent_json": "app/hampshire/support-worker.json",
-      "existing_route": "",
-      "active": false,
-      "registered_market": true
-    },
-    {
-      "region": "kent",
-      "slice": "service-administrator-jobs",
-      "locality": "Canterbury",
-      "jobs": 2,
-      "threshold": 6,
-      "status": "BUILDING",
-      "basis": "regional-market",
-      "parent_json": "app/kent/service-administrator-jobs.json",
       "existing_route": "",
       "active": false,
       "registered_market": true
@@ -1177,32 +1177,6 @@
       "registered_market": true
     },
     {
-      "region": "south-yorkshire",
-      "slice": "support-worker",
-      "locality": "Rotherham",
-      "jobs": 2,
-      "threshold": 6,
-      "status": "BUILDING",
-      "basis": "regional-market",
-      "parent_json": "app/south-yorkshire/support-worker.json",
-      "existing_route": "",
-      "active": false,
-      "registered_market": true
-    },
-    {
-      "region": "sussex",
-      "slice": "service-administrator-jobs",
-      "locality": "Worthing",
-      "jobs": 2,
-      "threshold": 6,
-      "status": "BUILDING",
-      "basis": "regional-market",
-      "parent_json": "app/sussex/service-administrator-jobs.json",
-      "existing_route": "",
-      "active": false,
-      "registered_market": true
-    },
-    {
       "region": "sussex",
       "slice": "support-worker",
       "locality": "Crawley",
@@ -1224,6 +1198,19 @@
       "status": "BUILDING",
       "basis": "regional-market",
       "parent_json": "app/west-yorkshire/service-administrator-jobs.json",
+      "existing_route": "",
+      "active": false,
+      "registered_market": true
+    },
+    {
+      "region": "west-yorkshire",
+      "slice": "support-worker",
+      "locality": "Bradford",
+      "jobs": 2,
+      "threshold": 6,
+      "status": "BUILDING",
+      "basis": "regional-market",
+      "parent_json": "app/west-yorkshire/support-worker.json",
       "existing_route": "",
       "active": false,
       "registered_market": true
@@ -1346,6 +1333,32 @@
       "registered_market": true
     },
     {
+      "region": "kent",
+      "slice": "service-administrator-jobs",
+      "locality": "Folkestone",
+      "jobs": 1,
+      "threshold": 6,
+      "status": "BUILDING",
+      "basis": "regional-market",
+      "parent_json": "app/kent/service-administrator-jobs.json",
+      "existing_route": "",
+      "active": false,
+      "registered_market": true
+    },
+    {
+      "region": "north-east",
+      "slice": "support-worker-jobs",
+      "locality": "Sunderland",
+      "jobs": 1,
+      "threshold": 6,
+      "status": "BUILDING",
+      "basis": "regional-market",
+      "parent_json": "app/north-east/support-worker-jobs.json",
+      "existing_route": "",
+      "active": false,
+      "registered_market": true
+    },
+    {
       "region": "north-yorkshire",
       "slice": "service-administrator-jobs",
       "locality": "Selby",
@@ -1424,14 +1437,14 @@
       "registered_market": true
     },
     {
-      "region": "west-yorkshire",
-      "slice": "support-worker",
-      "locality": "Bradford",
+      "region": "sussex",
+      "slice": "service-administrator-jobs",
+      "locality": "Worthing",
       "jobs": 1,
       "threshold": 6,
       "status": "BUILDING",
       "basis": "regional-market",
-      "parent_json": "app/west-yorkshire/support-worker.json",
+      "parent_json": "app/sussex/service-administrator-jobs.json",
       "existing_route": "",
       "active": false,
       "registered_market": true
@@ -1502,14 +1515,14 @@
       "registered_market": true
     },
     {
-      "region": "kent",
-      "slice": "service-administrator-jobs",
-      "locality": "Folkestone",
+      "region": "south-yorkshire",
+      "slice": "support-worker",
+      "locality": "Rotherham",
       "jobs": 0,
       "threshold": 6,
       "status": "BELOW",
       "basis": "regional-market",
-      "parent_json": "app/kent/service-administrator-jobs.json",
+      "parent_json": "app/south-yorkshire/support-worker.json",
       "existing_route": "",
       "active": false,
       "registered_market": true
