@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-12-02
-review_fingerprint: 72e0988e76c7d4676792461e7e165d72d8a609268641082aaff43fd7a99587b9
+review_date: 2026-12-03
+review_fingerprint: 08c2ee2a71f48c6497c8fa3422336e9f9eb7615f77da528d145ab2587063bd93
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,28 +10,28 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-02T03:21:49+00:00
+Run generated: 2026-12-03T08:03:10+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 1136
+JobG8 comparison rows: 1023
 Approved NEJobs comparison rows: 0
 
 ## Funnel
 - VONNE listings read: 15
-- Detail-page candidates: 4
-- Detail pages fetched successfully: 4
+- Detail-page candidates: 2
+- Detail pages fetched successfully: 2
 - Detail failures/listing fallbacks: 0
-- Obvious hard passes not detail-fetched: 11
+- Obvious hard passes not detail-fetched: 13
 - Tees Valley explicitly excluded: 2
-- Outside or unmapped geography excluded: 3
+- Outside or unmapped geography excluded: 4
 - Generic/derived geography rows requiring review: 2
-- Retained target candidates: 10
+- Retained target candidates: 9
 
 ## Outcomes
 - HC: 0
-- POSS: 5
-- HARD_PASS: 5
+- POSS: 3
+- HARD_PASS: 6
 - Final selected after remembered/manual actions: 0
-- Final POSS awaiting decision: 5
+- Final POSS awaiting decision: 3
 - Manually excluded: 0
 ## Detail diagnostics
 - No unresolved detail-page failures.
@@ -70,40 +70,14 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173824
 ---
 ---
 action:
-POSS | North East - County Durham & Darlington/Hartlepool | County Durham | £28,000 to 30,000 Per Annum | Service Support Coordinator – Durham and Darlington Women’s Diversion Service
-employer: One Small Thing
-closing_date: Wednesday, December 16, 2026 - 12:00
-geography: CONFIRMED — location: approved location fallback
-reason: provisional transferable-office review
-source: VONNE
-tracking_key: vonne-173798
-vacancy_fingerprint: 6ff203e830963988c1f705ee7ee1b5cfbb187fa7416f465a9351c7f1236599f2
-source_job_id: 173798
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173798
----
----
-action:
-POSS | North East - Tyneside, Wearside & Northumberland | Northumberland | £25,878 to 34,240 Per Annum | Criminal Justice Recovery Coordinator
-employer: Waythrough
-closing_date: Thursday, December 10, 2026 - 00:00
-geography: CONFIRMED — location: approved location fallback
-reason: annualised upper salary £34,240 exceeds North East review point £30,000
-source: VONNE
-tracking_key: vonne-173799
-vacancy_fingerprint: b28bf79e9ddb7f063026dea14181d075857a155467b3a1481a3b2fb8cceb2610
-source_job_id: 173799
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173799
----
----
-action:
 POSS | North East - Tyneside, Wearside & Northumberland | Gateshead | £33,323 Per Annum | Team Leader
-employer: Team Leader
+employer: Citizens Advice Gateshead
 closing_date: 09 December 2026
 geography: CONFIRMED — location: exact area
-reason: possible cross-source duplicate requires review
+reason: annualised upper salary £33,323 exceeds North East review point £30,000
 source: VONNE
 tracking_key: vonne-173828
-vacancy_fingerprint: b3c5fed175752092197d0cbce0772ebff3672f0c1affe9230b1fc0552d42b72e
+vacancy_fingerprint: af040e0398411c63c45fc06f4464690b22d2d0a08de6283bdd5186a538adae37
 source_job_id: 173828
 source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173828
 ---
@@ -116,6 +90,7 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173828
 - [Chief Executive](https://www.vonne.org.uk/vonne-jobs-details?cid=173826) — out-of-scope VONNE occupation.
 - [Community Cohesion Manager (Premier League Programmes)](https://www.vonne.org.uk/vonne-jobs-details?cid=173833) — out-of-scope VONNE occupation.
 - [Dementia Support Worker (20hours)](https://www.vonne.org.uk/vonne-jobs-details?cid=172791) — out-of-scope VONNE occupation.
+- [Head of Finance, Governance & Resources](https://www.vonne.org.uk/vonne-jobs-details?cid=173512) — out-of-scope VONNE occupation.
 - [Mentor Advocacy](https://www.vonne.org.uk/vonne-jobs-details?cid=173802) — insufficient service-admin evidence.
 - [Trainee Debt Adviser](https://www.vonne.org.uk/vonne-jobs-details?cid=173801) — insufficient service-admin evidence.
 
