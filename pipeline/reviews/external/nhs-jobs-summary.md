@@ -2,15 +2,51 @@
 
 review_date: 2026-12-03
 
-- Open Administrative & Clerical rows reviewed: 1944
+- Open Administrative & Clerical rows reviewed: 1947
 - Auto/remembered selected: 312
 - Selected HC Tier A: 157
 - Selected HC Tier B: 155
-- POSS awaiting decision: 1529
+- POSS awaiting decision: 1532
 - Excluded: 0
 - HARD_PASS: 103
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | Northamptonshire | Brackley, NN13 6QZ | Negotiable | Admin Manager
+source_job_id: 5767515
+title: Admin Manager
+employer: Brackley Medical Centre
+region: Northamptonshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2001-26-00001
+factual_fingerprint: 390396d47f269f00746d53809140bfd570d5d2ed763a2f79485402d8b54f8c1b
+---
+
+---
+action:
+POSS | NHS Jobs | Cambridgeshire | Cambridge, CB2 0QQ | £94356.00 to £108814.00 | Associate Director of People and Culture
+source_job_id: 5767541
+title: Associate Director of People and Culture
+employer: Cambridge University Hospital NHS Foundation Trust
+region: Cambridgeshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9180-26-00073
+factual_fingerprint: 7fd3720b36aacd918d7e61cad6abb6ab9dac036a1b92a5d0fb71f7c91e133970
+---
+
+---
+action:
+POSS | NHS Jobs | London | Uxbridge, UB8 1QG | £63665.00 to £70887.00 | HHCP Delivery / PMO Lead.
+source_job_id: 5767033
+title: HHCP Delivery / PMO Lead.
+employer: Central and North West London NHS Foundation Trust
+region: London
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9333-26-00067
+factual_fingerprint: 1a5ae95a3b5ca0d76e2205c7f4f9b0839355889f8ce60a9e90f43a625ec080b0
+---
 
 ---
 action:
@@ -465,7 +501,7 @@ employer: Chelsea and Westminster Hospital NHS Foundation Trust
 region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9289-CR-193-A
-factual_fingerprint: 8ac57c03eb7d549d158800a9800520fec03ca4caad98ad02f0f2d7f6e9657a94
+factual_fingerprint: 8b866229c287dae4f1b0db3286bd43d8e2ad773bccd177c2ae07d623dcb38dce
 ---
 
 ---
