@@ -140,6 +140,7 @@
     "\\bexcel\\s+administrator\\s+-?\\s*marketing\\s+dept\\b",
     "\\bmarket\\s+research\\s+field\\s+interviewer\\b",
     "\\b(sales|brand)\\s+promoter\\b",
-    "\\bfield\\s+(marketer|marketing|promoter)\\b"
+    "\\bfield\\s+(marketer|marketing|promoter)\\b",
+    "\\b(?:engineering\\s+(?:lead|manager|director)|(?:principal|distinguished|lead|senior)\\s+(?:software\\s+)?engineer|(?:software|web|frontend|front[- ]end|backend|back[- ]end|full[- ]stack|react)\\s+developer|lead\\s+developer)\\b"
   ]
 }
