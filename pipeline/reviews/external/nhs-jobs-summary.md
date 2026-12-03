@@ -2,15 +2,135 @@
 
 review_date: 2026-12-03
 
-- Open Administrative & Clerical rows reviewed: 1934
-- Auto/remembered selected: 310
-- Selected HC Tier A: 155
+- Open Administrative & Clerical rows reviewed: 1944
+- Auto/remembered selected: 312
+- Selected HC Tier A: 157
 - Selected HC Tier B: 155
-- POSS awaiting decision: 1521
+- POSS awaiting decision: 1529
 - Excluded: 0
 - HARD_PASS: 103
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | — | Euston, NW1 3AX | £47951.00 to £56863.00 | Lived Experience Consultant for Self Management Pathways
+source_job_id: 5767049
+title: Lived Experience Consultant for Self Management Pathways
+employer: Central and North West London NHS Foundation Trust
+region: 
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9333-26-00068
+factual_fingerprint: 00ab025497e879de64de93cbe540488f95d38a65d105511a72373404dac27efc
+---
+
+---
+action:
+POSS | NHS Jobs | Northamptonshire | Kettering, NN16 8UZ | Negotiable | Deputy Chief Operating Officer - Planned Care
+source_job_id: 5767489
+title: Deputy Chief Operating Officer - Planned Care
+employer: Kettering General Hospital NHS Foundation Trust
+region: Northamptonshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9264-26-00036
+factual_fingerprint: f5068ad0e7fee95eb077947e3c66ac1a1fb1ef5a8c23c45b4e3fece86e865f49
+---
+
+---
+action:
+POSS | NHS Jobs | London | London, SW6 4UL | £58133.00 to £65261.00 | Emergency Preparedness, Resilience, and Response Officer
+source_job_id: 5767426
+title: Emergency Preparedness, Resilience, and Response Officer
+employer: Central London Community Health Trust
+region: London
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9824-26-00065
+factual_fingerprint: bb1d6cb942018a258d89c549f10638194630f6fc977d3711a9666c4204ca0afe
+---
+
+---
+action:
+POSS | NHS Jobs | London | London, NW1 0DU | £88250.00 to £100355.00 | Assistant Director of Financial Sustainability and PMO
+source_job_id: 5765665
+title: Assistant Director of Financial Sustainability and PMO
+employer: North London NHS Foundation Trust
+region: London
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9455-26-00049
+factual_fingerprint: 4741a679f29f093c9a53eee724385847c8eec909cfdd6a9e45ad3a8d9d3b7337
+---
+
+---
+action:
+POSS | NHS Jobs | Leicestershire | Leicester, LE3 8TB | £25760.00 to £27476.00 | Band 3 - Healthy Together Service Coordinator
+source_job_id: 5767393
+title: Band 3 - Healthy Together Service Coordinator
+employer: Leicestershire Partnership NHS Trust
+region: Leicestershire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9313-26-00033
+factual_fingerprint: bce6b24fe6b3142a3763e5cdcdeaba97687d3fc26c636a3fe999e711e1d15650
+---
+
+---
+action:
+POSS | NHS Jobs | Greater Manchester - South | Stockport, SK5 6ET | £12.71 to £14.50 | Secretary
+source_job_id: 5767407
+title: Secretary
+employer: Park View Group Practice
+region: Greater Manchester - South
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A3931-26-00000
+factual_fingerprint: bffcdc946ce397fc58327dee39a89698805ab6e8a2c1706ded0ab721df81e72f
+---
+
+---
+action:
+POSS | NHS Jobs | Cheshire - Warrington & Halton | Warrington, WA1 4NE, Warrington, WA1 3AD | £12.71 | Medical Receptionist - GP practice
+source_job_id: 5767388
+title: Medical Receptionist - GP practice
+employer: Holes Lane Medical Ltd
+region: Cheshire - Warrington & Halton
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2098-26-00001
+factual_fingerprint: 19077493d275aab50aa0517358f5f8d015e898773fd23dcb7d169d180085816c
+---
+
+---
+action:
+POSS | NHS Jobs | Yorkshire - South | Sheffield, S8 0YH | £12.80 | GP Administrator
+source_job_id: 5767368
+title: GP Administrator
+employer: Sloan Medical Centre
+region: Yorkshire - South
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A3391-26-00001
+factual_fingerprint: 0961ddb592f8a1461117882310c5591d6d8379c0266fcae63749736db05f6c91
+---
+
+---
+action:
+POSS | NHS Jobs | Nottinghamshire | Nottingham, NG7 2UH | £32073.00 to £39043.00 | Senior Complaints Coordinator
+source_job_id: 5766632
+title: Senior Complaints Coordinator
+employer: Nottingham University Hospitals NHS Trusts
+region: Nottinghamshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9164-26-00050
+factual_fingerprint: f59c349c7a0b36ba505e5dd4e672dc888d75eabbdab9161b0ebb0f843c5c2125
+---
+
+---
+action:
+POSS | NHS Jobs | Merseyside - Liverpool | Liverpool, L7 8YE | £57528.00 to £64750.00 | General Service Manager - Gastroenterology
+source_job_id: 5767376
+title: General Service Manager - Gastroenterology
+employer: Liverpool University Hospitals NHS Foundation Trust
+region: Merseyside - Liverpool
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9287-26-00111
+factual_fingerprint: 29abeae0c32f3efa1eda712ad7c831517301a71acf39ea571482a5175df28c8a
+---
 
 ---
 action:
@@ -129,7 +249,7 @@ employer: NHS Central East ICB
 region: Bedfordshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9644-26-00002
-factual_fingerprint: 5d143893406d84386c311509eb11d63992aed0a454bc44b4ae3da02afd5e8ffc
+factual_fingerprint: 1c2d610a005e0858be5490efde5cc0e3099d922f4ca1303e4a705d1623f29496
 ---
 
 ---
@@ -357,7 +477,7 @@ employer: University Hospitals of Leicester NHS Trust
 region: Leicestershire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9358-26-00040
-factual_fingerprint: 61c9df3ad08455ed80c35526a5f45ef2071115b36e913730be3e0d9bf854d388
+factual_fingerprint: 2f6b4809e04e239485e0fd67d0135dae976544fc508181bfa87080cac1c82f43
 ---
 
 ---
@@ -6110,18 +6230,6 @@ factual_fingerprint: 261de4b7abc67e9e47dcff117b52f66a603c2a5bf173fadb1930fecd599
 
 ---
 action:
-POSS | NHS Jobs | — | Seaton Delaval, NE25 0QJ | £38682.00 to £46580.00 | Data Engineer
-source_job_id: 5758381
-title: Data Engineer
-employer: Northumbria Healthcare NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9319-26-00033
-factual_fingerprint: cc6b9f0acc06ad31f69945dfba2b5ea525d632cd5a64ca4f96b9544454d97dc8
----
-
----
-action:
 POSS | NHS Jobs | — | South Woodford, E18 1BD | £13968.00 | Receptionist/Amin
 source_job_id: 5758441
 title: Receptionist/Amin
@@ -7546,18 +7654,6 @@ region: Wales South - Swansea Bay
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M0044-26-00013
 factual_fingerprint: e6f8f3536f7f675977a34eae21b68a50ccb77585231c44c3cb7bdf20cda21112
----
-
----
-action:
-POSS | NHS Jobs | London | London, E1 8DE | £66274.00 to £73496.00 | People Business Partner
-source_job_id: 5748559
-title: People Business Partner
-employer: East London NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9363-26-00039
-factual_fingerprint: 344f987a7c11f2eb9d538747b3c9d9ebc72d58345d384fa974c87317e903df67
 ---
 
 ---
