@@ -16,6 +16,7 @@ export type IndexingCandidate = {
   postedDate: string;
   qualityScore: number;
   deletionRisk: number;
+  titlePriority?: 0 | 1 | 2;
   partTimeJobG8Priority?: boolean;
   popularPartTimeMarket?: boolean;
   partTimeQueueDate?: string;
@@ -85,10 +86,31 @@ export function attemptKey(type: NotificationType, url: string): string {
   return `${type} ${url}`;
 }
 
+// Provisional owner-approved title groups. Eligibility is checked separately.
+export function indexingTitlePriority(title: string, partTime: boolean): 0 | 1 | 2 {
+  const t = title.toLowerCase().replace(/[–—-]/g, ' ').replace(/\s+/g, ' ').trim();
+  if (/\b(?:office administrator|executive assistant|receptionist|digital marketing assistant)\b/.test(t)) return 2;
+  if (partTime && /^(?:(?:temporary|temp|part time|general|office)\s+)*administrator\b/.test(t)) return 2;
+  if (/\bconveyancing assistant\b/.test(t)) return 1;
+  return 0;
+}
+
+function compareTitleAndMarket(left: IndexingCandidate, right: IndexingCandidate): number {
+  return (right.titlePriority ?? 0) - (left.titlePriority ?? 0) ||
+    Number(right.popularPartTimeMarket === true) - Number(left.popularPartTimeMarket === true);
+}
+
 export function compareCandidates(left: IndexingCandidate, right: IndexingCandidate): number {
   if (left.type === 'URL_DELETED' || right.type === 'URL_DELETED') {
     const risk = right.deletionRisk - left.deletionRisk;
     if (risk) return risk;
+  }
+  if (left.type === 'URL_UPDATED' && right.type === 'URL_UPDATED') {
+    // Freshness first: never promote an older dated advert over a newer one.
+    const date = right.postedDate.localeCompare(left.postedDate);
+    if (date) return date;
+    const priority = compareTitleAndMarket(left, right);
+    if (priority) return priority;
   }
   const date = right.postedDate.localeCompare(left.postedDate);
   if (date) return date;
@@ -138,7 +160,7 @@ export function selectIndexingCandidates(
 
   // Give the part-time JobG8 daily slice first claim after deletions. Within
   // the pending queue, process fresh candidates first, then newest skipped batches first; within a batch,
-  // popular markets come first, then the newest posted jobs.
+  // title priority comes before existing popular-market preference, then posted date.
   const isPartTimeJobG8 = (candidate: IndexingCandidate) =>
     candidate.source === 'jobg8' &&
     candidate.type === 'URL_UPDATED' &&
@@ -156,8 +178,8 @@ export function selectIndexingCandidates(
       if (leftQueueDate && rightQueueDate && leftQueueDate !== rightQueueDate)
         return rightQueueDate.localeCompare(leftQueueDate);
       if (leftQueueDate !== rightQueueDate) return leftQueueDate ? 1 : -1;
-      const market = Number(right.popularPartTimeMarket === true) - Number(left.popularPartTimeMarket === true);
-      if (market) return market;
+      const priority = compareTitleAndMarket(left, right);
+      if (priority) return priority;
       return compareCandidates(left, right);
     });
   const partTimeRemaining = Math.max(0, config.partTimeJobG8DailyLimit - partTimeAttemptCount);
