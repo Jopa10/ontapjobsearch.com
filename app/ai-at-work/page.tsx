@@ -99,10 +99,10 @@ export default function AiAtWorkPage() {
       </section>
 
       <section aria-labelledby="ai-job-advert-watch" className="mt-8 border-b border-slate-200 py-6">
-        <p className="mb-3 text-sm font-semibold text-blue-700">AI Job Advert Watch · October 2026</p>
-        <h2 id="ai-job-advert-watch" className="mb-3 text-2xl font-bold text-slate-950">AI in office jobs: what employers are actually asking for</h2>
-        <p className="mb-5 max-w-3xl leading-7 text-slate-700">We reviewed 3,500+ office-family adverts. Just 4% mentioned AI or a named tool, with marketing showing the clearest signal.</p>
-        <Link href="/ai-at-work/ai-job-advert-watch/october-2026" className="font-bold text-blue-700 underline underline-offset-4 hover:text-blue-900">Read the October report →</Link>
+        <p className="mb-3 text-sm font-semibold text-blue-700">AI Job Advert Watch · November 2026</p>
+        <h2 id="ai-job-advert-watch" className="mb-3 text-2xl font-bold text-slate-950">AI in office jobs: what has changed since October?</h2>
+        <p className="mb-5 max-w-3xl leading-7 text-slate-700">Six weeks on, around 4% of nearly 4,800 office-family adverts mentioned AI. See practical examples from admin, finance, legal support and marketing.</p>
+        <Link href="/ai-at-work/ai-job-advert-watch/november-2026" className="font-bold text-blue-700 underline underline-offset-4 hover:text-blue-900">Read the November report →</Link> <Link href="/ai-at-work/ai-job-advert-watch" className="ml-4 font-semibold text-blue-700 underline underline-offset-4">All reports</Link>
       </section>
 
       <aside className="mt-6 flex flex-wrap items-center justify-between gap-4">
