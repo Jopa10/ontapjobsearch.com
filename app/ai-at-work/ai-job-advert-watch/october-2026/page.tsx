@@ -37,6 +37,7 @@ export default function OctoberAiJobAdvertWatchPage() {
 <p className="mb-5 leading-7 text-slate-700">We searched the titles and available descriptions of Ontap’s published office-family adverts on 16 October 2026, removed exact formatting duplicates and reviewed every matching mention in context.</p>
 <p className="mb-5 leading-7 text-slate-700"><em>This is an Ontap snapshot, not a representative survey of UK employers. Separately attached person specifications were not searched, and some reworded duplicate adverts may remain. An advert’s silence about AI does not mean the employer does not use it. Percentages are rounded to whole numbers.</em></p>
 <p className="mb-5 leading-7 text-slate-700"><strong>Want to try a practical task?</strong> <Link href="/ai-tips" className="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-900">Read Ontap’s AI tips</Link>, or <Link href="/ai-course-reviews" className="font-semibold text-blue-700 underline underline-offset-4 hover:text-blue-900">see our first-hand beginner course reviews</Link>.</p>
+<p className="mb-5 leading-7 text-slate-700"><Link href="/ai-at-work/ai-job-advert-watch/november-2026" className="font-semibold text-blue-700 underline underline-offset-4">Read the November follow-up →</Link></p>
 </article>
 </div>;
 }
