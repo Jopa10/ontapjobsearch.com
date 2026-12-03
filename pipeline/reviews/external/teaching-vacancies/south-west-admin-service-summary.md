@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — South West
 
-review_date: 2026-12-02
-review_fingerprint: 68b6ddcb88e326468a09439f356c55044f278241cabd7f9f374ad40a44d84181
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: dd540cc2607f99a642d341432af954f7789b886b5a87a084a1e173b75ca64893
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: South West
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 2
-- Selected: 1
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 0
 
 ## SELECTED
 
@@ -36,6 +36,21 @@ source_job_id: admin-assistant-st-francis-catholic-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-st-francis-catholic-primary-school
 ---
 
+---
+action: 
+SELECTED | South West | Looe, South West, PL13 1QA | £25,948.96 Annually (FTE) Actual Salary £8816.27 | School Administrator
+employer: Trenode CofE VA Primary Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: UNREGISTERED
+migration_status: 
+factual_fingerprint: 89a18622a246a5cc32d0f324e359bc9809c23ee5b21abd2f0191fdf7a361ecfd
+source: Teaching Vacancies
+source_job_id: school-administrator-trenode-cofe-va-primary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-trenode-cofe-va-primary-academy
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 - None.
@@ -46,7 +61,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-st-fr
 
 ## HARD_PASS
 
-- [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-the-wellington-academy) — Excluded senior/management title.
+- None.
 
 ## Safety boundary
 

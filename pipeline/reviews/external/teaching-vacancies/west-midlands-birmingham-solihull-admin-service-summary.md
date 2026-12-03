@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-02
-review_fingerprint: 03505436a0292b0d2582d31dd8ad5a213d221e75f1497a5a3d6ac60ce7887a63
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 0ac7a80d58e5ece707438c0df52de4fd98118aae3e7086f6a9550f5ff598ef30
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 29
-- Selected: 9
+- Records: 27
+- Selected: 8
 - POSS awaiting decision: 6
 - Excluded: 0
-- Hard pass: 14
+- Hard pass: 13
 
 ## SELECTED
 
@@ -128,21 +128,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-and-admin-
 
 ---
 action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, B15 2AF | £25,721.00 - £27,709.00 Annually (FTE) | Finance Assistant
-employer: Think Differently Education Trust
-closing_date: 2026-12-06T20:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2d83bed9b59df00e9a57590ea63b69e0c2db4ff7353f50041709d42de8d578f3
-source: Teaching Vacancies
-source_job_id: finance-assistant-think-differently-education-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-think-differently-education-trust
----
-
----
-action: 
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B27 7XY | £24,724.00 - £30,571.00 Annually (Actual) | School Administrator with Cover Responsibilities
 employer: Archbishop Ilsley Catholic School
 closing_date: 2026-12-16T17:00:00+00:00
@@ -160,21 +145,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ---
 action: 
-POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B15 2EF | £24,620.00 - £27,122.00 Hourly GR3a PT9-15 (Salary Information Pro Rata) | Attendance Officer
-employer: City Academy
-closing_date: 2026-12-02T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 3f3947a1bce782955d790c73e64cf6d2d60636ae74aee62889fc597aa6c87e00
-source: Teaching Vacancies
-source_job_id: attendance-officer-city-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-city-academy
----
-
----
-action: 
 POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B38 9DE | £29,540 - £35,412 per year | Data Officer
 employer: Ark Kings Academy
 closing_date: 2026-12-08T00:00:00+00:00
@@ -182,10 +152,25 @@ reason: Borderline school administration title: data officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 2d6dbed278aa47f296806546cd03963f75b01806bffffc53a5960964b275e5aa
+factual_fingerprint: d9d23597e5db6babb66d7a68ef6e60966c97fb69af6dddaeb8a111469bbf5449
 source: Teaching Vacancies
-source_job_id: data-officer-7937c212-d091-41fa-be58-e924212dc869
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-7937c212-d091-41fa-be58-e924212dc869
+source_job_id: data-officer-cc17e3fa-7c80-44b9-9030-043dfcaf4856
+source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-cc17e3fa-7c80-44b9-9030-043dfcaf4856
+---
+
+---
+action: 
+POSS | West Midlands - Birmingham & Solihull | Birmingham, B15 2AF | £25,721.00 - £27,709.00 Annually (FTE) | Finance Assistant
+employer: Think Differently Education Trust
+closing_date: 2026-12-06T20:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 2d83bed9b59df00e9a57590ea63b69e0c2db4ff7353f50041709d42de8d578f3
+source: Teaching Vacancies
+source_job_id: finance-assistant-think-differently-education-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-think-differently-education-trust
 ---
 
 ---
@@ -262,12 +247,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 - [Data Manager – Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/data-manager-maternity-cover-king-edward-vi-camp-hill-school-for-girls) — Excluded senior/management title.
 - [Exam Access Arrangement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/exam-access-arrangement-coordinator) — Insufficient admin/service evidence.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-leigh-trust-birmingham-not-recorded) — Excluded senior/management title.
-- [Head of House PA](https://teaching-vacancies.service.gov.uk/jobs/head-of-house-pa-dame-elizabeth-cadbury-school-birmingham-west-midlands) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-pa-community-trust) — Insufficient admin/service evidence.
 - [Regional Commercial Procurement Manager](https://teaching-vacancies.service.gov.uk/jobs/regional-commercial-procurement-manager-e15d4a7c-6c63-4d75-990a-2e0fe01305d0) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-eden-boys-school-birmingham) — Excluded senior/management title.
 - [School Office Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-office-senior-administrator) — Excluded senior/management title.
-- [Trust Lead for Central Operations](https://teaching-vacancies.service.gov.uk/jobs/trust-lead-for-central-operations) — Excluded senior/management title.
+- [Senior Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/senior-admin-assistant-birches-green-primary-school-birmingham) — Excluded senior/management title.
 
 ## Safety boundary
 

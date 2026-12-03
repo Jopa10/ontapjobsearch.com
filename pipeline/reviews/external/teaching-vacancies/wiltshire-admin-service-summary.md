@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-02
-review_fingerprint: 577f1bc18a0cf1de6826a78c4ba983f417918b6df647e2a614689ea682d2df07
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 81d4f29168b563d0af1b5c617f953df05733bb5cf94de75f5b6c858a445ae1f3
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 5
+- Records: 10
+- Selected: 6
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 4
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Wiltshire | Salisbury, South West, SP4 6GH | £22,554.00 - £23,091.00 Annually (Actual) | Admin & Attendance Officer
+employer: Old Sarum Primary School
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a8e0a0a49f9c23b7c92b99e8abe532409a75d6a40e865f353941ef406ef0aff7
+source: Teaching Vacancies
+source_job_id: admin-attendance-officer
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-attendance-officer
+---
 
 ---
 action: 
@@ -53,17 +68,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-administra
 
 ---
 action: 
-SELECTED | Wiltshire | Swindon, South West, SN2 1JR | £12,931.00 Annually (Actual) | Part-Time Receptionist (Mat Cover 12 months FTC)
-employer: Swindon Academy
-closing_date: 2026-12-04T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
+SELECTED | Wiltshire | Swindon, South West, SN1 3AH | £12,095.00 - £12,680.00 Annually (Actual) | Pupil Services Administrator
+employer: Drove Primary School
+closing_date: 2026-12-16T23:59:00+00:00
+reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 3da10d2dd9faf4812eb9fc6ae397a1db1bbf1f59b2723ae25683826ed3baf0f5
+factual_fingerprint: 47d6796ff88f2ad25d582b7b90c32b1345ff5168f958682c1409ea36c726e5f4
 source: Teaching Vacancies
-source_job_id: part-time-receptionist-mat-cover-12-months-ftc-swindon-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-receptionist-mat-cover-12-months-ftc-swindon-academy
+source_job_id: pupil-services-administrator-drove-primary-school-swindon-wiltshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pupil-services-administrator-drove-primary-school-swindon-wiltshire
 ---
 
 ---

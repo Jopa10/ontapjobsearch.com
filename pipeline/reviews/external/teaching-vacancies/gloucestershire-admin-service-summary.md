@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Gloucestershire
 
-review_date: 2026-12-02
-review_fingerprint: 7bdd2e9e86b284f74061f47f1293d978f30c64315bdca74a3075d14923b5a108
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 1b338686bbdac09be6337b178700e1d0df21a10181149e31e58a19c2adf6f38a
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Gloucestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 1
+- Records: 4
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
@@ -23,14 +23,29 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ---
 action: 
-SELECTED | Gloucestershire | Gloucester, South West, GL2 2FX | £26,247.00 - £28,153.00 Annually (FTE) Actual Salary £13,458 - £14,435 per annum. | HR Admin Assistant
+SELECTED | Gloucestershire | Gloucester, South West, GL2 5JQ | £27,398.38 - £28,518.70 Annually (Actual) | B045 Onboarding Administrator
+employer: Gloucestershire College
+closing_date: 2026-12-14T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6442ed7b0b885d4ddd562833ba1289ea9782b15366d42e0585bc66812fcf19f3
+source: Teaching Vacancies
+source_job_id: b045-onboarding-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/b045-onboarding-administrator
+---
+
+---
+action: 
+SELECTED | Gloucestershire | Gloucester, South West, GL2 2FX | £26,427.00 - £28,153.00 Annually (FTE) Actual Salary £13,550 - £14,435 per annum. | HR Admin Assistant
 employer: Waterwells Primary Academy
 closing_date: 2026-12-09T23:59:00+00:00
 reason: Clear admin/service title: admin assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 62d946491f193a515ff2360bceaa92514cbceb4556257b3d47df9a8fd883f3b3
+factual_fingerprint: d80214980aa8d861d730c4a4d3d63a353b247e866cb00bfe545e208800071442
 source: Teaching Vacancies
 source_job_id: hr-admin-assistant-waterwells-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-admin-assistant-waterwells-primary-academy

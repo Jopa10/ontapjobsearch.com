@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Staffordshire
 
-review_date: 2026-12-02
+review_date: 2026-12-03
 review_fingerprint: ad42834c4ced4fa3e1b33448b3e856b8103c55c28a3040a898299d652c29e839
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Staffordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -90,10 +90,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-profession
 ## HARD_PASS
 
 - [Business Administration Apprentice Level 3](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-level-3-st-joseph-s-college) — No usable numeric salary.
+- [Data and Insights Officer](https://teaching-vacancies.service.gov.uk/jobs/data-and-insights-officer-community-academies-trust) — Insufficient admin/service evidence.
 - [EHCP Case Coordinator](https://teaching-vacancies.service.gov.uk/jobs/ehcp-case-coordinator) — Insufficient admin/service evidence.
 - [Maths Hub Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/maths-hub-co-ordinator) — Insufficient admin/service evidence.
 - [Office Services Manager](https://teaching-vacancies.service.gov.uk/jobs/office-services-manager-c5097f99-f759-4016-a6d6-8328ff8d771a) — Excluded senior/management title.
-- [Senior Administration and Finance Assistant - Level 5](https://teaching-vacancies.service.gov.uk/jobs/senior-administration-and-finance-assistant-level-5-abbey-hill-academy-college-stoke-on-trent-staffordshire) — Excluded senior/management title.
 
 ## Safety boundary
 

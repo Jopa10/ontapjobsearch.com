@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
-review_date: 2026-12-02
-review_fingerprint: 7ba0e26e90db9df64b52105b071f4165a19bdde7ae9c5eda3f8ecf584a7fbc1c
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 14cf78864db6b72b4a6d84ec018a9b68c042a9a9921baab39d0b9f3c533eebbc
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 1
+- Records: 4
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
@@ -34,6 +34,21 @@ factual_fingerprint: f3e8dbd95b468cd09927ca186e2e73e23a845a7519d0f6dd9d83ff196be
 source: Teaching Vacancies
 source_job_id: special-educational-needs-administrator-southgate-primary
 source_url: https://teaching-vacancies.service.gov.uk/jobs/special-educational-needs-administrator-southgate-primary
+---
+
+---
+action: 
+SELECTED | Sussex | Eastbourne, BN22 0BQ | £19,848.00 - £19,848.00 Annually (Actual) | Trust Receptionist / Admin Assistant
+employer: The Southfield Trust
+closing_date: 2027-01-08T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b99fec6a903dcf55292449e7042146e949605f865485a55d41f56f843660fd81
+source: Teaching Vacancies
+source_job_id: trust-receptionist-admin-assistant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-receptionist-admin-assistant
 ---
 
 ## POSS — choose SELECT or EXCLUDE

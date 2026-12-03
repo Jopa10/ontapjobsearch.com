@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Leicestershire
 
-review_date: 2026-12-02
-review_fingerprint: c26409d9b161787ca68162fcedcbd8b26fa58e229c6c50cbbdcc69d00048d65e
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: b9e2692d75e457d061c00cf57caa8a1f17ee84e6af0bdbdb1ccb9edfdeb23f87
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Leicestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 7
 - Selected: 3
-- POSS awaiting decision: 0
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 2
 
 ## SELECTED
 
@@ -68,7 +68,35 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Leicestershire | Leicester, East Midlands, LE3 8DL | £21,935.00 - £22,279.00 Annually (Actual) Grade 2, point 3-4 | Administrative Assistant
+employer: Glenfield Primary School
+closing_date: 2027-01-01T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 93230e36101179835a98f44c6eb22036a2ccb34f9c1ae1f33ca00c70d6491843
+source: Teaching Vacancies
+source_job_id: administrative-assistant-glenfield-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-glenfield-primary-school
+---
+
+---
+action: 
+POSS | Leicestershire | Leicester, East Midlands, LE3 8DL | £24,375.00 - £25,155.00 Annually (Actual) Grade 3, points 5-7 | Administrative Assistant
+employer: Glenfield Primary School
+closing_date: 2027-01-01T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 3d137db1643264b4669e4fad9de232efab5aedfd17d440dedbc06eec92b03353
+source: Teaching Vacancies
+source_job_id: administrative-assistant-glenfield-primary-school-leicester-leicestershire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-glenfield-primary-school-leicester-leicestershire
+---
 
 ## EXCLUDED BY REVIEW
 
@@ -76,6 +104,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ## HARD_PASS
 
+- [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-29caa445-7add-4363-912f-9757c1195469) — Excluded senior/management title.
 - [Wraparound Care Club Manager (EXS031BC)](https://teaching-vacancies.service.gov.uk/jobs/wraparound-care-club-manager-exs031bc) — Excluded senior/management title.
 
 ## Safety boundary

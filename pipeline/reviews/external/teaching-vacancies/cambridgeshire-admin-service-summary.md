@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-02
-review_fingerprint: 11b8bfbf2decd89082d62ea9668dea734fb1cbc2f1d538c7a03d0240cf7243a5
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 5ed7af57f1ac4e5b9c6d566d034bfaa3127e808bf996e1cf06f202b1c0da4496
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 3
-- POSS awaiting decision: 1
+- Records: 17
+- Selected: 4
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 11
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 1605e52d1850b2582d691ffc1e62d433b079eaa2117186f122e6b097968
 source: Teaching Vacancies
 source_job_id: administrative-assistant-orton-wistow-primary-school-peterborough-cambridgeshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-orton-wistow-primary-school-peterborough-cambridgeshire
+---
+
+---
+action: 
+SELECTED | Cambridgeshire | Peterborough, East of England, PE2 5RQ | £22,377.00 - £22,731.00 Annually (Actual) OAT Grade 2, SCP 4 - 5 | Administrator
+employer: Ormiston Bushfield Academy
+closing_date: 2026-12-14T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 231c091dbb024d8fb8b9ed16014a45a185d21542451eb39fb17ea07fd45173bb
+source: Teaching Vacancies
+source_job_id: administrator-ormiston-bushfield-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-ormiston-bushfield-academy
 ---
 
 ---
@@ -83,6 +98,21 @@ source_job_id: administration-assistant-hardwick-and-cambourne-community-primary
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-hardwick-and-cambourne-community-primary-school-cambridge-cambridgeshire
 ---
 
+---
+action: 
+POSS | Cambridgeshire | Huntingdon, PE28 5TQ | £29,176.57 - £32,226.45 Annually (Actual) | Legal Support Officer
+employer: Meridian Trust
+closing_date: 2027-01-06T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a658e5f777bb5afe8af501c638f2066e82c984d82e21c3fbf6125cbf2fe02efb
+source: Teaching Vacancies
+source_job_id: legal-support-officer-meridian-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/legal-support-officer-meridian-trust
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -97,6 +127,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 - [Investigating Officer](https://teaching-vacancies.service.gov.uk/jobs/investigating-officer) — No usable numeric salary.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-longsands-academy) — Excluded senior/management title.
 - [Personal Assistant to Headteacher and Senior Leadership Team](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-headteacher-and-senior-leadership-team-st-john-fisher-catholic-high-school-peterborough-cambridgeshire) — Excluded senior/management title.
+- [Resolutions and Complaints Manager](https://teaching-vacancies.service.gov.uk/jobs/resolutions-and-complaints-manager) — Excluded senior/management title.
+- [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-walpole-highway-primary-school) — No usable numeric salary.
 - [Senior Data Assistant](https://teaching-vacancies.service.gov.uk/jobs/senior-data-assistant) — Excluded senior/management title.
 
 ## Safety boundary

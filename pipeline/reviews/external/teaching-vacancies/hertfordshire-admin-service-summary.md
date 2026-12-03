@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-12-02
-review_fingerprint: 08c926e2b0887759cce4afdbe114b7b22f114eaaa8f667986ee750864e07c664
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: dc82dc1e6b585e14aae7f0aff13492ceaf44d97893587c9d6df29cda81e57774
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 1
+- Records: 8
+- Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 4
@@ -34,6 +34,51 @@ factual_fingerprint: eea413a0418c70c9db42cdd1d12a8f5d875be982c7dcbabc99779aff429
 source: Teaching Vacancies
 source_job_id: attendance-officer-king-james-academy-royston-royston-hertfordshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-king-james-academy-royston-royston-hertfordshire
+---
+
+---
+action: 
+SELECTED | Hertfordshire | Harpenden, East of England, AL5 4TD | £23,607.00 - £24,724.00 Annually (Actual) H4 Grade plus fringe | Attendance Officer
+employer: St George's School
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 67b36a6d23e81c296026da9f36c95584e0af539b63e25bb77543897209dcaba8
+source: Teaching Vacancies
+source_job_id: attendance-officer-st-george-s-school-harpenden-hertfordshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-st-george-s-school-harpenden-hertfordshire
+---
+
+---
+action: 
+SELECTED | Hertfordshire | Stevenage, East of England, SG2 8UT | £21,885.00 - £23,315.00 Annually (Actual) Grade H3/4 | Receptionist/Admin Assistant and Student Support Coordinator
+employer: Marriotts School
+closing_date: 2026-12-04T10:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f87bd6d54bb7b5b3cb55b4dbf8e2d6e29ee80b55fb3503f79a97d300e919dcc5
+source: Teaching Vacancies
+source_job_id: receptionist-admin-assistant-and-student-support-coordinator-a96d33a6-ddb8-4421-94e2-5ae16fc9de94
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-and-student-support-coordinator-a96d33a6-ddb8-4421-94e2-5ae16fc9de94
+---
+
+---
+action: 
+SELECTED | Hertfordshire | Stevenage, East of England, SG1 4AE | HCC H4.6 £26,847 FTE (£19,828 pro rata) | Sixth Form Learning Mentor & Administrative Assistant
+employer: The Saint John Henry Newman Catholic School
+closing_date: 2026-12-11T23:59:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e857f947f1840ed55aa869fb0cce6e618a2bc79981d480e54732a2ad66846f02
+source: Teaching Vacancies
+source_job_id: sixth-form-learning-mentor-administrative-assistant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-learning-mentor-administrative-assistant
 ---
 
 ## POSS — choose SELECT or EXCLUDE

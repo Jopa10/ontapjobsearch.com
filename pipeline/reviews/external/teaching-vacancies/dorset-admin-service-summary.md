@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-02
-review_fingerprint: 8f2f168fa696182bce3ef1f14c3be241a6ecf391daa2254150a30abe95a68a9a
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 8e2e0a5ba53dda93830c36560f0d933c62a507a8af878a585a36406bc54260fe
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 2
+- Records: 12
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 8
 
 ## SELECTED
 
@@ -51,21 +51,36 @@ source_job_id: administrator-castleman-learning-network
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-castleman-learning-network
 ---
 
-## POSS — choose SELECT or EXCLUDE
-
 ---
 action: 
-POSS | Dorset | Bournemouth, South West, BH8 9PY | £23,479 to £24,621 (actual salary for 37 hours/week) (FTE £26,847 to £28,153) £13,326 to £13,974 (actual salary for 21 hours/week) (FTE £26,847 to £28,153) | Finance Assistant
+SELECTED | Dorset | Bournemouth, South West, BH8 9PY | £23,479 to £24,621 (actual salary for 37 hours/week) (FTE £26,847 to £28,153) £13,326 to £13,974 (actual salary for 21 hours/week) (FTE £26,847 to £28,153) | Finance Assistant
 employer: Bournemouth School
 closing_date: 2026-12-14T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
 factual_fingerprint: a91e755ccb2413ad4de4e56932e3bcb567cc2e9a4ee9c5d99459cd85fd3d7db8
 source: Teaching Vacancies
 source_job_id: finance-assistant-bournemouth-school-bournemouth-dorset
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-bournemouth-school-bournemouth-dorset
+---
+
+## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Dorset | Weymouth, South West, DT4 0LQ | £23,404.00 - £24,157.00 Annually (Actual) DSAT3 SCP6-8 (£26,847.00 to £27,710.00 FTE) | Administrator
+employer: Beechcroft St Paul's CofE Primary School
+closing_date: 2026-12-15T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 08ef6467af515a8b1fec8c9da58345ebd78f4a7bbc123d178f99504f3e114789
+source: Teaching Vacancies
+source_job_id: administrator-b69b745f-9a21-44bd-80ff-964b46621143
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-b69b745f-9a21-44bd-80ff-964b46621143
 ---
 
 ## EXCLUDED BY REVIEW
@@ -77,6 +92,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-bou
 - [Attendance Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/attendance-co-ordinator-e15452f0-055d-45c9-8357-189e4260452d) — Insufficient admin/service evidence.
 - [Business Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-the-bishop-of-winchester-academy) — No usable numeric salary.
 - [Finance and HR Administrator](https://teaching-vacancies.service.gov.uk/jobs/finance-and-hr-administrator-archbishop-wake-church-of-england-primary-school) — No usable numeric salary.
+- [Finance, HR & Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-operations-manager) — Excluded senior/management title.
 - [Governance Officer](https://teaching-vacancies.service.gov.uk/jobs/governance-officer-9cfba07b-ebae-465d-93e4-f4b14e602387) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-longspee-academy-poole-dorset) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-st-joseph-s-catholic-primary-school-poole) — Excluded senior/management title.

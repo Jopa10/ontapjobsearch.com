@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - East
 
-review_date: 2026-12-02
-review_fingerprint: ebd9332779e4a333920e87a1fa25a30ec9d32006102fda47a8c81d8a72a2de91
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 412d84dc890777f9ecd9230ebbb65711ab2f05e9a437be212bed706d038759ec
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Yorkshire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,43 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 3
+- Records: 2
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 1
 
 ## SELECTED
-
----
-action: 
-SELECTED | Yorkshire - East | Hull, Yorkshire and the Humber, HU12 8UZ | £23,113.00 - £23,870.00 Annually (Actual) Band 5 (FTE: £29,071 - £30,023) | Exams Officer
-employer: Holderness Academy
-closing_date: 2026-12-02T10:00:00+00:00
-reason: Clear admin/service title: exams officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 8a8b1be1c9d2e452dc59e8d15c98739051796e98223f23cbfcb6c8b242f65145
-source: Teaching Vacancies
-source_job_id: exams-officer-holderness-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-holderness-academy
----
-
----
-action: 
-SELECTED | Yorkshire - East | Goole, Yorkshire and the Humber, DN14 6AN | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent). The minimum actual pro rata salary starts at £27,039.33 | Exams Officer (7940)
-employer: Goole Academy
-closing_date: 2026-12-02T23:59:00+00:00
-reason: Clear admin/service title: exams officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 70a7843414d67108e73fadc615ca7835cd30bc0bb34fd43d884ab2fce16a92e7
-source: Teaching Vacancies
-source_job_id: exams-officer-7940-goole-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-7940-goole-academy
----
 
 ---
 action: 

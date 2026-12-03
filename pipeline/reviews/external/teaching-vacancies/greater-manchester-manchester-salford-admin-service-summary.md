@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-02
+review_date: 2026-12-03
 review_fingerprint: 17a1e2f6bf548febebcbba52c77524aa9e2db2442def319820ead16069c99457
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 11
 - Selected: 3
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 6
 
 ## SELECTED
 
@@ -106,7 +106,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-rushbroo
 
 - [Assistant Headteacher – Pastoral, Attendance and Personal Development](https://teaching-vacancies.service.gov.uk/jobs/assistant-headteacher-pastoral-attendance-and-personal-development) — Out-of-scope occupation: teacher, headteacher.
 - [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-bb507464-eaeb-495d-966e-b72ec4e31ecf) — Excluded senior/management title.
-- [First Aid, Medical and Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/first-aid-medical-and-administration-assistant-the-east-manchester-academy) — Insufficient admin/service evidence.
 - [Governance and Compliance Professional](https://teaching-vacancies.service.gov.uk/jobs/governance-and-compliance-professional-greater-manchester-academies-trust-manchester-not-recorded) — Insufficient admin/service evidence.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-loreto-college) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-consilium-academies) — Insufficient admin/service evidence.

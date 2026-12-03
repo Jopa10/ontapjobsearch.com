@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Merseyside - Liverpool
 
-review_date: 2026-12-02
-review_fingerprint: e75d7410f221328ceaf5c01aa18feaf396b2e9095c820a5a222c46da454827e9
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 7707ab27b42cfbc73a6ce438671ea9a53cb847ee51062d8cfdfe406d93d3c7e9
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Merseyside - Liverpool
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 2
+- Records: 3
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
 
 ## SELECTED
-
----
-action: 
-SELECTED | Merseyside - Liverpool | Liverpool, North West, L13 5UQ | DAT Level 3, SCP 18-25 (Actual salary £25,228-£29,641) | Academy Administrator L3
-employer: Dixons Broadgreen Academy
-closing_date: 2026-12-02T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 8c10cf1038ab08c80aa6ddba60f8f632ce5287d3390edc59bbcdee734bcc525c
-source: Teaching Vacancies
-source_job_id: academy-administrator-l3-dixons-broadgreen-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-l3-dixons-broadgreen-academy
----
 
 ---
 action: 

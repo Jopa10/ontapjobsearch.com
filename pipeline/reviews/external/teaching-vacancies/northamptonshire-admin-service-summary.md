@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-12-02
-review_fingerprint: d045109831eed2f7af3994d747eeda0f6fed66a2032043193c8d2cdce0f0ad4e
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 5df068f851b08abb863a0f568c6407372afdcf73bbf619cb32717fc98819af2e
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 6
+- Records: 12
+- Selected: 5
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 5
@@ -94,21 +94,6 @@ factual_fingerprint: 47489181704cf72a08b4b81b9a99c956366efb750baf76ebe5479aef4b6
 source: Teaching Vacancies
 source_job_id: safeguarding-administrator-wootton-park-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-administrator-wootton-park-school
----
-
----
-action: 
-SELECTED | Northamptonshire | Northampton, East Midlands, NN3 7SW | £27,709.00 Annually (FTE) | SEND Administrator
-employer: Moulton Primary School
-closing_date: 2026-12-02T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f4c4c0a188abd935eba60486882e10b2c6f101bda616454b65aeae51ecc3862d
-source: Teaching Vacancies
-source_job_id: send-administrator-moulton-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-moulton-primary-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE

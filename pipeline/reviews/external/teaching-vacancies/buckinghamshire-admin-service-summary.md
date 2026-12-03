@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-02
-review_fingerprint: 30e2e0b6fd49642605c83666ba90211f54d4620860bc26191f6a053555305cd7
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: cea0e8fd97d16bca1ad0b1372ca85bbf3e46afbc58b5ff47cfcb09eb4262e188
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 7
+- Records: 14
+- Selected: 8
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 6
@@ -79,6 +79,21 @@ factual_fingerprint: 76e5b7fb33c71dc815b27be109d7fe0b29959fcbd191a43776854c776bf
 source: Teaching Vacancies
 source_job_id: pa-to-headteacher-2-days-per-week
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-headteacher-2-days-per-week
+---
+
+---
+action: 
+SELECTED | Buckinghamshire | Milton Keynes, South East, MK4 2JR | £26,016.00 Annually (FTE) £16,779 pro rata | Receptionist
+employer: Emerson Valley School
+closing_date: 2026-12-09T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ee50a05b09014e97c63e0be1ca1967e85aa52c63f418217a77d2b9d24ad2bd08
+source: Teaching Vacancies
+source_job_id: receptionist-emerson-valley-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-emerson-valley-school
 ---
 
 ---

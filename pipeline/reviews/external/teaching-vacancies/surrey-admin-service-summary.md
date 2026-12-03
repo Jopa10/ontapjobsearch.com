@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-02
-review_fingerprint: 9e0def6af4ac2b9d20b9df711d5b6a3364454b5e9ff7894f3aea544de762100e
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 7953618e40fa46cc4d2986050dcb4d2a901860d826414d9664a311260d75618e
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 11
 - Selected: 2
-- POSS awaiting decision: 3
+- POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 5
 
@@ -52,6 +52,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-admin-assistan
 ---
 
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Surrey | Epsom, South East, KT17 1NB | GLF Associate 2 (£11,829.52 - £12,561.25 - Actual) | Administration and Attendance Assistant
+employer: Glyn School
+closing_date: 2026-12-16T09:30:59+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b560e5b85ba2dcca093c59018b6d78097e5dae11e76d416ce055c208b9964961
+source: Teaching Vacancies
+source_job_id: administration-and-attendance-assistant-glyn-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-and-attendance-assistant-glyn-school
+---
 
 ---
 action: 

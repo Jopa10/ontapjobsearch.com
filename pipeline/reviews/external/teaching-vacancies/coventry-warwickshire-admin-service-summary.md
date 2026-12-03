@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-02
+review_date: 2026-12-03
 review_fingerprint: dd3a567513858d4423097a0d8a5bc99cad0159a33fac7a025f6594af317dd9a6
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
+- Records: 8
 - Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
 
@@ -89,9 +89,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-henry-h
 
 ## HARD_PASS
 
+- [Data, Exams and Assessment Manager](https://teaching-vacancies.service.gov.uk/jobs/data-exams-and-assessment-manager) — Excluded senior/management title.
 - [Finance Apprentice](https://teaching-vacancies.service.gov.uk/jobs/finance-apprentice-harris-church-of-england-academy-rugby-warwickshire) — Insufficient admin/service evidence.
-- [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-aylesford-school-warwick) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-corpus-christi-catholic-school-coventry-west-midlands) — Excluded senior/management title.
 - [Office Manager and HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-hr-assistant) — Excluded senior/management title.
 - [Office Manager and PA to Leadership Team](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-pa-to-leadership-team) — Excluded senior/management title.
 

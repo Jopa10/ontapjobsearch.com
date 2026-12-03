@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-12-02
-review_fingerprint: c4719791a5252826a01fab833499f5c3fb568277fbd87e78ffc02a4a1c7dbb4b
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 89ad61cecc98e8fa77f2ef83a376eb4afc05231ee7e75ba10384033a2e663315
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 9
-- Selected: 2
+- Selected: 1
 - POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
@@ -34,21 +34,6 @@ factual_fingerprint: 4bfc31a2c97ba108ab3879dc799814827aacdc72978a5e0091a98f7c4d3
 source: Teaching Vacancies
 source_job_id: reprographics-and-admin-assistant-st-john-fisher-catholic-comprehensive-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/reprographics-and-admin-assistant-st-john-fisher-catholic-comprehensive-school
----
-
----
-action: 
-SELECTED | Kent | Ashford, South East, TN24 8UD | £26,956pa | Safeguarding Administrator
-employer: Highworth Grammar School
-closing_date: 2026-12-03T08:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 68e0e26a137e8f54105d8344b715e38e6e312e8184b6ab5b1874509d36e8eb3a
-source: Teaching Vacancies
-source_job_id: safeguarding-administrator-highworth-grammar-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-administrator-highworth-grammar-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -136,6 +121,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-wrotham-
 
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-staplehurst-school-tonbridge-kent) — Excluded senior/management title.
 - [Payroll & HR Officer](https://teaching-vacancies.service.gov.uk/jobs/payroll-hr-officer-the-howard-academy-trust) — Insufficient admin/service evidence.
+- [People Officer- Employee Relations & Compliance](https://teaching-vacancies.service.gov.uk/jobs/people-officer-employee-relations-compliance-the-university-of-kent-academies-trust-gillingham-not-recorded) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

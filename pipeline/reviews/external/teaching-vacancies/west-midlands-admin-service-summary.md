@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands
 
-review_date: 2026-12-02
+review_date: 2026-12-03
 review_fingerprint: e249b60f78be0d5b3551735d3daf43d4cbc8eb274ce05cb5ce23eba1888bf6c3
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: West Midlands
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 2
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 1
 
 ## SELECTED
 
@@ -46,8 +46,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-headteacher-cha
 
 ## HARD_PASS
 
-- [Curriculum Administrator - CS12450](https://teaching-vacancies.service.gov.uk/jobs/curriculum-administrator-cs12450) — No usable numeric salary.
-- [King's Trust Team Leader (Bromsgrove / Redditch)](https://teaching-vacancies.service.gov.uk/jobs/king-s-trust-team-leader-bromsgrove-redditch) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-mary-s-catholic-primary-school-newcastle-under-lyme-staffordshire) — Excluded senior/management title.
 
 ## Safety boundary

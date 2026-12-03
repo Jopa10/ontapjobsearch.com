@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-02
-review_fingerprint: 56241db8233f635ae0ac36a7e804c4e5672e82c921282329c7427043614cb43a
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: eb192998582d0c0e5b503bcc4425a6ed387866a0af549f9da3548b186e79f60c
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 3
-- POSS awaiting decision: 0
+- Records: 11
+- Selected: 4
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 6
 
@@ -34,6 +34,21 @@ factual_fingerprint: 04d7801e2478729ba290f6dea801ac474e020409579b1adb256e8e5bb8c
 source: Teaching Vacancies
 source_job_id: admin-assistant-porters-grange-primary-school-and-nursery
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-porters-grange-primary-school-and-nursery
+---
+
+---
+action: 
+SELECTED | Essex | Southend-On-Sea, East of England, SS2 5LG | £27,709.00 - £29,542.00 Annually (FTE) Level 5 point 8 12 £27,709 - 29,542 Pro rata | Admin Assistant
+employer: Sutton House Academy
+closing_date: 2026-12-14T23:59:00+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7955d09d38d81f6119fddd5296c7e10bdcf6c0c99cff7535d0b6807d11781027
+source: Teaching Vacancies
+source_job_id: admin-assistant-sutton-house-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-sutton-house-academy
 ---
 
 ---
@@ -68,7 +83,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-co-educator-one-
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Essex | Westcliff-on-Sea, East of England, SS0 7JS | 38-42 | Part-Time Finance Manager - 4 days per week, 52 weeks a year
+employer: St Bernard's High School
+closing_date: 2026-12-10T09:00:00+00:00
+reason: Part-time finance requires actual earnings/hours and qualification checks
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: bf56e1568ffd928efcdd34daa17889654d5ef828163bc90583b2929ffecf7698
+source: Teaching Vacancies
+source_job_id: part-time-finance-manager-4-days-per-week-52-weeks-a-year-st-bernard-s-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-finance-manager-4-days-per-week-52-weeks-a-year-st-bernard-s-high-school
+---
 
 ## EXCLUDED BY REVIEW
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-02
-review_fingerprint: 6b8cd3a450495cd5d5fd495c9fbda423dde8b2711e58f4e40fc1367c7749acad
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 8dc7b673f4b969a54403e845e32b7b177121d842d196539945501b9ebd22c232
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
+- Records: 14
 - Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 10
 
 ## SELECTED
 
@@ -25,15 +25,15 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 action: 
 SELECTED | Lincolnshire | Boston, East Midlands, PE20 1JS | £26,016.00 - £26,016.00 Annually (FTE) NJC 4: £26,016 - pro rata £13,896.42 per annum | Academy Administrator
 employer: Thomas Middlecott Academy
-closing_date: 2026-12-13T23:59:00+00:00
+closing_date: 2027-01-03T23:59:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 878eac4cb8f5f12b6a341b03a6cbda286fc55a2579b7b8d5e46544c4af0585f2
+factual_fingerprint: 2eff567a11c18a3fef6a30434f478c687dbefd7c333c102098a43c8026212d2e
 source: Teaching Vacancies
-source_job_id: academy-administrator-70aa2090-4f96-4f2d-a3a8-04143fd883ee
-source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-70aa2090-4f96-4f2d-a3a8-04143fd883ee
+source_job_id: academy-administrator-626e151c-54bb-4c21-b73f-2575dcabbe05
+source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-626e151c-54bb-4c21-b73f-2575dcabbe05
 ---
 
 ---
@@ -93,13 +93,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-welcome-
 
 - [Business Service Partner](https://teaching-vacancies.service.gov.uk/jobs/business-service-partner) — Insufficient admin/service evidence.
 - [Clerical Assistant & Opal Playleader MSA – linked role](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-opal-playleader-msa-linked-role-welton-st-mary-s-church-of-england-primary-academy) — Insufficient admin/service evidence.
+- [Clerical Assistant - Morton Church of England Primary](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-morton-church-of-england-primary) — Insufficient admin/service evidence.
 - [Finance Business Partner Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-assistant-lincoln-college) — Insufficient admin/service evidence.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-e6664367-3eb0-42c0-9724-283bf6ac70a0) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-voyage-education-partnership-boston-not-recorded) — Insufficient admin/service evidence.
 - [Level 3 Apprentice Business Administrator](https://teaching-vacancies.service.gov.uk/jobs/level-3-apprentice-business-administrator) — No usable numeric salary.
 - [School Bursar](https://teaching-vacancies.service.gov.uk/jobs/school-bursar-cliffedale-primary-school-grantham-lincolnshire) — No usable numeric salary.
 - [School Business Manager & Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-chief-financial-officer-kesteven-and-grantham-girls-school) — Excluded senior/management title.
-- [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-thomas-middlecott-academy-boston-lincolnshire) — Excluded senior/management title.
+- [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-94639f43-afdf-4d30-814e-ee88e46739ac) — Excluded senior/management title.
 
 ## Safety boundary
 

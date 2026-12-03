@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-02
-review_fingerprint: ad8a4397aa608440c1825b91c6a9912d9d120ea4a1392a9e1ea09a4ea0cfebbd
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: b541972c8194e6f50fb04e29d5fd3aa5d9a25c1bb8e0106a1b0cedd26bb2860d
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 2
+- Records: 8
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 4
@@ -49,6 +49,21 @@ factual_fingerprint: 05d4e3d61b9f419dbfc971d4dd61b3b17383e932618732e0ecc2a606e08
 source: Teaching Vacancies
 source_job_id: attendance-administrator-larkmead-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-larkmead-school
+---
+
+---
+action: 
+SELECTED | Oxfordshire | Didcot, South East, OX11 9QB | £26,017.00 Annually (FTE) | School Office Administrator
+employer: Blewbury Church of England Primary School
+closing_date: 2026-12-14T23:59:00+00:00
+reason: Clear admin/service title: administrator, office administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 88c360173d23ed42b890b0700642591ff6f8700949ed6d1ffd2fd760b3e444a5
+source: Teaching Vacancies
+source_job_id: school-office-administrator-blewbury-church-of-england-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-administrator-blewbury-church-of-england-primary-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE

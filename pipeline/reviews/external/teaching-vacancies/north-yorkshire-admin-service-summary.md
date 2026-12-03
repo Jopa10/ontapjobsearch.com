@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - North
 
-review_date: 2026-12-02
-review_fingerprint: ab8b2b52a585eb3f6f83d221b53f6d1f489ddbf3c1e46cae2790bcf06ad8a0c3
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 1577d2a5f98880fd41161fc8bd8247f4d9a4497305931296ec36e9925bd6c581
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Yorkshire - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,15 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 1
-- POSS awaiting decision: 2
+- Records: 4
+- Selected: 0
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
----
-action: 
-SELECTED | Yorkshire - North | Scarborough, Yorkshire and the Humber, YO11 3LG | £25,614.00 - £26,427.00 Annually (FTE) | Receptionist Administrator
-employer: Braeburn Primary and Nursery Academy
-closing_date: 2026-12-02T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 67c4feee9aa0b51d98138c244b3ae499c096e8dc3619274fa79462af2ce07822
-source: Teaching Vacancies
-source_job_id: receptionist-administrator-59e3d5e7-ef73-4d9a-828b-dc3548b32d35
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-59e3d5e7-ef73-4d9a-828b-dc3548b32d35
----
+- None.
 
 ## POSS — choose SELECT or EXCLUDE
 
@@ -53,21 +40,6 @@ source_job_id: finance-manager-7993
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-manager-7993
 ---
 
----
-action: 
-POSS | Yorkshire - North | York, YO10 3PR | £28,153.00 - £29,542.00 Monthly | Governance Assistant
-employer: Ebor Academy Trust
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 01d16bbefc8f606835f067bf1dc9b56369ec830b842107d870e0b0f4c0a14882
-source: Teaching Vacancies
-source_job_id: governance-assistant-ebor-academy-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-assistant-ebor-academy-trust
----
-
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -75,6 +47,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-assistant-
 ## HARD_PASS
 
 - [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-all-saints-church-of-england-school) — Insufficient admin/service evidence.
+- [Governance Assistant](https://teaching-vacancies.service.gov.uk/jobs/governance-assistant-ebor-academy-trust) — Insufficient admin/service evidence.
 - [Safeguarding Officer](https://teaching-vacancies.service.gov.uk/jobs/safeguarding-officer-4cb2fc12-063c-4983-8b85-55032fc1e76b) — Insufficient admin/service evidence.
 
 ## Safety boundary

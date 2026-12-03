@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-02
-review_fingerprint: df0a3ced4a4a4408d9586121d14bbeef091588b5aeb9cb97d2ebe270836f8dca
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: 46b29907d512e2361de3a390a0b643764a99887797f04d16de4ed41c9d5efb22
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 5
+- Records: 11
+- Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 4
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Suffolk | Lowestoft, East of England, NR32 4AH | £25,339.97 - £26,598.65 Annually (Actual) | Administration Assistant - Attendance
+employer: Ormiston Denes Academy
+closing_date: 2026-12-15T09:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9b516a966bc3779342355aabf55abd7f5fa27034596a3eba12bba6b8cd6dd39e
+source: Teaching Vacancies
+source_job_id: administration-assistant-attendance-ormiston-denes-academy-lowestoft-suffolk
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-attendance-ormiston-denes-academy-lowestoft-suffolk
+---
 
 ---
 action: 
@@ -122,10 +137,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-8426476
 - [Curriculum and Capacity Planning Lead](https://teaching-vacancies.service.gov.uk/jobs/curriculum-and-capacity-planning-lead) — Excluded senior/management title.
 - [Group Senior Lead - SEND Admission and Tribunal](https://teaching-vacancies.service.gov.uk/jobs/group-senior-lead-send-admission-and-tribunal) — Excluded senior/management title.
 - [Head of Estates](https://teaching-vacancies.service.gov.uk/jobs/head-of-estates-east-anglian-schools-trust-ltd) — Excluded senior/management title.
-- [Payroll and Pensions Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/payroll-and-pensions-co-ordinator) — Insufficient admin/service evidence.
 - [SEND Officer](https://teaching-vacancies.service.gov.uk/jobs/send-officer-east-coast-college) — Insufficient admin/service evidence.
-- [Work Place Assessor - Childcare](https://teaching-vacancies.service.gov.uk/jobs/work-place-assessor-childcare) — Insufficient admin/service evidence.
-- [Work Place Assessor - Childcare](https://teaching-vacancies.service.gov.uk/jobs/work-place-assessor-childcare-east-coast-college) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

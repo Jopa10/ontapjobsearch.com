@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Worcestershire
 
-review_date: 2026-12-02
-review_fingerprint: fdee891b8b0b697179cc81fb6cd0b118deff10cfff086705092dd771849fb24e
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: e69fe6abeabd0c7f5a5fb25c41cdd353e7f41c9fb5c4e31459ddd680340895ae
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Worcestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
-- Selected: 2
+- Records: 3
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 0
@@ -34,6 +34,21 @@ factual_fingerprint: 91c1bad62a9729e22775a5a4a5739cb32866bfa8364491bccb6fba213bc
 source: Teaching Vacancies
 source_job_id: admin-finance-assistant-st-barnabas-cofe-primary-drakes-broughton
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-finance-assistant-st-barnabas-cofe-primary-drakes-broughton
+---
+
+---
+action: 
+SELECTED | Worcestershire | Bromsgrove, West Midlands, B61 7LH | £13,974.00 - £14,194.00 Annually (Actual) NJC Grade SC2 Points 3 (plus uplift for Real Living Wage to SCP 4) | Office Administrator
+employer: St Peter's Catholic First School
+closing_date: 2026-12-14T09:00:00+00:00
+reason: Clear admin/service title: administrator, office administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e0abb62f22f00e0a45681049f2be026318be1c5e9b3def6109c9a37a39a74db3
+source: Teaching Vacancies
+source_job_id: office-administrator-st-peter-s-catholic-first-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-peter-s-catholic-first-school
 ---
 
 ---

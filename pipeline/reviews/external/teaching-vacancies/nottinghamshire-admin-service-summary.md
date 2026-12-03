@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-12-02
-review_fingerprint: 56bf2bfd9c8bd6004c0dc9edab0fc13c9f0b85b79f88d04d1e2d53c9e5646559
-routing_manifest_sha256: ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0
+review_date: 2026-12-03
+review_fingerprint: a20fcb6a439b42494f802fb9bd847091c82b3915acfe7ae45ae1783f71bc4f0f
+routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,43 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 1
+- Records: 15
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 12
+- Hard pass: 11
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Nottinghamshire | Retford, East Midlands, DN22 7PY | NJC Grade 2 (Point 3-4 – £25,614-£26,016 pro rata) | Administrative Assistant
+employer: The Elizabethan Academy
+closing_date: 2027-01-07T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: c7b22d9488e436e9c1f7d6e3250d2c84f5f9b4131c27858cf27de8b9156a55b2
+source: Teaching Vacancies
+source_job_id: administrative-assistant-the-elizabethan-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-the-elizabethan-academy
+---
+
+---
+action: 
+SELECTED | Nottinghamshire | Newark, East Midlands, NG24 3AL | Scale 3 (£26,427 - £26,847 pro rata, £22,691 - £23,052 actual per year) | Receptionist/Admin Assistant
+employer: The Newark Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a3917d8c10b213be8b820ce4e54a93bdbd169e0db9f052be40ff31ff1b26ef27
+source: Teaching Vacancies
+source_job_id: receptionist-admin-assistant-the-newark-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-the-newark-academy
+---
 
 ---
 action: 
@@ -63,10 +93,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-the
 - [Attendance Officer/Administrator](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-administrator-jubilee-l-e-a-d-academy) — No usable numeric salary.
 - [Business Team Leader](https://teaching-vacancies.service.gov.uk/jobs/business-team-leader-horizons-academy) — Excluded senior/management title.
 - [Commercial Manager](https://teaching-vacancies.service.gov.uk/jobs/commercial-manager-community-inclusive-trust) — Excluded senior/management title.
-- [Data, Timetable and Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/data-timetable-and-cover-manager) — Excluded senior/management title.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-east-midlands-education-trust) — Excluded senior/management title.
 - [Fundraising Manager](https://teaching-vacancies.service.gov.uk/jobs/fundraising-manager-diverse-academies-trust) — Excluded senior/management title.
-- [Healthcare Assistant / Administrator](https://teaching-vacancies.service.gov.uk/jobs/healthcare-assistant-administrator-b6dad597-ef3e-406f-a693-7ada1eddda55) — No usable numeric salary.
+- [Inclusion Centre and SEMH Intervention Leader](https://teaching-vacancies.service.gov.uk/jobs/inclusion-centre-and-semh-intervention-leader) — Excluded senior/management title.
 - [Personal Development Tutor (Term Time Only)](https://teaching-vacancies.service.gov.uk/jobs/personal-development-tutor-term-time-only) — Insufficient admin/service evidence.
 - [Personal Development Tutor (Term Time Only) Fixed Term](https://teaching-vacancies.service.gov.uk/jobs/personal-development-tutor-term-time-only-fixed-term) — Insufficient admin/service evidence.
 - [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-hawthorne-primary-and-nursery-school) — Excluded senior/management title.
