@@ -79,6 +79,55 @@ class MarketingPipelineTests(unittest.TestCase):
         self.assertFalse(keep)
         self.assertIn("training-course", reason)
 
+    def test_owner_followup_occupational_exclusions_override_marketing_context(self):
+        titles = (
+            "Digital Skills / ICT Teacher",
+            "Digital Helpdesk",
+            "Ecommerce Warehouse Operative",
+            "E-Commerce Warehouse Team Leader",
+            "C# .NET Developer C# MVC Ecommerce",
+            ".NET Developer - Ecommerce",
+            "Python Developer - Digital Marketing",
+            "JavaScript Developer - Ecommerce",
+            "C++ Developer - Digital",
+            "Senior Manager - CRM & Relationship Intelligence",
+            "Head of External Affairs",
+            "Interim Head of Tenant & Community Engagement",
+        )
+        for title in titles:
+            with self.subTest(title=title):
+                self.assertEqual(
+                    (False, "specialist/senior title boundary"),
+                    classify(title, "Deliver digital marketing campaigns and ecommerce content.", "", "", ""),
+                )
+
+    def test_owner_followup_keeps_legitimate_adjacent_marketing(self):
+        for title in (
+            "Ecommerce Executive",
+            "Digital Marketing Executive",
+            "CRM Campaign Manager",
+            "Marketing Manager",
+            "Trainee Digital Marketing Manager No experience needed (Ref: 6901)",
+            "Marketing Executive - Python experience desirable",
+        ):
+            with self.subTest(title=title):
+                keep, reason = classify(
+                    title, "Deliver digital marketing campaigns and ecommerce content.",
+                    "Annual", 28000, 32000,
+                )
+                self.assertTrue(keep, reason)
+
+    def test_owner_followup_daily_salary_examples(self):
+        for title, low, high in (
+            ("C# .NET Developer C# MVC Ecommerce", 500, 630),
+            ("Interim Head of Tenant & Community Engagement", 400, 500),
+        ):
+            with self.subTest(title=title):
+                self.assertEqual(
+                    (False, "salary maximum over £50k"),
+                    classify(title, "Digital marketing campaigns.", "Daily", low, high),
+                )
+
     def test_clear_based_in_market_conflict_is_withheld(self):
         lookup = [("derbyshire", "Derbyshire"), ("manchester", "Greater Manchester - Manchester & Salford")]
         reason = _based_in_conflict(
