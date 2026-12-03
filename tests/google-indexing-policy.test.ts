@@ -7,6 +7,7 @@ import {
   isCoreIndexingFamily,
   primaryIndexingFamily,
   indexingPublishedFamilies,
+  indexingTitlePriority,
   type IndexingCandidate,
   type IndexingLane,
 } from '../lib/google-indexing-policy';
@@ -257,4 +258,22 @@ test('primary occupational family is independent of page reading order', () => {
   assert.equal(primaryIndexingFamily({title:'Payroll Administrator',category:admin}),finance);
   assert.equal(primaryIndexingFamily({title:'Payroll Administrator',category:'Support Worker – Wide'}),null);
   assert.deepEqual(indexingPublishedFamilies({category:admin,published_families:[finance,admin,finance]}),[admin,finance]);
+});
+
+test('provisional title groups preserve ordinary finance priority and recognise part-time administrators', () => {
+  for (const title of ['Office Administrator','Executive Assistant','School Receptionist','Digital Marketing Assistant']) assert.equal(indexingTitlePriority(title,false),2);
+  assert.equal(indexingTitlePriority('Temporary Part-time Administrator',true),2);
+  assert.equal(indexingTitlePriority('Administrator (20 hours)',true),2);
+  assert.equal(indexingTitlePriority('Administrator',false),0);
+  assert.equal(indexingTitlePriority('Conveyancing Assistant',false),1);
+  for (const title of ['Credit Controller','Accounts Assistant','Bookkeeper','Payroll Administrator','Part-time Payroll Administrator']) assert.equal(indexingTitlePriority(title,true),0);
+});
+
+test('same-date titles outrank geography, but newer ordinary jobs outrank older priority jobs', () => {
+  const base = candidates('new_jobg8',1)[0];
+  const make = (url:string,titlePriority:0|1|2,popularPartTimeMarket:boolean,postedDate='2026-12-03') => ({...base,url,titlePriority,popularPartTimeMarket,postedDate});
+  const items = [make('b-popular',0,true),make('a-other',2,false),make('a-popular',2,true),make('b-plus',1,true),make('older-a',2,true,'2026-12-02')];
+  assert.deepEqual(selectIndexingCandidates(items,[],config).map(x=>x.url),['a-popular','a-other','b-plus','b-popular','older-a']);
+  const pt = items.slice(0,4).map(x=>({...x,partTimeJobG8Priority:true}));
+  assert.deepEqual(selectIndexingCandidates(pt,[],config).map(x=>x.url),['a-popular','a-other','b-plus','b-popular']);
 });
