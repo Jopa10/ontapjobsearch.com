@@ -21,7 +21,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Maiden Erlegh Trust",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-administrative-assistant-required-from-january-2027",
@@ -45,7 +49,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "The Winchcombe School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-finance-assistant-the-circle-trust-wokingham-not-recorded",
@@ -69,7 +77,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "The Circle Trust",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-send-administrator-slough-and-eton-church-of-england-business-and-enterprise-college",
@@ -93,7 +105,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Slough and Eton Church of England Business and Enterprise College",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-school-receptionist-administrator-crazies-hill-church-of-england-primary-school",
@@ -117,7 +133,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Crazies Hill Church of England Primary School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-student-wellbeing-support-and-safeguarding-administrator-charters-school",
@@ -141,7 +161,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Charters School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca",
@@ -165,7 +189,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Oakfield First School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-welfare-assistant-administrator-james-elliman-academy-slough-berkshire",
@@ -189,7 +217,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "James Elliman Academy",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "23643_225826520",
@@ -489,6 +521,31 @@
     "advertiser_type": "Agency",
     "work_pattern": "Not Specified",
     "salary_period": "Daily",
+    "posted_date_basis": ""
+  },
+  {
+    "job_id": "23643_225896446",
+    "title": "Service Desk Junior Analyst - Active SC upon Application only",
+    "company": "ARM - Agency - Contract",
+    "location": "Reading",
+    "region": "Berkshire",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Contract",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "",
+    "posted_date": "",
+    "description": "Service Desk Junior Analyst - Must have an active SC on application - British citizens only - No Dual Nationals\n\nOnsite in Reading on a Rota - Shift based role operating as part of the Service Desk rota\n\nAs a Service Desk Junior Analyst, you will provide advanced first- and second-line support\n- Resolve more complex incidents and requests across Windows, Microsoft 365, identity, access, applications, endpoints and common infrastructure dependencies.\n- Support shift control by monitoring queue health, ageing work, priority tickets, SLA risk and handover quality.\n- Lead or support user-facing activity during priority and major incidents, following agreed escalation and communications procedures.\n- Create and improve knowledge articles and guided resolution paths so repeatable fixes move closer to first contact.\n\nYour Skills:\n- Typically 3+ years of experience across Service Desk, desktop support, application support or End User Compute, including hands-on L1/L2 troubleshooting.\n- Strong working knowledge of Windows 10/11, Microsoft 365, Teams, Outlook, OneDrive, identity/access and endpoint support.\n- Experience with ITSM tools, incident/request management, queue control, priority handling and SLA-driven support.\n- Ability to troubleshoot independently, gather evidence and escalate with clear technical detail.\n- Experience coaching or mentoring less-experienced analysts and raising team quality.\n- Strong communication and customer ownership, including confidence with senior or demanding users.\n- SC clearance is required. Candidates must hold, or be eligible and willing to obtain and maintain, the required clearance.\n\nDesirable:\n- ServiceNow experience, particularly Incident, Request, Knowledge or Major Incident workflows.\n- ITIL 4 Foundation or higher.\n- Working knowledge of Intune, Entra ID, Autopilot, Defender, PowerShell or endpoint-security tooling.\n- Experience in a secure Government, defence or regulated managed-service environment.\n\nDisclaimer:\n\nThis vacancy is being advertised by either Advanced Resource Managers Limited, Advanced Resource Managers IT Limited or Advanced Resource Managers Engineering Limited (\"ARM\"). ARM is a specialist talent acquisition and management consultancy. We provide technical contingency recruitment and a portfolio of more complex resource solutions. Our specialist recruitment divisions cover the entire technical arena, including some of the most economically and strategically important industries in the UK and the world today. We will never send your CV without your permission. Where the role is marked as Outside IR35 in the advertisement this is subject to receipt of a final Status Determination Statement from the end Client and may be subject to change.",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?KY4ye8HUBXx2EMJwti67k925UXPggSwRc",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "ARM",
+    "advertiser_type": "Agency",
+    "work_pattern": "Not Specified",
+    "salary_period": "Annual",
     "posted_date_basis": ""
   },
   {
@@ -1142,56 +1199,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225872546",
-    "title": "Sales , Product & Admin Assistant",
-    "company": "Travel Trade Recruitment Limited - Agency - Permanent",
-    "location": "Berkshire",
-    "region": "Berkshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "25000",
-    "salary_max": "27000",
-    "salary_text": "£25000 - £27000 per year",
-    "posted_date": "",
-    "description": "Are you looking to take a leap into the Travel Industry? If you have a genuine passion for travel with a strong background of sales, admin or customer service, keep reading! Our client is looking for a motivated, dedicated and eager individual to join their family run business as a Sales & Product Associate.\n\nThe Role:\nComprehensive sale of travel products & services (including travel retail), tour operation and product development\n\nSales Duties:\nSuccessively support the entire business with general travel sales of all travel products and services, including travel retail\nAnswer sales related queries by e-mail, phone, face-to-face, via social media etc.\nHandle sales leads and close sales / upsell whenever possible\nTake customer payments\nRequest & book services for customers\n\nProduct Development Duties:\nAssist in outbound operations by overseeing all business and administration aspects, such as sales, tour operations, travel trade support, including bookings & reservations and product development\nPlan travel products to various destinations on a seasonal basis by sourcing information, service providers, rates / tariffs / fares etc.\nPrepare the collected information & data for processing (such as package calculations, product descriptions, photo selection)\nDevelop and incorporate new ideas into products; amend already existing travel products to keep them attractive and in accordance with the market trends\nSupport the implementation and management of marketing campaigns and initiatives to increase company awareness online and offline and be involved with the promotion of the website, including content & social media management\n\nThe Package:\nHours: Monday - Friday - 09:00 - 17:00\nSalary: 25,000 - 27.000\n\nInterested?\nSimply click apply or email (url removed)",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?1AqGbzZAab8HqhhDeVweTA7%2bB5BBfVUgl",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Travel Trade Recruitment Limited",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
-    "job_id": "23643_225871904",
-    "title": "Operations Coordinator",
-    "company": "Huntress - Bracknell - Agency - Permanent",
-    "location": "Berkshire",
-    "region": "Berkshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "30000",
-    "salary_max": "33000",
-    "salary_text": "£30000 - £33000 per year",
-    "posted_date": "",
-    "description": "Operations Coordinator\nSalary: Up to 33,000\nBracknell, Berkshire\nFully Office Based\n\nWe are looking for an Operations Coordinator to join a lovely, established business in Bracknell. This is a hands-on, varied role where you will be involved in all aspects of the day-to-day operation, from processing customer orders and dealing with suppliers to coordinating deliveries and supporting the service team.\n\nYou will look after the full order process, from receiving an order through to picking and packing items in the warehouse and arranging shipping. Alongside this, you will help with purchasing, customer enquiries, returns, service bookings and general office administration.\n\nAttention to detail and accuracy are paramount in this role, as you will be handling orders, stock information, invoices and shipping documentation. You will need to be organised, comfortable juggling different tasks and happy to get stuck in wherever needed, including with packing and preparing items for dispatch.\n\nWe've worked with this business for many years and know the team, including the manager, really well. We've placed six members of the team, so we know first-hand what a lovely business this is to work with. It's a close knit team with a great working environment, and we're genuinely passionate about finding someone who will appreciate being part of it as much as we do.\n\nJob Title: Operations Coordinator\nSalary: Up to 33,000\nLocation: Bracknell, Berkshire\nWorking Pattern: Monday to Friday - 9.00 - 5.30pm, fully office based\n\nKey Responsibilities\n- Processing sales orders, preparing quotations, raising invoices and completing shipping paperwork accurately\n- Managing customer enquiries, claims and returns\n- Liaising with suppliers, placing orders and keeping track of deliveries, invoices and returns\n- Supporting the Service Manager with service bookings, customer updates, invoicing and contract renewals\n- Coordinating incoming and outgoing deliveries, stock and spare parts orders\n- Picking and packing consumables and spare parts ready for dispatch, including some manual handling\n- Keeping records and internal systems accurate and up to date\n- Welcoming visitors and helping with exhibitions and company events\n- Providing general administrative support across the business and helping colleagues where needed\n\nSkills & Experience\n- Previous experience in office administration, operations or a similar varied role\n- Excellent attention to detail and a high level of accuracy\n- Good organisational skills and the ability to manage a varied workload\n- Confident communicating with customers, suppliers and colleagues\n- Able to prioritise tasks and see things through to completion\n- A practical, hands-on approach and willingness to get involved\n- Comfortable with picking, packing and preparing items for dispatch\n- Good Microsoft Office skills, particularly Excel\n- Experience using an ERP system would be an advantage\n\nThis is a great opportunity for someone who enjoys being involved in different parts of a business rather than sitting behind a desk doing the same tasks every day. If you're organised, take pride in getting things right and are happy to roll your sleeves up, we'd be keen to hear from you.\n\nHuntress Search Ltd acts as a Recruitment Agency in relation to all Permanent roles and as a Recruitment Business in relation to all Temporary roles.\n\nWe practice a diverse and inclusive recruitment process that ensures equal opportunity for all we work with, irrespective of race, sexual orientation, mental or physical disability, age or gender. As an organisation, we encourage applications from all backgrounds and will ensure measures are met when required, to allow a fair process throughout.\n\nPLEASE NOTE: We can only consider applications from candidates who have the right to work in the UK.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?1AqGbzZAab%2f384h7qaY1lfsKZaHL0ts1l",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Huntress - Bracknell",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "2461265",
     "title": "Invoice Administrator (Energy Industry)",
     "company": "Ernest Gordon Recruitment Limited - Agency - Permanent",
@@ -1642,31 +1649,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "654650153",
-    "title": "Business Administrator - Utilities",
-    "company": "AWE - Company - Permanent",
-    "location": "Berkshire",
-    "region": "Berkshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "",
-    "posted_date": "",
-    "description": "Business Administrator - Utilities\n\nLocation: RG7 4 PR, located between Reading and Basingstoke, with free onsite parking.\n\nPackage: £25,180 - £31,000 (dependant on skills and experience)\n\nWorking Pattern: AWE operates a 9-day working fortnight, with every other Friday as a non-working day.\n\nThis role is eligible for hybrid working, meaning employees typically spend three days on site in a long week and two days on site in a short week. We support flexible working where possible, including part-time and varied working hours, so please let us know if you would like us to consider an alternative working arrangement when you apply.\n\nLet us introduce the role\n\nAWE is currently recruiting for a Business Administrator to join our Utilities team.\n\nThis is a varied role providing day-to-day support for the Utilities team across a range of activities. It is a great opportunity for someone who is organised, enjoys working with information and wants to develop their skills in a busy and supportive team. Previous administration experience is essential, but we are also interested in your transferable skills and potential.\n\nYour day-to-day activities will include:\n\nHelping to process and receipt energy and utilities invoices.\n\nChecking billing information and records for accuracy.\n\nUpdating spreadsheets, trackers and energy records.\n\nRaising visitor passes and security documentation.\n\nSupporting the team with general administration, document management and record keeping.\n\nArranging meeting rooms and helping with agendas, notes and actions.\n\nMonitoring a shared mailbox and helping to respond to, or direct queries.\n\nPreparing and collating information for reports and team updates.\n\nWho are we looking for?\n\nWe are looking for someone who is organised, reliable and keen to learn.\n\nWe do need you to demonstrate:\n\nGood organisational skills and attention to detail.\n\nConfidence using Microsoft Office, particularly Excel, Outlook and Word.\n\nGood written and verbal communication skills.\n\nThe ability to work accurately with information and data.\n\nThe ability to organise your workload and manage a range of tasks.\n\nThe ability to work as part of a team as well as completing tasks independently.\n\nWe would like you to have some experience or understanding of:\n\nWorking with spreadsheets or maintaining records.\n\nProcessing invoices or financial information.\n\nMicrosoft Teams and SharePoint.\n\nOrganising meetings or taking notes or minutes.\n\nPrevious energy or utilities experience is not required. You will be supported to build your knowledge of energy billing, metering and the Utilities activities associated with the role.\n\nYou will need to be able to work calmly and constructively in a changing environment, organise your workload and complete tasks accurately. You will also bring initiative, enthusiasm and a flexible approach.\n\nSome reasons we think you'll love it here:\n\nAWE has a wide range of benefits to suit you. These include:\n\n9-day working fortnight - meaning you get every other Friday off work, in addition to 270 hours of annual leave.\n\nMarket leading contributory pension scheme (we will pay between 9% and 13% of your pensionable pay depending on your contributions).\n\nFamily friendly policies: Maternity Leave - 39 Weeks Full Pay and Paternity Leave - 4 Weeks Full Pay.\n\nOpportunities for Professional Career Development including funding for annual membership of a relevant professional body.\n\nEmployee Assistance Programme and Occupational Health Services.\n\nLife Assurance (4 x annual salary).\n\nDiscounts - access to savings on a wide range of everyday spending.\n\nSpecial Leave Policy including paid time off for volunteering, public service (including reserve forces) and caring.\n\nThe 'Working at AWE' page on our website is where you can find full details in the 'AWE Benefits Guide'.\n\nImportant things you need to know:\n\nYou will need to obtain and maintain the necessary security clearance for the role. This will be funded by AWE. The nature of our work does mean you need to be a British Citizen who has been resident in the UK for the past 5 years in order to apply for SC clearance and 10 years for DV.\n\nWe want you to feel comfortable and able to shine during our recruitment process. Please let us know on your application form if you need any adjustments or accommodations during the process.\n\nOur interviews typically take place over Teams and for most roles are a 1 stage process.\n\nDue to the classified nature of the work involved, there are limited opportunities to work from home in this role. It is anticipated that the successful candidate will spend the majority of their time working on site at AWE Aldermaston.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?1AqGbzZAab%2fdhz4Mlhj%2bRicvMJ2E%2b08jl",
-    "source": "JobG8",
-    "working_arrangement": "hybrid",
-    "working_arrangement_text": "Hybrid working",
-    "working_arrangement_evidence": "This role is eligible for hybrid working, meaning employees typically spend three days on site in a long week and two days on site in a short week.",
-    "advertiser_name": "AWE",
-    "advertiser_type": "Company",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "2522607",
     "title": "Credit Controller - Bracknell",
     "company": "Orka Financial - Agency - Permanent",
@@ -1714,6 +1696,31 @@
     "advertiser_type": "Company",
     "work_pattern": "Full Time",
     "salary_period": "Annual",
+    "posted_date_basis": ""
+  },
+  {
+    "job_id": "2539199",
+    "title": "Accounts Assistant",
+    "company": "Michael Page Finance - Agency - Permanent",
+    "location": "Berkshire",
+    "region": "Berkshire",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "16",
+    "salary_max": "20",
+    "salary_text": "£16 - £20 per hour",
+    "posted_date": "",
+    "description": "As an Accounts Assistant in Colnbrook, you will help keep accounting records organised for a business in the Transport & Distribution industry. You will complete day-to-day finance administration and maintain accurate information to help the Accounting & Finance department run smoothly.\n\nClient Details\n\nThe organisation operates in the Transport & Distribution industry in Colnbrook.\n\nDescription\n- Maintain accurate accounting records to support reliable day-to-day finance administration.\n- Process financial information promptly and keep documentation organised for easy reference.\n- Update finance records and check entries for accuracy before they are filed.\n- Handle routine accounting administration to keep information current and accessible.\n- Prepare and organise finance documents for use by the Accounting & Finance department.\n- Respond to routine finance queries by reviewing available records and providing clear information.\n- Help keep financial data complete and well ordered across accounting systems and files.\n\nProfile\n\nA successful 'Accounts Assistant' should have:\n- Experience completing accurate accounting administration.\n- Confidence maintaining organised financial records and documentation.\n- Ability to process information carefully and spot missing details.\n- Good attention to detail when updating accounting records.\n- Ability to manage routine finance tasks in a timely manner.\n- Clear written communication when responding to finance queries.\n\nJob Offer\n- Temporary Accounts Assistant contract in Colnbrook.\n- Hourly pay of £16 to £20, dependent on the level of experience.\n\nIf you're interested in this role, apply now.\n\nPeople are at the heart of Michael Page. We are committed to creating an inclusive environment. As an inclusive recruiter we welcome applications from people of all backgrounds, identities and experiences. If you require any adjustments or accommodations during the recruitment process, we'll work with you to ensure you can perform at your best.",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?43PI6mYDPX2Y94KnAld1%2fN2QyYYQXccZq",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Michael Page Finance",
+    "advertiser_type": "Agency",
+    "work_pattern": "Not Specified",
+    "salary_period": "Hourly",
     "posted_date_basis": ""
   },
   {
@@ -1867,31 +1874,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225791867",
-    "title": "Office Coordinator",
-    "company": "Comfort Care Services - Agency - Permanent",
-    "location": "Berkshire",
-    "region": "Berkshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "32000",
-    "salary_max": "36000",
-    "salary_text": "£32000 - £36000 per year (Company Benefits)",
-    "posted_date": "",
-    "description": "Office Coordinator\n\nImmediately Available Opportunity\n\nComfort Care Services Slough HQ, Berkshire Permanent Full-time Monday to Friday, 9.00am to 5.00pm\n\nAbout the opportunity\n\nWe at Comfort Care Services are looking for an experienced Senior Administrator to join our Assessments Team as a Referral & Assessment Coordinator. You will take ownership of the administration supporting each referral from initial enquiry through assessment, funding and move-in.\n\nThis role will suit someone who works confidently and independently, uses initiative and can keep complex information, deadlines and stakeholders moving without close supervision. Experience within health care, social care, mental health or supported living is highly desirable.\n\nKey responsibilities\n- Act as the first point of contact for new referrals, ensuring information is recorded accurately and progressed promptly.\n- Coordinate assessments, calendars, documentation and communication with assessors and relevant stakeholders.\n- Prepare and update support plans, risk assessments, compatibility checks, nomination forms and move-in information.\n- Maintain accurate vacancy, capacity, service user, funding and hours information across databases, spreadsheets and internal systems.\n- Follow up referrals, costings and funding decisions, keeping clear records and providing timely updates.\n- Liaise professionally with assessment, operations, care, finance, housing providers and external partners.\n- Maintain complete, confidential and audit-ready service user records.\n- Produce regular vacancy, capacity, hours and portal updates to agreed schedules.\n\nWhat we are looking for\n- Senior administration experience: Experience working within a demanding but friendly office and team.\n- Independent working: able to prioritise, make sound day-to-day decisions and progress work with minimal supervision.\n- Self-motivation: proactive, organised and confident following up actions and keeping work moving.\n- Excellent IT and systems experience: confident using databases, spreadsheets, strong working knowledge of Microsoft Excel, Word, PowerPoint, Outlook and Teams\n- Excellent communication skills: clear and professional written and verbal communication with internal and external stakeholders.\n- Accuracy and judgement: exceptional attention to detail, discretion and professionalism when handling sensitive information.\n- Sector experience: health care, social care, mental health or supported living experience is highly desirable.\n- Education: A-level English and Maths, or equivalent, or above. A relevant administration, business support or health and social care qualification is desirable.\n\nWhy join Comfort Care Services?\n\nYou will join a supportive team where strong administration directly helps people access appropriate care and support. Your work will connect assessment, operations, finance and care teams while giving you genuine ownership of a varied and important workload.\n\nOur commitment\n\nComfort Care Services is committed to equality, diversity, inclusion and safeguarding vulnerable adults. We welcome applications from all backgrounds. Appointment is subject to satisfactory references, proof of right to work in the UK and an Enhanced DBS check where required.\n\nApply today\n\nTell us how your senior administration experience, sector knowledge and systems skills would strengthen our Assessments Team.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?FRrQRv47Zn3V4VIog%2fkpQI84IfU0X%2bbez",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Comfort Care Services",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "2522023",
     "title": "Marketing Coordinator",
     "company": "Reed - Agency - Permanent",
@@ -1917,42 +1899,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "nhs-5758435",
-    "source": "NHS Jobs",
-    "title": "Ward Clerk",
-    "company": "Frimley Health NHS Foundation Trust",
-    "advertiser_name": "Frimley Health NHS Foundation Trust",
-    "location": "Slough, SL2 4HL",
-    "region": "Berkshire",
-    "salary": "£26618.00",
-    "employment_type": "Permanent",
-    "posted_date": "2026-11-30T09:01:00.613752075",
-    "closing_date": "2026-12-14",
-    "description": "We are looking for a highly organised and motivated individual who is friendly and welcoming to join our team. As a first point of contact for patients, you will play an important role in delivering a professional and efficient service. You will support the nursign team by carrying out admin tasks including booking patients in and answering the telephone. The role requires excellent communication and organisational skills, with the ability to work effectively in a fast-paced healthcare environment. You will liaise with both internal teams and external stakeholders, contributing to the overall delivery of a high-quality service. This is an excellent opportunity for someone who is proactive, detail-oriented, and committed to providing a positive patient experience. Welcoming patients, visitors, and staff to the ward. Providing administrative and clerical support to the assessment unit. Maintaining accurate patient records and documentation. Ensuring confidentiality and data security are always maintainedSupporting the wider multidisciplinary team in a busy clinical environment. General clerical and administrative duties including any speciality specific requirements that are compatible with the duties and responsibilities of the post. Point of contact for all visitors to the unit. To ensure that all patients, visitors, and staff are treated in a courteous, professional, and caring manner and receive prompt assistance when required. For further information regarding the detailed job description and main responsibilities, please refer to the attached job description and person specification documents.",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9151-26-00072",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9151-26-00072",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
-  },
-  {
-    "job_id": "nhs-5750839",
-    "source": "NHS Jobs",
-    "title": "Business Support Administrator",
-    "company": "Berkshire Healthcare Foundation Trust",
-    "advertiser_name": "Berkshire Healthcare Foundation Trust",
-    "location": "Reading, RG30 2BA",
-    "region": "Berkshire",
-    "salary": "£28392.00 to £31157.00",
-    "employment_type": "Permanent",
-    "posted_date": "2026-11-25T11:46:25.067261570",
-    "closing_date": "2026-12-02",
-    "description": "The Liaison Diversion (L&D) service operates by referring offenders who are identified with having mental health, learning disabilities, or other vulnerabilities to an appropriate treatment or support service. The service is high profile with research being conducted to feed into national policy, service development and best practice. The service forms a service provision that spans region of Thames Valley. This post has a primary base in Reading, with some potential travel across Thames Valley for training, meetings etc. The post holder is required to provide administrative and clerical support to the Thames Valley L&D service. The post holder will work as a key member of the multi-disciplinary team and assist in the promotion of high-quality service. This role is not eligible for Skilled Worker visa sponsorship under current UK immigration rules. Applicants must already have the right to work in the UK. Act as Business Support Administrator for Thames Valley L&D service Take minutes at Management, Team & Project Meetings and follow up actions including administration of invitations, distribution of agendas and room booking Preparation and in-put of roster schedules using HealthRoster Managing changes in shift requirements and absences (e.g.,holiday & sickness) and updating roster schedules Support New Starters through the Trust Induction and local onboarding process (including ID verification, Police vetting, IT access and equipment) Support the Admin & Data Manager with data collection, filtering and cleansing to locate and correct problems. Producing ad-hoc data reports as and when requested. Liaise and communicate effectively with external agencies including other mental health services, police and service users Monitor and report on the allocation and use of Lone Worker Devices Assist in screening of telephone calls and transferring accurate information to the clinicians Accept tasks under the direct supervision of the clinicians and Admin Manager, maintaining close liaison with those concerned and reporting back (including providing support for ad hoc projects and new service implementations) Monitor stationery, uniform and PPE stocks and re-order as necessary (using Unit4ERP online procurement system) Monitor staff supervisions ensuring timely action by Managers Liaise with estates and IT departments regarding work repairs/faults and escalating issues. The must haves for you to be considered for this role: Working knowledge of Excel and Microsoft applications GCSE English Grade C or above Previous secretarial/administration experience Ability to work under pressure Excellent organisational skills For further information about the role, please see attached job description and person specification. Your application is your opportunity to demonstrate to us how you meet the requirements of the role. We recognise that AI tools can support accessibility, equity and confidence for applicants. However, its important that examples and responses given in your supporting statement genuinely reflect your own experience and abilities, as these will be explored further during the selection process. AI must not be used to provide misleading or false information during any stage of the application journey. In addition to explaining how you meet the person specification, you must complete your employment history for at least the last five years. Any experience, skills or responsibilities referenced in your supporting statement should be evidenced within your employment history. Applications that do not include sufficient employment history to support the experience claimed may not be shortlisted. We're committed to equal opportunities and welcome applications from all sections of the community. Our commitment to inclusion is reflected in our accreditations: Stonewall Proud Employer, Race Equality Matters Silver Trailblazer, Neurodiversity in Business Corporate Member, Disability Confident Leader, Carer Confident Level 2, and the Armed Forces Covenant Gold Award. Reasonable adjustments will be provided to candidates as needed. We welcome a conversation about flexibility and any other questions you may have. Please don't hesitate to call: Alice Champanda on 03003655555 or email: alice.champanda@berkshire.nhs.uk who'll be delighted to help. Please note, if we receive a high number of applications, we may close this role earlier than the advertised closing date, so please submit your application as soon as possible",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9371-26-00030",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9371-26-00030",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
-  },
-  {
     "job_id": "nhs-5749898",
     "source": "NHS Jobs",
     "title": "Ward Clerk",
@@ -1968,7 +1914,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9193-26-00030",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9193-26-00030",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5746547",
@@ -1986,6 +1936,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1476-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1476-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
