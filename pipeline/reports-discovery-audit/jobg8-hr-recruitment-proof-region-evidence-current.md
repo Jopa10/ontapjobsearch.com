@@ -1,149 +1,162 @@
 # JobG8 HR / Recruitment proof-region evidence candidates
 
-Content-unique national LIKELY_IN + BORDERLINE inventory: **355** against viability floor **100**.
+Content-unique national LIKELY_IN + BORDERLINE inventory: **381** against viability floor **100**.
 This report does not approve proof regions or any LIVE slice. It surfaces the strongest current markets for human boundary inspection after national discovery.
 
 ## London
 
-- LIKELY_IN: **9**
-- BORDERLINE: **37**
-- Provisional OUT: **112**
+- LIKELY_IN: **17**
+- BORDERLINE: **46**
+- Provisional OUT: **125**
+
+Most common LIKELY_IN titles:
+
+- HR Coordinator: 2
+- Recruitment Coordinator: 2
+- Recruitment Administrator: 2
+- Hr Coordinator: 1
+- People and Culture Coordinator: 1
+- HR Administrator: 1
+- People Coordinator: 1
+- Human Resources Administrator (Legal Sector): 1
+- HR Administrator - employee lifecycle: 1
+- HR Assistant: 1
+- People Assistant: 1
+- HR Coordinator (Temp to Perm): 1
+
+Borderline titles:
+
+- Recruitment Resourcer: 2
+- HR Systems and Operations Officer: 2
+- Payroll/HR Officer: 2
+- Police Officer: 1
+- Recruitment Apprentice: 1
+- Recruitment Consutlant: 1
+- HR Shared Service Associate: 1
+- Recruitment Co Ordinator- Fully Remote: 1
+- Office Manager - Leading Recruitment Company: 1
+- HR Operations & Compliance Officer: 1
+- Field HR Investigator: 1
+- HR Officer: 1
+- Hr Project Officer - Workforce Transitions: 1
+- Part-Time Management Accountant - Recruitment Sector a MUST: 1
+- HR Systems and Operations Administrator: 1
+- Senior Systems and Operations Manager: 1
+- Recruiting Coordinator: 1
+- Onboarding Coordinator: 1
+- Interim Recruitment Project Manager: 1
+- Interim HR Change Co-ordinator: 1
+- Internal Recruiter: 1
+- HR Technology Analyst, Data and Process: 1
+- HR Technology Analyst: 1
+- HR COACH: 1
+- Senior Payroller - Leading Recruitment Company: 1
+- Recruitment Resourcer - Build a career in recruitment: 1
+- Recruiter: 1
+- Finance & HR Administrator: 1
+- Graduate In-House Recruiter: 1
+- HR Shared Services Specialist II - Employee Support: 1
+- School Finance & HR Administrator: 1
+- French speaking Human Resources Specialist: 1
+- German speaking Human Resources Specialist: 1
+- HR - Recruitment Compliance Administrator: 1
+- Candidate Manager - Education Recruitment: 1
+- Resourcing Business Partner: 1
+- School HR and Finance Administrator: 1
+- Global HR Continuous Improvement Lead: 1
+- Human Resources Analyst: 1
+- Employer Brand and Recruitment Marketing Lead: 1
+- Recruitment Resourcer / Recruitment Desk Assistant: 1
+- Resourcer - Candidate attraction: 1
+- Training & Early Careers Coordinator: 1
+
+## Leicestershire
+
+- LIKELY_IN: **10**
+- BORDERLINE: **2**
+- Provisional OUT: **18**
 
 Most common LIKELY_IN titles:
 
 - HR Administrator: 3
-- HR Assistant: 1
-- Human Resources Administrator: 1
-- Human Resources Coordinator: 1
-- HR Coordinator: 1
 - Recruitment Administrator: 1
-- HR Administrator Rail: 1
+- HR Assistant: 1
+- HR Coordinator: 1
+- Recruitment Assistant: 1
+- School HR Administrator: 1
+- Recruitment Coordinator: 1
+- HR admin: 1
 
 Borderline titles:
 
-- Recruitment Resourcer: 4
-- HR Officer: 4
-- Internal Recruiter: 2
-- Payroll and Operations Assistant: 1
-- Payroll and HR Officer (Maternity Cover): 1
 - Apprentice Recruitment Resourcer: 1
-- Recruiter: 1
-- Recruitment Apprentice: 1
-- Hybrid Administrator / Resourcer - Wimbledon: 1
-- HR Officer - Data Project: 1
-- HR & Office Administrator: 1
-- Business Support Coordinator: 1
-- Delivery Consultant- Recruitment: 1
-- Resourcing Coordinator: 1
-- Office Administrator / Recruitment Support Assistant: 1
-- French speaking Recruiter: 1
-- Onboarding Coordinator: 1
-- HR Systems & Operations Officer: 1
-- Graduate Recruiter - Dutch or German Speaking: 1
-- HR Officer HYBRID: 1
-- HR Operations Coordinator: 1
-- HR Business Analyst: 1
-- Administrator Rail: 1
-- HR Administrative Assistant: 1
-- Talent Acquisition Specialist: 1
-- Recruitment Lead: 1
-- Senior Payroller - Leading Recruitment Company: 1
-- Finance & HR Officer: 1
-- HR Operations Manager: 1
-- HR Onboarding And Compliance Officer: 1
+- Admin & HR Officer: 1
 
-## Buckinghamshire
+## Yorkshire - West
 
-- LIKELY_IN: **7**
-- BORDERLINE: **4**
-- Provisional OUT: **15**
+- LIKELY_IN: **6**
+- BORDERLINE: **3**
+- Provisional OUT: **26**
 
 Most common LIKELY_IN titles:
 
-- HR Assistant: 1
-- People & Culture Coordinator: 1
-- HR Assistant Manager: 1
-- HR Coordinator: 1
-- Senior HR Assistant: 1
-- HR Coordinator and Onboarding Specialist: 1
-- Temporary HR Administrator: 1
+- HR Coordinator: 2
+- HR Assistant/Generalist-Part-Time: 1
+- Recruitment Administrator: 1
+- HR Administrator: 1
+- Recruitment Administrator / Personal Assistant: 1
 
 Borderline titles:
 
-- Human Resources Officer: 1
-- Senior Recruiter: 1
-- Recruitment Co Ordinator: 1
-- Recruitment Resourcer: 1
+- HR Officer: 1
+- Recruitment Compliance Manager: 1
+- HR/ People Project Manager: 1
+
+## Hampshire
+
+- LIKELY_IN: **5**
+- BORDERLINE: **9**
+- Provisional OUT: **28**
+
+Most common LIKELY_IN titles:
+
+- HR Assistant: 2
+- People Assistant: 1
+- HR Coordinator: 1
+- Hr Coordinator: 1
+
+Borderline titles:
+
+- Recruitment Specialist: 1
+- Data Analyst - People & HR Systems: 1
+- Field HR Investigator: 1
+- Recruitment Resourcer - US Market: 1
+- Recruitment Account Executive: 1
+- Resourcer: 1
+- Southampton Recruitment Open Day: 1
+- Recruitment Team Leader: 1
+- Payroll & HR Coordinator: 1
 
 ## Surrey
 
-- LIKELY_IN: **7**
-- BORDERLINE: **3**
-- Provisional OUT: **17**
+- LIKELY_IN: **5**
+- BORDERLINE: **7**
+- Provisional OUT: **27**
 
 Most common LIKELY_IN titles:
 
 - HR Administrator: 2
-- Temporary HR Administrator - DBS checked: 1
-- HR Assistant: 1
-- HR Coordinator: 1
-- HR Administrator - Cobham: 1
-- Learning & Development Co-ordinator: 1
-
-Borderline titles:
-
-- People, Payroll & Compliance Officer: 1
-- Payroll Coordinator Immediate Start Temp to Perm: 1
-- Part-Time Office Manager / Facilities Coordinator: 1
-
-## Greater Manchester - Manchester & Salford
-
-- LIKELY_IN: **6**
-- BORDERLINE: **9**
-- Provisional OUT: **39**
-
-Most common LIKELY_IN titles:
-
-- Temporary HR Administrator: 1
-- HR Coordinator: 1
-- Human Resources & Recruitment Assistant: 1
-- Recruitment Administrator: 1
-- Experienced HR Administrator: 1
-- Recruitment Coordinator: 1
-
-Borderline titles:
-
-- Compliance Officer - Health & Social Care Recruitment: 1
-- HR / Office Manager: 1
-- HR Operations Manager: 1
-- Payroll Coordinator: 1
-- HR) Business Support Co-ordinator: 1
-- Learning and Development Specialist: 1
-- Compliance Offier - Recruitment: 1
-- Recruitment, Training and Onboarding Coordinator: 1
-- Recruitment, Training and Onboarding Coordinator (Part Time): 1
-
-## West Midlands - Birmingham & Solihull
-
-- LIKELY_IN: **5**
-- BORDERLINE: **7**
-- Provisional OUT: **30**
-
-Most common LIKELY_IN titles:
-
-- HR Shared Services Administrator: 1
-- Senior School HR Administrator: 1
+- Temporary Education HR Administrator - Enhanced DBS Req: 1
 - HR Coordinator: 1
 - Hr Administrator: 1
-- Recruitment Administrator: 1
 
 Borderline titles:
 
-- Recruiter Support Co-ordinator: 1
-- Internal Recruiter: 1
-- Recruitment Resourcer: 1
-- HR & Payroll Assistant: 1
-- Senior Recruitment Resourcer: 1
-- Contract Compliance Officer: 1
+- Field HR Investigator: 1
+- HR / Payroll Assistant: 1
+- Recruitment Officer: 1
 - Talent Acquisition Specialist: 1
+- Hr Officer: 1
+- Payroll & Benefits Coordinator: 1
+- Freight Recruitment Division Lead: 1
 

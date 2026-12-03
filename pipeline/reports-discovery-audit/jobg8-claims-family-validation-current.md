@@ -1,12 +1,12 @@
 # JobG8 Claims Support family validation
 
-Feed: **2026-10-30.xlsx**
-Jobs in feed: **20,000**
-Broad insurance/claims universe: **607** raw rows
-IN after advert-level boundary rules: **106** raw rows
+Feed: **2026-12-03.xlsx**
+Jobs in feed: **43,243**
+Broad insurance/claims universe: **585** raw rows
+IN after advert-level boundary rules: **117** raw rows
 BORDERLINE: **0** raw rows
-OUT: **501** raw rows
-Content-unique IN jobs: **102** (removed **4** exact-content duplicate rows)
+OUT: **468** raw rows
+Content-unique IN jobs: **117** (removed **0** exact-content duplicate rows)
 
 Diagnostic only: no LIVE slice, publishing rule or production family status is changed.
 
@@ -23,82 +23,79 @@ Diagnostic only: no LIVE slice, publishing rule or production family status is c
 
 | Decision | Raw rows |
 |---|---:|
-| IN | 106 |
+| IN | 117 |
 | BORDERLINE | 0 |
-| OUT | 501 |
+| OUT | 468 |
 
 ## Content-unique IN regional shape
 
 | Jobs | Ontap region |
 |---:|---|
-| 13 | Greater Manchester - Manchester & Salford |
+| 20 | Greater Manchester - Manchester & Salford |
+| 13 | Scotland West - Glasgow |
 | 11 | London |
-| 9 | Essex |
-| 7 | Yorkshire - West |
-| 6 | Bristol & Bath |
-| 6 | Staffordshire |
-| 5 | Scotland West - Glasgow |
-| 4 | West Midlands |
-| 3 | South West |
-| 3 | West Midlands - Birmingham & Solihull |
-| 2 | Sussex |
-| 2 | Berkshire |
-| 2 | Lancashire - Central |
-| 2 | Cheshire - East |
-| 2 | Suffolk |
-| 2 | Wales South - Cardiff & Vale |
-| 1 | Greater Manchester - Wigan & Bolton |
+| 9 | Yorkshire - West |
+| 8 | Essex |
+| 6 | West Midlands - Birmingham & Solihull |
+| 5 | Staffordshire |
+| 5 | Bristol & Bath |
+| 5 | Greater Manchester - Wigan & Bolton |
+| 3 | Nottinghamshire |
+| 3 | Merseyside - Liverpool |
+| 2 | Kent |
+| 2 | Hertfordshire |
+| 1 | Lancashire - East |
+| 1 | Shropshire |
 | 1 | Hampshire |
+| 1 | West Midlands - Black Country |
+| 1 | Suffolk |
 | 1 | Gloucestershire |
-| 1 | Greater Manchester - South |
+| 1 | Greater Manchester - North |
 | 1 | Cheshire - West |
 | 1 | Leicestershire |
-| 1 | Scotland West - Renfrewshire & Inverclyde |
-| 1 | Kent |
-| 1 | North East - Tyneside, Wearside & Northumberland |
-| 1 | Shropshire |
-| 1 | Nottinghamshire |
-| 1 | Merseyside - Liverpool |
+| 1 | Yorkshire - North |
 | 1 | Surrey |
+| 1 | North East - Tyneside, Wearside & Northumberland |
+| 1 | Wales South - Cardiff & Vale |
 
 ## JobG8 classifications feeding content-unique IN jobs
 
 | Jobs | JobG8 classification |
 |---:|---|
-| 99 | Insurance & Superannuation |
-| 3 | Call Centre / CustomerService |
+| 116 | Insurance & Superannuation |
+| 1 | Call Centre / CustomerService |
 
 ## Recurring content-unique IN titles
 
 | Jobs | Title |
 |---:|---|
-| 17 | Claims Handler |
-| 8 | Commercial Claims Handler |
-| 7 | Casualty Claims Handler |
-| 6 | Motor Claims Handler |
-| 5 | Subsidence Claims Handler |
-| 5 | Legal Claims Handler |
-| 4 | Insurance Claims Handler |
-| 4 | Claims Technician |
-| 3 | Claims Administrator |
-| 3 | Senior Claims Handler |
-| 2 | FNOL Motor Claims Handler |
-| 2 | Technical Claims Handler |
-| 2 | Property Claims Handler |
-| 2 | Insurance Claims Handler - Subsidence / Property |
+| 10 | Claims Handler |
+| 6 | Casualty Claims Handler |
+| 6 | TPA / Property Claims Technician |
+| 6 | Senior Casualty/Liability Claims Technician - Fully Remote |
+| 5 | HNW / Private Clients Claims Technician |
+| 4 | Commercial Claims Handler |
+| 3 | Motor Claims Handler - FNOL |
+| 3 | FNOL Claims Handler |
+| 3 | Property Claims Handler |
+| 3 | Property / Subsidence Claims Technician |
+| 2 | Claims Handler/Customer Service |
+| 2 | Casualty /Public Liability Claims Technician (CD251) |
+| 2 | Casualty /Public Liability Claims Technician |
+| 2 | Motor Claims Technician |
+| 2 | EL/PL Claims Handler |
+| 1 | Customer Claims Handler |
+| 1 | Claims Administrator-Market Harborough-Temp |
+| 1 | Claims Adviser |
+| 1 | Customer Service Claims Handler |
+| 1 | Insurance Claims Administrator |
+| 1 | Motor Claims Handler |
+| 1 | Trainee Liability Claims Handler/Administrator |
+| 1 | Liability Claims Handler/Adjuster |
+| 1 | Senior Claims Handler |
 | 1 | Real Estate Claims Handler |
-| 1 | First Notification of Loss Claims Handler |
-| 1 | Customer Services / Claims Handler |
-| 1 | Third Party Motor Claims Handler (TPPD / Credit Hire) |
-| 1 | Trainee Claims Handler - Motor Insurance, Full Training |
-| 1 | Motor Claims Handler - FNOL & Accidental Damage |
-| 1 | Insurance Claims Coordinator |
-| 1 | Customer Service Advisor |
-| 1 | Household Claims Handler |
-| 1 | Claims Handler / Customer Services PM |
-| 1 | Senior Customer Service Adviser |
 
 ## Salary guard check
 
-Content-unique IN jobs with usable annualised maximum: **34**.
+Content-unique IN jobs with usable annualised maximum: **50**.
 IN jobs still over £50k: **0** (must be zero).

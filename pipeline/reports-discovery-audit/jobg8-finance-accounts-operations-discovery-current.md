@@ -1,12 +1,12 @@
 # JobG8 Accounts & Finance Operations family discovery
 
-Feed: **2026-10-30.xlsx**
-Jobs in feed: **20,000**
-Raw broad possible universe before exclusions/dedupe: **2,640**
+Feed: **2026-12-03.xlsx**
+Jobs in feed: **43,243**
+Raw broad possible universe before exclusions/dedupe: **4,416**
 Reference-key duplicates within broad universe: **0**
-Reference-deduped broad universe: **2,640**
-Additional cross-reference content duplicates: **72**
-Content-unique broad universe: **2,568**
+Reference-deduped broad universe: **4,416**
+Additional cross-reference content duplicates: **190**
+Content-unique broad universe: **4,226**
 
 This is discovery evidence only. JobG8 classification is reported but never used as a candidate gate.
 All source rows remain in the CSV with duplicate flags; viability, geography and recurrence use content-unique adverts.
@@ -14,10 +14,10 @@ Salary rule applied diagnostically: **over £45,000 = OUT; exactly £45,000 is n
 
 ## Early volume viability gate
 
-Provisional LIKELY_IN: **756**
+Provisional LIKELY_IN: **1,185**
 Provisional BORDERLINE: **0**
-Provisional OUT (specialist/salary): **1,812**
-Estimated genuine inventory before deep advert review: **~756** (working range **756–756**).
+Provisional OUT (specialist/salary): **3,041**
+Estimated genuine inventory before deep advert review: **~1,185** (working range **1,185–1,185**).
 Viability floor: **~100 genuine jobs nationally**.
 Early verdict: **GO / SCALE CLEAR**.
 
@@ -25,21 +25,21 @@ Early verdict: **GO / SCALE CLEAR**.
 
 | Decision | Content-unique jobs |
 |---|---:|
-| OUT_SPECIALIST | 1,022 |
-| LIKELY_IN | 756 |
-| OUT_SALARY | 699 |
-| OUT_BOUNDARY | 91 |
+| OUT_SPECIALIST | 1,522 |
+| OUT_SALARY | 1,357 |
+| LIKELY_IN | 1,185 |
+| OUT_BOUNDARY | 162 |
 
 ## Salary distribution — content-unique broad universe
 
 | Salary bucket | Jobs |
 |---|---:|
-| missing/unknown | 761 |
-| >£45,000 OUT | 699 |
-| £30k–£40k | 580 |
-| £25k–£30k | 400 |
-| £40k–£45,000 | 94 |
-| <£25k | 34 |
+| missing/unknown | 1,452 |
+| >£45,000 OUT | 1,354 |
+| £30k–£40k | 801 |
+| £25k–£30k | 456 |
+| £40k–£45,000 | 128 |
+| <£25k | 35 |
 
 ## JobG8 classifications feeding the seam
 
@@ -47,63 +47,63 @@ Classification column: **/Job/Classification**
 
 | JobG8 classification | Jobs |
 |---|---:|
-| Accounting | 1,752 |
-| Sales & Marketing | 411 |
-| Insurance & Superannuation | 158 |
-| Banking & Financial Services | 71 |
-| Administration | 68 |
+| Accounting | 3,155 |
+| Sales & Marketing | 469 |
+| Banking & Financial Services | 290 |
+| Insurance & Superannuation | 131 |
+| Administration | 57 |
 | HR / Recruitment | 35 |
-| I.T. & Communications | 19 |
-| Legal | 17 |
-| Call Centre / CustomerService | 15 |
-| Government & Defence | 5 |
+| Legal | 27 |
+| I.T. & Communications | 26 |
+| Call Centre / CustomerService | 12 |
+| Transport & Logistics | 8 |
+| Healthcare & Medical | 4 |
 | Real Estate & Property | 4 |
-| Transport & Logistics | 4 |
-| Advert / Media / Entertainment | 4 |
-| Community & Sport | 3 |
-| Healthcare & Medical | 1 |
-| Education | 1 |
+| Education | 3 |
+| Advert / Media / Entertainment | 2 |
+| Community & Sport | 2 |
+| Government & Defence | 1 |
 
 ## Geography — evidence only, not an occupational gate
 
 Canonical UK assessment universe: **78 markets**.
-Content-unique candidates mapping into that UK market universe: **2,313**.
-Content-unique candidates outside it or unresolved: **255**.
+Content-unique candidates mapping into that UK market universe: **3,921**.
+Content-unique candidates outside it or unresolved: **305**.
 The national occupational discovery count above is not reduced by geography. Geography is used only to describe spread after occupational candidate discovery.
 Exact detail aliases are rolled up to their canonical UK assessment market; ambiguous generic geo values remain unresolved rather than being forced into the wrong market.
 
 | Assessable market / geo result | Jobs | In UK market universe? |
 |---|---:|---|
-| London | 355 | YES |
-| Other / Unknown | 224 | NO |
-| Greater Manchester - Manchester & Salford | 99 | YES |
-| Hampshire | 96 | YES |
-| Surrey | 82 | YES |
-| Yorkshire - West | 75 | YES |
-| Kent | 74 | YES |
-| West Midlands - Birmingham & Solihull | 73 | YES |
-| Hertfordshire | 71 | YES |
-| West Midlands - Coventry & Warwickshire | 71 | YES |
-| Leicestershire | 62 | YES |
-| Berkshire | 60 | YES |
-| North East | 58 | YES |
-| Sussex | 56 | YES |
-| Oxfordshire | 53 | YES |
-| Buckinghamshire | 50 | YES |
-| Bristol & Bath | 49 | YES |
-| Essex | 46 | YES |
-| Dorset | 45 | YES |
-| Gloucestershire | 44 | YES |
-| Norfolk | 42 | YES |
-| Yorkshire - South | 42 | YES |
-| Nottinghamshire | 41 | YES |
-| Northamptonshire | 39 | YES |
-| Merseyside - Liverpool | 37 | YES |
-| Suffolk | 37 | YES |
-| Worcestershire | 36 | YES |
-| Devon | 35 | YES |
-| Cambridgeshire | 33 | YES |
-| Staffordshire | 31 | YES |
+| London | 665 | YES |
+| Other / Unknown | 238 | NO |
+| Yorkshire - West | 201 | YES |
+| Greater Manchester - Manchester & Salford | 187 | YES |
+| West Midlands - Birmingham & Solihull | 147 | YES |
+| Surrey | 139 | YES |
+| Kent | 126 | YES |
+| Hampshire | 118 | YES |
+| Sussex | 107 | YES |
+| Hertfordshire | 104 | YES |
+| Berkshire | 98 | YES |
+| Nottinghamshire | 94 | YES |
+| West Midlands - Coventry & Warwickshire | 92 | YES |
+| Essex | 85 | YES |
+| Leicestershire | 84 | YES |
+| Oxfordshire | 81 | YES |
+| Cambridgeshire | 70 | YES |
+| Suffolk | 70 | YES |
+| North East | 69 | YES |
+| Buckinghamshire | 67 | YES |
+| Bristol & Bath | 66 | YES |
+| Northamptonshire | 64 | YES |
+| Norfolk | 61 | YES |
+| Gloucestershire | 61 | YES |
+| Yorkshire - South | 60 | YES |
+| West Midlands - Black Country | 55 | YES |
+| Bedfordshire | 54 | YES |
+| Cheshire - Warrington & Halton | 52 | YES |
+| Devon | 51 | YES |
+| Scotland West - Glasgow | 48 | YES |
 
 ## Next gate
 

@@ -1,11 +1,11 @@
 # JobG8 Insurance & Claims Support discovery audit
 
-Feed: **2026-10-30.xlsx**
-Jobs in feed: **20,000**
-Broad insurance/claims candidates: **607**
-Core support candidates: **173**
-Boundary-review candidates: **207**
-Specialist/senior exclusions at discovery stage: **227**
+Feed: **2026-12-03.xlsx**
+Jobs in feed: **43,243**
+Broad insurance/claims candidates: **585**
+Core support candidates: **145**
+Boundary-review candidates: **228**
+Specialist/senior exclusions at discovery stage: **212**
 
 Diagnostic only: this report does not change any Ontap publication or family-selection rule.
 
@@ -13,66 +13,66 @@ Diagnostic only: this report does not change any Ontap publication or family-sel
 
 | Decision | Jobs |
 |---|---:|
-| EXCLUDE_SPECIALIST | 227 |
+| EXCLUDE_SPECIALIST | 212 |
 | REVIEW_OTHER_INSURANCE | 120 |
-| CORE_CLAIMS_SUPPORT | 114 |
-| REVIEW_ACCOUNT_HANDLER | 72 |
-| CORE_INSURANCE_SUPPORT | 59 |
-| REVIEW_CLAIMS_TECHNICAL | 9 |
-| REVIEW_DESCRIPTION_ONLY | 6 |
+| CORE_CLAIMS_SUPPORT | 95 |
+| REVIEW_ACCOUNT_HANDLER | 55 |
+| CORE_INSURANCE_SUPPORT | 50 |
+| REVIEW_CLAIMS_TECHNICAL | 46 |
+| REVIEW_DESCRIPTION_ONLY | 7 |
 
 ## Salary shape — core support only
 
 Soft reference range: **£25,000–£40,000** (diagnostic, not a hard gate).
-Core jobs with usable annualised salary: **79 / 173**.
-Median annualised midpoint: **£35,000**.
-Within soft range: **55 (70%)**; below: **3**; above: **21**.
+Core jobs with usable annualised salary: **65 / 145**.
+Median annualised midpoint: **£31,500**.
+Within soft range: **55 (85%)**; below: **1**; above: **9**.
 Hourly/daily/weekly figures are annualised approximately for discovery only.
 
 ## Recurring core titles
 
 | Jobs | Title |
 |---:|---|
-| 19 | Claims Handler |
-| 12 | Commercial Insurance Account Handler |
-| 9 | Commercial Claims Handler |
-| 7 | Motor Claims Handler |
-| 7 | Casualty Claims Handler |
-| 5 | Insurance Account Handler |
-| 5 | Liability Claims Handler |
-| 5 | Subsidence Claims Handler |
-| 5 | Legal Claims Handler |
-| 4 | Insurance Claims Handler |
-| 4 | Property Claims Handler |
-| 4 | COMMERCIAL INSURANCE ACCOUNT HANDLER |
-| 4 | Customer Retention Advisor - Insurance |
-| 3 | Sales Insurance Adviser (Switch) |
-| 3 | Claims Administrator |
-| 3 | Senior Claims Handler |
+| 11 | Claims Handler |
+| 6 | Insurance Account Handler |
+| 6 | Casualty Claims Handler |
+| 6 | Commercial Insurance Account Handler |
+| 5 | COMMERCIAL INSURANCE ACCOUNT HANDLER |
+| 4 | Commercial Claims Handler |
 | 3 | Insurance Administrator |
-| 3 | Technical Claims Handler |
-| 2 | FNOL Motor Claims Handler |
+| 3 | Motor Claims Handler - FNOL |
+| 3 | Insurance Customer Advisor |
+| 3 | FNOL Claims Handler |
+| 3 | Property Claims Handler |
+| 2 | Senior Claims Handler |
+| 2 | Claims Handler/Customer Service |
+| 2 | Recoveries Customer Service Claims Handler |
+| 2 | Account Handler - Commercial Insurance |
+| 2 | Senior Claims Handler in Guildford Hybrid |
+| 2 | Insurance Account Handler / Account Executive |
+| 2 | Adjusting Executive - Major Loss Claims Handler |
 | 2 | Private Medical Insurance Switch Adviser |
+| 2 | EL/PL Claims Handler |
 
 ## Boundary titles to inspect
 
 | Jobs | Title |
 |---:|---|
-| 23 | Commercial Account Handler |
-| 13 | Account Handler |
-| 9 | Commercial Insurance Account Executive |
-| 8 | Senior Commercial Account Handler |
-| 5 | Commercial Adjuster |
-| 5 | Senior Account Handler |
-| 5 | Products Liability Adjuster |
-| 5 | Insurance Account Executive |
-| 4 | Claims Executive |
-| 4 | Claims Technician |
-| 4 | Insurance Officer |
-| 4 | SME Account Handler |
+| 18 | Commercial Account Handler |
+| 12 | Account Handler |
+| 7 | Liability Adjuster |
+| 6 | TPA / Property Claims Technician |
+| 6 | Senior Casualty/Liability Claims Technician - Fully Remote |
+| 5 | HNW / Private Clients Claims Technician |
+| 5 | Major & Complex Loss Claims Technician |
+| 4 | Commercial Adjuster |
 | 4 | Senior Liability Adjuster |
-| 3 | Commercial Insurance Sales Executive |
+| 4 | Insurance Account Executive |
+| 3 | Commercial Insurance Account Executive |
 | 3 | Senior Property Adjuster |
+| 3 | SME Account Handler |
+| 3 | Senior Corporate Account Handler |
+| 3 | Property / Subsidence Claims Technician |
 
 ## JobG8 classifications feeding core support
 
@@ -80,29 +80,28 @@ Classification column detected: **/Job/Classification**.
 
 | Jobs | JobG8 classification |
 |---:|---|
-| 159 | Insurance & Superannuation |
-| 9 | Call Centre / CustomerService |
-| 2 | Legal |
+| 135 | Insurance & Superannuation |
+| 4 | Call Centre / CustomerService |
+| 3 | Accounting |
+| 2 | Administration |
 | 1 | Sales & Marketing |
-| 1 | Accounting |
-| 1 | Administration |
 
 ## Core regional shape
 
 | Jobs | Ontap region |
 |---:|---|
 | 19 | London |
-| 13 | Greater Manchester - Manchester & Salford |
-| 10 | Essex |
-| 10 | Yorkshire - West |
-| 9 | Bristol & Bath |
-| 9 | Gloucestershire |
-| 8 | Kent |
-| 6 | Staffordshire |
-| 5 | Scotland West - Glasgow |
+| 18 | Greater Manchester - Manchester & Salford |
+| 9 | Yorkshire - West |
+| 8 | Scotland West - Glasgow |
+| 7 | Kent |
+| 7 | Staffordshire |
+| 6 | Essex |
+| 6 | Merseyside - Liverpool |
 | 5 | West Midlands - Birmingham & Solihull |
-| 4 | Leicestershire |
-| 4 | West Midlands - Coventry & Warwickshire |
+| 5 | Greater Manchester - Wigan & Bolton |
+| 5 | Surrey |
+| 4 | Gloucestershire |
 
 ## Discovery interpretation
 

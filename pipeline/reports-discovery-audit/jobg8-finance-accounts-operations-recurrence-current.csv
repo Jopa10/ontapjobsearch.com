@@ -1,79 +1,79 @@
 ﻿market,likely_in,borderline,plausible_including_borderline,out_salary,out_specialist
-Bedfordshire,5,0,5,4,4
-Berkshire,7,0,7,18,31
-Bristol & Bath,10,0,10,15,23
-Buckinghamshire,7,0,7,19,21
-Cambridgeshire,10,0,10,10,12
-Cheshire - East,9,0,9,3,5
-Cheshire - Warrington & Halton,8,0,8,4,6
-Cheshire - West,6,0,6,0,2
-Cornwall,3,0,3,2,6
-Cumbria - North,0,0,0,0,3
-Cumbria - South,2,0,2,3,0
-Cumbria - West,0,0,0,0,1
-Derbyshire,8,0,8,4,12
-Devon,7,0,7,11,16
-Dorset,15,0,15,6,22
-Essex,17,0,17,8,20
-Gloucestershire,17,0,17,8,18
-Greater Manchester - Manchester & Salford,32,0,32,30,36
-Greater Manchester - North,6,0,6,1,5
-Greater Manchester - South,2,0,2,2,7
-Greater Manchester - Wigan & Bolton,5,0,5,4,8
-Hampshire,25,0,25,31,38
-Herefordshire,3,0,3,1,2
-Hertfordshire,20,0,20,24,25
-Kent,23,0,23,15,36
-Lancashire - Blackpool & Fylde,0,0,0,0,2
-Lancashire - Central,5,0,5,3,1
-Lancashire - East,4,0,4,6,4
-Lancashire - North,0,0,0,0,0
-Lancashire - West,1,0,1,0,1
-Leicestershire,19,0,19,11,30
-Lincolnshire,5,0,5,6,7
-London,61,0,61,133,144
-Merseyside - Liverpool,11,0,11,6,14
-Merseyside - Sefton,1,0,1,0,1
-Merseyside - St Helens & Knowsley,2,0,2,1,1
-Merseyside - Wirral,2,0,2,0,1
-Norfolk,24,0,24,5,9
-North East,21,0,21,17,19
-Northamptonshire,18,0,18,15,5
-Nottinghamshire,11,0,11,13,17
-Oxfordshire,18,0,18,13,19
+Bedfordshire,15,0,15,22,16
+Berkshire,20,0,20,35,35
+Bristol & Bath,14,0,14,31,19
+Buckinghamshire,19,0,19,17,29
+Cambridgeshire,21,0,21,25,23
+Cheshire - East,18,0,18,7,11
+Cheshire - Warrington & Halton,14,0,14,18,19
+Cheshire - West,3,0,3,3,5
+Cornwall,4,0,4,6,7
+Cumbria - North,2,0,2,5,3
+Cumbria - South,1,0,1,0,1
+Cumbria - West,0,0,0,5,1
+Derbyshire,14,0,14,15,17
+Devon,21,0,21,10,20
+Dorset,14,0,14,10,13
+Essex,27,0,27,17,37
+Gloucestershire,25,0,25,12,22
+Greater Manchester - Manchester & Salford,42,0,42,64,74
+Greater Manchester - North,14,0,14,2,5
+Greater Manchester - South,5,0,5,2,4
+Greater Manchester - Wigan & Bolton,5,0,5,2,11
+Hampshire,38,0,38,38,38
+Herefordshire,3,0,3,0,1
+Hertfordshire,32,0,32,30,39
+Kent,38,0,38,42,41
+Lancashire - Blackpool & Fylde,2,0,2,2,1
+Lancashire - Central,8,0,8,6,8
+Lancashire - East,6,0,6,3,5
+Lancashire - North,1,0,1,1,2
+Lancashire - West,0,0,0,2,5
+Leicestershire,24,0,24,22,33
+Lincolnshire,8,0,8,13,17
+London,130,0,130,265,243
+Merseyside - Liverpool,10,0,10,14,21
+Merseyside - Sefton,0,0,0,0,1
+Merseyside - St Helens & Knowsley,3,0,3,3,3
+Merseyside - Wirral,2,0,2,0,4
+Norfolk,19,0,19,12,26
+North East,20,0,20,18,23
+Northamptonshire,16,0,16,22,22
+Nottinghamshire,24,0,24,31,34
+Oxfordshire,17,0,17,25,35
 Rutland,0,0,0,1,0
-Shropshire,7,0,7,3,12
-Somerset,2,0,2,6,6
-Staffordshire,13,0,13,6,11
-Suffolk,13,0,13,7,16
-Surrey,24,0,24,23,30
-Sussex,20,0,20,8,28
-West Midlands - Birmingham & Solihull,13,0,13,30,30
-West Midlands - Black Country,9,0,9,1,8
-West Midlands - Coventry & Warwickshire,22,0,22,16,32
-Wiltshire,4,0,4,2,10
-Worcestershire,10,0,10,14,12
-Yorkshire - East,6,0,6,4,6
-Yorkshire - North,5,0,5,6,7
-Yorkshire - South,15,0,15,12,15
-Yorkshire - West,31,0,31,16,26
-North Scotland,2,0,2,1,2
-Scotland - Borders,0,0,0,0,1
-Scotland Central - Edinburgh & Lothians,0,0,0,0,6
-Scotland Central - Falkirk & Stirling,1,0,1,1,3
-Scotland Central - Fife,1,0,1,2,1
-Scotland Central - Tayside,0,0,0,0,0
-Scotland West - Ayrshire,1,0,1,0,0
-Scotland West - Glasgow,3,0,3,9,6
-Scotland West - Lanarkshire,4,0,4,0,1
-Scotland West - Renfrewshire & Inverclyde,0,0,0,0,1
-North Wales - East,2,0,2,1,1
-North Wales - West,0,0,0,2,1
+Shropshire,10,0,10,11,15
+Somerset,10,0,10,9,6
+Staffordshire,9,0,9,8,15
+Suffolk,21,0,21,14,31
+Surrey,48,0,48,46,40
+Sussex,26,0,26,34,42
+West Midlands - Birmingham & Solihull,30,0,30,63,51
+West Midlands - Black Country,20,0,20,15,20
+West Midlands - Coventry & Warwickshire,34,0,34,37,19
+Wiltshire,8,0,8,6,7
+Worcestershire,9,0,9,14,11
+Yorkshire - East,6,0,6,7,8
+Yorkshire - North,10,0,10,15,16
+Yorkshire - South,20,0,20,16,22
+Yorkshire - West,73,0,73,47,72
+North Scotland,0,0,0,6,4
+Scotland - Borders,2,0,2,1,1
+Scotland Central - Edinburgh & Lothians,7,0,7,7,12
+Scotland Central - Falkirk & Stirling,2,0,2,0,2
+Scotland Central - Fife,5,0,5,0,5
+Scotland Central - Tayside,1,0,1,0,5
+Scotland West - Ayrshire,2,0,2,0,4
+Scotland West - Glasgow,10,0,10,23,14
+Scotland West - Lanarkshire,1,0,1,4,3
+Scotland West - Renfrewshire & Inverclyde,0,0,0,0,0
+North Wales - East,5,0,5,3,3
+North Wales - West,1,0,1,1,0
 Wales - Mid,1,0,1,0,0
-Wales - West,1,0,1,0,0
-Wales South - Cardiff & Vale,4,0,4,1,4
-Wales South - Gwent,0,0,0,2,1
-Wales South - Swansea Bay,2,0,2,1,3
-Wales South - Valleys,1,0,1,0,1
-Northern Ireland - East,7,0,7,1,8
-Northern Ireland - West,2,0,2,0,0
+Wales - West,0,0,0,0,2
+Wales South - Cardiff & Vale,8,0,8,0,3
+Wales South - Gwent,2,0,2,3,2
+Wales South - Swansea Bay,1,0,1,2,3
+Wales South - Valleys,1,0,1,0,3
+Northern Ireland - East,2,0,2,2,9
+Northern Ireland - West,2,0,2,1,1
