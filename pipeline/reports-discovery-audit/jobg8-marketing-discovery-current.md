@@ -15,9 +15,9 @@ Salary rule applied diagnostically: **over £50,000 = OUT; exactly £50,000 is n
 ## Early volume viability gate
 
 Provisional LIKELY_IN: **331**
-Provisional BORDERLINE: **167**
-Provisional OUT (specialist/salary): **144**
-Estimated genuine inventory before deep advert review: **~415** (working range **331–498**).
+Provisional BORDERLINE: **156**
+Provisional OUT (specialist/salary): **155**
+Estimated genuine inventory before deep advert review: **~409** (working range **331–487**).
 Viability floor: **~100 genuine jobs nationally**.
 Early verdict: **GO / SCALE CLEAR**.
 
@@ -26,9 +26,9 @@ Early verdict: **GO / SCALE CLEAR**.
 | Decision | Content-unique jobs |
 |---|---:|
 | LIKELY_IN | 331 |
-| BORDERLINE | 167 |
+| BORDERLINE | 156 |
 | OUT_SALARY | 127 |
-| OUT_SPECIALIST | 17 |
+| OUT_SPECIALIST | 28 |
 
 ## Salary distribution — content-unique broad universe
 

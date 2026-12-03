@@ -3,7 +3,7 @@
 Canonical UK assessment universe: **78 markets**.
 Counts use content-unique adverts after source-reference dedupe.
 LIKELY_IN jobs mapped into the universe: **313**.
-BORDERLINE jobs mapped into the universe: **155**.
+BORDERLINE jobs mapped into the universe: **146**.
 Markets with at least one LIKELY_IN job: **48 / 78**.
 
 Descriptive current-feed spread only — these thresholds do not activate a slice:
@@ -15,8 +15,8 @@ Descriptive current-feed spread only — these thresholds do not activate a slic
 
 | Market | LIKELY_IN | BORDERLINE | Plausible incl. borderline |
 |---|---:|---:|---:|
-| London | 57 | 56 | 113 |
-| Surrey | 26 | 4 | 30 |
+| London | 57 | 54 | 111 |
+| Surrey | 26 | 2 | 28 |
 | Greater Manchester - Manchester & Salford | 19 | 12 | 31 |
 | West Midlands - Birmingham & Solihull | 16 | 5 | 21 |
 | Kent | 15 | 7 | 22 |
@@ -25,7 +25,7 @@ Descriptive current-feed spread only — these thresholds do not activate a slic
 | Leicestershire | 11 | 1 | 12 |
 | Hertfordshire | 10 | 3 | 13 |
 | Nottinghamshire | 10 | 1 | 11 |
-| North East | 8 | 8 | 16 |
+| North East | 8 | 7 | 15 |
 | Sussex | 8 | 4 | 12 |
 | Derbyshire | 8 | 2 | 10 |
 | Oxfordshire | 8 | 1 | 9 |
@@ -36,7 +36,7 @@ Descriptive current-feed spread only — these thresholds do not activate a slic
 | Norfolk | 5 | 2 | 7 |
 | Yorkshire - South | 5 | 2 | 7 |
 | West Midlands - Coventry & Warwickshire | 5 | 0 | 5 |
-| Essex | 4 | 2 | 6 |
+| Essex | 4 | 1 | 5 |
 | Staffordshire | 4 | 0 | 4 |
 | Lancashire - Central | 3 | 2 | 5 |
 | Merseyside - Liverpool | 3 | 2 | 5 |

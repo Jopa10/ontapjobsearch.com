@@ -14,7 +14,7 @@ Cumbria - West,0,0,0,0,0
 Derbyshire,8,2,10,0,0
 Devon,3,0,3,0,0
 Dorset,1,0,1,0,0
-Essex,4,2,6,1,1
+Essex,4,1,5,1,2
 Gloucestershire,3,0,3,0,0
 Greater Manchester - Manchester & Salford,19,12,31,3,0
 Greater Manchester - North,0,0,0,0,0
@@ -31,13 +31,13 @@ Lancashire - North,0,0,0,0,0
 Lancashire - West,0,0,0,0,0
 Leicestershire,11,1,12,1,1
 Lincolnshire,1,0,1,0,0
-London,57,56,113,58,6
+London,57,54,111,58,8
 Merseyside - Liverpool,3,2,5,1,0
 Merseyside - Sefton,0,0,0,0,0
 Merseyside - St Helens & Knowsley,0,0,0,0,0
 Merseyside - Wirral,0,0,0,1,0
 Norfolk,5,2,7,1,0
-North East,8,8,16,3,0
+North East,8,7,15,3,1
 Northamptonshire,1,0,1,0,1
 Nottinghamshire,10,1,11,0,0
 Oxfordshire,8,1,9,1,0
@@ -46,7 +46,7 @@ Shropshire,5,3,8,1,0
 Somerset,1,0,1,0,0
 Staffordshire,4,0,4,1,0
 Suffolk,3,1,4,0,0
-Surrey,26,4,30,2,1
+Surrey,26,2,28,2,3
 Sussex,8,4,12,2,0
 West Midlands - Birmingham & Solihull,16,5,21,6,0
 West Midlands - Black Country,0,0,0,2,1
@@ -75,5 +75,5 @@ Wales South - Cardiff & Vale,2,0,2,1,0
 Wales South - Gwent,1,0,1,0,0
 Wales South - Swansea Bay,0,0,0,1,0
 Wales South - Valleys,0,0,0,0,0
-Northern Ireland - East,1,2,3,0,0
-Northern Ireland - West,0,1,1,0,0
+Northern Ireland - East,1,0,1,0,2
+Northern Ireland - West,0,0,0,0,1

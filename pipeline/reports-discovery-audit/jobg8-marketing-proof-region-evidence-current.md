@@ -1,13 +1,13 @@
 # JobG8 Marketing proof-region evidence candidates
 
-Content-unique national LIKELY_IN + BORDERLINE inventory: **498** against viability floor **100**.
+Content-unique national LIKELY_IN + BORDERLINE inventory: **487** against viability floor **100**.
 This report does not approve proof regions or any LIVE slice. It surfaces the strongest current markets for human boundary inspection after national discovery.
 
 ## London
 
 - LIKELY_IN: **57**
-- BORDERLINE: **56**
-- Provisional OUT: **64**
+- BORDERLINE: **54**
+- Provisional OUT: **66**
 
 Most common LIKELY_IN titles:
 
@@ -27,7 +27,6 @@ Most common LIKELY_IN titles:
 Borderline titles:
 
 - SEO Account Manager: 2
-- Senior Manager - CRM & Relationship Intelligence: 2
 - Digital Account Manager: 2
 - Senior Copywriter: 2
 - Account Manager - Marketing Agency: 2
@@ -81,8 +80,8 @@ Borderline titles:
 ## Surrey
 
 - LIKELY_IN: **26**
-- BORDERLINE: **4**
-- Provisional OUT: **3**
+- BORDERLINE: **2**
+- Provisional OUT: **5**
 
 Most common LIKELY_IN titles:
 
@@ -101,9 +100,7 @@ Most common LIKELY_IN titles:
 
 Borderline titles:
 
-- Head of External Affairs: 1
 - Marketing Engineer: 1
-- Senior Manager - CRM & Relationship Intelligence: 1
 - Social Creative Manager: 1
 
 ## Greater Manchester - Manchester & Salford
