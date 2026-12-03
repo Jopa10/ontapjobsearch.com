@@ -373,7 +373,8 @@ ABSOLUTE_HARD_FAIL_PATTERNS = [
     "town planner", "town planning",
     "supply chain planner", "supply planner", "demand planner", "asset planner", "traffic planner",
     "linux",
-    "helpdesk", "help desk", "service desk analyst", "product support analyst",
+    "helpdesk", "help desk", "service desk", "product support analyst",
+    "recovery worker",
     "claims handler",
 ]
 
@@ -404,7 +405,7 @@ ELASTIC_FIT_PATTERNS = [
     "coordinator", "co-ordinator", "planner", "scheduler", "recruitment administrator",
     "hr assistant", "hr administrator", "payroll administrator", "accounts assistant", "finance assistant",
     "procurement assistant", "purchasing assistant", "sales administrator", "sales support",
-    "service desk", "helpdesk", "help desk", "complaints handler", "claims handler",
+    "complaints handler", "claims handler",
     "case administrator", "document controller", "compliance administrator",
 ]
 

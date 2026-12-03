@@ -40,6 +40,8 @@ class ServiceAdminOwnerHardFailTests(unittest.TestCase):
             "Service Desk Analyst",
             "L1 Service Desk Analyst",
             "Service Desk Analyst - Telephony, Avaya",
+            "Service Desk Junior Analyst - Active SC upon Application only",
+            "Health and Wellbeing Champion Co-ordinator/Recovery worker",
             "Product Support Analyst - Helpdesk",
             "Casualty Claims Handler",
             "Liability Claims Handler",
