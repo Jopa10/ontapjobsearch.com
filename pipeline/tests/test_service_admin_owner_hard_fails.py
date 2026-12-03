@@ -41,6 +41,14 @@ class ServiceAdminOwnerHardFailTests(unittest.TestCase):
             "L1 Service Desk Analyst",
             "Service Desk Analyst - Telephony, Avaya",
             "Service Desk Junior Analyst - Active SC upon Application only",
+            "IT Service Desk Coordinator",
+            "Service Desk Administrator",
+            "Service Desk Controller",
+            "Service Desk Coordinator - Part time",
+            "Wholesale Service Desk Non Household Advisor",
+            "Customer Service Assistant (Christmas Campaign) at Newcastle Station",
+            "Customer Service Assistant at Darlington Station (Christmas Campaign)",
+            "Customer Service Assistant at Durham Station (Christmas Campaign)",
             "Health and Wellbeing Champion Co-ordinator/Recovery worker",
             "Product Support Analyst - Helpdesk",
             "Casualty Claims Handler",
@@ -197,7 +205,10 @@ class ServiceAdminOwnerHardFailTests(unittest.TestCase):
 
     def test_other_agreed_keep_roles_are_not_hard_failed(self) -> None:
         kept_titles = (
-            "IT Service Desk Coordinator",
+            "Warehouse Administrator",
+            "Engineering Administrator",
+            "Customer Service Administrator",
+            "Call Centre Agent - Uncapped Commission",
             "Activities Coordinator",
             "Service Advisor",
             "Planning Administrator",

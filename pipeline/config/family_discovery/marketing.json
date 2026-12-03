@@ -141,6 +141,12 @@
     "\\bmarket\\s+research\\s+field\\s+interviewer\\b",
     "\\b(sales|brand)\\s+promoter\\b",
     "\\bfield\\s+(marketer|marketing|promoter)\\b",
-    "\\b(?:engineering\\s+(?:lead|manager|director)|(?:principal|distinguished|lead|senior)\\s+(?:software\\s+)?engineer|(?:software|web|frontend|front[- ]end|backend|back[- ]end|full[- ]stack|react)\\s+developer|lead\\s+developer)\\b"
+    "\\b(?:engineering\\s+(?:lead|manager|director)|(?:principal|distinguished|lead|senior)\\s+(?:software\\s+)?engineer|(?:software|web|frontend|front[- ]end|backend|back[- ]end|full[- ]stack|react)\\s+developer|lead\\s+developer)\\b",
+    "\\b(?:ict|digital skills|computing|computer science|marketing)\\s*(?:/\\s*ict\\s*)?teacher\\b",
+    "\\b(?:help\\s*desk|service\\s+desk|it\\s+support|product\\s+support\\s+analyst)\\b",
+    "\\bwarehouse\\s+(?:operative|team\\s+leader|supervisor|manager|picker|packer)\\b",
+    "(?:^|[\\s(/-])(?:c\\#|c\\+\\+|\\.net|asp\\.net|java(?:script)?|typescript|python|php|ruby|golang|kotlin|swift|sql|react(?:\\.js)?|node(?:\\.js)?|angular|vue(?:\\.js)?)\\s+(?:(?:software|web|application|full[- ]stack)\\s+)?developer\\b",
+    "\\b(?:senior\\s+manager\\s*[-:–—]?\\s*crm|senior\\s+crm\\s+manager)\\b",
+    "\\bhead\\s+of\\s+(?:external\\s+affairs|tenant\\s*(?:&|and)\\s*community\\s+engagement|customer\\s*(?:&|and)\\s*community\\s+engagement)\\b"
   ]
 }

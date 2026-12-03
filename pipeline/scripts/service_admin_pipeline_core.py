@@ -1834,6 +1834,11 @@ def absolute_hard_fail_hits(title_key: str) -> list[str]:
         title_key, "first notification of loss"
     ):
         hits = [pattern for pattern in hits if pattern != "claims handler"]
+    # Passenger-facing station work is not office customer service.
+    if re.search(r"\bcustomer\s+service\s+assistant\b", title_key) and re.search(
+        r"\b(?:railway|train)\s+station\b|\bat\s+[a-z]+(?:\s+[a-z]+){0,3}\s+station\b", title_key
+    ):
+        hits.append("station passenger customer service title")
     if IT_SUPPORT_TITLE_RE.search(title_key):
         hits.append("IT/software support title")
     if IMPORT_EXPORT_TITLE_RE.search(title_key):
