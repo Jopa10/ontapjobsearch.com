@@ -74,9 +74,9 @@ def annual_factor(period: object) -> float | None:
         return 12.0
     if "week" in p:
         return 52.0
-    if "day" in p:
+    if "day" in p or "daily" in p:
         return 260.0
-    if "hour" in p:
+    if "hour" in p or p in {"hr", "per hr"}:
         return 1950.0
     if re.fullmatch(r"p\s*/?\s*h", p):
         return 1950.0
