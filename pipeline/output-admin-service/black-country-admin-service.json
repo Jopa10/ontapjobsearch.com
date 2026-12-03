@@ -1,5 +1,29 @@
 [
   {
+    "job_id": "teaching-vacancies-receptionist-with-administration",
+    "title": "Receptionist with Administration",
+    "company": "St Edmund's Catholic Academy",
+    "location": "Wolverhampton",
+    "region": "West Midlands - Black Country",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['part time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£26,427.00 - £26,847.00 Annually (FTE)",
+    "work_pattern": "",
+    "posted_date": "2026-11-25",
+    "closing_date": "2026-12-03",
+    "closing_datetime": "2026-12-03T23:59:00+00:00",
+    "summary": "Receptionist with Administration with St Edmund's Catholic Academy in Wolverhampton. ['part time']; £26,427.00 - £26,847.00 Annually (FTE).",
+    "description": "St Edmund's Catholic Academy is recruiting for this vacancy in Wolverhampton.\n\nThe advertised position is Receptionist with Administration.\n\nThe source lists the employment type as ['part time'].\n\nThe advertised salary or pay scale is £26,427.00 - £26,847.00 Annually (FTE).\n\nThe stated application deadline is 2026-12-03T23:59:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/receptionist-with-administration?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": ""
+  },
+  {
     "job_id": "teaching-vacancies-administration-assistant-rufford-primary-school",
     "title": "Administration Assistant",
     "company": "Rufford Primary School",
@@ -21,11 +45,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Rufford Primary School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-administration-assistant-level-2-huntingtree-primary-school-halesowen-west-midlands",
@@ -49,11 +69,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Huntingtree Primary School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-finance-officer-windsor-academy-trust",
@@ -77,11 +93,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Windsor Academy Trust",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-attendance-officer-and-administrator-woodside-primary-school-and-nursery",
@@ -105,11 +117,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Woodside Primary School and Nursery",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "23643_225796193",

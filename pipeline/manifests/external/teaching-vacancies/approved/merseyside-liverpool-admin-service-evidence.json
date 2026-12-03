@@ -1,19 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:38+00:00",
+  "generated_at": "2026-12-03T09:27:13+00:00",
   "source": "Teaching Vacancies",
   "region": "Merseyside - Liverpool",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "e75d7410f221328ceaf5c01aa18feaf396b2e9095c820a5a222c46da454827e9",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "5dd9c770499780cd7a99fc31d38a9fe9bb8e395db2e62366122538b5aa7347ea",
-  "summary_md_sha256": "3519616a8588164b396dcf4edec3e41c80ad48b75465816661dbfefb829aa935",
-  "approved_snapshot_sha256": "efc3cbeb14608171b8dfb88ed78d9ec4da6e5c781c2271f8730896bff9d5082f",
-  "approved_rows": 2,
+  "review_date": "2026-12-03",
+  "review_fingerprint": "7707ab27b42cfbc73a6ce438671ea9a53cb847ee51062d8cfdfe406d93d3c7e9",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "52e118fd18a45abc37c44d2120192351e1732686b8f9b4e4132565d69fb8bfcd",
+  "summary_md_sha256": "e7924c6b0129b58f4b50f5c0fa8c5e985193ea177bb779744494c1feee6e9a0f",
+  "approved_snapshot_sha256": "395f995ea06a3f43b04764592e992535947e41c160d309feeacba17830abf226",
+  "approved_rows": 1,
   "approved_job_ids": [
-    "teaching-vacancies-academy-administrator-l3-dixons-broadgreen-academy",
     "teaching-vacancies-receptionist-administrator-deyes-high-school"
   ]
 }

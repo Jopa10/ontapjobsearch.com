@@ -1,18 +1,16 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:42+00:00",
+  "generated_at": "2026-12-03T09:27:16+00:00",
   "source": "Teaching Vacancies",
   "region": "Yorkshire - North",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "ab8b2b52a585eb3f6f83d221b53f6d1f489ddbf3c1e46cae2790bcf06ad8a0c3",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "9a9110aefd93e032403946c507f3c6fae4689d296d00effbef833289ce2808d2",
-  "summary_md_sha256": "39c4680547b02ecdc300fba7b02c3347d5ff8db70b3d109708239bdd85eea924",
-  "approved_snapshot_sha256": "746980242140b0cb8bd06c48ab38a4ab8fc1cd99394dd5913fbe2a908f5a026f",
-  "approved_rows": 1,
-  "approved_job_ids": [
-    "teaching-vacancies-receptionist-administrator-59e3d5e7-ef73-4d9a-828b-dc3548b32d35"
-  ]
+  "review_date": "2026-12-03",
+  "review_fingerprint": "1577d2a5f98880fd41161fc8bd8247f4d9a4497305931296ec36e9925bd6c581",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "2c65e9cfde14b59111ed806af675a096962aecf89f8605f9e414376add90fc05",
+  "summary_md_sha256": "648a30dd190d80d076ad2d66970b35eeccbbc9487cb68be3b797053849f7590b",
+  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "approved_rows": 0,
+  "approved_job_ids": []
 }

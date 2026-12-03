@@ -1,5 +1,29 @@
 [
   {
+    "job_id": "teaching-vacancies-finance-assistant-bournemouth-school-bournemouth-dorset",
+    "title": "Finance Assistant",
+    "company": "Bournemouth School",
+    "location": "Bournemouth",
+    "region": "Dorset",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['full time', 'part time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£23,479 to £24,621 (actual salary for 37 hours/week) (FTE £26,847 to £28,153) £13,326 to £13,974 (actual salary for 21 hours/week) (FTE £26,847 to £28,153)",
+    "work_pattern": "",
+    "posted_date": "2026-11-26",
+    "closing_date": "2026-12-14",
+    "closing_datetime": "2026-12-14T09:00:00+00:00",
+    "summary": "Finance Assistant with Bournemouth School in Bournemouth. ['full time', 'part time']; £23,479 to £24,621 (actual salary for 37 hours/week) (FTE £26,847 to £28,153) £13,326 to £13,974 (actual salary for 21 hours/week) (FTE £26,847 to £28,153).",
+    "description": "Bournemouth School is recruiting for this vacancy in Bournemouth.\n\nThe advertised position is Finance Assistant.\n\nThe source lists the employment type as ['full time', 'part time'].\n\nThe advertised salary or pay scale is £23,479 to £24,621 (actual salary for 37 hours/week) (FTE £26,847 to £28,153) £13,326 to £13,974 (actual salary for 21 hours/week) (FTE £26,847 to £28,153).\n\nThe stated application deadline is 2026-12-14T09:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-bournemouth-school-bournemouth-dorset?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": ""
+  },
+  {
     "job_id": "teaching-vacancies-261201b-administrator",
     "title": "[261201B] Administrator",
     "company": "Malmesbury Park Primary School",
@@ -21,11 +45,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Malmesbury Park Primary School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-administrator-castleman-learning-network",
@@ -49,11 +69,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Broadstone Middle School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "23643_225815784",

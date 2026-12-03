@@ -1,18 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:35+00:00",
+  "generated_at": "2026-12-03T09:27:10+00:00",
   "source": "Teaching Vacancies",
   "region": "Dorset",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "8f2f168fa696182bce3ef1f14c3be241a6ecf391daa2254150a30abe95a68a9a",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "cc9736a4ad143e17895b47353edf7a0f2fdd621b831fa094617216a435c52b5a",
-  "summary_md_sha256": "1b5e30fb8325e240e8b53cca73d91c97fcfcc9950b12b22f42b89ea59697166c",
-  "approved_snapshot_sha256": "190b58fdd58e22d4ceb00c06f5a3b2ca2436d5ae864ce1f39aa35a2cd1c9ab65",
-  "approved_rows": 2,
+  "review_date": "2026-12-03",
+  "review_fingerprint": "8e2e0a5ba53dda93830c36560f0d933c62a507a8af878a585a36406bc54260fe",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "2ebca958593af5754cafba0f886c96abe99db6ae7b71dca3b315bfbbb4a8acb8",
+  "summary_md_sha256": "90888d018a6d4d5a00f6cb8a9d431ad50d9bb0e01280451bd0c67485a799e1eb",
+  "approved_snapshot_sha256": "fc9772e9853a9175554a351f706687fc29e708be8e087f501acc45f3f5f0ad2c",
+  "approved_rows": 3,
   "approved_job_ids": [
+    "teaching-vacancies-finance-assistant-bournemouth-school-bournemouth-dorset",
     "teaching-vacancies-261201b-administrator",
     "teaching-vacancies-administrator-castleman-learning-network"
   ]

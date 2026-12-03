@@ -1,18 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:40+00:00",
+  "generated_at": "2026-12-03T09:27:15+00:00",
   "source": "Teaching Vacancies",
   "region": "Sussex",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "7ba0e26e90db9df64b52105b071f4165a19bdde7ae9c5eda3f8ecf584a7fbc1c",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "f4ef4caa09e0ca7396924ca9490bad713d2a0dd99bf3f964cc7f0153ecb640d8",
-  "summary_md_sha256": "8875480969997119b702cf2d9fb63cdda55219861cebf7f5b70ca387349a0b7b",
-  "approved_snapshot_sha256": "b5478c69333369e16709f4da123899267374014db9a2013da00f099d928e0161",
-  "approved_rows": 1,
+  "review_date": "2026-12-03",
+  "review_fingerprint": "14cf78864db6b72b4a6d84ec018a9b68c042a9a9921baab39d0b9f3c533eebbc",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "9c7c1390e7a54e68be89893151f98bd34c6070dafd13f70b447a17a1c83a3c0f",
+  "summary_md_sha256": "9566398120a9f7571142c5a8c79f58a13dc81795e1d465ad6c2b60fe559f767d",
+  "approved_snapshot_sha256": "8caf0c22114acc211d66506455ea1bb3cb7209b58449e6b3d019f9710d06b4a3",
+  "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-special-educational-needs-administrator-southgate-primary"
+    "teaching-vacancies-special-educational-needs-administrator-southgate-primary",
+    "teaching-vacancies-trust-receptionist-admin-assistant"
   ]
 }

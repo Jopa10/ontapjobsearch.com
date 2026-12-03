@@ -1,22 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:41+00:00",
+  "generated_at": "2026-12-03T09:27:15+00:00",
   "source": "Teaching Vacancies",
   "region": "Wiltshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "577f1bc18a0cf1de6826a78c4ba983f417918b6df647e2a614689ea682d2df07",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "6aa98340ba9dafd43cff9579b0514b4eb939c3437fad31d23a84134ef4568a4c",
-  "summary_md_sha256": "a6aa63a182197f486db3a3321023557a45186819cd8a0eeefe4ec304cec5b44d",
-  "approved_snapshot_sha256": "94bfef0f480b14a1c31cad6c895677dd84e4c7c5f8f294844669e70a3bada4b4",
-  "approved_rows": 5,
+  "review_date": "2026-12-03",
+  "review_fingerprint": "81d4f29168b563d0af1b5c617f953df05733bb5cf94de75f5b6c858a445ae1f3",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "f6a57d91bfcfbd65b75ea36904156b21d8c907f818ac6f9fc3a60075a2170a75",
+  "summary_md_sha256": "5a8d96b2c524014e5b1c7d8326ad13e0122b79c18d2903f0e1bab6ec7ee37e32",
+  "approved_snapshot_sha256": "2fbe841011b9a710a1d052860a79d4571b775a9c1cc4e455786d17fd04237051",
+  "approved_rows": 6,
   "approved_job_ids": [
-    "teaching-vacancies-part-time-receptionist-mat-cover-12-months-ftc-swindon-academy",
     "teaching-vacancies-receptionist-bishop-wordsworth-s-church-of-england-grammar-school",
     "teaching-vacancies-school-administrative-assistant-charter-primary-school",
     "teaching-vacancies-examinations-administrator-hardenhuish-school",
-    "teaching-vacancies-governance-administrator-60104363-d4fe-4dc1-8e3f-9f3df0a8f0bb"
+    "teaching-vacancies-governance-administrator-60104363-d4fe-4dc1-8e3f-9f3df0a8f0bb",
+    "teaching-vacancies-pupil-services-administrator-drove-primary-school-swindon-wiltshire",
+    "teaching-vacancies-admin-attendance-officer"
   ]
 }

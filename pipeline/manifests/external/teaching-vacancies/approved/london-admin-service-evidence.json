@@ -1,21 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:38+00:00",
+  "generated_at": "2026-12-03T09:27:13+00:00",
   "source": "Teaching Vacancies",
   "region": "London",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "9f3482757a58ac8969f55c10b1f0e51d99f5a7169bc844f9c9a82d7dc7223b15",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "9272717910b2742d7c1d691569b7c17eb1861c5525302f438437a6aed4d540cb",
-  "summary_md_sha256": "a75b445f83ea89bd851ea5939f18b900c6becc310144aefaca90ed4e037c1851",
-  "approved_snapshot_sha256": "f331eabd95e99f11687b157230bce954a738acf683f3fc516f5f66fa8e605822",
-  "approved_rows": 4,
+  "review_date": "2026-12-03",
+  "review_fingerprint": "d4b072e4f209806300cea9ac407e023b8327dd2cb8b341be947b641ef7c4659b",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "dd563bfc82f9af4096f80743b0edf069324e9b9ba26361f84645d83550fc0e7a",
+  "summary_md_sha256": "0ac92b5498b356f284ddd397794707577aa8c125b7b1ecee49f94817d8efb759",
+  "approved_snapshot_sha256": "b0bb2163e7ac1dcc40e42311bbf7576bd1fa068a61f64e514fa430b2547e11e1",
+  "approved_rows": 6,
   "approved_job_ids": [
     "teaching-vacancies-health-and-safety-and-estates-administrator",
+    "teaching-vacancies-behaviour-support-administrator-glenthorne-high-school",
     "teaching-vacancies-personal-assistant-with-hr-support",
     "teaching-vacancies-send-administrator-and-coordinator",
+    "teaching-vacancies-finance-and-admin-assistant-park-lane-primary-school",
     "teaching-vacancies-exams-online-administrator-invigilator"
   ]
 }

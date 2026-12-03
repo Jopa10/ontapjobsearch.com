@@ -1,18 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:33+00:00",
+  "generated_at": "2026-12-03T09:27:08+00:00",
   "source": "Teaching Vacancies",
   "region": "Bedfordshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "0e9731e5edb80767c98cbbfe642febacf607f2bf217504046096ff94371d4a3a",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "f4dd255435e42d1c27846b025d10b7a85ee5a83b7f278d22650f795d20fe8657",
-  "summary_md_sha256": "2ec210c7c0fd7d475ac214d654d56e7b363a8e4229dca4419f3cbe92aa3ad952",
-  "approved_snapshot_sha256": "d40109fdd562e946da9c185c60d19205f2e8f8869294d4a5e5b72525b3ac8cb3",
-  "approved_rows": 1,
+  "review_date": "2026-12-03",
+  "review_fingerprint": "034e7ad57f149432a81f5132184bd01d7a48e87008a24da58d4ba60cffbcb556",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "b5f6a4a58cbe49038ccfa692821ae103a5f1b0693c53b6bff5559b4d16af5c1c",
+  "summary_md_sha256": "559ba64ce9816186a63db2cbcf104877333777b51e7519c5ba92c1287e0b19a3",
+  "approved_snapshot_sha256": "c58507073840462e7b7f62dbf8044dda8de19fe4234c655254a30dba57d3cef8",
+  "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-receptionist-school-office-administrator-term-time-only-harlington-upper-school-dunstable-bedfordshire"
+    "teaching-vacancies-receptionist-school-office-administrator-term-time-only-harlington-upper-school-dunstable-bedfordshire",
+    "teaching-vacancies-send-administrator-henlow-church-of-england-academy",
+    "teaching-vacancies-attendance-officer-wixams-tree-primary-academy"
   ]
 }

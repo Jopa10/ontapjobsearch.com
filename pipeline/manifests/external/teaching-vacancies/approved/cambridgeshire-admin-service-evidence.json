@@ -1,20 +1,21 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:34+00:00",
+  "generated_at": "2026-12-03T09:27:09+00:00",
   "source": "Teaching Vacancies",
   "region": "Cambridgeshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "11b8bfbf2decd89082d62ea9668dea734fb1cbc2f1d538c7a03d0240cf7243a5",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "715604730773e7150c2e8d70ebcf33841e539b5989b6e780ace01c5289aa6d9b",
-  "summary_md_sha256": "6a5ce2be67c3f1edb883934346cfbd8c37f1b130c27dbf1dbaa3167878564380",
-  "approved_snapshot_sha256": "4213108fe1b4a8ac73a9ac5601374b693949a46db07aae921ddc9a7e612150f2",
-  "approved_rows": 3,
+  "review_date": "2026-12-03",
+  "review_fingerprint": "5ed7af57f1ac4e5b9c6d566d034bfaa3127e808bf996e1cf06f202b1c0da4496",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "0fa5134c4816dd8102ed15ae5b03f1aee65cfb04502d0d96f6d3390fca17a57b",
+  "summary_md_sha256": "86c3ea0e8a8c763b9886d6a8a18cf246ecd3b0ed74b8bfc63bd6708f6ff5d8b5",
+  "approved_snapshot_sha256": "4ecb20ed87c472a94456730222c8348f7cec9526b4d274f3aca28b8dcc64a80a",
+  "approved_rows": 4,
   "approved_job_ids": [
     "teaching-vacancies-admissions-officer-united-learning-trust",
     "teaching-vacancies-administrative-assistant-orton-wistow-primary-school-peterborough-cambridgeshire",
-    "teaching-vacancies-office-administrator-6bbd8b34-e657-4eca-8ed8-31f0e14419f7"
+    "teaching-vacancies-office-administrator-6bbd8b34-e657-4eca-8ed8-31f0e14419f7",
+    "teaching-vacancies-administrator-ormiston-bushfield-academy"
   ]
 }

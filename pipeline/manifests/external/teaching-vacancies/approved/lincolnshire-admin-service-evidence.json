@@ -1,21 +1,21 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:38+00:00",
+  "generated_at": "2026-12-03T09:27:12+00:00",
   "source": "Teaching Vacancies",
   "region": "Lincolnshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "6b8cd3a450495cd5d5fd495c9fbda423dde8b2711e58f4e40fc1367c7749acad",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "0415cdaeca7c7b84808f0b4e372c7c97b703736a08f03b5d6a127126d0f907ed",
-  "summary_md_sha256": "cfe29a46765eead31de193e99b0b13293f93c62f03dfdae2376a2bfebb5dd552",
-  "approved_snapshot_sha256": "c5e48396582abbbaa698c8334cc7216f7ef549388f3399df2af01a9a8e71dd56",
+  "review_date": "2026-12-03",
+  "review_fingerprint": "8dc7b673f4b969a54403e845e32b7b177121d842d196539945501b9ebd22c232",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "449de9cf22b959437880a52018c6f8de1ac0456147d12ac00b11bf792598371c",
+  "summary_md_sha256": "8db1719925d21f1ec23749fefda106c18f5da6437b4dbb4c9575cd96fecf211c",
+  "approved_snapshot_sha256": "052f0569687ed9decf67eb60b5c1a334251d11afeb5801df85b3bc6a2367c6e5",
   "approved_rows": 4,
   "approved_job_ids": [
     "teaching-vacancies-receptionist-welcome-ambassador",
     "teaching-vacancies-finance-assistant-outwood-academy-brumby-scunthorpe-north-lincolnshire",
-    "teaching-vacancies-academy-administrator-70aa2090-4f96-4f2d-a3a8-04143fd883ee",
-    "teaching-vacancies-administrator-the-pinchbeck-east-church-of-england-primary-academy"
+    "teaching-vacancies-administrator-the-pinchbeck-east-church-of-england-primary-academy",
+    "teaching-vacancies-academy-administrator-626e151c-54bb-4c21-b73f-2575dcabbe05"
   ]
 }

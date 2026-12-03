@@ -1,19 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:37+00:00",
+  "generated_at": "2026-12-03T09:27:12+00:00",
   "source": "Teaching Vacancies",
   "region": "Lancashire - East",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "38dae807e8b80dd5d9cff4f23d9197eba9bcd967c3131cfca8acd6861d323f9c",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "9a790a6f0b2852248ef53c3f94eee904c43a0d5a2e6f73ce9437cbe667966201",
-  "summary_md_sha256": "1d3bc4dd455782aa45e989d349d6bd531cd1febdfc41213765c1f5eabff3b44a",
-  "approved_snapshot_sha256": "f10c6484bd7ffebe6353b75d2b12312a22ee0b89327014aed11723d9dc01614e",
-  "approved_rows": 2,
+  "review_date": "2026-12-03",
+  "review_fingerprint": "2f59c2777e10a7f98a1f453b1cae487041c993f5f834a16ddd196eecacaa448e",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "e0c7018d7fb493cfc98b659741b5b6590e0df554cd5ded3140352de96377d2db",
+  "summary_md_sha256": "7810525c79091b5285d99e798278c35767d057daf6b2a3d0084c22c3b0ce7b03",
+  "approved_snapshot_sha256": "705dff97db3bcf0cfaf98d529e36208482bdbcc16343bd90f77cceb3611af33f",
+  "approved_rows": 1,
   "approved_job_ids": [
-    "teaching-vacancies-school-business-officer-receptionist",
     "teaching-vacancies-administration-assistant-attendance-and-general-office"
   ]
 }

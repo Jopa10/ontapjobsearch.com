@@ -150,31 +150,6 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
-    "job_id": "2393241",
-    "title": "Payroll Clerk",
-    "company": "Robert Half - Agency - Permanent",
-    "location": "Falmouth",
-    "region": "Cornwall",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "28000",
-    "salary_max": "32000",
-    "salary_text": "£28000 - £32000 per year",
-    "posted_date": "2026-11-20",
-    "description": "The Opportunity\n\nAn established UK-based business is looking for a highly motivated, adaptable and organised Payroll & Timesheet Controller to join its Finance Team.\n\nThis is a newly created role offering the opportunity to take ownership of payroll administration and timesheet processes across the organisation.\n\nWorking closely with the Finance Manager, you will be responsible for ensuring accurate and efficient payroll processing, maintaining employee records and supporting the wider Finance and HR functions.\n\nThe successful candidate will be proactive, numerate and comfortable working to tight deadlines, with excellent attention to detail and the ability to manage their own workload.\n\nKey Responsibilities\n- Processing accurate weekly and monthly payroll.\n- Taking ownership of the company-wide timesheet database, including subcontractors.\n- Checking timesheets to ensure all information is complete and accurate.\n- Chasing outstanding or late timesheet submissions.\n- Processing weekly and monthly pension submissions and reconciling these against the accounts.\n- Liaising with operational teams to ensure all working hours are accurately captured and reported.\n- Working with department managers on payroll-related matters, including salary increases, new starters and banked hours/TOIL.\n- Supporting the development and improvement of internal processes and procedures.\n- Reviewing employee benefits, including Benefits in Kind (BIK), holiday entitlements and banked hours.\n- Providing administrative support to HR and Finance, including preparation for annual audits.\n\nAbout You\n\nYou will ideally have previous payroll and administration experience, with the confidence to manage a varied workload independently.\n\nWe're looking for someone who has:\n- Strong numerical and organisational skills.\n- Excellent attention to detail and accuracy.\n- The ability to work under pressure and meet deadlines.\n- Good communication skills and the confidence to liaise with colleagues across different departments.\n- A proactive approach and the ability to use initiative.\n- Strong IT skills, particularly Microsoft Word, Excel and Outlook.\n- Experience using payroll software, ideally SAGE Payroll.\n\nDesirable experience:\n- Timesheet management.\n- Pension administration.\n- Benefits in Kind (BIK) and other HMRC payroll-related processes.\n\nSalary & Benefits\n- Salary of £28,000 - £32,000 per annum.\n- Full-time hours, Monday to Friday, typically 9am-5pm.\n- Some flexibility around working hours to suit workload requirements.\n- 28 days annual leave, including bank holidays.\n- Ongoing training and professional development opportunities.\n\nInterested?\n\nIf you have payroll experience and are looking for an opportunity to take ownership of payroll and timesheet processes within an established business, we'd love to hear from you.\n\nRobert Half Ltd acts as an employment business for temporary positions and an employment agency for permanent positions. Robert Half is committed to diversity, equity and inclusion. Suitable candidates with equivalent qualifications and more or less experience can apply. Rates of pay and salary ranges are dependent upon your experience, qualifications and training. If you wish to apply, please read our Privacy Notice describing how we may process, disclose and store your personal data:",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?FRrQRv47Zn2eUm6OdejntQWmyqSvUIeUz",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Robert Half",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": "ontap_first_published"
-  },
-  {
     "job_id": "2413931",
     "title": "Client Bookkeeper",
     "company": "Trial Balance Consulting - Agency - Permanent",
@@ -300,25 +275,6 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
-    "job_id": "nhs-5736529",
-    "source": "NHS Jobs",
-    "title": "Team Administrator",
-    "company": "Cornwall Partnership NHS Foundation Trust",
-    "advertiser_name": "Cornwall Partnership NHS Foundation Trust",
-    "location": "Bodmin, PL31 2QN",
-    "region": "Cornwall",
-    "salary": "£25760.00 to £27476.00",
-    "employment_type": "Secondment",
-    "posted_date": "2026-11-19T09:07:46.579413811",
-    "closing_date": "2026-12-02",
-    "description": "You will be supporting the Risk and Safety Team and additional teams within the Integrated Governance directorate. This is a varied role, providing a comprehensive administrative service that will include the management of work programmes, diaries, meetings and Trust systems relating to staff and finance. The post holder will be required to manage and prioritise their day-to-day workload and use their initiative, without direct supervision, for routine tasks. This will require good organisational skills and the ability to work to tight deadlines and with frequent interruptions. Please note:If you are an internal candidate and wanting to apply for this position as a secondment opportunity. Before applying, please ensure you have discussed the post with your current line manager and obtained their agreement to support your release for the duration of the secondment. The post will act as a first point of contact for internal and external stakeholders The postholder will be required to work with a degree of flexibility to enable attendance at, and support to, committee meetings. This will include the administration and minute-taking of some directorate meetings. Theywill regularly update the Head of Risk and Safety about workload and workflow. The post holder will ensure prompt attention is given to enquiries from staff, patients, visitors and colleagues from partner agencies. To view a detailed job description and person specification including the main responsibilities of this role please see supporting documents.",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9201-26-00002",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9201-26-00002",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "posted_date_basis": "source"
-  },
-  {
     "job_id": "nhs-5760032",
     "source": "NHS Jobs",
     "title": "HR Administrator",
@@ -335,6 +291,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4355-26-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -354,6 +313,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9201-26-00034",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

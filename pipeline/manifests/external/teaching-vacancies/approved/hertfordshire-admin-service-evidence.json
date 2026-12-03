@@ -1,18 +1,21 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:37+00:00",
+  "generated_at": "2026-12-03T09:27:11+00:00",
   "source": "Teaching Vacancies",
   "region": "Hertfordshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "08c926e2b0887759cce4afdbe114b7b22f114eaaa8f667986ee750864e07c664",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "1dba8e3d4bb1386503b79cad308ab5e039ac2848af4387c0856e1fb0deedc663",
-  "summary_md_sha256": "ab9c9d77ecd4cbe0ee10db30b41bc324518ccce37974740e4db8fc9fa6d54985",
-  "approved_snapshot_sha256": "c91a5b5248eb58bd41d1941bf25b24d321f9d938eb1ba66a01d3aeac4399cc57",
-  "approved_rows": 1,
+  "review_date": "2026-12-03",
+  "review_fingerprint": "dc82dc1e6b585e14aae7f0aff13492ceaf44d97893587c9d6df29cda81e57774",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "826d9864016a7a781713aa17b3ae6984dbee724c089efd6a8a1d9c2316e44c05",
+  "summary_md_sha256": "17c8ed0e89ce7a668dbafffbddf1579e269a8176bbfbfb23b35836b0cb0f185d",
+  "approved_snapshot_sha256": "30fcf2fda77bbacb7435c5f5254569ca83df0556df722c3fa4e019f789276095",
+  "approved_rows": 4,
   "approved_job_ids": [
-    "teaching-vacancies-attendance-officer-king-james-academy-royston-royston-hertfordshire"
+    "teaching-vacancies-receptionist-admin-assistant-and-student-support-coordinator-a96d33a6-ddb8-4421-94e2-5ae16fc9de94",
+    "teaching-vacancies-attendance-officer-king-james-academy-royston-royston-hertfordshire",
+    "teaching-vacancies-sixth-form-learning-mentor-administrative-assistant",
+    "teaching-vacancies-attendance-officer-st-george-s-school-harpenden-hertfordshire"
   ]
 }

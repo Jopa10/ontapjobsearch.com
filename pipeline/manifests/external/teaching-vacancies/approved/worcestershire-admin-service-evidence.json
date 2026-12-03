@@ -1,19 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:41+00:00",
+  "generated_at": "2026-12-03T09:27:16+00:00",
   "source": "Teaching Vacancies",
   "region": "Worcestershire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "fdee891b8b0b697179cc81fb6cd0b118deff10cfff086705092dd771849fb24e",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "b125c29b6fbfd65b5240f273a4bd4eaad694bae7f234890f8b1d7f2f2b0b908c",
-  "summary_md_sha256": "33ed4330b222de06ae557085d93f5da36867200ba83c2873fbc961ca63da119d",
-  "approved_snapshot_sha256": "2a508767853f4249d9e55b7efe30b9e0ce5cf20be9f348a0151cea20b46596d6",
-  "approved_rows": 2,
+  "review_date": "2026-12-03",
+  "review_fingerprint": "e69fe6abeabd0c7f5a5fb25c41cdd353e7f41c9fb5c4e31459ddd680340895ae",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "7a9f931cdebd0642d18907bf43180f977d9330cc99da04c650a4279579168249",
+  "summary_md_sha256": "be88ddee072270b462537c531404d8334c98069559669c776a687007edcdc43d",
+  "approved_snapshot_sha256": "00782b554a0c8c46ce824967c6abe69788d635b75d1c07c1f32f54ebeeb49629",
+  "approved_rows": 3,
   "approved_job_ids": [
     "teaching-vacancies-receptionist-the-aspire-academy",
-    "teaching-vacancies-admin-finance-assistant-st-barnabas-cofe-primary-drakes-broughton"
+    "teaching-vacancies-admin-finance-assistant-st-barnabas-cofe-primary-drakes-broughton",
+    "teaching-vacancies-office-administrator-st-peter-s-catholic-first-school"
   ]
 }

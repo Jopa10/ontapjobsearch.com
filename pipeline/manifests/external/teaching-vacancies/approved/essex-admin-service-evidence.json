@@ -1,20 +1,21 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-02T09:53:35+00:00",
+  "generated_at": "2026-12-03T09:27:10+00:00",
   "source": "Teaching Vacancies",
   "region": "Essex",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-02",
-  "review_fingerprint": "56241db8233f635ae0ac36a7e804c4e5672e82c921282329c7427043614cb43a",
-  "routing_manifest_sha256": "ac846bb2de926d7b015011dd4847775315345e01b680495a948e7d6c5d71beb0",
-  "review_csv_sha256": "a8a0218aa65107c2d48899b38d78c183519924d6c8c19a44b77ef698bfc0c744",
-  "summary_md_sha256": "07da6140a7a4339d25bb226bc706d3f12be5892d5cf9aaa5507701ee8445a23e",
-  "approved_snapshot_sha256": "cc5274b57d56e9f0b444bf2a3fd28153c27fa1dae5911a2d2de8fbf6c0cd6218",
-  "approved_rows": 3,
+  "review_date": "2026-12-03",
+  "review_fingerprint": "eb192998582d0c0e5b503bcc4425a6ed387866a0af549f9da3548b186e79f60c",
+  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
+  "review_csv_sha256": "98db9c0e8faa266806760460f314dff37e614943c825f53c2b26156cb02aac86",
+  "summary_md_sha256": "1ec31909d2a0b8c9cc0c64121b02b7cac2f423ba590927a9b497ed6743ea947c",
+  "approved_snapshot_sha256": "472c9d06c74a72365f98bff0357532ad5ad8a33d76537f99266f7c128e634c05",
+  "approved_rows": 4,
   "approved_job_ids": [
     "teaching-vacancies-admin-assistant-porters-grange-primary-school-and-nursery",
     "teaching-vacancies-send-co-educator-one-to-one-personal-assistant",
-    "teaching-vacancies-receptionist-lift-new-rickstones"
+    "teaching-vacancies-receptionist-lift-new-rickstones",
+    "teaching-vacancies-admin-assistant-sutton-house-academy"
   ]
 }
