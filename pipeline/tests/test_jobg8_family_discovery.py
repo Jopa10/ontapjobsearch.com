@@ -41,6 +41,17 @@ class FamilyDiscoveryTests(unittest.TestCase):
             "Kent",
         )
 
+    def test_feed_daily_rate_and_marketing_technical_boundary(self) -> None:
+        from pipeline.scripts.marketing_pipeline import classify
+        self.assertEqual(182000.0, jobg8_family_discovery.annualise(700, "Daily"))
+        self.assertEqual(312000.0, jobg8_family_discovery.annualise(1200, "Daily"))
+        self.assertEqual(104000.0, jobg8_family_discovery.description_annualised_max("£400 daily"))
+        title = "Engineering Lead /Principal Engineer /Distinguished - React, Ecommerce"
+        description = "Lead software engineering for an ecommerce business."
+        self.assertEqual((False, "salary maximum over £50k"), classify(title, description, "Daily", 700, 1200))
+        self.assertEqual((False, "specialist/senior title boundary"), classify(title, description, "", "", ""))
+        self.assertTrue(classify("Ecommerce Executive", "Ecommerce campaigns", "Annual", 28000, 32000)[0])
+
     def test_description_day_rate_is_annualised(self) -> None:
         self.assertEqual(
             jobg8_family_discovery.description_annualised_max("Contract: £300-£400 per day"),
