@@ -12,6 +12,7 @@ import {
   selectIndexingCandidates,
   primaryIndexingFamily,
   indexingPublishedFamilies,
+  indexingTitlePriority,
   type AttemptSummary,
   type IndexingCandidate,
   type IndexingLane,
@@ -380,6 +381,7 @@ function buildCandidates(
         qualityScore: item.qualityScore,
         deletionRisk: 0,
         partTimeJobG8Priority: item.partTimeJobG8Priority,
+        titlePriority: indexingTitlePriority(item.job.title, isPartTimeJob(item.job)),
         popularPartTimeMarket: item.popularPartTimeMarket,
       });
     } else if (observed && observed.fingerprint !== item.fingerprint) {
@@ -393,6 +395,7 @@ function buildCandidates(
         qualityScore: item.qualityScore,
         deletionRisk: 0,
         partTimeJobG8Priority: !state.submitted[url] && item.partTimeJobG8Priority,
+        titlePriority: indexingTitlePriority(item.job.title, isPartTimeJob(item.job)),
         popularPartTimeMarket: item.popularPartTimeMarket,
       });
     }
@@ -432,6 +435,7 @@ function buildCandidates(
       qualityScore: skipped.qualityScore,
       deletionRisk: 0,
       partTimeJobG8Priority: queuedPartTimeJobG8,
+      titlePriority: indexingTitlePriority(item.job.title, isPartTimeJob(item.job)),
       popularPartTimeMarket: item.popularPartTimeMarket,
       partTimeQueueDate: queuedPartTimeJobG8 && skipped.firstSkippedDate < date
         ? skipped.firstSkippedDate
