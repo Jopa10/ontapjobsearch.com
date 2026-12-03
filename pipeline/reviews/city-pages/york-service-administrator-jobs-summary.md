@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 18
-- automatic exclude: 29
+- automatic review: 17
+- automatic exclude: 25
 - effective include: 6
-- effective review: 18
-- effective exclude: 29
+- effective review: 17
+- effective exclude: 25
 
 ## INCLUDE (6)
 
@@ -64,11 +64,11 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Employment & Litigation Legal Assistant
-company: Search Consultancy Ltd - Agency - Permanent
+title: Finance Assistant
+company: Michael Page - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-23643_225793079
+job_id: jobg8-23643_225827394
 reason: Approved York catchment.
 ---
 
@@ -76,11 +76,11 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Assistant
-company: Michael Page - Agency - Permanent
+title: Legal Assistant - Residential Property
+company: Search Consultancy Ltd - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-23643_225827394
+job_id: jobg8-23643_225899762
 reason: Approved York catchment.
 ---
 
@@ -96,7 +96,7 @@ job_id: jobg8-2456110
 reason: Approved York catchment.
 ---
 
-## REVIEW (18)
+## REVIEW (17)
 
 ---
 action: 
@@ -143,18 +143,6 @@ company: Unity Resourcing Ltd - Agency - Permanent
 location: Ripon
 source: JobG8
 job_id: jobg8-23643_225887003
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: EE - Company - Permanent
-location: Bedale
-source: JobG8
-job_id: jobg8-20279_63331-002a3d68d1ccfcef2ea5de713d71ff34
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -222,18 +210,6 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Part-Time Administrator / HR Administrator
-company: Rotherwood - Agency - Permanent
-location: Skipton
-source: JobG8
-job_id: jobg8-23643_225833823
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part-time Finance Assistant
 company: Michael Page - Agency - Contract
 location: Skipton
@@ -263,6 +239,18 @@ company: Search Consultancy Ltd - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-23643_225851297
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist Administrator
+company: Capital Outsourcing Group Ltd - Agency - Permanent
+location: Pickering
+source: JobG8
+job_id: jobg8-23643_225881623
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -314,7 +302,7 @@ job_id: jobg8-23643_225825906
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (29)
+## EXCLUDE (25)
 
 ---
 action: 
@@ -325,18 +313,6 @@ company: Si Recruitment - Agency - Permanent
 location: Northallerton
 source: JobG8
 job_id: jobg8-2462442
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Si Recruitment - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2507482
 reason: Separate employment market.
 ---
 
@@ -404,18 +380,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Care & Support Coordinator
-company: Disability Action Yorkshire - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-23643_225792686
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Clinical Team Administrator
 company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: Northallerton, DL6 2FG
@@ -458,18 +422,6 @@ location: Yorkshire
 source: JobG8
 job_id: jobg8-2508058
 reason: Broad regional label; not York-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Service Advisor
-company: EE - Company - Permanent
-location: Northallerton
-source: JobG8
-job_id: jobg8-20279_63331-5b8c65a16e74a9f9ccfca20e1c562ac6
-reason: Separate employment market.
 ---
 
 ---
@@ -613,18 +565,6 @@ company: Yorkshire Health Network
 location: Harrogate, HG1 4DP
 source: NHS Jobs
 job_id: nhs-5745151
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist Administrator
-company: Braeburn Primary and Nursery Academy
-location: Scarborough
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-administrator-59e3d5e7-ef73-4d9a-828b-dc3548b32d35
 reason: Separate employment market.
 ---
 

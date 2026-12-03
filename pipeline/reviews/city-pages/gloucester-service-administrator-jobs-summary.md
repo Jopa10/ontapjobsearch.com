@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 15
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 67
+- automatic include: 14
+- automatic review: 63
 - automatic exclude: 0
-- effective include: 15
-- effective review: 67
+- effective include: 14
+- effective review: 63
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (14)
 
 ---
 action: 
@@ -40,35 +40,23 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: B045 Onboarding Administrator
+company: Gloucestershire College
+location: Gloucester
+source: Teaching Vacancies
+job_id: teaching-vacancies-b045-onboarding-administrator
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Bookkeeper
 company: Autograph Specialist Recruitment - Agency - Permanent
 location: Gloucester
 source: JobG8
 job_id: jobg8-23643_225866700
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Conveyancing Assistant
-company: Pertemps Gloucester - Agency - Permanent
-location: Gloucester
-source: JobG8
-job_id: jobg8-2393096
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Conveyancing Paralegal
-company: Clear Legal & Financial Recruitment - Agency - Permanent
-location: Gloucester
-source: JobG8
-job_id: jobg8-2369003
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -124,11 +112,11 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: HR Admin Assistant
-company: Waterwells Primary Academy
+title: Credit Controller
+company: Morson Edge - Agency - Contract
 location: Gloucester
-source: Teaching Vacancies
-job_id: teaching-vacancies-hr-admin-assistant-waterwells-primary-academy
+source: JobG8
+job_id: jobg8-23643_225899879
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -136,11 +124,11 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Paralegal - Personal Injury/Clinical Negligence
-company: Clear Legal & Financial Recruitment - Agency - Permanent
+title: HR Admin Assistant
+company: Waterwells Primary Academy
 location: Gloucester
-source: JobG8
-job_id: jobg8-2369004
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-admin-assistant-waterwells-primary-academy
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -204,7 +192,7 @@ job_id: jobg8-23643_225820783
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (67)
+## REVIEW (63)
 
 ---
 action: 
@@ -275,18 +263,6 @@ company: Core Group - Agency - Temporary
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225872411
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: MSRec Ltd - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225792523
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -419,18 +395,6 @@ company: Ellis James Partners Ltd - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225850095
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Assistant
-company: Pertemps Gloucester - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2393097
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -738,11 +702,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: One Stop - Customer Service Assistant
-company: Tesco - Agency - Permanent
+title: Operations Administrator
+company: CKB Recruitment Ltd - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2506636
+job_id: jobg8-23643_225897818
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -906,18 +870,6 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Service Advisor
-company: Auto Skills UK - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225795114
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Service Co-Ordinator
 company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
 location: Gloucestershire
@@ -983,18 +935,6 @@ company: i2i Recruitment Consultancy - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-2423988
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Vetting Co-ordinator
-company: Adecco - Agency - Temporary
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225846098
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

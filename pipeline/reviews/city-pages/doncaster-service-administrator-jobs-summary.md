@@ -4,7 +4,7 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 13
+- automatic include: 18
+- automatic review: 11
 - automatic exclude: 47
-- effective include: 17
-- effective review: 13
+- effective include: 18
+- effective review: 11
 - effective exclude: 47
 
-## INCLUDE (17)
+## INCLUDE (18)
 
 ---
 action: 
@@ -148,11 +148,11 @@ reason: Approved Doncaster catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Part-time Payroll Admin
-company: Portfolio Payroll - Agency - Permanent
+title: Payroll Administrator
+company: Edwards & Pearce - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-2359784
+job_id: jobg8-23643_225823247
 reason: Approved Doncaster catchment.
 ---
 
@@ -161,10 +161,10 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll Administrator
-company: Edwards & Pearce - Agency - Permanent
+company: Portfolio Payroll - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-23643_225823247
+job_id: jobg8-2536923
 reason: Approved Doncaster catchment.
 ---
 
@@ -228,7 +228,19 @@ job_id: jobg8-23643_225838511
 reason: Approved Doncaster catchment.
 ---
 
-## REVIEW (13)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Training Coordinator / Admin
+company: Michael Page - Agency - Temporary
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225895822
+reason: Approved Doncaster catchment.
+---
+
+## REVIEW (11)
 
 ---
 action: 
@@ -275,18 +287,6 @@ company: Refood - Agency - Permanent
 location: Bentley
 source: JobG8
 job_id: jobg8-23643_225819676
-reason: No approved Doncaster catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: EE - Company - Permanent
-location: Brinsworth
-source: JobG8
-job_id: jobg8-20279_64721-02bd04639776900fb7c3ac9d83270e45
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
@@ -366,23 +366,11 @@ reason: No approved Doncaster catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Trade Mark Paralegal
-company: G2 Legal Limited - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2369032
-reason: No approved Doncaster catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2510758
+job_id: jobg8-2524029
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
@@ -440,18 +428,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Accounts Payable and Receivable Officer
-company: Sewell Wallis Ltd - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-23643_225797675
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Activity Coordinator
 company: Cygnet - Agency - Permanent
 location: Sheffield
@@ -481,6 +457,18 @@ company: Bradfield Dungworth Primary School
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-bradfield-dungworth-primary-school
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administration Assistant
+company: Dobcroft Nursery Infant School
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-dobcroft-nursery-infant-school
 reason: Separate employment market.
 ---
 
@@ -562,9 +550,9 @@ decision: exclude
 automatic_decision: exclude
 title: Clerical Officer
 company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S10 2JF
+location: Sheffield, S10 2TB
 source: NHS Jobs
-job_id: nhs-5743938
+job_id: nhs-5764355
 reason: Separate employment market.
 ---
 
@@ -589,30 +577,6 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_224831378
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Service Advisor
-company: EE - Company - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-20279_63738
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Service Advisor
-company: EE - Company - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-20279_64721-73c6bdafd2de8d1f8e432733f85ddafd
 reason: Separate employment market.
 ---
 
@@ -800,18 +764,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Patient Services Administrator
-company: Pioneer Healthcare Limited
-location: SHEFFIELD, S11 9PS
-source: NHS Jobs
-job_id: nhs-5752574
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Payroll Administrator
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Sheffield
@@ -848,6 +800,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Personal Assistant
+company: Sheffield Teaching Hospitals NHS Foundation Trust
+location: Sheffield, S10 2JF
+source: NHS Jobs
+job_id: nhs-5765284
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: Stocksbridge Junior School
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-stocksbridge-junior-school-sheffield-south-yorkshire
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Sales Administrator
 company: Nicholas Associates - Agency - Permanent
 location: Sheffield
@@ -877,6 +853,18 @@ company: Sewell Wallis Ltd - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225816534
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Sales Office Co-ordinator
+company: Sue Ross Recruitment Ltd - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225897306
 reason: Separate employment market.
 ---
 

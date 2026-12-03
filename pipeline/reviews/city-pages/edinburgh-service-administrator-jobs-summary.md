@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 26
-- automatic review: 8
+- automatic review: 7
 - automatic exclude: 0
 - effective include: 26
-- effective review: 8
+- effective review: 7
 - effective exclude: 0
 
 ## INCLUDE (26)
@@ -208,18 +208,6 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: HR Administrator (Part Time or Full Time)
-company: Michael Page - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225793975
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: HR Administrator (Part Time)
 company: Michael Page - Agency - Permanent
 location: Edinburgh
@@ -232,11 +220,11 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Junior Financial Administrator - Edinburgh Hybrid - 26/27K
-company: Lorien - Agency - Permanent
+title: Legal PA / Secretary
+company: Creideas - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-23643_225818489
+job_id: jobg8-2536800
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -261,6 +249,18 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225804778
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Administrator
+company: Si Recruitment - Agency - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-2535532
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -336,7 +336,7 @@ job_id: jobg8-23643_225826088
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (7)
 
 ---
 action: 
@@ -407,18 +407,6 @@ company: Escape - Agency - Permanent
 location: Livingston
 source: JobG8
 job_id: jobg8-23643_225799902
-reason: No approved Edinburgh catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Questech Recruitment Ltd - Agency - Temporary
-location: Dalkeith
-source: JobG8
-job_id: jobg8-23643_225793155
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/swansea/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,38 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
+- automatic include: 6
 - automatic review: 6
 - automatic exclude: 0
-- effective include: 8
+- effective include: 6
 - effective review: 6
 - effective exclude: 0
 
-## INCLUDE (8)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator Financial Services
-company: Work Wales - Agency - Permanent
-location: Swansea
-source: JobG8
-job_id: jobg8-23643_225793636
-reason: Exact approved Swansea workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Apprentice Customer Service Advisor
-company: EE - Company - Permanent
-location: Swansea
-source: JobG8
-job_id: jobg8-20279_64673-cd97ec64f2b5505779f171a332da06df
-reason: Exact approved Swansea workplace.
----
+## INCLUDE (6)
 
 ---
 action: 
@@ -138,18 +114,6 @@ reason: No approved Swansea employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Apprentice Customer Service Advisor
-company: EE - Company - Permanent
-location: Neath
-source: JobG8
-job_id: jobg8-20279_64673-039533abdb94a2f309fe78c372f4ee59
-reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Client Service Coordinator
 company: Exponential-e - Agency - Permanent
 location: Bridgend
@@ -179,6 +143,18 @@ company: TeacherActive - Agency - Temporary
 location: Neath
 source: JobG8
 job_id: jobg8-23643_225865739
+reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School First Aider & Administrator
+company: Suppleo Recruitment Ltd - Agency - Permanent
+location: Bridgend
+source: JobG8
+job_id: jobg8-23643_225898670
 reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
 ---
 

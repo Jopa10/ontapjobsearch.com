@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 36
+- automatic review: 37
 - automatic exclude: 0
 - effective include: 9
-- effective review: 36
+- effective review: 37
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (36)
+## REVIEW (37)
 
 ---
 action: 
@@ -186,18 +186,6 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Administrator
-company: Flora Partners - Agency - Permanent
-location: Redditch
-source: JobG8
-job_id: jobg8-23643_225796734
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Receivable Co-ordinator
 company: Four Squared Recruitment Ltd - Agency - Contract
 location: Worcestershire
@@ -222,11 +210,11 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Administrative Assistant
-company: Opus People Solutions Ltd - Agency - Permanent
-location: Redditch
-source: JobG8
-job_id: jobg8-23643_225850495
+title: Administration Assistant
+company: Herefordshire and Worcestershire Health and Care NHS Trust
+location: Malvern, WR14 1EX
+source: NHS Jobs
+job_id: nhs-5766719
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -234,11 +222,11 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Herefordshire and Worcestershire Health and Care NHS Trust
-location: Bromsgrove, B61 0BB
-source: NHS Jobs
-job_id: nhs-5744670
+title: Administrative Assistant
+company: Opus People Solutions Ltd - Agency - Permanent
+location: Redditch
+source: JobG8
+job_id: jobg8-23643_225850495
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -275,6 +263,18 @@ company: Herefordshire and Worcestershire Health and Care NHS Trust
 location: Redditch, B98 7UH
 source: NHS Jobs
 job_id: nhs-5749217
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: NHS Professionals - Company - Temporary
+location: Droitwich
+source: JobG8
+job_id: jobg8-23643_225833989
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -335,6 +335,18 @@ company: Jonathan Lee Recruitment Ltd - Agency - Contract
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225883516
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service & Sales Support
+company: Jonathan Lee Recruitment Ltd - Agency - Contract
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225896639
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -426,18 +438,6 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Mortgage Administrator
-company: Eden Rose - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-2359754
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Night Transport Office Administrator
 company: Workforce Staffing Ltd - Agency - Permanent
 location: Worcestershire
@@ -450,23 +450,11 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: Four Squared - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-2310294
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Four Squared Recruitment Ltd - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225797421
+title: Office Administrator
+company: St Peter's Catholic First School
+location: Bromsgrove
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-st-peter-s-catholic-first-school
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -498,6 +486,18 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Purchase Ledger Clerk
+company: Alliance Personnel - Agency - Permanent
+location: Redditch
+source: JobG8
+job_id: jobg8-23643_225896606
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist
 company: Herefordshire and Worcestershire Health and Care NHS Trust
 location: Evesham, WR11 1JT
@@ -515,6 +515,18 @@ company: Crabbs Cross Surgery
 location: Redditch, B97 5JX
 source: NHS Jobs
 job_id: nhs-5760698
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: Workforce Staffing Ltd - Agency - Permanent
+location: Malvern
+source: JobG8
+job_id: jobg8-23643_225896679
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

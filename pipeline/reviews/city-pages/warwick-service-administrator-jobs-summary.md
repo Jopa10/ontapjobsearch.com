@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 97
+- automatic review: 96
 - automatic exclude: 0
 - effective include: 7
-- effective review: 97
+- effective review: 96
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225858091
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (97)
+## REVIEW (96)
 
 ---
 action: 
@@ -191,6 +191,18 @@ company: Reed - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2507624
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: SF Partners - Agency - Temporary
+location: Nuneaton
+source: JobG8
+job_id: jobg8-23643_225897875
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -371,18 +383,6 @@ company: Accept Recruitment - Agency - Temporary
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225825946
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator - Purchasing
-company: Options Resourcing Ltd - Agency - Permanent
-location: Southam
-source: JobG8
-job_id: jobg8-23643_225798822
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -654,11 +654,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Immediate Start Payroll Clerk
-company: Mitchell Adam - Agency - Permanent
+title: Graduate Insolvency trainee Administrator
+company: TSRN (UK) Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2369131
+job_id: jobg8-108315469
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -786,18 +786,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Office Support Coordinator
-company: Auctoro Recruitment - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225798165
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: On-site Coordinator
 company: Workforce Staffing Ltd - Agency - Contract
 location: Warwickshire
@@ -906,11 +894,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Quality Administrator
-company: Construction Resources - Agency - Permanent
+title: Purchasing & Accounts Administrator
+company: Pertemps Coventry - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-23643_225792268
+job_id: jobg8-23643_225899131
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -935,6 +923,18 @@ company: Genesis Employment Services Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225838960
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Radiology Clerical Officer
+company: George Eliot Hospital NHS Trust
+location: Nuneaton, CV10 7DJ
+source: NHS Jobs
+job_id: nhs-5765160
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1206,18 +1206,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Supply Chain Operations Coordinator
-company: Major Recruitment Coventry - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225792003
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Temporary Inventory Co-ordinator
 company: Office Angels - Agency - Temporary
 location: Coventry
@@ -1246,7 +1234,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2510746
+job_id: jobg8-2524016
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

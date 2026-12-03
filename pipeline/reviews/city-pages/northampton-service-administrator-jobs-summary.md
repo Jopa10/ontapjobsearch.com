@@ -16,13 +16,25 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 17
-- automatic review: 59
+- automatic review: 52
 - automatic exclude: 0
 - effective include: 17
-- effective review: 59
+- effective review: 52
 - effective exclude: 0
 
 ## INCLUDE (17)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Admin
+company: RG Setsquare - Agency - Temporary
+location: Northampton
+source: JobG8
+job_id: jobg8-23643_225899163
+reason: Exact approved Northampton workplace.
+---
 
 ---
 action: 
@@ -172,18 +184,6 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
-title: SEND Administrator
-company: Moulton Primary School
-location: Northampton
-source: Teaching Vacancies
-job_id: teaching-vacancies-send-administrator-moulton-primary-school
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Coordinator
 company: Veolia - Agency - Permanent
 location: Northampton
@@ -228,7 +228,7 @@ job_id: jobg8-23643_225841092
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (59)
+## REVIEW (52)
 
 ---
 action: 
@@ -247,10 +247,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
-company: Broster Buchanan - Agency - Permanent
-location: Northamptonshire
+company: Office Angels - Agency - Permanent
+location: Wellingborough
 source: JobG8
-job_id: jobg8-2378967
+job_id: jobg8-2534388
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -342,47 +342,11 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Billing and Office Administrator
-company: Interaction Recruitment - Agency - Permanent
-location: Kettering
-source: JobG8
-job_id: jobg8-23643_225791884
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Business Administrator
 company: Debbie Burbage Recruitment - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225843293
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Operations Coordinator
-company: ACS Staffing Solutions - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-23643_225869986
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support / Admin Officer
-company: Colbern Limited - Agency - Contract
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-23643_225816640
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -438,18 +402,6 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Morgan McKinley (Milton Keynes) - Agency - Permanent
-location: Daventry
-source: JobG8
-job_id: jobg8-23643_225792471
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer service Administrator
 company: Adecco - Agency - Temporary
 location: Corby
@@ -491,18 +443,6 @@ company: Interaction Recruitment - Agency - Permanent
 location: Corby
 source: JobG8
 job_id: jobg8-23643_225863201
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital Marketing Executive
-company: Osborne Appointments - Agency - Permanent
-location: Kettering
-source: JobG8
-job_id: jobg8-23643_225850763
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -594,18 +534,6 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Executive
-company: Morgan McKinley (Milton Keynes) - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-23643_225792402
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Office Administrator
 company: Avens Limited - Agency - Temporary
 location: Kettering
@@ -635,18 +563,6 @@ company: ACS Staffing Solutions - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225813673
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part Time Finance Assistant
-company: Adapro Talent Partners - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-23643_225706886
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -858,6 +774,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Residential Conveyancing Legal Assistant
+company: The Eventus Recruitment Group - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2534574
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Executive - Solar PV & Battery Storage
 company: Tom Orange Recruitment Ltd - Agency - Permanent
 location: Irchester
@@ -923,18 +851,6 @@ company: Northamptonshire Healthcare Foundation Trust
 location: Wellingborough, NN8 1LP
 source: NHS Jobs
 job_id: nhs-5746111
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Sales & Contracts Administrator
-company: Interaction Recruitment - Agency - Temporary
-location: Kettering
-source: JobG8
-job_id: jobg8-23643_225791927
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

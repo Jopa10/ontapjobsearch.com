@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 42
+- automatic include: 10
+- automatic review: 40
 - automatic exclude: 0
-- effective include: 9
-- effective review: 42
+- effective include: 10
+- effective review: 40
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (10)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Poole
+source: JobG8
+job_id: jobg8-2524556
+reason: Exact approved Poole workplace.
+---
 
 ---
 action: 
@@ -132,7 +144,7 @@ job_id: jobg8-23643_225817065
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (42)
+## REVIEW (40)
 
 ---
 action: 
@@ -198,18 +210,6 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Activities Coordinator - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225841716
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator
 company: Reed - Agency - Permanent
 location: Dorset
@@ -251,18 +251,6 @@ company: Reed - Agency - Permanent
 location: Bournemouth
 source: JobG8
 job_id: jobg8-2413355
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper - Bournemouth - up to &;40,000
-company: Bond Williams - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2364211
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -426,6 +414,18 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Finance Assistant
+company: Bournemouth School
+location: Bournemouth
+source: Teaching Vacancies
+job_id: teaching-vacancies-finance-assistant-bournemouth-school-bournemouth-dorset
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Fundraising co-ordinator
 company: Mosaic - Supporting Bereaved Children - Agency - Permanent
 location: Dorchester
@@ -462,11 +462,11 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Operations Assistant
-company: Team Jobs - Commercial - Agency - Temporary
-location: Bournemouth
+title: Legal Accounts Assistant
+company: Reed - Agency - Permanent
+location: Ferndown
 source: JobG8
-job_id: jobg8-23643_225818968
+job_id: jobg8-2524538
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -623,18 +623,6 @@ company: McNaughts - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225893522
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Ward Clerk
-company: Dorset HealthCare University NHS Foundation Trust
-location: Dorchester, DT2 9TB
-source: NHS Jobs
-job_id: nhs-5736394
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

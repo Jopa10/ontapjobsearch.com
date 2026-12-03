@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 61
+- Effective included jobs: 60
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 61
-- automatic review: 11
-- automatic exclude: 10
-- effective include: 61
-- effective review: 11
-- effective exclude: 10
+- automatic include: 60
+- automatic review: 12
+- automatic exclude: 7
+- effective include: 60
+- effective review: 12
+- effective exclude: 7
 
-## INCLUDE (61)
+## INCLUDE (60)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Nova Primary School
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-officer-administrator-ftc
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Ashley Rees Associates - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225795475
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -117,6 +105,18 @@ company: The Best Connection - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225856402
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Client Support Administrator
+company: Titan Wealth Holdings Limited - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-2540171
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -249,6 +249,18 @@ company: Tate - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225840513
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Developing Client Support Administrator
+company: Titan Wealth Holdings Limited - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-2540131
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -496,6 +508,18 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Project Assistant
+company: Riverside Group - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-2539934
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Project Support Officer - Bristol
 company: Rullion Ltd - Agency - Contract
 location: Bristol
@@ -561,18 +585,6 @@ company: Etre Professional Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225885962
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Administrator
-company: Alexander Mae HR Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225104066
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -652,35 +664,11 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Service Delivery Administrator
-company: Lancer Scott Holdings Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225794881
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Student Receptionist
 company: Orchard School Bristol
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-student-receptionist-orchard-school-bristol
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Technical Administrator
-company: Acorn by Synergie - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2359745
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -756,7 +744,7 @@ job_id: jobg8-2379185
 reason: Approved conservative Bristol launch catchment.
 ---
 
-## REVIEW (11)
+## REVIEW (12)
 
 ---
 action: 
@@ -846,6 +834,18 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: SEO Web Migration consultant
+company: iO Associates - Agency - Contract
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-108398654
+reason: No approved Bristol catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sixth Form Administrator Role (Part-time)
 company: Yate Academy
 location: Yate
@@ -862,7 +862,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2510744
+job_id: jobg8-2524014
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -890,7 +890,7 @@ job_id: jobg8-2438488
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
-## EXCLUDE (10)
+## EXCLUDE (7)
 
 ---
 action: 
@@ -937,42 +937,6 @@ company: Yolk Recruitment - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-23643_225800376
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Family Legal Assistant
-company: Yolk Recruitment Ltd - Agency - Permanent
-location: Bath
-source: JobG8
-job_id: jobg8-2364306
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Bath
-source: JobG8
-job_id: jobg8-2378864
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Assistant
-company: Robert Half - Agency - Permanent
-location: Bath
-source: JobG8
-job_id: jobg8-2393228
 reason: Separate employment market.
 ---
 

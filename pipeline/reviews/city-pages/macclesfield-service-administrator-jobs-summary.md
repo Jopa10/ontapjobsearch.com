@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 21
+- automatic review: 26
 - automatic exclude: 0
 - effective include: 7
-- effective review: 21
+- effective review: 26
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225894787
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (21)
+## REVIEW (26)
 
 ---
 action: 
@@ -155,6 +155,18 @@ company: KPI Recruiting - Agency - Permanent
 location: Middlewich
 source: JobG8
 job_id: jobg8-23643_225828608
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Wilmslow
+source: JobG8
+job_id: jobg8-2539856
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -234,11 +246,23 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: ctrg - Agency - Permanent
-location: Crewe
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: Knutsford
 source: JobG8
-job_id: jobg8-23643_225794778
+job_id: jobg8-20279_65265-ca303eac9d601a8b4b3e2629f842f6a8
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-20279_65265-d1c6bd5673f826e43797e1c92de24d69
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -251,6 +275,18 @@ company: KPI Recruiting - Agency - Permanent
 location: Crewe
 source: JobG8
 job_id: jobg8-23643_225843139
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-20279_65265-bce180f9075237062f9ba04857f8e0b6
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -275,6 +311,18 @@ company: Solus Accident Repair Centres - Company - Permanent
 location: Middlewich
 source: JobG8
 job_id: jobg8-23643_225861113
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-20279_65265-5f053ed6bc220092db88c81c1fa679dd
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -359,6 +407,18 @@ company: CCA Recruitment Group - Agency - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-23643_225844578
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-20279_65265-a687a195cf015d3630943b2bd1c205d0
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

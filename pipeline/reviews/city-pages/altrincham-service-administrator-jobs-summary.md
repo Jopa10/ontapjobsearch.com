@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 26
+- automatic include: 5
+- automatic review: 24
 - automatic exclude: 0
-- effective include: 4
-- effective review: 26
+- effective include: 5
+- effective review: 24
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
 location: Altrincham
 source: JobG8
 job_id: jobg8-2443612
+reason: Exact approved Altrincham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administration Officer
+company: We Do Social Work - Agency - Contract
+location: Altrincham
+source: JobG8
+job_id: jobg8-23643_225897067
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -52,11 +64,11 @@ reason: Exact approved Altrincham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Document Controller
-company: Conrad Consulting Ltd - Agency - Permanent
-location: Altrincham
-source: JobG8
-job_id: jobg8-23643_225795761
+title: GP Receptionist
+company: Altrincham Medical Practice
+location: Altrincham, WA14 2DD
+source: NHS Jobs
+job_id: nhs-5764977
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -72,7 +84,7 @@ job_id: teaching-vacancies-trust-finance-officer-term-time-plus-1-week
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (26)
+## REVIEW (24)
 
 ---
 action: 
@@ -155,18 +167,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Trafford
 source: JobG8
 job_id: jobg8-2431867
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Search Consultancy Ltd - Agency - Contract
-location: Hyde
-source: JobG8
-job_id: jobg8-23643_225794244
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -263,18 +263,6 @@ company: Hiringpeople.co.uk - Agency - Permanent
 location: Urmston
 source: JobG8
 job_id: jobg8-23643_225855896
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Portfolio Payroll - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2359783
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

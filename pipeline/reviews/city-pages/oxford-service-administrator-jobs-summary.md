@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 18
-- automatic exclude: 47
+- automatic review: 23
+- automatic exclude: 46
 - effective include: 12
-- effective review: 18
-- effective exclude: 47
+- effective review: 23
+- effective exclude: 46
 
 ## INCLUDE (12)
 
@@ -33,6 +33,18 @@ company: 9-2-3 Jobs Limited - Agency - Permanent
 location: Oxford
 source: JobG8
 job_id: jobg8-23643_225886681
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Business Support Officer - Property Services
+company: Graham Rose - Agency - Temporary
+location: Oxford
+source: JobG8
+job_id: jobg8-23643_225899579
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -156,19 +168,7 @@ job_id: jobg8-23643_225840481
 reason: Approved conservative Oxford launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Ward Clerk
-company: Oxford University Hospitals NHS Foundation Trust
-location: Oxford, OX3 7LD
-source: NHS Jobs
-job_id: nhs-5750667
-reason: Approved conservative Oxford launch catchment.
----
-
-## REVIEW (18)
+## REVIEW (23)
 
 ---
 action: 
@@ -191,6 +191,18 @@ company: Wade Macdonald - Agency - Permanent
 location: Thame
 source: JobG8
 job_id: jobg8-2360006
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Receivable Clerk
+company: FryerMiles - Agency - Permanent
+location: Wantage
+source: JobG8
+job_id: jobg8-2536708
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -294,6 +306,18 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Commercial Service Advisor
+company: Auto Skills UK - Agency - Permanent
+location: Bicester
+source: JobG8
+job_id: jobg8-23643_225899173
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Conveyancing Assistant
 company: G2 Legal Limited - Agency - Permanent
 location: Wallingford
@@ -311,6 +335,18 @@ company: Adecco - Agency - Permanent
 location: Thame
 source: JobG8
 job_id: jobg8-23643_225847789
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operational Support Administrator
+company: InHealth Group
+location: Bicester, OX26 6FA
+source: NHS Jobs
+job_id: nhs-5767170
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -378,6 +414,18 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: School Office Administrator
+company: Blewbury Church of England Primary School
+location: Didcot
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-office-administrator-blewbury-church-of-england-primary-school
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Administrator
 company: Auto Skills UK - Agency - Permanent
 location: Bicester
@@ -386,7 +434,19 @@ job_id: jobg8-23643_225825328
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (47)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Pembrook Resourcing - Agency - Permanent
+location: Abingdon
+source: JobG8
+job_id: jobg8-2524381
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+## EXCLUDE (46)
 
 ---
 action: 
@@ -452,11 +512,35 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Administrator
+company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Temporary
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-23643_225896135
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Bookkeeper
 company: Focus Resourcing - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225815202
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bookkeeper
+company: Reed - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2539761
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -524,18 +608,6 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Direct Despatch Administrator - E-Commerce Team
-company: MP Jobs Ltd t/a MP Recruitment Group - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225791120
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Events & Marketing Executive
 company: Headliners Recruitment - Agency - Permanent
 location: Oxfordshire
@@ -553,30 +625,6 @@ company: Tech Professionals - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_222392350
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Administrator
-company: Whiteoak Associates - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_214543074
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Assistant
-company: Philosophy Education - Agency - Contract
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225792217
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -649,6 +697,18 @@ company: Experience Oxfordshire - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-2507462
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Assistant
+company: Robert Half - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2539909
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -752,11 +812,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Administrator
-company: Focus Resourcing - Agency - Contract
+title: Payroll & HR Administrator
+company: Morson Edge - Agency - Contract
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225797593
+job_id: jobg8-23643_225899702
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -776,11 +836,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Purchasing Administrator
-company: Adecco - Agency - Temporary
+title: Purchase/Sales Administrator
+company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Temporary
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225792854
+job_id: jobg8-23643_225896677
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -800,11 +860,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Recruitment Coordinator
-company: AIR Personnel Ltd - Agency - Contract
+title: Receptionist and Facilities Coordinator
+company: Michael Page - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225826309
+job_id: jobg8-23643_225900086
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -812,11 +872,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Recruitment Open Day - Benson House, Wallingford - 11th November, 10am till 3pm
-company: Caring Homes Group - Agency - Permanent
+title: Recruitment Coordinator
+company: AIR Personnel Ltd - Agency - Contract
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2378916
+job_id: jobg8-23643_225826309
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -865,18 +925,6 @@ company: Diocese of Oxford - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225868449
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Service Advisor
-company: Pembrook Resourcing - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225795406
 reason: Broad county location; not Oxford-city evidence.
 ---
 

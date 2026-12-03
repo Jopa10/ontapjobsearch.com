@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 6
+- automatic include: 9
+- automatic review: 7
 - automatic exclude: 0
-- effective include: 10
-- effective review: 6
+- effective include: 9
+- effective review: 7
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (9)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Prestige Recruitment Specialists - Agency - Permanent
 location: Hull
 source: JobG8
 job_id: jobg8-23643_225892216
-reason: Approved conservative Hull launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrative Assistant
-company: Humber Teaching NHS Foundation Trust
-location: Hull, HU2 9AY
-source: NHS Jobs
-job_id: nhs-5752933
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -76,11 +64,11 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Advisor - Working from Home
-company: Adecco - Agency - Temporary
+title: Administrator / Receptionist
+company: KFM Recuitment - Agency - Permanent
 location: Hull
 source: JobG8
-job_id: jobg8-23643_225843236
+job_id: jobg8-23643_225896730
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -88,11 +76,11 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Exams Officer
-company: Holderness Academy
+title: Customer Service Advisor - Working from Home
+company: Adecco - Agency - Temporary
 location: Hull
-source: Teaching Vacancies
-job_id: teaching-vacancies-exams-officer-holderness-academy
+source: JobG8
+job_id: jobg8-23643_225843236
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -144,7 +132,7 @@ job_id: jobg8-23643_225818060
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (6)
+## REVIEW (7)
 
 ---
 action: 
@@ -162,11 +150,23 @@ reason: No approved Hull catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Exams Officer (7940)
-company: Goole Academy
-location: Goole
-source: Teaching Vacancies
-job_id: teaching-vacancies-exams-officer-7940-goole-academy
+title: Accounts Payable Clerk
+company: GlobalData UK Ltd - Company - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-23643_225874863
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Controller
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2535959
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -198,11 +198,11 @@ reason: No approved Hull catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Material & Logistics Planner
-company: Rullion Limited - Agency - Temporary
-location: Goole
+title: Purchase Ledger Controller
+company: Headstar - Agency - Permanent
+location: Yorkshire
 source: JobG8
-job_id: jobg8-108339348
+job_id: jobg8-2524486
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -210,11 +210,11 @@ reason: No approved Hull catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Project Administrator
-company: Consortium Professional Recruitment Ltd - Agency - Permanent
-location: Brough
+title: Sales Ledger Controller
+company: Headstar - Agency - Permanent
+location: Yorkshire
 source: JobG8
-job_id: jobg8-23643_225797818
+job_id: jobg8-2524432
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

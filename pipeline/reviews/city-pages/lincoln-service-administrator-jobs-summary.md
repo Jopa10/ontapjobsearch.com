@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 25
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 25
-- automatic review: 16
+- automatic include: 21
+- automatic review: 17
 - automatic exclude: 0
-- effective include: 25
-- effective review: 16
+- effective include: 21
+- effective review: 17
 - effective exclude: 0
 
-## INCLUDE (25)
+## INCLUDE (21)
 
 ---
 action: 
@@ -52,11 +52,11 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
-title: Bid Coordinator
-company: Elvet Recruitment Limited - Agency - Permanent
+title: Administrator
+company: Caval Limited - Agency - Temporary
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-108375391
+job_id: jobg8-23643_225898476
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -64,11 +64,11 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
-title: Business Support Administrator
-company: Blue Moon Recruitment - Agency - Permanent
+title: Bid Coordinator
+company: Elvet Recruitment Limited - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-23643_225791104
+job_id: jobg8-108375391
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -129,54 +129,6 @@ company: Round Peg Solutions - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225876297
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: EE - Company - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-20279_64721-75eb2d6d3a9cf2a646b85dba47edfb43
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Haig Legal Group Limited - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-108359549
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Assistant
-company: Compass UK & Ireland - Company - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-108255899
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Fleet Account Coordinator
-company: Listers - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-108220157
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -324,7 +276,7 @@ job_id: jobg8-23643_225808865
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
-## REVIEW (16)
+## REVIEW (17)
 
 ---
 action: 
@@ -334,7 +286,7 @@ title: Academy Administrator
 company: Thomas Middlecott Academy
 location: Boston
 source: Teaching Vacancies
-job_id: teaching-vacancies-academy-administrator-70aa2090-4f96-4f2d-a3a8-04143fd883ee
+job_id: teaching-vacancies-academy-administrator-626e151c-54bb-4c21-b73f-2575dcabbe05
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -354,11 +306,11 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Activities Coordinator
-company: Avon Search & Selection - Agency - Permanent
-location: Gainsborough
+title: Accounts Assistant
+company: Benjamin Edwards - Agency - Permanent
+location: Grimsby
 source: JobG8
-job_id: jobg8-23643_225801252
+job_id: jobg8-23643_225897135
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -367,10 +319,10 @@ action:
 decision: review
 automatic_decision: review
 title: Activities Coordinator
-company: Avon Search & Selection Ltd - Agency - Permanent
+company: Avon Search & Selection - Agency - Permanent
 location: Gainsborough
 source: JobG8
-job_id: jobg8-2385975
+job_id: jobg8-23643_225801252
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -407,18 +359,6 @@ company: Avon Search & Selection - Agency - Permanent
 location: Gainsborough
 source: JobG8
 job_id: jobg8-23643_225801264
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Care Home Administrator
-company: Avon Search & Selection Ltd - Agency - Permanent
-location: Gainsborough
-source: JobG8
-job_id: jobg8-2385977
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -515,6 +455,30 @@ company: TeacherActive - Agency - Temporary
 location: Scunthorpe
 source: JobG8
 job_id: jobg8-23643_225807524
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Controller
+company: SER Limited - Agency - Permanent
+location: Grantham
+source: JobG8
+job_id: jobg8-23643_225898603
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Accounts Assistant
+company: Benjamin Edwards - Agency - Temporary
+location: Grimsby
+source: JobG8
+job_id: jobg8-23643_225897105
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

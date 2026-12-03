@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 41
+- automatic review: 40
 - automatic exclude: 0
 - effective include: 10
-- effective review: 41
+- effective review: 40
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -124,11 +124,11 @@ reason: Exact approved Bournemouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Operations Assistant
-company: Team Jobs - Commercial - Agency - Temporary
+title: Finance Assistant
+company: Bournemouth School
 location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225818968
+source: Teaching Vacancies
+job_id: teaching-vacancies-finance-assistant-bournemouth-school-bournemouth-dorset
 reason: Exact approved Bournemouth workplace.
 ---
 
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225894575
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (40)
 
 ---
 action: 
@@ -175,6 +175,18 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Poole
+source: JobG8
+job_id: jobg8-2524556
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: Silcom Recruitment Limited - Agency - Permanent
 location: Christchurch
 source: JobG8
@@ -191,18 +203,6 @@ company: Bond Williams - Agency - Permanent
 location: Wareham
 source: JobG8
 job_id: jobg8-2364433
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225841716
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -239,18 +239,6 @@ company: Broadstone Middle School
 location: Broadstone
 source: Teaching Vacancies
 job_id: teaching-vacancies-administrator-castleman-learning-network
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper - Bournemouth - up to &;40,000
-company: Bond Williams - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2364211
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -407,6 +395,18 @@ company: Office Angels - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225890624
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Accounts Assistant
+company: Reed - Agency - Permanent
+location: Ferndown
+source: JobG8
+job_id: jobg8-2524538
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -623,18 +623,6 @@ company: Team Jobs - Commercial - Agency - Temporary
 location: Poole
 source: JobG8
 job_id: jobg8-23643_225817065
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Ward Clerk
-company: Dorset HealthCare University NHS Foundation Trust
-location: Dorchester, DT2 9TB
-source: NHS Jobs
-job_id: nhs-5736394
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

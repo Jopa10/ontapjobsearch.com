@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 22
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 22
-- automatic review: 7
-- automatic exclude: 75
-- effective include: 22
-- effective review: 7
-- effective exclude: 75
+- automatic include: 21
+- automatic review: 6
+- automatic exclude: 76
+- effective include: 21
+- effective review: 6
+- effective exclude: 76
 
-## INCLUDE (22)
+## INCLUDE (21)
 
 ---
 action: 
@@ -208,11 +208,11 @@ reason: Approved Coventry catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Quality Administrator
-company: Construction Resources - Agency - Permanent
+title: Purchasing & Accounts Administrator
+company: Pertemps Coventry - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-23643_225792268
+job_id: jobg8-23643_225899131
 reason: Approved Coventry catchment.
 ---
 
@@ -237,18 +237,6 @@ company: Metalis Recruitment Group - Agency - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225828120
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Supply Chain Operations Coordinator
-company: Major Recruitment Coventry - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225792003
 reason: Approved Coventry catchment.
 ---
 
@@ -288,7 +276,7 @@ job_id: jobg8-23643_225876808
 reason: Approved Coventry catchment.
 ---
 
-## REVIEW (7)
+## REVIEW (6)
 
 ---
 action: 
@@ -311,18 +299,6 @@ company: Woodside CofE Primary School
 location: Atherstone
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-assistant-woodside-cofe-primary-school
-reason: No approved Coventry catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator - Purchasing
-company: Options Resourcing Ltd - Agency - Permanent
-location: Southam
-source: JobG8
-job_id: jobg8-23643_225798822
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
@@ -374,7 +350,7 @@ job_id: jobg8-23643_225872949
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (75)
+## EXCLUDE (76)
 
 ---
 action: 
@@ -457,6 +433,18 @@ company: Reed - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2507624
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: SF Partners - Agency - Temporary
+location: Nuneaton
+source: JobG8
+job_id: jobg8-23643_225897875
 reason: Separate employment market.
 ---
 
@@ -800,11 +788,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Immediate Start Payroll Clerk
-company: Mitchell Adam - Agency - Permanent
+title: Graduate Insolvency trainee Administrator
+company: TSRN (UK) Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2369131
+job_id: jobg8-108315469
 reason: Separate employment market.
 ---
 
@@ -920,18 +908,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Office Support Coordinator
-company: Auctoro Recruitment - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225798165
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: On-site Coordinator
 company: Workforce Staffing Ltd - Agency - Contract
 location: Warwickshire
@@ -1033,6 +1009,18 @@ company: Genesis Employment Services Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225838960
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Radiology Clerical Officer
+company: George Eliot Hospital NHS Trust
+location: Nuneaton, CV10 7DJ
+source: NHS Jobs
+job_id: nhs-5765160
 reason: Separate employment market.
 ---
 
@@ -1272,6 +1260,6 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2510746
+job_id: jobg8-2524016
 reason: Separate employment market.
 ---

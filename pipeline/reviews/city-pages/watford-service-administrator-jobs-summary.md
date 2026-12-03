@@ -4,7 +4,7 @@
 - Live route: `/watford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 115
+- automatic include: 8
+- automatic review: 113
 - automatic exclude: 0
-- effective include: 9
-- effective review: 115
+- effective include: 8
+- effective review: 113
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (8)
 
 ---
 action: 
@@ -120,19 +120,7 @@ job_id: jobg8-23643_225874408
 reason: Exact approved Watford workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior Administrator with Medical Secretary Responsibilities
-company: Hertfordshire Community NHS Trust
-location: Watford, WD17 3EW
-source: NHS Jobs
-job_id: nhs-5737554
-reason: Exact approved Watford workplace.
----
-
-## REVIEW (115)
+## REVIEW (113)
 
 ---
 action: 
@@ -367,10 +355,10 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: Howells Solutions Limited - Agency - Temporary
-location: Welwyn
+company: The Best Connection - Agency - Temporary
+location: Hatfield
 source: JobG8
-job_id: jobg8-23643_225798231
+job_id: jobg8-23643_225896591
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -402,6 +390,18 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Attendance Officer
+company: St George's School
+location: Harpenden
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-st-george-s-school-harpenden-hertfordshire
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: B2C Marketing Executive - 12 month FTC
 company: Think Specialist Recruitment - Agency - Contract
 location: Hertfordshire
@@ -419,18 +419,6 @@ company: Think Specialist Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2506135
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bank Medical Records Administrator
-company: Spire Healthcare - Company - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225793429
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -486,11 +474,11 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
-title: Brand Manager - International Sweet Treats
-company: Premier Foods - Agency - Permanent
+title: Brand Marketing Executive - 12 month FTC
+company: Think Specialist Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2505675
+job_id: jobg8-2444849
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -498,11 +486,11 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
-title: Brand Marketing Executive - 12 month FTC
-company: Think Specialist Recruitment - Agency - Permanent
+title: Business Support Coordinator
+company: Irwin & Colton - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2444849
+job_id: jobg8-23643_225898682
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -666,6 +654,18 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller / Finance Assistant
+company: SMT Recruitment - Agency - Permanent
+location: Hertfordshire
+source: JobG8
+job_id: jobg8-2536978
+reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Administrator
 company: Randstad Construction and Property - Agency - Temporary
 location: Hertfordshire
@@ -739,11 +739,11 @@ action:
 decision: review
 automatic_decision: review
 title: Document Controller
-company: Apple Technical Recruitment (UK) Limited - Agency - Permanent
-location: Hertford
+company: Arcona Group Ltd - Agency - Permanent
+location: Hertfordshire
 source: JobG8
-job_id: jobg8-23643_225795914
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+job_id: jobg8-23643_225897899
+reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
 ---
@@ -779,18 +779,6 @@ company: qed legal - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2371945
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Family Legal Secretary - St Albans
-company: qed legal - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2371831
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -966,18 +954,6 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
-title: Litigation Legal Administrator
-company: Eclectic Recruitment - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225792893
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Campaign Manager
 company: The Institution of Engineering & Technology - Agency - Permanent
 location: Hertfordshire
@@ -1019,18 +995,6 @@ company: Pure Resourcing Solutions - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2508741
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive (12M Fixed Term Contract)
-company: Enra Specialist Finance - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2454598
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -1158,18 +1122,6 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
-title: Paralegal
-company: Personnel Link Employment Group Ltd - Agency - Permanent
-location: Hertford
-source: JobG8
-job_id: jobg8-23643_225795262
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Paralegal Family Law
 company: Reed - Agency - Permanent
 location: Hertfordshire
@@ -1254,18 +1206,6 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
-title: Private Client Paralegal
-company: qed legal - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2371877
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Project Coordinator
 company: Think Specialist Recruitment - Agency - Permanent
 location: Hertfordshire
@@ -1338,11 +1278,35 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
+title: Receptionist
+company: TSG Building Services plc - Agency - Permanent
+location: Hertfordshire
+source: JobG8
+job_id: jobg8-23643_225896547
+reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist Bank
 company: Elysium Healthcare
 location: Potters Bar, EN6 2SE
 source: NHS Jobs
 job_id: nhs-5740447
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist/Admin Assistant and Student Support Coordinator
+company: Marriotts School
+location: Stevenage
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-admin-assistant-and-student-support-coordinator-a96d33a6-ddb8-4421-94e2-5ae16fc9de94
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -1434,18 +1398,6 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: SEO Executive
-company: Tesco - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2506627
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Service Advisor
 company: Pembrook Resourcing - Agency - Permanent
 location: Hertfordshire
@@ -1476,6 +1428,18 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225866433
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sixth Form Learning Mentor & Administrative Assistant
+company: The Saint John Henry Newman Catholic School
+location: Stevenage
+source: Teaching Vacancies
+job_id: teaching-vacancies-sixth-form-learning-mentor-administrative-assistant
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 48
+- Effective included jobs: 46
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 48
-- automatic review: 5
+- automatic include: 46
+- automatic review: 6
 - automatic exclude: 0
-- effective include: 48
-- effective review: 5
+- effective include: 46
+- effective review: 6
 - effective exclude: 0
 
-## INCLUDE (48)
+## INCLUDE (46)
 
 ---
 action: 
@@ -388,6 +388,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Legal Secretary
+company: Michael Page - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225897491
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Marketing Executive
 company: Optical Express - Company - Permanent
 location: Glasgow
@@ -436,47 +448,11 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Administrator
-company: Portfolio Payroll - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2359679
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Temporary
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225798277
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Procurement Administrator
 company: Pertemps Glasgow Perms - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225799621
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist - Immediate Start - North Lanarkshire
-company: Search Consultancy Ltd - Agency - Contract
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225796362
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -600,7 +576,7 @@ job_id: jobg8-23643_225860464
 reason: Approved conservative Glasgow launch catchment.
 ---
 
-## REVIEW (5)
+## REVIEW (6)
 
 ---
 action: 
@@ -642,11 +618,23 @@ reason: No approved Glasgow catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Trainee Business Sales Consultant
+company: The Portfolio Group - Agency - Permanent
+location: Not Specified
+source: JobG8
+job_id: jobg8-23643_225898386
+reason: No approved Glasgow catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Lanarkshire
 source: JobG8
-job_id: jobg8-2510748
+job_id: jobg8-2524018
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

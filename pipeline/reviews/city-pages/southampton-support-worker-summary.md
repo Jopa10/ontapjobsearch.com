@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 26
-- automatic exclude: 15
+- automatic review: 25
+- automatic exclude: 16
 - effective include: 10
-- effective review: 26
-- effective exclude: 15
+- effective review: 25
+- effective exclude: 16
 
 ## INCLUDE (10)
 
@@ -33,6 +33,18 @@ company: Hamberley Care Management Limited - Company - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225861146
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Care Assistant/Support Workers
+company: R&V Recruitment Ltd - Agency - Permanent
+location: Southampton
+source: JobG8
+job_id: jobg8-23643_225896545
 reason: Approved Southampton catchment.
 ---
 
@@ -112,18 +124,6 @@ reason: Approved Southampton catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Support Care Worker
-company: Sunnylives support ltd - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225797789
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Support Worker
 company: Nurseplus UK Ltd - Agency - Temporary
 location: Southampton
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (26)
+## REVIEW (25)
 
 ---
 action: 
@@ -179,18 +179,6 @@ company: Barchester Healthcare - Company - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225889368
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Care Assistant - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225815477
 reason: Broad location; review before city inclusion.
 ---
 
@@ -458,7 +446,7 @@ job_id: jobg8-23643_225653471
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (15)
+## EXCLUDE (16)
 
 ---
 action: 
@@ -493,6 +481,30 @@ company: Hampshire County Council - Company - Permanent
 location: Andover
 source: JobG8
 job_id: jobg8-1401786682
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Care Assistant
+company: R&V Recruitment Ltd - Agency - Permanent
+location: Basingstoke
+source: JobG8
+job_id: jobg8-23643_225896963
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Care Assistant
+company: R&V Recruitment Ltd - Agency - Permanent
+location: Portsmouth
+source: JobG8
+job_id: jobg8-23643_225896972
 reason: Separate employment market.
 ---
 
@@ -536,18 +548,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Day Opportunities Support Worker (Adults)
-company: Hampshire County Council - Company - Permanent
-location: Eastleigh
-source: JobG8
-job_id: jobg8-1401786749
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Homecare Assistant
 company: Nurseplus UK Ltd - Agency - Temporary
 location: Fareham
@@ -561,10 +561,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Night Care Assistant
-company: Barchester Healthcare - Company - Permanent
-location: Basingstoke
+company: Hamberley Care Management Limited - Company - Permanent
+location: Eastleigh
 source: JobG8
-job_id: jobg8-23643_225853653
+job_id: jobg8-23643_225861138
 reason: Separate employment market.
 ---
 
@@ -572,11 +572,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Night Care Assistant
-company: Hamberley Care Management Limited - Company - Permanent
-location: Eastleigh
+title: Relief Healthcare Support Worker / Portsmouth
+company: AA Euro Group - Agency - Temporary
+location: Portsmouth
 source: JobG8
-job_id: jobg8-23643_225861138
+job_id: jobg8-23643_225896902
 reason: Separate employment market.
 ---
 

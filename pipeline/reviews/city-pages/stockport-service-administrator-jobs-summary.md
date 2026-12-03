@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 13
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 12
 - automatic review: 17
 - automatic exclude: 0
-- effective include: 13
+- effective include: 12
 - effective review: 17
 - effective exclude: 0
 
-## INCLUDE (13)
+## INCLUDE (12)
 
 ---
 action: 
@@ -125,18 +125,6 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll Administrator
-company: Portfolio Payroll - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2359783
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Stockport
 source: JobG8
@@ -222,6 +210,18 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
+title: Administration Officer
+company: We Do Social Work - Agency - Contract
+location: Altrincham
+source: JobG8
+job_id: jobg8-23643_225897067
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator
 company: Pennine Care NHS FT
 location: Stalybridge, SK15 2AU
@@ -258,23 +258,11 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Advisor
-company: Search Consultancy Ltd - Agency - Contract
-location: Hyde
-source: JobG8
-job_id: jobg8-23643_225794244
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Document Controller
-company: Conrad Consulting Ltd - Agency - Permanent
-location: Altrincham
-source: JobG8
-job_id: jobg8-23643_225795761
+title: GP Receptionist
+company: Altrincham Medical Practice
+location: Altrincham, WA14 2DD
+source: NHS Jobs
+job_id: nhs-5764977
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
