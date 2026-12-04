@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from pipeline.scripts.jobg8_selection_audit_export import COL, classify_status, effective_salary, resolve_region, salary_band, write_jobg8_category_profile
+from pipeline.scripts.jobg8_selection_audit_export import COL, classify_status, effective_salary, load_geo, resolve_region, salary_band, write_jobg8_category_profile
 
 
 class JobG8SelectionAuditExportTest(unittest.TestCase):
@@ -83,6 +83,30 @@ class JobG8SelectionAuditExportTest(unittest.TestCase):
     def test_generic_city_area_uses_precise_location(self):
         row = pd.Series({COL["area"]: "City", COL["location"]: "Sheffield"})
         self.assertEqual(resolve_region(row, {"city": "London"}, {"sheffield": "Yorkshire - South"}), "Yorkshire - South")
+
+    def test_derby_and_billingham_authoritative_lookup(self):
+        areas, locations = load_geo(Path(__file__).resolve().parents[1] / "geo" / "geo_lookup.xlsx")
+        derby = pd.Series({COL["area"]: "Not Specified", COL["location"]: "Derby"})
+        billingham = pd.Series({COL["area"]: "City", COL["location"]: "Billingham"})
+        self.assertEqual(resolve_region(derby, areas, locations, {}), "Derbyshire")
+        self.assertEqual(resolve_region(billingham, areas, locations, {}), "North East - Tees Valley")
+
+    def test_north_east_family_specific_live_scope(self):
+        register = {("North East", family): "LIVE" for family in
+                    ("admin_service", "finance_accounts", "marketing", "legal_assistant_paralegal")}
+        tees = "North East - Tees Valley"
+        for family in ("finance_accounts", "marketing", "legal_assistant_paralegal"):
+            self.assertEqual(classify_status("1", tees, [family], [], set(), register)[0],
+                             "Governed match in LIVE market; not published")
+        self.assertEqual(classify_status("1", tees, ["admin_service"], [], set(), register)[0],
+                         "Governed match; market not LIVE")
+        self.assertEqual(classify_status("1", "North East - County Durham & Darlington/Hartlepool",
+                                         ["admin_service"], [], set(), register)[0],
+                         "Governed match in LIVE market; not published")
+
+    def test_precise_location_resolves_unrecognised_area(self):
+        row = pd.Series({COL["area"]: "Unknown supplier area", COL["location"]: "Derby"})
+        self.assertEqual(resolve_region(row, {"derby": "Derbyshire"}, {}, {}), "Derbyshire")
 
     def test_jobg8_category_profile_reconciles_raw_audit_rows(self):
         rows = [
