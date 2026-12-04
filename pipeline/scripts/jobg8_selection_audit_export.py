@@ -24,6 +24,7 @@ from openpyxl.worksheet.table import Table, TableStyleInfo
 
 from pipeline.scripts.jobg8_refine_other_families import annualised_salary, latest_feed, norm, text
 from pipeline.scripts import service_admin_pipeline_core as selector_salary
+from pipeline.scripts import jobg8_geo_resolver as geo
 from pipeline.scripts.pipeline_refinement import ANNUAL_SALARY_FACTORS
 
 
@@ -207,11 +208,37 @@ def load_geo(path: Path) -> tuple[dict[str, str], dict[str, str]]:
     return area_lookup, location_lookup
 
 
-def resolve_region(row: pd.Series, areas: dict[str, str], locations: dict[str, str]) -> str:
-    area = norm(row.get(COL["area"], ""))
-    if area and area not in {"not specified", "unknown", "city"}:
-        return areas.get(area, "Other / Unknown")
-    return locations.get(norm(row.get(COL["location"], "")), "Other / Unknown")
+def resolve_region(row: pd.Series, areas: dict[str, str], locations: dict[str, str], postcode_overrides=None) -> str:
+    resolution = geo.resolve_job_geography(
+        row, area_column=COL["area"], location_column=COL["location"],
+        description_column=COL["description"], area_lookup=areas,
+        location_lookup=locations,
+        postcode_overrides=postcode_overrides if postcode_overrides is not None else geo.load_postcode_overrides(),
+        area_is_unusable=selector_salary.area_is_unusable,
+    )
+    return resolution.region or "Other / Unknown"
+
+
+def coverage_region(region: str, category: str, register: dict[tuple[str, str], str]) -> str:
+    # Admin deliberately excludes Tees Valley from the combined North East
+    # production scope; other core families use the assessable-market rollups.
+    if category == "admin_service":
+        if region in {"Monmouthshire", "Wales South -gwent"} and register.get(("Wales South - Gwent", category)) == "LIVE":
+            return "Wales South - Gwent"
+        mapped = selector_salary.REGION_MAP.get(geo.norm_key(region), region)
+        return selector_salary.COMBINED_OUTPUT_REGION_MAP.get(mapped, mapped)
+    if category in {"finance_accounts", "legal_assistant_paralegal", "marketing", "hr_recruitment", "customer_sales", "customer_service_contact_centre"}:
+        return market_rollups().get(region, region)
+    return region
+
+
+from functools import lru_cache
+
+
+@lru_cache(maxsize=1)
+def market_rollups() -> dict[str, str]:
+    path = Path(__file__).resolve().parents[1] / "config" / "uk_assessable_regions.json"
+    return json.loads(path.read_text(encoding="utf-8"))["detail_rollups"]
 
 
 def classify_status(
@@ -225,7 +252,7 @@ def classify_status(
     if job_id in published_ids:
         return "Published", "JobG8 ID is present in the current published app JSON."
     if selected:
-        live = [category for category in selected if register.get((region, category)) == "LIVE"]
+        live = [category for category in selected if register.get((coverage_region(region, category, register), category)) == "LIVE"]
         labels = ", ".join(CATEGORY_LABELS.get(x, x) for x in selected)
         if not live:
             return "Governed match; market not LIVE", f"Matched governed family register(s): {labels}; none is LIVE in {region}. This is coverage evidence, not a production-selector decision."
@@ -249,6 +276,7 @@ def build_rows(
 ) -> list[dict[str, Any]]:
     by_title = {norm(row["title"]): row for _, row in reconciliation.iterrows()}
     rows: list[dict[str, Any]] = []
+    postcode_overrides = geo.load_postcode_overrides()
     for _, source in raw.iterrows():
         title = text(source.get(COL["title"], ""))
         evidence = by_title.get(norm(title), {})
@@ -257,7 +285,7 @@ def build_rows(
             category for category in split_values(evidence.get("selected_categories", ""))
             if category not in conflict_categories(conflicts)
         ]
-        region = resolve_region(source, areas, locations)
+        region = resolve_region(source, areas, locations, postcode_overrides)
         job_id = text(source.get(COL["id"], ""))
         status, reason = classify_status(job_id, region, selected, conflicts, published_ids, register)
         salary_source, effective_salary_text, annual_min, annual_max = effective_salary(source)
