@@ -1,12 +1,12 @@
 # JobG8 Claims Support family validation
 
-Feed: **2026-12-03.xlsx**
-Jobs in feed: **43,243**
-Broad insurance/claims universe: **585** raw rows
-IN after advert-level boundary rules: **117** raw rows
+Feed: **2026-12-04.xlsx**
+Jobs in feed: **43,010**
+Broad insurance/claims universe: **583** raw rows
+IN after advert-level boundary rules: **121** raw rows
 BORDERLINE: **0** raw rows
-OUT: **468** raw rows
-Content-unique IN jobs: **117** (removed **0** exact-content duplicate rows)
+OUT: **462** raw rows
+Content-unique IN jobs: **121** (removed **0** exact-content duplicate rows)
 
 Diagnostic only: no LIVE slice, publishing rule or production family status is changed.
 
@@ -23,27 +23,28 @@ Diagnostic only: no LIVE slice, publishing rule or production family status is c
 
 | Decision | Raw rows |
 |---|---:|
-| IN | 117 |
+| IN | 121 |
 | BORDERLINE | 0 |
-| OUT | 468 |
+| OUT | 462 |
 
 ## Content-unique IN regional shape
 
 | Jobs | Ontap region |
 |---:|---|
 | 20 | Greater Manchester - Manchester & Salford |
-| 13 | Scotland West - Glasgow |
+| 14 | Scotland West - Glasgow |
 | 11 | London |
 | 9 | Yorkshire - West |
 | 8 | Essex |
-| 6 | West Midlands - Birmingham & Solihull |
-| 5 | Staffordshire |
+| 7 | West Midlands - Birmingham & Solihull |
 | 5 | Bristol & Bath |
 | 5 | Greater Manchester - Wigan & Bolton |
+| 4 | Merseyside - Liverpool |
 | 3 | Nottinghamshire |
-| 3 | Merseyside - Liverpool |
-| 2 | Kent |
+| 3 | Staffordshire |
 | 2 | Hertfordshire |
+| 2 | North East - Tyneside, Wearside & Northumberland |
+| 2 | Wales South - Cardiff & Vale |
 | 1 | Lancashire - East |
 | 1 | Shropshire |
 | 1 | Hampshire |
@@ -54,15 +55,16 @@ Diagnostic only: no LIVE slice, publishing rule or production family status is c
 | 1 | Cheshire - West |
 | 1 | Leicestershire |
 | 1 | Yorkshire - North |
+| 1 | Kent |
 | 1 | Surrey |
-| 1 | North East - Tyneside, Wearside & Northumberland |
-| 1 | Wales South - Cardiff & Vale |
+| 1 | Buckinghamshire |
+| 1 | Wales South - Swansea Bay |
 
 ## JobG8 classifications feeding content-unique IN jobs
 
 | Jobs | JobG8 classification |
 |---:|---|
-| 116 | Insurance & Superannuation |
+| 120 | Insurance & Superannuation |
 | 1 | Call Centre / CustomerService |
 
 ## Recurring content-unique IN titles
@@ -76,10 +78,11 @@ Diagnostic only: no LIVE slice, publishing rule or production family status is c
 | 5 | HNW / Private Clients Claims Technician |
 | 4 | Commercial Claims Handler |
 | 3 | Motor Claims Handler - FNOL |
-| 3 | FNOL Claims Handler |
 | 3 | Property Claims Handler |
 | 3 | Property / Subsidence Claims Technician |
+| 3 | Commercial Motor Claims Handler |
 | 2 | Claims Handler/Customer Service |
+| 2 | FNOL Claims Handler |
 | 2 | Casualty /Public Liability Claims Technician (CD251) |
 | 2 | Casualty /Public Liability Claims Technician |
 | 2 | Motor Claims Technician |
@@ -93,9 +96,8 @@ Diagnostic only: no LIVE slice, publishing rule or production family status is c
 | 1 | Trainee Liability Claims Handler/Administrator |
 | 1 | Liability Claims Handler/Adjuster |
 | 1 | Senior Claims Handler |
-| 1 | Real Estate Claims Handler |
 
 ## Salary guard check
 
-Content-unique IN jobs with usable annualised maximum: **50**.
+Content-unique IN jobs with usable annualised maximum: **52**.
 IN jobs still over £50k: **0** (must be zero).

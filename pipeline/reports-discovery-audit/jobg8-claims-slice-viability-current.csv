@@ -1,79 +1,79 @@
 ﻿region,days_observed,latest_feed_date,latest_count,average_count,median_count,minimum_count,maximum_count,days_with_1_plus,days_with_4_plus,days_with_6_plus,recent_counts,evidence_grade
-Greater Manchester - Manchester & Salford,3,2026-12-03,20,17.67,20,13,20,3,3,3,13 / 20 / 20,STRONG_REVIEW_CANDIDATE
-Scotland West - Glasgow,3,2026-12-03,13,9.33,9,6,13,3,3,3,6 / 9 / 13,STRONG_REVIEW_CANDIDATE
-London,3,2026-12-03,11,10.0,10,9,11,3,3,3,9 / 10 / 11,STRONG_REVIEW_CANDIDATE
-Yorkshire - West,3,2026-12-03,9,7.33,7,6,9,3,3,3,6 / 7 / 9,STRONG_REVIEW_CANDIDATE
-Essex,3,2026-12-03,8,8.0,8,7,9,3,3,3,7 / 9 / 8,STRONG_REVIEW_CANDIDATE
-West Midlands - Birmingham & Solihull,3,2026-12-03,6,3.67,4,1,6,3,2,1,1 / 4 / 6,THIN
-Staffordshire,3,2026-12-03,5,4.33,5,3,5,3,2,0,3 / 5 / 5,THIN
-Bristol & Bath,3,2026-12-03,5,3.33,3,2,5,3,1,0,2 / 3 / 5,THIN
-Greater Manchester - Wigan & Bolton,3,2026-12-03,5,3.33,3,2,5,3,1,0,2 / 3 / 5,THIN
-Merseyside - Liverpool,3,2026-12-03,3,3.33,3,3,4,3,1,0,3 / 4 / 3,THIN
-Nottinghamshire,3,2026-12-03,3,2.33,2,2,3,3,0,0,2 / 2 / 3,THIN
-Hertfordshire,3,2026-12-03,2,2.67,3,2,3,3,0,0,3 / 3 / 2,THIN
-Kent,3,2026-12-03,2,2.33,2,2,3,3,0,0,2 / 3 / 2,THIN
-Cheshire - West,3,2026-12-03,1,1.0,1,1,1,3,0,0,1 / 1 / 1,THIN
-Gloucestershire,3,2026-12-03,1,1.0,1,1,1,3,0,0,1 / 1 / 1,THIN
-Greater Manchester - North,3,2026-12-03,1,1.0,1,1,1,3,0,0,1 / 1 / 1,THIN
-Hampshire,3,2026-12-03,1,1.0,1,1,1,3,0,0,1 / 1 / 1,THIN
-Lancashire - East,3,2026-12-03,1,1.0,1,1,1,3,0,0,1 / 1 / 1,THIN
-Leicestershire,3,2026-12-03,1,1.0,1,1,1,3,0,0,1 / 1 / 1,THIN
-North East,3,2026-12-03,1,1.0,1,1,1,3,0,0,1 / 1 / 1,THIN
-Shropshire,3,2026-12-03,1,1.0,1,1,1,3,0,0,1 / 1 / 1,THIN
-Suffolk,3,2026-12-03,1,1.0,1,1,1,3,0,0,1 / 1 / 1,THIN
-West Midlands - Black Country,3,2026-12-03,1,1.0,1,1,1,3,0,0,1 / 1 / 1,THIN
-Yorkshire - North,3,2026-12-03,1,1.0,1,1,1,3,0,0,1 / 1 / 1,THIN
-Surrey,3,2026-12-03,1,0.67,1,0,1,2,0,0,0 / 1 / 1,THIN
-Wales South - Cardiff & Vale,3,2026-12-03,1,0.33,0,0,1,1,0,0,0 / 0 / 1,THIN
-Scotland West - Lanarkshire,3,2026-12-03,0,0.67,1,0,1,2,0,0,1 / 1 / 0,THIN
-Scotland West - Renfrewshire & Inverclyde,3,2026-12-03,0,0.67,1,0,1,2,0,0,1 / 1 / 0,THIN
-Bedfordshire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Berkshire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Buckinghamshire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Cambridgeshire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Cheshire - East,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Cheshire - Warrington & Halton,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Cornwall,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Cumbria - North,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Cumbria - South,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Cumbria - West,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Derbyshire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Devon,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Dorset,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Greater Manchester - South,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Herefordshire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Lancashire - Blackpool & Fylde,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Lancashire - Central,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Lancashire - North,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Lancashire - West,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Lincolnshire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Merseyside - Sefton,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Merseyside - St Helens & Knowsley,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Merseyside - Wirral,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Norfolk,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-North Scotland,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-North Wales - East,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-North Wales - West,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Northamptonshire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Northern Ireland - East,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Northern Ireland - West,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Oxfordshire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Rutland,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Scotland - Borders,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Scotland Central - Edinburgh & Lothians,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Scotland Central - Falkirk & Stirling,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Scotland Central - Fife,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Scotland Central - Tayside,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Scotland West - Ayrshire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Somerset,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Sussex,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Wales - Mid,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Wales - West,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Wales South - Gwent,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Wales South - Swansea Bay,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Wales South - Valleys,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-West Midlands - Coventry & Warwickshire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Wiltshire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Worcestershire,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Yorkshire - East,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
-Yorkshire - South,3,2026-12-03,0,0.0,0,0,0,0,0,0,0 / 0 / 0,THIN
+Greater Manchester - Manchester & Salford,4,2026-12-04,20,18.25,20.0,13,20,4,4,4,13 / 20 / 20 / 20,STRONG_REVIEW_CANDIDATE
+Scotland West - Glasgow,4,2026-12-04,14,10.5,11.0,6,14,4,4,4,6 / 9 / 13 / 14,STRONG_REVIEW_CANDIDATE
+London,4,2026-12-04,11,10.25,10.5,9,11,4,4,4,9 / 10 / 11 / 11,STRONG_REVIEW_CANDIDATE
+Yorkshire - West,4,2026-12-04,9,7.75,8.0,6,9,4,4,4,6 / 7 / 9 / 9,STRONG_REVIEW_CANDIDATE
+Essex,4,2026-12-04,8,8.0,8.0,7,9,4,4,4,7 / 9 / 8 / 8,STRONG_REVIEW_CANDIDATE
+West Midlands - Birmingham & Solihull,4,2026-12-04,7,4.5,5.0,1,7,4,3,2,1 / 4 / 6 / 7,WATCH
+Bristol & Bath,4,2026-12-04,5,3.75,4.0,2,5,4,2,0,2 / 3 / 5 / 5,THIN
+Greater Manchester - Wigan & Bolton,4,2026-12-04,5,3.75,4.0,2,5,4,2,0,2 / 3 / 5 / 5,THIN
+Merseyside - Liverpool,4,2026-12-04,4,3.5,3.5,3,4,4,2,0,3 / 4 / 3 / 4,THIN
+Staffordshire,4,2026-12-04,3,4.0,4.0,3,5,4,2,0,3 / 5 / 5 / 3,THIN
+Nottinghamshire,4,2026-12-04,3,2.5,2.5,2,3,4,0,0,2 / 2 / 3 / 3,THIN
+Hertfordshire,4,2026-12-04,2,2.5,2.5,2,3,4,0,0,3 / 3 / 2 / 2,THIN
+North East,4,2026-12-04,2,1.25,1.0,1,2,4,0,0,1 / 1 / 1 / 2,THIN
+Wales South - Cardiff & Vale,4,2026-12-04,2,0.75,0.5,0,2,2,0,0,0 / 0 / 1 / 2,THIN
+Kent,4,2026-12-04,1,2.0,2.0,1,3,4,0,0,2 / 3 / 2 / 1,THIN
+Cheshire - West,4,2026-12-04,1,1.0,1.0,1,1,4,0,0,1 / 1 / 1 / 1,THIN
+Gloucestershire,4,2026-12-04,1,1.0,1.0,1,1,4,0,0,1 / 1 / 1 / 1,THIN
+Greater Manchester - North,4,2026-12-04,1,1.0,1.0,1,1,4,0,0,1 / 1 / 1 / 1,THIN
+Hampshire,4,2026-12-04,1,1.0,1.0,1,1,4,0,0,1 / 1 / 1 / 1,THIN
+Lancashire - East,4,2026-12-04,1,1.0,1.0,1,1,4,0,0,1 / 1 / 1 / 1,THIN
+Leicestershire,4,2026-12-04,1,1.0,1.0,1,1,4,0,0,1 / 1 / 1 / 1,THIN
+Shropshire,4,2026-12-04,1,1.0,1.0,1,1,4,0,0,1 / 1 / 1 / 1,THIN
+Suffolk,4,2026-12-04,1,1.0,1.0,1,1,4,0,0,1 / 1 / 1 / 1,THIN
+West Midlands - Black Country,4,2026-12-04,1,1.0,1.0,1,1,4,0,0,1 / 1 / 1 / 1,THIN
+Yorkshire - North,4,2026-12-04,1,1.0,1.0,1,1,4,0,0,1 / 1 / 1 / 1,THIN
+Surrey,4,2026-12-04,1,0.75,1.0,0,1,3,0,0,0 / 1 / 1 / 1,THIN
+Buckinghamshire,4,2026-12-04,1,0.25,0.0,0,1,1,0,0,0 / 0 / 0 / 1,THIN
+Wales South - Swansea Bay,4,2026-12-04,1,0.25,0.0,0,1,1,0,0,0 / 0 / 0 / 1,THIN
+Scotland West - Lanarkshire,4,2026-12-04,0,0.5,0.5,0,1,2,0,0,1 / 1 / 0 / 0,THIN
+Scotland West - Renfrewshire & Inverclyde,4,2026-12-04,0,0.5,0.5,0,1,2,0,0,1 / 1 / 0 / 0,THIN
+Bedfordshire,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Berkshire,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Cambridgeshire,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Cheshire - East,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Cheshire - Warrington & Halton,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Cornwall,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Cumbria - North,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Cumbria - South,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Cumbria - West,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Derbyshire,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Devon,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Dorset,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Greater Manchester - South,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Herefordshire,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Lancashire - Blackpool & Fylde,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Lancashire - Central,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Lancashire - North,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Lancashire - West,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Lincolnshire,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Merseyside - Sefton,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Merseyside - St Helens & Knowsley,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Merseyside - Wirral,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Norfolk,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+North Scotland,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+North Wales - East,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+North Wales - West,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Northamptonshire,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Northern Ireland - East,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Northern Ireland - West,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Oxfordshire,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Rutland,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Scotland - Borders,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Scotland Central - Edinburgh & Lothians,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Scotland Central - Falkirk & Stirling,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Scotland Central - Fife,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Scotland Central - Tayside,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Scotland West - Ayrshire,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Somerset,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Sussex,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Wales - Mid,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Wales - West,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Wales South - Gwent,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Wales South - Valleys,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+West Midlands - Coventry & Warwickshire,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Wiltshire,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Worcestershire,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Yorkshire - East,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN
+Yorkshire - South,4,2026-12-04,0,0.0,0.0,0,0,0,0,0,0 / 0 / 0 / 0,THIN

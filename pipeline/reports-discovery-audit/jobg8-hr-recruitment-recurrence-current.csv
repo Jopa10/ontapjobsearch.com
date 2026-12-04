@@ -1,67 +1,67 @@
 ﻿market,likely_in,borderline,plausible_including_borderline,out_salary,out_specialist
-Bedfordshire,0,0,0,0,5
-Berkshire,5,3,8,3,14
-Bristol & Bath,2,3,5,4,28
-Buckinghamshire,2,2,4,3,6
-Cambridgeshire,2,2,4,2,3
+Bedfordshire,0,1,1,0,5
+Berkshire,3,4,7,3,11
+Bristol & Bath,2,2,4,4,26
+Buckinghamshire,2,2,4,3,7
+Cambridgeshire,2,2,4,2,4
 Cheshire - East,2,1,3,1,2
-Cheshire - Warrington & Halton,0,1,1,1,4
+Cheshire - Warrington & Halton,0,1,1,1,5
 Cheshire - West,1,0,1,0,1
 Cornwall,0,0,0,0,1
 Cumbria - North,0,0,0,0,1
 Cumbria - South,0,0,0,0,2
 Cumbria - West,1,0,1,0,0
-Derbyshire,4,4,8,3,8
-Devon,2,8,10,3,23
-Dorset,2,2,4,2,4
-Essex,5,6,11,1,14
-Gloucestershire,0,5,5,1,10
-Greater Manchester - Manchester & Salford,1,5,6,6,29
-Greater Manchester - North,0,0,0,1,3
+Derbyshire,4,3,7,3,6
+Devon,2,8,10,3,24
+Dorset,1,2,3,2,4
+Essex,4,5,9,2,16
+Gloucestershire,0,6,6,1,10
+Greater Manchester - Manchester & Salford,1,4,5,6,28
+Greater Manchester - North,0,0,0,2,3
 Greater Manchester - South,0,1,1,0,2
-Greater Manchester - Wigan & Bolton,0,3,3,0,5
-Hampshire,5,9,14,7,21
-Herefordshire,1,0,1,0,0
-Hertfordshire,3,4,7,2,27
-Kent,1,5,6,1,17
+Greater Manchester - Wigan & Bolton,0,2,2,0,6
+Hampshire,5,10,15,7,22
+Herefordshire,0,0,0,0,0
+Hertfordshire,3,4,7,2,25
+Kent,1,6,7,1,17
 Lancashire - Blackpool & Fylde,0,0,0,0,3
-Lancashire - Central,2,0,2,1,2
-Lancashire - East,2,1,3,1,1
+Lancashire - Central,2,1,3,0,2
+Lancashire - East,1,1,2,1,1
 Lancashire - North,0,0,0,0,0
 Lancashire - West,0,0,0,0,0
-Leicestershire,10,2,12,3,15
+Leicestershire,10,2,12,4,15
 Lincolnshire,0,2,2,1,6
-London,17,46,63,48,77
-Merseyside - Liverpool,3,3,6,1,4
+London,17,42,59,46,76
+Merseyside - Liverpool,3,4,7,2,4
 Merseyside - Sefton,0,0,0,0,1
 Merseyside - St Helens & Knowsley,0,0,0,0,0
 Merseyside - Wirral,0,0,0,0,1
-Norfolk,4,1,5,1,7
-North East,0,3,3,1,14
-Northamptonshire,3,6,9,3,9
+Norfolk,4,1,5,1,8
+North East,0,1,1,1,12
+Northamptonshire,3,6,9,3,10
 Nottinghamshire,3,3,6,4,13
-Oxfordshire,3,4,7,2,4
+Oxfordshire,3,3,6,3,4
 Rutland,0,0,0,0,0
-Shropshire,0,3,3,0,3
+Shropshire,0,3,3,1,3
 Somerset,0,4,4,1,5
-Staffordshire,2,9,11,1,13
-Suffolk,1,1,2,0,12
-Surrey,5,7,12,4,23
+Staffordshire,2,11,13,1,14
+Suffolk,1,1,2,0,11
+Surrey,4,6,10,4,21
 Sussex,1,4,5,2,14
-West Midlands - Birmingham & Solihull,2,10,12,5,19
+West Midlands - Birmingham & Solihull,2,10,12,5,18
 West Midlands - Black Country,1,4,5,3,6
-West Midlands - Coventry & Warwickshire,2,0,2,5,15
-Wiltshire,0,1,1,1,6
+West Midlands - Coventry & Warwickshire,2,1,3,4,15
+Wiltshire,0,1,1,1,4
 Worcestershire,0,1,1,1,3
-Yorkshire - East,1,2,3,1,4
+Yorkshire - East,1,2,3,1,5
 Yorkshire - North,1,3,4,1,2
 Yorkshire - South,1,3,4,2,5
-Yorkshire - West,6,3,9,4,22
+Yorkshire - West,6,5,11,4,22
 North Scotland,0,1,1,0,0
 Scotland - Borders,0,0,0,0,0
-Scotland Central - Edinburgh & Lothians,0,0,0,0,0
+Scotland Central - Edinburgh & Lothians,0,1,1,0,0
 Scotland Central - Falkirk & Stirling,0,0,0,0,0
-Scotland Central - Fife,0,0,0,0,2
+Scotland Central - Fife,0,0,0,0,3
 Scotland Central - Tayside,0,0,0,0,0
 Scotland West - Ayrshire,0,0,0,0,0
 Scotland West - Glasgow,2,5,7,0,5

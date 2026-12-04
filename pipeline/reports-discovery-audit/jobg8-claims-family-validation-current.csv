@@ -1,11 +1,4 @@
 ﻿display_reference,title,location,ontap_region,jobg8_classification,salary_minimum_raw,salary_maximum_raw,salary_period,annualised_minimum_estimate,annualised_maximum_estimate,boundary_decision,boundary_reason,content_fingerprint
-23643_225803373,Processing Technician (Lloyds Broker),London,London,Insurance & Superannuation,35000.00,45000.00,Annual,35000.0,45000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,2611c7619a91841b
-23643_225801344,COMMERCIAL INSURANCE GROWTH MANAGER,Kent,Kent,Accounting,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,e7a54d27d6199cb4
-23643_225803983,Trainee Claims Consultant,Gloucestershire,Other / Unknown,Insurance & Superannuation,26000.00,28500.00,Annual,26000.0,28500.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,bc1f5da1a421ec29
-23643_225806234,Assistant Underwriter - Legal Indemnity,London,London,Insurance & Superannuation,30000.00,40000.00,Annual,30000.0,40000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,e3cd4f3bba515b2a
-23643_225805741,Professional Indemnity Insurance Specialist,Birmingham,London,Accounting,35000.00,40000.00,Annual,35000.0,40000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,b1c9fa00f5af4d49
-108261778,Senior Underwriter,Lancashire,Greater Manchester - Manchester & Salford,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,1e8c26094821f609
-108269407,Trade Credit Broker,West Midlands,West Midlands,Banking & Financial Services,60000.00,60000.00,Annual,60000.0,60000.0,OUT,salary maximum over £50k,0a8ab12277feb8f4
 23643_225807879,Corporate Insurance Account Executive,South Glamorgan,Other / Unknown,Insurance & Superannuation,60000.00,80000.00,Annual,60000.0,80000.0,OUT,salary maximum over £50k,e6512a8f516ff504
 23643_225811456,Insurance Account Handler,West Midlands,West Midlands - Birmingham & Solihull,Insurance & Superannuation,28000.00,35000.00,Annual,28000.0,35000.0,OUT,general broking/account-handling/advice rather than claims support,d21dc77c701cbd16
 23643_225811620,Insurance Officer,Angus,Scotland Central - Tayside,Accounting,17.00,20.00,Hourly,33150.0,39000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,f746e9a472bfc8ce
@@ -46,7 +39,6 @@
 23643_225829051,Entry Level Sales Consultant - Insurance,Northamptonshire,Northamptonshire,Sales & Marketing,25000.00,35000.00,Annual,25000.0,35000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,5cfddaaab8a0ba75
 23643_225830916,Motor Claims Handler - FNOL,Manchester,Greater Manchester - Manchester & Salford,Insurance & Superannuation,26500.00,30000.00,Annual,26500.0,30000.0,IN,claims handling/admin/advice/support role,d091c96fb282ebed
 23643_225829427,Insurance Customer Advisor,Yorkshire,Yorkshire - North,Accounting,25000.00,35000.00,Annual,25000.0,35000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,49c2bc8f5feeccdc
-108317704,Senior Life Insurance Underwriter,Midlothian,Scotland Central - Edinburgh & Lothians,Insurance & Superannuation,57930.00,57930.00,Annual,57930.0,57930.0,OUT,salary maximum over £50k,e459f7469584901d
 108314554,Senior Motor Trade Underwriter - New Business,Bristol,Other / Unknown,Insurance & Superannuation,65000.00,65000.00,Annual,65000.0,65000.0,OUT,salary maximum over £50k,6c9c54b575a7229f
 108314569,Senior Motor Trade Underwriter - New Business,South East,Other / Unknown,Insurance & Superannuation,65000.00,65000.00,Annual,65000.0,65000.0,OUT,salary maximum over £50k,3525acd10395e3d2
 108315953,Senior P&C Underwriter - Existing Business,Bristol,Other / Unknown,Insurance & Superannuation,65000.00,65000.00,Annual,65000.0,65000.0,OUT,salary maximum over £50k,5b83465ab8ee7408
@@ -57,21 +49,17 @@
 108316980,Account Executive (Insurance),Nottinghamshire,Nottinghamshire,Sales & Marketing,40000.00,40000.00,Annual,40000.0,40000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,73e7e8f5fefcbd84
 23643_225846998,Claims Analyst,Cheshire,Cheshire - East,Call Centre / CustomerService,12.76,12.76,Hourly,24882.0,24882.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,3d63a4c78b419c9f
 23643_225844408,Insurance Customer Service Advisor,Lancashire,Greater Manchester - Wigan & Bolton,Call Centre / CustomerService,24000.00,28000.00,Annual,24000.0,28000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,ab45d7559ebd682b
-2393358,Senior Liability Adjuster,London,London,Insurance & Superannuation,65000.00,65000.00,Monthly,780000.0,780000.0,OUT,salary maximum over £50k,da78a22ccb4d43dd
 2393683,Recoveries Customer Service Claims Handler,Kent,Kent,Insurance & Superannuation,26938.00,28648.00,Annual,26938.0,28648.0,OUT,claims title but advert is specialist/market/large-loss work,33cb30745cf77cf4
 2393678,Commercial Account Handler,Merseyside,Merseyside - Liverpool,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,157dbc49b884802a
 2393488,FNOL Claims Handler,Lancashire,Greater Manchester - Manchester & Salford,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,bba1d824e76623e6
 2393472,Motor Claims Handler,Lancashire,Greater Manchester - North,Insurance & Superannuation,30000.00,30000.00,Annual,30000.0,30000.0,IN,claims handling/admin/advice/support role,08f1f07e02d96615
 2394546,Trainee Liability Claims Handler/Administrator,Nottinghamshire,Nottinghamshire,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,f0887bbd0f219219
 2394544,Liability Claims Handler/Adjuster,Nottinghamshire,Nottinghamshire,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,60c0a9077b0684c6
-2390065,Commercial Account Handler,Oxfordshire,Oxfordshire,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,51d3df470a7d57b6
 2388851,Loss Adjuster Assistant,Lancashire,Greater Manchester - Manchester & Salford,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,06ef3732544b6669
 2388843,Senior Claims Handler,Lanarkshire,Scotland West - Glasgow,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,23c9de62747cc51c
 2388702,Field Based Property Loss Adjuster London and South East,Worcestershire,Worcestershire,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,e87228b0892d0f9d
 2388662,Mortgage Broker,London,London,Banking & Financial Services,80000.00,100000.00,Annual,80000.0,100000.0,OUT,salary maximum over £50k,fa2480b5c845ceab
-2379908,Mortgage Broker,West Glamorgan,Wales South - Swansea Bay,Banking & Financial Services,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,d9a38d25d2edace9
 2375587,FNOL Claims Handler,Lancashire,Greater Manchester - Manchester & Salford,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,e62a4c9f165bb53b
-2375384,(Insurance) Financial Reporting Accountant,London,London,Accounting,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,2fa7dc65342f71cd
 2381273,Insurance Account Handler,Cornwall,Cornwall,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,58766b5665b05de8
 2381251,Account Handler - Commercial Insurance,Leicestershire,Leicestershire,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,926297ed01ed9543
 2380925,Account Handler,Sussex,Sussex,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,d4b7e3de64db7b2d
@@ -79,17 +67,10 @@
 2380920,Account Handler,Cheshire,Cheshire - East,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,9222961633d87e97
 2380919,Real Estate Claims Handler,London,London,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,2841359cfc303fd4
 2380918,Insurance Development Executive,Shropshire,Shropshire,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,e3fb6c37da9eba3e
-2373057,Corporate Account Handler / Client Advisor,Somerset,Bristol & Bath,Insurance & Superannuation,30000.00,40000.00,Annual,30000.0,40000.0,OUT,general broking/account-handling/advice rather than claims support,fc0b9b99ce085290
 2373048,Claims Adjuster,London,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,0851a4f18d271082
-2372906,Claims TPA Manager - French,London,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,899a5c54f936c628
 2371982,Private Clients Insurance Manager,Midlothian,Scotland Central - Edinburgh & Lothians,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,9d8b8a16e7fd004d
 2371981,Commercial Insurance Account Executive,Hampshire,Hampshire,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,a4e1da19ee52af5d
-2371951,Account Handler (6 month contract),London,London,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,241a3db0abd3ae68
-2359787,COMMERCIAL INSURANCE GROWTH MANAGER,Kent,Kent,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,e7a54d27d6199cb4
 2360176,Commercial Account Handler,Norfolk,Norfolk,Insurance & Superannuation,35000.00,35000.00,Annual,35000.0,35000.0,OUT,general broking/account-handling/advice rather than claims support,65ee532a68517429
-2360025,MOTOR TRADE INSURANCE ACCOUNT EXECUTIVE,Kent,Kent,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,a079124fd7be4349
-2372308,Property Underwriter,Kent,Kent,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,8d454b0e81125ff5
-2372307,Property Underwriter,Essex,Essex,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,50ae4ad4a078f403
 2362564,Commercial Insurance Account Executive,Suffolk,Suffolk,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,5a7359dd6c8eb185
 2362485,Counter Fraud Linked & Organised Litigated Handler,Lancashire,Greater Manchester - Wigan & Bolton,Insurance & Superannuation,,,Annual,,,OUT,substantively litigation/legal file-handling rather than claims operations,0a03610c3c7fc44c
 2362409,Casualty Litigated Claims Handler,Lancashire,Greater Manchester - Wigan & Bolton,Insurance & Superannuation,,,Annual,,,OUT,substantively litigation/legal file-handling rather than claims operations,39d02af7d7998c14
@@ -126,7 +107,6 @@
 2357978,Executive Liability Adjuster,South East,Other / Unknown,Insurance & Superannuation,250000.00,250000.00,Annual,250000.0,250000.0,OUT,salary maximum over £50k,66fb114f40e50c45
 2357977,Executive Liability Adjuster,London,London,Insurance & Superannuation,250000.00,250000.00,Annual,250000.0,250000.0,OUT,salary maximum over £50k,993dc65b6bc873d5
 2357976,Liability Adjuster,South West,South West,Insurance & Superannuation,48000.00,48000.00,Annual,48000.0,48000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,2cb271e35772c694
-2357975,Senior Construction Underwriter,London,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,cc28666c85dbbd42
 2357960,Major Loss Adjuster,West Midlands,West Midlands,Insurance & Superannuation,100000.00,100000.00,Annual,100000.0,100000.0,OUT,salary maximum over £50k,283e4ba52ae5fc49
 2357950,Liability Loss Adjuster,Bedfordshire,Bedfordshire,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,6044620f31d7081f
 2357937,Casualty Claims Handler,Cheshire,Cheshire - West,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,cc77f1e1e969266a
@@ -140,7 +120,6 @@
 2359900,Construction Executive Adjuster,South East,Other / Unknown,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,ce42e210ad13d8a7
 2359899,Construction Executive Adjuster,London,London,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,4ac4ca64b5968401
 2358352,Insurance Consultant,Somerset,Somerset,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,9103714caf584cb0
-2385996,Data Scientist - Claims,London,London,I.T. & Communications,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,5e73082b21c89973
 2386234,Delegated Claims Technician,Yorkshire,Yorkshire - West,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,1fe84d09112d4422
 2386223,Senior Underwriter - Property & Casualty - Existing Business,London,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,0b3371af96c424d3
 2386222,Development Underwriter - SME,Lancashire,Greater Manchester - Manchester & Salford,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,804149d21adf817a
@@ -148,24 +127,17 @@
 2386220,Development Underwriter - Property & Casualty,London,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,af4766ca0572d605
 2386176,Development Underwriter - Property & Casualty,Surrey,Surrey,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,b55f8a69a46ed07c
 2382724,Commercial Insurance Account Handler,Kent,Kent,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,6a1ca3959ef7c1c3
-2382618,Professional Indemnity Account Handler,Lancashire,Greater Manchester - Manchester & Salford,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,ecde5785e64df9e4
-2382566,Trainee Claims Consultant,Gloucestershire,Gloucestershire,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,bc1f5da1a421ec29
 2382547,Processing Technician (Lloyds Broker),London,London,Insurance & Superannuation,35000.00,45000.00,Annual,35000.0,45000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,32413e3d7a6f42d1
 2367259,Commercial Insurance Account Handler,Birmingham,West Midlands - Birmingham & Solihull,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,59fd3b2a87f4f708
 2367235,Commercial Account Handler,Yorkshire,Yorkshire - West,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,ab30de237b3e6303
 2367131,SME Account Handler,Yorkshire,Yorkshire - East,Insurance & Superannuation,30000.00,35000.00,Annual,30000.0,35000.0,OUT,general broking/account-handling/advice rather than claims support,5c5dbfaab253cae2
 2367031,Commercial Account Handler,Yorkshire,Yorkshire - East,Insurance & Superannuation,45000.00,45000.00,Annual,45000.0,45000.0,OUT,general broking/account-handling/advice rather than claims support,4a787101adccee37
 2366750,Senior Commercial Account Handler,Yorkshire,Yorkshire - West,Insurance & Superannuation,40000.00,50000.00,Annual,40000.0,50000.0,OUT,general broking/account-handling/advice rather than claims support,d2d2dba6320e1c10
-2373821,Insurance Account Handler,Staffordshire,Staffordshire,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,f802456599874150
 2358778,Property Loss Adjuster,Not Specified,Other / Unknown,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,5162fac4d215acc2
-2363888,Senior Casualty Loss Adjuster,Suffolk,Suffolk,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,32eb04488ccd2d90
 2364681,Technical Claims Handler,Somerset,Bristol & Bath,Insurance & Superannuation,45000.00,45000.00,Annual,45000.0,45000.0,IN,claims handling/admin/advice/support role,5d394e976f762875
-2364458,Technical Claims Handler (Property),Kent,Kent,Insurance & Superannuation,28000.00,30000.00,Annual,28000.0,30000.0,IN,claims handling/admin/advice/support role,29f5cca4f7b76103
 2371369,Commercial Insurance Executive,Leicestershire,Leicestershire,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,b3cb14c09e979479
 2371358,Motor Fraud Claims Handler,Lancashire,Greater Manchester - Manchester & Salford,Insurance & Superannuation,33000.00,33000.00,Annual,33000.0,33000.0,IN,claims handling/admin/advice/support role,59fee8685a850ea4
 2369569,Real Estate Broker,London,London,Real Estate & Property,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,f842d522bdb0a9e2
-2369316,Professional Indemnity Insurance Specialist,Birmingham,West Midlands - Birmingham & Solihull,Banking & Financial Services,38000.00,38000.00,Annual,38000.0,38000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,b1c9fa00f5af4d49
-2369259,Military Claims Solicitor,Lancashire,Greater Manchester - Manchester & Salford,Legal,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,7e8d114460baba0b
 108326003,Account Manager (Insurance),Nottinghamshire,Nottinghamshire,Sales & Marketing,40000.00,40000.00,Annual,40000.0,40000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,e212f4f8d4888712
 23643_225855838,Property Adjuster,London,London,Accounting,50000.00,50000.00,Annual,50000.0,50000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,1332d4c37e4620ca
 23643_225854152,Customer Experience Manager - Motor Insurance,London,London,Call Centre / CustomerService,35000.00,40000.00,Annual,35000.0,40000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,38a42191da47f737
@@ -196,7 +168,6 @@
 2422494,Account Handler,Cornwall,Cornwall,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,e09ebf5acfa3a6b8
 2423669,Insurance Advisor,Herefordshire,Herefordshire,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,6deecd6a1c393796
 2423662,Insurance Lead Generator,Yorkshire,Yorkshire - West,Sales & Marketing,45000.00,45000.00,Annual,45000.0,45000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,e5dbaa82a167a6c7
-2423988,Trainee Insurance Administrator,Gloucestershire,Gloucestershire,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,7694b69c78ae52fd
 2423524,Mortgage Broker,Tyne And Wear,"North East - Tyneside, Wearside & Northumberland",Banking & Financial Services,8000.00,10000.00,Monthly,96000.0,120000.0,OUT,salary maximum over £50k,6c6a930bbc166d08
 2424284,Insurance Administrator,Yorkshire,Yorkshire - West,Insurance & Superannuation,30000.00,30000.00,Annual,30000.0,30000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,3130b8ba713b06df
 2424124,Insurance Specialist,Gloucestershire,Gloucestershire,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,982d5707a1a5cbbc
@@ -258,7 +229,6 @@
 2438482,Senior Capital Actuary,London,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,5d4fe0159311c527
 2436978,Senior Underwriter - Fleet,London,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,cf628918187752bb
 2435141,Commercial Account Handler,West Midlands,West Midlands - Black Country,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,6412a033cb1efccf
-2435562,Commercial Account Handler,Northamptonshire,Northamptonshire,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,75eeca1fad9e170d
 2435888,Quant Risk Analyst (Actuarial),London,London,Banking & Financial Services,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,d412f36add32a332
 2435863,Assistant Accountant (Insurance),London,London,Accounting,45000.00,55000.00,Annual,45000.0,55000.0,OUT,salary maximum over £50k,50dee9a01c280989
 108342181,Insurance Sales Executive,Norfolk,Norfolk,Sales & Marketing,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,60b19a3d17783d5b
@@ -302,7 +272,6 @@
 23643_225863211,Claims Technician,Essex,Essex,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,e5a5b99791e02019
 23643_225863236,Property Claims Handler,Essex,Essex,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,1ce04bde70669538
 23643_225863875,COMMERCIAL INSURANCE ACCOUNT HANDLER,Kent,Other / Unknown,Insurance & Superannuation,37000.00,45000.00,Annual,37000.0,45000.0,OUT,general broking/account-handling/advice rather than claims support,dd47bdb4f914f0b0
-108226744,Radar Developer - Insurance Pricing,London,London,I.T. & Communications,44999.00,44999.00,Annual,44999.0,44999.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,0172f45943af376f
 2452862,Claims Handler,Essex,Essex,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,bf66cff969ec3398
 2453091,Senior Outwards Reinsurance Technician,London,London,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,2e98b72fba493688
 2452592,Capital Actuary,London,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,a7eb2ab8aa6f16c3
@@ -313,12 +282,9 @@
 2450630,Reinsurance Technician,London,London,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,8860bb2da4c03e69
 2450610,Senior Outwards Reinsurance Technician,London,London,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,879dfab0fea9c377
 2449055,Underwriter - Bridging & Development Finance,Cheshire,Cheshire - Warrington & Halton,Banking & Financial Services,45000.00,45000.00,Annual,45000.0,45000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,8dab19ee943a2cee
-2454259,"Delivery Drivers Wanted - &;150-&;190/Shift - FREE Van, Fuel & Insurance",Hampshire,Hampshire,Transport & Logistics,,,Daily,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,7a525997bf37c066
-2454256,"Delivery Drivers Wanted - &;150-&;190/Shift - FREE Van, Fuel & Insurance",Berkshire,Berkshire,Transport & Logistics,,,Daily,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,60f84ca9fe4176cb
 2454583,Insurance Account Handler,Surrey,London,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,a562d09d33885342
 2454582,Insurance Account Handler,Somerset,Bristol & Bath,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,6a934ff5bf053407
 23643_225771492,COMMERCIAL INSURANCE ACCOUNT HANDLER,Buckinghamshire,Other / Unknown,Insurance & Superannuation,33000.00,45000.00,Annual,33000.0,45000.0,OUT,general broking/account-handling/advice rather than claims support,ba2b94d8a83e7958
-23643_225869917,Credit Underwriter,Berkshire,Berkshire,Banking & Financial Services,30000.00,34000.00,Annual,30000.0,34000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,9440105f7ba73ce3
 2460356,Real Estate & Construction Account Handler,Leicestershire,Leicestershire,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,82cc1d60e2495047
 2456411,Motor Claims Handler - FNOL,Lancashire,Greater Manchester - Wigan & Bolton,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,0a99185c16b33a90
 2456410,Development Underwriter,Yorkshire,Yorkshire - West,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,ba4da483c9fa68d0
@@ -377,7 +343,6 @@
 23643_224733157,Warranty Technical Claims Specialist,Leeds,London,Insurance & Superannuation,31624.00,31625.00,Annual,31624.0,31625.0,OUT,large-loss/major-loss/technical-lead specialist boundary,9ca60bd79e556846
 23643_225853289,Trainee Commercial Insurance Account Handler,Warwickshire,West Midlands - Coventry & Warwickshire,Insurance & Superannuation,27000.00,28000.00,Annual,27000.0,28000.0,OUT,general broking/account-handling/advice rather than claims support,544e5f5296d78a20
 23643_225851092,Insurance Account Handler / Account Executive,Surrey,Surrey,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,7b9a2d7df686c934
-23643_225702373,Insurance Account Executive,Northamptonshire,Northamptonshire,Insurance & Superannuation,33000.00,50000.00,Annual,33000.0,50000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,cf139b3b7a0c6621
 23643_225846962,Senior New Business Insurance Consultant,Bedfordshire,Bedfordshire,Insurance & Superannuation,35000.00,60000.00,Annual,35000.0,60000.0,OUT,salary maximum over £50k,576d8ddac6e0c1d4
 23643_225848111,Motor Claims Handler- Temp- Manchester,Manchester,London,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,f454b6873ab2b64e
 23643_225848321,Temporary Motor Claims Handler- FNOL,Manchester,London,Insurance & Superannuation,13.00,14.00,Hourly,25350.0,27300.0,IN,claims handling/admin/advice/support role,1915fc2771e554fe
@@ -390,7 +355,6 @@
 23643_225836389,Reinsurance Technician,Suffolk,Suffolk,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,8716fed960151967
 23643_225834506,Claims Handler,Manchester,Other / Unknown,Insurance & Superannuation,25000.00,25000.00,Annual,25000.0,25000.0,IN,claims handling/admin/advice/support role,4b7384f9eeff7f96
 23643_225834987,Technical Claims Liability and Property Account Manager,Cornwall,Cornwall,Sales & Marketing,38000.00,48000.00,Annual,38000.0,48000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,48d3fa6013b5808a
-23643_225703017,Private Clients Account Handler,Essex,Other / Unknown,Accounting,33000.00,38000.00,Annual,33000.0,38000.0,OUT,general broking/account-handling/advice rather than claims support,a50e364bb8ff7787
 108372550,Underwriter - Energy Liability,London,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,f7fbe21fc86955f1
 108388443,Claims Analyst,Cheshire,Cheshire - East,Insurance & Superannuation,12.76,12.76,Hourly,24882.0,24882.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,0792452ae7b17e5a
 23643_225843908,Insurance Officer,London,London,Accounting,208.00,208.00,Daily,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,3166a06e7895844f
@@ -413,13 +377,10 @@
 108369425,Commercial Account Handler,Lancashire,Greater Manchester - Wigan & Bolton,Insurance & Superannuation,30000.00,30000.00,Annual,30000.0,30000.0,OUT,general broking/account-handling/advice rather than claims support,65f6ba3a922f5256
 108400024,Senior Life Insurance Underwriter,South East,Other / Unknown,Insurance & Superannuation,57930.00,57930.00,Annual,57930.0,57930.0,OUT,salary maximum over £50k,057d53924bca7fb4
 23643_225890322,Customer Care Agent - Motor Insurance,London,London,Call Centre / CustomerService,26000.00,28000.00,Annual,26000.0,28000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,938d5aca31ef2527
-23643_225889624,"Delivery Driver - Van, Fuel & Insurance Provided",London,London,Transport & Logistics,154.00,197.00,Daily,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,2eb074fce0050191
 2511117,Senior Commercial Broker,Lanarkshire,Scotland West - Glasgow,Insurance & Superannuation,45000.00,45000.00,Annual,45000.0,45000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,b5fb7d96f70a72dd
 2511106,Commercial Insurance Broker,Yorkshire,Yorkshire - West,Insurance & Superannuation,50000.00,50000.00,Annual,50000.0,50000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,839e685f400bd580
 2510970,Marine Hull Senior Account handler / Divisional Director,London,London,Insurance & Superannuation,85000.00,85000.00,Annual,85000.0,85000.0,OUT,salary maximum over £50k,9812fdbde1d87e67
 2510155,Desk Adjuster,London,London,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,ff017fbd564843bd
-2510150,Claims Handler,Staffordshire,Staffordshire,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,b4501f2bfab09065
-2510149,FNOL Claims Handler,Staffordshire,Staffordshire,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,ef9f0062afff521f
 2510048,Senior NIHL Claims Handler,Lanarkshire,Scotland West - Glasgow,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,279898c26605fb8f
 2510047,Complex Casualty Claims Adjuster - South England,Worcestershire,Worcestershire,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,dda0c9ea5a536f26
 2510045,Claims Handler CH2,Merseyside,Merseyside - Liverpool,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,ba84fc24bc95caa5
@@ -443,7 +404,6 @@
 2506804,Major & Complex Loss Claims Technician,Somerset,Bristol & Bath,Insurance & Superannuation,100000.00,100000.00,Annual,100000.0,100000.0,OUT,salary maximum over £50k,93f73a85f85cd908
 2506790,Claims Handler,Lancashire,Greater Manchester - Manchester & Salford,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,06126f43a848ec1b
 2506703,Insurance Customer Service Representative,Norfolk,Norfolk,Call Centre / CustomerService,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,9a1378fb7398b9fa
-2505970,Business Insurance Complaint Handler,London,London,Call Centre / CustomerService,300.00,300.00,Daily,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,745e77d4c75980fb
 2508003,Motor Claims Handler - FNOL,Lancashire,Greater Manchester - Manchester & Salford,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,5495444455183b30
 2507963,Insurance Account Handler / Account Executive,Surrey,Surrey,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,7b9a2d7df686c934
 2507942,Head of Motor Insurance,Yorkshire,Yorkshire - West,Insurance & Superannuation,60000.00,75000.00,Annual,60000.0,75000.0,OUT,salary maximum over £50k,0ca77d7ec7ad9bce
@@ -511,9 +471,7 @@
 2522447,Insurance Administrator,Hertfordshire,Hertfordshire,Insurance & Superannuation,30000.00,35000.00,Annual,30000.0,35000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,e016df4f4f9fdabf
 2522441,NIHL Claims Handler,Lanarkshire,Scotland West - Glasgow,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,3c68c721e54e893b
 2522426,Assistant Management Accountant (Insurance),London,London,Accounting,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,74d265b21f64b4ba
-108285861,Mortgage and Insurance Advisor,Derby,London,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,5fd7ee56312fa666
 108278797,Account Executive (Insurance/Brokerage),Nottinghamshire,Nottinghamshire,Sales & Marketing,40000.00,40000.00,Annual,40000.0,40000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,e000eab18829cfe7
-2523464,Account Handler,Yorkshire,Yorkshire - West,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,9cc5b281773c3fb1
 2524442,COMMERCIAL INSURANCE ACCOUNT DIRECTOR,Kent,Kent,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,7ffd5a1153103183
 2524399,Actuarial Graduate,London,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,8f591885dd17412f
 2524286,Motor Claims Handler - Insurer Side,Lancashire,Greater Manchester - Wigan & Bolton,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,5213d2dcba9c7cdc
@@ -567,20 +525,60 @@
 23643_225898079,Trainee Property / Loss Adjuster,Not Specified,Other / Unknown,Insurance & Superannuation,30000.00,35000.00,Annual,30000.0,35000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,a35ac1014bf1c65e
 23643_225897120,EL/PL Claims Handler,Not Specified,Other / Unknown,Insurance & Superannuation,35000.00,35000.00,Annual,35000.0,35000.0,IN,claims handling/admin/advice/support role,67d71c675406804f
 108281410,Commercial Finance Broker,Hampshire,Hampshire,Banking & Financial Services,90000.00,90000.00,Annual,90000.0,90000.0,OUT,salary maximum over £50k,8d87fb88bdbb3942
-23643_225798858,Commercial Insurance Broker,Yorkshire,Yorkshire - South,Insurance & Superannuation,30000.00,40000.00,Annual,30000.0,40000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,e049f438f2a3d48d
-23643_225798752,Insurance Technician,Gloucestershire,Gloucestershire,Insurance & Superannuation,27000.00,29000.00,Annual,27000.0,29000.0,OUT,general broking/account-handling/advice rather than claims support,34406f71e93a73c8
 2540445,Field Adjuster Property Adjusting,Worcestershire,Worcestershire,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,b29bf27a36c862ac
-2540442,Pre Litigated Casualty Claims Handler,Merseyside,Merseyside - Liverpool,Insurance & Superannuation,,,Annual,,,OUT,substantively litigation/legal file-handling rather than claims operations,d20ac9533674bcb3
 2540441,Claims Handler,Lanarkshire,Scotland West - Glasgow,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,60f07c006e84de89
 2540440,Credit Hire Claims Handler,Yorkshire,Yorkshire - West,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,e1fe4ee972000881
 2540438,EL/PL Claims Handler,Lanarkshire,Scotland West - Glasgow,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,c7f0c44f355ce8ac
 2540437,Desk Adjuster,Worcestershire,Worcestershire,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,2c74512e138b4d0e
 2540436,NIHL Claims Team Leader,Lanarkshire,Scotland West - Glasgow,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,40a3db155910abec
-2540434,Niche Claims Team Manager,Lancashire,Lancashire - Central,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,457b85ce255aa5ce
 2539848,Subsidence Property Claims Handler,Nottinghamshire,Nottinghamshire,Insurance & Superannuation,30000.00,40000.00,Annual,30000.0,40000.0,IN,claims handling/admin/advice/support role,47884ff1c02fb820
 2540016,Account Handler,Sussex,Sussex,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,e30171be585d0580
 2540003,Claims Handler - Credit Hire & Litigation,County Down,"North East - Tyneside, Wearside & Northumberland",Insurance & Superannuation,,,Annual,,,OUT,substantively litigation/legal file-handling rather than claims operations,63f204ddac51f9dc
 23643_225899571,Commercial Finance Broker,Leicestershire,Leicestershire,Accounting,29000.00,30000.00,Annual,29000.0,30000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,4ed4738852fbb169
-108397895,Mortgage Underwriter,North Humberside,Yorkshire - East,Banking & Financial Services,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,167db8e42041d10e
 108402070,Development Underwriter,Bristol,Other / Unknown,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,c9fea129c8de0208
 2540851,Claims Executive,Essex,Essex,Insurance & Superannuation,,,Annual,,,OUT,claims executive is field/client-risk oversight rather than claims support,f47a44ff6d0aa3fa
+108402093,Senior Life Science Underwriter - property & casualty background considered,Yorkshire,Yorkshire - West,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,33cb78c007619c82
+108402404,Development Underwriter,Not Specified,Other / Unknown,Insurance & Superannuation,73000.00,73000.00,Annual,73000.0,73000.0,OUT,salary maximum over £50k,edd9c34badf8766f
+2541862,Bridging & Development Finance Underwriter,Cheshire,Greater Manchester - South,Banking & Financial Services,35000.00,45000.00,Annual,35000.0,45000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,2b4906eb5221ed7d
+2541783,Insurance Sales Adviser,Hertfordshire,London,Sales & Marketing,32000.00,32000.00,Annual,32000.0,32000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,d1933b4639e0b126
+2541519,Account Handler,Dorset,Dorset,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,f8c22b3b205a0f3e
+23643_225900679,Insurance Sales Adviser,London,London,Sales & Marketing,30000.00,32000.00,Annual,30000.0,32000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,e50addba235587bc
+23643_225900764,Bridging & Development Finance Underwriter,Manchester,Greater Manchester - Manchester & Salford,Accounting,35000.00,45000.00,Annual,35000.0,45000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,dd66089499ad7d08
+2546561,Recovery Claims Manager,Northamptonshire,Northamptonshire,Insurance & Superannuation,40000.00,50000.00,Annual,40000.0,50000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,a1c1e307e18e58fa
+2546557,Regional Broker Reading Bristol and Cardiff,Somerset,Bristol & Bath,Insurance & Superannuation,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,8aa30e5525e7ec6a
+2546525,Reinsurance Technician/Analyst,London,London,Insurance & Superannuation,40000.00,40000.00,Annual,40000.0,40000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,80da20f1f31c0bca
+2546137,Account Handler,Lanarkshire,Scotland West - Glasgow,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,5c72c5b8568a3630
+2545890,PI Underwriter,London,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,fe9acebbdbf6f704
+2545443,Account Handler - US Property,London,London,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,f270d12878a8176e
+2546056,Outwards Senior Reinsurance Technician (FTC),London,London,Insurance & Superannuation,70000.00,70000.00,Annual,70000.0,70000.0,OUT,salary maximum over £50k,d4f2892b32f62365
+2545658,Claims TPA Manager - French,London,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,87c76c2ba57097a0
+2545595,Junior Commercial Account Handler,Surrey,Surrey,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,ab6edb2cebe247b3
+2545194,Claims Handler,Lanarkshire,Scotland West - Glasgow,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,616e69ee080aa57f
+2545182,Claims Handler - Property,County Down,"North East - Tyneside, Wearside & Northumberland",Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,4ba768598d977d10
+2543945,Commercial Claims Handler - Financial Lines,Buckinghamshire,Buckinghamshire,Insurance & Superannuation,40000.00,40000.00,Annual,40000.0,40000.0,IN,claims handling/admin/advice/support role,e9ab4403bafbee50
+2543492,Motor Claims Team Leader,Merseyside,Merseyside - Liverpool,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,30b717bf6515d529
+2543466,Mortgage Broker,Hampshire,Hampshire,Banking & Financial Services,30000.00,35000.00,Annual,30000.0,35000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,d312a97a22ff46a1
+2543375,Account Handler - Commercial Insurance,Tyne And Wear,"North East - Tyneside, Wearside & Northumberland",Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,9fc11061d0c755c2
+2543614,Commercial Insurance Account Handler,Kent,Kent,Insurance & Superannuation,,,Annual,,,OUT,general broking/account-handling/advice rather than claims support,dda56dfe48ad87c4
+2543603,Commercial Motor Claims Handler,West Glamorgan,Wales South - Swansea Bay,Insurance & Superannuation,35000.00,35000.00,Annual,35000.0,35000.0,IN,claims handling/admin/advice/support role,27a5f2ebe231a081
+2543600,Commercial Motor Claims Handler,South Glamorgan,Wales South - Cardiff & Vale,Insurance & Superannuation,35000.00,35000.00,Annual,35000.0,35000.0,IN,claims handling/admin/advice/support role,2331486eea8ab968
+2544957,Pre Litigated Casualty Claims Handler,Merseyside,Merseyside - Liverpool,Insurance & Superannuation,,,Annual,,,OUT,substantively litigation/legal file-handling rather than claims operations,1e9564c327bd7e9d
+2544956,Pre Litigated Motor Claims Handler,Lancashire,Greater Manchester - Wigan & Bolton,Insurance & Superannuation,,,Annual,,,OUT,substantively litigation/legal file-handling rather than claims operations,800d74b4fc430b3a
+23643_225741114,INSURANCE ACCOUNT HANDLER,Kent,Kent,Insurance & Superannuation,30000.00,50000.00,Annual,30000.0,50000.0,OUT,general broking/account-handling/advice rather than claims support,27849b7c1a1f9f81
+23643_225627836,COMMERCIAL INSURANCE SALES EXECUTIVE,London,Other / Unknown,Sales & Marketing,33000.00,40000.00,Annual,33000.0,40000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,c19bffa15cffd25d
+23643_225902232,Development Underwriter,Manchester,London,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,625f777ac56fda29
+23643_225744044,CORPORATE INSURANCE ACCOUNT HANDLER,Hertfordshire,Hertfordshire,Insurance & Superannuation,40000.00,55000.00,Annual,40000.0,55000.0,OUT,salary maximum over £50k,6db615ad557ce868
+23643_225902870,Senior Credit Hire Claims Handler,Tyne And Wear,Other / Unknown,Insurance & Superannuation,37000.00,37000.00,Annual,37000.0,37000.0,OUT,large-loss/major-loss/technical-lead specialist boundary,88de1645a4869438
+23643_225902236,PL and EL Claims Account Manager,Devon,Devon,Sales & Marketing,36000.00,47000.00,Annual,36000.0,47000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,29e166a0974daf0d
+23643_225901150,Senior Bridging Underwriter,Warrington,Cheshire - Warrington & Halton,Accounting,45000.00,55000.00,Annual,45000.0,55000.0,OUT,salary maximum over £50k,ee709595fe05ccaf
+23643_225803983,Trainee Claims Consultant,Gloucestershire,Other / Unknown,Insurance & Superannuation,26000.00,28500.00,Annual,26000.0,28500.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,bc1f5da1a421ec29
+2548755,Investment Broker,London,London,Banking & Financial Services,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,4a60d0acb40fd061
+2548743,ULR Claim Handler CH1,Merseyside,Merseyside - Liverpool,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,876fe49aa69acaca
+2548365,Qualified Mortgage Broker,Surrey,London,Banking & Financial Services,,,Annual,,,OUT,broad insurance/claims hit but not within defined claims-support boundary,bbe241bc6cd04d01
+2548111,Commercial Motor Claims Handler,Birmingham,West Midlands - Birmingham & Solihull,Insurance & Superannuation,,,Annual,,,IN,claims handling/admin/advice/support role,b8d441f15978eb54
+2548009,Senior Group Risk Claims Consultant,London,London,Insurance & Superannuation,,,Annual,,,OUT,large-loss/major-loss/technical-lead specialist boundary,52f7b404c6dfd136
+23643_225806234,Assistant Underwriter - Legal Indemnity,London,London,Insurance & Superannuation,30000.00,40000.00,Annual,30000.0,40000.0,OUT,adjuster/sales/legal/management/senior-specialist title boundary,e3cd4f3bba515b2a
+23643_225904434,Senior Underwriter,Birmingham,London,Accounting,50000.00,55000.00,Annual,50000.0,55000.0,OUT,salary maximum over £50k,e0d3436f1995996a
+23643_225805741,Professional Indemnity Insurance Specialist,Birmingham,London,Accounting,35000.00,40000.00,Annual,35000.0,40000.0,OUT,broad insurance/claims hit but not within defined claims-support boundary,b1c9fa00f5af4d49
+108338769,Loss Adjuster - Major Loss,Not Specified,Other / Unknown,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,d7efd44477d6cb54
+108338770,Loss Adjuster - Field Based,Not Specified,Other / Unknown,Insurance & Superannuation,,,Annual,,,OUT,adjuster/sales/legal/management/senior-specialist title boundary,90423f07dcd21d38
