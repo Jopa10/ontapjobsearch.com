@@ -20,6 +20,7 @@ const baseRoutes = [
   '/ai-at-work/accounts-and-finance-admin',
   '/ai-at-work/ai-job-advert-watch',
   '/ai-at-work/ai-job-advert-watch/october-2026',
+  '/ai-at-work/ai-job-advert-watch/november-2026',
   '/ai-tips',
   '/ai-course-reviews',
   '/contact',
