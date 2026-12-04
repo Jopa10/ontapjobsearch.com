@@ -194,7 +194,21 @@ async function replaceDailyRows(
 }
 
 async function reportDates(pool: Pool, manualDate: string | undefined): Promise<string[]> {
-  if (manualDate) return [validateDate(manualDate)];
+  if (manualDate) {
+    const parts = manualDate.split('..');
+    if (parts.length === 1) return [validateDate(parts[0].trim())];
+    if (parts.length !== 2) throw new Error('Use YYYY-MM-DD or YYYY-MM-DD..YYYY-MM-DD');
+    const start = validateDate(parts[0].trim());
+    const end = validateDate(parts[1].trim());
+    if (start > end) throw new Error('Report range start must not be after end');
+    const settledThrough = addDays(dateInPacific(), -3);
+    if (end > settledThrough) throw new Error('Report range must end on or before ' + settledThrough);
+    if (start < addDays(dateInPacific(), -RETENTION_DAYS)) throw new Error('Report range exceeds retention window');
+    if (end > addDays(start, 30)) throw new Error('Report range is limited to 31 inclusive days');
+    const dates: string[] = [];
+    for (let current = start; current <= end; current = addDays(current, 1)) dates.push(current);
+    return dates;
+  }
 
   const settledThrough = addDays(dateInPacific(), -3);
   const latest = await pool.query<{ latest_date: string | null }>(
