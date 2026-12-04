@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       report_date:
-        description: 'Optional Pacific report date to refresh (YYYY-MM-DD)'
+        description: 'Optional Pacific date (YYYY-MM-DD) or inclusive range (YYYY-MM-DD..YYYY-MM-DD; max 31 days)'
         required: false
         type: string
 
