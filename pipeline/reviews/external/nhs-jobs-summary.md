@@ -2,15 +2,87 @@
 
 review_date: 2026-12-04
 
-- Open Administrative & Clerical rows reviewed: 1999
-- Auto/remembered selected: 328
-- Selected HC Tier A: 166
+- Open Administrative & Clerical rows reviewed: 2006
+- Auto/remembered selected: 330
+- Selected HC Tier A: 168
 - Selected HC Tier B: 162
-- POSS awaiting decision: 1562
+- POSS awaiting decision: 1567
 - Excluded: 0
 - HARD_PASS: 109
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | West Midlands - Black Country | Wolverhampton, WV1 1SH | £94356.00 to £108814.00 | Associate Director of Quality and Governance
+source_job_id: 5767736
+title: Associate Director of Quality and Governance
+employer: Black Country Healthcare NHS Foundation Trust
+region: West Midlands - Black Country
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9285-26-00046
+factual_fingerprint: fc3a3b89358c288e3bf511f12e849309d47ece0294064ca12ef08a1f616d2b08
+---
+
+---
+action:
+POSS | NHS Jobs | Greater Manchester - Manchester & Salford | Greater Manchester, M40 9NB, Manchester, M9 7ED | £26300.00 | Receptionist - Simpson & Charlestown Medical Practices
+source_job_id: 5764086
+title: Receptionist - Simpson & Charlestown Medical Practices
+employer: Gtd Healthcare
+region: Greater Manchester - Manchester & Salford
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/U0061-26-00015
+factual_fingerprint: fe43fd15c8775c7cb12eaa79ef1d3c7b3d3e65d5537ff450a5369799974aeefc
+---
+
+---
+action:
+POSS | NHS Jobs | Merseyside - Liverpool | Liverpool, L13 4AW | £25760.00 to £27476.00 | Team Secretary
+source_job_id: 5770003
+title: Team Secretary
+employer: Mersey Care NHS Foundation Trust
+region: Merseyside - Liverpool
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9350-26-00052
+factual_fingerprint: f6d890a7441f16b9256fd5aae8c1a5ef7b73dcd66d3d59579cf4cfbf642b916a
+---
+
+---
+action:
+POSS | NHS Jobs | — | Saltaire, BD18 3LD | £94356.00 to £108814.00 | Interim Deputy Director of Finance
+source_job_id: 5769704
+title: Interim Deputy Director of Finance
+employer: Bradford District Care NHS Foundation Trust
+region: 
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9453-26-00019
+factual_fingerprint: 869747a774e0f0bc71c64ecd1d9e7ffe6e0937d5cef7d5c659de431dc55412c7
+---
+
+---
+action:
+POSS | NHS Jobs | Bedfordshire | Bedford, MK42 9DJ | £28392.00 to £31157.00 | Women’s Health Administrator Team Lead
+source_job_id: 5769988
+title: Women’s Health Administrator Team Lead
+employer: Bedfordshire Hospitals NHS Foundation Trust
+region: Bedfordshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9418-26-00037
+factual_fingerprint: 6e0de1175b4f9b01610e33ba69847521da382206d6b0e5f88fa4de2ec278ed3b
+---
+
+---
+action:
+POSS | NHS Jobs | — | Ashton, OL67SR | £25760.00 to £27476.00 | Administrator (CAMHS Neurodevelopmental Triage & Screening Project)
+source_job_id: 5769998
+title: Administrator (CAMHS Neurodevelopmental Triage & Screening Project)
+employer: Pennine Care NHS FT
+region: 
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9311-26-00036
+factual_fingerprint: 9544c02f9394a0cf24907a0ec77a7b8df9c646edf6d895dee5fbccbb4907ffd7
+---
 
 ---
 action:
@@ -333,7 +405,7 @@ employer: Aneurin Bevan University Health Board
 region: Wales South -gwent
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9040-26-00063
-factual_fingerprint: 833e452ae24cfc48ba3d58e7ceea1727b6ca184be51900e077121458a919e39f
+factual_fingerprint: e9ee26df973ae24049ddd2642b1a9709316d1d5742a794e07cae5a7ff9a0f3af
 ---
 
 ---
@@ -789,7 +861,7 @@ employer: Aneurin Bevan University Health Board
 region: 
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9040-26-00060
-factual_fingerprint: 8861de0d0ed866ce730eb51dec99d0fd4502d59935612295d4b34a7453012ba8
+factual_fingerprint: c3e430e9630528f63522279e1187972f6e93bfdb63a31d431888002f30d0e3d1
 ---
 
 ---
@@ -3009,7 +3081,7 @@ employer: Cwm Taf Morgannwg University Health Board
 region: 
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9110-26-00053
-factual_fingerprint: 2728e34d4d71ce3c0a3f4b852d387b38e37ddb08e4d07f520880697926466663
+factual_fingerprint: 5ee35bbae408c91db202662810cc3b671fb3e525db1e549cfb18f6f164ef8a39
 ---
 
 ---
@@ -8654,18 +8726,6 @@ factual_fingerprint: 51817c01710962de4ad4ac07cd36c78f1f6ee3f73f66f47629bd7e5af10
 
 ---
 action:
-POSS | NHS Jobs | Leicestershire | Leicester, LE1 5WW | £49387.00 to £56515.00 | EPRR Business Continuity Specialist (Cyber Focus)
-source_job_id: 5756821
-title: EPRR Business Continuity Specialist (Cyber Focus)
-employer: University Hospitals of Leicester NHS Trust
-region: Leicestershire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9358-26-00030
-factual_fingerprint: d9fd705d645803bca91522647ab4429bb90e3339cc491080bcda3ca8f3e596be
----
-
----
-action:
 POSS | NHS Jobs | Nottinghamshire | Nottingham, NG5 1PB | £57528.00 to £64750.00 | Organisational Development Service Lead
 source_job_id: 5757396
 title: Organisational Development Service Lead
@@ -9105,7 +9165,7 @@ employer: University Hospitals Plymouth NHS Trust
 region: Devon
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9216-26-00033
-factual_fingerprint: cd6d62bfb1dcf75ffc8430b894824d82cc10c54d7f1fe82cd57d6685d2e4339a
+factual_fingerprint: 173be0443d469658c2de6545f4c935158a678c514284ab3597207187f6c9535a
 ---
 
 ---
