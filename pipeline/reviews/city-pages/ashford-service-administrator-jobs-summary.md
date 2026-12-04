@@ -4,7 +4,7 @@
 - Live route: `/ashford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 4
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 152
+- automatic include: 4
+- automatic review: 141
 - automatic exclude: 0
-- effective include: 5
-- effective review: 152
+- effective include: 4
+- effective review: 141
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (4)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Office Angels - Agency - Permanent
 location: Ashford
 source: JobG8
 job_id: jobg8-2504379
-reason: Exact approved Ashford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: BUSINESS DEVELOPMENT EXECUTIVE - HUNTER
-company: Diamond Search Recruitment Ltd - Agency - Permanent
-location: Ashford
-source: JobG8
-job_id: jobg8-23643_225568309
 reason: Exact approved Ashford workplace.
 ---
 
@@ -84,7 +72,7 @@ job_id: jobg8-23643_225852348
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (152)
+## REVIEW (141)
 
 ---
 action: 
@@ -150,11 +138,47 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Accounts and Office Administrator
+company: Premier Work Support - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225902551
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts and Office Administrator
+company: Premier Work Support - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2546094
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Assistant
 company: Active Transport - Agency - Permanent
 location: Dover
 source: JobG8
 job_id: jobg8-23643_225873645
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Active Transport - Agency - Permanent
+location: Dover
+source: JobG8
+job_id: jobg8-2545417
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -191,6 +215,18 @@ company: Right Match Recruitment Group Limited - Agency - Contract
 location: Dartford
 source: JobG8
 job_id: jobg8-23643_225873952
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: RIGHT MATCH RECRUITMENT GROUP LIMITED - Agency - Permanent
+location: Dartford
+source: JobG8
+job_id: jobg8-2545781
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -414,6 +450,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Business Support Officer
+company: Connect2Kent - Agency - Temporary
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225902711
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Campaign Manager
 company: Recruitment Solutions - Agency - Permanent
 location: Kent
@@ -534,47 +582,11 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Contract Co-ordinator (6month Contract)
-company: Office Angels - Agency - Permanent
-location: Tunbridge Wells
-source: JobG8
-job_id: jobg8-23643_225800740
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Contract Coordinator
 company: Town & Country Housing Group - Agency - Temporary
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225890098
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Legal Secretary
-company: Clear Legal & Financial Recruitment - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2369209
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Legal Secretary
-company: Reed - Agency - Permanent
-location: Gillingham
-source: JobG8
-job_id: jobg8-2359885
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -611,54 +623,6 @@ company: Michael Page - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225868497
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Reed - Agency - Permanent
-location: Maidstone
-source: JobG8
-job_id: jobg8-2360038
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller Sage line 50/200 &;36k Dover
-company: Office Angels - Agency - Permanent
-location: Dover
-source: JobG8
-job_id: jobg8-2507940
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller Sage line 50/200 £36k Dover
-company: Office Angels - Agency - Permanent
-location: Dover
-source: JobG8
-job_id: jobg8-23643_225851010
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Administrator
-company: Gi Group - Agency - Temporary
-location: Maidstone
-source: JobG8
-job_id: jobg8-23643_225800310
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -731,18 +695,6 @@ company: MMP Consultancy - Agency - Contract
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225854617
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Developer Services Coordinator
-company: South East Water - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225878791
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -858,11 +810,11 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Family Legal Secretary - Folkestone
-company: TN Recruits - Agency - Permanent
-location: Kent
+title: Family Legal Secretary
+company: GerrardWhite - Agency - Permanent
+location: Maidstone
 source: JobG8
-job_id: jobg8-2375662
+job_id: jobg8-2541929
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -870,11 +822,11 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: Office Angels - Agency - Temporary
-location: Aylesford
+title: Family Legal Secretary - Folkestone
+company: TN Recruits - Agency - Permanent
+location: Kent
 source: JobG8
-job_id: jobg8-23643_225800170
+job_id: jobg8-2375662
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -966,6 +918,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Finance Assistant 9.30am - 2.30pm Must have XERO Dartford
+company: Office Angels - Agency - Permanent
+location: Dartford
+source: JobG8
+job_id: jobg8-2543499
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Financial Administrator
 company: Financial Divisions - Agency - Permanent
 location: Maidstone
@@ -990,6 +954,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Float Legal Secretary Commercial & Residential Property Ashford
+company: TN Recruits - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2546351
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: GP Receptionist
 company: Pilgrims Way Surgery
 location: Dartford, DA1 1QY
@@ -1007,18 +983,6 @@ company: Recruitment Solutions - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2453420
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Group Credit Controller
-company: Attega Group Ltd - Agency - Permanent
-location: Dartford
-source: JobG8
-job_id: jobg8-23643_225798721
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1055,18 +1019,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2535546
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Junior Estimator / Project Administrator
-company: Rise Technical Recruitment - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225845941
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1134,35 +1086,11 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Marketing/Project Assistant
-company: Office Angels - Agency - Permanent
-location: Rochester
-source: JobG8
-job_id: jobg8-2382694
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medical receptionist
 company: Ash Surgery
 location: Canterbury, CT3 2HD
 source: NHS Jobs
 job_id: nhs-5695179
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Merchandising Co-ordinator
-company: Sysco GB - Company - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-21203_5d0a6f16-613d-490b-abe4-1165eff1e8d3
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1230,18 +1158,6 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Part Time Fully Remote Practice Bookkeeper
-company: TPF Recruitment - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2390015
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part-Time Legal Secretary
 company: Recruitment Solutions - Agency - Permanent
 location: Tunbridge Wells
@@ -1271,18 +1187,6 @@ company: Office Angels - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225872977
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Cygnet - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2390055
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1326,18 +1230,6 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Executive
-company: TPF Recruitment - Agency - Permanent
-location: Canterbury
-source: JobG8
-job_id: jobg8-2390094
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Performance Marketing Manager
 company: Diamond Search Recruitment Ltd - Agency - Permanent
 location: Margate
@@ -1367,6 +1259,18 @@ company: Trapeze Recruitment Services Limited - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2504725
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Polish Credit Controller Great team + Co. £36k Dover
+company: Office Angels - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225904714
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1615,34 +1519,10 @@ action:
 decision: review
 automatic_decision: review
 title: Sales Representative
-company: CJS Recruitment Limited - Agency - Permanent
-location: Dartford
-source: JobG8
-job_id: jobg8-23643_225798756
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Representative
 company: Insight Select - Agency - Permanent
 location: Swanley
 source: JobG8
 job_id: jobg8-23643_225879830
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Digital Marketing Executive
-company: Diamond Search Recruitment Ltd - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225800967
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1770,18 +1650,6 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Service Desk Coordinator
-company: Attega Group Ltd - Agency - Permanent
-location: Dartford
-source: JobG8
-job_id: jobg8-23643_225887625
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Site Services / IT Coordinator
 company: The Big Cat Sanctuary - Agency - Permanent
 location: Kent
@@ -1871,18 +1739,6 @@ company: Barchester Healthcare - Company - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225869526
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Wholesale Service desk Non Household Advisor
-company: South East Water - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225893628
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 

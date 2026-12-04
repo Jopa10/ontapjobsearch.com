@@ -235,6 +235,18 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: Build Recruitment - Agency - Permanent
+location: Evesham
+source: JobG8
+job_id: jobg8-23643_225902410
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: Herefordshire and Worcestershire Health and Care NHS Trust
 location: Kidderminster, DY11 7QL
 source: NHS Jobs
@@ -294,6 +306,18 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: BMW Service Advisor
+company: Sytner - Company - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225901202
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Support Co-ordinator
 company: VolkerWessels UK Ltd - Company - Permanent
 location: Worcestershire
@@ -311,6 +335,18 @@ company: Arden Personnel - Agency - Permanent
 location: Redditch
 source: JobG8
 job_id: jobg8-23643_225824628
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: SF Partners - Agency - Temporary
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225903335
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -438,18 +474,6 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Night Transport Office Administrator
-company: Workforce Staffing Ltd - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225799806
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Office Administrator
 company: St Peter's Catholic First School
 location: Bromsgrove
@@ -467,6 +491,18 @@ company: Hawk 3 Talent Solutions - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-2450300
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Officer
+company: Plum Personnel - Agency - Contract
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_214040217
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -510,18 +546,6 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist/Admin
-company: Crabbs Cross Surgery
-location: Redditch, B97 5JX
-source: NHS Jobs
-job_id: nhs-5760698
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Administrator
 company: Workforce Staffing Ltd - Agency - Permanent
 location: Malvern
@@ -539,30 +563,6 @@ company: Build Recruitment - Agency - Permanent
 location: Evesham
 source: JobG8
 job_id: jobg8-23643_225876169
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Technical Administrator
-company: Adecco - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225888678
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Technical Administrator
-company: Adecco - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-2508543
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

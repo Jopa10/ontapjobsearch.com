@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 19
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
-- automatic review: 62
-- automatic exclude: 34
-- effective include: 19
-- effective review: 62
-- effective exclude: 34
+- automatic include: 20
+- automatic review: 59
+- automatic exclude: 29
+- effective include: 20
+- effective review: 59
+- effective exclude: 29
 
-## INCLUDE (19)
+## INCLUDE (20)
 
 ---
 action: 
@@ -124,11 +124,11 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Assistant (Christmas Campaign) at Newcastle Station
-company: Ganymede Solutions - Agency - Contract
+title: Customer Service Advisor
+company: Focus Resourcing - Agency - Permanent
 location: Newcastle
 source: JobG8
-job_id: jobg8-23643_225838014
+job_id: jobg8-23643_225904130
 reason: Approved Newcastle catchment.
 ---
 
@@ -197,6 +197,18 @@ action:
 decision: include
 automatic_decision: include
 title: Medical Receptionist
+company: Betts Avenue Medical Centre
+location: Newcastle Upon Tyne, NE15 6TQ
+source: NHS Jobs
+job_id: nhs-5769343
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Medical Receptionist
 company: Denton Turret Medical Centre
 location: Newcastle Upon Tyne, NE5 2UY
 source: NHS Jobs
@@ -252,7 +264,7 @@ job_id: jobg8-23643_225879777
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (62)
+## REVIEW (59)
 
 ---
 action: 
@@ -300,6 +312,18 @@ location: Washington
 source: JobG8
 job_id: jobg8-2436684
 reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2545665
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -407,6 +431,18 @@ company: Gillespie Recruitment Ltd - Agency - Permanent
 location: Washington
 source: JobG8
 job_id: jobg8-23643_225878684
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Clerical Officer
+company: Northumbria Healthcare NHS Foundation Trust
+location: North Shields, NE29 8NH
+source: NHS Jobs
+job_id: nhs-5767545
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -690,30 +726,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Legal Secretary - Healthcare & Clinical Negligence - Newcastle upon Tyne
-company: qed legal - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2371940
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Office Administrator
-company: SRG - Agency - Contract
-location: Sedgefield
-source: JobG8
-job_id: jobg8-23643_225801420
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part Time Customer Service Advisor
 company: We Are Zenith - Agency - Permanent
 location: Tyne And Wear
@@ -738,12 +750,12 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: RW TALENT SOLUTIONS LTD - Agency - Permanent
-location: Yorkshire
+title: PPC Manager
+company: Jackson Hogg - Agency - Permanent
+location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2396152
-reason: No approved Newcastle catchment rule matched; local review required.
+job_id: jobg8-2449962
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -751,11 +763,11 @@ action:
 decision: review
 automatic_decision: review
 title: PPC Manager
-company: Jackson Hogg - Agency - Permanent
-location: Tyne And Wear
+company: Ronald James - Agency - Permanent
+location: County Down
 source: JobG8
-job_id: jobg8-2449962
-reason: Broad location; review before city inclusion.
+job_id: jobg8-2546485
+reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
 ---
@@ -815,18 +827,6 @@ company: Service Care Solutions - Agency - Temporary
 location: Bishop Auckland
 source: JobG8
 job_id: jobg8-23643_225807428
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Coleman James - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-23643_225864663
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -894,18 +894,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Senior Administrator- Medical Secretary
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Consett, DH8 0NB
-source: NHS Jobs
-job_id: nhs-5738288
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sheltered Housing Coordinator
 company: BDS (Northern) Limited - Agency - Permanent
 location: Stanley
@@ -966,18 +954,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2524024
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Typing Coordinator
 company: Spire Healthcare - Company - Permanent
 location: Washington
@@ -998,7 +974,7 @@ job_id: jobg8-2379186
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (34)
+## EXCLUDE (29)
 
 ---
 action: 
@@ -1148,30 +1124,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Customer Service Assistant at Darlington Station (Christmas Campaign)
-company: Ganymede Solutions - Agency - Contract
-location: Darlington
-source: JobG8
-job_id: jobg8-23643_225853462
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Service Assistant at Durham Station (Christmas Campaign)
-company: Ganymede Solutions - Agency - Contract
-location: Durham
-source: JobG8
-job_id: jobg8-23643_225853797
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Digital Communications and Marketing Officer
 company: CAV Ice Protection Ltd - Agency - Permanent
 location: County Durham
@@ -1309,42 +1261,6 @@ company: Seismic Recruitment - Agency - Contract
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225803938
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Clerk
-company: Baltic Recruitment Limited - Agency - Permanent
-location: Darlington
-source: JobG8
-job_id: jobg8-2374793
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Clerk
-company: Baltic Recruitment Services Ltd - Agency - Temporary
-location: Darlington
-source: JobG8
-job_id: jobg8-23643_225802387
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Recovery Co-ordinator (Housing)
-company: Belmont Recruitment - Agency - Contract
-location: County Durham
-source: JobG8
-job_id: jobg8-23643_221902170
 reason: Separate employment market.
 ---
 

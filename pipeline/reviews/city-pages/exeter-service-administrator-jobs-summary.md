@@ -4,7 +4,7 @@
 - Live route: `/exeter/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 21
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
-- automatic review: 51
+- automatic include: 20
+- automatic review: 55
 - automatic exclude: 0
-- effective include: 21
-- effective review: 51
+- effective include: 20
+- effective review: 55
 - effective exclude: 0
 
-## INCLUDE (21)
+## INCLUDE (20)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: ASD - Agency - Permanent
 location: Exeter
 source: JobG8
 job_id: jobg8-2534595
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Admin Assistant - Care Home
-company: Barchester Healthcare
-location: Exeter, EX2 8TU
-source: NHS Jobs
-job_id: nhs-5755295
 reason: Exact approved Exeter workplace.
 ---
 
@@ -64,11 +52,35 @@ reason: Exact approved Exeter workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Business Support Administrator
+company: Devon Partnership NHS Trust
+location: Exeter, EX2 5AF
+source: NHS Jobs
+job_id: nhs-5769193
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service & Account Support Administrator
 company: Pivotal Partnerships - Agency - Permanent
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225884605
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor
+company: Hawk 3 Talent Solutions - Agency - Permanent
+location: Exeter
+source: JobG8
+job_id: jobg8-23643_225903772
 reason: Exact approved Exeter workplace.
 ---
 
@@ -141,18 +153,6 @@ company: Build Recruitment - Agency - Permanent
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225822938
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Sellick Partnership - Agency - Temporary
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225799479
 reason: Exact approved Exeter workplace.
 ---
 
@@ -256,18 +256,6 @@ reason: Exact approved Exeter workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Scheduling Administrator
-company: Huntress - Maidstone - Agency - Permanent
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225799504
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Advisor
 company: Tru Talent - Agency - Permanent
 location: Exeter
@@ -276,7 +264,7 @@ job_id: jobg8-23643_225885502
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (51)
+## REVIEW (55)
 
 ---
 action: 
@@ -287,18 +275,6 @@ company: Butler Rose - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2451298
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Office Angels - Agency - Permanent
-location: Cullompton
-source: JobG8
-job_id: jobg8-23643_225798938
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -354,6 +330,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Administrator
+company: Lockhart Recruitment - Agency - Contract
+location: Exmouth
+source: JobG8
+job_id: jobg8-23643_225904187
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Attendance Officer
 company: Sir John Hunt Community Sports College
 location: Plymouth
@@ -383,6 +371,30 @@ company: Fusion People Ltd - Agency - Temporary
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225826662
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Buying Admin Assistant
+company: Zachary Daniels Recruitment - Agency - Permanent
+location: Plymouth
+source: JobG8
+job_id: jobg8-23643_225904042
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Clinical Administrator
+company: Hospiscare
+location: Tiverton, EX16 6BL
+source: NHS Jobs
+job_id: nhs-5767844
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -527,6 +539,18 @@ company: Acorn by Synergie - Agency - Temporary
 location: Plymouth
 source: JobG8
 job_id: jobg8-23643_225818503
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Reed - Agency - Permanent
+location: Plymouth
+source: JobG8
+job_id: jobg8-2545668
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -750,6 +774,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Private Client Paralegal
+company: G2 Legal Limited - Agency - Permanent
+location: Tiverton
+source: JobG8
+job_id: jobg8-2544032
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Procurement Coordinator
 company: DK Recruitment - Agency - Permanent
 location: Plymouth
@@ -791,18 +827,6 @@ company: Adecco - Agency - Temporary
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225879006
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchasing Administrator
-company: Lockhart Recruitment - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225801298
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -887,6 +911,18 @@ company: Auto Skills UK - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225893609
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Accounts Assistant
+company: Trial Balance Consulting - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2541820
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

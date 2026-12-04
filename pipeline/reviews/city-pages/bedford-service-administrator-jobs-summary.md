@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 41
+- automatic review: 43
 - automatic exclude: 0
 - effective include: 16
-- effective review: 41
+- effective review: 43
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -33,18 +33,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Bedford
 source: JobG8
 job_id: jobg8-2464587
-reason: Exact approved Bedford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administration Assistant
-company: East of England Community Health and Care NHS Trust (Cambridge)
-location: Bedford, MK42 0AH
-source: NHS Jobs
-job_id: nhs-5739656
 reason: Exact approved Bedford workplace.
 ---
 
@@ -81,6 +69,18 @@ company: Wixams Tree Primary Academy
 location: Bedford
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-wixams-tree-primary-academy
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Clinical Administrator
+company: Primary Care Careers
+location: Bedford, MK40 2TX
+source: NHS Jobs
+job_id: nhs-5752116
 reason: Exact approved Bedford workplace.
 ---
 
@@ -216,7 +216,19 @@ job_id: jobg8-23643_225851894
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (43)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Account Manager
+company: Macfarlane Packaging - Company - Permanent
+location: Leighton Buzzard
+source: JobG8
+job_id: jobg8-23643_225904593
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -275,6 +287,18 @@ company: Leighton Forest - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_225872600
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant
+company: East of England Community Health and Care NHS Trust (Cambridge)
+location: Dunstable, LU5 4JD
+source: NHS Jobs
+job_id: nhs-5769986
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -438,6 +462,18 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Finance Assistant
+company: Think Accountancy and Finance - Agency - Permanent
+location: Luton
+source: JobG8
+job_id: jobg8-2546052
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Secretary
 company: Additional Resources - Agency - Permanent
 location: Bedfordshire
@@ -491,18 +527,6 @@ company: Think Specialist Recruitment - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-2471475
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Minute taking Business Administrator
-company: Connect2Luton - Agency - Temporary
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225799190
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -690,11 +714,11 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Spare Parts Administrator
-company: Think Specialist Recruitment - Agency - Contract
-location: Bedfordshire
+title: Telesales Executive
+company: SUEZ UK - Agency - Permanent
+location: Luton
 source: JobG8
-job_id: jobg8-23643_225800590
+job_id: jobg8-23643_225863307
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -702,11 +726,11 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Telesales Executive
-company: SUEZ UK - Agency - Permanent
-location: Luton
+title: Warehouse Operations Administrator
+company: Menzies Distribution Solutions - Agency - Permanent
+location: Bedfordshire
 source: JobG8
-job_id: jobg8-23643_225863307
+job_id: jobg8-29049_job.3MeZSU5dLyG67KLBoSM3lvUR7md
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

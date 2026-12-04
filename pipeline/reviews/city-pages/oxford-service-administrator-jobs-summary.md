@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 23
+- automatic include: 14
+- automatic review: 21
 - automatic exclude: 46
-- effective include: 12
-- effective review: 23
+- effective include: 14
+- effective review: 21
 - effective exclude: 46
 
-## INCLUDE (12)
+## INCLUDE (14)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Patient Pathway Administrator
+company: Oxford University Hospitals NHS Foundation Trust
+location: Oxford, OX3 7LD
+source: NHS Jobs
+job_id: nhs-5766682
+reason: Approved conservative Oxford launch catchment.
+---
 
 ---
 action: 
@@ -149,10 +161,10 @@ action:
 decision: include
 automatic_decision: include
 title: Quality Control Administrator
-company: Morson Edge - Agency - Permanent
+company: TXM Recruit - Agency - Contract
 location: Oxford
 source: JobG8
-job_id: jobg8-2364465
+job_id: jobg8-23643_225902775
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -168,7 +180,19 @@ job_id: jobg8-23643_225840481
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (23)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Ward Clerk
+company: Oxford Health NHS Trust
+location: Oxford, OX10 9DU
+source: NHS Jobs
+job_id: nhs-5754883
+reason: Approved conservative Oxford launch catchment.
+---
+
+## REVIEW (21)
 
 ---
 action: 
@@ -179,18 +203,6 @@ company: Tech Connect Group - Agency - Permanent
 location: Hook Norton
 source: JobG8
 job_id: jobg8-23643_225831592
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Wade Macdonald - Agency - Permanent
-location: Thame
-source: JobG8
-job_id: jobg8-2360006
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -215,6 +227,18 @@ company: Adecco - Agency - Temporary
 location: Kidlington
 source: JobG8
 job_id: jobg8-23643_225880677
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Berry Recruitment - Agency - Permanent
+location: Didcot
+source: JobG8
+job_id: jobg8-23643_225901854
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -299,30 +323,6 @@ company: Red King Resourcing - Agency - Permanent
 location: Witney
 source: JobG8
 job_id: jobg8-23643_225826664
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Commercial Service Advisor
-company: Auto Skills UK - Agency - Permanent
-location: Bicester
-source: JobG8
-job_id: jobg8-23643_225899173
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Assistant
-company: G2 Legal Limited - Agency - Permanent
-location: Wallingford
-source: JobG8
-job_id: jobg8-2369200
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -621,6 +621,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Finance Administrator
+company: Care Outlook Ltd - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-23643_225903959
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Administrator
 company: Tech Professionals - Agency - Permanent
 location: Oxfordshire
 source: JobG8
@@ -776,18 +788,6 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Office Administrator
-company: Focus Resourcing - Agency - Temporary
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225875166
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Part Time Payroll Supervisor
 company: Portfolio Payroll - Agency - Permanent
 location: Oxfordshire
@@ -908,35 +908,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: School Secretary
-company: Focus Resourcing - Agency - Temporary
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225875182
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Senior Digital Communications Officer
 company: Diocese of Oxford - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225868449
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Service Advisor
-company: Pembrook Resourcing - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2382604
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -992,10 +968,34 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Temporary Project Administrator
+company: Berry Recruitment - Agency - Temporary
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-23643_225902052
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Travel Marketing Executive
 company: Plus One Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225872969
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Travel Marketing Executive
+company: Plus One Recruitment - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2543972
 reason: Broad county location; not Oxford-city evidence.
 ---

@@ -4,7 +4,7 @@
 - Live route: `/bournemouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 40
+- automatic include: 9
+- automatic review: 38
 - automatic exclude: 0
-- effective include: 10
-- effective review: 40
+- effective include: 9
+- effective review: 38
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (9)
 
 ---
 action: 
@@ -100,18 +100,6 @@ reason: Exact approved Bournemouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Consultant
-company: Adecco - Agency - Contract
-location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225800203
-reason: Exact approved Bournemouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Customer Service Executive
 company: Team Jobs - Commercial - Agency - Permanent
 location: Bournemouth
@@ -144,7 +132,7 @@ job_id: jobg8-23643_225894575
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (40)
+## REVIEW (38)
 
 ---
 action: 
@@ -191,18 +179,6 @@ company: Silcom Recruitment Limited - Agency - Permanent
 location: Christchurch
 source: JobG8
 job_id: jobg8-2419668
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant - Wareham - &;28-32K
-company: Bond Williams - Agency - Permanent
-location: Wareham
-source: JobG8
-job_id: jobg8-2364433
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -275,18 +251,6 @@ company: 360 Recruitment - Agency - Permanent
 location: Wimborne
 source: JobG8
 job_id: jobg8-2409717
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Michael Page Finance - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-2374789
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -522,18 +486,6 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Recruitment Administrator
-company: Pin Point Recruitment - Agency - Permanent
-location: Wimborne
-source: JobG8
-job_id: jobg8-23643_225785867
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Recruitment Coordinator
 company: Rubicon Recruitment - Agency - Permanent
 location: Dorset
@@ -551,6 +503,18 @@ company: Adecco - Agency - Temporary
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225839223
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator (Engineering)
+company: Roundhouse recruitment - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-23643_225904278
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

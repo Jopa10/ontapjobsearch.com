@@ -16,25 +16,13 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 40
-- automatic review: 7
+- automatic review: 6
 - automatic exclude: 0
 - effective include: 40
-- effective review: 7
+- effective review: 6
 - effective exclude: 0
 
 ## INCLUDE (40)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Accountable Recruitment - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2371944
-reason: Approved conservative Liverpool launch catchment.
----
 
 ---
 action: 
@@ -45,6 +33,18 @@ company: Beam Recruit - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-2422435
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2541657
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -100,11 +100,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Clerical Officer
-company: Adecco - Agency - Temporary
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225840779
+title: Clinical Administrator
+company: NHS Blood and Transplant
+location: Liverpool, L24 8RB
+source: NHS Jobs
+job_id: nhs-5760492
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -112,11 +112,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Clinical Administrator
-company: NHS Blood and Transplant
-location: Liverpool, L24 8RB
-source: NHS Jobs
-job_id: nhs-5760492
+title: Complex Care Coordinator
+company: Premier Recruitment Solutions Ltd - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225901296
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -388,6 +388,30 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Project Administrator - Onboarding
+company: Michael Page - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225902810
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Project Administrator - Onboarding
+company: Page Group - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2545289
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Purchase Ledger
 company: Adecco - Agency - Temporary
 location: Liverpool
@@ -460,18 +484,6 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Recruitment Administrator
-company: Office Angels - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225799848
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Supply Chain Administrator
 company: S&B Herba Foods Ltd - Agency - Permanent
 location: Liverpool
@@ -492,19 +504,7 @@ job_id: jobg8-23643_225872107
 reason: Approved conservative Liverpool launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Ward Administrator
-company: Mersey Care NHS Foundation Trust
-location: Liverpool, L9 1EP
-source: NHS Jobs
-job_id: nhs-5758352
-reason: Approved conservative Liverpool launch catchment.
----
-
-## REVIEW (7)
+## REVIEW (6)
 
 ---
 action: 
@@ -575,18 +575,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Merseyside
 source: JobG8
 job_id: jobg8-2504543
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2524022
 reason: Broad county location; review before Liverpool inclusion.
 ---
 

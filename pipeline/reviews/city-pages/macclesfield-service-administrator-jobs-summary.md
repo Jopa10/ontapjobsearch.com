@@ -4,7 +4,7 @@
 - Live route: `/macclesfield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 26
+- automatic include: 6
+- automatic review: 25
 - automatic exclude: 0
-- effective include: 7
-- effective review: 26
+- effective include: 6
+- effective review: 25
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
@@ -76,18 +76,6 @@ reason: Exact approved Macclesfield workplace.
 action: 
 decision: include
 automatic_decision: include
-title: School Administrator
-company: Gawsworth Primary School
-location: Macclesfield
-source: Teaching Vacancies
-job_id: teaching-vacancies-school-administrator-gawsworth-primary-school
-reason: Exact approved Macclesfield workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Advisor - Audi Macclesfield
 company: Group 1 Automotive - Company - Permanent
 location: Macclesfield
@@ -108,7 +96,7 @@ job_id: jobg8-23643_225894787
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (26)
+## REVIEW (25)
 
 ---
 action: 
@@ -151,6 +139,18 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: Axon Moore Group Ltd - Agency - Permanent
+location: Alderley Edge
+source: JobG8
+job_id: jobg8-2547590
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: KPI Recruiting - Agency - Permanent
 location: Middlewich
 source: JobG8
@@ -179,30 +179,6 @@ company: Platinum Recruitment Group - Agency - Permanent
 location: Wilmslow
 source: JobG8
 job_id: jobg8-2448744
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Clerk
-company: Dickson O&;Brien Associates - Agency - Permanent
-location: Middlewich
-source: JobG8
-job_id: jobg8-2374800
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Clerk
-company: System Recruitment - Agency - Permanent
-location: Middlewich
-source: JobG8
-job_id: jobg8-23643_225801237
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

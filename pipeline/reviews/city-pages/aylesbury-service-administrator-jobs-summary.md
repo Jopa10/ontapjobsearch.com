@@ -4,7 +4,7 @@
 - Live route: `/aylesbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 84
+- automatic include: 11
+- automatic review: 85
 - automatic exclude: 0
-- effective include: 12
-- effective review: 84
+- effective include: 11
+- effective review: 85
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (11)
 
 ---
 action: 
@@ -156,19 +156,7 @@ job_id: teaching-vacancies-school-administrator-part-time-oakley-church-of-engla
 reason: Exact approved Aylesbury workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Ward clerk
-company: Buckinghamshire Healthcare NHS Trust
-location: Aylesbury, HP21 8AL
-source: NHS Jobs
-job_id: nhs-5738551
-reason: Exact approved Aylesbury workplace.
----
-
-## REVIEW (84)
+## REVIEW (85)
 
 ---
 action: 
@@ -239,18 +227,6 @@ company: Equation Recruitment - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225506226
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Afternoon Receptionist
-company: Osborne Appointments - Agency - Temporary
-location: Milton Keynes
-source: JobG8
-job_id: jobg8-23643_225884291
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -455,6 +431,18 @@ company: Woodfines Solicitors - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2424531
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller (Part Time Hours)
+company: Marstep Resourcing Solutions - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-23643_225801549
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -726,18 +714,6 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Manager
-company: Connells Group HQ - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2390108
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medical Receptionist
 company: Primary Care Management Solutions Ltd
 location: High Wycombe, HP135DN
@@ -899,6 +875,18 @@ company: Risby Air Conditioning Co Ltd - Agency - Permanent
 location: Bourne End
 source: JobG8
 job_id: jobg8-23643_225856641
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Addington Ball - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225901144
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -1115,6 +1103,18 @@ company: Hays Business Support - Agency - Temporary
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225893644
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Single Point of Access Administrator
+company: Central and North West London NHS Foundation Trust
+location: Milton Keynes, MK7 6AA
+source: NHS Jobs
+job_id: nhs-5768144
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

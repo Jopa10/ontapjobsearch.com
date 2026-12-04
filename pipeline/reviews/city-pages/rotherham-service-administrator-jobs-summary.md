@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 74
+- automatic review: 80
 - automatic exclude: 0
 - effective include: 2
-- effective review: 74
+- effective review: 80
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: jobg8-2450628
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (74)
+## REVIEW (80)
 
 ---
 action: 
@@ -119,18 +119,6 @@ company: Cygnet - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2432157
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Admin Assistant at Brampton Cortonwood Infant School
-company: Brampton Cortonwood Infant School
-location: Barnsley
-source: Teaching Vacancies
-job_id: teaching-vacancies-admin-assistant-at-brampton-cortonwood-infant-school
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -211,10 +199,10 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: The Talent Division - Agency - Temporary
-location: Sheffield
+company: Travail Employment Group - Agency - Permanent
+location: Brinsworth
 source: JobG8
-job_id: jobg8-23643_225815405
+job_id: jobg8-23643_225903082
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -354,11 +342,35 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Conveyancing Assistant
+company: CRA Consulting - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2543370
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Conveyancing Paralegal/ Legal Assistant
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_224831378
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Sharp Consultancy - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2544916
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -395,6 +407,18 @@ company: Encircle Marketing - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225840526
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Data Entry
+company: Adecco - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225901304
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -558,6 +582,18 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Legal secretary
+company: CRA Consulting - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2541832
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Logistics Coordinator
 company: Questech Recruitment Ltd - Agency - Contract
 location: Doncaster
@@ -599,18 +635,6 @@ company: Reed - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-2360201
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: PART TIME ACCOUNT COORDINATOR
-company: Gi Group - Agency - Temporary
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225798831
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -858,6 +882,18 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Sales Support Co-ordinator
+company: Sue Ross Recruitment Ltd - Agency - Temporary
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225903485
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Support Executive
 company: Bowdon Associates Limited - Agency - Permanent
 location: Sheffield
@@ -882,11 +918,47 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Shipping & Logistics Coordinator
+company: Travail Employment Group - Agency - Temporary
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225903274
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Site Administrator
 company: Albion Search - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225823403
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Social Media Coordinator
+company: Back TO Work - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225901518
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Social Media Coordinator
+company: Back TO Work - Agency - Permanent
+location: Barnsley
+source: JobG8
+job_id: jobg8-23643_225901519
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -910,7 +982,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2524029
+job_id: jobg8-2541272
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

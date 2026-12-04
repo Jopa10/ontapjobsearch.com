@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 21
+- Effective included jobs: 22
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
+- automatic include: 22
 - automatic review: 6
-- automatic exclude: 76
-- effective include: 21
+- automatic exclude: 81
+- effective include: 22
 - effective review: 6
-- effective exclude: 76
+- effective exclude: 81
 
-## INCLUDE (21)
+## INCLUDE (22)
 
 ---
 action: 
@@ -113,10 +113,34 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
+company: Hays Accounts and Finance - Agency - Permanent
+location: Coventry
+source: JobG8
+job_id: jobg8-23643_225902399
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
 company: SF Partners - Agency - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225868628
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Account Executive
+company: DCV Technologies - Agency - Contract
+location: Coventry
+source: JobG8
+job_id: jobg8-23643_225903474
 reason: Approved Coventry catchment.
 ---
 
@@ -172,23 +196,11 @@ reason: Approved Coventry catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Internal Sales Executive
-company: TalentTech Recruitment Ltd - Agency - Permanent
+title: Finance Officer
+company: Penderels Trust - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-23643_225894882
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Officer
-company: Transaction Recruitment - Agency - Temporary
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225799792
+job_id: jobg8-2545772
 reason: Approved Coventry catchment.
 ---
 
@@ -282,18 +294,6 @@ reason: Approved Coventry catchment.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Administrator
-company: Workforce Staffing Ltd - Agency - Permanent
-location: Studley
-source: JobG8
-job_id: jobg8-23643_225799801
-reason: No approved Coventry catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Admin Assistant
 company: Woodside CofE Primary School
 location: Atherstone
@@ -350,7 +350,19 @@ job_id: jobg8-23643_225872949
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (76)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Accounts Administrator
+company: SF Partners - Agency - Permanent
+location: Bidford-On-Avon
+source: JobG8
+job_id: jobg8-2543965
+reason: No approved Coventry catchment rule matched; local review required.
+---
+
+## EXCLUDE (81)
 
 ---
 action: 
@@ -596,11 +608,35 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Automotive Receptionist
+company: Perfect Placement - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225873930
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: BMW Trainee Service Advisor
 company: Sytner - Company - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225874432
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: BMW Trainee Service Advisor
+company: Sytner Group - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2546535
 reason: Separate employment market.
 ---
 
@@ -872,6 +908,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Materials Coordinator
+company: Workforce Staffing Ltd - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225902671
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Medical Administrator
 company: Red Roofs Surgery
 location: Nuneaton, CV11 5TW
@@ -944,6 +992,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Part-Time Accounts Assistant
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2545626
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Payroll Administrator
 company: Four Squared Recruitment Ltd - Agency - Permanent
 location: Warwickshire
@@ -961,18 +1021,6 @@ company: Orbit Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225826435
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchase Ledger Clerk
-company: Transaction Recruitment - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225799083
 reason: Separate employment market.
 ---
 
@@ -1057,6 +1105,18 @@ company: Manor Court Surgery
 location: Nuneaton, CV11 5HX
 source: NHS Jobs
 job_id: nhs-5735717
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Recruitment Account Coordinator (Driving)
+company: Winner Recruitment - Agency - Permanent
+location: Rugby
+source: JobG8
+job_id: jobg8-23643_225903026
 reason: Separate employment market.
 ---
 
@@ -1244,6 +1304,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Service Advisor - Mercedes-Benz Stratford Upon-Avon
+company: Group 1 Automotive - Company - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2546297
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Strategic Accounts Coordinator
 company: Siamo Recruitment a division of Siamo Group - Agency - Temporary
 location: Warwickshire
@@ -1256,10 +1328,10 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
+title: Supply Chain Coordinator
+company: The Sterling Choice - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2524016
+job_id: jobg8-23643_225904545
 reason: Separate employment market.
 ---

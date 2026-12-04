@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 46
+- Effective included jobs: 41
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 46
-- automatic review: 6
+- automatic include: 41
+- automatic review: 4
 - automatic exclude: 0
-- effective include: 46
-- effective review: 6
+- effective include: 41
+- effective review: 4
 - effective exclude: 0
 
-## INCLUDE (46)
+## INCLUDE (41)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2546093
+reason: Approved conservative Glasgow launch catchment.
+---
 
 ---
 action: 
@@ -112,18 +124,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-20279_64324-89740a075c6163b74ea2c52702062e5d
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Call Centre Agent - Inbound
 company: Optical Express - Company - Permanent
 location: Glasgow
@@ -148,35 +148,11 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-20279_64324-73862c8b83139033e4e4a8b6efca9a33
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Contact Centre Advisor - Working from Home
 company: Adecco - Agency - Temporary
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225888387
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-20279_64324-d24d3d6916a209e15b1680693740da2f
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -213,18 +189,6 @@ company: Three Bridges Recruitment LTD - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2420413
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: EE - Company - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-20279_64324-153faf593eb64b88272f45adeaa28d87
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -436,30 +400,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Payroll Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2379044
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Procurement Administrator
-company: Pertemps Glasgow Perms - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225799621
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Receptionist / Front of house
 company: Additional Resources - Agency - Permanent
 location: Glasgow
@@ -508,18 +448,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Sales Account Manager (Marketing Solutions)
-company: Choice Consultants - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225802049
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales Administrator
 company: Office Angels - Agency - Permanent
 location: Glasgow
@@ -537,6 +465,18 @@ company: Search Consultancy Ltd - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225841550
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales Development Representative
+company: Search Consultancy Ltd - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225904011
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -576,7 +516,7 @@ job_id: jobg8-23643_225860464
 reason: Approved conservative Glasgow launch catchment.
 ---
 
-## REVIEW (6)
+## REVIEW (4)
 
 ---
 action: 
@@ -587,18 +527,6 @@ company: Hydrogen - Agency - Permanent
 location: Lanarkshire
 source: JobG8
 job_id: jobg8-2396302
-reason: No approved Glasgow catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Advisor
-company: EE - Company - Permanent
-location: Not Specified
-source: JobG8
-job_id: jobg8-20279_64324
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 
@@ -623,18 +551,6 @@ company: The Portfolio Group - Agency - Permanent
 location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225898386
-reason: No approved Glasgow catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Lanarkshire
-source: JobG8
-job_id: jobg8-2524018
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 11
-- automatic exclude: 60
+- automatic review: 14
+- automatic exclude: 63
 - effective include: 5
-- effective review: 11
-- effective exclude: 60
+- effective review: 14
+- effective exclude: 63
 
 ## INCLUDE (5)
 
@@ -52,11 +52,11 @@ reason: Approved Barnsley catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Admin Assistant at Brampton Cortonwood Infant School
-company: Brampton Cortonwood Infant School
+title: Assistant Credit Controller
+company: Elevation Recruitment Group - Agency - Permanent
 location: Barnsley
-source: Teaching Vacancies
-job_id: teaching-vacancies-admin-assistant-at-brampton-cortonwood-infant-school
+source: JobG8
+job_id: jobg8-2455660
 reason: Approved Barnsley catchment.
 ---
 
@@ -64,11 +64,11 @@ reason: Approved Barnsley catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Assistant Credit Controller
-company: Elevation Recruitment Group - Agency - Permanent
+title: Social Media Coordinator
+company: Back TO Work - Agency - Permanent
 location: Barnsley
 source: JobG8
-job_id: jobg8-2455660
+job_id: jobg8-23643_225901519
 reason: Approved Barnsley catchment.
 ---
 
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225846974
 reason: Approved Barnsley catchment.
 ---
 
-## REVIEW (11)
+## REVIEW (14)
 
 ---
 action: 
@@ -95,6 +95,18 @@ company: Michael Page Finance - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2437723
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Travail Employment Group - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225903082
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
@@ -131,6 +143,30 @@ company: Refood - Agency - Permanent
 location: Bentley
 source: JobG8
 job_id: jobg8-23643_225819676
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Conveyancing Assistant
+company: CRA Consulting - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2543370
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Data Entry
+company: Adecco - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225901304
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
@@ -214,11 +250,11 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2524029
+job_id: jobg8-2541272
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (60)
+## EXCLUDE (63)
 
 ---
 action: 
@@ -332,18 +368,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Administrator
-company: The Talent Division - Agency - Temporary
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225815405
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Audience Development Coordinator - Local Authority - Libraries
 company: Reed - Agency - Permanent
 location: Sheffield
@@ -433,6 +457,18 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_224831378
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Sharp Consultancy - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2544916
 reason: Separate employment market.
 ---
 
@@ -608,6 +644,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Legal secretary
+company: CRA Consulting - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2541832
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Logistics Coordinator
 company: Questech Recruitment Ltd - Agency - Contract
 location: Doncaster
@@ -649,18 +697,6 @@ company: Reed - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-2360201
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: PART TIME ACCOUNT COORDINATOR
-company: Gi Group - Agency - Temporary
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225798831
 reason: Separate employment market.
 ---
 
@@ -872,6 +908,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Sales Support Co-ordinator
+company: Sue Ross Recruitment Ltd - Agency - Temporary
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225903485
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Sales Support Executive
 company: Bowdon Associates Limited - Agency - Permanent
 location: Sheffield
@@ -896,11 +944,35 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Shipping & Logistics Coordinator
+company: Travail Employment Group - Agency - Temporary
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225903274
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Site Administrator
 company: Albion Search - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225823403
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Social Media Coordinator
+company: Back TO Work - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225901518
 reason: Separate employment market.
 ---
 

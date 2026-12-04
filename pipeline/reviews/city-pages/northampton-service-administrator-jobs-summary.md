@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 17
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 52
+- automatic include: 16
+- automatic review: 51
 - automatic exclude: 0
-- effective include: 17
-- effective review: 52
+- effective include: 16
+- effective review: 51
 - effective exclude: 0
 
-## INCLUDE (17)
+## INCLUDE (16)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: RG Setsquare - Agency - Temporary
 location: Northampton
 source: JobG8
 job_id: jobg8-23643_225899163
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Attendance Administrator - Arbor Experience
-company: TimePlan Education - Agency - Contract
-location: Northampton
-source: JobG8
-job_id: jobg8-23643_225802575
 reason: Exact approved Northampton workplace.
 ---
 
@@ -228,7 +216,7 @@ job_id: jobg8-23643_225841092
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (52)
+## REVIEW (51)
 
 ---
 action: 
@@ -311,6 +299,18 @@ company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225891510
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Travail Employment Group - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225904563
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -426,11 +426,11 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Coordinator
-company: Adecco - Agency - Permanent
-location: Northamptonshire
+title: Customer Service Administrator
+company: Menzies Distribution Solutions - Agency - Permanent
+location: Corby
 source: JobG8
-job_id: jobg8-23643_225799245
+job_id: jobg8-29049_job.3MVxbhcWxycsYEJm0NUkPn7cG1Q
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -450,23 +450,11 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: E-Commerce Warehouse Team Leader
-company: Insight Employment Ltd - Agency - Temporary
+title: Ecommerce Customer Support Lead
+company: JM&Co Recruitment Ltd - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-108241880
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance & Administration Coordinator
-company: Axil - Agency - Permanent
-location: Corby
-source: JobG8
-job_id: jobg8-2437251
+job_id: jobg8-23643_225902801
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -563,18 +551,6 @@ company: ACS Staffing Solutions - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225813673
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part-time Bookkeeper
-company: Blusource - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-2369224
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

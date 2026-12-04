@@ -4,7 +4,7 @@
 - Live route: `/belfast/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 3
+- automatic include: 6
+- automatic review: 2
 - automatic exclude: 0
-- effective include: 7
-- effective review: 3
+- effective include: 6
+- effective review: 2
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (6)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable Administrator
+company: Hays Accounts and Finance - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225901459
+reason: Approved conservative Belfast launch catchment.
+---
 
 ---
 action: 
@@ -76,18 +88,6 @@ reason: Approved conservative Belfast launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Senior Manager - CRM & Relationship Intelligence
-company: A&O Shearman - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-21582_123860401
-reason: Approved conservative Belfast launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Supply Chain Coordinator
 company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
 location: Belfast
@@ -96,19 +96,19 @@ job_id: jobg8-23643_225815380
 reason: Approved conservative Belfast launch catchment.
 ---
 
+## REVIEW (2)
+
 ---
 action: 
-decision: include
-automatic_decision: include
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Belfast
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Lisburn
 source: JobG8
-job_id: jobg8-2524011
-reason: Approved conservative Belfast launch catchment.
+job_id: jobg8-2544096
+reason: No approved Belfast catchment rule matched; local review required.
 ---
-
-## REVIEW (3)
 
 ---
 action: 
@@ -119,30 +119,6 @@ company: OBR Executive Search - Agency - Permanent
 location: Lisburn
 source: JobG8
 job_id: jobg8-23643_225865938
-reason: No approved Belfast catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Manager - CRM & Relationship Intelligence
-company: A&O Shearman - Agency - Permanent
-location: County Antrim
-source: JobG8
-job_id: jobg8-21582_123860399
-reason: No approved Belfast catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Manager - CRM & Relationship Intelligence
-company: A&O Shearman - Agency - Permanent
-location: County Down
-source: JobG8
-job_id: jobg8-21582_123860545
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 

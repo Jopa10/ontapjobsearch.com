@@ -4,8 +4,8 @@
 - Live route: `/scarborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
-- Threshold currently met: no
+- Effective included jobs: 4
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
-- automatic review: 45
+- automatic include: 4
+- automatic review: 48
 - automatic exclude: 0
-- effective include: 3
-- effective review: 45
+- effective include: 4
+- effective review: 48
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (4)
 
 ---
 action: 
@@ -60,7 +60,19 @@ job_id: jobg8-23643_225879510
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (45)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Relief Ward Clerk
+company: York and Scarborough Teaching Hospitals NHS Foundation Trust
+location: Scarborough, YO12 6QL
+source: NHS Jobs
+job_id: nhs-5763707
+reason: Exact approved Scarborough workplace.
+---
+
+## REVIEW (48)
 
 ---
 action: 
@@ -186,18 +198,6 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Clinical Team Administrator
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Northallerton, DL6 2FG
-source: NHS Jobs
-job_id: nhs-5739388
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Clinical Team Secretary/Administrator
 company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: Harrogate, HG1 3QE
@@ -287,6 +287,18 @@ company: AP Education - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-23643_225828358
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Elevation Recruitment Group - Agency - Permanent
+location: Harrogate
+source: JobG8
+job_id: jobg8-2548206
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -498,11 +510,47 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Property Paralegal
+company: G2 Legal Limited - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-2546555
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Provisioning Coordinator
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-2471566
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Assistant
+company: Nigel Wright Group - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2548117
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: Ripon Farm Services - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2547507
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -595,10 +643,10 @@ action:
 decision: review
 automatic_decision: review
 title: Ward Clerk
-company: Harrogate and District NHS Foundation Trust
-location: Harrogate, HG2 7SX
+company: York and Scarborough Teaching Hospitals NHS Foundation Trust
+location: York, YO31 8HE
 source: NHS Jobs
-job_id: nhs-5740133
+job_id: nhs-5769215
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

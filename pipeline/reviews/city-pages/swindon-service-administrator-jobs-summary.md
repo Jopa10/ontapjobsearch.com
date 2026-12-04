@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 15
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 41
+- automatic include: 16
+- automatic review: 42
 - automatic exclude: 0
-- effective include: 15
-- effective review: 41
+- effective include: 16
+- effective review: 42
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (16)
 
 ---
 action: 
@@ -93,6 +93,18 @@ company: Catch 22 - Agency - Temporary
 location: Swindon
 source: JobG8
 job_id: jobg8-23643_225870809
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Control Administrator
+company: Reed - Agency - Permanent
+location: Swindon
+source: JobG8
+job_id: jobg8-2544084
 reason: Exact approved Swindon workplace.
 ---
 
@@ -204,7 +216,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (42)
 
 ---
 action: 
@@ -258,11 +270,11 @@ reason: No approved Swindon employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Boden Group - Agency - Contract
+title: Automobile Service Advisor (auto Service Advisor)
+company: People Solutions - Agency - Permanent
 location: Wiltshire
 source: JobG8
-job_id: jobg8-23643_225802381
+job_id: jobg8-108284094
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -270,12 +282,12 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: Automobile Service Advisor (auto Service Advisor)
-company: People Solutions - Agency - Permanent
-location: Wiltshire
+title: Bookkeeper/Payroll
+company: Michael Page Finance - Agency - Permanent
+location: Marlborough
 source: JobG8
-job_id: jobg8-108284094
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+job_id: jobg8-2545801
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -324,18 +336,6 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-2501865
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller - Accounts Receivable
-company: ISQ Recruitment - Agency - Permanent
-location: Westbury
-source: JobG8
-job_id: jobg8-2506843
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -450,18 +450,6 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: Inventory Finance Officer
-company: Public Sector Resourcing CWS - Agency - Temporary
-location: Corsham
-source: JobG8
-job_id: jobg8-108388929
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Administrator
 company: Walsh Employment - Agency - Permanent
 location: Marlborough
@@ -516,6 +504,42 @@ location: Marlborough, SN8 4BY, Pewsey, SN9 5AQ
 source: NHS Jobs
 job_id: nhs-5757120
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Portfolio Payroll - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-2543681
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Portfolio Payroll Limited - Agency - Temporary
+location: Wiltshire
+source: JobG8
+job_id: jobg8-23643_225901974
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Private Client Paralegal
+company: Thrive Group - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-23643_225902579
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
 ---
@@ -631,18 +655,6 @@ action:
 decision: review
 automatic_decision: review
 title: Service Advisor
-company: Octane Recruitment - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-108373087
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
 company: Pembrook Resourcing - Agency - Permanent
 location: Wiltshire
 source: JobG8
@@ -684,6 +696,18 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225867930
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Warranty Administrator
+company: Thrive Group - Agency - Permanent
+location: Trowbridge
+source: JobG8
+job_id: jobg8-23643_225902428
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

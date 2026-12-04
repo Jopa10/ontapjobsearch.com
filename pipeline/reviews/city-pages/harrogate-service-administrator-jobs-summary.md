@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 17
-- automatic exclude: 19
+- automatic review: 18
+- automatic exclude: 22
 - effective include: 12
-- effective review: 17
-- effective exclude: 19
+- effective review: 18
+- effective exclude: 22
 
 ## INCLUDE (12)
 
@@ -81,6 +81,18 @@ company: Clear Legal & Financial Recruitment - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-2420835
+reason: Exact approved Harrogate workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Assistant
+company: Elevation Recruitment Group - Agency - Permanent
+location: Harrogate
+source: JobG8
+job_id: jobg8-2548206
 reason: Exact approved Harrogate workplace.
 ---
 
@@ -156,19 +168,7 @@ job_id: nhs-5745151
 reason: Exact approved Harrogate workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Ward Clerk
-company: Harrogate and District NHS Foundation Trust
-location: Harrogate, HG2 7SX
-source: NHS Jobs
-job_id: nhs-5740133
-reason: Exact approved Harrogate workplace.
----
-
-## REVIEW (17)
+## REVIEW (18)
 
 ---
 action: 
@@ -318,6 +318,18 @@ reason: No approved Harrogate employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
+title: Property Paralegal
+company: G2 Legal Limited - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-2546555
+reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist Administrator
 company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: Pickering
@@ -374,7 +386,7 @@ job_id: jobg8-23643_225825906
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (19)
+## EXCLUDE (22)
 
 ---
 action: 
@@ -421,18 +433,6 @@ company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: Northallerton, DL6 2FG
 source: NHS Jobs
 job_id: nhs-5740921
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Clinical Team Administrator
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Northallerton, DL6 2FG
-source: NHS Jobs
-job_id: nhs-5739388
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -584,6 +584,30 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Purchase Ledger Assistant
+company: Nigel Wright Group - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2548117
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: Ripon Farm Services - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2547507
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Recruitment Coordinator
 company: Gi Group - Agency - Permanent
 location: Scarborough
@@ -596,10 +620,34 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Relief Ward Clerk
+company: York and Scarborough Teaching Hospitals NHS Foundation Trust
+location: Scarborough, YO12 6QL
+source: NHS Jobs
+job_id: nhs-5763707
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Sales Ledger Assistant
 company: SI RECRUITMENT LIMITED - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-108388417
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Ward Clerk
+company: York and Scarborough Teaching Hospitals NHS Foundation Trust
+location: York, YO31 8HE
+source: NHS Jobs
+job_id: nhs-5769215
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---

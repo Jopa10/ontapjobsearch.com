@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 6
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 17
-- automatic exclude: 25
-- effective include: 6
-- effective review: 17
-- effective exclude: 25
+- automatic include: 7
+- automatic review: 18
+- automatic exclude: 27
+- effective include: 7
+- effective review: 18
+- effective exclude: 27
 
-## INCLUDE (6)
+## INCLUDE (7)
 
 ---
 action: 
@@ -96,7 +96,19 @@ job_id: jobg8-2456110
 reason: Approved York catchment.
 ---
 
-## REVIEW (17)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Ward Clerk
+company: York and Scarborough Teaching Hospitals NHS Foundation Trust
+location: York, YO31 8HE
+source: NHS Jobs
+job_id: nhs-5769215
+reason: Approved York catchment.
+---
+
+## REVIEW (18)
 
 ---
 action: 
@@ -246,6 +258,18 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Property Paralegal
+company: G2 Legal Limited - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-2546555
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist Administrator
 company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: Pickering
@@ -302,7 +326,7 @@ job_id: jobg8-23643_225825906
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (25)
+## EXCLUDE (27)
 
 ---
 action: 
@@ -380,18 +404,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Clinical Team Administrator
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Northallerton, DL6 2FG
-source: NHS Jobs
-job_id: nhs-5739388
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Clinical Team Secretary/Administrator
 company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: Harrogate, HG1 3QE
@@ -446,6 +458,18 @@ location: Yorkshire
 source: JobG8
 job_id: jobg8-2360289
 reason: Broad regional label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Assistant
+company: Elevation Recruitment Group - Agency - Permanent
+location: Harrogate
+source: JobG8
+job_id: jobg8-2548206
+reason: Separate employment market.
 ---
 
 ---
@@ -560,6 +584,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Purchase Ledger Assistant
+company: Nigel Wright Group - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2548117
+reason: Broad regional label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: Ripon Farm Services - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2547507
+reason: Broad regional label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist
 company: Yorkshire Health Network
 location: Harrogate, HG1 4DP
@@ -584,22 +632,22 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Sales Ledger Assistant
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-108388417
-reason: Broad regional label; not York-city evidence.
+title: Relief Ward Clerk
+company: York and Scarborough Teaching Hospitals NHS Foundation Trust
+location: Scarborough, YO12 6QL
+source: NHS Jobs
+job_id: nhs-5763707
+reason: Separate employment market.
 ---
 
 ---
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Ward Clerk
-company: Harrogate and District NHS Foundation Trust
-location: Harrogate, HG2 7SX
-source: NHS Jobs
-job_id: nhs-5740133
-reason: Separate employment market.
+title: Sales Ledger Assistant
+company: SI RECRUITMENT LIMITED - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-108388417
+reason: Broad regional label; not York-city evidence.
 ---

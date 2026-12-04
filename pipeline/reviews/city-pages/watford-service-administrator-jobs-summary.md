@@ -4,7 +4,7 @@
 - Live route: `/watford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 113
+- automatic include: 7
+- automatic review: 114
 - automatic exclude: 0
-- effective include: 8
-- effective review: 113
+- effective include: 7
+- effective review: 114
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Rennie Grove Peace Hospice Care
 location: Watford, WD17 3PH
 source: NHS Jobs
 job_id: nhs-5763680
-reason: Exact approved Watford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Estates Administrator
-company: Berry Recruitment - Agency - Temporary
-location: Watford
-source: JobG8
-job_id: jobg8-23643_225799358
 reason: Exact approved Watford workplace.
 ---
 
@@ -120,7 +108,7 @@ job_id: jobg8-23643_225874408
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (113)
+## REVIEW (114)
 
 ---
 action: 
@@ -235,6 +223,18 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Hertfordshire
+source: JobG8
+job_id: jobg8-2548133
+reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: Tate - Agency - Permanent
 location: Tring
 source: JobG8
@@ -276,18 +276,6 @@ location: Hemel Hempstead
 source: JobG8
 job_id: jobg8-2432107
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable / Accounts Assistant
-company: Accountancy Action - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2359836
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
 ---
@@ -348,6 +336,30 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225844969
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Berry Recruitment - Agency - Permanent
+location: Hertfordshire
+source: JobG8
+job_id: jobg8-23643_225902640
+reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Tate - Agency - Temporary
+location: Stevenage
+source: JobG8
+job_id: jobg8-23643_225903066
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -442,7 +454,7 @@ title: Bookkeeper
 company: SelectStaff Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2472132
+job_id: jobg8-2541805
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -546,6 +558,18 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
+title: Commercial Property Paralegal
+company: qed legal - Agency - Permanent
+location: Hitchin
+source: JobG8
+job_id: jobg8-2548099
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Conveyancing Paralegal
 company: Eclectic Recruitment - Agency - Permanent
 location: Hertford
@@ -607,18 +631,6 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Jacob Grey - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2390058
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: Jacob Grey Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
@@ -647,6 +659,18 @@ company: Randstad Finance - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2509663
+reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: SRM RECRUITMENT LIMITED - Agency - Permanent
+location: Hertfordshire
+source: JobG8
+job_id: jobg8-2543364
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -714,6 +738,30 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
+title: Demand and Inventory Planner (Hybrid, UK and Europe)
+company: Zero Surplus - Agency - Permanent
+location: Hertfordshire
+source: JobG8
+job_id: jobg8-23643_225902270
+reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Demand and Inventory Planner (Hybrid, UK and Europe)
+company: Zero Surplus - Agency - Permanent
+location: Hertfordshire
+source: JobG8
+job_id: jobg8-23643_225902304
+reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Digital Content Marketing
 company: System Recruitment - Agency - Permanent
 location: Welwyn Garden City
@@ -732,6 +780,18 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225865136
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Document Controller
+company: Apple Technical Recruitment (UK) Limited - Agency - Permanent
+location: Hertford
+source: JobG8
+job_id: jobg8-23643_225795914
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -767,18 +827,6 @@ company: Morson Edge - Agency - Contract
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225859813
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Family Legal Secretary
-company: qed legal - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2371945
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -906,18 +954,6 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Learning & Development Coordinator
-company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225802025
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Secretary
 company: Additional Resources - Agency - Permanent
 location: Hertfordshire
@@ -984,30 +1020,6 @@ location: Tring
 source: JobG8
 job_id: jobg8-2521815
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: Pure Resourcing Solutions - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2508741
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive - Professional Services
-company: Michael Page - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225801693
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
 ---
@@ -1235,18 +1247,6 @@ company: EA First - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225808057
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchasing Assistant
-company: Portfolio Procurement - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225800799
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 

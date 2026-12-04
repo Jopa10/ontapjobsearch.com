@@ -16,15 +16,39 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 10
+- automatic review: 8
 - automatic exclude: 0
 - effective include: 0
-- effective review: 10
+- effective review: 8
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (10)
+## REVIEW (8)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Lisburn
+source: JobG8
+job_id: jobg8-2544096
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Administrator
+company: Hays Accounts and Finance - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225901459
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -90,59 +114,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Senior Manager - CRM & Relationship Intelligence
-company: A&O Shearman - Agency - Permanent
-location: County Antrim
-source: JobG8
-job_id: jobg8-21582_123860399
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Manager - CRM & Relationship Intelligence
-company: A&O Shearman - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-21582_123860401
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Manager - CRM & Relationship Intelligence
-company: A&O Shearman - Agency - Permanent
-location: County Down
-source: JobG8
-job_id: jobg8-21582_123860545
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Supply Chain Coordinator
 company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225815380
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-2524011
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

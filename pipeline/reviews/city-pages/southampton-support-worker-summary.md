@@ -4,7 +4,7 @@
 - Live route: `/southampton/support-worker`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 25
+- automatic include: 9
+- automatic review: 27
 - automatic exclude: 16
-- effective include: 10
-- effective review: 25
+- effective include: 9
+- effective review: 27
 - effective exclude: 16
 
-## INCLUDE (10)
+## INCLUDE (9)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: Vetro Recruitment - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225670771
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Community Care Worker
-company: SCA Care - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-108382696
 reason: Approved Southampton catchment.
 ---
 
@@ -144,7 +132,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (25)
+## REVIEW (27)
 
 ---
 action: 
@@ -179,6 +167,18 @@ company: Barchester Healthcare - Company - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225889368
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Assistant - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225904319
 reason: Broad location; review before city inclusion.
 ---
 
@@ -420,6 +420,18 @@ location: Hedge End
 source: JobG8
 job_id: jobg8-23643_225825929
 reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Support Worker
+company: Hampshire County Council - Company - Permanent
+location: Havant
+source: JobG8
+job_id: jobg8-1401786890
+reason: Broad location; review before city inclusion.
 ---
 
 ---

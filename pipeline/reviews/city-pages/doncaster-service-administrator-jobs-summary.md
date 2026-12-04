@@ -4,7 +4,7 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 11
-- automatic exclude: 47
-- effective include: 18
-- effective review: 11
-- effective exclude: 47
+- automatic include: 20
+- automatic review: 14
+- automatic exclude: 48
+- effective include: 20
+- effective review: 14
+- effective exclude: 48
 
-## INCLUDE (18)
+## INCLUDE (20)
 
 ---
 action: 
@@ -232,6 +232,30 @@ reason: Approved Doncaster catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Shipping & Logistics Coordinator
+company: Travail Employment Group - Agency - Temporary
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225903274
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Social Media Coordinator
+company: Back TO Work - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225901518
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Training Coordinator / Admin
 company: Michael Page - Agency - Temporary
 location: Doncaster
@@ -240,7 +264,7 @@ job_id: jobg8-23643_225895822
 reason: Approved Doncaster catchment.
 ---
 
-## REVIEW (11)
+## REVIEW (14)
 
 ---
 action: 
@@ -251,6 +275,18 @@ company: Michael Page Finance - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2437723
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Travail Employment Group - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225903082
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
@@ -287,6 +323,30 @@ company: Refood - Agency - Permanent
 location: Bentley
 source: JobG8
 job_id: jobg8-23643_225819676
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Conveyancing Assistant
+company: CRA Consulting - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2543370
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Data Entry
+company: Adecco - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225901304
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
@@ -370,11 +430,11 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2524029
+job_id: jobg8-2541272
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
-## EXCLUDE (47)
+## EXCLUDE (48)
 
 ---
 action: 
@@ -433,18 +493,6 @@ company: Cygnet - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2432157
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Admin Assistant at Brampton Cortonwood Infant School
-company: Brampton Cortonwood Infant School
-location: Barnsley
-source: Teaching Vacancies
-job_id: teaching-vacancies-admin-assistant-at-brampton-cortonwood-infant-school
 reason: Separate employment market.
 ---
 
@@ -512,18 +560,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Administrator
-company: The Talent Division - Agency - Temporary
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225815405
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Assistant Credit Controller
 company: Elevation Recruitment Group - Agency - Permanent
 location: Barnsley
@@ -577,6 +613,18 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_224831378
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Sharp Consultancy - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2544916
 reason: Separate employment market.
 ---
 
@@ -716,6 +764,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Legal secretary
+company: CRA Consulting - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2541832
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Marketing Co-ordinator
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
@@ -733,18 +793,6 @@ company: Support Dogs - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2250915
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: PART TIME ACCOUNT COORDINATOR
-company: Gi Group - Agency - Temporary
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225798831
 reason: Separate employment market.
 ---
 
@@ -872,6 +920,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Sales Support Co-ordinator
+company: Sue Ross Recruitment Ltd - Agency - Temporary
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225903485
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Sales Support Executive
 company: Bowdon Associates Limited - Agency - Permanent
 location: Sheffield
@@ -901,6 +961,18 @@ company: Albion Search - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225823403
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Social Media Coordinator
+company: Back TO Work - Agency - Permanent
+location: Barnsley
+source: JobG8
+job_id: jobg8-23643_225901519
 reason: Separate employment market.
 ---
 

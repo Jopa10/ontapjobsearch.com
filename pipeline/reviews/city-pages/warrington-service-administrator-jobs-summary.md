@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 36
-- automatic review: 15
-- automatic exclude: 10
+- automatic review: 14
+- automatic exclude: 9
 - effective include: 36
-- effective review: 15
-- effective exclude: 10
+- effective review: 14
+- effective exclude: 9
 
 ## INCLUDE (36)
 
@@ -456,7 +456,7 @@ job_id: jobg8-23643_225856922
 reason: Approved conservative Warrington launch catchment.
 ---
 
-## REVIEW (15)
+## REVIEW (14)
 
 ---
 action: 
@@ -626,19 +626,7 @@ job_id: jobg8-23643_225859173
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Desk Administrator
-company: PPM Recruitment - Agency - Permanent
-location: Lymm
-source: JobG8
-job_id: jobg8-23643_225876843
-reason: No approved Warrington catchment rule matched; local review required.
----
-
-## EXCLUDE (10)
+## EXCLUDE (9)
 
 ---
 action: 
@@ -709,18 +697,6 @@ company: Bis Henderson - Agency - Permanent
 location: Runcorn
 source: JobG8
 job_id: jobg8-23643_225863088
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Account Manager
-company: Meriden Media - Agency - Permanent
-location: Runcorn
-source: JobG8
-job_id: jobg8-2386001
 reason: Separate employment market.
 ---
 

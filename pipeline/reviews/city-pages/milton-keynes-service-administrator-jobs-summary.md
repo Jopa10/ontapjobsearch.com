@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 27
+- Effective included jobs: 28
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 27
-- automatic review: 69
+- automatic include: 28
+- automatic review: 68
 - automatic exclude: 0
-- effective include: 27
-- effective review: 69
+- effective include: 28
+- effective review: 68
 - effective exclude: 0
 
-## INCLUDE (27)
+## INCLUDE (28)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225883863
-reason: Exact approved Milton Keynes workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Afternoon Receptionist
-company: Osborne Appointments - Agency - Temporary
-location: Milton Keynes
-source: JobG8
-job_id: jobg8-23643_225884291
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -81,6 +69,18 @@ company: Allstaff - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225830296
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller (Part Time Hours)
+company: Marstep Resourcing Solutions - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-23643_225801549
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -328,6 +328,18 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Single Point of Access Administrator
+company: Central and North West London NHS Foundation Trust
+location: Milton Keynes, MK7 6AA
+source: NHS Jobs
+job_id: nhs-5768144
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Team Assistant
 company: Allstaff - Agency - Permanent
 location: Milton Keynes
@@ -348,7 +360,7 @@ job_id: jobg8-2444286
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (69)
+## REVIEW (68)
 
 ---
 action: 
@@ -858,18 +870,6 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Manager
-company: Connells Group HQ - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2390108
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medical Receptionist
 company: Primary Care Management Solutions Ltd
 location: Aylesbury, HP21 8TR
@@ -947,6 +947,18 @@ company: Risby Air Conditioning Co Ltd - Agency - Permanent
 location: Bourne End
 source: JobG8
 job_id: jobg8-23643_225856641
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Addington Ball - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225901144
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -1139,18 +1151,6 @@ company: Morgan McKinley (Milton Keynes) - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225831978
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Ward clerk
-company: Buckinghamshire Healthcare NHS Trust
-location: Aylesbury, HP21 8AL
-source: NHS Jobs
-job_id: nhs-5738551
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

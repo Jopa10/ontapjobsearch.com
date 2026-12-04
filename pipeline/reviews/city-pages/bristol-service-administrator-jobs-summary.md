@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 60
+- Effective included jobs: 52
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 60
-- automatic review: 12
+- automatic include: 52
+- automatic review: 11
 - automatic exclude: 7
-- effective include: 60
-- effective review: 12
+- effective include: 52
+- effective review: 11
 - effective exclude: 7
 
-## INCLUDE (60)
+## INCLUDE (52)
 
 ---
 action: 
@@ -220,18 +220,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Administrator
-company: Ashley Rees Associates - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225504707
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Customer Service Advisor
 company: Hamilton Woods - Agency - Permanent
 location: Bristol
@@ -268,11 +256,11 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance & Support Administrator
-company: Rise Technical Recruitment - Agency - Permanent
+title: Finance Assistant
+company: Artis Recruitment - Agency - Contract
 location: Bristol
 source: JobG8
-job_id: jobg8-23643_225874835
+job_id: jobg8-23643_225902352
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -297,18 +285,6 @@ company: Citizens Advice Bristol - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225883761
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Freight Co-Ordinator
-company: Travail Employment Group - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225799623
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -357,30 +333,6 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225862505
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Internal Sales
-company: Travail Employment Group - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225799510
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Internal Sales Executive - Electrical Wholesale
-company: Effective Recruitment Solutions Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225799331
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -441,30 +393,6 @@ company: Reed - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2507563
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Part Time Bookkeeper
-company: Alexander Mae (Bristol) Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2369356
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Officer
-company: Reed - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2359986
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -604,18 +532,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Salesforce & Sales Pipeline Coordinator
-company: Adria Solutions - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-108225065
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: School Administrator
 company: North Star 265°
 location: Bristol
@@ -669,18 +585,6 @@ company: Orchard School Bristol
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-student-receptionist-orchard-school-bristol
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Technical Administrator
-company: Acorn by Synergie - Agency - Temporary
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225799979
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -744,7 +648,7 @@ job_id: jobg8-2379185
 reason: Approved conservative Bristol launch catchment.
 ---
 
-## REVIEW (12)
+## REVIEW (11)
 
 ---
 action: 
@@ -834,18 +738,6 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: SEO Web Migration consultant
-company: iO Associates - Agency - Contract
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-108398654
-reason: No approved Bristol catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sixth Form Administrator Role (Part-time)
 company: Yate Academy
 location: Yate
@@ -858,11 +750,11 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
+title: Social Media & Engagement Manager
+company: WinWink Ltd - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2524014
+job_id: jobg8-23643_225900483
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -932,18 +824,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Family Legal Assistant
-company: Yolk Recruitment - Agency - Permanent
-location: Bath
-source: JobG8
-job_id: jobg8-23643_225800376
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Legal Assistant (Family)
 company: Thrive Group - Agency - Permanent
 location: Bath
@@ -956,11 +836,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Legal Secretary (Family)
-company: Thrive Group - Agency - Permanent
+title: Operations Assistant
+company: Flair for Recruitment - Agency - Permanent
 location: Bath
 source: JobG8
-job_id: jobg8-23643_225800119
+job_id: jobg8-2518112
 reason: Separate employment market.
 ---
 
@@ -968,10 +848,22 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Operations Assistant
-company: Flair for Recruitment - Agency - Permanent
+title: Payroll Assistant
+company: Reed - Agency - Permanent
 location: Bath
 source: JobG8
-job_id: jobg8-2518112
+job_id: jobg8-2546567
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Assistant
+company: Reed Technology - Agency - Permanent
+location: Bath
+source: JobG8
+job_id: jobg8-23643_225903590
 reason: Separate employment market.
 ---

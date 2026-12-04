@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 24
+- automatic review: 21
 - automatic exclude: 0
 - effective include: 5
-- effective review: 24
+- effective review: 21
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: teaching-vacancies-trust-finance-officer-term-time-plus-1-week
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (24)
+## REVIEW (21)
 
 ---
 action: 
@@ -95,42 +95,6 @@ company: Baseline Recruit Ltd - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225766980
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Halecroft Recruitment - Agency - Permanent
-location: Trafford
-source: JobG8
-job_id: jobg8-23643_225815533
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Halecroft Recruitment - Agency - Permanent
-location: Trafford
-source: JobG8
-job_id: jobg8-2419851
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrative Assistant
-company: Pennine Care NHS FT
-location: Stockport, SK1 3QD
-source: NHS Jobs
-job_id: nhs-5737590
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -270,18 +234,6 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225801269
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Post Appointment Insolvency Administrator
 company: Imperium Financial Recruitment - Agency - Permanent
 location: Stockport
@@ -371,6 +323,18 @@ company: Pennine Care NHS FT
 location: Ashton-Under-Lyne, OL6 7SR
 source: NHS Jobs
 job_id: nhs-5746924
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Ward Clerk
+company: Manchester University NHS Foundation Trust
+location: Urmston, M14 5SL
+source: NHS Jobs
+job_id: nhs-5769612
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

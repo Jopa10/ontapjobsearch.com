@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 32
+- automatic include: 10
+- automatic review: 25
 - automatic exclude: 0
-- effective include: 9
-- effective review: 32
+- effective include: 10
+- effective review: 25
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (10)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Hays Accounts and Finance - Agency - Temporary
+location: Shrewsbury
+source: JobG8
+job_id: jobg8-23643_225903849
+reason: Exact approved Shrewsbury workplace.
+---
 
 ---
 action: 
@@ -132,19 +144,7 @@ job_id: jobg8-23643_225821529
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (32)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Consula Group LTD - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-2396185
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
+## REVIEW (25)
 
 ---
 action: 
@@ -166,7 +166,7 @@ title: Accounts Assistant
 company: Seymour John - Agency - Permanent
 location: Oswestry
 source: JobG8
-job_id: jobg8-2524392
+job_id: jobg8-2544009
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -178,7 +178,7 @@ title: Accounts Assistant
 company: Seymour John Ltd - Agency - Contract
 location: Oswestry
 source: JobG8
-job_id: jobg8-23643_225856476
+job_id: jobg8-23643_225902094
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -227,30 +227,6 @@ company: One Care (BNSSG) C.I.C.
 location: Whitchurch, BS14 0BB
 source: NHS Jobs
 job_id: nhs-5760458
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Prince Personnel Limited - Agency - Temporary
-location: Telford
-source: JobG8
-job_id: jobg8-23643_225710678
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Brand Manager
-company: Muller UK & Ireland - Company - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-2392081
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -318,18 +294,6 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Digital Marketing Executive
-company: Consula Group LTD - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-2396182
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Administrator
 company: HARILEY SOLUTIONS LTD - Agency - Permanent
 location: Telford
@@ -359,18 +323,6 @@ company: Ethero - Agency - Permanent
 location: Wellington
 source: JobG8
 job_id: jobg8-23643_225808825
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Health and Wellbeing Champion Co-ordinator/Recovery worker
-company: Forward Trust - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-23643_225898892
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -426,35 +378,11 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Logistics Co-Ordinator
-company: KAG Recruitment Consultancy Ltd - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-108378511
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager
 company: FindCore - Agency - Permanent
 location: Oswestry
 source: JobG8
 job_id: jobg8-2507291
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical and Clinical Administrator
-company: Midlands Partnership NHS Foundation Trust
-location: Dawley, Telford, SY1 4RQ
-source: NHS Jobs
-job_id: nhs-5737716
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 17
+- automatic include: 10
+- automatic review: 16
 - automatic exclude: 0
-- effective include: 12
-- effective review: 17
+- effective include: 10
+- effective review: 16
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (10)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Baseline Recruit Ltd - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225766980
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrative Assistant
-company: Pennine Care NHS FT
-location: Stockport, SK1 3QD
-source: NHS Jobs
-job_id: nhs-5737590
 reason: Exact approved Stockport workplace.
 ---
 
@@ -124,18 +112,6 @@ reason: Exact approved Stockport workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225801269
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Post Appointment Insolvency Administrator
 company: Imperium Financial Recruitment - Agency - Permanent
 location: Stockport
@@ -168,31 +144,7 @@ job_id: jobg8-23643_225850411
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (17)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Halecroft Recruitment - Agency - Permanent
-location: Trafford
-source: JobG8
-job_id: jobg8-23643_225815533
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Halecroft Recruitment - Agency - Permanent
-location: Trafford
-source: JobG8
-job_id: jobg8-2419851
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
+## REVIEW (16)
 
 ---
 action: 
@@ -371,6 +323,18 @@ company: Achieve And Learn Trust
 location: Altrincham
 source: Teaching Vacancies
 job_id: teaching-vacancies-trust-finance-officer-term-time-plus-1-week
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Ward Clerk
+company: Manchester University NHS Foundation Trust
+location: Urmston, M14 5SL
+source: NHS Jobs
+job_id: nhs-5769612
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

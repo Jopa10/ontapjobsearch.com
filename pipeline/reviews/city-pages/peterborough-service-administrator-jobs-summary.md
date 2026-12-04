@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 26
+- Effective included jobs: 28
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 26
+- automatic include: 28
 - automatic review: 8
-- automatic exclude: 31
-- effective include: 26
+- automatic exclude: 30
+- effective include: 28
 - effective review: 8
-- effective exclude: 31
+- effective exclude: 30
 
-## INCLUDE (26)
+## INCLUDE (28)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: Cambridgeshire and Peterborough NHS Foundation Trust
 location: Peterborough, PE2 8TY
 source: NHS Jobs
 job_id: nhs-5759420
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Major Recruitment Peterborough - Agency - Temporary
+location: Peterborough
+source: JobG8
+job_id: jobg8-23643_225900546
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -185,18 +197,6 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: Outsource UK - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-2508758
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
 company: Seismic Recruitment - Agency - Contract
 location: Peterborough
 source: JobG8
@@ -225,6 +225,18 @@ company: Entech Technical Solutions Limited - Agency - Contract
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225831803
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Data Entry Clerk
+company: Berry Recruitment - Agency - Temporary
+location: Peterborough
+source: JobG8
+job_id: jobg8-23643_225900650
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -268,6 +280,18 @@ reason: Approved conservative Peterborough launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Governance Support Administrator
+company: Hays Technology - Agency - Temporary
+location: Peterborough
+source: JobG8
+job_id: jobg8-23643_225903940
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: HR Assistant
 company: Vero Hr - Agency - Permanent
 location: Peterborough
@@ -304,18 +328,6 @@ reason: Approved conservative Peterborough launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Purchasing & Supply Chain Coordinator
-company: Huntress - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225852471
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Advisor
 company: Commercial Recruitment - Agency - Permanent
 location: Peterborough
@@ -333,6 +345,18 @@ company: Scout Recruiting LTD - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_221302954
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Temp Data Entry Administrator
+company: Hays Technology - Agency - Temporary
+location: Peterborough
+source: JobG8
+job_id: jobg8-23643_225900833
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -434,7 +458,7 @@ job_id: jobg8-23643_225811453
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (31)
+## EXCLUDE (30)
 
 ---
 action: 
@@ -500,11 +524,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Client Support Administrator
-company: Brevere Group - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-2524463
+title: Administrator
+company: Cambridgeshire and Peterborough NHS Foundation Trust
+location: Huntingdon, PE29 6FN
+source: NHS Jobs
+job_id: nhs-5767880
 reason: Separate employment market.
 ---
 
@@ -512,11 +536,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Contract Credit Controller
-company: Reed - Agency - Permanent
+title: Client Support Administrator
+company: Brevere Group - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2359267
+job_id: jobg8-2524463
 reason: Separate employment market.
 ---
 
@@ -769,18 +793,6 @@ company: Randstad Education - Agency - Temporary
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225860463
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Senior Marketing Executive
-company: Proximity Recruitment - Agency - Permanent
-location: Huntingdon
-source: JobG8
-job_id: jobg8-2386190
 reason: Separate employment market.
 ---
 
