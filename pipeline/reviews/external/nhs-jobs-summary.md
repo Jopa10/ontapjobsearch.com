@@ -2,15 +2,39 @@
 
 review_date: 2026-12-04
 
-- Open Administrative & Clerical rows reviewed: 2006
+- Open Administrative & Clerical rows reviewed: 2008
 - Auto/remembered selected: 330
 - Selected HC Tier A: 168
 - Selected HC Tier B: 162
-- POSS awaiting decision: 1567
+- POSS awaiting decision: 1569
 - Excluded: 0
 - HARD_PASS: 109
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | Yorkshire - North | Scarborough, YO12 6QL | £25760.00 to £27476.00 | Cardio Respiratory Administrator
+source_job_id: 5769701
+title: Cardio Respiratory Administrator
+employer: York and Scarborough Teaching Hospitals NHS Foundation Trust
+region: Yorkshire - North
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9419-26-00044
+factual_fingerprint: c4a8f032534cf920c32c75665e8b4f3f557e63b8472490421d4b6f50e2bb3f6c
+---
+
+---
+action:
+POSS | NHS Jobs | London | Sutton, SM2 5PT | £33262.00 to £36027.00 | Clinical Trial Administrator
+source_job_id: 5769673
+title: Clinical Trial Administrator
+employer: The Royal Marsden NHS Foundation Trust
+region: London
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9282-26-00054
+factual_fingerprint: 483d20faeff4bbe4d28ae7c16424515039bdc136f34875d1b956fab8dfac3285
+---
 
 ---
 action:
