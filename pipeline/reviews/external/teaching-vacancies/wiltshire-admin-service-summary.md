@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-03
-review_fingerprint: 81d4f29168b563d0af1b5c617f953df05733bb5cf94de75f5b6c858a445ae1f3
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 0134c97ab31941a361af6bc4cd2a47a0f8a4533ff2d52d14b3c201c38cce1e28
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 6
-- POSS awaiting decision: 0
+- Records: 13
+- Selected: 7
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: a8e0a0a49f9c23b7c92b99e8abe532409a75d6a40e865f353941ef406ef
 source: Teaching Vacancies
 source_job_id: admin-attendance-officer
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-attendance-officer
+---
+
+---
+action: 
+SELECTED | Wiltshire | Devizes, South West, SN10 3AH | £26,017.00 - £26,847.00 Annually (FTE) Salary dependent on experience | Administration Assistant
+employer: Southbroom St James Academy
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7ff5f17c94401e67b86fdaca42a3ef1911d869ecef3b63d4e7276c06afa6268c
+source: Teaching Vacancies
+source_job_id: administration-assistant-southbroom-st-james-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-southbroom-st-james-academy
 ---
 
 ---
@@ -113,7 +128,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrative
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Wiltshire | Swindon, SN4 7HG | £26,847.00 - £29,542.00 Annually (FTE) Salary depending on experience | Payroll Administrator
+employer: Ascend Learning Trust
+closing_date: 2026-12-21T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 44e93084494508724745ade6a6a5d7a269071c7cf6b3a6f3b4573e95153081a5
+source: Teaching Vacancies
+source_job_id: payroll-administrator-ascend-learning-trust-swindon-not-recorded
+source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-administrator-ascend-learning-trust-swindon-not-recorded
+---
 
 ## EXCLUDED BY REVIEW
 
@@ -123,6 +151,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrative
 
 - [Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-st-osmund-s-catholic-primary-school-salisbury) — No usable numeric salary.
 - [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-bulford-st-leonard-s-c-of-e-va-primary-school-salisbury-wiltshire) — Insufficient admin/service evidence.
+- [Examinations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/examinations-coordinator-hardenhuish-school) — Insufficient admin/service evidence.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-56c9ef4b-60a2-4c75-ba54-7f6bcfb3eb3c) — Insufficient admin/service evidence.
 - [Primary Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/primary-operations-manager-excalibur-academies-trust) — Excluded senior/management title.
 

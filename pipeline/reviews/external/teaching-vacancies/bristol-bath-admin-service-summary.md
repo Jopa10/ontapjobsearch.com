@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bristol & Bath
 
-review_date: 2026-12-03
-review_fingerprint: 80b975b1bed3d9dd26e201bf6b733fd9c916d7541afb2a26197fbde25608e813
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 429f3bd79fe968df251d086cefb550179149c79dbdd343b0f0cae1fcada747a3
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Bristol & Bath
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 6
+- Records: 10
+- Selected: 7
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 2
@@ -30,7 +30,7 @@ reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 987f7d9638be2d9980f82ed764a9ed9120117c332f203d2ab9fa1a060157dec0
+factual_fingerprint: 07314cedff276680206277da7d2cc124dd0cc778c5b9c867b16d359f119a1633
 source: Teaching Vacancies
 source_job_id: officer-administrator-ftc
 source_url: https://teaching-vacancies.service.gov.uk/jobs/officer-administrator-ftc
@@ -79,6 +79,21 @@ factual_fingerprint: f1bda74bce5da97a45d1f4761f62462e3388ec6f943aebf2bc532b8270f
 source: Teaching Vacancies
 source_job_id: school-administrator-9a743689-f06f-4d48-a1e9-e6d50eeadb67
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-9a743689-f06f-4d48-a1e9-e6d50eeadb67
+---
+
+---
+action: 
+SELECTED | Bristol & Bath | Bristol, South West, BS5 0TJ | £26,847.00 Annually (FTE) | School Administrator
+employer: St Nicholas of Tolentine Catholic Primary School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a87ed85ddc1a5327d99c581452211e5761dd6abce3ec1164ab825073fbcef04b
+source: Teaching Vacancies
+source_job_id: school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
 ---
 
 ---

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-03
-review_fingerprint: 0bcb7e24543a49ebf483ca1475bfa09d10177b72cf5c837921ad98cb8aac6843
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: f4298c339f5b86b93734f97f1b75ed4c04c2eba90b8d720c952effff9ca4624a
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -85,12 +85,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-winds
 action: 
 SELECTED | West Midlands - Black Country | Wolverhampton, West Midlands, WV3 9DU | £26,427.00 - £26,847.00 Annually (FTE) | Receptionist with Administration
 employer: St Edmund's Catholic Academy
-closing_date: 2026-12-03T23:59:00+00:00
+closing_date: 2026-12-11T12:00:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 79a9c8e7b6d55a7f4af5b8fd59ce5747cfccabc047ab0ca1025c7e70575b4e1e
+factual_fingerprint: af04f48c0307b4aeffb546ce7b47b875995dd7a95322484e89e316c31d265f5a
 source: Teaching Vacancies
 source_job_id: receptionist-with-administration
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-with-administration
@@ -106,11 +106,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-with-adm
 
 ## HARD_PASS
 
+- [2 day Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/2-day-personal-care-assistant) — Insufficient admin/service evidence.
 - [Compliance Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/compliance-administration-manager) — Excluded senior/management title.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-st-francis-of-assisi-catholic-college) — Excluded senior/management title.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-hales-valley-trust) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-tameside-primary-academy) — Excluded senior/management title.
-- [Office Manager/PA](https://teaching-vacancies.service.gov.uk/jobs/office-manager-pa) — Excluded senior/management title.
 - [Resources Manager](https://teaching-vacancies.service.gov.uk/jobs/resources-manager-queen-mary-s-grammar-school) — Excluded senior/management title.
 - [School Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/school-operations-manager-priory-primary-school) — Excluded senior/management title.
 - [Trust Accountant](https://teaching-vacancies.service.gov.uk/jobs/trust-accountant-windsor-academy-trust) — Salary over £50k.

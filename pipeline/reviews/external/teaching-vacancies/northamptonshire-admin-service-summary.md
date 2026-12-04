@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-12-03
-review_fingerprint: 5df068f851b08abb863a0f568c6407372afdcf73bbf619cb32717fc98819af2e
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: da9886ec4d6304afa4d0058b1f5cacee45d61abe81f1ffcc3dea99926addc4bb
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 12
-- Selected: 5
+- Selected: 6
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
 
@@ -64,6 +64,21 @@ factual_fingerprint: 0be003e3c5d8aa92256a8a3086f6ee16c080fe48738e64e578a5dce5528
 source: Teaching Vacancies
 source_job_id: ehcp-and-student-services-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/ehcp-and-student-services-administrator
+---
+
+---
+action: 
+SELECTED | Northamptonshire | Kettering, East Midlands, NN15 7AA | £28,368.00 - £30,277.00 Annually (Actual) BWT Grade 6, Point 16-18 | Examinations Officer
+employer: Kettering Science Academy
+closing_date: 2026-12-14T23:59:00+00:00
+reason: Clear admin/service title: examinations officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: aace6fc175742c01930426b3eaac97a3ed043b0aa1cb7633e3966d14c46d2a91
+source: Teaching Vacancies
+source_job_id: examinations-officer-kettering-science-academy-kettering-northamptonshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-kettering-science-academy-kettering-northamptonshire
 ---
 
 ---
@@ -136,8 +151,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-administr
 
 - [Casual Mini Bus Driver](https://teaching-vacancies.service.gov.uk/jobs/casual-mini-bus-driver-kingswood-secondary-academy) — No usable numeric salary.
 - [Data Apprentice](https://teaching-vacancies.service.gov.uk/jobs/data-apprentice-fc338d4c-5ff4-4177-bfa6-fee890e9c710) — Insufficient admin/service evidence.
-- [Head of Marketing, Engagement & Communications](https://teaching-vacancies.service.gov.uk/jobs/head-of-marketing-engagement-communications) — Excluded senior/management title.
-- [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-76534355-af89-45a3-936c-3fdc5fe94bd4) — Salary over £50k.
+- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-wrenn-school) — Insufficient admin/service evidence.
 - [Office Manager / PA to the Headteacher](https://teaching-vacancies.service.gov.uk/jobs/office-manager-pa-to-the-headteacher-moulton-school-and-science-college-northampton-northamptonshire) — Excluded senior/management title.
 
 ## Safety boundary

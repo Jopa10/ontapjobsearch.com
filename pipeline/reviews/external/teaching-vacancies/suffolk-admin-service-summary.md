@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-03
-review_fingerprint: 46b29907d512e2361de3a390a0b643764a99887797f04d16de4ed41c9d5efb22
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: cd168589d143b99255c5c67327955214bd36efe5bf6a3ee6b733f9ff638721f3
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 6
+- Records: 9
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 4
@@ -34,36 +34,6 @@ factual_fingerprint: 9b516a966bc3779342355aabf55abd7f5fa27034596a3eba12bba6b8cd6
 source: Teaching Vacancies
 source_job_id: administration-assistant-attendance-ormiston-denes-academy-lowestoft-suffolk
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-attendance-ormiston-denes-academy-lowestoft-suffolk
----
-
----
-action: 
-SELECTED | Suffolk | Ipswich, East of England, IP8 3SU | £26,017 - £26,847 per annum (Dependent on qualifications and experience) | Curriculum Administrator
-employer: One Sixth Form College
-closing_date: 2026-12-04T08:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c1e2c5e60079eeacdf1d8f9e6f0d566c807672b47ee338e4d3ef270143c9d546
-source: Teaching Vacancies
-source_job_id: curriculum-administrator-one-sixth-form-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/curriculum-administrator-one-sixth-form-college
----
-
----
-action: 
-SELECTED | Suffolk | Ipswich, East of England, IP2 8PL | £25,646.00 - £26,920.00 Annually (Actual) | Examinations Officer
-employer: Stoke High School - Ormiston Academy
-closing_date: 2026-12-04T12:00:00+00:00
-reason: Clear admin/service title: examinations officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c33e2caee9b19f9e40dce20978258ad6febb8a7fa18a2aaa22aa63985bc9e274
-source: Teaching Vacancies
-source_job_id: examinations-officer-5c03bed0-c587-4b17-afeb-2ca29fd336b1
-source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-5c03bed0-c587-4b17-afeb-2ca29fd336b1
 ---
 
 ---

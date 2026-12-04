@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - East
 
-review_date: 2026-12-03
-review_fingerprint: b45f0ddc95d01cce82c3e3d53fe9d90685475a85330e59d7d44646f806019d11
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Cheshire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -14,27 +14,14 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 2
-- Selected: 1
+- Selected: 0
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 2
 
 ## SELECTED
 
----
-action: 
-SELECTED | Cheshire - East | Macclesfield, North West, SK11 9QU | £19,080.00 - £20,798.00 Annually (Actual) Would consider Grade 6 for exceptional skills | School Administrator
-employer: Gawsworth Primary School
-closing_date: 2026-12-03T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: d486248e7e0b639fe04336fe52da07c7f3c6cbb443d7bff5b7664cf87034f595
-source: Teaching Vacancies
-source_job_id: school-administrator-gawsworth-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-gawsworth-primary-school
----
+- None.
 
 ## POSS — choose SELECT or EXCLUDE
 
@@ -47,6 +34,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 ## HARD_PASS
 
 - [Head of Governance and Compliance](https://teaching-vacancies.service.gov.uk/jobs/head-of-governance-and-compliance-the-learning-partnership-academies-trust) — Excluded senior/management title.
+- [Trust Finance and Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/trust-finance-and-payroll-officer-youth-engagement-schools-trust) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

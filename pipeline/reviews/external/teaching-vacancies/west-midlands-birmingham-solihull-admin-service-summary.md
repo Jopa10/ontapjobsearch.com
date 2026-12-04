@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-03
-review_fingerprint: 0ac7a80d58e5ece707438c0df52de4fd98118aae3e7086f6a9550f5ff598ef30
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 8ca0d964b6d9a8344a105be516373c27e90667a8824d4978f7ff105836c086e7
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 27
-- Selected: 8
-- POSS awaiting decision: 6
+- Records: 26
+- Selected: 9
+- POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 13
 
@@ -98,21 +98,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B45 0EU | £28,899.00 - £30,345.00 Annually (Actual) SCP 13-16 FTE £30,023-£31,525 (Actual Salary: £28,899-£30,345) | Attendance & Admissions Officer
-employer: King Edward VI Balaam Wood Academy
-closing_date: 2026-12-04T09:00:00+00:00
-reason: Clear admin/service title: admissions officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ea62224b58352dddb3cca22a1a19ad6e422dcc001f09ed519866621e6f42b490
-source: Teaching Vacancies
-source_job_id: attendance-admissions-officer-king-edward-vi-balaam-wood-academy-birmingham-west-midlands
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-admissions-officer-king-edward-vi-balaam-wood-academy-birmingham-west-midlands
----
-
----
-action: 
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B26 3HU | £13,280.00 - £14,366.00 Annually (Actual) | Attendance and Admin Assistant
 employer: St Thomas More Catholic Primary School
 closing_date: 2026-12-09T09:00:00+00:00
@@ -124,6 +109,36 @@ factual_fingerprint: 44912b4bc339400f7f9578c0a450c3cad9cab3c99fd8b4f609874f0b8b5
 source: Teaching Vacancies
 source_job_id: attendance-and-admin-assistant-st-thomas-more-catholic-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-and-admin-assistant-st-thomas-more-catholic-primary-school
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B28 8RY | £11,246.00 - £12,445.00 Annually (Actual) | Attendance Officer
+employer: Lakey Lane Primary School
+closing_date: 2027-01-05T23:59:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ec7320afc224026b156b69aecb43da631bd0c8eb05a28448df12e5c77dadc54f
+source: Teaching Vacancies
+source_job_id: attendance-officer-lakey-lane-primary-school-birmingham-west-midlands
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-lakey-lane-primary-school-birmingham-west-midlands
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Sutton Coldfield, West Midlands, B73 6UE | £11,246.00 - £12,445.00 Annually (Actual) | Attendance Officer
+employer: Sutton Park Primary
+closing_date: 2027-01-05T23:59:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 03e0721cc590c5c1fd79dfe75ea335a5bc60376a458a01ef7ab3a2ab5c316bfe
+source: Teaching Vacancies
+source_job_id: attendance-officer-sutton-park-primary-sutton-coldfield-west-midlands
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-sutton-park-primary-sutton-coldfield-west-midlands
 ---
 
 ---
@@ -152,10 +167,10 @@ reason: Borderline school administration title: data officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: d9d23597e5db6babb66d7a68ef6e60966c97fb69af6dddaeb8a111469bbf5449
+factual_fingerprint: 93e3217546791d401da60eb19d44c797379135fe50ee87c95e62768df4ceeafa
 source: Teaching Vacancies
-source_job_id: data-officer-cc17e3fa-7c80-44b9-9030-043dfcaf4856
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-cc17e3fa-7c80-44b9-9030-043dfcaf4856
+source_job_id: data-officer-51220ec4-7255-4dca-8712-3500845d81a1
+source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-51220ec4-7255-4dca-8712-3500845d81a1
 ---
 
 ---
@@ -175,21 +190,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-thi
 
 ---
 action: 
-POSS | West Midlands - Birmingham & Solihull | Sutton Coldfield, West Midlands, B75 5NL | £25,614 - £29,071 | Office Administrator
-employer: Little Sutton Primary School
-closing_date: 2026-12-04T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 1d4525e6a077021ba523bdaafadfefbf29a20b9107629009292235f6ec5a9e0a
-source: Teaching Vacancies
-source_job_id: office-administrator-little-sutton-primary-school-sutton-coldfield-west-midlands
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-little-sutton-primary-school-sutton-coldfield-west-midlands
----
-
----
-action: 
 POSS | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B91 3NZ | £25,614.00 - £26,427.00 Annually (FTE) | Office Administrator
 employer: St Augustine's Catholic Primary School
 closing_date: 2027-01-05T12:00:00+00:00
@@ -201,21 +201,6 @@ factual_fingerprint: ad842329ec8848b7053b3f447fbae8476cda6fdbf678343cdc6a42de9a7
 source: Teaching Vacancies
 source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
----
-
----
-action: 
-POSS | West Midlands - Birmingham & Solihull | Solihull, B91 3PD | £29,542.00 - £31,526.00 Annually (FTE) Actual salary £4571 to £4959 p/a 250 hours per year over 38 weeks (6.75 hours per week) | Regional Hub Governance Professional
-employer: Tudor Grange Academies Trust
-closing_date: 2026-12-04T12:00:00+00:00
-reason: Borderline school administration title: governance professional
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 47173c8197cfda778401942d21eb5ec5b3c17f541fa8588c7cad3d675a21dab5
-source: Teaching Vacancies
-source_job_id: regional-hub-governance-professional-tudor-grange-academies-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/regional-hub-governance-professional-tudor-grange-academies-trust
 ---
 
 ---
@@ -245,13 +230,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 - [Communication and Engagement Officer (Fixed term Maternity cover)](https://teaching-vacancies.service.gov.uk/jobs/communication-and-engagement-officer-fixed-term-maternity-cover) — Insufficient admin/service evidence.
 - [Cover Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/cover-co-ordinator-langley-school) — Insufficient admin/service evidence.
 - [Data Manager – Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/data-manager-maternity-cover-king-edward-vi-camp-hill-school-for-girls) — Excluded senior/management title.
-- [Exam Access Arrangement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/exam-access-arrangement-coordinator) — Insufficient admin/service evidence.
-- [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-leigh-trust-birmingham-not-recorded) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-pa-community-trust) — Insufficient admin/service evidence.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-bloomsbury-nursery-school-birmingham-west-midlands) — Excluded senior/management title.
 - [Regional Commercial Procurement Manager](https://teaching-vacancies.service.gov.uk/jobs/regional-commercial-procurement-manager-e15d4a7c-6c63-4d75-990a-2e0fe01305d0) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-eden-boys-school-birmingham) — Excluded senior/management title.
 - [School Office Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-office-senior-administrator) — Excluded senior/management title.
 - [Senior Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/senior-admin-assistant-birches-green-primary-school-birmingham) — Excluded senior/management title.
+- [Senior School Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-school-administrator-st-anne-s-catholic-primary-school) — Excluded senior/management title.
 
 ## Safety boundary
 

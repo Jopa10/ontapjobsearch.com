@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - East
 
-review_date: 2026-12-03
-review_fingerprint: 412d84dc890777f9ecd9230ebbb65711ab2f05e9a437be212bed706d038759ec
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 77f2dd5cc2588f14e653c6ef7dc1c82dbe2e45a28e5949760b0a420720896ee3
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Yorkshire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
-- Selected: 1
+- Records: 4
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 2
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Yorkshire - East | Hull, Yorkshire and the Humber, HU7 4WR | £9711 - £10024 per annum | Receptionist
+employer: Lift Kingswood
+closing_date: 2026-12-10T12:44:27+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 165e1dd4ce89b17ea87352cf47a4c8f7ca7821d15f2279ca236adaede7cadcc2
+source: Teaching Vacancies
+source_job_id: receptionist-lift-kingswood
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-lift-kingswood
+---
 
 ---
 action: 
@@ -47,6 +62,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 ## HARD_PASS
 
 - [Chief Financial and Operating Officer (CFOO)](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-and-operating-officer-cfoo) — Excluded senior/management title.
+- [Human Resources Business Partner (HRBP)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-hrbp) — Salary over £50k.
 
 ## Safety boundary
 

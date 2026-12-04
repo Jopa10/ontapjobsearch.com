@@ -1,0 +1,103 @@
+{
+  "contract_version": "teaching-vacancies-national-v3",
+  "generated_at": "2026-12-04T15:26:02+00:00",
+  "run_date": "2026-12-04",
+  "source": "Teaching Vacancies",
+  "source_scope": "England-wide; no Ontap regional restriction",
+  "full_sweeps": 1,
+  "route_audit_retry_delays_seconds": [
+    2.0,
+    5.0
+  ],
+  "records": 574,
+  "detail_records_discovered": 575,
+  "detail_failures_quarantined": 0,
+  "detail_failure_threshold": 15,
+  "detail_failures": [],
+  "detail_listing_race_404s": [
+    "https://teaching-vacancies.service.gov.uk/jobs/school-administrator-walpole-highway-primary-school"
+  ],
+  "manifest_sha256": "9770975d5e39b3b86e6b5b86700aa3c984921b04185b69a6e79e57b4183d1284",
+  "routes": [
+    {
+      "name": "administration-category",
+      "query": "Administration, HR, data and finance",
+      "url": "https://teaching-vacancies.service.gov.uk/administration-hr-data-finance-jobs",
+      "reported_total": 536,
+      "pages_fetched": 54,
+      "listing_occurrences": 536,
+      "unique_urls": 536,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:administrator",
+      "query": "administrator",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=administrator",
+      "reported_total": 113,
+      "pages_fetched": 12,
+      "listing_occurrences": 113,
+      "unique_urls": 111,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:administrative",
+      "query": "administrative",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=administrative",
+      "reported_total": 26,
+      "pages_fetched": 3,
+      "listing_occurrences": 26,
+      "unique_urls": 26,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:receptionist",
+      "query": "receptionist",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=receptionist",
+      "reported_total": 35,
+      "pages_fetched": 4,
+      "listing_occurrences": 35,
+      "unique_urls": 35,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:office",
+      "query": "office",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=office",
+      "reported_total": 42,
+      "pages_fetched": 5,
+      "listing_occurrences": 42,
+      "unique_urls": 42,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:business support",
+      "query": "business support",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=business+support",
+      "reported_total": 20,
+      "pages_fetched": 2,
+      "listing_occurrences": 20,
+      "unique_urls": 20,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:exams officer",
+      "query": "exams officer",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=exams+officer",
+      "reported_total": 5,
+      "pages_fetched": 1,
+      "listing_occurrences": 5,
+      "unique_urls": 5,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:personal assistant",
+      "query": "personal assistant",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=personal+assistant",
+      "reported_total": 13,
+      "pages_fetched": 2,
+      "listing_occurrences": 13,
+      "unique_urls": 13,
+      "audit_attempts": 1
+    }
+  ]
+}

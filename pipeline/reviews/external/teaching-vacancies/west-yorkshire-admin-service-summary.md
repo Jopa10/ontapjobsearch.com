@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-03
-review_fingerprint: e9064bda27a0eb3286bb7eea69fc618fc540fca30fb563418d2ecc8c7eebfcd3
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 015b17508499c692fd4fc22655cdc863268c87bb92c569ff39002fada3b8637b
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 40
-- Selected: 11
+- Records: 37
+- Selected: 8
 - POSS awaiting decision: 7
 - Excluded: 0
 - Hard pass: 22
 
 ## SELECTED
-
----
-action: 
-SELECTED | Yorkshire - West | Huddersfield, Yorkshire and the Humber, HD2 2JT | £25,583.00 - £25,989.00 Annually (FTE) Kirklees Grade 5 | Business Support Officer
-employer: All Saints Catholic College
-closing_date: 2027-01-05T09:00:00+00:00
-reason: Clear admin/service title: business support officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 22fbd545017f677d5cce36107fef15c6e3ecac9830a93af8e362246454ccb3eb
-source: Teaching Vacancies
-source_job_id: business-support-officer-730515fe-0008-4a73-995a-3143228a533f
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-730515fe-0008-4a73-995a-3143228a533f
----
 
 ---
 action: 
@@ -64,21 +49,6 @@ factual_fingerprint: 38e1955bac53fceaf60b988adb1809c5105966f19c218f50647dc63e697
 source: Teaching Vacancies
 source_job_id: examinations-officer-greenhead-college
 source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-greenhead-college
----
-
----
-action: 
-SELECTED | Yorkshire - West | Knottingley, Yorkshire and the Humber, WF11 0BZ | £33,673.00 - £36,581.00 Annually (FTE) Grade G Points 20 - 24 (£33,673 - £36,581 Full Time Equivalent). The minimum actual pro rata salary per annum for this job starts at £30,104.34. | PA to Principal (7934)
-employer: De Lacy Academy
-closing_date: 2026-12-03T23:59:00+00:00
-reason: Clear admin/service title: pa to
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: afc081d18848231956fb3272c17f896ebeefada118a3d10ca9231d25bf31fa28
-source: Teaching Vacancies
-source_job_id: pa-to-principal-7934
-source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-7934
 ---
 
 ---
@@ -128,17 +98,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/post-16-attendance-of
 
 ---
 action: 
-SELECTED | Yorkshire - West | Batley, Yorkshire and the Humber, WF17 0AD | £23,021.00 Annually (Actual) Grade 5 | Receptionist/Administration Officer
-employer: Batley Grammar School
-closing_date: 2026-12-03T09:00:00+00:00
+SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS9 0JY | £17,800.00 - £18,369.00 Annually (Actual) Band B1. SCP 4 - 6 . FTE: £26,016 - £26,847 | Receptionist/Administrator
+employer: Meadowfield Primary School
+closing_date: 2027-01-05T09:00:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: NEW_REVIEW
-factual_fingerprint: aded80c6e3ef87123b6175bb1db567c9affa42d5f77e081ec926769c12369689
+factual_fingerprint: 4564efb52edfe2fd4157b4afe1e5770141b5ab8c3123653b4e59b8e4672a1a63
 source: Teaching Vacancies
-source_job_id: receptionist-administration-officer-batley-grammar-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administration-officer-batley-grammar-school
+source_job_id: receptionist-administrator-e1996982-db9e-411d-a00a-c892f0dc095f
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-e1996982-db9e-411d-a00a-c892f0dc095f
 ---
 
 ---
@@ -154,21 +124,6 @@ factual_fingerprint: 5604e791516e4c8cf432718a849aa8e2bac1d54557766d85427743e79bc
 source: Teaching Vacancies
 source_job_id: school-office-administrator-castleford-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-administrator-castleford-academy
----
-
----
-action: 
-SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS14 6HA | £25,061.00 - £25,646.00 Annually (Actual) Grade B3, SCP 7 - 11 | SEND Administrator
-employer: Leeds East Academy
-closing_date: 2026-12-04T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: e6ae7886fbb2f5333b9108cdf2db7f2293a5c76799a558d0e5e1879626dfdb14
-source: Teaching Vacancies
-source_job_id: send-administrator-leeds-east-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-leeds-east-academy
 ---
 
 ---
@@ -265,6 +220,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-e6314fd
 
 ---
 action: 
+POSS | Yorkshire - West | Huddersfield, Yorkshire and the Humber, HD2 2JT | £25,583.00 - £25,989.00 Annually (FTE) Kirklees Grade 5 | Business Support Officer
+employer: All Saints Catholic College
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 22fbd545017f677d5cce36107fef15c6e3ecac9830a93af8e362246454ccb3eb
+source: Teaching Vacancies
+source_job_id: business-support-officer-730515fe-0008-4a73-995a-3143228a533f
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-730515fe-0008-4a73-995a-3143228a533f
+---
+
+---
+action: 
 POSS | Yorkshire - West | Brighouse, Yorkshire and the Humber, HD6 3JT | £27,274.00 - £29,071.00 Annually (FTE) NJC Scale Points 7 – 11: £27,274- £29,071 per annum (FTE). The actual salary will be £18,853 - £20,095 per annum based on working 35 hours, term time only. | Finance Assistant
 employer: Field Lane Primary School
 closing_date: 2027-01-10T23:59:00+00:00
@@ -278,21 +248,6 @@ source_job_id: finance-assistant-field-lane-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-field-lane-primary-school
 ---
 
----
-action: 
-POSS | Yorkshire - West | Bradford, Yorkshire and the Humber, BD9 6AL | £22,147.00 - £22,854.00 Annually (Actual) | Receptionist
-employer: Beckfoot Upper Heaton
-closing_date: 2026-12-09T07:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 31a4106b627b9475b00d2c8afc7d68dbf7d4a8874514706a032a702fb4beb94f
-source: Teaching Vacancies
-source_job_id: receptionist-beckfoot-upper-heaton
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-beckfoot-upper-heaton
----
-
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -300,10 +255,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-beckfoot
 ## HARD_PASS
 
 - [Academy Compliance and Premises Manager](https://teaching-vacancies.service.gov.uk/jobs/academy-compliance-and-premises-manager) — Out-of-scope occupation: premises manager.
-- [Attendance and Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-and-welfare-officer-leeds-city-academy) — Insufficient admin/service evidence.
-- [Chief Financial Officer (CFO)](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-cfo-owlcotes-multi-academy-trust) — Excluded senior/management title.
 - [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-north-rigton-church-of-england-primary-school) — Insufficient admin/service evidence.
-- [Clerical Officer](https://teaching-vacancies.service.gov.uk/jobs/clerical-officer-wakefield-snapethorpe-primary-school-wakefield) — Insufficient admin/service evidence.
+- [Data and Exams Assistant (7698)](https://teaching-vacancies.service.gov.uk/jobs/data-and-exams-assistant-7698-the-elland-academy) — Insufficient admin/service evidence.
 - [Data Compliance Officer (8043)](https://teaching-vacancies.service.gov.uk/jobs/data-compliance-officer-8043) — Insufficient admin/service evidence.
 - [Director of People & Culture](https://teaching-vacancies.service.gov.uk/jobs/director-of-people-culture-shipley-college) — Excluded senior/management title.
 - [Employee Relations (ER) Advisor - Fixed Term until 17th December 2027](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-er-advisor-fixed-term-until-17th-december-2027) — No usable numeric salary.
@@ -312,12 +265,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-beckfoot
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-dixons-academies-trust) — Salary over £50k.
 - [Finance Manager (8009)](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-8009) — Excluded senior/management title.
 - [HR Administration Team Leader](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-team-leader) — Excluded senior/management title.
-- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-crawshaw-academy) — Insufficient admin/service evidence.
+- [Human Resources Assistant](https://teaching-vacancies.service.gov.uk/jobs/human-resources-assistant-white-rose-academies-trust) — Insufficient admin/service evidence.
 - [Human Resources Business Partner (Central HR Team)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-central-hr-team-b55206d0-76f0-4888-a689-a37af52e0913) — Salary over £50k.
-- [Inclusion Lead (Primary Phase)](https://teaching-vacancies.service.gov.uk/jobs/inclusion-lead-primary-phase) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-397c2f2d-ad90-4166-84b6-608e3f6de121) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-beckfoot-priestthorpe-primary-school-nursery) — Excluded senior/management title.
+- [PA and Office Manager (8028)](https://teaching-vacancies.service.gov.uk/jobs/pa-and-office-manager-8028) — Excluded senior/management title.
 - [PA to Principal & Office Manager](https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-office-manager-outwood-academy-freeston) — Excluded senior/management title.
 - [Reprographics and Resources Technician](https://teaching-vacancies.service.gov.uk/jobs/reprographics-and-resources-technician) — Out-of-scope occupation: technician.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-augustine-s-cofe-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-tong-leadership-academy-bradford-west-yorkshire) — Excluded senior/management title.
 - [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-leodis-academies-trust) — Excluded senior/management title.
 - [Senior Operations Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-operations-administrator) — Excluded senior/management title.

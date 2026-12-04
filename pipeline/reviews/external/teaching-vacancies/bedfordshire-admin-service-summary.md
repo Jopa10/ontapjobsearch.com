@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-03
-review_fingerprint: 034e7ad57f149432a81f5132184bd01d7a48e87008a24da58d4ba60cffbcb556
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: bd17d02e09bf4ef9942fb1dc22e830656e8d7581a63c6d2f303fa9c3d777d881
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
+- Records: 13
 - Selected: 3
-- POSS awaiting decision: 0
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -53,14 +53,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-school-o
 
 ---
 action: 
-SELECTED | Bedfordshire | Henlow, East of England, SG16 6AN | £25,614.00 - £26,428.00 Annually (FTE) Pay scale: NJC Scale Level 2B Points 3 –5 FTE £25614—26428 Contract: Part time | SEND Administrator
+SELECTED | Bedfordshire | Henlow, East of England, SG16 6AN | £25,614.00 - £26,428.00 Annually (FTE) Pay scale: NJC Scale Level 2B Points 3 –5 Pro rata'd Salary - £10897.29 - £11243.60 | SEND Administrator
 employer: Henlow Church of England Academy
 closing_date: 2026-12-10T12:00:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: d694867791ea6ea191ea18f58b5ff42fcb0a379844c7f8161a93397e85fb4511
+factual_fingerprint: 045387fb1a8f0a371b721c150d3dd6b2335a7ea6567caf4e1ab02d0fca7556af
 source: Teaching Vacancies
 source_job_id: send-administrator-henlow-church-of-england-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-henlow-church-of-england-academy
@@ -68,7 +68,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-he
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Bedfordshire | Luton, East of England, LU2 7AE | £36,581.00 - £38,510.00 Annually (FTE) This is the full time equivalent salary | HR & Payroll Lead
+employer: Cardinal Newman Catholic School A Specialist Science College
+closing_date: 2026-12-10T23:59:00+00:00
+reason: Part-time finance requires actual earnings/hours and qualification checks
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: fac6a33907ce32907cc482cf657d032dc1d2f980fb7783b1255db79205934caa
+source: Teaching Vacancies
+source_job_id: hr-payroll-lead
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-lead
+---
 
 ## EXCLUDED BY REVIEW
 
@@ -79,9 +92,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-he
 - [Attendance Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-0aafd306-24bd-4142-babf-029988a737dd) — No usable numeric salary.
 - [Clerical Assistant - Maternity + Fixed Term](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-maternity-fixed-term) — Insufficient admin/service evidence.
 - [Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/cover-manager-bedford-academy-bedford-bedfordshire) — Excluded senior/management title.
-- [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-bedford-inclusive-learning-and-training-trust-bedford-not-recorded) — Excluded senior/management title.
 - [Finance manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-etonbury-academy) — Excluded senior/management title.
+- [Inclusion Assistant](https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-5dbc5ca7-6503-46fe-a2f1-bb68fd3c3608) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-parklea-primary-school) — Excluded senior/management title.
+- [School Operations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/school-operations-coordinator-f1f6c125-5347-4189-a595-0d41e0045f62) — Insufficient admin/service evidence.
 - [Science Technician](https://teaching-vacancies.service.gov.uk/jobs/science-technician-7f3a1012-40b4-49d6-8a1b-c9113f13a18a) — Out-of-scope occupation: technician.
 - [Trust Governance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-governance-manager-bedfordshire-schools-trust-limited) — Excluded senior/management title.
 

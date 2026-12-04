@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-03
-review_fingerprint: eb192998582d0c0e5b503bcc4425a6ed387866a0af549f9da3548b186e79f60c
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 845a53088fae8a9441b05779624e2ef1e22aeab36f803736fc7199bdf744da77
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
+- Records: 13
 - Selected: 4
-- POSS awaiting decision: 1
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
-
----
-action: 
-SELECTED | Essex | Southend-on-Sea, East of England, SS1 2NS | £24,165.00 - £26,175.00 Annually (Actual) Level 5 Points 7 to 12 | Admin Assistant
-employer: Porters Grange Primary School and Nursery
-closing_date: 2026-12-04T12:00:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 04d7801e2478729ba290f6dea801ac474e020409579b1adb256e8e5bb8cd9e7e
-source: Teaching Vacancies
-source_job_id: admin-assistant-porters-grange-primary-school-and-nursery
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-porters-grange-primary-school-and-nursery
----
 
 ---
 action: 
@@ -81,7 +66,37 @@ source_job_id: send-co-educator-one-to-one-personal-assistant
 source_url: https://teaching-vacancies.service.gov.uk/jobs/send-co-educator-one-to-one-personal-assistant
 ---
 
+---
+action: 
+SELECTED | Essex | Colchester, East of England, CO3 4QS | £30,515.00 - £32,578.00 Annually (Actual) Local Government Pay Scale 6, Point 14-18 | Site Administrator
+employer: Philip Morant School and College
+closing_date: 2026-12-14T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: bfc29c66b91ae0133dd05e533adadf414a815ac1b5c41d84dcb765eab2ad18bd
+source: Teaching Vacancies
+source_job_id: site-administrator-philip-morant-school-and-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/site-administrator-philip-morant-school-and-college
+---
+
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Essex | Basildon, East of England, SS13 3HL | £32,204.00 - £35,606.00 Annually (FTE) | Finance Assistant - Part Time
+employer: The Basildon Upper Academy
+closing_date: 2026-12-17T23:59:00+00:00
+reason: Part-time finance requires actual earnings/hours and qualification checks
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 8f0b3c6e32abfad2929ffe0d545be2494b26241abd74fe4b686ac00f6ea9678d
+source: Teaching Vacancies
+source_job_id: finance-assistant-part-time-the-basildon-upper-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-part-time-the-basildon-upper-academy
+---
 
 ---
 action: 
@@ -110,6 +125,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-finance-man
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-the-diocese-of-chelmsford-vine-schools-trust-chelmsford-not-recorded) — Insufficient admin/service evidence.
 - [HR Manager (fixed term contract from 01.04.27)](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-fixed-term-contract-from-01-04-27) — Excluded senior/management title.
 - [Senior PA to Leadership Team and Inclusion Coordinator](https://teaching-vacancies.service.gov.uk/jobs/senior-pa-to-leadership-team-and-inclusion-coordinator-anglo-european-school) — Excluded senior/management title.
+- [Support Manager](https://teaching-vacancies.service.gov.uk/jobs/support-manager-9717fa2a-6a09-4d93-95dd-fd199e177c93) — Excluded senior/management title.
 
 ## Safety boundary
 

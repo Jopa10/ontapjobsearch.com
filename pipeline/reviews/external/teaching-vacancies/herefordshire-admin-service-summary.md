@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Herefordshire
 
-review_date: 2026-12-03
-review_fingerprint: 70d6bbab2896abb5a5e91d0740d1b830a9b12b3667654f3c7d88cf3bce76dd72
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Herefordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,15 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 1
+- Records: 1
+- Selected: 0
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 1
 
 ## SELECTED
 
----
-action: 
-SELECTED | Herefordshire | Leominster, West Midlands, HR6 9UW | HC3 £25,614.00 - £26,016.00 (pro-rata) | Admin Assistant
-employer: Wigmore School
-closing_date: 2026-12-03T12:00:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ef6eec0a46d7a57366458bace6d06f6cd1ae2dcbb6b600a3729c6e80a1b4f014
-source: Teaching Vacancies
-source_job_id: admin-assistant-wigmore-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-wigmore-school
----
+- None.
 
 ## POSS — choose SELECT or EXCLUDE
 
@@ -46,7 +33,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-wigmo
 
 ## HARD_PASS
 
-- [Administrator - Level 3](https://teaching-vacancies.service.gov.uk/jobs/administrator-level-3-herefordshire-pupil-referral-service) — No usable numeric salary.
 - [Head of MIS, Exams and Reporting](https://teaching-vacancies.service.gov.uk/jobs/head-of-mis-exams-and-reporting) — Excluded senior/management title.
 
 ## Safety boundary

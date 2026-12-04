@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-12-03
-review_fingerprint: a20fcb6a439b42494f802fb9bd847091c82b3915acfe7ae45ae1783f71bc4f0f
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: d813758400f4066148df5fcd448acfd45cfedbc5728154202bab567e795b455d
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 3
-- POSS awaiting decision: 1
+- Records: 18
+- Selected: 6
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 12
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Nottinghamshire | Mansfield, East Midlands, NG19 8PS | £22,569.72 - £22,569.72 Annually (Actual) | Administration Assistant
+employer: Yeoman Park Academy
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 3b0f4499e882ab6ea13d11afc818c00e41c90696e917bfcf08140479add89df1
+source: Teaching Vacancies
+source_job_id: administration-assistant-yeoman-park-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-yeoman-park-academy
+---
 
 ---
 action: 
@@ -34,6 +49,36 @@ factual_fingerprint: c7b22d9488e436e9c1f7d6e3250d2c84f5f9b4131c27858cf27de8b9156
 source: Teaching Vacancies
 source_job_id: administrative-assistant-the-elizabethan-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-the-elizabethan-academy
+---
+
+---
+action: 
+SELECTED | Nottinghamshire | Retford, East Midlands, DN22 7PY | NJC Grade 4 (Point 8-14 – £27,709–£30,515 pro rata) | Finance Assistant
+employer: The Elizabethan Academy
+closing_date: 2026-12-10T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 785215e32be50fb3e0aa52e8abe562173ae33ab932a0d2de437fd9689835cba7
+source: Teaching Vacancies
+source_job_id: finance-assistant-the-elizabethan-academy-retford-nottinghamshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-the-elizabethan-academy-retford-nottinghamshire
+---
+
+---
+action: 
+SELECTED | Nottinghamshire | Nottingham, East Midlands, NG9 7EW | £8,916.00 - £9,345.00 Annually (Actual) NJC 3 to 6 Part Time - Term Time Only | Receptionist and Administrator (part-time)
+employer: George Spencer Academy
+closing_date: 2026-12-11T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: de27d1be7bf210d80f3c881343003e5b1bee73046c9804da978cad1f86c2f50d
+source: Teaching Vacancies
+source_job_id: receptionist-and-administrator-part-time-george-spencer-academy-nottingham-nottinghamshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrator-part-time-george-spencer-academy-nottingham-nottinghamshire
 ---
 
 ---
@@ -68,20 +113,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-services-admi
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Nottinghamshire | Retford, East Midlands, DN22 7PY | NJC Grade 4 (Point 8-14 – £27,709–£30,515 pro rata) | Finance Assistant
-employer: The Elizabethan Academy
-closing_date: 2026-12-10T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 785215e32be50fb3e0aa52e8abe562173ae33ab932a0d2de437fd9689835cba7
-source: Teaching Vacancies
-source_job_id: finance-assistant-the-elizabethan-academy-retford-nottinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-the-elizabethan-academy-retford-nottinghamshire
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -96,6 +128,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-the
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-east-midlands-education-trust) — Excluded senior/management title.
 - [Fundraising Manager](https://teaching-vacancies.service.gov.uk/jobs/fundraising-manager-diverse-academies-trust) — Excluded senior/management title.
 - [Inclusion Centre and SEMH Intervention Leader](https://teaching-vacancies.service.gov.uk/jobs/inclusion-centre-and-semh-intervention-leader) — Excluded senior/management title.
+- [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-alderman-pounder-infant-and-nursery-school) — Insufficient admin/service evidence.
 - [Personal Development Tutor (Term Time Only)](https://teaching-vacancies.service.gov.uk/jobs/personal-development-tutor-term-time-only) — Insufficient admin/service evidence.
 - [Personal Development Tutor (Term Time Only) Fixed Term](https://teaching-vacancies.service.gov.uk/jobs/personal-development-tutor-term-time-only-fixed-term) — Insufficient admin/service evidence.
 - [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-hawthorne-primary-and-nursery-school) — Excluded senior/management title.

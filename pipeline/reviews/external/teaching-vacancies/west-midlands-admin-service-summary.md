@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands
 
-review_date: 2026-12-03
-review_fingerprint: e249b60f78be0d5b3551735d3daf43d4cbc8eb274ce05cb5ce23eba1888bf6c3
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 622fbd91d7a2500b8df388bfb67e3376667257df803fd2649b1acd3c92bc41f5
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: West Midlands
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
-- Selected: 1
+- Records: 3
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 1
 
 ## SELECTED
+
+---
+action: 
+SELECTED | West Midlands | Willenhall, West Midlands, WV12 4BU | £26,403 per annum pro rata (actual salary £23,216 per annum) | Office Administrator and Attendance Officer
+employer: Lodge Farm Primary School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator, office administrator, attendance officer
+jobg8_check: NO_MATCH
+slice_status: UNREGISTERED
+migration_status: 
+factual_fingerprint: ad967318c13344db435674f9178f9414ad4c976957b457d83d07e2b8f40cf8dc
+source: Teaching Vacancies
+source_job_id: office-administrator-and-attendance-officer
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-and-attendance-officer
+---
 
 ---
 action: 

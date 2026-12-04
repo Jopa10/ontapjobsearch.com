@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Somerset
 
-review_date: 2026-12-03
-review_fingerprint: 74a43113d1be5449d9877da394c63f09de9d090600ac13d3f8d2193ac2b2098d
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 806a42044f29da0abd9d64dfc279d61450591f4ba9527b5848ad86929dfaa652
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 3
+- Records: 10
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 4
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Somerset | Yeovil, South West, BA21 4NH | £22705 - £23433 per annum actual | Administrative Officer/Receptionist
+employer: Buckler's Mead School
+closing_date: 2026-12-14T09:00:59+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7c7a785469b9f0b4cf18035742571331639c2651989b3b9921cf8963fc5a0ee1
+source: Teaching Vacancies
+source_job_id: administrative-officer-receptionist-buckler-s-mead-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-officer-receptionist-buckler-s-mead-school
+---
 
 ---
 action: 
@@ -66,6 +81,21 @@ source_job_id: receptionist-haygrove-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-haygrove-school
 ---
 
+---
+action: 
+SELECTED | Somerset | Taunton, South West, TA2 8HD | Grade 15, - Actual Salary- £21934 based on 37hrs | School Receptionist
+employer: Selworthy Special School
+closing_date: 2027-01-04T23:59:59+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ba0a72c1d7718f08b61fc657191077e8c2f4c2d7ab22ca51ec290333e2c0d659
+source: Teaching Vacancies
+source_job_id: school-receptionist-selworthy-special-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-selworthy-special-school
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -90,6 +120,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/resources-assistant-h
 ## HARD_PASS
 
 - [Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-yeo-moor-primary-school) — No usable numeric salary.
+- [Director of Data and Admissions](https://teaching-vacancies.service.gov.uk/jobs/director-of-data-and-admissions) — Excluded senior/management title.
+- [Learner Support Team Administrator](https://teaching-vacancies.service.gov.uk/jobs/learner-support-team-administrator) — No usable numeric salary.
 - [Positive Behaviour Support Practitioner and Administrator](https://teaching-vacancies.service.gov.uk/jobs/positive-behaviour-support-practitioner-and-administrator-chilton-trinity-school) — No usable numeric salary.
 
 ## Safety boundary

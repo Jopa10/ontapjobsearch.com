@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-03
-review_fingerprint: 7953618e40fa46cc4d2986050dcb4d2a901860d826414d9664a311260d75618e
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 76c4a3aa83361b900e0dd91229c5537532ae184dc58a0d3360582d958fdf9e03
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 2
-- POSS awaiting decision: 4
+- Records: 9
+- Selected: 3
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 3
 
 ## SELECTED
 
@@ -51,6 +51,21 @@ source_job_id: office-admin-assistant-kingfield-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-admin-assistant-kingfield-primary-school
 ---
 
+---
+action: 
+SELECTED | Surrey | Guildford, South East, GU5 0HX | £24,644.00 Annually (FTE) GST pay scale B: £16,395 Pro rata | Receptionist/Office Administrator
+employer: Bramley CofE Infant School and Nursery
+closing_date: 2026-12-23T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5ccd324aac2a4a1a10b98156894fd9d0ca907f86425e5025b3f03ae8e203ff40
+source: Teaching Vacancies
+source_job_id: receptionist-office-administrator-bramley-cofe-infant-school-and-nursery-guildford-surrey
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-office-administrator-bramley-cofe-infant-school-and-nursery-guildford-surrey
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -66,21 +81,6 @@ factual_fingerprint: b560e5b85ba2dcca093c59018b6d78097e5dae11e76d416ce055c208b99
 source: Teaching Vacancies
 source_job_id: administration-and-attendance-assistant-glyn-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-and-attendance-assistant-glyn-school
----
-
----
-action: 
-POSS | Surrey | Leatherhead, South East, KT23 3PP | £12,954.00 - £14,093.00 Annually (FTE) FTE £25,940 to £28,220pa | Administrative Assistant
-employer: Eastwick Infant School
-closing_date: 2026-12-03T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: d47e01fe034aa4d4da7e83af4e88eae66eca3b790f2e06968feaaacd8de378ac
-source: Teaching Vacancies
-source_job_id: administrative-assistant-16c8625c-72c7-47d8-8165-4971e3683c7f
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-16c8625c-72c7-47d8-8165-4971e3683c7f
 ---
 
 ---
@@ -122,8 +122,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-adminstrator-sun
 - [Annual Review Lead](https://teaching-vacancies.service.gov.uk/jobs/annual-review-lead-limpsfield-grange-school) — Excluded senior/management title.
 - [School Services Manager](https://teaching-vacancies.service.gov.uk/jobs/school-services-manager-royal-alexandra-and-albert-school) — Excluded senior/management title.
 - [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-south-farnham-educational-trust) — Excluded senior/management title.
-- [Trust Leader Data and Insights](https://teaching-vacancies.service.gov.uk/jobs/trust-leader-data-and-insights) — Excluded senior/management title.
-- [Weekend Lettings Assistant](https://teaching-vacancies.service.gov.uk/jobs/weekend-lettings-assistant-2c2d72e1-c063-494c-9325-f49422f35a9b) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

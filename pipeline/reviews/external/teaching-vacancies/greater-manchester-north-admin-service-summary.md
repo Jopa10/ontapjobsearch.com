@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - North
 
-review_date: 2026-12-03
-review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: abe525ac2cdbf3a9e2427449e45452e4918e96303b0d58c81ce7ee66fe3b589d
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Greater Manchester - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,15 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 0
+- Records: 4
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
 
 ## SELECTED
 
-- None.
+---
+action: 
+SELECTED | Greater Manchester - North | Rochdale, North West, OL11 5EF | £26,016.00 to £26,427.00 per annum (pro rata- £22,377.26 to £22,730.78 per annum) | Receptionist
+employer: Oulder Hill Leadership Academy
+closing_date: 2026-12-09T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6efec48d21d25ae42550cc7a36477ce00bc68c90672981620bd6cfbef686934e
+source: Teaching Vacancies
+source_job_id: receptionist-092a2937-1069-47e3-a767-c8cb011e9291
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-092a2937-1069-47e3-a767-c8cb011e9291
+---
 
 ## POSS — choose SELECT or EXCLUDE
 

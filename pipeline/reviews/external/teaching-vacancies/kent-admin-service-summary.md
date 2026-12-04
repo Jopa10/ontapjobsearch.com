@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-12-03
-review_fingerprint: 89ad61cecc98e8fa77f2ef83a376eb4afc05231ee7e75ba10384033a2e663315
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 74a5c46b6527256344107faece5175d033be7838a081736fd79fcf75d46001b9
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE
@@ -13,45 +13,45 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 1
-- POSS awaiting decision: 5
+- Records: 7
+- Selected: 2
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 2
 
 ## SELECTED
 
 ---
 action: 
-SELECTED | Kent | Rochester, South East, ME1 2FA | NJC Pay Scale C1 point 6 to 19 - £26,847 to £33,119 | Reprographics and Admin Assistant
-employer: St John Fisher Catholic Comprehensive School
-closing_date: 2026-12-04T09:00:00+00:00
-reason: Clear admin/service title: admin assistant
+SELECTED | Kent | Gillingham, South East, ME7 2LX | £26,847.00 - £33,119.00 Annually (FTE) Actual Salary Between £23,091 - £28,486 | Attendance Officer (Vulnerable Groups)
+employer: The Robert Napier School
+closing_date: 2027-01-06T09:00:00+00:00
+reason: Clear admin/service title: attendance officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 4bfc31a2c97ba108ab3879dc799814827aacdc72978a5e0091a98f7c4d3d35f0
+factual_fingerprint: 8fa12306ad57b78654644b7823f9aa634cda068a494733e9550c0b4393ad7b10
 source: Teaching Vacancies
-source_job_id: reprographics-and-admin-assistant-st-john-fisher-catholic-comprehensive-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/reprographics-and-admin-assistant-st-john-fisher-catholic-comprehensive-school
+source_job_id: attendance-officer-vulnerable-groups
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-vulnerable-groups
 ---
-
-## POSS — choose SELECT or EXCLUDE
 
 ---
 action: 
-POSS | Kent | Rochester, South East, ME1 2FA | NJC Pay Scale B1 Point 20 to 30 £33,673 to £42,123 | Executive Assistant
-employer: St John Fisher Catholic Comprehensive School
-closing_date: 2026-12-04T09:00:00+00:00
-reason: Administrative duties evidenced in description
+SELECTED | Kent | Dartford, South East, DA2 6FY | £22,621.00 Annually (Actual) | Receptionist
+employer: Stone Lodge School
+closing_date: 2026-12-06T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: c3fa95c281b18264c08ee7cd1d0e168bbaa7e0174c25c8c5c3b7904e27e3d97f
+factual_fingerprint: 41b9b8ab41eca8f5a3a590f7ceab5563854d2f4f06652ca575aeb273924a9255
 source: Teaching Vacancies
-source_job_id: executive-assistant-st-john-fisher-catholic-comprehensive-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/executive-assistant-st-john-fisher-catholic-comprehensive-school
+source_job_id: receptionist-stone-lodge-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-stone-lodge-school
 ---
+
+## POSS — choose SELECT or EXCLUDE
 
 ---
 action: 
@@ -70,36 +70,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-796
 
 ---
 action: 
-POSS | Kent | Dartford, South East, DA2 6JX | £23,485.45 | Receptionist
-employer: Fleetdown Primary Academy
-closing_date: 2026-12-03T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f13641218ac268efecdc37e2221bb0938d3a424a09a10506db9edffbb91fe693
-source: Teaching Vacancies
-source_job_id: receptionist-fleetdown-primary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-fleetdown-primary-academy
----
-
----
-action: 
-POSS | Kent | Dartford, South East, DA2 6FY | £22,621.00 Annually (Actual) | Receptionist
-employer: Stone Lodge School
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 41b9b8ab41eca8f5a3a590f7ceab5563854d2f4f06652ca575aeb273924a9255
-source: Teaching Vacancies
-source_job_id: receptionist-stone-lodge-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-stone-lodge-school
----
-
----
-action: 
 POSS | Kent | Sevenoaks, South East, TN15 7RD | £23,139.00 - £23,139.00 Annually (Actual) | Receptionist
 employer: Wrotham School
 closing_date: 2026-12-04T23:59:00+00:00
@@ -113,6 +83,21 @@ source_job_id: receptionist-wrotham-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-wrotham-school
 ---
 
+---
+action: 
+POSS | Kent | Chatham, South East, ME4 6JB | Support Staff Pay Group 4 £27,234 - £31,424 (£30,871 - £35,620 FTE) | Sixth Form Administration Assistant
+employer: Holcombe Grammar School
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0f8facb58bbb563f254fa95be9a10c70eaed6cef862e8c505357b9c54901404c
+source: Teaching Vacancies
+source_job_id: sixth-form-administration-assistant-holcombe-grammar-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administration-assistant-holcombe-grammar-school
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -120,7 +105,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-wrotham-
 ## HARD_PASS
 
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-staplehurst-school-tonbridge-kent) — Excluded senior/management title.
-- [Payroll & HR Officer](https://teaching-vacancies.service.gov.uk/jobs/payroll-hr-officer-the-howard-academy-trust) — Insufficient admin/service evidence.
 - [People Officer- Employee Relations & Compliance](https://teaching-vacancies.service.gov.uk/jobs/people-officer-employee-relations-compliance-the-university-of-kent-academies-trust-gillingham-not-recorded) — Insufficient admin/service evidence.
 
 ## Safety boundary

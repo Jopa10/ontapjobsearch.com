@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-03
-review_fingerprint: 34e6257bad4153e941cb84f32a288427f2f792f3862b1f90a57a6a064a170c6a
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 2e016d23829ee75d5166374dbe7003263c5b06fc82e234f60a1a74ed547b008e
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 22
-- Selected: 8
-- POSS awaiting decision: 1
+- Records: 28
+- Selected: 9
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 13
+- Hard pass: 17
 
 ## SELECTED
-
----
-action: 
-SELECTED | Yorkshire - South | Barnsley, Yorkshire and the Humber, S73 0XH | £26,427.00 - £26,847.00 Annually (FTE) | Admin Assistant at Brampton Cortonwood Infant School
-employer: Brampton Cortonwood Infant School
-closing_date: 2026-12-03T23:59:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: bb711e34a71c985a42f5b558e21d3627c93a70319697529222c2b781a874a846
-source: Teaching Vacancies
-source_job_id: admin-assistant-at-brampton-cortonwood-infant-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-at-brampton-cortonwood-infant-school
----
 
 ---
 action: 
@@ -79,6 +64,36 @@ factual_fingerprint: 81b7db450392d6b853aff3cd54459f4166c8610fa7f12d523eacdd872eb
 source: Teaching Vacancies
 source_job_id: administration-assistant-dobcroft-nursery-infant-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-dobcroft-nursery-infant-school
+---
+
+---
+action: 
+SELECTED | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN1 3BF | £22,610.00 - £23,332.00 Annually (Actual) | Administrative Assistant
+employer: Doncaster UTC
+closing_date: 2026-12-13T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 73cbf968090d3ef157cafc0cbe2fede707d76b5501a49522257d2c8ba6b7985a
+source: Teaching Vacancies
+source_job_id: administrative-assistant-doncaster-utc-doncaster
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-doncaster-utc-doncaster
+---
+
+---
+action: 
+SELECTED | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN9 1BY | £25,269.00 Annually (FTE) £21,150 Actual salary - 190 days (37 hours per week). | Administrative Assistant - SEND
+employer: South Axholme Academy
+closing_date: 2026-12-08T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0ee56ed11f9185ef14685a472c67a216d6287cb7bdf680eb33e2cfdab84e6d8d
+source: Teaching Vacancies
+source_job_id: administrative-assistant-send-south-axholme-academy-doncaster-south-yorkshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-send-south-axholme-academy-doncaster-south-yorkshire
 ---
 
 ---
@@ -145,17 +160,32 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-trinity-
 
 ---
 action: 
-POSS | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN12 3LZ | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £22,215.66. | SEN Support Officer (SENSO) (7956)
-employer: Morley Place Academy
-closing_date: 2026-12-03T23:59:00+00:00
+POSS | Yorkshire - South | Sheffield, Yorkshire and the Humber, S5 8GN | Grade 3, SCP 5 to 6 (£26,428 to £26,846) | Admin Officer
+employer: Meynell Nursery & Primary School
+closing_date: 2027-01-03T23:59:00+00:00
 reason: Administrative duties evidenced in description
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 5bcf5f5638d82fc2bf4285e5c6eefbfc808a0be8573795886b5400e742f27e93
+factual_fingerprint: 19908a91c936862abb90991f12716e7b4bcc19b3d1688c9c69d5e592a8790f5d
 source: Teaching Vacancies
-source_job_id: sen-support-officer-senso-7956
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-senso-7956
+source_job_id: admin-officer-meynell-nursery-primary-school-sheffield-south-yorkshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-officer-meynell-nursery-primary-school-sheffield-south-yorkshire
+---
+
+---
+action: 
+POSS | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN3 2DB | £3,782.00 - £4,096.00 Annually (Actual) | Finance Administration Assistant
+employer: Our Lady of Sorrows Catholic Voluntary Academy
+closing_date: 2026-12-14T09:00:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f3f65d252042c995cafedd2340b9ac9bfc00b2eb113249120186f5aa02d0c929
+source: Teaching Vacancies
+source_job_id: finance-administration-assistant-our-lady-of-sorrows-catholic-voluntary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administration-assistant-our-lady-of-sorrows-catholic-voluntary-academy
 ---
 
 ## EXCLUDED BY REVIEW
@@ -164,17 +194,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 
 ## HARD_PASS
 
+- [Administration Officer with First Aid](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-with-first-aid) — Insufficient admin/service evidence.
 - [Data, Exams & Academic Operations Assistant](https://teaching-vacancies.service.gov.uk/jobs/data-exams-academic-operations-assistant) — Insufficient admin/service evidence.
 - [Exams & Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-cover-manager-fir-vale-academy) — Excluded senior/management title.
+- [Exams Team Leader](https://teaching-vacancies.service.gov.uk/jobs/exams-team-leader-d0de6644-ca57-4dbf-a5fb-bb70df913bc0) — Excluded senior/management title.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-place-partnership-a-multi-academy-trust) — Insufficient admin/service evidence.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-mercia-learning-trust) — No usable numeric salary.
 - [HR Business Partner](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-cascade-multi-academy-trust) — Salary over £50k.
 - [Multi-Site Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/multi-site-operations-manager) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-helen-s-catholic-primary-school) — Excluded senior/management title.
+- [Personal Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-bradfield-secondary-school-sheffield-south-yorkshire) — No usable numeric salary.
 - [Personal Care Support Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-support-assistant) — Insufficient admin/service evidence.
 - [Safeguarding and Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-welfare-officer-newman-school-rotherham-south-yorkshire) — Insufficient admin/service evidence.
 - [School Resource Business Partner](https://teaching-vacancies.service.gov.uk/jobs/school-resource-business-partner-nexus-multi-academy-trust) — Salary over £50k.
 - [Senior Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-manager-minerva-learning-trust-sheffield-not-recorded) — Excluded senior/management title.
+- [Sports Centre and Lettings Supervisor](https://teaching-vacancies.service.gov.uk/jobs/sports-centre-and-lettings-supervisor-forge-valley-school-sixth-form-sheffield-south-yorkshire) — No usable numeric salary.
 - [Strategic Attendance and Family Engagement Lead](https://teaching-vacancies.service.gov.uk/jobs/strategic-attendance-and-family-engagement-lead-holy-trinity-catholic-and-church-of-england-school) — Excluded senior/management title.
 - [Trust Insights and Governance Lead](https://teaching-vacancies.service.gov.uk/jobs/trust-insights-and-governance-lead) — Excluded senior/management title.
 

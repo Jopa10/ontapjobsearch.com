@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-03
-review_fingerprint: de765b2a0909df5b3b46e64e89c4bd893a87b18ec21f0933dd0cf1e44fa6a147
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 793b8af463b20191c4e1e912bebd11da6d50d40cfe102887a459a1248d580944
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 20
+- Records: 21
 - Selected: 3
-- POSS awaiting decision: 7
+- POSS awaiting decision: 6
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 12
 
 ## SELECTED
 
@@ -102,12 +102,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-sir-joh
 action: 
 POSS | Devon | Okehampton, EX20 1PU | £26,847.00 Annually (FTE) NJC Grade C6 - Range 6 | Estates Administrator
 employer: Dartmoor Multi Academy Trust
-closing_date: 2026-12-04T23:59:00+00:00
+closing_date: 2027-01-04T23:59:00+00:00
 reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: b2e59bd11b9cf3de86fb99eec34162a282fe1f5125a70fcfd426f4a5c0b67132
+factual_fingerprint: a217cc435606417df4b11af8257255208e5c53498af3fdfeb1d9f995c6585a09
 source: Teaching Vacancies
 source_job_id: estates-administrator-dartmoor-multi-academy-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/estates-administrator-dartmoor-multi-academy-trust
@@ -126,21 +126,6 @@ factual_fingerprint: 560e8f0f35cde818093b1cf28ca4ca6d469e30cca46a889b28627b23a85
 source: Teaching Vacancies
 source_job_id: finance-assistant-dartmoor-multi-academy-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-dartmoor-multi-academy-trust
----
-
----
-action: 
-POSS | Devon | Plymouth, South West, PL6 5YB | £14,800.00 - £16,299.00 Annually (Actual) WeST Grade D SCP 8-14 | HR Administrator
-employer: Eggbuckland Community College
-closing_date: 2026-12-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 507f2d194a9691e0475a528984dabc205f76740dcee4d26e5c1f4f69b7d18147
-source: Teaching Vacancies
-source_job_id: hr-administrator-96f53fc2-408f-4d07-8284-e4facbef9a0d
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-96f53fc2-408f-4d07-8284-e4facbef9a0d
 ---
 
 ---
@@ -180,15 +165,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/preschool-administrat
 ## HARD_PASS
 
 - [[261124A] Marketing & Events Coordinator](https://teaching-vacancies.service.gov.uk/jobs/261124a-marketing-events-coordinator) — Insufficient admin/service evidence.
-- [Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-southmead-school) — No usable numeric salary.
 - [Attendance Support Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-support-officer-holsworthy-community-college) — Insufficient admin/service evidence.
 - [Cover Supervisor](https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-67779956-2535-4646-92e2-ef6bf563a877) — No usable numeric salary.
 - [Events & Lettings Officer (weekends)](https://teaching-vacancies.service.gov.uk/jobs/events-lettings-officer-weekends) — No usable numeric salary.
-- [HR Recruitment Coordinator](https://teaching-vacancies.service.gov.uk/jobs/hr-recruitment-coordinator-the-academies-for-character-and-excellence) — Insufficient admin/service evidence.
+- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-ivy-education-trust-teignmouth-not-recorded) — Insufficient admin/service evidence.
+- [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-ivy-education-trust) — Insufficient admin/service evidence.
+- [Office Manager and People & Culture Administration Lead](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-people-culture-administration-lead) — Excluded senior/management title.
 - [Permanent Pupil Support Administrator](https://teaching-vacancies.service.gov.uk/jobs/permanent-pupil-support-administrator) — No usable numeric salary.
 - [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-f0cae92f-fab5-4d71-9217-1ffc67fdf32d) — No usable numeric salary.
 - [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-stockland-church-of-england-primary-academy-honiton-devon) — No usable numeric salary.
 - [Technician - Automotive](https://teaching-vacancies.service.gov.uk/jobs/technician-automotive) — Out-of-scope occupation: technician.
+- [Trainee Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/trainee-management-accountant) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

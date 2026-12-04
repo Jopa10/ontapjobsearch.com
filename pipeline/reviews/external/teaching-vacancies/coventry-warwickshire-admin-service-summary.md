@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-03
-review_fingerprint: dd3a567513858d4423097a0d8a5bc99cad0159a33fac7a025f6594af317dd9a6
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 5b1a6d560b872fe87114072a4e5156aea726ea13ec1b14ede5897571043520a9
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
+- Records: 9
 - Selected: 3
-- POSS awaiting decision: 1
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 4
 
@@ -83,15 +83,30 @@ source_job_id: administrator-henry-hinde-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-henry-hinde-school
 ---
 
+---
+action: 
+POSS | West Midlands - Coventry & Warwickshire | Stratford-upon-Avon, West Midlands, CV37 8QW | £26,428.00 - £26,847.00 Annually (FTE) Grade 3, points 5 to 6. Salary will be pro-rated based on hours/weeks worked. | Office Administrator
+employer: Tudor Grange Primary Academy Meon Vale
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 14ec0c81b4f991c15c1ba93445c9ea3a8c530ecc7dc19e2906a36cf53fc2a791
+source: Teaching Vacancies
+source_job_id: office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
 
 ## HARD_PASS
 
+- [Business Administration Apprenticeship](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprenticeship-stockingford-academy) — Insufficient admin/service evidence.
 - [Data, Exams and Assessment Manager](https://teaching-vacancies.service.gov.uk/jobs/data-exams-and-assessment-manager) — Excluded senior/management title.
 - [Finance Apprentice](https://teaching-vacancies.service.gov.uk/jobs/finance-apprentice-harris-church-of-england-academy-rugby-warwickshire) — Insufficient admin/service evidence.
-- [Office Manager and HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-hr-assistant) — Excluded senior/management title.
 - [Office Manager and PA to Leadership Team](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-pa-to-leadership-team) — Excluded senior/management title.
 
 ## Safety boundary

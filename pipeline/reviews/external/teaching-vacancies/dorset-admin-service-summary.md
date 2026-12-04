@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-03
+review_date: 2026-12-04
 review_fingerprint: 8e2e0a5ba53dda93830c36560f0d933c62a507a8af878a585a36406bc54260fe
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 13
 - Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -89,12 +89,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-b69b745
 
 ## HARD_PASS
 
+- [Administration Officer with responsibility for Finance](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-with-responsibility-for-finance) — Insufficient admin/service evidence.
 - [Attendance Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/attendance-co-ordinator-e15452f0-055d-45c9-8357-189e4260452d) — Insufficient admin/service evidence.
 - [Business Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-the-bishop-of-winchester-academy) — No usable numeric salary.
+- [Executive Business Manager](https://teaching-vacancies.service.gov.uk/jobs/executive-business-manager-manorside-academy) — Excluded senior/management title.
 - [Finance and HR Administrator](https://teaching-vacancies.service.gov.uk/jobs/finance-and-hr-administrator-archbishop-wake-church-of-england-primary-school) — No usable numeric salary.
 - [Finance, HR & Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-operations-manager) — Excluded senior/management title.
 - [Governance Officer](https://teaching-vacancies.service.gov.uk/jobs/governance-officer-9cfba07b-ebae-465d-93e4-f4b14e602387) — Insufficient admin/service evidence.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-longspee-academy-poole-dorset) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-st-joseph-s-catholic-primary-school-poole) — Excluded senior/management title.
 - [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-poole-high-school) — Excluded senior/management title.
 

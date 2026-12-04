@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-12-03
+review_date: 2026-12-04
 review_fingerprint: 59f83a8e13cc6cf2396acb26052334874155aeeeb078e3065c86493f460095e4
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
+- Records: 16
 - Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 13
 
 ## SELECTED
 
@@ -78,11 +78,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrative-o
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-hurworth-school-darlington-county-durham) — No usable numeric salary.
 - [Exams Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-officer-haughton-academy) — No usable numeric salary.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-kings-priory-school) — Insufficient admin/service evidence.
+- [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-centurion-multi-academy-trust-wallsend-not-recorded) — Insufficient admin/service evidence.
+- [Payroll Partner](https://teaching-vacancies.service.gov.uk/jobs/payroll-partner-the-education-village-academy-trust) — Insufficient admin/service evidence.
 - [Personal Care Assistant (x3 Vacancies)](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-x3-vacancies) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-heworth-grange-school) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-thornhill-academy) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-washington-academy) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-wyvern-academy) — Insufficient admin/service evidence.
+- [Senior Business Development Advisor](https://teaching-vacancies.service.gov.uk/jobs/senior-business-development-advisor) — Excluded senior/management title.
 - [Trust HR Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-hr-manager-framwellgate-school-durham) — Excluded senior/management title.
 
 ## Safety boundary

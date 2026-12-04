@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-12-03
-review_fingerprint: 6a8b31dbf505464f619dbad69febb8a656fc0e4a4f8aabec4dd023bf939ec459
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 217da92888538d5e63cfb981b859a2d1c0811037e5b8c0775a4854f3a1461479
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,27 +13,27 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 26
-- Selected: 8
-- POSS awaiting decision: 6
+- Records: 23
+- Selected: 7
+- POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 12
+- Hard pass: 11
 
 ## SELECTED
 
 ---
 action: 
-SELECTED | Berkshire | Newbury, South East, RG14 1LN | FTE Salary £26,427 - £28,153 | Administrative Assistant - Required from January 2027
-employer: The Winchcombe School
-closing_date: 2026-12-04T12:00:00+00:00
-reason: Clear admin/service title: administrative assistant
+SELECTED | Berkshire | Bracknell, South East, RG42 4FS | £27,346.00 - £29,170.00 Annually (FTE) KGA Pay Band 5, points 6-9 ie £27,346.00pa - £29,170pa plus £753pa Outer London Fringe, pro rata. Actual gross salary £21,833.68pa - £23,250.98pa (inc. OLF). | Administrator for Inclusion
+employer: King's Academy Binfield
+closing_date: 2026-12-11T09:00:00+00:00
+reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 27420dd2463ce7102664d0c94ad85c27dab6dec4786fd3bd04ad99680cbcf76e
+factual_fingerprint: 0423422baa680faed363a79720c7e6fd494283f9f92b7c6ca92eac0e92d14a88
 source: Teaching Vacancies
-source_job_id: administrative-assistant-required-from-january-2027
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-required-from-january-2027
+source_job_id: administrator-for-inclusion
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-for-inclusion
 ---
 
 ---
@@ -113,21 +113,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-wellbeing-sup
 
 ---
 action: 
-SELECTED | Berkshire | Reading, RG6 7HS | £19,339.00 Annually (FTE) Grade 4 SCP 7 - 30 hours per week TTO plus 2 weeks during the Summer Holidays - FTE Salary £27,274 | Trust Data Administrator
-employer: Maiden Erlegh Trust
-closing_date: 2026-12-03T23:59:00+00:00
-reason: Clear admin/service title: administrator, data administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: afaa78c4d453c339d1fc4b2fef970bb1825849c51f8782423d4a18590d98683f
-source: Teaching Vacancies
-source_job_id: trust-data-administrator-28fe9c81-ffb6-46e6-8110-6841eaf6af75
-source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-data-administrator-28fe9c81-ffb6-46e6-8110-6841eaf6af75
----
-
----
-action: 
 SELECTED | Berkshire | Slough, South East, SL2 5BA | £22,274.00 - £22,957.00 Annually (Actual) | Welfare Assistant & Administrator
 employer: James Elliman Academy
 closing_date: 2026-12-31T23:59:00+00:00
@@ -142,21 +127,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/welfare-assistant-adm
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Berkshire | Bracknell, South East, RG42 1SY | £26,032.00 - £27,346.00 Annually (FTE) Pro rata for hours and weeks | Administration Officer
-employer: King's Academy Meadow Vale
-closing_date: 2026-12-03T12:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f87c4fdc10db777b4eb7ed99a48ebbf84a6a235e367b1aadba34f8a506fc13d7
-source: Teaching Vacancies
-source_job_id: administration-officer-king-s-academy-meadow-vale
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-officer-king-s-academy-meadow-vale
----
 
 ---
 action: 
@@ -241,7 +211,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration
 
 - [Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-hatch-ride-primary-school) — Insufficient admin/service evidence.
 - [Finance and Administration Officer - Educational Visits](https://teaching-vacancies.service.gov.uk/jobs/finance-and-administration-officer-educational-visits) — Insufficient admin/service evidence.
-- [Level 3 School Administrator Apprenticeship](https://teaching-vacancies.service.gov.uk/jobs/level-3-school-administrator-apprenticeship) — No usable numeric salary.
 - [Medical Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/medical-administrative-assistant-castleview-primary-school) — No usable numeric salary.
 - [Office Manager & Attendance or Admissions Lead](https://teaching-vacancies.service.gov.uk/jobs/office-manager-attendance-or-admissions-lead) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-earley-st-peter-s-church-of-england-primary-school) — Excluded senior/management title.

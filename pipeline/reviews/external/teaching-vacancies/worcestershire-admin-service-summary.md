@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Worcestershire
 
-review_date: 2026-12-03
-review_fingerprint: e69fe6abeabd0c7f5a5fb25c41cdd353e7f41c9fb5c4e31459ddd680340895ae
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 6b13d65236b6a72ed6d146602fb47c7d93ac4ed0571941a71902b1e4db1bc9cc
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Worcestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 3
+- Records: 4
+- Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 0
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Worcestershire | Tenbury Wells, West Midlands, WR15 8XA | £16,329.00 - £16,587.00 Annually (Actual) Full Time Salary - £26,016 - £26,427 | Academy Administrator
+employer: Tenbury High Ormiston Academy
+closing_date: 2026-12-16T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a1a42731aab8250d96cb390409ef5e912fcf63a02b6bebdd6f4c6a1426379aac
+source: Teaching Vacancies
+source_job_id: academy-administrator-tenbury-high-ormiston-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-tenbury-high-ormiston-academy
+---
 
 ---
 action: 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Merseyside - Liverpool
 
-review_date: 2026-12-03
-review_fingerprint: 7707ab27b42cfbc73a6ce438671ea9a53cb847ee51062d8cfdfe406d93d3c7e9
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Merseyside - Liverpool
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,15 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 1
+- Records: 2
+- Selected: 0
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
 
 ## SELECTED
 
----
-action: 
-SELECTED | Merseyside - Liverpool | Liverpool, North West, L31 6DE | £25,614.00 Annually (FTE) | Receptionist / Administrator
-employer: Deyes High School
-closing_date: 2026-12-04T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: dbff12817050532796a29063d9bbeffb79ff70a265a889d32660be62187e8dd9
-source: Teaching Vacancies
-source_job_id: receptionist-administrator-deyes-high-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-deyes-high-school
----
+- None.
 
 ## POSS — choose SELECT or EXCLUDE
 

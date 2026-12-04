@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-03
-review_fingerprint: 17a1e2f6bf548febebcbba52c77524aa9e2db2442def319820ead16069c99457
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 32d21a9e51eb1ccaf844294322da4b8a75c1fd8c012b23c78c34e3e6937b62a1
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -23,17 +23,17 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ---
 action: 
-SELECTED | Greater Manchester - Manchester & Salford | Manchester, North West, M23 2YS | £26,427 | Administration Assistant
-employer: Piper Hill High School
-closing_date: 2026-12-04T23:59:00+00:00
-reason: Clear admin/service title: administration assistant
+SELECTED | Greater Manchester - Manchester & Salford | Manchester, North West, M23 9BP | DAT Level 3, SCP 18-25 (Actual salary £25,228-£29,641) | Academy Administrator L3
+employer: Dixons Brooklands Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 20968fbaf8ee4bd07000dfbef8c20bd3826a22af05d779b2776eea65361696db
+factual_fingerprint: 7cb5ede8c6b961220d78a8fea3ab174ead17b9652d932aafdf19a9a07bdc4695
 source: Teaching Vacancies
-source_job_id: administration-assistant-piper-hill-high-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-piper-hill-high-school
+source_job_id: academy-administrator-l3-dixons-brooklands-academy-manchester-greater-manchester
+source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-l3-dixons-brooklands-academy-manchester-greater-manchester
 ---
 
 ---
@@ -70,6 +70,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-data-administr
 
 ---
 action: 
+POSS | Greater Manchester - Manchester & Salford | Manchester, North West, M23 2YS | £26,427 | Administration Assistant
+employer: Piper Hill High School
+closing_date: 2026-12-04T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 20968fbaf8ee4bd07000dfbef8c20bd3826a22af05d779b2776eea65361696db
+source: Teaching Vacancies
+source_job_id: administration-assistant-piper-hill-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-piper-hill-high-school
+---
+
+---
+action: 
 POSS | Greater Manchester - Manchester & Salford | Manchester, North West, M28 0SY | £25,820.00 - £28,323.00 Annually (FTE) United Learning Band 2 Vocational Payscale points 1 - 5 | Business Admin Apprentice - Data & Exams
 employer: The Lowry Academy
 closing_date: 2026-12-14T09:00:00+00:00
@@ -83,21 +98,6 @@ source_job_id: business-admin-apprentice-data-exams-the-lowry-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/business-admin-apprentice-data-exams-the-lowry-academy
 ---
 
----
-action: 
-POSS | Greater Manchester - Manchester & Salford | Manchester, North West, M18 7TN | £27,274.00 - £33,119.00 Annually (FTE) Actual Salary £23,459-£25,004 | Receptionist
-employer: Rushbrook Primary Academy
-closing_date: 2026-12-03T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a423733b388a8ddd94c832a6f24b860627dc7fdc3496babdac3c276c1aa34be6
-source: Teaching Vacancies
-source_job_id: receptionist-rushbrook-primary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-rushbrook-primary-academy
----
-
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -106,7 +106,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-rushbroo
 
 - [Assistant Headteacher – Pastoral, Attendance and Personal Development](https://teaching-vacancies.service.gov.uk/jobs/assistant-headteacher-pastoral-attendance-and-personal-development) — Out-of-scope occupation: teacher, headteacher.
 - [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-bb507464-eaeb-495d-966e-b72ec4e31ecf) — Excluded senior/management title.
-- [Governance and Compliance Professional](https://teaching-vacancies.service.gov.uk/jobs/governance-and-compliance-professional-greater-manchester-academies-trust-manchester-not-recorded) — Insufficient admin/service evidence.
+- [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-kings-academy-trust) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-loreto-college) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-consilium-academies) — Insufficient admin/service evidence.
 - [Senior Administration Lead](https://teaching-vacancies.service.gov.uk/jobs/senior-administration-lead) — Excluded senior/management title.

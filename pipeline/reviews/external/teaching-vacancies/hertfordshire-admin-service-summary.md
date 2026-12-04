@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-12-03
-review_fingerprint: dc82dc1e6b585e14aae7f0aff13492ceaf44d97893587c9d6df29cda81e57774
-routing_manifest_sha256: e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8
+review_date: 2026-12-04
+review_fingerprint: 8c4c1d5c836e079f0d38ac27fca077225f894a6163a6bee3264c7b7f6fba48cc
+routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 8
-- Selected: 4
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -53,21 +53,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-st
 
 ---
 action: 
-SELECTED | Hertfordshire | Stevenage, East of England, SG2 8UT | £21,885.00 - £23,315.00 Annually (Actual) Grade H3/4 | Receptionist/Admin Assistant and Student Support Coordinator
-employer: Marriotts School
-closing_date: 2026-12-04T10:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f87bd6d54bb7b5b3cb55b4dbf8e2d6e29ee80b55fb3503f79a97d300e919dcc5
-source: Teaching Vacancies
-source_job_id: receptionist-admin-assistant-and-student-support-coordinator-a96d33a6-ddb8-4421-94e2-5ae16fc9de94
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-and-student-support-coordinator-a96d33a6-ddb8-4421-94e2-5ae16fc9de94
----
-
----
-action: 
 SELECTED | Hertfordshire | Stevenage, East of England, SG1 4AE | HCC H4.6 £26,847 FTE (£19,828 pro rata) | Sixth Form Learning Mentor & Administrative Assistant
 employer: The Saint John Henry Newman Catholic School
 closing_date: 2026-12-11T23:59:00+00:00
@@ -94,6 +79,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-learning-m
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-st-george-s-school) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-albans-girls-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-e492ede7-e250-456a-9d09-51aea8112397) — Excluded senior/management title.
+- [School Data & Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/school-data-cover-manager) — Excluded senior/management title.
 - [SEN Support Worker](https://teaching-vacancies.service.gov.uk/jobs/sen-support-worker-nicholas-breakspear-catholic-school) — Insufficient admin/service evidence.
 
 ## Safety boundary
