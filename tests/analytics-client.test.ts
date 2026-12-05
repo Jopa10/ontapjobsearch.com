@@ -19,6 +19,12 @@ test("suppresses only explicit crawler or automation user agents", () => {
   assert.equal(isLikelyAutomation("Googlebot/2.1"), true);
   assert.equal(isLikelyAutomation("Mozilla/5.0 (compatible; Bingbot/2.0)"), true);
   assert.equal(isLikelyAutomation("Mozilla/5.0 crawler-like-browser"), false);
+  for (const agent of ["meta-webindexer/1.1", "meta-externalagent/1.1", "meta-externalfetcher/1.1", "OAI-SearchBot/1.4", "GPTBot/1.0", "ChatGPT-User/1.0"]) {
+    assert.equal(isLikelyAutomation(agent), true);
+    assert.equal(isLikelyAutomation("Mozilla/5.0 Chrome/145 Safari/537.36 (compatible; " + agent + ")"), true);
+  }
+  assert.equal(isLikelyAutomation("Mozilla/5.0 Chrome/145 Safari/537.36"), false);
+  assert.equal(isLikelyAutomation("Mozilla/5.0 Facebook in-app browser FBAN/FBIOS"), false);
 });
 
 test("recognises campaign parameters without treating ordinary queries as campaigns", () => {
