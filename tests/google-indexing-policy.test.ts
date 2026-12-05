@@ -8,6 +8,9 @@ import {
   primaryIndexingFamily,
   indexingPublishedFamilies,
   indexingTitlePriority,
+  quotaEligible,
+  quotaPartTime,
+  quotaTitleFit,
   type IndexingCandidate,
   type IndexingLane,
 } from '../lib/google-indexing-policy';
@@ -276,4 +279,26 @@ test('same-date titles outrank geography, but newer ordinary jobs outrank older 
   assert.deepEqual(selectIndexingCandidates(items,[],config).map(x=>x.url),['a-popular','a-other','b-plus','b-popular','older-a']);
   const pt = items.slice(0,4).map(x=>({...x,partTimeJobG8Priority:true}));
   assert.deepEqual(selectIndexingCandidates(pt,[],config).map(x=>x.url),['a-popular','a-other','b-plus','b-popular']);
+});
+
+test('API eligibility rejects Saturday outliers without changing family membership', () => {
+ const category='Marketing';
+ for(const title of ['Marketing Manager','Trainee Digital Marketing Manager','Brand & Marketing Manager','Head of E-Commerce','Senior Digital Marketing Executive','Temporary Digital Marketing Project Manager','Graduate Finance Assistant','Polish Speaking Accounts Payable Assistant','Customer Service Advisor','Service Desk Junior Analyst','Recovery Worker','Principal Engineer']) assert.equal(quotaEligible({title,category}),false,title);
+ for(const title of ['Digital Marketing Assistant','Marketing Executive','Accounts Assistant','Conveyancing Assistant','Office Administrator']) assert.equal(quotaEligible({title,category}),true,title);
+ assert.equal(primaryIndexingFamily({title:'Marketing Manager',category}),category);
+});
+test('API salary and conflicting hours checks',()=>{
+ const base={title:'Office Administrator',category:'Admin/Service – Office Support'};
+ assert.equal(quotaEligible({...base,title:'Patent Secretary circa £50,000'}),false);
+ assert.equal(quotaEligible({...base,description:'Salary: £50,000 per annum.'}),false);
+ assert.equal(quotaEligible({...base,salary_min:'700',salary_period:'Daily'}),false);
+ assert.equal(quotaEligible({...base,salary_min:'35000',salary_max:'45000',salary_period:'Annual'}),true);
+ assert.equal(quotaEligible({...base,description:'Responsible for a budget of £100,000.'}),true);
+ assert.equal(quotaPartTime({title:'Part-Time Credit Control Administrator',work_pattern:'Full Time'}),true);
+ assert.equal(quotaPartTime({title:'Administrator',work_pattern:'Full Time'}),false);
+});
+test('precise titles outrank ambiguous titles on equal date and priority',()=>{
+ const base=candidates('new_jobg8',1)[0];
+ const items=[{...base,url:'ambiguous',titleFit:quotaTitleFit('Client Coordinator'),popularPartTimeMarket:true},{...base,url:'precise',titleFit:quotaTitleFit('Accounts Assistant'),popularPartTimeMarket:false}];
+ assert.deepEqual(selectIndexingCandidates(items,[],config).map(x=>x.url),['precise','ambiguous']);
 });
