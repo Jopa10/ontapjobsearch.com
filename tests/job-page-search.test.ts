@@ -27,9 +27,10 @@ test("mobile search starts collapsed and exposes the Ontap magnifying glass", ()
   assert.match(styles, /\.form\.expanded\s*\{[\s\S]*?display: grid;/);
 });
 
-test("mobile navigation keeps Home and hides Browse Jobs", () => {
-  assert.match(header, /<nav className="ml-auto flex shrink-0/);
-  assert.match(header, /className="hidden[^\"]*sm:inline"[\s\S]*?>\s*Browse Jobs/);
+test("mobile navigation keeps Home on inner pages and hides Browse Jobs there", () => {
+  assert.match(header, /<nav className="ml-auto flex flex-wrap/);
+  assert.match(header, /!isHome && \([\s\S]*?href="\/"[^>]*>\s*Home\s*<\/Link>/);
+  assert.match(header, /href="\/browse-jobs"\s+className=\{`[^`]*\$\{isHome \? '' : 'hidden sm:inline'\}[^`]*`\}[^>]*>\s*Browse Jobs/);
 });
 
 test("mobile job pages hide only the secondary regional listing link", () => {

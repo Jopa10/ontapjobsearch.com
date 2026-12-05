@@ -55,6 +55,7 @@ test("regional JSON paths expose every active registered child city", () => {
     ]),
     [
       { href: "/bradford/service-administrator-jobs", label: "Bradford" },
+      { href: "/halifax/service-administrator-jobs", label: "Halifax" },
       { href: "/huddersfield/service-administrator-jobs", label: "Huddersfield" },
       { href: "/leeds/service-administrator-jobs", label: "Leeds" },
     ]

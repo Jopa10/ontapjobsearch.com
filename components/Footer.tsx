@@ -32,22 +32,22 @@ export default function Footer() {
                         </h4>
                         <ul className="space-y-1 md:space-y-2">
                             <li>
-                                <Link href="/" className="text-sm hover:text-white transition-colors">
+                                <Link prefetch={false} href="/" className="text-sm hover:text-white transition-colors">
                                     Home
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/browse-jobs" className="text-sm hover:text-white transition-colors">
+                                <Link prefetch={false} href="/browse-jobs" className="text-sm hover:text-white transition-colors">
                                     Browse Jobs
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/ai-at-work" className="text-sm hover:text-white transition-colors">
+                                <Link prefetch={false} href="/ai-at-work" className="text-sm hover:text-white transition-colors">
                                     AI at work
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/about" className="text-sm hover:text-white transition-colors">
+                                <Link prefetch={false} href="/about" className="text-sm hover:text-white transition-colors">
                                     About Us
                                 </Link>
                             </li>
@@ -61,17 +61,17 @@ export default function Footer() {
                         </h4>
                         <ul className="space-y-1 md:space-y-2">
                             <li>
-                                <Link href="/privacy-policy" className="text-sm hover:text-white transition-colors">
+                                <Link prefetch={false} href="/privacy-policy" className="text-sm hover:text-white transition-colors">
                                     Privacy Policy
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/terms-of-service" className="text-sm hover:text-white transition-colors">
+                                <Link prefetch={false} href="/terms-of-service" className="text-sm hover:text-white transition-colors">
                                     Terms of Service
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/contact" className="text-sm hover:text-white transition-colors">
+                                <Link prefetch={false} href="/contact" className="text-sm hover:text-white transition-colors">
                                     Contact Us
                                 </Link>
                             </li>
