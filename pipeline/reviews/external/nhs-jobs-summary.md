@@ -2,11 +2,11 @@
 
 review_date: 2026-12-05
 
-- Open Administrative & Clerical rows reviewed: 2103
-- Auto/remembered selected: 338
-- Selected HC Tier A: 171
+- Open Administrative & Clerical rows reviewed: 2097
+- Auto/remembered selected: 339
+- Selected HC Tier A: 172
 - Selected HC Tier B: 167
-- POSS awaiting decision: 1653
+- POSS awaiting decision: 1646
 - Excluded: 0
 - HARD_PASS: 112
 
@@ -110,18 +110,6 @@ factual_fingerprint: f1259449ebf89efc86c7e531fee40acaefbf35ce07a61508cd9db1c7f5a
 
 ---
 action:
-POSS | NHS Jobs | London | London, SE5 9RS | £31554.00 to £33270.00 | Outpatient Clinic Receptionist
-source_job_id: 5772625
-title: Outpatient Clinic Receptionist
-employer: King's College Hospital NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9213-26-00069
-factual_fingerprint: 332c7864c7ff84e1e5eb9666df6cbe843c7ede6a40018f0c626e3ded04a712a0
----
-
----
-action:
 POSS | NHS Jobs | Greater Manchester - Manchester & Salford | Manchester, M1 3BN | £112782.00 to £129783.00 | Deputy Director of Finance and Commercial
 source_job_id: 5772206
 title: Deputy Director of Finance and Commercial
@@ -166,18 +154,6 @@ region: Yorkshire - North
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A3517-26-00000
 factual_fingerprint: 5ee4ece853cbdb680df8bff6d44eb73c36c6d2d751355f806935255cb35256e3
----
-
----
-action:
-POSS | NHS Jobs | London | London, E13 8AP | £33262.00 to £36027.00 | MDT Coordinator
-source_job_id: 5772431
-title: MDT Coordinator
-employer: East London NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9363-26-00106
-factual_fingerprint: 516e703e6fb0d41284e4e43a43eff9edfdb9f5d6f6393368334e19305c5376b4
 ---
 
 ---
@@ -4202,18 +4178,6 @@ factual_fingerprint: a27baedd5c0d1b0e12c06e8223f578e6858e135c66aede187ce22cdabb2
 
 ---
 action:
-POSS | NHS Jobs | London | London, NW1 0DU | £39959.00 to £48117.00 | Finance Systems Accountant
-source_job_id: 5767720
-title: Finance Systems Accountant
-employer: North London NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9455-26-00052
-factual_fingerprint: f6f50b7a03fbe2f57e156d5e932d1f624353a649d80e4f8c663ab275b1d48c3d
----
-
----
-action:
 POSS | NHS Jobs | Gloucestershire | Gloucester, GL1 3NN | £25272.00 | Play Team Assistant - Paediatrics, Band 2
 source_job_id: 5767608
 title: Play Team Assistant - Paediatrics, Band 2
@@ -5558,18 +5522,6 @@ factual_fingerprint: a7d49558f06e4a75e903abce7730421a5a1986509305d52179e033a189c
 
 ---
 action:
-POSS | NHS Jobs | London | Isleworth, TW7 6AF | £33262.00 to £36027.00 | Senior Patient Administrator
-source_job_id: 5765829
-title: Senior Patient Administrator
-employer: Chelsea and Westminster Hospital NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9289-26-00031
-factual_fingerprint: 05412a12c602c81746c1481dafdb578c1b6003d1f686f4dd37d7052e7337f614
----
-
----
-action:
 POSS | NHS Jobs | North East - Tees Valley | Middlesbrough, TS4 3BW | £25760.00 to £27476.00 | Discharge Flow Facilitator
 source_job_id: 5766166
 title: Discharge Flow Facilitator
@@ -6225,7 +6177,7 @@ employer: Jewish Care
 region: 
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/L0130-26-00014
-factual_fingerprint: 1c0b2746bdc80a07a5bb864c10c9e4c0645a165a82b46e431285cb8072e5b263
+factual_fingerprint: d2c8aa97209f8af93684d32a44ea779463bffcbef4c1d6f732f946524756b3c0
 ---
 
 ---
@@ -7426,18 +7378,6 @@ region: West Midlands - Birmingham & Solihull
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C0020-26-00088
 factual_fingerprint: f5fcda06991f7bb89c4eeb027634718fc2928d04e779d145b7560a8e341b99ef
----
-
----
-action:
-POSS | NHS Jobs | East Midlands | Burton-on-Trent, DE13 0RB | £25760.00 to £27476.00 | Renal Team Administrator
-source_job_id: 5763333
-title: Renal Team Administrator
-employer: University Hospitals of Derby and Burton NHS Foundation Trust
-region: East Midlands
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9320-26-00063
-factual_fingerprint: f1a35cc132f883ee78fba0c108cdc2f286bad6fe904cb7f735b56b2335845c79
 ---
 
 ---
@@ -9406,18 +9346,6 @@ region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/I9236-26-00013
 factual_fingerprint: 684e8f6c83fbaa81b19a666b3fc40f126e0f2b11e7e837b9e1688d3a8e33f547
----
-
----
-action:
-POSS | NHS Jobs | West Midlands - Black Country | Smethwick, B66 2QT | £25272.00 | Maternity Ward Clerk
-source_job_id: 5760272
-title: Maternity Ward Clerk
-employer: Sandwell and West Birmingham NHS Trust
-region: West Midlands - Black Country
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9381-26-00026
-factual_fingerprint: 56faac55c8e7b5604153441b456cd56e82851af49d6ac19278a9f93922a5951b
 ---
 
 ---
@@ -17182,18 +17110,6 @@ region: Bedfordshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9363-26-00010
 factual_fingerprint: 1d15b87fd486cb6e3f41b7e5877481b92ec88baf6ad39a70b6f45ac0f38af797
----
-
----
-action:
-POSS | NHS Jobs | Staffordshire | Stoke on Trent, ST4 6QG | £25272.00 | Endoscopy Booking Support
-source_job_id: 5741154
-title: Endoscopy Booking Support
-employer: University Hospital of North Midlands NHS Trust
-region: Staffordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9205-26-00014
-factual_fingerprint: 5e011ff2cb5b691d937fc716a1206de5fc9d485b3b44462d9400d8e91223b1be
 ---
 
 ---
