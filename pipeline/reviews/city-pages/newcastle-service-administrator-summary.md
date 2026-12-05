@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
-- automatic review: 59
-- automatic exclude: 29
-- effective include: 20
-- effective review: 59
-- effective exclude: 29
+- automatic include: 21
+- automatic review: 61
+- automatic exclude: 61
+- effective include: 21
+- effective review: 61
+- effective exclude: 61
 
-## INCLUDE (20)
+## INCLUDE (21)
 
 ---
 action: 
@@ -64,11 +64,11 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Assessor in Accounting
-company: Newcastle and Stafford Colleges Group - Agency - Permanent
+title: Audit & Accounts Assistant
+company: Reed - Agency - Permanent
 location: Newcastle
 source: JobG8
-job_id: jobg8-108343221
+job_id: jobg8-2518804
 reason: Approved Newcastle catchment.
 ---
 
@@ -232,11 +232,11 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Scheduler/ Planner
-company: Adecco - Agency - Permanent
-location: Newcastle
+title: Pensions Customer Administrator - Call centre role
+company: Brook Street - Agency - Permanent
+location: Newcastle Upon Tyne
 source: JobG8
-job_id: jobg8-23643_225826542
+job_id: jobg8-23643_225909315
 reason: Approved Newcastle catchment.
 ---
 
@@ -244,11 +244,23 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Strategic Planner
-company: BMC Recruitment Group - Agency - Permanent
+title: Sales Coordinator
+company: Jackson Hogg Ltd - Agency - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-23643_225907115
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Scheduler/ Planner
+company: Adecco - Agency - Permanent
 location: Newcastle
 source: JobG8
-job_id: jobg8-2508273
+job_id: jobg8-23643_225826542
 reason: Approved Newcastle catchment.
 ---
 
@@ -264,7 +276,7 @@ job_id: jobg8-23643_225879777
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (59)
+## REVIEW (61)
 
 ---
 action: 
@@ -318,6 +330,30 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant
+company: Paul Card Recruitment - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-23643_225908468
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable
+company: Nigel Wright Group - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2535040
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Payable Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Tyne And Wear
@@ -354,18 +390,6 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Ad hoc Receptionist - Newcastle City Centre
-company: Office Angels - Agency - Temporary
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225808110
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administration Assistant
 company: CKB Recruitment Ltd - Agency - Permanent
 location: Tyne And Wear
@@ -384,6 +408,30 @@ location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225851048
 reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: RW TALENT SOLUTIONS LTD - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2521663
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Si Recruitment - Agency - Permanent
+location: Cramlington
+source: JobG8
+job_id: jobg8-2535504
+reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
 ---
@@ -432,6 +480,18 @@ location: Washington
 source: JobG8
 job_id: jobg8-23643_225878684
 reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Career Paralegal - Non Fee-earning - Newcastle
+company: qed legal - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2521484
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -503,18 +563,6 @@ company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2442774
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: We Are Zenith - Agency - Temporary
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225808707
 reason: Broad location; review before city inclusion.
 ---
 
@@ -610,7 +658,7 @@ title: Digital PR Consultant
 company: BMC Recruitment Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2506796
+job_id: jobg8-2556166
 reason: Broad location; review before city inclusion.
 ---
 
@@ -666,18 +714,6 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Full Time Customer Service Advisor
-company: We Are Zenith - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225808743
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Home Administrator
 company: Gillespie Recruitment Ltd - Agency - Permanent
 location: Tyne And Wear
@@ -726,18 +762,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Part Time Customer Service Advisor
-company: We Are Zenith - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225808674
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll & Accounts Payable
 company: Portfolio Payroll - Agency - Permanent
 location: Tyne And Wear
@@ -751,10 +775,10 @@ action:
 decision: review
 automatic_decision: review
 title: PPC Manager
-company: Jackson Hogg - Agency - Permanent
+company: Jackson Hogg Ltd - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2449962
+job_id: jobg8-23643_225907089
 reason: Broad location; review before city inclusion.
 ---
 
@@ -822,23 +846,23 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Property Repairs Administrator
-company: Service Care Solutions - Agency - Temporary
-location: Bishop Auckland
+title: Remortgage Paralegal
+company: Adkins & Cheurfi Recruitment - Agency - Permanent
+location: Tyne And Wear
 source: JobG8
-job_id: jobg8-23643_225807428
-reason: No approved Newcastle catchment rule matched; local review required.
+job_id: jobg8-23643_225867617
+reason: Broad location; review before city inclusion.
 ---
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Remortgage Paralegal
-company: Adkins & Cheurfi Recruitment - Agency - Permanent
+title: Residential Conveyancing Paralegal
+company: eNL Legal Recruitment - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-23643_225867617
+job_id: jobg8-2539591
 reason: Broad location; review before city inclusion.
 ---
 
@@ -931,6 +955,18 @@ action:
 decision: review
 automatic_decision: review
 title: Temporary Marketing Assistant - Newcastle City Centre
+company: Office Angels - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2538227
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Marketing Assistant - Newcastle City Centre
 company: Office Angels - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
@@ -954,6 +990,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2549432
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Typing Coordinator
 company: Spire Healthcare - Company - Permanent
 location: Washington
@@ -962,19 +1010,7 @@ job_id: jobg8-23643_225825664
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Workplace Operations Coordinator
-company: Premier Jobs UK Limited - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2379186
-reason: Broad location; review before city inclusion.
----
-
-## EXCLUDE (29)
+## EXCLUDE (61)
 
 ---
 action: 
@@ -984,7 +1020,7 @@ title: Accounts Payable Assistant
 company: RW TALENT SOLUTIONS LTD - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2504283
+job_id: jobg8-2553797
 reason: Separate employment market.
 ---
 
@@ -1076,11 +1112,263 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Administrator/Receptionist
+company: Tees Esk and Wear Valleys NHS Foundation Trust
+location: Darlington, DL3 6HX
+source: NHS Jobs
+job_id: nhs-5770248
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bookkeeper
+company: Cameron James - Agency - Permanent
+location: Darlington
+source: JobG8
+job_id: jobg8-2546617
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bookkeeper
+company: Reed - Agency - Permanent
+location: Darlington
+source: JobG8
+job_id: jobg8-2532670
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Bookkeeper
 company: Si Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2535582
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-066f05823cf8bf40ed9253a1639c6d9e
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-623586e78356e60d8ccf3dfe971f5bda
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-7f7134d1473949873aab75d8b4dcccca
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-84e02265a63cc57eba6b54ebce130b1a
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-89740a075c6163b74ea2c52702062e5d
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-a47c7dbc1675ab42ce122010a0e0e0f1
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-625ef1e13f5a5e908a78db578106c05f
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-706dc810cc70ea9663f91068704d2658
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-73862c8b83139033e4e4a8b6efca9a33
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-a0cf9fe6cc67c8f528f62886b8c9ec67
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-a7d54b18e5f7076d628bb5854b1b777e
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-db489df9a0689c5e0d229f5565952bf8
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-428514a444ee560e2aea04f4e446e517
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-6aa038587db434ef6571f203fae26729
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-a63dba7cb1dc85d0650fad1cfbed3312
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-d1aaff9507dd50d944c91a460d3ecd26
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-d24d3d6916a209e15b1680693740da2f
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-e659797164f9e010c2418e4d2a5286d2
 reason: Separate employment market.
 ---
 
@@ -1116,7 +1404,79 @@ title: Credit Control
 company: Nigel Wright Group - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2509182
+job_id: jobg8-2560323
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-06e5bc04e629f1b585b955b86a5cb84f
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-153faf593eb64b88272f45adeaa28d87
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-456a98aa8726a74553c378e2954232f4
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-73e1378a7ba1bcc0696a2e883603f889
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-8ade62d654de35d8db4816c51337763f
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-cab424fa5cc95f18db0b7504e6caae97
 reason: Separate employment market.
 ---
 
@@ -1148,6 +1508,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Digital Marketing Officer
+company: SRG - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2533252
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Engineering Administrator
+company: MTrec Recruitment - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2535506
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Financial Services Administrator
 company: Reed - Agency - Permanent
 location: Durham
@@ -1165,6 +1549,18 @@ company: Home Group Limited - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-108391945
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Internal Sales Administrator
+company: Breedon Holdings LTD - Agency - Permanent
+location: Durham
+source: JobG8
+job_id: jobg8-23643_225908285
 reason: Separate employment market.
 ---
 
@@ -1236,7 +1632,19 @@ title: Marketing Executive
 company: Kevin Edward Consultancy - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2506544
+job_id: jobg8-2556173
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Executive
+company: Reed - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2544714
 reason: Separate employment market.
 ---
 
@@ -1256,11 +1664,23 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Materials & Inventory Planner
-company: Seismic Recruitment - Agency - Contract
+title: Payroll Officer
+company: Paul Card Recruitment Ltd - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-23643_225803938
+job_id: jobg8-2547359
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Assistant
+company: Si Recruitment - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2543825
 reason: Separate employment market.
 ---
 

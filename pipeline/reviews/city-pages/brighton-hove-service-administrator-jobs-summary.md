@@ -4,7 +4,7 @@
 - Live route: `/brighton-hove/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
-- automatic review: 93
-- automatic exclude: 36
-- effective include: 13
-- effective review: 93
-- effective exclude: 36
+- automatic include: 14
+- automatic review: 98
+- automatic exclude: 34
+- effective include: 14
+- effective review: 98
+- effective exclude: 34
 
-## INCLUDE (13)
+## INCLUDE (14)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: Matchtech - Agency - Contract
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225838562
+reason: Approved Brighton & Hove catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Digital Marketing Campaign Manager
+company: Brighton & Hove Albion Football Club - Company - Permanent
+location: Brighton
+source: JobG8
+job_id: jobg8-2546790
 reason: Approved Brighton & Hove catchment.
 ---
 
@@ -180,7 +192,7 @@ job_id: jobg8-23643_225852881
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (93)
+## REVIEW (98)
 
 ---
 action: 
@@ -226,7 +238,7 @@ title: Accounts Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2504481
+job_id: jobg8-2554088
 reason: Broad location; review before city inclusion.
 ---
 
@@ -239,6 +251,18 @@ company: Reed - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-2358180
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2547270
 reason: Broad location; review before city inclusion.
 ---
 
@@ -390,6 +414,18 @@ reason: No approved Brighton & Hove catchment rule matched; local review require
 action: 
 decision: review
 automatic_decision: review
+title: Care Coordinator
+company: Nurseplus UK Ltd - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225907971
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Client Services Administrator
 company: First Recruitment Services - Agency - Permanent
 location: Sussex
@@ -430,7 +466,7 @@ title: Commercial Property Paralegal
 company: TN Recruits - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2505796
+job_id: jobg8-2555331
 reason: Broad location; review before city inclusion.
 ---
 
@@ -498,11 +534,47 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Conveyancing Paralegal
+company: G2 Legal Limited - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2524779
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Control
 company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225901818
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Control
+company: Morgan McKinley - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2543557
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Control
+company: Reed - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2547264
 reason: Broad location; review before city inclusion.
 ---
 
@@ -630,18 +702,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Digital & Social Media Coordinator
-company: Pineapple Careers - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2390144
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Digital Marketing Executive
 company: Reed - Agency - Permanent
 location: Sussex
@@ -730,7 +790,19 @@ title: Finance Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2506969
+job_id: jobg8-2556314
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2561114
 reason: Broad location; review before city inclusion.
 ---
 
@@ -754,7 +826,7 @@ title: Freelance PR Specialist / Journalist - Press & Media
 company: H2O Recruitment Services Ltd - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2507287
+job_id: jobg8-2556572
 reason: Broad location; review before city inclusion.
 ---
 
@@ -803,18 +875,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-2438217
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: IP Records Administrator
-company: The Law Support Group - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2377973
 reason: Broad location; review before city inclusion.
 ---
 
@@ -982,7 +1042,7 @@ title: Payroll Administrator
 company: TN Recruits - Agency - Permanent
 location: Uckfield
 source: JobG8
-job_id: jobg8-2505797
+job_id: jobg8-2555332
 reason: No approved Brighton & Hove catchment rule matched; local review required.
 ---
 
@@ -1218,6 +1278,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Stores and Purchasing Assistant
+company: Terry Parris Associates Ltd - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2525748
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Street Works Administrator
 company: AWC STAFF SERVICES LTD - Agency - Permanent
 location: Sussex
@@ -1254,11 +1326,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Temporary Finance Administrator
-company: Morgan Mckinley (Crawley) - Agency - Temporary
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225806110
+job_id: jobg8-2549401
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1298,7 +1370,7 @@ job_id: jobg8-2473313
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (36)
+## EXCLUDE (34)
 
 ---
 action: 
@@ -1321,6 +1393,18 @@ company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225904293
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Morgan McKinley - Agency - Permanent
+location: Crawley
+source: JobG8
+job_id: jobg8-2547747
 reason: Separate employment market.
 ---
 
@@ -1356,31 +1440,7 @@ title: Activities Coordinator
 company: Avon Search & Selection Ltd - Agency - Permanent
 location: Eastbourne
 source: JobG8
-job_id: jobg8-2507595
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Admin Assistant
-company: Sussex Partnership NHS Foundation Trust
-location: Eastbourne, BN21 3UU
-source: NHS Jobs
-job_id: nhs-5741111
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator (Financial Services)
-company: Morgan Mckinley (Crawley) - Agency - Permanent
-location: Horsham
-source: JobG8
-job_id: jobg8-23643_225808738
+job_id: jobg8-2557162
 reason: Separate employment market.
 ---
 
@@ -1453,6 +1513,18 @@ company: UK Plumbing Supplies Limited - Agency - Permanent
 location: Crawley
 source: JobG8
 job_id: jobg8-2545787
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller & Accounts Assistant
+company: Specialist Recruit - Agency - Permanent
+location: Crawley
+source: JobG8
+job_id: jobg8-2553144
 reason: Separate employment market.
 ---
 
@@ -1604,18 +1676,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Receptionist/Administrator
-company: Operose Health
-location: Horsham, RH12 1BG
-source: NHS Jobs
-job_id: nhs-5752599
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Sales & Quotation Support Administrator
 company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: Horsham
@@ -1669,18 +1729,6 @@ company: Auto Skills UK - Agency - Permanent
 location: Worthing
 source: JobG8
 job_id: jobg8-23643_225835746
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Smart Interventions Scheduler
-company: First Recruitment Services - Agency - Contract
-location: Crawley
-source: JobG8
-job_id: jobg8-23643_225819757
 reason: Separate employment market.
 ---
 

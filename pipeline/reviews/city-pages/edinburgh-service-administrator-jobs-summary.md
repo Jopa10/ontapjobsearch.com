@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 27
+- Effective included jobs: 29
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 27
-- automatic review: 7
+- automatic include: 29
+- automatic review: 9
 - automatic exclude: 0
-- effective include: 27
-- effective review: 7
+- effective include: 29
+- effective review: 9
 - effective exclude: 0
 
-## INCLUDE (27)
+## INCLUDE (29)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225828691
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Conveyancing Paralegal
+company: Reed - Agency - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-2521452
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -244,11 +256,11 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Administrator
-company: Michael Page - Agency - Permanent
+title: Paralegal
+company: Robert Half - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-23643_225857955
+job_id: jobg8-2539339
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -257,10 +269,10 @@ action:
 decision: include
 automatic_decision: include
 title: Part Time Administrator
-company: Search Consultancy Ltd - Agency - Contract
+company: Michael Page - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-23643_225804778
+job_id: jobg8-23643_225857955
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -280,6 +292,18 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Payroll Coordinator
+company: Reed - Agency - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-2518941
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Operations Practitioner
 company: LHH Recruitment Solutions - Agency - Permanent
 location: Edinburgh
@@ -292,11 +316,11 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Reception Administrator
-company: Spire Healthcare - Company - Permanent
+title: Receptionist
+company: Office Angels - Agency - Temporary
 location: Edinburgh
 source: JobG8
-job_id: jobg8-23643_225807631
+job_id: jobg8-23643_225907880
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -348,7 +372,7 @@ job_id: jobg8-23643_225826088
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (7)
+## REVIEW (9)
 
 ---
 action: 
@@ -358,7 +382,19 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: West Lothian
 source: JobG8
-job_id: jobg8-2507585
+job_id: jobg8-2557009
+reason: No approved Edinburgh catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Simply Solutions - Agency - Permanent
+location: Livingston
+source: JobG8
+job_id: jobg8-2549683
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 
@@ -402,11 +438,23 @@ reason: No approved Edinburgh catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: Three Bridges Recruitment LTD - Agency - Permanent
-location: Livingston
+title: Legal PA
+company: G2 Legal Limited - Agency - Permanent
+location: Midlothian
 source: JobG8
-job_id: jobg8-2390191
+job_id: jobg8-2521175
+reason: No approved Edinburgh catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Team Leader
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Dalkeith
+source: JobG8
+job_id: jobg8-2539343
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

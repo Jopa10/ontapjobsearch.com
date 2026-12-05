@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 38
+- automatic include: 8
+- automatic review: 44
 - automatic exclude: 0
-- effective include: 9
-- effective review: 38
+- effective include: 8
+- effective review: 44
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (8)
 
 ---
 action: 
@@ -76,18 +76,6 @@ reason: Exact approved Poole workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Marketing Assistant
-company: Team Jobs - Commercial - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225868830
-reason: Exact approved Poole workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Office & Sales Coordinator
 company: Marine Resources - Agency - Permanent
 location: Poole
@@ -132,7 +120,7 @@ job_id: jobg8-23643_225817065
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (38)
+## REVIEW (44)
 
 ---
 action: 
@@ -390,6 +378,30 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Finance Assistant
+company: Rubicon Recruitment - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-23643_225906341
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Rubicon Recruitment - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2552533
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Fundraising co-ordinator
 company: Mosaic - Supporting Bereaved Children - Agency - Permanent
 location: Dorchester
@@ -438,6 +450,18 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Legal Cashier / Accounts Assistant
+company: Jobshop UK Limited - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2521230
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Operations Coordinator (Nights)
 company: Team Jobs - Commercial - Agency - Temporary
 location: Bournemouth
@@ -455,6 +479,18 @@ company: Trinity Resource Solutions - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-2523126
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: Chalk Hill Group - Agency - Permanent
+location: Christchurch
+source: JobG8
+job_id: jobg8-2525236
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -522,6 +558,18 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Receptionist
+company: Trethowans - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-23643_225907873
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Recruitment Coordinator
 company: Rubicon Recruitment - Agency - Permanent
 location: Dorset
@@ -551,6 +599,18 @@ company: Roundhouse recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225904278
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator (Engineering)
+company: Roundhouse Recruitment Ltd - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2547627
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

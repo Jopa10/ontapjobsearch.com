@@ -16,15 +16,27 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 8
+- automatic review: 11
 - automatic exclude: 0
 - effective include: 0
-- effective review: 8
+- effective review: 11
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (8)
+## REVIEW (11)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Administrator
+company: Reed - Agency - Permanent
+location: Newtownards
+source: JobG8
+job_id: jobg8-2547203
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -114,11 +126,35 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
+title: PR & Communications - Senior Manager
+company: Fieldfisher - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2521156
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Supply Chain Coordinator
 company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225815380
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2549399
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

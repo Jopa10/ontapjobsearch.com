@@ -8,6 +8,7 @@ include,jobg8-23643_225815438,Healthcare Assistant,Nurseplus UK Ltd - Agency - T
 include,jobg8-23643_225820911,Healthcare Assistant,Prime Healthcare Solutions Ltd - Agency - Temporary,Southampton,JobG8,include,include,Approved Southampton catchment.,southampton,southampton-support-worker
 include,jobg8-23643_225815366,Support Worker,Nurseplus UK Ltd - Agency - Temporary,Southampton,JobG8,include,include,Approved Southampton catchment.,southampton,southampton-support-worker
 include,jobg8-23643_225864158,Support Worker - Help People Live More Independently,Nurseplus UK Ltd - Agency - Temporary,Southampton,JobG8,include,include,Approved Southampton catchment.,southampton,southampton-support-worker
+review,jobg8-2550119,Care Assistant,Caring Homes Group - Agency - Permanent,Waterlooville,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
 review,jobg8-1401786463,Care Assistant,Hampshire County Council - Company - Permanent,Alton,JobG8,review,review,Broad location; review before city inclusion.,context:hampshire,southampton-support-worker
 review,jobg8-1401786832,Care Assistant,Hampshire County Council - Company - Permanent,Ringwood,JobG8,review,review,Broad location; review before city inclusion.,context:hampshire,southampton-support-worker
 review,jobg8-23643_225889368,Care Assistant - Bank - Care Home,Barchester Healthcare - Company - Permanent,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-support-worker
@@ -34,7 +35,6 @@ review,jobg8-1401786814,Night Care Assistant,Hampshire County Council - Company 
 review,jobg8-23643_225825929,Part Time Care Assistant,Barchester Healthcare - Company - Permanent,Hedge End,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
 review,jobg8-1401786890,Support Worker,Hampshire County Council - Company - Permanent,Havant,JobG8,review,review,Broad location; review before city inclusion.,context:hampshire,southampton-support-worker
 review,jobg8-23643_225880731,Support Worker,Key Health - Agency - Permanent,Tadley,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
-review,jobg8-23643_225653471,Therapeutic Children's Support Worker,The Tiger Group Consultancy Ltd - Agency - Permanent,Colden Common,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
 exclude,jobg8-23643_225834424,ASD Support Worker,Academics - Agency - Temporary,Aldershot,JobG8,exclude,exclude,Separate employment market.,aldershot,southampton-support-worker
 exclude,jobg8-23643_225827174,Care Assistant,Enham Trust - Agency - Permanent,Andover,JobG8,exclude,exclude,Separate employment market.,andover,southampton-support-worker
 exclude,jobg8-1401786682,Care Assistant,Hampshire County Council - Company - Permanent,Andover,JobG8,exclude,exclude,Separate employment market.,andover,southampton-support-worker
@@ -47,7 +47,6 @@ exclude,jobg8-23643_225874318,Homecare Assistant,Nurseplus UK Ltd - Agency - Tem
 exclude,jobg8-23643_225861138,Night Care Assistant,Hamberley Care Management Limited - Company - Permanent,Eastleigh,JobG8,exclude,exclude,Separate employment market.,eastleigh,southampton-support-worker
 exclude,jobg8-23643_225896902,Relief Healthcare Support Worker / Portsmouth,AA Euro Group - Agency - Temporary,Portsmouth,JobG8,exclude,exclude,Separate employment market.,portsmouth,southampton-support-worker
 exclude,jobg8-1401786734,Secure Children's Home Support Worker,Hampshire County Council - Company - Permanent,Eastleigh,JobG8,exclude,exclude,Separate employment market.,eastleigh,southampton-support-worker
-exclude,jobg8-108298282,Specialist Care Support Worker,SCA Care - Agency - Permanent,Winchester,JobG8,exclude,exclude,Separate employment market.,winchester,southampton-support-worker
 exclude,jobg8-23643_225868667,Support Worker,Kingdom People - Agency - Temporary,Portsmouth,JobG8,exclude,exclude,Separate employment market.,portsmouth,southampton-support-worker
 exclude,jobg8-23643_225881662,Support Worker - Full Time,Enham Trust - Agency - Permanent,Andover,JobG8,exclude,exclude,Separate employment market.,andover,southampton-support-worker
 exclude,jobg8-23643_225841506,Support Worker - Part Time Hours,Enham Trust - Agency - Permanent,Andover,JobG8,exclude,exclude,Separate employment market.,andover,southampton-support-worker

@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 24
+- Effective included jobs: 32
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 24
-- automatic review: 14
+- automatic include: 32
+- automatic review: 19
 - automatic exclude: 0
-- effective include: 24
-- effective review: 14
+- effective include: 32
+- effective review: 19
 - effective exclude: 0
 
-## INCLUDE (24)
+## INCLUDE (32)
 
 ---
 action: 
@@ -64,6 +64,18 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Administrator - Supplier Quality
+company: Rullion Managed Services - Agency - Contract
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-23643_225906447
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Bid Coordinator
 company: Elvet Recruitment Limited - Agency - Permanent
 location: Lincolnshire
@@ -93,6 +105,30 @@ company: Sureserve Group - Company - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225835176
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Conveyancing Assistant
+company: SJC Partners - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2537728
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Chase and Holland Recruitment Ltd - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2544234
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -148,6 +184,18 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service Advisor
+company: Scania (Great Britain) Limited - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2550345
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Independent Living Coordinator
 company: Penderels Trust - Agency - Permanent
 location: Lincolnshire
@@ -177,6 +225,66 @@ company: Red Recruitment 247 - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225862397
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2554180
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2554181
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2554183
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2554184
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Administrator
+company: Appoint Consulting ltd - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2525527
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -300,19 +408,7 @@ job_id: jobg8-23643_225845196
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Violence Against Women Scrutiny Panel Coordinator
-company: Adecco - Agency - Temporary
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-23643_225808865
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
-## REVIEW (14)
+## REVIEW (19)
 
 ---
 action: 
@@ -354,6 +450,18 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant
+company: Benjamin Edwards - Agency - Permanent
+location: Grimsby
+source: JobG8
+job_id: jobg8-2533613
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrative Assistant
 company: Safecare Network Ltd
 location: Scunthorpe, DN16 2SZ
@@ -371,6 +479,30 @@ company: The Pinchbeck East Church of England Primary Academy
 location: Spalding
 source: Teaching Vacancies
 job_id: teaching-vacancies-administrator-the-pinchbeck-east-church-of-england-primary-academy
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper and Office Administrator
+company: Blusource - Agency - Permanent
+location: Louth
+source: JobG8
+job_id: jobg8-2552558
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper and Office Administrator
+company: Blusource Professional Services Ltd - Agency - Permanent
+location: Louth
+source: JobG8
+job_id: jobg8-23643_225906368
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -414,6 +546,18 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: General Administrator (Recalls & Clinical Administration)
+company: Sleaford Medical Group
+location: Sleaford, NG34 7HD
+source: NHS Jobs
+job_id: nhs-5772582
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Primary School Attendance Officer - Waltham Forest, London
 company: Academics - Agency - Permanent
 location: Waltham
@@ -450,18 +594,6 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: School Administrator
-company: TeacherActive - Agency - Temporary
-location: Scunthorpe
-source: JobG8
-job_id: jobg8-23643_225807524
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Service Controller
 company: SER Limited - Agency - Permanent
 location: Grantham
@@ -475,10 +607,34 @@ action:
 decision: review
 automatic_decision: review
 title: Temporary Accounts Assistant
+company: Benjamin Edwards - Agency - Permanent
+location: Grimsby
+source: JobG8
+job_id: jobg8-2533422
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Accounts Assistant
 company: Benjamin Edwards - Agency - Temporary
 location: Grimsby
 source: JobG8
 job_id: jobg8-23643_225897105
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Legal Secretary
+company: Oculus Legal Group - Agency - Permanent
+location: Spalding
+source: JobG8
+job_id: jobg8-2521149
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 16
+- automatic include: 8
+- automatic review: 22
 - automatic exclude: 0
-- effective include: 10
-- effective review: 16
+- effective include: 8
+- effective review: 22
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (8)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Baseline Recruit Ltd - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225766980
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: RG Consultancy Ltd - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-2521308
 reason: Exact approved Stockport workplace.
 ---
 
@@ -52,23 +64,11 @@ reason: Exact approved Stockport workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Data Entry/Admin
-company: Alliance Personnel - Agency - Temporary
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225808358
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Financial Services Administrator
 company: Blakemore Recruitment - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-2506863
+job_id: jobg8-2556355
 reason: Exact approved Stockport workplace.
 ---
 
@@ -88,35 +88,11 @@ reason: Exact approved Stockport workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Lettings Coordinator
-company: The People Pod - Agency - Permanent
+title: Payroll Executive
+company: Robert Walters - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-2375572
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Pallet Network & Customer Service Coordinator
-company: Kinaxia Logistics Limited - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225859441
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Post Appointment Insolvency Administrator
-company: Imperium Financial Recruitment - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2360165
+job_id: jobg8-2522434
 reason: Exact approved Stockport workplace.
 ---
 
@@ -144,7 +120,7 @@ job_id: jobg8-23643_225850411
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (16)
+## REVIEW (22)
 
 ---
 action: 
@@ -155,6 +131,30 @@ company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
 location: Altrincham
 source: JobG8
 job_id: jobg8-2443612
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: RG Consultancy Ltd - Agency - Permanent
+location: Dukinfield
+source: JobG8
+job_id: jobg8-2538745
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Cheshire
+source: JobG8
+job_id: jobg8-2554142
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -186,6 +186,30 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
+title: Business Support Officer
+company: Manchester University NHS Foundation Trust
+location: Urmston, M41 5SL
+source: NHS Jobs
+job_id: nhs-5771247
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Client Servicing Administrator
+company: NJR Recruitment - Agency - Permanent
+location: Altrincham
+source: JobG8
+job_id: jobg8-2542588
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Controller
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Trafford
@@ -198,11 +222,11 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service & Sales Administrator
-company: Aspire Recruitment - Agency - Permanent
+title: Financial Services Administrator
+company: NJR Recruitment - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-23643_225805049
+job_id: jobg8-2555124
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -215,6 +239,18 @@ company: Altrincham Medical Practice
 location: Altrincham, WA14 2DD
 source: NHS Jobs
 job_id: nhs-5764977
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior Brand Manager
+company: NJR Recruitment - Agency - Permanent
+location: Cheshire
+source: JobG8
+job_id: jobg8-2547748
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -251,6 +287,18 @@ company: Hiringpeople.co.uk - Agency - Permanent
 location: Urmston
 source: JobG8
 job_id: jobg8-23643_225855896
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll and Finance Administrator (12 Month FTC)
+company: 360 Resourcing Solutions - Agency - Permanent
+location: Cheshire
+source: JobG8
+job_id: jobg8-2553633
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

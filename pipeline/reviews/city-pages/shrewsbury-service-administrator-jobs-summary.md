@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 25
+- automatic review: 28
 - automatic exclude: 0
 - effective include: 10
-- effective review: 25
+- effective review: 28
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -33,6 +33,18 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Shrewsbury
 source: JobG8
 job_id: jobg8-23643_225903849
+reason: Exact approved Shrewsbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Shrewsbury
+source: JobG8
+job_id: jobg8-2546980
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -69,18 +81,6 @@ company: Thomas Lee Recruitment - Agency - Permanent
 location: Shrewsbury
 source: JobG8
 job_id: jobg8-23643_225844521
-reason: Exact approved Shrewsbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: First Point of Contact Administrator
-company: Hugo Reeves Recruitment - Agency - Permanent
-location: Shrewsbury
-source: JobG8
-job_id: jobg8-23643_225586899
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -144,7 +144,19 @@ job_id: jobg8-23643_225821529
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (25)
+## REVIEW (28)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Administrator
+company: Adele Carr Recruitment Limited - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-2544370
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -154,7 +166,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Telford
 source: JobG8
-job_id: jobg8-2507351
+job_id: jobg8-2556960
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -214,7 +226,7 @@ title: Accounts Assistant (Sales Ledger)
 company: Office Angels - Agency - Permanent
 location: Wellington
 source: JobG8
-job_id: jobg8-2507003
+job_id: jobg8-2556342
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -227,6 +239,18 @@ company: One Care (BNSSG) C.I.C.
 location: Whitchurch, BS14 0BB
 source: NHS Jobs
 job_id: nhs-5760458
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Brand Manager
+company: Muller UK & Ireland - Company - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-2553938
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -282,6 +306,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Depot Administrator
+company: Hough Green Garage Ltd - Agency - Permanent
+location: Telford
+source: JobG8
+job_id: jobg8-23643_225905415
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Digital Marketing & Growth Executive
 company: Marshall Harmony - Agency - Permanent
 location: Shropshire
@@ -318,11 +354,11 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: French Speaking Customer Service Representative
-company: Ethero - Agency - Permanent
+title: Finance Assistant
+company: Office Angels - Agency - Permanent
 location: Wellington
 source: JobG8
-job_id: jobg8-23643_225808825
+job_id: jobg8-2535423
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -354,18 +390,6 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Logistics & Shipping Administrator
-company: Jonathan Lee Recruitment Ltd - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-23643_225875595
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Logistics Co-Ordinator
 company: KAG Recruitment Consultancy - Agency - Permanent
 location: Oswestry
@@ -382,7 +406,7 @@ title: Marketing Manager
 company: FindCore - Agency - Permanent
 location: Oswestry
 source: JobG8
-job_id: jobg8-2507291
+job_id: jobg8-2556576
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -407,6 +431,18 @@ company: Office Angels - Agency - Permanent
 location: Wellington
 source: JobG8
 job_id: jobg8-23643_225898891
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part Time Senior Finance Administrator
+company: Office Angels - Agency - Permanent
+location: Wellington
+source: JobG8
+job_id: jobg8-2537569
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

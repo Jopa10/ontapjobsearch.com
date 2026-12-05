@@ -4,7 +4,7 @@
 - Live route: `/macclesfield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 25
+- automatic include: 5
+- automatic review: 28
 - automatic exclude: 0
-- effective include: 6
-- effective review: 25
+- effective include: 5
+- effective review: 28
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (5)
 
 ---
 action: 
@@ -76,18 +76,6 @@ reason: Exact approved Macclesfield workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Service Advisor - Audi Macclesfield
-company: Group 1 Automotive - Company - Permanent
-location: Macclesfield
-source: JobG8
-job_id: jobg8-2379182
-reason: Exact approved Macclesfield workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sharepoint Administrator
 company: Belcan - Agency - Permanent
 location: Macclesfield
@@ -96,7 +84,7 @@ job_id: jobg8-23643_225894787
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (25)
+## REVIEW (28)
 
 ---
 action: 
@@ -186,6 +174,18 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant
+company: RG Consultancy Ltd - Agency - Permanent
+location: Crewe
+source: JobG8
+job_id: jobg8-2538332
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Payable Assistant
 company: VRS-UK - Agency - Contract
 location: Cheshire
@@ -215,6 +215,18 @@ company: East Cheshire NHS Trust
 location: Victoria Road, Macclesfield, SK10 3BL
 source: NHS Jobs
 job_id: nhs-5764513
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Audit & Accounts Assistant
+company: Reed - Agency - Permanent
+location: Nantwich
+source: JobG8
+job_id: jobg8-2518795
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -274,7 +286,7 @@ title: Credit Controller
 company: Time Recruitment - Agency - Permanent
 location: Wilmslow
 source: JobG8
-job_id: jobg8-2506516
+job_id: jobg8-2555916
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -322,7 +334,7 @@ title: Finance Assistant - Sales Ledger
 company: Axon Moore Group Ltd - Agency - Permanent
 location: Knutsford
 source: JobG8
-job_id: jobg8-2507786
+job_id: jobg8-2557140
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -335,6 +347,18 @@ company: Hungerford Medical Centre
 location: Crewe, CW15HA
 source: NHS Jobs
 job_id: nhs-5763681
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Coordinator
+company: Forrest Recruitment - Agency - Permanent
+location: Wilmslow
+source: JobG8
+job_id: jobg8-23643_225905181
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

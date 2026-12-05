@@ -4,7 +4,7 @@
 - Live route: `/leeds/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 98
+- Effective included jobs: 102
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 98
-- automatic review: 48
-- automatic exclude: 71
-- effective include: 98
-- effective review: 48
-- effective exclude: 71
+- automatic include: 102
+- automatic review: 55
+- automatic exclude: 80
+- effective include: 102
+- effective review: 55
+- effective exclude: 80
 
-## INCLUDE (98)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Elevation Recruitment Group - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-2364671
-reason: Approved Leeds catchment.
----
+## INCLUDE (102)
 
 ---
 action: 
@@ -57,6 +45,18 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225843257
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2539649
 reason: Approved Leeds catchment.
 ---
 
@@ -105,6 +105,18 @@ company: Reed - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2511313
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Receivable
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2532792
 reason: Approved Leeds catchment.
 ---
 
@@ -161,10 +173,10 @@ action:
 decision: include
 automatic_decision: include
 title: Administrator
-company: Search Consultancy Ltd - Agency - Contract
+company: Lucy Walker Recruitment Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-23643_225903464
+job_id: jobg8-2533023
 reason: Approved Leeds catchment.
 ---
 
@@ -172,11 +184,11 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Administrator with Reception duties
-company: Michael Page - Agency - Permanent
+title: Administrator
+company: Search Consultancy Ltd - Agency - Contract
 location: Leeds
 source: JobG8
-job_id: jobg8-23643_225880585
+job_id: jobg8-23643_225903464
 reason: Approved Leeds catchment.
 ---
 
@@ -208,6 +220,18 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Billing Administrator
+company: Gibson Hollyhomes - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2543306
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Bookkeeper
 company: Hays Accounts and Finance - Agency - Temporary
 location: Leeds
@@ -225,6 +249,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2539813
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bookkeeper
+company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2521708
 reason: Approved Leeds catchment.
 ---
 
@@ -268,18 +304,6 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Clerical Officer
-company: Leeds Teaching Hospitals
-location: Leeds, LS1 3EX
-source: NHS Jobs
-job_id: nhs-5760308
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Clerical Officer / Receptionist
 company: Leeds Teaching Hospitals
 location: Leeds, LS21 2LY
@@ -304,11 +328,11 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Construction Customer service administrator
-company: TSR Recruitment Limited - Agency - Temporary
+title: Community Health Administrator
+company: Heart Research UK - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-23643_225805173
+job_id: jobg8-23643_225906729
 reason: Approved Leeds catchment.
 ---
 
@@ -484,11 +508,11 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller
-company: Thinking Search - Agency - Permanent
+title: Credit Controller - 12-Month Fixed Term Contract
+company: Avencia Consulting - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2391888
+job_id: jobg8-2554985
 reason: Approved Leeds catchment.
 ---
 
@@ -496,11 +520,11 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller - 12-Month Fixed Term Contract
-company: Avencia Consulting - Agency - Permanent
+title: Credit Controller Supervisor
+company: Ambition Europe Limited - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2505593
+job_id: jobg8-2543327
 reason: Approved Leeds catchment.
 ---
 
@@ -513,6 +537,18 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225855587
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller/Sales Ledger Assistant
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2521105
 reason: Approved Leeds catchment.
 ---
 
@@ -604,6 +640,18 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service Advisors
+company: Michael Page - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225908892
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Assistant
 company: Ambitions Personnel - Agency - Temporary
 location: Leeds
@@ -652,11 +700,11 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Executive Assistant
-company: Bell Cornwall Recruitment - Agency - Permanent
+title: Digital Marketing Coordinator - Maternity Cover
+company: Dream Big Digital - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-23643_225872173
+job_id: jobg8-2547124
 reason: Approved Leeds catchment.
 ---
 
@@ -664,11 +712,11 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance & Payroll Assistant
-company: Sharp Consultancy - Agency - Permanent
+title: Executive Assistant
+company: Bell Cornwall Recruitment - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2501912
+job_id: jobg8-23643_225872173
 reason: Approved Leeds catchment.
 ---
 
@@ -717,18 +765,6 @@ company: HW Finance - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2546115
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Marks Sattin - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-2501955
 reason: Approved Leeds catchment.
 ---
 
@@ -801,18 +837,6 @@ company: Marks Sattin - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2504588
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Housing Customer Service Advisor
-company: Hamilton Woods - Agency - Temporary
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225808065
 reason: Approved Leeds catchment.
 ---
 
@@ -956,7 +980,7 @@ title: Part Time Payroll Coordinator
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2509269
+job_id: jobg8-2560549
 reason: Approved Leeds catchment.
 ---
 
@@ -1000,11 +1024,23 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Payroll Administrator
+company: Sharp Consultancy - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2544462
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Coordinator
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2509268
+job_id: jobg8-2560548
 reason: Approved Leeds catchment.
 ---
 
@@ -1041,6 +1077,18 @@ company: Michael Page - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225832523
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Rates Administrator
+company: Ambition Europe Limited - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2544244
 reason: Approved Leeds catchment.
 ---
 
@@ -1089,18 +1137,6 @@ company: Michelle Waterworth Recruitment - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225861266
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: SEND Administrator
-company: Leeds East Academy
-location: Leeds
-source: Teaching Vacancies
-job_id: teaching-vacancies-send-administrator-leeds-east-academy
 reason: Approved Leeds catchment.
 ---
 
@@ -1192,6 +1228,18 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Ward Clerk
+company: Leeds Teaching Hospitals
+location: Leeds, LS1 3EX
+source: NHS Jobs
+job_id: nhs-5771638
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Ward Clerk.
 company: Leeds Teaching Hospitals
 location: Leeds, LS9 7TF
@@ -1200,7 +1248,31 @@ job_id: nhs-5745869
 reason: Approved Leeds catchment.
 ---
 
-## REVIEW (48)
+## REVIEW (55)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: 6 month FTC - Credit Controller
+company: Michael Page Finance - Agency - Permanent
+location: Castleford
+source: JobG8
+job_id: jobg8-2539637
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Abuse Compensation Paralegal
+company: The Eventus Recruitment Group - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2544201
+reason: No approved Leeds catchment rule matched; local review required.
+---
 
 ---
 action: 
@@ -1210,7 +1282,19 @@ title: Accounts Assistant
 company: Headstar - Agency - Permanent
 location: Keighley
 source: JobG8
-job_id: jobg8-2507884
+job_id: jobg8-2557357
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk
+company: Equals One - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2521207
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1338,6 +1422,18 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Credit Control - Bradford
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2533248
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Control - Leeds City Centre
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Yorkshire
@@ -1366,7 +1462,7 @@ title: Credit Controller
 company: Equals One - Agency - Permanent
 location: Keighley
 source: JobG8
-job_id: jobg8-2504546
+job_id: jobg8-2554263
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1390,7 +1486,7 @@ title: Credit Controller
 company: RG Consultancy Ltd - Agency - Permanent
 location: Normanton
 source: JobG8
-job_id: jobg8-2508121
+job_id: jobg8-2557577
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1458,6 +1554,18 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Financial and Sales Administrator
+company: Modern Water - Agency - Permanent
+location: Wetherby
+source: JobG8
+job_id: jobg8-2525744
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Financial Query Coordinator
 company: Search Consultancy Ltd - Agency - Contract
 location: Sowerby Bridge
@@ -1475,6 +1583,30 @@ company: JLA Limited - Agency - Permanent
 location: Sowerby Bridge
 source: JobG8
 job_id: jobg8-108257174
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Assistant
+company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
+location: Keighley
+source: JobG8
+job_id: jobg8-2535105
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Secretary
+company: SJC Partners - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2539330
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1594,7 +1726,7 @@ title: Purchase Ledger Clerk
 company: Headstar - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2507163
+job_id: jobg8-2556684
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1686,6 +1818,18 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Sales Support Executive
+company: Cast UK Limited - Agency - Permanent
+location: Brighouse
+source: JobG8
+job_id: jobg8-2519235
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: School Office Administrator
 company: Castleford Academy
 location: Castleford
@@ -1703,18 +1847,6 @@ company: rated traders ltd - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2439008
-reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Marketing Executive
-company: Elevation Recruitment Group - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2508533
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1778,7 +1910,7 @@ job_id: jobg8-2445737
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
-## EXCLUDE (71)
+## EXCLUDE (80)
 
 ---
 action: 
@@ -1813,6 +1945,18 @@ company: Concept Recruitment Group Ltd - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-23643_225859007
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Administrator
+company: Stafflex Office Recruitment Limited - Agency - Permanent
+location: Huddersfield
+source: JobG8
+job_id: jobg8-23643_225908263
 reason: Separate employment market.
 ---
 
@@ -1869,10 +2013,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Accounts Assistant
-company: RG Consultancy Ltd - Agency - Permanent
+company: Sharp Consultancy - Agency - Permanent
 location: Bradford
 source: JobG8
-job_id: jobg8-2508304
+job_id: jobg8-2532237
 reason: Separate employment market.
 ---
 
@@ -1880,11 +2024,23 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Accounts Assistant/Accounts Payable Clerk
-company: RG Consultancy Ltd - Agency - Permanent
-location: Huddersfield
+title: Accounts Payable
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Wakefield
 source: JobG8
-job_id: jobg8-2508393
+job_id: jobg8-2525723
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Activity Coordinator
+company: Cygnet - Agency - Permanent
+location: Bradford
+source: JobG8
+job_id: jobg8-2553630
 reason: Separate employment market.
 ---
 
@@ -1940,6 +2096,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Administrator - Polish Speaking
+company: Hays Business Support - Agency - Permanent
+location: Huddersfield
+source: JobG8
+job_id: jobg8-23643_225905673
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Advice Administrator
 company: Arc Recruitment - Agency - Permanent
 location: Halifax
@@ -1981,6 +2149,30 @@ company: Dovetail and Slate - Agency - Permanent
 location: Huddersfield
 source: JobG8
 job_id: jobg8-23643_225901380
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Corporate Services Administrator
+company: NJR Recruitment - Agency - Permanent
+location: Halifax
+source: JobG8
+job_id: jobg8-2552673
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Control Coordinator
+company: PRATAP PARTNERSHIP LTD - Agency - Permanent
+location: Wakefield
+source: JobG8
+job_id: jobg8-2538244
 reason: Separate employment market.
 ---
 
@@ -2312,6 +2504,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Logistics Coordinator
+company: Cubed Resourcing - Agency - Temporary
+location: Dewsbury
+source: JobG8
+job_id: jobg8-23643_225907035
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Medical Receptionist
 company: Dalton Surgery
 location: Huddersfield, HD5 8DY
@@ -2360,18 +2564,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Part Time Administrator
-company: West Riding Recruitment - Agency - Permanent
-location: Bradford
-source: JobG8
-job_id: jobg8-23643_225804361
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Payments Administrator
 company: Belmont Recruitment - Agency - Contract
 location: Bradford
@@ -2389,6 +2581,18 @@ company: IPS Group - Agency - Permanent
 location: Wakefield
 source: JobG8
 job_id: jobg8-2544147
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Clerk
+company: Sharp Consultancy - Agency - Permanent
+location: Bradford
+source: JobG8
+job_id: jobg8-2532226
 reason: Separate employment market.
 ---
 
@@ -2449,6 +2653,18 @@ company: Lucy Walker Recruitment - Agency - Temporary
 location: Wakefield
 source: JobG8
 job_id: jobg8-23643_225876634
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Assistant
+company: JHE & Partners - Agency - Permanent
+location: Halifax
+source: JobG8
+job_id: jobg8-2534877
 reason: Separate employment market.
 ---
 
@@ -2533,6 +2749,30 @@ company: Saddleworth Parish Council - Agency - Permanent
 location: Huddersfield
 source: JobG8
 job_id: jobg8-23643_225844921
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Retail Account Manager
+company: Brook Street - Agency - Permanent
+location: Bradford
+source: JobG8
+job_id: jobg8-23643_225909336
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Sales Account Manager
+company: Brook Street - Agency - Permanent
+location: Bradford
+source: JobG8
+job_id: jobg8-23643_225909338
 reason: Separate employment market.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 84
+- automatic review: 86
 - automatic exclude: 0
 - effective include: 7
-- effective review: 84
+- effective review: 86
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225810447
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (84)
+## REVIEW (86)
 
 ---
 action: 
@@ -139,6 +139,18 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: Astute Recruitment Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2555442
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Tamworth
 source: JobG8
@@ -155,6 +167,18 @@ company: Gleeson Recruitment Group - Agency - Permanent
 location: Tamworth
 source: JobG8
 job_id: jobg8-2443440
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2519098
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -582,6 +606,18 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Immediate Start Accounts Payable Clerk
+company: Mitchell Adam - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2547481
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Interim Finance Officer
 company: Robertson Bell - Agency - Permanent
 location: Stafford
@@ -719,18 +755,6 @@ company: ISR RECRUITMENT LIMITED - Agency - Permanent
 location: Tamworth
 source: JobG8
 job_id: jobg8-23643_225827353
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Receptionist/Administrator
-company: Prima Care Surgeries
-location: Stoke on Trent, ST1 2BN, STOKE-ON-TRENT, ST4 4BX, STOKE-ON-TRENT, ST2 8DH
-source: NHS Jobs
-job_id: nhs-5740826
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

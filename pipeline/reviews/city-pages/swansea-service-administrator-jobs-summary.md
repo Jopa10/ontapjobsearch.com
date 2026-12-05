@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 5
+- automatic review: 6
 - automatic exclude: 0
 - effective include: 6
-- effective review: 5
+- effective review: 6
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -45,18 +45,6 @@ company: Acorn by Synergie - Agency - Temporary
 location: Swansea
 source: JobG8
 job_id: jobg8-23643_225850283
-reason: Exact approved Swansea workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Coordinator
-company: Randstad Construction and Property - Agency - Temporary
-location: Swansea
-source: JobG8
-job_id: jobg8-23643_225809182
 reason: Exact approved Swansea workplace.
 ---
 
@@ -96,7 +84,19 @@ job_id: jobg8-23643_225863486
 reason: Exact approved Swansea workplace.
 ---
 
-## REVIEW (5)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist/Administrator
+company: Hays Business Support - Agency - Temporary
+location: Swansea
+source: JobG8
+job_id: jobg8-23643_225907121
+reason: Exact approved Swansea workplace.
+---
+
+## REVIEW (6)
 
 ---
 action: 
@@ -155,6 +155,18 @@ company: Suppleo Recruitment Ltd - Agency - Permanent
 location: Bridgend
 source: JobG8
 job_id: jobg8-23643_225898670
+reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Admin Officer - Port Talbot Justice Centre
+company: Brook Street - Agency - Permanent
+location: Port Talbot
+source: JobG8
+job_id: jobg8-23643_225909322
 reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
 ---
 

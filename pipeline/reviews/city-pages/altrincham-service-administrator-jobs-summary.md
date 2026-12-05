@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 21
+- automatic include: 6
+- automatic review: 24
 - automatic exclude: 0
-- effective include: 5
-- effective review: 21
+- effective include: 6
+- effective review: 24
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (6)
 
 ---
 action: 
@@ -52,11 +52,23 @@ reason: Exact approved Altrincham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service & Sales Administrator
-company: Aspire Recruitment - Agency - Permanent
+title: Client Servicing Administrator
+company: NJR Recruitment - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-23643_225805049
+job_id: jobg8-2542588
+reason: Exact approved Altrincham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Financial Services Administrator
+company: NJR Recruitment - Agency - Permanent
+location: Altrincham
+source: JobG8
+job_id: jobg8-2555124
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -84,7 +96,7 @@ job_id: teaching-vacancies-trust-finance-officer-term-time-plus-1-week
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (21)
+## REVIEW (24)
 
 ---
 action: 
@@ -95,6 +107,42 @@ company: Baseline Recruit Ltd - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225766980
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: RG Consultancy Ltd - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-2521308
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: RG Consultancy Ltd - Agency - Permanent
+location: Dukinfield
+source: JobG8
+job_id: jobg8-2538745
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Cheshire
+source: JobG8
+job_id: jobg8-2554142
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -126,6 +174,18 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Business Support Officer
+company: Manchester University NHS Foundation Trust
+location: Urmston, M41 5SL
+source: NHS Jobs
+job_id: nhs-5771247
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Controller
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Trafford
@@ -138,11 +198,11 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Data Entry/Admin
-company: Alliance Personnel - Agency - Temporary
+title: Financial Services Administrator
+company: Blakemore Recruitment - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-23643_225808358
+job_id: jobg8-2556355
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -150,11 +210,11 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Financial Services Administrator
-company: Blakemore Recruitment - Agency - Permanent
-location: Stockport
+title: Junior Brand Manager
+company: NJR Recruitment - Agency - Permanent
+location: Cheshire
 source: JobG8
-job_id: jobg8-2506863
+job_id: jobg8-2547748
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -174,35 +234,11 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Lettings Coordinator
-company: The People Pod - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2375572
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Executive
 company: Greys Specialist Recruitment - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225878776
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Pallet Network & Customer Service Coordinator
-company: Kinaxia Logistics Limited - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225859441
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -234,11 +270,23 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Post Appointment Insolvency Administrator
-company: Imperium Financial Recruitment - Agency - Permanent
+title: Payroll and Finance Administrator (12 Month FTC)
+company: 360 Resourcing Solutions - Agency - Permanent
+location: Cheshire
+source: JobG8
+job_id: jobg8-2553633
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Executive
+company: Robert Walters - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-2360165
+job_id: jobg8-2522434
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

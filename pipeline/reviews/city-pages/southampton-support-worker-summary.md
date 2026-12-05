@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 9
 - automatic review: 27
-- automatic exclude: 16
+- automatic exclude: 15
 - effective include: 9
 - effective review: 27
-- effective exclude: 16
+- effective exclude: 15
 
 ## INCLUDE (9)
 
@@ -133,6 +133,18 @@ reason: Approved Southampton catchment.
 ---
 
 ## REVIEW (27)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Assistant
+company: Caring Homes Group - Agency - Permanent
+location: Waterlooville
+source: JobG8
+job_id: jobg8-2550119
+reason: No approved Southampton catchment rule matched; local review required.
+---
 
 ---
 action: 
@@ -446,19 +458,7 @@ job_id: jobg8-23643_225880731
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Therapeutic Children's Support Worker
-company: The Tiger Group Consultancy Ltd - Agency - Permanent
-location: Colden Common
-source: JobG8
-job_id: jobg8-23643_225653471
-reason: No approved Southampton catchment rule matched; local review required.
----
-
-## EXCLUDE (16)
+## EXCLUDE (15)
 
 ---
 action: 
@@ -601,18 +601,6 @@ company: Hampshire County Council - Company - Permanent
 location: Eastleigh
 source: JobG8
 job_id: jobg8-1401786734
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Specialist Care Support Worker
-company: SCA Care - Agency - Permanent
-location: Winchester
-source: JobG8
-job_id: jobg8-108298282
 reason: Separate employment market.
 ---
 

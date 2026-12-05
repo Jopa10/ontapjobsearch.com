@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 60
+- automatic review: 64
 - automatic exclude: 0
 - effective include: 13
-- effective review: 60
+- effective review: 64
 - effective exclude: 0
 
 ## INCLUDE (13)
@@ -180,7 +180,7 @@ job_id: jobg8-23643_225863811
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (60)
+## REVIEW (64)
 
 ---
 action: 
@@ -191,6 +191,18 @@ company: SF Partners - Agency - Permanent
 location: West Bromwich
 source: JobG8
 job_id: jobg8-23643_225869027
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Account Assistant
+company: SF Partners - Agency - Permanent
+location: West Bromwich
+source: JobG8
+job_id: jobg8-2536325
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -211,11 +223,47 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: AD Finance - Agency - Permanent
+location: Halesowen
+source: JobG8
+job_id: jobg8-2542520
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: Pertemps Black Country Perms - Agency - Contract
 location: Brierley Hill
 source: JobG8
 job_id: jobg8-23643_225866621
 reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Pertemps Black Country Perms - Agency - Permanent
+location: Dudley
+source: JobG8
+job_id: jobg8-2525224
+reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Robert Half - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-2543839
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -346,18 +394,6 @@ title: Administrator
 company: The Royal Wolverhampton NHS Trust
 location: Wolverhampton, WV10 9RU
 source: NHS Jobs
-job_id: nhs-5757870
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: The Royal Wolverhampton NHS Trust
-location: Wolverhampton, WV10 9RU
-source: NHS Jobs
 job_id: nhs-5765234
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
@@ -391,10 +427,10 @@ action:
 decision: review
 automatic_decision: review
 title: Bookkeeper
-company: Fortis Recruitment Solutions Ltd - Agency - Permanent
-location: Wolverhampton
+company: ENB Recruitment and Training Limited - Agency - Permanent
+location: Dudley
 source: JobG8
-job_id: jobg8-2369477
+job_id: jobg8-2539285
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -407,18 +443,6 @@ company: Conrad Consulting Ltd - Agency - Permanent
 location: Kingswinford
 source: JobG8
 job_id: jobg8-23643_225818034
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Complex Care Co-ordinator
-company: RJS Resourcing Ltd - Agency - Permanent
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-108371236
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -515,6 +539,18 @@ company: Office Angels - Agency - Permanent
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225860188
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Administrator
+company: Office Angels - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-2539022
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -815,6 +851,18 @@ company: Glen Callum Associates Ltd - Agency - Permanent
 location: Stourbridge
 source: JobG8
 job_id: jobg8-23643_225847802
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Office Administrator
+company: Tennants Distribution Ltd - Agency - Permanent
+location: Oldbury
+source: JobG8
+job_id: jobg8-23643_225906194
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

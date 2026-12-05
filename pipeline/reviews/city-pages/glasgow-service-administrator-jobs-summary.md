@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 41
+- Effective included jobs: 46
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 41
+- automatic include: 46
 - automatic review: 4
 - automatic exclude: 0
-- effective include: 41
+- effective include: 46
 - effective review: 4
 - effective exclude: 0
 
-## INCLUDE (41)
+## INCLUDE (46)
 
 ---
 action: 
@@ -88,6 +88,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Bookkeeper
+company: ICONIC RESOURCING LTD - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2525815
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Business Development Executive
 company: Realise Recruitment - Agency - Permanent
 location: Glasgow
@@ -128,7 +140,7 @@ title: Call Centre Agent - Inbound
 company: Optical Express - Company - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2504195
+job_id: jobg8-2553950
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -140,7 +152,31 @@ title: Call Centre Agent - Outbound Sales
 company: Optical Express - Company - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2504196
+job_id: jobg8-2553951
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Client Administrator
+company: Reed - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2519207
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Commercial Coordinator - Travel
+company: Travel Trade Recruitment Limited - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225906669
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -189,6 +225,18 @@ company: Three Bridges Recruitment LTD - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2420413
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Cruise Product Coordinator
+company: Travel Trade Recruitment Limited - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225906622
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -328,6 +376,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Internal Sales Coordinator
+company: Reed - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2521357
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Internal Salesperson
 company: Reed - Agency - Permanent
 location: Glasgow
@@ -364,11 +424,23 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Legal Secretary
+company: Reed - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2538793
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Marketing Executive
 company: Optical Express - Company - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2504683
+job_id: jobg8-2553954
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -400,11 +472,11 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist / Front of house
-company: Additional Resources - Agency - Permanent
+title: Payroll Assistant
+company: ICONIC RESOURCING LTD - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-23643_225807467
+job_id: jobg8-2538386
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -429,18 +501,6 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225848101
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Repairs Administrator
-company: RG Setsquare - Agency - Temporary
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225803943
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -522,18 +582,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: review
 automatic_decision: review
-title: Performance Marketing Lead
-company: Hydrogen - Agency - Permanent
-location: Lanarkshire
-source: JobG8
-job_id: jobg8-2396302
-reason: No approved Glasgow catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Executive Fire & Security
 company: Realise Recruitment - Agency - Permanent
 location: Not Specified
@@ -551,6 +599,18 @@ company: The Portfolio Group - Agency - Permanent
 location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225898386
+reason: No approved Glasgow catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Lanarkshire
+source: JobG8
+job_id: jobg8-2549406
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

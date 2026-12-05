@@ -4,7 +4,7 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
-- automatic review: 14
-- automatic exclude: 48
-- effective include: 20
-- effective review: 14
-- effective exclude: 48
+- automatic include: 21
+- automatic review: 18
+- automatic exclude: 50
+- effective include: 21
+- effective review: 18
+- effective exclude: 50
 
-## INCLUDE (20)
+## INCLUDE (21)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: ReFood - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-2424548
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Commercial Property Paralegal
+company: CRA Consulting - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-2525132
 reason: Approved Doncaster catchment.
 ---
 
@@ -136,11 +148,11 @@ reason: Approved Doncaster catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Paralegal
-company: Reed - Agency - Permanent
+title: Payroll Administrator
+company: Edwards & Pearce - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-2360201
+job_id: jobg8-23643_225823247
 reason: Approved Doncaster catchment.
 ---
 
@@ -149,10 +161,10 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll Administrator
-company: Edwards & Pearce - Agency - Permanent
+company: Elevation Recruitment Group - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-23643_225823247
+job_id: jobg8-2553145
 reason: Approved Doncaster catchment.
 ---
 
@@ -264,7 +276,7 @@ job_id: jobg8-23643_225895822
 reason: Approved Doncaster catchment.
 ---
 
-## REVIEW (14)
+## REVIEW (18)
 
 ---
 action: 
@@ -354,35 +366,59 @@ reason: No approved Doncaster catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Digital Marketing Assistant
-company: Back TO Work - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-23643_225876595
-reason: No approved Doncaster catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital Marketing Executive (Content Creation)
-company: Back TO Work - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-23643_225808488
-reason: No approved Doncaster catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Employee Engagement Officer
 company: Belmont Recruitment - Agency - Contract
 location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225893757
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Family paralegal
+company: CRA Consulting - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2542597
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Executive
+company: Elevation Recruitment Group - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2535111
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Manager
+company: Reed - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2518880
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Paid Social & Digital Campaigns Specialist
+company: Elevation Recruitment Group - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2535112
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
@@ -414,6 +450,18 @@ reason: No approved Doncaster catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Officer
+company: Beyond Talent Solutions Limited - Agency - Temporary
+location: Yorkshire
+source: JobG8
+job_id: jobg8-108408503
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Clerk
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
@@ -426,15 +474,27 @@ reason: No approved Doncaster catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Purchase Ledger Clerk
+company: Marks Sattin - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2537953
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2541272
+job_id: jobg8-2549436
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
-## EXCLUDE (48)
+## EXCLUDE (50)
 
 ---
 action: 
@@ -481,6 +541,18 @@ company: Reed - Agency - Permanent
 location: Barnsley
 source: JobG8
 job_id: jobg8-2522176
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Sue Ross Recruitment Ltd - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225906911
 reason: Separate employment market.
 ---
 
@@ -540,18 +612,6 @@ title: Administrator
 company: Montrose Health Group Ltd
 location: Sheffield, S118FT
 source: NHS Jobs
-job_id: nhs-5746840
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: Montrose Health Group Ltd
-location: Sheffield, S118FT
-source: NHS Jobs
 job_id: nhs-5749625
 reason: Separate employment market.
 ---
@@ -584,6 +644,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Billing Administrator
+company: Gibson Hollyhomes - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2543321
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Clerical Officer
 company: Sheffield Teaching Hospitals NHS Foundation Trust
 location: Sheffield, S10 2TB
@@ -596,11 +668,47 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Commercial Administrator
+company: PSR Solutions - Agency - Contract
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225907655
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Contact Centre Advisor - Working from Home
 company: Adecco - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225888408
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Conveyancing Assistant
+company: SJC Partners - Agency - Permanent
+location: Barnsley
+source: JobG8
+job_id: jobg8-2522324
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Conveyancing Paralegal
+company: Talk Staff - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2525239
 reason: Separate employment market.
 ---
 
@@ -632,18 +740,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Customer Service Advisor
-company: Search Consultancy Ltd - Agency - Contract
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225806252
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Debt Recovery Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Sheffield
@@ -661,18 +757,6 @@ company: Morgan Sindall Property Services - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2448029
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Digital Marketing Assistant
-company: Back TO Work - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225876596
 reason: Separate employment market.
 ---
 
@@ -884,18 +968,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Sales and Marketing Coordinator
-company: Fairfield School of Business Ltd - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-108391926
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Sales Ledger Administrator
 company: Sewell Wallis Ltd - Agency - Temporary
 location: Sheffield
@@ -949,6 +1021,18 @@ company: Provide Education- South Yorkshire - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225878499
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior Paralegal - Conveyancing
+company: Talk Staff - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2525240
 reason: Separate employment market.
 ---
 

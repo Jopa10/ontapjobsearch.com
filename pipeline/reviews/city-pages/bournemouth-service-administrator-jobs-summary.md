@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 38
+- automatic review: 43
 - automatic exclude: 0
 - effective include: 9
-- effective review: 38
+- effective review: 43
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225894575
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (38)
+## REVIEW (43)
 
 ---
 action: 
@@ -330,6 +330,30 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Finance Assistant
+company: Rubicon Recruitment - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-23643_225906341
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Rubicon Recruitment - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2552533
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Fundraising co-ordinator
 company: Mosaic - Supporting Bereaved Children - Agency - Permanent
 location: Dorchester
@@ -378,11 +402,11 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Maintenance Administrator
-company: Vent Group - Agency - Permanent
-location: Poole
+title: Legal Cashier / Accounts Assistant
+company: Jobshop UK Limited - Agency - Permanent
+location: Dorset
 source: JobG8
-job_id: jobg8-23643_225877156
+job_id: jobg8-2521230
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -390,11 +414,11 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Assistant
-company: Team Jobs - Commercial - Agency - Permanent
+title: Maintenance Administrator
+company: Vent Group - Agency - Permanent
 location: Poole
 source: JobG8
-job_id: jobg8-23643_225868830
+job_id: jobg8-23643_225877156
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -419,6 +443,18 @@ company: Trinity Resource Solutions - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-2523126
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: Chalk Hill Group - Agency - Permanent
+location: Christchurch
+source: JobG8
+job_id: jobg8-2525236
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -486,6 +522,18 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Receptionist
+company: Trethowans - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-23643_225907873
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Recruitment Coordinator
 company: Rubicon Recruitment - Agency - Permanent
 location: Dorset
@@ -515,6 +563,18 @@ company: Roundhouse recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225904278
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator (Engineering)
+company: Roundhouse Recruitment Ltd - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2547627
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
