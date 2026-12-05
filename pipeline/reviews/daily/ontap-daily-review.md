@@ -1,12 +1,12 @@
 # Ontap daily job review
 
-> **NOT READY TO REVIEW — waiting for: NEJobs**
+> **NOT READY TO REVIEW — waiting for: NEJobs, VONNE, Teaching Vacancies**
 > Do not start reviewing yet. Rebuild this review after those source refreshes complete.
 
-review_date: 2026-12-04
-generated_at: 2026-12-04T16:14:00+00:00
+review_date: 2026-12-05
+generated_at: 2026-12-05T09:08:44+00:00
 
-**312 job(s) await a human decision; 0 already answered (312 review rows).**
+**233 job(s) await a human decision; 0 already answered (233 review rows).**
 
 Edit only each `action:` line:
 - `action: sel` (or `action: select`) = include the vacancy.
@@ -21,15 +21,15 @@ Edit only each `action:` line:
 
 | Source | Status | Review date | Needs review | Note |
 |---|---|---|---:|---|
-| JobG8 | OK | 2026-12-04 | 232 | — |
+| JobG8 | OK | 2026-12-05 | 233 | — |
 | NEJobs | STALE | 2026-09-18 | 0 | — |
-| VONNE | OK | 2026-12-04 | 3 | — |
-| Teaching Vacancies | OK | 2026-12-04 | 77 | — |
-| NHS Jobs | OK | 2026-12-04 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
+| VONNE | STALE | 2026-12-04 | 0 | — |
+| Teaching Vacancies | STALE | 2026-12-04 | 0 | — |
+| NHS Jobs | OK | 2026-12-05 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
 
 > **Attention:** one or more active source reviews are stale or missing. Those sources contribute no jobs to this file and must not be treated as zero inventory.
 
-## JobG8 — 232 to review
+## JobG8 — 233 to review
 
 ---
 action:
@@ -141,20 +141,20 @@ hub_fingerprint: c8dbdd7934b23f3c74bcaf362bb38a1df0a176f95be25f94c26051ce558af73
 
 ---
 action:
-POSS | JobG8 | Berkshire | Bracknell | £14 per hour | Learning Support Assistant
+POSS | JobG8 | Berkshire | Berkshire | — | Part Time Finance Manager
 source_key: jobg8
 source: JobG8
-category: support_worker
-source_job_id: 23643_225807600
-title: Learning Support Assistant
+category: admin_service
+source_job_id: 2532704
+title: Part Time Finance Manager
 employer: 
-location: Bracknell
+location: Berkshire
 region: Berkshire
-salary: £14 per hour
+salary: 
 closing_date: 
-reason: JobG8 selector marked this vacancy POSS
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
 source_url: 
-hub_fingerprint: 09690548b49860b152a47c7aef0e812d8d0d96d68c4d26eb73dd11d7f06f9e9a
+hub_fingerprint: 954cf1657080a46bda8425df7795851f27a8743ec179d52c1355b7b610107708
 ---
 
 ---
@@ -195,24 +195,6 @@ hub_fingerprint: 9c6c76feb868b4d25ba5b690c79dd2ecd7036cab3c63116fad59d8efa44297c
 
 ---
 action:
-POSS | JobG8 | Berkshire | Reading | £16 - £18 per hour | Complex Care Support Worker
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 23643_225806109
-title: Complex Care Support Worker
-employer: 
-location: Reading
-region: Berkshire
-salary: £16 - £18 per hour
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: b8b4e536672bff94bbe203fe64ec7ec178ad5e46cefa40a363b074301bdd098c
----
-
----
-action:
 POSS | JobG8 | Berkshire | Slough | £92.59 - £95 per daily | Learning Support Assistant
 source_key: jobg8
 source: JobG8
@@ -245,6 +227,24 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 37eca49cc36a9587ecbb361101f70d7c2bdf8eda6b0f91610becbda7c108145f
+---
+
+---
+action:
+POSS | JobG8 | Berkshire | Windsor | £90 - £100 per daily | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225907896
+title: Learning Support Assistant
+employer: 
+location: Windsor
+region: Berkshire
+salary: £90 - £100 per daily
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: c8b3ad9b7a4b728db4646b0dee579d82bb1b9ea634e0fd3575347ca79eae592a
 ---
 
 ---
@@ -285,6 +285,24 @@ hub_fingerprint: 6afdadf48f52f7ab37232fb565914b68af95d17b2f6cf6b0300a1b7380b17ad
 
 ---
 action:
+POSS | JobG8 | Bristol & Bath | Bristol | £45000 per year | Finance Manager - Part time hours
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2544286
+title: Finance Manager - Part time hours
+employer: 
+location: Bristol
+region: Bristol & Bath
+salary: £45000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: salary over £40k under normal selection rules
+source_url: 
+hub_fingerprint: 47e72bb14c11e4243b7d57b23e97e15ac58270094566b7a48f942301eb240553
+---
+
+---
+action:
 POSS | JobG8 | Bristol & Bath | Bristol | £21 - £24 per hour | HR Administrator
 source_key: jobg8
 source: JobG8
@@ -299,24 +317,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - HR administration is transferable unless CIPD or substantial prior expertise is mandatory; manual review required: Office/finance role salary over £40k
 source_url: 
 hub_fingerprint: e666df3ac7bb09e00d8f56b2de8e38509db7371148229a298465373964900864
----
-
----
-action:
-POSS | JobG8 | Bristol & Bath | Bristol | £45000 - £50000 per year | Network Services Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 23643_225807751
-title: Network Services Coordinator
-employer: 
-location: Bristol
-region: Bristol & Bath
-salary: £45000 - £50000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £50,000 exceeds regional review point £42,000
-source_url: 
-hub_fingerprint: ee81df6f956f8cdf643267de376ba41072c372e1e6d022dcb85e084c89238167
 ---
 
 ---
@@ -451,7 +451,7 @@ POSS | JobG8 | Devon | Devon | £38,000 per year (FTE) | Finance Manager
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2506807
+source_job_id: 2556210
 title: Finance Manager
 employer: 
 location: Devon
@@ -460,25 +460,7 @@ salary: £38,000 per year (FTE)
 closing_date: 
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: 2e0ab100effcb61a8cbfd75c2233f3741d67820a761f75eac1440af0fe1ca8da
----
-
----
-action:
-POSS | JobG8 | Dorset | Bournemouth | £20 - £24 per hour | Healthcare Assistant
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 2386763
-title: Healthcare Assistant
-employer: 
-location: Bournemouth
-region: Dorset
-salary: £20 - £24 per hour
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: ed17f5d7451d9bdc21ecf56b671a9588861ea0e568d110766e71195d99686d32
+hub_fingerprint: b2b0bc0e73b47de3bee5ee1b7130db2006ff98db875387e5964ceb7949bf87bd
 ---
 
 ---
@@ -861,24 +843,6 @@ hub_fingerprint: 941464ab6d87679ccca24b4e9648ea50e030100636cd2bd4275036c72c002e4
 
 ---
 action:
-POSS | JobG8 | Essex | Essex | — | Accounts Assistant Manager
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2375496
-title: Accounts Assistant Manager
-employer: 
-location: Essex
-region: Essex
-salary: 
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
-source_url: 
-hub_fingerprint: 6f2044fcdcccedf177f27ea38b5b153d663ddfbf483a14051dcb88b069cad9c7
----
-
----
-action:
 POSS | JobG8 | Essex | Essex | £95 - £105 per daily | Learning Support Assistant
 source_key: jobg8
 source: JobG8
@@ -947,6 +911,24 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
 hub_fingerprint: 204cd5d1c87b25ad9e1bdb626bc96de12046a8d217391ad24f374aea5ca94bfa
+---
+
+---
+action:
+POSS | JobG8 | Essex | Essex | — | Part-Time - Accounts Assistant Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2524835
+title: Part-Time - Accounts Assistant Manager
+employer: 
+location: Essex
+region: Essex
+salary: 
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
+source_url: 
+hub_fingerprint: 0d9d21093d609f160f8f5e32467663b9d41acbd7001ad653678534ec38ea4e1d
 ---
 
 ---
@@ -1131,24 +1113,6 @@ hub_fingerprint: 0e4350bb61ca8029c0007c1a3f3e593c70ff6d6a64dcae2b1fe4c4162940c60
 
 ---
 action:
-POSS | JobG8 | Greater Manchester - Wigan & Bolton | Bolton | £30316 - £32842 per year (25 Days Holidays Plus Bank Holidays) | Hr Manager
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 23643_225805696
-title: Hr Manager
-employer: 
-location: Bolton
-region: Greater Manchester - Wigan & Bolton
-salary: £30316 - £32842 per year (25 Days Holidays Plus Bank Holidays)
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
-source_url: 
-hub_fingerprint: dad8b43084d05e0a2ae815a11b787783fab18e7cad21f33e200f9dfc5d70d4de
----
-
----
-action:
 POSS | JobG8 | Hampshire | Basingstoke | £92.56 - £100 per daily | Learning Support Assistant
 source_key: jobg8
 source: JobG8
@@ -1163,24 +1127,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 4e30931a64abf857f7caf3e8534e203bd6629a3729630f48631722de01db69ea
----
-
----
-action:
-POSS | JobG8 | Hampshire | Emsworth | £25186 - £26244 per year | Care Assistant (Older Adults)
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 1401786385
-title: Care Assistant (Older Adults)
-employer: 
-location: Emsworth
-region: Hampshire
-salary: £25186 - £26244 per year
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: 9d55e98bc5ed1971f6369fec17706c5369695d80fec9b8875adb9ea3fe640d22
 ---
 
 ---
@@ -1239,20 +1185,20 @@ hub_fingerprint: cc0ce8f8a50f9704448fd88e3aa4ace9167a6b221d544c68201bda88fc55825
 
 ---
 action:
-POSS | JobG8 | Hampshire | Havant | £85 - £100 per daily | Learning Support Assistant
+POSS | JobG8 | Hampshire | Hampshire | £43000 - £48000 per year (£33-38k basic, £56000 OTE) | Service Advisor
 source_key: jobg8
 source: JobG8
-category: support_worker
-source_job_id: 23643_225804067
-title: Learning Support Assistant
+category: admin_service
+source_job_id: 23643_225907631
+title: Service Advisor
 employer: 
-location: Havant
+location: Hampshire
 region: Hampshire
-salary: £85 - £100 per daily
+salary: £43000 - £48000 per year (£33-38k basic, £56000 OTE)
 closing_date: 
-reason: JobG8 selector marked this vacancy POSS
+reason: manual review required: title classification: HIGH_CONFIDENCE - owner-approved ordinary office role; manual review required: Office/finance role salary over £40k
 source_url: 
-hub_fingerprint: 2a0acb4f30c6d757213c31531f5498d9e3e29e81e285e0c6369a5ed93fafc51f
+hub_fingerprint: a653c0fcd58bd8150fd57ffb288282e90bbf0c4d884ae17ff3cfa4e1e4c09752
 ---
 
 ---
@@ -1275,20 +1221,20 @@ hub_fingerprint: f0929bad38c31872b98aa4f088ba2250fda6637c2bd1e5ed846848fd4dea813
 
 ---
 action:
-POSS | JobG8 | Hertfordshire | Hertfordshire | £40000 per year | Finance Manager / Bookkeeper - Part Time
+POSS | JobG8 | Hertfordshire | Hertfordshire | £26847 - £29071 per year | Office Manager
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2441949
-title: Finance Manager / Bookkeeper - Part Time
+source_job_id: 23643_225907613
+title: Office Manager
 employer: 
 location: Hertfordshire
 region: Hertfordshire
-salary: £40000 per year
+salary: £26847 - £29071 per year
 closing_date: 
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: 6d6478201b338a2c8fd151b2559c6aa94fa26a500a065b1093f16e34f7db75dc
+hub_fingerprint: 5e7981347b5ab9bbf38c2edb45d86f1e22b558bacea55751a9cb54fd6790bd48
 ---
 
 ---
@@ -1325,24 +1271,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - title register: high-confidence title pattern: administrator; manual review required: Office/finance role salary over £40k
 source_url: 
 hub_fingerprint: b07e32a8951fcded30a32577902d842d3afb3aabda95375a9453954949e41087
----
-
----
-action:
-POSS | JobG8 | Kent | Ashford | £95 - £98 per daily | Learning Support Assistant
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 23643_225808616
-title: Learning Support Assistant
-employer: 
-location: Ashford
-region: Kent
-salary: £95 - £98 per daily
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: 9c87029fe64364de809ee495bd36b37a49d59169462cb47fcc19eb33cbfc125f
 ---
 
 ---
@@ -1419,6 +1347,24 @@ hub_fingerprint: 1741f0befccd820ff78ed97ebffdf5f6b6e428eb0e887b99841631a1b0ec29a
 
 ---
 action:
+POSS | JobG8 | Kent | Kent | £30000 - £42000 per year | Finance & Accounts Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2532222
+title: Finance & Accounts Manager
+employer: 
+location: Kent
+region: Kent
+salary: £30000 - £42000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+source_url: 
+hub_fingerprint: 9bbb2f836bf32af3d7294d5b230fb444d29725d3b3c7c73c223bd7ef512cc83f
+---
+
+---
+action:
 POSS | JobG8 | Kent | Kent | £18.50 per hour | Healthcare Assistant
 source_key: jobg8
 source: JobG8
@@ -1491,6 +1437,24 @@ hub_fingerprint: bb512b62c71817fe40d8e292d9ba08b12d535493abef1853ec3eca0c7d8a449
 
 ---
 action:
+POSS | JobG8 | Leicestershire | Leicestershire | £32000 per year | Office Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 23643_225905380
+title: Office Manager
+employer: 
+location: Leicestershire
+region: Leicestershire
+salary: £32000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+source_url: 
+hub_fingerprint: 3cfe380bf410783492089926909b3779b03fa455a48f2770a4b96637b38bd222
+---
+
+---
+action:
 POSS | JobG8 | Leicestershire | Leicestershire | £35000 - £45000 per year | Payroll Manager
 source_key: jobg8
 source: JobG8
@@ -1505,6 +1469,24 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
 hub_fingerprint: a8ada0b646af1af1acc21d0926dd12a06a47dde8ad1b8df564dff6353aebd233
+---
+
+---
+action:
+POSS | JobG8 | Leicestershire | Leicestershire | £45000 per year | Payroll Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2519029
+title: Payroll Manager
+employer: 
+location: Leicestershire
+region: Leicestershire
+salary: £45000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: salary over £40k under normal selection rules
+source_url: 
+hub_fingerprint: f30f33072b60496ec734619fe701d06768a38b77970802b990ddb823f4a1dc3d
 ---
 
 ---
@@ -1739,24 +1721,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 67d6a0e07d8ea6f4340fc1537c305fdb5db4e080691f68ba9f32da89dd2742f4
----
-
----
-action:
-POSS | JobG8 | London | Croydon | £23 per hour | Interim Part Time Finance Assistant
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2359890
-title: Interim Part Time Finance Assistant
-employer: 
-location: Croydon
-region: London
-salary: £23 per hour
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: finance assistant; manual review required: salary over £40k under normal selection rules
-source_url: 
-hub_fingerprint: 24d7d7bd7fc4da7fed889f83848a0aedbb6f5f3c913dacd5297136e4142dc35d
 ---
 
 ---
@@ -2175,6 +2139,24 @@ hub_fingerprint: e501d8a721b1c1496591a9e4352c466c9f3a3c9feec5ad04058ba93898fba8d
 
 ---
 action:
+POSS | JobG8 | London | London | — | Finance Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2543323
+title: Finance Manager
+employer: 
+location: London
+region: London
+salary: 
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
+source_url: 
+hub_fingerprint: dcba0366b7e003e35e50025be0f812c9ed908a99c27a5fe33f82b6d0e95b9e17
+---
+
+---
+action:
 POSS | JobG8 | London | London | £23.80 per hour | Finance Service Centre Officer
 source_key: jobg8
 source: JobG8
@@ -2225,24 +2207,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: administrator; manual review required: Office/finance role salary over £40k
 source_url: 
 hub_fingerprint: 304d508c84bff1c638eebeca274a6a8577310a044e7ff5cb6beb6468e53a7515
----
-
----
-action:
-POSS | JobG8 | London | London | £95 - £110 per daily | Learning Support Assistant
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 23643_225805893
-title: Learning Support Assistant
-employer: 
-location: London
-region: London
-salary: £95 - £110 per daily
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: 29d4070ade816dda192a0a1d92ddacf5227cdc0539b940e8ef09d10c59a2cf54
 ---
 
 ---
@@ -2391,11 +2355,29 @@ hub_fingerprint: 26eea91f21342599dcb3523f2e80ad35e559732e19025b75370a500595bd40a
 
 ---
 action:
+POSS | JobG8 | London | London | — | Part Time Bookkeeper / Finance Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2550121
+title: Part Time Bookkeeper / Finance Manager
+employer: 
+location: London
+region: London
+salary: 
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
+source_url: 
+hub_fingerprint: 1e7db204e4e4cad8329c8a80f0da3f784946a7f1cf0582697eff8d9676a3e5ce
+---
+
+---
+action:
 POSS | JobG8 | London | London | — | Part Time Finance Manager / Financial Controller
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2463664
+source_job_id: 2549909
 title: Part Time Finance Manager / Financial Controller
 employer: 
 location: London
@@ -2404,43 +2386,79 @@ salary:
 closing_date: 
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: financial controller duties need specialist/seniority review; part-time earnings are unclear
 source_url: 
-hub_fingerprint: 9e78f4da5a309e7e2431ca1d291f0d10e2859c321e20d9105ccc8d6fe56adeb1
+hub_fingerprint: aac5c23e9f002e806b1892870de4032a266447c9fb210115b42e39de9cd1fe9b
 ---
 
 ---
 action:
-POSS | JobG8 | London | London | £42000 - £45000 per year | Part-time Bookkeeper
+POSS | JobG8 | London | London | — | Part-Time (re)insurance Financial Controller
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2375615
-title: Part-time Bookkeeper
+source_job_id: 2533285
+title: Part-Time (re)insurance Financial Controller
 employer: 
 location: London
 region: London
-salary: £42000 - £45000 per year
+salary: 
 closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: bookkeeper; manual review required: salary over £40k under normal selection rules
+reason: possible manual_select candidate for review/swap
 source_url: 
-hub_fingerprint: ce5577074cedb6693308d94d196b77b3daf0f05295e5b7476630b8e2abf87b44
+hub_fingerprint: fadd6a4b72bade0c2bf84be180981db8bd8c869b0cd65ae629d99f8d32c9af36
 ---
 
 ---
 action:
-POSS | JobG8 | London | London | £25.48 per hour | Receptionist
+POSS | JobG8 | London | London | — | Part-Time Finance Manager
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 23643_225808013
-title: Receptionist
+source_job_id: 2544236
+title: Part-Time Finance Manager
 employer: 
 location: London
 region: London
-salary: £25.48 per hour
+salary: 
 closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - title register: high-confidence title pattern: receptionist; manual review required: Receptionist salary over £40k
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
 source_url: 
-hub_fingerprint: 673c4ba0cf7d935701e9e3e6230429502125d3c0b6f7b78ba6a42a3f1203c99b
+hub_fingerprint: 90c52d98d387001d5358afba88338dd98d68c21f828358fbc0afda5890b121fd
+---
+
+---
+action:
+POSS | JobG8 | London | London | £24.73 per hour | Payroll Specialist
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 23643_225907767
+title: Payroll Specialist
+employer: 
+location: London
+region: London
+salary: £24.73 per hour
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: actual part-time annual earnings over £40k
+source_url: 
+hub_fingerprint: 7ccac4dd5faaa52b92917790d4c1a174fbebb65ec7e04d9417ea11f2ca25560e
+---
+
+---
+action:
+POSS | JobG8 | London | London | £45,000 per year | Payroll Specialist
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2555174
+title: Payroll Specialist
+employer: 
+location: London
+region: London
+salary: £45,000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: actual part-time annual earnings over £40k
+source_url: 
+hub_fingerprint: 0b3813135d8a9d9aa21f009cee3efd01800092b67e4f42e1c8ebe5f8b885880a
 ---
 
 ---
@@ -2459,24 +2477,6 @@ closing_date:
 reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: planner; manual review required: annualised upper salary £42,900 exceeds regional review point £42,000
 source_url: 
 hub_fingerprint: fef2aceb4b48a8a78a5ce34abc0ffaf110ef9226a8f79dfa89dc6931f92b6908
----
-
----
-action:
-POSS | JobG8 | London | London | — | Senior Development Underwriter - Financial Institutions
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2386221
-title: Senior Development Underwriter - Financial Institutions
-employer: 
-location: London
-region: London
-salary: 
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
-source_url: 
-hub_fingerprint: 713c7a2a956a7f79f297438687545ddd31e732f2d6e6dbcceeb5180c77d197fc
 ---
 
 ---
@@ -2513,24 +2513,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - owner-approved ordinary office role; manual review required: Office/finance role salary over £40k
 source_url: 
 hub_fingerprint: efdc9c2a031eea33e8815640f95b01903649bdf4ba8d328d686a385fb4b3cff7
----
-
----
-action:
-POSS | JobG8 | London | London | £50000 per year | Service Advisor Supervisor
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2395276
-title: Service Advisor Supervisor
-employer: 
-location: London
-region: London
-salary: £50000 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: service advisor; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 98869c0e47b4a82b15e9a462edce9e47318718b187eb3bc1ee70d5c3e03e15ab
 ---
 
 ---
@@ -2751,6 +2733,24 @@ hub_fingerprint: b0295f39e9a06ba07e60c7894a597beada8462fede90be95f18555f56fc7e45
 
 ---
 action:
+POSS | JobG8 | Merseyside - Liverpool | Liverpool | £38000 per year | Financial Coordinator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 23643_225908630
+title: Financial Coordinator
+employer: 
+location: Liverpool
+region: Merseyside - Liverpool
+salary: £38000 per year
+closing_date: 
+reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £38,000 exceeds regional review point £37,000
+source_url: 
+hub_fingerprint: 5506c1c161970c690f37af55578ba8c1e0948c83d915c3645b0d13cf7f1e4505
+---
+
+---
+action:
 POSS | JobG8 | Merseyside - St Helens & Knowsley | St. Helens | £19 per hour (PAYE) | Domestic Abuse Coordinator
 source_key: jobg8
 source: JobG8
@@ -2801,24 +2801,6 @@ closing_date:
 reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £45,000 exceeds regional review point £37,000
 source_url: 
 hub_fingerprint: 0bcf8f2de55d398fbcc600dc2358bd318561e0845749091a8265444569acae2f
----
-
----
-action:
-POSS | JobG8 | North East - County Durham & Darlington/Hartlepool | Durham | £16 - £20 per hour (Mileage Paid if business insured) | Children and Family Support Worker Durham
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 23643_225805941
-title: Children and Family Support Worker Durham
-employer: 
-location: Durham
-region: North East - County Durham & Darlington/Hartlepool
-salary: £16 - £20 per hour (Mileage Paid if business insured)
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: 5dc209615ac2cb824e4e443262def0decdb5be7fb6d42a1b1dcfe0140cacbb90
 ---
 
 ---
@@ -3003,6 +2985,24 @@ hub_fingerprint: 7fad25d681e9e58c4a66f3429aa6ae7ba94d809b5add0221c16f3edf3b241e8
 
 ---
 action:
+POSS | JobG8 | Nottinghamshire | Nottinghamshire | £43149 - £47665 per year | Finance Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2542905
+title: Finance Manager
+employer: 
+location: Nottinghamshire
+region: Nottinghamshire
+salary: £43149 - £47665 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: actual part-time annual earnings over £40k
+source_url: 
+hub_fingerprint: 268fe090215934acf57eb4f85eec59afa6bd8e1d1b4962d61c5da6c77beceafb
+---
+
+---
+action:
 POSS | JobG8 | Nottinghamshire | Nottinghamshire | £95 - £110 per daily | Learning Support Assistant
 source_key: jobg8
 source: JobG8
@@ -3017,24 +3017,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: fbe0c86c1bd9c8d402d77a9e8a640ddf431d5c84d3660ad2fa8aed24a0d1ca14
----
-
----
-action:
-POSS | JobG8 | Nottinghamshire | Nottinghamshire | £45000 - £50000 per year (plus benefits) | Payroll Manager
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 23643_225599921
-title: Payroll Manager
-employer: 
-location: Nottinghamshire
-region: Nottinghamshire
-salary: £45000 - £50000 per year (plus benefits)
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: salary over £40k under normal selection rules
-source_url: 
-hub_fingerprint: 70c00435cca860fe09bfa70fce3952f500016937f8ca8165e38ae3c09fb2295f
 ---
 
 ---
@@ -3125,6 +3107,24 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: c819d5baef9d903f31e30be135d640b078aefeef29d8dc99f96db943fdc5182e
+---
+
+---
+action:
+POSS | JobG8 | Oxfordshire | Kidlington | £90 - £100 per daily | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225907898
+title: Learning Support Assistant
+employer: 
+location: Kidlington
+region: Oxfordshire
+salary: £90 - £100 per daily
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 1d57c1966609e8bb4aa96ce2a64477ffe37706b99d1556c3faebf3df4060b259
 ---
 
 ---
@@ -3579,6 +3579,24 @@ hub_fingerprint: 8bcca6ea9199c1de8966155cde91810fe25266e72b2620188e56c87fa940a09
 
 ---
 action:
+POSS | JobG8 | Surrey | Surrey | £43000 - £48000 per year (£36000 basic, £48800 OTE) | Service Advisor
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 23643_225905229
+title: Service Advisor
+employer: 
+location: Surrey
+region: Surrey
+salary: £43000 - £48000 per year (£36000 basic, £48800 OTE)
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - owner-approved ordinary office role; manual review required: Office/finance role salary over £40k
+source_url: 
+hub_fingerprint: 2cd4777bd92477ec3226188b6735f6dbce8ca99bfd33f64d6491a2e127c935ae
+---
+
+---
+action:
 POSS | JobG8 | Sussex | Eastbourne | £21 - £23 per hour | Recovery Worker
 source_key: jobg8
 source: JobG8
@@ -3597,24 +3615,6 @@ hub_fingerprint: b168b8b70677a178026017019de141beece104c6a200c2329ff94a3b9ab7e52
 
 ---
 action:
-POSS | JobG8 | Sussex | Sussex | £85 - £100 per daily | Learning Support Assistant
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 23643_225804070
-title: Learning Support Assistant
-employer: 
-location: Sussex
-region: Sussex
-salary: £85 - £100 per daily
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: 0ba3205d44cb6403aa01cac513991dd02fc1e72fcb967e0d21f6cd5d2fc1b3b5
----
-
----
-action:
 POSS | JobG8 | Sussex | Sussex | £21.48 per hr | Legal Assistant
 source_key: jobg8
 source: JobG8
@@ -3629,6 +3629,24 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: legal assistant; manual review required: annualised upper salary £41,886 exceeds regional review point £37,000
 source_url: 
 hub_fingerprint: d9d289c5beb69d73a2acea94a7319e6679fe5539d188e4d9d86511a82df90b61
+---
+
+---
+action:
+POSS | JobG8 | Sussex | Sussex | £20 - £23 per hour | Recovery Coordinator Brighton
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 23643_225907202
+title: Recovery Coordinator Brighton
+employer: 
+location: Sussex
+region: Sussex
+salary: £20 - £23 per hour
+closing_date: 
+reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £44,850 exceeds regional review point £37,000
+source_url: 
+hub_fingerprint: 2b1a9745e71712ea76f4be20ecf47ab4c62ae130ac490d24423cb374ba34eeaa
 ---
 
 ---
@@ -3741,6 +3759,42 @@ hub_fingerprint: 30c946c42c05e82b360aac491c940be0a83e540629043031fb43a7cff4257b5
 
 ---
 action:
+POSS | JobG8 | West Midlands - Birmingham & Solihull | Birmingham | £46575 per year | Accredited Financial Investigator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2553728
+title: Accredited Financial Investigator
+employer: 
+location: Birmingham
+region: West Midlands - Birmingham & Solihull
+salary: £46575 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: actual part-time annual earnings over £40k
+source_url: 
+hub_fingerprint: f95976f98309cdd3a730273f3ec84a52febdb9c7ce55ea0c601725a3d305e6d1
+---
+
+---
+action:
+POSS | JobG8 | West Midlands - Black Country | Wolverhampton | £50000 per year | Payroll Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2554663
+title: Payroll Manager
+employer: 
+location: Wolverhampton
+region: West Midlands - Black Country
+salary: £50000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: salary over £40k under normal selection rules
+source_url: 
+hub_fingerprint: 433715b18d2078e668eab6f774458d6a7c103fb441f3a2c99c9caf62357cd2be
+---
+
+---
+action:
 POSS | JobG8 | West Midlands - Coventry & Warwickshire | Warwickshire | £40000 per year | Credit Controller
 source_key: jobg8
 source: JobG8
@@ -3755,24 +3809,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: credit controller; manual review required: annualised upper salary £40,000 exceeds regional review point £37,000
 source_url: 
 hub_fingerprint: 28f99674c1c6fb241b86430804382eb4fcc7328c7709a2094e23ca92806d8c5f
----
-
----
-action:
-POSS | JobG8 | West Midlands - Coventry & Warwickshire | Warwickshire | £42000 per year | Service Advisor
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 108384122
-title: Service Advisor
-employer: 
-location: Warwickshire
-region: West Midlands - Coventry & Warwickshire
-salary: £42000 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - owner-approved ordinary office role; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: bca83b793f0ef0e3ceb1c04bd98e8c8c8553527ad8d418dfc39638ccce1d642a
 ---
 
 ---
@@ -3885,24 +3921,6 @@ hub_fingerprint: c77446c23e4bce44922f057428ecaa9fad4ca47bba5d9d165e0fb10f53c13d1
 
 ---
 action:
-POSS | JobG8 | Yorkshire - North | Scarborough | £40,000 per year | Value Stream Scheduler
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 108283303
-title: Value Stream Scheduler
-employer: 
-location: Scarborough
-region: Yorkshire - North
-salary: £40,000 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: scheduler; manual review required: annualised upper salary £40,000 exceeds regional review point £37,000
-source_url: 
-hub_fingerprint: 4ec8b2650cd76bc8dd42c8e70ddf4df0f4bfff75c05031f6e7ba6c8a8ee98d61
----
-
----
-action:
 POSS | JobG8 | Yorkshire - South | Doncaster | £15.75 per hour | Care Assistant
 source_key: jobg8
 source: JobG8
@@ -3935,24 +3953,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 1946b4504094cb5487f58580ecb07af4d77e516eb9cfc219743d8ab2bc180930
----
-
----
-action:
-POSS | JobG8 | Yorkshire - South | Doncaster | £38000 - £42000 per year | Payroll Manager
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2508475
-title: Payroll Manager
-employer: 
-location: Doncaster
-region: Yorkshire - South
-salary: £38000 - £42000 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
-source_url: 
-hub_fingerprint: 5c46003d52124eea834c48879a9df829de0073e9e41c87e8e96d101289700392
 ---
 
 ---
@@ -4083,20 +4083,38 @@ hub_fingerprint: c788c19a9ef7cc2016201ff1853a61b5f6e6d4498c45dfc95dce95b9ce1c71a
 
 ---
 action:
-POSS | JobG8 | Yorkshire - West | Leeds | £20 - £23 per hour | PA / Secretary
+POSS | JobG8 | Yorkshire - West | Leeds | £25 per hour | Healthcare Service Delivery & Governance Manager
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 108397871
-title: PA / Secretary
+source_job_id: 23643_225869166
+title: Healthcare Service Delivery & Governance Manager
 employer: 
 location: Leeds
 region: Yorkshire - West
-salary: £20 - £23 per hour
+salary: £25 per hour
 closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: secretary; manual review required: annualised upper salary £44,850 exceeds regional review point £37,000
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: c2ee47b3becc0c589d804c2c42318254829933be40e810fa85c96959995bf223
+hub_fingerprint: 98cea20f13fb44042cd4ce4876b2f8fb66323b6e73e703885ef0e90d3631f4cd
+---
+
+---
+action:
+POSS | JobG8 | Yorkshire - West | Leeds | £25.00 per hour | Healthcare Service Delivery & Governance Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2552513
+title: Healthcare Service Delivery & Governance Manager
+employer: 
+location: Leeds
+region: Yorkshire - West
+salary: £25.00 per hour
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+source_url: 
+hub_fingerprint: b670460d52ed592ba825b9bb991d6f7a8a3df60f27d8d912c904c17cdf845ed0
 ---
 
 ---
@@ -4205,1450 +4223,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: f5a8cba7718f3a52798ac76cea91c0965a24dfc8bf9caf4e6f557641dee361b6
----
-
-## VONNE — 3 to review
-
----
-action:
-POSS | VONNE | North East | Hybrid. Home based and quarterl… | £3,000 Per Annum | Trust Administrator (Freelance)
-source_key: vonne
-source: VONNE
-category: admin_service
-source_job_id: 173824
-title: Trust Administrator (Freelance)
-employer: St Nicholas' Educational Trust
-location: Hybrid. Home based and quarterl…
-region: North East
-salary: £3,000 Per Annum
-closing_date: Friday, January 8, 2027 - 09:00
-reason: North East geography is generic or derived and requires review
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173824
-hub_fingerprint: 7bf03d13cf3edc751184c1c4fbfcc356e8b04821730a08ac5c6d458e3d2eaa1c
----
-
----
-action:
-POSS | VONNE | North East | Regionwide | £30,150 Per Annum | HR Administrator
-source_key: vonne
-source: VONNE
-category: admin_service
-source_job_id: 173816
-title: HR Administrator
-employer: Handcrafted
-location: Regionwide
-region: North East
-salary: £30,150 Per Annum
-closing_date: Wednesday, December 9, 2026 - 17:00
-reason: possible cross-source duplicate requires review
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173816
-hub_fingerprint: ac359686b0e39a79021d2233d43dd59a9004e331469b2ed50b2ff3e9e3265ff8
----
-
----
-action:
-POSS | VONNE | North East - Tyneside, Wearside & Northumberland | Gateshead | £33,323 Per Annum | Team Leader
-source_key: vonne
-source: VONNE
-category: admin_service
-source_job_id: 173828
-title: Team Leader
-employer: Citizens Advice Gateshead
-location: Gateshead
-region: North East - Tyneside, Wearside & Northumberland
-salary: £33,323 Per Annum
-closing_date: 09 December 2026
-reason: annualised upper salary £33,323 exceeds North East review point £30,000
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173828
-hub_fingerprint: 3cb37c1993bb8cfc37965be510e356d60151ae2590ef63af67a1aff9625aec6e
----
-
-## Teaching Vacancies — 77 to review
-
----
-action:
-POSS | Teaching Vacancies | Bedfordshire | Luton, East of England, LU2 7AE | £36,581.00 - £38,510.00 Annually (FTE) This is the full time equivalent salary | HR & Payroll Lead
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: hr-payroll-lead
-title: HR & Payroll Lead
-employer: Cardinal Newman Catholic School A Specialist Science College
-location: Luton, East of England, LU2 7AE
-region: Bedfordshire
-salary: £36,581.00 - £38,510.00 Annually (FTE) This is the full time equivalent salary
-closing_date: 2026-12-10T23:59:00+00:00
-reason: Part-time finance requires actual earnings/hours and qualification checks
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-lead
-hub_fingerprint: 476ddc02030dde6b1ee64cbdd3e854ac6a1f9ac2385cc38b026ecb27be115f9b
----
-
----
-action:
-POSS | Teaching Vacancies | Berkshire | Bracknell, South East, RG12 0PE | £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum | SENDCO Administration Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: sendco-administration-assistant-crown-wood-primary-school
-title: SENDCO Administration Assistant
-employer: Crown Wood Primary School
-location: Bracknell, South East, RG12 0PE
-region: Berkshire
-salary: £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration-assistant-crown-wood-primary-school
-hub_fingerprint: 4fb8869b634d6646211739a25d2e12e83b7d04f5a2d229eccfeb9c9bb8f201c2
----
-
----
-action:
-POSS | Teaching Vacancies | Berkshire | Bracknell, South East, RG12 2JG | £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum | SENDCO Administration Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: sendco-administration-assistant-sandy-lane-primary-school
-title: SENDCO Administration Assistant
-employer: Sandy Lane Primary School
-location: Bracknell, South East, RG12 2JG
-region: Berkshire
-salary: £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration-assistant-sandy-lane-primary-school
-hub_fingerprint: d9ee35dc6dd0e8d8f1da16c51f70da9f5925745fd67d4942c11e7abc4e5ac793
----
-
----
-action:
-POSS | Teaching Vacancies | Berkshire | Bracknell, South East, RG12 8DB | £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum | SENDCO Administration Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: sendco-administration-assistant-wooden-hill-primary-and-nursery-school
-title: SENDCO Administration Assistant
-employer: Wooden Hill Primary and Nursery School
-location: Bracknell, South East, RG12 8DB
-region: Berkshire
-salary: £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration-assistant-wooden-hill-primary-and-nursery-school
-hub_fingerprint: c5c722b13a7a444b65f7eeefbb4515c1d25082df52c7c3328a2455c2674218cc
----
-
----
-action:
-POSS | Teaching Vacancies | Berkshire | Bracknell, South East, RG45 7HD | £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum | SENDCO Administration Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: sendco-administration-assistant-wildmoor-heath-school
-title: SENDCO Administration Assistant
-employer: Wildmoor Heath School
-location: Bracknell, South East, RG45 7HD
-region: Berkshire
-salary: £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration-assistant-wildmoor-heath-school
-hub_fingerprint: 1044c7298971980251dd79e2d643d8b447895f031eeee5e04246e2e9354b5a94
----
-
----
-action:
-POSS | Teaching Vacancies | Berkshire | Newbury, South East, RG14 6ES | £8,476.00 Annually (Actual) Grade 3 / SCP 5-6 Term Time Only plus 3 INSET days. Working 14 hours 2 days a week 8.30 am - 4pm | Receptionist
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: receptionist-john-rankin-junior-school
-title: Receptionist
-employer: John Rankin Junior School
-location: Newbury, South East, RG14 6ES
-region: Berkshire
-salary: £8,476.00 Annually (Actual) Grade 3 / SCP 5-6 Term Time Only plus 3 INSET days. Working 14 hours 2 days a week 8.30 am - 4pm
-closing_date: 2026-12-09T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-john-rankin-junior-school
-hub_fingerprint: c336153ce7d7e402f5019b2154ecedb7851d43c6a7fc1757c8b33d9425d9a7fe
----
-
----
-action:
-POSS | Teaching Vacancies | Bristol & Bath | Bristol, South West, BS9 3UF | £22,708.00 - £24,237.00 Annually (Actual) BG8 SCP12 to 16, salary shown based on 32hpw | Finance Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: finance-assistant-elmlea-junior-school
-title: Finance Assistant
-employer: Elmlea Junior School
-location: Bristol, South West, BS9 3UF
-region: Bristol & Bath
-salary: £22,708.00 - £24,237.00 Annually (Actual) BG8 SCP12 to 16, salary shown based on 32hpw
-closing_date: 2026-12-07T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-elmlea-junior-school
-hub_fingerprint: 51a63c808fca4131db44a6ff774c304fd4b53ae39740158dbac1b422f98960c1
----
-
----
-action:
-POSS | Teaching Vacancies | Buckinghamshire | Aylesbury, HP21 8PE | £27,807.00 - £32,283.00 Annually (Actual) Bucks Pay Range 3/4 – actual salary £27,807 to £32,283 (equivalent to £29,114 to £33,735 for full time) | Human Resources Officer (Employee Relations)
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: human-resources-officer-employee-relations-insignis-academy-trust
-title: Human Resources Officer (Employee Relations)
-employer: Insignis Academy Trust
-location: Aylesbury, HP21 8PE
-region: Buckinghamshire
-salary: £27,807.00 - £32,283.00 Annually (Actual) Bucks Pay Range 3/4 – actual salary £27,807 to £32,283 (equivalent to £29,114 to £33,735 for full time)
-closing_date: 2027-01-03T12:00:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-officer-employee-relations-insignis-academy-trust
-hub_fingerprint: 83a34263cf96c3b03ca289ed3a453b37591b6439073c5a234de61be9ba123602
----
-
----
-action:
-POSS | Teaching Vacancies | Cambridgeshire | Huntingdon, PE28 5TQ | £29,176.57 - £32,226.45 Annually (Actual) | Legal Support Officer
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: legal-support-officer-meridian-trust
-title: Legal Support Officer
-employer: Meridian Trust
-location: Huntingdon, PE28 5TQ
-region: Cambridgeshire
-salary: £29,176.57 - £32,226.45 Annually (Actual)
-closing_date: 2027-01-06T23:59:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/legal-support-officer-meridian-trust
-hub_fingerprint: 724ec0d426a7e3bf50781334caf469fe8efccfb6be36906104da7234f9824719
----
-
----
-action:
-POSS | Teaching Vacancies | Cambridgeshire | Peterborough, East of England, PE2 5RQ | £22,377.00 - £22,731.00 Annually (Actual) OAT Grade 2, SCP 4 - 5 | Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrator-ormiston-bushfield-academy
-title: Administrator
-employer: Ormiston Bushfield Academy
-location: Peterborough, East of England, PE2 5RQ
-region: Cambridgeshire
-salary: £22,377.00 - £22,731.00 Annually (Actual) OAT Grade 2, SCP 4 - 5
-closing_date: 2026-12-14T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-ormiston-bushfield-academy
-hub_fingerprint: 50f09d00769e8f2365b7320c257c3cda0bd560111a09fb71f19014aba2506a1f
----
-
----
-action:
-POSS | Teaching Vacancies | Cheshire - Warrington & Halton | Warrington, North West, WA2 9PH | £23,092.00 - £23,460.00 Annually (Actual) Grade 4, Point 6-7 (£26,847 - £27,274 full time equivalent) | Clerical Assistant (Fixed Term Maternity Cover)
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: clerical-assistant-fixed-term-maternity-cover
-title: Clerical Assistant (Fixed Term Maternity Cover)
-employer: Meadowside Community Primary and Nursery School
-location: Warrington, North West, WA2 9PH
-region: Cheshire - Warrington & Halton
-salary: £23,092.00 - £23,460.00 Annually (Actual) Grade 4, Point 6-7 (£26,847 - £27,274 full time equivalent)
-closing_date: 2026-12-07T12:00:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-fixed-term-maternity-cover
-hub_fingerprint: df62c319d5fe759d500b8d496017885db9e415406d5a8c57752abb99ef2d0514
----
-
----
-action:
-POSS | Teaching Vacancies | Cheshire - Warrington & Halton | Warrington, North West, WA5 3AL | Grade 2-3, Point 4-6 - FTE £26,016 - £26,847 - Actual Salary - £21,803.48 - £22,499.93 | Administration & Reception Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administration-reception-assistant-chapelford-village-primary-school
-title: Administration & Reception Assistant
-employer: Chapelford Village Primary School
-location: Warrington, North West, WA5 3AL
-region: Cheshire - Warrington & Halton
-salary: Grade 2-3, Point 4-6 - FTE £26,016 - £26,847 - Actual Salary - £21,803.48 - £22,499.93
-closing_date: 2027-01-15T09:00:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-reception-assistant-chapelford-village-primary-school
-hub_fingerprint: 5fdba49f2efe5ee30fb502150be2bf49c1aefb53a73cf00f6c8990280afdc3bf
----
-
----
-action:
-POSS | Teaching Vacancies | Derbyshire | Bakewell, East Midlands, DE45 1JA | £26,016.00 - £26,427.00 Annually (FTE) Actual Salary £19,656 to £19,967 per annum | Inclusion Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: inclusion-assistant-lady-manners-school
-title: Inclusion Assistant
-employer: Lady Manners School
-location: Bakewell, East Midlands, DE45 1JA
-region: Derbyshire
-salary: £26,016.00 - £26,427.00 Annually (FTE) Actual Salary £19,656 to £19,967 per annum
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-lady-manners-school
-hub_fingerprint: 04be1b4bb524793162a02c060ef0efb461d5671feee5cb203968339bf150238e
----
-
----
-action:
-POSS | Teaching Vacancies | Devon | Okehampton, EX20 1PU | £21,767.00 - £22,114.00 Annually (Actual) NJC Grade C. Range 6 to 7 | Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrator-dartmoor-multi-academy-trust-okehampton-not-recorded
-title: Administrator
-employer: Dartmoor Multi Academy Trust
-location: Okehampton, EX20 1PU
-region: Devon
-salary: £21,767.00 - £22,114.00 Annually (Actual) NJC Grade C. Range 6 to 7
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-dartmoor-multi-academy-trust-okehampton-not-recorded
-hub_fingerprint: 0ffef07e8bf2e4bdcad77bdb2d15ba162bd31f71ef0adad9ad6ba71cb6ec0ee5
----
-
----
-action:
-POSS | Teaching Vacancies | Devon | Okehampton, EX20 1PU | £26,847.00 Annually (FTE) NJC Grade C6 - Range 6 | Estates Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: estates-administrator-dartmoor-multi-academy-trust
-title: Estates Administrator
-employer: Dartmoor Multi Academy Trust
-location: Okehampton, EX20 1PU
-region: Devon
-salary: £26,847.00 Annually (FTE) NJC Grade C6 - Range 6
-closing_date: 2027-01-04T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/estates-administrator-dartmoor-multi-academy-trust
-hub_fingerprint: d2400fd83a4846d0dffb43520280d055b06bc82f58f89a20a233c9293045afce
----
-
----
-action:
-POSS | Teaching Vacancies | Devon | Okehampton, EX20 1PU | £31,525.00 - £34,811.00 Annually (FTE) NJC Grade E. Range 16 to 22 | Finance Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: finance-assistant-dartmoor-multi-academy-trust
-title: Finance Assistant
-employer: Dartmoor Multi Academy Trust
-location: Okehampton, EX20 1PU
-region: Devon
-salary: £31,525.00 - £34,811.00 Annually (FTE) NJC Grade E. Range 16 to 22
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-dartmoor-multi-academy-trust
-hub_fingerprint: 6508599f522d2df9177977caad6bc14f15909b9324390118d35f4ab2d834d699
----
-
----
-action:
-POSS | Teaching Vacancies | Devon | Okehampton, EX20 1PU | £25,614.00 Annually (Actual) NJC Grade A3 | People Apprentice
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: people-apprentice
-title: People Apprentice
-employer: Dartmoor Multi Academy Trust
-location: Okehampton, EX20 1PU
-region: Devon
-salary: £25,614.00 Annually (Actual) NJC Grade A3
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/people-apprentice
-hub_fingerprint: 0513aa98274a915262d2d9130fb763d180668ac2056883583283beca731bc094
----
-
----
-action:
-POSS | Teaching Vacancies | Devon | Plymouth, South West, PL5 4AA | £24,478.59 - £26,957.46 Annually (Actual) | Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrator-sir-john-hunt-community-sports-college
-title: Administrator
-employer: Sir John Hunt Community Sports College
-location: Plymouth, South West, PL5 4AA
-region: Devon
-salary: £24,478.59 - £26,957.46 Annually (Actual)
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-sir-john-hunt-community-sports-college
-hub_fingerprint: 7f544b34cb49ae262289334a2ce0bf18e4c9ee9983eae78147e597eb69931650
----
-
----
-action:
-POSS | Teaching Vacancies | Devon | Plymouth, South West, PL7 4HJ | £26,427.00 - £27,274.00 Annually (FTE) Actual salary £5959.90 - £6150.92 | Preschool Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: preschool-administrator-boringdon-primary-school-plymouth-devon
-title: Preschool Administrator
-employer: Boringdon Primary School
-location: Plymouth, South West, PL7 4HJ
-region: Devon
-salary: £26,427.00 - £27,274.00 Annually (FTE) Actual salary £5959.90 - £6150.92
-closing_date: 2026-12-11T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/preschool-administrator-boringdon-primary-school-plymouth-devon
-hub_fingerprint: 1bf2f979f810b7ecb57e83cfe3d02dfd34ba778febe7d9c8d8289c0a8f91a41a
----
-
----
-action:
-POSS | Teaching Vacancies | Dorset | Weymouth, South West, DT4 0LQ | £23,404.00 - £24,157.00 Annually (Actual) DSAT3 SCP6-8 (£26,847.00 to £27,710.00 FTE) | Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrator-b69b745f-9a21-44bd-80ff-964b46621143
-title: Administrator
-employer: Beechcroft St Paul's CofE Primary School
-location: Weymouth, South West, DT4 0LQ
-region: Dorset
-salary: £23,404.00 - £24,157.00 Annually (Actual) DSAT3 SCP6-8 (£26,847.00 to £27,710.00 FTE)
-closing_date: 2026-12-15T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-b69b745f-9a21-44bd-80ff-964b46621143
-hub_fingerprint: 326e5b7effe1672c447154680ea63dbe6fb4022814798f48b2fca36315e38b68
----
-
----
-action:
-POSS | Teaching Vacancies | Essex | Basildon, East of England, SS13 3HL | £32,204.00 - £35,606.00 Annually (FTE) | Finance Assistant - Part Time
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: finance-assistant-part-time-the-basildon-upper-academy
-title: Finance Assistant - Part Time
-employer: The Basildon Upper Academy
-location: Basildon, East of England, SS13 3HL
-region: Essex
-salary: £32,204.00 - £35,606.00 Annually (FTE)
-closing_date: 2026-12-17T23:59:00+00:00
-reason: Part-time finance requires actual earnings/hours and qualification checks
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-part-time-the-basildon-upper-academy
-hub_fingerprint: 252f38c6b71209a1b97b596950142912681e4043ab07fcc4279bdd6b0deaa3a0
----
-
----
-action:
-POSS | Teaching Vacancies | Essex | Westcliff-on-Sea, East of England, SS0 7JS | 38-42 | Part-Time Finance Manager - 4 days per week, 52 weeks a year
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: part-time-finance-manager-4-days-per-week-52-weeks-a-year-st-bernard-s-high-school
-title: Part-Time Finance Manager - 4 days per week, 52 weeks a year
-employer: St Bernard's High School
-location: Westcliff-on-Sea, East of England, SS0 7JS
-region: Essex
-salary: 38-42
-closing_date: 2026-12-10T09:00:00+00:00
-reason: Part-time finance requires actual earnings/hours and qualification checks
-source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-finance-manager-4-days-per-week-52-weeks-a-year-st-bernard-s-high-school
-hub_fingerprint: 0cd178b7bacf342f26ecd8fd17e657213bf81331f92341aaa957222cf27e888e
----
-
----
-action:
-POSS | Teaching Vacancies | Greater Manchester - Manchester & Salford | Manchester, North West, M23 2YS | £26,427 | Administration Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administration-assistant-piper-hill-high-school
-title: Administration Assistant
-employer: Piper Hill High School
-location: Manchester, North West, M23 2YS
-region: Greater Manchester - Manchester & Salford
-salary: £26,427
-closing_date: 2026-12-04T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-piper-hill-high-school
-hub_fingerprint: eb6e0ef0cfe713ff7391d54aff6f0cf3fdf556e10362235e2e6ef1ad877067d9
----
-
----
-action:
-POSS | Teaching Vacancies | Greater Manchester - Manchester & Salford | Manchester, North West, M28 0SY | £25,820.00 - £28,323.00 Annually (FTE) United Learning Band 2 Vocational Payscale points 1 - 5 | Business Admin Apprentice - Data & Exams
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: business-admin-apprentice-data-exams-the-lowry-academy
-title: Business Admin Apprentice - Data & Exams
-employer: The Lowry Academy
-location: Manchester, North West, M28 0SY
-region: Greater Manchester - Manchester & Salford
-salary: £25,820.00 - £28,323.00 Annually (FTE) United Learning Band 2 Vocational Payscale points 1 - 5
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-admin-apprentice-data-exams-the-lowry-academy
-hub_fingerprint: 6adb7a2ab7ada32872fb4a085d874f1efce7ef3bfe1a283c25c9204567e98aeb
----
-
----
-action:
-POSS | Teaching Vacancies | Hampshire | Southampton, South East, SO19 9NA | £30,023 - £32,046 FTE / £25,753 - £28,234 | Cover Coordinator & Business Administration Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: cover-coordinator-business-administration-assistant
-title: Cover Coordinator & Business Administration Assistant
-employer: Oasis Academy Mayfield
-location: Southampton, South East, SO19 9NA
-region: Hampshire
-salary: £30,023 - £32,046 FTE / £25,753 - £28,234
-closing_date: 2026-12-10T12:00:59+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/cover-coordinator-business-administration-assistant
-hub_fingerprint: f4a9dbfeae8d359893b153bf2d4eaf53c6335f0a7279fb1ad1fa579669fbde90
----
-
----
-action:
-POSS | Teaching Vacancies | Kent | Chatham, ME5 0LB | £21,567.00 - £24,099.00 Annually (FTE) NJC Scale D2 £21,567 - £24,099 [£25,185 - £28,142 FTE) + SEN £1,539 | Finance Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: finance-assistant-796d190d-962a-43e3-9277-62295b9be5ee
-title: Finance Assistant
-employer: Fortis Trust
-location: Chatham, ME5 0LB
-region: Kent
-salary: £21,567.00 - £24,099.00 Annually (FTE) NJC Scale D2 £21,567 - £24,099 [£25,185 - £28,142 FTE) + SEN £1,539
-closing_date: 2026-12-11T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-796d190d-962a-43e3-9277-62295b9be5ee
-hub_fingerprint: c21cb78bc25e920830ca2427f98fec54875e0e5f404f634414d017f98e133bd1
----
-
----
-action:
-POSS | Teaching Vacancies | Kent | Chatham, South East, ME4 6JB | Support Staff Pay Group 4 £27,234 - £31,424 (£30,871 - £35,620 FTE) | Sixth Form Administration Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: sixth-form-administration-assistant-holcombe-grammar-school
-title: Sixth Form Administration Assistant
-employer: Holcombe Grammar School
-location: Chatham, South East, ME4 6JB
-region: Kent
-salary: Support Staff Pay Group 4 £27,234 - £31,424 (£30,871 - £35,620 FTE)
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administration-assistant-holcombe-grammar-school
-hub_fingerprint: 3ca48a077f38e07c9ab427d4e582f85b1e239c72b5775dfb230e71a540f45711
----
-
----
-action:
-POSS | Teaching Vacancies | Kent | Sevenoaks, South East, TN15 7RD | £23,139.00 - £23,139.00 Annually (Actual) | Receptionist
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: receptionist-wrotham-school
-title: Receptionist
-employer: Wrotham School
-location: Sevenoaks, South East, TN15 7RD
-region: Kent
-salary: £23,139.00 - £23,139.00 Annually (Actual)
-closing_date: 2026-12-04T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-wrotham-school
-hub_fingerprint: 9b348ab413e3a0455274182203061c716e56d67ac673e1386c0289b529973388
----
-
----
-action:
-POSS | Teaching Vacancies | Leicestershire | Leicester, East Midlands, LE3 8DL | £21,935.00 - £22,279.00 Annually (Actual) Grade 2, point 3-4 | Administrative Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrative-assistant-glenfield-primary-school
-title: Administrative Assistant
-employer: Glenfield Primary School
-location: Leicester, East Midlands, LE3 8DL
-region: Leicestershire
-salary: £21,935.00 - £22,279.00 Annually (Actual) Grade 2, point 3-4
-closing_date: 2027-01-01T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-glenfield-primary-school
-hub_fingerprint: ed6c75bd51f62ee0ee88284648ed96e6b0a41526317d8625824b640d09c7e71e
----
-
----
-action:
-POSS | Teaching Vacancies | Leicestershire | Leicester, East Midlands, LE3 8DL | £24,375.00 - £25,155.00 Annually (Actual) Grade 3, points 5-7 | Administrative Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrative-assistant-glenfield-primary-school-leicester-leicestershire
-title: Administrative Assistant
-employer: Glenfield Primary School
-location: Leicester, East Midlands, LE3 8DL
-region: Leicestershire
-salary: £24,375.00 - £25,155.00 Annually (Actual) Grade 3, points 5-7
-closing_date: 2027-01-01T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-glenfield-primary-school-leicester-leicestershire
-hub_fingerprint: 332f96713b3f0ba5e361a8839324272a6dc3e7ee2c445c9d36d171371039f401
----
-
----
-action:
-POSS | Teaching Vacancies | Lincolnshire | Grimsby, Yorkshire and the Humber, DN37 9AT | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £21,375.24. | SEN Support Officer (8038)
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: sen-support-officer-8038
-title: SEN Support Officer (8038)
-employer: Willows Academy
-location: Grimsby, Yorkshire and the Humber, DN37 9AT
-region: Lincolnshire
-salary: £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £21,375.24.
-closing_date: 2026-12-10T23:59:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-8038
-hub_fingerprint: e8e5b0a2f073a7362061df041c8fae7f9840fdce3b2f1305b93f3ff894c50bab
----
-
----
-action:
-POSS | Teaching Vacancies | Lincolnshire | Louth, LN11 0HG | £31,866.00 - £35,449.00 Annually (Actual) | HR & Payroll Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: hr-payroll-administrator-lincolnshire-gateway-academies-trust
-title: HR & Payroll Administrator
-employer: Lincolnshire Gateway Academies Trust
-location: Louth, LN11 0HG
-region: Lincolnshire
-salary: £31,866.00 - £35,449.00 Annually (Actual)
-closing_date: 2027-01-11T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-administrator-lincolnshire-gateway-academies-trust
-hub_fingerprint: 383bcb5d316edf2215e787494d785e9d92f2a66fbdf5f8e193bdf95d8b17a8ab
----
-
----
-action:
-POSS | Teaching Vacancies | Lincolnshire | Spalding, East Midlands, PE11 3RP | £11,876.98 - £12,455.21 Annually (Actual) | Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrator-the-pinchbeck-east-church-of-england-primary-academy
-title: Administrator
-employer: The Pinchbeck East Church of England Primary Academy
-location: Spalding, East Midlands, PE11 3RP
-region: Lincolnshire
-salary: £11,876.98 - £12,455.21 Annually (Actual)
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-the-pinchbeck-east-church-of-england-primary-academy
-hub_fingerprint: 3e134671e586e1b01bef65f39784d3ec301fa1294e977242e7cc1c26f7f7b134
----
-
----
-action:
-POSS | Teaching Vacancies | London | Beckenham, London, BR3 1RF | £30,843.00 - £32,655.00 Annually (FTE) | Administration Officer
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administration-officer-23accfd5-6454-44d6-9b5e-ca24c3245ed9
-title: Administration Officer
-employer: Worsley Bridge Primary School
-location: Beckenham, London, BR3 1RF
-region: London
-salary: £30,843.00 - £32,655.00 Annually (FTE)
-closing_date: 2027-01-15T12:00:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-officer-23accfd5-6454-44d6-9b5e-ca24c3245ed9
-hub_fingerprint: 10123ab2d6fbf0d906f36c810ef009231ce5464bd3867efe93f957b32840f6b2
----
-
----
-action:
-POSS | Teaching Vacancies | London | Bromley, London, BR1 4QX | £23,416.00 - £27,239.00 Annually (Actual) Full Time Equivalent £25,703 - £29,900 | School Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: school-administrator-burnt-ash-primary-school
-title: School Administrator
-employer: Burnt Ash Primary School
-location: Bromley, London, BR1 4QX
-region: London
-salary: £23,416.00 - £27,239.00 Annually (Actual) Full Time Equivalent £25,703 - £29,900
-closing_date: 2026-12-18T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-burnt-ash-primary-school
-hub_fingerprint: ea3b98c7753e82ec19279e7182d2f3659e8d2c3eb683d6ccc7756a476b25d5fb
----
-
----
-action:
-POSS | Teaching Vacancies | London | Chislehurst, London, BR7 6HE | £29,561 | Receptionist & Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: receptionist-administrator-chislehurst-school-for-girls-chislehurst-kent
-title: Receptionist & Administrator
-employer: Chislehurst School for Girls
-location: Chislehurst, London, BR7 6HE
-region: London
-salary: £29,561
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-chislehurst-school-for-girls-chislehurst-kent
-hub_fingerprint: c544e16cc115aa4fa59c6d19c39ecd13593587eb06fa128307ae2d72595a3579
----
-
----
-action:
-POSS | Teaching Vacancies | London | Enfield, London, EN1 4RQ | £27,799 - £28,454 Inclusive of London Weighting | Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrator-capel-manor-college
-title: Administrator
-employer: Capel Manor College
-location: Enfield, London, EN1 4RQ
-region: London
-salary: £27,799 - £28,454 Inclusive of London Weighting
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-capel-manor-college
-hub_fingerprint: a6bd5bd10925367f1f14b7cd8d91737366616fdafe8b51a6dccb0d5d41af9170
----
-
----
-action:
-POSS | Teaching Vacancies | London | Harrow, London, HA1 3SB | £30,600.00 - £31,929.00 Annually (FTE) G4 13 £30,600.00 35hrs FTE £25,557.12 (actual) – G4 16 £31,929 35 35hrs FTE £26,667.10 (actual) | School Welfare, Inclusion & Administrative Support Officer
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: school-welfare-inclusion-administrative-support-officer
-title: School Welfare, Inclusion & Administrative Support Officer
-employer: St George's Primary Catholic Voluntary Academy
-location: Harrow, London, HA1 3SB
-region: London
-salary: £30,600.00 - £31,929.00 Annually (FTE) G4 13 £30,600.00 35hrs FTE £25,557.12 (actual) – G4 16 £31,929 35 35hrs FTE £26,667.10 (actual)
-closing_date: 2026-12-08T12:00:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-welfare-inclusion-administrative-support-officer
-hub_fingerprint: 646d5bb927f61e1aac256df2bad724a75e7c5477fb9415b7737c8cef73e40b77
----
-
----
-action:
-POSS | Teaching Vacancies | London | London, London, N8 9JF | £31290 - £32655 | Administrative Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrative-assistant-hornsey-school-for-girls
-title: Administrative Assistant
-employer: Hornsey School for Girls
-location: London, London, N8 9JF
-region: London
-salary: £31290 - £32655
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-hornsey-school-for-girls
-hub_fingerprint: c9ed37feeb38c274d7bf80da9e62ea190e4c326ad5b7a35caa027d843ebb4e63
----
-
----
-action:
-POSS | Teaching Vacancies | London | London, London, N8 9JF | £30408 - £30843 | Receptionist
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: receptionist-192cc30d-515a-469b-829c-c67eb490740e
-title: Receptionist
-employer: Hornsey School for Girls
-location: London, London, N8 9JF
-region: London
-salary: £30408 - £30843
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-192cc30d-515a-469b-829c-c67eb490740e
-hub_fingerprint: 3b6a916fc03ab9622eb0b2e0977f081eeda0eb360b00fc5dc3c100ff2d44e496
----
-
----
-action:
-POSS | Teaching Vacancies | London | London, London, SE1 6AG | £29,801 - £31,083 per year | Business Support Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: business-support-administrator-ark-globe-academy-london
-title: Business Support Administrator
-employer: Ark Globe Academy
-location: London, London, SE1 6AG
-region: London
-salary: £29,801 - £31,083 per year
-closing_date: 2026-12-18T00:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-administrator-ark-globe-academy-london
-hub_fingerprint: a0cc54dfce48d94985aba908a0fb9e2be6902beddb43a2e615d40ef0fb3aca0b
----
-
----
-action:
-POSS | Teaching Vacancies | London | London, London, SE18 1HE | £29,562.00 Annually (FTE) Pro rota for Term Time Only is £25,770 | Administrative Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrative-assistant-bannockburn-primary-school-london
-title: Administrative Assistant
-employer: Bannockburn Primary School
-location: London, London, SE18 1HE
-region: London
-salary: £29,562.00 Annually (FTE) Pro rota for Term Time Only is £25,770
-closing_date: 2027-01-04T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-bannockburn-primary-school-london
-hub_fingerprint: 1beb7e65bafa7f4c58aebfec0f26c34668ec30809501f0117f5a465103053fe6
----
-
----
-action:
-POSS | Teaching Vacancies | London | London, London, SW18 5JR | £57,180 | Accountant (Part-time)
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: accountant-part-time
-title: Accountant (Part-time)
-employer: Saint Cecilia's Church of England School
-location: London, London, SW18 5JR
-region: London
-salary: £57,180
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Part-time finance requires actual earnings/hours and qualification checks
-source_url: https://teaching-vacancies.service.gov.uk/jobs/accountant-part-time
-hub_fingerprint: a90f06892939df796f3b5c4ecc0fb41a9ffba42f9ba2ad50219d419e5ea981c9
----
-
----
-action:
-POSS | Teaching Vacancies | London | London, SE14 5SF | £34,029.00 - £40,153.00 Annually (FTE) | Trust Finance Officer
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: trust-finance-officer-haberdashers-aske-s-federation-trust
-title: Trust Finance Officer
-employer: Haberdashers' Aske's Federation Trust
-location: London, SE14 5SF
-region: London
-salary: £34,029.00 - £40,153.00 Annually (FTE)
-closing_date: 2026-12-31T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer-haberdashers-aske-s-federation-trust
-hub_fingerprint: 1d3719c1e7b21f9cc1e39e0b0652bc6b3964bb3e02ccd777e539bacb2b12e72f
----
-
----
-action:
-POSS | Teaching Vacancies | London | Romford, RM1 2RR | £25,782.00 Annually (Actual) | Finance Officer
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: finance-officer-life-education-trust
-title: Finance Officer
-employer: Life Education Trust
-location: Romford, RM1 2RR
-region: London
-salary: £25,782.00 Annually (Actual)
-closing_date: 2026-12-09T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-life-education-trust
-hub_fingerprint: 739e5f559cb38101733f2188239651478fd9f2a90f888da4756bec3cd25487d9
----
-
----
-action:
-POSS | Teaching Vacancies | London | Stanmore, London, HA7 3JW | £10,743.00 Annually (Actual) 14 hours and 30 minutes per week (Thursday and Friday 7:30am to 3:15pm) , term-time only plus 2 days | Receptionist
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: receptionist-2f2bbba8-92f7-4b89-9621-3fdcb282d90b
-title: Receptionist
-employer: Bentley Wood High School
-location: Stanmore, London, HA7 3JW
-region: London
-salary: £10,743.00 Annually (Actual) 14 hours and 30 minutes per week (Thursday and Friday 7:30am to 3:15pm) , term-time only plus 2 days
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-2f2bbba8-92f7-4b89-9621-3fdcb282d90b
-hub_fingerprint: ca026b6cf479ff76f97f67f072f433fcea79afe7399d42987df6f3d995d537cb
----
-
----
-action:
-POSS | Teaching Vacancies | London | West Wickham, London, BR4 0LJ | £13,210.63 Annually (Actual) Bromley Localised Pay Grade BR5 Point 13 | Administrative Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrative-assistant-oak-lodge-primary-school-west-wickham-kent
-title: Administrative Assistant
-employer: Oak Lodge Primary School
-location: West Wickham, London, BR4 0LJ
-region: London
-salary: £13,210.63 Annually (Actual) Bromley Localised Pay Grade BR5 Point 13
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-oak-lodge-primary-school-west-wickham-kent
-hub_fingerprint: d7b00977bd6084572a86aba12cb530b18c7db81420439d3d27b93d9519567982
----
-
----
-action:
-POSS | Teaching Vacancies | Merseyside - St Helens & Knowsley | St. Helens, North West, WA10 4QH | £28,739.97 - £31,117.14 Annually (Actual) | Exams and Data Officer
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: exams-and-data-officer-de-la-salle-school
-title: Exams and Data Officer
-employer: De La Salle School
-location: St. Helens, North West, WA10 4QH
-region: Merseyside - St Helens & Knowsley
-salary: £28,739.97 - £31,117.14 Annually (Actual)
-closing_date: 2027-01-04T16:00:00+00:00
-reason: Borderline school administration title: data officer
-source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-and-data-officer-de-la-salle-school
-hub_fingerprint: bcd13976f074a33c65fd9c590b1f7d777cac8681c6d89b7ee7af0d40d27a6183
----
-
----
-action:
-POSS | Teaching Vacancies | North East | Stanley, North East, DH9 0TW | £24,583.00 - £26,628.00 Annually (Actual) | SEND Administrative Officer
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: send-administrative-officer-north-durham-academy
-title: SEND Administrative Officer
-employer: North Durham Academy
-location: Stanley, North East, DH9 0TW
-region: North East
-salary: £24,583.00 - £26,628.00 Annually (Actual)
-closing_date: 2026-12-07T12:00:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrative-officer-north-durham-academy
-hub_fingerprint: 1845a5443e9e83b694ec39cecbc77c79410864ce498eb0764e9195a60301a5dc
----
-
----
-action:
-POSS | Teaching Vacancies | Northamptonshire | Kettering, NN15 6HE | Orbis Payscale 12-16 (£27,476 - £29,273 FTE). Actual pro-rata salary: £25,688 – 27,368. | HR and Recruitment Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: hr-and-recruitment-administrator-orbis-education-trust
-title: HR and Recruitment Administrator
-employer: Orbis Education Trust
-location: Kettering, NN15 6HE
-region: Northamptonshire
-salary: Orbis Payscale 12-16 (£27,476 - £29,273 FTE). Actual pro-rata salary: £25,688 – 27,368.
-closing_date: 2026-12-07T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-and-recruitment-administrator-orbis-education-trust
-hub_fingerprint: e52099f939dd91da95a516900b2b62b38eb47aec00091755c32a98592bab9c33
----
-
----
-action:
-POSS | Teaching Vacancies | Northamptonshire | Wellingborough, East Midlands, NN8 2DQ | £27,273.00 - £29,070.00 Annually (Actual) Grade 04, NJC07 to NJC11 - £27,273 - £29,070 per annum | Recruitment Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: recruitment-administrator-wrenn-school
-title: Recruitment Administrator
-employer: Wrenn School
-location: Wellingborough, East Midlands, NN8 2DQ
-region: Northamptonshire
-salary: £27,273.00 - £29,070.00 Annually (Actual) Grade 04, NJC07 to NJC11 - £27,273 - £29,070 per annum
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-administrator-wrenn-school
-hub_fingerprint: efdc9dddc97316ddb6ccbb28d50a2c360fa7674fb5a6f5f13744bbaed7f525d3
----
-
----
-action:
-POSS | Teaching Vacancies | Oxfordshire | Abingdon, South East, OX14 1RF | £27,709.00 - £30,023.00 Annually (Actual) NJC Support Grade 6. SCP-8-13 Actual salary £23,787.11 to £25,773.59 FTE 0.86 | Attendance Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: attendance-administrator-larkmead-school
-title: Attendance Administrator
-employer: Larkmead School
-location: Abingdon, South East, OX14 1RF
-region: Oxfordshire
-salary: £27,709.00 - £30,023.00 Annually (Actual) NJC Support Grade 6. SCP-8-13 Actual salary £23,787.11 to £25,773.59 FTE 0.86
-closing_date: 2026-12-11T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-larkmead-school
-hub_fingerprint: 0d20724f04b2770755568589210f227b7a21242c795f25b98642977f24f9cd6a
----
-
----
-action:
-POSS | Teaching Vacancies | Oxfordshire | Witney, South East, OX28 4AX | £27,709.00 - £29,542.00 Annually (FTE) | School Administration Officer
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: school-administration-officer-the-henry-box-school
-title: School Administration Officer
-employer: The Henry Box School
-location: Witney, South East, OX28 4AX
-region: Oxfordshire
-salary: £27,709.00 - £29,542.00 Annually (FTE)
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administration-officer-the-henry-box-school
-hub_fingerprint: 1071202aba081aed73935310b38afd08916a7468a63a321b23377cf55aa4c0cc
----
-
----
-action:
-POSS | Teaching Vacancies | Shropshire | Shrewsbury, West Midlands, SY1 4LL | £23,099 - £24,620 | Librarian and School Support Officer
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: librarian-and-school-support-officer
-title: Librarian and School Support Officer
-employer: Shrewsbury Academy
-location: Shrewsbury, West Midlands, SY1 4LL
-region: Shropshire
-salary: £23,099 - £24,620
-closing_date: 2026-12-07T09:00:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/librarian-and-school-support-officer
-hub_fingerprint: 3641b7493c121e0ebd638a90ac24894473b96bac2ba5a0fc9f7471fc846364fb
----
-
----
-action:
-POSS | Teaching Vacancies | Somerset | Bridgwater, South West, TA6 7HW | £4,585.00 - £4,732.00 Annually (Actual) Actual Salary based on Grade 14 full-time equivalent £26,016-£26,847pa | Resources Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: resources-assistant-haygrove-school
-title: Resources Assistant
-employer: Haygrove School
-location: Bridgwater, South West, TA6 7HW
-region: Somerset
-salary: £4,585.00 - £4,732.00 Annually (Actual) Actual Salary based on Grade 14 full-time equivalent £26,016-£26,847pa
-closing_date: 2026-12-10T09:00:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/resources-assistant-haygrove-school
-hub_fingerprint: 36911946b23c3618b510442379ffe084b0c8d02b3e67f1e025db2831a37b0b20
----
-
----
-action:
-POSS | Teaching Vacancies | Staffordshire | Stoke-on-Trent, West Midlands, ST4 5JJ | £30,864.00 - £30,864.00 Annually (FTE) Up to £30,864 FTE (up to £16,745.19 actual) | Governance Professional (Clerk to the Academy Council)
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: governance-professional-clerk-to-the-academy-council-thistley-hough-academy
-title: Governance Professional (Clerk to the Academy Council)
-employer: Thistley Hough Academy
-location: Stoke-on-Trent, West Midlands, ST4 5JJ
-region: Staffordshire
-salary: £30,864.00 - £30,864.00 Annually (FTE) Up to £30,864 FTE (up to £16,745.19 actual)
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Borderline school administration title: governance professional
-source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-professional-clerk-to-the-academy-council-thistley-hough-academy
-hub_fingerprint: 26aabb7eda2f0797d31433829b91b436a53657bce632473577711ffd09957333
----
-
----
-action:
-POSS | Teaching Vacancies | Suffolk | Woodbridge, East of England, IP12 4JX | £11,989.74 Annually (Actual) | Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrator-84264767-b92b-40ee-9ba7-79e7a88a4302
-title: Administrator
-employer: Farlingaye High School
-location: Woodbridge, East of England, IP12 4JX
-region: Suffolk
-salary: £11,989.74 Annually (Actual)
-closing_date: 2026-12-07T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-84264767-b92b-40ee-9ba7-79e7a88a4302
-hub_fingerprint: 83d013f06bc8507d67c3a32d73b138795966850870c8afd597f0bbbd99ede82b
----
-
----
-action:
-POSS | Teaching Vacancies | Surrey | Epsom, South East, KT17 1NB | GLF Associate 2 (£11,829.52 - £12,561.25 - Actual) | Administration and Attendance Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administration-and-attendance-assistant-glyn-school
-title: Administration and Attendance Assistant
-employer: Glyn School
-location: Epsom, South East, KT17 1NB
-region: Surrey
-salary: GLF Associate 2 (£11,829.52 - £12,561.25 - Actual)
-closing_date: 2026-12-16T09:30:59+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-and-attendance-assistant-glyn-school
-hub_fingerprint: 18f8539cdfbbbb9020beb76eab0b84a6ba3b01eca494d1c012a21e753f2132d8
----
-
----
-action:
-POSS | Teaching Vacancies | Surrey | Guildford, South East, GU2 8AA | £20,099.00 - £21,521.00 Annually (Actual) (FTE £25,879 - £27,710) | Administrative Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrative-assistant-wey-valley-college
-title: Administrative Assistant
-employer: Wey Valley College
-location: Guildford, South East, GU2 8AA
-region: Surrey
-salary: £20,099.00 - £21,521.00 Annually (Actual) (FTE £25,879 - £27,710)
-closing_date: 2026-12-08T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-wey-valley-college
-hub_fingerprint: 36c97e8122384e4a317825d16faaad8ababcb4e3951de059d713c0e73bb93212
----
-
----
-action:
-POSS | Teaching Vacancies | Surrey | Sunbury-on-Thames, South East, TW16 6LF | £24,570.00 - £26,730.00 Annually (Actual) P5 (FTE £28,700 to £31,224pa) | SEND Adminstrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: send-adminstrator-sunbury-manor-school
-title: SEND Adminstrator
-employer: Sunbury Manor School
-location: Sunbury-on-Thames, South East, TW16 6LF
-region: Surrey
-salary: £24,570.00 - £26,730.00 Annually (Actual) P5 (FTE £28,700 to £31,224pa)
-closing_date: 2027-01-10T23:59:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/send-adminstrator-sunbury-manor-school
-hub_fingerprint: 93ed11e28449043f9160ecf646060c188ff04e7e7349aadc6abfae000a39e478
----
-
----
-action:
-POSS | Teaching Vacancies | West Midlands - Birmingham & Solihull | Birmingham, B15 2AF | £25,721.00 - £27,709.00 Annually (FTE) | Finance Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: finance-assistant-think-differently-education-trust
-title: Finance Assistant
-employer: Think Differently Education Trust
-location: Birmingham, B15 2AF
-region: West Midlands - Birmingham & Solihull
-salary: £25,721.00 - £27,709.00 Annually (FTE)
-closing_date: 2026-12-06T20:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-think-differently-education-trust
-hub_fingerprint: a5c87337664dd55f6236302d6b11f988fc09846fd849e78add24517b85e06ab6
----
-
----
-action:
-POSS | Teaching Vacancies | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B38 9DE | £29,540 - £35,412 per year | Data Officer
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: data-officer-51220ec4-7255-4dca-8712-3500845d81a1
-title: Data Officer
-employer: Ark Kings Academy
-location: Birmingham, West Midlands, B38 9DE
-region: West Midlands - Birmingham & Solihull
-salary: £29,540 - £35,412 per year
-closing_date: 2026-12-08T00:00:00+00:00
-reason: Borderline school administration title: data officer
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-51220ec4-7255-4dca-8712-3500845d81a1
-hub_fingerprint: aea811c2126de226b8f3845ec16191f44a9aff5cfe97438ae52269696296fad3
----
-
----
-action:
-POSS | Teaching Vacancies | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B43 6LN | £26,427.00 - £26,847.00 Annually (FTE) | School Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
-title: School Administrator
-employer: Holy Name Catholic Primary School
-location: Birmingham, West Midlands, B43 6LN
-region: West Midlands - Birmingham & Solihull
-salary: £26,427.00 - £26,847.00 Annually (FTE)
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
-hub_fingerprint: b67f4714cf186fa10a385f1d77e95f9ede4c55e47fcb7d274cf7e182a8ae28dd
----
-
----
-action:
-POSS | Teaching Vacancies | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B91 3NZ | £25,614.00 - £26,427.00 Annually (FTE) | Office Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
-title: Office Administrator
-employer: St Augustine's Catholic Primary School
-location: Solihull, West Midlands, B91 3NZ
-region: West Midlands - Birmingham & Solihull
-salary: £25,614.00 - £26,427.00 Annually (FTE)
-closing_date: 2027-01-05T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
-hub_fingerprint: 29b038b9e86f751f585a0587e83ca376a6ee6f8d32c31d166e26cd722c015e71
----
-
----
-action:
-POSS | Teaching Vacancies | West Midlands - Coventry & Warwickshire | Rugby, West Midlands, CV22 7HN | NJC07 to NJC11 £27,274.00 to £29,071.00 FTE £24,173.93 to £25,766.67 Actual | Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrator-henry-hinde-school
-title: Administrator
-employer: Henry Hinde School
-location: Rugby, West Midlands, CV22 7HN
-region: West Midlands - Coventry & Warwickshire
-salary: NJC07 to NJC11 £27,274.00 to £29,071.00 FTE £24,173.93 to £25,766.67 Actual
-closing_date: 2026-12-07T00:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-henry-hinde-school
-hub_fingerprint: ed6ae0481c199ef93bc31239dfcf7a333bf652eff9b5884565fc0bb80d451c3d
----
-
----
-action:
-POSS | Teaching Vacancies | West Midlands - Coventry & Warwickshire | Stratford-upon-Avon, West Midlands, CV37 8QW | £26,428.00 - £26,847.00 Annually (FTE) Grade 3, points 5 to 6. Salary will be pro-rated based on hours/weeks worked. | Office Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
-title: Office Administrator
-employer: Tudor Grange Primary Academy Meon Vale
-location: Stratford-upon-Avon, West Midlands, CV37 8QW
-region: West Midlands - Coventry & Warwickshire
-salary: £26,428.00 - £26,847.00 Annually (FTE) Grade 3, points 5 to 6. Salary will be pro-rated based on hours/weeks worked.
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
-hub_fingerprint: 631d10685e2b6e58912fcc4455d34a6131648f68ecbbf2c522f46be74692b06c
----
-
----
-action:
-POSS | Teaching Vacancies | Wiltshire | Swindon, SN4 7HG | £26,847.00 - £29,542.00 Annually (FTE) Salary depending on experience | Payroll Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: payroll-administrator-ascend-learning-trust-swindon-not-recorded
-title: Payroll Administrator
-employer: Ascend Learning Trust
-location: Swindon, SN4 7HG
-region: Wiltshire
-salary: £26,847.00 - £29,542.00 Annually (FTE) Salary depending on experience
-closing_date: 2026-12-21T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-administrator-ascend-learning-trust-swindon-not-recorded
-hub_fingerprint: 8ce64a5e4fa903160578afa15799d2d9e8b66aeb48072f01075f8b28dcded8ad
----
-
----
-action:
-POSS | Teaching Vacancies | Yorkshire - North | Scarborough, Yorkshire and the Humber, YO11 2JW | £37,563.00 - £40,444.00 Annually (FTE) Grade H Points 25 to 28 (£37,563 to £40,444 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £13,768.54 | Finance Manager (7993)
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: finance-manager-7993
-title: Finance Manager (7993)
-employer: Scarborough University Technical College
-location: Scarborough, Yorkshire and the Humber, YO11 2JW
-region: Yorkshire - North
-salary: £37,563.00 - £40,444.00 Annually (FTE) Grade H Points 25 to 28 (£37,563 to £40,444 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £13,768.54
-closing_date: 2026-12-08T23:59:00+00:00
-reason: Part-time finance requires actual earnings/hours and qualification checks
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-manager-7993
-hub_fingerprint: c3637971b3d008aab80e14e87d02566404c37defb3a8856cd4c80f7be4f843f3
----
-
----
-action:
-POSS | Teaching Vacancies | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN3 2DB | £3,782.00 - £4,096.00 Annually (Actual) | Finance Administration Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: finance-administration-assistant-our-lady-of-sorrows-catholic-voluntary-academy
-title: Finance Administration Assistant
-employer: Our Lady of Sorrows Catholic Voluntary Academy
-location: Doncaster, Yorkshire and the Humber, DN3 2DB
-region: Yorkshire - South
-salary: £3,782.00 - £4,096.00 Annually (Actual)
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administration-assistant-our-lady-of-sorrows-catholic-voluntary-academy
-hub_fingerprint: 15c089587555210b6e08b1ddd2e25b42bad8e74a35b4b12ee91af1d615720ef8
----
-
----
-action:
-POSS | Teaching Vacancies | Yorkshire - South | Sheffield, Yorkshire and the Humber, S5 8GN | Grade 3, SCP 5 to 6 (£26,428 to £26,846) | Admin Officer
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: admin-officer-meynell-nursery-primary-school-sheffield-south-yorkshire
-title: Admin Officer
-employer: Meynell Nursery & Primary School
-location: Sheffield, Yorkshire and the Humber, S5 8GN
-region: Yorkshire - South
-salary: Grade 3, SCP 5 to 6 (£26,428 to £26,846)
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Administrative duties evidenced in description
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-officer-meynell-nursery-primary-school-sheffield-south-yorkshire
-hub_fingerprint: 6fdbaeff145294f3cda511b6c46c294af905edb407478e55a8bbe9929f44035e
----
-
----
-action:
-POSS | Teaching Vacancies | Yorkshire - West | Bradford, Yorkshire and the Humber, BD4 7QS | £22,192.00 - £24,402.00 Annually (Actual) SCP 4-10 | Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrator-bradford-academy-bradford
-title: Administrator
-employer: Bradford Academy
-location: Bradford, Yorkshire and the Humber, BD4 7QS
-region: Yorkshire - West
-salary: £22,192.00 - £24,402.00 Annually (Actual) SCP 4-10
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-bradford-academy-bradford
-hub_fingerprint: 3201dc31edf8a4661e48f9093a025f877c7325325b8c080d7f8590cc696789db
----
-
----
-action:
-POSS | Teaching Vacancies | Yorkshire - West | Brighouse, Yorkshire and the Humber, HD6 3JT | £27,274.00 - £29,071.00 Annually (FTE) NJC Scale Points 7 – 11: £27,274- £29,071 per annum (FTE). The actual salary will be £18,853 - £20,095 per annum based on working 35 hours, term time only. | Finance Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: finance-assistant-field-lane-primary-school
-title: Finance Assistant
-employer: Field Lane Primary School
-location: Brighouse, Yorkshire and the Humber, HD6 3JT
-region: Yorkshire - West
-salary: £27,274.00 - £29,071.00 Annually (FTE) NJC Scale Points 7 – 11: £27,274- £29,071 per annum (FTE). The actual salary will be £18,853 - £20,095 per annum based on working 35 hours, term time only.
-closing_date: 2027-01-10T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-field-lane-primary-school
-hub_fingerprint: b642b14ad465d50f88aa0315701e02f7a2f0882a2dcd6a8fb325e80556684038
----
-
----
-action:
-POSS | Teaching Vacancies | Yorkshire - West | Halifax, Yorkshire and the Humber, HX2 0BA | £24,231.00 - £25,828.00 Annually (Actual) Scale 4, SCP 7-11 (FTE £27,274 - £29,071), Term Time Plus 10 Days, 37 Hours Per Week | Administrator
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrator-e6314fd5-3a3c-4a98-97b2-f253750e23e8
-title: Administrator
-employer: The Halifax Academy
-location: Halifax, Yorkshire and the Humber, HX2 0BA
-region: Yorkshire - West
-salary: £24,231.00 - £25,828.00 Annually (Actual) Scale 4, SCP 7-11 (FTE £27,274 - £29,071), Term Time Plus 10 Days, 37 Hours Per Week
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-e6314fd5-3a3c-4a98-97b2-f253750e23e8
-hub_fingerprint: c92ea3ff4a6ce40880fd716b8620a991715d37dffab65b692bb73d50358c0d49
----
-
----
-action:
-POSS | Teaching Vacancies | Yorkshire - West | Huddersfield, Yorkshire and the Humber, HD2 2JT | £25,583.00 - £25,989.00 Annually (FTE) Kirklees Grade 5 | Business Support Officer
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: business-support-officer-730515fe-0008-4a73-995a-3143228a533f
-title: Business Support Officer
-employer: All Saints Catholic College
-location: Huddersfield, Yorkshire and the Humber, HD2 2JT
-region: Yorkshire - West
-salary: £25,583.00 - £25,989.00 Annually (FTE) Kirklees Grade 5
-closing_date: 2027-01-05T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-730515fe-0008-4a73-995a-3143228a533f
-hub_fingerprint: eff3ae9729f994142f920e40828f30ca4eca02c25fca365822ab8f1916fea968
----
-
----
-action:
-POSS | Teaching Vacancies | Yorkshire - West | Leeds, Yorkshire and the Humber, LS10 4AX | £22,951.00 - £23,683.00 Annually (Actual) B1, SCP 4-6 (£26,010 - £26,846 per annum FTE) | Administrative Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrative-assistant-cockburn-laurence-calvert-academy-leeds
-title: Administrative Assistant
-employer: Cockburn Laurence Calvert Academy
-location: Leeds, Yorkshire and the Humber, LS10 4AX
-region: Yorkshire - West
-salary: £22,951.00 - £23,683.00 Annually (Actual) B1, SCP 4-6 (£26,010 - £26,846 per annum FTE)
-closing_date: 2026-12-09T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-cockburn-laurence-calvert-academy-leeds
-hub_fingerprint: 3d3c2cfe304e16a0ff8a8e6a44a7ef97ddcc477901b3b08da463f9368bebb645
----
-
----
-action:
-POSS | Teaching Vacancies | Yorkshire - West | Leeds, Yorkshire and the Humber, LS15 7SY | £20,405.00 - £21,057.00 Annually (Actual) Band B1. SCP 4 - 6. FTE £25,185 - £25,989 per annum | Administration Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administration-assistant-76763868-6c86-4f5f-8d02-ab436b3a39f6
-title: Administration Assistant
-employer: Templenewsam Halton Primary School
-location: Leeds, Yorkshire and the Humber, LS15 7SY
-region: Yorkshire - West
-salary: £20,405.00 - £21,057.00 Annually (Actual) Band B1. SCP 4 - 6. FTE £25,185 - £25,989 per annum
-closing_date: 2026-12-09T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-76763868-6c86-4f5f-8d02-ab436b3a39f6
-hub_fingerprint: b3f074dcb81bd64d8d89c3a5ae9df9640bd03eea18248309f5aac504214fab32
----
-
----
-action:
-POSS | Teaching Vacancies | Yorkshire - West | LEEDS, Yorkshire and the Humber, LS16 6NF | £26,016.00 - £26,846.00 Annually (FTE) 32 hours per week. Salary NJC Grade B1, Scale Points 4-6. Actual Salary £19,051-19,658 per annum | Administrative Assistant
-source_key: teaching_vacancies
-source: Teaching Vacancies
-category: admin_service
-source_job_id: administrative-assistant-holy-name-catholic-voluntary-academy
-title: Administrative Assistant
-employer: Holy Name Catholic Voluntary Academy
-location: LEEDS, Yorkshire and the Humber, LS16 6NF
-region: Yorkshire - West
-salary: £26,016.00 - £26,846.00 Annually (FTE) 32 hours per week. Salary NJC Grade B1, Scale Points 4-6. Actual Salary £19,051-19,658 per annum
-closing_date: 2026-12-10T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-holy-name-catholic-voluntary-academy
-hub_fingerprint: 1d9838ee9eeb69154a419d697f4cd05b2f54b6123f0ce4d0a453d3d5d7afced1
 ---
 
 ## NHS Jobs — 0 to review
