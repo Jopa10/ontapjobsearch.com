@@ -16,9 +16,6 @@ on:
       - 'next.config.*'
       - 'eslint.config.*'
       - '.github/workflows/frontend-regression.yml'
-  push:
-    branches:
-      - 'fix/ai-crawler-analytics-prefetch'
 
 permissions:
   contents: read
@@ -35,7 +32,11 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx prisma generate
+      - run: npx tsx scripts/generate-search-index.ts
       - run: npm run test:frontend
+        env:
+          NODE_OPTIONS: --require ./tests/register-css.cjs
+      - run: npx next typegen
       - run: npx tsc --noEmit
       - name: Lint changed frontend code
         run: npx eslint app/layout.tsx components/Header.tsx components/Footer.tsx lib/analytics-client.ts tests/analytics-client.test.ts
