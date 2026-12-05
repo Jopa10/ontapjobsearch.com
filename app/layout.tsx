@@ -9,6 +9,7 @@ import Footer from '@/components/Footer';
 import SessionProvider from '@/components/SessionProvider';
 import DeploymentRefresh from '@/components/DeploymentRefresh';
 import Analytics from '@/components/Analytics';
+import { EXPLICIT_AUTOMATION_USER_AGENT } from '@/lib/analytics-client';
 import { Toaster } from 'react-hot-toast';
 
 const inter = Inter({
@@ -104,7 +105,7 @@ export default function RootLayout({
         <Script id="ontap-ga4-bootstrap" strategy="beforeInteractive">
           {`(function () {
   var measurementId = '${analyticsMeasurementId}';
-  var automationPattern = /(?:Googlebot|bingbot|Baiduspider|YandexBot|DuckDuckBot|HeadlessChrome|PhantomJS|Selenium|Playwright|Puppeteer|facebookexternalhit|Twitterbot|LinkedInBot|Discordbot|Slackbot|WhatsApp)/i;
+  var automationPattern = ${EXPLICIT_AUTOMATION_USER_AGENT.toString()};
   var currentWindow = window;
   if (automationPattern.test(currentWindow.navigator.userAgent)) {
     currentWindow.__ontapAnalyticsSuppressed = 'automation';
