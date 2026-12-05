@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-12-04
+review_date: 2026-12-05
 review_fingerprint: 8c4c1d5c836e079f0d38ac27fca077225f894a6163a6bee3264c7b7f6fba48cc
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -78,7 +78,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-learning-m
 
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-st-george-s-school) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-albans-girls-school) — Excluded senior/management title.
-- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-e492ede7-e250-456a-9d09-51aea8112397) — Excluded senior/management title.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-b7fde43d-c4a1-46ad-9550-4d309b038219) — Excluded senior/management title.
 - [School Data & Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/school-data-cover-manager) — Excluded senior/management title.
 - [SEN Support Worker](https://teaching-vacancies.service.gov.uk/jobs/sen-support-worker-nicholas-breakspear-catholic-school) — Insufficient admin/service evidence.
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-04
-review_fingerprint: 8ca0d964b6d9a8344a105be516373c27e90667a8824d4978f7ff105836c086e7
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+review_date: 2026-12-05
+review_fingerprint: ac263ec66c0fab9c79b0e51e12074b636298067776deecda5e28e52bd9325425
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 26
-- Selected: 9
+- Records: 25
+- Selected: 8
 - POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 13
@@ -64,21 +64,6 @@ factual_fingerprint: e1f042e191dcb153f1beb19a265571f198a49a82df0b8194b6d5c2b2562
 source: Teaching Vacancies
 source_job_id: administration-assistant-the-royal-sutton-school-sutton-coldfield-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-the-royal-sutton-school-sutton-coldfield-west-midlands
----
-
----
-action: 
-SELECTED | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B92 8RZ | £25,185.00 - £27,254.00 Annually (FTE) | Administration Assistant
-employer: Ulverley School
-closing_date: 2026-12-04T23:59:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 1f098b037abd06afe3eb89019a5cdf80978c6458157ecc2f2b3babc571d7fe96
-source: Teaching Vacancies
-source_job_id: administration-assistant-ulverley-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ulverley-school
 ---
 
 ---
@@ -167,10 +152,10 @@ reason: Borderline school administration title: data officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 93e3217546791d401da60eb19d44c797379135fe50ee87c95e62768df4ceeafa
+factual_fingerprint: 740a6742ea9c8dda88f22146f790249e8697891f3784c90392fa2ca560f51e77
 source: Teaching Vacancies
-source_job_id: data-officer-51220ec4-7255-4dca-8712-3500845d81a1
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-51220ec4-7255-4dca-8712-3500845d81a1
+source_job_id: data-officer-c86c0ddf-307f-4d94-875a-9cda1231eaaf
+source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-c86c0ddf-307f-4d94-875a-9cda1231eaaf
 ---
 
 ---

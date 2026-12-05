@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-12-04
-review_fingerprint: 74a5c46b6527256344107faece5175d033be7838a081736fd79fcf75d46001b9
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+review_date: 2026-12-05
+review_fingerprint: df3de525e72ac6171836103ffcae4c0722809e265b8f1d5d0a3ef2674d10d70c
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
+- Records: 5
 - Selected: 2
-- POSS awaiting decision: 3
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 1
 
 ## SELECTED
 
@@ -70,21 +70,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-796
 
 ---
 action: 
-POSS | Kent | Sevenoaks, South East, TN15 7RD | £23,139.00 - £23,139.00 Annually (Actual) | Receptionist
-employer: Wrotham School
-closing_date: 2026-12-04T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: acc83f0a5d05b38b05196310851b3ef40ae03b9d224b8ca9d3f84f4428fa2155
-source: Teaching Vacancies
-source_job_id: receptionist-wrotham-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-wrotham-school
----
-
----
-action: 
 POSS | Kent | Chatham, South East, ME4 6JB | Support Staff Pay Group 4 £27,234 - £31,424 (£30,871 - £35,620 FTE) | Sixth Form Administration Assistant
 employer: Holcombe Grammar School
 closing_date: 2026-12-13T23:59:00+00:00
@@ -104,7 +89,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administra
 
 ## HARD_PASS
 
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-staplehurst-school-tonbridge-kent) — Excluded senior/management title.
 - [People Officer- Employee Relations & Compliance](https://teaching-vacancies.service.gov.uk/jobs/people-officer-employee-relations-compliance-the-university-of-kent-academies-trust-gillingham-not-recorded) — Insufficient admin/service evidence.
 
 ## Safety boundary

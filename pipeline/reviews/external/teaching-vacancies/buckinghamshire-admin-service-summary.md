@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-04
+review_date: 2026-12-05
 review_fingerprint: 2b6d2ad9e2c30e2009432ed1a218b78fdb8531b843cd1ea4bf648c097b82a253
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
+- Records: 14
 - Selected: 8
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 5
 
 ## SELECTED
 
@@ -166,7 +166,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-offic
 
 - [Finance Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-administration-assistant-the-woodlands-school) — Insufficient admin/service evidence.
 - [Governance & Compliance Officer](https://teaching-vacancies.service.gov.uk/jobs/governance-compliance-officer-5-dimensions-trust-milton-keynes-not-recorded) — Insufficient admin/service evidence.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-broughton-fields-primary-school) — Excluded senior/management title.
 - [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-loughton-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-hanslope-primary-school) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-stocklake-park-community-school) — Excluded senior/management title.

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-04
-review_fingerprint: dc46874cbd9ff0d98cbc27a933e950d18c980e26aa0c927e8c6c8a12fd304840
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+review_date: 2026-12-05
+review_fingerprint: d91dd84792be99f14446827a6ee64b2c69cf7eb302745691674527eef4a6ffad
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 74
-- Selected: 9
+- Records: 75
+- Selected: 10
 - POSS awaiting decision: 14
 - Excluded: 0
 - Hard pass: 51
@@ -34,6 +34,21 @@ factual_fingerprint: de90e85f5cb746f680441df5ebb359e8e93fc9eab4b5f8cbac16dd27dc3
 source: Teaching Vacancies
 source_job_id: admin-assistant-staples-road-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-staples-road-primary-school
+---
+
+---
+action: 
+SELECTED | London | London, London, N8 9JF | £33609 - £35109 | Administrator for Intervention for Additional Learning
+employer: Hornsey School for Girls
+closing_date: 2026-12-14T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9d4aadf3e0c642873ae2c52f1528e084a103bd52ef5cea22a56ed9c6f4f1e760
+source: Teaching Vacancies
+source_job_id: administrator-for-intervention-for-additional-learning
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-for-intervention-for-additional-learning
 ---
 
 ---
@@ -374,7 +389,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 
 ## HARD_PASS
 
-- [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-fd9da38b-d20a-4880-8cf1-32bc2f752164) — Insufficient admin/service evidence.
 - [Admissions and Cover Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/admissions-and-cover-co-ordinator) — Insufficient admin/service evidence.
 - [Assistant Head of Sixth Form - KS5](https://teaching-vacancies.service.gov.uk/jobs/assistant-head-of-sixth-form-ks5) — Excluded senior/management title.
 - [Behaviour Mentor](https://teaching-vacancies.service.gov.uk/jobs/behaviour-mentor-waltham-forest-college) — Insufficient admin/service evidence.
@@ -388,6 +402,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Cover Supervisor](https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-whitefriars-school) — Insufficient admin/service evidence.
 - [Duke of Edinburgh Coordinator](https://teaching-vacancies.service.gov.uk/jobs/duke-of-edinburgh-coordinator) — Insufficient admin/service evidence.
 - [EA to the Principal](https://teaching-vacancies.service.gov.uk/jobs/ea-to-the-principal-haberdashers-borough-academy-london) — Out-of-scope occupation: principal.
+- [Education Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/education-welfare-officer-hatch-end-high-school) — Insufficient admin/service evidence.
 - [Employee Relations Specialist (x2)](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-specialist-x2) — Salary over £50k.
 - [Federation Senior Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-senior-administration-officer) — Excluded senior/management title.
 - [Finance & HR Support Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-support-officer) — No usable numeric salary.
@@ -409,22 +424,22 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
 - [PA to Principal and Office Manager](https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-and-office-manager-the-quest-academy) — Excluded senior/management title.
-- [Part Time HR Officer](https://teaching-vacancies.service.gov.uk/jobs/part-time-hr-officer-hampstead-school) — Insufficient admin/service evidence.
+- [Part-time HR Officer](https://teaching-vacancies.service.gov.uk/jobs/part-time-hr-officer-hampstead-school) — Insufficient admin/service evidence.
 - [People Manager](https://teaching-vacancies.service.gov.uk/jobs/people-manager-oasis-community-learning) — Excluded senior/management title.
 - [Project Manager](https://teaching-vacancies.service.gov.uk/jobs/project-manager-capel-manor-college) — Excluded senior/management title.
-- [Pupil Support Lead (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/pupil-support-lead-maternity-cover-st-mary-cray-primary-academy-orpington-kent) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-olive-school-hackney) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-sherwood-school) — Excluded senior/management title.
 - [School Business Manager (SBM)](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-sbm-b85c7374-c434-4199-a93d-42b8a463bb41) — Excluded senior/management title.
 - [School Business Manager - Fixed Term Appointment](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-fixed-term-appointment) — Excluded senior/management title.
 - [Schools Liaison and Engagement Officer (6 month-FTC)](https://teaching-vacancies.service.gov.uk/jobs/schools-liaison-and-engagement-officer-6-month-ftc) — No usable numeric salary.
+- [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-watling-park-school) — Excluded senior/management title.
 - [Senior People Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/senior-people-operations-manager) — Excluded senior/management title.
 - [Sixth Form Learning Mentor - Academic & Pastoral](https://teaching-vacancies.service.gov.uk/jobs/sixth-form-learning-mentor-academic-pastoral-wren-academy-finchley) — Insufficient admin/service evidence.
 - [Student Engagement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/student-engagement-coordinator-croydon-college) — No usable numeric salary.
 - [Student Support Team Leader](https://teaching-vacancies.service.gov.uk/jobs/student-support-team-leader-riddlesdown-collegiate) — Excluded senior/management title.
 - [Trainee School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trainee-school-business-manager-parkside-community-primary-school) — Excluded senior/management title.
 - [Trust Wide Admissions Officer and Executive Assistant](https://teaching-vacancies.service.gov.uk/jobs/trust-wide-admissions-officer-and-executive-assistant) — No usable numeric salary.
-- [Website Content and Communications Manager](https://teaching-vacancies.service.gov.uk/jobs/website-content-and-communications-manager) — Excluded senior/management title.
+- [Website Content and Communications Manager](https://teaching-vacancies.service.gov.uk/jobs/website-content-and-communications-manager) — Confirmed JobG8 duplicate.
 
 ## Safety boundary
 

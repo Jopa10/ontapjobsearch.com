@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-04
-review_fingerprint: 32d21a9e51eb1ccaf844294322da4b8a75c1fd8c012b23c78c34e3e6937b62a1
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+review_date: 2026-12-05
+review_fingerprint: d355fc6515dc77cb76f37f68d7aa05047fe0bb020169439995751e1081bf5e3f
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
+- Records: 10
 - Selected: 3
-- POSS awaiting decision: 2
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 6
 
@@ -67,21 +67,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-data-administr
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Greater Manchester - Manchester & Salford | Manchester, North West, M23 2YS | £26,427 | Administration Assistant
-employer: Piper Hill High School
-closing_date: 2026-12-04T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 20968fbaf8ee4bd07000dfbef8c20bd3826a22af05d779b2776eea65361696db
-source: Teaching Vacancies
-source_job_id: administration-assistant-piper-hill-high-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-piper-hill-high-school
----
 
 ---
 action: 

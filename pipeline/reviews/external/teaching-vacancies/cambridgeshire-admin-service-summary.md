@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-04
-review_fingerprint: 0319f924809ab8ddca80d9379eba1ab25f83581ac8d9b4cf55b2ff16c205cfd7
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+review_date: 2026-12-05
+review_fingerprint: cb3c815bb77c0eb0a59ff5f4897cfff5c04f9d321219a12dcb61ebaf5f85d3c0
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 17
-- Selected: 3
-- POSS awaiting decision: 2
+- Selected: 4
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 12
 
@@ -34,6 +34,21 @@ factual_fingerprint: 1605e52d1850b2582d691ffc1e62d433b079eaa2117186f122e6b097968
 source: Teaching Vacancies
 source_job_id: administrative-assistant-orton-wistow-primary-school-peterborough-cambridgeshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-orton-wistow-primary-school-peterborough-cambridgeshire
+---
+
+---
+action: 
+SELECTED | Cambridgeshire | Peterborough, East of England, PE2 5RQ | £22,377.00 - £22,731.00 Annually (Actual) OAT Grade 2, SCP 4 - 5 | Administrator
+employer: Ormiston Bushfield Academy
+closing_date: 2026-12-14T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 231c091dbb024d8fb8b9ed16014a45a185d21542451eb39fb17ea07fd45173bb
+source: Teaching Vacancies
+source_job_id: administrator-ormiston-bushfield-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-ormiston-bushfield-academy
 ---
 
 ---
@@ -67,21 +82,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Cambridgeshire | Peterborough, East of England, PE2 5RQ | £22,377.00 - £22,731.00 Annually (Actual) OAT Grade 2, SCP 4 - 5 | Administrator
-employer: Ormiston Bushfield Academy
-closing_date: 2026-12-14T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 231c091dbb024d8fb8b9ed16014a45a185d21542451eb39fb17ea07fd45173bb
-source: Teaching Vacancies
-source_job_id: administrator-ormiston-bushfield-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-ormiston-bushfield-academy
----
 
 ---
 action: 

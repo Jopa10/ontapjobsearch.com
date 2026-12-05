@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-04
-review_fingerprint: 8e2e0a5ba53dda93830c36560f0d933c62a507a8af878a585a36406bc54260fe
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+review_date: 2026-12-05
+review_fingerprint: 66db1ec5c3372c84b02c36e150ce7b740f9e2029d573ea4fc42ad8042e53a7aa
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 13
-- Selected: 3
-- POSS awaiting decision: 1
+- Selected: 2
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 9
 
@@ -51,21 +51,6 @@ source_job_id: administrator-castleman-learning-network
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-castleman-learning-network
 ---
 
----
-action: 
-SELECTED | Dorset | Bournemouth, South West, BH8 9PY | £23,479 to £24,621 (actual salary for 37 hours/week) (FTE £26,847 to £28,153) £13,326 to £13,974 (actual salary for 21 hours/week) (FTE £26,847 to £28,153) | Finance Assistant
-employer: Bournemouth School
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a91e755ccb2413ad4de4e56932e3bcb567cc2e9a4ee9c5d99459cd85fd3d7db8
-source: Teaching Vacancies
-source_job_id: finance-assistant-bournemouth-school-bournemouth-dorset
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-bournemouth-school-bournemouth-dorset
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -81,6 +66,21 @@ factual_fingerprint: 08ef6467af515a8b1fec8c9da58345ebd78f4a7bbc123d178f99504f3e1
 source: Teaching Vacancies
 source_job_id: administrator-b69b745f-9a21-44bd-80ff-964b46621143
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-b69b745f-9a21-44bd-80ff-964b46621143
+---
+
+---
+action: 
+POSS | Dorset | Bournemouth, South West, BH8 9PY | £23,479 to £24,621 (actual salary for 37 hours/week) (FTE £26,847 to £28,153) £13,326 to £13,974 (actual salary for 21 hours/week) (FTE £26,847 to £28,153) | Finance Assistant
+employer: Bournemouth School
+closing_date: 2026-12-14T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a91e755ccb2413ad4de4e56932e3bcb567cc2e9a4ee9c5d99459cd85fd3d7db8
+source: Teaching Vacancies
+source_job_id: finance-assistant-bournemouth-school-bournemouth-dorset
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-bournemouth-school-bournemouth-dorset
 ---
 
 ## EXCLUDED BY REVIEW

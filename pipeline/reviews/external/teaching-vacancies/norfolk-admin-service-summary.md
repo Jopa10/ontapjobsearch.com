@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-04
+review_date: 2026-12-05
 review_fingerprint: cf053c97f5463db6bf945aef5198c195009f58d66d90ec01d08e9ea13ddbc233
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE

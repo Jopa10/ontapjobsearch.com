@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-12-04
+review_date: 2026-12-05
 review_fingerprint: d813758400f4066148df5fcd448acfd45cfedbc5728154202bab567e795b455d
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
+- Records: 17
 - Selected: 6
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 12
+- Hard pass: 11
 
 ## SELECTED
 
@@ -121,7 +121,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-services-admi
 
 ## HARD_PASS
 
-- [Academy Operations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/academy-operations-coordinator) — Insufficient admin/service evidence.
 - [Attendance Officer/Administrator](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-administrator-jubilee-l-e-a-d-academy) — No usable numeric salary.
 - [Business Team Leader](https://teaching-vacancies.service.gov.uk/jobs/business-team-leader-horizons-academy) — Excluded senior/management title.
 - [Commercial Manager](https://teaching-vacancies.service.gov.uk/jobs/commercial-manager-community-inclusive-trust) — Excluded senior/management title.

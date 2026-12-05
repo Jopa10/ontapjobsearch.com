@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bristol & Bath
 
-review_date: 2026-12-04
-review_fingerprint: 429f3bd79fe968df251d086cefb550179149c79dbdd343b0f0cae1fcada747a3
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+review_date: 2026-12-05
+review_fingerprint: e0eee6e147b776b239d85f519fef4043c1357fd3339cd95af027b099eb69e783
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: Bristol & Bath
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 7
+- Records: 9
+- Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 2
@@ -64,21 +64,6 @@ factual_fingerprint: 83082577df7e942b0ec90accef19214fe7eabca481656354e31b8f03170
 source: Teaching Vacancies
 source_job_id: cover-administrator-wellsway-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/cover-administrator-wellsway-school
----
-
----
-action: 
-SELECTED | Bristol & Bath | Bristol, South West, BS9 2NT | £26,824.00 - £28,142.00 Annually (Actual) Actual salary £22,677 - £23,791 per annum | School Administrator
-employer: North Star 265°
-closing_date: 2026-12-04T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f1bda74bce5da97a45d1f4761f62462e3388ec6f943aebf2bc532b8270ff1389
-source: Teaching Vacancies
-source_job_id: school-administrator-9a743689-f06f-4d48-a1e9-e6d50eeadb67
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-9a743689-f06f-4d48-a1e9-e6d50eeadb67
 ---
 
 ---

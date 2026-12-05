@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - Central
 
-review_date: 2026-12-04
+review_date: 2026-12-05
 review_fingerprint: 6f322b27cdfc630afa56a1a99d66792d5ebb7ab7fe93332be5a2abd03287d8fd
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: Lancashire - Central
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 1
+- Records: 2
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 0
+- Hard pass: 1
 
 ## SELECTED
 
@@ -46,7 +46,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-mater
 
 ## HARD_PASS
 
-- None.
+- [Trust School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-school-business-manager-mater-ecclesiae-catholic-multi-academy-trust) — Excluded senior/management title.
 
 ## Safety boundary
 

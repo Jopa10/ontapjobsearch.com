@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-12-04
-review_fingerprint: 59f83a8e13cc6cf2396acb26052334874155aeeeb078e3065c86493f460095e4
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+review_date: 2026-12-05
+review_fingerprint: 5b23d24a1929a2d07830834ef4bc8891e5c8378265dcc20d91ac567d3e2a450e
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 2
+- Records: 17
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 13
@@ -34,6 +34,21 @@ factual_fingerprint: 2e8126900367c6f72d16045ea20a134f243a77e6c301569286416cb8f02
 source: Teaching Vacancies
 source_job_id: administrative-assistant-st-joseph-s-catholic-primary-school-hartlepool
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-st-joseph-s-catholic-primary-school-hartlepool
+---
+
+---
+action: 
+SELECTED | North East | Durham, North East, DH1 5ES | Support Grade B01; £28,265 per annum | Administrator
+employer: New College Durham
+closing_date: 2026-12-16T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 59ee4835d30a348ff50a74b271920224098fafba8ed103a4fe17e80c73b52bbd
+source: Teaching Vacancies
+source_job_id: administrator-new-college-durham
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-new-college-durham
 ---
 
 ---

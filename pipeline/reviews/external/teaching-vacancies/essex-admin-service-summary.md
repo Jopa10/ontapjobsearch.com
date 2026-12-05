@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-04
-review_fingerprint: 845a53088fae8a9441b05779624e2ef1e22aeab36f803736fc7199bdf744da77
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+review_date: 2026-12-05
+review_fingerprint: e910195357decee5e40786c4bf798100d02fb20751a48084965944ef78cb5fcd
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 4
+- Records: 12
+- Selected: 3
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 7
@@ -49,21 +49,6 @@ factual_fingerprint: 47dfd35565b0237b2029bcf5759f7b5558a52f77750be636ea772c07745
 source: Teaching Vacancies
 source_job_id: receptionist-lift-new-rickstones
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-lift-new-rickstones
----
-
----
-action: 
-SELECTED | Essex | Epping, East of England, CM16 5JB | £29,071.00 - £32,046.00 Annually (FTE) | SEND Co-Educator - One to One Personal Assistant
-employer: Epping St John's Church of England School
-closing_date: 2026-12-04T23:59:00+00:00
-reason: Clear admin/service title: personal assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: b27d3ad04f1d6e07ddcee0f5acf17ecdb9fe7a3cacd8ef84ff179e0415f07a65
-source: Teaching Vacancies
-source_job_id: send-co-educator-one-to-one-personal-assistant
-source_url: https://teaching-vacancies.service.gov.uk/jobs/send-co-educator-one-to-one-personal-assistant
 ---
 
 ---

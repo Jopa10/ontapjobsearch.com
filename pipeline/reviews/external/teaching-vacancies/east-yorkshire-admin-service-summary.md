@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - East
 
-review_date: 2026-12-04
+review_date: 2026-12-05
 review_fingerprint: 77f2dd5cc2588f14e653c6ef7dc1c82dbe2e45a28e5949760b0a420720896ee3
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: Yorkshire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 5
 - Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
@@ -63,6 +63,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 - [Chief Financial and Operating Officer (CFOO)](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-and-operating-officer-cfoo) — Excluded senior/management title.
 - [Human Resources Business Partner (HRBP)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-hrbp) — Salary over £50k.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-endsleigh-holy-child-vc-academy) — Excluded senior/management title.
 
 ## Safety boundary
 

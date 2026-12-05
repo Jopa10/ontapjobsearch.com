@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-04
-review_fingerprint: 5b1a6d560b872fe87114072a4e5156aea726ea13ec1b14ede5897571043520a9
-routing_manifest_sha256: 82cbbd9b4cc58504dd8397a2459084b58c6905bcbe820bc046cedb0e958e2785
+review_date: 2026-12-05
+review_fingerprint: 4a6214d7783bc125b1c950e4cad6f879a8ebfd492f27f72522b18f57437ca75d
+routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 9
-- Selected: 3
-- POSS awaiting decision: 2
+- Selected: 2
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 4
 
@@ -51,21 +51,6 @@ source_job_id: administration-assistant-etone-college-nuneaton-warwickshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-etone-college-nuneaton-warwickshire
 ---
 
----
-action: 
-SELECTED | West Midlands - Coventry & Warwickshire | Rugby, West Midlands, CV22 7HN | NJC05 to NJC06 £26,427.00 to £26,847.00 FTE £13,745.72 to £13,964.18 Actual | Receptionist
-employer: Henry Hinde School
-closing_date: 2026-12-07T00:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 0f9f0e7b119e07edfaabc8008f9a7ed7afba601448b68594f8d61b3cd7d18da6
-source: Teaching Vacancies
-source_job_id: receptionist-henry-hinde-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-henry-hinde-school
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -96,6 +81,21 @@ factual_fingerprint: 14ec0c81b4f991c15c1ba93445c9ea3a8c530ecc7dc19e2906a36cf53fc
 source: Teaching Vacancies
 source_job_id: office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
+---
+
+---
+action: 
+POSS | West Midlands - Coventry & Warwickshire | Rugby, West Midlands, CV22 7HN | NJC05 to NJC06 £26,427.00 to £26,847.00 FTE £13,745.72 to £13,964.18 Actual | Receptionist
+employer: Henry Hinde School
+closing_date: 2026-12-07T00:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0f9f0e7b119e07edfaabc8008f9a7ed7afba601448b68594f8d61b3cd7d18da6
+source: Teaching Vacancies
+source_job_id: receptionist-henry-hinde-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-henry-hinde-school
 ---
 
 ## EXCLUDED BY REVIEW
