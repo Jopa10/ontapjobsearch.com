@@ -2,11 +2,11 @@
 
 review_date: 2026-12-05
 
-- Open Administrative & Clerical rows reviewed: 2105
+- Open Administrative & Clerical rows reviewed: 2103
 - Auto/remembered selected: 338
 - Selected HC Tier A: 171
 - Selected HC Tier B: 167
-- POSS awaiting decision: 1655
+- POSS awaiting decision: 1653
 - Excluded: 0
 - HARD_PASS: 112
 
@@ -381,7 +381,7 @@ employer: Manchester University NHS Foundation Trust
 region: 
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00264
-factual_fingerprint: 7c0f46aff1808509b4d6608ca751a9a5e5a0ddb21d1f8a5a6778f01b2f033462
+factual_fingerprint: 6daab573d07ff0785c61ed1049e5791635a957eb69c0d26cf0f12e20f221d72f
 ---
 
 ---
@@ -873,7 +873,7 @@ employer: Manchester University NHS Foundation Trust
 region: 
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00257
-factual_fingerprint: 1d85674f378b761dde9acda81be3cb60554552b132a3ddbae43494925f3de4b5
+factual_fingerprint: 99e38ea41093e16650a29f427c483229e1deb51c1b9b2aa9f9ce7ee04c75278b
 ---
 
 ---
@@ -909,7 +909,7 @@ employer: Manchester University NHS Foundation Trust
 region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00253
-factual_fingerprint: 3258894826382be75c758a3a95d3ebf8190343373017466d99354f610b774784
+factual_fingerprint: 578292339292023aa54a061b4a3c849f6603c441551bf7d1c811a8a8c79d0bab
 ---
 
 ---
@@ -921,7 +921,7 @@ employer: Manchester University NHS Foundation Trust
 region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00252
-factual_fingerprint: 0b654dbc6d7c462b72c2cc640f05ae81c90b0043197ce7e4f70d7f0e8ff64e92
+factual_fingerprint: a28388dc38e0e439f3e41d7748de135e43e4f217dac8863b3267b0668d943cfa
 ---
 
 ---
@@ -1221,7 +1221,7 @@ employer: Lancashire Teaching Hospitals NHS Foundation Trust
 region: Lancashire - Central
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9438-26-00054
-factual_fingerprint: 7622934cea8a623c5627180c1843811bfa7a40080d9ab0d0913f4e2f22b69d45
+factual_fingerprint: 10077176b7d765421ee0f330a9eeb5a5e5664eaed8724f4bb196a955916ded6d
 ---
 
 ---
@@ -1521,7 +1521,7 @@ employer: Manchester University NHS Foundation Trust
 region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00243
-factual_fingerprint: 331a71ca15c392d143881950946c6348726e2bd12f74c0203d7d216a437bda5d
+factual_fingerprint: f9f5f1e70ab05ec60f866c73c953f42461f6455b229fc5f9e2441d28e82f060d
 ---
 
 ---
@@ -1545,7 +1545,7 @@ employer: Manchester University NHS Foundation Trust
 region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00242
-factual_fingerprint: 10ddbbfb9041b9bac673583e6437217545978a0ec4e164047daca8ba92ee0d4e
+factual_fingerprint: c2cd9176691c14099639d73f1d0dd391b5d1da2c4860f750a6dadc2f1a49ba8f
 ---
 
 ---
@@ -1581,7 +1581,7 @@ employer: Manchester University NHS Foundation Trust
 region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00235
-factual_fingerprint: e1fa644df7cceb681bee1a0a864aa19c7d4cbeda8784dfffe4d22d213fa09499
+factual_fingerprint: 16ba7f276710b4a5daf550bca8348c6ceb79fb569347436a809c6f0a2af13719
 ---
 
 ---
@@ -1593,7 +1593,7 @@ employer: Manchester University NHS Foundation Trust
 region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00234
-factual_fingerprint: 153696894c453f3b3225491d5943c94fa6c5d93cfc3265494963cac4160646b4
+factual_fingerprint: 27e1af49707e42c34437844af92953a06ffe80e96d9d4e35fa48e8d5fde1f3b6
 ---
 
 ---
@@ -4202,18 +4202,6 @@ factual_fingerprint: a27baedd5c0d1b0e12c06e8223f578e6858e135c66aede187ce22cdabb2
 
 ---
 action:
-POSS | NHS Jobs | London | London, SW10 9NH | £75328.00 to £86114.00 | APG Programme Manager - Service Transformation & Convergence
-source_job_id: 5767757
-title: APG Programme Manager - Service Transformation & Convergence
-employer: Chelsea and Westminster Hospital NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9289-CR-213
-factual_fingerprint: 91da6f5f27a29b48f3b318522d4c50743088654f7ec857478c0a05fb3183406e
----
-
----
-action:
 POSS | NHS Jobs | London | London, NW1 0DU | £39959.00 to £48117.00 | Finance Systems Accountant
 source_job_id: 5767720
 title: Finance Systems Accountant
@@ -5926,18 +5914,6 @@ region: Northamptonshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9264-26-00021
 factual_fingerprint: f47ccdf66fdce31de31d5fe462e678170e5d9943ad2636e52dd6da9b32c8bfe4
----
-
----
-action:
-POSS | NHS Jobs | London | Isleworth, TW7 6AF | £30630.00 to £32346.00 | Patient Administrator - Call Centre
-source_job_id: 5765708
-title: Patient Administrator - Call Centre
-employer: Chelsea and Westminster Hospital NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9289-26-00028
-factual_fingerprint: ada6d26ff880ccc53d1c845ceda3aeb02d3e58f43730c59814eb7bc2302bf00b
 ---
 
 ---
