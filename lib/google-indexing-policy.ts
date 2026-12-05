@@ -17,6 +17,7 @@ export type IndexingCandidate = {
   qualityScore: number;
   deletionRisk: number;
   titlePriority?: 0 | 1 | 2;
+  titleFit?: number;
   partTimeJobG8Priority?: boolean;
   popularPartTimeMarket?: boolean;
   partTimeQueueDate?: string;
@@ -97,6 +98,7 @@ export function indexingTitlePriority(title: string, partTime: boolean): 0 | 1 |
 
 function compareTitleAndMarket(left: IndexingCandidate, right: IndexingCandidate): number {
   return (right.titlePriority ?? 0) - (left.titlePriority ?? 0) ||
+    (right.titleFit ?? 0) - (left.titleFit ?? 0) ||
     Number(right.popularPartTimeMarket === true) - Number(left.popularPartTimeMarket === true);
 }
 
@@ -264,4 +266,39 @@ export function primaryIndexingFamily(job: { title: string; category: string; pu
   if (specialists.length === 1) return specialists[0];
   // Ambiguous specialist overlap: stable lexical tie-break, independent of file order.
   return specialists[0] ?? families[0];
+}
+
+type QuotaJob = { title:string; category:string; published_families?:string[]; region?:string; salary_min?:string; salary_max?:string; salary_period?:string; salary_text?:string; description?:string; work_pattern?:string; employment_type?:string };
+
+export function quotaPartTime(job: Pick<QuotaJob,'title'|'work_pattern'|'employment_type'>): boolean {
+  if (/\bpart[\s-]*time\b/i.test(job.title)) return true;
+  if (/\bfull[\s-]*time\b/i.test(job.work_pattern || '')) return false;
+  return /\bpart[\s-]*time\b/i.test([job.work_pattern,job.employment_type].join(' '));
+}
+
+export function quotaTitleFit(title:string):number {
+  return /\b(?:administrator|administrative assistant|executive assistant|receptionist|accounts? assistant|accounts? payable|accounts? receivable|credit controller|bookkeeper|payroll administrator|purchase ledger|finance assistant|legal assistant|legal secretary|paralegal|conveyancing assistant|marketing assistant|marketing executive|marketing coordinator)\b/i.test(title) ? 1 : 0;
+}
+
+export function quotaEligible(job:QuotaJob):boolean {
+  if (!primaryIndexingFamily(job)) return false;
+  const t=job.title.replace(/[–—-]/g,' ');
+  if (/\b(?:senior|graduate|head of|marketing manager|marketing project manager|brand manager|customer service advisors?|service desk|helpdesk|recovery worker|wellbeing coordinator|support worker|engineering lead|principal engineer|software developer|web developer|service advisor|drivers?)\b/i.test(t)) return false;
+  if (/\b(?:speaking|language required|bilingual)\b/i.test(t)) return false;
+  if (/\b(?:manager|director)\b/i.test(t) && /\b(?:marketing|brand|digital|ecommerce|e commerce|social media|seo|ppc)\b/i.test(t)) return false;
+  const annual=(n:number,period:string)=> n * (/hour|^hr$/i.test(period)?1950:/day|daily/i.test(period)?260:/week/i.test(period)?52:/month/i.test(period)?12:1);
+  const raw=(job.salary_min || job.salary_max || '').replace(/[,£]/g,'');
+  if (raw && Number.isFinite(Number(raw)) && annual(Number(raw),job.salary_period||'')>=45000) return false;
+  // Only explicit salary-labelled amounts, or currency amounts in the title.
+  const amount=/(?:£\s*|GBP\s*)(\d[\d,]*(?:\.\d+)?)(k\b)?(?:\s*(?:-|–|to)\s*£?\s*\d[\d,.]*k?)?\s*(per\s+(?:hour|day|week|month|annum|year)|\/(?:hr|hour|day|week|month)|p\.?a\.?|hourly|daily|a year)?/gi;
+  const description=(job.description||'').replace(/<[^>]*>/g,' ');
+  const salaryClauses=description.match(/(?:\bsalary\b|\bpay rate\b|\brate of pay\b|\bpay\s*:)[^.!?\n]{0,120}/gi)||[];
+  for (const source of [t,job.salary_text||'',...salaryClauses]) {
+    for (const m of source.matchAll(amount)) {
+      const n=Number(m[1].replace(/,/g,''))*(m[2]?1000:1);
+      const unit=(m[3]||'').replace(/^per\s+|^\//i,'');
+      if (annual(n,unit)>=45000) return false;
+    }
+  }
+  return true;
 }
