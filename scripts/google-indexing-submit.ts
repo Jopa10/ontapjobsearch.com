@@ -13,6 +13,9 @@ import {
   primaryIndexingFamily,
   indexingPublishedFamilies,
   indexingTitlePriority,
+  quotaEligible,
+  quotaPartTime,
+  quotaTitleFit,
   type AttemptSummary,
   type IndexingCandidate,
   type IndexingLane,
@@ -188,10 +191,7 @@ function qualityScore(job: PublishedJob): number {
 }
 
 function isPartTimeJob(job: PublishedJob): boolean {
-  const workPattern = job.work_pattern.trim();
-  if (/\bfull[\s-]*time\b/i.test(workPattern)) return false;
-  if (/\bpart[\s-]*time\b/i.test(workPattern)) return true;
-  return /\bpart[\s-]*time\b/i.test(job.employment_type + ' ' + job.title);
+  return quotaPartTime(job);
 }
 
 function isPopularPartTimeMarket(job: PublishedJob): boolean {
@@ -364,7 +364,7 @@ function buildCandidates(
     candidates.push(deletion.candidate);
   }
   for (const [url, item] of current) {
-    if (!primaryIndexingFamily(item.job)) {
+    if (!quotaEligible(item.job)) {
       delete state.skipped[url];
       continue;
     }
@@ -382,6 +382,7 @@ function buildCandidates(
         deletionRisk: 0,
         partTimeJobG8Priority: item.partTimeJobG8Priority,
         titlePriority: indexingTitlePriority(item.job.title, isPartTimeJob(item.job)),
+        titleFit: quotaTitleFit(item.job.title),
         popularPartTimeMarket: item.popularPartTimeMarket,
       });
     } else if (observed && observed.fingerprint !== item.fingerprint) {
@@ -396,6 +397,7 @@ function buildCandidates(
         deletionRisk: 0,
         partTimeJobG8Priority: !state.submitted[url] && item.partTimeJobG8Priority,
         titlePriority: indexingTitlePriority(item.job.title, isPartTimeJob(item.job)),
+        titleFit: quotaTitleFit(item.job.title),
         popularPartTimeMarket: item.popularPartTimeMarket,
       });
     }
@@ -416,7 +418,7 @@ function buildCandidates(
     );
     if (
       !item ||
-      !primaryIndexingFamily(item.job) ||
+      !quotaEligible(item.job) ||
       item.fingerprint !== skipped.fingerprint ||
       (!queuedPartTimeJobG8 && skipped.firstSkippedDate < oldestAllowed) ||
       state.submitted[url]
@@ -431,11 +433,12 @@ function buildCandidates(
       source: skipped.source,
       lane: skipped.firstSkippedDate === date ? skipped.originalLane : 'recent_skipped',
       fingerprint: skipped.fingerprint,
-      postedDate: skipped.postedDate,
+      postedDate: item.postedDate,
       qualityScore: skipped.qualityScore,
       deletionRisk: 0,
       partTimeJobG8Priority: queuedPartTimeJobG8,
       titlePriority: indexingTitlePriority(item.job.title, isPartTimeJob(item.job)),
+        titleFit: quotaTitleFit(item.job.title),
       popularPartTimeMarket: item.popularPartTimeMarket,
       partTimeQueueDate: queuedPartTimeJobG8 && skipped.firstSkippedDate < date
         ? skipped.firstSkippedDate
