@@ -1175,31 +1175,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225811031",
-    "title": "Customer Support Advisor (temp)",
-    "company": "Talk Staff Group Limited - Agency - Temporary",
-    "location": "Derbyshire",
-    "region": "Derbyshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Temporary",
-    "salary_min": "13.28",
-    "salary_max": "13.28",
-    "salary_text": "£13.28 per hour",
-    "posted_date": "",
-    "description": "We are looking for a confident and customer-focused Loyalty Support Advisor to join a busy support team, initially on a temporary basis, with an opportunity to become permanent for the right candidate.\n\nYou ll be responsible for handling enquiries from customers and trade partners, providing advice and support across a range of platforms. Using multiple internal systems, you ll help resolve queries, build strong relationships and deliver a positive customer experience.\n\nTo be considered for the role, you ll require the following essentials:\n- Strong telephone and written communication skills.\n- Experience handling customer enquiries and building relationships.\n- Confidence making outbound calls where required.\n- Excellent IT skills and the ability to work across multiple systems.\n- Strong organisation and attention to detail.\n- Resilience, patience and the ability to manage challenging conversations.\n- The ability to work independently and as part of a wider team.\n- A proactive, accountable approach to your work.\n\nWithin this position, you ll also be:\n- Respond to customer and trade partner enquiries via telephone and email.\n- Provide support and guidance on various schemes, programmes and promotions.\n- Record customer interactions and relevant information accurately on internal systems.\n- Monitor enquiries and feedback, identifying opportunities to improve the customer experience.\n- Build strong relationships with internal and external customers to support sales and customer retention.\n- Work closely with marketing and sales teams to support promotions and customer engagement.\n- Maintain accurate customer records using CRM systems.\n- Provide a professional, efficient and seamless customer journey.\n\nSalary & Working Hours\n- £13.28 per hour\n- 8.30-5pm Mon-Thurs and (phone number removed)pm on Fridays\n- Long term temporary role potential to become permanent for the right candidate\n- Opportunity to develop customer service and relationship management skills.\n\nTalk Staff Recruitment is an established division of Talk Staff Group and works with companies throughout the East Midlands and UK with roles including many areas such as: Accountancy & Finance, Human Resources, Marketing, Contact Centre and Office Support.\n\nTalk Staff Recruitment act as an Employment Business in relation to this vacancy.\n\nSee our website for more details and jobs available - (url removed)\n\n(phone number removed)",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?%2bsiGSA7VT9CyAcJsp3mkETgYav7lphfCd",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Talk Staff Group Limited",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Hourly",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225822703",
     "title": "Automotive Administration Coordinator",
     "company": "Edwards Employment Solutions Ltd - Agency - Permanent",
@@ -1515,7 +1490,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0045-26-00007",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0045-26-00007",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5752730",
@@ -1533,7 +1512,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1462-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1462-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5747908",
@@ -1551,7 +1534,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4958-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4958-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5771966",
@@ -1569,7 +1556,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4186-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4186-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5693170",
@@ -1587,6 +1578,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5302-26-0002",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5302-26-0002",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

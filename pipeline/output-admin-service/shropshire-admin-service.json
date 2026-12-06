@@ -618,7 +618,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0229-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0229-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5765913",
@@ -636,6 +640,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00695",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00695",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

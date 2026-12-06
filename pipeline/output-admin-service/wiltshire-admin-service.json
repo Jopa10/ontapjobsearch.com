@@ -1,33 +1,5 @@
 [
   {
-    "job_id": "teaching-vacancies-receptionist-bishop-wordsworth-s-church-of-england-grammar-school",
-    "title": "Receptionist",
-    "company": "Bishop Wordsworth's Church of England Grammar School",
-    "location": "Salisbury",
-    "region": "Wiltshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "['full time', 'part time']",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£22,733 to £24,171 per year",
-    "work_pattern": "",
-    "posted_date": "2026-11-20",
-    "closing_date": "2026-12-06",
-    "closing_datetime": "2026-12-06T00:00:00+00:00",
-    "summary": "Receptionist with Bishop Wordsworth's Church of England Grammar School in Salisbury. ['full time', 'part time']; £22,733 to £24,171 per year.",
-    "description": "Bishop Wordsworth's Church of England Grammar School is recruiting for this vacancy in Salisbury.\n\nThe advertised position is Receptionist.\n\nThe source lists the employment type as ['full time', 'part time'].\n\nThe advertised salary or pay scale is £22,733 to £24,171 per year.\n\nThe stated application deadline is 2026-12-06T00:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
-    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/receptionist-bishop-wordsworth-s-church-of-england-grammar-school?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
-    "source": "Teaching Vacancies",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Bishop Wordsworth's Church of England Grammar School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
     "job_id": "teaching-vacancies-school-administrative-assistant-charter-primary-school",
     "title": "School Administrative Assistant",
     "company": "Charter Primary School",
@@ -1118,6 +1090,31 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "108373087",
+    "title": "Service Advisor",
+    "company": "Octane Recruitment - Agency - Permanent",
+    "location": "Wiltshire",
+    "region": "Wiltshire",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "40000",
+    "salary_max": "40000",
+    "salary_text": "£40000 per year",
+    "posted_date": "",
+    "description": "Service Advisor role for a busy dealership, working within a fast-paced aftersales department and acting as a key point of contact between customers and the workshop. Great salary, benefits, bonus opportunities and ongoing manufacturer-led training available.\nMust have the right to work in the UK and a full UK driving licence click apply for full job details",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?NBiVg7Zq%2b0lxl3TdqwkxlKiY9OS7HlAye",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Octane Recruitment",
+    "advertiser_type": "Agency",
+    "work_pattern": "Not Specified",
+    "salary_period": "Annual",
+    "posted_date_basis": ""
+  },
+  {
     "job_id": "23643_225878983",
     "title": "Customer & Sales Coordinator",
     "company": "CMD Recruitment - Agency - Permanent",
@@ -1233,7 +1230,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0837-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0837-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5759514",
@@ -1251,7 +1252,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00204",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00204",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5757120",
@@ -1269,6 +1274,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0997-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0997-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
