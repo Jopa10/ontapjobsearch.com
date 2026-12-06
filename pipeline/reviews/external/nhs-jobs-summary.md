@@ -2,11 +2,11 @@
 
 review_date: 2026-12-06
 
-- Open Administrative & Clerical rows reviewed: 2076
+- Open Administrative & Clerical rows reviewed: 2071
 - Auto/remembered selected: 338
 - Selected HC Tier A: 171
 - Selected HC Tier B: 167
-- POSS awaiting decision: 1626
+- POSS awaiting decision: 1621
 - Excluded: 0
 - HARD_PASS: 112
 
@@ -94,18 +94,6 @@ region: Devon
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0327-26-00066
 factual_fingerprint: 035da7ee12ffea907b83a0ebe44fb44a36bda7a16387e56fa53485a4eef72ca3
----
-
----
-action:
-POSS | NHS Jobs | Hertfordshire | Hertfordshire, CM21 0HH | £25654.50 | General admin & Finance Assistant
-source_job_id: 5772629
-title: General admin & Finance Assistant
-employer: Elysium Healthcare
-region: Hertfordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00189
-factual_fingerprint: f1259449ebf89efc86c7e531fee40acaefbf35ce07a61508cd9db1c7f5a295bd
 ---
 
 ---
@@ -2582,18 +2570,6 @@ factual_fingerprint: 8211bdd50f9b9ec4f9d49d106cabc7844b25b6d5465846e03bc898a9a05
 
 ---
 action:
-POSS | NHS Jobs | London | London, W12 0HS | £31066.00 | Ward Clerk - Specialist Medicine
-source_job_id: 5769646
-title: Ward Clerk - Specialist Medicine
-employer: Imperial College Healthcare NHS Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9290-26-00065
-factual_fingerprint: a6c59e3eebf0901ebddd90d6edd4b79ca3563b0e12628b4b5bf7f49b252e2cbc
----
-
----
-action:
 POSS | NHS Jobs | Yorkshire - North | York, YO31 8HE | £25760.00 to £27476.00 | Administration Assistant (Directorate Secretary)
 source_job_id: 5769617
 title: Administration Assistant (Directorate Secretary)
@@ -3406,18 +3382,6 @@ region: Norfolk
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9234-26-00040
 factual_fingerprint: e89a2fafd56ca68e62da82c5c08b083f3d8ae259c59031755f5f9b999950bbf4
----
-
----
-action:
-POSS | NHS Jobs | Bristol & Bath | Bristol, BS2 8EG | £25272.00 | Outpatient Clerk/Receptionist
-source_job_id: 5768763
-title: Outpatient Clerk/Receptionist
-employer: Bristol NHS Foundation Trust
-region: Bristol & Bath
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9387-26-00198
-factual_fingerprint: c80ae3c81c3b0c0c96a9eec1ae75831a55dbcd99c8506fdc048f1fc304c012de
 ---
 
 ---
@@ -6926,18 +6890,6 @@ factual_fingerprint: ce6835b093667b2850cfae86369483d1da2152670420a97950ee0a01fad
 
 ---
 action:
-POSS | NHS Jobs | — | Cross Site, HP2 4AD | £29812.00 to £32715.00 | Band 4 - Pathway Navigator, Gastroenterology
-source_job_id: 5763942
-title: Band 4 - Pathway Navigator, Gastroenterology
-employer: West Hertfordshire Teaching Hospitals NHS Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9360-26-00020
-factual_fingerprint: ffc6ecce89a6a81c2bc8c18e7a1599c0d7641f3d4356384e9e520a89f054c652
----
-
----
-action:
 POSS | NHS Jobs | — | Tooting, SW17 0RB | £31049.00 to £37796.00 | Media & PR Officer
 source_job_id: 5763692
 title: Media & PR Officer
@@ -9466,18 +9418,6 @@ region:
 reason: BRIDGEABLE: NHS admin/service title registry
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9396-26-00015
 factual_fingerprint: d26b017b3ad117bdd7adf3c5725b422be9da0d0c7bb8cd27045fdd4988b97285
----
-
----
-action:
-POSS | NHS Jobs | Essex | Basildon, SS16 5NL | £24465.00 | Clerical Officer - Emergency Department
-source_job_id: 5759677
-title: Clerical Officer - Emergency Department
-employer: Mid and South Essex NHS Foundation Trust
-region: Essex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00163
-factual_fingerprint: 34148f3241d57aa302ad856faeda3c516ff4c66476de45c13933d10a5b23d6e0
 ---
 
 ---
