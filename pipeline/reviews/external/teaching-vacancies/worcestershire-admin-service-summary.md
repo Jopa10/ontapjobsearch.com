@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Worcestershire
 
-review_date: 2026-12-05
+review_date: 2026-12-06
 review_fingerprint: 6b13d65236b6a72ed6d146602fb47c7d93ac4ed0571941a71902b1e4db1bc9cc
-routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
+routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
 ontap_region: Worcestershire
 slice_category: admin_service
 slice_status: LIVE

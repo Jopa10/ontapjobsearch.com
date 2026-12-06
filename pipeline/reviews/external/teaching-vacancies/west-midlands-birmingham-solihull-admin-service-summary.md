@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-05
-review_fingerprint: ac263ec66c0fab9c79b0e51e12074b636298067776deecda5e28e52bd9325425
-routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
+review_date: 2026-12-06
+review_fingerprint: bbf807919a33c5d1f0888ea0b01143075b1e77b520b34bb34d0e21690c653363
+routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 25
-- Selected: 8
-- POSS awaiting decision: 4
+- Records: 24
+- Selected: 9
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 13
+- Hard pass: 12
 
 ## SELECTED
 
@@ -128,6 +128,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-su
 
 ---
 action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, B15 2AF | £25,721.00 - £27,709.00 Annually (FTE) | Finance Assistant
+employer: Think Differently Education Trust
+closing_date: 2026-12-06T20:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 2d83bed9b59df00e9a57590ea63b69e0c2db4ff7353f50041709d42de8d578f3
+source: Teaching Vacancies
+source_job_id: finance-assistant-think-differently-education-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-think-differently-education-trust
+---
+
+---
+action: 
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B27 7XY | £24,724.00 - £30,571.00 Annually (Actual) | School Administrator with Cover Responsibilities
 employer: Archbishop Ilsley Catholic School
 closing_date: 2026-12-16T17:00:00+00:00
@@ -152,25 +167,10 @@ reason: Borderline school administration title: data officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 740a6742ea9c8dda88f22146f790249e8697891f3784c90392fa2ca560f51e77
+factual_fingerprint: 7f1846083819493838d0bcf6f14d7b4bd5ebef42517faeecefee827f261f3d8c
 source: Teaching Vacancies
-source_job_id: data-officer-c86c0ddf-307f-4d94-875a-9cda1231eaaf
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-c86c0ddf-307f-4d94-875a-9cda1231eaaf
----
-
----
-action: 
-POSS | West Midlands - Birmingham & Solihull | Birmingham, B15 2AF | £25,721.00 - £27,709.00 Annually (FTE) | Finance Assistant
-employer: Think Differently Education Trust
-closing_date: 2026-12-06T20:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2d83bed9b59df00e9a57590ea63b69e0c2db4ff7353f50041709d42de8d578f3
-source: Teaching Vacancies
-source_job_id: finance-assistant-think-differently-education-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-think-differently-education-trust
+source_job_id: data-officer-19f446ee-abca-4c61-8c7f-598a16187c37
+source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-19f446ee-abca-4c61-8c7f-598a16187c37
 ---
 
 ---
@@ -220,7 +220,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 - [Regional Commercial Procurement Manager](https://teaching-vacancies.service.gov.uk/jobs/regional-commercial-procurement-manager-e15d4a7c-6c63-4d75-990a-2e0fe01305d0) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-eden-boys-school-birmingham) — Excluded senior/management title.
 - [School Office Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-office-senior-administrator) — Excluded senior/management title.
-- [Senior Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/senior-admin-assistant-birches-green-primary-school-birmingham) — Excluded senior/management title.
 - [Senior School Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-school-administrator-st-anne-s-catholic-primary-school) — Excluded senior/management title.
 
 ## Safety boundary

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East - Tees Valley
 
-review_date: 2026-12-05
-review_fingerprint: e490b70611d33ca23075dadcf7d9bc9a99b1eeb9811e264812d4eb9429cc91ea
-routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
+review_date: 2026-12-06
+review_fingerprint: 3791c7c5765e893e95ab1793a3da57dc5aaed4cb94e4deac391f91d4b18d42f9
+routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
 ontap_region: North East - Tees Valley
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 2
+- Records: 4
+- Selected: 1
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 2
 
 ## SELECTED
-
----
-action: 
-SELECTED | North East - Tees Valley | Redcar, North East, TS10 1PJ | £22,478 - £22,833 | Business Support Assistant
-employer: Sacred Heart Catholic Secondary
-closing_date: 2026-12-06T09:00:00+00:00
-reason: Clear admin/service title: business support assistant
-jobg8_check: NO_MATCH
-slice_status: UNREGISTERED
-migration_status: 
-factual_fingerprint: 9372512f75570c1a8c03a556644c85ed164da0a2f1c248dac741cd2090bad4e9
-source: Teaching Vacancies
-source_job_id: business-support-assistant-sacred-heart-catholic-secondary
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-assistant-sacred-heart-catholic-secondary
----
 
 ---
 action: 

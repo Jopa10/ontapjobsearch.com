@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-05
-review_fingerprint: 0134c97ab31941a361af6bc4cd2a47a0f8a4533ff2d52d14b3c201c38cce1e28
-routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
+review_date: 2026-12-06
+review_fingerprint: b97ec8bbb3d3a45d0447e4991fbf9e2e8f782c55140f83ba57db0f501d0f6afd
+routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 7
+- Records: 12
+- Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 5
@@ -94,21 +94,6 @@ factual_fingerprint: 47d6796ff88f2ad25d582b7b90c32b1345ff5168f958682c1409ea36c72
 source: Teaching Vacancies
 source_job_id: pupil-services-administrator-drove-primary-school-swindon-wiltshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pupil-services-administrator-drove-primary-school-swindon-wiltshire
----
-
----
-action: 
-SELECTED | Wiltshire | Salisbury, South West, SP1 2ED | £22,733 to £24,171 per year | Receptionist
-employer: Bishop Wordsworth's Church of England Grammar School
-closing_date: 2026-12-06T00:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e11779434caafed1aa69618bfbc1690a1d88b262aba0ec00a4e1fa9be4e844a3
-source: Teaching Vacancies
-source_job_id: receptionist-bishop-wordsworth-s-church-of-england-grammar-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-bishop-wordsworth-s-church-of-england-grammar-school
 ---
 
 ---

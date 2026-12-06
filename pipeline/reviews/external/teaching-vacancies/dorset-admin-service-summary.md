@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-05
+review_date: 2026-12-06
 review_fingerprint: 66db1ec5c3372c84b02c36e150ce7b740f9e2029d573ea4fc42ad8042e53a7aa
-routing_manifest_sha256: 51b06094f14f26b979fdac4f70a2ffa1c7f02543c0740e40a931c5231ac335b5
+routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE

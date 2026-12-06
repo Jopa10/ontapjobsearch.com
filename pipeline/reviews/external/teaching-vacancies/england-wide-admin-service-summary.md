@@ -12,14 +12,14 @@ Edit only the `action:` line in each unresolved block:
 
 ## TOTALS
 
-- All routed roles: **551**
-- REVIEW NOW (LIVE regions): **536**
-- EDITABLE NOW (no remembered action): **536**
+- All routed roles: **548**
+- REVIEW NOW (LIVE regions): **534**
+- EDITABLE NOW (no remembered action): **534**
 - REMEMBERED / RESOLVED: **0**
-- DEFERRED - REGION NOT LIVE: **15**
+- DEFERRED - REGION NOT LIVE: **14**
 - SELECTED: **154**
-- POSS: **77**
-- HARD PASS / EXCLUDED: **305**
+- POSS: **76**
+- HARD PASS / EXCLUDED: **304**
 
 ## BEDFORDSHIRE — SELECTED
 
@@ -2166,6 +2166,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-su
 
 ---
 action:
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, B15 2AF | £25,721.00 - £27,709.00 Annually (FTE) | Finance Assistant
+employer: Think Differently Education Trust
+closing_date: 2026-12-06T20:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+factual_fingerprint: 2d83bed9b59df00e9a57590ea63b69e0c2db4ff7353f50041709d42de8d578f3
+source_job_id: finance-assistant-think-differently-education-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-think-differently-education-trust
+---
+
+---
+action:
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B27 7XY | £24,724.00 - £30,571.00 Annually (Actual) | School Administrator with Cover Responsibilities
 employer: Archbishop Ilsley Catholic School
 closing_date: 2026-12-16T17:00:00+00:00
@@ -2183,20 +2194,9 @@ POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B38 9D
 employer: Ark Kings Academy
 closing_date: 2026-12-08T00:00:00+00:00
 reason: Borderline school administration title: data officer
-factual_fingerprint: 740a6742ea9c8dda88f22146f790249e8697891f3784c90392fa2ca560f51e77
-source_job_id: data-officer-c86c0ddf-307f-4d94-875a-9cda1231eaaf
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-c86c0ddf-307f-4d94-875a-9cda1231eaaf
----
-
----
-action:
-POSS | West Midlands - Birmingham & Solihull | Birmingham, B15 2AF | £25,721.00 - £27,709.00 Annually (FTE) | Finance Assistant
-employer: Think Differently Education Trust
-closing_date: 2026-12-06T20:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: 2d83bed9b59df00e9a57590ea63b69e0c2db4ff7353f50041709d42de8d578f3
-source_job_id: finance-assistant-think-differently-education-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-think-differently-education-trust
+factual_fingerprint: 7f1846083819493838d0bcf6f14d7b4bd5ebef42517faeecefee827f261f3d8c
+source_job_id: data-officer-19f446ee-abca-4c61-8c7f-598a16187c37
+source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-19f446ee-abca-4c61-8c7f-598a16187c37
 ---
 
 ---
@@ -2396,17 +2396,6 @@ reason: Clear admin/service title: administrator
 factual_fingerprint: 47d6796ff88f2ad25d582b7b90c32b1345ff5168f958682c1409ea36c726e5f4
 source_job_id: pupil-services-administrator-drove-primary-school-swindon-wiltshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pupil-services-administrator-drove-primary-school-swindon-wiltshire
----
-
----
-action:
-SELECTED | Wiltshire | Salisbury, South West, SP1 2ED | £22,733 to £24,171 per year | Receptionist
-employer: Bishop Wordsworth's Church of England Grammar School
-closing_date: 2026-12-06T00:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-factual_fingerprint: e11779434caafed1aa69618bfbc1690a1d88b262aba0ec00a4e1fa9be4e844a3
-source_job_id: receptionist-bishop-wordsworth-s-church-of-england-grammar-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-bishop-wordsworth-s-church-of-england-grammar-school
 ---
 
 ---
@@ -2830,6 +2819,6 @@ These roles remain visible in the CSV but are not individually marked until the 
 |---|---:|---:|---:|---:|
 | East Midlands / admin_service | 3 | 2 | 0 | 1 |
 | Merseyside - Sefton / admin_service | 2 | 0 | 0 | 2 |
-| North East - Tees Valley / admin_service | 5 | 2 | 1 | 2 |
+| North East - Tees Valley / admin_service | 4 | 1 | 1 | 2 |
 | South West / admin_service | 2 | 2 | 0 | 0 |
 | West Midlands / admin_service | 3 | 2 | 0 | 1 |
