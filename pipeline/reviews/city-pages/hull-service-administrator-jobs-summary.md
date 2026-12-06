@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
-- automatic review: 12
+- automatic include: 12
+- automatic review: 11
 - automatic exclude: 0
-- effective include: 13
-- effective review: 12
+- effective include: 12
+- effective review: 11
 - effective exclude: 0
 
-## INCLUDE (13)
+## INCLUDE (12)
 
 ---
 action: 
@@ -148,18 +148,6 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Senior Administrator
-company: Hull University Teaching Hospitals NHS Trust
-location: Hull, HU3 2JZ
-source: NHS Jobs
-job_id: nhs-5770926
-reason: Approved conservative Hull launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Trainee Graduate Finance Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Hull
@@ -180,7 +168,7 @@ job_id: jobg8-23643_225818060
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (12)
+## REVIEW (11)
 
 ---
 action: 
@@ -227,18 +215,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2538437
-reason: No approved Hull catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Pratap Partnership Ltd - Agency - Permanent
-location: Beverley
-source: JobG8
-job_id: jobg8-108411382
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

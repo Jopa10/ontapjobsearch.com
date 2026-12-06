@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
+- automatic include: 14
 - automatic review: 22
-- automatic exclude: 50
-- effective include: 16
+- automatic exclude: 51
+- effective include: 14
 - effective review: 22
-- effective exclude: 50
+- effective exclude: 51
 
-## INCLUDE (16)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Clerk
-company: Page Group - Agency - Permanent
-location: Oxford
-source: JobG8
-job_id: jobg8-2521743
-reason: Approved conservative Oxford launch catchment.
----
+## INCLUDE (14)
 
 ---
 action: 
@@ -81,18 +69,6 @@ company: Planet Recruitment - Agency - Temporary
 location: Oxford
 source: JobG8
 job_id: jobg8-23643_225851295
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Digital Platform and Website Executive
-company: Oxfam, GB - Agency - Permanent
-location: Oxford
-source: JobG8
-job_id: jobg8-2250906
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -482,7 +458,7 @@ job_id: jobg8-2524381
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (50)
+## EXCLUDE (51)
 
 ---
 action: 
@@ -632,11 +608,35 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Credit Controller
+company: Robert Half - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2567072
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Customer Service Advisor
 company: Planet Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225874306
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Document Controller
+company: Sir Robert McAlpine - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-23643_225812064
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -793,18 +793,6 @@ company: Plus One Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225864212
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Executive
-company: Plus One Recruitment - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2517486
 reason: Broad county location; not Oxford-city evidence.
 ---
 

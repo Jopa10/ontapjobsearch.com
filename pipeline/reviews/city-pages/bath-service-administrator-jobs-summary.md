@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 70
+- automatic review: 66
 - automatic exclude: 0
 - effective include: 7
-- effective review: 70
+- effective review: 66
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -68,7 +68,7 @@ title: Operations Assistant
 company: Flair for Recruitment - Agency - Permanent
 location: Bath
 source: JobG8
-job_id: jobg8-2518112
+job_id: jobg8-2566193
 reason: Exact approved Bath workplace.
 ---
 
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225909310
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (70)
+## REVIEW (66)
 
 ---
 action: 
@@ -143,18 +143,6 @@ company: Avanti Gardens School
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-and-attendance-officer-avanti-gardens-school
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: NMS Recruit Ltd t/a Russell Taylor Group - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225809651
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -383,18 +371,6 @@ company: Titan Wealth Holdings Limited - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2540131
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Administration Assistant
-company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2554851
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -666,18 +642,6 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Personal Injury Paralegal
-company: Reed - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2511239
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: PPC Specialist
 company: Moxie and Mettle Limited - Agency - Permanent
 location: Somerset
@@ -899,18 +863,6 @@ company: Staffline Divisions - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-108277024
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2549402
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

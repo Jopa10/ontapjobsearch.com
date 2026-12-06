@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 21
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
-- automatic review: 61
+- automatic include: 20
+- automatic review: 56
 - automatic exclude: 61
-- effective include: 21
-- effective review: 61
+- effective include: 20
+- effective review: 56
 - effective exclude: 61
 
-## INCLUDE (21)
+## INCLUDE (20)
 
 ---
 action: 
@@ -232,18 +232,6 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Pensions Customer Administrator - Call centre role
-company: Brook Street - Agency - Permanent
-location: Newcastle Upon Tyne
-source: JobG8
-job_id: jobg8-23643_225909315
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales Coordinator
 company: Jackson Hogg Ltd - Agency - Permanent
 location: Newcastle Upon Tyne
@@ -276,7 +264,7 @@ job_id: jobg8-23643_225879777
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (61)
+## REVIEW (56)
 
 ---
 action: 
@@ -390,36 +378,12 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Administration Assistant
-company: CKB Recruitment Ltd - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225810540
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator
 company: Sellick Partnership - Agency - Contract
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225851048
 reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: RW TALENT SOLUTIONS LTD - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2521663
-reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
 ---
@@ -480,18 +444,6 @@ location: Washington
 source: JobG8
 job_id: jobg8-23643_225878684
 reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Career Paralegal - Non Fee-earning - Newcastle
-company: qed legal - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2521484
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -822,18 +774,6 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Programme Administrator
-company: Kinetic PLC - Agency - Temporary
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225810886
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Project Administrator
 company: Daniel Owen Ltd - Agency - Contract
 location: Blyth
@@ -983,18 +923,6 @@ company: Office Angels - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225876812
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2549432
 reason: Broad location; review before city inclusion.
 ---
 

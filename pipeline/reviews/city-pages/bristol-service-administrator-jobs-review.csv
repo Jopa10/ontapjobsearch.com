@@ -1,7 +1,6 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,teaching-vacancies-officer-administrator-ftc,*Officer Administrator (FTC),Nova Primary School,Bristol,Teaching Vacancies,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,teaching-vacancies-admin-and-attendance-officer-avanti-gardens-school,Admin and Attendance Officer,Avanti Gardens School,Bristol,Teaching Vacancies,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
-include,jobg8-23643_225809651,Administrator,NMS Recruit Ltd t/a Russell Taylor Group - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-23643_225892707,Administrator,Veolia - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-23643_225878223,Atlassian BitBucket/Git Administrator,Matchtech - Agency - Contract,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-108407606,Atlassian BitBucket/Git Administrator (Outside ir35),Inspired Recruitment - Agency - Temporary,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
@@ -19,7 +18,6 @@ include,jobg8-23643_225893581,Customer Sales Advisor,hireful - Company - Permane
 include,jobg8-23643_225826675,Customer Service Advisor,Hamilton Woods - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-23643_225840513,Customer Service Advisors,Tate - Agency - Temporary,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-2540131,Developing Client Support Administrator,Titan Wealth Holdings Limited - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
-include,jobg8-2554851,Finance Administration Assistant,JANE GORSE RECRUITMENT LIMITED - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-2539594,Finance and Business Support Assistant,Robert Half - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-23643_225902352,Finance Assistant,Artis Recruitment - Agency - Contract,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-2544406,Finance Assistant,Artis Recruitment - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
@@ -37,7 +35,6 @@ include,jobg8-2556936,Part Time Accounts Assistant,Reed - Agency - Permanent,Bri
 include,jobg8-2554591,Payroll Administrator,Autograph Recruitment Ltd - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-23643_225891304,Payroll Administrator,Autograph Specialist Recruitment - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-2534835,Payroll Administrator,Reed - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
-include,jobg8-2511239,Personal Injury Paralegal,Reed - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-23643_225890900,Project Administrator,Hays Business Support - Agency - Temporary,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-2539934,Project Assistant,Riverside Group - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-23643_225836426,Project Support Officer - Bristol,Rullion Ltd - Agency - Contract,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
@@ -66,13 +63,12 @@ review,jobg8-23643_225868407,Payroll Administrator,Reed Technology - Agency - Pe
 review,jobg8-2534954,PPC Specialist,Moxie and Mettle Limited - Agency - Permanent,Somerset,JobG8,review,review,No approved Bristol catchment rule matched; local review required.,fallback,bristol-service-administrator-jobs
 review,teaching-vacancies-sixth-form-administrator-role-part-time,Sixth Form Administrator Role (Part-time),Yate Academy,Yate,Teaching Vacancies,review,review,No approved Bristol catchment rule matched; local review required.,fallback,bristol-service-administrator-jobs
 review,jobg8-23643_225900483,Social Media & Engagement Manager,WinWink Ltd - Agency - Permanent,Somerset,JobG8,review,review,No approved Bristol catchment rule matched; local review required.,fallback,bristol-service-administrator-jobs
-review,jobg8-2549402,Trainee Digital Marketing Manager No experience needed (Ref: 6901),Qualify Nation Recruitment - Agency - Permanent,Somerset,JobG8,review,review,No approved Bristol catchment rule matched; local review required.,fallback,bristol-service-administrator-jobs
 review,jobg8-23643_225827241,Transactional Finance Officer,Michael Page - Agency - Permanent,Gloucestershire,JobG8,review,review,No approved Bristol catchment rule matched; local review required.,fallback,bristol-service-administrator-jobs
 review,jobg8-2438488,Transactional Finance Officer,Michael Page Finance - Agency - Permanent,Somerset,JobG8,review,review,No approved Bristol catchment rule matched; local review required.,fallback,bristol-service-administrator-jobs
 exclude,jobg8-23643_225835454,Customer Service Advisor,Red Recruitment - Agency - Temporary,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs
 exclude,jobg8-2437715,Digital Marketing & Performance Manager,Truespeed - Agency - Permanent,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs
 exclude,jobg8-23643_225856830,Legal Assistant (Family),Thrive Group - Agency - Permanent,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs
-exclude,jobg8-2518112,Operations Assistant,Flair for Recruitment - Agency - Permanent,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs
+exclude,jobg8-2566193,Operations Assistant,Flair for Recruitment - Agency - Permanent,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs
 exclude,jobg8-2546567,Payroll Assistant,Reed - Agency - Permanent,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs
 exclude,jobg8-23643_225903590,Payroll Assistant,Reed Technology - Agency - Permanent,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs
 exclude,jobg8-23643_225909310,Weekend Receptionist,Barchester Healthcare - Company - Permanent,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs

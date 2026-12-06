@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 25
 - automatic review: 6
-- automatic exclude: 90
+- automatic exclude: 88
 - effective include: 25
 - effective review: 6
-- effective exclude: 90
+- effective exclude: 88
 
 ## INCLUDE (25)
 
@@ -200,7 +200,7 @@ title: Email & CRM Specialist
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2522066
+job_id: jobg8-2568055
 reason: Approved Coventry catchment.
 ---
 
@@ -398,7 +398,7 @@ job_id: jobg8-2543965
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (90)
+## EXCLUDE (88)
 
 ---
 action: 
@@ -752,18 +752,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Business Development Executive
-company: VIQU Energy Limited - Agency - Permanent
-location: Warwick
-source: JobG8
-job_id: jobg8-23643_225811050
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Commercial Property Paralegal
 company: Bell Cornwall Recruitment - Agency - Permanent
 location: Warwickshire
@@ -956,11 +944,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Interim Supporter Experience / Customer service Support
-company: The Talent Set - Agency - Permanent
+title: Immediate Start Credit Controller
+company: Mitchell Adam - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2250909
+job_id: jobg8-2562568
 reason: Separate employment market.
 ---
 
@@ -1465,17 +1453,5 @@ company: The Sterling Choice - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225904545
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2549404
 reason: Separate employment market.
 ---

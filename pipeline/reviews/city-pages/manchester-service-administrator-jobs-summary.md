@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 146
-- automatic review: 43
+- automatic review: 44
 - automatic exclude: 3
 - effective include: 146
-- effective review: 43
+- effective review: 44
 - effective exclude: 3
 
 ## INCLUDE (146)
@@ -309,6 +309,18 @@ company: The Olive School, Manchester
 location: Manchester
 source: Teaching Vacancies
 job_id: teaching-vacancies-business-support-officer-attendance-admissions-the-olive-school-manchester
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: Stellantis &You - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-2566477
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -657,18 +669,6 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225860653
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Employment Law Paralegal
-company: IPS Group - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-2515546
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1760,7 +1760,7 @@ title: Treatment Coordinator - Manchester
 company: Just Healthcare Staff Ltd - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2523248
+job_id: jobg8-2568709
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1776,7 +1776,7 @@ job_id: nhs-5769521
 reason: Approved conservative Manchester launch catchment.
 ---
 
-## REVIEW (43)
+## REVIEW (44)
 
 ---
 action: 
@@ -1871,6 +1871,30 @@ company: CCA Recruitment Group - Agency - Permanent
 location: Worsley
 source: JobG8
 job_id: jobg8-23643_225904831
+reason: No approved Manchester catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Brand Manager
+company: Vermelo RPO - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2562556
+reason: No approved Manchester catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Debt Recovery paralegal
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2566913
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 
@@ -2002,7 +2026,7 @@ title: Litigation Paralegal
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2519211
+job_id: jobg8-2566713
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 
@@ -2027,18 +2051,6 @@ company: Greys Specialist Recruitment - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2555542
-reason: No approved Manchester catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Manager (Commercial)
-company: MCR Property Group - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2515365
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 
@@ -2202,6 +2214,18 @@ reason: No approved Manchester catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Senior Digital Content Officer
+company: Reed - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2566929
+reason: No approved Manchester catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Senior Paralegal
 company: The Portfolio Group - Agency - Permanent
 location: Lancashire
@@ -2279,18 +2303,6 @@ company: Oscar Technology - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2557149
-reason: No approved Manchester catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2549431
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 

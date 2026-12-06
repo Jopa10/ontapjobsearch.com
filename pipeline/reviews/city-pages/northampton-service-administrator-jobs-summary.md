@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 17
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 52
+- automatic include: 18
+- automatic review: 51
 - automatic exclude: 0
-- effective include: 17
-- effective review: 52
+- effective include: 18
+- effective review: 51
 - effective exclude: 0
 
-## INCLUDE (17)
+## INCLUDE (18)
 
 ---
 action: 
@@ -93,6 +93,18 @@ company: Abbeyfield School
 location: Northampton
 source: Teaching Vacancies
 job_id: teaching-vacancies-finance-assistant-abbeyfield-school-northampton-northamptonshire
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Growth & Digital Marketing Consultant
+company: Macildowie Recruitment and Retention - Agency - Permanent
+location: Northampton
+source: JobG8
+job_id: jobg8-2567133
 reason: Exact approved Northampton workplace.
 ---
 
@@ -228,7 +240,7 @@ job_id: jobg8-23643_225841092
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (52)
+## REVIEW (51)
 
 ---
 action: 
@@ -467,18 +479,6 @@ company: Adecco - Agency - Temporary
 location: Corby
 source: JobG8
 job_id: jobg8-23643_225863620
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Administrator
-company: Impact Recruitment Services - Agency - Temporary
-location: Kettering
-source: JobG8
-job_id: jobg8-23643_225810068
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

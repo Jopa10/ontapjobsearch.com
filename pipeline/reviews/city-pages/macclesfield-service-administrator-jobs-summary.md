@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 28
+- automatic review: 29
 - automatic exclude: 0
 - effective include: 5
-- effective review: 28
+- effective review: 29
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225894787
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (28)
+## REVIEW (29)
 
 ---
 action: 
@@ -335,6 +335,18 @@ company: Axon Moore Group Ltd - Agency - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-2557140
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior Administrator
+company: ECS Recruitment Consultants Ltd - Agency - Permanent
+location: Wilmslow
+source: JobG8
+job_id: jobg8-108223251
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

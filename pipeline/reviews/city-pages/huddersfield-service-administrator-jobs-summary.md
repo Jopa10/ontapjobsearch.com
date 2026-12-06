@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 17
-- automatic review: 54
-- automatic exclude: 166
+- automatic review: 55
+- automatic exclude: 161
 - effective include: 17
-- effective review: 54
-- effective exclude: 166
+- effective review: 55
+- effective exclude: 161
 
 ## INCLUDE (17)
 
@@ -228,7 +228,7 @@ job_id: jobg8-23643_225833776
 reason: Approved Huddersfield catchment.
 ---
 
-## REVIEW (54)
+## REVIEW (55)
 
 ---
 action: 
@@ -274,7 +274,7 @@ title: Accounts Payable Clerk
 company: Equals One - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2521207
+job_id: jobg8-2567535
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
@@ -619,10 +619,10 @@ action:
 decision: review
 automatic_decision: review
 title: Marketing Manager
-company: Hays Business Support - Agency - Permanent
+company: Futures - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-23643_225810035
+job_id: jobg8-2566089
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
@@ -695,6 +695,18 @@ company: Headstar - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2556684
+reason: No approved Huddersfield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: Hireful - Company - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-108382662
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
@@ -790,7 +802,7 @@ title: Sales Support Executive
 company: Cast UK Limited - Agency - Permanent
 location: Brighouse
 source: JobG8
-job_id: jobg8-2519235
+job_id: jobg8-2566736
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
@@ -878,7 +890,7 @@ job_id: jobg8-2445737
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (166)
+## EXCLUDE (161)
 
 ---
 action: 
@@ -972,7 +984,7 @@ title: Accounts Assistant
 company: IPS Group - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2517874
+job_id: jobg8-2566061
 reason: Separate employment market.
 ---
 
@@ -984,7 +996,7 @@ title: Accounts Assistant
 company: JHE & Partners - Agency - Permanent
 location: Bradford
 source: JobG8
-job_id: jobg8-2523071
+job_id: jobg8-2568574
 reason: Separate employment market.
 ---
 
@@ -1033,18 +1045,6 @@ company: Reed - Agency - Permanent
 location: Wakefield
 source: JobG8
 job_id: jobg8-2408255
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-2511313
 reason: Separate employment market.
 ---
 
@@ -1297,18 +1297,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2539813
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Bookkeeper
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-2521708
 reason: Separate employment market.
 ---
 
@@ -1868,6 +1856,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Document Controller
+company: Red King Resourcing - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225909728
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Executive Assistant
 company: Bell Cornwall Recruitment - Agency - Permanent
 location: Leeds
@@ -1896,7 +1896,7 @@ title: Finance Administration Assistant - Local Authority 30 hours per week
 company: Reed - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2522986
+job_id: jobg8-2568468
 reason: Separate employment market.
 ---
 
@@ -2113,18 +2113,6 @@ company: Lucy Walker Recruitment - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225864760
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: HR Assistant/Generalist-Part-Time
-company: Office Angels - Agency - Permanent
-location: Bradford
-source: JobG8
-job_id: jobg8-23643_225809473
 reason: Separate employment market.
 ---
 
@@ -2484,7 +2472,7 @@ title: Payroll Officer
 company: Portfolio Payroll - Agency - Permanent
 location: Wakefield
 source: JobG8
-job_id: jobg8-2518129
+job_id: jobg8-2566196
 reason: Separate employment market.
 ---
 
@@ -2684,30 +2672,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Retail Account Manager
-company: Brook Street - Agency - Permanent
-location: Bradford
-source: JobG8
-job_id: jobg8-23643_225909336
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Account Manager
-company: Brook Street - Agency - Permanent
-location: Bradford
-source: JobG8
-job_id: jobg8-23643_225909338
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Sales Administrator
 company: Concept Recruitment Group Ltd - Agency - Permanent
 location: Bradford
@@ -2725,18 +2689,6 @@ company: Huntress - Leeds - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-23643_225903019
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Administrator
-company: West Riding Recruitment - Agency - Permanent
-location: Dewsbury
-source: JobG8
-job_id: jobg8-23643_225809977
 reason: Separate employment market.
 ---
 
@@ -2832,7 +2784,7 @@ title: Treatment Coordinator - Leeds
 company: Just Healthcare Staff Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2523260
+job_id: jobg8-2568714
 reason: Separate employment market.
 ---
 

@@ -140,7 +140,7 @@ title: Credit Controller
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2522660
+job_id: jobg8-2568476
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -356,7 +356,7 @@ title: Sales Ledger Controller
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Lincoln
 source: JobG8
-job_id: jobg8-2518102
+job_id: jobg8-2566055
 reason: Exact approved Lincoln workplace.
 ---
 
@@ -634,7 +634,7 @@ title: Trainee Legal Secretary
 company: Oculus Legal Group - Agency - Permanent
 location: Spalding
 source: JobG8
-job_id: jobg8-2521149
+job_id: jobg8-2567482
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/exeter/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 18
+- Effective included jobs: 19
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 62
+- automatic include: 19
+- automatic review: 67
 - automatic exclude: 0
-- effective include: 18
-- effective review: 62
+- effective include: 19
+- effective review: 67
 - effective exclude: 0
 
-## INCLUDE (18)
+## INCLUDE (19)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: ASD - Agency - Permanent
 location: Exeter
 source: JobG8
 job_id: jobg8-2534595
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Exeter
+source: JobG8
+job_id: jobg8-2566989
 reason: Exact approved Exeter workplace.
 ---
 
@@ -240,7 +252,7 @@ job_id: jobg8-23643_225885502
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (62)
+## REVIEW (67)
 
 ---
 action: 
@@ -251,6 +263,18 @@ company: Butler Rose - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2451298
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Newton Abbot
+source: JobG8
+job_id: jobg8-2566992
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -274,7 +298,7 @@ title: Accounts Assistant (30 Hours)
 company: Office Angels - Agency - Permanent
 location: Cullompton
 source: JobG8
-job_id: jobg8-2521520
+job_id: jobg8-2567902
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -358,7 +382,19 @@ title: Bookkeeper
 company: Isca Recruitment Ltd - Agency - Permanent
 location: Crediton
 source: JobG8
-job_id: jobg8-2522343
+job_id: jobg8-2568279
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bureau Payroll Assistant
+company: Trial Balance Consulting - Agency - Permanent
+location: Tiverton
+source: JobG8
+job_id: jobg8-2562498
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -647,6 +683,18 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225883123
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Interim Accounts Payable Opportunity - Could go Perm
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2566941
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -966,11 +1014,35 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Senior Bookkeeper and Payroller
+company: Michael Page Finance - Agency - Permanent
+location: Newton Abbot
+source: JobG8
+job_id: jobg8-2567017
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor
 company: Auto Skills UK - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225893609
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Tax and Trusts Administrator
+company: G2 Legal Limited - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2567193
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

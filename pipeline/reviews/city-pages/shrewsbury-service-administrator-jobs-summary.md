@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 28
+- automatic review: 27
 - automatic exclude: 0
 - effective include: 10
-- effective review: 28
+- effective review: 27
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225821529
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (28)
+## REVIEW (27)
 
 ---
 action: 
@@ -330,18 +330,6 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: HARILEY SOLUTIONS LTD - Agency - Permanent
-location: Telford
-source: JobG8
-job_id: jobg8-2510972
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Assistant
 company: Office Angels - Agency - Permanent
 location: Wellington
@@ -478,7 +466,7 @@ title: Social Media and Community Manager
 company: Muller UK & Ireland - Company - Permanent
 location: Shropshire
 source: JobG8
-job_id: jobg8-2510887
+job_id: jobg8-2567453
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

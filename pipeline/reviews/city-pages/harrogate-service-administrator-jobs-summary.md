@@ -4,7 +4,7 @@
 - Live route: `/harrogate/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 26
+- automatic include: 13
+- automatic review: 25
 - automatic exclude: 34
-- effective include: 12
-- effective review: 26
+- effective include: 13
+- effective review: 25
 - effective exclude: 34
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -148,6 +148,18 @@ reason: Exact approved Harrogate workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Payroll Administrator
+company: Si Recruitment - Agency - Permanent
+location: Harrogate
+source: JobG8
+job_id: jobg8-2567184
+reason: Exact approved Harrogate workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Provisioning Coordinator
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
@@ -168,7 +180,7 @@ job_id: nhs-5745151
 reason: Exact approved Harrogate workplace.
 ---
 
-## REVIEW (26)
+## REVIEW (25)
 
 ---
 action: 
@@ -191,18 +203,6 @@ company: Unity Resourcing Ltd - Agency - Permanent
 location: Pickering
 source: JobG8
 job_id: jobg8-23643_225881711
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Winsearch - Agency - Temporary
-location: Sherburn In Elmet
-source: JobG8
-job_id: jobg8-23643_225810362
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/chelmsford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
+- automatic include: 7
 - automatic review: 129
 - automatic exclude: 0
-- effective include: 8
+- effective include: 7
 - effective review: 129
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -80,7 +80,7 @@ title: Payroll Administrator
 company: Casanovas Recruitment Solutions - Agency - Permanent
 location: Chelmsford
 source: JobG8
-job_id: jobg8-2521276
+job_id: jobg8-2567723
 reason: Exact approved Chelmsford workplace.
 ---
 
@@ -105,18 +105,6 @@ company: Pursuit Resources Group - Agency - Permanent
 location: Chelmsford
 source: JobG8
 job_id: jobg8-2428709
-reason: Exact approved Chelmsford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Temporary HR Administrator/PA
-company: Hays Technology - Agency - Temporary
-location: Chelmsford
-source: JobG8
-job_id: jobg8-23643_225870401
 reason: Exact approved Chelmsford workplace.
 ---
 
@@ -286,7 +274,7 @@ title: Accounts Payable Clerk
 company: Rutherford Briant - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2517732
+job_id: jobg8-2565842
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -378,30 +366,6 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Administrative Assistant
-company: Time Appointments - Agency - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-23643_225810642
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Adecco - Agency - Temporary
-location: Essex
-source: JobG8
-job_id: jobg8-23643_225810872
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator
 company: Casanovas Recruitment Solutions - Agency - Contract
 location: Colchester
@@ -455,6 +419,18 @@ company: Focus Resourcing - Agency - Temporary
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225851009
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator - Restructuring Advisory
+company: FRP Group - Agency - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-2568870
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -882,6 +858,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Exhibitor Services Coordinator
+company: Bridge Recruitment Group Ltd - Agency - Permanent
+location: Stansted
+source: JobG8
+job_id: jobg8-2567011
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Adecco - Agency - Permanent
 location: Essex
@@ -1102,7 +1090,7 @@ title: Paid Social Specialist
 company: Rutherford Briant - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2517740
+job_id: jobg8-2565850
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

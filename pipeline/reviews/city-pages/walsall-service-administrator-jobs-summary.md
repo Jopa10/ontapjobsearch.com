@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 13
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 12
 - automatic review: 64
 - automatic exclude: 0
-- effective include: 13
+- effective include: 12
 - effective review: 64
 - effective exclude: 0
 
-## INCLUDE (13)
+## INCLUDE (12)
 
 ---
 action: 
@@ -105,18 +105,6 @@ company: Lynx Employment Services Ltd - Agency - Temporary
 location: Walsall
 source: JobG8
 job_id: jobg8-23643_225858950
-reason: Exact approved Walsall workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Income Collection Administrator
-company: Opus People Solutions Ltd - Agency - Temporary
-location: Walsall
-source: JobG8
-job_id: jobg8-23643_225810957
 reason: Exact approved Walsall workplace.
 ---
 

@@ -56,7 +56,7 @@ title: Conveyancing Paralegal
 company: Reed - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-2521452
+job_id: jobg8-2567655
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -184,11 +184,11 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Executive Assistant
-company: Search Consultancy Ltd - Agency - Permanent
+title: Financial Services Administrator
+company: IDEX Consulting Ltd - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-23643_225810889
+job_id: jobg8-2566509
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -296,7 +296,7 @@ title: Payroll Coordinator
 company: Reed - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-2518941
+job_id: jobg8-2566425
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -442,7 +442,7 @@ title: Legal PA
 company: G2 Legal Limited - Agency - Permanent
 location: Midlothian
 source: JobG8
-job_id: jobg8-2521175
+job_id: jobg8-2567508
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

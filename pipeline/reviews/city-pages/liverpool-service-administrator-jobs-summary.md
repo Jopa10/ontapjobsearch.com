@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 43
+- Effective included jobs: 41
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 43
-- automatic review: 10
+- automatic include: 41
+- automatic review: 8
 - automatic exclude: 0
-- effective include: 43
-- effective review: 10
+- effective include: 41
+- effective review: 8
 - effective exclude: 0
 
-## INCLUDE (43)
+## INCLUDE (41)
 
 ---
 action: 
@@ -80,7 +80,7 @@ title: Accounts Payable Assistant
 company: Resourcery Group - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2522559
+job_id: jobg8-2568385
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -165,30 +165,6 @@ company: LJ Recruitment - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225852020
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Corporate Receptionist
-company: Invictus Group - Agency - Contract
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225810508
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Adaptable Recruitment - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2516492
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -540,7 +516,7 @@ job_id: jobg8-23643_225905807
 reason: Approved conservative Liverpool launch catchment.
 ---
 
-## REVIEW (10)
+## REVIEW (8)
 
 ---
 action: 
@@ -630,35 +606,11 @@ reason: Broad county location; review before Liverpool inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Paralegal
-company: Bond Turner - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2515768
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Clerk
 company: Michael Page Finance - Agency - Permanent
 location: Merseyside
 source: JobG8
 job_id: jobg8-2554261
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2549430
 reason: Broad county location; review before Liverpool inclusion.
 ---
 

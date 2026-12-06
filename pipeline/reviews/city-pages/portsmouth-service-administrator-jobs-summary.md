@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 17
-- automatic review: 170
+- automatic review: 166
 - automatic exclude: 0
 - effective include: 17
-- effective review: 170
+- effective review: 166
 - effective exclude: 0
 
 ## INCLUDE (17)
@@ -228,7 +228,7 @@ job_id: jobg8-23643_225856938
 reason: Exact approved Portsmouth workplace.
 ---
 
-## REVIEW (170)
+## REVIEW (166)
 
 ---
 action: 
@@ -467,18 +467,6 @@ company: Northamber PLC - Agency - Permanent
 location: Basingstoke
 source: JobG8
 job_id: jobg8-23643_224173384
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookings Coordinator
-company: 2i Recruit Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225810845
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -955,6 +943,18 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Administrator- Sage 200
+company: Office Angels - Agency - Permanent
+location: Andover
+source: JobG8
+job_id: jobg8-2566927
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Administrator- Sage 200
 company: Office Angels - Agency - Temporary
 location: Andover
 source: JobG8
@@ -1374,18 +1374,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: One Stop - Customer Service Assistant
-company: Tesco - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2506646
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Onsite Workforce Coordinator (Night Shift)
 company: Adecco - Agency - Contract
 location: Hampshire
@@ -1510,7 +1498,7 @@ title: Payroll Administrator
 company: TPF Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2521819
+job_id: jobg8-2568108
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1614,18 +1602,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: People Assistant
-company: Liberty HR Recruitment - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225814478
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Placement Coordinator - Quality and Integration
 company: Berry Recruitment - Agency - Temporary
 location: Southampton
@@ -1715,18 +1691,6 @@ company: Dynamite Recruitment - Agency - Permanent
 location: Eastleigh
 source: JobG8
 job_id: jobg8-23643_225882630
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Project Coordinator
-company: Mulberry Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225810784
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -2159,18 +2123,6 @@ company: Talent Search Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225685694
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Stock Administrator
-company: Sammons Recruitment Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225811217
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 

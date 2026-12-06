@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 87
+- automatic review: 83
 - automatic exclude: 0
 - effective include: 2
-- effective review: 87
+- effective review: 83
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: jobg8-2450628
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (87)
+## REVIEW (83)
 
 ---
 action: 
@@ -66,11 +66,11 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Administrator
-company: BDS (Northern) Limited - Agency - Temporary
+title: Accounts Assistant
+company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-23643_225809502
+job_id: jobg8-2566683
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -82,19 +82,7 @@ title: Accounts Assistant
 company: Elevation Recruitment Group - Agency - Permanent
 location: Barnsley
 source: JobG8
-job_id: jobg8-2521802
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-2522176
+job_id: jobg8-2568092
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -658,19 +646,7 @@ title: Marketing Manager
 company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2518880
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Manager
-company: Support Dogs - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2250915
+job_id: jobg8-2566372
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -823,18 +799,6 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Officer
-company: Beyond Talent Solutions Limited - Agency - Temporary
-location: Yorkshire
-source: JobG8
-job_id: jobg8-108408503
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Officer
 company: Beyond Talent Solutions Ltd - Agency - Permanent
 location: Doncaster
 source: JobG8
@@ -862,7 +826,7 @@ title: Purchase Ledger Clerk
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2517739
+job_id: jobg8-2565849
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -1055,18 +1019,6 @@ company: Staff 365 Recruitment Services - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225860479
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2549436
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

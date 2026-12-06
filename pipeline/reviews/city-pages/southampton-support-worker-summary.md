@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 27
-- automatic exclude: 15
+- automatic review: 26
+- automatic exclude: 17
 - effective include: 9
-- effective review: 27
-- effective exclude: 15
+- effective review: 26
+- effective exclude: 17
 
 ## INCLUDE (9)
 
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (27)
+## REVIEW (26)
 
 ---
 action: 
@@ -426,18 +426,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Part Time Care Assistant
-company: Barchester Healthcare - Company - Permanent
-location: Hedge End
-source: JobG8
-job_id: jobg8-23643_225825929
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Support Worker
 company: Hampshire County Council - Company - Permanent
 location: Havant
@@ -458,7 +446,7 @@ job_id: jobg8-23643_225880731
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (15)
+## EXCLUDE (17)
 
 ---
 action: 
@@ -469,6 +457,18 @@ company: Academics - Agency - Temporary
 location: Aldershot
 source: JobG8
 job_id: jobg8-23643_225834424
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Care Assistant
+company: Avon Search & Selection Ltd - Agency - Permanent
+location: Fareham
+source: JobG8
+job_id: jobg8-2566896
 reason: Separate employment market.
 ---
 
@@ -536,11 +536,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Care Assistant - Bank - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Basingstoke
+title: Care Assistant - Aldershot
+company: ECS Recruitment Consultants Ltd - Agency - Permanent
+location: Aldershot
 source: JobG8
-job_id: jobg8-23643_225846756
+job_id: jobg8-108428878
 reason: Separate employment market.
 ---
 
@@ -553,6 +553,18 @@ company: Barchester Healthcare - Company - Permanent
 location: Basingstoke
 source: JobG8
 job_id: jobg8-23643_225853662
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Care Worker
+company: Red Sector Recruitment Limited - Agency - Contract
+location: Basingstoke
+source: JobG8
+job_id: jobg8-23643_225904266
 reason: Separate employment market.
 ---
 

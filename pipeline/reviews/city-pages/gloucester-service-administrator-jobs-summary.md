@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 64
+- automatic review: 65
 - automatic exclude: 0
 - effective include: 16
-- effective review: 64
+- effective review: 65
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -216,7 +216,7 @@ job_id: jobg8-23643_225820783
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (64)
+## REVIEW (65)
 
 ---
 action: 
@@ -487,18 +487,6 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Anderson Recruitment Ltd - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2517533
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: Four Squared Recruitment Ltd - Agency - Temporary
 location: Cheltenham
 source: JobG8
@@ -515,6 +503,18 @@ company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225883091
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: i2i Recruitment Consultancy - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2566944
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -647,6 +647,18 @@ company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225882672
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Governance And Board Coordinator
+company: i2i Recruitment Consultancy - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2566937
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

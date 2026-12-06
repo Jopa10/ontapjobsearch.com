@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 137
+- automatic review: 131
 - automatic exclude: 0
 - effective include: 6
-- effective review: 137
+- effective review: 131
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: jobg8-23643_225814580
 reason: Exact approved Sunderland workplace.
 ---
 
-## REVIEW (137)
+## REVIEW (131)
 
 ---
 action: 
@@ -247,18 +247,6 @@ action:
 decision: review
 automatic_decision: review
 title: Administration Assistant
-company: CKB Recruitment Ltd - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225810540
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
 company: Cumbria, Northumberland, Tyne and wear (CNTW) NHS Foundation Trust
 location: Gateshead, NE10 8DX
 source: NHS Jobs
@@ -395,18 +383,6 @@ company: Reed - Agency - Permanent
 location: Darlington
 source: JobG8
 job_id: jobg8-2532670
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: RW TALENT SOLUTIONS LTD - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2521663
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -647,18 +623,6 @@ company: Gillespie Recruitment Ltd - Agency - Permanent
 location: Washington
 source: JobG8
 job_id: jobg8-23643_225878684
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Career Paralegal - Non Fee-earning - Newcastle
-company: qed legal - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2521484
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1422,18 +1386,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Pensions Customer Administrator - Call centre role
-company: Brook Street - Agency - Permanent
-location: Newcastle Upon Tyne
-source: JobG8
-job_id: jobg8-23643_225909315
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: PPC Manager
 company: Jackson Hogg Ltd - Agency - Permanent
 location: Tyne And Wear
@@ -1475,18 +1427,6 @@ company: Gas House Lane Surgery
 location: Morpeth, NE61 1JX
 source: NHS Jobs
 job_id: nhs-5751941
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Programme Administrator
-company: Kinetic PLC - Agency - Temporary
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225810886
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1715,18 +1655,6 @@ company: Office Angels - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225876812
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2549432
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

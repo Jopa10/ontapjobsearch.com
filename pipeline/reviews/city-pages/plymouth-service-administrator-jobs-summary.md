@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 17
-- automatic review: 63
+- automatic review: 69
 - automatic exclude: 0
 - effective include: 17
-- effective review: 63
+- effective review: 69
 - effective exclude: 0
 
 ## INCLUDE (17)
@@ -228,7 +228,7 @@ job_id: teaching-vacancies-receptionist-administrator-first-aid-68bce7c1-612b-4c
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (63)
+## REVIEW (69)
 
 ---
 action: 
@@ -258,6 +258,30 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Exeter
+source: JobG8
+job_id: jobg8-2566989
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Newton Abbot
+source: JobG8
+job_id: jobg8-2566992
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Assistant (30 Hours)
 company: Office Angels - Agency - Permanent
 location: Cullompton
@@ -274,7 +298,7 @@ title: Accounts Assistant (30 Hours)
 company: Office Angels - Agency - Permanent
 location: Cullompton
 source: JobG8
-job_id: jobg8-2521520
+job_id: jobg8-2567902
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -322,7 +346,19 @@ title: Bookkeeper
 company: Isca Recruitment Ltd - Agency - Permanent
 location: Crediton
 source: JobG8
-job_id: jobg8-2522343
+job_id: jobg8-2568279
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bureau Payroll Assistant
+company: Trial Balance Consulting - Agency - Permanent
+location: Tiverton
+source: JobG8
+job_id: jobg8-2562498
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -654,6 +690,18 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Interim Accounts Payable Opportunity - Could go Perm
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2566941
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Investigations Administrator
 company: Pertemps Plymouth - Agency - Temporary
 location: Devon
@@ -954,6 +1002,18 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Senior Bookkeeper and Payroller
+company: Michael Page Finance - Agency - Permanent
+location: Newton Abbot
+source: JobG8
+job_id: jobg8-2567017
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor
 company: Auto Skills UK - Agency - Permanent
 location: Devon
@@ -971,6 +1031,18 @@ company: Tru Talent - Agency - Permanent
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225885502
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Tax and Trusts Administrator
+company: G2 Legal Limited - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2567193
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

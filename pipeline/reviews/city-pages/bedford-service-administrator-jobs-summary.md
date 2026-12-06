@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 58
+- automatic review: 59
 - automatic exclude: 0
 - effective include: 14
-- effective review: 58
+- effective review: 59
 - effective exclude: 0
 
 ## INCLUDE (14)
@@ -140,7 +140,7 @@ title: Purchase Ledger Expenses Clerk
 company: Allstaff Recruitment - Agency - Permanent
 location: Bedford
 source: JobG8
-job_id: jobg8-2517812
+job_id: jobg8-2565921
 reason: Exact approved Bedford workplace.
 ---
 
@@ -192,7 +192,7 @@ job_id: jobg8-23643_225851894
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (59)
 
 ---
 action: 
@@ -323,6 +323,18 @@ company: Carrington West - Agency - Contract
 location: Luton
 source: JobG8
 job_id: jobg8-23643_225851941
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Automotive Service Advisor
+company: Just Recruitment Solutions - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_224503453
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -574,7 +586,7 @@ title: Finance Assistant - PART TIME
 company: Reed - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2521358
+job_id: jobg8-2567688
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -634,7 +646,7 @@ title: Legal Secretary
 company: Legals 4 Lawyers - Agency - Permanent
 location: Luton
 source: JobG8
-job_id: jobg8-2521425
+job_id: jobg8-2567630
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

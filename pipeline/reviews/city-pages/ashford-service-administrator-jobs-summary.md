@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 159
+- automatic review: 158
 - automatic exclude: 0
 - effective include: 5
-- effective review: 159
+- effective review: 158
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225852348
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (159)
+## REVIEW (158)
 
 ---
 action: 
@@ -107,18 +107,6 @@ company: Office Angels - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2507715
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accountancy Administrator Xero Essential £31k
-company: Office Angels - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225811665
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -690,6 +678,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: Reed - Agency - Permanent
+location: Swanley
+source: JobG8
+job_id: jobg8-2567438
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Administrator
 company: New Appointments Group - Agency - Temporary
 location: Dover
@@ -906,18 +906,6 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Family Legal Secretary - Folkestone
-company: TN Recruits - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2375662
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Administrator Dover &;28k
 company: Office Angels - Agency - Permanent
 location: Kent
@@ -959,18 +947,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2556283
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Netbox Recruitment - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225810610
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1030,7 +1006,7 @@ title: Financial Services Administrator - Level 4 qualified
 company: Astral Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2517745
+job_id: jobg8-2565855
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1319,6 +1295,18 @@ company: Office Angels - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225872977
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Portfolio Payroll - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2562405
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 

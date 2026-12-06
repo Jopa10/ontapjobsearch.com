@@ -4,8 +4,8 @@
 - Live route: `/barnsley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 6
-- Threshold currently met: yes
+- Effective included jobs: 5
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 18
-- automatic exclude: 65
-- effective include: 6
-- effective review: 18
-- effective exclude: 65
+- automatic include: 5
+- automatic review: 16
+- automatic exclude: 64
+- effective include: 5
+- effective review: 16
+- effective exclude: 64
 
-## INCLUDE (6)
+## INCLUDE (5)
 
 ---
 action: 
@@ -32,19 +32,7 @@ title: Accounts Assistant
 company: Elevation Recruitment Group - Agency - Permanent
 location: Barnsley
 source: JobG8
-job_id: jobg8-2521802
-reason: Approved Barnsley catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-2522176
+job_id: jobg8-2568092
 reason: Approved Barnsley catchment.
 ---
 
@@ -96,7 +84,7 @@ job_id: jobg8-23643_225846974
 reason: Approved Barnsley catchment.
 ---
 
-## REVIEW (18)
+## REVIEW (16)
 
 ---
 action: 
@@ -226,7 +214,7 @@ title: Marketing Manager
 company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2518880
+job_id: jobg8-2566372
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
@@ -270,23 +258,11 @@ reason: No approved Barnsley catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Officer
-company: Beyond Talent Solutions Limited - Agency - Temporary
-location: Yorkshire
-source: JobG8
-job_id: jobg8-108408503
-reason: No approved Barnsley catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Clerk
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2517739
+job_id: jobg8-2565849
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
@@ -302,19 +278,7 @@ job_id: jobg8-2537953
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2549436
-reason: No approved Barnsley catchment rule matched; local review required.
----
-
-## EXCLUDE (65)
+## EXCLUDE (64)
 
 ---
 action: 
@@ -332,11 +296,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Accounts Administrator
-company: BDS (Northern) Limited - Agency - Temporary
+title: Accounts Assistant
+company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-23643_225809502
+job_id: jobg8-2566683
 reason: Separate employment market.
 ---
 
@@ -757,18 +721,6 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225731215
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Manager
-company: Support Dogs - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2250915
 reason: Separate employment market.
 ---
 

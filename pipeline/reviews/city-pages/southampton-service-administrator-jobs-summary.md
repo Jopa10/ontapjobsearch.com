@@ -4,7 +4,7 @@
 - Live route: `/southampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 15
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 125
-- automatic exclude: 47
-- effective include: 15
-- effective review: 125
-- effective exclude: 47
+- automatic include: 14
+- automatic review: 121
+- automatic exclude: 48
+- effective include: 14
+- effective review: 121
+- effective exclude: 48
 
-## INCLUDE (15)
+## INCLUDE (14)
 
 ---
 action: 
@@ -148,18 +148,6 @@ reason: Approved Southampton catchment.
 action: 
 decision: include
 automatic_decision: include
-title: People Assistant
-company: Liberty HR Recruitment - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225814478
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Placement Coordinator - Quality and Integration
 company: Berry Recruitment - Agency - Temporary
 location: Southampton
@@ -204,7 +192,7 @@ job_id: jobg8-23643_225906552
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (125)
+## REVIEW (121)
 
 ---
 action: 
@@ -324,18 +312,6 @@ location: Ringwood
 source: JobG8
 job_id: jobg8-23643_225813263
 reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookings Coordinator
-company: 2i Recruit Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225810845
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -990,18 +966,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: One Stop - Customer Service Assistant
-company: Tesco - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2506646
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Onsite Workforce Coordinator (Night Shift)
 company: Adecco - Agency - Contract
 location: Hampshire
@@ -1114,7 +1078,7 @@ title: Payroll Administrator
 company: TPF Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2521819
+job_id: jobg8-2568108
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1259,18 +1223,6 @@ company: Whiteoaks International - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-2432660
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Project Coordinator
-company: Mulberry Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225810784
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1638,18 +1590,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Stock Administrator
-company: Sammons Recruitment Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225811217
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Trainee IP Legal Administrator - Southampton
 company: Dawn Ellmore Employment - Agency - Permanent
 location: Hampshire
@@ -1706,7 +1646,7 @@ job_id: jobg8-23643_225900062
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (47)
+## EXCLUDE (48)
 
 ---
 action: 
@@ -1945,6 +1885,18 @@ company: Dynamite Recruitment - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225893244
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Administrator- Sage 200
+company: Office Angels - Agency - Permanent
+location: Andover
+source: JobG8
+job_id: jobg8-2566927
 reason: Separate employment market.
 ---
 

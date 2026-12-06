@@ -607,18 +607,6 @@ action:
 decision: review
 automatic_decision: review
 title: Receptionist
-company: Bishop Wordsworth's Church of England Grammar School
-location: Salisbury
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-bishop-wordsworth-s-church-of-england-grammar-school
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
 company: ST Melor House Surgery
 location: Salisbury, SP4 7LT
 source: NHS Jobs
@@ -660,6 +648,18 @@ location: Chippenham
 source: Teaching Vacancies
 job_id: teaching-vacancies-school-administrative-assistant-charter-primary-school
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Octane Recruitment - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-108373087
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
 ---

@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 98
-- automatic exclude: 34
+- automatic review: 97
+- automatic exclude: 35
 - effective include: 14
-- effective review: 98
-- effective exclude: 34
+- effective review: 97
+- effective exclude: 35
 
 ## INCLUDE (14)
 
@@ -192,7 +192,7 @@ job_id: jobg8-23643_225852881
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (98)
+## REVIEW (97)
 
 ---
 action: 
@@ -298,7 +298,7 @@ title: Accounts Payable Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2522067
+job_id: jobg8-2568056
 reason: Broad location; review before city inclusion.
 ---
 
@@ -390,11 +390,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Business Support Administrator
-company: Streamline Search - Agency - Permanent
+title: Bookkeeping & Payroll Assistant
+company: Alexander Lloyd - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225847576
+job_id: jobg8-2562530
 reason: Broad location; review before city inclusion.
 ---
 
@@ -402,12 +402,12 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Call Handler
-company: Adecco - Agency - Temporary
-location: Lewes
+title: Business Support Administrator
+company: Streamline Search - Agency - Permanent
+location: Sussex
 source: JobG8
-job_id: jobg8-23643_225810333
-reason: No approved Brighton & Hove catchment rule matched; local review required.
+job_id: jobg8-23643_225847576
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -1326,18 +1326,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2549401
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Venue Administration Officer
 company: Lewes Town Council - Agency - Permanent
 location: Lewes
@@ -1370,7 +1358,7 @@ job_id: jobg8-2473313
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (34)
+## EXCLUDE (35)
 
 ---
 action: 
@@ -1441,6 +1429,18 @@ company: Avon Search & Selection Ltd - Agency - Permanent
 location: Eastbourne
 source: JobG8
 job_id: jobg8-2557162
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Activities Coordinator
+company: Avon Search & Selection Ltd - Agency - Permanent
+location: Worthing
+source: JobG8
+job_id: jobg8-2562436
 reason: Separate employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 46
+- Effective included jobs: 45
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 46
-- automatic review: 4
+- automatic include: 45
+- automatic review: 3
 - automatic exclude: 0
-- effective include: 46
-- effective review: 4
+- effective include: 45
+- effective review: 3
 - effective exclude: 0
 
-## INCLUDE (46)
+## INCLUDE (45)
 
 ---
 action: 
@@ -164,7 +164,7 @@ title: Client Administrator
 company: Reed - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2519207
+job_id: jobg8-2566710
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -212,7 +212,7 @@ title: Credit Controller
 company: Office Angels - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2517736
+job_id: jobg8-2565846
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -380,7 +380,7 @@ title: Internal Sales Coordinator
 company: Reed - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2521357
+job_id: jobg8-2567687
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -441,18 +441,6 @@ company: Optical Express - Company - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2553954
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Office Coordinator
-company: Adecco - Agency - Temporary
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225811652
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -576,7 +564,7 @@ job_id: jobg8-23643_225860464
 reason: Approved conservative Glasgow launch catchment.
 ---
 
-## REVIEW (4)
+## REVIEW (3)
 
 ---
 action: 
@@ -599,18 +587,6 @@ company: The Portfolio Group - Agency - Permanent
 location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225898386
-reason: No approved Glasgow catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Lanarkshire
-source: JobG8
-job_id: jobg8-2549406
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

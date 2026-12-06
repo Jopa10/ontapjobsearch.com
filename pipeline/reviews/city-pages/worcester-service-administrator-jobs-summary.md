@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 41
+- automatic review: 42
 - automatic exclude: 0
 - effective include: 12
-- effective review: 41
+- effective review: 42
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (42)
 
 ---
 action: 
@@ -623,6 +623,18 @@ company: Herefordshire and Worcestershire Health and Care NHS Trust
 location: Evesham, WR11 1JT
 source: NHS Jobs
 job_id: nhs-5763445
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist/Admin
+company: Crabbs Cross Surgery
+location: Redditch, B97 5JX
+source: NHS Jobs
+job_id: nhs-5772694
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

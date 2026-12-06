@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 32
+- Effective included jobs: 30
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 32
-- automatic review: 8
-- automatic exclude: 39
-- effective include: 32
-- effective review: 8
-- effective exclude: 39
+- automatic include: 30
+- automatic review: 5
+- automatic exclude: 42
+- effective include: 30
+- effective review: 5
+- effective exclude: 42
 
-## INCLUDE (32)
+## INCLUDE (30)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225883775
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-2521725
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -176,7 +164,7 @@ title: Credit Controller
 company: Infinity Recruitment Consultancy Ltd - Agency - Permanent
 location: Peterborough
 source: JobG8
-job_id: jobg8-2518202
+job_id: jobg8-2566219
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -296,7 +284,7 @@ title: Finance Assistant
 company: The One Group - Agency - Permanent
 location: Peterborough
 source: JobG8
-job_id: jobg8-2521433
+job_id: jobg8-2567637
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -377,18 +365,6 @@ action:
 decision: include
 automatic_decision: include
 title: Service Advisor
-company: Commercial Recruitment - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225811425
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Advisor
 company: Scout Recruiting LTD - Agency - Permanent
 location: Peterborough
 source: JobG8
@@ -408,7 +384,7 @@ job_id: jobg8-23643_225900833
 reason: Approved conservative Peterborough launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (5)
 
 ---
 action: 
@@ -462,18 +438,6 @@ reason: No approved Peterborough catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Internal Sales Executive
-company: Infinity Recruitment Consultancy Limited - Agency - Permanent
-location: St. Ives
-source: JobG8
-job_id: jobg8-23643_225810582
-reason: No approved Peterborough catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Assistant
 company: Infinity Recruitment Consultancy Limited - Agency - Permanent
 location: St. Ives
@@ -482,31 +446,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Print Administrator
-company: Infinity Recruitment Consultancy Limited - Agency - Permanent
-location: St. Ives
-source: JobG8
-job_id: jobg8-23643_225810413
-reason: No approved Peterborough catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Project Management Assistant
-company: Platform Recruitment - Agency - Permanent
-location: Duxford
-source: JobG8
-job_id: jobg8-23643_225811453
-reason: No approved Peterborough catchment rule matched; local review required.
----
-
-## EXCLUDE (39)
+## EXCLUDE (42)
 
 ---
 action: 
@@ -601,6 +541,18 @@ company: Pure Resourcing Solutions - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-2553407
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Conveyancing Assistant
+company: SJC Partners - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2567304
 reason: Separate employment market.
 ---
 
@@ -800,6 +752,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Legal Administrator
+company: Reed - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-2562649
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Legal Secretary - Excellent Benefits & Environment
 company: Reed - Agency - Permanent
 location: Cambridgeshire
@@ -817,6 +781,18 @@ company: Oculus Legal Group - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-2535863
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Litigation Paralegal
+company: Law Staff Limited - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2567174
 reason: Separate employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 22
+- automatic include: 7
+- automatic review: 21
 - automatic exclude: 0
-- effective include: 8
-- effective review: 22
+- effective include: 7
+- effective review: 21
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -44,7 +44,7 @@ title: Accounts Assistant
 company: RG Consultancy Ltd - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-2521308
+job_id: jobg8-2567739
 reason: Exact approved Stockport workplace.
 ---
 
@@ -69,18 +69,6 @@ company: Blakemore Recruitment - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-2556355
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Lettings Coordinator
-company: The People Pod - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225809769
 reason: Exact approved Stockport workplace.
 ---
 
@@ -120,7 +108,7 @@ job_id: jobg8-23643_225850411
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (22)
+## REVIEW (21)
 
 ---
 action: 
@@ -227,18 +215,6 @@ company: NJR Recruitment - Agency - Permanent
 location: Altrincham
 source: JobG8
 job_id: jobg8-2555124
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: GP Receptionist
-company: Altrincham Medical Practice
-location: Altrincham, WA14 2DD
-source: NHS Jobs
-job_id: nhs-5764977
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

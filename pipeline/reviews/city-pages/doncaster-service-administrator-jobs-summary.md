@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 21
-- automatic review: 18
-- automatic exclude: 50
+- automatic review: 16
+- automatic exclude: 48
 - effective include: 21
-- effective review: 18
-- effective exclude: 50
+- effective review: 16
+- effective exclude: 48
 
 ## INCLUDE (21)
 
@@ -276,7 +276,7 @@ job_id: jobg8-23643_225895822
 reason: Approved Doncaster catchment.
 ---
 
-## REVIEW (18)
+## REVIEW (16)
 
 ---
 action: 
@@ -406,7 +406,7 @@ title: Marketing Manager
 company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2518880
+job_id: jobg8-2566372
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
@@ -450,23 +450,11 @@ reason: No approved Doncaster catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Officer
-company: Beyond Talent Solutions Limited - Agency - Temporary
-location: Yorkshire
-source: JobG8
-job_id: jobg8-108408503
-reason: No approved Doncaster catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Clerk
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2517739
+job_id: jobg8-2565849
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
@@ -482,19 +470,7 @@ job_id: jobg8-2537953
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2549436
-reason: No approved Doncaster catchment rule matched; local review required.
----
-
-## EXCLUDE (50)
+## EXCLUDE (48)
 
 ---
 action: 
@@ -512,11 +488,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Accounts Administrator
-company: BDS (Northern) Limited - Agency - Temporary
+title: Accounts Assistant
+company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-23643_225809502
+job_id: jobg8-2566683
 reason: Separate employment market.
 ---
 
@@ -528,19 +504,7 @@ title: Accounts Assistant
 company: Elevation Recruitment Group - Agency - Permanent
 location: Barnsley
 source: JobG8
-job_id: jobg8-2521802
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-2522176
+job_id: jobg8-2568092
 reason: Separate employment market.
 ---
 
@@ -865,18 +829,6 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225731215
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Manager
-company: Support Dogs - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2250915
 reason: Separate employment market.
 ---
 

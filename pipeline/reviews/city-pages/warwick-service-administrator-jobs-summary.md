@@ -4,7 +4,7 @@
 - Live route: `/warwick/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 113
+- automatic include: 7
+- automatic review: 112
 - automatic exclude: 0
-- effective include: 8
-- effective review: 113
+- effective include: 7
+- effective review: 112
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: BRELLIS RECRUITMENT LIMITED - Agency - Permanent
 location: Warwick
 source: JobG8
 job_id: jobg8-2517417
-reason: Exact approved Warwick workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Business Development Executive
-company: VIQU Energy Limited - Agency - Permanent
-location: Warwick
-source: JobG8
-job_id: jobg8-23643_225811050
 reason: Exact approved Warwick workplace.
 ---
 
@@ -120,7 +108,7 @@ job_id: jobg8-23643_225673829
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (113)
+## REVIEW (112)
 
 ---
 action: 
@@ -718,7 +706,7 @@ title: Email & CRM Specialist
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2522066
+job_id: jobg8-2568055
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -822,11 +810,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Interim Supporter Experience / Customer service Support
-company: The Talent Set - Agency - Permanent
+title: Immediate Start Credit Controller
+company: Mitchell Adam - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2250909
+job_id: jobg8-2562568
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1439,18 +1427,6 @@ company: SF Partners - Agency - Permanent
 location: Bidford-On-Avon
 source: JobG8
 job_id: jobg8-2543965
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2549404
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

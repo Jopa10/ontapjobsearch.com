@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 44
+- automatic review: 43
 - automatic exclude: 0
 - effective include: 8
-- effective review: 44
+- effective review: 43
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225817065
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (44)
+## REVIEW (43)
 
 ---
 action: 
@@ -131,18 +131,6 @@ company: Malmesbury Park Primary School
 location: Bournemouth
 source: Teaching Vacancies
 job_id: teaching-vacancies-261201b-administrator
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Administrator
-company: Reed - Agency - Permanent
-location: Christchurch
-source: JobG8
-job_id: jobg8-2516002
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -454,7 +442,7 @@ title: Legal Cashier / Accounts Assistant
 company: Jobshop UK Limited - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2521230
+job_id: jobg8-2567559
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -478,7 +466,7 @@ title: P0328 - Stores & Logistics Coordinator (Portland)
 company: Trinity Resource Solutions - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2523126
+job_id: jobg8-2568648
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -514,7 +502,7 @@ title: Purchase Ledger Clerk
 company: CMA Recruitment Group - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2522092
+job_id: jobg8-2568134
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

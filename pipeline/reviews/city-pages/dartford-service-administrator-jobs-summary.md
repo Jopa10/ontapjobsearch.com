@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 116
+- automatic review: 115
 - automatic exclude: 37
 - effective include: 11
-- effective review: 116
+- effective review: 115
 - effective exclude: 37
 
 ## INCLUDE (11)
@@ -156,7 +156,7 @@ job_id: nhs-5744526
 reason: Exact approved Dartford workplace.
 ---
 
-## REVIEW (116)
+## REVIEW (115)
 
 ---
 action: 
@@ -179,18 +179,6 @@ company: Office Angels - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2507715
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accountancy Administrator Xero Essential £31k
-company: Office Angels - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225811665
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -606,6 +594,18 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: Reed - Agency - Permanent
+location: Swanley
+source: JobG8
+job_id: jobg8-2567438
+reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Administrator
 company: New Appointments Group - Agency - Temporary
 location: Dover
@@ -738,18 +738,6 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Family Legal Secretary - Folkestone
-company: TN Recruits - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2375662
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Administrator Dover &;28k
 company: Office Angels - Agency - Permanent
 location: Kent
@@ -787,18 +775,6 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
-company: Netbox Recruitment - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225810610
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
 company: Office Angels - Agency - Permanent
 location: Tonbridge
 source: JobG8
@@ -826,7 +802,7 @@ title: Financial Services Administrator - Level 4 qualified
 company: Astral Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2517745
+job_id: jobg8-2565855
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -1007,6 +983,18 @@ company: Office Angels - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225872977
+reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Portfolio Payroll - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2562405
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 

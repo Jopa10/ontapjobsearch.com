@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 26
-- automatic exclude: 33
+- automatic review: 25
+- automatic exclude: 34
 - effective include: 13
-- effective review: 26
-- effective exclude: 33
+- effective review: 25
+- effective exclude: 34
 
 ## INCLUDE (13)
 
@@ -180,7 +180,7 @@ job_id: nhs-5769215
 reason: Approved York catchment.
 ---
 
-## REVIEW (26)
+## REVIEW (25)
 
 ---
 action: 
@@ -203,18 +203,6 @@ company: Unity Resourcing Ltd - Agency - Permanent
 location: Pickering
 source: JobG8
 job_id: jobg8-23643_225881711
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Winsearch - Agency - Temporary
-location: Sherburn In Elmet
-source: JobG8
-job_id: jobg8-23643_225810362
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -494,7 +482,7 @@ job_id: jobg8-2522319
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (33)
+## EXCLUDE (34)
 
 ---
 action: 
@@ -769,6 +757,18 @@ company: Sharp Consultancy - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-2423409
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator
+company: Si Recruitment - Agency - Permanent
+location: Harrogate
+source: JobG8
+job_id: jobg8-2567184
 reason: Separate employment market.
 ---
 

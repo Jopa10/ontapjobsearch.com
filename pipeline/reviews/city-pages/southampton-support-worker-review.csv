@@ -32,17 +32,18 @@ review,jobg8-23643_225874405,Homecare Assistant,Nurseplus UK Ltd - Agency - Temp
 review,jobg8-23643_225636734,Mental Healthcare Assistant,MCS Healthcare - Agency - Contract,Fordingbridge,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
 review,jobg8-23643_225889369,Night Care Assistant,Barchester Healthcare - Company - Permanent,Hampshire,JobG8,review,review,Broad location; review before city inclusion.,hampshire,southampton-support-worker
 review,jobg8-1401786814,Night Care Assistant,Hampshire County Council - Company - Permanent,Hayling Island,JobG8,review,review,Broad location; review before city inclusion.,context:hampshire,southampton-support-worker
-review,jobg8-23643_225825929,Part Time Care Assistant,Barchester Healthcare - Company - Permanent,Hedge End,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
 review,jobg8-1401786890,Support Worker,Hampshire County Council - Company - Permanent,Havant,JobG8,review,review,Broad location; review before city inclusion.,context:hampshire,southampton-support-worker
 review,jobg8-23643_225880731,Support Worker,Key Health - Agency - Permanent,Tadley,JobG8,review,review,No approved Southampton catchment rule matched; local review required.,fallback,southampton-support-worker
 exclude,jobg8-23643_225834424,ASD Support Worker,Academics - Agency - Temporary,Aldershot,JobG8,exclude,exclude,Separate employment market.,aldershot,southampton-support-worker
+exclude,jobg8-2566896,Care Assistant,Avon Search & Selection Ltd - Agency - Permanent,Fareham,JobG8,exclude,exclude,Separate employment market.,fareham,southampton-support-worker
 exclude,jobg8-23643_225827174,Care Assistant,Enham Trust - Agency - Permanent,Andover,JobG8,exclude,exclude,Separate employment market.,andover,southampton-support-worker
 exclude,jobg8-1401786682,Care Assistant,Hampshire County Council - Company - Permanent,Andover,JobG8,exclude,exclude,Separate employment market.,andover,southampton-support-worker
 exclude,jobg8-23643_225896963,Care Assistant,R&V Recruitment Ltd - Agency - Permanent,Basingstoke,JobG8,exclude,exclude,Separate employment market.,basingstoke,southampton-support-worker
 exclude,jobg8-23643_225896972,Care Assistant,R&V Recruitment Ltd - Agency - Permanent,Portsmouth,JobG8,exclude,exclude,Separate employment market.,portsmouth,southampton-support-worker
 exclude,jobg8-23643_225838028,Care Assistant,S.N.G Healthcare Group Ltd - Agency - Temporary,Portsmouth,JobG8,exclude,exclude,Separate employment market.,portsmouth,southampton-support-worker
-exclude,jobg8-23643_225846756,Care Assistant - Bank - Care Home,Barchester Healthcare - Company - Permanent,Basingstoke,JobG8,exclude,exclude,Separate employment market.,basingstoke,southampton-support-worker
+exclude,jobg8-108428878,Care Assistant - Aldershot,ECS Recruitment Consultants Ltd - Agency - Permanent,Aldershot,JobG8,exclude,exclude,Separate employment market.,aldershot,southampton-support-worker
 exclude,jobg8-23643_225853662,Care Assistant - Care Home,Barchester Healthcare - Company - Permanent,Basingstoke,JobG8,exclude,exclude,Separate employment market.,basingstoke,southampton-support-worker
+exclude,jobg8-23643_225904266,Care Worker,Red Sector Recruitment Limited - Agency - Contract,Basingstoke,JobG8,exclude,exclude,Separate employment market.,basingstoke,southampton-support-worker
 exclude,jobg8-23643_225874318,Homecare Assistant,Nurseplus UK Ltd - Agency - Temporary,Fareham,JobG8,exclude,exclude,Separate employment market.,fareham,southampton-support-worker
 exclude,jobg8-23643_225861138,Night Care Assistant,Hamberley Care Management Limited - Company - Permanent,Eastleigh,JobG8,exclude,exclude,Separate employment market.,eastleigh,southampton-support-worker
 exclude,jobg8-23643_225896902,Relief Healthcare Support Worker / Portsmouth,AA Euro Group - Agency - Temporary,Portsmouth,JobG8,exclude,exclude,Separate employment market.,portsmouth,southampton-support-worker

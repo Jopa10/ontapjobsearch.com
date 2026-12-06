@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 36
+- Effective included jobs: 35
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 36
+- automatic include: 35
 - automatic review: 15
 - automatic exclude: 10
-- effective include: 36
+- effective include: 35
 - effective review: 15
 - effective exclude: 10
 
-## INCLUDE (36)
+## INCLUDE (35)
 
 ---
 action: 
@@ -173,10 +173,10 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: Tribal Tech Limited - Agency - Permanent
+company: Robert Walters - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2523327
+job_id: jobg8-2567054
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -184,11 +184,11 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Care Coordinator
-company: Fawkes & Reece London - Agency - Permanent
+title: Credit Controller
+company: Tribal Tech Limited - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-23643_225810372
+job_id: jobg8-2568758
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -369,18 +369,6 @@ company: JGA Recruitment - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225824091
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Administrator
-company: Michael Page Finance - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2521480
 reason: Approved conservative Warrington launch catchment.
 ---
 

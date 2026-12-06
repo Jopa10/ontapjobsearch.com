@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 125
+- automatic review: 121
 - automatic exclude: 53
 - effective include: 9
-- effective review: 125
+- effective review: 121
 - effective exclude: 53
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225892521
 reason: Exact approved Fareham workplace.
 ---
 
-## REVIEW (125)
+## REVIEW (121)
 
 ---
 action: 
@@ -252,18 +252,6 @@ location: Ringwood
 source: JobG8
 job_id: jobg8-23643_225813263
 reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookings Coordinator
-company: 2i Recruit Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225810845
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
 ---
@@ -918,18 +906,6 @@ reason: No approved Fareham employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: One Stop - Customer Service Assistant
-company: Tesco - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2506646
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Onsite Workforce Coordinator (Night Shift)
 company: Adecco - Agency - Contract
 location: Hampshire
@@ -1042,7 +1018,7 @@ title: Payroll Administrator
 company: TPF Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2521819
+job_id: jobg8-2568108
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -1187,18 +1163,6 @@ company: Whiteoaks International - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-2432660
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Project Coordinator
-company: Mulberry Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225810784
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -1566,18 +1530,6 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Stock Administrator
-company: Sammons Recruitment Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225811217
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Trainee IP Legal Administrator - Southampton
 company: Dawn Ellmore Employment - Agency - Permanent
 location: Hampshire
@@ -1917,6 +1869,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Finance Administrator- Sage 200
+company: Office Angels - Agency - Permanent
+location: Andover
+source: JobG8
+job_id: jobg8-2566927
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Administrator- Sage 200
 company: Office Angels - Agency - Temporary
 location: Andover
 source: JobG8
@@ -2101,18 +2065,6 @@ company: CMA Recruitment Group - Agency - Temporary
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225843613
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: People Assistant
-company: Liberty HR Recruitment - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225814478
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 

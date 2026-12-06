@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 24
+- automatic include: 5
+- automatic review: 23
 - automatic exclude: 0
-- effective include: 6
-- effective review: 24
+- effective include: 5
+- effective review: 23
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (5)
 
 ---
 action: 
@@ -76,18 +76,6 @@ reason: Exact approved Altrincham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: GP Receptionist
-company: Altrincham Medical Practice
-location: Altrincham, WA14 2DD
-source: NHS Jobs
-job_id: nhs-5764977
-reason: Exact approved Altrincham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Trust Finance Officer - Term Time plus 1 week
 company: Achieve And Learn Trust
 location: Altrincham
@@ -96,7 +84,7 @@ job_id: teaching-vacancies-trust-finance-officer-term-time-plus-1-week
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (24)
+## REVIEW (23)
 
 ---
 action: 
@@ -116,9 +104,9 @@ decision: review
 automatic_decision: review
 title: Accounts Assistant
 company: RG Consultancy Ltd - Agency - Permanent
-location: Stockport
+location: Dukinfield
 source: JobG8
-job_id: jobg8-2521308
+job_id: jobg8-2538745
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -128,9 +116,9 @@ decision: review
 automatic_decision: review
 title: Accounts Assistant
 company: RG Consultancy Ltd - Agency - Permanent
-location: Dukinfield
+location: Stockport
 source: JobG8
-job_id: jobg8-2538745
+job_id: jobg8-2567739
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -215,18 +203,6 @@ company: NJR Recruitment - Agency - Permanent
 location: Cheshire
 source: JobG8
 job_id: jobg8-2547748
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Lettings Coordinator
-company: The People Pod - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225809769
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

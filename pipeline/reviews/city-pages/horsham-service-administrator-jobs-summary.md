@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 97
-- automatic exclude: 41
+- automatic review: 96
+- automatic exclude: 42
 - effective include: 8
-- effective review: 97
-- effective exclude: 41
+- effective review: 96
+- effective exclude: 42
 
 ## INCLUDE (8)
 
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225825157
 reason: Exact approved Horsham workplace.
 ---
 
-## REVIEW (97)
+## REVIEW (96)
 
 ---
 action: 
@@ -226,7 +226,7 @@ title: Accounts Payable Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2522067
+job_id: jobg8-2568056
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -318,11 +318,11 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Business Support Administrator
-company: Streamline Search - Agency - Permanent
+title: Bookkeeping & Payroll Assistant
+company: Alexander Lloyd - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225847576
+job_id: jobg8-2562530
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -330,12 +330,12 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Call Handler
-company: Adecco - Agency - Temporary
-location: Lewes
+title: Business Support Administrator
+company: Streamline Search - Agency - Permanent
+location: Sussex
 source: JobG8
-job_id: jobg8-23643_225810333
-reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
+job_id: jobg8-23643_225847576
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
 ---
@@ -1242,18 +1242,6 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2549401
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Venue Administration Officer
 company: Lewes Town Council - Agency - Permanent
 location: Lewes
@@ -1286,7 +1274,7 @@ job_id: jobg8-2473313
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
-## EXCLUDE (41)
+## EXCLUDE (42)
 
 ---
 action: 
@@ -1357,6 +1345,18 @@ company: Avon Search & Selection Ltd - Agency - Permanent
 location: Eastbourne
 source: JobG8
 job_id: jobg8-2557162
+reason: The stated workplace belongs outside the approved Horsham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Activities Coordinator
+company: Avon Search & Selection Ltd - Agency - Permanent
+location: Worthing
+source: JobG8
+job_id: jobg8-2562436
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 

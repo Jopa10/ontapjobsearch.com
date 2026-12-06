@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 56
+- Effective included jobs: 53
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 56
-- automatic review: 14
+- automatic include: 53
+- automatic review: 13
 - automatic exclude: 7
-- effective include: 56
-- effective review: 14
+- effective include: 53
+- effective review: 13
 - effective exclude: 7
 
-## INCLUDE (56)
+## INCLUDE (53)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Avanti Gardens School
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-and-attendance-officer-avanti-gardens-school
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: NMS Recruit Ltd t/a Russell Taylor Group - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225809651
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -268,18 +256,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Administration Assistant
-company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2554851
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Finance and Business Support Assistant
 company: Robert Half - Agency - Permanent
 location: Bristol
@@ -477,18 +453,6 @@ company: Reed - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2534835
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Personal Injury Paralegal
-company: Reed - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2511239
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -696,7 +660,7 @@ job_id: jobg8-23643_225821474
 reason: Approved conservative Bristol launch catchment.
 ---
 
-## REVIEW (14)
+## REVIEW (13)
 
 ---
 action: 
@@ -834,18 +798,6 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2549402
-reason: No approved Bristol catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Transactional Finance Officer
 company: Michael Page - Agency - Permanent
 location: Gloucestershire
@@ -912,7 +864,7 @@ title: Operations Assistant
 company: Flair for Recruitment - Agency - Permanent
 location: Bath
 source: JobG8
-job_id: jobg8-2518112
+job_id: jobg8-2566193
 reason: Separate employment market.
 ---
 
