@@ -1,0 +1,22 @@
+name: Test publication status
+on:
+  pull_request:
+    paths:
+      - 'database/shadow/harness/reconcile-publication-status*'
+      - '.github/workflows/publish-production-from-neon.yml'
+      - '.github/workflows/test-publication-status.yml'
+  push:
+    branches:
+      - fix/verified-publication-status
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm ci --prefix database/shadow/harness --ignore-scripts --no-audit --no-fund
+      - run: node --test database/shadow/harness/reconcile-publication-status.test.mjs

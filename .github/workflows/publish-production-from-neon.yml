@@ -283,6 +283,29 @@ jobs:
           printf '%s\n' "$EXPECTED_SHA" > "$RUNNER_TEMP/verified-production-sha.txt"
           echo "sha=$EXPECTED_SHA" >> "$GITHUB_OUTPUT"
 
+      - name: Reconcile Neon JobG8 publication status after verified deployment
+        id: status_reconciliation
+        if: steps.final_sha.outcome == 'success'
+        continue-on-error: true
+        env:
+          EXPECTED_SHA: ${{ steps.final_sha.outputs.sha }}
+          READBACK_REPORT: ${{ runner.temp }}/ontap-production-neon-readback.json
+          ONTAP_PUBLISHER_SOURCE_PATH: ${{ runner.temp }}/ontap-production-publisher-status-source.json
+          ONTAP_NEON_PROD_DAILY_WRITE_URL: ${{ secrets.ONTAP_NEON_PROD_DAILY_WRITE_URL }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
+          # Re-read committed files, not the mutable working tree after a Neon rebuild.
+          git reset --hard "$EXPECTED_SHA"
+          python database/shadow/prepare-production-publisher-source.py --output "$ONTAP_PUBLISHER_SOURCE_PATH"
+          npm ci --prefix database/shadow/harness --ignore-scripts --no-audit --no-fund
+          node --test database/shadow/harness/reconcile-publication-status.test.mjs
+          node database/shadow/harness/reconcile-publication-status.mjs
+
+      - name: Report publication status reconciliation failure
+        if: always() && steps.status_reconciliation.outcome == 'failure'
+        run: echo "::warning::Production deployed successfully but Neon publication status reconciliation failed. Investigate without replaying publication or indexing."
+
       - name: Upload verified Production SHA
         if: steps.final_sha.outcome == 'success'
         uses: actions/upload-artifact@v4
