@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-12-06
-review_fingerprint: da9886ec4d6304afa4d0058b1f5cacee45d61abe81f1ffcc3dea99926addc4bb
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 2fd2b0187f340cb97be7af9007d5c74881e3985e40a2e70e7a295fdd0c716c02
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 11
 - Selected: 6
-- POSS awaiting decision: 2
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -34,21 +34,6 @@ factual_fingerprint: 635a5c940913fb8b0e670583af39c28e34b04ace3eea2dc08d6963a7f1d
 source: Teaching Vacancies
 source_job_id: administrator-pastoral
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-pastoral
----
-
----
-action: 
-SELECTED | Northamptonshire | Daventry, East Midlands, NN11 0QE | £28,653.12 - £30,617.10 Annually (Actual) NJC SCP 18-22 | Attendance Officer
-employer: The Parker E-ACT Academy
-closing_date: 2026-12-07T09:00:00+00:00
-reason: Clear admin/service title: attendance officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 9a8eceffd38dcb843aedadea931ebe4be777c308723af7c57d86c53ac8887f7c
-source: Teaching Vacancies
-source_job_id: attendance-officer-the-parker-e-act-academy-daventry-northamptonshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-the-parker-e-act-academy-daventry-northamptonshire
 ---
 
 ---
@@ -111,37 +96,24 @@ source_job_id: safeguarding-administrator-wootton-park-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-administrator-wootton-park-school
 ---
 
+---
+action: 
+SELECTED | Northamptonshire | Northampton, East Midlands, NN6 8QE | £20,789.00 Annually (Actual) NJC Scale G points 8-12. Starting point 8 £27,709 FTE, Actual Salary £20,789 | Sixth Form Study Supervisor and Administrator
+employer: Guilsborough Academy
+closing_date: 2026-12-14T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ed9cacf08d62d0209f7f87a3f62b240835d4cda2cd704be2a03be9626d9c8ded
+source: Teaching Vacancies
+source_job_id: sixth-form-study-supervisor-and-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-study-supervisor-and-administrator
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Northamptonshire | Kettering, NN15 6HE | Orbis Payscale 12-16 (£27,476 - £29,273 FTE). Actual pro-rata salary: £25,688 – 27,368. | HR and Recruitment Administrator
-employer: Orbis Education Trust
-closing_date: 2026-12-07T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 8fc8c609c05df5a263ff3b8c7a7583310416f173b726735b9059f48360ae0722
-source: Teaching Vacancies
-source_job_id: hr-and-recruitment-administrator-orbis-education-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-and-recruitment-administrator-orbis-education-trust
----
-
----
-action: 
-POSS | Northamptonshire | Wellingborough, East Midlands, NN8 2DQ | £27,273.00 - £29,070.00 Annually (Actual) Grade 04, NJC07 to NJC11 - £27,273 - £29,070 per annum | Recruitment Administrator
-employer: Wrenn School
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e100fef95bdde12a393a72e1dc92b9f984707bed0f6e86620467b1033529a282
-source: Teaching Vacancies
-source_job_id: recruitment-administrator-wrenn-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-administrator-wrenn-school
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -149,8 +121,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-administr
 
 ## HARD_PASS
 
-- [Casual Mini Bus Driver](https://teaching-vacancies.service.gov.uk/jobs/casual-mini-bus-driver-kingswood-secondary-academy) — No usable numeric salary.
+- [Casual Mini Bus Driver](https://teaching-vacancies.service.gov.uk/jobs/casual-mini-bus-driver-kingswood-secondary-academy-corby-northamptonshire) — No usable numeric salary.
 - [Data Apprentice](https://teaching-vacancies.service.gov.uk/jobs/data-apprentice-fc338d4c-5ff4-4177-bfa6-fee890e9c710) — Insufficient admin/service evidence.
+- [Governance Professional/Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/governance-professional-clerk-to-governors-bishop-stopford-school) — No usable numeric salary.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-wrenn-school) — Insufficient admin/service evidence.
 - [Office Manager / PA to the Headteacher](https://teaching-vacancies.service.gov.uk/jobs/office-manager-pa-to-the-headteacher-moulton-school-and-science-college-northampton-northamptonshire) — Excluded senior/management title.
 

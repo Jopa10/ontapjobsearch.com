@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Gloucestershire
 
-review_date: 2026-12-06
+review_date: 2026-12-07
 review_fingerprint: 1b338686bbdac09be6337b178700e1d0df21a10181149e31e58a19c2adf6f38a
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Gloucestershire
 slice_category: admin_service
 slice_status: LIVE

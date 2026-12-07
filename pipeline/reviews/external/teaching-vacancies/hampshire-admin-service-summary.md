@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-06
-review_fingerprint: b3cc31e57dc70c38d53fbf0fcf1e5d09d7d0bfd3f73feb528b507de94efd4cf0
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 9e1d2d8e52b7562c6e75eef73ad572a79543192651cb25ee8e278b039e5920a9
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 2
+- Records: 5
+- Selected: 1
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
@@ -34,21 +34,6 @@ factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9af
 source: Teaching Vacancies
 source_job_id: admin-assistant-bordon-infant-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
----
-
----
-action: 
-SELECTED | Hampshire | Southampton, South East, SO40 9FT | £26,017.00 - £27,110.00 Annually (FTE) Fixed Term until July 2027 | Admin Assistant
-employer: Hounsdown School
-closing_date: 2026-12-07T12:00:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: fe58d1b8e4d4e7ac277bb5bfdbb9e7d4e78728a86404f679f8f56fdea049caee
-source: Teaching Vacancies
-source_job_id: admin-assistant-hounsdown-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-hounsdown-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -75,7 +60,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/cover-coordinator-bus
 ## HARD_PASS
 
 - [Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-medina-primary-school) — No usable numeric salary.
-- [Apprentice Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/apprentice-admin-assistant-penbridge-junior-school-portsmouth-hampshire) — No usable numeric salary.
 - [Assistant Examination Officer](https://teaching-vacancies.service.gov.uk/jobs/assistant-examination-officer-brighton-hill-community-school) — Insufficient admin/service evidence.
 - [People Partner](https://teaching-vacancies.service.gov.uk/jobs/people-partner-hisp-multi-academy-trust-ltd) — Insufficient admin/service evidence.
 

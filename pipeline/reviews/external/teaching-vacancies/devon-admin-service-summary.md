@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-06
-review_fingerprint: 793b8af463b20191c4e1e912bebd11da6d50d40cfe102887a459a1248d580944
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: c9f513275c04cb530a5b4da89f10d48305179be94f3a5596636405c81784812e
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 22
-- Selected: 3
-- POSS awaiting decision: 6
+- Records: 20
+- Selected: 4
+- POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 13
+- Hard pass: 12
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: f45a0b43e0a876482399dc3cd26c6b99d459661509d432a421066924127
 source: Teaching Vacancies
 source_job_id: attendance-officer-0e5d31f2-67c3-41f3-9789-ad44364e871d
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-0e5d31f2-67c3-41f3-9789-ad44364e871d
+---
+
+---
+action: 
+SELECTED | Devon | Teignmouth, TQ14 9HZ | £27,709.00 - £29,542.00 Annually (Actual) | Finance Officer
+employer: Ivy Education Trust
+closing_date: 2027-01-07T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 19be5e82d6ec1f3a8317bfc494192a670b719ea72c94761756863d5e50674043
+source: Teaching Vacancies
+source_job_id: finance-officer-ivy-education-trust-teignmouth-not-recorded
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-ivy-education-trust-teignmouth-not-recorded
 ---
 
 ---
@@ -67,21 +82,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Devon | Okehampton, EX20 1PU | £21,767.00 - £22,114.00 Annually (Actual) NJC Grade C. Range 6 to 7 | Administrator
-employer: Dartmoor Multi Academy Trust
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: d51dfa74cc5b0c74f940cc42d434053b29cd71e7b733458dfab8f6fe7a8b49b9
-source: Teaching Vacancies
-source_job_id: administrator-dartmoor-multi-academy-trust-okehampton-not-recorded
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-dartmoor-multi-academy-trust-okehampton-not-recorded
----
 
 ---
 action: 
@@ -130,21 +130,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-dar
 
 ---
 action: 
-POSS | Devon | Okehampton, EX20 1PU | £25,614.00 Annually (Actual) NJC Grade A3 | People Apprentice
-employer: Dartmoor Multi Academy Trust
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c1af20e2b0cc75e2ea4780c6be702448c016b0c4e094c9f8455ca4d3c95d0cfa
-source: Teaching Vacancies
-source_job_id: people-apprentice
-source_url: https://teaching-vacancies.service.gov.uk/jobs/people-apprentice
----
-
----
-action: 
 POSS | Devon | Plymouth, South West, PL7 4HJ | £26,427.00 - £27,274.00 Annually (FTE) Actual salary £5959.90 - £6150.92 | Preschool Administrator
 employer: Boringdon Primary School
 closing_date: 2026-12-11T09:00:00+00:00
@@ -165,6 +150,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/preschool-administrat
 ## HARD_PASS
 
 - [[261124A] Marketing & Events Coordinator](https://teaching-vacancies.service.gov.uk/jobs/261124a-marketing-events-coordinator) — Insufficient admin/service evidence.
+- [Administrator for Support Teams](https://teaching-vacancies.service.gov.uk/jobs/administrator-for-support-teams-the-ilfracombe-church-of-england-academy) — No usable numeric salary.
+- [Assistant SENDCo](https://teaching-vacancies.service.gov.uk/jobs/assistant-sendco-927cb995-c0f2-4a81-a3ad-7bd2e5cf473c) — Insufficient admin/service evidence.
 - [Attendance Support Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-support-officer-holsworthy-community-college) — Insufficient admin/service evidence.
 - [Cover Supervisor](https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-67779956-2535-4646-92e2-ef6bf563a877) — No usable numeric salary.
 - [Events & Lettings Officer (weekends)](https://teaching-vacancies.service.gov.uk/jobs/events-lettings-officer-weekends) — No usable numeric salary.
@@ -172,9 +159,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/preschool-administrat
 - [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-ivy-education-trust) — Insufficient admin/service evidence.
 - [Marketing and Fundraising Officer](https://teaching-vacancies.service.gov.uk/jobs/marketing-and-fundraising-officer) — Insufficient admin/service evidence.
 - [Office Manager and People & Culture Administration Lead](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-people-culture-administration-lead) — Excluded senior/management title.
-- [Permanent Pupil Support Administrator](https://teaching-vacancies.service.gov.uk/jobs/permanent-pupil-support-administrator) — No usable numeric salary.
-- [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-f0cae92f-fab5-4d71-9217-1ffc67fdf32d) — No usable numeric salary.
-- [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-stockland-church-of-england-primary-academy-honiton-devon) — No usable numeric salary.
 - [Technician - Automotive](https://teaching-vacancies.service.gov.uk/jobs/technician-automotive) — Out-of-scope occupation: technician.
 - [Trainee Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/trainee-management-accountant) — Insufficient admin/service evidence.
 

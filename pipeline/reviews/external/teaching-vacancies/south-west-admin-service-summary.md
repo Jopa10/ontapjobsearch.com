@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — South West
 
-review_date: 2026-12-06
-review_fingerprint: dd540cc2607f99a642d341432af954f7789b886b5a87a084a1e173b75ca64893
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 56beac0a87e174ae05929bef249730e7550b82d33139197b6fee51eea054a9e9
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: South West
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -14,27 +14,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 2
-- Selected: 2
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 0
+- Hard pass: 1
 
 ## SELECTED
-
----
-action: 
-SELECTED | South West | Nailsea, South West, BS48 4PD | £25,614.00 Annually (FTE) | Admin Assistant
-employer: St Francis Catholic Primary School
-closing_date: 2026-12-07T12:00:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: UNREGISTERED
-migration_status: 
-factual_fingerprint: 4640f8ae9044bec925b4421e902d848e52049e3bcbbf7603915799e076499db7
-source: Teaching Vacancies
-source_job_id: admin-assistant-st-francis-catholic-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-st-francis-catholic-primary-school
----
 
 ---
 action: 
@@ -61,7 +46,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## HARD_PASS
 
-- None.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-1f76b409-a5b1-457d-91ba-26a513d715e0) — Excluded senior/management title.
 
 ## Safety boundary
 

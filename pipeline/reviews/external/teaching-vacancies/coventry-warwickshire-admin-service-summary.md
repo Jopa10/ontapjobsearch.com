@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-06
-review_fingerprint: 4a6214d7783bc125b1c950e4cad6f879a8ebfd492f27f72522b18f57437ca75d
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 1f8ce53fbac5ff6733df7514137f54a8194f848107b3c4d06e9addef414be4b6
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 2
-- POSS awaiting decision: 3
+- Records: 5
+- Selected: 1
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
@@ -36,37 +36,7 @@ source_job_id: admin-assistant-woodside-cofe-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-woodside-cofe-primary-school
 ---
 
----
-action: 
-SELECTED | West Midlands - Coventry & Warwickshire | Nuneaton, West Midlands, CV11 6AA | £21,993.64 - £21,993.64 Annually (Actual) Pro rata Salary: £21,993.64 (FTE £25,570 | Administration Assistant
-employer: Etone College
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 40d0ac84b5e4e17eece9ff33f3e475897645df68594368aedc22cc0f698a2c46
-source: Teaching Vacancies
-source_job_id: administration-assistant-etone-college-nuneaton-warwickshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-etone-college-nuneaton-warwickshire
----
-
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | West Midlands - Coventry & Warwickshire | Rugby, West Midlands, CV22 7HN | NJC07 to NJC11 £27,274.00 to £29,071.00 FTE £24,173.93 to £25,766.67 Actual | Administrator
-employer: Henry Hinde School
-closing_date: 2026-12-07T00:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: d04a46d9e400c5079ff2035cf01f4a8b07dd04973706b6adfc0d9f3aed71542d
-source: Teaching Vacancies
-source_job_id: administrator-henry-hinde-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-henry-hinde-school
----
 
 ---
 action: 
@@ -83,21 +53,6 @@ source_job_id: office-administrator-tudor-grange-primary-academy-meon-vale-strat
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-tudor-grange-primary-academy-meon-vale-stratford-upon-avon
 ---
 
----
-action: 
-POSS | West Midlands - Coventry & Warwickshire | Rugby, West Midlands, CV22 7HN | NJC05 to NJC06 £26,427.00 to £26,847.00 FTE £13,745.72 to £13,964.18 Actual | Receptionist
-employer: Henry Hinde School
-closing_date: 2026-12-07T00:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 0f9f0e7b119e07edfaabc8008f9a7ed7afba601448b68594f8d61b3cd7d18da6
-source: Teaching Vacancies
-source_job_id: receptionist-henry-hinde-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-henry-hinde-school
----
-
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -107,7 +62,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-henry-hi
 - [Business Administration Apprenticeship](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprenticeship-stockingford-academy) — Insufficient admin/service evidence.
 - [Data, Exams and Assessment Manager](https://teaching-vacancies.service.gov.uk/jobs/data-exams-and-assessment-manager) — Excluded senior/management title.
 - [Finance Apprentice](https://teaching-vacancies.service.gov.uk/jobs/finance-apprentice-harris-church-of-england-academy-rugby-warwickshire) — Insufficient admin/service evidence.
-- [Office Manager and PA to Leadership Team](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-pa-to-leadership-team) — Excluded senior/management title.
 
 ## Safety boundary
 

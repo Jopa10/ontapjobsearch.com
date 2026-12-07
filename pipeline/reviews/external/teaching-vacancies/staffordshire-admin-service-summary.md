@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Staffordshire
 
-review_date: 2026-12-06
-review_fingerprint: ad42834c4ced4fa3e1b33448b3e856b8103c55c28a3040a898299d652c29e839
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: e16e480de63cb233e897919d0a9efa4587c323be4787f9268e782ff7dfc7f5b7
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Staffordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
+- Records: 7
 - Selected: 3
-- POSS awaiting decision: 1
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Staffordshire | Stoke-on-Trent, West Midlands, ST7 4DL | Grade 6, SCP 20 – 24 - £28,153 - £31,015 FTE | Admin Assistant
+employer: Kidsgrove Secondary School
+closing_date: 2026-12-14T09:00:59+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e540cda4de1da50521c8ee8393a87ffbba57813b324d461a2dc44ad39bffe070
+source: Teaching Vacancies
+source_job_id: admin-assistant-91521a9d-77dc-4ee4-8a72-9c177f1be569
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-91521a9d-77dc-4ee4-8a72-9c177f1be569
+---
 
 ---
 action: 
@@ -34,21 +49,6 @@ factual_fingerprint: 16b436e7e5f0802e46113edf3a788b53e01c8c74d8b886cc04d6e0fe179
 source: Teaching Vacancies
 source_job_id: administration-assistant-for-send
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-for-send
----
-
----
-action: 
-SELECTED | Staffordshire | Lichfield, West Midlands, WS13 7EW | 27,274 p.a.- £28,153 p.a. FTE Salary Grade 5 SCP 7-9, Actual Salary £24,772- £25,570 p.a. | Finance Assistant
-employer: The Friary School
-closing_date: 2026-12-07T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a1da3e1cb40cb742c2e22098f70bce748f7dab9b8508c7bf59a02ab85165befc
-source: Teaching Vacancies
-source_job_id: finance-assistant-the-friary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-the-friary-school
 ---
 
 ---
@@ -68,20 +68,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-t
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Staffordshire | Stoke-on-Trent, West Midlands, ST4 5JJ | £30,864.00 - £30,864.00 Annually (FTE) Up to £30,864 FTE (up to £16,745.19 actual) | Governance Professional (Clerk to the Academy Council)
-employer: Thistley Hough Academy
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Borderline school administration title: governance professional
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 92a1653df8805c883002ea1cf18a59ded05cfe0af5366ec318832dece1e4390d
-source: Teaching Vacancies
-source_job_id: governance-professional-clerk-to-the-academy-council-thistley-hough-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-professional-clerk-to-the-academy-council-thistley-hough-academy
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -93,7 +80,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-profession
 - [Data and Insights Officer](https://teaching-vacancies.service.gov.uk/jobs/data-and-insights-officer-community-academies-trust) — Insufficient admin/service evidence.
 - [EHCP Case Coordinator](https://teaching-vacancies.service.gov.uk/jobs/ehcp-case-coordinator) — Insufficient admin/service evidence.
 - [Maths Hub Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/maths-hub-co-ordinator) — Insufficient admin/service evidence.
-- [Office Services Manager](https://teaching-vacancies.service.gov.uk/jobs/office-services-manager-c5097f99-f759-4016-a6d6-8328ff8d771a) — Excluded senior/management title.
 
 ## Safety boundary
 

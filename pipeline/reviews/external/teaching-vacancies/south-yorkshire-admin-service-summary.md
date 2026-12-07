@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-06
-review_fingerprint: 2e016d23829ee75d5166374dbe7003263c5b06fc82e234f60a1a74ed547b008e
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 5128d07edc2fc781e88ddb4efaef1144c168c9c7bd32b130915f5095d9282860
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 28
-- Selected: 9
+- Records: 23
+- Selected: 7
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 17
+- Hard pass: 14
 
 ## SELECTED
-
----
-action: 
-SELECTED | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN4 8ND | £26,017.00 - £26,847.00 Annually (FTE) Pro Rata Salary - £22,550 to £23,269 | Administration Assistant
-employer: Astrea Academy Woodfields
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c3c00f93b1ab751b14ef08c95e848b7979430ff702f8ec136af9e805d69e82ce
-source: Teaching Vacancies
-source_job_id: administration-assistant-astrea-academy-woodfields
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-astrea-academy-woodfields
----
 
 ---
 action: 
@@ -64,21 +49,6 @@ factual_fingerprint: 81b7db450392d6b853aff3cd54459f4166c8610fa7f12d523eacdd872eb
 source: Teaching Vacancies
 source_job_id: administration-assistant-dobcroft-nursery-infant-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-dobcroft-nursery-infant-school
----
-
----
-action: 
-SELECTED | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN1 3BF | £22,610.00 - £23,332.00 Annually (Actual) | Administrative Assistant
-employer: Doncaster UTC
-closing_date: 2026-12-13T09:00:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 73cbf968090d3ef157cafc0cbe2fede707d76b5501a49522257d2c8ba6b7985a
-source: Teaching Vacancies
-source_job_id: administrative-assistant-doncaster-utc-doncaster
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-doncaster-utc-doncaster
 ---
 
 ---
@@ -194,23 +164,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administratio
 
 ## HARD_PASS
 
+- [029 - Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/029-administration-manager) — Excluded senior/management title.
 - [Administration Officer with First Aid](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-with-first-aid) — Insufficient admin/service evidence.
-- [Data, Exams & Academic Operations Assistant](https://teaching-vacancies.service.gov.uk/jobs/data-exams-academic-operations-assistant) — Insufficient admin/service evidence.
-- [Exams & Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-cover-manager-fir-vale-academy) — Excluded senior/management title.
 - [Exams Team Leader](https://teaching-vacancies.service.gov.uk/jobs/exams-team-leader-d0de6644-ca57-4dbf-a5fb-bb70df913bc0) — Excluded senior/management title.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-place-partnership-a-multi-academy-trust) — Insufficient admin/service evidence.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-mercia-learning-trust) — No usable numeric salary.
 - [HR Business Partner](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-cascade-multi-academy-trust) — Salary over £50k.
 - [Multi-Site Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/multi-site-operations-manager) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-helen-s-catholic-primary-school) — Excluded senior/management title.
 - [Personal Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-bradfield-secondary-school-sheffield-south-yorkshire) — No usable numeric salary.
 - [Personal Care Support Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-support-assistant) — Insufficient admin/service evidence.
 - [Safeguarding and Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-welfare-officer-newman-school-rotherham-south-yorkshire) — Insufficient admin/service evidence.
 - [School Resource Business Partner](https://teaching-vacancies.service.gov.uk/jobs/school-resource-business-partner-nexus-multi-academy-trust) — Salary over £50k.
-- [Senior Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-manager-minerva-learning-trust-sheffield-not-recorded) — Excluded senior/management title.
+- [Senior Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-payroll-officer-mercia-learning-trust) — Excluded senior/management title.
 - [Sports Centre and Lettings Supervisor](https://teaching-vacancies.service.gov.uk/jobs/sports-centre-and-lettings-supervisor-forge-valley-school-sixth-form-sheffield-south-yorkshire) — No usable numeric salary.
 - [Strategic Attendance and Family Engagement Lead](https://teaching-vacancies.service.gov.uk/jobs/strategic-attendance-and-family-engagement-lead-holy-trinity-catholic-and-church-of-england-school) — Excluded senior/management title.
-- [Trust Insights and Governance Lead](https://teaching-vacancies.service.gov.uk/jobs/trust-insights-and-governance-lead) — Excluded senior/management title.
 
 ## Safety boundary
 

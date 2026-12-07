@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-06
-review_fingerprint: d91dd84792be99f14446827a6ee64b2c69cf7eb302745691674527eef4a6ffad
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 203e8e499b533adc399c21480527d492df0e3825c7c77744de7ddf1c0821abc6
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 75
-- Selected: 10
-- POSS awaiting decision: 14
+- Records: 74
+- Selected: 11
+- POSS awaiting decision: 12
 - Excluded: 0
 - Hard pass: 51
 
@@ -68,17 +68,32 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administra
 
 ---
 action: 
-SELECTED | London | Sutton, London, SM3 9PS | £29,562.00 - £30,843.00 Annually (FTE) | Behaviour Support Administrator
-employer: Glenthorne High School
-closing_date: 2026-12-13T23:59:00+00:00
+SELECTED | London | Borehamwood, East of England, WD6 4EP | £25,989.00 - £27,254.00 Annually (FTE) | Attendance and Administrator Officer
+employer: Parkside Community Primary School
+closing_date: 2026-12-18T23:59:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 6e4692de9354832a8406c44a7312bea561ed55c8bac6dfd9ba60b3faab0bf4f7
+factual_fingerprint: 57779186b45beeab6f266420cbb6505a98be29ee19bea50ae8f40b3612230def
 source: Teaching Vacancies
-source_job_id: behaviour-support-administrator-glenthorne-high-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/behaviour-support-administrator-glenthorne-high-school
+source_job_id: attendance-and-administrator-officer-parkside-community-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-and-administrator-officer-parkside-community-primary-school
+---
+
+---
+action: 
+SELECTED | London | London, London, NW7 2EP | SCP 15 £29,291 to SCP 18 £30,612 | Attendance Officer
+employer: Copthall School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 3a72d046fb92af21cf9bb355ff80c9c2545c0c5aeaf75c169df1a5a105c1f90c
+source: Teaching Vacancies
+source_job_id: attendance-officer-copthall-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-copthall-school
 ---
 
 ---
@@ -235,21 +250,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action: 
-POSS | London | West Wickham, London, BR4 0LJ | £13,210.63 Annually (Actual) Bromley Localised Pay Grade BR5 Point 13 | Administrative Assistant
-employer: Oak Lodge Primary School
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 748eb25585b28e7d5732d5e690376e74736c4efc652c15baaafd5c5802d8ea36
-source: Teaching Vacancies
-source_job_id: administrative-assistant-oak-lodge-primary-school-west-wickham-kent
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-oak-lodge-primary-school-west-wickham-kent
----
-
----
-action: 
 POSS | London | Enfield, London, EN1 4RQ | £27,799 - £28,454 Inclusive of London Weighting | Administrator
 employer: Capel Manor College
 closing_date: 2026-12-16T23:59:00+00:00
@@ -325,21 +325,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-2f2bbba8
 
 ---
 action: 
-POSS | London | Chislehurst, London, BR7 6HE | £29,561 | Receptionist & Administrator
-employer: Chislehurst School for Girls
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: d33cceacf64801a6618929bdf5f7936165c07c6ff41a38cce854ea50d05eb387
-source: Teaching Vacancies
-source_job_id: receptionist-administrator-chislehurst-school-for-girls-chislehurst-kent
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-chislehurst-school-for-girls-chislehurst-kent
----
-
----
-action: 
 POSS | London | Bromley, London, BR1 4QX | £23,416.00 - £27,239.00 Annually (Actual) Full Time Equivalent £25,703 - £29,900 | School Administrator
 employer: Burnt Ash Primary School
 closing_date: 2026-12-18T23:59:00+00:00
@@ -389,10 +374,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 
 ## HARD_PASS
 
-- [Admissions and Cover Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/admissions-and-cover-co-ordinator) — Insufficient admin/service evidence.
+- [Apprenticeships Recruitment Officer](https://teaching-vacancies.service.gov.uk/jobs/apprenticeships-recruitment-officer) — Insufficient admin/service evidence.
 - [Assistant Head of Sixth Form - KS5](https://teaching-vacancies.service.gov.uk/jobs/assistant-head-of-sixth-form-ks5) — Excluded senior/management title.
 - [Behaviour Mentor](https://teaching-vacancies.service.gov.uk/jobs/behaviour-mentor-waltham-forest-college) — Insufficient admin/service evidence.
-- [Business Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-haberdashers-hatcham-college) — Insufficient admin/service evidence.
 - [Careers & Work Experience Co-Ordinator](https://teaching-vacancies.service.gov.uk/jobs/careers-work-experience-co-ordinator-davenant-foundation-school-loughton-essex) — No usable numeric salary.
 - [Careers Advisor](https://teaching-vacancies.service.gov.uk/jobs/careers-advisor-d3832393-b8f3-4a1d-8cbe-91ddb29187bd) — No usable numeric salary.
 - [Chief Financial Officer and Business Manager](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-and-business-manager-davenant-foundation-school) — Excluded senior/management title.
@@ -403,6 +387,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Duke of Edinburgh Coordinator](https://teaching-vacancies.service.gov.uk/jobs/duke-of-edinburgh-coordinator) — Insufficient admin/service evidence.
 - [EA to the Principal](https://teaching-vacancies.service.gov.uk/jobs/ea-to-the-principal-haberdashers-borough-academy-london) — Out-of-scope occupation: principal.
 - [Education Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/education-welfare-officer-hatch-end-high-school) — Insufficient admin/service evidence.
+- [Employee Relations Caseworker](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-caseworker) — Salary over £50k.
 - [Employee Relations Specialist (x2)](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-specialist-x2) — Salary over £50k.
 - [Federation Senior Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-senior-administration-officer) — Excluded senior/management title.
 - [Finance & HR Support Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-support-officer) — No usable numeric salary.
@@ -427,6 +412,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Part-time HR Officer](https://teaching-vacancies.service.gov.uk/jobs/part-time-hr-officer-hampstead-school) — Insufficient admin/service evidence.
 - [People Manager](https://teaching-vacancies.service.gov.uk/jobs/people-manager-oasis-community-learning) — Excluded senior/management title.
 - [Project Manager](https://teaching-vacancies.service.gov.uk/jobs/project-manager-capel-manor-college) — Excluded senior/management title.
+- [Receptionist](https://teaching-vacancies.service.gov.uk/jobs/receptionist-harris-federation) — Confirmed JobG8 duplicate.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-olive-school-hackney) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-sherwood-school) — Excluded senior/management title.
 - [School Business Manager (SBM)](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-sbm-b85c7374-c434-4199-a93d-42b8a463bb41) — Excluded senior/management title.
@@ -434,7 +420,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Schools Liaison and Engagement Officer (6 month-FTC)](https://teaching-vacancies.service.gov.uk/jobs/schools-liaison-and-engagement-officer-6-month-ftc) — No usable numeric salary.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-watling-park-school) — Excluded senior/management title.
 - [Senior People Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/senior-people-operations-manager) — Excluded senior/management title.
-- [Sixth Form Learning Mentor - Academic & Pastoral](https://teaching-vacancies.service.gov.uk/jobs/sixth-form-learning-mentor-academic-pastoral-wren-academy-finchley) — Insufficient admin/service evidence.
 - [Student Engagement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/student-engagement-coordinator-croydon-college) — No usable numeric salary.
 - [Student Support Team Leader](https://teaching-vacancies.service.gov.uk/jobs/student-support-team-leader-riddlesdown-collegiate) — Excluded senior/management title.
 - [Trainee School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trainee-school-business-manager-parkside-community-primary-school) — Excluded senior/management title.

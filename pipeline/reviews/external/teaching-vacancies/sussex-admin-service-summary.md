@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
-review_date: 2026-12-06
-review_fingerprint: 14cf78864db6b72b4a6d84ec018a9b68c042a9a9921baab39d0b9f3c533eebbc
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 94cae3f9bd3279e8533e3127fe50dd126bc337f089a7f7230f09a11a0088f59d
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 2
+- Records: 5
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 2
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Sussex | Brighton, South East, BN2 4PA | £12,640.00 - £13,421.00 Annually (Actual) TPA 8 / NJC scales 6-10 - £28,837-£30,619pa (Fringe) FTE | Administration and Finance Assistant
+employer: Moulsecoomb Primary School
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e0325f7fb29cef2b412c01a3dbd98a4fdda42e82e3914ea712b578bdae4e47b4
+source: Teaching Vacancies
+source_job_id: administration-and-finance-assistant-moulsecoomb-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-and-finance-assistant-moulsecoomb-primary-school
+---
 
 ---
 action: 
@@ -62,6 +77,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-receptionist-ad
 ## HARD_PASS
 
 - [Exams Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-officer-oriel-high-school) — No usable numeric salary.
+- [Senior Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/senior-administrative-assistant-moulsecoomb-primary-school) — Excluded senior/management title.
 
 ## Safety boundary
 

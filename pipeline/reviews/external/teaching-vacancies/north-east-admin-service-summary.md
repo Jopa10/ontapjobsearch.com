@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-12-06
-review_fingerprint: 5b23d24a1929a2d07830834ef4bc8891e5c8378265dcc20d91ac567d3e2a450e
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: bcc587ee2be743b51eef32f5834a7b8b27f902bb1cfc3629631c1e22f812f6b4
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,27 +13,27 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 17
+- Records: 15
 - Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 13
+- Hard pass: 11
 
 ## SELECTED
 
 ---
 action: 
-SELECTED | North East | Hartlepool, North East, TS24 7HT | £19,851.00 - £20,624.00 Annually (Actual) | Administrative Assistant
-employer: St Joseph's Catholic Primary School, Hartlepool
-closing_date: 2026-12-07T09:00:00+00:00
+SELECTED | North East | Hartlepool, North East, TS25 3BG | £20,060.00 - £20,841.00 Annually (Actual) | Administrative Assistant
+employer: St Teresa's Catholic Primary School
+closing_date: 2026-12-14T09:00:00+00:00
 reason: Clear admin/service title: administrative assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 2e8126900367c6f72d16045ea20a134f243a77e6c301569286416cb8f0206972
+factual_fingerprint: 3c1937323ee1d4cba9e93c0d4594c9fe7a3375d1d68e39147412b7b9964e5a82
 source: Teaching Vacancies
-source_job_id: administrative-assistant-st-joseph-s-catholic-primary-school-hartlepool
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-st-joseph-s-catholic-primary-school-hartlepool
+source_job_id: administrative-assistant-st-teresa-s-catholic-primary-school-hartlepool
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-st-teresa-s-catholic-primary-school-hartlepool
 ---
 
 ---
@@ -53,34 +53,34 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-new-col
 
 ---
 action: 
-SELECTED | North East | Newcastle-upon-Tyne, North East, NE16 5AR | Grade G (£33,673 - £35,570) | Examinations Officer
-employer: Whickham School
-closing_date: 2026-12-07T09:00:00+00:00
-reason: Clear admin/service title: examinations officer
+SELECTED | North East | Darlington, North East, DL1 2AN | Band 2 SCP 4 - Actual Annual Salary: £23,449.97 | Pupil Receptionist
+employer: Haughton Academy
+closing_date: 2026-12-11T12:00:59+00:00
+reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 03cb6226702a966344cc6c0399329f1078fdb7f00681f377a0cac7555e51b0d2
+factual_fingerprint: 8714a0548dca58b7e4af6ef48db396bc0215a10ba84c4df59856802ec15cbf69
 source: Teaching Vacancies
-source_job_id: examinations-officer-whickham-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-whickham-school
+source_job_id: pupil-receptionist-haughton-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pupil-receptionist-haughton-academy
 ---
 
 ## POSS — choose SELECT or EXCLUDE
 
 ---
 action: 
-POSS | North East | Stanley, North East, DH9 0TW | £24,583.00 - £26,628.00 Annually (Actual) | SEND Administrative Officer
-employer: North Durham Academy
-closing_date: 2026-12-07T12:00:00+00:00
+POSS | North East | Durham, North East, DH1 5ES | Support Grade C03; £29,320 per annum | Organisational Development and Staff Engagement Assistant
+employer: New College Durham
+closing_date: 2027-01-03T23:59:00+00:00
 reason: Administrative duties evidenced in description
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 22c78c5d8cd19e2253b81d22aacf185610e71da2d9c64e31fec24110bdc888a9
+factual_fingerprint: c712a26bdbf68485e3659369eaac8a02c48a9518d5cba0a070bee6c6aa6ab8d3
 source: Teaching Vacancies
-source_job_id: send-administrative-officer-north-durham-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrative-officer-north-durham-academy
+source_job_id: organisational-development-and-staff-engagement-assistant-new-college-durham
+source_url: https://teaching-vacancies.service.gov.uk/jobs/organisational-development-and-staff-engagement-assistant-new-college-durham
 ---
 
 ## EXCLUDED BY REVIEW
@@ -91,11 +91,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrative-o
 
 - [Dual School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/dual-school-business-manager-bishop-wilkinson-catholic-education-trust) — Excluded senior/management title.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-hurworth-school-darlington-county-durham) — No usable numeric salary.
-- [Exams Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-officer-haughton-academy) — No usable numeric salary.
-- [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-kings-priory-school) — Insufficient admin/service evidence.
 - [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-centurion-multi-academy-trust-wallsend-not-recorded) — Insufficient admin/service evidence.
+- [Organisational Development and Staff Engagement Officer](https://teaching-vacancies.service.gov.uk/jobs/organisational-development-and-staff-engagement-officer) — Insufficient admin/service evidence.
 - [Payroll Partner](https://teaching-vacancies.service.gov.uk/jobs/payroll-partner-the-education-village-academy-trust) — Insufficient admin/service evidence.
-- [Personal Care Assistant (x3 Vacancies)](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-x3-vacancies) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-heworth-grange-school) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-thornhill-academy) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-washington-academy) — Insufficient admin/service evidence.

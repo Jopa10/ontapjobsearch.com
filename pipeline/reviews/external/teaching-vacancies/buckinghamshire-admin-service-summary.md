@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-06
-review_fingerprint: 2b6d2ad9e2c30e2009432ed1a218b78fdb8531b843cd1ea4bf648c097b82a253
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 60660867a171d214f40984f01baa44d8840db50dadfd095f4c6c5ab17f783eba
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 8
+- Records: 12
+- Selected: 7
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
 
@@ -98,21 +98,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-emerson-
 
 ---
 action: 
-SELECTED | Buckinghamshire | Milton Keynes, South East, MK7 6BZ | £27,709.00 Annually (FTE) Full time, Term time plus 5 Inset days | Reprographics Technician and Office Administrator
-employer: Kents Hill Park all-through school
-closing_date: 2026-12-07T12:00:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 64bbe1dca84d03467950e072647b654a92291802a15368f88d6fc8ba162e76f1
-source: Teaching Vacancies
-source_job_id: reprographics-technician-and-office-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/reprographics-technician-and-office-administrator
----
-
----
-action: 
 SELECTED | Buckinghamshire | Aylesbury, South East, HP18 9QY | £24,836.00 - £25,823.00 Annually (FTE) | School Administrator Part Time
 employer: Oakley Church of England Combined School
 closing_date: 2026-12-11T12:00:00+00:00
@@ -165,7 +150,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-offic
 ## HARD_PASS
 
 - [Finance Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-administration-assistant-the-woodlands-school) — Insufficient admin/service evidence.
-- [Governance & Compliance Officer](https://teaching-vacancies.service.gov.uk/jobs/governance-compliance-officer-5-dimensions-trust-milton-keynes-not-recorded) — Insufficient admin/service evidence.
 - [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-loughton-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-hanslope-primary-school) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-stocklake-park-community-school) — Excluded senior/management title.

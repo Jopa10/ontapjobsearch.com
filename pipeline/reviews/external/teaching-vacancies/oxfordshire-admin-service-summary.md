@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-06
+review_date: 2026-12-07
 review_fingerprint: 49a834389137fb4015c04b777d021e69f0400a4060a13568281304702bceb5b9
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -89,7 +89,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administration
 
 ## HARD_PASS
 
-- [Operations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/operations-coordinator-oxford-diocesan-bucks-schools-trust-oxford-not-recorded) — Insufficient admin/service evidence.
+- [Cover Administrator](https://teaching-vacancies.service.gov.uk/jobs/cover-administrator-carterton-community-college) — No usable numeric salary.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-orion-academy) — Excluded senior/management title.
 
 ## Safety boundary

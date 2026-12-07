@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - North
 
-review_date: 2026-12-06
+review_date: 2026-12-07
 review_fingerprint: abe525ac2cdbf3a9e2427449e45452e4918e96303b0d58c81ce7ee66fe3b589d
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Greater Manchester - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 3
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 2
 
 ## SELECTED
 
@@ -48,7 +48,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-092a2937
 
 - [Administration Assistant Oldham](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-oldham) — No usable numeric salary.
 - [Administration Assistant Oldham](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-oldham-richmond-academy) — No usable numeric salary.
-- [School Administration and Governance Officer](https://teaching-vacancies.service.gov.uk/jobs/school-administration-and-governance-officer) — No usable numeric salary.
 
 ## Safety boundary
 

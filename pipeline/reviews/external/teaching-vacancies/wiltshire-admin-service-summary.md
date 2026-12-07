@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-06
-review_fingerprint: b97ec8bbb3d3a45d0447e4991fbf9e2e8f782c55140f83ba57db0f501d0f6afd
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 9a9d5a278fb1406f8b8a43694965f748fb5f0c28a9099fc7f31ce93e9e6a1b44
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 6
-- POSS awaiting decision: 1
+- Records: 11
+- Selected: 4
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
 
@@ -53,21 +53,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
-SELECTED | Wiltshire | Chippenham, South West, SN14 6RJ | £18,268.00 - £19,249.00 Annually (Actual) | Examinations Administrator
-employer: Hardenhuish School
-closing_date: 2026-12-07T08:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f53c02f50ec76ca3fe8d7626503d0628c8c515fa91e55aa6b39be4be8c67a9d3
-source: Teaching Vacancies
-source_job_id: examinations-administrator-hardenhuish-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-administrator-hardenhuish-school
----
-
----
-action: 
 SELECTED | Wiltshire | Salisbury, SP2 0FG | £25,989.00 - £26,824.00 Annually (FTE) £13.47 - £13.90 per hour | Governance Administrator
 employer: Diocese Of Salisbury Academy Trust
 closing_date: 2026-12-08T09:00:00+00:00
@@ -96,22 +81,22 @@ source_job_id: pupil-services-administrator-drove-primary-school-swindon-wiltshi
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pupil-services-administrator-drove-primary-school-swindon-wiltshire
 ---
 
+## POSS — choose SELECT or EXCLUDE
+
 ---
 action: 
-SELECTED | Wiltshire | Chippenham, South West, SN15 3EA | £13,910.00 - £14,354.00 Annually (Actual) Trust Scale Point 4-6 | School Administrative Assistant
-employer: Charter Primary School
-closing_date: 2026-12-06T17:00:00+00:00
-reason: Clear admin/service title: administrative assistant
+POSS | Wiltshire | Calne, SN11 0DS | £26,427.00 - £27,274.00 Annually (FTE) NJC Grade C Pt 5 - 7 | [261207] Finance Assistant
+employer: Reach South Academy Trust
+closing_date: 2027-01-17T23:59:00+00:00
+reason: Part-time finance requires actual earnings/hours and qualification checks
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 9520899aa0a2a6afd19dbeab54066d5ed88f86931bba03ff8bc18018dcd8ed68
+factual_fingerprint: 76212cacad108c926be9c6d6ee1df6e27c310e9148d06bc027f194f32bd3a3c8
 source: Teaching Vacancies
-source_job_id: school-administrative-assistant-charter-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrative-assistant-charter-primary-school
+source_job_id: 261207-finance-assistant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/261207-finance-assistant
 ---
-
-## POSS — choose SELECT or EXCLUDE
 
 ---
 action: 
@@ -128,6 +113,21 @@ source_job_id: payroll-administrator-ascend-learning-trust-swindon-not-recorded
 source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-administrator-ascend-learning-trust-swindon-not-recorded
 ---
 
+---
+action: 
+POSS | Wiltshire | Devizes, South West, SN10 4EB | £30,023 - £32,046 per annum pro rata i.e. £22,683 - £24,762 per annum depending on experience | Sixth Form Admin & Pastoral Assistant
+employer: Lavington School
+closing_date: 2026-12-16T09:00:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: efe5285f8d99346ea06a4fe5b63cbfcf57b029347c22cf70763b8a4edf254ba4
+source: Teaching Vacancies
+source_job_id: sixth-form-admin-pastoral-assistant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-admin-pastoral-assistant
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -135,7 +135,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-administrator
 ## HARD_PASS
 
 - [Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-st-osmund-s-catholic-primary-school-salisbury) — No usable numeric salary.
-- [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-bulford-st-leonard-s-c-of-e-va-primary-school-salisbury-wiltshire) — Insufficient admin/service evidence.
 - [Examinations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/examinations-coordinator-hardenhuish-school) — Insufficient admin/service evidence.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-56c9ef4b-60a2-4c75-ba54-7f6bcfb3eb3c) — Insufficient admin/service evidence.
 - [Primary Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/primary-operations-manager-excalibur-academies-trust) — Excluded senior/management title.

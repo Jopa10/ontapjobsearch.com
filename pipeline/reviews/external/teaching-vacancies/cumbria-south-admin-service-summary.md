@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cumbria - South
 
-review_date: 2026-12-06
+review_date: 2026-12-07
 review_fingerprint: 940fc76b117663f0b3f349766c31a98f2d3b942884d21985ea0693736a841186
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Cumbria - South
 slice_category: admin_service
 slice_status: LIVE

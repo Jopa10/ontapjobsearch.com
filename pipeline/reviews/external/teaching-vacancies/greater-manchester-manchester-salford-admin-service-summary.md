@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-06
-review_fingerprint: d355fc6515dc77cb76f37f68d7aa05047fe0bb020169439995751e1081bf5e3f
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 0353ee59fa5509f873707dcd95836b62db8247098e54495ecb7a2b8e5569e0e6
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 12
 - Selected: 3
-- POSS awaiting decision: 1
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
 
@@ -83,6 +83,21 @@ source_job_id: business-admin-apprentice-data-exams-the-lowry-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/business-admin-apprentice-data-exams-the-lowry-academy
 ---
 
+---
+action: 
+POSS | Greater Manchester - Manchester & Salford | Manchester, North West, M43 7LJ | £22,806 - £23,920 (Actual salary) | Reception and Administration Assistant
+employer: Laurus Ryecroft
+closing_date: 2027-01-05T09:00:59+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: d500f7987ad026b5a9146658e86e2d93862cf4e66c869df2afe54eedc44c759f
+source: Teaching Vacancies
+source_job_id: reception-and-administration-assistant-laurus-ryecroft-manchester
+source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-administration-assistant-laurus-ryecroft-manchester
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -93,6 +108,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/business-admin-appren
 - [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-bb507464-eaeb-495d-966e-b72ec4e31ecf) — Excluded senior/management title.
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-kings-academy-trust) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-loreto-college) — Insufficient admin/service evidence.
+- [Level 2 Academy Admin](https://teaching-vacancies.service.gov.uk/jobs/level-2-academy-admin) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-consilium-academies) — Insufficient admin/service evidence.
 - [Senior Administration Lead](https://teaching-vacancies.service.gov.uk/jobs/senior-administration-lead) — Excluded senior/management title.
 

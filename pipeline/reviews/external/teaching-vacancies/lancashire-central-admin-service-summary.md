@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - Central
 
-review_date: 2026-12-06
-review_fingerprint: 6f322b27cdfc630afa56a1a99d66792d5ebb7ab7fe93332be5a2abd03287d8fd
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Lancashire - Central
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,15 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
-- Selected: 1
+- Records: 1
+- Selected: 0
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 1
 
 ## SELECTED
 
----
-action: 
-SELECTED | Lancashire - Central | Preston, PR2 9ZZ | £17,046.00 - £19,420.00 Annually (Actual) Salary Range: £29,071-£33,119 FTE (Pro rata £17,046-£19,420 actual) | Finance Officer
-employer: Mater Ecclesiae Catholic Multi Academy Trust
-closing_date: 2026-12-07T10:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 96c644b0ef06da1c78924671bb3fbed13c4a8838a5da5a181414d3baff2993d4
-source: Teaching Vacancies
-source_job_id: finance-officer-mater-ecclesiae-catholic-multi-academy-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-mater-ecclesiae-catholic-multi-academy-trust
----
+- None.
 
 ## POSS — choose SELECT or EXCLUDE
 

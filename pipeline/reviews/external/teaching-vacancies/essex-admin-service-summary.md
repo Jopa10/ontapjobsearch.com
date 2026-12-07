@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-06
+review_date: 2026-12-07
 review_fingerprint: e910195357decee5e40786c4bf798100d02fb20751a48084965944ef78cb5fcd
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 11
 - Selected: 3
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 6
 
 ## SELECTED
 
@@ -105,11 +105,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-finance-man
 ## HARD_PASS
 
 - [Attendance Assistant - 1 Year Fixed](https://teaching-vacancies.service.gov.uk/jobs/attendance-assistant-1-year-fixed) — Insufficient admin/service evidence.
-- [Director of Human Resources and Operations](https://teaching-vacancies.service.gov.uk/jobs/director-of-human-resources-and-operations) — Excluded senior/management title.
-- [Examinations Manager](https://teaching-vacancies.service.gov.uk/jobs/examinations-manager-brentwood-county-high-school-brentwood-essex) — Excluded senior/management title.
+- [Business Manager](https://teaching-vacancies.service.gov.uk/jobs/business-manager-bournemouth-park-academy) — Excluded senior/management title.
+- [Director of Human Resources and Operations](https://teaching-vacancies.service.gov.uk/jobs/director-of-human-resources-and-operations-windmill-schools-trust) — Excluded senior/management title.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-the-diocese-of-chelmsford-vine-schools-trust-chelmsford-not-recorded) — Insufficient admin/service evidence.
 - [HR Manager (fixed term contract from 01.04.27)](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-fixed-term-contract-from-01-04-27) — Excluded senior/management title.
-- [Senior PA to Leadership Team and Inclusion Coordinator](https://teaching-vacancies.service.gov.uk/jobs/senior-pa-to-leadership-team-and-inclusion-coordinator-anglo-european-school) — Excluded senior/management title.
 - [Support Manager](https://teaching-vacancies.service.gov.uk/jobs/support-manager-9717fa2a-6a09-4d93-95dd-fd199e177c93) — Excluded senior/management title.
 
 ## Safety boundary

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-06
-review_fingerprint: 015b17508499c692fd4fc22655cdc863268c87bb92c569ff39002fada3b8637b
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 91fbc72dc22057fc9964c2e64f290d4a80ea236b92ceeccbb636182947c75525
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,58 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 37
-- Selected: 8
-- POSS awaiting decision: 7
+- Records: 34
+- Selected: 9
+- POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 22
+- Hard pass: 20
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD5 0BE | DAT Level 2, SCP 14 - 17 (Actual salary £23,664 - £24,039) | Academy Administrator L2
+employer: Dixons Trinity Academy
+closing_date: 2026-12-18T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: b94c7814e40ddf52a65168f14f7592e68121bbd5f6d1f7b25702f499387c87a9
+source: Teaching Vacancies
+source_job_id: academy-administrator-l2-dixons-trinity-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-l2-dixons-trinity-academy
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Wakefield, Yorkshire and the Humber, WF4 5HE | Band D, £22,401 to £22,757 per annum | Administration Assistant
+employer: Horbury Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: aff4547a77b233a185d0df50e062708f00fcc25d21f533e7e4ec694180cc3e6b
+source: Teaching Vacancies
+source_job_id: administration-assistant-horbury-academy-wakefield-west-yorkshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-horbury-academy-wakefield-west-yorkshire
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS27 0LZ | C1 (SCP 12-17) £29,541 - £32,046, Actual Salary: £25,408 - £27,562 | Administration Assistant – Finance and HR
+employer: Bruntcliffe Academy
+closing_date: 2027-12-07T09:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 987eac5c7acb39a6cf431cee490cb1f2edcd7d4cab9fcb79a39d3e94309d4dc2
+source: Teaching Vacancies
+source_job_id: administration-assistant-finance-and-hr
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-finance-and-hr
+---
 
 ---
 action: 
@@ -111,52 +156,7 @@ source_job_id: receptionist-administrator-e1996982-db9e-411d-a00a-c892f0dc095f
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-e1996982-db9e-411d-a00a-c892f0dc095f
 ---
 
----
-action: 
-SELECTED | Yorkshire - West | Castleford, Yorkshire and the Humber, WF10 4JQ | £23,433.00 - £25,311.00 Annually (Actual) £27,274-£29,071 FTE | School Office Administrator
-employer: Castleford Academy
-closing_date: 2026-12-07T12:00:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 5604e791516e4c8cf432718a849aa8e2bac1d54557766d85427743e79bc31366
-source: Teaching Vacancies
-source_job_id: school-office-administrator-castleford-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-administrator-castleford-academy
----
-
----
-action: 
-SELECTED | Yorkshire - West | Keighley, Yorkshire and the Humber, BD20 6EB | £30,198.00 - £31,890.00 Annually (Actual) Band SO1, SCP 23-25, Fixed Term until July 2027, Core working pattern Mon-Thu 8:00am-4:00pm, Fri 8:00am-3:30pm (need of flexibility) | Sports Coach & School Games Administrator
-employer: Carlton Keighley
-closing_date: 2026-12-07T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 7229c26335650605c17cda6da3069640f8f683d90dd2013abbaee083f8bb35ba
-source: Teaching Vacancies
-source_job_id: sports-coach-school-games-administrator-carlton-keighley-keighley-west-yorkshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sports-coach-school-games-administrator-carlton-keighley-keighley-west-yorkshire
----
-
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS15 7SY | £20,405.00 - £21,057.00 Annually (Actual) Band B1. SCP 4 - 6. FTE £25,185 - £25,989 per annum | Administration Assistant
-employer: Templenewsam Halton Primary School
-closing_date: 2026-12-09T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 179eb71e073bce534efce89f6e7abfa82db1b1c86466891d3fb90078dc42f0f9
-source: Teaching Vacancies
-source_job_id: administration-assistant-76763868-6c86-4f5f-8d02-ab436b3a39f6
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-76763868-6c86-4f5f-8d02-ab436b3a39f6
----
 
 ---
 action: 
@@ -186,21 +186,6 @@ factual_fingerprint: 3d2b8285a5bc910dd1150e69f903227b4a72aea3974fb105f48741e7c63
 source: Teaching Vacancies
 source_job_id: administrative-assistant-holy-name-catholic-voluntary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-holy-name-catholic-voluntary-academy
----
-
----
-action: 
-POSS | Yorkshire - West | Bradford, Yorkshire and the Humber, BD4 7QS | £22,192.00 - £24,402.00 Annually (Actual) SCP 4-10 | Administrator
-employer: Bradford Academy
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 7534140af1a3596ac916b4e3dd443351fd47613170ab937fdfe7307f42115742
-source: Teaching Vacancies
-source_job_id: administrator-bradford-academy-bradford
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-bradford-academy-bradford
 ---
 
 ---
@@ -258,10 +243,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-fie
 - [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-north-rigton-church-of-england-primary-school) — Insufficient admin/service evidence.
 - [Data and Exams Assistant (7698)](https://teaching-vacancies.service.gov.uk/jobs/data-and-exams-assistant-7698-the-elland-academy) — Insufficient admin/service evidence.
 - [Data Compliance Officer (8043)](https://teaching-vacancies.service.gov.uk/jobs/data-compliance-officer-8043) — Insufficient admin/service evidence.
-- [Director of People & Culture](https://teaching-vacancies.service.gov.uk/jobs/director-of-people-culture-shipley-college) — Excluded senior/management title.
-- [Employee Relations (ER) Advisor - Fixed Term until 17th December 2027](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-er-advisor-fixed-term-until-17th-december-2027) — No usable numeric salary.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-leeds-city-academy-leeds-west-yorkshire) — No usable numeric salary.
-- [Examination Invigilator - Casual Contract (Fixed Term Contract)](https://teaching-vacancies.service.gov.uk/jobs/examination-invigilator-casual-contract-fixed-term-contract-buttershaw-business-enterprise-college-academy-bradford-west-yorkshire) — No usable numeric salary.
+- [Exam Invigilators](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilators-ossett-academy-and-sixth-form-college) — No usable numeric salary.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-dixons-academies-trust) — Salary over £50k.
 - [Finance Manager (8009)](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-8009) — Excluded senior/management title.
 - [HR Administration Team Leader](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-team-leader) — Excluded senior/management title.
@@ -271,11 +254,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-fie
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-beckfoot-priestthorpe-primary-school-nursery) — Excluded senior/management title.
 - [PA and Office Manager (8028)](https://teaching-vacancies.service.gov.uk/jobs/pa-and-office-manager-8028) — Excluded senior/management title.
 - [PA to Principal & Office Manager](https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-office-manager-outwood-academy-freeston) — Excluded senior/management title.
-- [Reprographics and Resources Technician](https://teaching-vacancies.service.gov.uk/jobs/reprographics-and-resources-technician) — Out-of-scope occupation: technician.
+- [Receptionist / Administrator](https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-lawnswood-school-leeds-west-yorkshire) — No usable numeric salary.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-augustine-s-cofe-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-tong-leadership-academy-bradford-west-yorkshire) — Excluded senior/management title.
+- [SEN Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/sen-administration-assistant-878d1d4a-8e79-470f-bab7-838c1aaf3fe9) — Insufficient admin/service evidence.
 - [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-leodis-academies-trust) — Excluded senior/management title.
-- [Senior Operations Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-operations-administrator) — Excluded senior/management title.
 
 ## Safety boundary
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-12-06
-review_fingerprint: 217da92888538d5e63cfb981b859a2d1c0811037e5b8c0775a4854f3a1461479
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 5b5fcf7880b9e7d5d72eea3245864182e11610ceee57c78f7f852824817b9f82
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 23
-- Selected: 7
+- Records: 21
+- Selected: 6
 - POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 10
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Berkshire | Reading, South East, RG4 8LR | Associate 3 actual £14,983 - £17,174 | Administrative Assistant
+employer: Highdown School and Sixth Form Centre
+closing_date: 2026-12-21T09:30:59+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 53d31f63eeeb4b41d9e1493053503d9696427b5064c416c40853f9ec84d2b19f
+source: Teaching Vacancies
+source_job_id: administrative-assistant-highdown-school-and-sixth-form-centre
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-highdown-school-and-sixth-form-centre
+---
 
 ---
 action: 
@@ -38,21 +53,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-for-inc
 
 ---
 action: 
-SELECTED | Berkshire | Wokingham, RG40 1SS | £29,542- £32,046 | Finance Assistant
-employer: The Circle Trust
-closing_date: 2026-12-07T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 48820715c3763ada17df93dd459e2443732b57662dcb512de79ce851645c2f4e
-source: Teaching Vacancies
-source_job_id: finance-assistant-the-circle-trust-wokingham-not-recorded
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-the-circle-trust-wokingham-not-recorded
----
-
----
-action: 
 SELECTED | Berkshire | WINDSOR, South East, SL4 3RU | £18,445.00 - £18,479.00 Annually (Actual) Hours 8.30-2.30 Mon-Thurs 8.15-3.45 Fri. Half hour lunch | Office Assistant
 employer: Oakfield First School
 closing_date: 2026-12-31T23:59:00+00:00
@@ -64,21 +64,6 @@ factual_fingerprint: a775bcffed75f9a6290089d5dee919c3693761eb9946cc0b220d3e10cbb
 source: Teaching Vacancies
 source_job_id: office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca
----
-
----
-action: 
-SELECTED | Berkshire | Reading, South East, RG10 8LY | £26,427.00 - £26,847.00 Annually (FTE) Actual Annual Salary: £7,951.33 to £8,077.70 | School Receptionist/Administrator
-employer: Crazies Hill Church of England Primary School
-closing_date: 2026-12-11T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ae92207b888d85f103656a2b7dc8c45414180c430cb55e85b82da2b69a64852d
-source: Teaching Vacancies
-source_job_id: school-receptionist-administrator-crazies-hill-church-of-england-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-administrator-crazies-hill-church-of-england-primary-school
 ---
 
 ---
@@ -217,7 +202,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration
 - [Project Manager - Systems Implementation (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/project-manager-systems-implementation-maternity-cover-maiden-erlegh-trust) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-chilton-foliat-church-of-england-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-eden-girls-school-slough-slough-berkshire) — Excluded senior/management title.
-- [School Business Manager required for January 2027](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-required-for-january-2027) — Excluded senior/management title.
 - [School Development Officer](https://teaching-vacancies.service.gov.uk/jobs/school-development-officer) — Salary over £50k.
 - [Talent Acquisition Coordinator](https://teaching-vacancies.service.gov.uk/jobs/talent-acquisition-coordinator-maiden-erlegh-trust) — Insufficient admin/service evidence.
 

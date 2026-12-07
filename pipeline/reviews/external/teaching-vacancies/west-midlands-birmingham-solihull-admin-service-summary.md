@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-06
-review_fingerprint: bbf807919a33c5d1f0888ea0b01143075b1e77b520b34bb34d0e21690c653363
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 8a4132507cb33a7c24f7e63a3f253b1c5ca992da012ba634fb57754ab08eceb2
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 24
-- Selected: 9
+- Records: 21
+- Selected: 7
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 12
+- Hard pass: 11
 
 ## SELECTED
-
----
-action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B18 7AJ | £26,016.00 - £27,709.00 Annually (Actual) | Academy Administrator
-employer: BOA Stage and Screen Production Academy
-closing_date: 2026-12-07T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2607c55edc8a5caee416d4ee8d0ae12842848440c53b7cbd63093e2a11e97542
-source: Teaching Vacancies
-source_job_id: academy-administrator-boa-stage-and-screen-production-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-boa-stage-and-screen-production-academy
----
 
 ---
 action: 
@@ -128,21 +113,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-su
 
 ---
 action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, B15 2AF | £25,721.00 - £27,709.00 Annually (FTE) | Finance Assistant
-employer: Think Differently Education Trust
-closing_date: 2026-12-06T20:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2d83bed9b59df00e9a57590ea63b69e0c2db4ff7353f50041709d42de8d578f3
-source: Teaching Vacancies
-source_job_id: finance-assistant-think-differently-education-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-think-differently-education-trust
----
-
----
-action: 
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B27 7XY | £24,724.00 - £30,571.00 Annually (Actual) | School Administrator with Cover Responsibilities
 employer: Archbishop Ilsley Catholic School
 closing_date: 2026-12-16T17:00:00+00:00
@@ -167,10 +137,10 @@ reason: Borderline school administration title: data officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 7f1846083819493838d0bcf6f14d7b4bd5ebef42517faeecefee827f261f3d8c
+factual_fingerprint: 09c9b968f81bc1c470f2251ebfd4fede9ea5f388da05b9f7b14ee18acf7fc9c2
 source: Teaching Vacancies
-source_job_id: data-officer-19f446ee-abca-4c61-8c7f-598a16187c37
-source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-19f446ee-abca-4c61-8c7f-598a16187c37
+source_job_id: data-officer-80176688-3d64-435e-b362-3e38443fc7de
+source_url: https://teaching-vacancies.service.gov.uk/jobs/data-officer-80176688-3d64-435e-b362-3e38443fc7de
 ---
 
 ---
@@ -209,17 +179,16 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## HARD_PASS
 
-- [Administrative Officer](https://teaching-vacancies.service.gov.uk/jobs/administrative-officer-brays-school) — Insufficient admin/service evidence.
-- [Attendance Manager](https://teaching-vacancies.service.gov.uk/jobs/attendance-manager-e-act-shenley-academy) — Excluded senior/management title.
+- [Administration](https://teaching-vacancies.service.gov.uk/jobs/administration-st-francis-catholic-primary-school) — Insufficient admin/service evidence.
 - [Attendance Welfare Officer - Term Time Plus 2 Weeks / 37 Hours per week](https://teaching-vacancies.service.gov.uk/jobs/attendance-welfare-officer-term-time-plus-2-weeks-37-hours-per-week-tudor-grange-academy-kingshurst-birmingham) — Insufficient admin/service evidence.
 - [Communication and Engagement Officer (Fixed term Maternity cover)](https://teaching-vacancies.service.gov.uk/jobs/communication-and-engagement-officer-fixed-term-maternity-cover) — Insufficient admin/service evidence.
 - [Cover Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/cover-co-ordinator-langley-school) — Insufficient admin/service evidence.
 - [Data Manager – Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/data-manager-maternity-cover-king-edward-vi-camp-hill-school-for-girls) — Excluded senior/management title.
+- [Finance Systems and Project Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-systems-and-project-manager) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-pa-community-trust) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-bloomsbury-nursery-school-birmingham-west-midlands) — Excluded senior/management title.
 - [Regional Commercial Procurement Manager](https://teaching-vacancies.service.gov.uk/jobs/regional-commercial-procurement-manager-e15d4a7c-6c63-4d75-990a-2e0fe01305d0) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-eden-boys-school-birmingham) — Excluded senior/management title.
-- [School Office Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-office-senior-administrator) — Excluded senior/management title.
 - [Senior School Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-school-administrator-st-anne-s-catholic-primary-school) — Excluded senior/management title.
 
 ## Safety boundary

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-06
-review_fingerprint: cf053c97f5463db6bf945aef5198c195009f58d66d90ec01d08e9ea13ddbc233
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 249979c08d3b4d88c65c2aef3eb4977bc32b0d87c0ab4e754b2e07de96cce79b
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
+- Records: 5
 - Selected: 1
-- POSS awaiting decision: 0
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
@@ -38,7 +38,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-support-atte
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Norfolk | Wymondham, East of England, NR18 9SZ | £21,329- £23,144 actual pa | HR Administrator
+employer: Wymondham College
+closing_date: 2027-02-07T00:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 01d96fe6fdd43ae93016d7ee2e1a0675094b9513e90b14d64111ee0767c74469
+source: Teaching Vacancies
+source_job_id: hr-administrator-753c6787-3b54-48f4-9e4b-451a5a43da9b
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-753c6787-3b54-48f4-9e4b-451a5a43da9b
+---
 
 ## EXCLUDED BY REVIEW
 
@@ -46,6 +59,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-support-atte
 
 ## HARD_PASS
 
+- [Dog Grooming Technician](https://teaching-vacancies.service.gov.uk/jobs/dog-grooming-technician) — Out-of-scope occupation: technician.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-burston-community-primary-school-diss-norfolk) — Excluded senior/management title.
 - [Trust Data Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-data-manager-wymondham-college) — Excluded senior/management title.
 

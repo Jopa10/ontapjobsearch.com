@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-06
-review_fingerprint: bd17d02e09bf4ef9942fb1dc22e830656e8d7581a63c6d2f303fa9c3d777d881
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: fbb65bb4956f53014bdbf0e488c373d819fd76573c347d99861944b8253c4834
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 14
 - Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 10
 
 ## SELECTED
 
@@ -40,12 +40,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-wi
 action: 
 SELECTED | Bedfordshire | Dunstable, East of England, LU5 6NX | Grade: 2B. NJC Levels 3 – 5 Salary £25,614 - £26,427 (pro-rated) £20,724-£21,382 actual salary for 35 hours per week – term time only plus 5 training days | Receptionist/School Office Administrator – Term Time Only
 employer: Harlington Upper School
-closing_date: 2026-12-08T08:00:00+00:00
+closing_date: 2026-12-14T08:00:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 10fd5f684a6303de8720d610d48d8c3adef78d6dc197c3e289221c799c6481b3
+factual_fingerprint: db987e12549c52c7a3a6cd683287eb3febce7224b3d115f5529d6eb90bc54e3e
 source: Teaching Vacancies
 source_job_id: receptionist-school-office-administrator-term-time-only-harlington-upper-school-dunstable-bedfordshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-school-office-administrator-term-time-only-harlington-upper-school-dunstable-bedfordshire
@@ -89,13 +89,15 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-lead
 
 ## HARD_PASS
 
+- [Administration, Data and Attendance Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-data-and-attendance-assistant-bramingham-primary-school) — Insufficient admin/service evidence.
 - [Attendance Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-0aafd306-24bd-4142-babf-029988a737dd) — No usable numeric salary.
 - [Clerical Assistant - Maternity + Fixed Term](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-maternity-fixed-term) — Insufficient admin/service evidence.
 - [Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/cover-manager-bedford-academy-bedford-bedfordshire) — Excluded senior/management title.
 - [Finance manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-etonbury-academy) — Excluded senior/management title.
 - [Inclusion Assistant](https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-5dbc5ca7-6503-46fe-a2f1-bb68fd3c3608) — Insufficient admin/service evidence.
+- [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-19b46523-74fd-44b3-8178-dad8bd45b980) — No usable numeric salary.
+- [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-de317fe2-2c38-4c7c-a903-fe399843f35c) — No usable numeric salary.
 - [School Operations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/school-operations-coordinator-f1f6c125-5347-4189-a595-0d41e0045f62) — Insufficient admin/service evidence.
-- [Science Technician](https://teaching-vacancies.service.gov.uk/jobs/science-technician-7f3a1012-40b4-49d6-8a1b-c9113f13a18a) — Out-of-scope occupation: technician.
 - [Trust Governance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-governance-manager-bedfordshire-schools-trust-limited) — Excluded senior/management title.
 
 ## Safety boundary

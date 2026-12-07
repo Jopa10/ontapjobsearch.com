@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Shropshire
 
-review_date: 2026-12-06
-review_fingerprint: 185bc583564f1dadb5135a9f049ed254efe3f2603aa07c2adae0489c39807a09
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: afd5de855acb72200840b6b105f85a5b9713aa88b072d756d08c6b3a56c34b16
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Shropshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 4
-- Selected: 1
-- POSS awaiting decision: 1
+- Selected: 2
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
 
@@ -36,22 +36,24 @@ source_job_id: administrative-assistant-greenfields-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-greenfields-primary-school
 ---
 
-## POSS — choose SELECT or EXCLUDE
-
 ---
 action: 
-POSS | Shropshire | Shrewsbury, West Midlands, SY1 4LL | £23,099 - £24,620 | Librarian and School Support Officer
-employer: Shrewsbury Academy
-closing_date: 2026-12-07T09:00:00+00:00
-reason: Administrative duties evidenced in description
+SELECTED | Shropshire | Oswestry, West Midlands, SY10 7BD | £14,266.00 Annually (Actual) Term time only plus one week | Administrator and reception
+employer: St Martins School (3-16 Learning Community)
+closing_date: 2026-12-14T23:59:00+00:00
+reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: b931bd5c265d1892e78afb4b543cc28a372a9b80586fd5642fe85474686d0b38
+factual_fingerprint: 870e373c6c14943d4ce7e7de75a0dd87324fa8593332b6e4ec3f9b15f5cc0639
 source: Teaching Vacancies
-source_job_id: librarian-and-school-support-officer
-source_url: https://teaching-vacancies.service.gov.uk/jobs/librarian-and-school-support-officer
+source_job_id: administrator-and-reception-st-martins-school-3-16-learning-community
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-and-reception-st-martins-school-3-16-learning-community
 ---
+
+## POSS — choose SELECT or EXCLUDE
+
+- None.
 
 ## EXCLUDED BY REVIEW
 

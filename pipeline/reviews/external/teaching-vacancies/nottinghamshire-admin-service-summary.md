@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-12-06
-review_fingerprint: d813758400f4066148df5fcd448acfd45cfedbc5728154202bab567e795b455d
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: dc314df508d9b774eb52ac8257604a8cb332abc1b1505357b400962a8096a88b
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 17
-- Selected: 6
+- Records: 13
+- Selected: 5
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 8
 
 ## SELECTED
 
@@ -96,21 +96,6 @@ source_job_id: receptionist-admin-assistant-the-newark-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-the-newark-academy
 ---
 
----
-action: 
-SELECTED | Nottinghamshire | Nottingham, East Midlands, NG16 4HL | £26,847.00 - £27,331.00 Annually (FTE) | Student Services Administrator
-employer: Aldercar High School
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a594de9d2101148c0a0ccfcff120b0843c5365050b979236525d789432b26bbb
-source: Teaching Vacancies
-source_job_id: student-services-administrator-aldercar-high-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/student-services-administrator-aldercar-high-school
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 - None.
@@ -123,15 +108,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-services-admi
 
 - [Attendance Officer/Administrator](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-administrator-jubilee-l-e-a-d-academy) — No usable numeric salary.
 - [Business Team Leader](https://teaching-vacancies.service.gov.uk/jobs/business-team-leader-horizons-academy) — Excluded senior/management title.
-- [Commercial Manager](https://teaching-vacancies.service.gov.uk/jobs/commercial-manager-community-inclusive-trust) — Excluded senior/management title.
-- [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-east-midlands-education-trust) — Excluded senior/management title.
 - [Fundraising Manager](https://teaching-vacancies.service.gov.uk/jobs/fundraising-manager-diverse-academies-trust) — Excluded senior/management title.
 - [Inclusion Centre and SEMH Intervention Leader](https://teaching-vacancies.service.gov.uk/jobs/inclusion-centre-and-semh-intervention-leader) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-margaret-clitherow-catholic-primary-school) — Excluded senior/management title.
 - [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-alderman-pounder-infant-and-nursery-school) — Insufficient admin/service evidence.
 - [Personal Development Tutor (Term Time Only)](https://teaching-vacancies.service.gov.uk/jobs/personal-development-tutor-term-time-only) — Insufficient admin/service evidence.
 - [Personal Development Tutor (Term Time Only) Fixed Term](https://teaching-vacancies.service.gov.uk/jobs/personal-development-tutor-term-time-only-fixed-term) — Insufficient admin/service evidence.
-- [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-hawthorne-primary-and-nursery-school) — Excluded senior/management title.
-- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-hucknall-national-church-of-england-primary-school) — Excluded senior/management title.
 
 ## Safety boundary
 

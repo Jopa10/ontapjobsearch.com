@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-06
-review_fingerprint: 66db1ec5c3372c84b02c36e150ce7b740f9e2029d573ea4fc42ad8042e53a7aa
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: d3b6d1b9478644a1fe5e823cab46d0eb62410cf066b9620d434f5b50053d5867
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 2
+- Records: 12
+- Selected: 3
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 7
 
 ## SELECTED
 
@@ -49,6 +49,21 @@ factual_fingerprint: 566fba0ebc39b912b3e8e6113a8cd7bb56a3ec7379bac824c1d7175405e
 source: Teaching Vacancies
 source_job_id: administrator-castleman-learning-network
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-castleman-learning-network
+---
+
+---
+action: 
+SELECTED | Dorset | Poole, South West, BH17 8PJ | £28,938.00 Annually (FTE) | Office Administrator
+employer: Longspee Academy
+closing_date: 2026-12-31T23:59:00+00:00
+reason: Clear admin/service title: administrator, office administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b028533baf0189d673fb631f65921c9255e85afd4bf7624dd5cb978f107f55ad
+source: Teaching Vacancies
+source_job_id: office-administrator-longspee-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-longspee-academy
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -96,8 +111,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-bou
 - [Finance and HR Administrator](https://teaching-vacancies.service.gov.uk/jobs/finance-and-hr-administrator-archbishop-wake-church-of-england-primary-school) — No usable numeric salary.
 - [Finance, HR & Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-operations-manager) — Excluded senior/management title.
 - [Governance Officer](https://teaching-vacancies.service.gov.uk/jobs/governance-officer-9cfba07b-ebae-465d-93e4-f4b14e602387) — Insufficient admin/service evidence.
-- [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-st-joseph-s-catholic-primary-school-poole) — Excluded senior/management title.
-- [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-poole-high-school) — Excluded senior/management title.
 
 ## Safety boundary
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-06
-review_fingerprint: cd168589d143b99255c5c67327955214bd36efe5bf6a3ee6b733f9ff638721f3
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 25d1d05dac0f5e8639447be8e18a9ecbc2cc984eebea796b60db37c77c5430c9
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 9
-- Selected: 4
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
@@ -49,6 +49,21 @@ factual_fingerprint: e1a010d170c7842112c75fcf22984978161fc79b7527ce7614813b7ea25
 source: Teaching Vacancies
 source_job_id: examinations-officer-dca5b21d-7b1f-4d7e-8523-3add04ee1d6f
 source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-dca5b21d-7b1f-4d7e-8523-3add04ee1d6f
+---
+
+---
+action: 
+SELECTED | Suffolk | Ipswich, East of England, IP2 8PL | £25,646.00 - £26,920.00 Annually (Actual) | Examinations Officer
+employer: Stoke High School - Ormiston Academy
+closing_date: 2026-12-08T15:00:00+00:00
+reason: Clear admin/service title: examinations officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9f9a1a0984995cba83fa398257bc95d18d0ccd30e81b02b833d2c29bc5b4f274
+source: Teaching Vacancies
+source_job_id: examinations-officer-dd9168f8-8deb-4a5d-b739-0e0be5c91cb5
+source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-dd9168f8-8deb-4a5d-b739-0e0be5c91cb5
 ---
 
 ---
@@ -85,17 +100,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-and-send-a
 
 ---
 action: 
-POSS | Suffolk | Woodbridge, East of England, IP12 4JX | £11,989.74 Annually (Actual) | Administrator
-employer: Farlingaye High School
-closing_date: 2026-12-07T09:00:00+00:00
+POSS | Suffolk | Bury St. Edmunds, East of England, IP28 8WL | £25,614–£26,016 FTE per annum, £7,788.04–£7,910.27 pro rata, plus paid holiday entitlement. | Office Administrator
+employer: The Pines Primary School
+closing_date: 2026-12-16T12:00:00+00:00
 reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 1a57fcb85c5e0124a92e5a137cf194cf4d556ad5db4be8467f842ae52231816d
+factual_fingerprint: ba80c9550d91f6afcb0c2ef74695bc4ca06244f8677434398d4c1935db851a92
 source: Teaching Vacancies
-source_job_id: administrator-84264767-b92b-40ee-9ba7-79e7a88a4302
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-84264767-b92b-40ee-9ba7-79e7a88a4302
+source_job_id: office-administrator-the-pines-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-the-pines-primary-school
 ---
 
 ## EXCLUDED BY REVIEW
@@ -105,7 +120,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-8426476
 ## HARD_PASS
 
 - [Curriculum and Capacity Planning Lead](https://teaching-vacancies.service.gov.uk/jobs/curriculum-and-capacity-planning-lead) — Excluded senior/management title.
-- [Group Senior Lead - SEND Admission and Tribunal](https://teaching-vacancies.service.gov.uk/jobs/group-senior-lead-send-admission-and-tribunal) — Excluded senior/management title.
 - [Head of Estates](https://teaching-vacancies.service.gov.uk/jobs/head-of-estates-east-anglian-schools-trust-ltd) — Excluded senior/management title.
 - [SEND Officer](https://teaching-vacancies.service.gov.uk/jobs/send-officer-east-coast-college) — Insufficient admin/service evidence.
 

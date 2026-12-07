@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - East
 
-review_date: 2026-12-06
-review_fingerprint: 77f2dd5cc2588f14e653c6ef7dc1c82dbe2e45a28e5949760b0a420720896ee3
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 935084100aa79823370db22798e5d89d02304c42febd5f48c12d3d4f917f2dd0
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Yorkshire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
+- Records: 4
 - Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 2
 
 ## SELECTED
 
@@ -45,7 +45,7 @@ reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: bca909ae7a7c884f8ebd7a6c99bdf5f66e3e7c47b849d6952189c13fc40455fa
+factual_fingerprint: 9b880807c9f11fd2476a1d4a32c26d0148a3f54543af7b86dfd644bf4163b17c
 source: Teaching Vacancies
 source_job_id: receptionist-administrator-msa
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-msa
@@ -61,7 +61,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ## HARD_PASS
 
-- [Chief Financial and Operating Officer (CFOO)](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-and-operating-officer-cfoo) — Excluded senior/management title.
 - [Human Resources Business Partner (HRBP)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-hrbp) — Salary over £50k.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-endsleigh-holy-child-vc-academy) — Excluded senior/management title.
 

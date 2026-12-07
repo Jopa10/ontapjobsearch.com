@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-12-06
-review_fingerprint: 8c4c1d5c836e079f0d38ac27fca077225f894a6163a6bee3264c7b7f6fba48cc
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: a6d341188e1c2abe6543c84a6b2263c3f233cd9713d4721ac8c62f53c51cd792
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -23,17 +23,17 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ---
 action: 
-SELECTED | Hertfordshire | Royston, East of England, SG8 7JH | £27,274.00 - £29,071.00 Annually (FTE) Level 4 Scale Points 7 -11 | ATTENDANCE OFFICER
-employer: King James Academy Royston
-closing_date: 2026-12-07T10:00:00+00:00
-reason: Clear admin/service title: attendance officer
+SELECTED | Hertfordshire | St Albans, East of England, AL4 0TT | £15,558.00 - £16,315.00 Annually (Actual) H4 - Scale Point 6-9 (Dependent on experience) | Admin Assistant
+employer: Nicholas Breakspear Catholic School
+closing_date: 2027-01-02T23:59:00+00:00
+reason: Clear admin/service title: admin assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: eea413a0418c70c9db42cdd1d12a8f5d875be982c7dcbabc99779aff42933be0
+factual_fingerprint: 9cae94f35e5a810af246f3c01973ca6743e47da4c4e69873bd5569d1d0679a50
 source: Teaching Vacancies
-source_job_id: attendance-officer-king-james-academy-royston-royston-hertfordshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-king-james-academy-royston-royston-hertfordshire
+source_job_id: admin-assistant-nicholas-breakspear-catholic-school-st-albans-hertfordshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-nicholas-breakspear-catholic-school-st-albans-hertfordshire
 ---
 
 ---
@@ -76,9 +76,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-learning-m
 
 ## HARD_PASS
 
-- [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-st-george-s-school) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-albans-girls-school) — Excluded senior/management title.
+- [Finance and Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-and-operations-manager-saint-joan-of-arc-catholic-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-b7fde43d-c4a1-46ad-9550-4d309b038219) — Excluded senior/management title.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-lodge-farm-primary-school-stevenage-hertfordshire) — Excluded senior/management title.
 - [School Data & Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/school-data-cover-manager) — Excluded senior/management title.
 - [SEN Support Worker](https://teaching-vacancies.service.gov.uk/jobs/sen-support-worker-nicholas-breakspear-catholic-school) — Insufficient admin/service evidence.
 

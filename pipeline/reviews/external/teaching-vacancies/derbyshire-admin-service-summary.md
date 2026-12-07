@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-12-06
-review_fingerprint: 260c922fe9a5b545210888ff2a5bbbf508a25f61e4619148a68eaaa6cbc3682a
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 2e69403c880fa03a29aec8bf022b8e179f7c033ceccdf98848b6940e78eca209
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 3
 - Selected: 0
-- POSS awaiting decision: 2
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 2
 
@@ -24,21 +24,6 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 - None.
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Derbyshire | Bakewell, East Midlands, DE45 1JA | £26,016.00 - £26,427.00 Annually (FTE) Actual Salary £19,656 to £19,967 per annum | Inclusion Assistant
-employer: Lady Manners School
-closing_date: 2026-12-06T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 4d9d2b861363bf4ce09a7442c8d5059cd4746c48527db81152ee88c467b58c1d
-source: Teaching Vacancies
-source_job_id: inclusion-assistant-lady-manners-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-lady-manners-school
----
 
 ---
 action: 

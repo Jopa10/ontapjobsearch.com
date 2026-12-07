@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - East
 
-review_date: 2026-12-06
-review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: f6191442853d2b0a322ec42b23b65e1cc38fedb6e21519805d48e85c41113542
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Cheshire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,15 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
-- Selected: 0
+- Records: 3
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
 
 ## SELECTED
 
-- None.
+---
+action: 
+SELECTED | Cheshire - East | Crewe, North West, CW1 3DT | £26,874.00 - £27,274.00 Annually (FTE) Staffordshire Grade 4, SCP 6-7 (£15,672- £15,920 Actual) Term Time plus inset days | Admin Assistant
+employer: Adelaide School
+closing_date: 2027-01-08T12:00:00+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: acb8d851439cec83fa35e0906aead300677b835a9055778b861eab69380fe42c
+source: Teaching Vacancies
+source_job_id: admin-assistant-adelaide-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-adelaide-school
+---
 
 ## POSS — choose SELECT or EXCLUDE
 

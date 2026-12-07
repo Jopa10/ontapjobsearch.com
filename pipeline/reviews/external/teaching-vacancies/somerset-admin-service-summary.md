@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Somerset
 
-review_date: 2026-12-06
-review_fingerprint: 806a42044f29da0abd9d64dfc279d61450591f4ba9527b5848ad86929dfaa652
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: 63bd12282cc95e013006179d29a745f0ad6ab103f912953b2dd9b733e920ee37
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 5
+- Records: 8
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
@@ -49,21 +49,6 @@ factual_fingerprint: ecb51f1b4b6ee94f56e9e697ed78988786eb5050aab0a1033c4e9107ccd
 source: Teaching Vacancies
 source_job_id: payroll-administrator-writhlington-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-administrator-writhlington-school
----
-
----
-action: 
-SELECTED | Somerset | Radstock, South West, BA3 3NQ | £29,071 - £32,046 per annum | Payroll Administrator
-employer: Writhlington School
-closing_date: 2026-12-06T23:59:59+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 5aa026883b2c00f0ef1fc869163ff0d48cf13e720db7a41f50ae756a008bba0b
-source: Teaching Vacancies
-source_job_id: payroll-administrator-writhlington-school-radstock-somerset
-source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-administrator-writhlington-school-radstock-somerset
 ---
 
 ---
@@ -119,7 +104,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/resources-assistant-h
 
 ## HARD_PASS
 
-- [Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-yeo-moor-primary-school) — No usable numeric salary.
 - [Director of Data and Admissions](https://teaching-vacancies.service.gov.uk/jobs/director-of-data-and-admissions) — Excluded senior/management title.
 - [Learner Support Team Administrator](https://teaching-vacancies.service.gov.uk/jobs/learner-support-team-administrator) — No usable numeric salary.
 - [Positive Behaviour Support Practitioner and Administrator](https://teaching-vacancies.service.gov.uk/jobs/positive-behaviour-support-practitioner-and-administrator-chilton-trinity-school) — No usable numeric salary.

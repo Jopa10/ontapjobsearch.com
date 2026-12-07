@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-12-06
-review_fingerprint: df3de525e72ac6171836103ffcae4c0722809e265b8f1d5d0a3ef2674d10d70c
-routing_manifest_sha256: d302c4b2dc61f924085a6323833d572f7276c18ab3d570f3c1c0989cfbeeec14
+review_date: 2026-12-07
+review_fingerprint: eff5e8e1862358557fae4c1e23709da12f66a982273d2172d2186705492894d8
+routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
+- Records: 6
 - Selected: 2
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 2
 
 ## SELECTED
 
@@ -38,17 +38,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-vu
 
 ---
 action: 
-SELECTED | Kent | Dartford, South East, DA2 6FY | £22,621.00 Annually (Actual) | Receptionist
-employer: Stone Lodge School
-closing_date: 2026-12-06T23:59:00+00:00
+SELECTED | Kent | Ashford, South East, TN24 0QJ | £32,140.00 Annually (Actual) KSF - £32,140 | Finance Officer
+employer: The Norton Knatchbull School
+closing_date: 2027-01-03T09:00:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 41b9b8ab41eca8f5a3a590f7ceab5563854d2f4f06652ca575aeb273924a9255
+factual_fingerprint: eac220331aaa36bdfac7e8098b4c7115f6bf9aa0dc769f0cf9ec2d40482b54a4
 source: Teaching Vacancies
-source_job_id: receptionist-stone-lodge-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-stone-lodge-school
+source_job_id: finance-officer-the-norton-knatchbull-school-ashford-kent
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-the-norton-knatchbull-school-ashford-kent
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -89,6 +89,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administra
 
 ## HARD_PASS
 
+- [HR & Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-officer-the-howard-academy-trust) — Insufficient admin/service evidence.
 - [People Officer- Employee Relations & Compliance](https://teaching-vacancies.service.gov.uk/jobs/people-officer-employee-relations-compliance-the-university-of-kent-academies-trust-gillingham-not-recorded) — Insufficient admin/service evidence.
 
 ## Safety boundary
