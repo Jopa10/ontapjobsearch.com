@@ -2,15 +2,51 @@
 
 review_date: 2026-12-07
 
-- Open Administrative & Clerical rows reviewed: 1881
+- Open Administrative & Clerical rows reviewed: 1883
 - Auto/remembered selected: 314
 - Selected HC Tier A: 156
 - Selected HC Tier B: 158
-- POSS awaiting decision: 1457
+- POSS awaiting decision: 1459
 - Excluded: 0
 - HARD_PASS: 110
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | Nottinghamshire | Sutton-In-Ashfield, NG17 4JL | £25760.00 to £27476.00 | Outpatient Booking Officer
+source_job_id: 5773079
+title: Outpatient Booking Officer
+employer: Sherwood Forest Hospitals NHS Foundation Trust
+region: Nottinghamshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9214-26-00055
+factual_fingerprint: fd85586fc0e6ac3b693592fe40d4d5edbbd943ef743b247bd609a7bae7202eb3
+---
+
+---
+action:
+POSS | NHS Jobs | Nottinghamshire | Sutton-in-Ashfield, NG17 4JL | £25760.00 to £27476.00 | Infection Prevention and Control Auditor
+source_job_id: 5773070
+title: Infection Prevention and Control Auditor
+employer: Sherwood Forest Hospitals NHS Foundation Trust
+region: Nottinghamshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9214-26-00054
+factual_fingerprint: 45d1f65433aa72f478514f40ec6cba5282e15acdf073c5da2e8632d2b9283fd5
+---
+
+---
+action:
+POSS | NHS Jobs | Northamptonshire | NORTHAMPTON, NN4 0NY | £14.50 to £16.00 | Research Assistant
+source_job_id: 5771289
+title: Research Assistant
+employer: Danes Camp Medical Centre
+region: Northamptonshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A6047-26-00000
+factual_fingerprint: 2e7eadaeeb3dcde9f155a17922d809c4823599e4a2904674def937ff3f076dd9
+---
 
 ---
 action:
@@ -1786,18 +1822,6 @@ region: Cumbria - North
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5408-26-00000
 factual_fingerprint: 1b5f02cf8d531534865c65569c146da5752978a3c3f0a726242081ae84a8d37a
----
-
----
-action:
-POSS | NHS Jobs | — | Hazel Grove, SK2 7JE | £32073.00 to £39043.00 | Elective Scheduling and Booking Manager
-source_job_id: 5770350
-title: Elective Scheduling and Booking Manager
-employer: Stockport NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9362-26-00056
-factual_fingerprint: 2da2eaa4e03d21aab58521fe6a5d987742bbce39e49422d0f8cefdbc7f3ebc46
 ---
 
 ---
