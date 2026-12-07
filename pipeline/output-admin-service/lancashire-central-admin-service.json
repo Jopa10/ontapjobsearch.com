@@ -403,31 +403,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "2535690",
-    "title": "Credit Controller",
-    "company": "Reed - Agency - Permanent",
-    "location": "Chorley",
-    "region": "Lancashire - Central",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "competitive",
-    "posted_date": "",
-    "description": "Experienced Credit Controller\n\nReed Accountancy & Finance are recruiting for an experienced Credit Controller to join a well-established business based in Chorley, offering hybrid working and a competitive salary.\n\nKey Responsibilities\n- Manage customer ledgers and aged debt reports.\n- Chase outstanding payments via telephone, email, and letter.\n- Investigate and resolve invoice and payment queries.\n- Allocate customer payments and reconcile accounts.\n- Liaise with internal teams to support debt recovery.\n- Assist with banking, reconciliations, and other finance duties.\n\nAbout You\n- Previous Credit Control experience.\n- Experience handling high-volume ledgers and large-value accounts/debt balances.\n- Strong communication and relationship-building skills.\n- Confident using Excel and finance systems.\n- Highly organised with excellent attention to detail.\n- Able to work independently and meet deadlines.\n- Proactive and hands-on approach to problem solving.\n\nBenefits\n- Hybrid working.\n- Competitive salary.\n- 20 days holiday plus bank holidays.\n- Company pension.\n- Supportive and collaborative team environment.\n\nIf you have the relevant Credit Control experience and are looking for your next opportunity, please apply now or contact Reed Accountancy & Finance for a confidential discussion.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?GtUSkRX75DxIOpTK%2brtxfif5nlsy4Tl0b",
-    "source": "JobG8",
-    "working_arrangement": "hybrid",
-    "working_arrangement_text": "Hybrid working",
-    "working_arrangement_evidence": "Credit Controller Experienced Credit Controller Reed Accountancy & Finance are recruiting for an experienced Credit Controller to join a well-established business based in Chorley, offering hybrid working and a competitive salary.",
-    "advertiser_name": "Reed",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225882571",
     "title": "Service Advisor",
     "company": "Perfect Placement - Agency - Permanent",
@@ -568,7 +543,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2412-26-0002",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2412-26-0002",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5768962",
@@ -586,7 +565,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-00098",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-00098",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5744417",
@@ -604,6 +587,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0299-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0299-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

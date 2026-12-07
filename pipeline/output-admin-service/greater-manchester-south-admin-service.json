@@ -431,7 +431,7 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "2538745",
+    "job_id": "2573773",
     "title": "Accounts Assistant",
     "company": "RG Consultancy Ltd - Agency - Permanent",
     "location": "Dukinfield",
@@ -444,7 +444,7 @@
     "salary_text": "",
     "posted_date": "",
     "description": "Accounts Assistant\n\nLocation: Dukinfield\nHours: Full-time\n\nAn Excellent Opportunity to Join a well-established SME\n\nWe are currently recruiting for an organised and enthusiastic Accounts Assistant to join a busy finance team based in Dukinfield.\n\nThis is a great opportunity for someone with previous accounts experience who is looking for a varied role within a friendly and supportive business. You will be involved in the day-to-day running of the accounts function, supporting the wider finance team and ensuring financial transactions are processed accurately and efficiently.\n\nWhat's on Offer?\n- 24 days holiday + 8 bank holidays\n- Flexible working hours\n- Early finish on Fridays\n- Study support for AAT\n- Free onsite parking\n- Pension scheme\n\nKey Responsibilities\n- Processing purchase invoices and maintaining the purchase ledger\n- Matching invoices to purchase orders and delivery notes\n- Reconciling supplier statements and resolving queries\n- Processing sales invoices and maintaining customer accounts\n- Allocating customer receipts and supplier payments\n- Assisting with credit control and chasing outstanding payments\n- Completing bank and account reconciliations\n- Processing staff expenses and company payments\n- Assisting with month-end procedures\n- Maintaining accurate financial records and supporting general finance administration\n\nAbout You\n\nWe are looking for someone who:\n- Has previous experience in an accounts or finance administration role\n- Has a good understanding of purchase and sales ledger processes\n- Is confident dealing with suppliers and customers\n- Has strong organisational skills and excellent attention to detail\n- Is comfortable working to deadlines and managing a varied workload\n- Has good IT skills, particularly Microsoft Excel & accounting software\n- Is a team player with a positive and flexible approach\n\nInterested?\n\nIf you're an enthusiastic Accounts Assistant looking for your next opportunity within a supportive business where you can develop your skills and take on a varied role, we'd love to hear from you!\n\nApply today to find out more.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?gD3sUHW4yqs0MGtVtDyq9nds51L9kfGhy",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?sRc1aB%2brxiuVBHN83gEzHbag9YpDSKKci",
     "source": "JobG8",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
@@ -496,7 +496,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9311-26-00020",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9311-26-00020",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5746924",
@@ -514,7 +518,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9311-26-00013",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9311-26-00013",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5771247",
@@ -532,7 +540,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00248",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00248",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5769612",
@@ -550,6 +562,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00232",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00232",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
