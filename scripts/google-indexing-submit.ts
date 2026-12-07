@@ -517,6 +517,7 @@ async function main() {
   }));
   const planned = selectIndexingCandidates(built.candidates, policyAttempts, {
     dailyQuota: DAILY_QUOTA,
+    selectionDate: date,
     newNonJobg8Reserve: NEW_NON_JOBG8_RESERVE,
     deletionReserve: DELETION_RESERVE,
     partTimeJobG8DailyLimit: PART_TIME_JOBG8_DAILY_LIMIT,
