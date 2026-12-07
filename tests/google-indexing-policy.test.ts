@@ -267,7 +267,9 @@ test('provisional title groups preserve ordinary finance priority and recognise 
   for (const title of ['Office Administrator','Executive Assistant','School Receptionist','Digital Marketing Assistant']) assert.equal(indexingTitlePriority(title,false),2);
   assert.equal(indexingTitlePriority('Temporary Part-time Administrator',true),2);
   assert.equal(indexingTitlePriority('Administrator (20 hours)',true),2);
-  assert.equal(indexingTitlePriority('Administrator',false),0);
+  assert.equal(indexingTitlePriority('Administrator',false),2);
+  for (const title of ['Temporary Administrator','Marketing Assistant','Temporary Marketing Assistant - Newcastle City Centre']) assert.equal(indexingTitlePriority(title,false),2);
+  for (const title of ['Finance Administrator','Sales Administrator','Marketing Coordinator','Administrator Supervisor']) assert.equal(indexingTitlePriority(title,false),0);
   assert.equal(indexingTitlePriority('Conveyancing Assistant',false),1);
   for (const title of ['Credit Controller','Accounts Assistant','Bookkeeper','Payroll Administrator','Part-time Payroll Administrator']) assert.equal(indexingTitlePriority(title,true),0);
 });
@@ -301,4 +303,25 @@ test('precise titles outrank ambiguous titles on equal date and priority',()=>{
  const base=candidates('new_jobg8',1)[0];
  const items=[{...base,url:'ambiguous',titleFit:quotaTitleFit('Client Coordinator'),popularPartTimeMarket:true},{...base,url:'precise',titleFit:quotaTitleFit('Accounts Assistant'),popularPartTimeMarket:false}];
  assert.deepEqual(selectIndexingCandidates(items,[],config).map(x=>x.url),['precise','ambiguous']);
+});
+
+test('five-day ordinary queue prioritises title, then freshness, and keeps stale jobs behind recent jobs', () => {
+  const base = candidates('new_jobg8',1)[0];
+  const make = (url:string,titlePriority:0|1|2,postedDate:string) => ({...base,url,titlePriority,postedDate});
+  const items = [
+    make('today-b',0,'2026-12-07'),make('boundary-a',2,'2026-12-02'),
+    make('today-a',2,'2026-12-07'),make('yesterday-b-plus',1,'2026-12-06'),
+    make('stale-a',2,'2026-12-01'),make('staler-b',0,'2026-11-30'),
+    make('unknown-a',2,''),
+  ];
+  assert.deepEqual(selectIndexingCandidates(items,[],{...config,selectionDate:'2026-12-07'}).map(x=>x.url),
+    ['today-a','boundary-a','yesterday-b-plus','today-b','stale-a','staler-b','unknown-a']);
+});
+
+test('five-day window preserves protected part-time and deletion allocations', () => {
+  const base=candidates('new_jobg8',1)[0];
+  const pt={...base,url:'protected-pt',postedDate:'2026-12-07',titlePriority:0 as const,partTimeJobG8Priority:true};
+  const a={...base,url:'ordinary-a',postedDate:'2026-12-02',titlePriority:2 as const};
+  const deletion=candidates('deletion',1)[0];
+  assert.deepEqual(selectIndexingCandidates([a,pt,deletion],[],{...config,selectionDate:'2026-12-07',dailyQuota:2}).map(x=>x.url),[deletion.url,pt.url]);
 });
