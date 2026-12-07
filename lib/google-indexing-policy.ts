@@ -63,6 +63,7 @@ export function createDeletionCandidate(
 
 export type SelectionConfig = {
   dailyQuota: number;
+  selectionDate?: string;
   newNonJobg8Reserve: number;
   deletionReserve: number;
   partTimeJobG8DailyLimit: number;
@@ -90,7 +91,8 @@ export function attemptKey(type: NotificationType, url: string): string {
 // Provisional owner-approved title groups. Eligibility is checked separately.
 export function indexingTitlePriority(title: string, partTime: boolean): 0 | 1 | 2 {
   const t = title.toLowerCase().replace(/[–—-]/g, ' ').replace(/\s+/g, ' ').trim();
-  if (/\b(?:office administrator|executive assistant|receptionist|digital marketing assistant)\b/.test(t)) return 2;
+  if (/\b(?:office administrator|executive assistant|receptionist|marketing assistant)\b/.test(t)) return 2;
+  if (/^(?:(?:temporary|temp|part time|full time|general)\s+)*administrator(?:\s*\([^)]*\))?$/.test(t)) return 2;
   if (partTime && /^(?:(?:temporary|temp|part time|general|office)\s+)*administrator\b/.test(t)) return 2;
   if (/\bconveyancing assistant\b/.test(t)) return 1;
   return 0;
@@ -121,6 +123,20 @@ export function compareCandidates(left: IndexingCandidate, right: IndexingCandid
   return left.url.localeCompare(right.url);
 }
 
+// Ordinary queue only: title priority within an inclusive 0–5 day window.
+export function compareWindowCandidates(left: IndexingCandidate, right: IndexingCandidate, date: string): number {
+  if (left.type !== 'URL_UPDATED' || right.type !== 'URL_UPDATED') return compareCandidates(left, right);
+  const cutoff = daysAgo(date, 5);
+  const recent = (item: IndexingCandidate) => /^\d{4}-\d{2}-\d{2}$/.test(item.postedDate) && item.postedDate >= cutoff && item.postedDate <= date;
+  const l = recent(left), r = recent(right);
+  if (l !== r) return Number(r) - Number(l);
+  if (l && r) {
+    const priority = (right.titlePriority ?? 0) - (left.titlePriority ?? 0);
+    if (priority) return priority;
+  }
+  return compareCandidates(left, right);
+}
+
 export function selectIndexingCandidates(
   candidates: IndexingCandidate[],
   previousAttempts: AttemptSummary[],
@@ -138,7 +154,7 @@ export function selectIndexingCandidates(
 
   const available = candidates
     .filter((candidate) => !attemptedKeys.has(attemptKey(candidate.type, candidate.url)))
-    .sort(compareCandidates);
+    .sort((left, right) => config.selectionDate ? compareWindowCandidates(left, right, config.selectionDate) : compareCandidates(left, right));
   const remainingDaily = () =>
     Math.max(0, config.dailyQuota - previousAttempts.length - selected.length);
 
