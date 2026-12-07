@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 113
+- Effective included jobs: 114
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 113
-- automatic review: 14
+- automatic include: 114
+- automatic review: 13
 - automatic exclude: 8
-- effective include: 113
-- effective review: 14
+- effective include: 114
+- effective review: 13
 - effective exclude: 8
 
-## INCLUDE (113)
+## INCLUDE (114)
 
 ---
 action: 
@@ -140,7 +140,7 @@ title: Accounts Assistant & Credit Control
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2539158
+job_id: jobg8-2574018
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -692,7 +692,7 @@ title: Finance Administrator
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2536623
+job_id: jobg8-2572538
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -776,7 +776,7 @@ title: Internal Communication Executive
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2539805
+job_id: jobg8-2574267
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -812,7 +812,7 @@ title: Junior Accounts Assistant
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2539867
+job_id: jobg8-2574327
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1364,7 +1364,7 @@ title: Team Assistant
 company: Reed - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2535222
+job_id: jobg8-2571808
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1380,7 +1380,19 @@ job_id: jobg8-23643_225815524
 reason: Approved conservative Birmingham launch catchment.
 ---
 
-## REVIEW (14)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2569155
+reason: Approved conservative Birmingham launch catchment.
+---
+
+## REVIEW (13)
 
 ---
 action: 
@@ -1474,7 +1486,7 @@ title: Experienced Credit Control - Immediate Start
 company: Mitchell Adam - Agency - Permanent
 location: West Midlands
 source: JobG8
-job_id: jobg8-2533501
+job_id: jobg8-2570598
 reason: Broad regional location; review before Birmingham inclusion.
 ---
 
@@ -1511,18 +1523,6 @@ company: Aspire People - Agency - Permanent
 location: Sutton Coldfield
 source: JobG8
 job_id: jobg8-23643_225906169
-reason: No approved Birmingham catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Porsche Apprentice Service Advisor
-company: Sytner - Company - Permanent
-location: Shirley
-source: JobG8
-job_id: jobg8-23643_225859476
 reason: No approved Birmingham catchment rule matched; local review required.
 ---
 

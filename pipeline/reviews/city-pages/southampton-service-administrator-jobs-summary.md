@@ -4,7 +4,7 @@
 - Live route: `/southampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 121
+- automatic include: 13
+- automatic review: 120
 - automatic exclude: 48
-- effective include: 14
-- effective review: 121
+- effective include: 13
+- effective review: 120
 - effective exclude: 48
 
-## INCLUDE (14)
+## INCLUDE (13)
 
 ---
 action: 
@@ -93,18 +93,6 @@ company: Everywhen, part of the Ardonagh Group - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-2516382
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Dental Receptionist
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Southampton, SO16 9QX
-source: NHS Jobs
-job_id: nhs-5740686
 reason: Approved Southampton catchment.
 ---
 
@@ -192,7 +180,7 @@ job_id: jobg8-23643_225906552
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (121)
+## REVIEW (120)
 
 ---
 action: 
@@ -251,18 +239,6 @@ company: Attega Group Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225818966
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Romsey, SO51 7ZA
-source: NHS Jobs
-job_id: nhs-5741958
 reason: Broad location; review before city inclusion.
 ---
 
@@ -334,7 +310,7 @@ title: Bookkeeper
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2534808
+job_id: jobg8-2571402
 reason: Broad location; review before city inclusion.
 ---
 
@@ -382,7 +358,7 @@ title: Client Bookkeeper
 company: Accountability Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2539040
+job_id: jobg8-2573801
 reason: Broad location; review before city inclusion.
 ---
 
@@ -430,7 +406,7 @@ title: Credit Controller
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2535446
+job_id: jobg8-2571744
 reason: Broad location; review before city inclusion.
 ---
 
@@ -466,7 +442,7 @@ title: Credit Controller
 company: Wade Macdonald - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2532575
+job_id: jobg8-2570088
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1114,7 +1090,7 @@ title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2533796
+job_id: jobg8-2570821
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1126,7 +1102,7 @@ title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2538011
+job_id: jobg8-2573280
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1474,7 +1450,7 @@ title: School First Aider / Administration Assistant
 company: AWD online - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2534652
+job_id: jobg8-2571438
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1728,7 +1704,7 @@ title: Bookkeeper
 company: CMA Recruitment Group - Agency - Permanent
 location: Portsmouth
 source: JobG8
-job_id: jobg8-2525905
+job_id: jobg8-2570049
 reason: Separate employment market.
 ---
 
@@ -1968,7 +1944,7 @@ title: Finance Assistant
 company: Howett Thorpe - Agency - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-2534898
+job_id: jobg8-2572586
 reason: Separate employment market.
 ---
 

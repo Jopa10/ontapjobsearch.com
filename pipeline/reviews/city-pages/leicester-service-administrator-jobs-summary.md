@@ -4,7 +4,7 @@
 - Live route: `/leicester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 22
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 22
-- automatic review: 97
+- automatic include: 21
+- automatic review: 100
 - automatic exclude: 0
-- effective include: 22
-- effective review: 97
+- effective include: 21
+- effective review: 100
 - effective exclude: 0
 
-## INCLUDE (22)
+## INCLUDE (21)
 
 ---
 action: 
@@ -164,7 +164,7 @@ title: Purchase Ledger Clerk
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Leicester
 source: JobG8
-job_id: jobg8-2539795
+job_id: jobg8-2574257
 reason: Exact approved Leicester workplace.
 ---
 
@@ -177,18 +177,6 @@ company: TSR Recruitment Limited - Agency - Permanent
 location: Leicester
 source: JobG8
 job_id: jobg8-23643_225824773
-reason: Exact approved Leicester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist/Administrator
-company: Heath Lane Academy
-location: Leicester
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-administrator-heath-lane-academy
 reason: Exact approved Leicester workplace.
 ---
 
@@ -288,7 +276,7 @@ job_id: jobg8-23643_225822093
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (97)
+## REVIEW (100)
 
 ---
 action: 
@@ -630,6 +618,18 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Commercial Brand Manager
+company: Refresco Drinks UK Limited - Agency - Temporary
+location: Leicestershire
+source: JobG8
+job_id: jobg8-108387621
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Communications & Marketing Manager
 company: Michael Page - Agency - Contract
 location: Leicestershire
@@ -786,6 +786,18 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Estimator / Sales Coordinator
+company: Simtec Materials Testing - Agency - Permanent
+location: Leicestershire
+source: JobG8
+job_id: jobg8-108330940
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Administrator
 company: Pertemps North Midlands - Agency - Temporary
 location: Leicestershire
@@ -874,7 +886,7 @@ title: Financial Services Administrator
 company: North Oak Recruitment Ltd - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2535121
+job_id: jobg8-2571628
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -1042,7 +1054,7 @@ title: Marketing Coordinator (HubSpot)
 company: GBR Recruitment Ltd - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2536008
+job_id: jobg8-2572078
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -1054,7 +1066,7 @@ title: Marketing Coordinator (HubSpot)
 company: GBR Recruitment Ltd - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2536010
+job_id: jobg8-2572080
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -1150,7 +1162,7 @@ title: Part-Time Digital Marketer
 company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2538751
+job_id: jobg8-2573779
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -1439,6 +1451,18 @@ company: Eaton Syalon Ltd - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225825174
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Leicestershire
+source: JobG8
+job_id: jobg8-2569164
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

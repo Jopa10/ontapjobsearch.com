@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 9
 - automatic review: 26
-- automatic exclude: 17
+- automatic exclude: 16
 - effective include: 9
 - effective review: 26
-- effective exclude: 17
+- effective exclude: 16
 
 ## INCLUDE (9)
 
@@ -446,7 +446,7 @@ job_id: jobg8-23643_225880731
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (17)
+## EXCLUDE (16)
 
 ---
 action: 
@@ -481,18 +481,6 @@ company: Enham Trust - Agency - Permanent
 location: Andover
 source: JobG8
 job_id: jobg8-23643_225827174
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Care Assistant
-company: Hampshire County Council - Company - Permanent
-location: Andover
-source: JobG8
-job_id: jobg8-1401786682
 reason: Separate employment market.
 ---
 

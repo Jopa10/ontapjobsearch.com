@@ -282,6 +282,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Communications and Engagement Assistant
+company: Muller UK & Ireland - Company - Permanent
+location: Market Drayton
+source: JobG8
+job_id: jobg8-2572957
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Control
 company: Consula Group LTD - Agency - Permanent
 location: Shropshire
@@ -430,19 +442,7 @@ title: Part Time Senior Finance Administrator
 company: Office Angels - Agency - Permanent
 location: Wellington
 source: JobG8
-job_id: jobg8-2537569
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchasing Administrator
-company: Prince Personnel Limited - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-108210406
+job_id: jobg8-2573203
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

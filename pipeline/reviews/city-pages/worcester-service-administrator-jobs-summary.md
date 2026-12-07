@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 42
+- automatic review: 40
 - automatic exclude: 0
 - effective include: 12
-- effective review: 42
+- effective review: 40
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (42)
+## REVIEW (40)
 
 ---
 action: 
@@ -287,30 +287,6 @@ company: Herefordshire and Worcestershire Health and Care NHS Trust
 location: Kidderminster, DY11 7QL
 source: NHS Jobs
 job_id: nhs-5745349
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Herefordshire and Worcestershire Health and Care NHS Trust
-location: Kidderminster, DY10 1PG
-source: NHS Jobs
-job_id: nhs-5746028
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Herefordshire and Worcestershire Health and Care NHS Trust
-location: Redditch, B98 7UH
-source: NHS Jobs
-job_id: nhs-5749217
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

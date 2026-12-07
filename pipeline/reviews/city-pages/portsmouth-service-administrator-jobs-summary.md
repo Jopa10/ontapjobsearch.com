@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 17
-- automatic review: 166
+- automatic review: 164
 - automatic exclude: 0
 - effective include: 17
-- effective review: 166
+- effective review: 164
 - effective exclude: 0
 
 ## INCLUDE (17)
@@ -44,7 +44,7 @@ title: Bookkeeper
 company: CMA Recruitment Group - Agency - Permanent
 location: Portsmouth
 source: JobG8
-job_id: jobg8-2525905
+job_id: jobg8-2570049
 reason: Exact approved Portsmouth workplace.
 ---
 
@@ -228,7 +228,7 @@ job_id: jobg8-23643_225856938
 reason: Exact approved Portsmouth workplace.
 ---
 
-## REVIEW (166)
+## REVIEW (164)
 
 ---
 action: 
@@ -347,18 +347,6 @@ company: Attega Group Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225818966
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Romsey, SO51 7ZA
-source: NHS Jobs
-job_id: nhs-5741958
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -490,7 +478,7 @@ title: Bookkeeper
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2534808
+job_id: jobg8-2571402
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -550,7 +538,7 @@ title: Client Bookkeeper
 company: Accountability Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2539040
+job_id: jobg8-2573801
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -622,7 +610,7 @@ title: Credit Controller
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2535446
+job_id: jobg8-2571744
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -658,7 +646,7 @@ title: Credit Controller
 company: Wade Macdonald - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2532575
+job_id: jobg8-2570088
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -858,18 +846,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Dental Receptionist
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Southampton, SO16 9QX
-source: NHS Jobs
-job_id: nhs-5740686
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Digital Acquisition Specialist - B2B Growth & Performance Marketing
 company: RecruitmentRevolution.com - Agency - Permanent
 location: Hampshire
@@ -1006,7 +982,7 @@ title: Finance Assistant
 company: Howett Thorpe - Agency - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-2534898
+job_id: jobg8-2572586
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1534,7 +1510,7 @@ title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2533796
+job_id: jobg8-2570821
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1546,7 +1522,7 @@ title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2538011
+job_id: jobg8-2573280
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -2014,7 +1990,7 @@ title: School First Aider / Administration Assistant
 company: AWD online - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2534652
+job_id: jobg8-2571438
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/chelmsford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 129
+- automatic include: 8
+- automatic review: 127
 - automatic exclude: 0
-- effective include: 7
-- effective review: 129
+- effective include: 8
+- effective review: 127
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (8)
 
 ---
 action: 
@@ -88,6 +88,18 @@ reason: Exact approved Chelmsford workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Reception Administrator
+company: Chelmer Medical Partnership
+location: Chelmsford, CM1 4HW, CHELMSFORD, CM1 7PE, CHELMSFORD, CM1 2DY
+source: NHS Jobs
+job_id: nhs-5772715
+reason: Exact approved Chelmsford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist/Administrator
 company: Operose Health
 location: Chelmsford, CM2 7PY
@@ -108,7 +120,7 @@ job_id: jobg8-2428709
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (129)
+## REVIEW (127)
 
 ---
 action: 
@@ -166,7 +178,7 @@ title: Accounts Assistant
 company: Nxtgen Recruitment - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2533580
+job_id: jobg8-2570664
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -262,7 +274,7 @@ title: Accounts Payable Assistant
 company: Chalk Hill Group - Agency - Permanent
 location: Basildon
 source: JobG8
-job_id: jobg8-2537198
+job_id: jobg8-2573035
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -311,18 +323,6 @@ company: XENIAL CONSULTING LTD - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-2505085
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Runwood Care Homes - Company - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-108371523
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -558,18 +558,6 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Claims & Customer Service Advisor
-company: Reed - Agency - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-2358019
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Client Bookkeeper
 company: Armstrong Knight - Agency - Permanent
 location: Essex
@@ -694,7 +682,7 @@ title: Credit Controller
 company: Operations Resources - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2539041
+job_id: jobg8-2573802
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -946,7 +934,7 @@ title: Legal Secretary
 company: Reed - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2524683
+job_id: jobg8-2572059
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -1162,7 +1150,7 @@ title: Payroll Administrator
 company: Reed - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2539727
+job_id: jobg8-2574308
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -1171,10 +1159,10 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Officer
-company: Portfolio Payroll - Agency - Permanent
+company: Portfolio Payroll Limited - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2535869
+job_id: jobg8-23643_225898096
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -1186,7 +1174,7 @@ title: Payroll Officer
 company: Rutherford Briant - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2539609
+job_id: jobg8-2574096
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

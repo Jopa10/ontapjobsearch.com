@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 19
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
-- automatic review: 56
-- automatic exclude: 61
-- effective include: 20
-- effective review: 56
-- effective exclude: 61
+- automatic include: 19
+- automatic review: 58
+- automatic exclude: 60
+- effective include: 19
+- effective review: 58
+- effective exclude: 60
 
-## INCLUDE (20)
+## INCLUDE (19)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Cumbria, Northumberland, Tyne and wear (CNTW) NHS Foundation Trust
 location: Gateshead, NE10 8DX
 source: NHS Jobs
 job_id: nhs-5761737
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Tyneside Surgical Services
-location: Gateshead, NE11 0HF
-source: NHS Jobs
-job_id: nhs-5735187
 reason: Approved Newcastle catchment.
 ---
 
@@ -264,7 +252,7 @@ job_id: jobg8-23643_225879777
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (56)
+## REVIEW (58)
 
 ---
 action: 
@@ -334,7 +322,7 @@ title: Accounts Payable
 company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2535040
+job_id: jobg8-2571555
 reason: Broad location; review before city inclusion.
 ---
 
@@ -394,7 +382,7 @@ title: Bookkeeper
 company: Si Recruitment - Agency - Permanent
 location: Cramlington
 source: JobG8
-job_id: jobg8-2535504
+job_id: jobg8-2571919
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -598,7 +586,7 @@ title: Digital Designer
 company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2535772
+job_id: jobg8-2572047
 reason: Broad location; review before city inclusion.
 ---
 
@@ -660,6 +648,18 @@ location: Ashington
 source: JobG8
 job_id: jobg8-23643_225859244
 reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Officer
+company: Parkdean Resorts - Company - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-29110_22120
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -898,7 +898,7 @@ title: Temporary Marketing Assistant - Newcastle City Centre
 company: Office Angels - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2538227
+job_id: jobg8-2573404
 reason: Broad location; review before city inclusion.
 ---
 
@@ -930,6 +930,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2569167
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Typing Coordinator
 company: Spire Healthcare - Company - Permanent
 location: Washington
@@ -938,7 +950,7 @@ job_id: jobg8-23643_225825664
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
-## EXCLUDE (61)
+## EXCLUDE (60)
 
 ---
 action: 
@@ -1068,7 +1080,7 @@ title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Darlington
 source: JobG8
-job_id: jobg8-2532670
+job_id: jobg8-2570248
 reason: Separate employment market.
 ---
 
@@ -1080,7 +1092,7 @@ title: Bookkeeper
 company: Si Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2535582
+job_id: jobg8-2571954
 reason: Separate employment market.
 ---
 
@@ -1436,23 +1448,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Digital Marketing Officer
-company: SRG - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2533252
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Engineering Administrator
 company: MTrec Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2535506
+job_id: jobg8-2571921
 reason: Separate employment market.
 ---
 
@@ -1584,7 +1584,7 @@ title: Marketing Manager
 company: Ascent Resourcing Limited - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2523886
+job_id: jobg8-2569056
 reason: Separate employment market.
 ---
 

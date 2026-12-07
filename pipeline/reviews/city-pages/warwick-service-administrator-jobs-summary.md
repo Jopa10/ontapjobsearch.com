@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 112
+- automatic review: 110
 - automatic exclude: 0
 - effective include: 7
-- effective review: 112
+- effective review: 110
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225673829
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (112)
+## REVIEW (110)
 
 ---
 action: 
@@ -142,7 +142,7 @@ title: Accounts Assistant
 company: 3 Point Recruitment - Agency - Permanent
 location: Rugby
 source: JobG8
-job_id: jobg8-2534122
+job_id: jobg8-2571001
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -166,7 +166,7 @@ title: Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2537956
+job_id: jobg8-2573229
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -178,7 +178,7 @@ title: Accounts Assistant
 company: LHH Recruitment Solutions - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2538889
+job_id: jobg8-2573734
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -250,7 +250,7 @@ title: Accounts Assistant
 company: SF Partners - Agency - Permanent
 location: Nuneaton
 source: JobG8
-job_id: jobg8-2535171
+job_id: jobg8-2571790
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -330,18 +330,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Clerk
-company: AD Finance - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-2534809
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Activities Coordinator - Care Home
 company: Barchester Healthcare - Company - Permanent
 location: Warwickshire
@@ -371,18 +359,6 @@ company: Woodside CofE Primary School
 location: Atherstone
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-assistant-woodside-cofe-primary-school
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
-company: Etone College
-location: Nuneaton
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-etone-college-nuneaton-warwickshire
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -646,7 +622,7 @@ title: Credit Controller
 company: SF Partners - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2535478
+job_id: jobg8-2571773
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -907,6 +883,18 @@ action:
 decision: review
 automatic_decision: review
 title: Office Administrator
+company: Arden Personnel - Agency - Permanent
+location: Stratford-Upon-Avon
+source: JobG8
+job_id: jobg8-23643_225909954
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
 company: Edwards Employment Solutions Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
@@ -983,18 +971,6 @@ company: Orbit Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225826435
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Specialist
-company: Rose & Young Recruitment Ltd - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-108079873
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1079,18 +1055,6 @@ company: George Eliot Hospital NHS Trust
 location: Nuneaton, CV10 7DJ
 source: NHS Jobs
 job_id: nhs-5765160
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Henry Hinde School
-location: Rugby
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-henry-hinde-school
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1198,7 +1162,7 @@ title: Sales Administrator
 company: Reed - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2539340
+job_id: jobg8-2574060
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1427,6 +1391,18 @@ company: SF Partners - Agency - Permanent
 location: Bidford-On-Avon
 source: JobG8
 job_id: jobg8-2543965
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2569159
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

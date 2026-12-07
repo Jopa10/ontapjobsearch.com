@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 53
+- Effective included jobs: 52
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 53
+- automatic include: 52
 - automatic review: 13
 - automatic exclude: 7
-- effective include: 53
+- effective include: 52
 - effective review: 13
 - effective exclude: 7
 
-## INCLUDE (53)
+## INCLUDE (52)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Nova Primary School
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-officer-administrator-ftc
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Admin and Attendance Officer
-company: Avanti Gardens School
-location: Bristol
-source: Teaching Vacancies
-job_id: teaching-vacancies-admin-and-attendance-officer-avanti-gardens-school
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -116,7 +104,7 @@ title: Client Support Administrator
 company: Titan Wealth Holdings Limited - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2540171
+job_id: jobg8-2574482
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -248,7 +236,7 @@ title: Developing Client Support Administrator
 company: Titan Wealth Holdings Limited - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2540131
+job_id: jobg8-2574483
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -452,7 +440,7 @@ title: Payroll Administrator
 company: Reed - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2534835
+job_id: jobg8-2571425
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -476,7 +464,7 @@ title: Project Assistant
 company: Riverside Group - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2539934
+job_id: jobg8-2574422
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -774,11 +762,11 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Sixth Form Administrator Role (Part-time)
-company: Yate Academy
-location: Yate
-source: Teaching Vacancies
-job_id: teaching-vacancies-sixth-form-administrator-role-part-time
+title: Social Media & Engagement Manager
+company: WinWink Ltd - Agency - Permanent
+location: Somerset
+source: JobG8
+job_id: jobg8-23643_225900483
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -786,11 +774,11 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Social Media & Engagement Manager
-company: WinWink Ltd - Agency - Permanent
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-23643_225900483
+job_id: jobg8-2569157
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 

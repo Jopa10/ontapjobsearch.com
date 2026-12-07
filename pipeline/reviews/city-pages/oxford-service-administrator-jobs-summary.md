@@ -214,7 +214,7 @@ title: Accounts Receivable Clerk
 company: FryerMiles - Agency - Permanent
 location: Wantage
 source: JobG8
-job_id: jobg8-2536708
+job_id: jobg8-2572549
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -322,7 +322,7 @@ title: Finance Assistant - Temporary
 company: Orka Financial - Agency - Permanent
 location: Wallingford
 source: JobG8
-job_id: jobg8-2539052
+job_id: jobg8-2573813
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -454,7 +454,7 @@ title: Service Advisor
 company: Pembrook Resourcing - Agency - Permanent
 location: Abingdon
 source: JobG8
-job_id: jobg8-2524381
+job_id: jobg8-2569418
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -560,6 +560,18 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Care Coordinator
+company: Care Outlook Ltd - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-108423753
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Conveyancing Assistant
 company: Reed - Agency - Permanent
 location: Oxfordshire
@@ -625,18 +637,6 @@ company: Planet Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225874306
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Document Controller
-company: Sir Robert McAlpine - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225812064
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -756,7 +756,7 @@ title: Marketing Assistant
 company: Robert Half - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2539909
+job_id: jobg8-2574395
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -804,7 +804,7 @@ title: Marketing Manager - B2B Deep Tech / Space
 company: Archangel Lightworks Ltd - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2525729
+job_id: jobg8-2569886
 reason: Broad county location; not Oxford-city evidence.
 ---
 

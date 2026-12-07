@@ -4,7 +4,7 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 21
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
-- automatic review: 16
-- automatic exclude: 48
-- effective include: 21
-- effective review: 16
-- effective exclude: 48
+- automatic include: 20
+- automatic review: 18
+- automatic exclude: 49
+- effective include: 20
+- effective review: 18
+- effective exclude: 49
 
-## INCLUDE (21)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administration Assistant
-company: Astrea Academy Woodfields
-location: Doncaster
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-astrea-academy-woodfields
-reason: Approved Doncaster catchment.
----
+## INCLUDE (20)
 
 ---
 action: 
@@ -80,7 +68,7 @@ title: Commercial Property Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-2525132
+job_id: jobg8-2569824
 reason: Approved Doncaster catchment.
 ---
 
@@ -276,7 +264,7 @@ job_id: jobg8-23643_225895822
 reason: Approved Doncaster catchment.
 ---
 
-## REVIEW (16)
+## REVIEW (18)
 
 ---
 action: 
@@ -450,6 +438,18 @@ reason: No approved Doncaster catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Officer
+company: Beyond Talent Solutions Limited - Agency - Temporary
+location: Yorkshire
+source: JobG8
+job_id: jobg8-108408503
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Clerk
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
@@ -470,7 +470,19 @@ job_id: jobg8-2537953
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
-## EXCLUDE (48)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2569171
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+## EXCLUDE (49)
 
 ---
 action: 
@@ -565,6 +577,18 @@ company: Albion Search - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225862308
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
+company: Fraser Edwards Recruitment - Agency - Contract
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225909932
 reason: Separate employment market.
 ---
 
@@ -672,7 +696,7 @@ title: Conveyancing Paralegal
 company: Talk Staff - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2525239
+job_id: jobg8-2569800
 reason: Separate employment market.
 ---
 
@@ -984,7 +1008,7 @@ title: Senior Paralegal - Conveyancing
 company: Talk Staff - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2525240
+job_id: jobg8-2569801
 reason: Separate employment market.
 ---
 

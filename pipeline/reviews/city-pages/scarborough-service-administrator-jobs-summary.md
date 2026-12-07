@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 68
+- automatic review: 65
 - automatic exclude: 0
 - effective include: 4
-- effective review: 68
+- effective review: 65
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: nhs-5763707
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (68)
+## REVIEW (65)
 
 ---
 action: 
@@ -94,7 +94,7 @@ title: Accounts Assistant
 company: Headstar - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2538944
+job_id: jobg8-2573776
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -106,7 +106,7 @@ title: Accounts Assistant
 company: Sharp Consultancy - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2534321
+job_id: jobg8-2571121
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -179,18 +179,6 @@ company: Unity Resourcing Ltd - Agency - Permanent
 location: Pickering
 source: JobG8
 job_id: jobg8-23643_225881711
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator - Receptionist
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Northallerton, DL6 2FG
-source: NHS Jobs
-job_id: nhs-5740921
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -450,18 +438,6 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: Michael Page Finance - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2533244
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Junior Accounts Administrator
 company: Pertemps Leeds Commercial - Agency - Permanent
 location: Knaresborough
@@ -694,7 +670,7 @@ title: Purchase Ledger
 company: Si Recruitment - Agency - Permanent
 location: Ripon
 source: JobG8
-job_id: jobg8-2538874
+job_id: jobg8-2573720
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -706,7 +682,7 @@ title: Purchase Ledger Administrator
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2539090
+job_id: jobg8-2573850
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -755,18 +731,6 @@ company: Ripon Farm Services - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2547507
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Yorkshire Health Network
-location: Harrogate, HG1 4DP
-source: NHS Jobs
-job_id: nhs-5745151
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

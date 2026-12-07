@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 146
+- Effective included jobs: 151
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 146
-- automatic review: 44
+- automatic include: 151
+- automatic review: 45
 - automatic exclude: 3
-- effective include: 146
-- effective review: 44
+- effective include: 151
+- effective review: 45
 - effective exclude: 3
 
-## INCLUDE (146)
+## INCLUDE (151)
 
 ---
 action: 
@@ -32,7 +32,7 @@ title: Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2535943
+job_id: jobg8-2572145
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -221,6 +221,54 @@ action:
 decision: include
 automatic_decision: include
 title: Administrator
+company: NHS Professionals - Company - Temporary
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225831957
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: NHS Professionals - Company - Temporary
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225831967
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: NHS Professionals - Company - Temporary
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225831980
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: NHS Professionals - Company - Temporary
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225831996
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
 company: Search Consultancy Ltd - Agency - Contract
 location: Manchester
 source: JobG8
@@ -380,7 +428,7 @@ title: Conveyancing Assistant
 company: IPS Group - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2538127
+job_id: jobg8-2573485
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1396,6 +1444,18 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Receptionist/Administrator
+company: Parkside - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225909856
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Recruiter I - 110763
 company: Pontoon - Agency - Contract
 location: Manchester
@@ -1460,7 +1520,7 @@ title: Sales and Lettings Administrator / Progressor
 company: Stevenson Whyte - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2538941
+job_id: jobg8-2573447
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1776,7 +1836,7 @@ job_id: nhs-5769521
 reason: Approved conservative Manchester launch catchment.
 ---
 
-## REVIEW (44)
+## REVIEW (45)
 
 ---
 action: 
@@ -1942,7 +2002,7 @@ title: Credit Control Associate
 company: Robert Walters - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2538272
+job_id: jobg8-2573505
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 
@@ -1978,7 +2038,7 @@ title: Graduate Accounts Payable
 company: Robert Walters - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2534300
+job_id: jobg8-2571100
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 
@@ -2158,7 +2218,7 @@ title: Purchase Ledger
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2534100
+job_id: jobg8-2570979
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 
@@ -2303,6 +2363,18 @@ company: Oscar Technology - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2557149
+reason: No approved Manchester catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2569166
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 

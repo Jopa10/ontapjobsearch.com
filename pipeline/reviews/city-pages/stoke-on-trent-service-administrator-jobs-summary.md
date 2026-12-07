@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 86
+- automatic review: 85
 - automatic exclude: 0
 - effective include: 6
-- effective review: 86
+- effective review: 85
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: jobg8-23643_225898450
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (86)
+## REVIEW (85)
 
 ---
 action: 
@@ -515,18 +515,6 @@ company: The Friary School
 location: Lichfield
 source: Teaching Vacancies
 job_id: teaching-vacancies-finance-assistant-the-friary-school
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Officer
-company: Trinity House Group - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-2409929
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

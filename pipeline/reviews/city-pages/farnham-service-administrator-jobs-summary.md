@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 190
+- automatic review: 192
 - automatic exclude: 0
 - effective include: 6
-- effective review: 190
+- effective review: 192
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -56,7 +56,7 @@ title: Conveyancing Paralegal
 company: Reed - Agency - Permanent
 location: Farnham
 source: JobG8
-job_id: jobg8-2536288
+job_id: jobg8-2572264
 reason: Exact approved Farnham workplace.
 ---
 
@@ -68,7 +68,7 @@ title: Legal Secretary
 company: Reed - Agency - Permanent
 location: Farnham
 source: JobG8
-job_id: jobg8-2536035
+job_id: jobg8-2572105
 reason: Exact approved Farnham workplace.
 ---
 
@@ -96,7 +96,7 @@ job_id: jobg8-23643_225825665
 reason: Exact approved Farnham workplace.
 ---
 
-## REVIEW (190)
+## REVIEW (192)
 
 ---
 action: 
@@ -451,18 +451,6 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: HCRG Care Group
-location: Woking, GU21 5SB
-source: NHS Jobs
-job_id: nhs-5734334
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
 company: Office Angels - Agency - Permanent
 location: Surrey
 source: JobG8
@@ -658,7 +646,7 @@ title: Case Coordinator - Medical Repatriation
 company: Lifesupport Air Medical Services - Agency - Permanent
 location: Woking
 source: JobG8
-job_id: jobg8-2534500
+job_id: jobg8-2571360
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -706,7 +694,7 @@ title: Clinical Coordinator
 company: Specsavers - Company - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2540941
+job_id: jobg8-2574949
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -766,7 +754,7 @@ title: Conveyancing Assistant
 company: Reed - Agency - Permanent
 location: Woking
 source: JobG8
-job_id: jobg8-2536263
+job_id: jobg8-2572239
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -778,7 +766,7 @@ title: Conveyancing Assistant
 company: Reed - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2536294
+job_id: jobg8-2572270
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -790,7 +778,7 @@ title: Conveyancing Legal Secretary
 company: Reed - Agency - Permanent
 location: Caterham
 source: JobG8
-job_id: jobg8-2536020
+job_id: jobg8-2572090
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -874,7 +862,7 @@ title: CRM Campaign Manager - Demand Generation & Shop App
 company: Randstad Technologies - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2540520
+job_id: jobg8-2574645
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1054,7 +1042,7 @@ title: Experienced Family Paralegal
 company: Reed - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2536034
+job_id: jobg8-2572104
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1090,7 +1078,19 @@ title: Finance Assistant
 company: Cameron James - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2539171
+job_id: jobg8-2574029
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: CMA Recruitment Group - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-2574486
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1126,7 +1126,7 @@ title: FInance Assistant
 company: Huntress - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2539657
+job_id: jobg8-2574204
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1186,7 +1186,7 @@ title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2534502
+job_id: jobg8-2571362
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1294,7 +1294,7 @@ title: Franchise Marketing Manager
 company: Enterprise Mobility - Company - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2538482
+job_id: jobg8-2573574
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1366,7 +1366,7 @@ title: HR Coordinator
 company: Reed - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2536609
+job_id: jobg8-2572535
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1702,7 +1702,7 @@ title: Part time Payroll Administrator
 company: Source4 Personnel Solutions - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2535438
+job_id: jobg8-2571736
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1895,6 +1895,18 @@ company: Proactive Global - Agency - Contract
 location: Redhill
 source: JobG8
 job_id: jobg8-23643_225817042
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Quality Administrator
+company: Nescot - Company - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-108425129
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -2327,6 +2339,18 @@ company: Huntress - Crawley - Agency - Temporary
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225855115
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Credit Controller
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-2569369
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

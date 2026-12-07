@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 96
+- automatic review: 99
 - automatic exclude: 42
 - effective include: 8
-- effective review: 96
+- effective review: 99
 - effective exclude: 42
 
 ## INCLUDE (8)
@@ -44,7 +44,7 @@ title: Bookkeeper
 company: Window Mart - Agency - Permanent
 location: Horsham
 source: JobG8
-job_id: jobg8-2535914
+job_id: jobg8-2572127
 reason: Exact approved Horsham workplace.
 ---
 
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225825157
 reason: Exact approved Horsham workplace.
 ---
 
-## REVIEW (96)
+## REVIEW (99)
 
 ---
 action: 
@@ -239,6 +239,18 @@ company: SRM RECRUITMENT LIMITED - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-2548235
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Care UK - Company - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-108419709
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -691,10 +703,22 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
+company: CMA Recruitment Group - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225909914
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
 company: Harvey John - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2540490
+job_id: jobg8-2574610
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -1110,6 +1134,18 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
+title: Resourcing Coordinator
+company: Newrest-All Limited - Agency - Temporary
+location: Sussex
+source: JobG8
+job_id: jobg8-108422819
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Administrator
 company: Hamptons - Agency - Permanent
 location: Sussex
@@ -1198,7 +1234,7 @@ title: Stores and Purchasing Assistant
 company: Terry Parris Associates Ltd - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2525748
+job_id: jobg8-2572478
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -1242,24 +1278,24 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Venue Administration Officer
-company: Lewes Town Council - Agency - Permanent
-location: Lewes
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Sussex
 source: JobG8
-job_id: jobg8-23643_225891152
-reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
+job_id: jobg8-2569156
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Weekend Activities Coordinator
-company: Caring Homes Group - Agency - Permanent
-location: Sussex
+title: Venue Administration Officer
+company: Lewes Town Council - Agency - Permanent
+location: Lewes
 source: JobG8
-job_id: jobg8-2406038
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+job_id: jobg8-23643_225891152
+reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

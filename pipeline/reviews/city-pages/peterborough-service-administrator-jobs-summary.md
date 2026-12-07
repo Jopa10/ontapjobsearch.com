@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 30
+- Effective included jobs: 29
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 30
+- automatic include: 29
 - automatic review: 5
 - automatic exclude: 42
-- effective include: 30
+- effective include: 29
 - effective review: 5
 - effective exclude: 42
 
-## INCLUDE (30)
+## INCLUDE (29)
 
 ---
 action: 
@@ -225,18 +225,6 @@ company: Berry Recruitment - Agency - Temporary
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225900650
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Deputy Special Educational Needs Coordinator
-company: Inspire Education Group - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-108340821
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -477,10 +465,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Accounts Payable
-company: Michael Page Finance - Agency - Permanent
+company: Michael Page - Agency - Temporary
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2536780
+job_id: jobg8-23643_225898575
 reason: Separate employment market.
 ---
 
@@ -528,7 +516,7 @@ title: Client Support Administrator
 company: Brevere Group - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2524463
+job_id: jobg8-2569569
 reason: Separate employment market.
 ---
 
@@ -780,7 +768,7 @@ title: Litigation Legal Secretary
 company: Oculus Legal Group - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2535863
+job_id: jobg8-2571669
 reason: Separate employment market.
 ---
 

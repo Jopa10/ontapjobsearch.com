@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 119
+- automatic review: 121
 - automatic exclude: 0
 - effective include: 0
-- effective review: 119
+- effective review: 121
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (119)
+## REVIEW (121)
 
 ---
 action: 
@@ -378,6 +378,18 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Commercial Brand Manager
+company: Refresco Drinks UK Limited - Agency - Temporary
+location: Leicestershire
+source: JobG8
+job_id: jobg8-108387621
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Communications & Marketing Manager
 company: Michael Page - Agency - Contract
 location: Leicestershire
@@ -534,6 +546,18 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Estimator / Sales Coordinator
+company: Simtec Materials Testing - Agency - Permanent
+location: Leicestershire
+source: JobG8
+job_id: jobg8-108330940
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Administrator
 company: Pertemps North Midlands - Agency - Temporary
 location: Leicestershire
@@ -634,7 +658,7 @@ title: Financial Services Administrator
 company: North Oak Recruitment Ltd - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2535121
+job_id: jobg8-2571628
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -874,7 +898,7 @@ title: Marketing Coordinator (HubSpot)
 company: GBR Recruitment Ltd - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2536008
+job_id: jobg8-2572078
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -886,7 +910,7 @@ title: Marketing Coordinator (HubSpot)
 company: GBR Recruitment Ltd - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2536010
+job_id: jobg8-2572080
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -994,7 +1018,7 @@ title: Part-Time Digital Marketer
 company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2538751
+job_id: jobg8-2573779
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -1174,7 +1198,7 @@ title: Purchase Ledger Clerk
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Leicester
 source: JobG8
-job_id: jobg8-2539795
+job_id: jobg8-2574257
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -1223,18 +1247,6 @@ company: Spire Healthcare - Company - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225868585
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist/Administrator
-company: Heath Lane Academy
-location: Leicester
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-administrator-heath-lane-academy
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -1439,6 +1451,18 @@ company: Eaton Syalon Ltd - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225825174
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Leicestershire
+source: JobG8
+job_id: jobg8-2569164
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

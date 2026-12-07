@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 41
+- Effective included jobs: 40
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 41
-- automatic review: 8
+- automatic include: 40
+- automatic review: 9
 - automatic exclude: 0
-- effective include: 41
-- effective review: 8
+- effective include: 40
+- effective review: 9
 - effective exclude: 0
 
-## INCLUDE (41)
+## INCLUDE (40)
 
 ---
 action: 
@@ -428,7 +428,7 @@ title: Project Assistant
 company: Riverside Group - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2534357
+job_id: jobg8-2571327
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -441,18 +441,6 @@ company: Adecco - Agency - Temporary
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225881909
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase ledger clerk
-company: Adele Carr Recruitment Limited - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2533054
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -516,7 +504,7 @@ job_id: jobg8-23643_225905807
 reason: Approved conservative Liverpool launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (9)
 
 ---
 action: 
@@ -526,7 +514,7 @@ title: Accounts Payable
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Merseyside
 source: JobG8
-job_id: jobg8-2535992
+job_id: jobg8-2572063
 reason: Broad county location; review before Liverpool inclusion.
 ---
 
@@ -538,7 +526,7 @@ title: Accounts Payable Clerk
 company: NC Associates - Agency - Permanent
 location: Merseyside
 source: JobG8
-job_id: jobg8-2532569
+job_id: jobg8-2570082
 reason: Broad county location; review before Liverpool inclusion.
 ---
 
@@ -611,6 +599,18 @@ company: Michael Page Finance - Agency - Permanent
 location: Merseyside
 source: JobG8
 job_id: jobg8-2554261
+reason: Broad county location; review before Liverpool inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Merseyside
+source: JobG8
+job_id: jobg8-2569165
 reason: Broad county location; review before Liverpool inclusion.
 ---
 

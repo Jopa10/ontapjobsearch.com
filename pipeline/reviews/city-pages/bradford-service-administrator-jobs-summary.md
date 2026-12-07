@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 27
-- automatic review: 56
-- automatic exclude: 150
+- automatic review: 54
+- automatic exclude: 146
 - effective include: 27
-- effective review: 56
-- effective exclude: 150
+- effective review: 54
+- effective exclude: 146
 
 ## INCLUDE (27)
 
@@ -44,7 +44,7 @@ title: Accounts Assistant
 company: Elevation Recruitment Group - Agency - Permanent
 location: Bradford
 source: JobG8
-job_id: jobg8-2536399
+job_id: jobg8-2572498
 reason: Approved Bradford catchment.
 ---
 
@@ -348,7 +348,7 @@ job_id: jobg8-2465932
 reason: Approved Bradford catchment.
 ---
 
-## REVIEW (56)
+## REVIEW (54)
 
 ---
 action: 
@@ -358,7 +358,7 @@ title: 6 month FTC - Credit Controller
 company: Michael Page Finance - Agency - Permanent
 location: Castleford
 source: JobG8
-job_id: jobg8-2539637
+job_id: jobg8-2574122
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -510,18 +510,6 @@ reason: No approved Bradford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Control - Bradford
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2533248
-reason: No approved Bradford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Control - Leeds City Centre
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Yorkshire
@@ -646,7 +634,7 @@ title: Financial and Sales Administrator
 company: Modern Water - Agency - Permanent
 location: Wetherby
 source: JobG8
-job_id: jobg8-2525744
+job_id: jobg8-2569900
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -659,6 +647,18 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Sowerby Bridge
 source: JobG8
 job_id: jobg8-23643_225896025
+reason: No approved Bradford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: German Speaking Credit Controller
+company: Beyond Talent Solutions Limited - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-108407993
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -706,7 +706,7 @@ title: Legal Secretary
 company: SJC Partners - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2539330
+job_id: jobg8-2573989
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -755,18 +755,6 @@ company: Futures - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2566089
-reason: No approved Bradford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Specialist - Public Relations - Myton
-company: WM Morrisons - Company - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2505364
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -827,18 +815,6 @@ company: Headstar - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2556684
-reason: No approved Bradford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Hireful - Company - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-108382662
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -910,7 +886,7 @@ title: Sales Ledger
 company: Axon Moore Group Ltd - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2540234
+job_id: jobg8-2574525
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -1022,7 +998,7 @@ job_id: jobg8-2445737
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (150)
+## EXCLUDE (146)
 
 ---
 action: 
@@ -1092,7 +1068,7 @@ title: Accounts Assistant
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2539649
+job_id: jobg8-2574134
 reason: Separate employment market.
 ---
 
@@ -1140,7 +1116,7 @@ title: Accounts Assistant
 company: Proman UK - Agency - Permanent
 location: Halifax
 source: JobG8
-job_id: jobg8-2535725
+job_id: jobg8-2572020
 reason: Separate employment market.
 ---
 
@@ -1164,7 +1140,7 @@ title: Accounts Payable
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Wakefield
 source: JobG8
-job_id: jobg8-2525723
+job_id: jobg8-2569880
 reason: Separate employment market.
 ---
 
@@ -1176,7 +1152,7 @@ title: Accounts Receivable
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2532792
+job_id: jobg8-2570209
 reason: Separate employment market.
 ---
 
@@ -1189,18 +1165,6 @@ company: Talent-UK Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225868390
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrative Assistant
-company: The Mid Yorkshire Teaching NHS Trust
-location: Dewsbury, WF13 4HS
-source: NHS Jobs
-job_id: nhs-5752537
 reason: Separate employment market.
 ---
 
@@ -1248,19 +1212,7 @@ title: Administrator
 company: Lucy Walker Recruitment Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2533023
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: Northpoint Wellbeing Ltd
-location: Halifax, HX1 1TA
-source: NHS Jobs
-job_id: nhs-5730496
+job_id: jobg8-2570352
 reason: Separate employment market.
 ---
 
@@ -1380,7 +1332,7 @@ title: Bookkeeper
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2539813
+job_id: jobg8-2574321
 reason: Separate employment market.
 ---
 
@@ -1608,7 +1560,7 @@ title: Credit Control Coordinator
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Wakefield
 source: JobG8
-job_id: jobg8-2538244
+job_id: jobg8-2573420
 reason: Separate employment market.
 ---
 
@@ -1704,7 +1656,7 @@ title: Credit Controller
 company: Synergem Recruitment - Agency - Permanent
 location: Wakefield
 source: JobG8
-job_id: jobg8-2535692
+job_id: jobg8-2571897
 reason: Separate employment market.
 ---
 
@@ -2052,7 +2004,7 @@ title: Finance Assistant - Reduced Hours
 company: Fin Search Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2537397
+job_id: jobg8-2572904
 reason: Separate employment market.
 ---
 
@@ -2544,7 +2496,7 @@ title: Purchase Ledger Assistant
 company: JHE & Partners - Agency - Permanent
 location: Halifax
 source: JobG8
-job_id: jobg8-2534877
+job_id: jobg8-2571530
 reason: Separate employment market.
 ---
 
@@ -2593,18 +2545,6 @@ company: Edgerton Dental Clinic - Agency - Permanent
 location: Huddersfield
 source: JobG8
 job_id: jobg8-23643_225820118
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: Lepton & Kirkheaton Surgeries
-location: Huddersfield, HD8 0HH, HUDDERSFIELD, HD5 0ET
-source: NHS Jobs
-job_id: nhs-5728967
 reason: Separate employment market.
 ---
 
@@ -2809,17 +2749,5 @@ company: Leeds Teaching Hospitals
 location: Leeds, LS1 3EX
 source: NHS Jobs
 job_id: nhs-5771638
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Ward Clerk.
-company: Leeds Teaching Hospitals
-location: Leeds, LS9 7TF
-source: NHS Jobs
-job_id: nhs-5745869
 reason: Separate employment market.
 ---

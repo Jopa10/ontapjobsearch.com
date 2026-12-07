@@ -4,7 +4,7 @@
 - Live route: `/dartford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
+- automatic include: 10
 - automatic review: 115
-- automatic exclude: 37
-- effective include: 11
+- automatic exclude: 36
+- effective include: 10
 - effective review: 115
-- effective exclude: 37
+- effective exclude: 36
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: RIGHT MATCH RECRUITMENT GROUP LIMITED - Agency - Permanent
 location: Dartford
 source: JobG8
 job_id: jobg8-2545781
-reason: Exact approved Dartford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Kent and Medway Mental Health NHS Trust
-location: Dartford, DA1 2DL
-source: NHS Jobs
-job_id: nhs-5766760
 reason: Exact approved Dartford workplace.
 ---
 
@@ -574,7 +562,7 @@ title: Credit Controller
 company: Michael Page Finance - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2535128
+job_id: jobg8-2571635
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -586,7 +574,7 @@ title: Credit controller
 company: Michael Page Finance - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2537868
+job_id: jobg8-2573329
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -730,7 +718,7 @@ title: Family Legal Secretary
 company: Recruitment Solutions - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2536280
+job_id: jobg8-2572256
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -850,7 +838,7 @@ title: Junior Accounts Receivable Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2535546
+job_id: jobg8-2571938
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -1042,7 +1030,7 @@ title: People Engagement Officer
 company: Reed - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2532614
+job_id: jobg8-2570125
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -1318,7 +1306,7 @@ title: Senior Marketing Executive
 company: TN Recruits - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2536044
+job_id: jobg8-2572154
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -1450,7 +1438,7 @@ title: Temporary Finance Assistant
 company: Office Angels - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2533571
+job_id: jobg8-2570657
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -1474,7 +1462,7 @@ title: Term Time School Finance Officer
 company: Farrer Barnes Limited - Agency - Permanent
 location: Tonbridge
 source: JobG8
-job_id: jobg8-2535434
+job_id: jobg8-2571732
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -1538,7 +1526,7 @@ job_id: jobg8-23643_225850698
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
-## EXCLUDE (37)
+## EXCLUDE (36)
 
 ---
 action: 
@@ -1573,18 +1561,6 @@ company: Kent and Medway Mental Health NHS Trust
 location: Maidstone, ME14 5DY
 source: NHS Jobs
 job_id: nhs-5760083
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: Kent and Medway Mental Health NHS Trust
-location: Canterbury, CT1 1AZ
-source: NHS Jobs
-job_id: nhs-5761531
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 
@@ -1752,7 +1728,7 @@ title: Family Legal Secretary
 company: Reed - Agency - Permanent
 location: Folkestone
 source: JobG8
-job_id: jobg8-2537729
+job_id: jobg8-2573162
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 

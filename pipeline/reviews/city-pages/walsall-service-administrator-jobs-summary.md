@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 64
+- automatic review: 63
 - automatic exclude: 0
 - effective include: 12
-- effective review: 64
+- effective review: 63
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225863811
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (64)
+## REVIEW (63)
 
 ---
 action: 
@@ -190,7 +190,7 @@ title: Account Assistant
 company: SF Partners - Agency - Permanent
 location: West Bromwich
 source: JobG8
-job_id: jobg8-2536325
+job_id: jobg8-2572298
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -235,18 +235,6 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: Pertemps Black Country Perms - Agency - Permanent
-location: Dudley
-source: JobG8
-job_id: jobg8-2525224
-reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
 company: Robert Half - Agency - Permanent
 location: Wolverhampton
 source: JobG8
@@ -262,7 +250,7 @@ title: Accounts Assistant - Immediate Start
 company: Mitchell Adam - Agency - Permanent
 location: Oldbury
 source: JobG8
-job_id: jobg8-2524583
+job_id: jobg8-2569553
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -418,7 +406,7 @@ title: Bookkeeper
 company: ENB Recruitment and Training Limited - Agency - Permanent
 location: Dudley
 source: JobG8
-job_id: jobg8-2539285
+job_id: jobg8-2573946
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

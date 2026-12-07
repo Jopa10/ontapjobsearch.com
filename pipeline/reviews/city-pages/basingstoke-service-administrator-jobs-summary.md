@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 174
+- automatic review: 172
 - automatic exclude: 0
 - effective include: 9
-- effective review: 174
+- effective review: 172
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -80,7 +80,7 @@ title: Finance Assistant
 company: Howett Thorpe - Agency - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-2534898
+job_id: jobg8-2572586
 reason: Exact approved Basingstoke workplace.
 ---
 
@@ -132,7 +132,7 @@ job_id: jobg8-2538203
 reason: Exact approved Basingstoke workplace.
 ---
 
-## REVIEW (174)
+## REVIEW (172)
 
 ---
 action: 
@@ -239,18 +239,6 @@ company: Attega Group Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225818966
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Romsey, SO51 7ZA
-source: NHS Jobs
-job_id: nhs-5741958
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -382,7 +370,7 @@ title: Bookkeeper
 company: CMA Recruitment Group - Agency - Permanent
 location: Portsmouth
 source: JobG8
-job_id: jobg8-2525905
+job_id: jobg8-2570049
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -394,7 +382,7 @@ title: Bookkeeper
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2534808
+job_id: jobg8-2571402
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -490,7 +478,7 @@ title: Client Bookkeeper
 company: Accountability Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2539040
+job_id: jobg8-2573801
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -550,7 +538,7 @@ title: Credit Controller
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2535446
+job_id: jobg8-2571744
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -586,7 +574,7 @@ title: Credit Controller
 company: Wade Macdonald - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2532575
+job_id: jobg8-2570088
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -779,18 +767,6 @@ company: Find Recruitment Group LTD - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225906527
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Dental Receptionist
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Southampton, SO16 9QX
-source: NHS Jobs
-job_id: nhs-5740686
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1522,7 +1498,7 @@ title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2533796
+job_id: jobg8-2570821
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1534,7 +1510,7 @@ title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2538011
+job_id: jobg8-2573280
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1990,7 +1966,7 @@ title: School First Aider / Administration Assistant
 company: AWD online - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2534652
+job_id: jobg8-2571438
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 

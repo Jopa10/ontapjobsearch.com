@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 37
 - automatic review: 5
-- automatic exclude: 35
+- automatic exclude: 34
 - effective include: 37
 - effective review: 5
-- effective exclude: 35
+- effective exclude: 34
 
 ## INCLUDE (37)
 
@@ -53,10 +53,10 @@ action:
 decision: include
 automatic_decision: include
 title: Accounts Payable
-company: Michael Page Finance - Agency - Permanent
+company: Michael Page - Agency - Temporary
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2536780
+job_id: jobg8-23643_225898575
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -80,7 +80,7 @@ title: Client Support Administrator
 company: Brevere Group - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2524463
+job_id: jobg8-2569569
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -308,7 +308,7 @@ title: Litigation Legal Secretary
 company: Oculus Legal Group - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2535863
+job_id: jobg8-2571669
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -530,7 +530,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (35)
+## EXCLUDE (34)
 
 ---
 action: 
@@ -769,18 +769,6 @@ company: Berry Recruitment - Agency - Temporary
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225900650
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Deputy Special Educational Needs Coordinator
-company: Inspire Education Group - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-108340821
 reason: Separate employment market.
 ---
 

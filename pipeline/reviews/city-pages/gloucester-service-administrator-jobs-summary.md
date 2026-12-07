@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 65
+- automatic review: 63
 - automatic exclude: 0
 - effective include: 16
-- effective review: 65
+- effective review: 63
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -216,7 +216,7 @@ job_id: jobg8-23643_225820783
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (65)
+## REVIEW (63)
 
 ---
 action: 
@@ -402,23 +402,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Care Navigator / Receptionist
-company: Sixways
-location: Cheltenham, GL52 6HS
-source: NHS Jobs
-job_id: nhs-5729034
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Client Bookkeeper
 company: Trial Balance Consulting - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2539042
+job_id: jobg8-2573803
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -887,18 +875,6 @@ company: Autograph Specialist Recruitment - Agency - Permanent
 location: Lydney
 source: JobG8
 job_id: jobg8-23643_225837752
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Support Executive - Luxury Brand!
-company: Anderson Recruitment - Agency - Permanent
-location: Stroud
-source: JobG8
-job_id: jobg8-108328336
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

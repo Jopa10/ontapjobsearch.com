@@ -130,7 +130,7 @@ title: Accounts Assistant
 company: RG Consultancy Ltd - Agency - Permanent
 location: Dukinfield
 source: JobG8
-job_id: jobg8-2538745
+job_id: jobg8-2573773
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

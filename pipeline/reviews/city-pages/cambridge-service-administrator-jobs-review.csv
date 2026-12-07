@@ -1,9 +1,9 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-23643_225846603,Accounts Assistant,EC Resourcing - Agency - Contract,Cambridge,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
 include,jobg8-2437712,Accounts Assistant,Reed - Agency - Permanent,Cambridge,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
-include,jobg8-2536780,Accounts Payable,Michael Page Finance - Agency - Permanent,Cambridgeshire,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
+include,jobg8-23643_225898575,Accounts Payable,Michael Page - Agency - Temporary,Cambridgeshire,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
 include,jobg8-23643_225846373,Accounts Payable Officer,Eclectic Recruitment - Agency - Permanent,Cambridgeshire,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
-include,jobg8-2524463,Client Support Administrator,Brevere Group - Agency - Permanent,Cambridge,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
+include,jobg8-2569569,Client Support Administrator,Brevere Group - Agency - Permanent,Cambridge,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
 include,jobg8-2553407,Company Secretary,Pure Resourcing Solutions - Agency - Permanent,Cambridge,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
 include,jobg8-2567304,Conveyancing Assistant,SJC Partners - Agency - Permanent,Cambridgeshire,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
 include,jobg8-2555849,Conveyancing Legal Assistant,Reed - Agency - Permanent,Cambridge,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
@@ -22,7 +22,7 @@ include,jobg8-23643_225834550,Income Administrator,Addenbrooke's Charitable Trus
 include,jobg8-23643_225869426,Internal Sales & Account Coordinator,Unity Resourcing Ltd - Agency - Permanent,Cambridge,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
 include,jobg8-2562649,Legal Administrator,Reed - Agency - Permanent,Cambridge,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
 include,jobg8-2555844,Legal Secretary - Excellent Benefits & Environment,Reed - Agency - Permanent,Cambridgeshire,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
-include,jobg8-2535863,Litigation Legal Secretary,Oculus Legal Group - Agency - Permanent,Cambridgeshire,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
+include,jobg8-2571669,Litigation Legal Secretary,Oculus Legal Group - Agency - Permanent,Cambridgeshire,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
 include,jobg8-2567174,Litigation Paralegal,Law Staff Limited - Agency - Permanent,Cambridgeshire,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
 include,jobg8-23643_225847939,Maintenance Administrator,Curve Recruitment - Agency - Permanent,Cambridge,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
 include,jobg8-23643_225818495,Marketing Coordinator,Thurlow Resource Solutions - Agency - Permanent,Cambridge,JobG8,include,include,Approved conservative Cambridge launch catchment.,cambridge,cambridge-service-administrator-jobs
@@ -61,7 +61,6 @@ exclude,jobg8-23643_225831687,Credit Controller,Seismic Recruitment - Agency - C
 exclude,jobg8-2505699,Credit Controller,Seismic Recruitment - Agency - Permanent,Peterborough,JobG8,exclude,exclude,Separate employment market.,peterborough,cambridge-service-administrator-jobs
 exclude,jobg8-23643_225831803,Credit Controller / Accounts Receivable Specialist,Entech Technical Solutions Limited - Agency - Contract,Peterborough,JobG8,exclude,exclude,Separate employment market.,peterborough,cambridge-service-administrator-jobs
 exclude,jobg8-23643_225900650,Data Entry Clerk,Berry Recruitment - Agency - Temporary,Peterborough,JobG8,exclude,exclude,Separate employment market.,peterborough,cambridge-service-administrator-jobs
-exclude,jobg8-108340821,Deputy Special Educational Needs Coordinator,Inspire Education Group - Agency - Permanent,Peterborough,JobG8,exclude,exclude,Separate employment market.,peterborough,cambridge-service-administrator-jobs
 exclude,jobg8-23643_225821578,Document Controller,Astute People - Agency - Permanent,Peterborough,JobG8,exclude,exclude,Separate employment market.,peterborough,cambridge-service-administrator-jobs
 exclude,jobg8-23643_225852564,Finance & Accounts Coordinator,Huntress - Agency - Permanent,Peterborough,JobG8,exclude,exclude,Separate employment market.,peterborough,cambridge-service-administrator-jobs
 exclude,jobg8-2553275,Finance Assistant,Exact Sourcing Ltd - Agency - Permanent,Peterborough,JobG8,exclude,exclude,Separate employment market.,peterborough,cambridge-service-administrator-jobs

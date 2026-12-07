@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 28
+- Effective included jobs: 27
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 28
-- automatic review: 71
+- automatic include: 27
+- automatic review: 68
 - automatic exclude: 0
-- effective include: 28
-- effective review: 71
+- effective include: 27
+- effective review: 68
 - effective exclude: 0
 
-## INCLUDE (28)
+## INCLUDE (27)
 
 ---
 action: 
@@ -232,18 +232,6 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Receptionist
-company: Walnut Tree Health Centre
-location: Milton Keynes, MK7 7PB
-source: NHS Jobs
-job_id: nhs-5750304
-reason: Exact approved Milton Keynes workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Administrator
 company: Connells Group HQ - Agency - Permanent
 location: Milton Keynes
@@ -360,7 +348,7 @@ job_id: jobg8-2444286
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (71)
+## REVIEW (68)
 
 ---
 action: 
@@ -467,30 +455,6 @@ company: Reed - Agency - Permanent
 location: Aylesbury
 source: JobG8
 job_id: jobg8-2556925
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Apprentice Clinical Correspondence Co-Ordinator
-company: INSPIRO LEARNING LIMITED - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2536897
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Apprentice Medical Receptionist
-company: INSPIRO LEARNING LIMITED - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2536896
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -982,7 +946,7 @@ title: Payroll Administrator
 company: Reed - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2533614
+job_id: jobg8-2570838
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -994,7 +958,7 @@ title: Payroll Administrator
 company: Robert Walters - Agency - Permanent
 location: Aylesbury
 source: JobG8
-job_id: jobg8-2533929
+job_id: jobg8-2571023
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -1019,18 +983,6 @@ company: Trinity Resource Solutions - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225895469
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchasing Assistant / Stores Person
-company: Proactive Global - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-23643_225812084
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -1138,7 +1090,7 @@ title: Senior Digital Product Executive
 company: The Perfume Shop - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2524765
+job_id: jobg8-2569657
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -1174,7 +1126,7 @@ title: Social Media & Influencer Manager
 company: The Perfume Shop - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2524763
+job_id: jobg8-2569655
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

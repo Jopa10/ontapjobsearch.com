@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 59
+- automatic review: 58
 - automatic exclude: 0
 - effective include: 14
-- effective review: 59
+- effective review: 58
 - effective exclude: 0
 
 ## INCLUDE (14)
@@ -192,7 +192,7 @@ job_id: jobg8-23643_225851894
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (59)
+## REVIEW (58)
 
 ---
 action: 
@@ -238,7 +238,7 @@ title: Accounts Assistant
 company: Get Recruited (UK) Ltd - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2532889
+job_id: jobg8-2570380
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -274,7 +274,7 @@ title: Accounts Payable Assistant (FTC)
 company: Absolute Recruit - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2533042
+job_id: jobg8-2570395
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -887,18 +887,6 @@ company: SUEZ UK - Agency - Permanent
 location: Luton
 source: JobG8
 job_id: jobg8-23643_225863307
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Warehouse Operations Administrator
-company: Menzies Distribution Solutions - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-29049_job.3MeZSU5dLyG67KLBoSM3lvUR7md
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

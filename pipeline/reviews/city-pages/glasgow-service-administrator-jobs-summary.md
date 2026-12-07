@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 45
-- automatic review: 3
+- automatic review: 4
 - automatic exclude: 0
 - effective include: 45
-- effective review: 3
+- effective review: 4
 - effective exclude: 0
 
 ## INCLUDE (45)
@@ -92,7 +92,7 @@ title: Bookkeeper
 company: ICONIC RESOURCING LTD - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2525815
+job_id: jobg8-2570033
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -564,7 +564,7 @@ job_id: jobg8-23643_225860464
 reason: Approved conservative Glasgow launch catchment.
 ---
 
-## REVIEW (3)
+## REVIEW (4)
 
 ---
 action: 
@@ -587,6 +587,18 @@ company: The Portfolio Group - Agency - Permanent
 location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225898386
+reason: No approved Glasgow catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Lanarkshire
+source: JobG8
+job_id: jobg8-2569161
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

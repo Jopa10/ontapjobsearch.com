@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 87
+- automatic review: 83
 - automatic exclude: 0
 - effective include: 12
-- effective review: 87
+- effective review: 83
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -116,7 +116,7 @@ title: Payroll Administrator
 company: Robert Walters - Agency - Permanent
 location: Aylesbury
 source: JobG8
-job_id: jobg8-2533929
+job_id: jobg8-2571023
 reason: Exact approved Aylesbury workplace.
 ---
 
@@ -168,7 +168,7 @@ job_id: teaching-vacancies-school-administrator-part-time-oakley-church-of-engla
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (87)
+## REVIEW (83)
 
 ---
 action: 
@@ -239,30 +239,6 @@ company: Equation Recruitment - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225506226
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Apprentice Clinical Correspondence Co-Ordinator
-company: INSPIRO LEARNING LIMITED - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2536897
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Apprentice Medical Receptionist
-company: INSPIRO LEARNING LIMITED - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2536896
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -846,18 +822,6 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Part Time Receptionist
-company: Walnut Tree Health Centre
-location: Milton Keynes, MK7 7PB
-source: NHS Jobs
-job_id: nhs-5750304
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part-Time Office Administrator
 company: Risby Air Conditioning Co Ltd - Agency - Permanent
 location: Bourne End
@@ -946,7 +910,7 @@ title: Payroll Administrator
 company: Reed - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2533614
+job_id: jobg8-2570838
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -983,18 +947,6 @@ company: Trinity Resource Solutions - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225895469
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchasing Assistant / Stores Person
-company: Proactive Global - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-23643_225812084
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -1090,7 +1042,7 @@ title: Senior Digital Product Executive
 company: The Perfume Shop - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2524765
+job_id: jobg8-2569657
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -1150,7 +1102,7 @@ title: Social Media & Influencer Manager
 company: The Perfume Shop - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2524763
+job_id: jobg8-2569655
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

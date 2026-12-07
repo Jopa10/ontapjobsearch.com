@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 15
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 44
+- automatic include: 16
+- automatic review: 41
 - automatic exclude: 0
-- effective include: 15
-- effective review: 44
+- effective include: 16
+- effective review: 41
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (16)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: Quality Start - Agency - Contract
 location: Swindon
 source: JobG8
 job_id: jobg8-23643_225525172
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Collections Analyst / Credit Controller
+company: Quality Start - Agency - Permanent
+location: Swindon
+source: JobG8
+job_id: jobg8-2574215
 reason: Exact approved Swindon workplace.
 ---
 
@@ -204,7 +216,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (44)
+## REVIEW (41)
 
 ---
 action: 
@@ -214,7 +226,7 @@ title: Accounts Assistant
 company: Robert Half - Agency - Permanent
 location: Wiltshire
 source: JobG8
-job_id: jobg8-2540036
+job_id: jobg8-2574406
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -378,18 +390,6 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: Examinations Administrator
-company: Hardenhuish School
-location: Chippenham
-source: Teaching Vacancies
-job_id: teaching-vacancies-examinations-administrator-hardenhuish-school
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Excel & Data Administrator
 company: Adecco - Agency - Temporary
 location: Trowbridge
@@ -466,7 +466,7 @@ title: Legal Assistant - Commercial Property
 company: 360 Recruitment - Agency - Permanent
 location: Marlborough
 source: JobG8
-job_id: jobg8-2537860
+job_id: jobg8-2573321
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -478,7 +478,7 @@ title: Legal Assistant - Commercial Property
 company: 360 Recruitment - Agency - Permanent
 location: Marlborough
 source: JobG8
-job_id: jobg8-2537862
+job_id: jobg8-2573323
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -582,18 +582,6 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger
-company: CMA Recruitment Group - Agency - Permanent
-location: Salisbury
-source: JobG8
-job_id: jobg8-23643_225812184
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Clerk / Finance Administrator
 company: Casali Recruitment - Agency - Permanent
 location: Chippenham
@@ -635,18 +623,6 @@ company: Consult2Recruit - Agency - Permanent
 location: Devizes
 source: JobG8
 job_id: jobg8-23643_225672054
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Administrative Assistant
-company: Charter Primary School
-location: Chippenham
-source: Teaching Vacancies
-job_id: teaching-vacancies-school-administrative-assistant-charter-primary-school
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 

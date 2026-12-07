@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 66
+- automatic review: 65
 - automatic exclude: 0
 - effective include: 7
-- effective review: 66
+- effective review: 65
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225909310
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (66)
+## REVIEW (65)
 
 ---
 action: 
@@ -131,18 +131,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Somerset
 source: JobG8
 job_id: jobg8-2554992
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Admin and Attendance Officer
-company: Avanti Gardens School
-location: Bristol
-source: Teaching Vacancies
-job_id: teaching-vacancies-admin-and-attendance-officer-avanti-gardens-school
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -238,7 +226,7 @@ title: Client Support Administrator
 company: Titan Wealth Holdings Limited - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2540171
+job_id: jobg8-2574482
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -370,7 +358,7 @@ title: Developing Client Support Administrator
 company: Titan Wealth Holdings Limited - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2540131
+job_id: jobg8-2574483
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -622,7 +610,7 @@ title: Payroll Administrator
 company: Reed - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2534835
+job_id: jobg8-2571425
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -670,7 +658,7 @@ title: Project Assistant
 company: Riverside Group - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2539934
+job_id: jobg8-2574422
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -798,18 +786,6 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Sixth Form Administrator Role (Part-time)
-company: Yate Academy
-location: Yate
-source: Teaching Vacancies
-job_id: teaching-vacancies-sixth-form-administrator-role-part-time
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Social Media & Engagement Manager
 company: WinWink Ltd - Agency - Permanent
 location: Somerset
@@ -863,6 +839,18 @@ company: Staffline Divisions - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-108277024
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Somerset
+source: JobG8
+job_id: jobg8-2569157
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

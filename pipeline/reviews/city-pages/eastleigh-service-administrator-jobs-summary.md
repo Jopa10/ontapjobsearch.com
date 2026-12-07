@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 121
-- automatic exclude: 58
+- automatic review: 120
+- automatic exclude: 57
 - effective include: 4
-- effective review: 121
-- effective exclude: 58
+- effective review: 120
+- effective exclude: 57
 
 ## INCLUDE (4)
 
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225882630
 reason: Exact approved Eastleigh workplace.
 ---
 
-## REVIEW (121)
+## REVIEW (120)
 
 ---
 action: 
@@ -131,18 +131,6 @@ company: Attega Group Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225818966
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Romsey, SO51 7ZA
-source: NHS Jobs
-job_id: nhs-5741958
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -214,7 +202,7 @@ title: Bookkeeper
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2534808
+job_id: jobg8-2571402
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -262,7 +250,7 @@ title: Client Bookkeeper
 company: Accountability Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2539040
+job_id: jobg8-2573801
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -310,7 +298,7 @@ title: Credit Controller
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2535446
+job_id: jobg8-2571744
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -346,7 +334,7 @@ title: Credit Controller
 company: Wade Macdonald - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2532575
+job_id: jobg8-2570088
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -994,7 +982,7 @@ title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2533796
+job_id: jobg8-2570821
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -1006,7 +994,7 @@ title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2538011
+job_id: jobg8-2573280
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -1354,7 +1342,7 @@ title: School First Aider / Administration Assistant
 company: AWD online - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2534652
+job_id: jobg8-2571438
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -1526,7 +1514,7 @@ job_id: jobg8-23643_225900062
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
-## EXCLUDE (58)
+## EXCLUDE (57)
 
 ---
 action: 
@@ -1668,7 +1656,7 @@ title: Bookkeeper
 company: CMA Recruitment Group - Agency - Permanent
 location: Portsmouth
 source: JobG8
-job_id: jobg8-2525905
+job_id: jobg8-2570049
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1765,18 +1753,6 @@ company: Everywhen, part of the Ardonagh Group - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-2516382
-reason: The stated workplace belongs outside the approved Eastleigh employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Dental Receptionist
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Southampton, SO16 9QX
-source: NHS Jobs
-job_id: nhs-5740686
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1908,7 +1884,7 @@ title: Finance Assistant
 company: Howett Thorpe - Agency - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-2534898
+job_id: jobg8-2572586
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 

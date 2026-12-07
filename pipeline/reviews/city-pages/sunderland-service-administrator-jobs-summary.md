@@ -178,7 +178,7 @@ title: Accounts Payable
 company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2535040
+job_id: jobg8-2571555
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -318,18 +318,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Tyneside Surgical Services
-location: Gateshead, NE11 0HF
-source: NHS Jobs
-job_id: nhs-5735187
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator/Receptionist
 company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: Darlington, DL3 6HX
@@ -382,7 +370,7 @@ title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Darlington
 source: JobG8
-job_id: jobg8-2532670
+job_id: jobg8-2570248
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -394,7 +382,7 @@ title: Bookkeeper
 company: Si Recruitment - Agency - Permanent
 location: Cramlington
 source: JobG8
-job_id: jobg8-2535504
+job_id: jobg8-2571919
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -406,7 +394,7 @@ title: Bookkeeper
 company: Si Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2535582
+job_id: jobg8-2571954
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1006,7 +994,7 @@ title: Digital Designer
 company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2535772
+job_id: jobg8-2572047
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1019,18 +1007,6 @@ company: SRG - Agency - Contract
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225867486
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital Marketing Officer
-company: SRG - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2533252
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1090,7 +1066,7 @@ title: Engineering Administrator
 company: MTrec Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2535506
+job_id: jobg8-2571921
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1139,6 +1115,18 @@ company: Bernicia - Agency - Permanent
 location: Ashington
 source: JobG8
 job_id: jobg8-23643_225859244
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Officer
+company: Parkdean Resorts - Company - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-29110_22120
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1318,7 +1306,7 @@ title: Marketing Manager
 company: Ascent Resourcing Limited - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2523886
+job_id: jobg8-2569056
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1630,7 +1618,7 @@ title: Temporary Marketing Assistant - Newcastle City Centre
 company: Office Angels - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2538227
+job_id: jobg8-2573404
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1655,6 +1643,18 @@ company: Office Angels - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225876812
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2569167
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

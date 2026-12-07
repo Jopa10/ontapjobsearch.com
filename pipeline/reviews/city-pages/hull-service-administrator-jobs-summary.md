@@ -226,7 +226,7 @@ title: Credit Controller
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Beverley
 source: JobG8
-job_id: jobg8-2539174
+job_id: jobg8-2574032
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -286,7 +286,7 @@ title: Purchase Ledger Controller
 company: Headstar - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2524486
+job_id: jobg8-2569582
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -298,7 +298,7 @@ title: Sales Ledger Controller
 company: Headstar - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2524432
+job_id: jobg8-2569487
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

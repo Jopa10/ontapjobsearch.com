@@ -32,7 +32,7 @@ title: Account Manager, Exeter
 company: ASD - Agency - Permanent
 location: Exeter
 source: JobG8
-job_id: jobg8-2534595
+job_id: jobg8-2571282
 reason: Exact approved Exeter workplace.
 ---
 
@@ -124,18 +124,6 @@ reason: Exact approved Exeter workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Administrator
-company: WR HVAC - Agency - Contract
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225812149
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Finance Assistant
 company: BRC - Agency - Contract
 location: Exeter
@@ -201,6 +189,18 @@ company: Office Angels - Agency - Permanent
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225869835
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist - Emergency Department
+company: Royal Devon University Healthcare NHS Foundation Trust
+location: Exeter, EX2 5DW
+source: NHS Jobs
+job_id: nhs-5772947
 reason: Exact approved Exeter workplace.
 ---
 
@@ -478,7 +478,7 @@ title: Conveyancing Legal Assistant
 company: G2 Legal Limited - Agency - Permanent
 location: Totnes
 source: JobG8
-job_id: jobg8-2532605
+job_id: jobg8-2570116
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -490,7 +490,7 @@ title: Conveyancing Paralegal
 company: SJC Partners - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2539337
+job_id: jobg8-2574057
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -550,7 +550,7 @@ title: Credit Controller Part-time
 company: Yolk Recruitment Ltd - Agency - Permanent
 location: Plymouth
 source: JobG8
-job_id: jobg8-2537392
+job_id: jobg8-2572901
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -862,7 +862,7 @@ title: PR & Communications Coordinator
 company: North Devon Homes - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2535174
+job_id: jobg8-2571793
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -874,7 +874,7 @@ title: Private Client Legal Assistant
 company: SJC Partners - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2539338
+job_id: jobg8-2574058
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -946,7 +946,7 @@ title: Purchase Ledger Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2532651
+job_id: jobg8-2570237
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -982,7 +982,7 @@ title: Residential Conveyancing Legal Assistant
 company: G2 Legal Limited - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2535862
+job_id: jobg8-2571667
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

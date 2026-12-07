@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 97
+- automatic review: 100
 - automatic exclude: 35
 - effective include: 14
-- effective review: 97
+- effective review: 100
 - effective exclude: 35
 
 ## INCLUDE (14)
@@ -192,7 +192,7 @@ job_id: jobg8-23643_225864082
 reason: Exact approved Crawley workplace.
 ---
 
-## REVIEW (97)
+## REVIEW (100)
 
 ---
 action: 
@@ -311,6 +311,18 @@ company: SRM RECRUITMENT LIMITED - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-2548235
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Care UK - Company - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-108419709
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -763,10 +775,22 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
+company: CMA Recruitment Group - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225909914
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
 company: Harvey John - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2540490
+job_id: jobg8-2574610
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -1182,6 +1206,18 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
+title: Resourcing Coordinator
+company: Newrest-All Limited - Agency - Temporary
+location: Sussex
+source: JobG8
+job_id: jobg8-108422819
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales & Spares Administrator
 company: Pertemps Crawley - Agency - Temporary
 location: East Grinstead
@@ -1282,7 +1318,7 @@ title: Stores and Purchasing Assistant
 company: Terry Parris Associates Ltd - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2525748
+job_id: jobg8-2572478
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -1326,24 +1362,24 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Venue Administration Officer
-company: Lewes Town Council - Agency - Permanent
-location: Lewes
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Sussex
 source: JobG8
-job_id: jobg8-23643_225891152
-reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
+job_id: jobg8-2569156
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Weekend Activities Coordinator
-company: Caring Homes Group - Agency - Permanent
-location: Sussex
+title: Venue Administration Officer
+company: Lewes Town Council - Agency - Permanent
+location: Lewes
 source: JobG8
-job_id: jobg8-2406038
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+job_id: jobg8-23643_225891152
+reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -1464,7 +1500,7 @@ title: Bookkeeper
 company: Window Mart - Agency - Permanent
 location: Horsham
 source: JobG8
-job_id: jobg8-2535914
+job_id: jobg8-2572127
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

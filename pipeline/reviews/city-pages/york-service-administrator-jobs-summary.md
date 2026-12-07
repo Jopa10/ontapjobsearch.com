@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 12
 - automatic review: 25
-- automatic exclude: 34
-- effective include: 13
+- automatic exclude: 32
+- effective include: 12
 - effective review: 25
-- effective exclude: 34
+- effective exclude: 32
 
-## INCLUDE (13)
+## INCLUDE (12)
 
 ---
 action: 
@@ -32,7 +32,7 @@ title: Accounts Assistant
 company: Headstar - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2538944
+job_id: jobg8-2573776
 reason: Approved York catchment.
 ---
 
@@ -44,7 +44,7 @@ title: Accounts Assistant
 company: Sharp Consultancy - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2534321
+job_id: jobg8-2571121
 reason: Approved York catchment.
 ---
 
@@ -124,18 +124,6 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Assistant
-company: Michael Page Finance - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2533244
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Legal Assistant - Residential Property
 company: Search Consultancy Ltd - Agency - Permanent
 location: York
@@ -164,7 +152,7 @@ title: Purchase Ledger Administrator
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2539090
+job_id: jobg8-2573850
 reason: Approved York catchment.
 ---
 
@@ -382,7 +370,7 @@ title: Purchase Ledger
 company: Si Recruitment - Agency - Permanent
 location: Ripon
 source: JobG8
-job_id: jobg8-2538874
+job_id: jobg8-2573720
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -482,7 +470,7 @@ job_id: jobg8-2522319
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (34)
+## EXCLUDE (32)
 
 ---
 action: 
@@ -529,18 +517,6 @@ company: Travail Employment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225830047
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator - Receptionist
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Northallerton, DL6 2FG
-source: NHS Jobs
-job_id: nhs-5740921
 reason: Separate employment market.
 ---
 
@@ -830,18 +806,6 @@ location: Yorkshire
 source: JobG8
 job_id: jobg8-2547507
 reason: Broad regional label; not York-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: Yorkshire Health Network
-location: Harrogate, HG1 4DP
-source: NHS Jobs
-job_id: nhs-5745151
-reason: Separate employment market.
 ---
 
 ---

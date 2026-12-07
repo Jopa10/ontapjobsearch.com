@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 25
+- Effective included jobs: 23
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 25
+- automatic include: 23
 - automatic review: 6
 - automatic exclude: 88
-- effective include: 25
+- effective include: 23
 - effective review: 6
 - effective exclude: 88
 
-## INCLUDE (25)
+## INCLUDE (23)
 
 ---
 action: 
@@ -69,18 +69,6 @@ company: Randstad Finance - Agency - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225817077
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Clerk
-company: AD Finance - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-2534809
 reason: Approved Coventry catchment.
 ---
 
@@ -152,7 +140,7 @@ title: Credit Controller
 company: SF Partners - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2535478
+job_id: jobg8-2571773
 reason: Approved Coventry catchment.
 ---
 
@@ -220,18 +208,6 @@ reason: Approved Coventry catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Specialist
-company: Rose & Young Recruitment Ltd - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-108079873
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Purchase Ledger Clerk
 company: SF Partners - Agency - Permanent
 location: Coventry
@@ -284,7 +260,7 @@ title: Sales Administrator
 company: Reed - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2539340
+job_id: jobg8-2574060
 reason: Approved Coventry catchment.
 ---
 
@@ -432,7 +408,7 @@ title: Accounts Assistant
 company: 3 Point Recruitment - Agency - Permanent
 location: Rugby
 source: JobG8
-job_id: jobg8-2534122
+job_id: jobg8-2571001
 reason: Separate employment market.
 ---
 
@@ -480,7 +456,7 @@ title: Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2537956
+job_id: jobg8-2573229
 reason: Separate employment market.
 ---
 
@@ -492,7 +468,7 @@ title: Accounts Assistant
 company: LHH Recruitment Solutions - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2538889
+job_id: jobg8-2573734
 reason: Separate employment market.
 ---
 
@@ -552,7 +528,7 @@ title: Accounts Assistant
 company: SF Partners - Agency - Permanent
 location: Nuneaton
 source: JobG8
-job_id: jobg8-2535171
+job_id: jobg8-2571790
 reason: Separate employment market.
 ---
 
@@ -613,18 +589,6 @@ company: Cygnet - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2501870
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administration Assistant
-company: Etone College
-location: Nuneaton
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-etone-college-nuneaton-warwickshire
 reason: Separate employment market.
 ---
 
@@ -1041,6 +1005,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Office Administrator
+company: Arden Personnel - Agency - Permanent
+location: Stratford-Upon-Avon
+source: JobG8
+job_id: jobg8-23643_225909954
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Office Administrator
 company: Edwards Employment Solutions Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
@@ -1189,18 +1165,6 @@ company: Brellis Recruitment - Agency - Permanent
 location: Warwick
 source: JobG8
 job_id: jobg8-23643_225858091
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist
-company: Henry Hinde School
-location: Rugby
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-henry-hinde-school
 reason: Separate employment market.
 ---
 
@@ -1453,5 +1417,17 @@ company: The Sterling Choice - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225904545
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2569159
 reason: Separate employment market.
 ---

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 42
+- automatic review: 41
 - automatic exclude: 0
 - effective include: 9
-- effective review: 42
+- effective review: 41
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225894575
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (42)
+## REVIEW (41)
 
 ---
 action: 
@@ -154,7 +154,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Poole
 source: JobG8
-job_id: jobg8-2524556
+job_id: jobg8-2569526
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -215,18 +215,6 @@ company: KAG Recruitment Consultancy - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225880227
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support for Children in Care
-company: Dorset HealthCare University NHS Foundation Trust
-location: Dorchester, DT2 9TB
-source: NHS Jobs
-job_id: nhs-5753931
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -442,7 +430,7 @@ title: Purchase Ledger Clerk
 company: Chalk Hill Group - Agency - Permanent
 location: Christchurch
 source: JobG8
-job_id: jobg8-2525236
+job_id: jobg8-2569797
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

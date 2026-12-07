@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 16
+- automatic review: 18
 - automatic exclude: 64
 - effective include: 5
-- effective review: 16
+- effective review: 18
 - effective exclude: 64
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225846974
 reason: Approved Barnsley catchment.
 ---
 
-## REVIEW (16)
+## REVIEW (18)
 
 ---
 action: 
@@ -258,6 +258,18 @@ reason: No approved Barnsley catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Officer
+company: Beyond Talent Solutions Limited - Agency - Temporary
+location: Yorkshire
+source: JobG8
+job_id: jobg8-108408503
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Clerk
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
@@ -275,6 +287,18 @@ company: Marks Sattin - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2537953
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2569171
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
@@ -333,18 +357,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Administration Assistant
-company: Astrea Academy Woodfields
-location: Doncaster
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-astrea-academy-woodfields
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administration Assistant
 company: Bradfield Dungworth Primary School
 location: Sheffield
 source: Teaching Vacancies
@@ -373,6 +385,18 @@ company: Albion Search - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225862308
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
+company: Fraser Edwards Recruitment - Agency - Contract
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225909932
 reason: Separate employment market.
 ---
 
@@ -480,7 +504,7 @@ title: Commercial Property Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-2525132
+job_id: jobg8-2569824
 reason: Separate employment market.
 ---
 
@@ -516,7 +540,7 @@ title: Conveyancing Paralegal
 company: Talk Staff - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2525239
+job_id: jobg8-2569800
 reason: Separate employment market.
 ---
 
@@ -972,7 +996,7 @@ title: Senior Paralegal - Conveyancing
 company: Talk Staff - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2525240
+job_id: jobg8-2569801
 reason: Separate employment market.
 ---
 
