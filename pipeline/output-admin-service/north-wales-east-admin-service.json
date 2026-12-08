@@ -250,31 +250,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "108393687",
-    "title": "Care Coordinator",
-    "company": "Work Wales - Agency - Permanent",
-    "location": "Colwyn Bay",
-    "region": "North Wales - East",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "30000",
-    "salary_max": "30000",
-    "salary_text": "£30000 per year",
-    "posted_date": "",
-    "description": "Care Coordinator\nColwyn Bay\n£27000 - £30000 Negotiable on experience\nThe Company\nThis well respected organisation are currently rated at Excellent in all sections by CIW, Received 5 star Workbuzz employer award 2025\nThey are seeking a motivated and professional Care Coordinator to join their growing domiciliary care team in North Wales click apply for full job details",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?FRrQRv47Zn1roHyrsb%2f8jAlX2%2fSNjFW8z",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Work Wales",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225899502",
     "title": "Project Support Officer",
     "company": "Belmont Recruitment - Agency - Contract",
@@ -296,6 +271,31 @@
     "advertiser_name": "Belmont Recruitment",
     "advertiser_type": "Agency",
     "work_pattern": "Full Time",
+    "salary_period": "Hourly",
+    "posted_date_basis": ""
+  },
+  {
+    "job_id": "23643_225857828",
+    "title": "Administrator / Customer Services Professional",
+    "company": "Colbern Limited - Agency - Contract",
+    "location": "Ruthin",
+    "region": "North Wales - East",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Contract",
+    "salary_min": "14.59",
+    "salary_max": "14.59",
+    "salary_text": "£14.59 per hour",
+    "posted_date": "",
+    "description": "Administrator\n\nRuthin\n\nContract\n\n£14.59 per hour\n\nOur client is looking for an experienced Administrator\n\nThis is for admin cover in an education dept. Experience of working in education would be an advantage. The service provides support functions, such as school admissions & transport, governor support etc. The admin role will assist with enquiries via email / telephone, helping respond and resolve issues, and directing parents, carers and schools as appropriate. The Authority uses various IT systems to deliver services therefore having excellent IT skills & confidence would be required.\n\nThis is one of a number of vacancies we are recruiting for please visit our website colbern limited co uk to see if there is a role suited to your skills.\n\nExperience of working in an admin/clerical/finance environment\n\nExperience of working within local government\n\nVery good IT skills to include word processing, spreadsheets and databases\n\nNote taking Knowledge of relevant polices/codes of practice & awareness of relevant legislation\n\nVery Good numeracy and literacy skills\n\nAbility plan and prioritise the delivery of workload\n\nGood communication skills face to face, in writing, telephone and email\n\nWork constructively as part of a team\n\nRespects and maintains confidentiality at all times\n\nEmpathy with the Welsh language and culture\n\nAbility to speak Welsh\n\nPLEASE VISIT OUR WEBSITE FOR MORE OPPORTUNITIES colbernlimited co uk\n\nThe first part of our recruitment process is to send your CV. Should you be short listed Colbern Limited will contact you within 5 days or we may contact you about other job opportunities. Colbern Limited along with our clients are an equal opportunities employer",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?cX4FfrpDXg2aUSjQMvqRdNF7RpXG8dBTa",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Colbern Limited",
+    "advertiser_type": "Agency",
+    "work_pattern": "Not Specified",
     "salary_period": "Hourly",
     "posted_date_basis": ""
   },
@@ -340,7 +340,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1955-26-0000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1955-26-0000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5770416",
@@ -358,7 +362,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00153",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00153",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5762193",
@@ -376,6 +384,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00114",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00114",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
