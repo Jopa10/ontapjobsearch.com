@@ -4,7 +4,7 @@
 - Live route: `/exeter/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 19
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
-- automatic review: 67
+- automatic include: 16
+- automatic review: 65
 - automatic exclude: 0
-- effective include: 19
-- effective review: 67
+- effective include: 16
+- effective review: 65
 - effective exclude: 0
 
-## INCLUDE (19)
+## INCLUDE (16)
 
 ---
 action: 
@@ -125,18 +125,6 @@ action:
 decision: include
 automatic_decision: include
 title: Finance Assistant
-company: BRC - Agency - Contract
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225814962
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
 company: Build Recruitment - Agency - Permanent
 location: Exeter
 source: JobG8
@@ -196,47 +184,11 @@ reason: Exact approved Exeter workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist - Emergency Department
-company: Royal Devon University Healthcare NHS Foundation Trust
-location: Exeter, EX2 5DW
-source: NHS Jobs
-job_id: nhs-5772947
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Recruitment Administrator
-company: Acorn by Synergie - Agency - Permanent
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225813879
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Resourcing Administrator
 company: Adecco - Agency - Temporary
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225839214
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Administrator
-company: Office Angels - Agency - Permanent
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225814618
 reason: Exact approved Exeter workplace.
 ---
 
@@ -252,7 +204,19 @@ job_id: jobg8-23643_225885502
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (67)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Slot Administrator
+company: Royal Devon University Healthcare NHS Foundation Trust
+location: Exeter, EX2 5DW
+source: NHS Jobs
+job_id: nhs-5773857
+reason: Exact approved Exeter workplace.
+---
+
+## REVIEW (65)
 
 ---
 action: 
@@ -310,7 +274,7 @@ title: Accounts Payable
 company: Michael Page Finance - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2542507
+job_id: jobg8-2576815
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -510,18 +474,6 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: DK Recruitment Ltd - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-108375734
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Controller - Part Time
 company: Mego Employment - Agency - Permanent
 location: Devon
@@ -551,18 +503,6 @@ company: Yolk Recruitment Ltd - Agency - Permanent
 location: Plymouth
 source: JobG8
 job_id: jobg8-2572901
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Gap Personnel - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225812779
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -622,7 +562,7 @@ title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Plymouth
 source: JobG8
-job_id: jobg8-2545668
+job_id: jobg8-2580390
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -642,11 +582,11 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant (temp)
-company: Butler Rose - Agency - Permanent
-location: Devon
+title: Graduate Buying Admin Assistant
+company: Zachary Daniels Recruitment - Agency - Permanent
+location: Plymouth
 source: JobG8
-job_id: jobg8-2421596
+job_id: jobg8-23643_225912559
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -659,6 +599,18 @@ company: Recruitment Helpline Ltd - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-108378792
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: Acorn by Synergie - Agency - Temporary
+location: Barnstaple
+source: JobG8
+job_id: jobg8-23643_225911844
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -846,18 +798,6 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Part Time Finance Administrator
-company: Office Angels - Agency - Permanent
-location: Cullompton
-source: JobG8
-job_id: jobg8-2421063
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: PR & Communications Coordinator
 company: North Devon Homes - Agency - Permanent
 location: Devon
@@ -886,7 +826,7 @@ title: Private Client Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Tiverton
 source: JobG8
-job_id: jobg8-2544032
+job_id: jobg8-2578334
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -954,11 +894,11 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist
-company: Longcause Community Special School
+title: Receptionist / Administrator / First Aid
+company: Plymstock School
 location: Plymouth
 source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-longcause-community-special-school
+job_id: teaching-vacancies-receptionist-administrator-first-aid-68bce7c1-612b-4cc3-8291-484af6de553d
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -966,11 +906,11 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist / Administrator / First Aid
-company: Plymstock School
-location: Plymouth
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-administrator-first-aid-68bce7c1-612b-4cc3-8291-484af6de553d
+title: Recruitment Administrator
+company: Age UK - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2583347
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -1054,7 +994,7 @@ title: Temporary Accounts Assistant
 company: Trial Balance Consulting - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2541820
+job_id: jobg8-2575883
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

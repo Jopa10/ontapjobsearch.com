@@ -4,7 +4,7 @@
 - Live route: `/harrogate/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 25
-- automatic exclude: 32
-- effective include: 12
-- effective review: 25
-- effective exclude: 32
+- automatic include: 11
+- automatic review: 21
+- automatic exclude: 25
+- effective include: 11
+- effective review: 21
+- effective exclude: 25
 
-## INCLUDE (12)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Willow Recruit - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2421972
-reason: Exact approved Harrogate workplace.
----
+## INCLUDE (11)
 
 ---
 action: 
@@ -76,11 +64,11 @@ reason: Exact approved Harrogate workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Commercial Property & Corporate Legal Assistant
-company: Clear Legal & Financial Recruitment - Agency - Permanent
+title: Finance Assistant
+company: Elevation Recruitment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2420835
+job_id: jobg8-2582740
 reason: Exact approved Harrogate workplace.
 ---
 
@@ -88,11 +76,11 @@ reason: Exact approved Harrogate workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Assistant
-company: Elevation Recruitment Group - Agency - Permanent
+title: Financial Services Administrator
+company: Reed - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2548206
+job_id: jobg8-2576827
 reason: Exact approved Harrogate workplace.
 ---
 
@@ -168,7 +156,7 @@ job_id: jobg8-2471566
 reason: Exact approved Harrogate workplace.
 ---
 
-## REVIEW (25)
+## REVIEW (21)
 
 ---
 action: 
@@ -198,59 +186,11 @@ reason: No approved Harrogate employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Call Centre Agent - Uncapped Commission
-company: EE - Company - Permanent
-location: Bedale
-source: JobG8
-job_id: jobg8-20279_65394-c5c5de9996184d61d0157c6d3be3f66c
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator - Uncapped Commission
-company: EE - Company - Permanent
-location: Bedale
-source: JobG8
-job_id: jobg8-20279_65394-b51a4fb8c4d273f2d9b1afb7ae68c7d4
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent - Uncapped Commission
-company: EE - Company - Permanent
-location: Bedale
-source: JobG8
-job_id: jobg8-20279_65394-8f9083ae222b7413b1f822de042e5d43
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Service Administrator
 company: Unity Resourcing Ltd - Agency - Permanent
 location: Ripon
 source: JobG8
 job_id: jobg8-23643_225887003
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor - Uncapped Commission
-company: EE - Company - Permanent
-location: Bedale
-source: JobG8
-job_id: jobg8-20279_65394-4ec191b8744733af7a35f5ac8fed3525
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -358,7 +298,7 @@ title: Property Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2546555
+job_id: jobg8-2581215
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -442,7 +382,7 @@ title: Service Administrator
 company: Ripon Farm Services - Agency - Permanent
 location: Tadcaster
 source: JobG8
-job_id: jobg8-2547154
+job_id: jobg8-2581936
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -470,7 +410,7 @@ job_id: jobg8-2522319
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (32)
+## EXCLUDE (25)
 
 ---
 action: 
@@ -548,42 +488,6 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Call Centre Agent - Uncapped Commission
-company: EE - Company - Permanent
-location: Northallerton
-source: JobG8
-job_id: jobg8-20279_65394-9c8b9344f69da66805f176f7927a982d
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Call Centre Operator - Uncapped Commission
-company: EE - Company - Permanent
-location: Northallerton
-source: JobG8
-job_id: jobg8-20279_65394-4b671bf10664efdb5a97f2ef82c0c158
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Contact Centre Agent - Uncapped Commission
-company: EE - Company - Permanent
-location: Northallerton
-source: JobG8
-job_id: jobg8-20279_65394-4b1cce4fd7d9ccd1adb77d117448873e
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Content Manager
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
@@ -596,47 +500,11 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Credit Control
-company: Reed - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2419317
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Credit Controller
 company: Sharp Consultancy - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2532230
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Service Advisor - Uncapped Commission
-company: EE - Company - Permanent
-location: Northallerton
-source: JobG8
-job_id: jobg8-20279_65394-6bda6b980b47c11dbef1f922123775ba
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Ecommerce Website Specialist
-company: Hawk 3 Talent Solutions - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2413768
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -668,6 +536,18 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Finance Assistant
+company: Michael Page Finance - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-2570466
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Legal Assistant - Residential Property
 company: Search Consultancy Ltd - Agency - Permanent
 location: York
@@ -685,18 +565,6 @@ company: KD Recruitment Limited - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2554854
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Litigation Legal Assistant
-company: Clear Legal & Financial Recruitment - Agency - Permanent
-location: Northallerton
-source: JobG8
-job_id: jobg8-2420842
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -768,7 +636,7 @@ title: Purchase Ledger Assistant
 company: Nigel Wright Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2548117
+job_id: jobg8-2583111
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -780,7 +648,7 @@ title: Purchase Ledger Clerk
 company: hireful. - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2542878
+job_id: jobg8-2577253
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -792,19 +660,7 @@ title: Purchase Ledger Clerk
 company: Ripon Farm Services - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2547507
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Recruitment Coordinator
-company: Gi Group - Agency - Permanent
-location: Scarborough
-source: JobG8
-job_id: jobg8-23643_225879510
+job_id: jobg8-2582397
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -828,7 +684,7 @@ title: Sales Ledger Assistant
 company: Si Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2542051
+job_id: jobg8-2576285
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

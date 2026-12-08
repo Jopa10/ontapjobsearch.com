@@ -68,7 +68,7 @@ title: Credit Controller
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Stoke-On-Trent
 source: JobG8
-job_id: jobg8-2546480
+job_id: jobg8-2581235
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
@@ -131,18 +131,6 @@ company: Astute Recruitment Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-2555442
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Gleeson Recruitment Group - Agency - Permanent
-location: Tamworth
-source: JobG8
-job_id: jobg8-23643_225813498
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -438,6 +426,18 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: Morson Edge - Agency - Contract
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225911117
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer & Sales Coordinator
 company: Escape - Agency - Permanent
 location: Staffordshire
@@ -498,23 +498,11 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: E-Commerce Executive
-company: Anderson Scott Solutions - Agency - Permanent
+title: Finance Assistant
+company: Jelly Technical - Agency - Temporary
 location: Staffordshire
 source: JobG8
-job_id: jobg8-23643_225820180
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: The Friary School
-location: Lichfield
-source: Teaching Vacancies
-job_id: teaching-vacancies-finance-assistant-the-friary-school
+job_id: jobg8-23643_225911598
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -586,7 +574,7 @@ title: Immediate Start Accounts Payable Clerk
 company: Mitchell Adam - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2547481
+job_id: jobg8-2582473
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -598,7 +586,7 @@ title: Interim Finance Officer
 company: Robertson Bell - Agency - Permanent
 location: Stafford
 source: JobG8
-job_id: jobg8-2545977
+job_id: jobg8-2582968
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -786,6 +774,18 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Operations Administrator
+company: Phoenix Health & Safety - Agency - Contract
+location: Cannock
+source: JobG8
+job_id: jobg8-23643_225912298
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Operations Assistant
 company: Maintech Recruitment - Agency - Permanent
 location: Staffordshire
@@ -906,6 +906,18 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Sales & Order Administrator
+company: Direct Recruitment (Midlands) Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225911023
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Administrator
 company: Brampton Recruitment Ltd - Agency - Permanent
 location: Staffordshire
@@ -1019,18 +1031,6 @@ company: Morson Edge - Agency - Contract
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225842910
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Social Housing Repairs Planner - Awaab's Law
-company: Niyaa People - Agency - Temporary
-location: Staffordshire
-source: JobG8
-job_id: jobg8-108237525
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

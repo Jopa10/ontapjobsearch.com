@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 27
+- automatic review: 30
 - automatic exclude: 0
 - effective include: 10
-- effective review: 27
+- effective review: 30
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -44,7 +44,7 @@ title: Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Shrewsbury
 source: JobG8
-job_id: jobg8-2546980
+job_id: jobg8-2581994
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225821529
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (27)
+## REVIEW (30)
 
 ---
 action: 
@@ -154,7 +154,19 @@ title: Accounts Administrator
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Shropshire
 source: JobG8
-job_id: jobg8-2544370
+job_id: jobg8-2578752
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Harwood Recruitment Solutions Limited - Agency - Permanent
+location: Telford
+source: JobG8
+job_id: jobg8-2581155
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -234,11 +246,11 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: One Care (BNSSG) C.I.C.
-location: Whitchurch, BS14 0BB
-source: NHS Jobs
-job_id: nhs-5760458
+title: Accounts Assistant Part Time
+company: Harwood Recruitment Solutions Ltd - Agency - Permanent
+location: Telford
+source: JobG8
+job_id: jobg8-23643_225912857
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -390,6 +402,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Legal Assistant
+company: Pertemps London - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-23643_225913291
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Logistics Co-Ordinator
 company: KAG Recruitment Consultancy - Agency - Permanent
 location: Oswestry
@@ -443,6 +467,18 @@ company: Office Angels - Agency - Permanent
 location: Wellington
 source: JobG8
 job_id: jobg8-2573203
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Patient Administrator
+company: Cambrian Medical Centre
+location: Oswestry, SY11 1GA
+source: NHS Jobs
+job_id: nhs-5772010
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

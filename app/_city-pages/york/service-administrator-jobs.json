@@ -75,31 +75,6 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
-    "job_id": "2419317",
-    "title": "Credit Control",
-    "company": "Reed - Agency - Permanent",
-    "location": "York",
-    "region": "Yorkshire - North",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "18000",
-    "salary_max": "19000",
-    "salary_text": "£18000 - £19000 per year",
-    "posted_date": "2026-11-22",
-    "description": "Part-Time Credit Controller / Accounts Receivable Administrator\n\nA well-established and successful business is seeking a Part-Time Credit Controller / Accounts Receivable Administrator to support its finance function. The company prides itself on delivering excellent service and building strong customer relationships.\n\nThe Role\n\nAs a Part-Time Credit Controller / Accounts Receivable Administrator, you will play a key role in supporting the accounts receivable and credit control processes. You will be responsible for maintaining accurate customer accounts, resolving payment queries, and helping to ensure a healthy cash flow position for the business.\n\nKey Responsibilities\n- Managing aged debt reports and prioritising overdue accounts\n- Monitoring customer accounts and outstanding balances\n- Issuing pro forma invoices\n- Following up with customers regarding held orders\n- Chasing overdue payments via telephone and email\n- Handling customer queries relating to invoices, payments and account balances\n- Sending invoices and customer statements\n- Allocating customer payments accurately\n- Reconciling customer accounts and investigating discrepancies\n- Raising credit notes where required\n- Reviewing and maintaining credit limits and payment terms\n- Conducting credit checks on new and existing customers\n- Processing customer refunds when appropriate\n- Reporting debtor performance and overdue debt to management\n- Liaising with internal departments to resolve outstanding account issues\n- Maintaining accurate records within the accounting system\n- Following up on payment commitments and escalating overdue accounts where necessary\n- Providing ad hoc support to the wider finance team\n\nThe successful candidate will have:\n- Previous experience in credit control, sales ledger or accounts receivable\n- Strong communication skills and confidence speaking with customers\n- Excellent attention to detail and organisational skills\n- The ability to prioritise workload and manage deadlines effectively\n- Experience using finance or accounting systems\n- A proactive and professional approach to problem-solving\n\nSalary\n\n£18,000 - £19,000 per annum (part-time)\n\nBenefits\n- Quarterly bonus scheme based on salary and company performance\n- 25 days annual leave plus bank holidays (pro rata)\n- Free on-site parking\n- Supportive and friendly working environment\n- Opportunity to join a stable and well-established business\n\nAdditional Information\n\nThis is an excellent opportunity for an experienced Credit Controller or Accounts Receivable professional seeking a flexible part-time role within a stable and supportive business environment. The position would suit someone who enjoys building customer relationships, resolving account queries, and making a positive impact on cash flow and business performance.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?wcSLro6HHF6v9d7FGIMmblyfeWoBnH8Hm",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Reed",
-    "advertiser_type": "Agency",
-    "work_pattern": "Part Time",
-    "salary_period": "Annual",
-    "posted_date_basis": "ontap_first_published"
-  },
-  {
     "job_id": "2532230",
     "title": "Credit Controller",
     "company": "Sharp Consultancy - Agency - Permanent",
@@ -172,6 +147,31 @@
     "advertiser_type": "Agency",
     "work_pattern": "Full Time",
     "salary_period": "Annual",
+    "posted_date_basis": "ontap_first_published"
+  },
+  {
+    "job_id": "2570466",
+    "title": "Finance Assistant",
+    "company": "Michael Page Finance - Agency - Permanent",
+    "location": "York",
+    "region": "Yorkshire - North",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "17",
+    "salary_max": "19",
+    "salary_text": "£17 - £19 per hour",
+    "posted_date": "2026-12-08",
+    "description": "As a Finance Assistant you will help keep day-to-day finance work organised within an Industrial / Manufacturing business. You will work with the Accounting & Finance team to maintain accurate information and support smooth financial processes.\n\nClient Details\n\nThe organisation operates in the Industrial / Manufacturing sector\n\nDescription\n- Maintain accurate finance records to support reliable day-to-day reporting.\n- Process financial information promptly and keep supporting documents well organised.\n- Update internal finance systems with clear and accurate data.\n- Check entries for completeness and raise any missing information with the relevant contact.\n- Prepare routine finance information for the Accounting & Finance team.\n- Keep finance files up to date so information can be found easily when needed.\n- Work with colleagues to resolve straightforward finance queries efficiently.\n\nProfile\n\nA successful 'Finance Assistant' should have:\n- Experience handling finance records and routine financial information.\n- Good accuracy when entering, checking and maintaining data.\n- Confidence using finance systems and standard office software.\n- Ability to organise documents and manage routine tasks to deadlines.\n- Clear communication when dealing with finance queries and internal contacts.\n- Ability to work independently while contributing to an Accounting & Finance team.\n\nJob Offer\n- Temporary Finance Assistant contract.\n- Hourly pay of £17 to £19\n- Hybrid working arrangement\n- Free onsite parking\n\nIf you are interested in the role, apply now.",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?BLJDB6rXdtO2Pvi6rbtTcaNjfz2Nvy3Nk",
+    "source": "JobG8",
+    "working_arrangement": "hybrid",
+    "working_arrangement_text": "Hybrid working",
+    "working_arrangement_evidence": "Job Offer - Temporary Finance Assistant contract. - Hourly pay of £17 to £19 - Hybrid working arrangement - Free onsite parking If you are interested in the role, apply now.",
+    "advertiser_name": "Michael Page Finance",
+    "advertiser_type": "Agency",
+    "work_pattern": "Not Specified",
+    "salary_period": "Hourly",
     "posted_date_basis": "ontap_first_published"
   },
   {
@@ -266,6 +266,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-00087",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -285,6 +288,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9419-26-00039",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

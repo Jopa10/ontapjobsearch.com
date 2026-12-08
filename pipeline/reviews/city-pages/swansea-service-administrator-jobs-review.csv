@@ -1,7 +1,6 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-23643_225865165,BMW Service Advisor,Sytner - Company - Permanent,Swansea,JobG8,include,include,Exact approved Swansea workplace.,exact:swansea,swansea-service-administrator-jobs
 include,jobg8-23643_225850283,Customer Service Advisor,Acorn by Synergie - Agency - Temporary,Swansea,JobG8,include,include,Exact approved Swansea workplace.,exact:swansea,swansea-service-administrator-jobs
-include,jobg8-2414814,Finance Assistant,Hays Specialist Recruitment Limited - Agency - Permanent,Swansea,JobG8,include,include,Exact approved Swansea workplace.,exact:swansea,swansea-service-administrator-jobs
 include,jobg8-2434303,Mortgage Administrator,KFS Recruitment - Agency - Permanent,Swansea,JobG8,include,include,Exact approved Swansea workplace.,exact:swansea,swansea-service-administrator-jobs
 include,jobg8-23643_225863486,Reception - Swansea,Office Angels - Agency - Temporary,Swansea,JobG8,include,include,Exact approved Swansea workplace.,exact:swansea,swansea-service-administrator-jobs
 include,jobg8-23643_225907121,Receptionist/Administrator,Hays Business Support - Agency - Temporary,Swansea,JobG8,include,include,Exact approved Swansea workplace.,exact:swansea,swansea-service-administrator-jobs

@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 11
+- automatic include: 14
+- automatic review: 13
 - automatic exclude: 0
-- effective include: 12
-- effective review: 11
+- effective include: 14
+- effective review: 13
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (14)
 
 ---
 action: 
@@ -100,6 +100,18 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service Advisors
+company: Michael Page - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225910398
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Office Coordinator
 company: Adecco - Agency - Permanent
 location: Hull
@@ -148,6 +160,18 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Senior Administrator
+company: Hull University Teaching Hospitals NHS Trust
+location: Hull, HU3 2JZ
+source: NHS Jobs
+job_id: nhs-5770926
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Trainee Graduate Finance Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Hull
@@ -168,7 +192,7 @@ job_id: jobg8-23643_225818060
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (11)
+## REVIEW (13)
 
 ---
 action: 
@@ -215,6 +239,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2538437
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BOM Administrator
+company: Consortium Professional Recruitment - Agency - Permanent
+location: Hessle
+source: JobG8
+job_id: jobg8-2576611
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -275,6 +311,18 @@ company: Elevation Recruitment Group - Agency - Permanent
 location: Goole
 source: JobG8
 job_id: jobg8-2553146
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Si Recruitment - Agency - Permanent
+location: Goole
+source: JobG8
+job_id: jobg8-2577229
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 37
+- Effective included jobs: 40
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 37
+- automatic include: 40
 - automatic review: 5
 - automatic exclude: 34
-- effective include: 37
+- effective include: 40
 - effective review: 5
 - effective exclude: 34
 
-## INCLUDE (37)
+## INCLUDE (40)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: Eclectic Recruitment - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-23643_225846373
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Cambridgeshire and Peterborough NHS Foundation Trust
+location: Cambridge, CB23 6EA
+source: NHS Jobs
+job_id: nhs-5773528
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -256,18 +268,6 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Income Administrator
-company: Addenbrooke's Charitable Trust - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-23643_225834550
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Internal Sales & Account Coordinator
 company: Unity Resourcing Ltd - Agency - Permanent
 location: Cambridge
@@ -424,11 +424,47 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Payroll Administrator
+company: Pure Resourcing Solutions - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-2578967
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Administrator
+company: Pure Resourcing Solutions Limited - Agency - Temporary
+location: Cambridge
+source: JobG8
+job_id: jobg8-23643_225911859
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist
 company: Peasgood & Skeates - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225830754
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: Total Facilities Recruitment Limited - Agency - Temporary
+location: Cambridge
+source: JobG8
+job_id: jobg8-23643_225913007
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -540,19 +576,7 @@ title: Accounts Payable Administrator
 company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Huntingdon
 source: JobG8
-job_id: jobg8-2547333
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Payable Assistant
-company: Hays Accounts and Finance - Agency - Temporary
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225883775
+job_id: jobg8-2582172
 reason: Separate employment market.
 ---
 
@@ -877,6 +901,18 @@ company: Reed - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-2553254
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Operations Coordinator - Huntingdon
+company: Adecco - Agency - Permanent
+location: Huntingdon
+source: JobG8
+job_id: jobg8-23643_225911196
 reason: Separate employment market.
 ---
 

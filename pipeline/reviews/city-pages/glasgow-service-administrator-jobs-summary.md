@@ -32,7 +32,7 @@ title: Accounts Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2546093
+job_id: jobg8-2580743
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -196,6 +196,30 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Corporate Receptionist
+company: Invictus Group - Agency - Temporary
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225912502
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Control Administrator
+company: Search Consultancy Ltd - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225912148
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Credit Controller
 company: Office Angels - Agency - Permanent
 location: Glasgow
@@ -309,18 +333,6 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225886029
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Officer - Glasgow - Part-Time
-company: Three Bridges Recruitment LTD - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2412768
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -472,18 +484,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist / Front of house
-company: Additional Resources Ltd - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2364583
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Recruitment Administrator - Immediate Start
 company: Search Consultancy Ltd - Agency - Contract
 location: Glasgow
@@ -586,7 +586,7 @@ title: Trainee Business Sales Consultant
 company: The Portfolio Group - Agency - Permanent
 location: Not Specified
 source: JobG8
-job_id: jobg8-23643_225898386
+job_id: jobg8-23643_225911420
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 
@@ -598,7 +598,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Lanarkshire
 source: JobG8
-job_id: jobg8-2569161
+job_id: jobg8-2575179
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 40
+- automatic review: 42
 - automatic exclude: 0
 - effective include: 12
-- effective review: 40
+- effective review: 42
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -68,7 +68,7 @@ title: Finance Assistant
 company: Counted Recruitment - Agency - Permanent
 location: Worcester
 source: JobG8
-job_id: jobg8-2544423
+job_id: jobg8-2578718
 reason: Exact approved Worcester workplace.
 ---
 
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (40)
+## REVIEW (42)
 
 ---
 action: 
@@ -283,18 +283,6 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: Herefordshire and Worcestershire Health and Care NHS Trust
-location: Kidderminster, DY11 7QL
-source: NHS Jobs
-job_id: nhs-5745349
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
 company: NHS Professionals - Company - Temporary
 location: Droitwich
 source: JobG8
@@ -346,7 +334,7 @@ title: BMW Service Advisor
 company: Sytner Group - Agency - Permanent
 location: Worcestershire
 source: JobG8
-job_id: jobg8-2542684
+job_id: jobg8-2576816
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -383,6 +371,18 @@ company: VolkerWessels UK Ltd - Company - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225847837
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Coordinator
+company: Agincare Group - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-108410359
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -522,11 +522,35 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: HR & Payroll Coordinator
+company: Michael Page - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225911322
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Logistics Coordinator
 company: AMCO - Agency - Permanent
 location: Redditch
 source: JobG8
 job_id: jobg8-23643_225824299
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Manufacturing Administrator
+company: Jonathan Lee Recruitment Ltd - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225911763
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

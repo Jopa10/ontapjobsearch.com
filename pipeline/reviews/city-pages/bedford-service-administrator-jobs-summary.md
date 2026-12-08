@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 58
+- automatic include: 15
+- automatic review: 57
 - automatic exclude: 0
-- effective include: 14
-- effective review: 58
+- effective include: 15
+- effective review: 57
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (15)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Mixxos Group - Agency - Temporary
+location: Bedford
+source: JobG8
+job_id: jobg8-23643_225911668
+reason: Exact approved Bedford workplace.
+---
 
 ---
 action: 
@@ -69,6 +81,18 @@ company: Abacus Consulting - Agency - Permanent
 location: Bedford
 source: JobG8
 job_id: jobg8-2358049
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Control
+company: Reed - Agency - Permanent
+location: Bedford
+source: JobG8
+job_id: jobg8-2582109
 reason: Exact approved Bedford workplace.
 ---
 
@@ -148,18 +172,6 @@ reason: Exact approved Bedford workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist
-company: BMSL Group Ltd - Agency - Contract
-location: Bedford
-source: JobG8
-job_id: jobg8-23643_225568924
-reason: Exact approved Bedford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Receptionist / Administration Assistant
 company: Allstaff - Agency - Permanent
 location: Bedford
@@ -192,7 +204,7 @@ job_id: jobg8-23643_225851894
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (57)
 
 ---
 action: 
@@ -442,7 +454,7 @@ title: Client Bookkeeper - Luton
 company: Pro-Finance - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2542869
+job_id: jobg8-2577244
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -503,6 +515,30 @@ company: Michael Page - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_225868075
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: Quest Technical Ltd - Agency - Permanent
+location: Leighton Buzzard
+source: JobG8
+job_id: jobg8-23643_225912558
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Coordinator
+company: Macfarlane Packaging - Company - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_225912813
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -574,7 +610,7 @@ title: Finance Assistant
 company: Think Accountancy and Finance - Agency - Permanent
 location: Luton
 source: JobG8
-job_id: jobg8-2546052
+job_id: jobg8-2580703
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -702,18 +738,6 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Assistant
-company: NLB Solutions - Agency - Permanent
-location: Luton
-source: JobG8
-job_id: jobg8-2419147
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Practice Bookkeeper - Dunstable
 company: Pro-Finance - Agency - Permanent
 location: Bedfordshire
@@ -810,35 +834,11 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist/School Office Administrator – Term Time Only
-company: Harlington Upper School
-location: Dunstable
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-school-office-administrator-term-time-only-harlington-upper-school-dunstable-bedfordshire
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Administrator
 company: Advancing People - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_225854401
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Watton Recruitment Ltd - Agency - Permanent
-location: Shefford
-source: JobG8
-job_id: jobg8-23643_225813635
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

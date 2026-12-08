@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 20
 - automatic review: 18
-- automatic exclude: 49
+- automatic exclude: 48
 - effective include: 20
 - effective review: 18
-- effective exclude: 49
+- effective exclude: 48
 
 ## INCLUDE (20)
 
@@ -334,7 +334,7 @@ title: Conveyancing Assistant
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2543370
+job_id: jobg8-2577711
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
@@ -370,7 +370,7 @@ title: Family paralegal
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2542597
+job_id: jobg8-2577121
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
@@ -438,11 +438,11 @@ reason: No approved Doncaster catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Officer
-company: Beyond Talent Solutions Limited - Agency - Temporary
+title: Probate paralegal
+company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-108408503
+job_id: jobg8-2582752
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
@@ -478,11 +478,11 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2569171
+job_id: jobg8-2575189
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
-## EXCLUDE (49)
+## EXCLUDE (48)
 
 ---
 action: 
@@ -517,6 +517,18 @@ company: Elevation Recruitment Group - Agency - Permanent
 location: Barnsley
 source: JobG8
 job_id: jobg8-2568092
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Barnsley
+source: JobG8
+job_id: jobg8-2568252
 reason: Separate employment market.
 ---
 
@@ -608,6 +620,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Administrator
+company: Rullion Managed Services - Agency - Contract
+location: Barnsley
+source: JobG8
+job_id: jobg8-23643_225911741
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Assistant Credit Controller
 company: Elevation Recruitment Group - Agency - Permanent
 location: Barnsley
@@ -620,11 +644,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Audience Development Coordinator - Local Authority - Libraries
-company: Reed - Agency - Permanent
+title: Billing Administrator
+company: Gibson Hollyhomes - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2359207
+job_id: jobg8-2577494
 reason: Separate employment market.
 ---
 
@@ -632,11 +656,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Billing Administrator
-company: Gibson Hollyhomes - Agency - Permanent
+title: Care Paralegal
+company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2543321
+job_id: jobg8-2575774
 reason: Separate employment market.
 ---
 
@@ -720,7 +744,7 @@ title: Credit Controller
 company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2544916
+job_id: jobg8-2579368
 reason: Separate employment market.
 ---
 
@@ -745,18 +769,6 @@ company: Morgan Sindall Property Services - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2448029
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Document Controller
-company: Build Recruitment - Agency - Contract
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225814635
 reason: Separate employment market.
 ---
 
@@ -800,11 +812,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Finance Administrator
-company: Sheffield Park Academy
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-finance-administrator-sheffield-park-academy-sheffield-south-yorkshire
+title: Fundraising and Communications Officer
+company: City of Sanctuary Sheffield - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2583324
 reason: Separate employment market.
 ---
 
@@ -824,23 +836,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: GP Receptionist
-company: Wickersley Medical Practice
-location: Rotherham, S66 2JQ
-source: NHS Jobs
-job_id: nhs-5742402
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Legal secretary
 company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2541832
+job_id: jobg8-2575890
 reason: Separate employment market.
 ---
 
@@ -1033,18 +1033,6 @@ company: Back TO Work - Agency - Permanent
 location: Barnsley
 source: JobG8
 job_id: jobg8-23643_225901519
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Switchboard Operator/Receptionist
-company: Staff 365 Recruitment Services - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225860479
 reason: Separate employment market.
 ---
 

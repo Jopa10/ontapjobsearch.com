@@ -4,8 +4,8 @@
 - Live route: `/macclesfield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
-- Threshold currently met: yes
+- Effective included jobs: 3
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 29
+- automatic include: 3
+- automatic review: 25
 - automatic exclude: 0
-- effective include: 5
-- effective review: 29
+- effective include: 3
+- effective review: 25
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (3)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Get-Recruited (UK) Ltd - Agency - Permanent
 location: Macclesfield
 source: JobG8
 job_id: jobg8-23643_225817544
-reason: Exact approved Macclesfield workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Car Leasing Sales Advisor
-company: Barlow Wood Ltd - Agency - Permanent
-location: Macclesfield
-source: JobG8
-job_id: jobg8-23643_225815001
 reason: Exact approved Macclesfield workplace.
 ---
 
@@ -64,18 +52,6 @@ reason: Exact approved Macclesfield workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Administrator
-company: McLennan Knight Recruitment Limited - Agency - Permanent
-location: Macclesfield
-source: JobG8
-job_id: jobg8-2420257
-reason: Exact approved Macclesfield workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sharepoint Administrator
 company: Belcan - Agency - Permanent
 location: Macclesfield
@@ -84,7 +60,7 @@ job_id: jobg8-23643_225894787
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (29)
+## REVIEW (25)
 
 ---
 action: 
@@ -130,7 +106,7 @@ title: Accounts Assistant
 company: Axon Moore Group Ltd - Agency - Permanent
 location: Alderley Edge
 source: JobG8
-job_id: jobg8-2547590
+job_id: jobg8-2582720
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -234,54 +210,6 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Call Centre Agent - Uncapped Commission
-company: EE - Company - Permanent
-location: Knutsford
-source: JobG8
-job_id: jobg8-20279_65265-ca303eac9d601a8b4b3e2629f842f6a8
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator - Uncapped Commission
-company: EE - Company - Permanent
-location: Knutsford
-source: JobG8
-job_id: jobg8-20279_65265-d1c6bd5673f826e43797e1c92de24d69
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Commercial Administrator
-company: KPI Recruiting - Agency - Permanent
-location: Crewe
-source: JobG8
-job_id: jobg8-23643_225843139
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent - Uncapped Commission
-company: EE - Company - Permanent
-location: Knutsford
-source: JobG8
-job_id: jobg8-20279_65265-bce180f9075237062f9ba04857f8e0b6
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Controller
 company: Time Recruitment - Agency - Permanent
 location: Wilmslow
@@ -299,18 +227,6 @@ company: Solus Accident Repair Centres - Company - Permanent
 location: Middlewich
 source: JobG8
 job_id: jobg8-23643_225861113
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor - Uncapped Commission
-company: EE - Company - Permanent
-location: Knutsford
-source: JobG8
-job_id: jobg8-20279_65265-5f053ed6bc220092db88c81c1fa679dd
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -342,6 +258,18 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
+title: HR-Training Administrator
+company: Pfeifer Drako LTD - Agency - Permanent
+location: Crewe
+source: JobG8
+job_id: jobg8-2577620
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior Administrator
 company: ECS Recruitment Consultants Ltd - Agency - Permanent
 location: Wilmslow
@@ -359,6 +287,18 @@ company: Hungerford Medical Centre
 location: Crewe, CW15HA
 source: NHS Jobs
 job_id: nhs-5763681
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Receptionist
+company: Rope Green Medical Centre
+location: Crewe, CW2 5DA
+source: NHS Jobs
+job_id: nhs-5773249
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -419,18 +359,6 @@ company: CCA Recruitment Group - Agency - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-23643_225844578
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Advisor - Uncapped Commission
-company: EE - Company - Permanent
-location: Knutsford
-source: JobG8
-job_id: jobg8-20279_65265-a687a195cf015d3630943b2bd1c205d0
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

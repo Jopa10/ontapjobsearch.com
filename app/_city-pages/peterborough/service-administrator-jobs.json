@@ -1,29 +1,5 @@
 [
   {
-    "job_id": "23643_225883775",
-    "display_reference": "23643_225883775",
-    "title": "Accounts Payable Assistant",
-    "company": "Hays Accounts and Finance - Agency - Temporary",
-    "advertiser_name": "Hays Accounts and Finance",
-    "advertiser_type": "Agency",
-    "location": "Peterborough",
-    "region": "Cambridgeshire",
-    "country": "UK",
-    "category": "Finance / Accounts",
-    "employment_type": "Temporary",
-    "salary_min": "28000",
-    "salary_max": "30000",
-    "salary_text": "£28000 - £30000 per year (£28000 - £30000)",
-    "posted_date": "2026-11-29",
-    "description": "Your new company\nA well-established manufacturing business based in Peterborough is seeking an experienced Accounts Payable Assistant to join their finance team on a temporary basis. This is an excellent opportunity to join a busy and supportive environment during a period of increased workload.\nYour new role\nAs an Accounts Payable Assistant, you will play a key role in supporting the finance function and ensuring the smooth processing of supplier payments. Key responsibilities will include:\n- Processing high volumes of supplier invoices accurately and efficiently\n- Matching, batching and coding invoices\n- Investigating and resolving invoice and payment queries\n- Reconciling supplier statements\n- Liaising with internal departments and external suppliers\n- Assisting with payment runs and other ad hoc finance duties as required\n\nThis is a temporary assignment expected to last between 3 and 6 months, with an immediate start available.\nWhat you'll need to succeed\nTo be successful in this role, you will have:\n- Previous Accounts Payable experience\n- Experience processing invoices within a busy finance environment\n- Strong attention to detail and organisational skills\n- Good communication skills and the ability to build relationships with suppliers and colleagues\n- Proficiency in Microsoft Excel and finance systems\n- The ability to hit the ground running and work independently\n\nWhat you'll get in return\n- Competitive hourly rate\n- Immediate start available\n- Hybrid working options may be available\n- Opportunity to gain valuable experience within a reputable organisation\n- Friendly and supportive team environment\n\nWhat you need to do now\nIf you're interested in this role, click 'apply now' to forward an up-to-date copy of your CV, or call us now.\nIf this job isn't quite right for you, but you are looking for a new position, please contact us for a confidential discussion about your career.\n\nHays Specialist Recruitment Limited acts as an employment agency for permanent recruitment and employment business for the supply of temporary workers. By applying for this job you accept the T&C's, Privacy Policy and Disclaimers which can be found at (url removed)",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?nU7c8AUWcStWLlAypNrlLQwsBpLx67fmt",
-    "source": "JobG8",
-    "finance_accounts_family_reason": "approved Accounts & Finance Operations title",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": "ontap_first_published"
-  },
-  {
     "job_id": "23643_225828884",
     "title": "Administration Assistant",
     "company": "Adecco - Agency - Permanent",
@@ -724,6 +700,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9310-26-00035",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

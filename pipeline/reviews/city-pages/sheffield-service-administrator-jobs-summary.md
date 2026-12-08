@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 42
+- Effective included jobs: 39
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 42
-- automatic review: 18
-- automatic exclude: 27
-- effective include: 42
-- effective review: 18
-- effective exclude: 27
+- automatic include: 39
+- automatic review: 19
+- automatic exclude: 28
+- effective include: 39
+- effective review: 19
+- effective exclude: 28
 
-## INCLUDE (42)
+## INCLUDE (39)
 
 ---
 action: 
@@ -136,11 +136,11 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Audience Development Coordinator - Local Authority - Libraries
-company: Reed - Agency - Permanent
+title: Billing Administrator
+company: Gibson Hollyhomes - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2359207
+job_id: jobg8-2577494
 reason: Approved Sheffield catchment.
 ---
 
@@ -148,11 +148,11 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Billing Administrator
-company: Gibson Hollyhomes - Agency - Permanent
+title: Care Paralegal
+company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2543321
+job_id: jobg8-2575774
 reason: Approved Sheffield catchment.
 ---
 
@@ -224,7 +224,7 @@ title: Credit Controller
 company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2544916
+job_id: jobg8-2579368
 reason: Approved Sheffield catchment.
 ---
 
@@ -249,18 +249,6 @@ company: Morgan Sindall Property Services - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2448029
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Document Controller
-company: Build Recruitment - Agency - Contract
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225814635
 reason: Approved Sheffield catchment.
 ---
 
@@ -304,18 +292,6 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Administrator
-company: Sheffield Park Academy
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-finance-administrator-sheffield-park-academy-sheffield-south-yorkshire
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: GP Receptionist
 company: Sloan Medical Centre
 location: Sheffield, S8 0YH, Sheffield, S141AB
@@ -332,7 +308,7 @@ title: Legal secretary
 company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2541832
+job_id: jobg8-2575890
 reason: Approved Sheffield catchment.
 ---
 
@@ -516,19 +492,7 @@ job_id: jobg8-23643_225823403
 reason: Approved Sheffield catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Switchboard Operator/Receptionist
-company: Staff 365 Recruitment Services - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225860479
-reason: Approved Sheffield catchment.
----
-
-## REVIEW (18)
+## REVIEW (19)
 
 ---
 action: 
@@ -598,7 +562,7 @@ title: Conveyancing Assistant
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2543370
+job_id: jobg8-2577711
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -634,7 +598,19 @@ title: Family paralegal
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2542597
+job_id: jobg8-2577121
+reason: No approved Sheffield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Fundraising and Communications Officer
+company: City of Sanctuary Sheffield - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2583324
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -702,11 +678,11 @@ reason: No approved Sheffield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Officer
-company: Beyond Talent Solutions Limited - Agency - Temporary
+title: Probate paralegal
+company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-108408503
+job_id: jobg8-2582752
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -742,11 +718,11 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2569171
+job_id: jobg8-2575189
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (27)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -757,6 +733,30 @@ company: Elevation Recruitment Group - Agency - Permanent
 location: Barnsley
 source: JobG8
 job_id: jobg8-2568092
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Barnsley
+source: JobG8
+job_id: jobg8-2568252
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
+company: Rullion Managed Services - Agency - Contract
+location: Barnsley
+source: JobG8
+job_id: jobg8-23643_225911741
 reason: Separate employment market.
 ---
 
@@ -877,18 +877,6 @@ company: DB Cargo UK Limited - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225868127
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: GP Receptionist
-company: Wickersley Medical Practice
-location: Rotherham, S66 2JQ
-source: NHS Jobs
-job_id: nhs-5742402
 reason: Separate employment market.
 ---
 

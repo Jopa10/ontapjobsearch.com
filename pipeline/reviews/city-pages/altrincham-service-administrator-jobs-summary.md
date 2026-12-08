@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 23
+- automatic include: 6
+- automatic review: 24
 - automatic exclude: 0
-- effective include: 5
-- effective review: 23
+- effective include: 6
+- effective review: 24
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (6)
 
 ---
 action: 
@@ -56,7 +56,7 @@ title: Client Servicing Administrator
 company: NJR Recruitment - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2542588
+job_id: jobg8-2577113
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -76,6 +76,18 @@ reason: Exact approved Altrincham workplace.
 action: 
 decision: include
 automatic_decision: include
+title: GP Receptionist
+company: Altrincham Medical Practice
+location: Altrincham, WA14 2DD
+source: NHS Jobs
+job_id: nhs-5764977
+reason: Exact approved Altrincham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Trust Finance Officer - Term Time plus 1 week
 company: Achieve And Learn Trust
 location: Altrincham
@@ -84,7 +96,19 @@ job_id: teaching-vacancies-trust-finance-officer-term-time-plus-1-week
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (23)
+## REVIEW (24)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Adele Carr Recruitment Limited - Agency - Permanent
+location: Trafford
+source: JobG8
+job_id: jobg8-2575855
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -130,7 +154,7 @@ title: Accounts Payable Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Cheshire
 source: JobG8
-job_id: jobg8-2554142
+job_id: jobg8-2577559
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -202,7 +226,7 @@ title: Junior Brand Manager
 company: NJR Recruitment - Agency - Permanent
 location: Cheshire
 source: JobG8
-job_id: jobg8-2547748
+job_id: jobg8-2582748
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -246,6 +270,30 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Part-time Payroll Administrator
+company: Portfolio Payroll - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-2576859
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part-time Payroll Administrator
+company: Portfolio Payroll Limited - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-23643_225910946
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll and Finance Administrator (12 Month FTC)
 company: 360 Resourcing Solutions - Agency - Permanent
 location: Cheshire
@@ -275,18 +323,6 @@ company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Trafford
 source: JobG8
 job_id: jobg8-2445710
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Reception
-company: Jobwise Ltd - Agency - Temporary
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225814368
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -347,18 +383,6 @@ company: Pennine Care NHS FT
 location: Ashton-Under-Lyne, OL6 7SR
 source: NHS Jobs
 job_id: nhs-5746924
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Ward Clerk
-company: Manchester University NHS Foundation Trust
-location: Urmston, M14 5SL
-source: NHS Jobs
-job_id: nhs-5769612
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

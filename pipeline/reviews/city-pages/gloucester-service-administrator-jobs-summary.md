@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 63
+- automatic review: 65
 - automatic exclude: 0
 - effective include: 16
-- effective review: 63
+- effective review: 65
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -44,7 +44,7 @@ title: Accounts Payable Clerk
 company: Michael Page Finance - Agency - Permanent
 location: Gloucester
 source: JobG8
-job_id: jobg8-2548041
+job_id: jobg8-2582965
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -216,7 +216,7 @@ job_id: jobg8-23643_225820783
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (63)
+## REVIEW (65)
 
 ---
 action: 
@@ -286,7 +286,7 @@ title: Accounts Assistant
 company: i2i Recruitment Consultancy - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2542501
+job_id: jobg8-2576771
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -514,7 +514,7 @@ title: Credit Controller
 company: Michael Page Finance - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2548192
+job_id: jobg8-2583183
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -587,18 +587,6 @@ company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225885636
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Hays Senior Finance - Agency - Permanent
-location: Cheltenham
-source: JobG8
-job_id: jobg8-23643_225812712
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -694,7 +682,7 @@ title: Junior Accounts Assistant
 company: Travail Employment Group - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-23643_225877007
+job_id: jobg8-23643_225911810
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -791,6 +779,30 @@ company: Expert Employment - Agency - Contract
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225902125
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Ashley Rees Associates - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-23643_225913482
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Ashley Rees Associates - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2582488
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -959,6 +971,18 @@ company: Gloucestershire Health and Care NHS Foundation Trust
 location: Tewkesbury, GL20 5QN
 source: NHS Jobs
 job_id: nhs-5772338
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Warehouse Assistant & Administrator
+company: First Choice Recruitment Services - Agency - Permanent
+location: Tewkesbury
+source: JobG8
+job_id: jobg8-23643_225892382
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

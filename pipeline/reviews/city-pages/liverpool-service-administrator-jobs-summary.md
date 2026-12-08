@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 40
+- Effective included jobs: 38
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 40
+- automatic include: 38
 - automatic review: 9
 - automatic exclude: 0
-- effective include: 40
+- effective include: 38
 - effective review: 9
 - effective exclude: 0
 
-## INCLUDE (40)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Beam Recruit - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2422435
-reason: Approved conservative Liverpool launch catchment.
----
+## INCLUDE (38)
 
 ---
 action: 
@@ -44,7 +32,7 @@ title: Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2541657
+job_id: jobg8-2575698
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -56,7 +44,7 @@ title: Accounts Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2544702
+job_id: jobg8-2579159
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -136,18 +124,6 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Clinical Administrator
-company: NHS Blood and Transplant
-location: Liverpool, L24 8RB
-source: NHS Jobs
-job_id: nhs-5760492
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Complex Care Coordinator
 company: Premier Recruitment Solutions Ltd - Agency - Permanent
 location: Liverpool
@@ -165,18 +141,6 @@ company: LJ Recruitment - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225852020
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Administrator
-company: Adecco - Agency - Temporary
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225860223
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -272,7 +236,7 @@ title: International eCommerce & Marketing Executive
 company: The Language Business - Language Recruitment Specialists - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2544677
+job_id: jobg8-2579134
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -416,7 +380,7 @@ title: Project Administrator - Onboarding
 company: Page Group - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2545289
+job_id: jobg8-2579910
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -441,6 +405,18 @@ company: Adecco - Agency - Temporary
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225881909
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Purchase ledger clerk
+company: Adele Carr Recruitment Limited - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2570496
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -582,11 +558,11 @@ reason: Broad county location; review before Liverpool inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Housing Disrepair Paralegal
+title: Family Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Merseyside
 source: JobG8
-job_id: jobg8-2413938
+job_id: jobg8-2576176
 reason: Broad county location; review before Liverpool inclusion.
 ---
 
@@ -610,7 +586,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Merseyside
 source: JobG8
-job_id: jobg8-2569165
+job_id: jobg8-2575183
 reason: Broad county location; review before Liverpool inclusion.
 ---
 

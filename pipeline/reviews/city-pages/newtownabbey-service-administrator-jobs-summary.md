@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 11
+- automatic review: 13
 - automatic exclude: 0
 - effective include: 0
-- effective review: 11
+- effective review: 13
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (11)
+## REVIEW (13)
 
 ---
 action: 
@@ -34,7 +34,7 @@ title: Accounts Administrator
 company: Reed - Agency - Permanent
 location: Newtownards
 source: JobG8
-job_id: jobg8-2547203
+job_id: jobg8-2582211
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -46,7 +46,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Lisburn
 source: JobG8
-job_id: jobg8-2544096
+job_id: jobg8-2578303
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -59,6 +59,30 @@ company: Hays Accounts and Finance - Agency - Permanent
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225901459
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrative Assistant
+company: Samaritan's Purse International - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2583501
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Client Onboarding Officer
+company: Fieldfisher - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2582254
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -154,7 +178,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Belfast
 source: JobG8
-job_id: jobg8-2569154
+job_id: jobg8-2575172
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

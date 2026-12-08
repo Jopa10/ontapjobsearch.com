@@ -4,7 +4,7 @@
 - Live route: `/hemel-hempstead/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 113
+- automatic include: 5
+- automatic review: 110
 - automatic exclude: 0
-- effective include: 4
-- effective review: 113
+- effective include: 5
+- effective review: 110
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -64,6 +64,18 @@ reason: Exact approved Hemel Hempstead workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Receptionist
+company: Hertfordshire Partnership University NHS Foundation Trust
+location: Hemel Hempstead, HP1 1LD
+source: NHS Jobs
+job_id: nhs-5769996
+reason: Exact approved Hemel Hempstead workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Repairs Planner
 company: Fortus Recruitment Group - Agency - Permanent
 location: Hemel Hempstead
@@ -72,7 +84,7 @@ job_id: jobg8-23643_225856063
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (113)
+## REVIEW (110)
 
 ---
 action: 
@@ -164,9 +176,9 @@ decision: review
 automatic_decision: review
 title: Accounts Assistant
 company: Reed - Agency - Permanent
-location: Hertfordshire
+location: Hertford
 source: JobG8
-job_id: jobg8-2548133
+job_id: jobg8-2562567
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -176,9 +188,9 @@ decision: review
 automatic_decision: review
 title: Accounts Assistant
 company: Reed - Agency - Permanent
-location: Hertford
+location: Hertfordshire
 source: JobG8
-job_id: jobg8-2562567
+job_id: jobg8-2583140
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -227,18 +239,6 @@ company: Michael Page - Agency - Temporary
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225842678
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Accountancy Action - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2420406
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -299,30 +299,6 @@ company: The Best Connection - Agency - Temporary
 location: Hatfield
 source: JobG8
 job_id: jobg8-23643_225896591
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Veolia - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225893672
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: ATTENDANCE OFFICER
-company: King James Academy Royston
-location: Royston
-source: Teaching Vacancies
-job_id: teaching-vacancies-attendance-officer-king-james-academy-royston-royston-hertfordshire
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -502,7 +478,7 @@ title: Commercial Property Paralegal
 company: qed legal - Agency - Permanent
 location: Hitchin
 source: JobG8
-job_id: jobg8-2548099
+job_id: jobg8-2583093
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -598,7 +574,7 @@ title: Credit Controller
 company: Mission 4 Recruitment Ltd - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2542246
+job_id: jobg8-2576526
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -634,7 +610,7 @@ title: Credit Controller
 company: SRM RECRUITMENT LIMITED - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2543364
+job_id: jobg8-2577707
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -786,6 +762,18 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
+title: Document Controller
+company: Fawkes & Reece London - Agency - Permanent
+location: Hertfordshire
+source: JobG8
+job_id: jobg8-23643_225910690
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Executive Assistant
 company: Morson Edge - Agency - Contract
 location: Hertfordshire
@@ -838,7 +826,7 @@ title: Finance Assistant
 company: Handpicked Recruitment Limited - Agency - Permanent
 location: Watford
 source: JobG8
-job_id: jobg8-2542074
+job_id: jobg8-2576307
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -1054,7 +1042,7 @@ title: Marketing Executive - 12 month FTC
 company: Think Specialist Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2542084
+job_id: jobg8-2576316
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -1115,18 +1103,6 @@ company: Blakemore Recruitment - Agency - Permanent
 location: Watford
 source: JobG8
 job_id: jobg8-2506419
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Mortgage Administrator
-company: GCB Recruitment - Agency - Permanent
-location: Hertford
-source: JobG8
-job_id: jobg8-2420626
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -1219,10 +1195,10 @@ action:
 decision: review
 automatic_decision: review
 title: Project Coordinator
-company: Think Specialist Recruitment - Agency - Permanent
+company: Mission 4 Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-23643_225814134
+job_id: jobg8-23643_225911384
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 41
+- automatic review: 39
 - automatic exclude: 0
 - effective include: 16
-- effective review: 41
+- effective review: 39
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -116,7 +116,7 @@ title: Credit Control Administrator
 company: Reed - Agency - Permanent
 location: Swindon
 source: JobG8
-job_id: jobg8-2544084
+job_id: jobg8-2578291
 reason: Exact approved Swindon workplace.
 ---
 
@@ -216,7 +216,31 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (39)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Office Angels - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-23643_225910974
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Office Angels - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-2577020
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
 
 ---
 action: 
@@ -286,7 +310,7 @@ title: Bookkeeper/Payroll
 company: Michael Page Finance - Agency - Permanent
 location: Marlborough
 source: JobG8
-job_id: jobg8-2545801
+job_id: jobg8-2580377
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -438,30 +462,6 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: Governance Administrator
-company: Diocese Of Salisbury Academy Trust
-location: Salisbury
-source: Teaching Vacancies
-job_id: teaching-vacancies-governance-administrator-60104363-d4fe-4dc1-8e3f-9f3df0a8f0bb
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Administrator
-company: Walsh Employment - Agency - Permanent
-location: Marlborough
-source: JobG8
-job_id: jobg8-2421971
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Assistant - Commercial Property
 company: 360 Recruitment - Agency - Permanent
 location: Marlborough
@@ -491,18 +491,6 @@ company: 360 Recruitment - Agency - Permanent
 location: Wiltshire
 source: JobG8
 job_id: jobg8-2538797
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Assistant Bath
-company: Thrive Group - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-23643_225886078
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -550,7 +538,7 @@ title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Wiltshire
 source: JobG8
-job_id: jobg8-2543681
+job_id: jobg8-2578066
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -600,18 +588,6 @@ location: Salisbury, SP4 7LT
 source: NHS Jobs
 job_id: nhs-5750874
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recovery Coordinator
-company: Change Grow Live - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2210139
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
 ---

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 32
-- automatic review: 19
+- automatic review: 18
 - automatic exclude: 0
 - effective include: 32
-- effective review: 19
+- effective review: 18
 - effective exclude: 0
 
 ## INCLUDE (32)
@@ -128,7 +128,7 @@ title: Credit Controller
 company: Chase and Holland Recruitment Ltd - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2544234
+job_id: jobg8-2578511
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -141,18 +141,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-2568476
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Account Coordinator
-company: RESOURCE MANAGEMENT SOLUTIONS (NORTH EAST) LTD - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-108403942
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -189,6 +177,18 @@ company: Scania (Great Britain) Limited - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-2550345
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Assistant
+company: Breedon Holdings LTD - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-23643_225913423
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -296,7 +296,7 @@ title: Payroll Administrator
 company: Blusource - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2541812
+job_id: jobg8-2575875
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -376,18 +376,6 @@ reason: Exact approved Lincoln workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Scrutiny Support Officer Co-Ordinator
-company: Adecco - Agency - Temporary
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-23643_225813604
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Advisor - BYD
 company: Stoneacre Motor Group. - Company - Permanent
 location: Lincolnshire
@@ -408,7 +396,19 @@ job_id: jobg8-23643_225845196
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
-## REVIEW (19)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Supply Chain Administrator
+company: Round Peg Solutions - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-23643_225045899
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+## REVIEW (18)
 
 ---
 action: 
@@ -551,18 +551,6 @@ company: Sleaford Medical Group
 location: Sleaford, NG34 7HD
 source: NHS Jobs
 job_id: nhs-5772582
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Primary School Attendance Officer - Waltham Forest, London
-company: Academics - Agency - Permanent
-location: Waltham
-source: JobG8
-job_id: jobg8-23643_225812830
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

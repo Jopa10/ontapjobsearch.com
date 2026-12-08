@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 21
+- automatic include: 8
+- automatic review: 22
 - automatic exclude: 0
-- effective include: 7
-- effective review: 21
+- effective include: 8
+- effective review: 22
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (8)
 
 ---
 action: 
@@ -76,11 +76,11 @@ reason: Exact approved Stockport workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Executive
-company: Robert Walters - Agency - Permanent
+title: Part-time Payroll Administrator
+company: Portfolio Payroll - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-2522434
+job_id: jobg8-2576859
 reason: Exact approved Stockport workplace.
 ---
 
@@ -88,11 +88,23 @@ reason: Exact approved Stockport workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Reception
-company: Jobwise Ltd - Agency - Temporary
+title: Part-time Payroll Administrator
+company: Portfolio Payroll Limited - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-23643_225814368
+job_id: jobg8-23643_225910946
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Executive
+company: Robert Walters - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-2522434
 reason: Exact approved Stockport workplace.
 ---
 
@@ -108,7 +120,19 @@ job_id: jobg8-23643_225850411
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (21)
+## REVIEW (22)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Adele Carr Recruitment Limited - Agency - Permanent
+location: Trafford
+source: JobG8
+job_id: jobg8-2575855
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
 
 ---
 action: 
@@ -142,7 +166,7 @@ title: Accounts Payable Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Cheshire
 source: JobG8
-job_id: jobg8-2554142
+job_id: jobg8-2577559
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -190,7 +214,7 @@ title: Client Servicing Administrator
 company: NJR Recruitment - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2542588
+job_id: jobg8-2577113
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -222,11 +246,23 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
+title: GP Receptionist
+company: Altrincham Medical Practice
+location: Altrincham, WA14 2DD
+source: NHS Jobs
+job_id: nhs-5764977
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior Brand Manager
 company: NJR Recruitment - Agency - Permanent
 location: Cheshire
 source: JobG8
-job_id: jobg8-2547748
+job_id: jobg8-2582748
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -347,18 +383,6 @@ company: Achieve And Learn Trust
 location: Altrincham
 source: Teaching Vacancies
 job_id: teaching-vacancies-trust-finance-officer-term-time-plus-1-week
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Ward Clerk
-company: Manchester University NHS Foundation Trust
-location: Urmston, M14 5SL
-source: NHS Jobs
-job_id: nhs-5769612
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
