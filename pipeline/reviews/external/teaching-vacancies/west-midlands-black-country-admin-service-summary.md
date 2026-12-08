@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-07
-review_fingerprint: f4298c339f5b86b93734f97f1b75ed4c04c2eba90b8d720c952effff9ca4624a
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 9895a17e32a829b16ae9226f169ec1df7e95a46ce9e8e5f53a83c762615fe31c
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -25,12 +25,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 action: 
 SELECTED | West Midlands - Black Country | Stourbridge, West Midlands, DY9 7NR | £24,147 - £26,320 | Administration Assistant
 employer: Rufford Primary School
-closing_date: 2026-12-09T09:00:00+00:00
+closing_date: 2026-12-14T09:00:00+00:00
 reason: Clear admin/service title: administration assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 6b8d7f092c8b7943eba870a7ed1361c20cc6dbbcc3cc4e63fe26ab8ca25d8722
+factual_fingerprint: facc2a9e7e0bb90a19eeec5cdfe99164fae16bd04b29a7037de9bc61f8badb39
 source: Teaching Vacancies
 source_job_id: administration-assistant-rufford-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-rufford-primary-school
@@ -49,6 +49,21 @@ factual_fingerprint: 09d56cb3354465c9830c217ab892cb131d12072d2cb5685b8f66c9c7500
 source: Teaching Vacancies
 source_job_id: administration-assistant-level-2-huntingtree-primary-school-halesowen-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-level-2-huntingtree-primary-school-halesowen-west-midlands
+---
+
+---
+action: 
+SELECTED | West Midlands - Black Country | Wolverhampton, West Midlands, WV10 8BN | £23,461.00 - £25,006.00 Annually (Actual) Term Time Only | Administrative Assistant (Maternity Cover)
+employer: Fallings Park Primary School
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 34a3d96653bbd7bcba3fc2942843c40c0a76b3b104507e2f6dddce1bc3ef985e
+source: Teaching Vacancies
+source_job_id: administrative-assistant-maternity-cover-fallings-park-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-maternity-cover-fallings-park-primary-school
 ---
 
 ---
@@ -79,21 +94,6 @@ factual_fingerprint: eff27f386b03911dc32b573edd14f11df2aa035443b0b33d4b59d207825
 source: Teaching Vacancies
 source_job_id: finance-officer-windsor-academy-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-windsor-academy-trust
----
-
----
-action: 
-SELECTED | West Midlands - Black Country | Wolverhampton, West Midlands, WV3 9DU | £26,427.00 - £26,847.00 Annually (FTE) | Receptionist with Administration
-employer: St Edmund's Catholic Academy
-closing_date: 2026-12-11T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: af04f48c0307b4aeffb546ce7b47b875995dd7a95322484e89e316c31d265f5a
-source: Teaching Vacancies
-source_job_id: receptionist-with-administration
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-with-administration
 ---
 
 ## POSS — choose SELECT or EXCLUDE

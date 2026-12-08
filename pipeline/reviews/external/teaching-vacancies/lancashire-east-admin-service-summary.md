@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - East
 
-review_date: 2026-12-07
+review_date: 2026-12-08
 review_fingerprint: 2f59c2777e10a7f98a1f453b1cae487041c993f5f834a16ddd196eecacaa448e
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Lancashire - East
 slice_category: admin_service
 slice_status: LIVE

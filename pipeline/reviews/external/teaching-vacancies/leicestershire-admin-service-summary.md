@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Leicestershire
 
-review_date: 2026-12-07
-review_fingerprint: 5135ac3bf2bd48f71ee313e7aea6b9b53ce07212386dc5747e6a8037ad7cdb07
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 5a288474aaa13ac7682bb24b696dee516654ada49f53ef06ab7bbe52341fcd0c
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Leicestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 6
-- Selected: 2
-- POSS awaiting decision: 2
+- Selected: 4
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
 
@@ -38,6 +38,36 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
+SELECTED | Leicestershire | Leicester, East Midlands, LE3 8DL | £21,935.00 - £22,279.00 Annually (Actual) Grade 2, point 3-4 | Administrative Assistant
+employer: Glenfield Primary School
+closing_date: 2027-01-01T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 93230e36101179835a98f44c6eb22036a2ccb34f9c1ae1f33ca00c70d6491843
+source: Teaching Vacancies
+source_job_id: administrative-assistant-glenfield-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-glenfield-primary-school
+---
+
+---
+action: 
+SELECTED | Leicestershire | Leicester, East Midlands, LE3 8DL | £24,375.00 - £25,155.00 Annually (Actual) Grade 3, points 5-7 | Administrative Assistant
+employer: Glenfield Primary School
+closing_date: 2027-01-01T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 3d137db1643264b4669e4fad9de232efab5aedfd17d440dedbc06eec92b03353
+source: Teaching Vacancies
+source_job_id: administrative-assistant-glenfield-primary-school-leicester-leicestershire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-glenfield-primary-school-leicester-leicestershire
+---
+
+---
+action: 
 SELECTED | Leicestershire | Loughborough, East Midlands, LE12 9DB | £18,847.00 - £19,771.00 Annually (Actual) | Inclusion Administrator (SEND)
 employer: Iveshead School
 closing_date: 2026-12-10T23:59:00+00:00
@@ -53,35 +83,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrat
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Leicestershire | Leicester, East Midlands, LE3 8DL | £21,935.00 - £22,279.00 Annually (Actual) Grade 2, point 3-4 | Administrative Assistant
-employer: Glenfield Primary School
-closing_date: 2027-01-01T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 93230e36101179835a98f44c6eb22036a2ccb34f9c1ae1f33ca00c70d6491843
-source: Teaching Vacancies
-source_job_id: administrative-assistant-glenfield-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-glenfield-primary-school
----
-
----
-action: 
-POSS | Leicestershire | Leicester, East Midlands, LE3 8DL | £24,375.00 - £25,155.00 Annually (Actual) Grade 3, points 5-7 | Administrative Assistant
-employer: Glenfield Primary School
-closing_date: 2027-01-01T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 3d137db1643264b4669e4fad9de232efab5aedfd17d440dedbc06eec92b03353
-source: Teaching Vacancies
-source_job_id: administrative-assistant-glenfield-primary-school-leicester-leicestershire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-glenfield-primary-school-leicester-leicestershire
----
+- None.
 
 ## EXCLUDED BY REVIEW
 

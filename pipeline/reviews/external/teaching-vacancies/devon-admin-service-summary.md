@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-07
-review_fingerprint: c9f513275c04cb530a5b4da89f10d48305179be94f3a5596636405c81784812e
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 990a2a9010d2b1ba68de7b26fa125bc28e417675096317db0f166ee6fcf8006f
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 20
-- Selected: 4
-- POSS awaiting decision: 4
+- Records: 19
+- Selected: 5
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 12
+- Hard pass: 11
 
 ## SELECTED
 
@@ -38,6 +38,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-0e
 
 ---
 action: 
+SELECTED | Devon | Okehampton, EX20 1PU | £26,847.00 Annually (FTE) NJC Grade C6 - Range 6 | Estates Administrator
+employer: Dartmoor Multi Academy Trust
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a217cc435606417df4b11af8257255208e5c53498af3fdfeb1d9f995c6585a09
+source: Teaching Vacancies
+source_job_id: estates-administrator-dartmoor-multi-academy-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/estates-administrator-dartmoor-multi-academy-trust
+---
+
+---
+action: 
 SELECTED | Devon | Teignmouth, TQ14 9HZ | £27,709.00 - £29,542.00 Annually (Actual) | Finance Officer
 employer: Ivy Education Trust
 closing_date: 2027-01-07T09:00:00+00:00
@@ -49,21 +64,6 @@ factual_fingerprint: 19be5e82d6ec1f3a8317bfc494192a670b719ea72c94761756863d5e506
 source: Teaching Vacancies
 source_job_id: finance-officer-ivy-education-trust-teignmouth-not-recorded
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-ivy-education-trust-teignmouth-not-recorded
----
-
----
-action: 
-SELECTED | Devon | Plymouth, South West, PL7 1JB | £16,621.58 Annually (Actual) Grade B | Receptionist
-employer: Longcause Community Special School
-closing_date: 2026-12-08T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ddcf6f66fe7a88c9d1238ee09128aaa91c3bb20b67b23cf1a94abf42a660b491
-source: Teaching Vacancies
-source_job_id: receptionist-longcause-community-special-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-longcause-community-special-school
 ---
 
 ---
@@ -81,6 +81,21 @@ source_job_id: receptionist-administrator-first-aid-68bce7c1-612b-4cc3-8291-484a
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-first-aid-68bce7c1-612b-4cc3-8291-484af6de553d
 ---
 
+---
+action: 
+SELECTED | Devon | Cullompton, South West, EX15 3AG | £18,348 - £18,937 (NJC Grade C, points 5-7) | Receptionist/Administrative Assistant
+employer: Uffculme School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e6d42824593b58f5a3fd84cb5d6b940714a274e1743dc594ccbf05a8483501ed
+source: Teaching Vacancies
+source_job_id: receptionist-administrative-assistant-uffculme-school-cullompton-devon
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrative-assistant-uffculme-school-cullompton-devon
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -96,21 +111,6 @@ factual_fingerprint: dfa6baab2bba06597a0c54ef9bfada9b2fe1c4b8fbcc46bfc474baa59b7
 source: Teaching Vacancies
 source_job_id: administrator-sir-john-hunt-community-sports-college
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-sir-john-hunt-community-sports-college
----
-
----
-action: 
-POSS | Devon | Okehampton, EX20 1PU | £26,847.00 Annually (FTE) NJC Grade C6 - Range 6 | Estates Administrator
-employer: Dartmoor Multi Academy Trust
-closing_date: 2027-01-04T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a217cc435606417df4b11af8257255208e5c53498af3fdfeb1d9f995c6585a09
-source: Teaching Vacancies
-source_job_id: estates-administrator-dartmoor-multi-academy-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/estates-administrator-dartmoor-multi-academy-trust
 ---
 
 ---
@@ -159,7 +159,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/preschool-administrat
 - [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-ivy-education-trust) — Insufficient admin/service evidence.
 - [Marketing and Fundraising Officer](https://teaching-vacancies.service.gov.uk/jobs/marketing-and-fundraising-officer) — Insufficient admin/service evidence.
 - [Office Manager and People & Culture Administration Lead](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-people-culture-administration-lead) — Excluded senior/management title.
-- [Technician - Automotive](https://teaching-vacancies.service.gov.uk/jobs/technician-automotive) — Out-of-scope occupation: technician.
 - [Trainee Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/trainee-management-accountant) — Insufficient admin/service evidence.
 
 ## Safety boundary

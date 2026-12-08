@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - West
 
-review_date: 2026-12-07
+review_date: 2026-12-08
 review_fingerprint: acd7163ac8002cc0580cb8bd77d9760af9f4f03fd82d5d61e69438456a480f78
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Cheshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 1
+- Records: 2
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 0
+- Hard pass: 1
 
 ## SELECTED
 
@@ -46,7 +46,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/6th-form-administrato
 
 ## HARD_PASS
 
-- None.
+- [School Enrichment (Extended Services) Coordinator](https://teaching-vacancies.service.gov.uk/jobs/school-enrichment-extended-services-coordinator) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Somerset
 
-review_date: 2026-12-07
-review_fingerprint: 63bd12282cc95e013006179d29a745f0ad6ab103f912953b2dd9b733e920ee37
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 40672d3203b832c2fba24cbd0dc128b2ea1c42c6738d103409f8742945d5241d
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
-- Selected: 4
+- Records: 7
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 3
@@ -34,21 +34,6 @@ factual_fingerprint: 7c7a785469b9f0b4cf18035742571331639c2651989b3b9921cf8963fc5
 source: Teaching Vacancies
 source_job_id: administrative-officer-receptionist-buckler-s-mead-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-officer-receptionist-buckler-s-mead-school
----
-
----
-action: 
-SELECTED | Somerset | Radstock, South West, BA3 3NQ | £29,071 - £32,046 per annum | Payroll Administrator
-employer: Writhlington School
-closing_date: 2026-12-07T23:59:59+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ecb51f1b4b6ee94f56e9e697ed78988786eb5050aab0a1033c4e9107ccddf5c3
-source: Teaching Vacancies
-source_job_id: payroll-administrator-writhlington-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-administrator-writhlington-school
 ---
 
 ---
@@ -104,9 +89,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/resources-assistant-h
 
 ## HARD_PASS
 
+- [Data & Exams Manager](https://teaching-vacancies.service.gov.uk/jobs/data-exams-manager-whitstone) — Excluded senior/management title.
 - [Director of Data and Admissions](https://teaching-vacancies.service.gov.uk/jobs/director-of-data-and-admissions) — Excluded senior/management title.
 - [Learner Support Team Administrator](https://teaching-vacancies.service.gov.uk/jobs/learner-support-team-administrator) — No usable numeric salary.
-- [Positive Behaviour Support Practitioner and Administrator](https://teaching-vacancies.service.gov.uk/jobs/positive-behaviour-support-practitioner-and-administrator-chilton-trinity-school) — No usable numeric salary.
 
 ## Safety boundary
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - South
 
-review_date: 2026-12-07
-review_fingerprint: 34e220f424ecc9c19f346e3145ad0642611f08824bff8d66112c042a6acb16d0
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: fd025369b64ef39f8caf282cc9351541ecfa7d97678f3a9087ca5fb03947779f
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Greater Manchester - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
-- Selected: 2
+- Records: 1
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 0
 
 ## SELECTED
-
----
-action: 
-SELECTED | Greater Manchester - South | Hyde, North West, SK14 4SP | Support Staff Pay Scale Grade E Points 11-17 - Salary: Actual salary for this post will start at £25,226 TTO per annum, currently (£29,071 FTE per annum) | Student Services Administrator
-employer: Hyde High School
-closing_date: 2026-12-08T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 5a2b2b75c15a65bc63f61e6b85344850c473d569223c5db13670dcd7d8d6be2a
-source: Teaching Vacancies
-source_job_id: student-services-administrator-hyde-high-school-hyde-cheshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/student-services-administrator-hyde-high-school-hyde-cheshire
----
 
 ---
 action: 

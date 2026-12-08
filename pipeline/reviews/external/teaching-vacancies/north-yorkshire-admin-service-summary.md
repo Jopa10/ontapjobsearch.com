@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - North
 
-review_date: 2026-12-07
-review_fingerprint: 1577d2a5f98880fd41161fc8bd8247f4d9a4497305931296ec36e9925bd6c581
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 0e3a9403c1b0a767db16cd1002570450dac538795fbdaf74e97fe1fcd3ade5f5
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Yorkshire - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
+- Records: 5
 - Selected: 0
-- POSS awaiting decision: 1
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
@@ -40,6 +40,21 @@ source_job_id: finance-manager-7993
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-manager-7993
 ---
 
+---
+action: 
+POSS | Yorkshire - North | York, Yorkshire and the Humber, YO31 8JN | £25,614.00 - £26,427.00 Annually (FTE) | Receptionist Administrator
+employer: Haxby Road Primary Academy
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7b35a841b42dc5e7bc93366a4bdd658fbf8d9cdff319ec6264539bf79a547cb6
+source: Teaching Vacancies
+source_job_id: receptionist-administrator-1da4461d-18d1-455d-a44a-b4ef88539c08
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-1da4461d-18d1-455d-a44a-b4ef88539c08
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -48,6 +63,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-manager-7993
 
 - [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-all-saints-church-of-england-school) — Insufficient admin/service evidence.
 - [Governance Assistant](https://teaching-vacancies.service.gov.uk/jobs/governance-assistant-ebor-academy-trust) — Insufficient admin/service evidence.
+- [Trust Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-finance-manager-pathfinder-multi-academy-trust-york-not-recorded) — Excluded senior/management title.
 
 ## Safety boundary
 

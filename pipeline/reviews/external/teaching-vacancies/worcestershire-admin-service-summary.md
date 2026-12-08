@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Worcestershire
 
-review_date: 2026-12-07
-review_fingerprint: 6b13d65236b6a72ed6d146602fb47c7d93ac4ed0571941a71902b1e4db1bc9cc
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 2c37654d77c8f3ec9aaa53767588ac5e8a61ba5e0537f702de7dcb5fe0171fa1
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Worcestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 4
+- Records: 3
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 0
@@ -64,21 +64,6 @@ factual_fingerprint: e0abb62f22f00e0a45681049f2be026318be1c5e9b3def6109c9a37a39a
 source: Teaching Vacancies
 source_job_id: office-administrator-st-peter-s-catholic-first-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-peter-s-catholic-first-school
----
-
----
-action: 
-SELECTED | Worcestershire | Worcester, West Midlands, WR4 9FQ | £27,274.00 - £29,070.00 Annually (FTE) Support Pay Scale Grade 4 (Points 7-11 ) Actual Salary £24,479 - £26,091 | Receptionist
-employer: The Aspire Academy
-closing_date: 2026-12-08T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 35f10709439f728512f83d01c671602245ee0b17fda6009585a5edf36a4afc86
-source: Teaching Vacancies
-source_job_id: receptionist-the-aspire-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-aspire-academy
 ---
 
 ## POSS — choose SELECT or EXCLUDE

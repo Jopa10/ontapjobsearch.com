@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-07
+review_date: 2026-12-08
 review_fingerprint: fbb65bb4956f53014bdbf0e488c373d819fd76573c347d99861944b8253c4834
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
+- Records: 16
 - Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 12
 
 ## SELECTED
 
@@ -92,11 +92,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-lead
 - [Administration, Data and Attendance Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-data-and-attendance-assistant-bramingham-primary-school) — Insufficient admin/service evidence.
 - [Attendance Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-0aafd306-24bd-4142-babf-029988a737dd) — No usable numeric salary.
 - [Clerical Assistant - Maternity + Fixed Term](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-maternity-fixed-term) — Insufficient admin/service evidence.
+- [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-biddenham-international-school-and-sports-college) — No usable numeric salary.
 - [Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/cover-manager-bedford-academy-bedford-bedfordshire) — Excluded senior/management title.
 - [Finance manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-etonbury-academy) — Excluded senior/management title.
 - [Inclusion Assistant](https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-5dbc5ca7-6503-46fe-a2f1-bb68fd3c3608) — Insufficient admin/service evidence.
 - [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-19b46523-74fd-44b3-8178-dad8bd45b980) — No usable numeric salary.
 - [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-de317fe2-2c38-4c7c-a903-fe399843f35c) — No usable numeric salary.
+- [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-f9382eb4-c9b5-447b-846a-08721756cac1) — No usable numeric salary.
 - [School Operations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/school-operations-coordinator-f1f6c125-5347-4189-a595-0d41e0045f62) — Insufficient admin/service evidence.
 - [Trust Governance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-governance-manager-bedfordshire-schools-trust-limited) — Excluded senior/management title.
 

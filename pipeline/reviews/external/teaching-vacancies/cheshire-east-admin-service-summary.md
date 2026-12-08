@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - East
 
-review_date: 2026-12-07
+review_date: 2026-12-08
 review_fingerprint: f6191442853d2b0a322ec42b23b65e1cc38fedb6e21519805d48e85c41113542
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Cheshire - East
 slice_category: admin_service
 slice_status: LIVE

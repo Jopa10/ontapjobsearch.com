@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-07
-review_fingerprint: 1f8ce53fbac5ff6733df7514137f54a8194f848107b3c4d06e9addef414be4b6
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 05d331a9fcc8a1d4a1a7df3c31f9e7234562d8cbf0d2aac06a663bdffa5a2838
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 1
+- Records: 8
+- Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 5
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 74dc4ab189589d9c82fe21061e16818908080a9c4cdd89346f93d4c033d
 source: Teaching Vacancies
 source_job_id: admin-assistant-woodside-cofe-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-woodside-cofe-primary-school
+---
+
+---
+action: 
+SELECTED | West Midlands - Coventry & Warwickshire | Shipston-on-Stour, West Midlands, CV36 4DY | Grade F £26,847 - £29,071 pro rata (£22,963 - £24,865 Actual Salary) | Attendance Officer
+employer: Shipston High School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: d71e6fc661d622b2313965952f1a1c8d0973e96c295ea7a826608ffc323a8755
+source: Teaching Vacancies
+source_job_id: attendance-officer-shipston-high-school-shipston-on-stour-warwickshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-shipston-high-school-shipston-on-stour-warwickshire
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -59,7 +74,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 ## HARD_PASS
 
+- [Academy Business Partner](https://teaching-vacancies.service.gov.uk/jobs/academy-business-partner-studley-st-mary-s-cofe-academy-studley-warwickshire) — Insufficient admin/service evidence.
 - [Business Administration Apprenticeship](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprenticeship-stockingford-academy) — Insufficient admin/service evidence.
+- [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-castle-phoenix-trust) — Excluded senior/management title.
 - [Data, Exams and Assessment Manager](https://teaching-vacancies.service.gov.uk/jobs/data-exams-and-assessment-manager) — Excluded senior/management title.
 - [Finance Apprentice](https://teaching-vacancies.service.gov.uk/jobs/finance-apprentice-harris-church-of-england-academy-rugby-warwickshire) — Insufficient admin/service evidence.
 

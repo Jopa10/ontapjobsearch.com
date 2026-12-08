@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-12-07
+review_date: 2026-12-08
 review_fingerprint: dc314df508d9b774eb52ac8257604a8cb332abc1b1505357b400962a8096a88b
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -106,9 +106,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-as
 
 ## HARD_PASS
 
-- [Attendance Officer/Administrator](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-administrator-jubilee-l-e-a-d-academy) — No usable numeric salary.
 - [Business Team Leader](https://teaching-vacancies.service.gov.uk/jobs/business-team-leader-horizons-academy) — Excluded senior/management title.
 - [Fundraising Manager](https://teaching-vacancies.service.gov.uk/jobs/fundraising-manager-diverse-academies-trust) — Excluded senior/management title.
+- [Inclusion Administrator](https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-outwood-academy-portland-worksop-nottinghamshire) — No usable numeric salary.
 - [Inclusion Centre and SEMH Intervention Leader](https://teaching-vacancies.service.gov.uk/jobs/inclusion-centre-and-semh-intervention-leader) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-margaret-clitherow-catholic-primary-school) — Excluded senior/management title.
 - [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-alderman-pounder-infant-and-nursery-school) — Insufficient admin/service evidence.

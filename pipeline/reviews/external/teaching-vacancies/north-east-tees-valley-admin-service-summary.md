@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East - Tees Valley
 
-review_date: 2026-12-07
+review_date: 2026-12-08
 review_fingerprint: 3791c7c5765e893e95ab1793a3da57dc5aaed4cb94e4deac391f91d4b18d42f9
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: North East - Tees Valley
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
+- Records: 4
 - Selected: 1
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 2
 
 ## SELECTED
 
@@ -59,6 +59,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-reprographics-a
 
 ## HARD_PASS
 
+- [Attendance Assistant (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/attendance-assistant-maternity-cover-outwood-academy-ormesby) — Insufficient admin/service evidence.
 - [Trust HR Officer](https://teaching-vacancies.service.gov.uk/jobs/trust-hr-officer-spark-education-trust) — Insufficient admin/service evidence.
 
 ## Safety boundary

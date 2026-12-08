@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Staffordshire
 
-review_date: 2026-12-07
+review_date: 2026-12-08
 review_fingerprint: e16e480de63cb233e897919d0a9efa4587c323be4787f9268e782ff7dfc7f5b7
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Staffordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
+- Records: 8
 - Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -79,6 +79,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-t
 - [Business Administration Apprentice Level 3](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-level-3-st-joseph-s-college) — No usable numeric salary.
 - [Data and Insights Officer](https://teaching-vacancies.service.gov.uk/jobs/data-and-insights-officer-community-academies-trust) — Insufficient admin/service evidence.
 - [EHCP Case Coordinator](https://teaching-vacancies.service.gov.uk/jobs/ehcp-case-coordinator) — Insufficient admin/service evidence.
+- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-95a3b899-b1b5-4378-9009-e48fcd0df93a) — Insufficient admin/service evidence.
 - [Maths Hub Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/maths-hub-co-ordinator) — Insufficient admin/service evidence.
 
 ## Safety boundary

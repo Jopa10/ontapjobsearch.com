@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-07
-review_fingerprint: 91fbc72dc22057fc9964c2e64f290d4a80ea236b92ceeccbb636182947c75525
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 1db849b0f526b4605e0e95fbcd4343058a70dd520c751fbd0c2774e102adb7ac
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 34
-- Selected: 9
-- POSS awaiting decision: 5
+- Records: 32
+- Selected: 8
+- POSS awaiting decision: 8
 - Excluded: 0
-- Hard pass: 20
+- Hard pass: 16
 
 ## SELECTED
 
@@ -128,21 +128,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to
 
 ---
 action: 
-SELECTED | Yorkshire - West | Ilkley, Yorkshire and the Humber, LS29 8TR | £22,855.00 - £24,797.00 Annually (Actual) Term time only | Post 16 Attendance Officer
-employer: Ilkley Grammar School
-closing_date: 2026-12-14T08:00:00+00:00
-reason: Clear admin/service title: attendance officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 3d8da3834c4ae6a6db635e17692627c3f9111467a12bbf784a7d4efb6041461f
-source: Teaching Vacancies
-source_job_id: post-16-attendance-officer-9d4f60d7-37cc-4d53-a15e-0734e2ff4994
-source_url: https://teaching-vacancies.service.gov.uk/jobs/post-16-attendance-officer-9d4f60d7-37cc-4d53-a15e-0734e2ff4994
----
-
----
-action: 
 SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS9 0JY | £17,800.00 - £18,369.00 Annually (Actual) Band B1. SCP 4 - 6 . FTE: £26,016 - £26,847 | Receptionist/Administrator
 employer: Meadowfield Primary School
 closing_date: 2027-01-05T09:00:00+00:00
@@ -190,6 +175,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action: 
+POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS10 4HU | £20,839.00 - £21,842.00 Annually (Actual) A3-B1, SCP 3-6 (£25,614 - £26,846 per annum FTE) | Administrative Assistant
+employer: Middleton Primary School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 24e126f135c377453ddf851733cbccd59dc4c563511538d7ff2ec181e1d7c8fc
+source: Teaching Vacancies
+source_job_id: administrative-assistant-middleton-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-middleton-primary-school
+---
+
+---
+action: 
 POSS | Yorkshire - West | Halifax, Yorkshire and the Humber, HX2 0BA | £24,231.00 - £25,828.00 Annually (Actual) Scale 4, SCP 7-11 (FTE £27,274 - £29,071), Term Time Plus 10 Days, 37 Hours Per Week | Administrator
 employer: The Halifax Academy
 closing_date: 2027-01-04T09:00:00+00:00
@@ -220,6 +220,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-offi
 
 ---
 action: 
+POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS9 0JY | £13,475.00 - £14,618.00 Annually (Actual) Band C1. SCP 12 - 17 FTE: £29,542 - £32,046 per annum | Finance Administrator
+employer: Meadowfield Primary School
+closing_date: 2027-01-06T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 2c3c4500c496129ee05488e0b29f55f994e9aae6e6af3fca5375190cc32b49ad
+source: Teaching Vacancies
+source_job_id: finance-administrator-meadowfield-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administrator-meadowfield-primary-school
+---
+
+---
+action: 
 POSS | Yorkshire - West | Brighouse, Yorkshire and the Humber, HD6 3JT | £27,274.00 - £29,071.00 Annually (FTE) NJC Scale Points 7 – 11: £27,274- £29,071 per annum (FTE). The actual salary will be £18,853 - £20,095 per annum based on working 35 hours, term time only. | Finance Assistant
 employer: Field Lane Primary School
 closing_date: 2027-01-10T23:59:00+00:00
@@ -233,21 +248,33 @@ source_job_id: finance-assistant-field-lane-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-field-lane-primary-school
 ---
 
+---
+action: 
+POSS | Yorkshire - West | Bradford, Yorkshire and the Humber, BD4 0LS | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 12 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £23,156.51. | SEN Support Officer (SENSO) (8082)
+employer: Ryecroft Primary Academy
+closing_date: 2027-01-01T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: e0ab66c726a6b2a393484207794a7f6785586d2982201c087fad113dec8a3a9b
+source: Teaching Vacancies
+source_job_id: sen-support-officer-senso-8082
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-senso-8082
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
 
 ## HARD_PASS
 
-- [Academy Compliance and Premises Manager](https://teaching-vacancies.service.gov.uk/jobs/academy-compliance-and-premises-manager) — Out-of-scope occupation: premises manager.
 - [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-north-rigton-church-of-england-primary-school) — Insufficient admin/service evidence.
 - [Data and Exams Assistant (7698)](https://teaching-vacancies.service.gov.uk/jobs/data-and-exams-assistant-7698-the-elland-academy) — Insufficient admin/service evidence.
 - [Data Compliance Officer (8043)](https://teaching-vacancies.service.gov.uk/jobs/data-compliance-officer-8043) — Insufficient admin/service evidence.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-leeds-city-academy-leeds-west-yorkshire) — No usable numeric salary.
 - [Exam Invigilators](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilators-ossett-academy-and-sixth-form-college) — No usable numeric salary.
-- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-dixons-academies-trust) — Salary over £50k.
 - [Finance Manager (8009)](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-8009) — Excluded senior/management title.
-- [HR Administration Team Leader](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-team-leader) — Excluded senior/management title.
 - [Human Resources Assistant](https://teaching-vacancies.service.gov.uk/jobs/human-resources-assistant-white-rose-academies-trust) — Insufficient admin/service evidence.
 - [Human Resources Business Partner (Central HR Team)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-central-hr-team-b55206d0-76f0-4888-a689-a37af52e0913) — Salary over £50k.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-397c2f2d-ad90-4166-84b6-608e3f6de121) — Excluded senior/management title.
@@ -258,7 +285,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-fie
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-augustine-s-cofe-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-tong-leadership-academy-bradford-west-yorkshire) — Excluded senior/management title.
 - [SEN Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/sen-administration-assistant-878d1d4a-8e79-470f-bab7-838c1aaf3fe9) — Insufficient admin/service evidence.
-- [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-leodis-academies-trust) — Excluded senior/management title.
 
 ## Safety boundary
 

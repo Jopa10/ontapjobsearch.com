@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-07
+review_date: 2026-12-08
 review_fingerprint: cb3c815bb77c0eb0a59ff5f4897cfff5c04f9d321219a12dcb61ebaf5f85d3c0
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
+- Records: 16
 - Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 11
 
 ## SELECTED
 
@@ -113,6 +113,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/legal-support-officer
 - [Personal Assistant to Headteacher and Senior Leadership Team](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-headteacher-and-senior-leadership-team-st-john-fisher-catholic-high-school-peterborough-cambridgeshire) — Excluded senior/management title.
 - [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-7f471f70-6f4d-44e8-955b-d8a74afc83ef) — Insufficient admin/service evidence.
 - [Resolutions and Complaints Manager](https://teaching-vacancies.service.gov.uk/jobs/resolutions-and-complaints-manager) — Excluded senior/management title.
+- [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-walpole-highway-primary-school-wisbech-cambridgeshire) — No usable numeric salary.
 - [Senior Data Assistant](https://teaching-vacancies.service.gov.uk/jobs/senior-data-assistant) — Excluded senior/management title.
 
 ## Safety boundary

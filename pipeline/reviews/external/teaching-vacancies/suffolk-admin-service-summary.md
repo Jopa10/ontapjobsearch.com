@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-07
-review_fingerprint: 25d1d05dac0f5e8639447be8e18a9ecbc2cc984eebea796b60db37c77c5430c9
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: d6f95edee6d45b06a0377918463c3214f4723eadd1e33bb91fcc0351207d7db4
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 5
+- Records: 8
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 3
@@ -49,21 +49,6 @@ factual_fingerprint: e1a010d170c7842112c75fcf22984978161fc79b7527ce7614813b7ea25
 source: Teaching Vacancies
 source_job_id: examinations-officer-dca5b21d-7b1f-4d7e-8523-3add04ee1d6f
 source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-dca5b21d-7b1f-4d7e-8523-3add04ee1d6f
----
-
----
-action: 
-SELECTED | Suffolk | Ipswich, East of England, IP2 8PL | £25,646.00 - £26,920.00 Annually (Actual) | Examinations Officer
-employer: Stoke High School - Ormiston Academy
-closing_date: 2026-12-08T15:00:00+00:00
-reason: Clear admin/service title: examinations officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 9f9a1a0984995cba83fa398257bc95d18d0ccd30e81b02b833d2c29bc5b4f274
-source: Teaching Vacancies
-source_job_id: examinations-officer-dd9168f8-8deb-4a5d-b739-0e0be5c91cb5
-source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-dd9168f8-8deb-4a5d-b739-0e0be5c91cb5
 ---
 
 ---

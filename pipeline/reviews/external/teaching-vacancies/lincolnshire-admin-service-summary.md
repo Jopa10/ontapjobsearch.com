@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-07
-review_fingerprint: ab01e3cb32306c239e7caa4c5663adc94b79fde2f8c418be54fe05d9ef1971ef
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: e8d31719169f458720d79b3a5c8ff49999188b4fa8627ea0b3d4256dc9a18ce9
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 4
+- Records: 19
+- Selected: 7
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -68,6 +68,36 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-out
 
 ---
 action: 
+SELECTED | Lincolnshire | Lincoln, East Midlands, LN6 7SX | £20,092.00 - £22,793.00 Annually (Actual) | Inclusion Administrator
+employer: St Peter and St Paul, Catholic Voluntary Academy
+closing_date: 2026-12-17T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5dce64fbffd337808cbe64aa0f2119d85c8ec38ceb6a9f6cfe127b5abae7b289
+source: Teaching Vacancies
+source_job_id: inclusion-administrator-st-peter-and-st-paul-catholic-voluntary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-st-peter-and-st-paul-catholic-voluntary-academy
+---
+
+---
+action: 
+SELECTED | Lincolnshire | Spalding, East Midlands, PE11 1LG | £19,297.00 - £20,620.00 Annually (Actual) | Receptionist/Administration Assistant
+employer: Monkshouse Primary Academy
+closing_date: 2026-12-14T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0548b89dcd6a5c26b6f54cbd5423d5ee657270a1bf4e8031ae07f36e27a811d8
+source: Teaching Vacancies
+source_job_id: receptionist-administration-assistant-monkshouse-primary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administration-assistant-monkshouse-primary-academy
+---
+
+---
+action: 
 SELECTED | Lincolnshire | Lincoln, LN5 8RE | PPS8 £27,709 per annum, pro rata to £23,792 per annum | Safeguarding and Family Support Administrator
 employer: The Priory Federation Of Academies
 closing_date: 2026-12-13T23:59:00+00:00
@@ -79,6 +109,21 @@ factual_fingerprint: 27c974403dba0b6ba042e1d19f5bddc4b6fddd435ee0f577f9fe07e4710
 source: Teaching Vacancies
 source_job_id: safeguarding-and-family-support-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-family-support-administrator
+---
+
+---
+action: 
+SELECTED | Lincolnshire | Scunthorpe, Yorkshire and the Humber, DN17 1HA | £25,614.00 - £25,614.00 Annually (FTE) Grade B Points 3 (£25,614 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £21,561.31 | Student Receptionist (8044)
+employer: Melior Community Academy
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 47cb631dc6acfc81654c468604e03bb85264470bb0296c0fbf0b11fe9a7e2d1f
+source: Teaching Vacancies
+source_job_id: student-receptionist-8044
+source_url: https://teaching-vacancies.service.gov.uk/jobs/student-receptionist-8044
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -135,6 +180,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-8
 ## HARD_PASS
 
 - [Business Service Partner](https://teaching-vacancies.service.gov.uk/jobs/business-service-partner) — Insufficient admin/service evidence.
+- [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-franklin-sixth-form-college-grimsby-lincolnshire) — Excluded senior/management title.
 - [Clerical Assistant & Opal Playleader MSA – linked role](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-opal-playleader-msa-linked-role-welton-st-mary-s-church-of-england-primary-academy) — Insufficient admin/service evidence.
 - [Clerical Assistant - Morton Church of England Primary](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-morton-church-of-england-primary) — Insufficient admin/service evidence.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-e6664367-3eb0-42c0-9724-283bf6ac70a0) — Excluded senior/management title.

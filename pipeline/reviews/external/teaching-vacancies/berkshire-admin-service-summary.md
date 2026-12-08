@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-12-07
-review_fingerprint: 5b5fcf7880b9e7d5d72eea3245864182e11610ceee57c78f7f852824817b9f82
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 66d62dbdcade6a5e0c0c8b8b0e8e1d1d0c0141ad051a4de986d49157434d35c9
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 21
-- Selected: 6
+- Records: 19
+- Selected: 5
 - POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 9
 
 ## SELECTED
 
@@ -64,21 +64,6 @@ factual_fingerprint: a775bcffed75f9a6290089d5dee919c3693761eb9946cc0b220d3e10cbb
 source: Teaching Vacancies
 source_job_id: office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca
----
-
----
-action: 
-SELECTED | Berkshire | Slough, South East, SL1 2PU | £16,686.42 - £17,747.00 Annually (Actual) | SEND Administrator
-employer: Slough and Eton Church of England Business and Enterprise College
-closing_date: 2026-12-08T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 8777d7fee278ea0a87b26ca2104453af7de55a99e19d19e2881242ef2bdbcae9
-source: Teaching Vacancies
-source_job_id: send-administrator-slough-and-eton-church-of-england-business-and-enterprise-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-slough-and-eton-church-of-england-business-and-enterprise-college
 ---
 
 ---
@@ -197,9 +182,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration
 - [Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-hatch-ride-primary-school) — Insufficient admin/service evidence.
 - [Finance and Administration Officer - Educational Visits](https://teaching-vacancies.service.gov.uk/jobs/finance-and-administration-officer-educational-visits) — Insufficient admin/service evidence.
 - [Medical Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/medical-administrative-assistant-castleview-primary-school) — No usable numeric salary.
-- [Office Manager & Attendance or Admissions Lead](https://teaching-vacancies.service.gov.uk/jobs/office-manager-attendance-or-admissions-lead) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-earley-st-peter-s-church-of-england-primary-school) — Excluded senior/management title.
-- [Project Manager - Systems Implementation (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/project-manager-systems-implementation-maternity-cover-maiden-erlegh-trust) — Excluded senior/management title.
+- [People Business Partner](https://teaching-vacancies.service.gov.uk/jobs/people-business-partner-577f8c2b-fad3-46ff-a8da-e4ded8d22d29) — Insufficient admin/service evidence.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-chilton-foliat-church-of-england-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-eden-girls-school-slough-slough-berkshire) — Excluded senior/management title.
 - [School Development Officer](https://teaching-vacancies.service.gov.uk/jobs/school-development-officer) — Salary over £50k.

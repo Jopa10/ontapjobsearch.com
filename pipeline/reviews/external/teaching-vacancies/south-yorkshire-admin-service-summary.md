@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-07
-review_fingerprint: 5128d07edc2fc781e88ddb4efaef1144c168c9c7bd32b130915f5095d9282860
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 886b9a5852011312d466b672ba2b7d5ab749a86a944dc9648182102adf7fb432
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 23
-- Selected: 7
-- POSS awaiting decision: 2
+- Records: 22
+- Selected: 4
+- POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 14
+- Hard pass: 13
 
 ## SELECTED
 
@@ -53,21 +53,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
-SELECTED | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN9 1BY | £25,269.00 Annually (FTE) £21,150 Actual salary - 190 days (37 hours per week). | Administrative Assistant - SEND
-employer: South Axholme Academy
-closing_date: 2026-12-08T09:00:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 0ee56ed11f9185ef14685a472c67a216d6287cb7bdf680eb33e2cfdab84e6d8d
-source: Teaching Vacancies
-source_job_id: administrative-assistant-send-south-axholme-academy-doncaster-south-yorkshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-send-south-axholme-academy-doncaster-south-yorkshire
----
-
----
-action: 
 SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S25 2QD | £13,097.00 - £13,959.00 Annually (Actual) Band E Point 7 - 11 | Finance & Admin Assistant
 employer: St Joseph's Catholic Primary School
 closing_date: 2026-12-14T23:59:00+00:00
@@ -79,36 +64,6 @@ factual_fingerprint: 8b0aa232fe425256eeeff98dd3150244656f4d0cfbffccdf4089e00f027
 source: Teaching Vacancies
 source_job_id: finance-admin-assistant-st-joseph-s-catholic-primary-school-sheffield-south-yorkshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-admin-assistant-st-joseph-s-catholic-primary-school-sheffield-south-yorkshire
----
-
----
-action: 
-SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S2 1SN | £32,044.00 Annually (FTE) | Finance Administrator
-employer: Sheffield Park Academy
-closing_date: 2026-12-07T23:59:00+00:00
-reason: Clear admin/service title: administrator, finance administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 9bddfdeaf7a42bc31b8ac2912733026d68e3d463141a355ef9fd6e25da3b7aff
-source: Teaching Vacancies
-source_job_id: finance-administrator-sheffield-park-academy-sheffield-south-yorkshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administrator-sheffield-park-academy-sheffield-south-yorkshire
----
-
----
-action: 
-SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S36 1AS | £15,359.00 - £15,603.00 Annually (Actual) Grade 3 SCP 5 to 6 | Receptionist
-employer: Stocksbridge Junior School
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 195a297c36099e26e9fa79f52f2519dab753543551a21b7e3b797d5574926811
-source: Teaching Vacancies
-source_job_id: receptionist-stocksbridge-junior-school-sheffield-south-yorkshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-stocksbridge-junior-school-sheffield-south-yorkshire
 ---
 
 ---
@@ -145,6 +100,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-officer-meynell
 
 ---
 action: 
+POSS | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN12 3JY | £26,016.00 - £26,847.00 Annually (FTE) Grade C Points 4 to 6 (£26,016 to £26,847 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary for this job starts at £14,797.10. | Administration Officer (8097)
+employer: De Warenne Academy
+closing_date: 2026-12-21T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7ce863ea281fbbaa9f342a5dbb6ba7608a7326fd2e9e2e67d086557d8a66ae42
+source: Teaching Vacancies
+source_job_id: administration-officer-8097
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-officer-8097
+---
+
+---
+action: 
 POSS | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN3 2DB | £3,782.00 - £4,096.00 Annually (Actual) | Finance Administration Assistant
 employer: Our Lady of Sorrows Catholic Voluntary Academy
 closing_date: 2026-12-14T09:00:00+00:00
@@ -158,6 +128,36 @@ source_job_id: finance-administration-assistant-our-lady-of-sorrows-catholic-vol
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administration-assistant-our-lady-of-sorrows-catholic-voluntary-academy
 ---
 
+---
+action: 
+POSS | Yorkshire - South | Sheffield, S9 4LR | £31,015.00 - £33,673.00 Annually (Actual) Grade 5 SCP 15 to 20 | HR Administrator
+employer: Chorus Education Trust
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 3dd435b44875b0be4431673fc43d269ab33fbc1213b17db1391e40b6aa783e05
+source: Teaching Vacancies
+source_job_id: hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
+---
+
+---
+action: 
+POSS | Yorkshire - South | Sheffield, Yorkshire and the Humber, S26 4SF | £23,199.00 - £23,315.00 Annually (Actual) Band D Points 6 - 7. Based on full time salary of £26,340 - £26,472 - pay award pending. (plus an additional 1 week of pay if the appointee has 5 years or more continuous service with the Local Authority) | SEND Administrator
+employer: Aston Academy
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 278eca793372957698275d28cdd999b8e5f1c8be8f096630ca81127b9d3936bf
+source: Teaching Vacancies
+source_job_id: send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
+source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -169,7 +169,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administratio
 - [Exams Team Leader](https://teaching-vacancies.service.gov.uk/jobs/exams-team-leader-d0de6644-ca57-4dbf-a5fb-bb70df913bc0) — Excluded senior/management title.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-place-partnership-a-multi-academy-trust) — Insufficient admin/service evidence.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-mercia-learning-trust) — No usable numeric salary.
-- [HR Business Partner](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-cascade-multi-academy-trust) — Salary over £50k.
 - [Multi-Site Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/multi-site-operations-manager) — Excluded senior/management title.
 - [Personal Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-bradfield-secondary-school-sheffield-south-yorkshire) — No usable numeric salary.
 - [Personal Care Support Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-support-assistant) — Insufficient admin/service evidence.

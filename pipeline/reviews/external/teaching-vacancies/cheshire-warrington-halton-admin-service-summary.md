@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - Warrington & Halton
 
-review_date: 2026-12-07
+review_date: 2026-12-08
 review_fingerprint: 691b3bcdd2e559f5b7f836b2e5f096368b48276506db0844f0625e1d4479d3f8
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Cheshire - Warrington & Halton
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
+- Records: 7
 - Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
 
@@ -78,7 +78,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-recept
 - [EHCP Caseworker (S300)](https://teaching-vacancies.service.gov.uk/jobs/ehcp-caseworker-s300) — Insufficient admin/service evidence.
 - [Governance and Compliance Officer](https://teaching-vacancies.service.gov.uk/jobs/governance-and-compliance-officer-the-great-schools-trust) — Insufficient admin/service evidence.
 - [Trust Governance Clerk](https://teaching-vacancies.service.gov.uk/jobs/trust-governance-clerk) — No usable numeric salary.
-- [Work Placement Officer Full Time, Term Time only plus 2 weeks (S299)](https://teaching-vacancies.service.gov.uk/jobs/work-placement-officer-full-time-term-time-only-plus-2-weeks-s299) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

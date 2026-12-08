@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-07
-review_fingerprint: 203e8e499b533adc399c21480527d492df0e3825c7c77744de7ddf1c0821abc6
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 0507dcf8ff326c189f1e7ac2ae4f282b745851e6492d42c203b75e7450000b2e
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 74
-- Selected: 11
-- POSS awaiting decision: 12
+- Selected: 14
+- POSS awaiting decision: 11
 - Excluded: 0
-- Hard pass: 51
+- Hard pass: 49
 
 ## SELECTED
 
@@ -98,6 +98,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-co
 
 ---
 action: 
+SELECTED | London | Sutton, London, SM3 9PS | £29,562.00 - £30,843.00 Annually (FTE) | Behaviour Support Administrator
+employer: Glenthorne High School
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6e4692de9354832a8406c44a7312bea561ed55c8bac6dfd9ba60b3faab0bf4f7
+source: Teaching Vacancies
+source_job_id: behaviour-support-administrator-glenthorne-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/behaviour-support-administrator-glenthorne-high-school
+---
+
+---
+action: 
 SELECTED | London | Bromley, London, BR2 8HE | £26652 to £27061 FTE | Exams Online Administrator/Invigilator
 employer: London South East Colleges
 closing_date: 2027-05-01T23:59:00+01:00
@@ -128,17 +143,47 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-ass
 
 ---
 action: 
-SELECTED | London | Croydon, CR0 2RD | £30,500 - £34,000 | Health and Safety and Estates Administrator
-employer: Harris Federation
-closing_date: 2026-12-07T23:59:00+00:00
+SELECTED | London | London, London, E14 0AF | Between £29,000 and £31,000 per annum | Language School Administrator
+employer: New City College
+closing_date: 2027-01-04T23:59:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 5c08ecb93dc8b4828604a86d35e9b4246df0e5eb190b5c3adcc5c074f7ce18f7
+factual_fingerprint: 8daa04718bbed223058cededc8e63fc22b183a861271b59ad0701c518cd3d018
 source: Teaching Vacancies
-source_job_id: health-and-safety-and-estates-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/health-and-safety-and-estates-administrator
+source_job_id: language-school-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/language-school-administrator
+---
+
+---
+action: 
+SELECTED | London | London, London, W14 8BZ | £29,147.82-£29,940.27 | Music Department Administrator
+employer: The Cardinal Vaughan Memorial RC School
+closing_date: 2027-02-01T08:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 469551a69c6089f7c9fb925aed8d088fe6cb14cb0a52dfdfd6e22da9b7d1c934
+source: Teaching Vacancies
+source_job_id: music-department-administrator-the-cardinal-vaughan-memorial-rc-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/music-department-administrator-the-cardinal-vaughan-memorial-rc-school
+---
+
+---
+action: 
+SELECTED | London | Harrow, HA3 8SZ | £23,267.44 Annually (Actual) | Pegasus HR Administrator (Term time + 1 week )
+employer: The Pegasus Partnership Trust
+closing_date: 2026-12-15T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: aac35e3f9b9ed09a6ca93366a83fff658253afe6b31d59871e7257ffae4fbb9e
+source: Teaching Vacancies
+source_job_id: pegasus-hr-administrator-term-time-1-week
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pegasus-hr-administrator-term-time-1-week
 ---
 
 ---
@@ -340,21 +385,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ---
 action: 
-POSS | London | Harrow, London, HA1 3SB | £30,600.00 - £31,929.00 Annually (FTE) G4 13 £30,600.00 35hrs FTE £25,557.12 (actual) – G4 16 £31,929 35 35hrs FTE £26,667.10 (actual) | School Welfare, Inclusion & Administrative Support Officer
-employer: St George's Primary Catholic Voluntary Academy
-closing_date: 2026-12-08T12:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 764718135bcaefd727e11b21bd79ef0832609076888d1beea0362ab3aaaded1b
-source: Teaching Vacancies
-source_job_id: school-welfare-inclusion-administrative-support-officer
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-welfare-inclusion-administrative-support-officer
----
-
----
-action: 
 POSS | London | London, SE14 5SF | £34,029.00 - £40,153.00 Annually (FTE) | Trust Finance Officer
 employer: Haberdashers' Aske's Federation Trust
 closing_date: 2026-12-31T23:59:00+00:00
@@ -377,15 +407,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Apprenticeships Recruitment Officer](https://teaching-vacancies.service.gov.uk/jobs/apprenticeships-recruitment-officer) — Insufficient admin/service evidence.
 - [Assistant Head of Sixth Form - KS5](https://teaching-vacancies.service.gov.uk/jobs/assistant-head-of-sixth-form-ks5) — Excluded senior/management title.
 - [Behaviour Mentor](https://teaching-vacancies.service.gov.uk/jobs/behaviour-mentor-waltham-forest-college) — Insufficient admin/service evidence.
-- [Careers & Work Experience Co-Ordinator](https://teaching-vacancies.service.gov.uk/jobs/careers-work-experience-co-ordinator-davenant-foundation-school-loughton-essex) — No usable numeric salary.
-- [Careers Advisor](https://teaching-vacancies.service.gov.uk/jobs/careers-advisor-d3832393-b8f3-4a1d-8cbe-91ddb29187bd) — No usable numeric salary.
 - [Chief Financial Officer and Business Manager](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-and-business-manager-davenant-foundation-school) — Excluded senior/management title.
 - [Communications & Digital Media Intern](https://teaching-vacancies.service.gov.uk/jobs/communications-digital-media-intern-haberdashers-aske-s-federation-trust) — No usable numeric salary.
 - [Communications and Events Assistant](https://teaching-vacancies.service.gov.uk/jobs/communications-and-events-assistant) — Insufficient admin/service evidence.
 - [Communications Development Officer](https://teaching-vacancies.service.gov.uk/jobs/communications-development-officer-saint-john-southworth-catholic-academy-trust) — Insufficient admin/service evidence.
 - [Cover Supervisor](https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-whitefriars-school) — Insufficient admin/service evidence.
 - [Duke of Edinburgh Coordinator](https://teaching-vacancies.service.gov.uk/jobs/duke-of-edinburgh-coordinator) — Insufficient admin/service evidence.
-- [EA to the Principal](https://teaching-vacancies.service.gov.uk/jobs/ea-to-the-principal-haberdashers-borough-academy-london) — Out-of-scope occupation: principal.
 - [Education Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/education-welfare-officer-hatch-end-high-school) — Insufficient admin/service evidence.
 - [Employee Relations Caseworker](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-caseworker) — Salary over £50k.
 - [Employee Relations Specialist (x2)](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-specialist-x2) — Salary over £50k.
@@ -398,6 +425,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-westminster-city-school-london) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-harris-federation) — Insufficient admin/service evidence.
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-ernest-bevin-academy-london) — Excluded senior/management title.
+- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [HR/Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-officer-hasmonean-multi-academy-trust) — Insufficient admin/service evidence.
 - [Inclusion Senior Learning Support Practitioner](https://teaching-vacancies.service.gov.uk/jobs/inclusion-senior-learning-support-practitioner) — Excluded senior/management title.
 - [Lead Attendance Officer/Receptionist](https://teaching-vacancies.service.gov.uk/jobs/lead-attendance-officer-receptionist) — Excluded senior/management title.

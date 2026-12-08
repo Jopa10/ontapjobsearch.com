@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-12-07
-review_fingerprint: bcc587ee2be743b51eef32f5834a7b8b27f902bb1cfc3629631c1e22f812f6b4
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 1b9bcd0513f4e29340a0493665499a6673a79d7ffb3931119670dd7510d5c536
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -55,12 +55,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-new-col
 action: 
 SELECTED | North East | Darlington, North East, DL1 2AN | Band 2 SCP 4 - Actual Annual Salary: £23,449.97 | Pupil Receptionist
 employer: Haughton Academy
-closing_date: 2026-12-11T12:00:59+00:00
+closing_date: 2026-12-14T12:00:59+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 8714a0548dca58b7e4af6ef48db396bc0215a10ba84c4df59856802ec15cbf69
+factual_fingerprint: f73b53bcdb936ae3db34b05f86ed0c9bf17e0c186d5908550240362f26a296b7
 source: Teaching Vacancies
 source_job_id: pupil-receptionist-haughton-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pupil-receptionist-haughton-academy

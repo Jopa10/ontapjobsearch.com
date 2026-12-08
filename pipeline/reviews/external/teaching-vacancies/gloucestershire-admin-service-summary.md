@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Gloucestershire
 
-review_date: 2026-12-07
+review_date: 2026-12-08
 review_fingerprint: 1b338686bbdac09be6337b178700e1d0df21a10181149e31e58a19c2adf6f38a
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Gloucestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -61,8 +61,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-admin-assistant-wa
 
 ## HARD_PASS
 
-- [B000a People (HR) Advisor](https://teaching-vacancies.service.gov.uk/jobs/b000a-people-hr-advisor) — Insufficient admin/service evidence.
 - [Finance Officer - Accounting Technician](https://teaching-vacancies.service.gov.uk/jobs/finance-officer-accounting-technician-corinium-education-trust) — Out-of-scope occupation: technician.
+- [HR Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-apprentice-the-athelstan-trust) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

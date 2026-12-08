@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - East
 
-review_date: 2026-12-07
-review_fingerprint: 935084100aa79823370db22798e5d89d02304c42febd5f48c12d3d4f917f2dd0
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 8df11cd793d527f7648835784942c7465fa11f06999e3ca61daff8799c09ebe6
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Yorkshire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 2
+- Records: 5
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Yorkshire - East | Hull, Yorkshire and the Humber, HU12 8UZ | £23,113.00 - £23,870.00 Annually (Actual) Band 5 (FTE: £29,071 - £30,023) | Exams Officer
+employer: Holderness Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: exams officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 2fcd2f9423e47d2e0483ab4e5e5fdbe0fd3a89572735f863de408042efc20187
+source: Teaching Vacancies
+source_job_id: exams-officer-holderness-academy-hull
+source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-holderness-academy-hull
+---
 
 ---
 action: 

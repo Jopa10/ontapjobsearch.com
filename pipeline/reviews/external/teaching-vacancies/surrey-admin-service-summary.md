@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-07
-review_fingerprint: 76c4a3aa83361b900e0dd91229c5537532ae184dc58a0d3360582d958fdf9e03
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 57e3a67c55fc19b02388f349fa703644ecc15aaca644fcabed99c173df5ee420
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 9
-- Selected: 3
+- Selected: 2
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
 
@@ -34,21 +34,6 @@ factual_fingerprint: 3de5a35d07024971a95f4058057f03bc6682fcf487fc576751b7f5e28ad
 source: Teaching Vacancies
 source_job_id: admin-assistant-barnsbury-primary-school-and-nursery
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-barnsbury-primary-school-and-nursery
----
-
----
-action: 
-SELECTED | Surrey | Woking, South East, GU22 9EQ | £15,951.19 Annually (Actual) The FTE salary is £25,133 (SWAN Grade 3.3) | Office Admin Assistant
-employer: Kingfield Primary School
-closing_date: 2026-12-08T10:00:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: cf3a74e430a61aa6bddd0c8b1879f82a32a03d0e48fa5fb02a429baaaf9f1154
-source: Teaching Vacancies
-source_job_id: office-admin-assistant-kingfield-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-admin-assistant-kingfield-primary-school
 ---
 
 ---
@@ -120,6 +105,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-adminstrator-sun
 ## HARD_PASS
 
 - [Annual Review Lead](https://teaching-vacancies.service.gov.uk/jobs/annual-review-lead-limpsfield-grange-school) — Excluded senior/management title.
+- [HR Project Lead](https://teaching-vacancies.service.gov.uk/jobs/hr-project-lead-inclusive-education-trust) — Excluded senior/management title.
 - [Human Resources Advisor](https://teaching-vacancies.service.gov.uk/jobs/human-resources-advisor-royal-alexandra-and-albert-school) — No usable numeric salary.
 - [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-south-farnham-educational-trust) — Excluded senior/management title.
 

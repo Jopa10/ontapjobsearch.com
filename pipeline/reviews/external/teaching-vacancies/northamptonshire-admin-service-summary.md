@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-12-07
-review_fingerprint: 2fd2b0187f340cb97be7af9007d5c74881e3985e40a2e70e7a295fdd0c716c02
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 9bd7a31041de28409ba1aa0706c26e61fc58149de44c1da7b5f06734f9ffa642
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 11
-- Selected: 6
-- POSS awaiting decision: 0
+- Selected: 5
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 5
 
@@ -68,21 +68,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-
 
 ---
 action: 
-SELECTED | Northamptonshire | Northampton, East Midlands, NN4 8BU | £26,824.00 - £29,064.00 Annually (FTE) Grade G (NJC 8 to 13) | Finance Assistant
-employer: Abbeyfield School
-closing_date: 2026-12-07T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 9ebbd3d1baa81647ee79c30f7f8f11501012b1034f207761cadb00a9d4fb1b55
-source: Teaching Vacancies
-source_job_id: finance-assistant-abbeyfield-school-northampton-northamptonshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-abbeyfield-school-northampton-northamptonshire
----
-
----
-action: 
 SELECTED | Northamptonshire | Northampton, East Midlands, NN4 0HZ | £26,847.00 - £27,275.00 Annually (FTE) NJC Scale F6-7 (gross pay £23,081-£23,449) | Safeguarding Administrator
 employer: Wootton Park School
 closing_date: 2027-01-04T12:00:00+00:00
@@ -113,7 +98,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-study-supe
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Northamptonshire | Northampton, East Midlands, NN6 0AW | £26,846.00 - £27,274.00 Annually (FTE) Pro rata to £21,819.63 to £22,167.49 | Administrator
+employer: Sywell Church of England Primary School
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 35f041c47ef165f8f936f478903970d1debc76ec51aee5ae9c16b3f0fa4bb8fd
+source: Teaching Vacancies
+source_job_id: administrator-sywell-church-of-england-primary-school-northampton-northamptonshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-sywell-church-of-england-primary-school-northampton-northamptonshire
+---
 
 ## EXCLUDED BY REVIEW
 

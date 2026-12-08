@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-07
-review_fingerprint: 49a834389137fb4015c04b777d021e69f0400a4060a13568281304702bceb5b9
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 6a9ee14d1cbcbeb60342a11037b3f561916bb98809350246c14233ded41ea2b2
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,27 +13,27 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
+- Records: 7
 - Selected: 2
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
 ---
 action: 
-SELECTED | Oxfordshire | Didcot, South East, OX11 7AJ | £16,470.00 - £19,997.00 Annually (Actual) Grade 5 | Administrator and Receptionist
-employer: Didcot Girls' School
-closing_date: 2026-12-08T08:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
+SELECTED | Oxfordshire | Witney, South East, OX29 4AP | £30,023.00 - £32,046.00 Annually (FTE) LGPS Grade 7 - Actual Salary per annum: £25,450 - £27,165 | Cover and General Administrator
+employer: Bartholomew School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: e6fdb0f2575bfc7487f20dcf4754724b4c24af8aece7e82666e8c38f3270f825
+factual_fingerprint: 2d6fb44c31b8fbbbde48069818b6a0fbef9f4d12ae477451d38c899e60738ea3
 source: Teaching Vacancies
-source_job_id: administrator-and-receptionist-didcot-girls-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-and-receptionist-didcot-girls-school
+source_job_id: cover-and-general-administrator-bartholomew-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/cover-and-general-administrator-bartholomew-school
 ---
 
 ---
@@ -91,6 +91,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administration
 
 - [Cover Administrator](https://teaching-vacancies.service.gov.uk/jobs/cover-administrator-carterton-community-college) — No usable numeric salary.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-orion-academy) — Excluded senior/management title.
+- [School Transport – Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/school-transport-minibus-driver-orion-academy) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

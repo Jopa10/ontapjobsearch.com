@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-07
+review_date: 2026-12-08
 review_fingerprint: 249979c08d3b4d88c65c2aef3eb4977bc32b0d87c0ab4e754b2e07de96cce79b
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
+- Records: 7
 - Selected: 1
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 5
 
 ## SELECTED
 
@@ -61,6 +61,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-753c
 
 - [Dog Grooming Technician](https://teaching-vacancies.service.gov.uk/jobs/dog-grooming-technician) — Out-of-scope occupation: technician.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-burston-community-primary-school-diss-norfolk) — Excluded senior/management title.
+- [Shell Project Coordinator](https://teaching-vacancies.service.gov.uk/jobs/shell-project-coordinator) — No usable numeric salary.
+- [Strategic Talent Development Partner](https://teaching-vacancies.service.gov.uk/jobs/strategic-talent-development-partner) — No usable numeric salary.
 - [Trust Data Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-data-manager-wymondham-college) — Excluded senior/management title.
 
 ## Safety boundary

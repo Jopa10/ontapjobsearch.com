@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-07
-review_fingerprint: e910195357decee5e40786c4bf798100d02fb20751a48084965944ef78cb5fcd
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: 163c7c7005b865a2c31c6ecc47af6cf55179febcdf56c52cd6ba1d53b6a351ec
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 3
-- POSS awaiting decision: 2
+- Records: 12
+- Selected: 1
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 8
 
 ## SELECTED
 
@@ -34,36 +34,6 @@ factual_fingerprint: 7955d09d38d81f6119fddd5296c7e10bdcf6c0c99cff7535d0b6807d117
 source: Teaching Vacancies
 source_job_id: admin-assistant-sutton-house-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-sutton-house-academy
----
-
----
-action: 
-SELECTED | Essex | Witham, East of England, CM8 2SD | £21933.24 - £22989.06 per annum | Receptionist
-employer: Lift New Rickstones
-closing_date: 2026-12-08T12:10:29+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 47dfd35565b0237b2029bcf5759f7b5558a52f77750be636ea772c07745d5376
-source: Teaching Vacancies
-source_job_id: receptionist-lift-new-rickstones
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-lift-new-rickstones
----
-
----
-action: 
-SELECTED | Essex | Colchester, East of England, CO3 4QS | £30,515.00 - £32,578.00 Annually (Actual) Local Government Pay Scale 6, Point 14-18 | Site Administrator
-employer: Philip Morant School and College
-closing_date: 2026-12-14T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: bfc29c66b91ae0133dd05e533adadf414a815ac1b5c41d84dcb765eab2ad18bd
-source: Teaching Vacancies
-source_job_id: site-administrator-philip-morant-school-and-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/site-administrator-philip-morant-school-and-college
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -98,6 +68,21 @@ source_job_id: part-time-finance-manager-4-days-per-week-52-weeks-a-year-st-bern
 source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-finance-manager-4-days-per-week-52-weeks-a-year-st-bernard-s-high-school
 ---
 
+---
+action: 
+POSS | Essex | Colchester, East of England, CO3 4QS | £30,515.00 - £32,578.00 Annually (Actual) Local Government Pay Scale 6, Point 14-18 | Site Administrator
+employer: Philip Morant School and College
+closing_date: 2026-12-14T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: bfc29c66b91ae0133dd05e533adadf414a815ac1b5c41d84dcb765eab2ad18bd
+source: Teaching Vacancies
+source_job_id: site-administrator-philip-morant-school-and-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/site-administrator-philip-morant-school-and-college
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -109,6 +94,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-finance-man
 - [Director of Human Resources and Operations](https://teaching-vacancies.service.gov.uk/jobs/director-of-human-resources-and-operations-windmill-schools-trust) — Excluded senior/management title.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-the-diocese-of-chelmsford-vine-schools-trust-chelmsford-not-recorded) — Insufficient admin/service evidence.
 - [HR Manager (fixed term contract from 01.04.27)](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-fixed-term-contract-from-01-04-27) — Excluded senior/management title.
+- [Inclusion and Attendance Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/inclusion-and-attendance-administration-assistant) — Insufficient admin/service evidence.
+- [Senior PA to Leadership Team and Inclusion Coordinator](https://teaching-vacancies.service.gov.uk/jobs/senior-pa-to-leadership-team-and-inclusion-coordinator-anglo-european-school-ingatestone-essex) — Excluded senior/management title.
 - [Support Manager](https://teaching-vacancies.service.gov.uk/jobs/support-manager-9717fa2a-6a09-4d93-95dd-fd199e177c93) — Excluded senior/management title.
 
 ## Safety boundary

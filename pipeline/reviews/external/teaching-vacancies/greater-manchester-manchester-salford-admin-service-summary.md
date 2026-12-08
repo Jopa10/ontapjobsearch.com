@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-07
-review_fingerprint: 0353ee59fa5509f873707dcd95836b62db8247098e54495ecb7a2b8e5569e0e6
-routing_manifest_sha256: 6878ad48a12a6297502ff537be1282fcf39833674d3c233bdc5557cd09df8009
+review_date: 2026-12-08
+review_fingerprint: ffa4ae308210b3ec20eb2c0d9bb81d727d322701a83140bde75d874e08224957
+routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 12
-- Selected: 3
+- Selected: 4
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 6
 
 ## SELECTED
 
@@ -66,6 +66,21 @@ source_job_id: school-data-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-data-administrator
 ---
 
+---
+action: 
+SELECTED | Greater Manchester - Manchester & Salford | Eccles, M30 0BG | £26,846.00 - £28,153.00 Annually (FTE) NJC Scale 6 - 9 | Trust Finance Assistant
+employer: Kings Academy Trust
+closing_date: 2026-12-16T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5b5b710d18bec1212a6d620e3a9c5a7b49883dea6ebb40b692129f580a2c2987
+source: Teaching Vacancies
+source_job_id: trust-finance-assistant-kings-academy-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-assistant-kings-academy-trust
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -104,7 +119,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-adminis
 
 ## HARD_PASS
 
-- [Assistant Headteacher – Pastoral, Attendance and Personal Development](https://teaching-vacancies.service.gov.uk/jobs/assistant-headteacher-pastoral-attendance-and-personal-development) — Out-of-scope occupation: teacher, headteacher.
 - [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-bb507464-eaeb-495d-966e-b72ec4e31ecf) — Excluded senior/management title.
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-kings-academy-trust) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-loreto-college) — Insufficient admin/service evidence.
