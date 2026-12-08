@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-12-07
-review_fingerprint: 63aee99618a5cfc5fded0227be3b36d1b3e09c34886d19c38fe002be32bb4a3f
+review_date: 2026-12-08
+review_fingerprint: 53076542c6ea9959161f52802ec683e6cf739473ecb7956928cb22c60c7a8a50
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,20 +10,20 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-07T20:05:03+00:00
+Run generated: 2026-12-08T18:57:38+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 1152
+JobG8 comparison rows: 1055
 Approved NEJobs comparison rows: 0
 
 ## Funnel
 - VONNE listings read: 15
-- Detail-page candidates: 3
-- Detail pages fetched successfully: 3
+- Detail-page candidates: 2
+- Detail pages fetched successfully: 2
 - Detail failures/listing fallbacks: 0
-- Obvious hard passes not detail-fetched: 12
+- Obvious hard passes not detail-fetched: 13
 - Tees Valley explicitly excluded: 2
 - Outside or unmapped geography excluded: 4
-- Generic/derived geography rows requiring review: 2
+- Generic/derived geography rows requiring review: 1
 - Retained target candidates: 9
 
 ## Outcomes
@@ -42,19 +42,6 @@ Approved NEJobs comparison rows: 0
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action:
-POSS | North East | Regionwide | £30,150 Per Annum | HR Administrator
-employer: Handcrafted
-closing_date: Wednesday, December 9, 2026 - 17:00
-geography: GENERIC_REVIEW — generic VONNE location requires manual North East check
-reason: possible cross-source duplicate requires review
-source: VONNE
-tracking_key: vonne-173816
-vacancy_fingerprint: 5f82338fd74308d405602761c9c9cdb0095869aa2a9d39c874e63e2556c562d4
-source_job_id: 173816
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173816
----
 ---
 action:
 POSS | North East | Hybrid. Home based and quarterly at The Copthorne Hotel. | £3,000 Per Annum | Trust Administrator (Freelance)
@@ -80,6 +67,19 @@ tracking_key: vonne-173839
 vacancy_fingerprint: cc820d9942fa6eb3356f50165f5cc79523d9a26d10be0f46cdfecb8bc11c49df
 source_job_id: 173839
 source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173839
+---
+---
+action:
+POSS | North East - Tyneside, Wearside & Northumberland | Gateshead | £ Per Annum | Lead change. Shape services. Make a lasting difference.
+employer: Head of Advice Services (Legal and Regulated)
+closing_date: 08 January 2027
+geography: CONFIRMED — location: exact area
+reason: transferable title with specialist or borderline wording: lead
+source: VONNE
+tracking_key: vonne-173844
+vacancy_fingerprint: 0fe444f9d7a267842055bcb4f5080000cd0647b4697bb33227978bc8da09bdc3
+source_job_id: 173844
+source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173844
 ---
 ---
 action:
