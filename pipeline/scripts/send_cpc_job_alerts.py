@@ -668,7 +668,7 @@ def private_daily_test(args: argparse.Namespace, *, api_key: str, list_id: int,
         and bool(re.fullmatch(r"[0-9a-f]{40}", verified_sha or ""))
     )
     preview_branch = os.environ.get("GITHUB_REF") in {
-        "refs/heads/feat/cpc-alert-neon-signup",
+        "refs/heads/feat/email-integration-dec09",
         "refs/heads/feat/cpc-job-alerts-clean",
     }
     if not preview_branch and not native_publish:
@@ -753,7 +753,7 @@ def private_daily_test(args: argparse.Namespace, *, api_key: str, list_id: int,
     if args.dry_run:
         print("Dry run: no email sent and no contact state changed.")
         return
-    if matched_sample or os.environ.get("GITHUB_REF") == "refs/heads/feat/cpc-alert-neon-signup":
+    if matched_sample or os.environ.get("GITHUB_REF") == "refs/heads/feat/email-integration-dec09":
         if not delivery_jobs:
             if matched_sample:
                 raise DeliveryError("No new matching vacancies; no private matched sample sent")
