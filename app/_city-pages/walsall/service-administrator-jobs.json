@@ -1,5 +1,30 @@
 [
   {
+    "job_id": "23643_225917799",
+    "title": "Administrator",
+    "company": "Alma Personnel - Agency - Permanent",
+    "location": "Walsall",
+    "region": "West Midlands - Black Country",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "12.71",
+    "salary_max": "12.71",
+    "salary_text": "£12.71 per hour",
+    "posted_date": "2026-12-09",
+    "description": "We are looking for a professional Administrator to work for a company in the Walsall area.\n\nDuties include but are not limited to:-\n- Filing\n- Scanning\n- Photocopying\n- Updating records\n- Reception\n- Meet and greet\n- Booking meeting rooms\n- Incoming and outgoing post\n- Ordering office supplies\n- Adhoc duties to the rest of the team\n\nThis is a full time permanent role.\n\nIf you have some previous administration experience or you are looking to get into an administrative role, please apply now!",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?nU7c8AUWcSssWgIBRnJjqEGLIwvwgoT4t",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Alma Personnel",
+    "advertiser_type": "Agency",
+    "work_pattern": "Full Time",
+    "salary_period": "Hourly",
+    "posted_date_basis": "ontap_first_published"
+  },
+  {
     "job_id": "23643_225826398",
     "title": "Administrator",
     "company": "Aspire People - Agency - Temporary",
@@ -38,7 +63,7 @@
     "salary_text": "£29000 - £30000 per year",
     "posted_date": "2026-11-11",
     "description": "Transaction Recruitment are supporting our Walsall based client in their search for an experienced Credit Controller to join them on a permanent basis. You will be working as part of a small successful finance team and will be responsible for managing your own ledger of accounts. This position is fully office based.\n\nDaily duties and experience required includes:\n- Conducting credit control via phone and email\n- Overseeing credit checks\n- Setting up new customer accounts\n- Allocating payments\n- Raising invoices\n- Negotiating payment plans\n- Reconciling customer accounts\n- Query resolution\n\nOur client is a well established business, with a leading presence in their sector. They offer modern open plan offices, free onsite parking, as well as being easily accessible by public transport. If this opportunity sounds of interest please get in touch as they are looking to secure the right person quickly.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?r8ZOrXHhud%2fygQUMzG8bkCXRHgh5MKHRr",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?blsnOwY7lFsVB85mP1QuCCCf83Jx9uqyh",
     "source": "JobG8",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
@@ -241,9 +266,6 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4252-26-00001",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -263,9 +285,6 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0801-26-00001",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

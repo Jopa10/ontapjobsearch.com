@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 22
+- automatic review: 21
 - automatic exclude: 0
 - effective include: 8
-- effective review: 22
+- effective review: 21
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -68,7 +68,7 @@ title: Financial Services Administrator
 company: Blakemore Recruitment - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-2556355
+job_id: jobg8-2592689
 reason: Exact approved Stockport workplace.
 ---
 
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225850411
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (22)
+## REVIEW (21)
 
 ---
 action: 
@@ -238,7 +238,7 @@ title: Financial Services Administrator
 company: NJR Recruitment - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2555124
+job_id: jobg8-2591614
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -251,6 +251,18 @@ company: Altrincham Medical Practice
 location: Altrincham, WA14 2DD
 source: NHS Jobs
 job_id: nhs-5764977
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: Jobwise Ltd - Agency - Temporary
+location: Hyde
+source: JobG8
+job_id: jobg8-23643_225917558
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -310,7 +322,7 @@ title: Payroll and Finance Administrator (12 Month FTC)
 company: 360 Resourcing Solutions - Agency - Permanent
 location: Cheshire
 source: JobG8
-job_id: jobg8-2553633
+job_id: jobg8-2589724
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -347,30 +359,6 @@ company: Tradewind Recruitment - Agency - Temporary
 location: Tameside
 source: JobG8
 job_id: jobg8-23643_225890040
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Student Services Administrator
-company: Hyde High School
-location: Hyde
-source: Teaching Vacancies
-job_id: teaching-vacancies-student-services-administrator-hyde-high-school-hyde-cheshire
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Team Administrator
-company: Pennine Care NHS FT
-location: Ashton-Under-Lyne, OL6 7SR
-source: NHS Jobs
-job_id: nhs-5746924
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/southampton/support-worker`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 10
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 27
-- automatic exclude: 16
-- effective include: 10
-- effective review: 27
-- effective exclude: 16
+- automatic include: 11
+- automatic review: 26
+- automatic exclude: 14
+- effective include: 11
+- effective review: 26
+- effective exclude: 14
 
-## INCLUDE (10)
+## INCLUDE (11)
 
 ---
 action: 
@@ -57,6 +57,18 @@ company: Vetro Recruitment - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225670771
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Community Care Worker
+company: SCA Care - Agency - Temporary
+location: Southampton
+source: JobG8
+job_id: jobg8-108382696
 reason: Approved Southampton catchment.
 ---
 
@@ -101,18 +113,6 @@ action:
 decision: include
 automatic_decision: include
 title: Healthcare Assistant
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225815438
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Healthcare Assistant
 company: Prime Healthcare Solutions Ltd - Agency - Temporary
 location: Southampton
 source: JobG8
@@ -125,10 +125,22 @@ action:
 decision: include
 automatic_decision: include
 title: Support Worker
-company: Nurseplus UK Ltd - Agency - Temporary
+company: First For Support - Agency - Temporary
 location: Southampton
 source: JobG8
-job_id: jobg8-23643_225815366
+job_id: jobg8-23643_225914861
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Support Worker ( Agency )
+company: AA Euro Group - Agency - Temporary
+location: Southampton
+source: JobG8
+job_id: jobg8-23643_225917664
 reason: Approved Southampton catchment.
 ---
 
@@ -144,7 +156,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (27)
+## REVIEW (26)
 
 ---
 action: 
@@ -154,7 +166,7 @@ title: Care Assistant
 company: Caring Homes Group - Agency - Permanent
 location: Waterlooville
 source: JobG8
-job_id: jobg8-2550119
+job_id: jobg8-2585902
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -288,18 +300,6 @@ location: Alton
 source: JobG8
 job_id: jobg8-23643_225842652
 reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Healthcare Assistant
-company: Evolve Staffing Ltd - Agency - Permanent
-location: Ryde
-source: JobG8
-job_id: jobg8-23643_225815813
-reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ---
@@ -470,7 +470,7 @@ job_id: jobg8-23643_225880731
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (16)
+## EXCLUDE (14)
 
 ---
 action: 
@@ -493,18 +493,6 @@ company: Avon Search & Selection Ltd - Agency - Permanent
 location: Fareham
 source: JobG8
 job_id: jobg8-2566896
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Care Assistant
-company: Enham Trust - Agency - Permanent
-location: Andover
-source: JobG8
-job_id: jobg8-23643_225827174
 reason: Separate employment market.
 ---
 
@@ -649,17 +637,5 @@ company: Enham Trust - Agency - Permanent
 location: Andover
 source: JobG8
 job_id: jobg8-23643_225881662
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Support Worker - Part Time Hours
-company: Enham Trust - Agency - Permanent
-location: Andover
-source: JobG8
-job_id: jobg8-23643_225841506
 reason: Separate employment market.
 ---

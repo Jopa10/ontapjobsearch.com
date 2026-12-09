@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 65
+- automatic review: 68
 - automatic exclude: 0
 - effective include: 16
-- effective review: 65
+- effective review: 68
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -216,7 +216,7 @@ job_id: nhs-5773857
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (65)
+## REVIEW (68)
 
 ---
 action: 
@@ -335,6 +335,18 @@ company: Sir John Hunt Community Sports College
 location: Plymouth
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-0e5d31f2-67c3-41f3-9789-ad44364e871d
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Block Management & Legal Assistant
+company: AMR - Specialist Property Recruiters - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2587066
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -558,6 +570,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Finance Administrator
+company: Pontoon - Agency - Temporary
+location: Plymouth
+source: JobG8
+job_id: jobg8-23643_225915161
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Plymouth
@@ -659,6 +683,18 @@ company: Pertemps Plymouth - Agency - Temporary
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225844323
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Lettings Administrator
+company: AMR - Specialist Property Recruiters - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2587080
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -778,19 +814,7 @@ title: Part Time Accounts Assistant
 company: Office Angels - Agency - Permanent
 location: Cullompton
 source: JobG8
-job_id: jobg8-2556171
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part Time Finance Administrator
-company: Office Angels - Agency - Permanent
-location: Cullompton
-source: JobG8
-job_id: jobg8-23643_225816405
+job_id: jobg8-2592473
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -935,6 +959,18 @@ company: Gap Personnel - Agency - Permanent
 location: Willand
 source: JobG8
 job_id: jobg8-23643_225818887
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Scheduling Co-ordinator
+company: Universal Fire & Security - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225767515
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 19
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 23
-- automatic exclude: 48
-- effective include: 18
-- effective review: 23
-- effective exclude: 48
+- automatic include: 19
+- automatic review: 24
+- automatic exclude: 51
+- effective include: 19
+- effective review: 24
+- effective exclude: 51
 
-## INCLUDE (18)
+## INCLUDE (19)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Page Group - Agency - Permanent
 location: Oxford
 source: JobG8
 job_id: jobg8-2567865
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Oxford Health NHS Trust
+location: Abingdon, Oxford, OX14 1AG
+source: NHS Jobs
+job_id: nhs-5776718
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -240,7 +252,7 @@ job_id: nhs-5754883
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (23)
+## REVIEW (24)
 
 ---
 action: 
@@ -378,11 +390,11 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Operational Support Administrator
-company: InHealth Group
-location: Bicester, OX26 6FA
-source: NHS Jobs
-job_id: nhs-5767170
+title: Marketing Executive
+company: Reed Specialist Recruitment - Agency - Permanent
+location: Kidlington
+source: JobG8
+job_id: jobg8-23643_225915717
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -390,11 +402,11 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Operations & Logistics Co-ordinator
-company: JM&Co Recruitment Ltd - Agency - Permanent
-location: Banbury
-source: JobG8
-job_id: jobg8-23643_225877717
+title: Operational Support Administrator
+company: InHealth Group
+location: Bicester, OX26 6FA
+source: NHS Jobs
+job_id: nhs-5767170
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -442,7 +454,19 @@ title: QHSF Administrator
 company: Reading Industrial Pertemps - Agency - Permanent
 location: Wallingford
 source: JobG8
-job_id: jobg8-2551811
+job_id: jobg8-2587744
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: MP Jobs Ltd t/a MP Recruitment Group - Agency - Permanent
+location: Abingdon
+source: JobG8
+job_id: jobg8-23643_225916220
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -518,7 +542,7 @@ job_id: jobg8-23643_225913514
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (48)
+## EXCLUDE (51)
 
 ---
 action: 
@@ -680,11 +704,35 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Digital Marketing Executive, Meta Ads, Google Ads, Oxford, COR7681
+company: Corriculo Ltd - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2586991
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Events & Marketing Executive
 company: Headliners Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225876924
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Events & Marketing Executive
+company: Headliners Recruitment - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2587645
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -716,23 +764,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Finance Officer
-company: Reed - Agency - Permanent
+title: Finance Assistant
+company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Temporary
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2427626
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Global Team Administrator
-company: BMS World Mission - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2583322
+job_id: jobg8-23643_225914537
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -828,7 +864,19 @@ title: Marketing Executive
 company: Plus One Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225864212
+job_id: jobg8-23643_225915394
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Executive
+company: Plus One Recruitment - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2588003
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -884,11 +932,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Part Time Payroll Supervisor
-company: Portfolio Payroll Limited - Agency - Contract
+title: Operations Coordinator (Finance, Power BI, Zendesk)
+company: Partnerscale - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225816023
+job_id: jobg8-2593804
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -901,6 +949,18 @@ company: Morson Edge - Agency - Contract
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225899702
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: People and Culture Administrator
+company: Church Mission Society - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2595028
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -924,7 +984,7 @@ title: Purchase Ledger Clerk
 company: Page Group - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2550236
+job_id: jobg8-2585884
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -1028,6 +1088,18 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Senior Marketing Executive (Temporary contract - Minimum 3-month Assignment)
+company: Reed - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2585630
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Service Advisor (Premium Brand)
 company: Performance Resourcing - Agency - Permanent
 location: Oxfordshire
@@ -1045,18 +1117,6 @@ company: RABI - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-108356675
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Technical Coordinator
-company: Boden Group - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225820541
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -1092,6 +1152,6 @@ title: Timesheet Administrator
 company: Robert Half - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2553555
+job_id: jobg8-2589463
 reason: Broad county location; not Oxford-city evidence.
 ---

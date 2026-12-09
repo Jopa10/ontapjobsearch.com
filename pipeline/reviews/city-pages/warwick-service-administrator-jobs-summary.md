@@ -4,7 +4,7 @@
 - Live route: `/warwick/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 110
+- automatic include: 6
+- automatic review: 108
 - automatic exclude: 0
-- effective include: 7
-- effective review: 110
+- effective include: 6
+- effective review: 108
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
@@ -76,18 +76,6 @@ reason: Exact approved Warwick workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Outpatient Receptionist
-company: South Warwickshire University NHS Foundation Trust
-location: Warwick, CV34 5BW
-source: NHS Jobs
-job_id: nhs-5748814
-reason: Exact approved Warwick workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Reception and Office Coordinator
 company: Brellis Recruitment - Agency - Permanent
 location: Warwick
@@ -108,7 +96,7 @@ job_id: jobg8-23643_225673829
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (110)
+## REVIEW (108)
 
 ---
 action: 
@@ -175,6 +163,18 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: Counted Recruitment - Agency - Permanent
+location: Coventry
+source: JobG8
+job_id: jobg8-2586539
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
@@ -223,30 +223,6 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: Mitchell Adam - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2428374
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Stratford-Upon-Avon
-source: JobG8
-job_id: jobg8-2427398
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Coventry
 source: JobG8
@@ -262,7 +238,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2557176
+job_id: jobg8-2593673
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -318,18 +294,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Clerk
-company: Randstad Finance - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225817077
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Payable
 company: Mitchell Adam - Agency - Permanent
 location: Warwickshire
@@ -347,6 +311,18 @@ company: Michael Page - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225838157
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk
+company: James Andrew Recruitment Solutions (JAR Solutions) - Agency - Permanent
+location: Coventry
+source: JobG8
+job_id: jobg8-2590526
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -455,18 +431,6 @@ company: Accept Recruitment - Agency - Temporary
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225825946
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator/Coordinator
-company: RLE International - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225877486
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -630,6 +594,30 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Customer Service Advisor Key Accounts
+company: Brellis Recruitment - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225917333
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Coordinator
+company: The Caraires Consultancy - Agency - Permanent
+location: Southam
+source: JobG8
+job_id: jobg8-23643_225918022
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Email & CRM Specialist
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Coventry
@@ -682,7 +670,7 @@ title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2550039
+job_id: jobg8-2585564
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -803,6 +791,18 @@ company: MorePeople - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225821988
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Maintenance Customer Service Assistant
+company: Hatched Recruitment Group - Agency - Temporary
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225916827
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -954,6 +954,30 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Officer
+company: Portfolio Payroll - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2593099
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Officer
+company: Portfolio Payroll Limited - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225917545
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Clerk
 company: SF Partners - Agency - Permanent
 location: Coventry
@@ -971,18 +995,6 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225886503
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Coordinator
-company: Rise Technical Recruitment Limited - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2553075
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1043,18 +1055,6 @@ company: SWFT Clinical Services Ltd
 location: Kenilworth, CV8 1QG
 source: NHS Jobs
 job_id: nhs-5756730
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: RECEPTIONIST/ADMINISTRATOR
-company: Manor Court Surgery
-location: Nuneaton, CV11 5HX
-source: NHS Jobs
-job_id: nhs-5735717
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1187,18 +1187,6 @@ company: Plus One Recruitment - Agency - Permanent
 location: Stratford-Upon-Avon
 source: JobG8
 job_id: jobg8-23643_225886600
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Ledger Clerk
-company: Mitchell Adam - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2423251
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1379,30 +1367,6 @@ company: SF Partners - Agency - Permanent
 location: Bidford-On-Avon
 source: JobG8
 job_id: jobg8-2578040
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2575177
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Ward Clerk
-company: Coventry and Warwickshire Partnership Trust
-location: Nuneaton, CV11 5HX
-source: NHS Jobs
-job_id: nhs-5773150
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

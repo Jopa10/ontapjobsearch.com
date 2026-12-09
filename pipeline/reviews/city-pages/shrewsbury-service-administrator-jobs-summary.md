@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 30
+- automatic review: 31
 - automatic exclude: 0
 - effective include: 10
-- effective review: 30
+- effective review: 31
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225821529
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (30)
+## REVIEW (31)
 
 ---
 action: 
@@ -178,7 +178,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Telford
 source: JobG8
-job_id: jobg8-2556960
+job_id: jobg8-2593360
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -238,7 +238,7 @@ title: Accounts Assistant (Sales Ledger)
 company: Office Angels - Agency - Permanent
 location: Wellington
 source: JobG8
-job_id: jobg8-2556342
+job_id: jobg8-2592676
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -262,7 +262,19 @@ title: Brand Manager
 company: Muller UK & Ireland - Company - Permanent
 location: Shropshire
 source: JobG8
-job_id: jobg8-2553938
+job_id: jobg8-2590069
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Brand Manager - Health
+company: Muller UK & Ireland - Company - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-2593982
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -306,18 +318,6 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Credit Control
-company: Consula Group LTD - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-2423980
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Service Advisor
 company: Tate - Agency - Temporary
 location: Telford
@@ -347,6 +347,18 @@ company: Marshall Harmony - Agency - Permanent
 location: Shropshire
 source: JobG8
 job_id: jobg8-23643_225865685
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Facilities Coordinator
+company: Ansaldo Nuclear Limited - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-23643_225904893
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -430,7 +442,7 @@ title: Marketing Manager
 company: FindCore - Agency - Permanent
 location: Oswestry
 source: JobG8
-job_id: jobg8-2556576
+job_id: jobg8-2592904
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

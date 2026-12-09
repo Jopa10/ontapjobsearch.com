@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 45
+- Effective included jobs: 49
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 45
-- automatic review: 4
+- automatic include: 49
+- automatic review: 3
 - automatic exclude: 0
-- effective include: 45
-- effective review: 4
+- effective include: 49
+- effective review: 3
 - effective exclude: 0
 
-## INCLUDE (45)
+## INCLUDE (49)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Michael Page Finance - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2580743
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2587391
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -140,7 +152,7 @@ title: Call Centre Agent - Inbound
 company: Optical Express - Company - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2553950
+job_id: jobg8-2590079
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -152,7 +164,7 @@ title: Call Centre Agent - Outbound Sales
 company: Optical Express - Company - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2553951
+job_id: jobg8-2590080
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -340,6 +352,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Finance Officer
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2587684
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Financial Services Administrator
 company: Michael Page - Agency - Contract
 location: Glasgow
@@ -452,7 +476,7 @@ title: Marketing Executive
 company: Optical Express - Company - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2553954
+job_id: jobg8-2590083
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -564,7 +588,31 @@ job_id: jobg8-23643_225860464
 reason: Approved conservative Glasgow launch catchment.
 ---
 
-## REVIEW (4)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Temporary Receptionist/Showrooms Host
+company: Office Angels - Agency - Temporary
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225918067
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Travel Co-Ordinator
+company: First People Solutions - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225915598
+reason: Approved conservative Glasgow launch catchment.
+---
+
+## REVIEW (3)
 
 ---
 action: 
@@ -587,18 +635,6 @@ company: The Portfolio Group - Agency - Permanent
 location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225911420
-reason: No approved Glasgow catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Lanarkshire
-source: JobG8
-job_id: jobg8-2575179
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 21
-- automatic exclude: 24
-- effective include: 12
-- effective review: 21
-- effective exclude: 24
+- automatic include: 13
+- automatic review: 20
+- automatic exclude: 21
+- effective include: 13
+- effective review: 20
+- effective exclude: 21
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -124,6 +124,18 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Flight Operations Coordinator
+company: Kube Recruitment Solutions Ltd - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-108436176
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Legal Assistant - Residential Property
 company: Search Consultancy Ltd - Agency - Permanent
 location: York
@@ -168,7 +180,7 @@ job_id: nhs-5769215
 reason: Approved York catchment.
 ---
 
-## REVIEW (21)
+## REVIEW (20)
 
 ---
 action: 
@@ -226,7 +238,7 @@ title: Junior Accounts Administrator
 company: Pertemps Leeds Commercial - Agency - Permanent
 location: Knaresborough
 source: JobG8
-job_id: jobg8-2554664
+job_id: jobg8-2591067
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -250,7 +262,7 @@ title: Legal Assistant / Secretary
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Bedale
 source: JobG8
-job_id: jobg8-2557318
+job_id: jobg8-2593894
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -262,7 +274,7 @@ title: Marketing & Communications Assistant
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Knaresborough
 source: JobG8
-job_id: jobg8-2556600
+job_id: jobg8-2592928
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -342,18 +354,6 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist Administrator
-company: Capital Outsourcing Group Ltd - Agency - Permanent
-location: Pickering
-source: JobG8
-job_id: jobg8-23643_225881623
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales & Operations Administrator
 company: Lloyd Recruitment - Epsom - Agency - Permanent
 location: Richmond
@@ -422,7 +422,7 @@ job_id: jobg8-2522319
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (24)
+## EXCLUDE (21)
 
 ---
 action: 
@@ -476,23 +476,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Clinical Team Secretary/Administrator
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Harrogate, HG1 3QE
-source: NHS Jobs
-job_id: nhs-5748548
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Content Manager
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2557545
+job_id: jobg8-2594162
 reason: Broad regional label; not York-city evidence.
 ---
 
@@ -525,23 +513,11 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Legal Secretary
-company: KD Recruitment Limited - Agency - Permanent
+company: KD Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2554854
+job_id: jobg8-23643_225907346
 reason: Broad regional label; not York-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Campaign Executive
-company: Up and Running - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-23643_225879498
-reason: Separate employment market.
 ---
 
 ---
@@ -589,30 +565,6 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225847720
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Administrator
-company: Sharp Consultancy - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2423409
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Administrator
-company: Si Recruitment - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2567184
 reason: Separate employment market.
 ---
 
@@ -710,4 +662,16 @@ location: Yorkshire
 source: JobG8
 job_id: jobg8-108388417
 reason: Broad regional label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Team Administrator
+company: Tees Esk and Wear Valleys NHS Foundation Trust
+location: Scarborough, North Yorkshire, YO11 3EG
+source: NHS Jobs
+job_id: nhs-5777645
+reason: Broad county/region label; not York-city evidence.
 ---

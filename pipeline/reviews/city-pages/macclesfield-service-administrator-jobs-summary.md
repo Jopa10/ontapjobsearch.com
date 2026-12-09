@@ -214,7 +214,7 @@ title: Credit Controller
 company: Time Recruitment - Agency - Permanent
 location: Wilmslow
 source: JobG8
-job_id: jobg8-2555916
+job_id: jobg8-2592249
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -250,7 +250,7 @@ title: Finance Assistant - Sales Ledger
 company: Axon Moore Group Ltd - Agency - Permanent
 location: Knutsford
 source: JobG8
-job_id: jobg8-2557140
+job_id: jobg8-2593639
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -262,19 +262,7 @@ title: HR-Training Administrator
 company: Pfeifer Drako LTD - Agency - Permanent
 location: Crewe
 source: JobG8
-job_id: jobg8-2577620
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Junior Administrator
-company: ECS Recruitment Consultants Ltd - Agency - Permanent
-location: Wilmslow
-source: JobG8
-job_id: jobg8-108223251
+job_id: jobg8-2593497
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -359,6 +347,18 @@ company: CCA Recruitment Group - Agency - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-23643_225844578
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Coordinator
+company: Hays Business Support - Agency - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-23643_225918140
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

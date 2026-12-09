@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 122
+- automatic review: 118
 - automatic exclude: 0
 - effective include: 0
-- effective review: 122
+- effective review: 118
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (122)
+## REVIEW (118)
 
 ---
 action: 
@@ -82,7 +82,7 @@ title: Accounts Administrator
 company: SF Partners - Agency - Permanent
 location: Coalville
 source: JobG8
-job_id: jobg8-2549951
+job_id: jobg8-2585603
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -610,7 +610,7 @@ title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2555991
+job_id: jobg8-2592516
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -791,18 +791,6 @@ company: Blusource Professional Services Ltd - Agency - Permanent
 location: Leicester
 source: JobG8
 job_id: jobg8-23643_225884003
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Insurance Administrator - Hybrid
-company: Office Angels - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-23643_225816999
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -1110,18 +1098,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Officer
-company: SF Partners - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2427607
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Porsche Service Advisor
 company: Sytner - Company - Permanent
 location: Leicestershire
@@ -1198,19 +1174,7 @@ title: Purchase Ledger Clerk
 company: BTG Recruitment - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2554124
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-2428023
+job_id: jobg8-2590291
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -1463,18 +1427,6 @@ company: Eaton Syalon Ltd - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225825174
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2575182
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

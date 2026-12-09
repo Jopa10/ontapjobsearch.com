@@ -4,7 +4,7 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 42
+- automatic include: 10
+- automatic review: 41
 - automatic exclude: 0
-- effective include: 12
-- effective review: 42
+- effective include: 10
+- effective review: 41
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (10)
 
 ---
 action: 
@@ -100,35 +100,11 @@ reason: Exact approved Worcester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Administrator
-company: CY Executive Resourcing - Agency - Contract
-location: Worcester
-source: JobG8
-job_id: jobg8-23643_225815367
-reason: Exact approved Worcester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Quality Administrator
 company: Adecco - Agency - Contract
 location: Worcester
 source: JobG8
 job_id: jobg8-23643_225873435
-reason: Exact approved Worcester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist
-company: The Aspire Academy
-location: Worcester
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-the-aspire-academy
 reason: Exact approved Worcester workplace.
 ---
 
@@ -168,7 +144,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (42)
+## REVIEW (41)
 
 ---
 action: 
@@ -234,18 +210,6 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Admin/Finance Assistant
-company: St Barnabas CofE Primary Drakes Broughton
-location: Pershore
-source: Teaching Vacancies
-job_id: teaching-vacancies-admin-finance-assistant-st-barnabas-cofe-primary-drakes-broughton
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administration Assistant
 company: Herefordshire and Worcestershire Health and Care NHS Trust
 location: Malvern, WR14 1EX
@@ -275,6 +239,18 @@ company: Build Recruitment - Agency - Permanent
 location: Evesham
 source: JobG8
 job_id: jobg8-23643_225902410
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: DR & Partners - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225916378
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -371,18 +347,6 @@ company: VolkerWessels UK Ltd - Company - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225847837
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Care Coordinator
-company: Agincare Group - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-108410359
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

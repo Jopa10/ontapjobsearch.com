@@ -4,7 +4,7 @@
 - Live route: `/plymouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 17
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 64
+- automatic include: 18
+- automatic review: 66
 - automatic exclude: 0
-- effective include: 17
-- effective review: 64
+- effective include: 18
+- effective review: 66
 - effective exclude: 0
 
-## INCLUDE (17)
+## INCLUDE (18)
 
 ---
 action: 
@@ -136,6 +136,18 @@ reason: Exact approved Plymouth workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Finance Administrator
+company: Pontoon - Agency - Temporary
+location: Plymouth
+source: JobG8
+job_id: jobg8-23643_225915161
+reason: Exact approved Plymouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Plymouth
@@ -228,7 +240,7 @@ job_id: teaching-vacancies-receptionist-administrator-first-aid-68bce7c1-612b-4c
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (64)
+## REVIEW (66)
 
 ---
 action: 
@@ -335,6 +347,18 @@ company: Lockhart Recruitment - Agency - Contract
 location: Exmouth
 source: JobG8
 job_id: jobg8-23643_225904187
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Block Management & Legal Assistant
+company: AMR - Specialist Property Recruiters - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2587066
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -678,6 +702,18 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Lettings Administrator
+company: AMR - Specialist Property Recruiters - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2587080
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Logistics Administrator
 company: DX Group - Agency - Permanent
 location: Devon
@@ -766,19 +802,7 @@ title: Part Time Accounts Assistant
 company: Office Angels - Agency - Permanent
 location: Cullompton
 source: JobG8
-job_id: jobg8-2556171
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part Time Finance Administrator
-company: Office Angels - Agency - Permanent
-location: Cullompton
-source: JobG8
-job_id: jobg8-23643_225816405
+job_id: jobg8-2592473
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -911,6 +935,18 @@ company: Gap Personnel - Agency - Permanent
 location: Willand
 source: JobG8
 job_id: jobg8-23643_225818887
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Scheduling Co-ordinator
+company: Universal Fire & Security - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225767515
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

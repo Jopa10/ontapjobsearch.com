@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 31
+- Effective included jobs: 32
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 31
-- automatic review: 9
+- automatic include: 32
+- automatic review: 8
 - automatic exclude: 0
-- effective include: 31
-- effective review: 9
+- effective include: 32
+- effective review: 8
 - effective exclude: 0
 
-## INCLUDE (31)
+## INCLUDE (32)
 
 ---
 action: 
@@ -57,6 +57,18 @@ company: Spire Healthcare - Company - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225912059
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bookkeeper
+company: Search Consultancy Ltd - Agency - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225917256
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -141,18 +153,6 @@ company: Michael Page Business Support - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-2459049
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Pontoon - Agency - Temporary
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225816628
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -292,6 +292,18 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Part Time Administrator / Customer Service
+company: Michael Page - Agency - Permanent
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225917040
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Administrator
 company: Si Recruitment - Agency - Permanent
 location: Edinburgh
@@ -388,15 +400,15 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Temporary Receptionist & Administration Assistant
+title: Temporary Receptionist/Administrator
 company: Office Angels - Agency - Temporary
 location: Edinburgh
 source: JobG8
-job_id: jobg8-23643_225826088
+job_id: jobg8-23643_225917619
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (9)
+## REVIEW (8)
 
 ---
 action: 
@@ -406,19 +418,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: West Lothian
 source: JobG8
-job_id: jobg8-2557009
-reason: No approved Edinburgh catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Simply Solutions - Agency - Permanent
-location: Livingston
-source: JobG8
-job_id: jobg8-2549683
+job_id: jobg8-2593406
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

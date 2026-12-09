@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 61
+- automatic include: 12
+- automatic review: 59
 - automatic exclude: 0
-- effective include: 11
-- effective review: 61
+- effective include: 12
+- effective review: 59
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (12)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Alma Personnel - Agency - Permanent
+location: Walsall
+source: JobG8
+job_id: jobg8-23643_225917799
+reason: Exact approved Walsall workplace.
+---
 
 ---
 action: 
@@ -156,7 +168,7 @@ job_id: jobg8-23643_225863811
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (61)
+## REVIEW (59)
 
 ---
 action: 
@@ -251,18 +263,6 @@ company: Mitchell Adam - Agency - Permanent
 location: West Midlands
 source: JobG8
 job_id: jobg8-2460612
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
-company: Rufford Primary School
-location: Stourbridge
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-rufford-primary-school
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -427,18 +427,6 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Robert Walters - Agency - Permanent
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-2423154
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: Transaction Recruitment - Agency - Permanent
 location: Dudley
 source: JobG8
@@ -534,18 +522,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Immediate Start Accounts Payable Clerk
-company: Mitchell Adam - Agency - Permanent
-location: Dudley
-source: JobG8
-job_id: jobg8-2425270
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Junior Buyer / Purchasing Assistant
 company: Adecco - Agency - Permanent
 location: Kingswinford
@@ -563,6 +539,18 @@ company: Nova Training - Company - Permanent
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225845326
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Patient Coordinator
+company: Adecco - Agency - Temporary
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-23643_225915167
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -599,6 +587,18 @@ company: Advanced Resourcing Ltd - Agency - Permanent
 location: Dudley
 source: JobG8
 job_id: jobg8-23643_225856906
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Planning Administrator
+company: MET Recruitment UK LTD - Agency - Permanent
+location: Oldbury
+source: JobG8
+job_id: jobg8-23643_225917292
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -728,18 +728,6 @@ decision: review
 automatic_decision: review
 title: Sales Administrator
 company: Adecco - Agency - Permanent
-location: Kingswinford
-source: JobG8
-job_id: jobg8-23643_225815468
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Adecco - Agency - Permanent
 location: Oldbury
 source: JobG8
 job_id: jobg8-23643_225822179
@@ -822,11 +810,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Site Administrator
-company: We Are Footprint - Agency - Contract
-location: Oldbury
+title: School Administrator - Dudley (School Experience Essential)
+company: Aspire People - Agency - Temporary
+location: Dudley
 source: JobG8
-job_id: jobg8-23643_225816227
+job_id: jobg8-23643_225917299
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 41
+- automatic review: 42
 - automatic exclude: 0
 - effective include: 6
-- effective review: 41
+- effective review: 42
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,17 +96,29 @@ job_id: jobg8-23643_225894575
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (42)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Administrator Temporary
+company: Office Angels - Agency - Permanent
+location: Poole
+source: JobG8
+job_id: jobg8-2594609
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
 
 ---
 action: 
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: HSB Technical - Agency - Permanent
-location: Dorset
+company: Hays Senior Finance - Agency - Permanent
+location: Poole
 source: JobG8
-job_id: jobg8-23643_225821709
+job_id: jobg8-23643_225917034
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -126,11 +138,11 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Reed - Agency - Permanent
-location: Dorset
+title: Accounts Assistant
+company: Venture Recruitment Partners - Agency - Permanent
+location: Poole
 source: JobG8
-job_id: jobg8-2523144
+job_id: jobg8-23643_225915348
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -258,11 +270,11 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Document Controller
-company: Madigan Gill - Agency - Temporary
+title: Digital Marketing Specialist
+company: Jobshop UK Limited - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-23643_225887270
+job_id: jobg8-2588575
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -270,11 +282,11 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: ESR Administrator
-company: Dorset HealthCare University NHS Foundation Trust
-location: Poole, BH17 0RB
-source: NHS Jobs
-job_id: nhs-5753064
+title: Document Controller
+company: Madigan Gill - Agency - Temporary
+location: Dorset
+source: JobG8
+job_id: jobg8-23643_225887270
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -298,7 +310,7 @@ title: Finance Assistant
 company: Rubicon Recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2552533
+job_id: jobg8-2588759
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -378,6 +390,30 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Part Time Accounts / Admin Assistant
+company: Resource Recruitment - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-23643_225914995
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll & Pension Coordinator
+company: Health Sciences University - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2595037
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Clerk
 company: Chalk Hill Group - Agency - Permanent
 location: Christchurch
@@ -442,7 +478,7 @@ title: Purchase Ledger Clerk
 company: Reed - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2442254
+job_id: jobg8-2593608
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -534,18 +570,6 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Supply Chain Administrator
-company: Team Jobs - Commercial - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225815784
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Supply Chain Coordinator
 company: Matchtech - Agency - Permanent
 location: Dorset
@@ -575,18 +599,6 @@ company: Dorset HealthCare University NHS Foundation Trust
 location: Poole, BH17 0RB
 source: NHS Jobs
 job_id: nhs-5775399
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Finance Assistant
-company: Team Jobs - Commercial - Agency - Temporary
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225817065
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

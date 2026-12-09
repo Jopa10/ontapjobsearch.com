@@ -4,8 +4,8 @@
 - Live route: `/scarborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
-- Threshold currently met: no
+- Effective included jobs: 4
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
-- automatic review: 54
+- automatic include: 4
+- automatic review: 50
 - automatic exclude: 0
-- effective include: 3
-- effective review: 54
+- effective include: 4
+- effective review: 50
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (4)
 
 ---
 action: 
@@ -60,7 +60,19 @@ job_id: nhs-5763707
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (54)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Team Administrator
+company: Tees Esk and Wear Valleys NHS Foundation Trust
+location: Scarborough, North Yorkshire, YO11 3EG
+source: NHS Jobs
+job_id: nhs-5777645
+reason: Exact approved Scarborough workplace.
+---
+
+## REVIEW (50)
 
 ---
 action: 
@@ -186,23 +198,11 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Clinical Team Secretary/Administrator
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Harrogate, HG1 3QE
-source: NHS Jobs
-job_id: nhs-5748548
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Content Manager
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2557545
+job_id: jobg8-2594162
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -306,11 +306,23 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Flight Operations Coordinator
+company: Kube Recruitment Solutions Ltd - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-108436176
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior Accounts Administrator
 company: Pertemps Leeds Commercial - Agency - Permanent
 location: Knaresborough
 source: JobG8
-job_id: jobg8-2554664
+job_id: jobg8-2591067
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -346,7 +358,7 @@ title: Legal Assistant / Secretary
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Bedale
 source: JobG8
-job_id: jobg8-2557318
+job_id: jobg8-2593894
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -355,10 +367,10 @@ action:
 decision: review
 automatic_decision: review
 title: Legal Secretary
-company: KD Recruitment Limited - Agency - Permanent
+company: KD Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2554854
+job_id: jobg8-23643_225907346
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -370,19 +382,7 @@ title: Marketing & Communications Assistant
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Knaresborough
 source: JobG8
-job_id: jobg8-2556600
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Campaign Executive
-company: Up and Running - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-23643_225879498
+job_id: jobg8-2592928
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -443,30 +443,6 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225847720
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Sharp Consultancy - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2423409
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Si Recruitment - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2567184
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -587,18 +563,6 @@ company: Ripon Farm Services - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2582397
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist Administrator
-company: Capital Outsourcing Group Ltd - Agency - Permanent
-location: Pickering
-source: JobG8
-job_id: jobg8-23643_225881623
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/barnsley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 7
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 18
-- automatic exclude: 61
-- effective include: 7
-- effective review: 18
-- effective exclude: 61
+- automatic include: 9
+- automatic review: 17
+- automatic exclude: 55
+- effective include: 9
+- effective review: 17
+- effective exclude: 55
 
-## INCLUDE (7)
+## INCLUDE (9)
 
 ---
 action: 
@@ -88,6 +88,30 @@ reason: Approved Barnsley catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Medical Receptionist
+company: Dove Valley Practice
+location: Barnsley, S70 5NZ, Barnsley, S705NZ, Barnsley, S701TT
+source: NHS Jobs
+job_id: nhs-5778212
+reason: Approved Barnsley catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Medical Receptionist
+company: Dove Valley Practice
+location: Barnsley, S70 5NZ, Barnsley, S705NZ, Barnsley, S701TT
+source: NHS Jobs
+job_id: nhs-5778475
+reason: Approved Barnsley catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Social Media Coordinator
 company: Back TO Work - Agency - Permanent
 location: Barnsley
@@ -108,7 +132,7 @@ job_id: jobg8-23643_225846974
 reason: Approved Barnsley catchment.
 ---
 
-## REVIEW (18)
+## REVIEW (17)
 
 ---
 action: 
@@ -314,19 +338,7 @@ job_id: jobg8-2537953
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2575189
-reason: No approved Barnsley catchment rule matched; local review required.
----
-
-## EXCLUDE (61)
+## EXCLUDE (55)
 
 ---
 action: 
@@ -349,6 +361,18 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2566683
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Elevation Recruitment Group - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2591657
 reason: Separate employment market.
 ---
 
@@ -428,18 +452,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Administrator
-company: Montrose Health Group Ltd
-location: Sheffield, S118FT
-source: NHS Jobs
-job_id: nhs-5749625
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Billing Administrator
 company: Gibson Hollyhomes - Agency - Permanent
 location: Sheffield
@@ -481,18 +493,6 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2575774
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Central Transport Purchasing Administrator
-company: ReFood - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-2424548
 reason: Separate employment market.
 ---
 
@@ -620,18 +620,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Debt Recovery Paralegal
-company: CRA Consulting - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2426310
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Demobilisation Fleet and Asset Coordinator
 company: Morgan Sindall Property Services - Agency - Permanent
 location: Sheffield
@@ -685,18 +673,6 @@ company: St Joseph's Catholic Primary School
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-finance-admin-assistant-st-joseph-s-catholic-primary-school-sheffield-south-yorkshire
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Fundraising and Communications Officer
-company: City of Sanctuary Sheffield - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2583324
 reason: Separate employment market.
 ---
 
@@ -764,11 +740,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Administrator
-company: Edwards & Pearce - Agency - Permanent
-location: Doncaster
+title: Part time Legal Secretary
+company: Sue Ross Recruitment Ltd - Agency - Permanent
+location: Sheffield
 source: JobG8
-job_id: jobg8-23643_225823247
+job_id: jobg8-23643_225917048
 reason: Separate employment market.
 ---
 
@@ -777,10 +753,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Payroll Administrator
-company: Elevation Recruitment Group - Agency - Permanent
+company: Edwards & Pearce - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-2553145
+job_id: jobg8-23643_225823247
 reason: Separate employment market.
 ---
 
@@ -848,18 +824,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Administrator
-company: PRATAP PARTNERSHIP LTD - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-2427228
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Payroll Officer
 company: Beyond Talent Solutions Ltd - Agency - Permanent
 location: Doncaster
@@ -884,11 +848,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Receptionist
-company: Stocksbridge Junior School
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-stocksbridge-junior-school-sheffield-south-yorkshire
+title: Purchase Ledger Clerk (hybrid)
+company: Michael Page Finance - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-2587347
 reason: Separate employment market.
 ---
 
@@ -897,10 +861,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Receptionist
-company: Trinity Academy
-location: Doncaster
+company: Stocksbridge Junior School
+location: Sheffield
 source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-trinity-academy-doncaster-south-yorkshire
+job_id: teaching-vacancies-receptionist-stocksbridge-junior-school-sheffield-south-yorkshire
 reason: Separate employment market.
 ---
 
@@ -932,35 +896,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Sales Ledger Administrator
-company: Sewell Wallis Ltd - Agency - Temporary
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225816534
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Sales Office Co-ordinator
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225897306
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Support Co-ordinator
-company: Sue Ross Recruitment Ltd - Agency - Temporary
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225903485
 reason: Separate employment market.
 ---
 

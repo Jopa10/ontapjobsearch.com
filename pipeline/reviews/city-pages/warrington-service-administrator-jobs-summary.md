@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 27
-- automatic review: 7
-- automatic exclude: 6
+- automatic review: 8
+- automatic exclude: 7
 - effective include: 27
-- effective review: 7
-- effective exclude: 6
+- effective review: 8
+- effective exclude: 7
 
 ## INCLUDE (27)
 
@@ -68,19 +68,7 @@ title: Accounts Payable Assistant
 company: Reed - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2554800
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Adecco - Agency - Temporary
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225816768
+job_id: jobg8-2590974
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -164,7 +152,7 @@ title: Finance Assistant
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2557034
+job_id: jobg8-2593706
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -292,11 +280,23 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Presenter and Content Creator
-company: Reed - Agency - Permanent
+title: Project & Contracts Administrator
+company: Zachary Daniels - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2424156
+job_id: jobg8-2591941
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Project & Contracts Administrator
+company: Zachary Daniels Recruitment - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-23643_225916987
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -348,7 +348,7 @@ job_id: jobg8-23643_225856922
 reason: Approved conservative Warrington launch catchment.
 ---
 
-## REVIEW (7)
+## REVIEW (8)
 
 ---
 action: 
@@ -406,7 +406,7 @@ title: Purchase Ledger Clerk (Temp)
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Cheshire
 source: JobG8
-job_id: jobg8-2556020
+job_id: jobg8-2592529
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
@@ -434,7 +434,19 @@ job_id: jobg8-23643_225859173
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (6)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Supply Chain Administrator
+company: Michael Page - Agency - Temporary
+location: Widnes
+source: JobG8
+job_id: jobg8-23643_225917470
+reason: No approved Warrington catchment rule matched; local review required.
+---
+
+## EXCLUDE (7)
 
 ---
 action: 
@@ -457,6 +469,18 @@ company: Bis Henderson - Agency - Permanent
 location: Runcorn
 source: JobG8
 job_id: jobg8-23643_225863088
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Fleet Coordinator
+company: BIS Henderson Limited - Agency - Permanent
+location: Runcorn
+source: JobG8
+job_id: jobg8-108383467
 reason: Separate employment market.
 ---
 

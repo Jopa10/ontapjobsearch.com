@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 17
-- automatic review: 50
+- automatic review: 52
 - automatic exclude: 0
 - effective include: 17
-- effective review: 50
+- effective review: 52
 - effective exclude: 0
 
 ## INCLUDE (17)
@@ -228,7 +228,7 @@ job_id: jobg8-23643_225841092
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (50)
+## REVIEW (52)
 
 ---
 action: 
@@ -275,18 +275,6 @@ company: Robert Half - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-2459541
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
-company: Northamptonshire Healthcare Foundation Trust
-location: Corby, NN17 2UW
-source: NHS Jobs
-job_id: nhs-5747403
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -403,18 +391,6 @@ action:
 decision: review
 automatic_decision: review
 title: Company Secretarial Assistant
-company: GWR Legal Recruitment Ltd - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-2428015
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Company Secretarial Assistant
 company: GWR Legal Recruitment Ltd - Agency - Temporary
 location: Northamptonshire
 source: JobG8
@@ -442,7 +418,7 @@ title: Conveyancing Legal Assistant
 company: Reed - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2555847
+job_id: jobg8-2592191
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -534,35 +510,23 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: HR & Payroll Admin
+company: Macildowie Recruitment and Retention - Agency - Permanent
+location: Daventry
+source: JobG8
+job_id: jobg8-2594922
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: HR Administrator
 company: Impact Recruitment Services - Agency - Temporary
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225874975
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator
-company: Perfect Placement - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-23643_225850489
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Administrator
-company: Queensway Medical Centre
-location: Wellingborough, NN8 3QE
-source: NHS Jobs
-job_id: nhs-5773810
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -606,6 +570,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Part Time Bookkeeper
+company: Interaction Recruitment - Agency - Contract
+location: Kettering
+source: JobG8
+job_id: jobg8-23643_225916000
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Patient Services Administrator
 company: Lakeside Healthcare Group
 location: Corby, NN17 2UR
@@ -622,7 +598,7 @@ title: Payroll & HR Administrator
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Daventry
 source: JobG8
-job_id: jobg8-2550491
+job_id: jobg8-2586297
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -695,6 +671,30 @@ company: Aspire People - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225881231
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Pricing Coordinator
+company: City Plumbing - Company - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2593499
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Procurement Administrator (Helicopters)
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2590530
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -786,6 +786,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Sales Coordinator
+company: Osborne Appointments - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225916064
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Executive - Solar PV & Battery Storage
 company: Tom Orange Recruitment Ltd - Agency - Permanent
 location: Irchester
@@ -827,6 +839,18 @@ company: Adecco - Agency - Permanent
 location: Kettering
 source: JobG8
 job_id: jobg8-23643_225881546
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Supply Chain Coordinator - 12 Month FTC
+company: Henderson Brown Recruitment - Agency - Contract
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225917180
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

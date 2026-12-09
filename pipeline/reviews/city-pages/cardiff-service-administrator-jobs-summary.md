@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 23
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
+- automatic include: 23
 - automatic review: 2
 - automatic exclude: 0
-- effective include: 20
+- effective include: 23
 - effective review: 2
 - effective exclude: 0
 
-## INCLUDE (20)
+## INCLUDE (23)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Yolk Recruitment - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225906290
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant (Hybrid)
+company: Yolk Recruitment Ltd - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-2588492
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -136,11 +148,35 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service Advisor
+company: Pontoon - Agency - Temporary
+location: Cardiff
+source: JobG8
+job_id: jobg8-23643_225917943
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Advisor - Working from Home
 company: Adecco - Agency - Temporary
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225843206
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Executive Assistant
+company: Corestone Talent - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-2585934
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -286,7 +322,7 @@ title: Billing Clerk
 company: Robert Half - Agency - Permanent
 location: South Glamorgan
 source: JobG8
-job_id: jobg8-2555279
+job_id: jobg8-2591544
 reason: No approved Cardiff catchment rule matched; local review required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/leicester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 21
+- Effective included jobs: 19
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
-- automatic review: 101
+- automatic include: 19
+- automatic review: 99
 - automatic exclude: 0
-- effective include: 21
-- effective review: 101
+- effective include: 19
+- effective review: 99
 - effective exclude: 0
 
-## INCLUDE (21)
+## INCLUDE (19)
 
 ---
 action: 
@@ -112,18 +112,6 @@ reason: Exact approved Leicester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Insurance Administrator - Hybrid
-company: Office Angels - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-23643_225816999
-reason: Exact approved Leicester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Marketing Assistant
 company: GCS Associates - Agency - Permanent
 location: Leicester
@@ -153,18 +141,6 @@ company: Office Angels - Agency - Permanent
 location: Leicester
 source: JobG8
 job_id: jobg8-2577064
-reason: Exact approved Leicester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger Clerk
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-2428023
 reason: Exact approved Leicester workplace.
 ---
 
@@ -276,7 +252,7 @@ job_id: jobg8-23643_225822093
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (101)
+## REVIEW (99)
 
 ---
 action: 
@@ -334,7 +310,7 @@ title: Accounts Administrator
 company: SF Partners - Agency - Permanent
 location: Coalville
 source: JobG8
-job_id: jobg8-2549951
+job_id: jobg8-2585603
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -826,7 +802,7 @@ title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2555991
+job_id: jobg8-2592516
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -1230,18 +1206,6 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Officer
-company: SF Partners - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2427607
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Porsche Service Advisor
 company: Sytner - Company - Permanent
 location: Leicestershire
@@ -1318,7 +1282,7 @@ title: Purchase Ledger Clerk
 company: BTG Recruitment - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2554124
+job_id: jobg8-2590291
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -1463,18 +1427,6 @@ company: Eaton Syalon Ltd - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225825174
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2575182
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 55
+- Effective included jobs: 57
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 55
-- automatic review: 13
+- automatic include: 57
+- automatic review: 14
 - automatic exclude: 7
-- effective include: 55
-- effective review: 13
+- effective include: 57
+- effective review: 14
 - effective exclude: 7
 
-## INCLUDE (55)
+## INCLUDE (57)
 
 ---
 action: 
@@ -93,18 +93,6 @@ company: Titan Wealth Holdings Limited - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2574482
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Commercial Property Legal Assistant
-company: Law Staff Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225820863
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -388,11 +376,11 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Litigation Paralegal
-company: Reed - Agency - Permanent
+title: Logistics Operations Coordinator
+company: Freight Personnel - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2424243
+job_id: jobg8-23643_225839394
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -400,11 +388,11 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Logistics Operations Coordinator
-company: Freight Personnel - Agency - Permanent
+title: Mortgage Administrator
+company: Walker and Sloan Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-23643_225839394
+job_id: jobg8-2587282
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -428,7 +416,7 @@ title: Part Time Accounts Assistant
 company: Reed - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2556936
+job_id: jobg8-2593339
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -440,7 +428,7 @@ title: Payroll Administrator
 company: Autograph Recruitment Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2554591
+job_id: jobg8-2590673
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -465,6 +453,18 @@ company: Reed - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2571425
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Personal Assistant
+company: NMS Recruit Ltd t/a Russell Taylor Group - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225918092
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -640,6 +640,30 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Stores & Dispatch Coordinator
+company: Seismic Recruitment - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225913048
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Telesales Advisor
+company: Vero Hr - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225915723
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Telesales Executive / Appointment Setter
 company: Effective Recruitment Solutions Ltd - Agency - Temporary
 location: Bristol
@@ -684,7 +708,7 @@ job_id: jobg8-23643_225821474
 reason: Approved conservative Bristol launch catchment.
 ---
 
-## REVIEW (13)
+## REVIEW (14)
 
 ---
 action: 
@@ -694,7 +718,7 @@ title: Accounts Receivable Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2554992
+job_id: jobg8-2591219
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -738,11 +762,11 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Interim Losses & Claims Finance Support
-company: Hays Specialist Recruitment Limited - Agency - Permanent
+title: Finance Administrator
+company: Reed - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2553809
+job_id: jobg8-2587378
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -786,6 +810,18 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Patent Paralegal
+company: G2 Legal Limited - Agency - Permanent
+location: Somerset
+source: JobG8
+job_id: jobg8-2587985
+reason: No approved Bristol catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Administrator
 company: Reed Technology - Agency - Permanent
 location: Yatton
@@ -810,11 +846,11 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
+title: Purchase Ledger Clerk
+company: Greenwell Gleeson - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2575175
+job_id: jobg8-2590144
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 

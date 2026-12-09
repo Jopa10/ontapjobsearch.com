@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 16
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 39
+- automatic include: 18
+- automatic review: 40
 - automatic exclude: 0
-- effective include: 16
-- effective review: 39
+- effective include: 18
+- effective review: 40
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (18)
 
 ---
 action: 
@@ -184,11 +184,35 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Italian or French Speaking Accounts Receivable Credit Controller
+company: French Selection UK - Agency - Permanent
+location: Swindon
+source: JobG8
+job_id: jobg8-2592438
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Pupil Services Administrator
 company: Drove Primary School
 location: Swindon
 source: Teaching Vacancies
 job_id: teaching-vacancies-pupil-services-administrator-drove-primary-school-swindon-wiltshire
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Purchase Ledger Clerk
+company: Robert Half - Agency - Permanent
+location: Swindon
+source: JobG8
+job_id: jobg8-2588384
 reason: Exact approved Swindon workplace.
 ---
 
@@ -216,7 +240,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (39)
+## REVIEW (40)
 
 ---
 action: 
@@ -262,7 +286,7 @@ title: Accounts Assistant / Office Administrator
 company: Accountability Recruitment - Agency - Permanent
 location: Salisbury
 source: JobG8
-job_id: jobg8-2554244
+job_id: jobg8-2590407
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -358,7 +382,7 @@ title: Commercial Property Legal Assistant
 company: Yolk Recruitment Ltd - Agency - Permanent
 location: Wiltshire
 source: JobG8
-job_id: jobg8-2557026
+job_id: jobg8-2593492
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -455,6 +479,18 @@ company: Thrive Group - Agency - Permanent
 location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225886852
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Graduate Project Coordinator
+company: ReQuire Consultancy LTD - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-23643_225915286
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -607,18 +643,6 @@ action:
 decision: review
 automatic_decision: review
 title: Service Advisor
-company: Octane Recruitment - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-108373087
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
 company: Pembrook Resourcing - Agency - Permanent
 location: Wiltshire
 source: JobG8
@@ -636,6 +660,18 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-108258797
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Thrive Group - Agency - Permanent
+location: Corsham
+source: JobG8
+job_id: jobg8-23643_225916150
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -682,7 +718,7 @@ title: Wellbeing Coordinator
 company: Caring Homes Group - Agency - Permanent
 location: Wiltshire
 source: JobG8
-job_id: jobg8-2554440
+job_id: jobg8-2590550
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 

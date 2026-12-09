@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 39
+- Effective included jobs: 37
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 39
-- automatic review: 19
-- automatic exclude: 28
-- effective include: 39
-- effective review: 19
-- effective exclude: 28
+- automatic include: 37
+- automatic review: 17
+- automatic exclude: 27
+- effective include: 37
+- effective review: 17
+- effective exclude: 27
 
-## INCLUDE (39)
+## INCLUDE (37)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2566683
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Elevation Recruitment Group - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2591657
 reason: Approved Sheffield catchment.
 ---
 
@@ -117,18 +129,6 @@ company: Fraser Edwards Recruitment - Agency - Contract
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225909932
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Montrose Health Group Ltd
-location: Sheffield, S118FT
-source: NHS Jobs
-job_id: nhs-5749625
 reason: Approved Sheffield catchment.
 ---
 
@@ -232,18 +232,6 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Debt Recovery Paralegal
-company: CRA Consulting - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2426310
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Demobilisation Fleet and Asset Coordinator
 company: Morgan Sindall Property Services - Agency - Permanent
 location: Sheffield
@@ -340,6 +328,18 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Part time Legal Secretary
+company: Sue Ross Recruitment Ltd - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225917048
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Administrator
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Sheffield
@@ -412,35 +412,11 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Sales Ledger Administrator
-company: Sewell Wallis Ltd - Agency - Temporary
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225816534
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales Office Co-ordinator
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225897306
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Support Co-ordinator
-company: Sue Ross Recruitment Ltd - Agency - Temporary
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225903485
 reason: Approved Sheffield catchment.
 ---
 
@@ -492,7 +468,7 @@ job_id: jobg8-23643_225823403
 reason: Approved Sheffield catchment.
 ---
 
-## REVIEW (19)
+## REVIEW (17)
 
 ---
 action: 
@@ -606,18 +582,6 @@ reason: No approved Sheffield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Fundraising and Communications Officer
-company: City of Sanctuary Sheffield - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2583324
-reason: No approved Sheffield catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Executive
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
@@ -710,19 +674,7 @@ job_id: jobg8-2537953
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2575189
-reason: No approved Sheffield catchment rule matched; local review required.
----
-
-## EXCLUDE (28)
+## EXCLUDE (27)
 
 ---
 action: 
@@ -793,18 +745,6 @@ company: EE - Company - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-20279_63174-73862c8b83139033e4e4a8b6efca9a33
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Central Transport Purchasing Administrator
-company: ReFood - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-2424548
 reason: Separate employment market.
 ---
 
@@ -896,11 +836,23 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Administrator
-company: Edwards & Pearce - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225823247
+title: Medical Receptionist
+company: Dove Valley Practice
+location: Barnsley, S70 5NZ, Barnsley, S705NZ, Barnsley, S701TT
+source: NHS Jobs
+job_id: nhs-5778212
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Medical Receptionist
+company: Dove Valley Practice
+location: Barnsley, S70 5NZ, Barnsley, S705NZ, Barnsley, S701TT
+source: NHS Jobs
+job_id: nhs-5778475
 reason: Separate employment market.
 ---
 
@@ -909,10 +861,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Payroll Administrator
-company: Elevation Recruitment Group - Agency - Permanent
+company: Edwards & Pearce - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-2553145
+job_id: jobg8-23643_225823247
 reason: Separate employment market.
 ---
 
@@ -944,18 +896,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Administrator
-company: PRATAP PARTNERSHIP LTD - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-2427228
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Payroll Officer
 company: Beyond Talent Solutions Ltd - Agency - Permanent
 location: Doncaster
@@ -968,11 +908,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Receptionist
-company: Trinity Academy
+title: Purchase Ledger Clerk (hybrid)
+company: Michael Page Finance - Agency - Permanent
 location: Doncaster
-source: Teaching Vacancies
-job_id: teaching-vacancies-receptionist-trinity-academy-doncaster-south-yorkshire
+source: JobG8
+job_id: jobg8-2587347
 reason: Separate employment market.
 ---
 
