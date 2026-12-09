@@ -91,7 +91,7 @@ export function attemptKey(type: NotificationType, url: string): string {
 // Provisional owner-approved title groups. Eligibility is checked separately.
 export function indexingTitlePriority(title: string, partTime: boolean): 0 | 1 | 2 {
   const t = title.toLowerCase().replace(/[–—-]/g, ' ').replace(/\s+/g, ' ').trim();
-  if (/\b(?:office administrator|executive assistant|receptionist|marketing assistant)\b/.test(t)) return 2;
+  if (/\b(?:office administrator|executive assistant|receptionist|marketing assistant|junior finance assistant|accounts administrator|graduate finance assistant)\b/.test(t)) return 2;
   if (/^(?:(?:temporary|temp|part time|full time|general)\s+)*administrator(?:\s*\([^)]*\))?$/.test(t)) return 2;
   if (partTime && /^(?:(?:temporary|temp|part time|general|office)\s+)*administrator\b/.test(t)) return 2;
   if (/\bconveyancing assistant\b/.test(t)) return 1;
@@ -299,7 +299,9 @@ export function quotaTitleFit(title:string):number {
 export function quotaEligible(job:QuotaJob):boolean {
   if (!primaryIndexingFamily(job)) return false;
   const t=job.title.replace(/[–—-]/g,' ');
-  if (/\b(?:senior|graduate|head of|marketing manager|marketing project manager|brand manager|customer service advisors?|service desk|helpdesk|recovery worker|wellbeing coordinator|support worker|engineering lead|principal engineer|software developer|web developer|service advisor|drivers?)\b/i.test(t)) return false;
+  // Narrow exception for the owner-approved Graduate Finance Assistant title only.
+  if (/\bgraduate\b/i.test(t) && !/\bgraduate finance assistant\b/i.test(t)) return false;
+  if (/\b(?:senior|head of|marketing manager|marketing project manager|brand manager|customer service advisors?|service desk|helpdesk|recovery worker|wellbeing coordinator|support worker|engineering lead|principal engineer|software developer|web developer|service advisor|drivers?)\b/i.test(t)) return false;
   if (/\b(?:speaking|language required|bilingual)\b/i.test(t)) return false;
   if (/\b(?:manager|director)\b/i.test(t) && /\b(?:marketing|brand|digital|ecommerce|e commerce|social media|seo|ppc)\b/i.test(t)) return false;
   const annual=(n:number,period:string)=> n * (/hour|^hr$/i.test(period)?1950:/day|daily/i.test(period)?260:/week/i.test(period)?52:/month/i.test(period)?12:1);
