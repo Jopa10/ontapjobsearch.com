@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { privateBrowserAuthorized } from "@/lib/private-alert-browser";
 import { getPublishedJob } from "@/lib/published-jobs";
 import { isCpcJobAlertEligible } from "@/lib/cpc-job-alerts";
 import { AlertLimitError, activateBrevoJobAlertDelivery, PRIVATE_SIGNUP_TEST_EMAILS } from "@/lib/job-alert-signup";
@@ -26,6 +27,9 @@ function signupDevice(userAgent: string | null): "mobile" | "laptop" | "unknown"
 export async function POST(request: NextRequest) {
   if (!privateNeonAlertEnabled(process.env)) {
     return NextResponse.json({ error: "Job alerts are not available just yet." }, { status: 503 });
+  }
+  if (process.env.VERCEL_ENV === "production" && !privateBrowserAuthorized(request)) {
+    return NextResponse.json({ error: "Private testing only." }, { status: 403 });
   }
   const origin = request.headers.get("origin");
   if (!origin || origin !== new URL(request.url).origin) {

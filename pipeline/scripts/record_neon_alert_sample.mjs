@@ -3,13 +3,19 @@ import { readFile, writeFile } from "node:fs/promises";
 import { Pool } from "pg";
 
 const env = process.env;
-if (env.GITHUB_REF !== "refs/heads/feat/email-integration-dec09" ||
+const production = env.GITHUB_REF === "refs/heads/main" &&
+    env.GITHUB_WORKFLOW === "Send private CPC job alerts after publish" &&
+    env.CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED === "true" &&
+    env.CPC_JOB_ALERTS_LIVE_ENABLED !== "true" &&
+    env.ONTAP_NEON_PROD_NEON_PROJECT_ID === "curly-frog-14746520";
+if (!production && (env.GITHUB_REF !== "refs/heads/feat/email-integration-dec09" ||
     env.GITHUB_WORKFLOW !== "Private CPC daily matching test" ||
-    env.ONTAP_EMAIL_PREVIEW_NEON_PROJECT_ID !== "withered-bread-65990253") {
+    env.ONTAP_EMAIL_PREVIEW_NEON_PROJECT_ID !== "withered-bread-65990253")) {
   throw new Error("Alert sample writes require the private Preview workflow.");
 }
-const url = new URL(env.ONTAP_EMAIL_PREVIEW_DATABASE_URL);
-if (!/^ep-summer-sky-bj8rt5vi(?:-pooler)?\.c-3\.eu-west-2\.aws\.neon\.tech$/.test(url.hostname) ||
+const url = new URL(production ? env.ONTAP_NEON_PROD_DATABASE_URL : env.ONTAP_EMAIL_PREVIEW_DATABASE_URL);
+const hostPattern = production ? /^ep-green-sunset-zaycl73a(?:-pooler)?\.c-2\.eu-west-2\.aws\.neon\.tech$/ : /^ep-summer-sky-bj8rt5vi(?:-pooler)?\.c-3\.eu-west-2\.aws\.neon\.tech$/;
+if (!hostPattern.test(url.hostname) ||
     url.pathname !== "/neondb" || !["require", "verify-full"].includes(url.searchParams.get("sslmode"))) {
   throw new Error("Alert sample writes require the verified Preview database and TLS.");
 }
@@ -51,7 +57,7 @@ try {
         throw new Error("This sample has an unresolved send or the signup is no longer active.");
       }
     }
-    if (id) {
+    if (id && !production) {
       for (const job of payload.jobs || []) {
         if (!job.publicId || !job.title || !/^\d{4}-\d{2}-\d{2}$/.test(job.reportDate || "")) {
           throw new Error("Preview recommendation job details are incomplete.");

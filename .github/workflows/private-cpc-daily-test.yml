@@ -17,7 +17,7 @@ on:
         required: false
         type: string
   push:
-    branches: [feat/email-integration-dec09, feat/production-private-email-dec09]
+    branches: [feat/email-integration-dec09, feat/production-private-email-dec09, feat/production-email-sender-tracking]
     paths:
       - pipeline/scripts/send_cpc_job_alerts.py
       - pipeline/scripts/read_neon_alert_preferences.mjs
@@ -34,6 +34,9 @@ on:
       - tests/job-alert-signup.test.ts
       - tests/neon-email-alerts.test.ts
       - tests/private-job-alert-test.test.ts
+      - tests/private-alert-browser.test.ts
+      - app/private-alert-test/page.tsx
+      - components/ApplyButton.tsx
 
 concurrency:
   group: ontap-private-cpc-daily-test-${{ (github.event.inputs.mode == 'add_manual_jobs' || (github.event_name == 'push' && github.event.head_commit.message == 'Stage private Preview manual job choices')) && 'stage' || 'delivery' }}
@@ -44,7 +47,7 @@ permissions:
 
 jobs:
   verify:
-    if: github.ref == 'refs/heads/feat/email-integration-dec09' || github.ref == 'refs/heads/feat/production-private-email-dec09'
+    if: github.ref == 'refs/heads/feat/email-integration-dec09' || github.ref == 'refs/heads/feat/production-private-email-dec09' || github.ref == 'refs/heads/feat/production-email-sender-tracking'
     runs-on: ubuntu-latest
     environment: ontap-brevo-private-test
     steps:
@@ -68,7 +71,30 @@ jobs:
           node --check pipeline/scripts/read_neon_alert_preferences.mjs
           node --check pipeline/scripts/record_neon_alert_sample.mjs
           python -m py_compile pipeline/scripts/stage_private_manual_jobs.py
-          npx tsx --test tests/job-alert-signup.test.ts tests/neon-email-alerts.test.ts tests/private-job-alert-test.test.ts tests/cpc-job-alerts.test.ts
+          npx tsx --test tests/job-alert-signup.test.ts tests/neon-email-alerts.test.ts tests/private-job-alert-test.test.ts tests/cpc-job-alerts.test.ts tests/email-recommendation-token.test.ts
+      - name: Compile frontend and check browser authorization
+        if: github.ref == 'refs/heads/feat/production-email-sender-tracking'
+        run: |
+          npx tsx scripts/generate-search-index.ts
+          npx prisma generate
+          npx tsc --noEmit
+          npx tsx --test tests/private-alert-browser.test.ts
+      - name: Check Production credential without sending or writing
+        if: github.ref == 'refs/heads/feat/production-email-sender-tracking'
+        env:
+          ONTAP_NEON_PROD_DATABASE_URL: ${{ secrets.ONTAP_NEON_PROD_DATABASE_URL }}
+        run: |
+          node --input-type=module <<'JS'
+          import {Pool} from 'pg';
+          if (!process.env.ONTAP_NEON_PROD_DATABASE_URL) throw Error('Production Neon secret missing');
+          const u = new URL(process.env.ONTAP_NEON_PROD_DATABASE_URL);
+          const hosts = ['ep-green-sunset-zaycl73a.c-2.eu-west-2.aws.neon.tech','ep-green-sunset-zaycl73a-pooler.c-2.eu-west-2.aws.neon.tech'];
+          if (!hosts.includes(u.hostname)) throw Error('Production host mismatch');
+          if (u.pathname !== '/neondb') throw Error('Production database name mismatch');
+          if (!['require','verify-full'].includes(u.searchParams.get('sslmode'))) throw Error('Production TLS setting mismatch');
+          const pool = new Pool({connectionString:u.href,connectionTimeoutMillis:8000});
+          try { await pool.query('SELECT 1 FROM ontap_shadow.emails_sent LIMIT 1'); console.log('Production email table read succeeded'); } finally { await pool.end(); }
+          JS
       - name: Read the private recipient's saved preferences from Preview Neon
         if: github.ref == 'refs/heads/feat/email-integration-dec09'
         id: preview_neon_read

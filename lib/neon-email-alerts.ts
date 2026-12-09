@@ -311,3 +311,23 @@ export async function activateJobAlertSignupInNeon(
     client.release();
   }
 }
+
+export async function recordRecommendationActivity(
+  send: string, job: string, event: "email_job_click" | "apply_click", env: Env,
+): Promise<boolean> {
+  const client = await poolFor(requireAlertDatabase(env, "jpbt801@gmail.com")).connect();
+  try {
+    const result = await client.query(
+      `INSERT INTO ontap_shadow.activity_events
+        (id,event_type,occurred_at,subscriber_id,recommendation_id,job_id,user_id,user_email_id,referrer_category,provider_event_id)
+       SELECT $1,$2,now(),r.subscriber_id,r.id,r.recommended_job_id,r.user_id,r.user_email_id,'email',$3 || ':' || r.id::text
+       FROM ontap_shadow.job_recommendations r
+       JOIN ontap_shadow.emails_sent e ON e.id=r.email_id AND e.user_email_id=r.user_email_id
+       JOIN ontap_shadow.user_emails ue ON ue.id=r.user_email_id AND ue.email_key='jpbt801@gmail.com'
+       JOIN ontap_shadow.jobs j ON j.id=r.recommended_job_id
+       WHERE e.idempotency_key=$4 AND e.status='sent' AND j.public_id=$5
+       ON CONFLICT (provider_event_id) DO NOTHING`,
+       [randomUUID(),event,"email-rec:"+event,send,job]);
+    return result.rowCount === 1;
+  } finally { client.release(); }
+}

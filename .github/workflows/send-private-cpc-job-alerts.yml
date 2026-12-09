@@ -22,23 +22,31 @@ concurrency:
 
 jobs:
   private-alert:
-    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment: ontap-brevo-private-test
+    if: github.ref == 'refs/heads/main' && vars.CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED == 'true' && vars.CPC_JOB_ALERTS_LIVE_ENABLED != 'true'
     steps:
       - name: Check out audited private sender only
         uses: actions/checkout@v4
         with:
-          ref: 250da348f5159745c3afe153a989a1006790d27a
+          ref: ${{ github.sha }}
           path: private-runner
           persist-credentials: false
           sparse-checkout: |
             pipeline/scripts
             pipeline/tests
             pipeline/config
+            package.json
+            package-lock.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install locked dependencies
+        working-directory: private-runner
+        run: npm ci --ignore-scripts
       - name: Test private sender safeguards
         working-directory: private-runner/pipeline
         run: python -m unittest discover -s tests -p 'test_send_cpc_job_alerts.py' -v
@@ -95,6 +103,11 @@ jobs:
       - name: Match and optionally deliver to the approved private recipient
         env:
           CPC_JOB_ALERTS_ENABLED: 'true'
+          CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED: 'true'
+          CPC_JOB_ALERTS_LIVE_ENABLED: 'false'
+          ONTAP_NEON_PROD_NEON_PROJECT_ID: curly-frog-14746520
+          ONTAP_NEON_PROD_DATABASE_URL: ${{ secrets.ONTAP_NEON_PROD_DATABASE_URL }}
+          NEON_ALERT_PREFERENCES_OUTPUT: ${{ runner.temp }}/production-alert-preferences.json
           BREVO_JOB_ALERTS_LIST_ID: '3'
           BREVO_SENDER_EMAIL: jobs@ontapjobsearch.com
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
@@ -115,8 +128,9 @@ jobs:
               live = json.load(response).get("version")
           if live != os.environ["VERIFIED_SHA"]:
               raise SystemExit("Production changed before matching; no email sent")
+          subprocess.run(["node", "private-runner/pipeline/scripts/read_neon_alert_preferences.mjs", "jpbt801@gmail.com"], check=True)
           args = [sys.executable, "private-runner/pipeline/scripts/send_cpc_job_alerts.py",
-                  "--private-daily-test", "--date", date,
+                  "--private-daily-test", "--neon-preferences-file", os.environ["NEON_ALERT_PREFERENCES_OUTPUT"], "--date", date,
                   "--verified-production-sha", os.environ["VERIFIED_SHA"],
                   "--app-dir", "published-inputs/app", "--reports-dir", "published-inputs/pipeline/reports-daily"]
           if os.environ["SEND_PRIVATE"] != "true":

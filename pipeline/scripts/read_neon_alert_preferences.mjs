@@ -3,19 +3,24 @@ import { writeFile } from "node:fs/promises";
 
 const EMAIL = "jpbt801@gmail.com";
 const expectedBranch = "refs/heads/feat/email-integration-dec09";
-if (process.env.GITHUB_REF !== expectedBranch ||
-    process.env.GITHUB_WORKFLOW !== "Private CPC daily matching test") {
+const production = process.env.GITHUB_REF === "refs/heads/main" &&
+  process.env.GITHUB_WORKFLOW === "Send private CPC job alerts after publish" &&
+  process.env.CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED === "true" &&
+  process.env.CPC_JOB_ALERTS_LIVE_ENABLED !== "true";
+if (!production && (process.env.GITHUB_REF !== expectedBranch ||
+    process.env.GITHUB_WORKFLOW !== "Private CPC daily matching test")) {
   throw new Error("Neon alert reads are restricted to the Preview private-test workflow.");
 }
 const email = String(process.argv[2] || "").trim().toLowerCase();
 if (email !== EMAIL) throw new Error("Neon alert reads allow only the approved private test recipient.");
-if (process.env.ONTAP_EMAIL_PREVIEW_NEON_PROJECT_ID !== "withered-bread-65990253") {
+if (production ? process.env.ONTAP_NEON_PROD_NEON_PROJECT_ID !== "curly-frog-14746520" : process.env.ONTAP_EMAIL_PREVIEW_NEON_PROJECT_ID !== "withered-bread-65990253") {
   throw new Error("The private sender is limited to the approved Preview Neon project.");
 }
-const connectionString = process.env.ONTAP_EMAIL_PREVIEW_DATABASE_URL;
+const connectionString = production ? process.env.ONTAP_NEON_PROD_DATABASE_URL : process.env.ONTAP_EMAIL_PREVIEW_DATABASE_URL;
 if (!connectionString) throw new Error("Preview Neon connection is not configured for this GitHub environment.");
 const connection = new URL(connectionString);
-if (!/^ep-summer-sky-bj8rt5vi(?:-pooler)?\.c-3\.eu-west-2\.aws\.neon\.tech$/.test(connection.hostname) ||
+const hostPattern = production ? /^ep-green-sunset-zaycl73a(?:-pooler)?\.c-2\.eu-west-2\.aws\.neon\.tech$/ : /^ep-summer-sky-bj8rt5vi(?:-pooler)?\.c-3\.eu-west-2\.aws\.neon\.tech$/;
+if (!hostPattern.test(connection.hostname) ||
     connection.pathname !== "/neondb" ||
     !["require", "verify-full"].includes(connection.searchParams.get("sslmode") || "")) {
   throw new Error("The private sender requires TLS to the approved Neon host.");
