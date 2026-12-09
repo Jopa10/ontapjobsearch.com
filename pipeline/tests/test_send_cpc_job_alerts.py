@@ -9,9 +9,13 @@ from pathlib import Path
 
 from scripts.send_cpc_job_alerts import (
     _unsubscribe_token,
+    DeliveryError,
+    all_published_cpc_jobs,
     is_cpc_job,
     matches_alert,
+    merge_private_jobs,
     new_cpc_jobs,
+    parse_manual_job_references,
 )
 
 
@@ -35,7 +39,7 @@ class CpcJobAlertMatchingTests(unittest.TestCase):
         self.assertFalse(is_cpc_job("JobG8", "https://example.com/apply"))
         self.assertFalse(is_cpc_job("JobG8", "https://jobg8.com/Traffic.aspx?x"))
 
-    def test_alert_matches_role_location_and_overlapping_salary(self):
+    def test_alert_matches_role_location_and_minimum_salary(self):
         attributes = {
             "ALERT_ROLE": "Receptionist",
             "ALERT_LOCATION": "Bristol",
@@ -164,54 +168,73 @@ class PrivateDailyTests(unittest.TestCase):
             "ALERT_CONSENT_AT": "2026-10-22", "ALERT_CONSENT_VERSION": "v1"}}
         self.job = {"job_id": "new-job", "title": "Accounts Assistant", "location": "Leeds"}
 
-    def run_private(self, dry_run, contact=None, list_id=3, branch="refs/heads/feat/cpc-job-alerts-clean", workflow="", verified_sha=None, matched_sample=False, recipient=None):
+    def run_private(self, dry_run, contact=None, list_id=3, branch="refs/heads/feat/cpc-alert-neon-signup", workflow="", verified_sha=None, matched_sample=False, recipient=None, neon_preferences=None, neon_consent_action="granted", reservation=""):
         import argparse
         from unittest.mock import patch
         from scripts.send_cpc_job_alerts import private_daily_test
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
-            (root / "newly-published-jobs-2026-10-22.csv").write_text("job_id\\n")
-            args = argparse.Namespace(date="2026-10-22", reports_dir=root, app_dir=root, dry_run=dry_run, verified_production_sha=verified_sha, private_matching_sample=matched_sample, private_recipient=recipient)
-            with patch.dict("os.environ", {"GITHUB_REF": branch, "GITHUB_WORKFLOW": workflow}), \
-                 patch("scripts.send_cpc_job_alerts.new_cpc_jobs", return_value=[self.job]), \
-                 patch("scripts.send_cpc_job_alerts._brevo_request", side_effect=[contact or self.contact, {}, {"attributes": {"ALERT_LAST_SENT_DATE": "2026-10-22"}}, {}]) as request:
-                private_daily_test(args, api_key="fake", list_id=list_id, sender_email="jobs@example.com", secret="fake")
-                return request.call_args_list
+            (root / "newly-published-jobs-2026-10-22.csv").write_text("job_id\n")
+            neon_file = root / "neon-preferences.json"
+            neon_file.write_text(json.dumps({
+                "email": "jpbt801@gmail.com", "userId": "user-1", "userEmailId": "email-1",
+                "subscriberId": "subscriber-1", "consentAction": neon_consent_action,
+                "preferences": neon_preferences or [{"role": "Accounts Assistant", "location": "Leeds", "salary": "", "preferenceId": "pref-1"}],
+            }), encoding="utf-8")
+            args = argparse.Namespace(date="2026-10-22", reports_dir=root, app_dir=root, dry_run=dry_run,
+                verified_production_sha=verified_sha, private_matching_sample=matched_sample,
+                private_recipient=recipient, neon_preferences_file=neon_file)
+            with patch.dict("os.environ", {"GITHUB_REF": branch, "GITHUB_WORKFLOW": workflow}):
+                with patch("scripts.send_cpc_job_alerts.new_cpc_jobs", return_value=[self.job]):
+                    with patch("scripts.send_cpc_job_alerts._brevo_request", side_effect=[contact or self.contact, {"messageId": "test-message"}, {"attributes": {"ALERT_LAST_SENT_DATE": "2026-10-22"}}, {}]) as request:
+                        with patch("subprocess.run", return_value=argparse.Namespace(stdout=reservation)) as recorder:
+                            private_daily_test(args, api_key="fake", list_id=list_id, sender_email="jobs@example.com", secret="fake")
+                        self.records = [json.loads(call.kwargs["input"]) for call in recorder.call_args_list]
+                        return request.call_args_list
 
     def test_dry_run_fetches_only_fixed_contact_without_sending_or_updating(self):
         calls = self.run_private(True)
         self.assertEqual(len(calls), 1)
         self.assertEqual(calls[0].args[:2], ("GET", "/contacts/jpbt801%40gmail.com"))
 
-    def test_real_daily_match_sends_only_fixed_recipient_with_preview_links_and_records_date(self):
+    def test_real_daily_match_sends_only_fixed_recipient_and_records_in_neon(self):
         calls = self.run_private(False)
-        self.assertEqual([call.args[0] for call in calls], ["GET", "PUT", "GET", "POST"])
-        payload = calls[3].args[3]
+        self.assertEqual([call.args[0] for call in calls], ["GET", "POST"])
+        payload = calls[1].args[3]
         self.assertEqual(payload["to"], [{"email": "jpbt801@gmail.com"}])
         self.assertIn("[Private daily test]", payload["subject"])
         self.assertIn("https://www.ontapjobsearch.com/jobs/new-job", payload["textContent"])
-        self.assertIn("https://ontapjobsearchcom-git-feat-cpc-job-alerts-clean-ontap1.vercel.app/job-alerts/unsubscribe?", payload["textContent"])
+        self.assertIn("https://ontapjobsearchcom-git-feat-cpc-alert-neon-signup-ontap1.vercel.app/job-alerts/unsubscribe?", payload["textContent"])
         import uuid
         self.assertEqual(str(uuid.UUID(payload["headers"]["idempotencyKey"])), payload["headers"]["idempotencyKey"])
-        self.assertEqual(calls[1].args[3], {"attributes": {"ALERT_LAST_SENT_DATE": "2026-10-22"}})
+        key = payload["headers"]["idempotencyKey"]
+        self.assertEqual(self.records, [
+            {"action": "reserve", "key": key,
+             "matches": [{"publicId": "new-job", "preferenceId": "pref-1",
+                          "reason": "private_alert_match"}],
+             "jobs": [{"publicId": "new-job", "title": "Accounts Assistant",
+                       "employer": "", "location": "Leeds", "region": "",
+                       "salaryText": "", "reportDate": "2026-10-22"}]},
+            {"action": "sent", "key": key, "reportDate": "2026-10-22",
+             "messageId": "test-message"},
+        ])
 
     def test_unsubscribed_or_unconsented_contact_is_rejected(self):
         from scripts.send_cpc_job_alerts import DeliveryError
         for contact in [{**self.contact, "listIds": []},
                         {**self.contact, "listUnsubscribed": [3]},
                         {**self.contact, "email": "anything@gmail.com"},
-                        {**self.contact, "attributes": {}},
                         {**self.contact, "emailBlacklisted": True}]:
             with self.assertRaises(DeliveryError):
                 self.run_private(False, contact)
 
     def test_same_date_is_not_sent_again(self):
-        contact = {**self.contact, "attributes": {**self.contact["attributes"], "ALERT_LAST_SENT_DATE": "2026-10-22"}}
-        self.assertEqual(len(self.run_private(False, contact)), 1)
+        self.assertEqual(len(self.run_private(False, reservation="already-sent\n")), 1)
+        self.assertEqual([r["action"] for r in self.records], ["reserve"])
 
     def test_no_matching_jobs_means_no_email(self):
-        contact = {**self.contact, "attributes": {**self.contact["attributes"], "ALERT_LOCATION": "Bristol"}}
-        self.assertEqual(len(self.run_private(False, contact)), 1)
+        preferences = [{"role": "Accounts Assistant", "location": "Bristol", "salary": ""}]
+        self.assertEqual(len(self.run_private(False, neon_preferences=preferences)), 1)
 
     def test_native_private_workflow_requires_main_exact_name_and_verified_sha(self):
         calls = self.run_private(True, branch="refs/heads/main",
@@ -243,7 +266,17 @@ class PrivateDailyTests(unittest.TestCase):
         self.assertIn("[Private matching test]", payload["subject"])
         self.assertIn("https://www.ontapjobsearch.com/jobs/new-job", payload["textContent"])
         self.assertIn("ALERT_LAST_SENT_DATE", str(contact["attributes"]))
-        self.assertIn("idempotencyKey", payload["headers"])
+        key = payload["headers"]["idempotencyKey"]
+        self.assertEqual(self.records, [
+            {"action": "reserve", "key": key,
+             "matches": [{"publicId": "new-job", "preferenceId": "pref-1",
+                          "reason": "private_alert_match"}],
+             "jobs": [{"publicId": "new-job", "title": "Accounts Assistant",
+                       "employer": "", "location": "Leeds", "region": "",
+                       "salaryText": "", "reportDate": "2026-10-22"}]},
+            {"action": "sent", "key": key, "reportDate": "2026-10-22",
+             "messageId": "test-message"},
+        ])
 
     def test_matched_sample_rejects_wrong_workflow_dry_run_or_old_report(self):
         from scripts.send_cpc_job_alerts import DeliveryError
@@ -259,9 +292,31 @@ class PrivateDailyTests(unittest.TestCase):
         from scripts.send_cpc_job_alerts import DeliveryError
         with patch("datetime.datetime") as clock:
             clock.now.return_value = datetime(2026, 10, 22, tzinfo=timezone.utc)
-            contact = {**self.contact, "attributes": {**self.contact["attributes"], "ALERT_LOCATION": "Bristol"}}
+            preferences = [{"role": "Accounts Assistant", "location": "Bristol", "salary": ""}]
             with self.assertRaises(DeliveryError):
-                self.run_private(False, contact, workflow="Private CPC daily matching test", matched_sample=True)
+                self.run_private(False, workflow="Private CPC daily matching test", matched_sample=True,
+                                 neon_preferences=preferences)
+
+    def test_matching_uses_neon_preferences_even_if_brevo_has_different_legacy_preferences(self):
+        stale = {**self.contact, "attributes": {
+            "ALERT_PREFERENCES": json.dumps([{"role": "Receptionist", "location": "Bristol", "salary": ""}]),
+            "ALERT_LAST_SENT_DATE": "",
+        }}
+        calls = self.run_private(False, stale)
+        payload = calls[-1].args[3]
+        self.assertEqual(payload["to"], [{"email": "jpbt801@gmail.com"}])
+        self.assertIn("Accounts Assistant", payload["textContent"])
+        self.assertNotIn("Receptionist", payload["textContent"])
+
+    def test_missing_brevo_consent_fields_are_ok_when_neon_records_consent(self):
+        contact = {**self.contact, "attributes": {}}
+        calls = self.run_private(False, contact)
+        self.assertEqual(calls[-1].args[0], "POST")
+
+    def test_withdrawn_neon_consent_fails_closed_even_when_brevo_is_active(self):
+        from scripts.send_cpc_job_alerts import DeliveryError
+        with self.assertRaises(DeliveryError):
+            self.run_private(True, neon_consent_action="withdrawn")
 
     def test_wrong_branch_or_list_fails_before_brevo(self):
         from scripts.send_cpc_job_alerts import DeliveryError
@@ -372,9 +427,9 @@ class AgreedMatchingRulesTests(unittest.TestCase):
         self.assertFalse(matches_alert(self.attrs(ALERT_LOCATION="Yorkshire - West"),
                                        self.job(region="Yorkshire - South")))
 
-    def test_overlap_and_separated_ranges(self):
+    def test_minimum_salary_threshold(self):
         self.assertTrue(matches_alert(self.attrs(), self.job()))
-        self.assertFalse(matches_alert(self.attrs(), self.job(salary_text="£33-35k")))
+        self.assertTrue(matches_alert(self.attrs(), self.job(salary_text="£33-35k")) )
         self.assertTrue(matches_alert(self.attrs(), self.job(salary_text="£32k")))
         self.assertFalse(matches_alert(self.attrs(), self.job(salary_text="£20,000 - £25,000 annually")))
 
@@ -470,8 +525,8 @@ class MultipleAlertTests(unittest.TestCase):
             {"job_id": "4", "title": "Receptionist", "location": "Leeds", "salary_text": "£35k"},
         ]
         result = matching_jobs(attrs, jobs + jobs)
-        self.assertEqual([j["job_id"] for j in result], ["1", "2"])
-        self.assertEqual(len(result), 2)
+        self.assertEqual([j["job_id"] for j in result], ["1", "2", "4"])
+        self.assertEqual(len(result), 3)
 
     def test_malformed_storage_fails_closed_and_legacy_still_matches(self):
         from scripts.send_cpc_job_alerts import matching_jobs, DeliveryError
@@ -510,3 +565,48 @@ class MultipleAlertTests(unittest.TestCase):
                              sender_email="jobs@ontapjobsearch.com", unsubscribe_secret="fake",
                              site_url=PRIVATE_TEST_ORIGIN, private_test=True))
             api.assert_not_called()
+
+
+class PrivateManualSelectionTests(unittest.TestCase):
+    def test_manual_ids_and_ontap_urls_are_parsed_and_deduplicated(self):
+        self.assertEqual(
+            parse_manual_job_references(
+                "2461817, https://www.ontapjobsearch.com/jobs/2461817, "
+                "https://ontapjobsearchcom-git-feat-cpc-alert-neon-signup-ontap1.vercel.app/jobs/2463524"
+            ),
+            ["2461817", "2463524"],
+        )
+
+    def test_manual_references_reject_non_ontap_urls_and_http(self):
+        for value in ("https://evil.example/jobs/123", "http://www.ontapjobsearch.com/jobs/123",
+                      "https://www.ontapjobsearch.com/jobs/123?next=https://evil.example"):
+            with self.subTest(value=value), self.assertRaises(DeliveryError):
+                parse_manual_job_references(value)
+
+    def test_manual_selection_is_limited_to_twenty_jobs(self):
+        with self.assertRaises(DeliveryError):
+            parse_manual_job_references(",".join(str(index) for index in range(21)))
+
+    def test_manual_inventory_includes_only_current_jobg8_cpc_jobs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp) / "app"
+            app.mkdir()
+            (app / "jobs.json").write_text(json.dumps([
+                {"job_id": "good", "source": "JobG8",
+                 "apply_url": "https://www.jobg8.com/Traffic.aspx?x", "title": "Accounts Assistant"},
+                {"job_id": "other", "source": "WhatJobs", "apply_url": "https://example.com/apply",
+                 "title": "Accounts Assistant"},
+            ]), encoding="utf-8")
+            jobs = all_published_cpc_jobs(app)
+            self.assertEqual(list(jobs), ["good"])
+            self.assertEqual(jobs["good"]["title"], "Accounts Assistant")
+
+    def test_automatic_only_keeps_automatic_matches_and_manual_jobs_take_priority(self):
+        automatic = [{"job_id": str(index)} for index in range(25)]
+        self.assertEqual(merge_private_jobs(automatic, []), automatic[:20])
+        manual = [{"job_id": "manual"}]
+        merged = merge_private_jobs(automatic, manual)
+        self.assertEqual(merged[0]["job_id"], "manual")
+        self.assertEqual(len(merged), 20)
+        self.assertNotIn("manual", [job["job_id"] for job in merged[1:]])
+        self.assertEqual([job["job_id"] for job in merged[1:]], [str(index) for index in range(19)])
