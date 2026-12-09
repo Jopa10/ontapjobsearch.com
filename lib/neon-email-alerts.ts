@@ -30,10 +30,10 @@ function requireAlertDatabase(env: Env, email: string): string {
         env.ONTAP_NEON_PROD_NEON_PROJECT_ID !== "curly-frog-14746520") {
       throw new Error("Production Neon alert access requires the approved private test.");
     }
-    const url = env.ONTAP_NEON_PROD_DATABASE_URL;
+    const url = env.ONTAP_NEON_PROD_EMAIL_DATABASE_URL;
     if (!url) throw new Error("Production Neon connection is not configured.");
     const parsed = new URL(url);
-    if (!/^ep-green-sunset-zaycl73a(?:-pooler)?\.c-2\.eu-west-2\.aws\.neon\.tech$/.test(parsed.hostname) ||
+    if (parsed.username !== "ontap_prod_email_web" || !/^ep-green-sunset-zaycl73a(?:-pooler)?\.c-2\.eu-west-2\.aws\.neon\.tech$/.test(parsed.hostname) ||
         parsed.pathname !== "/neondb" ||
         !["require", "verify-full"].includes(parsed.searchParams.get("sslmode") || "")) {
       throw new Error("Production Neon connection must use the approved host and TLS.");
