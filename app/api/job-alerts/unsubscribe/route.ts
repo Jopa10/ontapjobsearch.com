@@ -1,6 +1,7 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { unsubscribeJobAlertInNeon } from "@/lib/neon-email-alerts";
+import { ALERT_SIGNUP_TEST_BRANCH } from "@/lib/private-job-alert-test";
 
 export const runtime = "nodejs";
 
@@ -63,7 +64,7 @@ export async function POST(request: NextRequest) {
       return htmlResponse("We couldn’t update your email preferences just now. Please try again.", 502);
     }
     if (process.env.VERCEL_ENV === "preview" &&
-        process.env.VERCEL_GIT_COMMIT_REF === "feat/cpc-alert-neon-signup") {
+        process.env.VERCEL_GIT_COMMIT_REF === ALERT_SIGNUP_TEST_BRANCH) {
       await unsubscribeJobAlertInNeon(email, { env: process.env });
     }
     return htmlResponse("You’re unsubscribed from Ontap CPC job alerts.");
