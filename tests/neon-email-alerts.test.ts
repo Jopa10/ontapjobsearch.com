@@ -42,12 +42,12 @@ test("signup stores linked user, address, preference, clicked job and consent in
   assert.equal(consent?.values?.[8], signup.signupAttemptId);
   assert.equal(consent?.values?.[9], "mobile");
 });
-test("activation is Preview-branch-only and follows provider acceptance", async () => {
+test("activation rejects unapproved Production mode and follows provider acceptance", async () => {
   const f = fakePool();
   await activateJobAlertSignupInNeon(signup.email, { env, pool: f.pool });
   assert.ok(f.statements.some(s => s.sql.includes("UPDATE ontap_shadow.user_emails SET alert_status = 'active'")));
   assert.ok(f.statements.some(s => s.sql.includes("UPDATE ontap_shadow.subscribers SET status = 'active'")));
-  await assert.rejects(saveJobAlertSignupToNeon(signup, { env: { ...env, VERCEL_ENV: "production" }, pool: f.pool }), /dedicated Preview test branch/);
+  await assert.rejects(saveJobAlertSignupToNeon(signup, { env: { ...env, VERCEL_ENV: "production" }, pool: f.pool }), /approved private test/);
 });
 
 test("signup caps active preferences at ten in Neon and reports the existing alerts", async () => {
@@ -90,3 +90,23 @@ test("GitHub readback is restricted to one active, consented Neon address", asyn
   assert.match(readSql, /LIMIT 10/);
 });
 
+
+test("Production Neon permits only explicit private mode, the approved address and approved database", async () => {
+  const prod = { VERCEL_ENV: "production", CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED: "true",
+    BREVO_JOB_ALERTS_LIST_ID: "3", ONTAP_NEON_PROD_NEON_PROJECT_ID: "curly-frog-14746520",
+    ONTAP_NEON_PROD_DATABASE_URL: "postgres://test:test@ep-green-sunset-zaycl73a.c-2.eu-west-2.aws.neon.tech/neondb?sslmode=require" };
+  const approved = { ...signup, email: "jpbt801@gmail.com" };
+  const f = fakePool();
+  await saveJobAlertSignupToNeon(approved, { env: prod, pool: f.pool });
+  assert.equal(f.statements.at(-1)?.sql, "COMMIT");
+  for (const overrides of [{ CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED: "false" }, { CPC_JOB_ALERTS_LIVE_ENABLED: "true" },
+      { BREVO_JOB_ALERTS_LIST_ID: "4" }, { ONTAP_NEON_PROD_NEON_PROJECT_ID: "withered-bread-65990253" },
+      { ONTAP_NEON_PROD_DATABASE_URL: env.ONTAP_EMAIL_PREVIEW_DATABASE_URL }]) {
+    const blocked = fakePool();
+    await assert.rejects(saveJobAlertSignupToNeon(approved, { env: { ...prod, ...overrides }, pool: blocked.pool }));
+    assert.equal(blocked.statements.length, 0);
+  }
+  const blocked = fakePool();
+  await assert.rejects(saveJobAlertSignupToNeon(signup, { env: prod, pool: blocked.pool }));
+  assert.equal(blocked.statements.length, 0);
+});
