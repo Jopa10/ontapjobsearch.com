@@ -782,6 +782,14 @@ def private_daily_test(args: argparse.Namespace, *, api_key: str, list_id: int,
         import subprocess
 
         key = str(uuid.uuid5(uuid.NAMESPACE_URL, key_name))
+        if production_neon:
+            for job in sample_jobs:
+                payload = base64.urlsafe_b64encode(json.dumps(
+                    {"v": 1, "send": key, "job": str(job["job_id"])},
+                    separators=(",", ":")).encode()).decode().rstrip("=")
+                signature = hmac.new(secret.encode(), ("recommendation:" + payload).encode(), hashlib.sha256).hexdigest()
+                job["ontap_url"] += "#ontap-rec=" + payload + "." + signature
+            body_html, body_text = _email_html(sample_jobs, unsubscribe)
 
         def record(action, **payload):
             return subprocess.run(
