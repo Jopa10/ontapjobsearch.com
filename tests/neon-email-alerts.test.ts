@@ -3,7 +3,7 @@ import test from "node:test";
 import { AlertPreferenceLimitError, getJobAlertPreferencesFromNeon, saveJobAlertSignupToNeon, activateJobAlertSignupInNeon, type AlertDbPool } from "../lib/neon-email-alerts";
 import { JOB_ALERT_CONSENT_TEXT, JOB_ALERT_CONSENT_VERSION } from "../lib/job-alert-consent";
 
-const env = { VERCEL_ENV: "preview", VERCEL_GIT_COMMIT_REF: "feat/cpc-alert-neon-signup",
+const env = { VERCEL_ENV: "preview", VERCEL_GIT_COMMIT_REF: "feat/email-integration-dec09",
   ONTAP_EMAIL_PREVIEW_DATABASE_URL: "postgres://test:test@ep-preview.neon.tech/ontap?sslmode=require", ONTAP_EMAIL_PREVIEW_NEON_PROJECT_ID: "withered-bread-65990253" };
 const signup = { email: " JNABON1108@gmail.com ", role: "Accounts Assistant", location: "Leeds",
   salary: "£27,000", region: "West Yorkshire", jobId: "12345", source: "JobG8",
