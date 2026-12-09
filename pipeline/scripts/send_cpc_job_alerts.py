@@ -671,6 +671,7 @@ def private_daily_test(args: argparse.Namespace, *, api_key: str, list_id: int,
         "refs/heads/feat/email-integration-dec09",
         "refs/heads/feat/cpc-job-alerts-clean",
     }
+    production_neon = native_publish and os.environ.get("CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED") == "true" and os.environ.get("CPC_JOB_ALERTS_LIVE_ENABLED") != "true"
     if not preview_branch and not native_publish:
         raise DeliveryError("Private daily tests require the Preview feature branch or verified private post-publish workflow")
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.date or ""):
@@ -698,7 +699,7 @@ def private_daily_test(args: argparse.Namespace, *, api_key: str, list_id: int,
         raise DeliveryError("Brevo suppression status blocks this private test address")
 
     attrs = contact.get("attributes") if isinstance(contact.get("attributes"), dict) else {}
-    if preview_branch:
+    if preview_branch or production_neon:
         preferences_file = getattr(args, "neon_preferences_file", None)
         if not preferences_file or not Path(preferences_file).is_file():
             raise DeliveryError("The Preview Neon preference read is missing; no email sent")
@@ -753,7 +754,7 @@ def private_daily_test(args: argparse.Namespace, *, api_key: str, list_id: int,
     if args.dry_run:
         print("Dry run: no email sent and no contact state changed.")
         return
-    if matched_sample or os.environ.get("GITHUB_REF") == "refs/heads/feat/email-integration-dec09":
+    if production_neon or matched_sample or os.environ.get("GITHUB_REF") == "refs/heads/feat/email-integration-dec09":
         if not delivery_jobs:
             if matched_sample:
                 raise DeliveryError("No new matching vacancies; no private matched sample sent")
@@ -765,7 +766,7 @@ def private_daily_test(args: argparse.Namespace, *, api_key: str, list_id: int,
              "ontap_url": "https://www.ontapjobsearch.com/jobs/" + urllib.parse.quote(str(job["job_id"]), safe="")}
             for job in delivery_jobs
         ]
-        unsubscribe = PRIVATE_TEST_ORIGIN + "/job-alerts/unsubscribe?token=" + _unsubscribe_token(recipient, secret)
+        unsubscribe = ("https://www.ontapjobsearch.com" if production_neon else PRIVATE_TEST_ORIGIN) + "/job-alerts/unsubscribe?token=" + _unsubscribe_token(recipient, secret)
         body_html, body_text = _email_html(sample_jobs, unsubscribe)
         notice = "PRIVATE MATCHING TEST: today's new jobs matched using preferences saved in Preview Neon. This sample does not change daily delivery state."
         if matched_sample:
@@ -775,7 +776,7 @@ def private_daily_test(args: argparse.Namespace, *, api_key: str, list_id: int,
             subject = f"[Private matching test] {len(sample_jobs)} jobs matching your alert"
             body_html, body_text = "<p>" + notice + "</p>" + body_html, notice + "\n\n" + body_text
         else:
-            key_name = f"ontap-preview-private-daily:{recipient}:{args.date}"
+            key_name = f"ontap-{'production' if production_neon else 'preview'}-private-daily:{recipient}:{args.date}"
             noun = "job" if len(sample_jobs) == 1 else "jobs"
             subject = f"[Private daily test] {len(sample_jobs)} new CPC {noun} matching your alert"
         import subprocess
