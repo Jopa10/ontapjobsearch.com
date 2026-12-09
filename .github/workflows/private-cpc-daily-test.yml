@@ -69,6 +69,12 @@ jobs:
           node --check pipeline/scripts/record_neon_alert_sample.mjs
           python -m py_compile pipeline/scripts/stage_private_manual_jobs.py
           npx tsx --test tests/job-alert-signup.test.ts tests/neon-email-alerts.test.ts tests/private-job-alert-test.test.ts tests/cpc-job-alerts.test.ts tests/email-recommendation-token.test.ts
+      - name: Compile frontend and check browser authorization
+        if: github.ref == 'refs/heads/feat/production-email-sender-tracking'
+        run: |
+          npx prisma generate
+          npx tsc --noEmit
+          npx tsx --test tests/private-alert-browser.test.ts
       - name: Check Production credential without sending or writing
         if: github.ref == 'refs/heads/feat/production-email-sender-tracking'
         env:
