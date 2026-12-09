@@ -238,3 +238,21 @@ test("same Neon preference and signup attempt reuse confirmation idempotency", a
   assert.equal(retry.contact?.attributes.ALERT_PREFERENCES, undefined);
 });
 
+
+test("Production Neon-first delivery is private, explicitly enabled and uses the public canonical unsubscribe origin", async () => {
+  const prod = { ...env, VERCEL_ENV: "production", CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED: "true" };
+  const attempt = { ...signup, signupAttemptId: "fd58c6ba-1a46-4eba-9b17-f907d026e22a" };
+  const f = fake(undefined);
+  await activateBrevoJobAlertDelivery(attempt, { env: prod, alertCount: 1, unchanged: false, fetcher: f.fetcher });
+  const sent = f.calls.find(c => c.url.endsWith("/smtp/email"))!.body;
+  assert.equal(sent.to[0].email, "jpbt801@gmail.com");
+  assert.match(sent.textContent, /https:\/\/www\.ontapjobsearch\.com\/job-alerts\/unsubscribe/);
+  for (const overrides of [{ CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED: "false" }, { CPC_JOB_ALERTS_LIVE_ENABLED: "true" }]) {
+    const blocked = fake(undefined);
+    await assert.rejects(activateBrevoJobAlertDelivery(attempt, { env: { ...prod, ...overrides }, alertCount: 1, unchanged: false, fetcher: blocked.fetcher }));
+    assert.equal(blocked.calls.length, 0);
+  }
+  const blocked = fake(undefined);
+  await assert.rejects(activateBrevoJobAlertDelivery({ ...attempt, email: "jnabon1108@gmail.com" }, { env: prod, alertCount: 1, unchanged: false, fetcher: blocked.fetcher }));
+  assert.equal(blocked.calls.length, 0);
+});
