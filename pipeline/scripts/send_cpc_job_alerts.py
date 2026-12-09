@@ -28,7 +28,7 @@ PAGE_SIZE = 500
 MAX_JOBS_PER_EMAIL = 20
 PRIVATE_TEST_EMAIL = "jpbt801@gmail.com"
 PRIVATE_TEST_EMAILS = (PRIVATE_TEST_EMAIL,)
-PRIVATE_TEST_ORIGIN = "https://ontapjobsearchcom-git-feat-cpc-job-alerts-clean-ontap1.vercel.app"
+PRIVATE_TEST_ORIGIN = "https://ontapjobsearchcom-git-feat-cpc-alert-neon-signup-ontap1.vercel.app"
 
 
 class DeliveryError(RuntimeError):
@@ -230,7 +230,9 @@ def _salary_decision(preference: str, job: dict[str, Any]) -> tuple[bool, str]:
             return True, raw + " · Full-time equivalent—actual part-time pay unclear"
     if not preferred:
         return True, label
-    p_low, p_high, p_period = preferred
+    # The saved salary is a minimum threshold. A job matches when its advertised
+    # range reaches that amount; older saved ranges use their lower end as the floor.
+    p_low, _p_high, p_period = preferred
     if p_period != period:
         hours = _weekly_hours(job)
         if hours and {p_period, period} == {"hour", "year"}:
@@ -241,7 +243,7 @@ def _salary_decision(preference: str, job: dict[str, Any]) -> tuple[bool, str]:
                 p_period = "year"
         else:
             return True, label + " · Salary not comparable with your preference"
-    return low <= p_high and high >= p_low, label
+    return high >= p_low, label
 
 
 def _salary_matches(preference: str, job_salary: str) -> bool:
@@ -295,6 +297,82 @@ def matching_jobs(attributes: dict[str, Any], jobs: list[dict[str, Any]]) -> lis
             matches[job_id] = {**job, "_alert_salary_label":
                               _salary_decision(str(preference.get("ALERT_SALARY") or ""), job)[1]}
     return list(matches.values())
+
+
+def all_published_cpc_jobs(app_dir: Path) -> dict[str, dict[str, Any]]:
+    """Index only currently published JobG8 CPC jobs from the current app inventory."""
+    jobs: dict[str, dict[str, Any]] = {}
+    for path in app_dir.rglob("*.json"):
+        if "_city-pages" in path.parts and "configured-slices" not in path.parts:
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        for row in data if isinstance(data, list) else [data]:
+            if not isinstance(row, dict):
+                continue
+            job_id = str(row.get("job_id") or "").strip()
+            if job_id and job_id not in jobs and is_cpc_job(
+                str(row.get("source") or ""), str(row.get("apply_url") or "")
+            ):
+                jobs[job_id] = {**row, "job_id": job_id,
+                                "ontap_url": "https://www.ontapjobsearch.com/jobs/" + urllib.parse.quote(job_id, safe="")}
+    return jobs
+
+
+def parse_manual_job_references(value: str) -> list[str]:
+    """Accept current Ontap job IDs or direct Ontap job URLs, fail closed."""
+    ids: list[str] = []
+    allowed_hosts = {"ontapjobsearch.com", "www.ontapjobsearch.com",
+                     "ontapjobsearchcom-git-feat-cpc-alert-neon-signup-ontap1.vercel.app"}
+    for token in (value or "").replace(",", "\n").split():
+        token = token.strip()
+        if not token:
+            continue
+        if token.startswith(("https://", "http://")):
+            parts = urlsplit(token)
+            match = re.fullmatch(r"/jobs/([A-Za-z0-9_-]{1,100})", parts.path)
+            if (parts.scheme != "https" or (parts.hostname or "").casefold() not in allowed_hosts
+                    or parts.username or parts.password or parts.port or parts.query or parts.fragment or not match):
+                raise DeliveryError("Manual additions must be Ontap job IDs or direct Ontap /jobs/ URLs")
+            token = urllib.parse.unquote(match.group(1))
+        if not re.fullmatch(r"[A-Za-z0-9_-]{1,100}", token):
+            raise DeliveryError("Manual additions contain an invalid job ID")
+        if token not in ids:
+            ids.append(token)
+    if len(ids) > MAX_JOBS_PER_EMAIL:
+        raise DeliveryError(f"Choose no more than {MAX_JOBS_PER_EMAIL} manual jobs")
+    return ids
+
+
+def merge_private_jobs(automatic: list[dict[str, Any]], manual: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Keep manual additions first, then fill unused places with automatic matches."""
+    merged: dict[str, dict[str, Any]] = {}
+    for job in manual + automatic:
+        job_id = str(job.get("job_id") or "")
+        if job_id and job_id not in merged and len(merged) < MAX_JOBS_PER_EMAIL:
+            merged[job_id] = job
+    return list(merged.values())
+
+
+def manual_jobs_from_file(path: Path | None, app_dir: Path) -> list[dict[str, Any]]:
+    if path is None:
+        return []
+    try:
+        ids = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as error:
+        raise DeliveryError("Manual Preview job selections are unreadable; no email sent") from error
+    if not isinstance(ids, list) or any(not isinstance(job_id, str) for job_id in ids):
+        raise DeliveryError("Manual Preview job selections must be a list of job IDs")
+    if len(ids) > MAX_JOBS_PER_EMAIL:
+        raise DeliveryError("Manual Preview job selections exceed the email limit")
+    inventory = all_published_cpc_jobs(app_dir)
+    if any(job_id not in inventory for job_id in ids):
+        raise DeliveryError("A manually selected CPC job is no longer published; no email sent")
+    return [{**inventory[job_id], "_alert_manual_addition": True,
+             "_alert_salary_label": _salary_decision("", inventory[job_id])[1]}
+            for job_id in dict.fromkeys(ids)]
 
 
 def new_cpc_jobs(report_path: Path, app_dir: Path, report_date: str) -> list[dict[str, Any]]:
@@ -407,6 +485,8 @@ def _email_html(jobs: list[dict[str, Any]], unsubscribe_url: str) -> tuple[str, 
         salary = html.escape(str(job.get("_alert_salary_label") or _salary_decision("", job)[1]))
         url = html.escape(str(job.get("ontap_url") or ""), quote=True)
         detail = " · ".join(item for item in (employer, location, salary) if item)
+        if job.get("_alert_manual_addition"):
+            detail = "Selected for this alert · " + detail
         rows_html.append(
             f'<li style="margin:0 0 18px"><a href="{url}" style="color:#1d4ed8;font-weight:700">{title}</a>'
             f'<div style="color:#475569;font-size:14px;margin-top:4px">{detail}</div></li>'
@@ -416,7 +496,7 @@ def _email_html(jobs: list[dict[str, Any]], unsubscribe_url: str) -> tuple[str, 
     html_body = (
         '<div style="max-width:620px;margin:0 auto;font:16px/1.5 Arial,sans-serif;color:#171717">'
         "<h1 style='font-size:22px'>New CPC jobs matching your alert</h1>"
-        "<p>Here are new jobs published on Ontap that match your saved preferences.</p>"
+        "<p>Here are new jobs published on Ontap that match your saved preferences, together with any jobs selected for this alert.</p>"
         f"<ul style='padding-left:20px'>{''.join(rows_html)}</ul>"
         f'<p style="font-size:12px;color:#64748b">You receive this because you asked for CPC job alerts on Ontap. '
         f'<a href="{html.escape(unsubscribe_url, quote=True)}">Unsubscribe</a></p></div>'
@@ -575,7 +655,7 @@ def send_private_test(email: str, site_url: str, app_dir: Path, *, api_key: str,
 
 def private_daily_test(args: argparse.Namespace, *, api_key: str, list_id: int,
                        sender_email: str, secret: str) -> None:
-    """Exercise the real daily report/matcher/digest for one active test contact."""
+    """Match Neon-saved preferences and use Brevo only for delivery/suppression."""
     if list_id != 3:
         raise DeliveryError("Private daily tests require list ID 3")
     recipient = getattr(args, "private_recipient", None) or PRIVATE_TEST_EMAIL
@@ -587,81 +667,173 @@ def private_daily_test(args: argparse.Namespace, *, api_key: str, list_id: int,
         and os.environ.get("GITHUB_WORKFLOW") == "Send private CPC job alerts after publish"
         and bool(re.fullmatch(r"[0-9a-f]{40}", verified_sha or ""))
     )
-    if os.environ.get("GITHUB_REF") != "refs/heads/feat/cpc-job-alerts-clean" and not native_publish:
-        raise DeliveryError("Private daily tests require the feature branch or the verified private post-publish workflow")
+    preview_branch = os.environ.get("GITHUB_REF") in {
+        "refs/heads/feat/email-integration-dec09",
+        "refs/heads/feat/cpc-job-alerts-clean",
+    }
+    if not preview_branch and not native_publish:
+        raise DeliveryError("Private daily tests require the Preview feature branch or verified private post-publish workflow")
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.date or ""):
         raise DeliveryError("A report date in YYYY-MM-DD format is required")
     matched_sample = getattr(args, "private_matching_sample", False)
     if matched_sample:
         from datetime import datetime, timezone
-        if (os.environ.get("GITHUB_REF") != "refs/heads/feat/cpc-job-alerts-clean"
+        if (not preview_branch
                 or os.environ.get("GITHUB_WORKFLOW") != "Private CPC daily matching test"
                 or args.dry_run
                 or args.date != datetime.now(timezone.utc).date().isoformat()):
-            raise DeliveryError("Matched samples require today's report and the private feature-branch workflow")
+            raise DeliveryError("Matched samples require today's report and the private Preview workflow")
     report = args.reports_dir / f"newly-published-jobs-{args.date}.csv"
     if not report.is_file():
         raise DeliveryError("The requested daily new-jobs report is missing")
+
     try:
         contact = _brevo_request("GET", "/contacts/" + urllib.parse.quote(recipient, safe=""), api_key)
-    except BrevoNotFound:
-        if recipient == PRIVATE_TEST_EMAILS[1]:
-            print("Second private test address has not signed up yet; no email sent.")
-            return
-        raise
-    attrs = contact.get("attributes") or {}
+    except BrevoNotFound as error:
+        raise DeliveryError("The approved test address is not active in Brevo") from error
     if (str(contact.get("email") or "").casefold() != recipient
             or 3 not in (contact.get("listIds") or [])
             or 3 in (contact.get("listUnsubscribed") or [])
-            or contact.get("emailBlacklisted") is True
-            or not attrs.get("ALERT_CONSENT_AT") or not attrs.get("ALERT_CONSENT_VERSION")):
-        raise DeliveryError("The test address must have an active, consented signup in list 3")
+            or contact.get("emailBlacklisted") is True):
+        raise DeliveryError("Brevo suppression status blocks this private test address")
+
+    attrs = contact.get("attributes") if isinstance(contact.get("attributes"), dict) else {}
+    if preview_branch:
+        preferences_file = getattr(args, "neon_preferences_file", None)
+        if not preferences_file or not Path(preferences_file).is_file():
+            raise DeliveryError("The Preview Neon preference read is missing; no email sent")
+        try:
+            neon = json.loads(Path(preferences_file).read_text(encoding="utf-8"))
+        except (OSError, ValueError) as error:
+            raise DeliveryError("Preview Neon preferences are unreadable; no email sent") from error
+        preferences = neon.get("preferences") if isinstance(neon, dict) else None
+        if (str(neon.get("email") or "").casefold() != recipient
+                or neon.get("consentAction") != "granted"
+                or not isinstance(neon.get("userId"), str)
+                or not isinstance(neon.get("userEmailId"), str)
+                or not isinstance(neon.get("subscriberId"), str)
+                or not isinstance(preferences, list) or not preferences or len(preferences) > 10
+                or any(not isinstance(p, dict)
+                       or not isinstance(p.get("role"), str) or not p["role"].strip()
+                       or not isinstance(p.get("location"), str) or not p["location"].strip()
+                       or not isinstance(p.get("salary"), str)
+                       or ("region" in p and not isinstance(p.get("region"), str))
+                       for p in preferences)):
+            raise DeliveryError("Preview Neon has no active, consented preferences for the approved address")
+        match_attributes = {
+            "ALERT_PREFERENCES": json.dumps([
+                {key: p[key] for key in ("role", "location", "salary", "region") if key in p}
+                for p in preferences
+            ]),
+            "ALERT_ROLE": preferences[0]["role"],
+            "ALERT_LOCATION": preferences[0]["location"],
+            "ALERT_SALARY": preferences[0]["salary"],
+            "ALERT_REGION": preferences[0].get("region", ""),
+        }
+        print("Neon user identity and consent verified; saved preference count: " + str(len(preferences)))
+        print("Private saved preferences from Neon: " + json.dumps(preferences, ensure_ascii=True))
+    else:
+        # Keep the existing Production private sender unchanged until a separate
+        # Production migration and email rollout are explicitly approved.
+        if not attrs.get("ALERT_CONSENT_AT") or not attrs.get("ALERT_CONSENT_VERSION"):
+            raise DeliveryError("The Production private test contact lacks consent")
+        match_attributes = attrs
     print("Private recipient: " + recipient)
-    print("Private saved preferences: " + json.dumps(
-        {key: str(attrs.get(key) or "") for key in ("ALERT_ROLE", "ALERT_LOCATION", "ALERT_SALARY", "ALERT_PREFERENCES", "ALERT_LAST_SENT_DATE")},
-        ensure_ascii=True))
     jobs = new_cpc_jobs(report, args.app_dir, args.date)
-    matches = matching_jobs(attrs, jobs)
-    print(f"Private daily matching: {len(jobs)} new CPC jobs; {len(matches)} matches; maximum 20 in a digest.")
-    for job in matches[:MAX_JOBS_PER_EMAIL]:
-        print(f"Match: {job.get('title', '')} | {job.get('location', '')} | {job.get('job_id', '')}")
+    matches = matching_jobs(match_attributes, jobs)
+    manual_jobs = manual_jobs_from_file(getattr(args, "manual_job_ids_file", None), args.app_dir)
+    manual_ids = {str(job.get("job_id") or "") for job in manual_jobs}
+    automatic_jobs = [job for job in matches if str(job.get("job_id") or "") not in manual_ids]
+    delivery_jobs = merge_private_jobs(automatic_jobs, manual_jobs)
+    print(f"Private daily matching: {len(jobs)} new CPC jobs; {len(matches)} automatic matches; "
+          f"{len(manual_jobs)} manually selected; {len(delivery_jobs)} total in digest.")
+    for job in delivery_jobs:
+        label = "Manual selection" if job.get("_alert_manual_addition") else "Automatic match"
+        print(f"{label}: {job.get('title', '')} | {job.get('location', '')} | {job.get('job_id', '')}")
     if args.dry_run:
         print("Dry run: no email sent and no contact state changed.")
         return
-    if matched_sample:
-        if not matches:
-            raise DeliveryError("No new matching vacancies; no private matched sample sent")
-        # A separately labelled owner-requested sample, not another daily digest.
-        # Never clear/update ALERT_LAST_SENT_DATE or alter the daily-send guard.
+    if matched_sample or os.environ.get("GITHUB_REF") == "refs/heads/feat/email-integration-dec09":
+        if not delivery_jobs:
+            if matched_sample:
+                raise DeliveryError("No new matching vacancies; no private matched sample sent")
+            print("No email sent: no automatic matches or manual additions.")
+            return
         import uuid
         sample_jobs = [
             {**job,
              "ontap_url": "https://www.ontapjobsearch.com/jobs/" + urllib.parse.quote(str(job["job_id"]), safe="")}
-            for job in matches[:MAX_JOBS_PER_EMAIL]
+            for job in delivery_jobs
         ]
         unsubscribe = PRIVATE_TEST_ORIGIN + "/job-alerts/unsubscribe?token=" + _unsubscribe_token(recipient, secret)
         body_html, body_text = _email_html(sample_jobs, unsubscribe)
-        notice = "PRIVATE MATCHING TEST: today's new jobs matched using your saved preferences. This sample does not change daily delivery state."
-        identity = json.dumps([args.date, recipient,
-                               {key: attrs.get(key) for key in ("ALERT_ROLE", "ALERT_LOCATION", "ALERT_SALARY")},
-                               [job["job_id"] for job in sample_jobs]], sort_keys=True)
-        result = _brevo_request("POST", "/smtp/email", api_key, {
-            "headers": {"idempotencyKey": str(uuid.uuid5(uuid.NAMESPACE_URL, "ontap-private-matched-sample:" + identity))},
-            "sender": {"name": "Ontap Jobs", "email": sender_email},
-            "to": [{"email": recipient}],
-            "subject": f"[Private matching test] {len(sample_jobs)} jobs matching your alert",
-            "htmlContent": "<p>" + notice + "</p>" + body_html,
-            "textContent": notice + "\n\n" + body_text,
-        })
-        print("Private matched sample accepted by Brevo; message ID: " + str(result.get("messageId") or "not supplied"))
-        print("No daily-send state changed.")
+        notice = "PRIVATE MATCHING TEST: today's new jobs matched using preferences saved in Preview Neon. This sample does not change daily delivery state."
+        if matched_sample:
+            identity = json.dumps([args.date, recipient, preferences,
+                                   [job["job_id"] for job in sample_jobs]], sort_keys=True)
+            key_name = "ontap-private-matched-sample:" + identity
+            subject = f"[Private matching test] {len(sample_jobs)} jobs matching your alert"
+            body_html, body_text = "<p>" + notice + "</p>" + body_html, notice + "\n\n" + body_text
+        else:
+            key_name = f"ontap-preview-private-daily:{recipient}:{args.date}"
+            noun = "job" if len(sample_jobs) == 1 else "jobs"
+            subject = f"[Private daily test] {len(sample_jobs)} new CPC {noun} matching your alert"
+        import subprocess
+
+        key = str(uuid.uuid5(uuid.NAMESPACE_URL, key_name))
+
+        def record(action, **payload):
+            return subprocess.run(
+                ["node", str(Path(__file__).with_name("record_neon_alert_sample.mjs"))],
+                input=json.dumps({"action": action, "key": key, **payload}),
+                text=True, check=True, stdout=subprocess.PIPE,
+            ).stdout
+
+        recommendations = []
+        for job in sample_jobs:
+            if job.get("_alert_manual_addition"):
+                recommendations.append({"publicId": str(job["job_id"]), "reason": "private_manual_addition"})
+                continue
+            preference = next(
+                p for p in preferences
+                if matches_alert({"ALERT_ROLE": p["role"], "ALERT_LOCATION": p["location"],
+                                  "ALERT_SALARY": p["salary"], "ALERT_REGION": p.get("region", "")}, job)
+            )
+            recommendations.append({"publicId": str(job["job_id"]), "preferenceId": preference["preferenceId"],
+                                    "reason": "private_alert_match"})
+        job_payload = [{
+            "publicId": str(job["job_id"]), "title": str(job.get("title") or ""),
+            "employer": str(job.get("company") or job.get("advertiser_name") or ""),
+            "location": str(job.get("location") or ""), "region": str(job.get("region") or ""),
+            "salaryText": str(job.get("salary_text") or ""), "reportDate": args.date,
+        } for job in sample_jobs]
+        if record("reserve", matches=recommendations, jobs=job_payload).strip() == "already-sent":
+            print("Already sent — skipped")
+            return
+        try:
+            result = _brevo_request("POST", "/smtp/email", api_key, {
+                "headers": {"idempotencyKey": key},
+                "sender": {"name": "Ontap Jobs", "email": sender_email},
+                "to": [{"email": recipient}],
+                "subject": subject,
+                "htmlContent": body_html,
+                "textContent": body_text,
+            })
+            message_id = result.get("messageId")
+            if not isinstance(message_id, str) or not message_id.strip():
+                raise DeliveryError("Brevo returned no message ID for the private Preview alert")
+        except Exception:
+            record("uncertain")
+            raise
+        record("sent", reportDate=args.date, messageId=message_id)
+        print("Private Preview alert accepted by Brevo and recorded in Neon: " + message_id)
         return
-    sent = send_digest(contact, jobs, report_date=args.date, api_key=api_key,
+    delivery_contact = {**contact, "attributes": {**(contact.get("attributes") or {}), **match_attributes}}
+    sent = send_digest(delivery_contact, jobs, report_date=args.date, api_key=api_key,
                        sender_email=sender_email, unsubscribe_secret=secret,
                        site_url=PRIVATE_TEST_ORIGIN, private_test=True)
     print("Private daily digest accepted by Brevo." if sent else
           "No email sent: no matching jobs or this report date was already sent.")
-
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Send daily CPC job-alert digests.")
@@ -675,6 +847,8 @@ def main() -> int:
     parser.add_argument("--private-daily-test", action="store_true", help="Real daily matching for the fixed private test contact only")
     parser.add_argument("--private-matching-sample", action="store_true", help="One labelled matched sample to the fixed private contact; daily state unchanged")
     parser.add_argument("--dry-run", action="store_true", help="Private daily test: match without sending or updating state")
+    parser.add_argument("--neon-preferences-file", type=Path, help="JSON result from the restricted Preview Neon reader")
+    parser.add_argument("--manual-job-ids-file", type=Path, help="JSON list of manually selected current CPC job IDs from the Preview window")
     args = parser.parse_args()
     if args.private_recipient and not args.private_daily_test:
         parser.error("--private-recipient requires --private-daily-test")
