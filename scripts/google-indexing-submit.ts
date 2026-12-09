@@ -90,7 +90,9 @@ type CurrentJob = {
   popularPartTimeMarket: boolean;
 };
 type RunStatus = 'noop' | 'dry-run' | 'success' | 'partial' | 'failure';
+type PriorityAuditEntry = { url: string; title: string | null; source: IndexingSource; reason: string; postedDate: string; firstSkippedDate?: string; priority: number | null };
 type RunReport = {
+  priorityAudit: { counts: Record<string, number>; entries: PriorityAuditEntry[] };
   status: RunStatus;
   mode: 'live' | 'dry-run';
   pacificDate: string;
@@ -346,6 +348,14 @@ function buildCandidates(
 ) {
   let legacyDeletionsNeutralised = 0;
   const candidates: IndexingCandidate[] = [];
+  const priorityAuditEntries: PriorityAuditEntry[] = [];
+  const audit = (url: string, reason: string, item?: CurrentJob, skipped?: SkippedRecord) => {
+    const priority = item ? indexingTitlePriority(item.job.title, isPartTimeJob(item.job)) : null;
+    // Retain missing/changed queue records even if their previous title is no longer available.
+    if (priority !== 2 && !skipped) return;
+    priorityAuditEntries.push({ url, title: item?.job.title ?? null, source: item?.source ?? skipped?.source ?? 'unknown',
+      reason, postedDate: item?.postedDate ?? skipped?.postedDate ?? '', firstSkippedDate: skipped?.firstSkippedDate, priority });
+  };
   for (const url of Object.keys(state.submitted)) {
     if (current.has(url)) continue;
     if (migratedFromV1) {
@@ -365,6 +375,7 @@ function buildCandidates(
   }
   for (const [url, item] of current) {
     if (!quotaEligible(item.job)) {
+      audit(url, state.skipped[url] ? 'queue_removed_ineligible' : 'ineligible', item, state.skipped[url]);
       delete state.skipped[url];
       continue;
     }
@@ -401,6 +412,9 @@ function buildCandidates(
         popularPartTimeMarket: item.popularPartTimeMarket,
       });
     }
+    if (!isNew && observed?.fingerprint === item.fingerprint && !state.skipped[url]) {
+      audit(url, state.submitted[url] ? 'already_submitted' : 'observed_not_queued', item);
+    }
     state.observed[url] = {
       fingerprint: item.fingerprint,
       source: item.source,
@@ -423,6 +437,11 @@ function buildCandidates(
       (!queuedPartTimeJobG8 && skipped.firstSkippedDate < oldestAllowed) ||
       state.submitted[url]
     ) {
+      audit(url, !item ? 'queue_removed_not_published' :
+        !quotaEligible(item.job) ? 'queue_removed_ineligible' :
+        item.fingerprint !== skipped.fingerprint ? 'queue_removed_fingerprint_changed' :
+        (!queuedPartTimeJobG8 && skipped.firstSkippedDate < oldestAllowed) ? 'queue_removed_expired' :
+        'queue_removed_already_submitted', item, skipped);
       delete state.skipped[url];
       continue;
     }
@@ -445,7 +464,7 @@ function buildCandidates(
         : undefined,
     });
   }
-  return { candidates, legacyDeletionsNeutralised };
+  return { candidates, legacyDeletionsNeutralised, priorityAuditEntries };
 }
 
 async function submit(candidate: IndexingCandidate, token: string) {
@@ -552,7 +571,24 @@ async function main() {
       originalLane: candidate.source === 'jobg8' ? 'new_jobg8' : 'new_non_jobg8',
     };
   }
+  const priorityEntries = [...built.priorityAuditEntries];
+  const seenPriorityCandidates = new Set<string>();
+  for (const candidate of built.candidates) {
+    if (candidate.type !== 'URL_UPDATED' || candidate.titlePriority !== 2 || seenPriorityCandidates.has(candidate.url)) continue;
+    seenPriorityCandidates.add(candidate.url);
+    const item = current.get(candidate.url);
+    const chosen = selectedKeys.has(attemptKey(candidate.type, candidate.url));
+    priorityEntries.push({ url: candidate.url, title: item?.job.title ?? null, source: candidate.source,
+      reason: chosen ? 'selected' : policyAttempts.some(a => attemptKey(a.type, a.url) === attemptKey(candidate.type, candidate.url)) ? 'already_attempted_today' :
+        planned.some(a => attemptKey(a.type, a.url) === attemptKey(candidate.type, candidate.url)) ? 'smoke_test_limit' :
+        state.skipped[candidate.url] ? 'not_selected_queued' : 'not_selected_not_queued',
+      postedDate: candidate.postedDate, firstSkippedDate: state.skipped[candidate.url]?.firstSkippedDate, priority: 2 });
+  }
+  const priorityAudit = { counts: priorityEntries.reduce<Record<string, number>>((counts, entry) => {
+    counts[entry.reason] = (counts[entry.reason] ?? 0) + 1; return counts;
+  }, {}), entries: priorityEntries };
   const base = {
+    priorityAudit,
     mode: dryRun ? ('dry-run' as const) : ('live' as const),
     pacificDate: date,
     dailyQuota: DAILY_QUOTA,
