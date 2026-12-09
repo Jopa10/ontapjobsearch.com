@@ -668,11 +668,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0014-26-00115",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0014-26-00115",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5766850",
@@ -690,33 +686,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9184-26-00078",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9184-26-00078",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "job_id": "nhs-5750073",
-    "source": "NHS Jobs",
-    "title": "Medical Receptionist",
-    "company": "Glastonbury Surgery",
-    "advertiser_name": "Glastonbury Surgery",
-    "location": "Glastonbury, BA6 9LP",
-    "region": "Somerset",
-    "salary": "£13.13",
-    "employment_type": "Permanent",
-    "posted_date": "2026-11-26T15:55:34.471836497",
-    "closing_date": "2026-12-09",
-    "description": "We are seeking a professional, motivated, and compassionate Medical Receptionist to join our busy and friendly GP Surgery on a permanent basis working 20 hours a week. The successful candidate will be the first point of contact for patients and visitors, providing a high-quality reception and administrative service to support the delivery of patient care. This is a key role within the surgery and requires excellent communication skills, attention to detail, and the ability to work efficiently in a fast-paced environment. You will be comfortable interacting with the public on the telephone and face to face with a professional and friendly approach. The busy working environment and diverse role presents an opportunity for someone that is eager to learn and work effectively as part of a team. You will have a comprehensive induction with full training for the role. Working Pattern - 20 hours a week Wednesday: 13:00-18:30 Thursday: 8:00-18:00 Friday: 13:00-18:30 If you would like to discuss the opportunity or arrange an informal visit, please get in touch. We look forward to receiving your application. Interviews to be held on 15 December 2026. Please be aware, this advert may close early without notice if sufficient applications have been received. What We Offer A supportive and welcoming working environment Flexible working arrangements An opportunity to work within a well-established practice with a strong team ethos Free parking, access to the NHS Pension scheme and no weekend working Provide a welcoming and professional reception service to patients and visitors. Manage appointment bookings, cancellations, and enquiries via telephone, online and in person. Process patient requests in accordance with practice protocols. Register new patients and maintain accurate patient records using the clinical system. Handle incoming and outgoing correspondence. Liaise with GPs, nurses, and other healthcare professionals to ensure smooth patient flow. Maintain strict confidentiality at all times in line with GDPR and NHS policies. Support the practice team with general administrative duties as required. Main Duties & Responsibilities Reception desk - greet patients and respond to all enquiries Patient Contact - respond to patient requests via telephone, online and in person Appointment management - book patient appointments in accordance with surgery protocols Management of medical records Preparation of consulting rooms Administration of forms and documentation Computer Systems - use electronic systems to support with the communication and management of patient requests and medical records Confidentiality - maintain strict confidentiality at all times in line with GDPR and Surgery policies. All responsibilities are shared across the team on a daily rota basis.",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3091-26-00002",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3091-26-00002",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   },
   {
     "job_id": "nhs-5747480",
@@ -734,10 +704,6 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1060-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1060-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   }
 ]
