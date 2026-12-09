@@ -17,7 +17,7 @@ on:
         required: false
         type: string
   push:
-    branches: [feat/email-integration-dec09, feat/production-private-email-dec09, feat/production-email-sender-tracking]
+    branches: [feat/email-integration-dec09, feat/production-private-email-dec09, feat/production-email-sender-tracking, feat/email-web-db-connection]
     paths:
       - pipeline/scripts/send_cpc_job_alerts.py
       - pipeline/scripts/read_neon_alert_preferences.mjs
@@ -47,7 +47,7 @@ permissions:
 
 jobs:
   verify:
-    if: github.ref == 'refs/heads/feat/email-integration-dec09' || github.ref == 'refs/heads/feat/production-private-email-dec09' || github.ref == 'refs/heads/feat/production-email-sender-tracking'
+    if: github.ref == 'refs/heads/feat/email-integration-dec09' || github.ref == 'refs/heads/feat/production-private-email-dec09' || (github.ref == 'refs/heads/feat/production-email-sender-tracking' || github.ref == 'refs/heads/feat/email-web-db-connection')
     runs-on: ubuntu-latest
     environment: ontap-brevo-private-test
     steps:
@@ -73,14 +73,14 @@ jobs:
           python -m py_compile pipeline/scripts/stage_private_manual_jobs.py
           npx tsx --test tests/job-alert-signup.test.ts tests/neon-email-alerts.test.ts tests/private-job-alert-test.test.ts tests/cpc-job-alerts.test.ts tests/email-recommendation-token.test.ts
       - name: Compile frontend and check browser authorization
-        if: github.ref == 'refs/heads/feat/production-email-sender-tracking'
+        if: (github.ref == 'refs/heads/feat/production-email-sender-tracking' || github.ref == 'refs/heads/feat/email-web-db-connection')
         run: |
           npx tsx scripts/generate-search-index.ts
           npx prisma generate
           npx tsc --noEmit
           npx tsx --test tests/private-alert-browser.test.ts
       - name: Check Production credential without sending or writing
-        if: github.ref == 'refs/heads/feat/production-email-sender-tracking'
+        if: (github.ref == 'refs/heads/feat/production-email-sender-tracking' || github.ref == 'refs/heads/feat/email-web-db-connection')
         env:
           ONTAP_NEON_PROD_DATABASE_URL: ${{ secrets.ONTAP_NEON_PROD_DATABASE_URL }}
         run: |
