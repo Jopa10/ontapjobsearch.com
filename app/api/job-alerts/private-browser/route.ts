@@ -15,12 +15,16 @@ function expectedToken(secret: string): string {
   return createHmac("sha256", secret).update("ontap-private-alert-browser-v1").digest("hex");
 }
 
-export async function GET(request: NextRequest) {
+export function privateBrowserAuthorized(request: NextRequest): boolean {
   const secret = process.env.ONTAP_PRIVATE_ALERT_BROWSER_SECRET;
   const token = request.cookies.get("ontap_private_alert_test")?.value || "";
   const enabled = Boolean(productionPrivateAlertEnabled(process.env) && secret &&
     matches(token, expectedToken(secret)));
-  return NextResponse.json({ enabled }, { headers: { "Cache-Control": "private, no-store" } });
+  return enabled;
+}
+
+export async function GET(request: NextRequest) {
+  return NextResponse.json({ enabled: privateBrowserAuthorized(request) }, { headers: { "Cache-Control": "private, no-store" } });
 }
 
 export async function POST(request: NextRequest) {
