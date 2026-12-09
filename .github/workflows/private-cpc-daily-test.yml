@@ -78,7 +78,10 @@ jobs:
           import {Pool} from 'pg';
           if (!process.env.ONTAP_NEON_PROD_DATABASE_URL) throw Error('Production Neon secret missing');
           const u = new URL(process.env.ONTAP_NEON_PROD_DATABASE_URL);
-          if (!/^ep-green-sunset-zaycl73a(?:-pooler)?\\.c-2\\.eu-west-2\\.aws\\.neon\\.tech$/.test(u.hostname) || u.pathname !== '/neondb' || !['require','verify-full'].includes(u.searchParams.get('sslmode'))) throw Error('Wrong Production DB');
+          const hosts = ['ep-green-sunset-zaycl73a.c-2.eu-west-2.aws.neon.tech','ep-green-sunset-zaycl73a-pooler.c-2.eu-west-2.aws.neon.tech'];
+          if (!hosts.includes(u.hostname)) throw Error('Production host mismatch');
+          if (u.pathname !== '/neondb') throw Error('Production database name mismatch');
+          if (!['require','verify-full'].includes(u.searchParams.get('sslmode'))) throw Error('Production TLS setting mismatch');
           const pool = new Pool({connectionString:u.href,connectionTimeoutMillis:8000});
           try { await pool.query('SELECT 1 FROM ontap_shadow.emails_sent LIMIT 1'); console.log('Production email table read succeeded'); } finally { await pool.end(); }
           JS
