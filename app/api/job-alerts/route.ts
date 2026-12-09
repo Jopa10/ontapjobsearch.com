@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { privateBrowserAuthorized } from "./private-browser/route";
+import { privateBrowserAuthorized } from "@/lib/private-alert-browser";
 import { getPublishedJob } from "@/lib/published-jobs";
 import { isCpcJobAlertEligible } from "@/lib/cpc-job-alerts";
 import { AlertLimitError, activateBrevoJobAlertDelivery, PRIVATE_SIGNUP_TEST_EMAILS } from "@/lib/job-alert-signup";
