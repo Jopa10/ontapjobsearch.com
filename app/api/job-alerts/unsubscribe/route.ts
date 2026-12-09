@@ -1,6 +1,7 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { unsubscribeJobAlertInNeon } from "@/lib/neon-email-alerts";
+import { ALERT_SIGNUP_TEST_BRANCH, productionPrivateAlertEnabled, privateNeonRecipientAllowed } from "@/lib/private-job-alert-test";
 
 export const runtime = "nodejs";
 
@@ -48,7 +49,7 @@ export async function POST(request: NextRequest) {
   }
 
   const email = decodeToken(token, secret);
-  if (!email) return htmlResponse("This unsubscribe link is invalid.", 400);
+  if (!email || (process.env.VERCEL_ENV === "production" && !privateNeonRecipientAllowed(process.env, email))) return htmlResponse("This unsubscribe link is invalid.", 400);
 
   try {
     const response = await fetch(`https://api.brevo.com/v3/contacts/${encodeURIComponent(email)}`, {
@@ -62,8 +63,8 @@ export async function POST(request: NextRequest) {
       console.error("Brevo CPC alert unsubscribe failed", response.status);
       return htmlResponse("We couldn’t update your email preferences just now. Please try again.", 502);
     }
-    if (process.env.VERCEL_ENV === "preview" &&
-        process.env.VERCEL_GIT_COMMIT_REF === "feat/cpc-alert-neon-signup") {
+    if ((process.env.VERCEL_ENV === "preview" &&
+        process.env.VERCEL_GIT_COMMIT_REF === ALERT_SIGNUP_TEST_BRANCH) || productionPrivateAlertEnabled(process.env)) {
       await unsubscribeJobAlertInNeon(email, { env: process.env });
     }
     return htmlResponse("You’re unsubscribed from Ontap CPC job alerts.");

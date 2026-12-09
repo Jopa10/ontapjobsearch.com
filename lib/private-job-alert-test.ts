@@ -20,6 +20,22 @@ export function privateTestEnabled(env: Env): boolean {
     env.BREVO_JOB_ALERTS_LIST_ID === "3";
 }
 
+// A separate server-only opt-in; never enables public signup or list-wide delivery.
+export function productionPrivateAlertEnabled(env: Env): boolean {
+  return env.VERCEL_ENV === "production" &&
+    env.CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED === "true" &&
+    env.CPC_JOB_ALERTS_LIVE_ENABLED !== "true" &&
+    env.BREVO_JOB_ALERTS_LIST_ID === "3";
+}
+
+export function privateNeonAlertEnabled(env: Env): boolean {
+  return privateTestEnabled(env) || productionPrivateAlertEnabled(env);
+}
+
+export function privateNeonRecipientAllowed(env: Env, email: string): boolean {
+  return env.VERCEL_ENV !== "production" || email.trim().toLowerCase() === PRIVATE_TEST_EMAIL;
+}
+
 function escapeHtml(value: string): string {
   return value.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 }

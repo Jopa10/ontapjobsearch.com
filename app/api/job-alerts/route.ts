@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getPublishedJob } from "@/lib/published-jobs";
 import { isCpcJobAlertEligible } from "@/lib/cpc-job-alerts";
 import { AlertLimitError, activateBrevoJobAlertDelivery, PRIVATE_SIGNUP_TEST_EMAILS } from "@/lib/job-alert-signup";
-import { privateTestEnabled } from "@/lib/private-job-alert-test";
+import { privateNeonAlertEnabled, privateNeonRecipientAllowed } from "@/lib/private-job-alert-test";
 import { isValidJobAlertConsent, JOB_ALERT_CONSENT_TEXT, JOB_ALERT_CONSENT_VERSION } from "@/lib/job-alert-consent";
 import { AlertPreferenceLimitError, saveJobAlertSignupToNeon, activateJobAlertSignupInNeon } from "@/lib/neon-email-alerts";
 
@@ -24,7 +24,7 @@ function signupDevice(userAgent: string | null): "mobile" | "laptop" | "unknown"
 }
 
 export async function POST(request: NextRequest) {
-  if (!privateTestEnabled(process.env)) {
+  if (!privateNeonAlertEnabled(process.env)) {
     return NextResponse.json({ error: "Job alerts are not available just yet." }, { status: 503 });
   }
   const origin = request.headers.get("origin");
@@ -51,7 +51,7 @@ export async function POST(request: NextRequest) {
 
   const email = shortText(body.email, 254).toLowerCase();
   const signupAttemptId = shortText(body.signupAttemptId, 36);
-  if (!PRIVATE_SIGNUP_TEST_EMAILS.includes(email) || !isValidJobAlertConsent(body.consent, signupAttemptId)) {
+  if (!privateNeonRecipientAllowed(process.env, email) || !PRIVATE_SIGNUP_TEST_EMAILS.includes(email) || !isValidJobAlertConsent(body.consent, signupAttemptId)) {
     return NextResponse.json({ error: "Please confirm consent to job-alert emails and check your details." }, { status: 400 });
   }
   const jobId = shortText(body.jobId, 100);
@@ -91,7 +91,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ ...result, neonSaved: true, userId: saved.userId });
   } catch (error) {
     if (error instanceof AlertLimitError || error instanceof AlertPreferenceLimitError) return NextResponse.json({ error: error.message }, { status: 409 });
-    console.error("Preview job-alert signup or Neon write failed");
+    console.error("Private job-alert signup or Neon write failed");
     return NextResponse.json({ error: "We couldn't save your alert just now. Please try again." }, { status: 502 });
   }
 }
