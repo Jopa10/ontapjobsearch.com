@@ -94,14 +94,14 @@ test("GitHub readback is restricted to one active, consented Neon address", asyn
 test("Production Neon permits only explicit private mode, the approved address and approved database", async () => {
   const prod = { VERCEL_ENV: "production", CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED: "true",
     BREVO_JOB_ALERTS_LIST_ID: "3", ONTAP_NEON_PROD_NEON_PROJECT_ID: "curly-frog-14746520",
-    ONTAP_NEON_PROD_DATABASE_URL: "postgres://test:test@ep-green-sunset-zaycl73a.c-2.eu-west-2.aws.neon.tech/neondb?sslmode=require" };
+    ONTAP_NEON_PROD_EMAIL_DATABASE_URL: "postgresql://ontap_prod_email_web:test@ep-green-sunset-zaycl73a.c-2.eu-west-2.aws.neon.tech/neondb?sslmode=require" };
   const approved = { ...signup, email: "jpbt801@gmail.com" };
   const f = fakePool();
   await saveJobAlertSignupToNeon(approved, { env: prod, pool: f.pool });
   assert.equal(f.statements.at(-1)?.sql, "COMMIT");
   for (const overrides of [{ CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED: "false" }, { CPC_JOB_ALERTS_LIVE_ENABLED: "true" },
       { BREVO_JOB_ALERTS_LIST_ID: "4" }, { ONTAP_NEON_PROD_NEON_PROJECT_ID: "withered-bread-65990253" },
-      { ONTAP_NEON_PROD_DATABASE_URL: env.ONTAP_EMAIL_PREVIEW_DATABASE_URL }]) {
+      { ONTAP_NEON_PROD_EMAIL_DATABASE_URL: env.ONTAP_EMAIL_PREVIEW_DATABASE_URL }]) {
     const blocked = fakePool();
     await assert.rejects(saveJobAlertSignupToNeon(approved, { env: { ...prod, ...overrides }, pool: blocked.pool }));
     assert.equal(blocked.statements.length, 0);
