@@ -285,7 +285,7 @@ test('same-date titles outrank geography, but newer ordinary jobs outrank older 
 
 test('API eligibility rejects Saturday outliers without changing family membership', () => {
  const category='Marketing';
- for(const title of ['Marketing Manager','Trainee Digital Marketing Manager','Brand & Marketing Manager','Head of E-Commerce','Senior Digital Marketing Executive','Temporary Digital Marketing Project Manager','Graduate Finance Assistant','Polish Speaking Accounts Payable Assistant','Customer Service Advisor','Service Desk Junior Analyst','Recovery Worker','Principal Engineer']) assert.equal(quotaEligible({title,category}),false,title);
+ for(const title of ['Marketing Manager','Trainee Digital Marketing Manager','Brand & Marketing Manager','Head of E-Commerce','Senior Digital Marketing Executive','Temporary Digital Marketing Project Manager','Graduate Marketing Assistant','Graduate Accounts Assistant','Polish Speaking Accounts Payable Assistant','Customer Service Advisor','Service Desk Junior Analyst','Recovery Worker','Principal Engineer']) assert.equal(quotaEligible({title,category}),false,title);
  for(const title of ['Digital Marketing Assistant','Marketing Executive','Accounts Assistant','Conveyancing Assistant','Office Administrator']) assert.equal(quotaEligible({title,category}),true,title);
  assert.equal(primaryIndexingFamily({title:'Marketing Manager',category}),category);
 });
@@ -324,4 +324,20 @@ test('five-day window preserves protected part-time and deletion allocations', (
   const a={...base,url:'ordinary-a',postedDate:'2026-12-02',titlePriority:2 as const};
   const deletion=candidates('deletion',1)[0];
   assert.deepEqual(selectIndexingCandidates([a,pt,deletion],[],{...config,selectionDate:'2026-12-07',dailyQuota:2}).map(x=>x.url),[deletion.url,pt.url]);
+});
+
+
+test('owner-approved finance A priorities and narrow graduate exception', () => {
+  const category = 'Finance / Accounts';
+  for (const title of ['Junior Finance Assistant', 'Accounts Administrator', 'Graduate Finance Assistant', 'Part-time Graduate Finance Assistant']) {
+    assert.equal(indexingTitlePriority(title, false), 2, title);
+    assert.equal(quotaEligible({ title, category }), true, title);
+  }
+  assert.equal(indexingTitlePriority('Credit Controller', false), 0);
+  assert.equal(quotaEligible({ title: 'Credit Controller', category }), true);
+  for (const title of ['Graduate Accountant', 'Graduate Accounts Assistant', 'Senior Graduate Finance Assistant', 'Polish Speaking Graduate Finance Assistant']) {
+    assert.equal(quotaEligible({ title, category }), false, title);
+  }
+  assert.equal(quotaEligible({ title: 'Graduate Finance Assistant', category, salary_min: '45000', salary_period: 'Annual' }), false);
+  assert.equal(quotaEligible({ title: 'Graduate Finance Assistant', category: 'Support Worker' }), false);
 });
