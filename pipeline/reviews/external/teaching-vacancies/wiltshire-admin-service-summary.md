@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-08
+review_date: 2026-12-09
 review_fingerprint: 0d504e27beb800774253175b3ec5ae028b015bbc09c23bb665ed347b63588c02
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
+- Records: 13
 - Selected: 5
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 5
 
 ## SELECTED
 
@@ -153,7 +153,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-admin-past
 - [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-2c92a9ed-8748-4391-a9dd-3c01c3134615) — Insufficient admin/service evidence.
 - [Examinations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/examinations-coordinator-hardenhuish-school) — Insufficient admin/service evidence.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-56c9ef4b-60a2-4c75-ba54-7f6bcfb3eb3c) — Insufficient admin/service evidence.
-- [Primary Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/primary-operations-manager-excalibur-academies-trust) — Excluded senior/management title.
 - [Senior Operations Lead](https://teaching-vacancies.service.gov.uk/jobs/senior-operations-lead-melksham-oak-community-school) — Excluded senior/management title.
 
 ## Safety boundary

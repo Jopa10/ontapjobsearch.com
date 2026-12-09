@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-08
-review_fingerprint: 249979c08d3b4d88c65c2aef3eb4977bc32b0d87c0ab4e754b2e07de96cce79b
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: a2f41352b212a42a0ca45144cde6ffed771853d1fec2125efc998701e12fb657
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 1
-- POSS awaiting decision: 1
+- Records: 9
+- Selected: 2
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 5
 
@@ -36,7 +36,37 @@ source_job_id: pastoral-support-attendance-officer-part-time
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-support-attendance-officer-part-time
 ---
 
+---
+action: 
+SELECTED | Norfolk | King's Lynn, East of England, PE34 4DT | Scale C point 5 £13.69/hour Approx. £22,600 (Please note salary will be pro rata £26,427/ year FTE based on a 37-hour week) | School Receptionist
+employer: Clenchwarton Primary School
+closing_date: 2026-12-23T00:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: c31e73b3970dfd0fb068c988325836aa24860046fc32a2c5fa6415befcd7bda9
+source: Teaching Vacancies
+source_job_id: school-receptionist-clenchwarton-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-clenchwarton-primary-school
+---
+
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Norfolk | Norwich, East of England, NR2 2LJ | £25,255 - £27,373 per annum | Apprenticeship Data Officer
+employer: Norwich City College of Further and Higher Education
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Borderline school administration title: data officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 31a5d0e3275003b7aa7c0100ec90d5eda616e04c497b1bafef7165827de1da6c
+source: Teaching Vacancies
+source_job_id: apprenticeship-data-officer
+source_url: https://teaching-vacancies.service.gov.uk/jobs/apprenticeship-data-officer
+---
 
 ---
 action: 
@@ -60,7 +90,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-753c
 ## HARD_PASS
 
 - [Dog Grooming Technician](https://teaching-vacancies.service.gov.uk/jobs/dog-grooming-technician) — Out-of-scope occupation: technician.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-burston-community-primary-school-diss-norfolk) — Excluded senior/management title.
+- [Project Coordinator (CETEC)](https://teaching-vacancies.service.gov.uk/jobs/project-coordinator-cetec) — No usable numeric salary.
 - [Shell Project Coordinator](https://teaching-vacancies.service.gov.uk/jobs/shell-project-coordinator) — No usable numeric salary.
 - [Strategic Talent Development Partner](https://teaching-vacancies.service.gov.uk/jobs/strategic-talent-development-partner) — No usable numeric salary.
 - [Trust Data Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-data-manager-wymondham-college) — Excluded senior/management title.

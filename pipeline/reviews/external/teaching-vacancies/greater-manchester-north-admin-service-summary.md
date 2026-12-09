@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - North
 
-review_date: 2026-12-08
-review_fingerprint: abe525ac2cdbf3a9e2427449e45452e4918e96303b0d58c81ce7ee66fe3b589d
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: ec4ffbdff9786a5f0ade97cadb00e863c4155a6608068b771aac51474d5dc037
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Greater Manchester - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 1
+- Records: 6
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Greater Manchester - North | Oldham, North West, OL9 0BN | £31,514 - £34,979 | Exams Officer
+employer: North Chadderton School
+closing_date: 2026-12-14T12:00:00+00:00
+reason: Clear admin/service title: exams officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 97bd2bcaa08f5466c9ac797ef4fe96a9caae5d6ab4566337e0c5d048c7169896
+source: Teaching Vacancies
+source_job_id: exams-officer-north-chadderton-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-north-chadderton-school
+---
 
 ---
 action: 
@@ -34,6 +49,21 @@ factual_fingerprint: 6efec48d21d25ae42550cc7a36477ce00bc68c90672981620bd6cfbef68
 source: Teaching Vacancies
 source_job_id: receptionist-092a2937-1069-47e3-a767-c8cb011e9291
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-092a2937-1069-47e3-a767-c8cb011e9291
+---
+
+---
+action: 
+SELECTED | Greater Manchester - North | Oldham, North West, OL9 0BN | £22,137 | Receptionist
+employer: North Chadderton School
+closing_date: 2027-01-13T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 03b86e86ed4b6cf4e100492e868cb61c540d009003b863e481239bdf513c839e
+source: Teaching Vacancies
+source_job_id: receptionist-north-chadderton-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-north-chadderton-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE

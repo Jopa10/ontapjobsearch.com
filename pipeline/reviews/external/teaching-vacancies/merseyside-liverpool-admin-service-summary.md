@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Merseyside - Liverpool
 
-review_date: 2026-12-08
-review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: 3fb1371cbd917a045c5ba7c5d85a145c3e5b14e982cab9514bdcdb7ed9de66e2
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Merseyside - Liverpool
 slice_category: admin_service
 slice_status: LIVE
@@ -13,15 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
-- Selected: 0
+- Records: 1
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 0
 
 ## SELECTED
 
-- None.
+---
+action: 
+SELECTED | Merseyside - Liverpool | Liverpool, North West, L8 9SJ | £24,929.00 - £27,042.00 Annually (Actual) Scale 5, Points 12-17 - Starting Point 12, depending on experience | Attendance Administrator
+employer: King's Leadership Academy, Liverpool
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: c7246544fd33d2253455577c0f1735824b036d4e5c27741ef75a939ef326921f
+source: Teaching Vacancies
+source_job_id: attendance-administrator-king-s-leadership-academy-liverpool-liverpool-merseyside
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-king-s-leadership-academy-liverpool-liverpool-merseyside
+---
 
 ## POSS — choose SELECT or EXCLUDE
 
@@ -33,8 +46,7 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## HARD_PASS
 
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-bishop-martin-church-of-england-primary-school-woolton) — Excluded senior/management title.
-- [Trust Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-business-manager-liverpool-diocesan-schools-trust-liverpool-not-recorded) — Excluded senior/management title.
+- None.
 
 ## Safety boundary
 

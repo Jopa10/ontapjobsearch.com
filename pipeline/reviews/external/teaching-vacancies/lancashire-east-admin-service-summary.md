@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - East
 
-review_date: 2026-12-08
-review_fingerprint: 2f59c2777e10a7f98a1f453b1cae487041c993f5f834a16ddd196eecacaa448e
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: 42f2a7ff0fafe07f2bf5319c7baa3a4098efbce7ecdd6d8d71317f616ab30ba5
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Lancashire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 1
-- Selected: 1
+- Records: 3
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 0
@@ -34,6 +34,36 @@ factual_fingerprint: ab27c9f86db0621f4716fae3585685f966c990e2adcd7770b4487955f88
 source: Teaching Vacancies
 source_job_id: administration-assistant-attendance-and-general-office
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-attendance-and-general-office
+---
+
+---
+action: 
+SELECTED | Lancashire - East | Nelson, North West, BB9 7YT | Up to £26,078.33 per annum, depending on experience | Divisional Administrator
+employer: East Lancashire Learning Group
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1007210b3b79c737d43df6083bd8b7da71005a39af5c1c9118fc55f6fc53380f
+source: Teaching Vacancies
+source_job_id: divisional-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/divisional-administrator
+---
+
+---
+action: 
+SELECTED | Lancashire - East | Blackburn, North West, BB2 2JR | £23,595.00 - £25,136.00 Annually (Actual) NJC pay scale: NJC5 – NJC9, £26,427-£28,153 pro rata. Actual Salary- £23,595 - £25,136. | Receptionist
+employer: St Wilfrid's Church of England Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a4d8dd164afd06f9f1efa9d89b5e547d9d7d076e39a52bb15970c47eb2d7cbc3
+source: Teaching Vacancies
+source_job_id: receptionist-74f3abcd-c344-4bd4-a511-5335222ca7d3
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-74f3abcd-c344-4bd4-a511-5335222ca7d3
 ---
 
 ## POSS — choose SELECT or EXCLUDE

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-12-08
+review_date: 2026-12-09
 review_fingerprint: a6d341188e1c2abe6543c84a6b2263c3f233cd9713d4721ac8c62f53c51cd792
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
+- Records: 10
 - Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 7
 
 ## SELECTED
 
@@ -77,6 +77,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-learning-m
 ## HARD_PASS
 
 - [Finance and Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-and-operations-manager-saint-joan-of-arc-catholic-school) — Excluded senior/management title.
+- [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-st-george-s-school-harpenden-hertfordshire) — Excluded senior/management title.
+- [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-679d091b-6408-471f-9d5c-33bae5bf3974) — No usable numeric salary.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-b7fde43d-c4a1-46ad-9550-4d309b038219) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-lodge-farm-primary-school-stevenage-hertfordshire) — Excluded senior/management title.
 - [School Data & Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/school-data-cover-manager) — Excluded senior/management title.

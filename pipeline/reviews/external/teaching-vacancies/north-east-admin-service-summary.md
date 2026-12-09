@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-12-08
-review_fingerprint: 1b9bcd0513f4e29340a0493665499a6673a79d7ffb3931119670dd7510d5c536
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: 00097ddf3a4a5c094a96c7579bdd5ae9a4fa48dd6a359abc2762dc4c7ef6124c
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 3
+- Records: 18
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 13
 
 ## SELECTED
 
@@ -66,6 +66,21 @@ source_job_id: pupil-receptionist-haughton-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pupil-receptionist-haughton-academy
 ---
 
+---
+action: 
+SELECTED | North East | Gateshead, North East, NE8 4LH | SFCA Support Spine Band 4, point 11 - currently £29,636 pro rata per annum. Actual salary £20,609.78 per annum | Safeguarding Support Administrator
+employer: Caedmon Community Primary School
+closing_date: 2027-01-04T00:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b40ca4a09b85031d76a55585f93bf290a63a2a6429f039b2bc5c14d5265657dd
+source: Teaching Vacancies
+source_job_id: safeguarding-support-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-support-administrator
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -91,9 +106,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/organisational-develo
 
 - [Dual School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/dual-school-business-manager-bishop-wilkinson-catholic-education-trust) — Excluded senior/management title.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-hurworth-school-darlington-county-durham) — No usable numeric salary.
+- [Exams Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-officer-haughton-academy-darlington-county-durham) — No usable numeric salary.
 - [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-centurion-multi-academy-trust-wallsend-not-recorded) — Insufficient admin/service evidence.
 - [Organisational Development and Staff Engagement Officer](https://teaching-vacancies.service.gov.uk/jobs/organisational-development-and-staff-engagement-officer) — Insufficient admin/service evidence.
 - [Payroll Partner](https://teaching-vacancies.service.gov.uk/jobs/payroll-partner-the-education-village-academy-trust) — Insufficient admin/service evidence.
+- [Personal Welfare Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-welfare-assistant) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-heworth-grange-school) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-thornhill-academy) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-washington-academy) — Insufficient admin/service evidence.

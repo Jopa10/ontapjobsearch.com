@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-08
-review_fingerprint: 1db849b0f526b4605e0e95fbcd4343058a70dd520c751fbd0c2774e102adb7ac
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: d717d49894ec18e8163291378a3ccd2dbae1b689de11f10e2ab90ddb31db3be5
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 32
-- Selected: 8
-- POSS awaiting decision: 8
+- Selected: 9
+- POSS awaiting decision: 7
 - Excluded: 0
 - Hard pass: 16
 
@@ -128,6 +128,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to
 
 ---
 action: 
+SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS9 8LA | Salary Scale – A3/B1 - £25,614 to £26,847 per annum, pro rata (actual starting salary £22,030) | Receptionist/Admin Assistant
+employer: Mount St Mary's Catholic High School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: f2d0aa96a534f758447066a9fe71bd0423ccb573f45e862621ee85532b0fceac
+source: Teaching Vacancies
+source_job_id: receptionist-admin-assistant-mount-st-mary-s-catholic-high-school-leeds-west-yorkshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-mount-st-mary-s-catholic-high-school-leeds-west-yorkshire
+---
+
+---
+action: 
 SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS9 0JY | £17,800.00 - £18,369.00 Annually (Actual) Band B1. SCP 4 - 6 . FTE: £26,016 - £26,847 | Receptionist/Administrator
 employer: Meadowfield Primary School
 closing_date: 2027-01-05T09:00:00+00:00
@@ -142,21 +157,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS10 4AX | £22,951.00 - £23,683.00 Annually (Actual) B1, SCP 4-6 (£26,010 - £26,846 per annum FTE) | Administrative Assistant
-employer: Cockburn Laurence Calvert Academy
-closing_date: 2026-12-09T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: c9d82fcfdf39f4d7a72a3f6fa232a2778f5fcd6ffed12c4e6cb20d5488e4c761
-source: Teaching Vacancies
-source_job_id: administrative-assistant-cockburn-laurence-calvert-academy-leeds
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-cockburn-laurence-calvert-academy-leeds
----
 
 ---
 action: 

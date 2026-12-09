@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-08
-review_fingerprint: 886b9a5852011312d466b672ba2b7d5ab749a86a944dc9648182102adf7fb432
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: dde4d7fcd74c8fd94f6698715cce77831e862bec62e9f2beb7619f65dab98ad5
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 22
+- Records: 21
 - Selected: 4
 - POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 13
+- Hard pass: 12
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN2 4PY | £26,017.00 - £26,847.00 Annually (FTE) Pro rata salary £22,550 - £23,269 | Administration Assistant
+employer: Kingfisher Primary Academy
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b02d3dbaecd17c990eb9273d240610d9d9f0bc03a241ac28650bb389e1155adc
+source: Teaching Vacancies
+source_job_id: administration-assistant-6f6163cf-9767-477a-86df-bba876aba53a
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-6f6163cf-9767-477a-86df-bba876aba53a
+---
 
 ---
 action: 
@@ -64,21 +79,6 @@ factual_fingerprint: 8b0aa232fe425256eeeff98dd3150244656f4d0cfbffccdf4089e00f027
 source: Teaching Vacancies
 source_job_id: finance-admin-assistant-st-joseph-s-catholic-primary-school-sheffield-south-yorkshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-admin-assistant-st-joseph-s-catholic-primary-school-sheffield-south-yorkshire
----
-
----
-action: 
-SELECTED | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN8 5BY | £12,970.00 - £16,058.00 Annually (Actual) Scale 4 | Receptionist
-employer: Trinity Academy
-closing_date: 2026-12-09T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 65fc8a31058a513e433e4cc717feb2b2be3084c3cd1fbd30f504c8f9a7694cd1
-source: Teaching Vacancies
-source_job_id: receptionist-trinity-academy-doncaster-south-yorkshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-trinity-academy-doncaster-south-yorkshire
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -173,7 +173,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa
 - [Personal Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-bradfield-secondary-school-sheffield-south-yorkshire) — No usable numeric salary.
 - [Personal Care Support Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-support-assistant) — Insufficient admin/service evidence.
 - [Safeguarding and Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-welfare-officer-newman-school-rotherham-south-yorkshire) — Insufficient admin/service evidence.
-- [School Resource Business Partner](https://teaching-vacancies.service.gov.uk/jobs/school-resource-business-partner-nexus-multi-academy-trust) — Salary over £50k.
 - [Senior Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-payroll-officer-mercia-learning-trust) — Excluded senior/management title.
 - [Sports Centre and Lettings Supervisor](https://teaching-vacancies.service.gov.uk/jobs/sports-centre-and-lettings-supervisor-forge-valley-school-sixth-form-sheffield-south-yorkshire) — No usable numeric salary.
 - [Strategic Attendance and Family Engagement Lead](https://teaching-vacancies.service.gov.uk/jobs/strategic-attendance-and-family-engagement-lead-holy-trinity-catholic-and-church-of-england-school) — Excluded senior/management title.

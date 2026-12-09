@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-08
-review_fingerprint: 57e3a67c55fc19b02388f349fa703644ecc15aaca644fcabed99c173df5ee420
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: 4524bbc5f6cab238a07e635363d66d2bee08c2597dd8e99665406489c326a8ac
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -15,9 +15,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 - Records: 9
 - Selected: 2
-- POSS awaiting decision: 3
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -70,21 +70,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-and-at
 
 ---
 action: 
-POSS | Surrey | Guildford, South East, GU2 8AA | £20,099.00 - £21,521.00 Annually (Actual) (FTE £25,879 - £27,710) | Administrative Assistant
-employer: Wey Valley College
-closing_date: 2026-12-08T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 8b4db4cd7ed004376f4fed611cbcc1ad4724659d91ae32ea8be09f001c577a15
-source: Teaching Vacancies
-source_job_id: administrative-assistant-wey-valley-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-wey-valley-college
----
-
----
-action: 
 POSS | Surrey | Sunbury-on-Thames, South East, TW16 6LF | £24,570.00 - £26,730.00 Annually (Actual) P5 (FTE £28,700 to £31,224pa) | SEND Adminstrator
 employer: Sunbury Manor School
 closing_date: 2027-01-10T23:59:00+00:00
@@ -108,6 +93,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-adminstrator-sun
 - [HR Project Lead](https://teaching-vacancies.service.gov.uk/jobs/hr-project-lead-inclusive-education-trust) — Excluded senior/management title.
 - [Human Resources Advisor](https://teaching-vacancies.service.gov.uk/jobs/human-resources-advisor-royal-alexandra-and-albert-school) — No usable numeric salary.
 - [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-south-farnham-educational-trust) — Excluded senior/management title.
+- [Sports Facilities and Lettings Assistant (Weekends)](https://teaching-vacancies.service.gov.uk/jobs/sports-facilities-and-lettings-assistant-weekends) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

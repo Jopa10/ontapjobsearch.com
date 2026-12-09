@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-12-08
-review_fingerprint: 9bd7a31041de28409ba1aa0706c26e61fc58149de44c1da7b5f06734f9ffa642
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: 2dfb81d5d75dbde5abe69afdd42836996cbdd22e650b3a9ec1b26d4bfbd675ea
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 5
+- Records: 13
+- Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 6
 
 ## SELECTED
 
@@ -83,6 +83,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-administ
 
 ---
 action: 
+SELECTED | Northamptonshire | Northampton, East Midlands, NN3 6HT | £26,016.00 Annually (FTE) Grade D point 4 | School Office Administrator - Cover Coordinator
+employer: St Thomas Becket Catholic School
+closing_date: 2027-01-07T12:00:00+00:00
+reason: Clear admin/service title: administrator, office administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: d3358959e087b8e2fc5e468d41d72e441c0f93bbdc9e814faedef20edce6c024
+source: Teaching Vacancies
+source_job_id: school-office-administrator-cover-coordinator-a276e029-8b11-4d22-9f57-91fe7747f60b
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-administrator-cover-coordinator-a276e029-8b11-4d22-9f57-91fe7747f60b
+---
+
+---
+action: 
 SELECTED | Northamptonshire | Northampton, East Midlands, NN6 8QE | £20,789.00 Annually (Actual) NJC Scale G points 8-12. Starting point 8 £27,709 FTE, Actual Salary £20,789 | Sixth Form Study Supervisor and Administrator
 employer: Guilsborough Academy
 closing_date: 2026-12-14T09:00:00+00:00
@@ -124,6 +139,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-sywell-
 - [Governance Professional/Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/governance-professional-clerk-to-governors-bishop-stopford-school) — No usable numeric salary.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-wrenn-school) — Insufficient admin/service evidence.
 - [Office Manager / PA to the Headteacher](https://teaching-vacancies.service.gov.uk/jobs/office-manager-pa-to-the-headteacher-moulton-school-and-science-college-northampton-northamptonshire) — Excluded senior/management title.
+- [Student Support Officer](https://teaching-vacancies.service.gov.uk/jobs/student-support-officer-169e0ff0-c729-482c-ae85-4058a250676e) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

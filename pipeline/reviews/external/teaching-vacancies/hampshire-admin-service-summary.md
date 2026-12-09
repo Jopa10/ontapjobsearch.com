@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-08
-review_fingerprint: 0e47c16186037817188e02866071ce49db57bf15ecc8e2d5e809e28f43dca092
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: aac003e2ce77d53f72582cc8ae61eb20b32eb90ac2d9a3010156521be1b5025d
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 2
-- POSS awaiting decision: 1
+- Records: 8
+- Selected: 3
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 3
 
@@ -38,6 +38,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordo
 
 ---
 action: 
+SELECTED | Hampshire | Southampton, South East, SO19 9HX | Grade 6 FTE £29,742 – £32,046 (£24,530 - £26,430 Pro Rata) | Attendance Officer
+employer: Weston Park Primary School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9bfd052da0076b13579f05a40ad7df228226b701b5a69c896a8fbc18e7f78b21
+source: Teaching Vacancies
+source_job_id: attendance-officer-weston-park-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-weston-park-primary-school
+---
+
+---
+action: 
 SELECTED | Hampshire | Hook, South East, RG29 1NA | £22,471.00 - £22,771.00 Annually (Actual) Grade B - £25,614 - £25,956 FTE (£22,471 - £22,771 actual salary) | Receptionist
 employer: Robert May's School
 closing_date: 2027-01-05T12:00:00+00:00
@@ -52,6 +67,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-robert-m
 ---
 
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Hampshire | Portsmouth, South East, PO2 7BJ | £8,829.09 Annually (Actual) | Administrative Assistant
+employer: The Flying Bull Academy
+closing_date: 2026-12-24T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f7330b0350afbaad051cbb724657d94b0271ee8731ff570617d78fbac3fbaeb7
+source: Teaching Vacancies
+source_job_id: administrative-assistant-the-flying-bull-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-the-flying-bull-academy
+---
 
 ---
 action: 

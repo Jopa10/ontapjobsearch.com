@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bristol & Bath
 
-review_date: 2026-12-08
-review_fingerprint: 8b0992dbb6fdd72530f22028feab809f0fe3591d0c610e0fcc1b5a5bd58c7cec
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: 3b0a4543bda85ecc5b471c53d35b655fe9f067d2f6b1c1d1400763f2ffb84d88
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Bristol & Bath
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 4
+- Records: 8
+- Selected: 5
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
@@ -81,6 +81,21 @@ source_job_id: school-administrator-st-nicholas-of-tolentine-catholic-primary-sc
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
 ---
 
+---
+action: 
+SELECTED | Bristol & Bath | Bristol, South West, BS7 8HP | £26,847.00 - £27,269.00 Annually (FTE) | School Administrator (School Office Level 2)
+employer: St Bonaventure's Catholic Primary School
+closing_date: 2027-01-08T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 788804de9e1b821dd71b7b94fd9ed08070fd5cd694fd3c87a70ab8bdcb623936
+source: Teaching Vacancies
+source_job_id: school-administrator-school-office-level-2-st-bonaventure-s-catholic-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-school-office-level-2-st-bonaventure-s-catholic-primary-school
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 - None.
@@ -91,6 +106,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## HARD_PASS
 
+- [Executive Support Assistant](https://teaching-vacancies.service.gov.uk/jobs/executive-support-assistant-hanham-woods-academy) — Insufficient admin/service evidence.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-pauls-nursery-school-children-s-centre) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-the-castle-school-bristol-gloucestershire) — Excluded senior/management title.
 

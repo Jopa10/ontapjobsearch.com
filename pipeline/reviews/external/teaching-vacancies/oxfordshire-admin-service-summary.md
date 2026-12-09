@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-08
-review_fingerprint: 6a9ee14d1cbcbeb60342a11037b3f561916bb98809350246c14233ded41ea2b2
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: 6b61ef1796388406a3d66e9a68073131fa69541b7d57160be61b0d5137ffd056
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 2
+- Records: 12
+- Selected: 4
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 6
 
 ## SELECTED
 
@@ -38,6 +38,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/cover-and-general-adm
 
 ---
 action: 
+SELECTED | Oxfordshire | Faringdon, South East, SN7 7LB | £27,709.00 - £30,023.00 Annually (FTE) Support Staff NJC grade 6, SCP 8-13. 30 hours per week/38 weeks per year. Actual annual salary in the region of £18,837 to £20,410 | Inclusion Administrator
+employer: Faringdon Community College
+closing_date: 2027-01-05T08:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 42c223904c36fbe89f3d3c18af2861be68b027ea4f056452d8393913c27b7805
+source: Teaching Vacancies
+source_job_id: inclusion-administrator-819c3c60-8927-40f6-9f71-2ca0025c149c
+source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-819c3c60-8927-40f6-9f71-2ca0025c149c
+---
+
+---
+action: 
 SELECTED | Oxfordshire | Didcot, South East, OX11 9QB | £26,017.00 Annually (FTE) | School Office Administrator
 employer: Blewbury Church of England Primary School
 closing_date: 2026-12-14T23:59:00+00:00
@@ -49,6 +64,21 @@ factual_fingerprint: 88c360173d23ed42b890b0700642591ff6f8700949ed6d1ffd2fd760b3e
 source: Teaching Vacancies
 source_job_id: school-office-administrator-blewbury-church-of-england-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-administrator-blewbury-church-of-england-primary-school
+---
+
+---
+action: 
+SELECTED | Oxfordshire | Thame, South East, OX9 2AQ | £22,261.00 Annually (Actual) Actual salary based on 37 hours per week, term-time only. The full-time equivalent salary is £26,429 - £27,275. | School Office Receptionist & Administrative Assistant
+employer: Lord Williams's School
+closing_date: 2026-12-15T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 53543b0a732ebe0d9562c70159cfd228735254427dc492b222635175995a6f3d
+source: Teaching Vacancies
+source_job_id: school-office-receptionist-administrative-assistant-lord-williams-s-school-thame-oxfordshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-receptionist-administrative-assistant-lord-williams-s-school-thame-oxfordshire
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -90,8 +120,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administration
 ## HARD_PASS
 
 - [Cover Administrator](https://teaching-vacancies.service.gov.uk/jobs/cover-administrator-carterton-community-college) — No usable numeric salary.
+- [Exams Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-manager-faringdon-community-college-faringdon-oxfordshire) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-orion-academy) — Excluded senior/management title.
+- [School Services Manager](https://teaching-vacancies.service.gov.uk/jobs/school-services-manager-8fb08698-fe15-4599-b5cd-848adfb3636b) — Excluded senior/management title.
 - [School Transport – Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/school-transport-minibus-driver-orion-academy) — Insufficient admin/service evidence.
+- [Trustee – Business Operations (Finance and Resources Committee)](https://teaching-vacancies.service.gov.uk/jobs/trustee-business-operations-finance-and-resources-committee) — No usable numeric salary.
 
 ## Safety boundary
 

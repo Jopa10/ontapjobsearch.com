@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-08
-review_fingerprint: 50dda15c2d3331736a47a55345c5db8ee4eba1e091c9e0d0ac8c4617ffcbfcfe
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: f3ccbbd9402d7fae7bdde2f801f5d308f46172f33356a91e86b7d2e0de64079f
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 21
-- Selected: 8
-- POSS awaiting decision: 3
+- Selected: 7
+- POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 10
 
@@ -68,21 +68,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B26 3HU | £13,280.00 - £14,366.00 Annually (Actual) | Attendance and Admin Assistant
-employer: St Thomas More Catholic Primary School
-closing_date: 2026-12-09T09:00:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 44912b4bc339400f7f9578c0a450c3cad9cab3c99fd8b4f609874f0b8b5d27f9
-source: Teaching Vacancies
-source_job_id: attendance-and-admin-assistant-st-thomas-more-catholic-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-and-admin-assistant-st-thomas-more-catholic-primary-school
----
-
----
-action: 
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B8 3QF | £11,246.00 - £12,445.00 Annually (Actual) | Attendance Officer
 employer: Highfield Junior and Infant School
 closing_date: 2027-01-05T23:59:00+00:00
@@ -90,7 +75,7 @@ reason: Clear admin/service title: attendance officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: fc4d4700e11e521fc4f171a404f1776151c8bd2b0e654d7a6f9485eb0444ac57
+factual_fingerprint: 0321bfe7441bdba5cbd1144d2aa570a1f1eb9e34ae999c2a413197b907b7ebfa
 source: Teaching Vacancies
 source_job_id: attendance-officer-highfield-junior-and-infant-school-birmingham-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-highfield-junior-and-infant-school-birmingham-west-midlands
@@ -105,7 +90,7 @@ reason: Clear admin/service title: attendance officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: ec7320afc224026b156b69aecb43da631bd0c8eb05a28448df12e5c77dadc54f
+factual_fingerprint: f041a26f31e727a0880d59c84af684eb735af84597691f0af36e86a8f6c4b067
 source: Teaching Vacancies
 source_job_id: attendance-officer-lakey-lane-primary-school-birmingham-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-lakey-lane-primary-school-birmingham-west-midlands
@@ -120,7 +105,7 @@ reason: Clear admin/service title: attendance officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 03e0721cc590c5c1fd79dfe75ea335a5bc60376a458a01ef7ab3a2ab5c316bfe
+factual_fingerprint: 148a3ef5ecc9fac2f033cd2737d811b0301d6dae11ebc1919f55b30e8502bf6e
 source: Teaching Vacancies
 source_job_id: attendance-officer-sutton-park-primary-sutton-coldfield-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-sutton-park-primary-sutton-coldfield-west-midlands
@@ -160,6 +145,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 ---
 action: 
+POSS | West Midlands - Birmingham & Solihull | Birmingham, B30 1LZ | £25,664.00 - £27,763.00 Annually (FTE) | Receptionist
+employer: Fioretti Trust
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 04c0add5322ffe97f90bcc9b88b220dd3a93f50eeefee8775447d51130d51650
+source: Teaching Vacancies
+source_job_id: receptionist-fioretti-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-fioretti-trust
+---
+
+---
+action: 
 POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B43 6LN | £26,427.00 - £26,847.00 Annually (FTE) | School Administrator
 employer: Holy Name Catholic Primary School
 closing_date: 2026-12-14T09:00:00+00:00
@@ -194,15 +194,15 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## HARD_PASS
 
-- [Administration](https://teaching-vacancies.service.gov.uk/jobs/administration-st-francis-catholic-primary-school) — Insufficient admin/service evidence.
+- [Administrative Support - SEND and Safeguarding](https://teaching-vacancies.service.gov.uk/jobs/administrative-support-send-and-safeguarding) — Insufficient admin/service evidence.
 - [Attendance Welfare Officer - Term Time Plus 2 Weeks / 37 Hours per week](https://teaching-vacancies.service.gov.uk/jobs/attendance-welfare-officer-term-time-plus-2-weeks-37-hours-per-week-tudor-grange-academy-kingshurst-birmingham) — Insufficient admin/service evidence.
-- [Communication and Engagement Officer (Fixed term Maternity cover)](https://teaching-vacancies.service.gov.uk/jobs/communication-and-engagement-officer-fixed-term-maternity-cover) — Insufficient admin/service evidence.
+- [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-703d0004-3cb7-49e8-a231-89384557a629) — No usable numeric salary.
 - [Cover Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/cover-co-ordinator-langley-school) — Insufficient admin/service evidence.
 - [Data Manager – Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/data-manager-maternity-cover-king-edward-vi-camp-hill-school-for-girls) — Excluded senior/management title.
 - [Finance Systems and Project Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-systems-and-project-manager) — Excluded senior/management title.
-- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-pa-community-trust) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-bloomsbury-nursery-school-birmingham-west-midlands) — Excluded senior/management title.
-- [Regional Commercial Procurement Manager](https://teaching-vacancies.service.gov.uk/jobs/regional-commercial-procurement-manager-e15d4a7c-6c63-4d75-990a-2e0fe01305d0) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-our-lady-of-the-wayside-catholic-primary-school) — Excluded senior/management title.
+- [Regional Commercial Procurement Manager](https://teaching-vacancies.service.gov.uk/jobs/regional-commercial-procurement-manager-510f98c5-b4e9-40fb-8169-32302cef9d1e) — Excluded senior/management title.
 - [Senior School Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-school-administrator-st-anne-s-catholic-primary-school) — Excluded senior/management title.
 
 ## Safety boundary

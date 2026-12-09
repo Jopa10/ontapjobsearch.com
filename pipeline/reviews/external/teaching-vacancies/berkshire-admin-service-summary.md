@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-12-08
-review_fingerprint: 66d62dbdcade6a5e0c0c8b8b0e8e1d1d0c0141ad051a4de986d49157434d35c9
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: e589b70470b6ea2b45d36f8d5fe0410424527ce0930f73b1d6911fe4d85b119c
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,27 +14,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 19
-- Selected: 5
-- POSS awaiting decision: 5
+- Selected: 4
+- POSS awaiting decision: 6
 - Excluded: 0
 - Hard pass: 9
 
 ## SELECTED
-
----
-action: 
-SELECTED | Berkshire | Reading, South East, RG4 8LR | Associate 3 actual £14,983 - £17,174 | Administrative Assistant
-employer: Highdown School and Sixth Form Centre
-closing_date: 2026-12-21T09:30:59+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 53d31f63eeeb4b41d9e1493053503d9696427b5064c416c40853f9ec84d2b19f
-source: Teaching Vacancies
-source_job_id: administrative-assistant-highdown-school-and-sixth-form-centre
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-highdown-school-and-sixth-form-centre
----
 
 ---
 action: 
@@ -97,6 +82,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/welfare-assistant-adm
 ---
 
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Berkshire | Reading, South East, RG4 8LR | Associate 3 actual £14,983 - £17,174 | Administrative Assistant
+employer: Highdown School and Sixth Form Centre
+closing_date: 2026-12-21T09:30:59+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 53d31f63eeeb4b41d9e1493053503d9696427b5064c416c40853f9ec84d2b19f
+source: Teaching Vacancies
+source_job_id: administrative-assistant-highdown-school-and-sixth-form-centre
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-highdown-school-and-sixth-form-centre
+---
 
 ---
 action: 
@@ -181,13 +181,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration
 
 - [Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-hatch-ride-primary-school) — Insufficient admin/service evidence.
 - [Finance and Administration Officer - Educational Visits](https://teaching-vacancies.service.gov.uk/jobs/finance-and-administration-officer-educational-visits) — Insufficient admin/service evidence.
+- [Finance Director](https://teaching-vacancies.service.gov.uk/jobs/finance-director-the-westgate-school) — Excluded senior/management title.
+- [Level 3 School Administrator Apprenticeship](https://teaching-vacancies.service.gov.uk/jobs/level-3-school-administrator-apprenticeship-whiteknights-primary-school) — No usable numeric salary.
 - [Medical Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/medical-administrative-assistant-castleview-primary-school) — No usable numeric salary.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-earley-st-peter-s-church-of-england-primary-school) — Excluded senior/management title.
 - [People Business Partner](https://teaching-vacancies.service.gov.uk/jobs/people-business-partner-577f8c2b-fad3-46ff-a8da-e4ded8d22d29) — Insufficient admin/service evidence.
-- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-chilton-foliat-church-of-england-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-eden-girls-school-slough-slough-berkshire) — Excluded senior/management title.
 - [School Development Officer](https://teaching-vacancies.service.gov.uk/jobs/school-development-officer) — Salary over £50k.
-- [Talent Acquisition Coordinator](https://teaching-vacancies.service.gov.uk/jobs/talent-acquisition-coordinator-maiden-erlegh-trust) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-12-08
-review_fingerprint: 4f43cd370fa615371bde591c68b159635b87fd712b2e3c70de5ecbfec587c0c6
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: b4db07c10624312e7249216eb67c5ce1c37cd96c37e0ed32644e213811fba5c2
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
+- Records: 7
 - Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
 
@@ -25,12 +25,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 action: 
 SELECTED | Cornwall | Newquay, South West, TR7 3BH | £13,216.99 Annually (Actual) National Minimum Wage for Apprentices | Business Administrator Apprentice
 employer: Newquay Tretherras
-closing_date: 2026-12-15T23:59:00+00:00
+closing_date: 2027-01-01T23:59:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: b5e515d3bdb5e235f68a8b4d8eab8432e4f8c5407379e3b57f196aa56e17b66c
+factual_fingerprint: a11268fa8264cb32e5aaf291c0324aeb4c76cd99411ee0dbe1ae5464b66391e8
 source: Teaching Vacancies
 source_job_id: business-administrator-apprentice-newquay-tretherras
 source_url: https://teaching-vacancies.service.gov.uk/jobs/business-administrator-apprentice-newquay-tretherras
@@ -76,8 +76,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-governance-admi
 
 ## HARD_PASS
 
+- [Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/administration-manager-king-charles-church-of-england-primary-school) — Excluded senior/management title.
 - [Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/minibus-driver-104babdb-863b-4900-8121-25129beb540f) — No usable numeric salary.
-- [Trust People and HR Lead](https://teaching-vacancies.service.gov.uk/jobs/trust-people-and-hr-lead) — Excluded senior/management title.
+- [People Lead](https://teaching-vacancies.service.gov.uk/jobs/people-lead-009c253c-4233-40ec-9be3-f0aee0de2eee) — Excluded senior/management title.
 - [Trust Specialist for HR (Advisor)](https://teaching-vacancies.service.gov.uk/jobs/trust-specialist-for-hr-advisor) — Insufficient admin/service evidence.
 
 ## Safety boundary

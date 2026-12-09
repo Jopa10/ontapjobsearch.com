@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-08
-review_fingerprint: 60660867a171d214f40984f01baa44d8840db50dadfd095f4c6c5ab17f783eba
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: 83d652ef1f414affe3a50d5551853eee587b005dedd255336f9de5f240026442
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 13
 - Selected: 7
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -53,6 +53,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-sh
 
 ---
 action: 
+SELECTED | Buckinghamshire | High Wycombe, South East, HP11 1PW | £26,770.00 Annually (Actual) Working term time plus inset days. | Attendance Officer
+employer: St Michael's Catholic School
+closing_date: 2026-12-31T23:59:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9176c5c283fa776018281aab7c9840f1f0391890dc82334b153a70b344648b33
+source: Teaching Vacancies
+source_job_id: attendance-officer-st-michael-s-catholic-school-high-wycombe-buckinghamshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-st-michael-s-catholic-school-high-wycombe-buckinghamshire
+---
+
+---
+action: 
 SELECTED | Buckinghamshire | Milton Keynes, South East, MK7 6BZ | £32,046.00 Annually (FTE) | Exams Officer
 employer: Kents Hill Park all-through school
 closing_date: 2027-01-06T12:00:00+00:00
@@ -70,30 +85,15 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-kents-h
 action: 
 SELECTED | Buckinghamshire | Aylesbury, HP21 8PE | £27,805.00 - £29,826.00 Annually (Actual) Bucks Pay Range 3 £27,805 - £29,826 (Annual Actual) (Full time equivalent: £29,114 - £31,230) | Governance & Compliance Administrator
 employer: Insignis Academy Trust
-closing_date: 2026-12-09T12:00:00+00:00
+closing_date: 2026-12-16T12:00:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: e3708168264b8c2ab532ec7b6259688d02eb773f97cb73aa4cf3c8bd47fc8c12
+factual_fingerprint: 3a082d06cbdf21afb024feeb0dcdfc1406346cd0529e86320069fc5cc29fc75d
 source: Teaching Vacancies
 source_job_id: governance-compliance-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-compliance-administrator
----
-
----
-action: 
-SELECTED | Buckinghamshire | Milton Keynes, South East, MK4 2JR | £26,016.00 Annually (FTE) £16,779 pro rata | Receptionist
-employer: Emerson Valley School
-closing_date: 2026-12-09T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ee50a05b09014e97c63e0be1ca1967e85aa52c63f418217a77d2b9d24ad2bd08
-source: Teaching Vacancies
-source_job_id: receptionist-emerson-valley-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-emerson-valley-school
 ---
 
 ---
@@ -149,7 +149,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-offic
 
 ## HARD_PASS
 
-- [Finance Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-administration-assistant-the-woodlands-school) — Insufficient admin/service evidence.
+- [Business Assistant](https://teaching-vacancies.service.gov.uk/jobs/business-assistant-stanton-school-milton-keynes-buckinghamshire) — No usable numeric salary.
+- [Personal Assistant to the Executive Headteacher](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-the-executive-headteacher) — No usable numeric salary.
 - [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-loughton-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-hanslope-primary-school) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-stocklake-park-community-school) — Excluded senior/management title.

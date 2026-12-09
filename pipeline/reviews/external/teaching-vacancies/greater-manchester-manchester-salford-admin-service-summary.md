@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-08
+review_date: 2026-12-09
 review_fingerprint: ffa4ae308210b3ec20eb2c0d9bb81d727d322701a83140bde75d874e08224957
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -119,12 +119,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-adminis
 
 ## HARD_PASS
 
-- [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-bb507464-eaeb-495d-966e-b72ec4e31ecf) — Excluded senior/management title.
+- [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-ec43ac77-5fc0-4e7d-9857-e2c5e9f42533) — Excluded senior/management title.
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-kings-academy-trust) — Excluded senior/management title.
-- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-loreto-college) — Insufficient admin/service evidence.
+- [Headteacher's PA](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-saint-paul-s-catholic-high-school) — Out-of-scope occupation: teacher, headteacher.
 - [Level 2 Academy Admin](https://teaching-vacancies.service.gov.uk/jobs/level-2-academy-admin) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-consilium-academies) — Insufficient admin/service evidence.
-- [Senior Administration Lead](https://teaching-vacancies.service.gov.uk/jobs/senior-administration-lead) — Excluded senior/management title.
+- [School Business Manager (Alternative Provision)](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-alternative-provision) — Excluded senior/management title.
 
 ## Safety boundary
 

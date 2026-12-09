@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-08
-review_fingerprint: e8d31719169f458720d79b3a5c8ff49999188b4fa8627ea0b3d4256dc9a18ce9
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: c176e2564d979ab693978e8668629fe1a431fb8701ed579e5f0d4a755afb1ea4
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 19
-- Selected: 7
+- Selected: 8
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 8
 
 ## SELECTED
 
@@ -94,6 +94,21 @@ factual_fingerprint: 0548b89dcd6a5c26b6f54cbd5423d5ee657270a1bf4e8031ae07f36e27a
 source: Teaching Vacancies
 source_job_id: receptionist-administration-assistant-monkshouse-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administration-assistant-monkshouse-primary-academy
+---
+
+---
+action: 
+SELECTED | Lincolnshire | Sleaford, East Midlands, NG34 7PP | £14,742.00 - £15,714.00 Annually (Actual) NJC Scale 4, pts 7-11 | Recruitment & HR Administrator
+employer: St George's Academy
+closing_date: 2027-01-07T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: daddc75c0bec004c965f15b0d740af362df0fde663609d4657805f8d8c2d6a22
+source: Teaching Vacancies
+source_job_id: recruitment-hr-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-hr-administrator
 ---
 
 ---
@@ -186,7 +201,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-8
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-e6664367-3eb0-42c0-9724-283bf6ac70a0) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-lincolnshire-gateway-academies-trust) — Insufficient admin/service evidence.
 - [Purchase Ledger Clerk](https://teaching-vacancies.service.gov.uk/jobs/purchase-ledger-clerk-the-priory-federation-of-academies-lincoln-not-recorded) — Insufficient admin/service evidence.
-- [School Bursar](https://teaching-vacancies.service.gov.uk/jobs/school-bursar-cliffedale-primary-school-grantham-lincolnshire) — No usable numeric salary.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-94639f43-afdf-4d30-814e-ee88e46739ac) — Excluded senior/management title.
 
 ## Safety boundary

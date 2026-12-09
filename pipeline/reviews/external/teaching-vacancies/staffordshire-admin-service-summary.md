@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Staffordshire
 
-review_date: 2026-12-08
-review_fingerprint: e16e480de63cb233e897919d0a9efa4587c323be4787f9268e782ff7dfc7f5b7
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: 9aeb95a687bd56d9d0dd34e36ea90ad2c16a9c63145bdcd0a663f5864ceef074
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Staffordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
-- Selected: 3
+- Records: 7
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 5
@@ -49,21 +49,6 @@ factual_fingerprint: 16b436e7e5f0802e46113edf3a788b53e01c8c74d8b886cc04d6e0fe179
 source: Teaching Vacancies
 source_job_id: administration-assistant-for-send
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-for-send
----
-
----
-action: 
-SELECTED | Staffordshire | Tamworth, West Midlands, B78 1QT | £22,227.00 - £22,576.00 Annually (Actual) | School Receptionist
-employer: The Polesworth School
-closing_date: 2026-12-09T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: b5f161cdc7f17991bbd236f1a6afd6b24f876dd43d8e4003293349257c099686
-source: Teaching Vacancies
-source_job_id: school-receptionist-the-polesworth-school-tamworth-staffordshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-the-polesworth-school-tamworth-staffordshire
 ---
 
 ## POSS — choose SELECT or EXCLUDE

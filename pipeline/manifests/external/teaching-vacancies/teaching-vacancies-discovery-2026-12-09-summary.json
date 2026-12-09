@@ -1,0 +1,101 @@
+{
+  "contract_version": "teaching-vacancies-national-v3",
+  "generated_at": "2026-12-09T21:50:31+00:00",
+  "run_date": "2026-12-09",
+  "source": "Teaching Vacancies",
+  "source_scope": "England-wide; no Ontap regional restriction",
+  "full_sweeps": 1,
+  "route_audit_retry_delays_seconds": [
+    2.0,
+    5.0
+  ],
+  "records": 561,
+  "detail_records_discovered": 561,
+  "detail_failures_quarantined": 0,
+  "detail_failure_threshold": 15,
+  "detail_failures": [],
+  "detail_listing_race_404s": [],
+  "manifest_sha256": "ec399450a4b961a86fce27e1df37de3d726b6d10dfc6cf5affd65a57cd96d8d3",
+  "routes": [
+    {
+      "name": "administration-category",
+      "query": "Administration, HR, data and finance",
+      "url": "https://teaching-vacancies.service.gov.uk/administration-hr-data-finance-jobs",
+      "reported_total": 524,
+      "pages_fetched": 53,
+      "listing_occurrences": 524,
+      "unique_urls": 524,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:administrator",
+      "query": "administrator",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=administrator",
+      "reported_total": 122,
+      "pages_fetched": 13,
+      "listing_occurrences": 122,
+      "unique_urls": 115,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:administrative",
+      "query": "administrative",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=administrative",
+      "reported_total": 26,
+      "pages_fetched": 3,
+      "listing_occurrences": 26,
+      "unique_urls": 26,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:receptionist",
+      "query": "receptionist",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=receptionist",
+      "reported_total": 31,
+      "pages_fetched": 4,
+      "listing_occurrences": 31,
+      "unique_urls": 31,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:office",
+      "query": "office",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=office",
+      "reported_total": 34,
+      "pages_fetched": 4,
+      "listing_occurrences": 34,
+      "unique_urls": 34,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:business support",
+      "query": "business support",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=business+support",
+      "reported_total": 21,
+      "pages_fetched": 3,
+      "listing_occurrences": 21,
+      "unique_urls": 20,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:exams officer",
+      "query": "exams officer",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=exams+officer",
+      "reported_total": 7,
+      "pages_fetched": 1,
+      "listing_occurrences": 7,
+      "unique_urls": 7,
+      "audit_attempts": 1
+    },
+    {
+      "name": "keyword:personal assistant",
+      "query": "personal assistant",
+      "url": "https://teaching-vacancies.service.gov.uk/jobs?keyword=personal+assistant",
+      "reported_total": 15,
+      "pages_fetched": 2,
+      "listing_occurrences": 15,
+      "unique_urls": 15,
+      "audit_attempts": 1
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-08
-review_fingerprint: 0507dcf8ff326c189f1e7ac2ae4f282b745851e6492d42c203b75e7450000b2e
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: 60705a7907cba7a22f2f4f4df036f6a347538f0cb714a884e4f872cbd4bb959c
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 74
-- Selected: 14
+- Records: 69
+- Selected: 13
 - POSS awaiting decision: 11
 - Excluded: 0
-- Hard pass: 49
+- Hard pass: 45
 
 ## SELECTED
 
@@ -34,21 +34,6 @@ factual_fingerprint: de90e85f5cb746f680441df5ebb359e8e93fc9eab4b5f8cbac16dd27dc3
 source: Teaching Vacancies
 source_job_id: admin-assistant-staples-road-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-staples-road-primary-school
----
-
----
-action: 
-SELECTED | London | London, London, N8 9JF | £33609 - £35109 | Administrator for Intervention for Additional Learning
-employer: Hornsey School for Girls
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 9d4aadf3e0c642873ae2c52f1528e084a103bd52ef5cea22a56ed9c6f4f1e760
-source: Teaching Vacancies
-source_job_id: administrator-for-intervention-for-additional-learning
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-for-intervention-for-additional-learning
 ---
 
 ---
@@ -325,17 +310,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-admi
 
 ---
 action: 
-POSS | London | Romford, RM1 2RR | £25,782.00 Annually (Actual) | Finance Officer
-employer: Life Education Trust
-closing_date: 2026-12-09T09:00:00+00:00
+POSS | London | London, SE28 8AT | £30,408.00 - £32,655.00 Annually (Actual) | Finance Assistant
+employer: Polymat
+closing_date: 2027-01-03T23:59:00+00:00
 reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 13ff787b594045a82bd7516c27bc3f1a8bd3a16dc0091a07f095a231eade5c90
+factual_fingerprint: 9cd0fc31193966e5123d2c91282d6e27e67bb5658277d08486832e9928873656
 source: Teaching Vacancies
-source_job_id: finance-officer-life-education-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-life-education-trust
+source_job_id: finance-assistant-bee7c77d-cfaf-449c-9ce6-9d756e6ad677
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-bee7c77d-cfaf-449c-9ce6-9d756e6ad677
 ---
 
 ---
@@ -415,7 +400,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Duke of Edinburgh Coordinator](https://teaching-vacancies.service.gov.uk/jobs/duke-of-edinburgh-coordinator) — Insufficient admin/service evidence.
 - [Education Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/education-welfare-officer-hatch-end-high-school) — Insufficient admin/service evidence.
 - [Employee Relations Caseworker](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-caseworker) — Salary over £50k.
-- [Employee Relations Specialist (x2)](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-specialist-x2) — Salary over £50k.
+- [Examinations and Student Support Officer](https://teaching-vacancies.service.gov.uk/jobs/examinations-and-student-support-officer) — Insufficient admin/service evidence.
 - [Federation Senior Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-senior-administration-officer) — Excluded senior/management title.
 - [Finance & HR Support Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-support-officer) — No usable numeric salary.
 - [Finance Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-rutlish-school) — No usable numeric salary.
@@ -428,11 +413,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [HR/Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-officer-hasmonean-multi-academy-trust) — Insufficient admin/service evidence.
 - [Inclusion Senior Learning Support Practitioner](https://teaching-vacancies.service.gov.uk/jobs/inclusion-senior-learning-support-practitioner) — Excluded senior/management title.
-- [Lead Attendance Officer/Receptionist](https://teaching-vacancies.service.gov.uk/jobs/lead-attendance-officer-receptionist) — Excluded senior/management title.
 - [Learner Progress Coach - Construction](https://teaching-vacancies.service.gov.uk/jobs/learner-progress-coach-construction) — Out-of-scope occupation: coach.
 - [Learner Services Advisor](https://teaching-vacancies.service.gov.uk/jobs/learner-services-advisor) — Insufficient admin/service evidence.
-- [Multisite HR Manager](https://teaching-vacancies.service.gov.uk/jobs/multisite-hr-manager) — Excluded senior/management title.
-- [Multisite HR Manager](https://teaching-vacancies.service.gov.uk/jobs/multisite-hr-manager-coombe-wood-school) — Excluded senior/management title.
 - [Office Manager and PA to Principal](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-pa-to-principal) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
@@ -441,17 +423,16 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [People Manager](https://teaching-vacancies.service.gov.uk/jobs/people-manager-oasis-community-learning) — Excluded senior/management title.
 - [Project Manager](https://teaching-vacancies.service.gov.uk/jobs/project-manager-capel-manor-college) — Excluded senior/management title.
 - [Receptionist](https://teaching-vacancies.service.gov.uk/jobs/receptionist-harris-federation) — Confirmed JobG8 duplicate.
-- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-olive-school-hackney) — Excluded senior/management title.
+- [Safer Recruitment Compliance Manager](https://teaching-vacancies.service.gov.uk/jobs/safer-recruitment-compliance-manager) — Excluded senior/management title.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-arts-and-media-school-islington) — Excluded senior/management title.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-regina-coeli-catholic-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-sherwood-school) — Excluded senior/management title.
 - [School Business Manager (SBM)](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-sbm-b85c7374-c434-4199-a93d-42b8a463bb41) — Excluded senior/management title.
 - [School Business Manager - Fixed Term Appointment](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-fixed-term-appointment) — Excluded senior/management title.
-- [Schools Liaison and Engagement Officer (6 month-FTC)](https://teaching-vacancies.service.gov.uk/jobs/schools-liaison-and-engagement-officer-6-month-ftc) — No usable numeric salary.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-watling-park-school) — Excluded senior/management title.
-- [Senior People Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/senior-people-operations-manager) — Excluded senior/management title.
 - [Student Engagement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/student-engagement-coordinator-croydon-college) — No usable numeric salary.
 - [Student Support Team Leader](https://teaching-vacancies.service.gov.uk/jobs/student-support-team-leader-riddlesdown-collegiate) — Excluded senior/management title.
 - [Trainee School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trainee-school-business-manager-parkside-community-primary-school) — Excluded senior/management title.
-- [Trust Wide Admissions Officer and Executive Assistant](https://teaching-vacancies.service.gov.uk/jobs/trust-wide-admissions-officer-and-executive-assistant) — No usable numeric salary.
 - [Website Content and Communications Manager](https://teaching-vacancies.service.gov.uk/jobs/website-content-and-communications-manager) — Confirmed JobG8 duplicate.
 
 ## Safety boundary

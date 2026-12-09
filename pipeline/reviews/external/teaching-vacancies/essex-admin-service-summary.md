@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-08
-review_fingerprint: 163c7c7005b865a2c31c6ecc47af6cf55179febcdf56c52cd6ba1d53b6a351ec
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: d2414d47f74897befbf3b6b15de1969c55520e48ce2e71dc13f3f94fbfb11a4f
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 1
+- Records: 11
+- Selected: 2
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 6
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 7955d09d38d81f6119fddd5296c7e10bdcf6c0c99cff7535d0b6807d117
 source: Teaching Vacancies
 source_job_id: admin-assistant-sutton-house-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-sutton-house-academy
+---
+
+---
+action: 
+SELECTED | Essex | Harwich, East of England, CO12 3TG | £38,144.00 - £42,083.00 Annually (Actual) Local Goverment | Personal Assistant to Headteacher
+employer: Harwich and Dovercourt High School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: personal assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a2c6a93f85219bbd16c140860ca1003ce76854d48090bece8e8bb70e9ea1560b
+source: Teaching Vacancies
+source_job_id: personal-assistant-to-headteacher-harwich-and-dovercourt-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-headteacher-harwich-and-dovercourt-high-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -89,14 +104,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/site-administrator-ph
 
 ## HARD_PASS
 
-- [Attendance Assistant - 1 Year Fixed](https://teaching-vacancies.service.gov.uk/jobs/attendance-assistant-1-year-fixed) — Insufficient admin/service evidence.
 - [Business Manager](https://teaching-vacancies.service.gov.uk/jobs/business-manager-bournemouth-park-academy) — Excluded senior/management title.
 - [Director of Human Resources and Operations](https://teaching-vacancies.service.gov.uk/jobs/director-of-human-resources-and-operations-windmill-schools-trust) — Excluded senior/management title.
-- [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-the-diocese-of-chelmsford-vine-schools-trust-chelmsford-not-recorded) — Insufficient admin/service evidence.
-- [HR Manager (fixed term contract from 01.04.27)](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-fixed-term-contract-from-01-04-27) — Excluded senior/management title.
+- [HR Manager (fixed term contract from 01.04.27)](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-fixed-term-contract-from-01-04-27-southend-high-school-for-boys) — Excluded senior/management title.
 - [Inclusion and Attendance Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/inclusion-and-attendance-administration-assistant) — Insufficient admin/service evidence.
 - [Senior PA to Leadership Team and Inclusion Coordinator](https://teaching-vacancies.service.gov.uk/jobs/senior-pa-to-leadership-team-and-inclusion-coordinator-anglo-european-school-ingatestone-essex) — Excluded senior/management title.
-- [Support Manager](https://teaching-vacancies.service.gov.uk/jobs/support-manager-9717fa2a-6a09-4d93-95dd-fd199e177c93) — Excluded senior/management title.
+- [Support Manager](https://teaching-vacancies.service.gov.uk/jobs/support-manager-2bfc52ed-2a5d-4c93-8854-73ea3f951c6f) — Excluded senior/management title.
 
 ## Safety boundary
 

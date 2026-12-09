@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-12-08
-review_fingerprint: 5783704b2386f209e369ee1e87ef75e6658069b6e015f7a8d881c2076fa52cee
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: b51bfe9f0c058b2da8574146df2fdc6916bbf063470137ea3cbe61b114ab44b3
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 1
+- Records: 7
+- Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 4
@@ -34,6 +34,21 @@ factual_fingerprint: 90f37172c34a1dfe82bdb296311a002a7bfd855bfe025ff8eb91e3bad86
 source: Teaching Vacancies
 source_job_id: admin-assistant-student-services-reception-support-murray-park-community-school-derby-derbyshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-student-services-reception-support-murray-park-community-school-derby-derbyshire
+---
+
+---
+action: 
+SELECTED | Derbyshire | Derby, East Midlands, DE24 3AR | £29,886.00 - £32,390.00 Annually (FTE) Pay Scale 5: £29,127 - £31,568 pro rata (£29,886 - £32,390 FTE) | PA to the Headteacher
+employer: City of Derby Academy
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: pa to
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 376644d3c35a54d030668efbb321cf97c12cbe7653a0fafd39c6d5e0cbec64b3
+source: Teaching Vacancies
+source_job_id: pa-to-the-headteacher-city-of-derby-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-the-headteacher-city-of-derby-academy
 ---
 
 ## POSS — choose SELECT or EXCLUDE

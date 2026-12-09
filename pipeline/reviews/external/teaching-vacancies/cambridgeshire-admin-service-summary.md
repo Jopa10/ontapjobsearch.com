@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-08
-review_fingerprint: cb3c815bb77c0eb0a59ff5f4897cfff5c04f9d321219a12dcb61ebaf5f85d3c0
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+review_date: 2026-12-09
+review_fingerprint: 2c8d827aed53630530d11f16206aa7684321fdaacf9a37e5ed0e3bd5c6cbff6e
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 4
-- POSS awaiting decision: 1
+- Records: 12
+- Selected: 2
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 8
 
 ## SELECTED
 
@@ -51,36 +51,6 @@ source_job_id: administrator-ormiston-bushfield-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-ormiston-bushfield-academy
 ---
 
----
-action: 
-SELECTED | Cambridgeshire | Peterborough, PE3 6SB | £35,000.00 - £40,000.00 Annually (Actual) | Admissions Officer
-employer: United Learning Trust
-closing_date: 2026-12-08T23:59:00+00:00
-reason: Clear admin/service title: admissions officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2fb3a1f7fae592b1e3d5c3ee43895e3e8d41243f3c37f01febb11343c1b801ac
-source: Teaching Vacancies
-source_job_id: admissions-officer-united-learning-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admissions-officer-united-learning-trust
----
-
----
-action: 
-SELECTED | Cambridgeshire | Cambridge, East of England, CB25 0LG | Point 3 (£25,614 FTE) | Office Administrator
-employer: Swaffham Prior Church of England Primary School
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 10e9641e5ad9ea77c72d34848f24b38ea9963a7c52827ebe067337719572d5b8
-source: Teaching Vacancies
-source_job_id: office-administrator-6bbd8b34-e657-4eca-8ed8-31f0e14419f7
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-6bbd8b34-e657-4eca-8ed8-31f0e14419f7
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -98,18 +68,30 @@ source_job_id: legal-support-officer-meridian-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/legal-support-officer-meridian-trust
 ---
 
+---
+action: 
+POSS | Cambridgeshire | Cambridge, East of England, CB25 0LG | Point 3 (£25,614 FTE) | Office Administrator
+employer: Swaffham Prior Church of England Primary School
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 43a5e51f1d214a93ceb946562807f0e5a302c2d96b50ecc95727bdcc27bc003e
+source: Teaching Vacancies
+source_job_id: office-administrator-22b80f2d-ce0e-4bda-99a2-7fe4d46f4aa9
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-22b80f2d-ce0e-4bda-99a2-7fe4d46f4aa9
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
 
 ## HARD_PASS
 
-- [Administration Assistant Intern (6-weeks)](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-intern-6-weeks) — No usable numeric salary.
-- [Assistant Finance Associate](https://teaching-vacancies.service.gov.uk/jobs/assistant-finance-associate-grace-schools) — Insufficient admin/service evidence.
 - [Exams and Analytics Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-and-analytics-officer) — Insufficient admin/service evidence.
 - [Exams and Cover Assistant](https://teaching-vacancies.service.gov.uk/jobs/exams-and-cover-assistant) — Insufficient admin/service evidence.
-- [Exams and Data Intern (6-weeks)](https://teaching-vacancies.service.gov.uk/jobs/exams-and-data-intern-6-weeks) — No usable numeric salary.
-- [Investigating Officer](https://teaching-vacancies.service.gov.uk/jobs/investigating-officer) — No usable numeric salary.
+- [Finance & Operations Manager (School Business Lead)](https://teaching-vacancies.service.gov.uk/jobs/finance-operations-manager-school-business-lead) — Excluded senior/management title.
 - [Personal Assistant to Headteacher and Senior Leadership Team](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-headteacher-and-senior-leadership-team-st-john-fisher-catholic-high-school-peterborough-cambridgeshire) — Excluded senior/management title.
 - [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-7f471f70-6f4d-44e8-955b-d8a74afc83ef) — Insufficient admin/service evidence.
 - [Resolutions and Complaints Manager](https://teaching-vacancies.service.gov.uk/jobs/resolutions-and-complaints-manager) — Excluded senior/management title.

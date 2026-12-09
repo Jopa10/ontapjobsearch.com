@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Gloucestershire
 
-review_date: 2026-12-08
+review_date: 2026-12-09
 review_fingerprint: 1b338686bbdac09be6337b178700e1d0df21a10181149e31e58a19c2adf6f38a
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Gloucestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 5
 - Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
@@ -61,6 +61,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-admin-assistant-wa
 
 ## HARD_PASS
 
+- [Customer Experience Officer (Reception)](https://teaching-vacancies.service.gov.uk/jobs/customer-experience-officer-reception) — Insufficient admin/service evidence.
 - [Finance Officer - Accounting Technician](https://teaching-vacancies.service.gov.uk/jobs/finance-officer-accounting-technician-corinium-education-trust) — Out-of-scope occupation: technician.
 - [HR Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-apprentice-the-athelstan-trust) — Insufficient admin/service evidence.
 

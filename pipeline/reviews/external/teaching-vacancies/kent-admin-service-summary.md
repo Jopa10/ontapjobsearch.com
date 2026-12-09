@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-12-08
+review_date: 2026-12-09
 review_fingerprint: eff5e8e1862358557fae4c1e23709da12f66a982273d2172d2186705492894d8
-routing_manifest_sha256: 8031f7e43f121624db9e037e46d81997350f0b520ebb08c0965d961c72377fa2
+routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE
@@ -89,7 +89,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administra
 
 ## HARD_PASS
 
-- [HR & Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-officer-the-howard-academy-trust) — Insufficient admin/service evidence.
+- [Agency/Bank Staff Coordinator](https://teaching-vacancies.service.gov.uk/jobs/agency-bank-staff-coordinator) — Insufficient admin/service evidence.
 - [People Officer- Employee Relations & Compliance](https://teaching-vacancies.service.gov.uk/jobs/people-officer-employee-relations-compliance-the-university-of-kent-academies-trust-gillingham-not-recorded) — Insufficient admin/service evidence.
 
 ## Safety boundary
