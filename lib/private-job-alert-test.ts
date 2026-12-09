@@ -2,7 +2,7 @@ import { createHash, createHmac } from "node:crypto";
 
 export const PRIVATE_TEST_EMAIL = "jpbt801@gmail.com";
 export const PRIVATE_TEST_EMAILS: readonly string[] = [PRIVATE_TEST_EMAIL];
-export const ALERT_SIGNUP_TEST_BRANCH = "feat/cpc-alert-neon-signup";
+export const ALERT_SIGNUP_TEST_BRANCH = "feat/email-integration-dec09";
 const TEST_BRANCH = ALERT_SIGNUP_TEST_BRANCH;
 
 type Env = Record<string, string | undefined>;
