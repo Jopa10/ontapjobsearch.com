@@ -17,7 +17,7 @@ on:
         required: false
         type: string
   push:
-    branches: [feat/email-integration-dec09]
+    branches: [feat/email-integration-dec09, feat/production-private-email-dec09]
     paths:
       - pipeline/scripts/send_cpc_job_alerts.py
       - pipeline/scripts/read_neon_alert_preferences.mjs
@@ -44,7 +44,7 @@ permissions:
 
 jobs:
   verify:
-    if: github.ref == 'refs/heads/feat/email-integration-dec09'
+    if: github.ref == 'refs/heads/feat/email-integration-dec09' || github.ref == 'refs/heads/feat/production-private-email-dec09'
     runs-on: ubuntu-latest
     environment: ontap-brevo-private-test
     steps:
@@ -70,6 +70,7 @@ jobs:
           python -m py_compile pipeline/scripts/stage_private_manual_jobs.py
           npx tsx --test tests/job-alert-signup.test.ts tests/neon-email-alerts.test.ts tests/private-job-alert-test.test.ts tests/cpc-job-alerts.test.ts
       - name: Read the private recipient's saved preferences from Preview Neon
+        if: github.ref == 'refs/heads/feat/email-integration-dec09'
         id: preview_neon_read
         env:
           ONTAP_EMAIL_PREVIEW_DATABASE_URL: ${{ secrets.ONTAP_EMAIL_PREVIEW_DATABASE_URL }}
