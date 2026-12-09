@@ -75,6 +75,7 @@ jobs:
       - name: Compile frontend and check browser authorization
         if: github.ref == 'refs/heads/feat/production-email-sender-tracking'
         run: |
+          npx tsx scripts/generate-search-index.ts
           npx prisma generate
           npx tsc --noEmit
           npx tsx --test tests/private-alert-browser.test.ts
