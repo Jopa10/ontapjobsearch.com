@@ -3,7 +3,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { Pool } from "pg";
 
 const env = process.env;
-if (env.GITHUB_REF !== "refs/heads/feat/cpc-alert-neon-signup" ||
+if (env.GITHUB_REF !== "refs/heads/feat/email-integration-dec09" ||
     env.GITHUB_WORKFLOW !== "Private CPC daily matching test" ||
     env.ONTAP_EMAIL_PREVIEW_NEON_PROJECT_ID !== "withered-bread-65990253") {
   throw new Error("Alert sample writes require the private Preview workflow.");
