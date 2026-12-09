@@ -2,7 +2,7 @@ import { Pool } from "pg";
 import { writeFile } from "node:fs/promises";
 
 const EMAIL = "jpbt801@gmail.com";
-const expectedBranch = "refs/heads/feat/cpc-alert-neon-signup";
+const expectedBranch = "refs/heads/feat/email-integration-dec09";
 if (process.env.GITHUB_REF !== expectedBranch ||
     process.env.GITHUB_WORKFLOW !== "Private CPC daily matching test") {
   throw new Error("Neon alert reads are restricted to the Preview private-test workflow.");
