@@ -168,7 +168,7 @@ class PrivateDailyTests(unittest.TestCase):
             "ALERT_CONSENT_AT": "2026-10-22", "ALERT_CONSENT_VERSION": "v1"}}
         self.job = {"job_id": "new-job", "title": "Accounts Assistant", "location": "Leeds"}
 
-    def run_private(self, dry_run, contact=None, list_id=3, branch="refs/heads/feat/cpc-alert-neon-signup", workflow="", verified_sha=None, matched_sample=False, recipient=None, neon_preferences=None, neon_consent_action="granted", reservation=""):
+    def run_private(self, dry_run, contact=None, list_id=3, branch="refs/heads/feat/email-integration-dec09", workflow="", verified_sha=None, matched_sample=False, recipient=None, neon_preferences=None, neon_consent_action="granted", reservation=""):
         import argparse
         from unittest.mock import patch
         from scripts.send_cpc_job_alerts import private_daily_test
