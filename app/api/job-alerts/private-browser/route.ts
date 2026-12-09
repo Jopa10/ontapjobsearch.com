@@ -1,27 +1,9 @@
-import { createHmac, timingSafeEqual } from "node:crypto";
+import { matches, expectedToken, privateBrowserAuthorized } from "@/lib/private-alert-browser";
 import { NextRequest, NextResponse } from "next/server";
 import { productionPrivateAlertEnabled } from "@/lib/private-job-alert-test";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
-
-function matches(a: string, b: string): boolean {
-  const left = Buffer.from(a);
-  const right = Buffer.from(b);
-  return left.length === right.length && timingSafeEqual(left, right);
-}
-
-function expectedToken(secret: string): string {
-  return createHmac("sha256", secret).update("ontap-private-alert-browser-v1").digest("hex");
-}
-
-export function privateBrowserAuthorized(request: NextRequest): boolean {
-  const secret = process.env.ONTAP_PRIVATE_ALERT_BROWSER_SECRET;
-  const token = request.cookies.get("ontap_private_alert_test")?.value || "";
-  const enabled = Boolean(productionPrivateAlertEnabled(process.env) && secret &&
-    matches(token, expectedToken(secret)));
-  return enabled;
-}
 
 export async function GET(request: NextRequest) {
   return NextResponse.json({ enabled: privateBrowserAuthorized(request) }, { headers: { "Cache-Control": "private, no-store" } });
