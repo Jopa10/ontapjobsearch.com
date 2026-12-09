@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-12-08
-review_fingerprint: 53076542c6ea9959161f52802ec683e6cf739473ecb7956928cb22c60c7a8a50
+review_date: 2026-12-09
+review_fingerprint: 184c67eea060d7b90e69029610f2ef274d464783879d20ea0e0b4ca045138752
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,9 +10,9 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-08T18:57:38+00:00
+Run generated: 2026-12-09T21:32:49+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 1055
+JobG8 comparison rows: 1035
 Approved NEJobs comparison rows: 0
 
 ## Funnel
@@ -21,17 +21,17 @@ Approved NEJobs comparison rows: 0
 - Detail pages fetched successfully: 2
 - Detail failures/listing fallbacks: 0
 - Obvious hard passes not detail-fetched: 13
-- Tees Valley explicitly excluded: 2
-- Outside or unmapped geography excluded: 4
-- Generic/derived geography rows requiring review: 1
-- Retained target candidates: 9
+- Tees Valley explicitly excluded: 0
+- Outside or unmapped geography excluded: 3
+- Generic/derived geography rows requiring review: 0
+- Retained target candidates: 12
 
 ## Outcomes
 - HC: 0
-- POSS: 5
-- HARD_PASS: 4
+- POSS: 4
+- HARD_PASS: 8
 - Final selected after remembered/manual actions: 0
-- Final POSS awaiting decision: 5
+- Final POSS awaiting decision: 4
 - Manually excluded: 0
 ## Detail diagnostics
 - No unresolved detail-page failures.
@@ -42,19 +42,6 @@ Approved NEJobs comparison rows: 0
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action:
-POSS | North East | Hybrid. Home based and quarterly at The Copthorne Hotel. | £3,000 Per Annum | Trust Administrator (Freelance)
-employer: St Nicholas' Educational Trust
-closing_date: Friday, January 8, 2027 - 09:00
-geography: GENERIC_REVIEW — generic VONNE location requires manual North East check
-reason: North East geography is generic or derived and requires review
-source: VONNE
-tracking_key: vonne-173824
-vacancy_fingerprint: 5b2f2362891a67af7b5767bee69b3b6db79bd9975f2a27410f5f64da4c6a15e9
-source_job_id: 173824
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173824
----
 ---
 action:
 POSS | North East - Tyneside, Wearside & Northumberland | Gateshead | £33,323 | Energy Team Leader
@@ -70,19 +57,6 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173839
 ---
 ---
 action:
-POSS | North East - Tyneside, Wearside & Northumberland | Gateshead | £ Per Annum | Lead change. Shape services. Make a lasting difference.
-employer: Head of Advice Services (Legal and Regulated)
-closing_date: 08 January 2027
-geography: CONFIRMED — location: exact area
-reason: transferable title with specialist or borderline wording: lead
-source: VONNE
-tracking_key: vonne-173844
-vacancy_fingerprint: 0fe444f9d7a267842055bcb4f5080000cd0647b4697bb33227978bc8da09bdc3
-source_job_id: 173844
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173844
----
----
-action:
 POSS | North East - Tyneside, Wearside & Northumberland | Tyne and Wear | £29,199 Per Annum | Project Coordinator
 employer: Citizens Advice Gateshead
 closing_date: Monday, January 11, 2027 - 09:00
@@ -93,6 +67,19 @@ tracking_key: vonne-173841
 vacancy_fingerprint: 09dda5001204e189a2287478e672c307e3bb1123bd90f3f402544a8af3db04d4
 source_job_id: 173841
 source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173841
+---
+---
+action:
+POSS | North East - Tyneside, Wearside & Northumberland | Tyne and Wear | £27,000 to 28,000 Per Annum | SEN & Disability Coordinator
+employer: Foundation of Light
+closing_date: Monday, January 4, 2027 - 00:00
+geography: CONFIRMED — location: approved location fallback
+reason: provisional transferable-office review
+source: VONNE
+tracking_key: vonne-173846
+vacancy_fingerprint: d7f4db96b9cc7e3dce2001e1dbecd8476a7f42d2e58b66eb8a8f7553d8def14a
+source_job_id: 173846
+source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173846
 ---
 ---
 action:
@@ -116,7 +103,11 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173828
 - [Chief Executive](https://www.vonne.org.uk/vonne-jobs-details?cid=173826) — out-of-scope VONNE occupation.
 - [Community Cohesion Manager (Premier League Programmes)](https://www.vonne.org.uk/vonne-jobs-details?cid=173833) — out-of-scope VONNE occupation.
 - [Community Debt Adviser - Money Advice Team](https://www.vonne.org.uk/vonne-jobs-details?cid=173840) — insufficient service-admin evidence.
+- [Head of Advice Services (Legal and Regulated)](https://www.vonne.org.uk/vonne-jobs-details?cid=173844) — out-of-scope VONNE occupation.
 - [Head of Finance, Governance & Resources](https://www.vonne.org.uk/vonne-jobs-details?cid=173512) — out-of-scope VONNE occupation.
+- [Inclusion Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173847) — out-of-scope VONNE occupation.
+- [Individual Giving Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173850) — out-of-scope VONNE occupation.
+- [MATERNITY COVER Children & Young People’s Outreach Counsellor/Play Therapist, Northumberland (Part-Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173851) — insufficient service-admin evidence.
 
 ## Safety boundary
 - The script writes CSV and Markdown review outputs only.
