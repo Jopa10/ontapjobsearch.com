@@ -1,6 +1,6 @@
 import { createHash, randomUUID } from "node:crypto";
 import { Pool } from "pg";
-import { ALERT_SIGNUP_TEST_BRANCH } from "./private-job-alert-test";
+import { ALERT_SIGNUP_TEST_BRANCH, productionPrivateAlertEnabled, privateNeonRecipientAllowed } from "./private-job-alert-test";
 
 type Env = Record<string, string | undefined>;
 type Row = Record<string, unknown>;
@@ -24,7 +24,22 @@ type Signup = {
 
 const globalPool = globalThis as typeof globalThis & { __ontapAlertSignupPool?: Pool };
 
-function requirePreviewDatabase(env: Env): string {
+function requireAlertDatabase(env: Env, email: string): string {
+  if (env.VERCEL_ENV === "production") {
+    if (!productionPrivateAlertEnabled(env) || !privateNeonRecipientAllowed(env, email) ||
+        env.ONTAP_NEON_PROD_NEON_PROJECT_ID !== "curly-frog-14746520") {
+      throw new Error("Production Neon alert access requires the approved private test.");
+    }
+    const url = env.ONTAP_NEON_PROD_DATABASE_URL;
+    if (!url) throw new Error("Production Neon connection is not configured.");
+    const parsed = new URL(url);
+    if (!/^ep-green-sunset-zaycl73a(?:-pooler)?\.c-2\.eu-west-2\.aws\.neon\.tech$/.test(parsed.hostname) ||
+        parsed.pathname !== "/neondb" ||
+        !["require", "verify-full"].includes(parsed.searchParams.get("sslmode") || "")) {
+      throw new Error("Production Neon connection must use the approved host and TLS.");
+    }
+    return url;
+  }
   if (env.VERCEL_ENV !== "preview" || env.VERCEL_GIT_COMMIT_REF !== ALERT_SIGNUP_TEST_BRANCH) {
     throw new Error("Email-alert Neon writes are limited to the dedicated Preview test branch.");
   }
@@ -62,7 +77,7 @@ export async function saveJobAlertSignupToNeon(
   signup: Signup,
   { env, pool, now = () => new Date() }: { env: Env; pool?: AlertDbPool; now?: () => Date },
 ): Promise<{ userId: string; userEmailId: string; subscriberId: string; preferenceId: string; consentId: string; alertCount: number; unchanged: boolean }> {
-  const url = requirePreviewDatabase(env);
+  const url = requireAlertDatabase(env, signup.email);
   const db = pool || poolFor(url);
   const client = await db.connect();
   const email = signup.email.trim().toLowerCase();
@@ -171,7 +186,7 @@ export async function getJobAlertPreferencesFromNeon(
   email: string,
   { env, pool }: { env: Env; pool?: AlertDbPool },
 ): Promise<NeonAlertSignup | null> {
-  const url = requirePreviewDatabase(env);
+  const url = requireAlertDatabase(env, email);
   const client = await (pool || poolFor(url)).connect();
   const emailKey = normalized(email);
   try {
@@ -219,7 +234,7 @@ export async function unsubscribeJobAlertInNeon(
   email: string,
   { env, pool, now = () => new Date() }: { env: Env; pool?: AlertDbPool; now?: () => Date },
 ): Promise<void> {
-  const url = requirePreviewDatabase(env);
+  const url = requireAlertDatabase(env, email);
   const client = await (pool || poolFor(url)).connect();
   const emailKey = normalized(email);
   try {
@@ -274,7 +289,7 @@ export async function activateJobAlertSignupInNeon(
   email: string,
   { env, pool }: { env: Env; pool?: AlertDbPool },
 ): Promise<void> {
-  const url = requirePreviewDatabase(env);
+  const url = requireAlertDatabase(env, email);
   const client = await (pool || poolFor(url)).connect();
   const emailKey = normalized(email);
   try {
