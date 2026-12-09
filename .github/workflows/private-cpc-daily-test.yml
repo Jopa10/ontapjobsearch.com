@@ -34,6 +34,9 @@ on:
       - tests/job-alert-signup.test.ts
       - tests/neon-email-alerts.test.ts
       - tests/private-job-alert-test.test.ts
+      - tests/private-alert-browser.test.ts
+      - app/private-alert-test/page.tsx
+      - components/ApplyButton.tsx
 
 concurrency:
   group: ontap-private-cpc-daily-test-${{ (github.event.inputs.mode == 'add_manual_jobs' || (github.event_name == 'push' && github.event.head_commit.message == 'Stage private Preview manual job choices')) && 'stage' || 'delivery' }}
