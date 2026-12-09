@@ -38,7 +38,14 @@ export default function ApplyButton({
   const [consent, setConsent] = useState(false);
   const [signupAttemptId, setSignupAttemptId] = useState("");
   const emailRef = useRef<HTMLInputElement>(null);
-  const eligible = process.env.NEXT_PUBLIC_CPC_JOB_ALERTS_ENABLED === "true" && isCpcJobAlertEligible(source, apply_url);
+  const [privateBrowser, setPrivateBrowser] = useState(false);
+  useEffect(() => {
+    if (!sessionStorage.getItem("ontap_private_alert_test")) return;
+    let active = true;
+    fetch("/api/job-alerts/private-browser", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(r => { if (active && r?.enabled === true) setPrivateBrowser(true); }).catch(() => {});
+    return () => { active = false; };
+  }, []);
+  const eligible = (process.env.NEXT_PUBLIC_CPC_JOB_ALERTS_ENABLED === "true" || privateBrowser) && isCpcJobAlertEligible(source, apply_url);
 
   useEffect(() => { if (open && window.matchMedia("(min-width: 701px)").matches) emailRef.current?.focus(); }, [open]);
 
@@ -52,10 +59,10 @@ export default function ApplyButton({
     return () => window.removeEventListener("keydown", handleEscape);
   }, [open]);
 
-  const trackClick = () => {
+  const trackClick = (eventName: string = "apply_click") => {
     const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
     if (typeof gtag !== "function") return;
-    gtag("event", "apply_click", {
+    gtag("event", eventName, {
       ...buildApplyClickParameters(
         { apply_url, job_id, title, employer, location, region, source, slice_path },
         window.location.pathname
@@ -65,12 +72,13 @@ export default function ApplyButton({
   };
 
   const continueToEmployer = () => {
+    trackClick("apply_onward_click");
     window.open(apply_url, "_blank", "noopener,noreferrer");
     setOpen(false);
   };
 
   const handleApplyClick = (event: MouseEvent<HTMLAnchorElement>) => {
-    if (!eligible) { trackClick(); return; }
+    if (!eligible) { trackClick(); trackClick("apply_onward_click"); return; }
     event.preventDefault();
     trackClick();
     setRole(title);
@@ -81,10 +89,12 @@ export default function ApplyButton({
     setSignupAttemptId(window.crypto.randomUUID());
     setState("editing");
     setErrorMessage("");
+    trackClick("alert_box_shown");
     setOpen(true);
   };
 
   const closeDialog = () => {
+    trackClick("alert_box_dismissed");
     setOpen(false);
   };
 
@@ -107,6 +117,7 @@ export default function ApplyButton({
         const result = (await response.json().catch(() => null)) as { error?: string } | null;
         throw new Error(result?.error || "We couldn’t save your alert right now.");
       }
+      trackClick("alert_signup_saved");
       setState("saved");
     } catch (error) {
       setErrorMessage(error instanceof Error ? error.message : "We couldn’t save your alert right now.");
