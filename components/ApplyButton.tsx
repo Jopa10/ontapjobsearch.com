@@ -39,6 +39,17 @@ export default function ApplyButton({
   const [signupAttemptId, setSignupAttemptId] = useState("");
   const emailRef = useRef<HTMLInputElement>(null);
   const [privateBrowser, setPrivateBrowser] = useState(false);
+  const recommendation = useRef("");
+  const recordRecommendation = (event: "email_job_click" | "apply_click") => {
+    if (!recommendation.current) return;
+    void fetch("/api/job-alerts/recommendation", { method: "POST", keepalive: true,
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ token: recommendation.current, job: job_id, event }) }).catch(() => {});
+  };
+  useEffect(() => {
+    recommendation.current = new URLSearchParams(window.location.hash.slice(1)).get("ontap-rec") || "";
+    if (recommendation.current) recordRecommendation("email_job_click");
+  }, [job_id]);
   useEffect(() => {
     if (!sessionStorage.getItem("ontap_private_alert_test")) return;
     let active = true;
@@ -53,7 +64,7 @@ export default function ApplyButton({
     if (!open) return;
     const handleEscape = (event: KeyboardEvent) => {
       if (event.key !== "Escape") return;
-      setOpen(false);
+      closeDialog();
     };
     window.addEventListener("keydown", handleEscape);
     return () => window.removeEventListener("keydown", handleEscape);
@@ -73,12 +84,13 @@ export default function ApplyButton({
 
   const continueToEmployer = () => {
     trackClick("apply_onward_click");
+    recordRecommendation("apply_click");
     window.open(apply_url, "_blank", "noopener,noreferrer");
     setOpen(false);
   };
 
   const handleApplyClick = (event: MouseEvent<HTMLAnchorElement>) => {
-    if (!eligible) { trackClick(); trackClick("apply_onward_click"); return; }
+    if (!eligible) { trackClick(); trackClick("apply_onward_click"); recordRecommendation("apply_click"); return; }
     event.preventDefault();
     trackClick();
     setRole(title);
