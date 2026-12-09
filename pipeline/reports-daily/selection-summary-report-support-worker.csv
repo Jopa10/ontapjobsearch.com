@@ -3,15 +3,15 @@ Yorkshire - West,,9,9,0,0,8,,9,Leeds,SCENARIO_1_COMPLETE_HC_ONLY,Yorkshire - Wes
 Yorkshire - South,,9,7,1,1,2,,9,Sheffield,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Yorkshire - South selection complete: 9 selected after HIGH_CONFIDENCE, Sheffield ELASTIC_FIT, and other ELASTIC_FIT roles."
 North East,,36,22,0,14,5,,36,Newcastle Upon Tyne,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"North East selection complete: 36 selected after HIGH_CONFIDENCE, Newcastle Upon Tyne ELASTIC_FIT, and other ELASTIC_FIT roles."
 Sussex,,43,34,0,9,0,,43,Brighton,SCENARIO_3_MANUAL_SELECTION_APPLIED,Sussex manual_select applied additively: 1 row(s) prioritised; 43 selected.
-Cumbria - South,,3,1,0,2,2,,3,Barrow-in-Furness,SCENARIO_4_BELOW_PUBLISH_THRESHOLD,Cumbria - South selection below publish threshold: 3/6 credible roles. Do not publish/refresh this slice from this run.
-Hampshire,,53,47,0,6,2,,53,Southampton,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Hampshire selection complete: 53 selected after HIGH_CONFIDENCE, Southampton ELASTIC_FIT, and other ELASTIC_FIT roles."
-Berkshire,,13,11,0,2,5,,13,Reading,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Berkshire selection complete: 13 selected after HIGH_CONFIDENCE, Reading ELASTIC_FIT, and other ELASTIC_FIT roles."
-Dorset,,26,21,2,3,3,,26,Bournemouth,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Dorset selection complete: 26 selected after HIGH_CONFIDENCE, Bournemouth ELASTIC_FIT, and other ELASTIC_FIT roles."
-Essex,,19,16,0,3,8,,19,Chelmsford,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Essex selection complete: 19 selected after HIGH_CONFIDENCE, Chelmsford ELASTIC_FIT, and other ELASTIC_FIT roles."
-Greater Manchester - Manchester & Salford,,15,10,1,4,1,,15,Manchester,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Greater Manchester - Manchester & Salford selection complete: 15 selected after HIGH_CONFIDENCE, Manchester ELASTIC_FIT, and other ELASTIC_FIT roles."
-Kent,,22,17,0,5,5,,22,Maidstone,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Kent selection complete: 22 selected after HIGH_CONFIDENCE, Maidstone ELASTIC_FIT, and other ELASTIC_FIT roles."
-London,,112,95,6,11,38,,112,London,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"London selection complete: 112 selected after HIGH_CONFIDENCE, London ELASTIC_FIT, and other ELASTIC_FIT roles."
-Nottinghamshire,,17,14,0,3,3,,17,Nottingham,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Nottinghamshire selection complete: 17 selected after HIGH_CONFIDENCE, Nottingham ELASTIC_FIT, and other ELASTIC_FIT roles."
-Oxfordshire,,14,12,2,0,4,,14,Oxford,SCENARIO_2_COMPLETE_HC_PLUS_ANCHOR_ELASTIC,Oxfordshire selection complete: HIGH_CONFIDENCE plus Oxford ELASTIC_FIT selected.
-Surrey,,27,18,0,9,8,,27,Guildford,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Surrey selection complete: 27 selected after HIGH_CONFIDENCE, Guildford ELASTIC_FIT, and other ELASTIC_FIT roles."
-Wiltshire,,10,10,0,0,4,,10,Swindon,SCENARIO_1_COMPLETE_HC_ONLY,Wiltshire selection complete: HIGH_CONFIDENCE roles selected.
+Cumbria - South,,2,0,0,2,2,,2,Barrow-in-Furness,SCENARIO_4_BELOW_PUBLISH_THRESHOLD,Cumbria - South selection below publish threshold: 2/6 credible roles. Do not publish/refresh this slice from this run.
+Hampshire,,51,45,0,6,3,,51,Southampton,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Hampshire selection complete: 51 selected after HIGH_CONFIDENCE, Southampton ELASTIC_FIT, and other ELASTIC_FIT roles."
+Berkshire,,15,13,0,2,4,,15,Reading,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Berkshire selection complete: 15 selected after HIGH_CONFIDENCE, Reading ELASTIC_FIT, and other ELASTIC_FIT roles."
+Dorset,,23,18,2,3,3,,23,Bournemouth,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Dorset selection complete: 23 selected after HIGH_CONFIDENCE, Bournemouth ELASTIC_FIT, and other ELASTIC_FIT roles."
+Essex,,20,17,0,3,9,,20,Chelmsford,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Essex selection complete: 20 selected after HIGH_CONFIDENCE, Chelmsford ELASTIC_FIT, and other ELASTIC_FIT roles."
+Greater Manchester - Manchester & Salford,,16,11,1,4,2,,16,Manchester,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Greater Manchester - Manchester & Salford selection complete: 16 selected after HIGH_CONFIDENCE, Manchester ELASTIC_FIT, and other ELASTIC_FIT roles."
+Kent,,22,17,0,5,4,,22,Maidstone,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Kent selection complete: 22 selected after HIGH_CONFIDENCE, Maidstone ELASTIC_FIT, and other ELASTIC_FIT roles."
+London,,112,94,6,12,40,,112,London,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"London selection complete: 112 selected after HIGH_CONFIDENCE, London ELASTIC_FIT, and other ELASTIC_FIT roles."
+Nottinghamshire,,17,15,0,2,3,,17,Nottingham,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Nottinghamshire selection complete: 17 selected after HIGH_CONFIDENCE, Nottingham ELASTIC_FIT, and other ELASTIC_FIT roles."
+Oxfordshire,,13,10,3,0,4,,13,Oxford,SCENARIO_2_COMPLETE_HC_PLUS_ANCHOR_ELASTIC,Oxfordshire selection complete: HIGH_CONFIDENCE plus Oxford ELASTIC_FIT selected.
+Surrey,,28,19,0,9,9,,28,Guildford,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC,"Surrey selection complete: 28 selected after HIGH_CONFIDENCE, Guildford ELASTIC_FIT, and other ELASTIC_FIT roles."
+Wiltshire,,9,9,0,0,4,,9,Swindon,SCENARIO_1_COMPLETE_HC_ONLY,Wiltshire selection complete: HIGH_CONFIDENCE roles selected.
