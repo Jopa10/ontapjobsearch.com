@@ -172,9 +172,13 @@ jobs:
               sys.exit(0)
           if mode == "start_one_hour_window":
               import time
-              subprocess.run(args + ["--dry-run", "--private-recipient", "jpbt801@gmail.com"], check=True)
+              dry = subprocess.run(args + ["--dry-run", "--private-recipient", "jpbt801@gmail.com"], check=True, text=True, stdout=subprocess.PIPE)
+              print(dry.stdout)
+              automatic_ids = [line.rsplit(" | ", 1)[-1] for line in dry.stdout.splitlines() if line.startswith("Automatic match: ")]
+              if any(not __import__("re").fullmatch(r"[A-Za-z0-9_-]{1,100}", job_id) for job_id in automatic_ids):
+                  raise SystemExit("Invalid automatic match snapshot")
               check_live()
-              window_action("openWindow")
+              window_action("openWindow", automaticIds=automatic_ids)
               time.sleep(3600)
               check_live()
               subprocess.run(["node", "private-runner/pipeline/scripts/read_neon_alert_preferences.mjs", "jpbt801@gmail.com"], check=True)
