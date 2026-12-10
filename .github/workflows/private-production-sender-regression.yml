@@ -5,6 +5,8 @@ on:
       - '.github/workflows/send-private-cpc-job-alerts.yml'
       - '.github/workflows/private-production-sender-regression.yml'
       - 'pipeline/scripts/send_cpc_job_alerts.py'
+      - 'pipeline/scripts/notify_private_alert_window.py'
+      - 'pipeline/scripts/read_neon_alert_preferences.mjs'
       - 'pipeline/scripts/record_neon_alert_sample.mjs'
       - 'pipeline/tests/test_send_cpc_job_alerts.py'
 permissions:
@@ -45,9 +47,16 @@ jobs:
                   compile(script, str(path), 'exec')
           step = next(s for s in workflow['jobs']['private-alert']['steps'] if s.get('name') == 'Match and optionally deliver to the approved private recipient')
           script = step['run']
-          assert 'time.sleep(3600)' in script
-          assert script.index('window_action("openWindow", automaticIds=automatic_ids)') < script.index('time.sleep(3600)') < script.index('window_action("closeWindow")')
+          assert 'time.sleep(max(0,' in script
+          assert workflow['on']['workflow_run']['workflows'] == ['Deploy Ontap production after publish']
+          assert 'notify_private_alert_window.py' in script
+          assert 'No active consented subscriber; no window, notification or email.' in script
+          assert script.index('window_action("openWindow", automaticIds=automatic_ids)') < script.index('time.sleep(max(0,') < script.index('window_action("closeWindow")')
           assert 'args.append("--dry-run")' in script
           assert 'window_action("stageManualSelections", publicIds=ids)' in script
           assert 'if any(job_id not in inventory for job_id in ids)' in script
+          from pipeline.scripts.notify_private_alert_window import message
+          subject, body = message('2026-12-11', 0, '2026-12-11T10:12:00+00:00')
+          assert '10:12 GMT' in body and 'Automatic recommendations: 0' in body
+          assert 'https://www.ontapjobsearch.com/private-alert-dashboard' in body
           PY
