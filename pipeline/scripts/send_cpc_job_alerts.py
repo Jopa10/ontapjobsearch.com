@@ -479,7 +479,7 @@ def _email_html(jobs: list[dict[str, Any]], unsubscribe_url: str) -> tuple[str, 
     rows_html = []
     rows_text = []
     for job in jobs[:MAX_JOBS_PER_EMAIL]:
-        title = html.escape(str(job.get("title") or "CPC job"))
+        title = html.escape(str(job.get("title") or "Job"))
         location = html.escape(str(job.get("location") or job.get("region") or "Location not listed"))
         employer = html.escape(str(job.get("company") or job.get("advertiser_name") or ""))
         salary = html.escape(str(job.get("_alert_salary_label") or _salary_decision("", job)[1]))
@@ -495,14 +495,14 @@ def _email_html(jobs: list[dict[str, Any]], unsubscribe_url: str) -> tuple[str, 
 
     html_body = (
         '<div style="max-width:620px;margin:0 auto;font:16px/1.5 Arial,sans-serif;color:#171717">'
-        "<h1 style='font-size:22px'>New CPC jobs matching your alert</h1>"
+        "<h1 style='font-size:22px'>Jobs matching your alert</h1>"
         "<p>Here are new jobs published on Ontap that match your saved preferences, together with any jobs selected for this alert.</p>"
         f"<ul style='padding-left:20px'>{''.join(rows_html)}</ul>"
-        f'<p style="font-size:12px;color:#64748b">You receive this because you asked for CPC job alerts on Ontap. '
+        f'<p style="font-size:12px;color:#64748b">You receive this because you asked for job alerts on Ontap. '
         f'<a href="{html.escape(unsubscribe_url, quote=True)}">Unsubscribe</a></p></div>'
     )
     text_body = (
-        "New CPC jobs matching your alert\n\n"
+        "Jobs matching your alert\n\n"
         + "\n\n".join(rows_text)
         + f"\n\nUnsubscribe: {unsubscribe_url}\n"
     )
@@ -571,7 +571,7 @@ def send_digest(
                 **private_headers,
                 "sender": {"name": "Ontap Jobs", "email": sender_email},
                 "to": [{"email": email}],
-                "subject": ("[Private daily test] " if private_test else "") + f"{len(matches)} new CPC job{'s' if len(matches) != 1 else ''} matching your alert",
+                "subject": ("[Private daily test] " if private_test else "") + f"{len(matches)} job{'s' if len(matches) != 1 else ''} matching your alert",
                 "htmlContent": html_body,
                 "textContent": text_body,
             },
@@ -778,7 +778,7 @@ def private_daily_test(args: argparse.Namespace, *, api_key: str, list_id: int,
         else:
             key_name = f"ontap-{'production' if production_neon else 'preview'}-private-daily:{recipient}:{args.date}"
             noun = "job" if len(sample_jobs) == 1 else "jobs"
-            subject = f"[Private daily test] {len(sample_jobs)} new CPC {noun} matching your alert"
+            subject = f"[Private daily test] {len(sample_jobs)} {noun} matching your alert"
         import subprocess
 
         key = str(uuid.uuid5(uuid.NAMESPACE_URL, key_name))
