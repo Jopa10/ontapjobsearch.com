@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T10:00:45.975Z",
+  "updatedAt": "2026-12-10T02:12:01.582Z",
   "submitted": {
     "https://www.ontapjobsearch.com/jobs/2057109": {
       "fingerprint": "31c7695faafd9733e58e8dd6718c9a314eb4745c54c993cac5f3e4f40cc1b2c1",
@@ -135019,11 +135019,6 @@
       "source": "nhs",
       "firstObservedDate": "2026-11-01"
     },
-    "https://www.ontapjobsearch.com/jobs/nhs-5681530": {
-      "fingerprint": "c58b1e4dd549b8bfd44a1b521d2fa389526e3d2ab3b1f983e2ff6bd81776e330",
-      "source": "nhs",
-      "firstObservedDate": "2026-10-24"
-    },
     "https://www.ontapjobsearch.com/jobs/nhs-5693170": {
       "fingerprint": "b2aedb8e676a9a488b8fb2d9c2231a656dade4682356037c8c832c6f3d7104ef",
       "source": "nhs",
@@ -135064,11 +135059,6 @@
       "source": "nhs",
       "firstObservedDate": "2026-11-10"
     },
-    "https://www.ontapjobsearch.com/jobs/nhs-5719324": {
-      "fingerprint": "a954a50652e849a76a7cfc2736acc181bc2e75882952fd377e79db0fad6cd385",
-      "source": "nhs",
-      "firstObservedDate": "2026-11-12"
-    },
     "https://www.ontapjobsearch.com/jobs/nhs-5725342": {
       "fingerprint": "4ede4b102d0b292612ec026deaf60e0ad06a57ed0553e43743442b04e879776c",
       "source": "nhs",
@@ -135104,18 +135094,8 @@
       "source": "nhs",
       "firstObservedDate": "2026-11-18"
     },
-    "https://www.ontapjobsearch.com/jobs/nhs-5734488": {
-      "fingerprint": "55e79c7014473ed41fee01072a77f5cff13ac5d5dc297b55b9dd4d6db3a3c34c",
-      "source": "nhs",
-      "firstObservedDate": "2026-11-19"
-    },
     "https://www.ontapjobsearch.com/jobs/nhs-5736383": {
       "fingerprint": "789eedde7e4bfe18107d1e27e90b0d07913110badd3f48783cb5c04e39bfe770",
-      "source": "nhs",
-      "firstObservedDate": "2026-11-19"
-    },
-    "https://www.ontapjobsearch.com/jobs/nhs-5736645": {
-      "fingerprint": "2141a021f16c4a7e853f021afe64ec0e61fded90a21528e8f99016db654938bb",
       "source": "nhs",
       "firstObservedDate": "2026-11-19"
     },
@@ -135194,18 +135174,8 @@
       "source": "nhs",
       "firstObservedDate": "2026-11-24"
     },
-    "https://www.ontapjobsearch.com/jobs/nhs-5745849": {
-      "fingerprint": "13f197ab782eee78b1edd5606f39603e68157649973587793b2dffacdb328083",
-      "source": "nhs",
-      "firstObservedDate": "2026-11-24"
-    },
     "https://www.ontapjobsearch.com/jobs/nhs-5745873": {
       "fingerprint": "1af82818dd0de1ea1cdef65efb9d09eaa80d29d1d80f6747ca37f87f595adc41",
-      "source": "nhs",
-      "firstObservedDate": "2026-11-24"
-    },
-    "https://www.ontapjobsearch.com/jobs/nhs-5745875": {
-      "fingerprint": "0ea0a86da287d74128ba82666a6044375ae723f4fdb03b93c548d5a64f327c74",
       "source": "nhs",
       "firstObservedDate": "2026-11-24"
     },
@@ -135249,25 +135219,10 @@
       "source": "nhs",
       "firstObservedDate": "2026-11-26"
     },
-    "https://www.ontapjobsearch.com/jobs/nhs-5750623": {
-      "fingerprint": "f3b2e296d8263e428263378b0e7a364d4abf835d66ea909441eef0d242df2c8f",
-      "source": "nhs",
-      "firstObservedDate": "2026-11-26"
-    },
     "https://www.ontapjobsearch.com/jobs/nhs-5750874": {
       "fingerprint": "f0260697d94aa71da8c172431b5c0c3c7800698283271f6567842f7a8fe7b224",
       "source": "nhs",
       "firstObservedDate": "2026-11-26"
-    },
-    "https://www.ontapjobsearch.com/jobs/nhs-5750907": {
-      "fingerprint": "bb928c26ed6f45ff4118ae0a34e6309ae35cda396b615c9203d34a4712243607",
-      "source": "nhs",
-      "firstObservedDate": "2026-11-26"
-    },
-    "https://www.ontapjobsearch.com/jobs/nhs-5751188": {
-      "fingerprint": "b4225fec2046d4738ab17a3c2e17c711fc50e4c3e0ffcdc70ae729d160635e5c",
-      "source": "nhs",
-      "firstObservedDate": "2026-11-27"
     },
     "https://www.ontapjobsearch.com/jobs/nhs-5751403": {
       "fingerprint": "1fc37f9a40e77bf48b5f95c4dfdb13441d43b3b3939268bdcf3ff5363d3d8a99",
@@ -135347,7 +135302,8 @@
     "https://www.ontapjobsearch.com/jobs/nhs-5756307": {
       "fingerprint": "4a75f5a906c6b21c7ee5503fed4727dad559afa6a21e1dc06cea1580550ab282",
       "source": "nhs",
-      "firstObservedDate": "2026-11-28"
+      "firstObservedDate": "2026-11-28",
+      "missingSinceDate": "2026-12-09"
     },
     "https://www.ontapjobsearch.com/jobs/nhs-5756680": {
       "fingerprint": "1b77a1597478deef5e6b24d987fd4038d23edcb779dd11a517d16e528676102d",
@@ -135357,7 +135313,8 @@
     "https://www.ontapjobsearch.com/jobs/nhs-5756698": {
       "fingerprint": "b8b46d5486987bec87b1a6cf4dea7a1820d5975c5601b1fea4d9519f9736ab14",
       "source": "nhs",
-      "firstObservedDate": "2026-11-28"
+      "firstObservedDate": "2026-11-28",
+      "missingSinceDate": "2026-12-09"
     },
     "https://www.ontapjobsearch.com/jobs/nhs-5756718": {
       "fingerprint": "f7dbc45339126ff1346bd4352eb092fa8a99de13ae2fd21b70cac2d12e3c0a06",
