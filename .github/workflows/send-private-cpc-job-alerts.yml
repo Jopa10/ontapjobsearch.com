@@ -158,9 +158,9 @@ jobs:
           if mode not in ("check_only", "start_one_hour_window", "add_manual_jobs"):
               raise SystemExit("Unknown private test mode")
           def window_action(action, **extra):
-              subprocess.run(["node", "private-runner/pipeline/scripts/record_neon_alert_sample.mjs"],
+              return subprocess.run(["node", "private-runner/pipeline/scripts/record_neon_alert_sample.mjs"],
                              input=json.dumps({"action": action, "reportDate": date, **extra}),
-                             text=True, check=True)
+                             text=True, check=True, stdout=subprocess.PIPE).stdout.strip()
           def check_live():
               with urllib.request.urlopen(req, timeout=20) as response:
                   if json.load(response).get("version") != os.environ["VERIFIED_SHA"]:
@@ -185,12 +185,13 @@ jobs:
               if any(not __import__("re").fullmatch(r"[A-Za-z0-9_-]{1,100}", job_id) for job_id in automatic_ids):
                   raise SystemExit("Invalid automatic match snapshot")
               check_live()
-              window_action("openWindow", automaticIds=automatic_ids)
+              deadline = window_action("openWindow", automaticIds=automatic_ids)
               try:
-                  subprocess.run([sys.executable, "private-runner/pipeline/scripts/notify_private_alert_window.py", date, str(len(automatic_ids))], check=True)
+                  subprocess.run([sys.executable, "private-runner/pipeline/scripts/notify_private_alert_window.py", date, str(len(automatic_ids)), deadline], check=True)
               except subprocess.CalledProcessError:
                   print("::warning::Operator notification failed; the existing window and delivery safeguards remain active.")
-              time.sleep(3600)
+              import datetime
+              time.sleep(max(0, (datetime.datetime.fromisoformat(deadline) - datetime.datetime.now(datetime.timezone.utc)).total_seconds()) + 1)
               check_live()
               read = subprocess.run(["node", "private-runner/pipeline/scripts/read_neon_alert_preferences.mjs", "jpbt801@gmail.com", "--allow-inactive"], check=True, text=True, stdout=subprocess.PIPE)
               if read.stdout.strip() == "inactive":
