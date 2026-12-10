@@ -46,7 +46,7 @@ jobs:
           step = next(s for s in workflow['jobs']['private-alert']['steps'] if s.get('name') == 'Match and optionally deliver to the approved private recipient')
           script = step['run']
           assert 'time.sleep(3600)' in script
-          assert script.index('window_action("openWindow")') < script.index('time.sleep(3600)') < script.index('window_action("closeWindow")')
+          assert script.index('window_action("openWindow", automaticIds=automatic_ids)') < script.index('time.sleep(3600)') < script.index('window_action("closeWindow")')
           assert 'args.append("--dry-run")' in script
           assert 'window_action("stageManualSelections", publicIds=ids)' in script
           assert 'if any(job_id not in inventory for job_id in ids)' in script
