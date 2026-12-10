@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 39
+- Effective included jobs: 37
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 39
-- automatic review: 16
+- automatic include: 37
+- automatic review: 15
 - automatic exclude: 0
-- effective include: 39
-- effective review: 16
+- effective include: 37
+- effective review: 15
 - effective exclude: 0
 
-## INCLUDE (39)
+## INCLUDE (37)
 
 ---
 action: 
@@ -164,7 +164,7 @@ title: Credit Controller
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2568476
+job_id: jobg8-2605624
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -201,18 +201,6 @@ company: Scania (Great Britain) Limited - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-2586052
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Assistant
-company: Breedon Holdings LTD - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-23643_225913423
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -437,18 +425,6 @@ action:
 decision: include
 automatic_decision: include
 title: Sales Ledger Controller
-company: PRATAP PARTNERSHIP LTD - Agency - Permanent
-location: Lincoln
-source: JobG8
-job_id: jobg8-2566055
-reason: Exact approved Lincoln workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Ledger Controller
 company: Pratap Partnership Ltd - Agency - Temporary
 location: Lincoln
 source: JobG8
@@ -492,7 +468,7 @@ job_id: jobg8-23643_225045899
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
-## REVIEW (16)
+## REVIEW (15)
 
 ---
 action: 
@@ -594,18 +570,6 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: Future Prospects Group Ltd - Agency - Permanent
-location: Grantham
-source: JobG8
-job_id: jobg8-23643_225819688
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Assistant
 company: Outwood Academy Brumby
 location: Scunthorpe
@@ -618,11 +582,11 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: General Administrator (Recalls & Clinical Administration)
-company: Sleaford Medical Group
-location: Sleaford, NG34 7HD
-source: NHS Jobs
-job_id: nhs-5772582
+title: Fleet Logistics Co-ordinator
+company: Stafforce Ports - Agency - Contract
+location: Immingham
+source: JobG8
+job_id: jobg8-23643_225918946
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -630,11 +594,11 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Project Administrator
-company: Future Prospects Group Ltd - Agency - Permanent
-location: Grantham
-source: JobG8
-job_id: jobg8-23643_225821990
+title: General Administrator (Recalls & Clinical Administration)
+company: Sleaford Medical Group
+location: Sleaford, NG34 7HD
+source: NHS Jobs
+job_id: nhs-5772582
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

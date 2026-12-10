@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 15
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 14
+- automatic include: 14
+- automatic review: 13
 - automatic exclude: 0
-- effective include: 15
-- effective review: 14
+- effective include: 14
+- effective review: 13
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (14)
 
 ---
 action: 
@@ -192,31 +192,7 @@ job_id: jobg8-2588778
 reason: Approved conservative Hull launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Treasury Administrator
-company: GlobalData UK Ltd - Company - Permanent
-location: Hull
-source: JobG8
-job_id: jobg8-23643_225818060
-reason: Approved conservative Hull launch catchment.
----
-
-## REVIEW (14)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: AAT Accounts Assistant - Practice
-company: Si Recruitment - Agency - Permanent
-location: Goole
-source: JobG8
-job_id: jobg8-2435818
-reason: No approved Hull catchment rule matched; local review required.
----
+## REVIEW (13)
 
 ---
 action: 

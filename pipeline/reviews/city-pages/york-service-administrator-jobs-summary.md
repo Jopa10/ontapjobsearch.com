@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 20
+- automatic include: 18
+- automatic review: 19
 - automatic exclude: 21
-- effective include: 14
-- effective review: 20
+- effective include: 18
+- effective review: 19
 - effective exclude: 21
 
-## INCLUDE (14)
+## INCLUDE (18)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Edwards & Pearce - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225921231
+reason: Approved York catchment.
+---
 
 ---
 action: 
@@ -160,6 +172,18 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Office Administrator
+company: Unity Resourcing Ltd - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225921996
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Part Time Finance Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: York
@@ -184,6 +208,30 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Secretary
+company: Capital Outsourcing Group Ltd - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225918495
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Advisor For Geely
+company: Stoneacre Motor Group. - Company - Permanent
+location: York
+source: JobG8
+job_id: jobg8-108387679
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Ward Clerk
 company: York and Scarborough Teaching Hospitals NHS Foundation Trust
 location: York, YO31 8HE
@@ -192,7 +240,7 @@ job_id: nhs-5769215
 reason: Approved York catchment.
 ---
 
-## REVIEW (20)
+## REVIEW (19)
 
 ---
 action: 
@@ -299,18 +347,6 @@ company: Michael Page - Agency - Contract
 location: Skipton
 source: JobG8
 job_id: jobg8-23643_225827387
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Private Client Legal Assistant
-company: Clear Legal & Financial Recruitment - Agency - Permanent
-location: Malton
-source: JobG8
-job_id: jobg8-2432139
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -488,6 +524,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: B2B Marketing Executive
+company: Get-Recruited (UK) Ltd - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-23643_225921078
+reason: Broad regional label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Content Manager
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
@@ -560,11 +608,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
+title: Paralegal
+company: Oliver Belle - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-23643_225822176
+job_id: jobg8-23643_225918438
 reason: Separate employment market.
 ---
 
@@ -661,18 +709,6 @@ company: Si Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2576285
-reason: Broad regional label; not York-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Ledger Assistant
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-108388417
 reason: Broad regional label; not York-city evidence.
 ---
 

@@ -52,11 +52,11 @@ reason: Approved Southampton catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Childrens Support Worker
-company: Vetro Recruitment - Agency - Permanent
+title: Children and Families Support Worker
+company: Nurseplus UK Ltd - Agency - Temporary
 location: Southampton
 source: JobG8
-job_id: jobg8-23643_225670771
+job_id: jobg8-23643_225919023
 reason: Approved Southampton catchment.
 ---
 
@@ -64,11 +64,23 @@ reason: Approved Southampton catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Community Care Worker
-company: SCA Care - Agency - Temporary
+title: Children's Support Worker
+company: First For Support - Agency - Temporary
 location: Southampton
 source: JobG8
-job_id: jobg8-108382696
+job_id: jobg8-23643_225921487
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Childrens Support Worker
+company: Vetro Recruitment - Agency - Permanent
+location: Southampton
+source: JobG8
+job_id: jobg8-23643_225670771
 reason: Approved Southampton catchment.
 ---
 
@@ -105,18 +117,6 @@ company: Nurseplus UK Ltd - Agency - Temporary
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225873365
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Healthcare Assistant
-company: Prime Healthcare Solutions Ltd - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225820911
 reason: Approved Southampton catchment.
 ---
 
@@ -163,10 +163,10 @@ action:
 decision: review
 automatic_decision: review
 title: Care Assistant
-company: Caring Homes Group - Agency - Permanent
-location: Waterlooville
+company: Care First UK Recruitment Solutions - Agency - Permanent
+location: Totton
 source: JobG8
-job_id: jobg8-2585902
+job_id: jobg8-23643_225919689
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -175,11 +175,11 @@ action:
 decision: review
 automatic_decision: review
 title: Care Assistant
-company: Hampshire County Council - Company - Permanent
-location: Alton
+company: Caring Homes Group - Agency - Permanent
+location: Waterlooville
 source: JobG8
-job_id: jobg8-1401786463
-reason: Broad location; review before city inclusion.
+job_id: jobg8-2585902
+reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ---
@@ -270,11 +270,11 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Female Support Worker
-company: Choice Support - Agency - Permanent
+title: Female Healthcare Asst/Support Worker Waterlooville
+company: Nurseplus UK Ltd - Agency - Temporary
 location: Hampshire
 source: JobG8
-job_id: jobg8-23643_225819638
+job_id: jobg8-23643_225920255
 reason: Broad location; review before city inclusion.
 ---
 
@@ -323,6 +323,18 @@ company: MCS Healthcare - Agency - Temporary
 location: Colden Common
 source: JobG8
 job_id: jobg8-23643_225856524
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Healthcare Assistant/Support Worker Emsworth
+company: Nurseplus UK Ltd - Agency - Temporary
+location: Emsworth
+source: JobG8
+job_id: jobg8-23643_225919955
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -396,18 +408,6 @@ location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225874405
 reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Mental Healthcare Assistant
-company: MCS Healthcare - Agency - Contract
-location: Fordingbridge
-source: JobG8
-job_id: jobg8-23643_225636734
-reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ---
@@ -536,11 +536,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Care Assistant - Aldershot
-company: ECS Recruitment Consultants Ltd - Agency - Permanent
-location: Aldershot
+title: Care Assistant - Bank - Care Home
+company: Barchester Healthcare - Company - Permanent
+location: Basingstoke
 source: JobG8
-job_id: jobg8-108428878
+job_id: jobg8-23643_225913985
 reason: Separate employment market.
 ---
 
@@ -548,11 +548,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Care Assistant - Bank - Care Home
+title: Care Assistant - Care Home
 company: Barchester Healthcare - Company - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-23643_225913985
+job_id: jobg8-23643_225922098
 reason: Separate employment market.
 ---
 

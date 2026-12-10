@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 16
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 64
+- automatic include: 13
+- automatic review: 59
 - automatic exclude: 0
-- effective include: 16
-- effective review: 64
+- effective include: 13
+- effective review: 59
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (13)
 
 ---
 action: 
@@ -148,18 +148,6 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: HR Admin Assistant
-company: Waterwells Primary Academy
-location: Gloucester
-source: Teaching Vacancies
-job_id: teaching-vacancies-hr-admin-assistant-waterwells-primary-academy
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: HR Assistant / Administrator
 company: Workforce Staffing Ltd - Agency - Permanent
 location: Gloucester
@@ -192,31 +180,7 @@ job_id: jobg8-23643_225857784
 reason: Exact approved Gloucester workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger Administrator
-company: Morgan McKinley (South West) - Agency - Permanent
-location: Gloucester
-source: JobG8
-job_id: jobg8-23643_225821619
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Advisor
-company: E3 Recruitment - Agency - Permanent
-location: Gloucester
-source: JobG8
-job_id: jobg8-23643_225820783
-reason: Exact approved Gloucester workplace.
----
-
-## REVIEW (64)
+## REVIEW (59)
 
 ---
 action: 
@@ -259,6 +223,18 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: Forest Peoples Programme - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2605414
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: HELEN FALLON CONSULTING LTD - Agency - Permanent
 location: Gloucestershire
 source: JobG8
@@ -287,18 +263,6 @@ company: i2i Recruitment Consultancy - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-2576771
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Morson Edge - Agency - Contract
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225821344
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -511,18 +475,6 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: i2i Recruitment Consultancy - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2566944
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: Michael Page Finance - Agency - Permanent
 location: Gloucestershire
 source: JobG8
@@ -630,35 +582,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Financial Services Administrator
-company: mbf. - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2430816
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Governance and Board Coordinator
 company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225882672
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Governance And Board Coordinator
-company: i2i Recruitment Consultancy - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2566937
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -923,30 +851,6 @@ company: Expert Employment - Agency - Temporary
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225902158
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Customer Service & Sales Administrator
-company: i2i Recruitment - Agency - Temporary
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225818108
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Receptionist
-company: i2i Recruitment - Agency - Temporary
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225818193
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

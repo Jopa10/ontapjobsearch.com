@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 49
+- Effective included jobs: 48
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 49
-- automatic review: 3
+- automatic include: 48
+- automatic review: 4
 - automatic exclude: 0
-- effective include: 49
-- effective review: 3
+- effective include: 48
+- effective review: 4
 - effective exclude: 0
 
-## INCLUDE (49)
+## INCLUDE (48)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: Reed - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2451728
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Activities Coordinator
+company: Lowry Recruitment Ltd - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-108424169
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -165,18 +177,6 @@ company: Optical Express - Company - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2590080
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Client Administrator
-company: Reed - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2566710
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -412,18 +412,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Internal Sales Coordinator
-company: Reed - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2567687
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Internal Salesperson
 company: Reed - Agency - Permanent
 location: Glasgow
@@ -612,7 +600,19 @@ job_id: jobg8-23643_225915598
 reason: Approved conservative Glasgow launch catchment.
 ---
 
-## REVIEW (3)
+## REVIEW (4)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Outbound Sales Representative - Remote
+company: Pertemps SSDC DDT - Agency - Permanent
+location: Not Specified
+source: JobG8
+job_id: jobg8-23643_225921591
+reason: No approved Glasgow catchment rule matched; local review required.
+---
 
 ---
 action: 

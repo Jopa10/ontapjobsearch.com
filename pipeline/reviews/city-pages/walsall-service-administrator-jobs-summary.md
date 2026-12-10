@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 59
+- automatic include: 11
+- automatic review: 58
 - automatic exclude: 0
-- effective include: 12
-- effective review: 59
+- effective include: 11
+- effective review: 58
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (11)
 
 ---
 action: 
@@ -52,18 +52,6 @@ reason: Exact approved Walsall workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller
-company: Transaction Recruitment - Agency - Permanent
-location: Walsall
-source: JobG8
-job_id: jobg8-23643_225818882
-reason: Exact approved Walsall workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Customer Service Advisor
 company: Interaction Recruitment - Agency - Temporary
 location: Walsall
@@ -81,18 +69,6 @@ company: MET Recruitment UK LTD - Agency - Temporary
 location: Walsall
 source: JobG8
 job_id: jobg8-23643_225826686
-reason: Exact approved Walsall workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Opus People Solutions Ltd - Agency - Temporary
-location: Walsall
-source: JobG8
-job_id: jobg8-23643_225904030
 reason: Exact approved Walsall workplace.
 ---
 
@@ -168,7 +144,19 @@ job_id: jobg8-23643_225863811
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (59)
+---
+action: 
+decision: include
+automatic_decision: include
+title: School Administrator
+company: Smile Education Recruitment - Agency - Temporary
+location: Walsall
+source: JobG8
+job_id: jobg8-23643_225919221
+reason: Exact approved Walsall workplace.
+---
+
+## REVIEW (58)
 
 ---
 action: 
@@ -282,18 +270,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Administrative Assistant
-company: Connect2Dudley - Agency - Temporary
-location: Dudley
-source: JobG8
-job_id: jobg8-23643_225820779
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator
 company: Pertemps Black Country Perms - Agency - Temporary
 location: Kingswinford
@@ -347,18 +323,6 @@ company: Citizens Advice Dudley and Wolverhampton - Agency - Permanent
 location: Dudley
 source: JobG8
 job_id: jobg8-23643_225866029
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: CAD Administrator
-company: Conrad Consulting Ltd - Agency - Permanent
-location: Kingswinford
-source: JobG8
-job_id: jobg8-23643_225818034
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -642,11 +606,35 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Purchasing Administrator
+company: Pertemps Black Country Perms - Agency - Permanent
+location: Kingswinford
+source: JobG8
+job_id: jobg8-23643_225922013
+reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchasing Administrator - Fasteners
 company: Hayley Dexis - Agency - Permanent
 location: Halesowen
 source: JobG8
 job_id: jobg8-23643_225887612
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchasing Assistant
+company: Evolve Personnel - Agency - Permanent
+location: Tipton
+source: JobG8
+job_id: jobg8-23643_225921479
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -671,18 +659,6 @@ company: Alma Personnel - Agency - Temporary
 location: Oldbury
 source: JobG8
 job_id: jobg8-23643_225895127
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist - Bank - Care Home
-company: Barchester Healthcare
-location: Dudley, DY1 3EA
-source: NHS Jobs
-job_id: nhs-5751403
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -727,10 +703,10 @@ action:
 decision: review
 automatic_decision: review
 title: Sales Administrator
-company: Adecco - Agency - Permanent
+company: Major Recruitment Oldbury - Agency - Permanent
 location: Oldbury
 source: JobG8
-job_id: jobg8-23643_225822179
+job_id: jobg8-23643_225921948
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

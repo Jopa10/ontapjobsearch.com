@@ -4,8 +4,8 @@
 - Live route: `/eastbourne/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 7
-- Threshold currently met: yes
+- Effective included jobs: 5
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 104
-- automatic exclude: 43
-- effective include: 7
-- effective review: 104
-- effective exclude: 43
+- automatic include: 5
+- automatic review: 98
+- automatic exclude: 39
+- effective include: 5
+- effective review: 98
+- effective exclude: 39
 
-## INCLUDE (7)
+## INCLUDE (5)
 
 ---
 action: 
@@ -76,30 +76,6 @@ reason: Exact approved Eastbourne workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Assistant
-company: Michael Page - Agency - Permanent
-location: Eastbourne
-source: JobG8
-job_id: jobg8-23643_225827467
-reason: Exact approved Eastbourne workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Eastbourne
-source: JobG8
-job_id: jobg8-2439953
-reason: Exact approved Eastbourne workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Trust Receptionist / Admin Assistant
 company: The Southfield Trust
 location: Eastbourne
@@ -108,7 +84,7 @@ job_id: teaching-vacancies-trust-receptionist-admin-assistant
 reason: Exact approved Eastbourne workplace.
 ---
 
-## REVIEW (104)
+## REVIEW (98)
 
 ---
 action: 
@@ -143,18 +119,6 @@ company: Michael Page - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225826941
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2437957
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -210,6 +174,18 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant (Purchase Ledger)
+company: Morgan Mckinley (Crawley) - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225921773
+reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Assistant - Maternity Cover
 company: Alexander Lloyd - Agency - Contract
 location: Sussex
@@ -235,34 +211,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2568056
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
 company: SRM RECRUITMENT LIMITED - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-2583708
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Care UK - Company - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108419709
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -354,11 +306,11 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeping & Payroll Assistant
-company: Alexander Lloyd - Agency - Permanent
+title: Business Support Administrator
+company: Streamline Search - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2562530
+job_id: jobg8-23643_225847576
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -366,11 +318,11 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: Business Support Administrator
-company: Streamline Search - Agency - Permanent
+title: Buyer / Purchasing Assistant
+company: Rise Technical Recruitment - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225847576
+job_id: jobg8-23643_225918932
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -570,54 +522,6 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Michael Page - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225827464
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Michael Page - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225827469
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2439938
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2439954
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Controller - Accounts Assistant
 company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: Sussex
@@ -678,11 +582,11 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: Digital Marketing Executive
-company: Reed - Agency - Permanent
+title: Education Delivery Coordinator, Alternative Provision East Sussex £30,000 - £35,000 basic OTE £50,000 - £65,000 in year one
+company: AP Education - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2432652
+job_id: jobg8-23643_225901326
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -690,11 +594,11 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: Education Delivery Coordinator, Alternative Provision East Sussex £30,000 - £35,000 basic OTE £50,000 - £65,000 in year one
-company: AP Education - Agency - Permanent
+title: Facilities Administrator
+company: Michael Page - Agency - Temporary
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225901326
+job_id: jobg8-23643_225919470
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -720,18 +624,6 @@ location: Sussex
 source: JobG8
 job_id: jobg8-23643_225852481
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Administrator
-company: Michael Page - Agency - Permanent
-location: Haywards Heath
-source: JobG8
-job_id: jobg8-23643_225827470
-reason: No approved Eastbourne employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -839,18 +731,6 @@ company: Michael Page - Agency - Temporary
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225827108
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Interim Credit Controller
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2438217
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -1182,6 +1062,18 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
+title: Resourcing Coordinator
+company: Newrest-All Limited - Agency - Temporary
+location: Sussex
+source: JobG8
+job_id: jobg8-108422819
+reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Administrator
 company: Hamptons - Agency - Permanent
 location: Sussex
@@ -1199,6 +1091,18 @@ company: Travail Employment Group - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225885879
+reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Coordinator
+company: Clearwater People Solutions - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225918752
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -1358,7 +1262,7 @@ job_id: jobg8-2473313
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
-## EXCLUDE (43)
+## EXCLUDE (39)
 
 ---
 action: 
@@ -1393,30 +1297,6 @@ company: Reed - Agency - Permanent
 location: Littlehampton
 source: JobG8
 job_id: jobg8-2357943
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Activities Coordinator
-company: Avon Search & Selection Ltd - Agency - Permanent
-location: Worthing
-source: JobG8
-job_id: jobg8-2562436
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Admin Coordinator - Immediate Start
-company: Office Angels - Agency - Contract
-location: Brighton
-source: JobG8
-job_id: jobg8-23643_225819747
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 
@@ -1525,6 +1405,18 @@ company: Recruitment Solutions - Agency - Permanent
 location: Hastings
 source: JobG8
 job_id: jobg8-2579066
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Alexander Lloyd - Agency - Temporary
+location: Brighton
+source: JobG8
+job_id: jobg8-23643_225920000
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 
@@ -1712,47 +1604,11 @@ reason: The stated workplace belongs outside the approved Eastbourne employment 
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Purchasing Coordinator
-company: Lloyd Recruitment - East Grinstead - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-23643_225822036
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchasing Coordinator / Procurement Administrator
-company: Office Angels - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-23643_225819075
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Receptionist/Administrator
 company: Hove Medical Centre
 location: Hove, BN3 8LD
 source: NHS Jobs
 job_id: nhs-5715234
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Recruitment & Training Administrator
-company: Office Angels - Agency - Contract
-location: Hove
-source: JobG8
-job_id: jobg8-23643_225819101
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 

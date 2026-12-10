@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 57
-- automatic review: 14
-- automatic exclude: 7
+- automatic review: 12
+- automatic exclude: 5
 - effective include: 57
-- effective review: 14
-- effective exclude: 7
+- effective review: 12
+- effective exclude: 5
 
 ## INCLUDE (57)
 
@@ -33,6 +33,18 @@ company: Nova Primary School
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-officer-administrator-ftc
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: MDE Consultants Ltd - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225918556
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -64,11 +76,23 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Bookkeeper
+company: Autograph Specialist Recruitment - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225920526
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Branch Administrator
 company: The Best Connection - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-23643_225856402
+job_id: jobg8-23643_225918673
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -81,6 +105,18 @@ company: Effective Recruitment Solutions Ltd - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225907146
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Care Coordinator
+company: Cross Recruit - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225921264
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -220,23 +256,11 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Developing Client Support Administrator
-company: Titan Wealth Holdings Limited - Agency - Permanent
+title: Distribution Administrator
+company: Travail Employment Group - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2574483
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Administration Assistant
-company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2576006
+job_id: jobg8-23643_225920883
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -297,18 +321,6 @@ company: Citizens Advice Bristol - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225883761
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Officer
-company: The Bridge Foundation - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2583461
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -696,19 +708,7 @@ job_id: jobg8-108277024
 reason: Approved conservative Bristol launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Workforce Planner
-company: Huntress - Maidstone - Agency - Temporary
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225821474
-reason: Approved conservative Bristol launch catchment.
----
-
-## REVIEW (14)
+## REVIEW (12)
 
 ---
 action: 
@@ -767,18 +767,6 @@ company: Reed - Agency - Permanent
 location: Somerset
 source: JobG8
 job_id: jobg8-2587378
-reason: No approved Bristol catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Personal Assistant
-company: Owen Reed - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2433822
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -866,19 +854,7 @@ job_id: jobg8-23643_225827241
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Transactional Finance Officer
-company: Michael Page Finance - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2438488
-reason: No approved Bristol catchment rule matched; local review required.
----
-
-## EXCLUDE (7)
+## EXCLUDE (5)
 
 ---
 action: 
@@ -896,35 +872,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Digital Marketing & Performance Manager
-company: Truespeed - Agency - Permanent
-location: Bath
-source: JobG8
-job_id: jobg8-2437715
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Legal Assistant (Family)
 company: Thrive Group - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-23643_225856830
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Operations Assistant
-company: Flair for Recruitment - Agency - Permanent
-location: Bath
-source: JobG8
-job_id: jobg8-2566193
 reason: Separate employment market.
 ---
 

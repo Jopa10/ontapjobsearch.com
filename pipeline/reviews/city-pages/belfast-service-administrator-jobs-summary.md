@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 3
+- automatic review: 4
 - automatic exclude: 0
 - effective include: 8
-- effective review: 3
+- effective review: 4
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -45,18 +45,6 @@ company: Fieldfisher - Agency - Permanent
 location: Belfast
 source: JobG8
 job_id: jobg8-2582254
-reason: Approved conservative Belfast launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Corporate Receptionist
-company: Invictus Group - Agency - Temporary
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225820940
 reason: Approved conservative Belfast launch catchment.
 ---
 
@@ -120,7 +108,19 @@ job_id: jobg8-2567489
 reason: Approved conservative Belfast launch catchment.
 ---
 
-## REVIEW (3)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Test Administrator (TIMSS) - Northern Ireland - Fully Remote
+company: Pearson Plc - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2606201
+reason: Approved conservative Belfast launch catchment.
+---
+
+## REVIEW (4)
 
 ---
 action: 
@@ -155,6 +155,18 @@ company: OBR Executive Search - Agency - Permanent
 location: Lisburn
 source: JobG8
 job_id: jobg8-23643_225865938
+reason: No approved Belfast catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Test Administrator (TIMSS) - Northern Ireland - Fully Remote
+company: Pearson Plc - Agency - Permanent
+location: Newry
+source: JobG8
+job_id: jobg8-2606204
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 

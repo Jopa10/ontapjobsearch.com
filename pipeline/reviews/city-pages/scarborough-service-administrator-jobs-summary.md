@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 51
+- automatic review: 54
 - automatic exclude: 0
 - effective include: 4
-- effective review: 51
+- effective review: 54
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: nhs-5777645
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (51)
+## REVIEW (54)
 
 ---
 action: 
@@ -83,6 +83,18 @@ company: Castle Employment - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-23643_225892946
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Edwards & Pearce - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225921231
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -191,6 +203,18 @@ company: Sytner - Company - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225852872
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: B2B Marketing Executive
+company: Get-Recruited (UK) Ltd - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-23643_225921078
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -414,6 +438,30 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Office Administrator
+company: Unity Resourcing Ltd - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225921996
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Paralegal
+company: Oliver Belle - Agency - Permanent
+location: Harrogate
+source: JobG8
+job_id: jobg8-23643_225918438
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Time Finance Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: York
@@ -442,31 +490,7 @@ title: Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-23643_225822176
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Harrogate
-source: JobG8
 job_id: jobg8-23643_225847720
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Private Client Legal Assistant
-company: Clear Legal & Financial Recruitment - Agency - Permanent
-location: Malton
-source: JobG8
-job_id: jobg8-2432139
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -606,11 +630,11 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Sales Ledger Assistant
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: Yorkshire
+title: Sales Support Administrator
+company: Unity Resourcing Ltd - Agency - Permanent
+location: Knaresborough
 source: JobG8
-job_id: jobg8-108388417
+job_id: jobg8-23643_225876621
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -618,11 +642,11 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Sales Support Administrator
-company: Unity Resourcing Ltd - Agency - Permanent
-location: Knaresborough
+title: Secretary
+company: Capital Outsourcing Group Ltd - Agency - Permanent
+location: York
 source: JobG8
-job_id: jobg8-23643_225876621
+job_id: jobg8-23643_225918495
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -647,6 +671,18 @@ company: Ripon Farm Services - Agency - Permanent
 location: Tadcaster
 source: JobG8
 job_id: jobg8-2581936
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor For Geely
+company: Stoneacre Motor Group. - Company - Permanent
+location: York
+source: JobG8
+job_id: jobg8-108387679
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 19
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
+- automatic include: 17
 - automatic review: 25
-- automatic exclude: 51
-- effective include: 19
+- automatic exclude: 48
+- effective include: 17
 - effective review: 25
-- effective exclude: 51
+- effective exclude: 48
 
-## INCLUDE (19)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Clerk
-company: Page Group - Agency - Permanent
-location: Oxford
-source: JobG8
-job_id: jobg8-2567865
-reason: Approved conservative Oxford launch catchment.
----
+## INCLUDE (17)
 
 ---
 action: 
@@ -225,18 +213,6 @@ company: 4Recruitment Services - Agency - Temporary
 location: Oxford
 source: JobG8
 job_id: jobg8-23643_225910354
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Development Representative
-company: Rise Technical Recruitment - Agency - Permanent
-location: Oxford
-source: JobG8
-job_id: jobg8-23643_225840481
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -554,7 +530,7 @@ job_id: jobg8-23643_225913514
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (51)
+## EXCLUDE (48)
 
 ---
 action: 
@@ -577,18 +553,6 @@ company: Reed - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-2463690
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Wade Macdonald - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2435636
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -620,6 +584,18 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Bid Coordinator
+company: Ridge & Partners LLP - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-108393361
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Oxfordshire
@@ -644,11 +620,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Conveyancing Assistant
-company: Reed - Agency - Permanent
+title: Communications Assistant
+company: Diocese of Oxford - Agency - Contract
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2435882
+job_id: jobg8-23643_225919124
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -656,11 +632,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Conveyancing Paralegal
-company: Reed - Agency - Permanent
+title: Communications Assistant
+company: Not For Profit People - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2435860
+job_id: jobg8-2605428
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -697,18 +673,6 @@ company: Robert Half - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-2567072
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Service Advisor
-company: Planet Recruitment - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225874306
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -788,6 +752,18 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Finance Officer
+company: Recourse - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2595002
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: International Payroll Specialist - Part Time
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Oxfordshire
@@ -805,18 +781,6 @@ company: Cameo Consultancy - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225830996
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Litigation Paralegal
-company: Reed - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2436663
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -968,18 +932,6 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: People and Culture Administrator
-company: Church Mission Society - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2595028
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Project & Procurement Assistant
 company: One Way Resourcing - Agency - Permanent
 location: Oxfordshire
@@ -1105,18 +1057,6 @@ company: Reed - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-2585630
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Service Advisor (Premium Brand)
-company: Performance Resourcing - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225819914
 reason: Broad county location; not Oxford-city evidence.
 ---
 

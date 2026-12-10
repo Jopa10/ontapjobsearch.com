@@ -28,18 +28,6 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 action: 
 decision: include
 automatic_decision: include
-title: Administrative Assistant
-company: Get-Recruited (UK) Ltd - Agency - Permanent
-location: Macclesfield
-source: JobG8
-job_id: jobg8-23643_225817544
-reason: Exact approved Macclesfield workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: HR Administrator
 company: Hays Business Support - Agency - Contract
 location: Macclesfield
@@ -57,6 +45,18 @@ company: Belcan - Agency - Permanent
 location: Macclesfield
 source: JobG8
 job_id: jobg8-23643_225894787
+reason: Exact approved Macclesfield workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Temporary School Admin (Spring Term)
+company: Premier Education Ltd - Agency - Temporary
+location: Macclesfield
+source: JobG8
+job_id: jobg8-23643_225921152
 reason: Exact approved Macclesfield workplace.
 ---
 
@@ -167,18 +167,6 @@ company: VRS-UK - Agency - Contract
 location: Cheshire
 source: JobG8
 job_id: jobg8-23643_225867140
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Officer
-company: Michael Page Finance - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2461288
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -347,6 +335,18 @@ company: Hays Business Support - Agency - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-23643_225918140
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: WVE Coordinator
+company: Adecco - Agency - Temporary
+location: Crewe
+source: JobG8
+job_id: jobg8-23643_225922393
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

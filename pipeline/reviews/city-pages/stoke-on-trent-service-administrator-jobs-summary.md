@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 93
+- automatic review: 90
 - automatic exclude: 0
 - effective include: 5
-- effective review: 93
+- effective review: 90
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225898450
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (93)
+## REVIEW (90)
 
 ---
 action: 
@@ -498,11 +498,11 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Advisor
-company: Anderson Wright Consulting - Agency - Permanent
-location: Staffordshire
+title: Customer Service Administrator
+company: Rosscare - Agency - Permanent
+location: Stafford
 source: JobG8
-job_id: jobg8-23643_225915273
+job_id: jobg8-23643_225919437
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -511,10 +511,10 @@ action:
 decision: review
 automatic_decision: review
 title: Customer Service Advisor
-company: The Best Connection - Agency - Permanent
-location: Tamworth
+company: Anderson Wright Consulting - Agency - Permanent
+location: Staffordshire
 source: JobG8
-job_id: jobg8-23643_225887633
+job_id: jobg8-23643_225915273
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -574,19 +574,7 @@ title: Financial Administrator
 company: Brampton Recruitment Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-23643_225823962
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Graduate Financial Administrator
-company: Brampton Recruitment Ltd - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-23643_225827330
+job_id: jobg8-23643_225920604
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -599,18 +587,6 @@ company: Jonathan Lee Recruitment Ltd - Agency - Contract
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225879609
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Assistant
-company: Portfolio HR & Reward - Agency - Temporary
-location: Stafford
-source: JobG8
-job_id: jobg8-23643_225819796
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -1030,7 +1006,7 @@ title: Scheduler / Planner
 company: Brampton Recruitment Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-23643_225825031
+job_id: jobg8-23643_225920601
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -1163,18 +1139,6 @@ company: Hawk 3 Talent Solutions - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225874082
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Website Administrator
-company: Work Lyf Group Ltd - Agency - Permanent
-location: Stafford
-source: JobG8
-job_id: jobg8-23643_225706813
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

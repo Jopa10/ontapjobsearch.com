@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 40
+- Effective included jobs: 39
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 40
+- automatic include: 39
 - automatic review: 8
 - automatic exclude: 0
-- effective include: 40
+- effective include: 39
 - effective review: 8
 - effective exclude: 0
 
-## INCLUDE (40)
+## INCLUDE (39)
 
 ---
 action: 
@@ -88,30 +88,6 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Business Support Administrator
-company: Belmont Recruitment - Agency - Contract
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225821886
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Calibration Coordinator
-company: Carbon 60 - Agency - Contract
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225854065
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Care Coordinator
 company: Coburg Banks Limited - Agency - Permanent
 location: Liverpool
@@ -148,6 +124,18 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service Advisor
+company: CCA Recruitment Group - Agency - Contract
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225919377
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Advisor - Working from Home
 company: Adecco - Agency - Temporary
 location: Liverpool
@@ -176,7 +164,7 @@ title: Financial Services Administrator
 company: Search Consultancy Ltd - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-23643_225820233
+job_id: jobg8-23643_225920832
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -261,18 +249,6 @@ company: Construction Resources - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225896512
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Marketing Manager
-company: Matchtech - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225818476
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -465,6 +441,18 @@ company: Reed - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-2586460
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior CRM Executive
+company: Zachary Daniels Recruitment - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225918982
 reason: Approved conservative Liverpool launch catchment.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/brighton-hove/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
-- automatic review: 105
-- automatic exclude: 36
-- effective include: 13
-- effective review: 105
-- effective exclude: 36
+- automatic include: 12
+- automatic review: 99
+- automatic exclude: 31
+- effective include: 12
+- effective review: 99
+- effective exclude: 31
 
-## INCLUDE (13)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Admin Coordinator - Immediate Start
-company: Office Angels - Agency - Contract
-location: Brighton
-source: JobG8
-job_id: jobg8-23643_225819747
-reason: Approved Brighton & Hove catchment.
----
+## INCLUDE (12)
 
 ---
 action: 
@@ -69,6 +57,18 @@ company: Matchtech - Agency - Contract
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225838562
+reason: Approved Brighton & Hove catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Alexander Lloyd - Agency - Temporary
+location: Brighton
+source: JobG8
+job_id: jobg8-23643_225920000
 reason: Approved Brighton & Hove catchment.
 ---
 
@@ -148,18 +148,6 @@ reason: Approved Brighton & Hove catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Recruitment & Training Administrator
-company: Office Angels - Agency - Contract
-location: Hove
-source: JobG8
-job_id: jobg8-23643_225819101
-reason: Approved Brighton & Hove catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales Executive
 company: First Recruitment Services - Agency - Permanent
 location: Brighton
@@ -180,7 +168,7 @@ job_id: jobg8-23643_225852881
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (105)
+## REVIEW (99)
 
 ---
 action: 
@@ -215,18 +203,6 @@ company: Michael Page - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225826941
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2437957
 reason: Broad location; review before city inclusion.
 ---
 
@@ -282,6 +258,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant (Purchase Ledger)
+company: Morgan Mckinley (Crawley) - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225921773
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Assistant - Maternity Cover
 company: Alexander Lloyd - Agency - Contract
 location: Sussex
@@ -307,34 +295,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2568056
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
 company: SRM RECRUITMENT LIMITED - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-2583708
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Care UK - Company - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108419709
 reason: Broad location; review before city inclusion.
 ---
 
@@ -426,11 +390,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeping & Payroll Assistant
-company: Alexander Lloyd - Agency - Permanent
+title: Business Support Administrator
+company: Streamline Search - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2562530
+job_id: jobg8-23643_225847576
 reason: Broad location; review before city inclusion.
 ---
 
@@ -438,11 +402,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Business Support Administrator
-company: Streamline Search - Agency - Permanent
+title: Buyer / Purchasing Assistant
+company: Rise Technical Recruitment - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225847576
+job_id: jobg8-23643_225918932
 reason: Broad location; review before city inclusion.
 ---
 
@@ -642,54 +606,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Michael Page - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225827464
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Michael Page - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225827469
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2439938
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2439954
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Controller - Accounts Assistant
 company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: Sussex
@@ -750,18 +666,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Digital Marketing Executive
-company: Reed - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2432652
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Digital Product Owner
 company: Brighton & Hove Albion Football Club - Company - Permanent
 location: Lancing
@@ -779,6 +683,18 @@ company: AP Education - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225901326
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Facilities Administrator
+company: Michael Page - Agency - Temporary
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225919470
 reason: Broad location; review before city inclusion.
 ---
 
@@ -804,18 +720,6 @@ location: Sussex
 source: JobG8
 job_id: jobg8-23643_225852481
 reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Administrator
-company: Michael Page - Agency - Permanent
-location: Haywards Heath
-source: JobG8
-job_id: jobg8-23643_225827470
-reason: No approved Brighton & Hove catchment rule matched; local review required.
 ---
 
 ---
@@ -923,18 +827,6 @@ company: Michael Page - Agency - Temporary
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225827108
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Interim Credit Controller
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2438217
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1266,6 +1158,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Resourcing Coordinator
+company: Newrest-All Limited - Agency - Temporary
+location: Sussex
+source: JobG8
+job_id: jobg8-108422819
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Administrator
 company: Hamptons - Agency - Permanent
 location: Sussex
@@ -1283,6 +1187,18 @@ company: Travail Employment Group - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225885879
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Coordinator
+company: Clearwater People Solutions - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225918752
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1442,7 +1358,7 @@ job_id: jobg8-2473313
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (36)
+## EXCLUDE (31)
 
 ---
 action: 
@@ -1501,18 +1417,6 @@ company: Avon Search & Selection - Agency - Permanent
 location: Eastbourne
 source: JobG8
 job_id: jobg8-23643_225888119
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Activities Coordinator
-company: Avon Search & Selection Ltd - Agency - Permanent
-location: Worthing
-source: JobG8
-job_id: jobg8-2562436
 reason: Separate employment market.
 ---
 
@@ -1700,30 +1604,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Assistant
-company: Michael Page - Agency - Permanent
-location: Eastbourne
-source: JobG8
-job_id: jobg8-23643_225827467
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Eastbourne
-source: JobG8
-job_id: jobg8-2439953
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Project Administrator
 company: Elite Staffing Solutions - Agency - Permanent
 location: Bognor Regis
@@ -1741,30 +1621,6 @@ company: Harris Lord Recruitment - Agency - Permanent
 location: Horsham
 source: JobG8
 job_id: jobg8-23643_225868146
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchasing Coordinator
-company: Lloyd Recruitment - East Grinstead - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-23643_225822036
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchasing Coordinator / Procurement Administrator
-company: Office Angels - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-23643_225819075
 reason: Separate employment market.
 ---
 

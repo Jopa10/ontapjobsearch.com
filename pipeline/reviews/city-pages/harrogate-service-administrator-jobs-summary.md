@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 20
-- automatic exclude: 28
+- automatic review: 19
+- automatic exclude: 32
 - effective include: 7
-- effective review: 20
-- effective exclude: 28
+- effective review: 19
+- effective exclude: 32
 
 ## INCLUDE (7)
 
@@ -76,11 +76,11 @@ reason: Exact approved Harrogate workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
+title: Paralegal
+company: Oliver Belle - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-23643_225822176
+job_id: jobg8-23643_225918438
 reason: Exact approved Harrogate workplace.
 ---
 
@@ -108,7 +108,7 @@ job_id: jobg8-2471566
 reason: Exact approved Harrogate workplace.
 ---
 
-## REVIEW (20)
+## REVIEW (19)
 
 ---
 action: 
@@ -215,18 +215,6 @@ company: Michael Page - Agency - Contract
 location: Skipton
 source: JobG8
 job_id: jobg8-23643_225827387
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Private Client Legal Assistant
-company: Clear Legal & Financial Recruitment - Agency - Permanent
-location: Malton
-source: JobG8
-job_id: jobg8-2432139
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -350,7 +338,19 @@ job_id: jobg8-2522319
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (28)
+## EXCLUDE (32)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Edwards & Pearce - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225921231
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
 
 ---
 action: 
@@ -421,6 +421,18 @@ company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: York, YO10 3JB
 source: NHS Jobs
 job_id: nhs-5770143
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: B2B Marketing Executive
+company: Get-Recruited (UK) Ltd - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-23643_225921078
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -560,6 +572,18 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Office Administrator
+company: Unity Resourcing Ltd - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225921996
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Part Time Finance Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: York
@@ -656,11 +680,23 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Sales Ledger Assistant
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: Yorkshire
+title: Secretary
+company: Capital Outsourcing Group Ltd - Agency - Permanent
+location: York
 source: JobG8
-job_id: jobg8-108388417
+job_id: jobg8-23643_225918495
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Service Advisor For Geely
+company: Stoneacre Motor Group. - Company - Permanent
+location: York
+source: JobG8
+job_id: jobg8-108387679
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

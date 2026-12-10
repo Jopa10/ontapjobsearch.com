@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 59
+- automatic include: 13
+- automatic review: 61
 - automatic exclude: 0
-- effective include: 12
-- effective review: 59
+- effective include: 13
+- effective review: 61
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Mixxos Group - Agency - Temporary
 location: Bedford
 source: JobG8
 job_id: jobg8-23643_225911668
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Vision Recruitment Ltd - Agency - Permanent
+location: Bedford
+source: JobG8
+job_id: jobg8-23643_225919166
 reason: Exact approved Bedford workplace.
 ---
 
@@ -88,6 +100,18 @@ reason: Exact approved Bedford workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Internal Sales & Account Coordinator
+company: Redline Group Ltd - Agency - Permanent
+location: Bedford
+source: JobG8
+job_id: jobg8-23643_225920017
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Medical Receptionist
 company: Linden Road Surgery
 location: Bedford, MK40 2DQ
@@ -117,18 +141,6 @@ company: Osborne Appointments - Agency - Permanent
 location: Bedford
 source: JobG8
 job_id: jobg8-23643_225894267
-reason: Exact approved Bedford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger Expenses Clerk
-company: Allstaff Recruitment - Agency - Permanent
-location: Bedford
-source: JobG8
-job_id: jobg8-2565921
 reason: Exact approved Bedford workplace.
 ---
 
@@ -168,7 +180,7 @@ job_id: jobg8-23643_225851894
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (59)
+## REVIEW (61)
 
 ---
 action: 
@@ -234,11 +246,23 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Assistant
-company: Movianto - Agency - Permanent
-location: Bedfordshire
+title: Accounts Assistant
+company: NLB Solutions - Agency - Permanent
+location: Luton
 source: JobG8
-job_id: jobg8-2429408
+job_id: jobg8-23643_225573039
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: NLB Solutions - Agency - Permanent
+location: Luton
+source: JobG8
+job_id: jobg8-2605894
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -582,18 +606,6 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant - PART TIME
-company: Reed - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-2567688
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Secretary
 company: Additional Resources - Agency - Permanent
 location: Bedfordshire
@@ -678,6 +690,18 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Outbound Sales Representative - Remote
+company: Pertemps SSDC DDT - Agency - Permanent
+location: Luton
+source: JobG8
+job_id: jobg8-23643_225921771
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Paralegal/Fee Earner - Private Client
 company: Reed - Agency - Permanent
 location: Bedfordshire
@@ -695,6 +719,18 @@ company: Connect2Luton - Agency - Temporary
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_225869657
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part Time Telesales Executive - school hours
+company: Scarlet Selection - Agency - Permanent
+location: Luton
+source: JobG8
+job_id: jobg8-23643_225920537
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

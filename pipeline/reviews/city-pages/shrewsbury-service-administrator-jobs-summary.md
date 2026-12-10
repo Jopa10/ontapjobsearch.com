@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 31
+- automatic include: 8
+- automatic review: 33
 - automatic exclude: 0
-- effective include: 10
-- effective review: 31
+- effective include: 8
+- effective review: 33
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (8)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Shrewsbury
 source: JobG8
 job_id: jobg8-2581994
-reason: Exact approved Shrewsbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Prince Personnel Limited - Agency - Temporary
-location: Shrewsbury
-source: JobG8
-job_id: jobg8-23643_225818869
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -132,19 +120,7 @@ job_id: jobg8-23643_225666476
 reason: Exact approved Shrewsbury workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Advisor
-company: Auto Skills UK - Agency - Permanent
-location: Shrewsbury
-source: JobG8
-job_id: jobg8-23643_225821529
-reason: Exact approved Shrewsbury workplace.
----
-
-## REVIEW (31)
+## REVIEW (33)
 
 ---
 action: 
@@ -390,6 +366,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: HR & Payroll Coordinator
+company: Executive Network Group - Agency - Permanent
+location: Telford
+source: JobG8
+job_id: jobg8-23643_225919751
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Internal Sales Executive
 company: The Sales Recruitment Network - Agency - Permanent
 location: Not Specified
@@ -462,6 +450,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Part Time Accounts Administrator
+company: Office Angels - Agency - Permanent
+location: Wellington
+source: JobG8
+job_id: jobg8-23643_225919822
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Time Senior Finance Administrator
 company: Office Angels - Agency - Permanent
 location: Wellington
@@ -498,11 +498,11 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Service & Account Co-ordinator - Technical Equipment
-company: Kinetic PLC - Agency - Temporary
+title: School Receptionist
+company: Smile Education Recruitment - Agency - Temporary
 location: Shropshire
 source: JobG8
-job_id: jobg8-23643_225898030
+job_id: jobg8-23643_225918979
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -510,11 +510,11 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Social Media and Community Manager
-company: Muller UK & Ireland - Company - Permanent
+title: Service & Account Co-ordinator - Technical Equipment
+company: Kinetic PLC - Agency - Temporary
 location: Shropshire
 source: JobG8
-job_id: jobg8-2567453
+job_id: jobg8-23643_225898030
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

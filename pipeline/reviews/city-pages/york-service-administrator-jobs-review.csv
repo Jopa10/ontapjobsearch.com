@@ -1,4 +1,5 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
+include,jobg8-23643_225921231,Accounts Assistant,Edwards & Pearce - Agency - Permanent,York,JobG8,include,include,Approved York catchment.,york,york-service-administrator-jobs
 include,jobg8-2573776,Accounts Assistant,Headstar - Agency - Permanent,York,JobG8,include,include,Approved York catchment.,york,york-service-administrator-jobs
 include,jobg8-2571121,Accounts Assistant,Sharp Consultancy - Agency - Permanent,York,JobG8,include,include,Approved York catchment.,york,york-service-administrator-jobs
 include,jobg8-23643_225863018,Administrator,Morson Vital - Agency - Contract,York,JobG8,include,include,Approved York catchment.,york,york-service-administrator-jobs
@@ -10,8 +11,11 @@ include,jobg8-23643_225827394,Finance Assistant,Michael Page - Agency - Permanen
 include,jobg8-2570466,Finance Assistant,Michael Page Finance - Agency - Permanent,York,JobG8,include,include,Approved York catchment.,york,york-service-administrator-jobs
 include,jobg8-108436176,Flight Operations Coordinator,Kube Recruitment Solutions Ltd - Agency - Permanent,York,JobG8,include,include,Approved York catchment.,york,york-service-administrator-jobs
 include,jobg8-23643_225899762,Legal Assistant - Residential Property,Search Consultancy Ltd - Agency - Permanent,York,JobG8,include,include,Approved York catchment.,york,york-service-administrator-jobs
+include,jobg8-23643_225921996,Office Administrator,Unity Resourcing Ltd - Agency - Permanent,York,JobG8,include,include,Approved York catchment.,york,york-service-administrator-jobs
 include,jobg8-2456110,Part Time Finance Assistant,Hays Specialist Recruitment Limited - Agency - Permanent,York,JobG8,include,include,Approved York catchment.,york,york-service-administrator-jobs
 include,jobg8-2573850,Purchase Ledger Administrator,IMPRESSION RECRUITMENT LIMITED - Agency - Permanent,York,JobG8,include,include,Approved York catchment.,york,york-service-administrator-jobs
+include,jobg8-23643_225918495,Secretary,Capital Outsourcing Group Ltd - Agency - Permanent,York,JobG8,include,include,Approved York catchment.,york,york-service-administrator-jobs
+include,jobg8-108387679,Service Advisor For Geely,Stoneacre Motor Group. - Company - Permanent,York,JobG8,include,include,Approved York catchment.,york,york-service-administrator-jobs
 include,nhs-5769215,Ward Clerk,York and Scarborough Teaching Hospitals NHS Foundation Trust,"York, YO31 8HE",NHS Jobs,include,include,Approved York catchment.,york,york-service-administrator-jobs
 review,jobg8-23643_225892946,Accounts Assistant,Castle Employment - Agency - Permanent,Malton,JobG8,review,review,No approved York catchment rule matched; local review required.,fallback,york-service-administrator-jobs
 review,jobg8-23643_225881711,Administrator,Unity Resourcing Ltd - Agency - Permanent,Pickering,JobG8,review,review,No approved York catchment rule matched; local review required.,fallback,york-service-administrator-jobs
@@ -22,7 +26,6 @@ review,jobg8-2458207,Legal Assistant,Reed - Agency - Permanent,Malton,JobG8,revi
 review,jobg8-2593894,Legal Assistant / Secretary,IMPRESSION RECRUITMENT LIMITED - Agency - Permanent,Bedale,JobG8,review,review,No approved York catchment rule matched; local review required.,fallback,york-service-administrator-jobs
 review,jobg8-2592928,Marketing & Communications Assistant,IMPRESSION RECRUITMENT LIMITED - Agency - Permanent,Knaresborough,JobG8,review,review,No approved York catchment rule matched; local review required.,fallback,york-service-administrator-jobs
 review,jobg8-23643_225827387,Part-time Finance Assistant,Michael Page - Agency - Contract,Skipton,JobG8,review,review,No approved York catchment rule matched; local review required.,fallback,york-service-administrator-jobs
-review,jobg8-2432139,Private Client Legal Assistant,Clear Legal & Financial Recruitment - Agency - Permanent,Malton,JobG8,review,review,No approved York catchment rule matched; local review required.,fallback,york-service-administrator-jobs
 review,jobg8-23643_225851297,Private Client Legal Assistant,Search Consultancy Ltd - Agency - Permanent,Malton,JobG8,review,review,No approved York catchment rule matched; local review required.,fallback,york-service-administrator-jobs
 review,jobg8-2581215,Property Paralegal,G2 Legal Limited - Agency - Permanent,Surrey,JobG8,review,review,No approved York catchment rule matched; local review required.,fallback,york-service-administrator-jobs
 review,jobg8-2573720,Purchase Ledger,Si Recruitment - Agency - Permanent,Ripon,JobG8,review,review,No approved York catchment rule matched; local review required.,fallback,york-service-administrator-jobs
@@ -37,13 +40,14 @@ exclude,jobg8-2462442,Accounts Assistant,Si Recruitment - Agency - Permanent,Nor
 exclude,jobg8-23643_225848550,Admin Purchasing Assistant,Michael Page - Agency - Temporary,Northallerton,JobG8,exclude,exclude,Separate employment market.,northallerton,york-service-administrator-jobs
 exclude,jobg8-23643_225830047,Administrator,Travail Employment Group - Agency - Permanent,Harrogate,JobG8,exclude,exclude,Separate employment market.,harrogate,york-service-administrator-jobs
 exclude,jobg8-23643_225852872,Audi Accounts/Sales Administrator,Sytner - Company - Permanent,Harrogate,JobG8,exclude,exclude,Separate employment market.,harrogate,york-service-administrator-jobs
+exclude,jobg8-23643_225921078,B2B Marketing Executive,Get-Recruited (UK) Ltd - Agency - Permanent,Yorkshire,JobG8,exclude,exclude,Broad regional label; not York-city evidence.,yorkshire,york-service-administrator-jobs
 exclude,jobg8-2594162,Content Manager,Elevation Recruitment Group - Agency - Permanent,Yorkshire,JobG8,exclude,exclude,Broad regional label; not York-city evidence.,yorkshire,york-service-administrator-jobs
 exclude,jobg8-2582740,Finance Assistant,Elevation Recruitment Group - Agency - Permanent,Harrogate,JobG8,exclude,exclude,Separate employment market.,harrogate,york-service-administrator-jobs
 exclude,jobg8-2576827,Financial Services Administrator,Reed - Agency - Permanent,Harrogate,JobG8,exclude,exclude,Separate employment market.,harrogate,york-service-administrator-jobs
 exclude,jobg8-23643_225907346,Legal Secretary,KD Recruitment - Agency - Permanent,Yorkshire,JobG8,exclude,exclude,Broad regional label; not York-city evidence.,yorkshire,york-service-administrator-jobs
 exclude,nhs-5756027,Medical Administrator,Scott Road Medical Centre,"Selby, YO8 4BL",NHS Jobs,exclude,exclude,Separate employment market.,selby,york-service-administrator-jobs
 exclude,nhs-5758061,Medical Receptionist,SSP Health,"Scarborough, YO11 3LJ",NHS Jobs,exclude,exclude,Separate employment market.,scarborough,york-service-administrator-jobs
-exclude,jobg8-23643_225822176,Payroll Administrator,Portfolio Payroll Limited - Agency - Permanent,Harrogate,JobG8,exclude,exclude,Separate employment market.,harrogate,york-service-administrator-jobs
+exclude,jobg8-23643_225918438,Paralegal,Oliver Belle - Agency - Permanent,Harrogate,JobG8,exclude,exclude,Separate employment market.,harrogate,york-service-administrator-jobs
 exclude,jobg8-23643_225847720,Payroll Administrator,Portfolio Payroll Limited - Agency - Permanent,Harrogate,JobG8,exclude,exclude,Separate employment market.,harrogate,york-service-administrator-jobs
 exclude,jobg8-23643_225892984,People Operations Coordinator,KD Recruitment - Agency - Permanent,Scarborough,JobG8,exclude,exclude,Separate employment market.,scarborough,york-service-administrator-jobs
 exclude,jobg8-2471566,Provisioning Coordinator,IMPRESSION RECRUITMENT LIMITED - Agency - Permanent,Harrogate,JobG8,exclude,exclude,Separate employment market.,harrogate,york-service-administrator-jobs
@@ -52,5 +56,4 @@ exclude,jobg8-2577253,Purchase Ledger Clerk,hireful. - Agency - Permanent,Yorksh
 exclude,jobg8-2582397,Purchase Ledger Clerk,Ripon Farm Services - Agency - Permanent,Yorkshire,JobG8,exclude,exclude,Broad regional label; not York-city evidence.,yorkshire,york-service-administrator-jobs
 exclude,nhs-5763707,Relief Ward Clerk,York and Scarborough Teaching Hospitals NHS Foundation Trust,"Scarborough, YO12 6QL",NHS Jobs,exclude,exclude,Separate employment market.,scarborough,york-service-administrator-jobs
 exclude,jobg8-2576285,Sales Ledger Assistant,Si Recruitment - Agency - Permanent,Yorkshire,JobG8,exclude,exclude,Broad regional label; not York-city evidence.,yorkshire,york-service-administrator-jobs
-exclude,jobg8-108388417,Sales Ledger Assistant,SI RECRUITMENT LIMITED - Agency - Permanent,Yorkshire,JobG8,exclude,exclude,Broad regional label; not York-city evidence.,yorkshire,york-service-administrator-jobs
 exclude,nhs-5777645,Team Administrator,Tees Esk and Wear Valleys NHS Foundation Trust,"Scarborough, North Yorkshire, YO11 3EG",NHS Jobs,exclude,exclude,Broad county/region label; not York-city evidence.,north yorkshire,york-service-administrator-jobs

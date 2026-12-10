@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 41
+- automatic review: 40
 - automatic exclude: 0
 - effective include: 11
-- effective review: 41
+- effective review: 40
 - effective exclude: 0
 
 ## INCLUDE (11)
@@ -156,7 +156,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (40)
 
 ---
 action: 
@@ -407,18 +407,6 @@ company: Jonathan Lee Recruitment Ltd - Agency - Contract
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225883516
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service & Sales Support
-company: Jonathan Lee Recruitment Ltd - Agency - Contract
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225896639
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

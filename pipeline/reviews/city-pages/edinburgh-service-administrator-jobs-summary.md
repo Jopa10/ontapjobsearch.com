@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 32
+- Effective included jobs: 26
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 32
-- automatic review: 8
+- automatic include: 26
+- automatic review: 7
 - automatic exclude: 0
-- effective include: 32
-- effective review: 8
+- effective include: 26
+- effective review: 7
 - effective exclude: 0
 
-## INCLUDE (32)
+## INCLUDE (26)
 
 ---
 action: 
@@ -136,30 +136,6 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller / Billing Assistant
-company: Michael Page - Agency - Temporary
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225834224
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller / Billing Assistant
-company: Michael Page Business Support - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2459049
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Customer Service Advisor - Business Contact Centre
 company: Business Stream - Agency - Permanent
 location: Edinburgh
@@ -184,18 +160,6 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Financial Services Administrator
-company: IDEX Consulting Ltd - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2566509
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Hire Controller/Administrator
 company: Hi Vis Hire Ltd - Agency - Permanent
 location: Edinburgh
@@ -213,18 +177,6 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225853724
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: HR Administrator
-company: Michael Page - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225858483
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -280,18 +232,6 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Administrator
-company: Michael Page - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225857955
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Part Time Administrator / Customer Service
 company: Michael Page - Agency - Permanent
 location: Edinburgh
@@ -309,18 +249,6 @@ company: Si Recruitment - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-2571925
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Coordinator
-company: Reed - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2566425
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -408,7 +336,7 @@ job_id: jobg8-23643_225917619
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (7)
 
 ---
 action: 
@@ -431,18 +359,6 @@ company: Saica Group - Agency - Permanent
 location: Livingston
 source: JobG8
 job_id: jobg8-23643_225862992
-reason: No approved Edinburgh catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Ezeflow UK Ltd (FKA Munro Miller) - Agency - Permanent
-location: West Lothian
-source: JobG8
-job_id: jobg8-23643_225821186
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

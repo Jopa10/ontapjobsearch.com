@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 42
+- automatic review: 37
 - automatic exclude: 0
 - effective include: 6
-- effective review: 42
+- effective review: 37
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: jobg8-23643_225894575
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (42)
+## REVIEW (37)
 
 ---
 action: 
@@ -119,6 +119,18 @@ company: Hays Senior Finance - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-23643_225917034
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Poole
+source: JobG8
+job_id: jobg8-2592091
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -174,23 +186,11 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper
-company: Michael Page Finance - Agency - Permanent
-location: Ferndown
+title: Business Operations Coordinator
+company: Dovetail Recruitment Ltd - Agency - Permanent
+location: Christchurch
 source: JobG8
-job_id: jobg8-2565539
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Administrator
-company: KAG Recruitment Consultancy - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225880227
+job_id: jobg8-2594019
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -342,18 +342,6 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Legal Cashier / Accounts Assistant
-company: Jobshop UK Limited - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2567559
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Maintenance Administrator
 company: Vent Group - Agency - Permanent
 location: Poole
@@ -382,7 +370,7 @@ title: P0328 - Stores & Logistics Coordinator (Portland)
 company: Trinity Resource Solutions - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2568648
+job_id: jobg8-2605812
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -439,34 +427,10 @@ action:
 decision: review
 automatic_decision: review
 title: Purchase Ledger Clerk
-company: CMA Recruitment Group - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2568134
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
 company: Hays Accounts and Finance - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225827011
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2437974
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -522,42 +486,6 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Sales Administrator (Engineering)
-company: Roundhouse recruitment - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225904278
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator (Engineering)
-company: Roundhouse Recruitment Ltd - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2582734
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Administrator
-company: Wallace Hind Selection LTD - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225821253
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Service Advisor (Automotive)
 company: Rise Technical Recruitment - Agency - Permanent
 location: Dorset
@@ -575,6 +503,18 @@ company: Matchtech - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225866002
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Supply Chain Planning & Delivery Coordinator
+company: NES Group Ltd - Agency - Permanent
+location: Christchurch
+source: JobG8
+job_id: jobg8-23643_225921676
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

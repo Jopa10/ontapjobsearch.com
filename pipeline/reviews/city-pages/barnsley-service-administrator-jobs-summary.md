@@ -4,7 +4,7 @@
 - Live route: `/barnsley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 9
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,38 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 17
-- automatic exclude: 56
-- effective include: 9
-- effective review: 17
-- effective exclude: 56
+- automatic include: 7
+- automatic review: 14
+- automatic exclude: 52
+- effective include: 7
+- effective review: 14
+- effective exclude: 52
 
-## INCLUDE (9)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Elevation Recruitment Group - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-2568092
-reason: Approved Barnsley catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-2568252
-reason: Approved Barnsley catchment.
----
+## INCLUDE (7)
 
 ---
 action: 
@@ -132,19 +108,7 @@ job_id: jobg8-23643_225846974
 reason: Approved Barnsley catchment.
 ---
 
-## REVIEW (17)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable (temp - perm)
-company: Michael Page Finance - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2437723
-reason: No approved Barnsley catchment rule matched; local review required.
----
+## REVIEW (14)
 
 ---
 action: 
@@ -179,18 +143,6 @@ company: Build Recruitment - Agency - Permanent
 location: Brinsworth
 source: JobG8
 job_id: jobg8-23643_225864541
-reason: No approved Barnsley catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Central Transport Purchasing Administrator
-company: Refood - Agency - Permanent
-location: Bentley
-source: JobG8
-job_id: jobg8-23643_225819676
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
@@ -251,18 +203,6 @@ company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2535111
-reason: No approved Barnsley catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Manager
-company: Reed - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2566372
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
@@ -338,7 +278,7 @@ job_id: jobg8-2537953
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (56)
+## EXCLUDE (52)
 
 ---
 action: 
@@ -385,18 +325,6 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225906911
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Activity Coordinator
-company: Cygnet - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2432157
 reason: Separate employment market.
 ---
 
@@ -632,18 +560,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Demobilisation Fleet and Asset Coordinator
-company: Morgan Sindall Property Services - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2448029
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Education, Communications & Outreach Officer
 company: Veolia - Agency - Contract
 location: Sheffield
@@ -777,30 +693,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Payroll Administrator
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2436992
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Administrator
-company: Portfolio Payroll - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2434698
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Doncaster
 source: JobG8
@@ -836,11 +728,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Officer
-company: Beyond Talent Solutions Ltd - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225821310
+title: Personal Assistant
+company: Sheffield Teaching Hospitals NHS Foundation Trust
+location: Sheffield, S10 2JF
+source: NHS Jobs
+job_id: nhs-5765284
 reason: Separate employment market.
 ---
 
@@ -848,11 +740,23 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Personal Assistant
-company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S10 2JF
-source: NHS Jobs
-job_id: nhs-5765284
+title: Polish speaking E-Commerce Executive
+company: French Selection - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225920298
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: Sewell Wallis Ltd - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225918812
 reason: Separate employment market.
 ---
 
@@ -897,6 +801,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Sales Administrator
+company: Adecco - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225920420
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Sales Administrator
 company: Nicholas Associates - Agency - Permanent
 location: Sheffield
 source: JobG8
@@ -913,18 +829,6 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225897306
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Support Executive
-company: Bowdon Associates Limited - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225821916
 reason: Separate employment market.
 ---
 
@@ -997,17 +901,5 @@ company: Office Angels - Agency - Permanent
 location: Rotherham
 source: JobG8
 job_id: jobg8-2450628
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Training Coordinator / Admin
-company: Michael Page - Agency - Temporary
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225895822
 reason: Separate employment market.
 ---
