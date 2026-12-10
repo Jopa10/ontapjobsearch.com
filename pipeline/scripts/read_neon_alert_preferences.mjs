@@ -41,6 +41,9 @@ try {
     "AND s.status = 'active' AND p.active = true ORDER BY p.created_at, p.id LIMIT 10",
     [email],
   );
+  if (!result.rows.length && production && process.argv[3] === "--allow-inactive") {
+    console.log("inactive");
+  } else {
   if (!result.rows.length) throw new Error("No active, consented alert preferences were found in Preview Neon.");
   const first = result.rows[0];
   const preferences = result.rows.map(row => {
@@ -63,6 +66,7 @@ try {
   const outputFile = process.env.NEON_ALERT_PREFERENCES_OUTPUT;
   if (!outputFile) throw new Error("A temporary output file is required for the private Neon read.");
   await writeFile(outputFile, output, { mode: 0o600 });
+  }
 } finally {
   await pool.end();
 }

@@ -125,10 +125,10 @@ try {
                WHERE c.user_email_id = e.id AND c.purpose = 'cpc_job_alerts'
                ORDER BY c.occurred_at DESC, c.id DESC LIMIT 1) = 'granted'
       )
-      ON CONFLICT (report_date) DO NOTHING RETURNING report_date
+      ON CONFLICT (report_date) DO NOTHING RETURNING report_date, opened_at + interval '1 hour' AS deadline
     `, [payload.reportDate, saved.userEmailId, saved.userId, saved.email, ...(production ? [env.VERIFIED_SHA, JSON.stringify(payload.automaticIds ?? [])] : [])]);
     if (result.rowCount !== 1) throw new Error("The Preview selection window already exists or the signup is inactive.");
-    console.log("Opened the one-hour Preview manual-selection window.");
+    console.log(new Date(result.rows[0].deadline).toISOString());
   } else if (payload.action === "stageManualSelections") {
     if (!Array.isArray(payload.publicIds) || payload.publicIds.length > 20 ||
         payload.publicIds.some(id => typeof id !== "string" || !/^[A-Za-z0-9_-]{1,100}$/.test(id))) {

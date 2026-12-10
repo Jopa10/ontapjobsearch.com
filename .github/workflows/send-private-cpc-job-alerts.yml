@@ -19,6 +19,10 @@ on:
         description: Current Ontap job IDs or job links, for add_manual_jobs only
         type: string
         required: false
+  workflow_run:
+    workflows: [Deploy Ontap production after publish]
+    types: [completed]
+    branches: [main]
   push:
     branches: [main]
     paths:
@@ -36,7 +40,7 @@ jobs:
   private-alert:
     runs-on: ubuntu-latest
     environment: ontap-brevo-private-test
-    if: github.ref == 'refs/heads/main' && vars.CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED == 'true' && vars.CPC_JOB_ALERTS_LIVE_ENABLED != 'true'
+    if: github.ref == 'refs/heads/main' && vars.CPC_JOB_ALERTS_PRIVATE_PRODUCTION_ENABLED == 'true' && vars.CPC_JOB_ALERTS_LIVE_ENABLED != 'true' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'))
     steps:
       - name: Check out audited private sender only
         uses: actions/checkout@v4
@@ -67,7 +71,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-          DEPLOYMENT_RUN_ID: ${{ inputs.deployment_run_id }}
+          DEPLOYMENT_RUN_ID: ${{ github.event.workflow_run.id || inputs.deployment_run_id }}
         run: |
           set -euo pipefail
           run_id="$DEPLOYMENT_RUN_ID"
@@ -126,7 +130,7 @@ jobs:
           JOB_ALERTS_UNSUBSCRIBE_SECRET: ${{ secrets.JOB_ALERTS_UNSUBSCRIBE_SECRET }}
           VERIFIED_SHA: ${{ steps.receipt.outputs.sha }}
           REPORT_DATE: ${{ steps.receipt.outputs.date }}
-          PRIVATE_MODE: ${{ inputs.mode || 'check_only' }}
+          PRIVATE_MODE: ${{ github.event_name == 'workflow_run' && 'start_one_hour_window' || inputs.mode || 'check_only' }}
           MANUAL_JOB_IDS: ${{ inputs.manual_job_ids }}
           NEON_ALERT_MANUAL_SELECTION_OUTPUT: ${{ runner.temp }}/production-manual-job-ids.json
         run: |
@@ -142,7 +146,10 @@ jobs:
               live = json.load(response).get("version")
           if live != os.environ["VERIFIED_SHA"]:
               raise SystemExit("Production changed before matching; no email sent")
-          subprocess.run(["node", "private-runner/pipeline/scripts/read_neon_alert_preferences.mjs", "jpbt801@gmail.com"], check=True)
+          read = subprocess.run(["node", "private-runner/pipeline/scripts/read_neon_alert_preferences.mjs", "jpbt801@gmail.com", "--allow-inactive"], check=True, text=True, stdout=subprocess.PIPE)
+          if read.stdout.strip() == "inactive":
+              print("No active consented subscriber; no window, notification or email.")
+              sys.exit(0)
           args = [sys.executable, "private-runner/pipeline/scripts/send_cpc_job_alerts.py",
                   "--private-daily-test", "--neon-preferences-file", os.environ["NEON_ALERT_PREFERENCES_OUTPUT"], "--date", date,
                   "--verified-production-sha", os.environ["VERIFIED_SHA"],
@@ -151,9 +158,9 @@ jobs:
           if mode not in ("check_only", "start_one_hour_window", "add_manual_jobs"):
               raise SystemExit("Unknown private test mode")
           def window_action(action, **extra):
-              subprocess.run(["node", "private-runner/pipeline/scripts/record_neon_alert_sample.mjs"],
+              return subprocess.run(["node", "private-runner/pipeline/scripts/record_neon_alert_sample.mjs"],
                              input=json.dumps({"action": action, "reportDate": date, **extra}),
-                             text=True, check=True)
+                             text=True, check=True, stdout=subprocess.PIPE).stdout.strip()
           def check_live():
               with urllib.request.urlopen(req, timeout=20) as response:
                   if json.load(response).get("version") != os.environ["VERIFIED_SHA"]:
@@ -178,10 +185,18 @@ jobs:
               if any(not __import__("re").fullmatch(r"[A-Za-z0-9_-]{1,100}", job_id) for job_id in automatic_ids):
                   raise SystemExit("Invalid automatic match snapshot")
               check_live()
-              window_action("openWindow", automaticIds=automatic_ids)
-              time.sleep(3600)
+              deadline = window_action("openWindow", automaticIds=automatic_ids)
+              try:
+                  subprocess.run([sys.executable, "private-runner/pipeline/scripts/notify_private_alert_window.py", date, str(len(automatic_ids)), deadline], check=True)
+              except subprocess.CalledProcessError:
+                  print("::warning::Operator notification failed; the existing window and delivery safeguards remain active.")
+              import datetime
+              time.sleep(max(0, (datetime.datetime.fromisoformat(deadline) - datetime.datetime.now(datetime.timezone.utc)).total_seconds()) + 1)
               check_live()
-              subprocess.run(["node", "private-runner/pipeline/scripts/read_neon_alert_preferences.mjs", "jpbt801@gmail.com"], check=True)
+              read = subprocess.run(["node", "private-runner/pipeline/scripts/read_neon_alert_preferences.mjs", "jpbt801@gmail.com", "--allow-inactive"], check=True, text=True, stdout=subprocess.PIPE)
+              if read.stdout.strip() == "inactive":
+                  print("Consent withdrawn; no recommendations sent.")
+                  sys.exit(0)
               window_action("closeWindow")
               args.extend(["--manual-job-ids-file", os.environ["NEON_ALERT_MANUAL_SELECTION_OUTPUT"]])
           else:
