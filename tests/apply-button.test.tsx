@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { readFileSync } from 'node:fs';
 import { renderToStaticMarkup } from 'react-dom/server';
 import ApplyButton from '../components/ApplyButton';
 
@@ -25,7 +26,7 @@ test('apply control exposes a normal crawlable destination', () => {
 });
 
 
-test('alert signup shows a required, unchecked affirmative email consent', () => {
+test('alert signup stays closed on initial render, with required unchecked consent when opened', () => {
   const original = process.env.NEXT_PUBLIC_CPC_JOB_ALERTS_ENABLED;
   process.env.NEXT_PUBLIC_CPC_JOB_ALERTS_ENABLED = 'true';
   try {
@@ -41,9 +42,15 @@ test('alert signup shows a required, unchecked affirmative email consent', () =>
         slice_path="/job-search/west-yorkshire/service-administrator-jobs"
       />
     );
-    assert.match(markup, /type="checkbox" required/);
-    assert.match(markup, /Send me daily Ontap job-alert emails for these preferences; I can unsubscribe at any time\./);
-    assert.doesNotMatch(markup, /type="checkbox" required checked/);
+    assert.match(markup, /^<a /);
+    assert.doesNotMatch(markup, /role="dialog"/);
+    // The dialog is deliberately rendered only after a browser click; static
+    // server rendering cannot exercise that interaction.
+    const source = readFileSync(new URL('../components/ApplyButton.tsx', import.meta.url), 'utf8');
+    assert.match(source, /const \[consent, setConsent\] = useState\(false\)/);
+    assert.match(source, /type="checkbox" required checked=\{consent\}/);
+    assert.match(source, /<span>\{JOB_ALERT_CONSENT_TEXT\}<\/span>/);
+    assert.match(source, /disabled=\{state === "saving" \|\| !consent\}/);
   } finally {
     if (original === undefined) delete process.env.NEXT_PUBLIC_CPC_JOB_ALERTS_ENABLED;
     else process.env.NEXT_PUBLIC_CPC_JOB_ALERTS_ENABLED = original;
