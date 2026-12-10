@@ -2,15 +2,51 @@
 
 review_date: 2026-12-10
 
-- Open Administrative & Clerical rows reviewed: 1968
-- Auto/remembered selected: 323
-- Selected HC Tier A: 166
-- Selected HC Tier B: 157
-- POSS awaiting decision: 1519
+- Open Administrative & Clerical rows reviewed: 1962
+- Auto/remembered selected: 320
+- Selected HC Tier A: 164
+- Selected HC Tier B: 156
+- POSS awaiting decision: 1516
 - Excluded: 0
 - HARD_PASS: 126
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | Cambridgeshire | Peterborough, PE6 8DD | £14.00 | Reception Shift Lead
+source_job_id: 5781421
+title: Reception Shift Lead
+employer: The Deepings Practice
+region: Cambridgeshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2501-26-00000
+factual_fingerprint: 10635591feadbb1c69eec70e401524fe40ad2d0aa0b505ebefd932594a2519e9
+---
+
+---
+action:
+POSS | NHS Jobs | Greater Manchester - Wigan & Bolton | Leigh, WN7 2PE | Negotiable | GP Assistant (GPA) - Leigh PCN
+source_job_id: 5781419
+title: GP Assistant (GPA) - Leigh PCN
+employer: Brookmill Medical Centre
+region: Greater Manchester - Wigan & Bolton
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2211-26-00004
+factual_fingerprint: 839d3a1fa723b87f13914d1a8fc1b30311aa358db628822a1ee64e49669035ae
+---
+
+---
+action:
+POSS | NHS Jobs | Greater Manchester - Wigan & Bolton | Leigh, WN7 2PE | Negotiable | Inequalities Care Coordinator - Leigh PCN
+source_job_id: 5781418
+title: Inequalities Care Coordinator - Leigh PCN
+employer: Brookmill Medical Centre
+region: Greater Manchester - Wigan & Bolton
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2211-26-00003
+factual_fingerprint: 64ade8480aa2bf26f899bbca378bd00f447e1b99c8329815574dc3fb78c92799
+---
 
 ---
 action:
@@ -502,18 +538,6 @@ region: Gloucestershire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A0782-26-00008
 factual_fingerprint: 7bb874b18c5cd833f8b79a2f423f87b65dede1c41ee28356479a7dbb5941a825
----
-
----
-action:
-POSS | NHS Jobs | London | London, WC1N 3BG | £34186.00 to £37389.00 | Administration Coordinator
-source_job_id: 5779223
-title: Administration Coordinator
-employer: University College London Hospitals NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9309-26-00071
-factual_fingerprint: e30ec7c3c150bdc42ed063391510bb5fb39fe9ab1d8f3970634beef996ca63e6
 ---
 
 ---
@@ -1161,7 +1185,7 @@ employer: Cwm Taf Morgannwg University Health Board
 region: 
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9110-26-00071
-factual_fingerprint: 4637163d10233f6d22700ea633427fbcb0f58d1b4f0643022c17d9402de546e4
+factual_fingerprint: fc4c7f780f864e0c442dee1657364b6f7171efd572aa422e715605ceba329d72
 ---
 
 ---
@@ -1713,7 +1737,7 @@ employer: Coventry And Rugby GP Alliance
 region: West Midlands - Coventry & Warwickshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0046-26-00006
-factual_fingerprint: b6fa5494fa7220757cf4048c4ded195b1fe97d0020ab2926c104510209210528
+factual_fingerprint: 8646d71ec07b13869f271aad0330a288ba5d1c74ac3abb096dc34ded6efdb99e
 ---
 
 ---
@@ -2038,18 +2062,6 @@ region: West Midlands - Black Country
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9253-26-00056
 factual_fingerprint: c9b9d2aeb7dfebf3aed5e1e10082951c81e4d6e98b8082a2615f3bdcbec61fbf
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - Manchester & Salford | Manchester, M13 9WL | £25760.00 to £27476.00 | Clinical Trials Assistant
-source_job_id: 5778174
-title: Clinical Trials Assistant
-employer: Manchester University NHS Foundation Trust
-region: Greater Manchester - Manchester & Salford
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00289
-factual_fingerprint: 7add4b1704409a03284c2ce2a970ddfdbdb121c7f6b24a777a19f510200e9146
 ---
 
 ---
@@ -4137,7 +4149,7 @@ employer: Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust
 region: 
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9224-26-00032
-factual_fingerprint: 6608d2cbd8ef84ece08615a9a1c057a61e3afe316c60d54b9522c5617f645218
+factual_fingerprint: 3c90bece5f9a976778ce407842dfdec7ab71cf3e76a97a8a426afe201a9b20ff
 ---
 
 ---
@@ -9950,18 +9962,6 @@ factual_fingerprint: 4741a679f29f093c9a53eee724385847c8eec909cfdd6a9e45ad3a8d9d3
 
 ---
 action:
-POSS | NHS Jobs | Leicestershire | Leicester, LE3 8TB | £25760.00 to £27476.00 | Band 3 - Healthy Together Service Coordinator
-source_job_id: 5767393
-title: Band 3 - Healthy Together Service Coordinator
-employer: Leicestershire Partnership NHS Trust
-region: Leicestershire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9313-26-00033
-factual_fingerprint: bce6b24fe6b3142a3763e5cdcdeaba97687d3fc26c636a3fe999e711e1d15650
----
-
----
-action:
 POSS | NHS Jobs | Greater Manchester - South | Stockport, SK5 6ET | £12.71 to £14.50 | Secretary
 source_job_id: 5767407
 title: Secretary
@@ -12458,18 +12458,6 @@ factual_fingerprint: ff3331b24d1c9fd9ac4f90f4ec68b223ff07643c2e544fa960b8005d05c
 
 ---
 action:
-POSS | NHS Jobs | — | Nottingham/Hybrid, NG1 6EE | £24882.00 | NHS Talking Therapies Patient Coordinator
-source_job_id: 5753864
-title: NHS Talking Therapies Patient Coordinator
-employer: Vita Health Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/U0009-26-00004
-factual_fingerprint: bd9f7c612758e603a2e1ff494c2ab4bc05de84d6f8a168b4839c7a9a3383a47f
----
-
----
-action:
 POSS | NHS Jobs | North East | Sunderland, SR4 7TP | £27471.00 to £29313.00 | Systems Officer
 source_job_id: 5762060
 title: Systems Officer
@@ -14026,18 +14014,6 @@ region: Shropshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9223-26-00024
 factual_fingerprint: 3c270b85f5c64432997206beb3cd8832fff2a4e2f34a9fb1ebaf307ad80863dd
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - Manchester & Salford | Manchester, M40 5BP | £25760.00 to £27476.00 | Community Administrator
-source_job_id: 5756550
-title: Community Administrator
-employer: Greater Manchester Mental Health NHS Foundation Trust
-region: Greater Manchester - Manchester & Salford
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9437-26-00039
-factual_fingerprint: 419517a7e37b804fde5134cc56daa1f23c98ab11e37dee557251331f101a7c68
 ---
 
 ---
@@ -16582,18 +16558,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9116-26-00001
 factual_fingerprint: 4d156c30ba4a5bd0620394205b0d1ea5e0d242a4e16ec85a4cf4de72d0a2d540
----
-
----
-action:
-POSS | NHS Jobs | — | Hybrid / Kent & Medway, DA12 1AU | £24882.00 | NHS Talking Therapies Administrator
-source_job_id: 5741313
-title: NHS Talking Therapies Administrator
-employer: Vita Health Group
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/U0009-26-00002
-factual_fingerprint: 9d0e7252bc44375024c302feb2c6adf1773015053068abebd8b5bd71e5da1d29
 ---
 
 ---
