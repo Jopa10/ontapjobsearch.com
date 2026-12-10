@@ -331,3 +331,13 @@ export async function recordRecommendationActivity(
     return result.rowCount === 1;
   } finally { client.release(); }
 }
+
+/** Fixed private recipient; the database function enforces consent and the window lock. */
+export async function privateAlertDashboard(email: string, sha: string, ids: string[] | null, env: Env): Promise<unknown> {
+  const url = requireAlertDatabase(env, email);
+  const client = await poolFor(url).connect();
+  try {
+    const result = await client.query("SELECT ontap_shadow.private_alert_dashboard($1::text,$2::text[]) AS dashboard", [sha, ids]);
+    return result.rows[0]?.dashboard;
+  } finally { client.release(); }
+}
