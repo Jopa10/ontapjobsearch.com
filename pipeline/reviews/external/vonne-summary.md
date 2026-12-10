@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-12-09
-review_fingerprint: 184c67eea060d7b90e69029610f2ef274d464783879d20ea0e0b4ca045138752
+review_date: 2026-12-10
+review_fingerprint: 686dce9b3af5f56f1a3f07dcd67d3e69e8c1db72235cc1cbcc1819b647a79d82
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,26 +10,26 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-09T21:32:49+00:00
+Run generated: 2026-12-10T23:21:05+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 1035
+JobG8 comparison rows: 1046
 Approved NEJobs comparison rows: 0
 
 ## Funnel
 - VONNE listings read: 15
-- Detail-page candidates: 2
-- Detail pages fetched successfully: 2
+- Detail-page candidates: 3
+- Detail pages fetched successfully: 3
 - Detail failures/listing fallbacks: 0
-- Obvious hard passes not detail-fetched: 13
+- Obvious hard passes not detail-fetched: 12
 - Tees Valley explicitly excluded: 0
-- Outside or unmapped geography excluded: 3
+- Outside or unmapped geography excluded: 2
 - Generic/derived geography rows requiring review: 0
-- Retained target candidates: 12
+- Retained target candidates: 13
 
 ## Outcomes
 - HC: 0
 - POSS: 4
-- HARD_PASS: 8
+- HARD_PASS: 9
 - Final selected after remembered/manual actions: 0
 - Final POSS awaiting decision: 4
 - Manually excluded: 0
@@ -83,16 +83,16 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173846
 ---
 ---
 action:
-POSS | North East - Tyneside, Wearside & Northumberland | Gateshead | £33,323 Per Annum | Team Leader
-employer: Citizens Advice Gateshead
-closing_date: 09 December 2026
-geography: CONFIRMED — location: exact area
-reason: annualised upper salary £33,323 exceeds North East review point £30,000
+POSS | North East - Tyneside, Wearside & Northumberland | Northumberland | £30,000 to 32,000 Per Annum | Youth Programme Coordinator
+employer: YMCA Northumberland
+closing_date: Friday, January 22, 2027 - 17:00
+geography: CONFIRMED — location: approved location fallback
+reason: annualised upper salary £32,000 exceeds North East review point £30,000
 source: VONNE
-tracking_key: vonne-173828
-vacancy_fingerprint: af040e0398411c63c45fc06f4464690b22d2d0a08de6283bdd5186a538adae37
-source_job_id: 173828
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173828
+tracking_key: vonne-173853
+vacancy_fingerprint: 1a35c7d9970fdb9b4576795a097515e000dc4526e9cc3abdcc60c2b9c6680076
+source_job_id: 173853
+source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173853
 ---
 ## EXCLUDED BY REVIEW
 
@@ -101,13 +101,14 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173828
 ## HARD_PASS
 
 - [Chief Executive](https://www.vonne.org.uk/vonne-jobs-details?cid=173826) — out-of-scope VONNE occupation.
+- [Children & Young People’s Outreach Counsellor/Play Therapist (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173851) — insufficient service-admin evidence.
 - [Community Cohesion Manager (Premier League Programmes)](https://www.vonne.org.uk/vonne-jobs-details?cid=173833) — out-of-scope VONNE occupation.
 - [Community Debt Adviser - Money Advice Team](https://www.vonne.org.uk/vonne-jobs-details?cid=173840) — insufficient service-admin evidence.
 - [Head of Advice Services (Legal and Regulated)](https://www.vonne.org.uk/vonne-jobs-details?cid=173844) — out-of-scope VONNE occupation.
 - [Head of Finance, Governance & Resources](https://www.vonne.org.uk/vonne-jobs-details?cid=173512) — out-of-scope VONNE occupation.
 - [Inclusion Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173847) — out-of-scope VONNE occupation.
 - [Individual Giving Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173850) — out-of-scope VONNE occupation.
-- [MATERNITY COVER Children & Young People’s Outreach Counsellor/Play Therapist, Northumberland (Part-Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173851) — insufficient service-admin evidence.
+- [Wellbeing Facilitator](https://www.vonne.org.uk/vonne-jobs-details?cid=173855) — insufficient service-admin evidence.
 
 ## Safety boundary
 - The script writes CSV and Markdown review outputs only.
