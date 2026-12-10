@@ -114,8 +114,8 @@ try {
     if (!id) console.log("already-sent");
   } else if (payload.action === "openWindow") {
     const result = await client.query(`
-      INSERT INTO ontap_shadow.private_email_send_windows (report_date, inventory_sha, automatic_ids)
-      SELECT $1::date, $5, $6::jsonb
+      INSERT INTO ontap_shadow.private_email_send_windows (${production ? 'report_date, inventory_sha, automatic_ids' : 'report_date'})
+      SELECT $1::date${production ? ', $5, $6::jsonb' : ''}
       WHERE EXISTS (
         SELECT 1 FROM ontap_shadow.user_emails e
         JOIN ontap_shadow.subscribers s ON s.user_email_id = e.id AND s.user_id = e.user_id
@@ -126,7 +126,7 @@ try {
                ORDER BY c.occurred_at DESC, c.id DESC LIMIT 1) = 'granted'
       )
       ON CONFLICT (report_date) DO NOTHING RETURNING report_date
-    `, [payload.reportDate, saved.userEmailId, saved.userId, saved.email, production ? env.VERIFIED_SHA : null, JSON.stringify(payload.automaticIds ?? [])]);
+    `, [payload.reportDate, saved.userEmailId, saved.userId, saved.email, ...(production ? [env.VERIFIED_SHA, JSON.stringify(payload.automaticIds ?? [])] : [])]);
     if (result.rowCount !== 1) throw new Error("The Preview selection window already exists or the signup is inactive.");
     console.log("Opened the one-hour Preview manual-selection window.");
   } else if (payload.action === "stageManualSelections") {
