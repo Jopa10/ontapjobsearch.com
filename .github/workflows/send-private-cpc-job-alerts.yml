@@ -7,6 +7,18 @@ on:
         description: Successful verified production deployment run ID
         required: true
         type: string
+      mode:
+        description: Private test operation
+        type: choice
+        default: check_only
+        options:
+          - check_only
+          - start_one_hour_window
+          - add_manual_jobs
+      manual_job_ids:
+        description: Current Ontap job IDs or job links, for add_manual_jobs only
+        type: string
+        required: false
   push:
     branches: [main]
     paths:
@@ -17,7 +29,7 @@ permissions:
   actions: read
 
 concurrency:
-  group: ontap-private-cpc-daily-test
+  group: ontap-private-cpc-daily-test-${{ inputs.mode == 'add_manual_jobs' && 'stage' || 'delivery' }}
   cancel-in-progress: false
 
 jobs:
@@ -114,7 +126,9 @@ jobs:
           JOB_ALERTS_UNSUBSCRIBE_SECRET: ${{ secrets.JOB_ALERTS_UNSUBSCRIBE_SECRET }}
           VERIFIED_SHA: ${{ steps.receipt.outputs.sha }}
           REPORT_DATE: ${{ steps.receipt.outputs.date }}
-          SEND_PRIVATE: ${{ github.event_name == 'workflow_dispatch' }}
+          PRIVATE_MODE: ${{ inputs.mode || 'check_only' }}
+          MANUAL_JOB_IDS: ${{ inputs.manual_job_ids }}
+          NEON_ALERT_MANUAL_SELECTION_OUTPUT: ${{ runner.temp }}/production-manual-job-ids.json
         run: |
           python - <<'PY'
           import json, os, pathlib, subprocess, sys, urllib.request
@@ -133,7 +147,40 @@ jobs:
                   "--private-daily-test", "--neon-preferences-file", os.environ["NEON_ALERT_PREFERENCES_OUTPUT"], "--date", date,
                   "--verified-production-sha", os.environ["VERIFIED_SHA"],
                   "--app-dir", "published-inputs/app", "--reports-dir", "published-inputs/pipeline/reports-daily"]
-          if os.environ["SEND_PRIVATE"] != "true":
+          mode = os.environ["PRIVATE_MODE"]
+          if mode not in ("check_only", "start_one_hour_window", "add_manual_jobs"):
+              raise SystemExit("Unknown private test mode")
+          def window_action(action, **extra):
+              subprocess.run(["node", "private-runner/pipeline/scripts/record_neon_alert_sample.mjs"],
+                             input=json.dumps({"action": action, "reportDate": date, **extra}),
+                             text=True, check=True)
+          def check_live():
+              with urllib.request.urlopen(req, timeout=20) as response:
+                  if json.load(response).get("version") != os.environ["VERIFIED_SHA"]:
+                      raise SystemExit("Production changed during private test; no email sent")
+          if mode == "add_manual_jobs":
+              sys.path.insert(0, str(pathlib.Path("private-runner").resolve()))
+              from pipeline.scripts.send_cpc_job_alerts import all_published_cpc_jobs, parse_manual_job_references
+              ids = parse_manual_job_references(os.environ["MANUAL_JOB_IDS"])
+              if not ids:
+                  raise SystemExit("No manual selections supplied")
+              inventory = all_published_cpc_jobs(pathlib.Path("published-inputs/app"))
+              if any(job_id not in inventory for job_id in ids):
+                  raise SystemExit("Manual choices must be current published CPC jobs")
+              check_live()
+              window_action("stageManualSelections", publicIds=ids)
+              sys.exit(0)
+          if mode == "start_one_hour_window":
+              import time
+              subprocess.run(args + ["--dry-run", "--private-recipient", "jpbt801@gmail.com"], check=True)
+              check_live()
+              window_action("openWindow")
+              time.sleep(3600)
+              check_live()
+              subprocess.run(["node", "private-runner/pipeline/scripts/read_neon_alert_preferences.mjs", "jpbt801@gmail.com"], check=True)
+              window_action("closeWindow")
+              args.extend(["--manual-job-ids-file", os.environ["NEON_ALERT_MANUAL_SELECTION_OUTPUT"]])
+          else:
               args.append("--dry-run")
           results = []
           for recipient in ("jpbt801@gmail.com",):

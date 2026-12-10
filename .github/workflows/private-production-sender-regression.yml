@@ -1,0 +1,53 @@
+name: Private Production sender regression
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/send-private-cpc-job-alerts.yml'
+      - '.github/workflows/private-production-sender-regression.yml'
+      - 'pipeline/scripts/send_cpc_job_alerts.py'
+      - 'pipeline/scripts/record_neon_alert_sample.mjs'
+      - 'pipeline/tests/test_send_cpc_job_alerts.py'
+permissions:
+  contents: read
+jobs:
+  no-send-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run sender unit tests without Production credentials
+        working-directory: pipeline
+        run: python -m unittest discover -s tests -p 'test_send_cpc_job_alerts.py' -v
+      - name: Check Neon helper syntax
+        run: |
+          node --check pipeline/scripts/record_neon_alert_sample.mjs
+          node --check pipeline/scripts/read_neon_alert_preferences.mjs
+      - name: Validate workflow and embedded Python
+        run: |
+          python -m pip install PyYAML==6.0.2
+          python - <<'PY'
+          import re, yaml
+          from pathlib import Path
+          path = Path('.github/workflows/send-private-cpc-job-alerts.yml')
+          workflow = yaml.load(path.read_text(), Loader=yaml.BaseLoader)
+          inputs = workflow['on']['workflow_dispatch']['inputs']
+          assert inputs['mode']['default'] == 'check_only'
+          assert set(inputs['mode']['options']) == {'check_only', 'start_one_hour_window', 'add_manual_jobs'}
+          for step in workflow['jobs']['private-alert']['steps']:
+              for script in re.findall(r"python - <<'PY'\n(.*?)\nPY", step.get('run', ''), re.S):
+                  compile(script, str(path), 'exec')
+          step = next(s for s in workflow['jobs']['private-alert']['steps'] if s.get('name') == 'Match and optionally deliver to the approved private recipient')
+          script = step['run']
+          assert 'time.sleep(3600)' in script
+          assert script.index('window_action("openWindow")') < script.index('time.sleep(3600)') < script.index('window_action("closeWindow")')
+          assert 'args.append("--dry-run")' in script
+          assert 'window_action("stageManualSelections", publicIds=ids)' in script
+          assert 'if any(job_id not in inventory for job_id in ids)' in script
+          PY
