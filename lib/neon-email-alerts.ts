@@ -269,7 +269,7 @@ export async function unsubscribeJobAlertInNeon(
       await client.query(
         "INSERT INTO ontap_shadow.consent_history " +
         "(id, subscriber_id, user_email_id, purpose, action, wording_version, wording_text, source, occurred_at, evidence, idempotency_key, signup_device) " +
-        "SELECT $1, $2, $3, 'cpc_job_alerts', 'withdrawn', $4, $5, 'job_alerts_unsubscribe', $6, jsonb_build_object('withdrawsConsentId', $7), $8, 'unknown' " +
+        "SELECT $1, $2, $3, 'cpc_job_alerts', 'withdrawn', $4, $5, 'job_alerts_unsubscribe', $6, jsonb_build_object('withdrawsConsentId', $7::text), $8, 'unknown' " +
         "WHERE NOT EXISTS (SELECT 1 FROM ontap_shadow.consent_history WHERE idempotency_key = $8)",
         [id, row.subscriber_id, row.user_email_id, row.wording_version || "v1",
           row.wording_text || "Job-alert email consent withdrawn by unsubscribe link.", occurredAt,
