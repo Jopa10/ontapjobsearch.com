@@ -35,7 +35,7 @@ def main():
     subject, body = message(date, int(count), deadline)
     key = str(uuid.uuid5(uuid.NAMESPACE_URL, "ontap-private-operator-window:" + date))
     payload = {"sender":{"name":"Ontap Jobs","email":env["BREVO_SENDER_EMAIL"]},
-               "to":[{"email":"jpbt801@gmail.com"}],"subject":subject,"textContent":body,
+               "to":[{"email":"john@ontapcreative.co.uk"}],"subject":subject,"textContent":body,
                "headers":{"idempotencyKey":key}}
     req = urllib.request.Request("https://api.brevo.com/v3/smtp/email",data=json.dumps(payload).encode(),
                                  headers={"api-key":env["BREVO_API_KEY"],"content-type":"application/json"},method="POST")
