@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 22
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 22
+- automatic include: 21
 - automatic review: 7
 - automatic exclude: 85
-- effective include: 22
+- effective include: 21
 - effective review: 7
 - effective exclude: 85
 
-## INCLUDE (22)
+## INCLUDE (21)
 
 ---
 action: 
@@ -213,18 +213,6 @@ company: Pertemps Coventry - Agency - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225899131
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist/Administrator
-company: Operose Health
-location: Coventry, CV1 5FX
-source: NHS Jobs
-job_id: nhs-5745875
 reason: Approved Coventry catchment.
 ---
 

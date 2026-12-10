@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 13
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
-- automatic review: 58
+- automatic include: 12
+- automatic review: 59
 - automatic exclude: 0
-- effective include: 13
-- effective review: 58
+- effective include: 12
+- effective review: 59
 - effective exclude: 0
 
-## INCLUDE (13)
+## INCLUDE (12)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: Wixams Tree Primary Academy
 location: Bedford
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-wixams-tree-primary-academy
-reason: Exact approved Bedford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Clinical Administrator
-company: Primary Care Careers
-location: Bedford, MK40 2TX
-source: NHS Jobs
-job_id: nhs-5752116
 reason: Exact approved Bedford workplace.
 ---
 
@@ -180,7 +168,7 @@ job_id: jobg8-23643_225851894
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (59)
 
 ---
 action: 
@@ -779,6 +767,18 @@ company: Proactive Global - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_225856539
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Dr Imran Ismail and Partners T/A Marston Forest Healthcare
+location: Marston Moretaine, MK43 0LA, Bedford, MK43 0HZ
+source: NHS Jobs
+job_id: nhs-5781333
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

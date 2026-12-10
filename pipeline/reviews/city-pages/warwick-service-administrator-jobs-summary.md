@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 108
+- automatic review: 107
 - automatic exclude: 0
 - effective include: 6
-- effective review: 108
+- effective review: 107
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: jobg8-23643_225673829
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (108)
+## REVIEW (107)
 
 ---
 action: 
@@ -1055,18 +1055,6 @@ company: SWFT Clinical Services Ltd
 location: Kenilworth, CV8 1QG
 source: NHS Jobs
 job_id: nhs-5756730
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist/Administrator
-company: Operose Health
-location: Coventry, CV1 5FX
-source: NHS Jobs
-job_id: nhs-5745875
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

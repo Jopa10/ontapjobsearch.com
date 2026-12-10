@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 19
-- automatic review: 24
+- automatic review: 25
 - automatic exclude: 51
 - effective include: 19
-- effective review: 24
+- effective review: 25
 - effective exclude: 51
 
 ## INCLUDE (19)
@@ -252,7 +252,7 @@ job_id: nhs-5754883
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (24)
+## REVIEW (25)
 
 ---
 action: 
@@ -275,6 +275,18 @@ company: FryerMiles - Agency - Permanent
 location: Wantage
 source: JobG8
 job_id: jobg8-2572549
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin Assistant - Care Home
+company: Barchester Healthcare
+location: Chipping Norton, OX7 5YF
+source: NHS Jobs
+job_id: nhs-5778786
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 

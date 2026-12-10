@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 25
+- automatic review: 24
 - automatic exclude: 0
 - effective include: 3
-- effective review: 25
+- effective review: 24
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225894787
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (25)
+## REVIEW (24)
 
 ---
 action: 
@@ -263,18 +263,6 @@ company: Pfeifer Drako LTD - Agency - Permanent
 location: Crewe
 source: JobG8
 job_id: jobg8-2593497
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Receptionist
-company: Hungerford Medical Centre
-location: Crewe, CW15HA
-source: NHS Jobs
-job_id: nhs-5763681
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

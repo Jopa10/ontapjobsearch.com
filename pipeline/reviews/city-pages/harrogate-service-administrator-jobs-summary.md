@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 7
 - automatic review: 20
-- automatic exclude: 27
+- automatic exclude: 28
 - effective include: 7
 - effective review: 20
-- effective exclude: 27
+- effective exclude: 28
 
 ## INCLUDE (7)
 
@@ -350,7 +350,7 @@ job_id: jobg8-2522319
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (27)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -421,6 +421,18 @@ company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: York, YO10 3JB
 source: NHS Jobs
 job_id: nhs-5770143
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Care Home Administrator
+company: Barchester Healthcare
+location: York, YO19 4QT
+source: NHS Jobs
+job_id: nhs-5780253
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

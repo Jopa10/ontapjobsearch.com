@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 136
+- automatic review: 137
 - automatic exclude: 0
 - effective include: 8
-- effective review: 136
+- effective review: 137
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,19 @@ job_id: nhs-5768991
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (136)
+## REVIEW (137)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: (**) Business Support Officer
+company: Mid and South Essex NHS Foundation Trust
+location: Basildon, SS16 5NL
+source: NHS Jobs
+job_id: nhs-5779614
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
 
 ---
 action: 

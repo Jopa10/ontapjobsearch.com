@@ -4,7 +4,7 @@
 - Live route: `/brighton-hove/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 104
+- automatic include: 13
+- automatic review: 105
 - automatic exclude: 36
-- effective include: 14
-- effective review: 104
+- effective include: 13
+- effective review: 105
 - effective exclude: 36
 
-## INCLUDE (14)
+## INCLUDE (13)
 
 ---
 action: 
@@ -124,18 +124,6 @@ reason: Approved Brighton & Hove catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Patient Care Advisor - Receptionist
-company: St Peter’s Medical Centre
-location: Brighton, BN1 4LA
-source: NHS Jobs
-job_id: nhs-5756698
-reason: Approved Brighton & Hove catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Officer
 company: Tony Alan Recruitment - Agency - Permanent
 location: Hove
@@ -192,7 +180,7 @@ job_id: jobg8-23643_225852881
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (104)
+## REVIEW (105)
 
 ---
 action: 
@@ -1223,6 +1211,18 @@ company: First Recruitment Services - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225821992
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Elysium Healthcare
+location: Midhurst, West Sussex, GU29 9JP
+source: NHS Jobs
+job_id: nhs-5780534
 reason: Broad location; review before city inclusion.
 ---
 

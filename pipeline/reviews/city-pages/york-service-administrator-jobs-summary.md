@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 14
 - automatic review: 20
 - automatic exclude: 21
-- effective include: 13
+- effective include: 14
 - effective review: 20
 - effective exclude: 21
 
-## INCLUDE (13)
+## INCLUDE (14)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: York, YO10 3JB
 source: NHS Jobs
 job_id: nhs-5770143
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Care Home Administrator
+company: Barchester Healthcare
+location: York, YO19 4QT
+source: NHS Jobs
+job_id: nhs-5780253
 reason: Approved York catchment.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 50
+- automatic review: 51
 - automatic exclude: 0
 - effective include: 4
-- effective review: 50
+- effective review: 51
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: nhs-5777645
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (50)
+## REVIEW (51)
 
 ---
 action: 
@@ -191,6 +191,18 @@ company: Sytner - Company - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225852872
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Home Administrator
+company: Barchester Healthcare
+location: York, YO19 4QT
+source: NHS Jobs
+job_id: nhs-5780253
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

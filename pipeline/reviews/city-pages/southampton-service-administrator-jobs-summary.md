@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 14
 - automatic review: 124
-- automatic exclude: 52
+- automatic exclude: 53
 - effective include: 14
 - effective review: 124
-- effective exclude: 52
+- effective exclude: 53
 
 ## INCLUDE (14)
 
@@ -1682,7 +1682,7 @@ job_id: jobg8-23643_225900062
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (52)
+## EXCLUDE (53)
 
 ---
 action: 
@@ -1741,6 +1741,18 @@ company: Barchester Healthcare
 location: Winchester, SO21 2RT
 source: NHS Jobs
 job_id: nhs-5778031
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Admin Assistant - Care Home
+company: Barchester Healthcare
+location: Fareham, PO14 2NF
+source: NHS Jobs
+job_id: nhs-5778812
 reason: Separate employment market.
 ---
 

@@ -1,5 +1,6 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-23643_225878507,Accounts Receivable - French speaking,CMA Recruitment Group - Agency - Permanent,Fareham,JobG8,include,include,Exact approved Fareham workplace.,exact:fareham,fareham-service-administrator-jobs
+include,nhs-5778812,Admin Assistant - Care Home,Barchester Healthcare,"Fareham, PO14 2NF",NHS Jobs,include,include,Exact approved Fareham workplace.,exact:fareham,fareham-service-administrator-jobs
 include,jobg8-23643_225901159,Administrator,Fawkes & Reece London - Agency - Permanent,Fareham,JobG8,include,include,Exact approved Fareham workplace.,exact:fareham,fareham-service-administrator-jobs
 include,jobg8-23643_225850260,Business Support Coordinator,Adecco - Agency - Permanent,Fareham,JobG8,include,include,Exact approved Fareham workplace.,exact:fareham,fareham-service-administrator-jobs
 include,jobg8-23643_225836889,Internal Sales - Renewable Energy,ARM - Agency - Permanent,Fareham,JobG8,include,include,Exact approved Fareham workplace.,exact:fareham,fareham-service-administrator-jobs

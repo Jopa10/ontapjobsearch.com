@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 8
 - automatic review: 52
-- automatic exclude: 169
+- automatic exclude: 167
 - effective include: 8
 - effective review: 52
-- effective exclude: 169
+- effective exclude: 167
 
 ## INCLUDE (8)
 
@@ -746,7 +746,7 @@ job_id: nhs-5775752
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (169)
+## EXCLUDE (167)
 
 ---
 action: 
@@ -1249,18 +1249,6 @@ company: Olive Recruit - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225710556
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Clerical Officer
-company: Leeds Teaching Hospitals
-location: Leeds, LS3 1AB
-source: NHS Jobs
-job_id: nhs-5750623
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -2749,18 +2737,6 @@ company: Just Healthcare Staff Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2568714
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Ward Clerk
-company: Leeds Teaching Hospitals
-location: Leeds, LS9 7TF
-source: NHS Jobs
-job_id: nhs-5750907
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 

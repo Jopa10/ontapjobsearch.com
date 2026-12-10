@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 181
+- automatic review: 182
 - automatic exclude: 0
 - effective include: 9
-- effective review: 181
+- effective review: 182
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-2538203
 reason: Exact approved Basingstoke workplace.
 ---
 
-## REVIEW (181)
+## REVIEW (182)
 
 ---
 action: 
@@ -275,6 +275,18 @@ company: Barchester Healthcare
 location: Southampton, SO30 2ZS
 source: NHS Jobs
 job_id: nhs-5757421
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin Assistant - Care Home
+company: Barchester Healthcare
+location: Fareham, PO14 2NF
+source: NHS Jobs
+job_id: nhs-5778812
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 

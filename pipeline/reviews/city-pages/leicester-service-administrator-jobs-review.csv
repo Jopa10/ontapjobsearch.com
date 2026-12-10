@@ -1,5 +1,6 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-23643_225899170,Admin & HR Officer,Clarence Recruitment - Agency - Contract,Leicester,JobG8,include,include,Exact approved Leicester workplace.,exact:leicester,leicester-service-administrator-jobs
+include,nhs-5779372,Admin Assistant,Leicestershire Partnership NHS Trust,"Leicester, LE5 4QF",NHS Jobs,include,include,Exact approved Leicester workplace.,exact:leicester,leicester-service-administrator-jobs
 include,jobg8-23643_225799914,Executive Assistant,Blue Legal - Agency - Permanent,Leicester,JobG8,include,include,Exact approved Leicester workplace.,exact:leicester,leicester-service-administrator-jobs
 include,jobg8-23643_225834363,Finance Assistant,Optima UK Inc Ltd - Agency - Permanent,Leicester,JobG8,include,include,Exact approved Leicester workplace.,exact:leicester,leicester-service-administrator-jobs
 include,jobg8-2581240,Graduate Marketing Executive,Step - Agency - Permanent,Leicester,JobG8,include,include,Exact approved Leicester workplace.,exact:leicester,leicester-service-administrator-jobs

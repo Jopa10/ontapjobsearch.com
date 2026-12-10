@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 118
+- automatic review: 119
 - automatic exclude: 0
 - effective include: 0
-- effective review: 118
+- effective review: 119
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (118)
+## REVIEW (119)
 
 ---
 action: 
@@ -179,6 +179,18 @@ company: Clarence Recruitment - Agency - Contract
 location: Leicester
 source: JobG8
 job_id: jobg8-23643_225899170
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin Assistant
+company: Leicestershire Partnership NHS Trust
+location: Leicester, LE5 4QF
+source: NHS Jobs
+job_id: nhs-5779372
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

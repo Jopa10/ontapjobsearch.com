@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 105
-- automatic exclude: 37
+- automatic review: 106
+- automatic exclude: 36
 - effective include: 12
-- effective review: 105
-- effective exclude: 37
+- effective review: 106
+- effective exclude: 36
 
 ## INCLUDE (12)
 
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225864082
 reason: Exact approved Crawley workplace.
 ---
 
-## REVIEW (105)
+## REVIEW (106)
 
 ---
 action: 
@@ -1195,6 +1195,18 @@ action:
 decision: review
 automatic_decision: review
 title: Receptionist
+company: Elysium Healthcare
+location: Midhurst, West Sussex, GU29 9JP
+source: NHS Jobs
+job_id: nhs-5780534
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
 company: Recruitment South East - Agency - Permanent
 location: Sussex
 source: JobG8
@@ -1430,7 +1442,7 @@ job_id: jobg8-2473313
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
-## EXCLUDE (37)
+## EXCLUDE (36)
 
 ---
 action: 
@@ -1705,18 +1717,6 @@ company: FLTalent - Agency - Permanent
 location: Brighton
 source: JobG8
 job_id: jobg8-2506465
-reason: The stated workplace belongs outside the approved Crawley employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Patient Care Advisor - Receptionist
-company: St Peter’s Medical Centre
-location: Brighton, BN1 4LA
-source: NHS Jobs
-job_id: nhs-5756698
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

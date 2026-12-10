@@ -1,5 +1,4 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
-include,nhs-5751188,Administration Assistant,Midlands Partnership NHS Foundation Trust,"Stoke-on-Trent, ST2 0EU",NHS Jobs,include,include,Exact approved Stoke-on-trent workplace.,exact:stoke-on-trent,stoke-on-trent-service-administrator-jobs
 include,jobg8-23643_225879150,Administrator,Safer Hand Solutions - Agency - Permanent,Stoke-On-Trent,JobG8,include,include,Exact approved Stoke-on-trent workplace.,exact:stoke-on-trent,stoke-on-trent-service-administrator-jobs
 include,jobg8-23643_225903530,Credit Controller,Hays Accounts and Finance - Agency - Temporary,Stoke-On-Trent,JobG8,include,include,Exact approved Stoke-on-trent workplace.,exact:stoke-on-trent,stoke-on-trent-service-administrator-jobs
 include,jobg8-2581235,Credit Controller,Hays Specialist Recruitment Limited - Agency - Permanent,Stoke-On-Trent,JobG8,include,include,Exact approved Stoke-on-trent workplace.,exact:stoke-on-trent,stoke-on-trent-service-administrator-jobs

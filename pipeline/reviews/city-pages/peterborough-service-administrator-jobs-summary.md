@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 25
 - automatic review: 7
-- automatic exclude: 58
+- automatic exclude: 59
 - effective include: 25
 - effective review: 7
-- effective exclude: 58
+- effective exclude: 59
 
 ## INCLUDE (25)
 
@@ -410,7 +410,7 @@ job_id: jobg8-23643_225915879
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (58)
+## EXCLUDE (59)
 
 ---
 action: 
@@ -781,6 +781,18 @@ company: Ascend Consulting - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-2522603
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Medical Receptionist
+company: Hicks Group practice
+location: Huntingdon, PE29 3EZ, HUNTINGDON, PE29 2JH
+source: NHS Jobs
+job_id: nhs-4186221
 reason: Separate employment market.
 ---
 

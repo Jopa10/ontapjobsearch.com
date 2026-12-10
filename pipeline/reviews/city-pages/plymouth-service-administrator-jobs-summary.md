@@ -4,7 +4,7 @@
 - Live route: `/plymouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 18
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 66
+- automatic include: 16
+- automatic review: 67
 - automatic exclude: 0
-- effective include: 18
-- effective review: 66
+- effective include: 16
+- effective review: 67
 - effective exclude: 0
 
-## INCLUDE (18)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Beacon Medical Group
-location: Plymouth, PL7 1AD
-source: NHS Jobs
-job_id: nhs-5756307
-reason: Exact approved Plymouth workplace.
----
+## INCLUDE (16)
 
 ---
 action: 
@@ -196,18 +184,6 @@ reason: Exact approved Plymouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Medical Receptionist/Administrator
-company: Oakside Surgery
-location: Plymouth, PL5 3PY, PLYMOUTH, PL5 4DU
-source: NHS Jobs
-job_id: nhs-5719324
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Office Administrator
 company: Randstad Delivery - Agency - Contract
 location: Plymouth
@@ -240,7 +216,7 @@ job_id: teaching-vacancies-receptionist-administrator-first-aid-68bce7c1-612b-4c
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (66)
+## REVIEW (67)
 
 ---
 action: 
@@ -887,6 +863,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2570237
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist/Administrator
+company: Isca Medical Practice
+location: Exeter, EX1 2DW
+source: NHS Jobs
+job_id: nhs-5483004
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/stoke-on-trent/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
+- automatic include: 5
 - automatic review: 93
 - automatic exclude: 0
-- effective include: 6
+- effective include: 5
 - effective review: 93
 - effective exclude: 0
 
-## INCLUDE (6)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administration Assistant
-company: Midlands Partnership NHS Foundation Trust
-location: Stoke-on-Trent, ST2 0EU
-source: NHS Jobs
-job_id: nhs-5751188
-reason: Exact approved Stoke-on-trent workplace.
----
+## INCLUDE (5)
 
 ---
 action: 

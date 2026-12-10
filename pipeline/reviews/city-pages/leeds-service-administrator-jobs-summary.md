@@ -4,7 +4,7 @@
 - Live route: `/leeds/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 103
+- Effective included jobs: 101
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 103
+- automatic include: 101
 - automatic review: 54
 - automatic exclude: 72
-- effective include: 103
+- effective include: 101
 - effective review: 54
 - effective exclude: 72
 
-## INCLUDE (103)
+## INCLUDE (101)
 
 ---
 action: 
@@ -297,18 +297,6 @@ company: Olive Recruit - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225710556
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Clerical Officer
-company: Leeds Teaching Hospitals
-location: Leeds, LS3 1AB
-source: NHS Jobs
-job_id: nhs-5750623
 reason: Approved Leeds catchment.
 ---
 
@@ -1233,18 +1221,6 @@ company: Just Healthcare Staff Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2568714
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Ward Clerk
-company: Leeds Teaching Hospitals
-location: Leeds, LS9 7TF
-source: NHS Jobs
-job_id: nhs-5750907
 reason: Approved Leeds catchment.
 ---
 

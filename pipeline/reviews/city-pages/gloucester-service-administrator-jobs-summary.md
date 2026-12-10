@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 17
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 63
+- automatic include: 16
+- automatic review: 64
 - automatic exclude: 0
-- effective include: 17
-- effective review: 63
+- effective include: 16
+- effective review: 64
 - effective exclude: 0
 
-## INCLUDE (17)
+## INCLUDE (16)
 
 ---
 action: 
@@ -208,18 +208,6 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Senior Administrative Assistant - Immunisation Team
-company: Gloucestershire Health and Care NHS Foundation Trust
-location: Gloucester, GL3 4AW
-source: NHS Jobs
-job_id: nhs-5681530
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Advisor
 company: E3 Recruitment - Agency - Permanent
 location: Gloucester
@@ -228,7 +216,7 @@ job_id: jobg8-23643_225820783
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (63)
+## REVIEW (64)
 
 ---
 action: 
@@ -323,6 +311,18 @@ company: Barchester Healthcare - Company - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225895025
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Agincare
+location: Cirencester, GL7 1JR
+source: NHS Jobs
+job_id: nhs-5778388
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

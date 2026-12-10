@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 19
 - automatic review: 54
-- automatic exclude: 156
+- automatic exclude: 154
 - effective include: 19
 - effective review: 54
-- effective exclude: 156
+- effective exclude: 154
 
 ## INCLUDE (19)
 
@@ -902,7 +902,7 @@ job_id: nhs-5775752
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (156)
+## EXCLUDE (154)
 
 ---
 action: 
@@ -1357,18 +1357,6 @@ company: Olive Recruit - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225710556
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Clerical Officer
-company: Leeds Teaching Hospitals
-location: Leeds, LS3 1AB
-source: NHS Jobs
-job_id: nhs-5750623
 reason: Separate employment market.
 ---
 
@@ -2749,18 +2737,6 @@ company: Just Healthcare Staff Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2568714
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Ward Clerk
-company: Leeds Teaching Hospitals
-location: Leeds, LS9 7TF
-source: NHS Jobs
-job_id: nhs-5750907
 reason: Separate employment market.
 ---
 

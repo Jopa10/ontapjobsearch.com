@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 115
+- automatic review: 114
 - automatic exclude: 0
 - effective include: 5
-- effective review: 115
+- effective review: 114
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225856063
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (115)
+## REVIEW (114)
 
 ---
 action: 
@@ -251,6 +251,18 @@ company: Michael Page - Agency - Temporary
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225842678
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrative Assistant
+company: Avery Healthcare Group Ltd.
+location: Chorleywood, WD3 5TQ
+source: NHS Jobs
+job_id: nhs-5778682
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -1218,18 +1230,6 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
-title: Patient Safety Administrator
-company: Hertfordshire Community NHS Trust
-location: Welwyn Garden City, AL7 1BW
-source: NHS Jobs
-job_id: nhs-5758338
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payment Assistant
 company: HR GO Recruitment - Agency - Permanent
 location: Hertfordshire
@@ -1379,18 +1379,6 @@ company: Osborne Appointments - Agency - Temporary
 location: Stevenage
 source: JobG8
 job_id: jobg8-23643_225831409
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Administrator with Medical Secretary Responsibilities
-company: Hertfordshire Community NHS Trust
-location: Watford, WD17 3EW
-source: NHS Jobs
-job_id: nhs-5769736
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

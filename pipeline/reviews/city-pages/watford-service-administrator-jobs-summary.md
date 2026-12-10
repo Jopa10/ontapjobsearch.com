@@ -4,7 +4,7 @@
 - Live route: `/watford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
+- automatic include: 8
 - automatic review: 111
 - automatic exclude: 0
-- effective include: 9
+- effective include: 8
 - effective review: 111
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (8)
 
 ---
 action: 
@@ -117,18 +117,6 @@ company: Zero Surplus - Agency - Permanent
 location: Watford
 source: JobG8
 job_id: jobg8-23643_225874408
-reason: Exact approved Watford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior Administrator with Medical Secretary Responsibilities
-company: Hertfordshire Community NHS Trust
-location: Watford, WD17 3EW
-source: NHS Jobs
-job_id: nhs-5769736
 reason: Exact approved Watford workplace.
 ---
 
@@ -323,6 +311,18 @@ company: Think Accountancy and Finance - Agency - Permanent
 location: Hemel Hempstead
 source: JobG8
 job_id: jobg8-2506455
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrative Assistant
+company: Avery Healthcare Group Ltd.
+location: Chorleywood, WD3 5TQ
+source: NHS Jobs
+job_id: nhs-5778682
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -1199,18 +1199,6 @@ company: Mission 4 Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225868360
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Patient Safety Administrator
-company: Hertfordshire Community NHS Trust
-location: Welwyn Garden City, AL7 1BW
-source: NHS Jobs
-job_id: nhs-5758338
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
