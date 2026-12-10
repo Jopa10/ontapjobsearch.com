@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { AlertPreferenceLimitError, getJobAlertPreferencesFromNeon, saveJobAlertSignupToNeon, activateJobAlertSignupInNeon, type AlertDbPool } from "../lib/neon-email-alerts";
+import { AlertPreferenceLimitError, getJobAlertPreferencesFromNeon, saveJobAlertSignupToNeon, activateJobAlertSignupInNeon, unsubscribeJobAlertInNeon, type AlertDbPool } from "../lib/neon-email-alerts";
 import { JOB_ALERT_CONSENT_TEXT, JOB_ALERT_CONSENT_VERSION } from "../lib/job-alert-consent";
 
 const env = { VERCEL_ENV: "preview", VERCEL_GIT_COMMIT_REF: "feat/email-integration-dec09",
@@ -109,4 +109,30 @@ test("Production Neon permits only explicit private mode, the approved address a
   const blocked = fakePool();
   await assert.rejects(saveJobAlertSignupToNeon(signup, { env: prod, pool: blocked.pool }));
   assert.equal(blocked.statements.length, 0);
+});
+
+test("unsubscribe explicitly types withdrawal evidence and commits all state changes", async () => {
+  const statements: string[] = [];
+  const consentId = "1b7d1d7e-47fb-4a72-9c88-9a06df9d4c2b";
+  const pool: AlertDbPool = { async connect() { return {
+    async query(sql: string, values?: unknown[]) {
+      statements.push(sql);
+      if (sql.includes("latest_consent_id")) return { rows: [{
+        user_email_id: "email-1", subscriber_id: "subscriber-1",
+        latest_consent_id: consentId, latest_consent_action: "granted",
+        wording_version: "v1", wording_text: "consent"
+      }] };
+      if (sql.includes("INSERT INTO ontap_shadow.consent_history")) {
+        assert.ok(sql.includes("jsonb_build_object('withdrawsConsentId', $7::text)"));
+        assert.equal(values?.[6], consentId);
+      }
+      return { rows: [], rowCount: 1 };
+    }, release() {}
+  }; } };
+  await unsubscribeJobAlertInNeon(signup.email, { env, pool });
+  assert.ok(statements.some(s => s.includes("SET alert_status = 'unsubscribed'")));
+  assert.ok(statements.some(s => s.includes("SET status = 'unsubscribed'")));
+  assert.ok(statements.some(s => s.includes("SET active = false")));
+  assert.ok(statements.some(s => s.includes("INSERT INTO ontap_shadow.consent_history")));
+  assert.equal(statements.at(-1), "COMMIT");
 });
