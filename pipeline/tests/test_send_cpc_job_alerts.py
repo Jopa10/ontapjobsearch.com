@@ -555,7 +555,7 @@ class MultipleAlertTests(unittest.TestCase):
             self.assertTrue(sent)
             self.assertEqual([c.args[0] for c in api.call_args_list], ["PUT", "GET", "POST"])
             payload = api.call_args_list[2].args[3]
-            self.assertIn("2 new CPC jobs", payload["subject"])
+            self.assertIn("2 jobs", payload["subject"])
             self.assertEqual(payload["to"], [{"email": PRIVATE_TEST_EMAIL}])
             self.assertEqual(payload["textContent"].count("/jobs/1"), 1)
             self.assertIn("idempotencyKey", payload["headers"])

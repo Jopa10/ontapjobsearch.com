@@ -78,20 +78,26 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: "Job alerts are not available just yet." }, { status: 503 });
   }
 
+  const started = performance.now();
   try {
     const alert = { email, role, location, salary, region: body.includeRegion === true && job.region !== location ? job.region : "", jobId: job.job_id, source: job.source };
     const saved = await saveJobAlertSignupToNeon({
       ...alert, signupAttemptId, signupDevice: signupDevice(request.headers.get("user-agent")), consentText: JOB_ALERT_CONSENT_TEXT,
       consentVersion: JOB_ALERT_CONSENT_VERSION, consentSource: "apply_job_alert_signup",
     }, { env: process.env });
+    const saveMs = Math.round(performance.now() - started);
+    const providerStarted = performance.now();
     const result = await activateBrevoJobAlertDelivery({ ...alert, signupAttemptId }, {
       env: process.env, alertCount: saved.alertCount, unchanged: saved.unchanged,
     });
     if (!result.subscriptionActive) throw new Error("Brevo did not confirm active delivery.");
+    const providerMs = Math.round(performance.now() - providerStarted);
+    const activationStarted = performance.now();
     await activateJobAlertSignupInNeon(email, { env: process.env });
     if (!result.confirmationSent && !result.unchanged) {
       console.warn("Alert saved in Neon; signup confirmation is pending retry.");
     }
+    console.info("Job alert signup timing", { saveMs, providerMs, activationMs: Math.round(performance.now() - activationStarted), totalMs: Math.round(performance.now() - started) });
     return NextResponse.json({ ...result, neonSaved: true, userId: saved.userId });
   } catch (error) {
     if (error instanceof AlertLimitError || error instanceof AlertPreferenceLimitError) return NextResponse.json({ error: error.message }, { status: 409 });
