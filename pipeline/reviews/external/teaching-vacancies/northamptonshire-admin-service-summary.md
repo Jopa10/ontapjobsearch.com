@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-12-09
-review_fingerprint: 2dfb81d5d75dbde5abe69afdd42836996cbdd22e650b3a9ec1b26d4bfbd675ea
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: b86c1bb91cb9b374ba8235ad39b1270a9931fc82562b4bb55963b429ed322865
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
+- Records: 11
 - Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 4
 
 ## SELECTED
-
----
-action: 
-SELECTED | Northamptonshire | Daventry, East Midlands, NN11 0QE | £26,847.00 - £27,709.00 Annually (FTE) Actual Salary £24,165 to £24,941 Pro Rata | Administrator - Pastoral
-employer: Daventry Hill School
-closing_date: 2026-12-10T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 635a5c940913fb8b0e670583af39c28e34b04ace3eea2dc08d6963a7f1d23f57
-source: Teaching Vacancies
-source_job_id: administrator-pastoral
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-pastoral
----
 
 ---
 action: 
@@ -55,12 +40,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/ehcp-and-student-serv
 action: 
 SELECTED | Northamptonshire | Kettering, East Midlands, NN15 7AA | £28,368.00 - £30,277.00 Annually (Actual) BWT Grade 6, Point 16-18 | Examinations Officer
 employer: Kettering Science Academy
-closing_date: 2026-12-14T23:59:00+00:00
+closing_date: 2026-12-14T06:00:00+00:00
 reason: Clear admin/service title: examinations officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: aace6fc175742c01930426b3eaac97a3ed043b0aa1cb7633e3966d14c46d2a91
+factual_fingerprint: 8aa7b032aa8ba76fb50bc1a701a0c8d066eb348d61baee6d7ed9f1d7cfbb5eda
 source: Teaching Vacancies
 source_job_id: examinations-officer-kettering-science-academy-kettering-northamptonshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-kettering-science-academy-kettering-northamptonshire
@@ -94,6 +79,21 @@ factual_fingerprint: d3358959e087b8e2fc5e468d41d72e441c0f93bbdc9e814faedef20edce
 source: Teaching Vacancies
 source_job_id: school-office-administrator-cover-coordinator-a276e029-8b11-4d22-9f57-91fe7747f60b
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-administrator-cover-coordinator-a276e029-8b11-4d22-9f57-91fe7747f60b
+---
+
+---
+action: 
+SELECTED | Northamptonshire | Daventry, East Midlands, NN11 4LJ | £14,440.09 - £15,395.33 Annually (Actual) NJC 8-12 | SEND Administrator
+employer: DSLV E-ACT Academy
+closing_date: 2026-12-21T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9227dd00f4e5dcbb7672c4104a7a38ddd883220a15ddf20f069321c4fd8ac398
+source: Teaching Vacancies
+source_job_id: send-administrator-dslv-e-act-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-dslv-e-act-academy
 ---
 
 ---
@@ -135,10 +135,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-sywell-
 ## HARD_PASS
 
 - [Casual Mini Bus Driver](https://teaching-vacancies.service.gov.uk/jobs/casual-mini-bus-driver-kingswood-secondary-academy-corby-northamptonshire) — No usable numeric salary.
-- [Data Apprentice](https://teaching-vacancies.service.gov.uk/jobs/data-apprentice-fc338d4c-5ff4-4177-bfa6-fee890e9c710) — Insufficient admin/service evidence.
 - [Governance Professional/Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/governance-professional-clerk-to-governors-bishop-stopford-school) — No usable numeric salary.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-wrenn-school) — Insufficient admin/service evidence.
-- [Office Manager / PA to the Headteacher](https://teaching-vacancies.service.gov.uk/jobs/office-manager-pa-to-the-headteacher-moulton-school-and-science-college-northampton-northamptonshire) — Excluded senior/management title.
 - [Student Support Officer](https://teaching-vacancies.service.gov.uk/jobs/student-support-officer-169e0ff0-c729-482c-ae85-4058a250676e) — Insufficient admin/service evidence.
 
 ## Safety boundary

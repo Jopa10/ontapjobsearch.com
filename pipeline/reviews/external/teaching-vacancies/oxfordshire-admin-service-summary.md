@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-09
-review_fingerprint: 6b61ef1796388406a3d66e9a68073131fa69541b7d57160be61b0d5137ffd056
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: a79e9ca78cae42fee39a2a8701499b4a8fb39e1778213231974035f5175093f6
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 4
+- Records: 13
+- Selected: 5
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 6
@@ -49,6 +49,21 @@ factual_fingerprint: 42c223904c36fbe89f3d3c18af2861be68b027ea4f056452d8393913c27
 source: Teaching Vacancies
 source_job_id: inclusion-administrator-819c3c60-8927-40f6-9f71-2ca0025c149c
 source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-819c3c60-8927-40f6-9f71-2ca0025c149c
+---
+
+---
+action: 
+SELECTED | Oxfordshire | Witney, South East, OX29 4AP | £26,016.00 - £26,427.00 Annually (FTE) Actual Salary £17,687 - £17,966 dependant on experience | Part-time Receptionist
+employer: Bartholomew School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 44004604a4078eff22b2c34c92faed1013cf4ddb250323a7ae4044115ce93fb6
+source: Teaching Vacancies
+source_job_id: part-time-receptionist-bartholomew-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-receptionist-bartholomew-school
 ---
 
 ---
@@ -121,7 +136,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administration
 
 - [Cover Administrator](https://teaching-vacancies.service.gov.uk/jobs/cover-administrator-carterton-community-college) — No usable numeric salary.
 - [Exams Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-manager-faringdon-community-college-faringdon-oxfordshire) — Excluded senior/management title.
-- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-orion-academy) — Excluded senior/management title.
+- [HR Business Partner](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-cambrian-learning-trust-faringdon-not-recorded) — Insufficient admin/service evidence.
 - [School Services Manager](https://teaching-vacancies.service.gov.uk/jobs/school-services-manager-8fb08698-fe15-4599-b5cd-848adfb3636b) — Excluded senior/management title.
 - [School Transport – Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/school-transport-minibus-driver-orion-academy) — Insufficient admin/service evidence.
 - [Trustee – Business Operations (Finance and Resources Committee)](https://teaching-vacancies.service.gov.uk/jobs/trustee-business-operations-finance-and-resources-committee) — No usable numeric salary.

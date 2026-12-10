@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Leicestershire
 
-review_date: 2026-12-09
-review_fingerprint: 5a288474aaa13ac7682bb24b696dee516654ada49f53ef06ab7bbe52341fcd0c
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 037d37fc37ed044b36e77b74d576989aad3d447ae5f66956975f8b27f1fafbc8
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Leicestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 4
+- Records: 8
+- Selected: 5
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
@@ -81,6 +81,21 @@ source_job_id: inclusion-administrator-send
 source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-send
 ---
 
+---
+action: 
+SELECTED | Leicestershire | Market Harborough, East Midlands, LE16 9QH | £15,042.00 Annually (Actual) Grade 5 | SEN Learning Support Assistant and SEN Admin Assistant
+employer: Market Harborough Church of England Academy
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: bb4d45359797068602471c5086e3dc23220ef051f5c0229440d054c6a1b8d00c
+source: Teaching Vacancies
+source_job_id: sen-learning-support-assistant-and-sen-admin-assistant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-learning-support-assistant-and-sen-admin-assistant
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 - None.
@@ -91,6 +106,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrat
 
 ## HARD_PASS
 
+- [Receptionist Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrative-assistant-avanti-fields-school) — No usable numeric salary.
 - [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-29caa445-7add-4363-912f-9757c1195469) — Excluded senior/management title.
 - [Wraparound Care Club Manager (EXS031BC)](https://teaching-vacancies.service.gov.uk/jobs/wraparound-care-club-manager-exs031bc) — Excluded senior/management title.
 

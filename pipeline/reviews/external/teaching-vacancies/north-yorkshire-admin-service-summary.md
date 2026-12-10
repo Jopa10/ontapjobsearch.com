@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - North
 
-review_date: 2026-12-09
-review_fingerprint: 9e2f7055dcf5d5e6d831b7411a36a633379c1363b153487a0c66fa1fb286a2fd
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 059afcda5cdbdb65bb0f43a9d0d40b41ff9123ea3846fd9b8fa54f0bf3bbce54
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Yorkshire - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 1
-- POSS awaiting decision: 0
+- Records: 8
+- Selected: 2
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 5
 
@@ -36,9 +36,37 @@ source_job_id: receptionist-administrator-1da4461d-18d1-455d-a44a-b4ef88539c08
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-1da4461d-18d1-455d-a44a-b4ef88539c08
 ---
 
+---
+action: 
+SELECTED | Yorkshire - North | Scarborough, Yorkshire and the Humber, YO11 3LG | £25,614.00 - £26,427.00 Annually (FTE) | Receptionist Administrator
+employer: Braeburn Primary and Nursery Academy
+closing_date: 2027-01-08T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 557394e3678f33dd3bb89b29733b410cff283041e167196fa86b445decea82ed
+source: Teaching Vacancies
+source_job_id: receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Yorkshire - North | Scarborough, Yorkshire and the Humber, YO11 2JW | £37,563.00 - £40,444.00 Annually (FTE) Grade H Points 25 to 28 (£37,563 to £40,444 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £13,768.54 | Finance Manager (7993)
+employer: Scarborough University Technical College
+closing_date: 2026-12-14T23:59:00+00:00
+reason: Part-time finance requires actual earnings/hours and qualification checks
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 317d8594c62a1f0857c6ef123bad7042648a9605815de11f6fa2b5afc65a9f70
+source: Teaching Vacancies
+source_job_id: finance-manager-7993-scarborough-university-technical-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-manager-7993-scarborough-university-technical-college
+---
 
 ## EXCLUDED BY REVIEW
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-09
-review_fingerprint: aa9d9677fbe6309ddace121fbfe774fed23d3df85eaea400d744f348f924d4f7
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 088e5b767a5135f4a541c92fe863f4d370e760c0101f1c9d30d466be72216be3
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 17
-- Selected: 4
+- Records: 15
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 12
+- Hard pass: 11
 
 ## SELECTED
 
@@ -66,21 +66,6 @@ source_job_id: school-administrator-thurleigh-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-thurleigh-primary-school
 ---
 
----
-action: 
-SELECTED | Bedfordshire | Henlow, East of England, SG16 6AN | £25,614.00 - £26,428.00 Annually (FTE) Pay scale: NJC Scale Level 2B Points 3 –5 Pro rata'd Salary - £10897.29 - £11243.60 | SEND Administrator
-employer: Henlow Church of England Academy
-closing_date: 2026-12-10T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 045387fb1a8f0a371b721c150d3dd6b2335a7ea6567caf4e1ab02d0fca7556af
-source: Teaching Vacancies
-source_job_id: send-administrator-henlow-church-of-england-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-henlow-church-of-england-academy
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -107,7 +92,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-lead
 - [Administration, Data and Attendance Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-data-and-attendance-assistant-bramingham-primary-school) — Insufficient admin/service evidence.
 - [Attendance Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-0aafd306-24bd-4142-babf-029988a737dd) — No usable numeric salary.
 - [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-biddenham-international-school-and-sports-college) — No usable numeric salary.
-- [Cover Manager](https://teaching-vacancies.service.gov.uk/jobs/cover-manager-bedford-academy-bedford-bedfordshire) — Excluded senior/management title.
 - [Finance manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-etonbury-academy) — Excluded senior/management title.
 - [Inclusion Assistant](https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-5dbc5ca7-6503-46fe-a2f1-bb68fd3c3608) — Insufficient admin/service evidence.
 - [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-19b46523-74fd-44b3-8178-dad8bd45b980) — No usable numeric salary.

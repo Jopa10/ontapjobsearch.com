@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-09
-review_fingerprint: d717d49894ec18e8163291378a3ccd2dbae1b689de11f10e2ab90ddb31db3be5
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 56f6a246dd6193f1e238e16c5a4edeaef06f83e1fdc2043829cfd3133251e8d7
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 32
-- Selected: 9
+- Records: 36
+- Selected: 11
 - POSS awaiting decision: 7
 - Excluded: 0
-- Hard pass: 16
+- Hard pass: 18
 
 ## SELECTED
 
@@ -64,6 +64,21 @@ factual_fingerprint: 987eac5c7acb39a6cf431cee490cb1f2edcd7d4cab9fcb79a39d3e94309
 source: Teaching Vacancies
 source_job_id: administration-assistant-finance-and-hr
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-finance-and-hr
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Ossett, Yorkshire and the Humber, WF5 9BS | £24,391.00 - £25,590.00 Annually (Actual) Grade 5 | Attendance & Admissions Officer
+employer: Highfield School
+closing_date: 2027-01-03T15:00:00+00:00
+reason: Clear admin/service title: admissions officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 71025b4116656ebea49b3fdb30d0282b52a7cd1d9cee97d99f5ab1247c7510e4
+source: Teaching Vacancies
+source_job_id: attendance-admissions-officer-highfield-school-ossett-west-yorkshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-admissions-officer-highfield-school-ossett-west-yorkshire
 ---
 
 ---
@@ -143,6 +158,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-as
 
 ---
 action: 
+SELECTED | Yorkshire - West | Batley, Yorkshire and the Humber, WF17 0AD | £23,021.00 Annually (Actual) Grade 5 | Receptionist/Administration Officer
+employer: Batley Grammar School
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 7c7bd8e84e477b9699ee3a6f003db06ef560cab38a1b570fc2d68196172cecfb
+source: Teaching Vacancies
+source_job_id: receptionist-administration-officer-batley-grammar-school-batley-west-yorkshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administration-officer-batley-grammar-school-batley-west-yorkshire
+---
+
+---
+action: 
 SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS9 0JY | £17,800.00 - £18,369.00 Annually (Actual) Band B1. SCP 4 - 6 . FTE: £26,016 - £26,847 | Receptionist/Administrator
 employer: Meadowfield Primary School
 closing_date: 2027-01-05T09:00:00+00:00
@@ -160,17 +190,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ---
 action: 
-POSS | Yorkshire - West | LEEDS, Yorkshire and the Humber, LS16 6NF | £26,016.00 - £26,846.00 Annually (FTE) 32 hours per week. Salary NJC Grade B1, Scale Points 4-6. Actual Salary £19,051-19,658 per annum | Administrative Assistant
-employer: Holy Name Catholic Voluntary Academy
-closing_date: 2026-12-10T12:00:00+00:00
+POSS | Yorkshire - West | Brighouse, Yorkshire and the Humber, HD6 3XB | £26,427.00 - £26,847.00 Annually (FTE) NJC points 5-6: £26,427 - £26,847 full time equivalent. The actual salary will be £23,862 - £24,059 based on working 37 hours term time only including training days, plus 10 days. | Administration Assistant
+employer: Rastrick High School
+closing_date: 2027-01-03T23:59:00+00:00
 reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: NEW_REVIEW
-factual_fingerprint: 3d2b8285a5bc910dd1150e69f903227b4a72aea3974fb105f48741e7c63aca16
+factual_fingerprint: 89179bde54cd3cf5c99b3d67cab0d326c4596ec3e7f511bced0516cb4ca6b006
 source: Teaching Vacancies
-source_job_id: administrative-assistant-holy-name-catholic-voluntary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-holy-name-catholic-voluntary-academy
+source_job_id: administration-assistant-e6481ad9-b70d-4030-bb81-7ee2f9297c3e
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-e6481ad9-b70d-4030-bb81-7ee2f9297c3e
 ---
 
 ---
@@ -269,14 +299,16 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 
 ## HARD_PASS
 
+- [Academy Compliance and Premises Manager](https://teaching-vacancies.service.gov.uk/jobs/academy-compliance-and-premises-manager-moor-end-academy) — Out-of-scope occupation: premises manager.
 - [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-north-rigton-church-of-england-primary-school) — Insufficient admin/service evidence.
 - [Data and Exams Assistant (7698)](https://teaching-vacancies.service.gov.uk/jobs/data-and-exams-assistant-7698-the-elland-academy) — Insufficient admin/service evidence.
 - [Data Compliance Officer (8043)](https://teaching-vacancies.service.gov.uk/jobs/data-compliance-officer-8043) — Insufficient admin/service evidence.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-leeds-city-academy-leeds-west-yorkshire) — No usable numeric salary.
 - [Exam Invigilators](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilators-ossett-academy-and-sixth-form-college) — No usable numeric salary.
-- [Finance Manager (8009)](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-8009) — Excluded senior/management title.
+- [Finance Manager (8009)](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-8009-delta-academies-trust) — Excluded senior/management title.
 - [Human Resources Assistant](https://teaching-vacancies.service.gov.uk/jobs/human-resources-assistant-white-rose-academies-trust) — Insufficient admin/service evidence.
 - [Human Resources Business Partner (Central HR Team)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-central-hr-team-b55206d0-76f0-4888-a689-a37af52e0913) — Salary over £50k.
+- [Information Governance Coordinator](https://teaching-vacancies.service.gov.uk/jobs/information-governance-coordinator-dixons-academies-trust) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-397c2f2d-ad90-4166-84b6-608e3f6de121) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-beckfoot-priestthorpe-primary-school-nursery) — Excluded senior/management title.
 - [PA and Office Manager (8028)](https://teaching-vacancies.service.gov.uk/jobs/pa-and-office-manager-8028) — Excluded senior/management title.

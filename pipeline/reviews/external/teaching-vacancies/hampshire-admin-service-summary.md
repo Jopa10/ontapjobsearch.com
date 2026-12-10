@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-09
-review_fingerprint: aac003e2ce77d53f72582cc8ae61eb20b32eb90ac2d9a3010156521be1b5025d
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 081e34754f540c746d928c38561fee6abdef5df140b2f698d8b717d1d67310e5
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
-- Selected: 3
-- POSS awaiting decision: 2
+- Records: 10
+- Selected: 5
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 5
 
 ## SELECTED
 
@@ -34,6 +34,36 @@ factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9af
 source: Teaching Vacancies
 source_job_id: admin-assistant-bordon-infant-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
+---
+
+---
+action: 
+SELECTED | Hampshire | Farnborough, South East, GU14 8HW | £18,860.07 Annually (Actual) 24644.00 FTE | Administrative Assistant
+employer: Farnborough Grange Nursery & Infant Community School
+closing_date: 2026-12-18T23:59:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 658d32068aa975ae282cfae054b7a57d0b8344f54c73c309618602b8eb4e60ee
+source: Teaching Vacancies
+source_job_id: administrative-assistant-farnborough-grange-nursery-infant-community-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-farnborough-grange-nursery-infant-community-school
+---
+
+---
+action: 
+SELECTED | Hampshire | Portsmouth, South East, PO2 7BJ | £8,829.09 Annually (Actual) | Administrative Assistant
+employer: The Flying Bull Academy
+closing_date: 2026-12-24T23:59:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f7330b0350afbaad051cbb724657d94b0271ee8731ff570617d78fbac3fbaeb7
+source: Teaching Vacancies
+source_job_id: administrative-assistant-the-flying-bull-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-the-flying-bull-academy
 ---
 
 ---
@@ -68,35 +98,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-robert-m
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Hampshire | Portsmouth, South East, PO2 7BJ | £8,829.09 Annually (Actual) | Administrative Assistant
-employer: The Flying Bull Academy
-closing_date: 2026-12-24T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f7330b0350afbaad051cbb724657d94b0271ee8731ff570617d78fbac3fbaeb7
-source: Teaching Vacancies
-source_job_id: administrative-assistant-the-flying-bull-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-the-flying-bull-academy
----
-
----
-action: 
-POSS | Hampshire | Southampton, South East, SO19 9NA | £30,023 - £32,046 FTE / £25,753 - £28,234 | Cover Coordinator & Business Administration Assistant
-employer: Oasis Academy Mayfield
-closing_date: 2026-12-10T12:00:59+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 41632d93f49b83792b2b8e270a4c0412e27b62d390ea209292005cee0297c7de
-source: Teaching Vacancies
-source_job_id: cover-coordinator-business-administration-assistant
-source_url: https://teaching-vacancies.service.gov.uk/jobs/cover-coordinator-business-administration-assistant
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -106,6 +108,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/cover-coordinator-bus
 
 - [Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-medina-primary-school) — No usable numeric salary.
 - [Assistant Examination Officer](https://teaching-vacancies.service.gov.uk/jobs/assistant-examination-officer-brighton-hill-community-school) — Insufficient admin/service evidence.
+- [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-city-of-portsmouth-college) — Insufficient admin/service evidence.
+- [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-city-of-portsmouth-college-portsmouth-hampshire) — Insufficient admin/service evidence.
 - [People Partner](https://teaching-vacancies.service.gov.uk/jobs/people-partner-hisp-multi-academy-trust-ltd) — Insufficient admin/service evidence.
 
 ## Safety boundary

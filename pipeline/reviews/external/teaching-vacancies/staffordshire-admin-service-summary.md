@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Staffordshire
 
-review_date: 2026-12-09
-review_fingerprint: 9aeb95a687bd56d9d0dd34e36ea90ad2c16a9c63145bdcd0a663f5864ceef074
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 46050cf84d77f71ae533ac359919a015fff811123282bf441faca2bdeff1dce4
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Staffordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -38,17 +38,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-91521
 
 ---
 action: 
-SELECTED | Staffordshire | Cannock, West Midlands, WS12 1DH | £26,847.00 - £27,274.00 Annually (FTE) Actual salary: Grade 4 (SCP 6-7) £23,313 per annum | Administration Assistant for SEND
-employer: Kingsmead School
-closing_date: 2026-12-10T12:00:00+00:00
-reason: Clear admin/service title: administration assistant
+SELECTED | Staffordshire | Stoke-on-Trent, West Midlands, ST10 1LH | £22,948.00 Annually (Actual) | Administrative Assistant / First Aider
+employer: Painsley Catholic College
+closing_date: 2027-01-15T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 16b436e7e5f0802e46113edf3a788b53e01c8c74d8b886cc04d6e0fe179ae5cc
+factual_fingerprint: 812c8032af7cb99a1adda810685025098e99810c3f39164cbb9bc6c295e6029a
 source: Teaching Vacancies
-source_job_id: administration-assistant-for-send
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-for-send
+source_job_id: administrative-assistant-first-aider-painsley-catholic-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-first-aider-painsley-catholic-college
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -61,11 +61,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ## HARD_PASS
 
+- [Attendance Improvement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/attendance-improvement-coordinator-thistley-hough-academy) — Insufficient admin/service evidence.
 - [Business Administration Apprentice Level 3](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-level-3-st-joseph-s-college) — No usable numeric salary.
 - [Data and Insights Officer](https://teaching-vacancies.service.gov.uk/jobs/data-and-insights-officer-community-academies-trust) — Insufficient admin/service evidence.
 - [EHCP Case Coordinator](https://teaching-vacancies.service.gov.uk/jobs/ehcp-case-coordinator) — Insufficient admin/service evidence.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-95a3b899-b1b5-4378-9009-e48fcd0df93a) — Insufficient admin/service evidence.
-- [Maths Hub Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/maths-hub-co-ordinator) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

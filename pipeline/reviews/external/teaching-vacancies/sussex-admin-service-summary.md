@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
-review_date: 2026-12-09
-review_fingerprint: 94cae3f9bd3279e8533e3127fe50dd126bc337f089a7f7230f09a11a0088f59d
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: bc5d00c6be4de8dd029941da5981b0438574681e7da89348a26b08ae4512c1d2
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
+- Records: 4
 - Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 1
 
 ## SELECTED
 
@@ -38,17 +38,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-and-fi
 
 ---
 action: 
-SELECTED | Sussex | Crawley, South East, RH10 6DG | £11,829.52 | Special Educational Needs Administrator
-employer: Southgate Primary
-closing_date: 2026-12-13T23:59:59+00:00
+SELECTED | Sussex | Brighton, South East, BN1 6WQ | £29,636 per annum | Safeguarding Support Administrator
+employer: Varndean College
+closing_date: 2027-01-04T12:00:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: f3e8dbd95b468cd09927ca186e2e73e23a845a7519d0f6dd9d83ff196be3bc9f
+factual_fingerprint: c41a016ee98d1d3799dc679b7cd326a21c039747d6d6cb5f67d37b192ccf3060
 source: Teaching Vacancies
-source_job_id: special-educational-needs-administrator-southgate-primary
-source_url: https://teaching-vacancies.service.gov.uk/jobs/special-educational-needs-administrator-southgate-primary
+source_job_id: safeguarding-support-administrator-varndean-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-support-administrator-varndean-college
 ---
 
 ---
@@ -76,7 +76,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-receptionist-ad
 
 ## HARD_PASS
 
-- [Exams Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-officer-oriel-high-school) — No usable numeric salary.
 - [Senior Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/senior-administrative-assistant-moulsecoomb-primary-school) — Excluded senior/management title.
 
 ## Safety boundary

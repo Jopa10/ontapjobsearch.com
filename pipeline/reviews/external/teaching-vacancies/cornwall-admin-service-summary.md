@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-12-09
+review_date: 2026-12-10
 review_fingerprint: b4db07c10624312e7249216eb67c5ce1c37cd96c37e0ed32644e213811fba5c2
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
+- Records: 8
 - Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -77,6 +77,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-governance-admi
 ## HARD_PASS
 
 - [Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/administration-manager-king-charles-church-of-england-primary-school) — Excluded senior/management title.
+- [Finance and Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-assistant-richard-lander-school) — No usable numeric salary.
 - [Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/minibus-driver-104babdb-863b-4900-8121-25129beb540f) — No usable numeric salary.
 - [People Lead](https://teaching-vacancies.service.gov.uk/jobs/people-lead-009c253c-4233-40ec-9be3-f0aee0de2eee) — Excluded senior/management title.
 - [Trust Specialist for HR (Advisor)](https://teaching-vacancies.service.gov.uk/jobs/trust-specialist-for-hr-advisor) — Insufficient admin/service evidence.

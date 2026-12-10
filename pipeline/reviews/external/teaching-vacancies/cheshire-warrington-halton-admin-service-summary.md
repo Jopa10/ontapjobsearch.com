@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - Warrington & Halton
 
-review_date: 2026-12-09
-review_fingerprint: 691b3bcdd2e559f5b7f836b2e5f096368b48276506db0844f0625e1d4479d3f8
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 887bd3e13bcdc5948f171c05d28fc4c419728f5a6df8c7d3d9533a150bebf86b
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Cheshire - Warrington & Halton
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 2
+- Records: 6
+- Selected: 1
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 4
@@ -34,21 +34,6 @@ factual_fingerprint: a61125dde3df412c7d48838dbf8939f08dca3e16fb67691e55ab5c19b5a
 source: Teaching Vacancies
 source_job_id: first-aid-coordinator-admin-assistant
 source_url: https://teaching-vacancies.service.gov.uk/jobs/first-aid-coordinator-admin-assistant
----
-
----
-action: 
-SELECTED | Cheshire - Warrington & Halton | Warrington, WA4 3AE | £26,678.00 - £29,943.00 Annually (Actual) TCAT Grade 6 (NJC SCP 15-22: FTE values £31,015 to £34,811) | TCAT Office Administrator
-employer: The Challenge Academy Trust
-closing_date: 2026-12-10T12:00:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 09ee13410829d55e4b9c525bb8dbc8ff789f49a1f2afafba1dd42d47d07d8827
-source: Teaching Vacancies
-source_job_id: tcat-office-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/tcat-office-administrator
 ---
 
 ## POSS — choose SELECT or EXCLUDE

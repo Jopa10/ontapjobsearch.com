@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Gloucestershire
 
-review_date: 2026-12-09
-review_fingerprint: 1b338686bbdac09be6337b178700e1d0df21a10181149e31e58a19c2adf6f38a
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 60f624da008a361434033cab2bb48caab59702a5d014659de3a558e69400cd95
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Gloucestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -38,17 +38,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/b045-onboarding-admin
 
 ---
 action: 
-SELECTED | Gloucestershire | Gloucester, South West, GL2 2FX | £26,427.00 - £28,153.00 Annually (FTE) Actual Salary £13,550 - £14,435 per annum. | HR Admin Assistant
-employer: Waterwells Primary Academy
-closing_date: 2026-12-09T23:59:00+00:00
-reason: Clear admin/service title: admin assistant
+SELECTED | Gloucestershire | Cinderford, South West, GL14 2AZ | £30,023 - £32,046 per annum (actual salary for 47 working weeks £27,062 - £28,885) | Data & Exams Officer
+employer: SGS Forest High School
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: exams officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: d80214980aa8d861d730c4a4d3d63a353b247e866cb00bfe545e208800071442
+factual_fingerprint: 61d87e667d6d1953619286bb87d660f7c254df594ed3cbf5bd6c2b9ae8d892e5
 source: Teaching Vacancies
-source_job_id: hr-admin-assistant-waterwells-primary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-admin-assistant-waterwells-primary-academy
+source_job_id: data-exams-officer-sgs-forest-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/data-exams-officer-sgs-forest-high-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE

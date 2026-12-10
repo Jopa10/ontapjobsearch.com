@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-09
-review_fingerprint: 990a2a9010d2b1ba68de7b26fa125bc28e417675096317db0f166ee6fcf8006f
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 6b6bc6e5dd315ac5766552fa98cfd884f5002655e4dc7e7fa90bc588a51fdff3
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 18
-- Selected: 5
-- POSS awaiting decision: 3
+- Selected: 4
+- POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 10
 
@@ -68,21 +68,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-ivy-e
 
 ---
 action: 
-SELECTED | Devon | Plymouth, South West, PL9 9AZ | £22,634.48 - £23,359.93 Annually (Actual) WeST Payscale Grade C SCP 5 - 7 FTE £26,427 - £27,274 | Receptionist / Administrator / First Aid
-employer: Plymstock School
-closing_date: 2026-12-10T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6453737abc0ae5cae752227ae592f3158ea1a4d22b7f4fa89cb68de57710526b
-source: Teaching Vacancies
-source_job_id: receptionist-administrator-first-aid-68bce7c1-612b-4cc3-8291-484af6de553d
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-first-aid-68bce7c1-612b-4cc3-8291-484af6de553d
----
-
----
-action: 
 SELECTED | Devon | Cullompton, South West, EX15 3AG | £18,348 - £18,937 (NJC Grade C, points 5-7) | Receptionist/Administrative Assistant
 employer: Uffculme School
 closing_date: 2027-01-04T09:00:00+00:00
@@ -126,6 +111,21 @@ factual_fingerprint: 560e8f0f35cde818093b1cf28ca4ca6d469e30cca46a889b28627b23a85
 source: Teaching Vacancies
 source_job_id: finance-assistant-dartmoor-multi-academy-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-dartmoor-multi-academy-trust
+---
+
+---
+action: 
+POSS | Devon | Plymouth, South West, PL6 5YB | £14,800.00 - £16,299.00 Annually (Actual) WeST Grade D SCP 8-14 | HR Administrator
+employer: Eggbuckland Community College
+closing_date: 2026-12-15T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5b1aaef2143736ee03e06ae7f8707d5d8596f2ba8d3024ebff9ace53b819f746
+source: Teaching Vacancies
+source_job_id: hr-administrator-6f083dd8-1a45-492b-95e2-74e5d3845b7e
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-6f083dd8-1a45-492b-95e2-74e5d3845b7e
 ---
 
 ---

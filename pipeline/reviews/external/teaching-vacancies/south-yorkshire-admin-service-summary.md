@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-09
+review_date: 2026-12-10
 review_fingerprint: dde4d7fcd74c8fd94f6698715cce77831e862bec62e9f2beb7619f65dab98ad5
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -166,8 +166,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa
 
 - [029 - Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/029-administration-manager) — Excluded senior/management title.
 - [Administration Officer with First Aid](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-with-first-aid) — Insufficient admin/service evidence.
+- [Curriculum Manager - ESOL](https://teaching-vacancies.service.gov.uk/jobs/curriculum-manager-esol) — Excluded senior/management title.
 - [Exams Team Leader](https://teaching-vacancies.service.gov.uk/jobs/exams-team-leader-d0de6644-ca57-4dbf-a5fb-bb70df913bc0) — Excluded senior/management title.
-- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-place-partnership-a-multi-academy-trust) — Insufficient admin/service evidence.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-mercia-learning-trust) — No usable numeric salary.
 - [Multi-Site Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/multi-site-operations-manager) — Excluded senior/management title.
 - [Personal Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-bradfield-secondary-school-sheffield-south-yorkshire) — No usable numeric salary.

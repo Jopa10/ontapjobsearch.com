@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-09
-review_fingerprint: c176e2564d979ab693978e8668629fe1a431fb8701ed579e5f0d4a755afb1ea4
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 1910880bc2b9b32debebfb6be44aad9ef201611e92857e2c5a3409a48748141d
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 19
-- Selected: 8
-- POSS awaiting decision: 3
+- Selected: 7
+- POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 8
 
@@ -113,21 +113,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-hr-admini
 
 ---
 action: 
-SELECTED | Lincolnshire | Lincoln, LN5 8RE | PPS8 £27,709 per annum, pro rata to £23,792 per annum | Safeguarding and Family Support Administrator
-employer: The Priory Federation Of Academies
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 27c974403dba0b6ba042e1d19f5bddc4b6fddd435ee0f577f9fe07e4710a660f
-source: Teaching Vacancies
-source_job_id: safeguarding-and-family-support-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-family-support-administrator
----
-
----
-action: 
 SELECTED | Lincolnshire | Scunthorpe, Yorkshire and the Humber, DN17 1HA | £25,614.00 - £25,614.00 Annually (FTE) Grade B Points 3 (£25,614 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £21,561.31 | Student Receptionist (8044)
 employer: Melior Community Academy
 closing_date: 2027-01-04T23:59:00+00:00
@@ -186,6 +171,21 @@ factual_fingerprint: f1451d265874e4da6d3b76ef8ed8593c3619cfee427641b3af8172dab5d
 source: Teaching Vacancies
 source_job_id: sen-support-officer-8038
 source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-8038
+---
+
+---
+action: 
+POSS | Lincolnshire | Grimsby, Yorkshire and the Humber, DN31 2ES | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £23,156.51. | SEN Support Officer (SENSO) (8121)
+employer: Macaulay Primary Academy
+closing_date: 2027-01-01T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6a16d58ec06d37a76667a24661ba0e2b4a03359af50bf743ef6dbe95a3a630d7
+source: Teaching Vacancies
+source_job_id: sen-support-officer-senso-8121
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-senso-8121
 ---
 
 ## EXCLUDED BY REVIEW

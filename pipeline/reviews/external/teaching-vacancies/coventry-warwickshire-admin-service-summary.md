@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-09
+review_date: 2026-12-10
 review_fingerprint: 05d331a9fcc8a1d4a1a7df3c31f9e7234562d8cbf0d2aac06a663bdffa5a2838
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
+- Records: 7
 - Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
 
@@ -75,7 +75,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 ## HARD_PASS
 
 - [Academy Business Partner](https://teaching-vacancies.service.gov.uk/jobs/academy-business-partner-studley-st-mary-s-cofe-academy-studley-warwickshire) — Insufficient admin/service evidence.
-- [Business Administration Apprenticeship](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprenticeship-stockingford-academy) — Insufficient admin/service evidence.
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-castle-phoenix-trust) — Excluded senior/management title.
 - [Data, Exams and Assessment Manager](https://teaching-vacancies.service.gov.uk/jobs/data-exams-and-assessment-manager) — Excluded senior/management title.
 - [Finance Apprentice](https://teaching-vacancies.service.gov.uk/jobs/finance-apprentice-harris-church-of-england-academy-rugby-warwickshire) — Insufficient admin/service evidence.

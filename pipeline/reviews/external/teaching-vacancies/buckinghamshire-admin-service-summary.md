@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-09
+review_date: 2026-12-10
 review_fingerprint: 83d652ef1f414affe3a50d5551853eee587b005dedd255336f9de5f240026442
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
+- Records: 14
 - Selected: 7
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 6
 
 ## SELECTED
 
@@ -150,6 +150,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-offic
 ## HARD_PASS
 
 - [Business Assistant](https://teaching-vacancies.service.gov.uk/jobs/business-assistant-stanton-school-milton-keynes-buckinghamshire) — No usable numeric salary.
+- [Examination Manager](https://teaching-vacancies.service.gov.uk/jobs/examination-manager-holmer-green-senior-school-high-wycombe-buckinghamshire) — Excluded senior/management title.
 - [Personal Assistant to the Executive Headteacher](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-the-executive-headteacher) — No usable numeric salary.
 - [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-loughton-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-hanslope-primary-school) — Excluded senior/management title.

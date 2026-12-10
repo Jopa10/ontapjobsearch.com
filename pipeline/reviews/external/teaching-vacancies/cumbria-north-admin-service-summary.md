@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cumbria - North
 
-review_date: 2026-12-09
+review_date: 2026-12-10
 review_fingerprint: 127bde23385092a86b0dabf096f66da272475e836435cdb63e8319669b5f7b5d
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Cumbria - North
 slice_category: admin_service
 slice_status: LIVE

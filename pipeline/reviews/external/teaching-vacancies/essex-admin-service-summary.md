@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-09
-review_fingerprint: d2414d47f74897befbf3b6b15de1969c55520e48ce2e71dc13f3f94fbfb11a4f
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: d54cf119e64e2ff9f117fe342d77ca2f63cf648bc09c6dd63c06e6a241dd7f3c
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -15,9 +15,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 - Records: 11
 - Selected: 2
-- POSS awaiting decision: 3
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
 
@@ -70,21 +70,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-par
 
 ---
 action: 
-POSS | Essex | Westcliff-on-Sea, East of England, SS0 7JS | 38-42 | Part-Time Finance Manager - 4 days per week, 52 weeks a year
-employer: St Bernard's High School
-closing_date: 2026-12-10T09:00:00+00:00
-reason: Part-time finance requires actual earnings/hours and qualification checks
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: bf56e1568ffd928efcdd34daa17889654d5ef828163bc90583b2929ffecf7698
-source: Teaching Vacancies
-source_job_id: part-time-finance-manager-4-days-per-week-52-weeks-a-year-st-bernard-s-high-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-finance-manager-4-days-per-week-52-weeks-a-year-st-bernard-s-high-school
----
-
----
-action: 
 POSS | Essex | Colchester, East of England, CO3 4QS | £30,515.00 - £32,578.00 Annually (Actual) Local Government Pay Scale 6, Point 14-18 | Site Administrator
 employer: Philip Morant School and College
 closing_date: 2026-12-14T23:59:00+00:00
@@ -106,6 +91,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/site-administrator-ph
 
 - [Business Manager](https://teaching-vacancies.service.gov.uk/jobs/business-manager-bournemouth-park-academy) — Excluded senior/management title.
 - [Director of Human Resources and Operations](https://teaching-vacancies.service.gov.uk/jobs/director-of-human-resources-and-operations-windmill-schools-trust) — Excluded senior/management title.
+- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-bmat-education-harlow-not-recorded) — Salary over £50k.
 - [HR Manager (fixed term contract from 01.04.27)](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-fixed-term-contract-from-01-04-27-southend-high-school-for-boys) — Excluded senior/management title.
 - [Inclusion and Attendance Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/inclusion-and-attendance-administration-assistant) — Insufficient admin/service evidence.
 - [Senior PA to Leadership Team and Inclusion Coordinator](https://teaching-vacancies.service.gov.uk/jobs/senior-pa-to-leadership-team-and-inclusion-coordinator-anglo-european-school-ingatestone-essex) — Excluded senior/management title.

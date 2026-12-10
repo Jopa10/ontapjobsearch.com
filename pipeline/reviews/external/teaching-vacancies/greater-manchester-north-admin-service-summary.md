@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - North
 
-review_date: 2026-12-09
-review_fingerprint: ec4ffbdff9786a5f0ade97cadb00e863c4155a6608068b771aac51474d5dc037
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 1687ce4cfd975986725a21f642396e38b307d2e733e81eb66ca3b6b523b66f10
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Greater Manchester - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
+- Records: 5
 - Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 2
 
 ## SELECTED
 
@@ -38,21 +38,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-north-c
 
 ---
 action: 
-SELECTED | Greater Manchester - North | Rochdale, North West, OL11 5EF | £26,016.00 to £26,427.00 per annum (pro rata- £22,377.26 to £22,730.78 per annum) | Receptionist
-employer: Oulder Hill Leadership Academy
-closing_date: 2026-12-09T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6efec48d21d25ae42550cc7a36477ce00bc68c90672981620bd6cfbef686934e
-source: Teaching Vacancies
-source_job_id: receptionist-092a2937-1069-47e3-a767-c8cb011e9291
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-092a2937-1069-47e3-a767-c8cb011e9291
----
-
----
-action: 
 SELECTED | Greater Manchester - North | Oldham, North West, OL9 0BN | £22,137 | Receptionist
 employer: North Chadderton School
 closing_date: 2027-01-13T12:00:00+00:00
@@ -66,6 +51,21 @@ source_job_id: receptionist-north-chadderton-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-north-chadderton-school
 ---
 
+---
+action: 
+SELECTED | Greater Manchester - North | Oldham, North West, OL8 3PT | £26,427 - £26,847 per annum | Student Administrator
+employer: Hollinwood Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 057448ba90c6ff941ce34a17dd16a892173ee5e94bb87977c2481b9bbe0dc69d
+source: Teaching Vacancies
+source_job_id: student-administrator-hollinwood-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/student-administrator-hollinwood-academy
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 - None.
@@ -76,9 +76,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-north-ch
 
 ## HARD_PASS
 
-- [Administration Assistant Oldham](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-oldham) — No usable numeric salary.
-- [Administration Assistant Oldham](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-oldham-richmond-academy) — No usable numeric salary.
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-altus-education-partnership) — Excluded senior/management title.
+- [Reception / Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/reception-administration-assistant-lyndhurst-primary-and-nursery-school) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

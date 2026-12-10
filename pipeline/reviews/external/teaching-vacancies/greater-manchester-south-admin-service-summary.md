@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - South
 
-review_date: 2026-12-09
+review_date: 2026-12-10
 review_fingerprint: 5fb0b764e788811752666611be1052e256e2ffba11684954d329256a0ec6ad9a
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Greater Manchester - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
+- Records: 6
 - Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
 
@@ -64,6 +64,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ashton-on-mersey-school) — No usable numeric salary.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-ashton-on-mersey-school) — No usable numeric salary.
 - [HR Business Partner (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-maternity-cover-ashton-on-mersey-school) — No usable numeric salary.
+- [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-sale-high-school) — Excluded senior/management title.
 
 ## Safety boundary
 

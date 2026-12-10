@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-09
-review_fingerprint: 4524bbc5f6cab238a07e635363d66d2bee08c2597dd8e99665406489c326a8ac
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 274890c4f12fbb3d89226699387f044ec5c6d90e1a10828320273d9d71339114
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 2
+- Records: 10
+- Selected: 3
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 5
@@ -23,17 +23,32 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ---
 action: 
-SELECTED | Surrey | Woking, South East, GU22 0BB | £16,236.04 Annually (Actual) Full Time Equivalent £25,133 | Admin Assistant
-employer: Barnsbury Primary School and Nursery
-closing_date: 2026-12-10T10:00:00+00:00
+SELECTED | Surrey | Haslemere, South East, GU27 3EA | £8,692.69 - £8,968.74 Annually (Actual) | Admin Assistant
+employer: Fernhurst Primary School
+closing_date: 2027-01-03T23:59:00+00:00
 reason: Clear admin/service title: admin assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 3de5a35d07024971a95f4058057f03bc6682fcf487fc576751b7f5e28add447a
+factual_fingerprint: d66d36a92ec8ae78ec73ca42678c9b23d87ca8757852382f20bcfd8ed10271d3
 source: Teaching Vacancies
-source_job_id: admin-assistant-barnsbury-primary-school-and-nursery
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-barnsbury-primary-school-and-nursery
+source_job_id: admin-assistant-fernhurst-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-fernhurst-primary-school
+---
+
+---
+action: 
+SELECTED | Surrey | Farnham, South East, GU9 8UG | £28,122.00 - £32,375.00 per annum FTE | Attendance Officer
+employer: Weydon School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f887ee31cc03505f34d31c4dfc06a5f8638c6605825690ddf2d48338ca5bf400
+source: Teaching Vacancies
+source_job_id: attendance-officer-weydon-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-weydon-school
 ---
 
 ---

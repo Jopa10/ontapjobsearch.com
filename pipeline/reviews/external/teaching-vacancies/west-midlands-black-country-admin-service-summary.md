@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-09
-review_fingerprint: 9895a17e32a829b16ae9226f169ec1df7e95a46ce9e8e5f53a83c762615fe31c
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 46e7a4045214563401b540396c1e1d5b01b6d6f7dc24454cf18eb310651f7a7c
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 14
-- Selected: 5
-- POSS awaiting decision: 0
+- Selected: 6
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 7
 
 ## SELECTED
 
@@ -96,9 +96,37 @@ source_job_id: finance-officer-windsor-academy-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-windsor-academy-trust
 ---
 
+---
+action: 
+SELECTED | West Midlands - Black Country | Oldbury, West Midlands, B68 9PA | £22,030.00 - £22,376.00 Annually (Actual) NJC Salary Scale 3 - 4 | Safeguarding and Wellbeing Administrator
+employer: Bristnall Hall Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 50b95b53678da43c0b119a7e067ebdd952de45386e63b00be06b1d70f064e022
+source: Teaching Vacancies
+source_job_id: safeguarding-and-wellbeing-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-wellbeing-administrator
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | West Midlands - Black Country | Walsall, West Midlands, WS6 7JQ | £22,477.00 - £23,564.00 Annually (Actual) | Receptionist
+employer: Cheslyn Hay Academy
+closing_date: 2027-01-04T16:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a2346c0f10374ccfd0db94df659837134c4db438d25905471c29a832b27069a4
+source: Teaching Vacancies
+source_job_id: receptionist-cheslyn-hay-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-cheslyn-hay-academy
+---
 
 ## EXCLUDED BY REVIEW
 
@@ -107,8 +135,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-winds
 ## HARD_PASS
 
 - [2 day Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/2-day-personal-care-assistant) — Insufficient admin/service evidence.
-- [Compliance Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/compliance-administration-manager) — Excluded senior/management title.
-- [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-st-francis-of-assisi-catholic-college) — Excluded senior/management title.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-hales-valley-trust) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-tameside-primary-academy) — Excluded senior/management title.
 - [Resources Manager](https://teaching-vacancies.service.gov.uk/jobs/resources-manager-queen-mary-s-grammar-school) — Excluded senior/management title.

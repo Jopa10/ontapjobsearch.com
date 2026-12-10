@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bristol & Bath
 
-review_date: 2026-12-09
-review_fingerprint: 3b0a4543bda85ecc5b471c53d35b655fe9f067d2f6b1c1d1400763f2ffb84d88
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 359c34eb4367a5d2e9676f17e3cc035dd67493a051d9a1cd78a3d662395222c6
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Bristol & Bath
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
-- Selected: 5
+- Records: 10
+- Selected: 7
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
@@ -38,6 +38,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/officer-administrator
 
 ---
 action: 
+SELECTED | Bristol & Bath | Bristol, BS15 4JT | £24,124 - £26,293 | Administration Assistant (SCITT)
+employer: Cabot Learning Federation
+closing_date: 2026-12-20T23:59:59+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b3ceccc5b57d8b2ce69be1fd0cc0f5f9bfa6296a8bccf22d893614af6b7e6862
+source: Teaching Vacancies
+source_job_id: administration-assistant-scitt
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-scitt
+---
+
+---
+action: 
 SELECTED | Bristol & Bath | Bristol, South West, BS31 1PH | Actual salary: £9,988 - £10,657 | Cover Administrator
 employer: Wellsway School
 closing_date: 2026-12-13T23:59:59+00:00
@@ -49,6 +64,21 @@ factual_fingerprint: 83082577df7e942b0ec90accef19214fe7eabca481656354e31b8f03170
 source: Teaching Vacancies
 source_job_id: cover-administrator-wellsway-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/cover-administrator-wellsway-school
+---
+
+---
+action: 
+SELECTED | Bristol & Bath | Bristol, BS13 0RF | N8 – N11 £27,709 - £29,071 (1.0FTE) | Education Administrator
+employer: Amplify Education
+closing_date: 2027-01-17T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b78261743aff828e0d4264181515b7a119abacc286c805b420586048e46c0575
+source: Teaching Vacancies
+source_job_id: education-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/education-administrator
 ---
 
 ---

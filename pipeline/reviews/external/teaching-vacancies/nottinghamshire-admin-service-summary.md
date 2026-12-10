@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-12-09
-review_fingerprint: dc314df508d9b774eb52ac8257604a8cb332abc1b1505357b400962a8096a88b
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: ecbf29f92b4da88bb505b9d3380f3b9da2af1cc2dc8f69ce06b5760ac6182a2c
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 5
+- Records: 14
+- Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 10
 
 ## SELECTED
 
@@ -49,21 +49,6 @@ factual_fingerprint: c7b22d9488e436e9c1f7d6e3250d2c84f5f9b4131c27858cf27de8b9156
 source: Teaching Vacancies
 source_job_id: administrative-assistant-the-elizabethan-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-the-elizabethan-academy
----
-
----
-action: 
-SELECTED | Nottinghamshire | Retford, East Midlands, DN22 7PY | NJC Grade 4 (Point 8-14 – £27,709–£30,515 pro rata) | Finance Assistant
-employer: The Elizabethan Academy
-closing_date: 2026-12-10T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 785215e32be50fb3e0aa52e8abe562173ae33ab932a0d2de437fd9689835cba7
-source: Teaching Vacancies
-source_job_id: finance-assistant-the-elizabethan-academy-retford-nottinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-the-elizabethan-academy-retford-nottinghamshire
 ---
 
 ---
@@ -115,8 +100,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-as
 - [Inclusion Centre and SEMH Intervention Leader](https://teaching-vacancies.service.gov.uk/jobs/inclusion-centre-and-semh-intervention-leader) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-margaret-clitherow-catholic-primary-school) — Excluded senior/management title.
 - [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-alderman-pounder-infant-and-nursery-school) — Insufficient admin/service evidence.
-- [Personal Development Tutor (Term Time Only)](https://teaching-vacancies.service.gov.uk/jobs/personal-development-tutor-term-time-only) — Insufficient admin/service evidence.
-- [Personal Development Tutor (Term Time Only) Fixed Term](https://teaching-vacancies.service.gov.uk/jobs/personal-development-tutor-term-time-only-fixed-term) — Insufficient admin/service evidence.
+- [Trust SEND Administration and Funding Officer](https://teaching-vacancies.service.gov.uk/jobs/trust-send-administration-and-funding-officer) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

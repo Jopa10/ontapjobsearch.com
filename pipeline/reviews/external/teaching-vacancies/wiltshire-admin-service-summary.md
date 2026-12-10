@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-09
-review_fingerprint: 0d504e27beb800774253175b3ec5ae028b015bbc09c23bb665ed347b63588c02
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 509352bf50d83ea63b4b8e00c89487881da2f07d7f4125d2d67dd284a9ecdf0f
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
+- Records: 12
 - Selected: 5
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Wiltshire | Salisbury, South West, SP2 7EU | £26,847.00 - £26,847.00 Annually (FTE) Grade E, Point 6-8 | [261210] Administrator
+employer: SAIL (Salisbury Academy for Inspirational Learning)
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0eba5460ed7636630409a5fba8388d8d3419e9efc8ceba47c211b0b8d616eda1
+source: Teaching Vacancies
+source_job_id: 261210-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/261210-administrator
+---
 
 ---
 action: 
@@ -81,21 +96,6 @@ source_job_id: progress-coach-and-interventions-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/progress-coach-and-interventions-administrator
 ---
 
----
-action: 
-SELECTED | Wiltshire | Swindon, South West, SN1 3AH | £12,095.00 - £12,680.00 Annually (Actual) | Pupil Services Administrator
-employer: Drove Primary School
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 47d6796ff88f2ad25d582b7b90c32b1345ff5168f958682c1409ea36c726e5f4
-source: Teaching Vacancies
-source_job_id: pupil-services-administrator-drove-primary-school-swindon-wiltshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/pupil-services-administrator-drove-primary-school-swindon-wiltshire
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -122,7 +122,7 @@ reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 369fef548c6019b249214e9d411d76e62fcd215df494fdc15e05e2f14f96f449
+factual_fingerprint: 014ea7fa943d6ba08aebfe751fbe22e3b467b10eae74b6afbcc12f624e63c2f1
 source: Teaching Vacancies
 source_job_id: payroll-administrator-ascend-learning-trust-swindon-not-recorded
 source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-administrator-ascend-learning-trust-swindon-not-recorded
@@ -149,7 +149,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-admin-past
 
 ## HARD_PASS
 
-- [Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-st-osmund-s-catholic-primary-school-salisbury) — No usable numeric salary.
 - [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-2c92a9ed-8748-4391-a9dd-3c01c3134615) — Insufficient admin/service evidence.
 - [Examinations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/examinations-coordinator-hardenhuish-school) — Insufficient admin/service evidence.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-56c9ef4b-60a2-4c75-ba54-7f6bcfb3eb3c) — Insufficient admin/service evidence.

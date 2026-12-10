@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-12-09
-review_fingerprint: e589b70470b6ea2b45d36f8d5fe0410424527ce0930f73b1d6911fe4d85b119c
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: edc9281b394094f4544ddea9490f3e89a071f7a96d2116be318f3c9eda7a5598
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 19
-- Selected: 4
+- Records: 20
+- Selected: 5
 - POSS awaiting decision: 6
 - Excluded: 0
 - Hard pass: 9
@@ -49,6 +49,21 @@ factual_fingerprint: a775bcffed75f9a6290089d5dee919c3693761eb9946cc0b220d3e10cbb
 source: Teaching Vacancies
 source_job_id: office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca
+---
+
+---
+action: 
+SELECTED | Berkshire | Maidenhead, South East, SL6 1BN | £26,583.00 - £27,854.00 Annually (Actual) SCP 8-11, including Fringe. Term Time Only (including 5 INSET days), plus 3 weeks. Full-time, 37 hours per week | School Receptionist
+employer: Forest Bridge School
+closing_date: 2027-01-05T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 387179e91d9e49101e701dc56f4a148f6ee44569f51717f52c25e04f3ee79e32
+source: Teaching Vacancies
+source_job_id: school-receptionist-145fee50-e12f-48ae-a314-9b848ab902fd
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-145fee50-e12f-48ae-a314-9b848ab902fd
 ---
 
 ---
@@ -100,17 +115,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action: 
-POSS | Berkshire | Newbury, South East, RG14 6ES | £8,476.00 Annually (Actual) Grade 3 / SCP 5-6 Term Time Only plus 3 INSET days. Working 14 hours 2 days a week 8.30 am - 4pm | Receptionist
-employer: John Rankin Junior School
-closing_date: 2026-12-09T23:59:00+00:00
+POSS | Berkshire | Slough, South East, SL3 7EF | £26,744.00 - £28,404.00 Annually (FTE) Actual Salary: £24,785 – £26,323 per annum Timings: Monday-Thursday 7.00am-16.30pm and Fridays 7.20am-13.40pm | Receptionist
+employer: The Langley Academy
+closing_date: 2027-01-03T23:59:00+00:00
 reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: e5c8d881f373368eedf2f0b74e7b0b0214db18aafbf65076d3614a34c208efa4
+factual_fingerprint: 7604ca3e06148a8070d6fb483accc0447e3a4f430cd49a17f12f6d43e01fa5a6
 source: Teaching Vacancies
-source_job_id: receptionist-john-rankin-junior-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-john-rankin-junior-school
+source_job_id: receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
 ---
 
 ---
@@ -179,8 +194,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration
 
 ## HARD_PASS
 
-- [Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-hatch-ride-primary-school) — Insufficient admin/service evidence.
-- [Finance and Administration Officer - Educational Visits](https://teaching-vacancies.service.gov.uk/jobs/finance-and-administration-officer-educational-visits) — Insufficient admin/service evidence.
+- [Federation Business Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-business-officer-alwyn-infant-school) — Insufficient admin/service evidence.
+- [Federation Business Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-business-officer-courthouse-junior-school) — Insufficient admin/service evidence.
 - [Finance Director](https://teaching-vacancies.service.gov.uk/jobs/finance-director-the-westgate-school) — Excluded senior/management title.
 - [Level 3 School Administrator Apprenticeship](https://teaching-vacancies.service.gov.uk/jobs/level-3-school-administrator-apprenticeship-whiteknights-primary-school) — No usable numeric salary.
 - [Medical Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/medical-administrative-assistant-castleview-primary-school) — No usable numeric salary.

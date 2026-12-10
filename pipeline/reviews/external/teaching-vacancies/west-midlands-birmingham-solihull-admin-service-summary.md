@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-09
-review_fingerprint: f3ccbbd9402d7fae7bdde2f801f5d308f46172f33356a91e86b7d2e0de64079f
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: ef3cd90c7ccdf8752024581000629d0d7ffbdba7d8cf37d43cfaad972bc97a66
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 21
+- Records: 22
 - Selected: 7
-- POSS awaiting decision: 4
+- POSS awaiting decision: 6
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 9
 
 ## SELECTED
 
@@ -160,6 +160,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-fioretti
 
 ---
 action: 
+POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B30 1LZ | £25,664.00 - £27,763.00 Annually (FTE) | Receptionist
+employer: St Francis Church of England Aided Primary School and Nursery
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f4857d6675339901818647ae1d7c8ed0a0a4c4dccf1cef1b7e3e7aab7ffb63c9
+source: Teaching Vacancies
+source_job_id: receptionist-st-francis-church-of-england-aided-primary-school-and-nursery
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-francis-church-of-england-aided-primary-school-and-nursery
+---
+
+---
+action: 
 POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B43 6LN | £26,427.00 - £26,847.00 Annually (FTE) | School Administrator
 employer: Holy Name Catholic Primary School
 closing_date: 2026-12-14T09:00:00+00:00
@@ -167,7 +182,7 @@ reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: d47db4d40429fecf28a6f48768c460d6786391a96c45ed2ebccd63bfbc204fea
+factual_fingerprint: 7aea42150eac46fd7fc3ee25ee0c746168439b407f5daec671fd8b7239a7cbb1
 source: Teaching Vacancies
 source_job_id: school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
@@ -188,6 +203,21 @@ source_job_id: school-administrator-lakey-lane-primary-school-birmingham-west-mi
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-lakey-lane-primary-school-birmingham-west-midlands
 ---
 
+---
+action: 
+POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B31 2DJ | £25,664.00 - £27,763.00 Annually (FTE) This is a term time only role | School Receptionist
+employer: St Laurence Church Junior School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 13194766896073860fd904afd9dda691486ea0c0d607c8255da25541741bf24c
+source: Teaching Vacancies
+source_job_id: school-receptionist-st-laurence-church-junior-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-st-laurence-church-junior-school
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -195,7 +225,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 ## HARD_PASS
 
 - [Administrative Support - SEND and Safeguarding](https://teaching-vacancies.service.gov.uk/jobs/administrative-support-send-and-safeguarding) — Insufficient admin/service evidence.
-- [Attendance Welfare Officer - Term Time Plus 2 Weeks / 37 Hours per week](https://teaching-vacancies.service.gov.uk/jobs/attendance-welfare-officer-term-time-plus-2-weeks-37-hours-per-week-tudor-grange-academy-kingshurst-birmingham) — Insufficient admin/service evidence.
 - [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-703d0004-3cb7-49e8-a231-89384557a629) — No usable numeric salary.
 - [Cover Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/cover-co-ordinator-langley-school) — Insufficient admin/service evidence.
 - [Data Manager – Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/data-manager-maternity-cover-king-edward-vi-camp-hill-school-for-girls) — Excluded senior/management title.

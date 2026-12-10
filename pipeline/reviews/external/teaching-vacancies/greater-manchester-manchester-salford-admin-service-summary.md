@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-09
-review_fingerprint: ffa4ae308210b3ec20eb2c0d9bb81d727d322701a83140bde75d874e08224957
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 896dcccf6d0388a385e26272fc49824e159ec974c946f0c7aa0fcd13a3c9a53c
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 4
+- Records: 13
+- Selected: 6
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 5
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 7cb5ede8c6b961220d78a8fea3ab174ead17b9652d932aafdf19a9a07bd
 source: Teaching Vacancies
 source_job_id: academy-administrator-l3-dixons-brooklands-academy-manchester-greater-manchester
 source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-l3-dixons-brooklands-academy-manchester-greater-manchester
+---
+
+---
+action: 
+SELECTED | Greater Manchester - Manchester & Salford | Manchester, North West, M21 7SX | £27,274 - £29,071 | Admin and Finance Officer
+employer: CHS South
+closing_date: 2026-12-18T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 99968cd12298684c2f4b73fb2202c0c4443f0ac3d48b81eb7e519590575f6a09
+source: Teaching Vacancies
+source_job_id: admin-and-finance-officer-chs-south
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-and-finance-officer-chs-south
 ---
 
 ---
@@ -64,6 +79,21 @@ factual_fingerprint: dc93b2eb3d46d93b34daad67ce644a14783d5ef874e9da99421899a946b
 source: Teaching Vacancies
 source_job_id: school-data-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-data-administrator
+---
+
+---
+action: 
+SELECTED | Greater Manchester - Manchester & Salford | Manchester, North West, M16 8PR | £26,826.00 Annually (FTE) From £12,345.45 per annum Actual | SEND Administrator
+employer: William Hulme's Grammar School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: af36cafd2028a788cda570918834a0aa30c6900ee48d1d6a6a0618471f755079
+source: Teaching Vacancies
+source_job_id: send-administrator-william-hulme-s-grammar-school-manchester
+source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-william-hulme-s-grammar-school-manchester
 ---
 
 ---
@@ -124,7 +154,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-adminis
 - [Headteacher's PA](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-saint-paul-s-catholic-high-school) — Out-of-scope occupation: teacher, headteacher.
 - [Level 2 Academy Admin](https://teaching-vacancies.service.gov.uk/jobs/level-2-academy-admin) — Insufficient admin/service evidence.
 - [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-consilium-academies) — Insufficient admin/service evidence.
-- [School Business Manager (Alternative Provision)](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-alternative-provision) — Excluded senior/management title.
 
 ## Safety boundary
 

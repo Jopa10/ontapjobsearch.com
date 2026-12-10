@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - East
 
-review_date: 2026-12-09
+review_date: 2026-12-10
 review_fingerprint: 42f2a7ff0fafe07f2bf5319c7baa3a4098efbce7ecdd6d8d71317f616ab30ba5
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Lancashire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
+- Records: 4
 - Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 0
+- Hard pass: 1
 
 ## SELECTED
 
@@ -76,7 +76,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-74f3abcd
 
 ## HARD_PASS
 
-- None.
+- [Administrator](https://teaching-vacancies.service.gov.uk/jobs/administrator-db06d33e-01f8-43f9-9dea-c3683325f228) — No usable numeric salary.
 
 ## Safety boundary
 

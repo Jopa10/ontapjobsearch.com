@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Somerset
 
-review_date: 2026-12-09
-review_fingerprint: 40672d3203b832c2fba24cbd0dc128b2ea1c42c6738d103409f8742945d5241d
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 5ac44766e6a2ab73f7ccf642c278d4ba9962ce131006c606d611db299ac0f639
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 3
-- POSS awaiting decision: 1
+- Records: 5
+- Selected: 2
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
 
@@ -38,21 +38,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-office
 
 ---
 action: 
-SELECTED | Somerset | Bridgwater, South West, TA6 7HW | £11,478.00 - £11,658.00 Annually (Actual) Actual salary based on Grade 15 full-time equivalent £24,795-£25,185pa) | Receptionist
-employer: Haygrove School
-closing_date: 2026-12-10T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 88606014feaa3157796c75a5663f64df85425c9802afb26d2fd74ff7b77edba8
-source: Teaching Vacancies
-source_job_id: receptionist-haygrove-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-haygrove-school
----
-
----
-action: 
 SELECTED | Somerset | Taunton, South West, TA2 8HD | Grade 15, - Actual Salary- £21934 based on 37hrs | School Receptionist
 employer: Selworthy Special School
 closing_date: 2027-01-04T23:59:59+00:00
@@ -68,20 +53,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-s
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Somerset | Bridgwater, South West, TA6 7HW | £4,585.00 - £4,732.00 Annually (Actual) Actual Salary based on Grade 14 full-time equivalent £26,016-£26,847pa | Resources Assistant
-employer: Haygrove School
-closing_date: 2026-12-10T09:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 5cff44910b8886002ecdc0396fee5e6d573e38c4d98307fd3cb6e56bd1c6b993
-source: Teaching Vacancies
-source_job_id: resources-assistant-haygrove-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/resources-assistant-haygrove-school
----
+- None.
 
 ## EXCLUDED BY REVIEW
 

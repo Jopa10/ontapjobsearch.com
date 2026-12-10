@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-09
-review_fingerprint: 2c8d827aed53630530d11f16206aa7684321fdaacf9a37e5ed0e3bd5c6cbff6e
-routing_manifest_sha256: e160d41ae841c14bd2984b546e19734b8c35fa72969501a4cd09c41690d32985
+review_date: 2026-12-10
+review_fingerprint: 9914008d78c647a7056faf7f0157143d9531d6868c317161d81cd333d09b09df
+routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,27 +14,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 12
-- Selected: 2
-- POSS awaiting decision: 2
+- Selected: 1
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 8
 
 ## SELECTED
-
----
-action: 
-SELECTED | Cambridgeshire | Peterborough, East of England, PE2 6GF | £15,488.98 Annually (Actual) | Administrative Assistant
-employer: Orton Wistow Primary School
-closing_date: 2026-12-10T08:00:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 1605e52d1850b2582d691ffc1e62d433b079eaa2117186f122e6b097968c894f
-source: Teaching Vacancies
-source_job_id: administrative-assistant-orton-wistow-primary-school-peterborough-cambridgeshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-orton-wistow-primary-school-peterborough-cambridgeshire
----
 
 ---
 action: 
@@ -81,6 +66,21 @@ factual_fingerprint: 43a5e51f1d214a93ceb946562807f0e5a302c2d96b50ecc95727bdcc27b
 source: Teaching Vacancies
 source_job_id: office-administrator-22b80f2d-ce0e-4bda-99a2-7fe4d46f4aa9
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-22b80f2d-ce0e-4bda-99a2-7fe4d46f4aa9
+---
+
+---
+action: 
+POSS | Cambridgeshire | Peterborough, East of England, PE7 8HR | £19,985.00 - £22,406.00 Annually (Actual) Grade 7 (£29,541 to £33,119 FTE) | SEN Administration Assistant
+employer: Hampton Gardens Secondary School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e326fed4c3168d0c4d241d03fd3b8472f058f2e23765dedbc035e851323a5458
+source: Teaching Vacancies
+source_job_id: sen-administration-assistant-hampton-gardens-secondary-school-peterborough-cambridgeshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administration-assistant-hampton-gardens-secondary-school-peterborough-cambridgeshire
 ---
 
 ## EXCLUDED BY REVIEW
