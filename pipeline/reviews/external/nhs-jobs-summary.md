@@ -2,11 +2,11 @@
 
 review_date: 2026-12-10
 
-- Open Administrative & Clerical rows reviewed: 1979
+- Open Administrative & Clerical rows reviewed: 1976
 - Auto/remembered selected: 323
 - Selected HC Tier A: 166
 - Selected HC Tier B: 157
-- POSS awaiting decision: 1531
+- POSS awaiting decision: 1528
 - Excluded: 0
 - HARD_PASS: 125
 
@@ -777,7 +777,7 @@ employer: NHS Greater Manchester Integrated Care
 region: Greater Manchester - Wigan & Bolton
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/I9236-26-00014
-factual_fingerprint: 4c1c2b02bc518ecc0d44b2b8093899292d12ab37d06119c376096640b2c0d964
+factual_fingerprint: d74334d8fa08f405d50a2d1d4c3a0a3040d598bae899129b3cee5b6d85aa3ddc
 ---
 
 ---
@@ -1162,18 +1162,6 @@ region: North East - Tees Valley
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9345-26-00041
 factual_fingerprint: e93d0b89ef944287a0e67287e22d030b42f535ce6f387f7898135e61a9cd7620
----
-
----
-action:
-POSS | NHS Jobs | Essex | Westcliff-on-Sea, SS0 0RY | £49387.00 | (**) Senior Analyst
-source_job_id: 5780150
-title: (**) Senior Analyst
-employer: Mid and South Essex NHS Foundation Trust
-region: Essex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00275
-factual_fingerprint: 83f7c68be4e94f366a05eb8cc204aaccee82ca39a1c1f5f5351a86be5e020129
 ---
 
 ---
@@ -2618,18 +2606,6 @@ factual_fingerprint: bc4873e90212392d513e9c04a38cd49e90600772131ffc69087a175e695
 
 ---
 action:
-POSS | NHS Jobs | Sussex | Haywards Heath, RH16 4EX | £32073.00 to £39043.00 | CAMHS Acute and Eating Disorders Admin Team Lead
-source_job_id: 5777676
-title: CAMHS Acute and Eating Disorders Admin Team Lead
-employer: Sussex Partnership NHS Foundation Trust
-region: Sussex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-00073
-factual_fingerprint: 9174e00d6f294078466bd14dbdc57ef968fbabdb0eafb1f0121fe228fa0fbc40
----
-
----
-action:
 POSS | NHS Jobs | Sussex | Hastings, TN34 9SB | £32073.00 to £39043.00 | Housing Specialist
 source_job_id: 5764611
 title: Housing Specialist
@@ -2673,7 +2649,7 @@ employer: Sussex Partnership NHS Foundation Trust
 region: Sussex
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-00070
-factual_fingerprint: a1d27be74bb850cec9eeb0a3b189dbfd1b41f09e26b8335bd69037f73ea30371
+factual_fingerprint: eb09331739f8e0e9eb03ba0d505c999e409b5ea4a8a91b2b3c635293fa3e8f7a
 ---
 
 ---
@@ -4318,18 +4294,6 @@ region: Merseyside - St Helens & Knowsley
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9409-26-00084
 factual_fingerprint: 8404dfce7850dd3be5ccfec1a14d438f1728169df301beabc87c94afe83c8c00
----
-
----
-action:
-POSS | NHS Jobs | — | Ormksirk, L39 3AZ | £49387.00 to £56515.00 | Digital Project Manager - AVT
-source_job_id: 5774386
-title: Digital Project Manager - AVT
-employer: Mersey and West Lancashire Teaching Hospitals NHS Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9409-26-00079
-factual_fingerprint: 923559e2449c9589ffe6964db461dcf2eabe20db709ab982bd64801060aa97d9
 ---
 
 ---
