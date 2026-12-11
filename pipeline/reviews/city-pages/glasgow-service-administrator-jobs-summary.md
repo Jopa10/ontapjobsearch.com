@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 48
+- Effective included jobs: 46
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 48
+- automatic include: 46
 - automatic review: 4
 - automatic exclude: 0
-- effective include: 48
+- effective include: 46
 - effective review: 4
 - effective exclude: 0
 
-## INCLUDE (48)
+## INCLUDE (46)
 
 ---
 action: 
@@ -64,30 +64,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Payable Administrator
-company: Reed - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2451728
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Activities Coordinator
-company: Lowry Recruitment Ltd - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-108424169
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Administration Assistant
 company: Rullion Managed Services - Agency - Temporary
 location: Glasgow
@@ -113,10 +89,10 @@ action:
 decision: include
 automatic_decision: include
 title: Bookkeeper
-company: ICONIC RESOURCING LTD - Agency - Permanent
+company: Anderson Knight - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2570033
+job_id: jobg8-23643_224768911
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -124,11 +100,11 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Business Development Executive
-company: Realise Recruitment - Agency - Permanent
+title: Bookkeeper
+company: ICONIC RESOURCING LTD - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-23643_223109682
+job_id: jobg8-2607902
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -284,7 +260,7 @@ title: Customer Service Advisor
 company: Red Recruitment - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-23643_225830678
+job_id: jobg8-23643_225925800
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -460,11 +436,11 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Marketing Executive
-company: Optical Express - Company - Permanent
+title: Marketing Assistant
+company: We Love Sales - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2590083
+job_id: jobg8-23643_225920851
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -618,11 +594,11 @@ reason: No approved Glasgow catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Sales Executive Fire & Security
-company: Realise Recruitment - Agency - Permanent
+title: Trainee Business Sales Consultant
+company: The Portfolio Group - Agency - Permanent
 location: Not Specified
 source: JobG8
-job_id: jobg8-23643_224045478
+job_id: jobg8-23643_225911420
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 
@@ -630,11 +606,11 @@ reason: No approved Glasgow catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Trainee Business Sales Consultant
-company: The Portfolio Group - Agency - Permanent
-location: Not Specified
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Lanarkshire
 source: JobG8
-job_id: jobg8-23643_225911420
+job_id: jobg8-2606746
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

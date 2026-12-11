@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 58
+- automatic include: 8
+- automatic review: 59
 - automatic exclude: 0
-- effective include: 11
-- effective review: 58
+- effective include: 8
+- effective review: 59
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (8)
 
 ---
 action: 
@@ -40,35 +40,11 @@ reason: Exact approved Walsall workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Administrator
-company: Aspire People - Agency - Temporary
-location: Walsall
-source: JobG8
-job_id: jobg8-23643_225826398
-reason: Exact approved Walsall workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Customer Service Advisor
 company: Interaction Recruitment - Agency - Temporary
 location: Walsall
 source: JobG8
 job_id: jobg8-23643_225881012
-reason: Exact approved Walsall workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: MET Recruitment UK LTD - Agency - Temporary
-location: Walsall
-source: JobG8
-job_id: jobg8-23643_225826686
 reason: Exact approved Walsall workplace.
 ---
 
@@ -112,18 +88,6 @@ reason: Exact approved Walsall workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Finance Assistant
-company: RM Recruit - Agency - Contract
-location: Walsall
-source: JobG8
-job_id: jobg8-23643_225868857
-reason: Exact approved Walsall workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Administrator
 company: Barhale - Agency - Permanent
 location: Walsall
@@ -156,7 +120,7 @@ job_id: jobg8-23643_225919221
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (59)
 
 ---
 action: 
@@ -214,7 +178,7 @@ title: Accounts Assistant - Immediate Start
 company: Mitchell Adam - Agency - Permanent
 location: Oldbury
 source: JobG8
-job_id: jobg8-2569553
+job_id: jobg8-2607055
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -251,18 +215,6 @@ company: Mitchell Adam - Agency - Permanent
 location: West Midlands
 source: JobG8
 job_id: jobg8-2460612
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant - Level 2
-company: Huntingtree Primary School
-location: Halesowen
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-level-2-huntingtree-primary-school-halesowen-west-midlands
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -311,6 +263,18 @@ company: ENB Recruitment and Training Limited - Agency - Permanent
 location: Dudley
 source: JobG8
 job_id: jobg8-2573946
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Branch Support Administrator
+company: Hayley Dexis - Agency - Permanent
+location: Halesowen
+source: JobG8
+job_id: jobg8-2613254
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -419,6 +383,18 @@ company: Supporting Futures Consulting Ltd - Agency - Permanent
 location: Dudley
 source: JobG8
 job_id: jobg8-23643_225862819
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Executive Assistant
+company: Adecco - Agency - Temporary
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-23643_225924765
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

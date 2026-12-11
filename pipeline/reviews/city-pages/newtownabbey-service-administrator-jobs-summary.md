@@ -114,18 +114,6 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Financial Services Administrator
-company: Brook Street - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-2452604
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll & Time Administrator
 company: Morson Edge - Agency - Temporary
 location: Belfast
@@ -167,6 +155,18 @@ company: Pearson Plc - Agency - Permanent
 location: Newry
 source: JobG8
 job_id: jobg8-2606204
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2606739
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

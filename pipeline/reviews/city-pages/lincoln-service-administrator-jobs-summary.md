@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 37
+- Effective included jobs: 36
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 37
-- automatic review: 15
+- automatic include: 36
+- automatic review: 14
 - automatic exclude: 0
-- effective include: 37
-- effective review: 15
+- effective include: 36
+- effective review: 14
 - effective exclude: 0
 
-## INCLUDE (37)
+## INCLUDE (36)
 
 ---
 action: 
@@ -368,7 +368,7 @@ title: Payroll Administrator
 company: Appoint Consulting ltd - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2569924
+job_id: jobg8-2607709
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -405,18 +405,6 @@ company: Barchester Healthcare - Company - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225874291
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales and Logistics Coordinator
-company: Edwards & Pearce - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-23643_225823253
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -468,7 +456,7 @@ job_id: jobg8-23643_225045899
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
-## REVIEW (15)
+## REVIEW (14)
 
 ---
 action: 
@@ -514,19 +502,7 @@ title: Accounts Assistant
 company: Benjamin Edwards - Agency - Permanent
 location: Grimsby
 source: JobG8
-job_id: jobg8-2570754
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrative Assistant
-company: Safecare Network Ltd
-location: Scunthorpe, DN16 2SZ
-source: NHS Jobs
-job_id: nhs-5759081
+job_id: jobg8-2608718
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -634,7 +610,7 @@ title: Temporary Accounts Assistant
 company: Benjamin Edwards - Agency - Permanent
 location: Grimsby
 source: JobG8
-job_id: jobg8-2570736
+job_id: jobg8-2608701
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

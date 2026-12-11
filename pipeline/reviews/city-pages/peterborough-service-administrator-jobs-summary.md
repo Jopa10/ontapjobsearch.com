@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 22
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 22
-- automatic review: 7
-- automatic exclude: 55
-- effective include: 22
-- effective review: 7
-- effective exclude: 55
+- automatic include: 20
+- automatic review: 8
+- automatic exclude: 58
+- effective include: 20
+- effective review: 8
+- effective exclude: 58
 
-## INCLUDE (22)
+## INCLUDE (20)
 
 ---
 action: 
@@ -232,18 +232,6 @@ reason: Approved conservative Peterborough launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: HR Assistant
-company: Vero Hr - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225869694
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Project Administrator
 company: Interaction Recruitment - Agency - Temporary
 location: Peterborough
@@ -276,19 +264,7 @@ job_id: jobg8-23643_221302954
 reason: Approved conservative Peterborough launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Temp Data Entry Administrator
-company: Hays Technology - Agency - Temporary
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225900833
-reason: Approved conservative Peterborough launch catchment.
----
-
-## REVIEW (7)
+## REVIEW (8)
 
 ---
 action: 
@@ -323,6 +299,18 @@ company: MASS - Agency - Permanent
 location: Little Paxton
 source: JobG8
 job_id: jobg8-23643_225895212
+reason: No approved Peterborough catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Company Secretary
+company: Reed - Agency - Permanent
+location: St. Ives
+source: JobG8
+job_id: jobg8-2612104
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
@@ -374,7 +362,7 @@ job_id: jobg8-23643_225915879
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (55)
+## EXCLUDE (58)
 
 ---
 action: 
@@ -409,6 +397,18 @@ company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Huntingdon
 source: JobG8
 job_id: jobg8-2582172
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Assistant
+company: Broster Buchanan - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2611425
 reason: Separate employment market.
 ---
 
@@ -456,7 +456,7 @@ title: Client Support Administrator
 company: Brevere Group - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2569569
+job_id: jobg8-2607168
 reason: Separate employment market.
 ---
 
@@ -672,7 +672,7 @@ title: Litigation Legal Secretary
 company: Oculus Legal Group - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2571669
+job_id: jobg8-2608834
 reason: Separate employment market.
 ---
 
@@ -925,6 +925,30 @@ company: Pure Resourcing Solutions Limited - Agency - Temporary
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225911859
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Assistant
+company: Pure Resourcing Solutions - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-2610559
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Assistant
+company: Pure Resourcing Solutions Limited - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-23643_225924557
 reason: Separate employment market.
 ---
 

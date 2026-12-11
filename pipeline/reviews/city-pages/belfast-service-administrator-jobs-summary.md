@@ -76,18 +76,6 @@ reason: Approved conservative Belfast launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Financial Services Administrator
-company: Brook Street - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-2452604
-reason: Approved conservative Belfast launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll & Time Administrator
 company: Morson Edge - Agency - Temporary
 location: Belfast
@@ -117,6 +105,18 @@ company: Pearson Plc - Agency - Permanent
 location: Belfast
 source: JobG8
 job_id: jobg8-2606201
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2606739
 reason: Approved conservative Belfast launch catchment.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 33
+- automatic include: 7
+- automatic review: 34
 - automatic exclude: 0
-- effective include: 8
-- effective review: 33
+- effective include: 7
+- effective review: 34
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -100,18 +100,6 @@ reason: Exact approved Shrewsbury workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Marketing Manager
-company: Greenfield I T Recruitment - Agency - Permanent
-location: Shrewsbury
-source: JobG8
-job_id: jobg8-2409499
-reason: Exact approved Shrewsbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Part-Time Telesales / Appointment Setter
 company: Try Temps Limited - Agency - Permanent
 location: Shrewsbury
@@ -120,7 +108,7 @@ job_id: jobg8-23643_225666476
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (33)
+## REVIEW (34)
 
 ---
 action: 
@@ -234,11 +222,11 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Brand Manager
-company: Muller UK & Ireland - Company - Permanent
+title: Accounts Payable Assistant
+company: Morson Edge - Agency - Contract
 location: Shropshire
 source: JobG8
-job_id: jobg8-2590069
+job_id: jobg8-23643_225926242
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -478,7 +466,7 @@ title: Part Time Senior Finance Administrator
 company: Office Angels - Agency - Permanent
 location: Wellington
 source: JobG8
-job_id: jobg8-2573203
+job_id: jobg8-2612027
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -491,6 +479,18 @@ company: Cambrian Medical Centre
 location: Oswestry, SY11 1GA
 source: NHS Jobs
 job_id: nhs-5772010
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: Orion Electrotech - Midlands - Agency - Permanent
+location: Telford
+source: JobG8
+job_id: jobg8-23643_225923213
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

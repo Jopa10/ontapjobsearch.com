@@ -4,7 +4,7 @@
 - Live route: `/bournemouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 37
+- automatic include: 5
+- automatic review: 40
 - automatic exclude: 0
-- effective include: 6
-- effective review: 37
+- effective include: 5
+- effective review: 40
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (5)
 
 ---
 action: 
@@ -33,30 +33,6 @@ company: Malmesbury Park Primary School
 location: Bournemouth
 source: Teaching Vacancies
 job_id: teaching-vacancies-261201b-administrator
-reason: Exact approved Bournemouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Operations Coordinator
-company: Team Jobs - Commercial - Agency - Permanent
-location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225824953
-reason: Exact approved Bournemouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Executive
-company: Team Jobs - Commercial - Agency - Permanent
-location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225824892
 reason: Exact approved Bournemouth workplace.
 ---
 
@@ -96,7 +72,19 @@ job_id: jobg8-23643_225894575
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (37)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Stores Administrator
+company: Steeper Group - Agency - Permanent
+location: Bournemouth
+source: JobG8
+job_id: jobg8-23643_225915324
+reason: Exact approved Bournemouth workplace.
+---
+
+## REVIEW (40)
 
 ---
 action: 
@@ -310,7 +298,7 @@ title: Finance Assistant
 company: Rubicon Recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2588759
+job_id: jobg8-2612101
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -354,18 +342,6 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Office & Sales Coordinator
-company: Marine Resources - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225826301
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: P0328 - Stores & Logistics Coordinator (Portland)
 company: Trinity Resource Solutions - Agency - Permanent
 location: Dorset
@@ -402,6 +378,18 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Administrator - Hybrid
+company: Sheridan Maine - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2611596
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Clerk
 company: Chalk Hill Group - Agency - Permanent
 location: Christchurch
@@ -419,18 +407,6 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225895113
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Hays Accounts and Finance - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225827011
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -479,6 +455,42 @@ company: Adecco - Agency - Temporary
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225839223
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Development Executive
+company: Dovetail Recruitment Ltd - Agency - Permanent
+location: Ferndown
+source: JobG8
+job_id: jobg8-23643_225926225
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Project Coordinator
+company: Streamline Search - Agency - Permanent
+location: Poole
+source: JobG8
+job_id: jobg8-23643_225925987
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Administrator - Blood Sciences
+company: Dorset County Hospital NHS Foundation Trust
+location: Dorchester, DT1 2JY
+source: NHS Jobs
+job_id: nhs-5783646
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -539,6 +551,18 @@ company: Dorset HealthCare University NHS Foundation Trust
 location: Poole, BH17 0RB
 source: NHS Jobs
 job_id: nhs-5775399
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Team Administrator
+company: Dorset HealthCare University NHS Foundation Trust
+location: Wareham, BH20 4QQ
+source: NHS Jobs
+job_id: nhs-5782026
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

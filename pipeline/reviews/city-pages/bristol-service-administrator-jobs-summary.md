@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 57
+- Effective included jobs: 49
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 57
+- automatic include: 49
 - automatic review: 12
 - automatic exclude: 5
-- effective include: 57
+- effective include: 49
 - effective review: 12
 - effective exclude: 5
 
-## INCLUDE (57)
+## INCLUDE (49)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: MDE Consultants Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225918556
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Atlassian BitBucket/Git Administrator
-company: Matchtech - Agency - Contract
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225878223
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -124,11 +112,11 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Client Support Administrator
-company: Titan Wealth Holdings Limited - Agency - Permanent
+title: Commercial Assistant
+company: Clear Legal & Financial Recruitment - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2574482
+job_id: jobg8-2608607
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -141,18 +129,6 @@ company: Wellsway School
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-cover-administrator-wellsway-school
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Control
-company: Consula Group LTD - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2444290
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -225,18 +201,6 @@ company: Countrywide HQ - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2584321
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Hamilton Woods - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225826675
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -412,18 +376,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: NICU Receptionist
-company: Bristol NHS Foundation Trust
-location: Bristol, BS10 5NB
-source: NHS Jobs
-job_id: nhs-5755999
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Part Time Accounts Assistant
 company: Reed - Agency - Permanent
 location: Bristol
@@ -496,18 +448,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Project Assistant
-company: Riverside Group - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2574422
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Project Support Officer - Bristol
 company: Rullion Ltd - Agency - Contract
 location: Bristol
@@ -537,30 +477,6 @@ company: Spire Healthcare - Company - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225852505
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist - Bank - Care Home
-company: Barchester Healthcare
-location: Bristol, BS16 1AH
-source: NHS Jobs
-job_id: nhs-5774445
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist - Bank - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225911947
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -604,18 +520,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Sales administrator
-company: Travail Employment Group - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225826303
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Advisor
 company: Pembrook Resourcing - Agency - Permanent
 location: Bristol
@@ -652,6 +556,18 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Shipping coordinator
+company: Travail Employment Group - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225925505
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Stores & Dispatch Coordinator
 company: Seismic Recruitment - Agency - Permanent
 location: Bristol
@@ -681,18 +597,6 @@ company: Effective Recruitment Solutions Ltd - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225844746
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Temporary Receptionist
-company: CCA Recruitment Group - Agency - Temporary
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225826098
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -846,11 +750,11 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Transactional Finance Officer
-company: Michael Page - Agency - Permanent
-location: Gloucestershire
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Somerset
 source: JobG8
-job_id: jobg8-23643_225827241
+job_id: jobg8-2606742
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 

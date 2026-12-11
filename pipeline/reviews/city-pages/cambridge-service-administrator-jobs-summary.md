@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 47
+- Effective included jobs: 50
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 47
-- automatic review: 7
-- automatic exclude: 30
-- effective include: 47
-- effective review: 7
-- effective exclude: 30
+- automatic include: 50
+- automatic review: 8
+- automatic exclude: 28
+- effective include: 50
+- effective review: 8
+- effective exclude: 28
 
-## INCLUDE (47)
+## INCLUDE (50)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Michael Page - Agency - Temporary
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-23643_225898575
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable Assistant
+company: Broster Buchanan - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2611425
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -80,7 +92,7 @@ title: Client Support Administrator
 company: Brevere Group - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2569569
+job_id: jobg8-2607168
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -272,7 +284,7 @@ title: Litigation Legal Secretary
 company: Oculus Legal Group - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2571669
+job_id: jobg8-2608834
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -496,6 +508,30 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Payroll Assistant
+company: Pure Resourcing Solutions - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-2610559
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Assistant
+company: Pure Resourcing Solutions Limited - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-23643_225924557
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Private Client Paralegal
 company: Reed - Agency - Permanent
 location: Cambridgeshire
@@ -588,7 +624,7 @@ job_id: jobg8-23643_225895211
 reason: Approved conservative Cambridge launch catchment.
 ---
 
-## REVIEW (7)
+## REVIEW (8)
 
 ---
 action: 
@@ -623,6 +659,18 @@ company: MASS - Agency - Permanent
 location: Little Paxton
 source: JobG8
 job_id: jobg8-23643_225895212
+reason: No approved Cambridge catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Company Secretary
+company: Reed - Agency - Permanent
+location: St. Ives
+source: JobG8
+job_id: jobg8-2612104
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
@@ -674,7 +722,7 @@ job_id: jobg8-23643_225915879
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (30)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -920,18 +968,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: HR Assistant
-company: Vero Hr - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225869694
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Junior Office Administrator
 company: Commercial Recruitment - Agency - Permanent
 location: Huntingdon
@@ -1009,18 +1045,6 @@ company: Scout Recruiting LTD - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_221302954
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Temp Data Entry Administrator
-company: Hays Technology - Agency - Temporary
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225900833
 reason: Separate employment market.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 24
+- automatic review: 22
 - automatic exclude: 0
 - effective include: 3
-- effective review: 24
+- effective review: 22
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225921152
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (24)
+## REVIEW (22)
 
 ---
 action: 
@@ -139,22 +139,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: Platinum Recruitment Group - Agency - Permanent
-location: Wilmslow
-source: JobG8
-job_id: jobg8-2448744
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
 company: RG Consultancy Ltd - Agency - Permanent
 location: Crewe
 source: JobG8
-job_id: jobg8-2573648
+job_id: jobg8-2612807
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -167,18 +155,6 @@ company: VRS-UK - Agency - Contract
 location: Cheshire
 source: JobG8
 job_id: jobg8-23643_225867140
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
-company: East Cheshire NHS Trust
-location: Victoria Road, Macclesfield, SK10 3BL
-source: NHS Jobs
-job_id: nhs-5764513
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

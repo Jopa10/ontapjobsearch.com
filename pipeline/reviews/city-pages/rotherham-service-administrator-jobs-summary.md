@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 72
+- automatic review: 73
 - automatic exclude: 0
 - effective include: 1
-- effective review: 72
+- effective review: 73
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -28,15 +28,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 action: 
 decision: include
 automatic_decision: include
-title: Temp Accounts Assistant - Charity Organisation
-company: Office Angels - Agency - Permanent
+title: Part Time Payroll Administrator
+company: Elevation Recruitment Group - Agency - Permanent
 location: Rotherham
 source: JobG8
-job_id: jobg8-2450628
+job_id: jobg8-2612245
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (72)
+## REVIEW (73)
 
 ---
 action: 
@@ -131,6 +131,18 @@ company: Fraser Edwards Recruitment - Agency - Contract
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225909932
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: NHS Professionals - Company - Temporary
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225903312
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -286,7 +298,7 @@ title: Commercial Property Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-2569824
+job_id: jobg8-2607573
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -414,6 +426,18 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Debt Recovery Paralegal
+company: CRA Consulting - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2607578
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Education, Communications & Outreach Officer
 company: Veolia - Agency - Contract
 location: Sheffield
@@ -491,6 +515,30 @@ company: Sloan Medical Centre
 location: Sheffield, S8 0YH, Sheffield, S141AB
 source: NHS Jobs
 job_id: nhs-5762062
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior AEO Marketing Executive
+company: Back TO Work - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-23643_225923590
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior AEO Marketing Executive
+company: Back TO Work - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225923591
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -582,18 +630,6 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Part Time Accounts Assistant
-company: Elevation Recruitment Group - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2450325
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part time Legal Secretary
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
@@ -619,34 +655,10 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
-company: Edwards & Pearce - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225823247
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-2536923
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225825341
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -858,23 +870,11 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Site Administrator
-company: Albion Search - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225823403
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Social Media Coordinator
-company: Back TO Work - Agency - Permanent
+title: Supply Chain & Logistics Coordinator
+company: Michael Page - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-23643_225901518
+job_id: jobg8-23643_225923336
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -882,11 +882,23 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Social Media Coordinator
-company: Back TO Work - Agency - Permanent
-location: Barnsley
+title: Temporary Business Support Administrator
+company: Office Angels - Agency - Temporary
+location: Sheffield
 source: JobG8
-job_id: jobg8-23643_225901519
+job_id: jobg8-23643_225923394
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2606756
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

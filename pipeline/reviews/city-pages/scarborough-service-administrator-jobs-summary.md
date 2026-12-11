@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 54
+- automatic review: 53
 - automatic exclude: 0
 - effective include: 4
-- effective review: 54
+- effective review: 53
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: nhs-5777645
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (54)
+## REVIEW (53)
 
 ---
 action: 
@@ -103,10 +103,22 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: FS Recruitment Services - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225925608
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: Headstar - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2573776
+job_id: jobg8-2613023
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -198,18 +210,6 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Audi Accounts/Sales Administrator
-company: Sytner - Company - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-23643_225852872
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: B2B Marketing Executive
 company: Get-Recruited (UK) Ltd - Agency - Permanent
 location: Yorkshire
@@ -287,18 +287,6 @@ company: Elevation Recruitment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-2582740
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Michael Page - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-23643_225827394
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -462,6 +450,18 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Part time Administrator - Logistics Department
+company: Hays Business Support - Agency - Permanent
+location: Northallerton
+source: JobG8
+job_id: jobg8-23643_225923020
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Time Finance Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: York
@@ -474,11 +474,11 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Part-time Finance Assistant
-company: Michael Page - Agency - Contract
-location: Skipton
+title: Payroll Administrator
+company: Portfolio Payroll Limited - Agency - Permanent
+location: Harrogate
 source: JobG8
-job_id: jobg8-23643_225827387
+job_id: jobg8-23643_225847720
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -486,11 +486,11 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Harrogate
+title: Payroll Officer FTC
+company: Portfolio Payroll - Agency - Permanent
+location: Yorkshire
 source: JobG8
-job_id: jobg8-23643_225847720
+job_id: jobg8-2607338
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -563,18 +563,6 @@ company: SI RECRUITMENT LIMITED - Agency - Permanent
 location: Ripon
 source: JobG8
 job_id: jobg8-108378783
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Assistant
-company: Nigel Wright Group - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2583111
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -690,11 +678,11 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Service Coordinator
-company: Travail Employment Group - Agency - Permanent
-location: Knaresborough
+title: Temporary Accounts Assistant
+company: Castle Employment - Agency - Permanent
+location: Malton
 source: JobG8
-job_id: jobg8-23643_225825906
+job_id: jobg8-23643_225925968
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 39
+- Effective included jobs: 40
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 39
-- automatic review: 8
+- automatic include: 40
+- automatic review: 9
 - automatic exclude: 0
-- effective include: 39
-- effective review: 8
+- effective include: 40
+- effective review: 9
 - effective exclude: 0
 
-## INCLUDE (39)
+## INCLUDE (40)
 
 ---
 action: 
@@ -100,6 +100,18 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Clerical officer
+company: Liverpool University Hospitals NHS Foundation Trust
+location: Liverpool, L9 7AL
+source: NHS Jobs
+job_id: nhs-5782360
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Complex Care Coordinator
 company: Premier Recruitment Solutions Ltd - Agency - Permanent
 location: Liverpool
@@ -153,6 +165,18 @@ company: CSS - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225864776
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Executive Assistant
+company: Adecco - Agency - Temporary
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225925921
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -280,18 +304,6 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time HR Administrator
-company: Hays Business Support - Agency - Contract
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225864156
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll & Pensions Administrator
 company: Search Consultancy Ltd - Agency - Permanent
 location: Liverpool
@@ -380,7 +392,7 @@ title: Project Assistant
 company: Riverside Group - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2571327
+job_id: jobg8-2609600
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -404,7 +416,7 @@ title: Purchase ledger clerk
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2570496
+job_id: jobg8-2608465
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -492,7 +504,7 @@ job_id: jobg8-23643_225905807
 reason: Approved conservative Liverpool launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (9)
 
 ---
 action: 
@@ -527,18 +539,6 @@ company: Zachary Daniels - Agency - Permanent
 location: Merseyside
 source: JobG8
 job_id: jobg8-2586301
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Clinical Negligence Paralegal
-company: eNL Legal Recruitment - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2441802
 reason: Broad county location; review before Liverpool inclusion.
 ---
 
@@ -582,11 +582,35 @@ reason: Broad county location; review before Liverpool inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Housing Disrepair Paralegal
+company: G2 Legal Limited - Agency - Permanent
+location: Merseyside
+source: JobG8
+job_id: jobg8-2607804
+reason: Broad county location; review before Liverpool inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Clerk
 company: Michael Page Finance - Agency - Permanent
 location: Merseyside
 source: JobG8
 job_id: jobg8-2590424
+reason: Broad county location; review before Liverpool inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Merseyside
+source: JobG8
+job_id: jobg8-2606750
 reason: Broad county location; review before Liverpool inclusion.
 ---
 

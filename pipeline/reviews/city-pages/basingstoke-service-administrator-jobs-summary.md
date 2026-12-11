@@ -4,7 +4,7 @@
 - Live route: `/basingstoke/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 172
+- automatic include: 10
+- automatic review: 175
 - automatic exclude: 0
-- effective include: 9
-- effective review: 172
+- effective include: 10
+- effective review: 175
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (10)
 
 ---
 action: 
@@ -80,7 +80,7 @@ title: Finance Assistant
 company: Howett Thorpe - Agency - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-2572586
+job_id: jobg8-2611430
 reason: Exact approved Basingstoke workplace.
 ---
 
@@ -112,6 +112,18 @@ reason: Exact approved Basingstoke workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Payroll Executive
+company: 1to1 Group Limited - Agency - Permanent
+location: Basingstoke
+source: JobG8
+job_id: jobg8-2607608
+reason: Exact approved Basingstoke workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales Executive x 2
 company: Office Angels - Agency - Permanent
 location: Basingstoke
@@ -132,7 +144,7 @@ job_id: jobg8-2538203
 reason: Exact approved Basingstoke workplace.
 ---
 
-## REVIEW (172)
+## REVIEW (175)
 
 ---
 action: 
@@ -179,6 +191,18 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-2594776
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Odin Careers Ltd - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225842869
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -295,6 +319,30 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: Amour Recruitment - Agency - Permanent
+location: Portsmouth
+source: JobG8
+job_id: jobg8-23643_225924629
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Boden Group - Agency - Contract
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225925031
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: Dynamite Recruitment - Agency - Temporary
 location: Portsmouth
 source: JobG8
@@ -392,9 +440,9 @@ decision: review
 automatic_decision: review
 title: Bookkeeper
 company: CMA Recruitment Group - Agency - Permanent
-location: Portsmouth
+location: Hampshire
 source: JobG8
-job_id: jobg8-2570049
+job_id: jobg8-2571402
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -404,9 +452,9 @@ decision: review
 automatic_decision: review
 title: Bookkeeper
 company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
+location: Portsmouth
 source: JobG8
-job_id: jobg8-2571402
+job_id: jobg8-2607918
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -678,18 +726,6 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Administrator
-company: Wild Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225754593
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Service Advisor
 company: Morgan Gray - Agency - Permanent
 location: Hampshire
@@ -834,18 +870,6 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Digital Marketing Executive
-company: Talent Search Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225906292
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Distribution Administration Assistant
 company: Rullion Managed Services - Agency - Contract
 location: Portsmouth
@@ -942,6 +966,18 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Finance & Administration Assistant
+company: Venture Recruitment Partners - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225924202
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Administrator
 company: Dynamite Recruitment - Agency - Contract
 location: Hampshire
@@ -1026,6 +1062,18 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: German Speaking Customer Service Administrator
+company: Workshop Recruitment - Agency - Contract
+location: Not Specified
+source: JobG8
+job_id: jobg8-23643_225926232
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Global Amazon PPC Executive
 company: Michael Page Marketing - Agency - Permanent
 location: Hampshire
@@ -1051,10 +1099,10 @@ action:
 decision: review
 automatic_decision: review
 title: HR Administrator
-company: First Military Recruitment Ltd - Agency - Contract
-location: Southampton
+company: Reality HR - Agency - Permanent
+location: Hampshire
 source: JobG8
-job_id: jobg8-23643_225916848
+job_id: jobg8-23643_225924787
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1290,18 +1338,6 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Media Capability Manager
-company: Matchtech - Agency - Permanent
-location: Fareham
-source: JobG8
-job_id: jobg8-23643_225826307
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medical Affairs Coordinator
 company: Entrust Resource Solutions - Agency - Temporary
 location: Hampshire
@@ -1362,18 +1398,6 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: One Stop - Customer Service Assistant
-company: Tesco - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2606086
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Onsite Workforce Coordinator (Night Shift)
 company: Adecco - Agency - Contract
 location: Hampshire
@@ -1427,6 +1451,18 @@ company: Personnel Selection - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225893918
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Coordinator
+company: Wild Recruitment - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225925661
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1687,6 +1723,18 @@ action:
 decision: review
 automatic_decision: review
 title: Purchase Ledger
+company: CMA Recruitment Group - Agency - Permanent
+location: Fareham
+source: JobG8
+job_id: jobg8-2611095
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger
 company: CMA Recruitment Group - Agency - Temporary
 location: Winchester
 source: JobG8
@@ -1774,18 +1822,6 @@ title: Purchase Ledger Clerk
 company: The Niche Partnership - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2581539
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
 job_id: jobg8-2592876
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
@@ -1847,18 +1883,6 @@ company: Gi Group - Agency - Permanent
 location: Andover
 source: JobG8
 job_id: jobg8-23643_225913149
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Liberty CL Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225883052
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1942,7 +1966,31 @@ title: School First Aider / Administration Assistant
 company: AWD online - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2571438
+job_id: jobg8-2609794
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: SEO & PPC Manager
+company: TALENT SEARCH LIMITED - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-2609872
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: SEO & PPC Manager
+company: Talent Search Ltd - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225924397
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 

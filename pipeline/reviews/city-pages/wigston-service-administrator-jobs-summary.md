@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 111
+- automatic review: 102
 - automatic exclude: 0
 - effective include: 0
-- effective review: 111
+- effective review: 102
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (111)
+## REVIEW (102)
 
 ---
 action: 
@@ -47,18 +47,6 @@ company: RECfinancial - Agency - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225904426
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Administrator
-company: SCR - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225905594
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -162,6 +150,18 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Receivable Clerk
+company: RECfinancial - Agency - Permanent
+location: Leicestershire
+source: JobG8
+job_id: jobg8-23643_225923676
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Admin & HR Officer
 company: Clarence Recruitment - Agency - Contract
 location: Leicester
@@ -186,11 +186,11 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Administration Assistant (part-time)
-company: Iveshead School
-location: Loughborough
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-part-time-iveshead-school
+title: Admin Assistant
+company: University Hospitals of Leicester NHS Trust
+location: Leicester, LE3 9QP
+source: NHS Jobs
+job_id: nhs-5783559
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -294,35 +294,11 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Audi Warranty Administrator
-company: Sytner - Company - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225828981
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Bank Quality and Governance Administrator
 company: Spire Healthcare - Company - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225829098
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: BMW Service Advisor
-company: Sytner - Company - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225875696
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -390,11 +366,11 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Customer Care Coordinator
-company: Olra Recruitment Solutions Ltd - Agency - Permanent
+title: Credit Controller
+company: RECfinancial - Agency - Contract
 location: Leicestershire
 source: JobG8
-job_id: jobg8-23643_225889869
+job_id: jobg8-23643_225924209
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -402,11 +378,11 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service & Administration Coordinator
-company: Bridgewater Resources UK - Agency - Permanent
+title: Customer Care Coordinator
+company: Olra Recruitment Solutions Ltd - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-23643_225834709
+job_id: jobg8-23643_225889869
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -467,18 +443,6 @@ company: Jacob Thomas Associates - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225828301
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor - Travel
-company: Michael Page - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225920476
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -575,18 +539,6 @@ company: Optima UK Inc Ltd - Agency - Permanent
 location: Leicester
 source: JobG8
 job_id: jobg8-23643_225834363
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: RECfinancial - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225823784
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -750,18 +702,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Inclusion Administrator (SEND)
-company: Iveshead School
-location: Loughborough
-source: Teaching Vacancies
-job_id: teaching-vacancies-inclusion-administrator-send
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Insolvency Administrator
 company: Blusource Professional Services Ltd - Agency - Permanent
 location: Leicester
@@ -815,66 +755,6 @@ company: GCS Associates - Agency - Permanent
 location: Leicester
 source: JobG8
 job_id: jobg8-23643_225843081
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator
-company: GBR Recruitment Limited - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225868821
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator
-company: GBR Recruitment Limited - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225868847
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator
-company: GBR Recruitment Limited - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225868866
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator (HubSpot)
-company: GBR Recruitment Ltd - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2572078
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator (HubSpot)
-company: GBR Recruitment Ltd - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2572080
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -994,7 +874,7 @@ title: Part-Time Digital Marketer
 company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2573779
+job_id: jobg8-2613026
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -1151,18 +1031,6 @@ company: Precision People - Agency - Temporary
 location: Loughborough
 source: JobG8
 job_id: jobg8-23643_225897596
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Quality Administrator
-company: TSR Recruitment Limited - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-23643_225920845
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -1338,11 +1206,35 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Temporary Administrator
-company: Eaton Syalon Ltd - Agency - Temporary
+title: Team Administrator
+company: Leicestershire Partnership NHS Trust
+location: Leicester, LE3 1HN
+source: NHS Jobs
+job_id: nhs-5782140
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary HR Administrator
+company: Triumph - Agency - Temporary
 location: Leicestershire
 source: JobG8
-job_id: jobg8-23643_225825174
+job_id: jobg8-108444600
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Leicestershire
+source: JobG8
+job_id: jobg8-2606749
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

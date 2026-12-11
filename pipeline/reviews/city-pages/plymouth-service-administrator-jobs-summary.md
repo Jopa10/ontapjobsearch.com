@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 60
+- automatic review: 64
 - automatic exclude: 0
 - effective include: 14
-- effective review: 60
+- effective review: 64
 - effective exclude: 0
 
 ## INCLUDE (14)
@@ -192,7 +192,7 @@ job_id: jobg8-23643_225855447
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (60)
+## REVIEW (64)
 
 ---
 action: 
@@ -215,6 +215,30 @@ company: Butler Rose - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2451298
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Lloyd Barnes Recruitment - Agency - Permanent
+location: Okehampton
+source: JobG8
+job_id: jobg8-2607602
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Trial Balance Consulting - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2610550
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -282,6 +306,18 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Administrator
+company: Royal Devon University Healthcare NHS Foundation Trust
+location: Exeter, EX1 3RB
+source: NHS Jobs
+job_id: nhs-5782134
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Block Management & Legal Assistant
 company: AMR - Specialist Property Recruiters - Agency - Permanent
 location: Devon
@@ -311,18 +347,6 @@ company: Devon Partnership NHS Trust
 location: Exeter, EX2 5AF
 source: NHS Jobs
 job_id: nhs-5769193
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support Officer
-company: Fusion People Ltd - Agency - Temporary
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225826662
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -370,7 +394,7 @@ title: Conveyancing Paralegal
 company: SJC Partners - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2574057
+job_id: jobg8-2613334
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -427,6 +451,18 @@ action:
 decision: review
 automatic_decision: review
 title: Customer Service Advisor
+company: Countrywide HQ - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2612265
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
 company: Hawk 3 Talent Solutions - Agency - Permanent
 location: Exeter
 source: JobG8
@@ -474,35 +510,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Co-Ordinator... (Admin and Clerical)
-company: Guidant Global - Agency - Temporary
+title: Customer Service Coordinator
+company: Cavanna Homes - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-108441134
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Receptionist
-company: Amour Recruitment - Agency - Permanent
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225823946
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Build Recruitment - Agency - Permanent
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225822938
+job_id: jobg8-23643_225925152
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -539,6 +551,18 @@ company: Acorn by Synergie - Agency - Temporary
 location: Barnstaple
 source: JobG8
 job_id: jobg8-23643_225911844
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Assistant/ HR Advisor - ongoing
+company: Hays Business Support - Agency - Temporary
+location: Exeter
+source: JobG8
+job_id: jobg8-23643_225922603
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -587,6 +611,18 @@ company: Pertemps Plymouth - Agency - Temporary
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225844323
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: L & D (Learning & Development) Administrator
+company: Adecco - Agency - Temporary
+location: Exeter
+source: JobG8
+job_id: jobg8-23643_225923317
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -726,11 +762,23 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Administrator
+company: Butler Rose - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2607660
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: PR & Communications Coordinator
 company: North Devon Homes - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2571793
+job_id: jobg8-2610460
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -742,7 +790,7 @@ title: Private Client Legal Assistant
 company: SJC Partners - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2574058
+job_id: jobg8-2613335
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -774,18 +822,6 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Project Finance Support Officer (Hybrid)
-company: Essential Employment - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-2444843
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Project Support Officer
 company: Adecco - Agency - Temporary
 location: Devon
@@ -802,7 +838,7 @@ title: Purchase Ledger Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2570237
+job_id: jobg8-2608212
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -826,7 +862,7 @@ title: Residential Conveyancing Legal Assistant
 company: G2 Legal Limited - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2571667
+job_id: jobg8-2607296
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -911,6 +947,18 @@ company: Trial Balance Consulting - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2575883
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Office Administrator
+company: Office Angels - Agency - Temporary
+location: Exeter
+source: JobG8
+job_id: jobg8-23643_225925937
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

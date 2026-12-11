@@ -4,7 +4,7 @@
 - Live route: `/farnham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 4
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 192
+- automatic include: 4
+- automatic review: 191
 - automatic exclude: 0
-- effective include: 5
-- effective review: 192
+- effective include: 4
+- effective review: 191
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (4)
 
 ---
 action: 
@@ -72,19 +72,7 @@ job_id: jobg8-108420135
 reason: Exact approved Farnham workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Team Administrator
-company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Permanent
-location: Farnham
-source: JobG8
-job_id: jobg8-23643_225825665
-reason: Exact approved Farnham workplace.
----
-
-## REVIEW (192)
+## REVIEW (191)
 
 ---
 action: 
@@ -210,18 +198,6 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Assistant
-company: Robert Walters - Agency - Permanent
-location: Guildford
-source: JobG8
-job_id: jobg8-2406864
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Assistant- Commercial Service Charge
 company: Michael Page Finance - Agency - Permanent
 location: Weybridge
@@ -306,11 +282,11 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Assistant
-company: Kenneth Brian Associates Limited - Agency - Permanent
+title: Accounts Payable Clerk - Part Time
+company: Michael Page Finance - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2444855
+job_id: jobg8-2607870
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -335,18 +311,6 @@ company: ITSS Recruitment - Agency - Permanent
 location: Caterham
 source: JobG8
 job_id: jobg8-23643_225829455
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Receivable Assistant / Credit Controller
-company: ITSS Recruitment Ltd - Agency - Permanent
-location: Caterham
-source: JobG8
-job_id: jobg8-2445733
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -382,7 +346,7 @@ title: Activities Coordinator - Care Home
 company: Barchester Healthcare - Company - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-23643_225920463
+job_id: jobg8-23643_225924456
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -395,18 +359,6 @@ company: Office Angels - Agency - Temporary
 location: Dorking
 source: JobG8
 job_id: jobg8-23643_225850127
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Admin Assistant
-company: Barnsbury Primary School and Nursery
-location: Woking
-source: Teaching Vacancies
-job_id: teaching-vacancies-admin-assistant-barnsbury-primary-school-and-nursery
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -439,10 +391,34 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: CSH Surrey
+location: Woking, GU22 7HS
+source: NHS Jobs
+job_id: nhs-5775031
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: Huntress - Crawley - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225913689
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Lloyd Recruitment - Epsom - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-23643_225923272
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -474,11 +450,11 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Airtime Billing & Provisioning Administrator
-company: Shorterm Group - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-23643_225913168
+title: Administrator/Receptionist
+company: Springfield Surgery
+location: Godalming, GU8 6EG
+source: NHS Jobs
+job_id: nhs-5781983
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -486,11 +462,11 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Audio Visual Bid Coordinator
-company: Unified Support - Agency - Permanent
+title: Airtime Billing & Provisioning Administrator
+company: Shorterm Group - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-23643_225825707
+job_id: jobg8-23643_225913168
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -658,7 +634,7 @@ title: Case Coordinator - Medical Repatriation
 company: Lifesupport Air Medical Services - Agency - Permanent
 location: Woking
 source: JobG8
-job_id: jobg8-2571360
+job_id: jobg8-2609625
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -810,11 +786,23 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Ingenis Recruitment Ltd - Agency - Permanent
-location: Chertsey
+title: Credit Control (Full or part time)
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Surrey
 source: JobG8
-job_id: jobg8-23643_225835257
+job_id: jobg8-2608982
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Control Clerk
+company: Robert Half - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-2608414
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -823,10 +811,34 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: JEMSTONE RECRUITMENT LIMITED - Agency - Permanent
+company: 5Q Consultancy - Agency - Permanent
 location: Guildford
 source: JobG8
-job_id: jobg8-2452849
+job_id: jobg8-23643_225924821
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: 5Q Consultancy - Agency - Permanent
+location: Guildford
+source: JobG8
+job_id: jobg8-2610273
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Ingenis Recruitment Ltd - Agency - Permanent
+location: Chertsey
+source: JobG8
+job_id: jobg8-23643_225835257
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -991,10 +1003,34 @@ action:
 decision: review
 automatic_decision: review
 title: Customer Service Coordinator
+company: 5Q Consultancy - Agency - Permanent
+location: Guildford
+source: JobG8
+job_id: jobg8-23643_225924892
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Coordinator
 company: Faith Recruitment - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225919655
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Representative
+company: Focus Resourcing - Agency - Permanent
+location: Camberley
+source: JobG8
+job_id: jobg8-23643_225923673
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1087,6 +1123,18 @@ action:
 decision: review
 automatic_decision: review
 title: Facilities Coordinator
+company: Reed Specialist Recruitment - Agency - Temporary
+location: Lingfield
+source: JobG8
+job_id: jobg8-23643_225924542
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Facilities Coordinator
 company: Workshop Recruitment - Agency - Permanent
 location: Surrey
 source: JobG8
@@ -1110,11 +1158,23 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: Cameron James - Agency - Permanent
-location: Surrey
+title: Finance Administrator
+company: Howett Thorpe - Agency - Contract
+location: Guildford
 source: JobG8
-job_id: jobg8-2574029
+job_id: jobg8-23643_225925179
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Administrator
+company: Howett Thorpe - Agency - Permanent
+location: Guildford
+source: JobG8
+job_id: jobg8-2611701
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1123,10 +1183,10 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
-company: CMA Recruitment Group - Agency - Permanent
+company: Cameron James - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2574486
+job_id: jobg8-2613306
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1151,18 +1211,6 @@ company: Howett Thorpe - Agency - Temporary
 location: Guildford
 source: JobG8
 job_id: jobg8-23643_225905693
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: FInance Assistant
-company: Huntress - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-2574204
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1210,7 +1258,7 @@ title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2571362
+job_id: jobg8-2609627
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1247,30 +1295,6 @@ company: Michael Page - Agency - Temporary
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225843424
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance/Payroll Officer
-company: Portfolio Payroll - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-2446372
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: FM Administrator
-company: R&A Consultants Ltd - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-23643_225831215
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1326,18 +1350,6 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: HR / Payroll Assistant
-company: ASL Technical Ltd - Agency - Contract
-location: Surrey
-source: JobG8
-job_id: jobg8-23643_225823594
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Hr Administrator
 company: 2i Recruit Ltd - Agency - Permanent
 location: Guildford
@@ -1378,7 +1390,7 @@ title: HR Coordinator
 company: Reed - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2572535
+job_id: jobg8-2611443
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1554,18 +1566,6 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Multimodal Pricing Coordinator
-company: WR Logistics - Agency - Permanent
-location: Shepperton
-source: JobG8
-job_id: jobg8-23643_225826259
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Office Administrator (Back Office Support for Tradesmen)
 company: Multicore Management Ltd - Agency - Permanent
 location: Surrey
@@ -1667,6 +1667,30 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225895172
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part-Time Finance Administrator (3 Months)
+company: Office Angels - Agency - Permanent
+location: Dorking
+source: JobG8
+job_id: jobg8-23643_225923310
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part-Time Finance Administrator (3 Months)
+company: Office Angels - Agency - Permanent
+location: Dorking
+source: JobG8
+job_id: jobg8-2608157
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1950,18 +1974,6 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist - WFH
-company: Eclectic Recruitment - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-23643_225847977
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Receptionist/Handyperson
 company: Amey Ltd - Public Estates - Agency - Permanent
 location: Godstone
@@ -1979,18 +1991,6 @@ company: Impact Food Group - Company - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225917924
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recruitment Officer
-company: Huntress - Bracknell - Agency - Temporary
-location: Bagshot
-source: JobG8
-job_id: jobg8-23643_225826202
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -2071,6 +2071,18 @@ action:
 decision: review
 automatic_decision: review
 title: Sales Administrator
+company: Focus Resourcing - Agency - Permanent
+location: Camberley
+source: JobG8
+job_id: jobg8-23643_225925405
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
 company: Gold Group - Agency - Permanent
 location: Oxted
 source: JobG8
@@ -2118,6 +2130,18 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Scheduler / Repairs Planner
+company: Ganymede Solutions - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-23643_225923720
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: School Office Administrator - 1 year Contract, Part-time
 company: Michael Page - Agency - Temporary
 location: Surrey
@@ -2147,18 +2171,6 @@ company: Surrey and Borders Partnership NHS Foundation Trust
 location: Guildford, GU2 7LX
 source: NHS Jobs
 job_id: nhs-5773501
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Marketing Manager
-company: Michael Page - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-23643_225877471
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -2262,18 +2274,6 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Talent Acquisition Specialist
-company: Morgan Mckinley (Crawley) - Agency - Contract
-location: Surrey
-source: JobG8
-job_id: jobg8-23643_225824710
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Technical Administrator
 company: Burgh Recruitment Ltd - Agency - Permanent
 location: Epsom
@@ -2298,11 +2298,11 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Temporary Accounts Assistant
-company: Huntress - Bracknell - Agency - Temporary
-location: Surrey
+title: Temporary Administrator
+company: Amber Employment Services - Agency - Temporary
+location: Addlestone
 source: JobG8
-job_id: jobg8-23643_225826955
+job_id: jobg8-23643_225925702
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -2322,35 +2322,11 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Temporary Credit Controller
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-2569369
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Temporary Education HR Administrator - Enhanced DBS Req
 company: Michael Page - Agency - Temporary
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225882789
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Office Administrator
-company: Office Angels - Agency - Temporary
-location: Guildford
-source: JobG8
-job_id: jobg8-23643_225824311
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

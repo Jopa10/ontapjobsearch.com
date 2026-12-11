@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 34
+- automatic review: 36
 - automatic exclude: 0
 - effective include: 9
-- effective review: 34
+- effective review: 36
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -112,11 +112,11 @@ reason: Exact approved Poole workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Office & Sales Coordinator
-company: Marine Resources - Agency - Permanent
+title: Sales Project Coordinator
+company: Streamline Search - Agency - Permanent
 location: Poole
 source: JobG8
-job_id: jobg8-23643_225826301
+job_id: jobg8-23643_225925987
 reason: Exact approved Poole workplace.
 ---
 
@@ -132,7 +132,7 @@ job_id: nhs-5775399
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (34)
+## REVIEW (36)
 
 ---
 action: 
@@ -222,35 +222,11 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Customer Operations Coordinator
-company: Team Jobs - Commercial - Agency - Permanent
-location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225824953
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Service Administrator
 company: ReQuire Consultancy LTD - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225892209
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Executive
-company: Team Jobs - Commercial - Agency - Permanent
-location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225824892
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -322,7 +298,7 @@ title: Finance Assistant
 company: Rubicon Recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2588759
+job_id: jobg8-2612101
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -414,6 +390,18 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Administrator - Hybrid
+company: Sheridan Maine - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2611596
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Clerk
 company: Chalk Hill Group - Agency - Permanent
 location: Christchurch
@@ -431,18 +419,6 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225895113
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Hays Accounts and Finance - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225827011
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -498,11 +474,47 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Sales Development Executive
+company: Dovetail Recruitment Ltd - Agency - Permanent
+location: Ferndown
+source: JobG8
+job_id: jobg8-23643_225926225
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Administrator - Blood Sciences
+company: Dorset County Hospital NHS Foundation Trust
+location: Dorchester, DT1 2JY
+source: NHS Jobs
+job_id: nhs-5783646
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor (Automotive)
 company: Rise Technical Recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225859639
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Stores Administrator
+company: Steeper Group - Agency - Permanent
+location: Bournemouth
+source: JobG8
+job_id: jobg8-23643_225915324
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -539,6 +551,18 @@ company: McNaughts - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225893522
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Team Administrator
+company: Dorset HealthCare University NHS Foundation Trust
+location: Wareham, BH20 4QQ
+source: NHS Jobs
+job_id: nhs-5782026
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

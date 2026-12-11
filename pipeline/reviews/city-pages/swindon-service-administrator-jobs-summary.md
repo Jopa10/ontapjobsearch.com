@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 17
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 35
+- automatic include: 15
+- automatic review: 32
 - automatic exclude: 0
-- effective include: 17
-- effective review: 35
+- effective include: 15
+- effective review: 32
 - effective exclude: 0
 
-## INCLUDE (17)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Robert Half - Agency - Permanent
-location: Swindon
-source: JobG8
-job_id: jobg8-2446362
-reason: Exact approved Swindon workplace.
----
+## INCLUDE (15)
 
 ---
 action: 
@@ -208,18 +196,6 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Technical Sales Administrator
-company: Pangea Recruitment Ltd - Agency - Permanent
-location: Swindon
-source: JobG8
-job_id: jobg8-23643_225825955
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Train Planner
 company: Ford & Stanley Select - Agency - Permanent
 location: Swindon
@@ -228,7 +204,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (35)
+## REVIEW (32)
 
 ---
 action: 
@@ -442,7 +418,7 @@ title: Legal Assistant - Commercial Property
 company: 360 Recruitment - Agency - Permanent
 location: Marlborough
 source: JobG8
-job_id: jobg8-2573321
+job_id: jobg8-2612220
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -454,7 +430,7 @@ title: Legal Assistant - Commercial Property
 company: 360 Recruitment - Agency - Permanent
 location: Marlborough
 source: JobG8
-job_id: jobg8-2573323
+job_id: jobg8-2612222
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -515,18 +491,6 @@ company: Portfolio Payroll Limited - Agency - Temporary
 location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225901974
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Private Client Paralegal
-company: Thrive Group - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-23643_225902579
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -595,18 +559,6 @@ action:
 decision: review
 automatic_decision: review
 title: Service Advisor
-company: The Solution Automotive Limited - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-108258797
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
 company: Thrive Group - Agency - Permanent
 location: Corsham
 source: JobG8
@@ -624,18 +576,6 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225867930
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Warranty Administrator
-company: Thrive Group - Agency - Permanent
-location: Trowbridge
-source: JobG8
-job_id: jobg8-23643_225902428
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

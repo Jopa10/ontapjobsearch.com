@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 16
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 47
+- automatic include: 15
+- automatic review: 44
 - automatic exclude: 0
-- effective include: 16
-- effective review: 47
+- effective include: 15
+- effective review: 44
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (15)
 
 ---
 action: 
@@ -196,18 +196,6 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Temporary Purchase Ledger Clerk
-company: Morgan McKinley - Agency - Permanent
-location: Northampton
-source: JobG8
-job_id: jobg8-2451308
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Warehouse Administrator - Immediate Start
 company: Impact Recruitment Services - Agency - Temporary
 location: Northampton
@@ -216,7 +204,7 @@ job_id: jobg8-23643_225841092
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (47)
+## REVIEW (44)
 
 ---
 action: 
@@ -238,7 +226,7 @@ title: Accounts Payable Assistant
 company: Office Angels - Agency - Permanent
 location: Wellingborough
 source: JobG8
-job_id: jobg8-2571338
+job_id: jobg8-2609611
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -426,18 +414,6 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Finance Officer
-company: Virtuoso Recruitment Limited - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-2449311
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: HR & Payroll Admin
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Daventry
@@ -455,6 +431,18 @@ company: Impact Recruitment Services - Agency - Temporary
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225874975
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: IT Technology Support Coordinator
+company: Back TO Work - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225924268
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -594,18 +582,6 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Clerk
-company: Michael Page Finance - Agency - Permanent
-location: Corby
-source: JobG8
-job_id: jobg8-2443697
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: People and Culture Administrator
 company: Aspire People - Agency - Permanent
 location: Northamptonshire
@@ -659,30 +635,6 @@ company: Avery Healthcare Group Ltd.
 location: Northamptonshire, NN1 5BU
 source: NHS Jobs
 job_id: nhs-5763897
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Northamptonshire Healthcare Foundation Trust
-location: Rushden, NN10 0AE
-source: NHS Jobs
-job_id: nhs-5755237
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recruitment Operations Coordinator
-company: R&V Group Ltd - Agency - Temporary
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-108401571
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

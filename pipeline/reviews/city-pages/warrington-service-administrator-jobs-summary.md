@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 25
+- Effective included jobs: 22
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 25
-- automatic review: 8
-- automatic exclude: 6
-- effective include: 25
-- effective review: 8
-- effective exclude: 6
+- automatic include: 22
+- automatic review: 9
+- automatic exclude: 5
+- effective include: 22
+- effective review: 9
+- effective exclude: 5
 
-## INCLUDE (25)
+## INCLUDE (22)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Pertemps North West and North Wales - Agency - Temporary
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225838315
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant - Temp to Perm
-company: Adele Carr Recruitment Limited - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2451331
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -128,18 +116,6 @@ title: Finance Assistant
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2449273
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Adele Carr Recruitment Limited - Agency - Permanent
-location: Warrington
-source: JobG8
 job_id: jobg8-2593706
 reason: Approved conservative Warrington launch catchment.
 ---
@@ -153,18 +129,6 @@ company: RK Accountancy - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225845688
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Marketing and Business Development Executive
-company: Hoot Recruit LTD - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2446448
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -233,10 +197,10 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll Administrator
-company: JGA Recruitment - Agency - Permanent
+company: Brookson - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-23643_225824091
+job_id: jobg8-2611375
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -244,11 +208,11 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Officer
-company: Accountable Recruitment - Agency - Permanent
+title: Payroll Administrator
+company: JGA Recruitment - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2443406
+job_id: jobg8-23643_225824091
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -324,7 +288,7 @@ job_id: jobg8-23643_225856922
 reason: Approved conservative Warrington launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (9)
 
 ---
 action: 
@@ -378,6 +342,18 @@ reason: No approved Warrington catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Senior Administrator
+company: Butler Rose - Agency - Permanent
+location: Widnes
+source: JobG8
+job_id: jobg8-2610100
+reason: No approved Warrington catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Clerk (Temp)
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Cheshire
@@ -422,7 +398,7 @@ job_id: jobg8-23643_225917470
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (6)
+## EXCLUDE (5)
 
 ---
 action: 
@@ -452,6 +428,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Medical Receptionist / Care Navigator
+company: Castlefields Health Centre
+location: Runcorn, WA7 2ST
+source: NHS Jobs
+job_id: nhs-5783573
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Payroll Administrator
 company: Butler Rose - Agency - Permanent
 location: Runcorn
@@ -469,29 +457,5 @@ company: Reed - Agency - Permanent
 location: Runcorn
 source: JobG8
 job_id: jobg8-2573550
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Warehouse Administrator (AM Shift)
-company: CDI - Russell Taylor - Agency - Permanent
-location: Runcorn
-source: JobG8
-job_id: jobg8-23643_225878811
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Warehouse Administrator (Night Shift)
-company: CDI - Russell Taylor - Agency - Permanent
-location: Runcorn
-source: JobG8
-job_id: jobg8-23643_225878824
 reason: Separate employment market.
 ---

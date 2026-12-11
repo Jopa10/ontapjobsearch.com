@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 19
+- automatic review: 17
 - automatic exclude: 0
 - effective include: 7
-- effective review: 19
+- effective review: 17
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225850411
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (19)
+## REVIEW (17)
 
 ---
 action: 
@@ -130,19 +130,7 @@ title: Accounts Assistant
 company: RG Consultancy Ltd - Agency - Permanent
 location: Dukinfield
 source: JobG8
-job_id: jobg8-2573773
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2577559
+job_id: jobg8-2613020
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -162,11 +150,11 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Pennine Care NHS FT
-location: Stalybridge, SK15 2AU
-source: NHS Jobs
-job_id: nhs-5753685
+title: Administrator / Resourcer
+company: Future Recruitment Ltd - Agency - Permanent
+location: Cheadle
+source: JobG8
+job_id: jobg8-23643_225925510
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -287,18 +275,6 @@ company: 360 Resourcing Solutions - Agency - Permanent
 location: Cheshire
 source: JobG8
 job_id: jobg8-2589724
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger/Accounts Assistant
-company: Adele Carr Recruitment Limited - Agency - Permanent
-location: Trafford
-source: JobG8
-job_id: jobg8-2445710
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

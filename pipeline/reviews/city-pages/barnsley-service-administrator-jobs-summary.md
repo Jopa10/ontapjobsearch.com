@@ -4,7 +4,7 @@
 - Live route: `/barnsley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 14
+- automatic include: 6
+- automatic review: 16
 - automatic exclude: 52
-- effective include: 7
-- effective review: 14
+- effective include: 6
+- effective review: 16
 - effective exclude: 52
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
@@ -88,18 +88,6 @@ reason: Approved Barnsley catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Social Media Coordinator
-company: Back TO Work - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-23643_225901519
-reason: Approved Barnsley catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Training Coordinator
 company: Anonymous - Agency - Permanent
 location: Barnsley
@@ -108,7 +96,7 @@ job_id: jobg8-23643_225846974
 reason: Approved Barnsley catchment.
 ---
 
-## REVIEW (14)
+## REVIEW (16)
 
 ---
 action: 
@@ -198,6 +186,18 @@ reason: No approved Barnsley catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Junior AEO Marketing Executive
+company: Back TO Work - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-23643_225923590
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Marketing Executive
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
@@ -275,6 +275,18 @@ company: Marks Sattin - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2537953
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2606756
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
@@ -380,6 +392,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Administrator
+company: NHS Professionals - Company - Temporary
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225903312
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Billing Administrator
 company: Gibson Hollyhomes - Agency - Permanent
 location: Sheffield
@@ -468,7 +492,7 @@ title: Commercial Property Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-2569824
+job_id: jobg8-2607573
 reason: Separate employment market.
 ---
 
@@ -560,6 +584,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Debt Recovery Paralegal
+company: CRA Consulting - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2607578
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Education, Communications & Outreach Officer
 company: Veolia - Agency - Contract
 location: Sheffield
@@ -620,6 +656,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Junior AEO Marketing Executive
+company: Back TO Work - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225923591
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Legal secretary
 company: CRA Consulting - Agency - Permanent
 location: Sheffield
@@ -656,18 +704,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Part Time Accounts Assistant
-company: Elevation Recruitment Group - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2450325
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Part time Legal Secretary
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
@@ -680,11 +716,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Administrator
-company: Edwards & Pearce - Agency - Permanent
-location: Doncaster
+title: Part Time Payroll Administrator
+company: Elevation Recruitment Group - Agency - Permanent
+location: Rotherham
 source: JobG8
-job_id: jobg8-23643_225823247
+job_id: jobg8-2612245
 reason: Separate employment market.
 ---
 
@@ -697,18 +733,6 @@ company: Portfolio Payroll - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-2536923
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225825341
 reason: Separate employment market.
 ---
 
@@ -872,23 +896,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Site Administrator
-company: Albion Search - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225823403
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Social Media Coordinator
-company: Back TO Work - Agency - Permanent
+title: Supply Chain & Logistics Coordinator
+company: Michael Page - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-23643_225901518
+job_id: jobg8-23643_225923336
 reason: Separate employment market.
 ---
 
@@ -896,10 +908,10 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Temp Accounts Assistant - Charity Organisation
-company: Office Angels - Agency - Permanent
-location: Rotherham
+title: Temporary Business Support Administrator
+company: Office Angels - Agency - Temporary
+location: Sheffield
 source: JobG8
-job_id: jobg8-2450628
+job_id: jobg8-23643_225923394
 reason: Separate employment market.
 ---

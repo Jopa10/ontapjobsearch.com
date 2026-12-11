@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 61
+- automatic review: 60
 - automatic exclude: 0
 - effective include: 13
-- effective review: 61
+- effective review: 60
 - effective exclude: 0
 
 ## INCLUDE (13)
@@ -180,7 +180,7 @@ job_id: jobg8-23643_225851894
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (61)
+## REVIEW (60)
 
 ---
 action: 
@@ -226,7 +226,7 @@ title: Accounts Assistant
 company: Get Recruited (UK) Ltd - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2570380
+job_id: jobg8-2608355
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -274,7 +274,7 @@ title: Accounts Payable Assistant (FTC)
 company: Absolute Recruit - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2570395
+job_id: jobg8-2608368
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -570,6 +570,18 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Document Controller
+company: Velocity Recruitment - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_225923843
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Karter Thomas Ltd - Agency - Permanent
 location: Luton
@@ -846,18 +858,6 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist/Administrator
-company: Leighton Forest - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225855383
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Administrator
 company: Advancing People - Agency - Permanent
 location: Bedfordshire
@@ -875,18 +875,6 @@ company: Hales Group - Agency - Permanent
 location: Luton
 source: JobG8
 job_id: jobg8-23643_225904949
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: SEND Administrator
-company: Henlow Church of England Academy
-location: Henlow
-source: Teaching Vacancies
-job_id: teaching-vacancies-send-administrator-henlow-church-of-england-academy
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

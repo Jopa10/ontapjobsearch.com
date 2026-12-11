@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 26
-- automatic exclude: 14
+- automatic review: 22
+- automatic exclude: 13
 - effective include: 11
-- effective review: 26
-- effective exclude: 14
+- effective review: 22
+- effective exclude: 13
 
 ## INCLUDE (11)
 
@@ -156,7 +156,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (26)
+## REVIEW (22)
 
 ---
 action: 
@@ -186,18 +186,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Care Assistant
-company: Hampshire County Council - Company - Permanent
-location: Ringwood
-source: JobG8
-job_id: jobg8-1401786832
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Care Assistant - Bank - Care Home
 company: Barchester Healthcare - Company - Permanent
 location: Hampshire
@@ -215,18 +203,6 @@ company: Barchester Healthcare - Company - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225904319
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Casual Care Assistant
-company: Hampshire County Council - Company - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-1401786775
 reason: Broad location; review before city inclusion.
 ---
 
@@ -426,36 +402,12 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Night Care Assistant
-company: Hampshire County Council - Company - Permanent
-location: Hayling Island
-source: JobG8
-job_id: jobg8-1401786814
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part Time Care Assistant
 company: Barchester Healthcare - Company - Permanent
 location: Hedge End
 source: JobG8
 job_id: jobg8-23643_225913983
 reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Support Worker
-company: Hampshire County Council - Company - Permanent
-location: Havant
-source: JobG8
-job_id: jobg8-1401786890
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -470,7 +422,7 @@ job_id: jobg8-23643_225880731
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (14)
+## EXCLUDE (13)
 
 ---
 action: 
@@ -601,18 +553,6 @@ company: AA Euro Group - Agency - Temporary
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225896902
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Secure Children's Home Support Worker
-company: Hampshire County Council - Company - Permanent
-location: Eastleigh
-source: JobG8
-job_id: jobg8-1401786734
 reason: Separate employment market.
 ---
 

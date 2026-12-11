@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 18
-- automatic review: 19
+- automatic review: 18
 - automatic exclude: 21
 - effective include: 18
-- effective review: 19
+- effective review: 18
 - effective exclude: 21
 
 ## INCLUDE (18)
@@ -41,10 +41,22 @@ action:
 decision: include
 automatic_decision: include
 title: Accounts Assistant
+company: FS Recruitment Services - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225925608
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
 company: Headstar - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2573776
+job_id: jobg8-2613023
 reason: Approved York catchment.
 ---
 
@@ -117,18 +129,6 @@ company: AP Education - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-23643_225828358
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Michael Page - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-23643_225827394
 reason: Approved York catchment.
 ---
 
@@ -240,7 +240,7 @@ job_id: nhs-5769215
 reason: Approved York catchment.
 ---
 
-## REVIEW (19)
+## REVIEW (18)
 
 ---
 action: 
@@ -335,18 +335,6 @@ company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Knaresborough
 source: JobG8
 job_id: jobg8-2592928
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part-time Finance Assistant
-company: Michael Page - Agency - Contract
-location: Skipton
-source: JobG8
-job_id: jobg8-23643_225827387
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -450,11 +438,11 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Service Coordinator
-company: Travail Employment Group - Agency - Permanent
-location: Knaresborough
+title: Temporary Accounts Assistant
+company: Castle Employment - Agency - Permanent
+location: Malton
 source: JobG8
-job_id: jobg8-23643_225825906
+job_id: jobg8-23643_225925968
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -505,18 +493,6 @@ company: Travail Employment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225830047
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Audi Accounts/Sales Administrator
-company: Sytner - Company - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-23643_225852872
 reason: Separate employment market.
 ---
 
@@ -620,12 +596,36 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Part time Administrator - Logistics Department
+company: Hays Business Support - Agency - Permanent
+location: Northallerton
+source: JobG8
+job_id: jobg8-23643_225923020
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225847720
 reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Officer FTC
+company: Portfolio Payroll - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2607338
+reason: Broad regional label; not York-city evidence.
 ---
 
 ---
@@ -650,18 +650,6 @@ location: Harrogate
 source: JobG8
 job_id: jobg8-2471566
 reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchase Ledger Assistant
-company: Nigel Wright Group - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2583111
-reason: Broad regional label; not York-city evidence.
 ---
 
 ---

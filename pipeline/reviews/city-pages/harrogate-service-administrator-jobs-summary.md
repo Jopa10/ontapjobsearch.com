@@ -4,7 +4,7 @@
 - Live route: `/harrogate/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 19
-- automatic exclude: 32
-- effective include: 7
-- effective review: 19
-- effective exclude: 32
+- automatic include: 6
+- automatic review: 18
+- automatic exclude: 33
+- effective include: 6
+- effective review: 18
+- effective exclude: 33
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Travail Employment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225830047
-reason: Exact approved Harrogate workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Audi Accounts/Sales Administrator
-company: Sytner - Company - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-23643_225852872
 reason: Exact approved Harrogate workplace.
 ---
 
@@ -108,7 +96,7 @@ job_id: jobg8-2471566
 reason: Exact approved Harrogate workplace.
 ---
 
-## REVIEW (19)
+## REVIEW (18)
 
 ---
 action: 
@@ -203,18 +191,6 @@ company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Knaresborough
 source: JobG8
 job_id: jobg8-2592928
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part-time Finance Assistant
-company: Michael Page - Agency - Contract
-location: Skipton
-source: JobG8
-job_id: jobg8-23643_225827387
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -318,11 +294,11 @@ reason: No approved Harrogate employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Service Coordinator
-company: Travail Employment Group - Agency - Permanent
-location: Knaresborough
+title: Temporary Accounts Assistant
+company: Castle Employment - Agency - Permanent
+location: Malton
 source: JobG8
-job_id: jobg8-23643_225825906
+job_id: jobg8-23643_225925968
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -338,7 +314,7 @@ job_id: jobg8-2522319
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (32)
+## EXCLUDE (33)
 
 ---
 action: 
@@ -357,10 +333,22 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Accounts Assistant
+company: FS Recruitment Services - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225925608
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
 company: Headstar - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2573776
+job_id: jobg8-2613023
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -489,18 +477,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Finance Assistant
-company: Michael Page - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-23643_225827394
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Assistant
 company: Michael Page Finance - Agency - Permanent
 location: York
 source: JobG8
@@ -584,11 +560,35 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Part time Administrator - Logistics Department
+company: Hays Business Support - Agency - Permanent
+location: Northallerton
+source: JobG8
+job_id: jobg8-23643_225923020
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Part Time Finance Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2456110
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Officer FTC
+company: Portfolio Payroll - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2607338
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -613,18 +613,6 @@ company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2573850
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchase Ledger Assistant
-company: Nigel Wright Group - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2583111
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

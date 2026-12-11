@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 21
+- automatic review: 19
 - automatic exclude: 0
 - effective include: 5
-- effective review: 21
+- effective review: 19
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: teaching-vacancies-trust-finance-officer-term-time-plus-1-week
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (21)
+## REVIEW (19)
 
 ---
 action: 
@@ -118,7 +118,7 @@ title: Accounts Assistant
 company: RG Consultancy Ltd - Agency - Permanent
 location: Dukinfield
 source: JobG8
-job_id: jobg8-2573773
+job_id: jobg8-2613020
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -126,23 +126,11 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Cheshire
+title: Administrator / Resourcer
+company: Future Recruitment Ltd - Agency - Permanent
+location: Cheadle
 source: JobG8
-job_id: jobg8-2577559
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Pennine Care NHS FT
-location: Stalybridge, SK15 2AU
-source: NHS Jobs
-job_id: nhs-5753685
+job_id: jobg8-23643_225925510
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -287,18 +275,6 @@ company: Robert Walters - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-2522434
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger/Accounts Assistant
-company: Adele Carr Recruitment Limited - Agency - Permanent
-location: Trafford
-source: JobG8
-job_id: jobg8-2445710
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 24
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 24
+- automatic include: 20
 - automatic review: 2
 - automatic exclude: 0
-- effective include: 24
+- effective include: 20
 - effective review: 2
 - effective exclude: 0
 
-## INCLUDE (24)
+## INCLUDE (20)
 
 ---
 action: 
@@ -88,6 +88,18 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Business Support Officer
+company: BRC - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-23643_225925655
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Commission Payments Administrator
 company: Finlink Ltd - Agency - Permanent
 location: Cardiff
@@ -101,46 +113,10 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: 7 Steel UK - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-108158391
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
 company: Reed - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-2570485
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Robert Half - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-2449604
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Focus Resourcing - Agency - Temporary
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225825668
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -220,23 +196,11 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Graduate Accounts Assistant
-company: Robert Half - Agency - Permanent
+title: Finance Officer
+company: BRC - Agency - Permanent
 location: Cardiff
 source: JobG8
-job_id: jobg8-2450313
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Key Account Coordinator and Customer Support
-company: Work Wales - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225449673
+job_id: jobg8-23643_225925653
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -297,18 +261,6 @@ company: Pearson Plc - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-2606197
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Ward Receptionist
-company: Cardiff and Vale University Health Board
-location: Cardiff, CF14 4XW
-source: NHS Jobs
-job_id: nhs-5770697
 reason: Approved conservative Cardiff launch catchment.
 ---
 

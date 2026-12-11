@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 59
+- automatic review: 62
 - automatic exclude: 0
 - effective include: 13
-- effective review: 59
+- effective review: 62
 - effective exclude: 0
 
 ## INCLUDE (13)
@@ -180,7 +180,7 @@ job_id: jobg8-23643_225857784
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (59)
+## REVIEW (62)
 
 ---
 action: 
@@ -215,6 +215,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-2587448
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Administrator (Temp - Perm)
+company: IMT Resourcing Solutions - Agency - Temporary
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-23643_225924265
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -354,6 +366,30 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Board and Committee Coordinator
+company: i2i Recruitment - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-23643_225925191
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Autograph Specialist Recruitment - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-23643_225924903
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Bookkeeper
 company: Jeffries Recruitment - Agency - Permanent
 location: Gloucestershire
@@ -371,6 +407,18 @@ company: Jobsworth Recruitment Solutions LTD - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225845383
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Coordinator
+company: Red Recruitment - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-23643_225925821
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -498,6 +546,30 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller (Automotive/Agricultural)
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-23643_225924870
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller (Automotive/Agricultural)
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2611213
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Sales Administrator
 company: SAFRAN UK - Agency - Permanent
 location: Gloucestershire
@@ -606,35 +678,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Insurance Claims Administrator
-company: Travail Employment Group - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225825233
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Junior Accounts Assistant
 company: Travail Employment Group - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225911810
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Junior Commercial Paralegal
-company: GMP RECRUITMENT LIMITED - Agency - Permanent
-location: Stroud
-source: JobG8
-job_id: jobg8-2406865
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -774,23 +822,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Sales & Purchasing Administrator
-company: Acorn by Synergie - Agency - Temporary
-location: Gloucestershire
+title: Sales Executive
+company: Involve Recruitment - Agency - Permanent
+location: Not Specified
 source: JobG8
-job_id: jobg8-23643_225824343
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Travail Employment Group - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225826151
+job_id: jobg8-23643_225854076
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
