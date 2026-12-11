@@ -1,0 +1,133 @@
+name: Retest Change 1 with corrected salary selection
+on:
+  push:
+    branches: [fix/jobg8-cross-family-salary-review]
+    paths: [.github/workflows/preview-jobg8-corrected-fast-path.yml]
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/fix/jobg8-cross-family-salary-review'
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: harness
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 543f9403bd4fb5f0ff2fe7a4a3b44f65b01899a1
+          path: replay
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          ref: f9366ea49084e05b4420d21cd415213fe9afb741
+          path: reference
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas openpyxl
+      - name: Test unmodified fail-closed guard
+        working-directory: harness/pipeline/performance-preview
+        run: python -m unittest test_guard -v
+      - name: Restore pinned Friday feed and corrected selector
+        env:
+          SAVED_URL: ${{ secrets.ONTAP_SAVED_FEED_URL }}
+        run: |
+          set -euo pipefail
+          for file in jobg8_cross_family_salary_review service_admin_pipeline_live_config registered_category_pipeline finance_accounts_pipeline hr_recruitment_pipeline legal_assistant_pipeline marketing_pipeline customer_sales_pipeline; do
+            cp "harness/pipeline/scripts/$file.py" "replay/pipeline/scripts/$file.py"
+          done
+          curl --fail --silent --location --max-time 180 "$SAVED_URL" -o "$RUNNER_TEMP/friday.zip"
+          echo "178d008a52e1fec2529fdd53c5a09ef4bb31abe2f0b64daf75e8a630879a1310  $RUNNER_TEMP/friday.zip" | sha256sum -c -
+          cd replay
+          rm -f pipeline/input/*.xlsx pipeline/input/*.xls pipeline/input/*.xlsm pipeline/input/*.csv
+          python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/friday.zip" --output pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
+          python pipeline/scripts/validate_jobg8_feed_health.py --input pipeline/input/jobg8.xlsx
+      - name: Recreate corrected first selection from the original pre-selection state
+        working-directory: replay
+        run: |
+          set -euo pipefail
+          /usr/bin/time -f 'Corrected first selection seconds: %e' bash -c 'cd pipeline && python -m scripts.service_admin_pipeline_north_yorkshire && python -m scripts.enrich_job_metadata --category admin-service && python -m scripts.support_worker_pipeline_live_config && python -m scripts.enrich_job_metadata --category support-worker && python -m scripts.persistent_jobg8_review --refresh-exclusion-report'
+          cp ../reference/pipeline/reports-daily/daily-family-coverage.csv pipeline/reports-daily/
+          cp ../reference/pipeline/reports-daily/daily-family-coverage-history.json pipeline/reports-daily/
+          cp ../reference/pipeline/reports-daily/potential-jobg8-duplicates.csv pipeline/reports-daily/
+          cp ../reference/pipeline/reviews/external/nhs-jobs-review.csv pipeline/reviews/external/
+          cp ../reference/pipeline/reviews/external/nhs-jobs-summary.md pipeline/reviews/external/
+          cp ../reference/pipeline/reviews/external/nhs-jobs-decisions.csv pipeline/reviews/external/
+          python pipeline/scripts/build_jobg8_category_profile.py --input pipeline/input/jobg8.xlsx --coverage pipeline/reports-daily/daily-family-coverage.csv --published-output-dir pipeline/output-admin-service --published-output-dir pipeline/output-support-worker --output pipeline/reports-daily/jobg8-feed-category-profile.csv
+          mv pipeline/input/jobg8.xlsx "$RUNNER_TEMP/jobg8.xlsx"
+          git config user.name "Isolated preview"
+          git config user.email "preview@example.invalid"
+          git add -u
+          git add pipeline/scripts/jobg8_cross_family_salary_review.py
+          git commit -m 'Local-only first corrected selection snapshot'
+          git status --porcelain
+      - name: Rebuild real master review and evaluate unchanged safety guard
+        run: |
+          set -euo pipefail
+          PYTHONPATH=harness/pipeline/performance-preview python - <<'PY'
+          import json, os
+          from pathlib import Path
+          import guard
+          root=Path('replay').resolve()
+          rows=guard.inventory(root)
+          ids={j['job_id'] for jobs in rows.values() for j in jobs if j['source']=='JobG8'}
+          assert len(ids)==4958, f'Unexpected first corrected inventory: {len(ids)}'
+          r=guard.receipt('2026-12-11','178d008a52e1fec2529fdd53c5a09ef4bb31abe2f0b64daf75e8a630879a1310',os.environ['GITHUB_RUN_ID'],guard.state(root),rows)
+          out=Path(os.environ['RUNNER_TEMP'])
+          (out/'first-receipt.json').write_text(json.dumps(r))
+          (out/'first-inventory.json').write_text(json.dumps(rows))
+          print(f'Captured corrected first selection: {len(ids)} unique JobG8 IDs; {len(rows)} scopes')
+          PY
+          (cd replay/pipeline && python -m review_hub.master_review build && python -m review_hub.master_review apply --require-complete --write --unresolved-policy withhold --plan "$RUNNER_TEMP/plan.json")
+          (cd replay && git add -u && if ! git diff --cached --quiet; then git commit -m 'Local-only review reconciliation'; fi)
+          PYTHONPATH=harness/pipeline/performance-preview python - <<'PY'
+          import json, os, hashlib
+          from pathlib import Path
+          import guard
+          root=Path('replay').resolve(); tmp=Path(os.environ['RUNNER_TEMP'])
+          expected=json.loads((tmp/'first-receipt.json').read_text())
+          rows=guard.inventory(root)
+          with (tmp/'friday.zip').open('rb') as f:
+              sha=hashlib.file_digest(f,'sha256').hexdigest()
+          current=guard.receipt('2026-12-11',sha,os.environ['GITHUB_RUN_ID'],guard.state(root),rows)
+          plan=json.loads((tmp/'plan.json').read_text())
+          allowed,reason=guard.evaluate(expected,current,plan,rows)
+          print(f'Corrected Friday guard: {allowed}; {reason}; held={plan["withheld"]}; actions={plan["actions"]}')
+          (tmp/'guard-result.json').write_text(json.dumps({'allowed':allowed,'reason':reason}))
+          PY
+      - name: Execute second selection as the independent control
+        working-directory: replay
+        run: |
+          set -euo pipefail
+          python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/friday.zip" --output pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
+          cmp pipeline/input/jobg8.xlsx "$RUNNER_TEMP/jobg8.xlsx" || echo 'Workbook container bytes differ; the identical raw ZIP is authoritative.'
+          /usr/bin/time -f 'Corrected second selection seconds: %e' bash -c 'cd pipeline && python -m scripts.service_admin_pipeline_north_yorkshire && python -m scripts.enrich_job_metadata --category admin-service && python -m scripts.support_worker_pipeline_live_config && python -m scripts.enrich_job_metadata --category support-worker && python -m scripts.persistent_jobg8_review --refresh-exclusion-report'
+          python pipeline/scripts/build_jobg8_category_profile.py --input pipeline/input/jobg8.xlsx --coverage pipeline/reports-daily/daily-family-coverage.csv --published-output-dir pipeline/output-admin-service --published-output-dir pipeline/output-support-worker --output pipeline/reports-daily/jobg8-feed-category-profile.csv
+          rm -f pipeline/input/jobg8.xlsx "$RUNNER_TEMP/friday.zip" "$RUNNER_TEMP/jobg8.xlsx"
+      - name: Compare exact ordered scopes and review/decision outputs
+        run: |
+          set -euo pipefail
+          PYTHONPATH=harness/pipeline/performance-preview python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          import guard
+          root=Path('replay').resolve(); tmp=Path(os.environ['RUNNER_TEMP'])
+          a=json.loads((tmp/'first-inventory.json').read_text()); b=guard.inventory(root)
+          assert a.keys()==b.keys()
+          bad=[k for k in a if a[k]!=b[k]]
+          print('Scope payload mismatches:',len(bad),bad[:20])
+          assert not bad, 'Second pass changes inventory'
+          print(f'PASS: {len(a)} scope files match in full, including ordering and payload; {len({j["job_id"] for jobs in b.values() for j in jobs if j["source"]=="JobG8"})} unique JobG8 IDs')
+          changed=subprocess.check_output(['git','-C',str(root),'diff','--name-only','HEAD'],text=True).splitlines()
+          print('Tracked changes after second pass:',changed[:30])
+          assert not changed, 'Second pass changes tracked decisions or outputs'
+          result=json.loads((tmp/'guard-result.json').read_text())
+          assert result['allowed'], result['reason']
+          print('PASS: unchanged guard allows skip and independent second selection confirms exact parity')
+          print('LIMIT: JobG8-only replay; live external-source composition and production wiring not tested.')
+          PY
