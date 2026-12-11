@@ -52,5 +52,6 @@ jobs:
       - name: Run workflow, handoff, archive and existing guard tests
         working-directory: pipeline
         run: |
-          python -m unittest tests.test_jobg8_fast_path_evidence tests.test_jobg8_cross_family_salary_review tests.test_jobg8_parallel_reports tests.test_jobg8_daily_cycle tests.test_jobg8_s3_archive tests.test_report_jobg8_potential_duplicates tests.test_validate_jobg8_feed_health tests.test_build_jobg8_category_profile tests.test_persistent_jobg8_review -v
+          python -m unittest tests.test_jobg8_fast_path_evidence tests.test_jobg8_cross_family_salary_review -v
+          python -m unittest tests.test_jobg8_parallel_reports tests.test_jobg8_daily_cycle tests.test_jobg8_s3_archive tests.test_report_jobg8_potential_duplicates tests.test_validate_jobg8_feed_health tests.test_build_jobg8_category_profile tests.test_persistent_jobg8_review -v
           python -m pytest tests/test_live_slice_zero_workflow.py tests/test_apply_publish_fallback_workflow.py -q
