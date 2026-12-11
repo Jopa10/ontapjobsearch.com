@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - '.github/workflows/send-private-cpc-job-alerts.yml'
+      - '.github/workflows/apply-publish-ontap-daily-review.yml'
       - '.github/workflows/private-production-sender-regression.yml'
       - 'pipeline/scripts/send_cpc_job_alerts.py'
       - 'pipeline/scripts/notify_private_alert_window.py'
@@ -48,7 +49,11 @@ jobs:
           step = next(s for s in workflow['jobs']['private-alert']['steps'] if s.get('name') == 'Match and optionally deliver to the approved private recipient')
           script = step['run']
           assert 'time.sleep(max(0,' in script
-          assert workflow['on']['workflow_run']['workflows'] == ['Deploy Ontap production after publish']
+          assert 'workflow_run' not in workflow['on'], 'Single explicit dispatch avoids duplicate windows'
+          publisher = yaml.load(Path('.github/workflows/apply-publish-ontap-daily-review.yml').read_text(), Loader=yaml.BaseLoader)
+          runs = '\n'.join(s.get('run', '') for job in publisher['jobs'].values() for s in job.get('steps', []))
+          assert 'gh workflow run send-private-cpc-job-alerts.yml --ref main -f "deployment_run_id=$deployment_run_id" -f mode=start_one_hour_window' in runs
+          assert 'wait_for_dispatched_run "send-private-cpc-job-alerts.yml"' not in runs, 'Do not block publication for one hour'
           assert 'notify_private_alert_window.py' in script
           assert 'No active consented subscriber; no window, notification or email.' in script
           assert script.index('window_action("openWindow", automaticIds=automatic_ids)') < script.index('time.sleep(max(0,') < script.index('window_action("closeWindow")')
