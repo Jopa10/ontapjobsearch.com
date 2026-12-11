@@ -229,3 +229,5 @@ jobs:
           if-no-files-found: error
 
 # Replay requested after read-only archive access renewal.
+
+# Retry using corrected private archive link; checksum validation remains mandatory.
