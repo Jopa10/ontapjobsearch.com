@@ -15,8 +15,8 @@ BEGIN
   SELECT e.id INTO uid FROM ontap_shadow.user_emails e JOIN ontap_shadow.subscribers s ON s.user_email_id=e.id AND s.user_id=e.user_id
    WHERE e.email_key='jpbt801@gmail.com' AND e.alert_status='active' AND s.status='active'
    AND (SELECT action FROM ontap_shadow.consent_history WHERE user_email_id=e.id AND purpose='cpc_job_alerts' ORDER BY occurred_at DESC,id DESC LIMIT 1)='granted';
-  SELECT coalesce(jsonb_agg(p.criteria ORDER BY p.created_at,p.id),'[]'::jsonb) INTO prefs
-   FROM ontap_shadow.subscriber_preferences p JOIN ontap_shadow.subscribers s ON s.id=p.subscriber_id WHERE s.user_email_id=uid AND p.active;
+  SELECT coalesce(jsonb_agg(p.criteria || jsonb_build_object('signupDate',p.created_at,'signupEmployer',j.employer,'signupJobPublicId',p.signup_job_public_id) ORDER BY p.created_at,p.id),'[]'::jsonb) INTO prefs
+   FROM ontap_shadow.subscriber_preferences p JOIN ontap_shadow.subscribers s ON s.id=p.subscriber_id LEFT JOIN ontap_shadow.jobs j ON j.id=p.signup_job_id WHERE s.user_email_id=uid AND p.active;
   editable := coalesce(w.status='open' AND w.inventory_sha=p_sha AND w.opened_at+interval '1 hour'>clock_timestamp() AND uid IS NOT NULL AND jsonb_array_length(prefs)>0,false);
   IF p_ids IS NOT NULL THEN
     IF NOT editable THEN RAISE EXCEPTION 'Selection window is not editable'; END IF;
