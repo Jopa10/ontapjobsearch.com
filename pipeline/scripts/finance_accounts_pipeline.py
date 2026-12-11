@@ -113,7 +113,7 @@ def classify(
     return False, "outside frozen Accounts & Finance Operations boundary"
 
 
-def main() -> int:
+def main(*, salary_holds: frozenset[str] = frozenset()) -> int:
     active_regions = sorted(region for region, category in live_slices() if category == CATEGORY)
     if not active_regions:
         print("Accounts & Finance Operations slices: none LIVE; nothing to generate")
@@ -177,6 +177,9 @@ def main() -> int:
             )
             continue
 
+        # Review holds apply before dedupe and any slice minimum-count rule.
+        if norm(row.get(COL["job_id"])) in salary_holds:
+            continue
         fingerprint = content_dedupe_key(title, location, raw_description)
         if fingerprint in seen_content:
             continue

@@ -1,0 +1,90 @@
+name: Preview consistent cross-family salary review
+on:
+  push:
+    branches: [fix/jobg8-cross-family-salary-review]
+    paths: [.github/workflows/preview-cross-family-salary-review.yml, pipeline/tests/salary-review-preview-request.json]
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/fix/jobg8-cross-family-salary-review'
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas openpyxl pytest
+      - name: Check shared salary hold rules and existing salary/family tests
+        working-directory: pipeline
+        run: |
+          python -m unittest tests.test_jobg8_cross_family_salary_review -v
+          python -m pytest tests -q -k 'salary or finance_accounts or legal_assistant or hr_recruitment or marketing_pipeline or customer_sales or persistent_jobg8_review' --maxfail=1
+      - uses: actions/checkout@v4
+        with:
+          ref: 543f9403bd4fb5f0ff2fe7a4a3b44f65b01899a1
+          path: replay
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: f9366ea49084e05b4420d21cd415213fe9afb741
+          path: reference
+          persist-credentials: false
+      - name: Overlay only proposed cross-family salary code
+        run: |
+          set -euo pipefail
+          for file in jobg8_cross_family_salary_review service_admin_pipeline_live_config registered_category_pipeline finance_accounts_pipeline hr_recruitment_pipeline legal_assistant_pipeline marketing_pipeline customer_sales_pipeline; do
+            cp "pipeline/scripts/$file.py" "replay/pipeline/scripts/$file.py"
+          done
+      - name: Restore exact Friday archive privately
+        env:
+          SAVED_URL: ${{ secrets.ONTAP_SAVED_FEED_URL }}
+        working-directory: replay
+        run: |
+          set -euo pipefail
+          curl --fail --silent --location --max-time 180 "$SAVED_URL" -o "$RUNNER_TEMP/friday.zip"
+          echo "178d008a52e1fec2529fdd53c5a09ef4bb31abe2f0b64daf75e8a630879a1310  $RUNNER_TEMP/friday.zip" | sha256sum -c -
+          rm -f pipeline/input/*.xlsx pipeline/input/*.xls pipeline/input/*.xlsm pipeline/input/*.csv
+          python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/friday.zip" --output pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
+          python pipeline/scripts/validate_jobg8_feed_health.py --input pipeline/input/jobg8.xlsx
+          rm "$RUNNER_TEMP/friday.zip"
+      - name: Replay actual JobG8 selection without external fetch or publishing
+        working-directory: replay/pipeline
+        run: |
+          python -m scripts.service_admin_pipeline_north_yorkshire
+          python -m scripts.enrich_job_metadata --category admin-service
+          python -m scripts.support_worker_pipeline_live_config
+          python -m scripts.enrich_job_metadata --category support-worker
+          python -m scripts.persistent_jobg8_review --refresh-exclusion-report
+      - name: Audit exact scope changes and six previously bypassed salary holds
+        run: |
+          PYTHONPATH=replay/pipeline python - <<'PY'
+          import json
+          from pathlib import Path
+          from scripts.jobg8_cross_family_salary_review import salary_review_holds
+          ref=Path('reference/pipeline')
+          new=Path('replay/pipeline')
+          holds=salary_review_holds(new/'reports-daily/decision-report-admin-service.csv')
+          six={'23643_225848751','23643_225879950','23643_225886029','2507460','2605537','2605538'}
+          assert six <= holds, f'Original salary holds missing: {six-holds}'
+          def read(root):
+              return {str(p.relative_to(root)):{j['job_id']:j for j in json.loads(p.read_text()) if j.get('source')=='JobG8'} for d in ('output-admin-service','output-support-worker') for p in (root/d).glob('*.json')}
+          a,b=read(ref),read(new)
+          assert a.keys()==b.keys()
+          ids=lambda x:{j for scope in x.values() for j in scope}
+          before,after=ids(a),ids(b)
+          print('Baseline unique:',len(before),'candidate unique:',len(after))
+          print('Removed unique:',len(before-after),'added unique:',len(after-before))
+          print('Previously published salary holds:',len(before & holds),'remaining salary holds:',len(after & holds))
+          assert not (six & after), f'Previously bypassed salary holds remain: {six&after}'
+          assert not (after & holds), f'Salary holds remain selected: {after&holds}'
+          for scope in sorted(a):
+              if a[scope]!=b[scope]:
+                  removed=set(a[scope])-set(b[scope]); added=set(b[scope])-set(a[scope])
+                  changed={i for i in a[scope].keys()&b[scope].keys() if a[scope][i]!=b[scope][i]}
+                  print(f'{scope}: before={len(a[scope])} after={len(b[scope])} held_removed={len(removed & holds)} other_removed={len(removed-holds)} added={len(added)} payload_changed={len(changed)}')
+          print('PASS: all six known bypasses and all current unresolved salary holds withheld; inspect every inventory delta before production approval.')
+          PY
