@@ -19,7 +19,8 @@ on:
         required: false
         type: string
   schedule:
-    - cron: '30 7 * * *'
+    # External cron-job.org dispatch is primary at 07:30 UK; this is the fallback.
+    - cron: '45 7 * * *'
       timezone: 'Europe/London'
 
 concurrency:

@@ -13,6 +13,7 @@ from scripts import jobg8_daily_cycle as cycle
 class JobG8DailyCycleTests(unittest.TestCase):
     def test_scheduled_runs_resolve_from_their_cron_expression(self):
         now = datetime(2026, 9, 1, 15, 0, tzinfo=ZoneInfo("Europe/London"))
+        self.assertEqual(cycle.resolve_cycle("schedule", "45 7 * * *", "auto", now), "morning")
         self.assertEqual(cycle.resolve_cycle("schedule", "30 7 * * *", "auto", now), "morning")
         self.assertEqual(cycle.resolve_cycle("schedule", "30 15 * * *", "auto", now), "evening")
 
@@ -130,3 +131,28 @@ class JobG8DailyCycleTests(unittest.TestCase):
         self.assertTrue(cycle.eligible_deployment(run, cycle.london_now("2026-07-11T07:00:00Z")))
         run["createdAt"] = "2026-07-11T06:29:59Z"
         self.assertFalse(cycle.eligible_deployment(run, cycle.london_now("2026-07-11T07:00:00Z")))
+
+    def test_external_primary_and_github_backup_boundary(self):
+        for utc_start in ("2026-12-11T07:", "2026-07-11T06:"):
+            for minute, primary, backup in (("29:59", False, False),
+                                             ("30:00", True, False),
+                                             ("44:59", True, False),
+                                             ("45:00", True, True)):
+                now = cycle.london_now(utc_start + minute + "+00:00")
+                self.assertEqual(cycle.cycle_time_allowed("workflow_dispatch", "morning", now), primary)
+                self.assertEqual(cycle.cycle_time_allowed("schedule", "morning", now), backup)
+
+    def test_backup_runs_only_if_primary_incomplete(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "state.json"
+            args = [sys.executable, str(Path(cycle.__file__).resolve()), "check",
+                    "--event-name", "schedule", "--schedule", "45 7 * * *",
+                    "--state", str(path), "--now", "2026-12-12T07:45:00+00:00"]
+            result = subprocess.run(args, capture_output=True, text=True, check=True)
+            self.assertIn("should_run=true", result.stdout)
+            state = {"schema_version": 1, "completed_cycles": {}}
+            cycle.mark_completed(state, "2026-12-12", "morning", "external-primary",
+                                 cycle.london_now("2026-12-12T07:44:00+00:00"))
+            cycle.write_state(path, state)
+            result = subprocess.run(args, capture_output=True, text=True, check=True)
+            self.assertIn("should_run=false", result.stdout)
