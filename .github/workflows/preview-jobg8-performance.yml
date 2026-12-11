@@ -46,24 +46,28 @@ jobs:
           run-id: '48681945028'
           github-token: ${{ github.token }}
           path: evidence/first/admin
+          merge-multiple: true
       - uses: actions/download-artifact@v4
         with:
           artifact-ids: '16477100878'
           run-id: '48681945028'
           github-token: ${{ github.token }}
           path: evidence/first/support
+          merge-multiple: true
       - uses: actions/download-artifact@v4
         with:
           artifact-ids: '16479051603'
           run-id: '48691825562'
           github-token: ${{ github.token }}
           path: evidence/second/admin
+          merge-multiple: true
       - uses: actions/download-artifact@v4
         with:
           artifact-ids: '16479001656'
           run-id: '48691825562'
           github-token: ${{ github.token }}
           path: evidence/second/support
+          merge-multiple: true
       - name: Compare all scope files, ordered jobs and payloads
         run: python pipeline/performance-preview/compare.py inventory evidence/first evidence/second
   reports:
