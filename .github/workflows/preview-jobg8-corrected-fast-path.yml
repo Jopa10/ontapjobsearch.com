@@ -64,6 +64,8 @@ jobs:
           git config user.email "preview@example.invalid"
           git add -u
           git add pipeline/scripts/jobg8_cross_family_salary_review.py
+          # These are locally generated decision reports, not raw feed files.
+          git add pipeline/output-admin-service/registered-category-decision-report.csv pipeline/output-admin-service/registered-category-selection-summary.csv
           git commit -m 'Local-only first corrected selection snapshot'
           git status --porcelain
       - name: Rebuild real master review and evaluate unchanged safety guard
