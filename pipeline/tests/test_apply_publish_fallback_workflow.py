@@ -19,7 +19,7 @@ class ApplyPublishFallbackWorkflowTest(unittest.TestCase):
         script = section.split("        run: |\n", 1)[1].split("\n      - name:", 1)[0]
         script = "\n".join(line[10:] for line in script.splitlines())
         tail = 'shared_publish=false' + script.split('shared_publish=false', 1)[1]
-        tail = tail.split('private_alert_started_epoch=', 1)[0] + '\nfi\n'
+        tail = tail.split('deployment_run_id="$LAST_RUN_ID"', 1)[0] + '\nfi\n'
         for failure in ("nhs", "shared verified pages"):
             with self.subTest(failure=failure), tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
