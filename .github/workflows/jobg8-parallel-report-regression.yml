@@ -7,8 +7,10 @@ on:
       - .github/workflows/jobg8-parallel-report-regression.yml
       - pipeline/scripts/jobg8_parallel_reports.py
       - pipeline/tests/test_jobg8_parallel_reports.py
+      - pipeline/tests/test_apply_publish_fallback_workflow.py
   pull_request:
     paths:
+      - pipeline/tests/test_apply_publish_fallback_workflow.py
       - .github/workflows/run-full-jobg8-daily-process.yml
       - pipeline/scripts/jobg8_parallel_reports.py
       - pipeline/tests/test_jobg8_parallel_reports.py
