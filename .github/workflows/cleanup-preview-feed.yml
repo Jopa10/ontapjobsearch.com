@@ -1,0 +1,24 @@
+name: Remove temporary preview feed workbook
+on:
+  push:
+    branches: [preview/jobg8-publication-performance]
+    paths: [.github/workflows/cleanup-preview-feed.yml]
+permissions:
+  actions: write
+  contents: read
+jobs:
+  remove-exact-preview-artifact:
+    if: github.ref == 'refs/heads/preview/jobg8-publication-performance'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify and remove only the temporary raw workbook artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          metadata="$(gh api "repos/$REPO/actions/artifacts/16540389014")"
+          printf '%s' "$metadata" | jq -e '.id == 16540389014 and .name == "validated-input" and .workflow_run.id == 48818484797' >/dev/null
+          gh api --method DELETE "repos/$REPO/actions/artifacts/16540389014"
+          echo "Removed temporary preview raw input artifact 16540389014."
