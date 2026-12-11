@@ -2,15 +2,87 @@
 
 review_date: 2026-12-11
 
-- Open Administrative & Clerical rows reviewed: 2081
+- Open Administrative & Clerical rows reviewed: 2086
 - Auto/remembered selected: 342
 - Selected HC Tier A: 180
 - Selected HC Tier B: 162
-- POSS awaiting decision: 1609
+- POSS awaiting decision: 1614
 - Excluded: 0
 - HARD_PASS: 130
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | — | Huyton, L36 3SD | £25760.00 to £27476.00 | Financial Management Assistant
+source_job_id: 5783907
+title: Financial Management Assistant
+employer: Mersey and West Lancashire Teaching Hospitals NHS Trust
+region: 
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9409-26-00100
+factual_fingerprint: f49a0357b196ee522091341f532209b39288a620d3c90d12a8d464e10d81996a
+---
+
+---
+action:
+POSS | NHS Jobs | West Midlands - Black Country | Wolverhampton, WV10 0QP | £49387.00 to £56515.00 | Digital Integration Specialist
+source_job_id: 5785544
+title: Digital Integration Specialist
+employer: The Royal Wolverhampton NHS Trust
+region: West Midlands - Black Country
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9225-26-00065
+factual_fingerprint: 9cf528e92ed8a36f9e9e57171aee03f7a66fe410ec1aedff9beffed435931f82
+---
+
+---
+action:
+POSS | NHS Jobs | — | Caerleon, NP18 3XQ | £26813.00 to £27890.00 | Commissioning Administrator
+source_job_id: 5785470
+title: Commissioning Administrator
+employer: Aneurin Bevan University Health Board
+region: 
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9040-26-00082
+factual_fingerprint: 941237b89a9af0a29f3627bad201c3a034ee4a776a6c1064864a0dfa86e213c2
+---
+
+---
+action:
+POSS | NHS Jobs | Essex | Basildon, SS16 5NL | £25760.00 | (**) Administration and Finance Assistant
+source_job_id: 5785550
+title: (**) Administration and Finance Assistant
+employer: Mid and South Essex NHS Foundation Trust
+region: Essex
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00306
+factual_fingerprint: 20ce54c5e8c3f3bca32455ce0dffef0274b3e8606bdbbd7cfd1b0c543e1cd4db
+---
+
+---
+action:
+POSS | NHS Jobs | Kent | Gravesend, DA11 0DG | £26618.00 | UTC Receptionist/Administrator
+source_job_id: 5785508
+title: UTC Receptionist/Administrator
+employer: Dartford and Gravesham NHS Trust
+region: Kent
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9252-26-00027
+factual_fingerprint: 5f81c046173a1442375b3a3afc8d4d4c1140493a4153fb3b08010167e51fb381
+---
+
+---
+action:
+POSS | NHS Jobs | — | Bodelwyddan, LL18 5UJ | £26813.00 to £27890.00 | Support Medical Secretary
+source_job_id: 5785528
+title: Support Medical Secretary
+employer: Betsi Cadwaladr University Health Board
+region: 
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00242
+factual_fingerprint: 311609c6d32eec9498ecfd85852b026654a6da7cfbe2b09af1cbc586dd40cbf4
+---
 
 ---
 action:
@@ -118,18 +190,6 @@ region: West Midlands - Coventry & Warwickshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5837-26-00000
 factual_fingerprint: 150000cb00c5103a8986d15bc4945a04efb8a4dcdc7d93d6ecc4c42d419e5e01
----
-
----
-action:
-POSS | NHS Jobs | — | Kings Lynn, PE30 4ET | £28392.00 to £31157.00 | Discharge Co-Ordinator
-source_job_id: 5785369
-title: Discharge Co-Ordinator
-employer: The Queen Elizabeth Hospital King's Lynn NHSFT
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9426-26-00037
-factual_fingerprint: 1c9e6f4af89030b9895e49d9d3ec72ac3b09c2dbef573db0f4252a382b5ef665
 ---
 
 ---
