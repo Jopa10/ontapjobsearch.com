@@ -79,7 +79,9 @@ export async function saveJobAlertSignupToNeon(
 ): Promise<{ userId: string; userEmailId: string; subscriberId: string; preferenceId: string; consentId: string; alertCount: number; unchanged: boolean }> {
   const url = requireAlertDatabase(env, signup.email);
   const db = pool || poolFor(url);
+  const connectStarted = performance.now();
   const client = await db.connect();
+  const connectedAt = performance.now();
   const email = signup.email.trim().toLowerCase();
   const emailKey = normalized(email);
   const createdAt = now().toISOString();
@@ -179,6 +181,7 @@ export async function saveJobAlertSignupToNeon(
     throw error;
   } finally {
     client.release();
+    console.info("Job alert Neon timing", { operation: "signup-save", connectMs: Math.round(connectedAt - connectStarted), transactionMs: Math.round(performance.now() - connectedAt), region: env.VERCEL_REGION || "unknown" });
   }
 }
 
@@ -235,7 +238,9 @@ export async function unsubscribeJobAlertInNeon(
   { env, pool, now = () => new Date() }: { env: Env; pool?: AlertDbPool; now?: () => Date },
 ): Promise<void> {
   const url = requireAlertDatabase(env, email);
+  const connectStarted = performance.now();
   const client = await (pool || poolFor(url)).connect();
+  const connectedAt = performance.now();
   const emailKey = normalized(email);
   try {
     await client.query("BEGIN");
@@ -282,6 +287,7 @@ export async function unsubscribeJobAlertInNeon(
     throw error;
   } finally {
     client.release();
+    console.info("Job alert Neon timing", { operation: "unsubscribe", connectMs: Math.round(connectedAt - connectStarted), transactionMs: Math.round(performance.now() - connectedAt), region: env.VERCEL_REGION || "unknown" });
   }
 }
 
@@ -290,7 +296,9 @@ export async function activateJobAlertSignupInNeon(
   { env, pool }: { env: Env; pool?: AlertDbPool },
 ): Promise<void> {
   const url = requireAlertDatabase(env, email);
+  const connectStarted = performance.now();
   const client = await (pool || poolFor(url)).connect();
+  const connectedAt = performance.now();
   const emailKey = normalized(email);
   try {
     await client.query("BEGIN");
@@ -309,6 +317,7 @@ export async function activateJobAlertSignupInNeon(
     throw error;
   } finally {
     client.release();
+    console.info("Job alert Neon timing", { operation: "signup-activate", connectMs: Math.round(connectedAt - connectStarted), transactionMs: Math.round(performance.now() - connectedAt), region: env.VERCEL_REGION || "unknown" });
   }
 }
 
