@@ -1,5 +1,6 @@
 {
   "date": "2026-12-11",
   "approval": "RUN_ISOLATED_PREVIEW",
-  "mode": "fast-path"
+  "mode": "fast-path",
+  "attempt": 2
 }
