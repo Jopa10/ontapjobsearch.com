@@ -149,7 +149,7 @@ def clean_json_row(row: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def run_live_registered_categories() -> int:
+def run_live_registered_categories(*, salary_holds: frozenset[str] = frozenset()) -> int:
     active = {
         (region, category)
         for region, category in live_slices()
@@ -209,6 +209,8 @@ def run_live_registered_categories() -> int:
             continue
 
         job_id = norm(row.get(admin.COL["job_id"]))
+        if job_id in salary_holds:
+            continue
         apply_url = norm(row.get(admin.COL["apply_url"]))
         raw_description = norm(row.get(admin.COL["description"]))
         if not job_id or not apply_url.lower().startswith("http") or not raw_description:

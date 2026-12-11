@@ -259,7 +259,7 @@ def campaign_key(region: str, employer: str, description: str, title: str) -> st
     return hashlib.sha1(basis.encode("utf-8")).hexdigest()[:16]
 
 
-def main() -> int:
+def main(*, salary_holds: frozenset[str] = frozenset()) -> int:
     active_regions = sorted(region for region, category in live_slices() if category == CATEGORY)
     if not active_regions:
         print("Customer Sales slices: none LIVE; nothing to generate")
@@ -289,6 +289,8 @@ def main() -> int:
         if region not in active:
             continue
         job_id = norm(row.get(COL["job_id"]))
+        if job_id in salary_holds:
+            continue
         title = norm(row.get(COL["title"]))
         apply_url = norm(row.get(COL["apply_url"]))
         raw_description = norm(row.get(COL["description"]))
