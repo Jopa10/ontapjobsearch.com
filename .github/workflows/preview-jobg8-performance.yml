@@ -71,6 +71,10 @@ jobs:
       - name: Compare all scope files, ordered jobs and payloads
         run: python pipeline/performance-preview/compare.py inventory evidence/first evidence/second
   reports:
+    permissions:
+      contents: read
+      actions: read
+      id-token: write
     needs: request
     if: needs.request.outputs.mode == 'duplicate' || needs.request.outputs.mode == 'coverage' || needs.request.outputs.mode == 'combined'
     runs-on: ubuntu-latest
@@ -89,7 +93,7 @@ jobs:
         if: needs.request.outputs.mode == matrix.stage || needs.request.outputs.mode == 'combined'
         uses: actions/checkout@v4
         with:
-          ref: b53fa08ebd7087d91c606f75303694af7576a26b
+          ref: 543f9403bd4fb5f0ff2fe7a4a3b44f65b01899a1
           path: replay
           persist-credentials: false
           fetch-depth: 0
@@ -97,23 +101,33 @@ jobs:
         if: needs.request.outputs.mode == matrix.stage || needs.request.outputs.mode == 'combined'
         uses: actions/checkout@v4
         with:
-          ref: c5911a3192f68ec5677e0b3e066dd10804bd1131
+          ref: f9366ea49084e05b4420d21cd415213fe9afb741
           path: reference
           persist-credentials: false
       - uses: actions/setup-python@v5
         if: needs.request.outputs.mode == matrix.stage || needs.request.outputs.mode == 'combined'
         with:
           python-version: '3.12'
-      - name: Restore checksum-pinned Friday archive (read only)
+      - name: Configure AWS archive access (preview read only operations)
+        if: needs.request.outputs.mode == matrix.stage || needs.request.outputs.mode == 'combined'
+        id: aws
+        continue-on-error: true
+        uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: arn:aws:iam::179402568934:role/OntapJobG8ArchiveGitHubRole
+          aws-region: eu-west-2
+      - name: Restore checksum-pinned Friday republication archive (read only)
         if: needs.request.outputs.mode == matrix.stage || needs.request.outputs.mode == 'combined'
         env:
           SAVED_URL: ${{ secrets.ONTAP_SAVED_FEED_URL }}
         working-directory: replay
         run: |
           set -euo pipefail
-          case "$SAVED_URL" in https://*) ;; *) echo 'A valid read-only Friday archive URL is required'; exit 1 ;; esac
-          curl --fail --silent --location --max-time 180 "$SAVED_URL" -o "$RUNNER_TEMP/friday.zip"
-          echo "4902f359d328329a9ce9c0f1b03aabeba5a85e0cf91cc366fa30f35f8dc32046  $RUNNER_TEMP/friday.zip" | sha256sum -c -
+          if ! aws s3api get-object --bucket ontap-jobg8-archive-179402568934-eu-west-2-an --key jobg8/raw/2026-12-11.zip "$RUNNER_TEMP/friday.zip" >/dev/null 2>&1; then
+            case "$SAVED_URL" in https://*) ;; *) echo 'A valid read-only Friday archive URL is required'; exit 1 ;; esac
+            curl --fail --silent --location --max-time 180 "$SAVED_URL" -o "$RUNNER_TEMP/friday.zip"
+          fi
+          echo "178d008a52e1fec2529fdd53c5a09ef4bb31abe2f0b64daf75e8a630879a1310  $RUNNER_TEMP/friday.zip" | sha256sum -c -
           python -m pip install pandas openpyxl
           rm -f pipeline/input/*.xlsx pipeline/input/*.xls pipeline/input/*.xlsm pipeline/input/*.csv
           python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/friday.zip" --output pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
