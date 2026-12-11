@@ -100,7 +100,8 @@ jobs:
       - name: Run coverage report independently
         if: matrix.stage == 'coverage'
         working-directory: pipeline
-        run: /usr/bin/time -f 'Coverage report wall seconds: %e' python -m scripts.assess_daily_family_coverage
+        run: |
+          /usr/bin/time -f 'Coverage report wall seconds: %e' python -m scripts.assess_daily_family_coverage
       - uses: actions/upload-artifact@v4
         if: matrix.stage == 'selection'
         with:
