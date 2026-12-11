@@ -26,7 +26,7 @@ jobs:
           from pathlib import Path
           r=json.loads(Path('pipeline/performance-preview/request.json').read_text())
           assert r['date']=='2026-12-11'
-          assert r['mode'] in ('fast-path','duplicate','coverage','combined')
+          assert r['mode'] in ('fast-path','guard','duplicate','coverage','combined')
           assert r['approval']=='RUN_ISOLATED_PREVIEW'
           with open(os.environ['GITHUB_OUTPUT'],'a') as f:
               f.write('mode='+r['mode']+'\n')
@@ -72,7 +72,7 @@ jobs:
         run: python pipeline/performance-preview/compare.py inventory evidence/first evidence/second
   reports:
     needs: request
-    if: needs.request.outputs.mode != 'fast-path'
+    if: needs.request.outputs.mode == 'duplicate' || needs.request.outputs.mode == 'coverage' || needs.request.outputs.mode == 'combined'
     runs-on: ubuntu-latest
     timeout-minutes: 70
     strategy:
@@ -134,3 +134,59 @@ jobs:
           set -euo pipefail
           (cd pipeline && /usr/bin/time -f 'Coverage report wall seconds: %e' python -m scripts.assess_daily_family_coverage)
           python ../harness/pipeline/performance-preview/compare.py reports ../reference/pipeline/reports-daily pipeline/reports-daily daily-family-coverage.csv daily-family-coverage-history.json
+
+  guard:
+    needs: request
+    if: needs.request.outputs.mode == 'guard'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: harness
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: c5911a3192f68ec5677e0b3e066dd10804bd1131
+          path: first
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: b5f34aa2e2cdfcce4916f2bea57d57e6b29d6b72
+          path: review
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unit-test fail-closed guard
+        working-directory: harness/pipeline/performance-preview
+        run: python -m unittest test_guard -v
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '16477255652'
+          run-id: '48681945028'
+          github-token: ${{ github.token }}
+          path: evidence/source
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '16476464467'
+          run-id: '48681945028'
+          github-token: ${{ github.token }}
+          path: evidence/first/admin
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '16477100878'
+          run-id: '48681945028'
+          github-token: ${{ github.token }}
+          path: evidence/first/support
+          merge-multiple: true
+      - name: Recreate Friday review plan locally
+        working-directory: review/pipeline
+        run: |
+          python -m review_hub.master_review apply --require-complete --write --unresolved-policy withhold --plan "$RUNNER_TEMP/friday-plan.json"
+          git diff --exit-code
+      - name: Evaluate no-op candidate against Friday historical receipt and full inventory
+        run: |
+          python harness/pipeline/performance-preview/guard.py --first first --review review --artifact evidence/first --source evidence/source/daily-source.json --plan "$RUNNER_TEMP/friday-plan.json"
