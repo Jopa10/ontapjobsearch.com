@@ -68,7 +68,7 @@ jobs:
             --recovery-reason "$RECOVERY_REASON" \
             --actor "$RECOVERY_ACTOR"
           if [ "$(grep '^should_run=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2)" = false ]; then
-            echo "::notice::This JobG8 UK daily cycle has already completed; skipping duplicate run."
+            echo "::notice::JobG8 cycle not eligible: UK time safeguard or already completed; skipping feed."
           fi
 
   run-full-jobg8-daily-process:

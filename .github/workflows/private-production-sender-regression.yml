@@ -10,6 +10,12 @@ on:
       - 'pipeline/scripts/read_neon_alert_preferences.mjs'
       - 'pipeline/scripts/record_neon_alert_sample.mjs'
       - 'pipeline/tests/test_send_cpc_job_alerts.py'
+      - 'pipeline/scripts/jobg8_daily_cycle.py'
+      - 'pipeline/tests/test_jobg8_daily_cycle.py'
+      - '.github/workflows/run-full-jobg8-daily-process.yml'
+      - '.github/workflows/ontap-daily-review.yml'
+      - '.github/workflows/publish-production-from-neon.yml'
+      - '.github/workflows/send-cpc-job-alerts.yml'
 permissions:
   contents: read
 jobs:
@@ -27,7 +33,9 @@ jobs:
           node-version: '22'
       - name: Run sender unit tests without Production credentials
         working-directory: pipeline
-        run: python -m unittest discover -s tests -p 'test_send_cpc_job_alerts.py' -v
+        run: |
+          python -m unittest discover -s tests -p 'test_send_cpc_job_alerts.py' -v
+          python -m unittest tests.test_jobg8_daily_cycle -v
       - name: Check Neon helper syntax
         run: |
           node --check pipeline/scripts/record_neon_alert_sample.mjs
@@ -50,6 +58,15 @@ jobs:
           script = step['run']
           assert 'time.sleep(max(0,' in script
           assert 'workflow_run' not in workflow['on'], 'Single explicit dispatch avoids duplicate windows'
+          assert 'valid_morning_marker' in script
+          assert any('eligible_deployment' in s.get('run', '') for s in workflow['jobs']['private-alert']['steps'])
+          live = yaml.load(Path('.github/workflows/send-cpc-job-alerts.yml').read_text(), Loader=yaml.BaseLoader)
+          assert live['on']['workflow_dispatch']['inputs']['deployment_run_id']['required'] == 'true'
+          for step in live['jobs']['send']['steps']:
+              for embedded in re.findall(r"python - <<'PY'\n(.*?)\nPY", step.get('run', ''), re.S):
+                  compile(embedded, 'live-alert', 'exec')
+          assert any('eligible_deployment' in s.get('run', '') for s in live['jobs']['send']['steps'])
+          assert any('valid_morning_marker' in s.get('run', '') for s in live['jobs']['send']['steps'])
           publisher = yaml.load(Path('.github/workflows/apply-publish-ontap-daily-review.yml').read_text(), Loader=yaml.BaseLoader)
           runs = '\n'.join(s.get('run', '') for job in publisher['jobs'].values() for s in job.get('steps', []))
           assert 'gh workflow run send-private-cpc-job-alerts.yml --ref main -f "deployment_run_id=$deployment_run_id" -f mode=start_one_hour_window' in runs

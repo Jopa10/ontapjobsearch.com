@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
-from datetime import datetime
+from datetime import datetime, time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -38,6 +38,35 @@ def resolve_cycle(event_name: str, schedule: str, requested_cycle: str, now: dat
     return "morning" if now.hour < 12 else "evening"
 
 
+def morning_time_allowed(now: datetime) -> bool:
+    """A schedule label alone cannot establish that the UK day is ready."""
+    return now.astimezone(LONDON).time() >= time(7, 30)
+
+
+def valid_morning_marker(state: dict, date: str) -> bool:
+    marker = state["completed_cycles"].get(date, {}).get("morning")
+    if not marker:
+        return False
+    at = london_now(marker["completed_at"])
+    return at.date().isoformat() == date and morning_time_allowed(at)
+
+
+def eligible_deployment(run: dict, now: datetime) -> bool:
+    """An overnight receipt remains ineligible even when checked later."""
+    now = now.astimezone(LONDON)
+    created = london_now(run["createdAt"].replace("Z", "+00:00"))
+    return (
+        run.get("name") == "Deploy Ontap production after publish"
+        and run.get("headBranch") == "main"
+        and run.get("status") == "completed"
+        and run.get("conclusion") == "success"
+        and created.date() == now.date()
+        and morning_time_allowed(created)
+        and morning_time_allowed(now)
+        and created <= now
+    )
+
+
 def load_state(path: Path) -> dict:
     if not path.exists():
         return {"schema_version": 1, "completed_cycles": {}}
@@ -52,6 +81,8 @@ def completed(state: dict, date: str, cycle: str) -> bool:
     # A successful same-day expanded-feed changeover replaces the evening retry.
     if cycle == "evening" and "changeover" in day_cycles:
         return True
+    if cycle == "morning":
+        return valid_morning_marker(state, date)
     return cycle in day_cycles
 
 
@@ -97,6 +128,12 @@ def main() -> None:
         recoveries = state.setdefault("recovery_runs", {})
         should_run = args.run_id not in recoveries
         print(f"Manual recovery requested by {args.actor}: {reason}")
+
+    if not morning_time_allowed(now):
+        print(f"UK time safeguard: {cycle} not permitted at {now.isoformat()}")
+        if args.command == "mark":
+            raise SystemExit("Cannot mark a premature cycle complete")
+        should_run = False
 
     if args.command == "mark":
         if not args.run_id:

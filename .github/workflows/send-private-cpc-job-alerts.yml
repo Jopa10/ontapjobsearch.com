@@ -75,15 +75,15 @@ jobs:
             run_id="$(gh run list --workflow deploy-vercel-after-publish.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')"
           fi
           [[ "$run_id" =~ ^[0-9]+$ ]] || { echo "::error::No valid deployment run."; exit 1; }
-          gh run view "$run_id" --json name,headBranch,conclusion,status > "$RUNNER_TEMP/private-alert-deployment.json"
+          gh run view "$run_id" --json name,headBranch,conclusion,status,createdAt > "$RUNNER_TEMP/private-alert-deployment.json"
           python - <<'PY'
-          import json, os
+          import json, os, sys
           from pathlib import Path
+          sys.path.insert(0, str(Path("private-runner").resolve()))
+          from pipeline.scripts.jobg8_daily_cycle import eligible_deployment, london_now
           run = json.loads((Path(os.environ["RUNNER_TEMP"]) / "private-alert-deployment.json").read_text())
-          if (run.get("name") != "Deploy Ontap production after publish"
-                  or run.get("headBranch") != "main" or run.get("conclusion") != "success"
-                  or run.get("status") != "completed"):
-              raise SystemExit("Private alerts require a completed successful production deployment on main")
+          if not eligible_deployment(run, london_now()):
+              raise SystemExit("UK time safeguard: alerts require today\u2019s successful Production deployment initiated at or after 07:30 UK")
           PY
           gh run download "$run_id" --name verified-production-sha --dir "$RUNNER_TEMP/private-alert-receipt"
           python - <<'PY'
@@ -100,7 +100,7 @@ jobs:
               raise SystemExit("Production moved since this receipt; no email sent")
           with open(os.environ["GITHUB_OUTPUT"], "a") as out:
               out.write(f"sha={sha}\n")
-              out.write(f"date={datetime.datetime.now(datetime.timezone.utc).date().isoformat()}\n")
+              out.write(f"date={datetime.datetime.now(__import__("zoneinfo").ZoneInfo("Europe/London")).date().isoformat()}\n")
           print("Verified live inventory:", sha)
           PY
       - name: Read exact deployed job inventory
@@ -133,6 +133,10 @@ jobs:
           python - <<'PY'
           import json, os, pathlib, subprocess, sys, urllib.request
           date = os.environ["REPORT_DATE"]
+          sys.path.insert(0, str(pathlib.Path("private-runner").resolve()))
+          from pipeline.scripts.jobg8_daily_cycle import valid_morning_marker, load_state
+          if not valid_morning_marker(load_state(pathlib.Path("published-inputs/pipeline/reports-daily/jobg8-daily-cycle-state.json")), date):
+              raise SystemExit("UK time safeguard: deployed inventory has no valid morning feed receipt")
           report = pathlib.Path(f"published-inputs/pipeline/reports-daily/newly-published-jobs-{date}.csv")
           if not report.is_file():
               raise SystemExit("Today's report is absent from deployed inventory; no old report sent")

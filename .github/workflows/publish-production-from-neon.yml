@@ -52,6 +52,10 @@ jobs:
           CONFIRM: ${{ inputs.confirm_production_publish }}
         run: |
           set -euo pipefail
+          if [[ "$(TZ=Europe/London date +%H%M)" < "0730" ]]; then
+            echo "::error::UK time safeguard: no daily Production deployment before 07:30."
+            exit 1
+          fi
           if [ "$CONFIRM" != "PUBLISH_FROM_NEON" ]; then
             echo "::error::Choose PUBLISH_FROM_NEON to run this Production publish."
             exit 1

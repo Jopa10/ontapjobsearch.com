@@ -58,17 +58,28 @@ jobs:
           ]
           if len(matches) > 1:
               raise SystemExit(f"JobG8 run ID {run_id} appears in multiple completed cycles")
+          from pipeline.scripts.jobg8_daily_cycle import london_now, morning_time_allowed
           cycle = matches[0][1] if matches else "unknown"
+          if matches:
+              at = london_now(state["completed_cycles"][matches[0][0]][cycle]["completed_at"])
+              if not morning_time_allowed(at) or at.date() != london_now().date():
+                  cycle = "unknown"
+          else:
+              recovery = state.get("recovery_runs", {}).get(run_id)
+              if recovery and recovery["date"] == london_now().date().isoformat() and morning_time_allowed(london_now(recovery["completed_at"])):
+                  cycle = "recovery"
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
               output.write(f"cycle={cycle}\n")
           print(f"Source JobG8 run {run_id} maps to cycle {cycle}")
           PY
 
       - name: Build unified review
+        if: github.event_name == 'workflow_dispatch' || steps.cycle.outputs.cycle != 'unknown'
         working-directory: pipeline
         run: python -m review_hub.master_review build
 
       - name: Verify review-only isolation
+        if: github.event_name == 'workflow_dispatch' || steps.cycle.outputs.cycle != 'unknown'
         run: |
           set -euo pipefail
           test -s pipeline/reviews/daily/ontap-daily-review.md
@@ -80,6 +91,7 @@ jobs:
           fi
 
       - name: Commit one daily review file
+        if: github.event_name == 'workflow_dispatch' || steps.cycle.outputs.cycle != 'unknown'
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -103,6 +115,7 @@ jobs:
           exit 1
 
       - name: Email daily review
+        if: github.event_name == 'workflow_dispatch' || steps.cycle.outputs.cycle != 'unknown'
         working-directory: pipeline
         env:
           ONTAP_REVIEW_EMAIL_TO: ${{ secrets.ONTAP_REVIEW_EMAIL_TO }}
@@ -132,6 +145,7 @@ jobs:
           fi
 
       - name: Workflow summary
+        if: github.event_name == 'workflow_dispatch' || steps.cycle.outputs.cycle != 'unknown'
         run: |
           {
             echo "## Ontap daily review ready"
