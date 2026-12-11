@@ -44,6 +44,14 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
+          uk_hhmm="$(TZ=Europe/London date +%H%M)"
+          earliest=0730
+          if [ "$EVENT_NAME" = "schedule" ]; then earliest=1145; fi
+          if [[ "$uk_hhmm" < "$earliest" ]]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "skip_reason=UK time safeguard: premature publication skipped ($uk_hhmm before $earliest)." >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$APPROVAL" = "PUBLISH" ]; then
             echo "skip=false" >> "$GITHUB_OUTPUT"
             echo "unresolved_policy=quarantine" >> "$GITHUB_OUTPUT"
@@ -88,7 +96,7 @@ jobs:
 
           london = ZoneInfo("Europe/London")
           today = dt.datetime.now(london).date()
-          start_of_day = dt.datetime.combine(today, dt.time.min, tzinfo=london)
+          start_of_day = dt.datetime.combine(today, dt.time(7, 30), tzinfo=london)
 
           def parse_time(value):
               return dt.datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(london)
@@ -517,7 +525,7 @@ jobs:
               echo "- Private alert window dispatch failed after deployment $deployment_run_id." >> "$GITHUB_STEP_SUMMARY"
             fi
             cpc_alert_started_epoch="$(date -u +%s)"
-            if gh workflow run send-cpc-job-alerts.yml --ref main -f "report_date=$(date -u +%Y-%m-%d)"; then
+            if gh workflow run send-cpc-job-alerts.yml --ref main -f "report_date=$(TZ=Europe/London date +%Y-%m-%d)" -f "deployment_run_id=$deployment_run_id"; then
               if wait_for_dispatched_run "send-cpc-job-alerts.yml" "$cpc_alert_started_epoch"; then
                 echo "CPC job-alert delivery workflow completed after production deployment."
               else
@@ -570,10 +578,15 @@ jobs:
         if: steps.mode.outputs.skip == 'true'
         env:
           PRODUCTION_RUN_URL: ${{ steps.mode.outputs.production_run_url }}
+          SKIP_REASON: ${{ steps.mode.outputs.skip_reason }}
         run: |
           {
             echo "## Ontap 11:45 publication safety net"
             echo
-            echo "Verified pages and a successful Production deployment already cover today's latest completed JobG8 cycle."
+            if [ -n "$SKIP_REASON" ]; then
+              echo "$SKIP_REASON"
+            else
+              echo "Verified pages and a successful Production deployment already cover today's latest completed JobG8 cycle."
+            fi
             printf 'Production run: %s\n' "$PRODUCTION_RUN_URL"
           } >> "$GITHUB_STEP_SUMMARY"
