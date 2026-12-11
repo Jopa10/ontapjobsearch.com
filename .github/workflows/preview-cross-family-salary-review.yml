@@ -22,7 +22,7 @@ jobs:
         working-directory: pipeline
         run: |
           python -m unittest tests.test_jobg8_cross_family_salary_review -v
-          python -m pytest tests -q -k 'salary or finance_accounts or legal_assistant or hr_recruitment or marketing_pipeline or customer_sales or persistent_jobg8_review' --maxfail=1
+          python -m pytest tests -q -k 'salary or finance_accounts or legal_assistant or hr_recruitment or marketing_pipeline or customer_sales or persistent_jobg8_review'
       - uses: actions/checkout@v4
         with:
           ref: 543f9403bd4fb5f0ff2fe7a4a3b44f65b01899a1
