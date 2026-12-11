@@ -1,0 +1,132 @@
+name: Preview JobG8 publication performance
+on:
+  push:
+    branches: [preview/jobg8-publication-performance]
+    paths: [pipeline/performance-preview/request.json]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: jobg8-performance-preview-only
+  cancel-in-progress: false
+jobs:
+  request:
+    if: github.ref == 'refs/heads/preview/jobg8-publication-performance'
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.request.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: request
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          r=json.loads(Path('pipeline/performance-preview/request.json').read_text())
+          assert r['date']=='2026-12-11'
+          assert r['mode'] in ('fast-path','duplicate','coverage','combined')
+          assert r['approval']=='RUN_ISOLATED_PREVIEW'
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              f.write('mode='+r['mode']+'\n')
+          PY
+  fast-path:
+    needs: request
+    if: needs.request.outputs.mode == 'fast-path' || needs.request.outputs.mode == 'combined'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '16476464467'
+          run-id: '48681945028'
+          github-token: ${{ github.token }}
+          path: evidence/first/admin
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '16477100878'
+          run-id: '48681945028'
+          github-token: ${{ github.token }}
+          path: evidence/first/support
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '16479051603'
+          run-id: '48691825562'
+          github-token: ${{ github.token }}
+          path: evidence/second/admin
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: '16479001656'
+          run-id: '48691825562'
+          github-token: ${{ github.token }}
+          path: evidence/second/support
+      - name: Compare all scope files, ordered jobs and payloads
+        run: python pipeline/performance-preview/compare.py inventory evidence/first evidence/second
+  reports:
+    needs: request
+    if: needs.request.outputs.mode != 'fast-path'
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        stage: [duplicate, coverage]
+    steps:
+      - name: Check out isolated benchmark code
+        uses: actions/checkout@v4
+        with:
+          path: harness
+          persist-credentials: false
+      - name: Check out exact pre-selection Friday state
+        if: needs.request.outputs.mode == matrix.stage || needs.request.outputs.mode == 'combined'
+        uses: actions/checkout@v4
+        with:
+          ref: b53fa08ebd7087d91c606f75303694af7576a26b
+          path: replay
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Check out Friday reference reports
+        if: needs.request.outputs.mode == matrix.stage || needs.request.outputs.mode == 'combined'
+        uses: actions/checkout@v4
+        with:
+          ref: c5911a3192f68ec5677e0b3e066dd10804bd1131
+          path: reference
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        if: needs.request.outputs.mode == matrix.stage || needs.request.outputs.mode == 'combined'
+        with:
+          python-version: '3.12'
+      - name: Restore checksum-pinned Friday archive (read only)
+        if: needs.request.outputs.mode == matrix.stage || needs.request.outputs.mode == 'combined'
+        env:
+          SAVED_URL: ${{ secrets.ONTAP_SAVED_FEED_URL }}
+        working-directory: replay
+        run: |
+          set -euo pipefail
+          case "$SAVED_URL" in https://*) ;; *) echo 'A valid read-only Friday archive URL is required'; exit 1 ;; esac
+          curl --fail --silent --location --max-time 180 "$SAVED_URL" -o "$RUNNER_TEMP/friday.zip"
+          echo "4902f359d328329a9ce9c0f1b03aabeba5a85e0cf91cc366fa30f35f8dc32046  $RUNNER_TEMP/friday.zip" | sha256sum -c -
+          python -m pip install pandas openpyxl
+          rm -f pipeline/input/*.xlsx pipeline/input/*.xls pipeline/input/*.xlsm pipeline/input/*.csv
+          python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/friday.zip" --output pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
+          python pipeline/scripts/validate_jobg8_feed_health.py --input pipeline/input/jobg8.xlsx
+          rm -f "$RUNNER_TEMP/friday.zip"
+      - name: Benchmark independent duplicate report
+        if: matrix.stage == 'duplicate' && (needs.request.outputs.mode == 'duplicate' || needs.request.outputs.mode == 'combined')
+        working-directory: replay
+        run: |
+          set -euo pipefail
+          (cd pipeline && python -m unittest discover -s tests -p 'test_report_jobg8_potential_duplicates.py' -v)
+          /usr/bin/time -f 'Duplicate report wall seconds: %e' python pipeline/scripts/report_jobg8_potential_duplicates.py --input pipeline/input/jobg8.xlsx --output pipeline/reports-daily/potential-jobg8-duplicates.csv
+          python ../harness/pipeline/performance-preview/compare.py reports ../reference/pipeline/reports-daily pipeline/reports-daily potential-jobg8-duplicates.csv
+      - name: Benchmark coverage before selection changes durable review state
+        if: matrix.stage == 'coverage' && (needs.request.outputs.mode == 'coverage' || needs.request.outputs.mode == 'combined')
+        working-directory: replay
+        run: |
+          set -euo pipefail
+          (cd pipeline && /usr/bin/time -f 'Coverage report wall seconds: %e' python -m scripts.assess_daily_family_coverage)
+          python ../harness/pipeline/performance-preview/compare.py reports ../reference/pipeline/reports-daily pipeline/reports-daily daily-family-coverage.csv daily-family-coverage-history.json
