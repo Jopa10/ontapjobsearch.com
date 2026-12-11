@@ -10,7 +10,8 @@ from zoneinfo import ZoneInfo
 
 LONDON = ZoneInfo("Europe/London")
 CYCLES = {"morning", "evening", "changeover"}
-SCHEDULE_CYCLES = {"30 7 * * *": "morning", "30 15 * * *": "evening"}
+# Retain the former cron label for delayed events created before the change.
+SCHEDULE_CYCLES = {"45 7 * * *": "morning", "30 7 * * *": "morning", "30 15 * * *": "evening"}
 DEFAULT_STATE_PATH = Path("pipeline/reports-daily/jobg8-daily-cycle-state.json")
 
 
@@ -41,6 +42,12 @@ def resolve_cycle(event_name: str, schedule: str, requested_cycle: str, now: dat
 def morning_time_allowed(now: datetime) -> bool:
     """A schedule label alone cannot establish that the UK day is ready."""
     return now.astimezone(LONDON).time() >= time(7, 30)
+
+
+def cycle_time_allowed(event_name: str, cycle: str, now: datetime) -> bool:
+    if event_name == "schedule" and cycle == "morning":
+        return now.astimezone(LONDON).time() >= time(7, 45)
+    return morning_time_allowed(now)
 
 
 def valid_morning_marker(state: dict, date: str) -> bool:
@@ -129,7 +136,7 @@ def main() -> None:
         should_run = args.run_id not in recoveries
         print(f"Manual recovery requested by {args.actor}: {reason}")
 
-    if not morning_time_allowed(now):
+    if not cycle_time_allowed(args.event_name, cycle, now):
         print(f"UK time safeguard: {cycle} not permitted at {now.isoformat()}")
         if args.command == "mark":
             raise SystemExit("Cannot mark a premature cycle complete")
