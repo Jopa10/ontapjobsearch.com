@@ -116,4 +116,25 @@ if __name__ == "__main__":
     allowed, reason = evaluate(expected, current, plan, new)
     print(f"Friday candidate: {allowed}; {reason}; {len(new)} scopes; {plan['withheld']} held review items")
     if not allowed:
+        import csv
+        from collections import Counter
+        held = {w["source_job_id"] for w in plan["withheld_jobs"] if w["source"] == "jobg8"}
+        matches = {}
+        for scope, jobs in new.items():
+            for job in jobs:
+                if job["source"] == "JobG8" and str(job["job_id"]) in held:
+                    matches.setdefault(str(job["job_id"]), []).append(scope)
+        print(f"DIAGNOSTIC: {len(matches)} unique held IDs present in {sum(map(len,matches.values()))} inventory rows")
+        for filename in ("decision-report-admin-service.csv", "decision-report-support-worker.csv"):
+            path = a.review / "pipeline/reports-daily" / filename
+            with path.open(encoding="utf-8-sig", newline="") as handle:
+                records = [r for r in csv.DictReader(handle) if r.get("job_id") in matches]
+            keys = ("decision", "selector_outcome", "selection_status", "manual_override", "manual_select")
+            print(filename, "status combinations:", dict(Counter(tuple(r.get(k,"") for k in keys) for r in records)))
+            for jid in sorted(matches)[:15]:
+                print("DIAGNOSTIC", jid, "scopes:", matches[jid], "decision rows:", [{k:r.get(k,"") for k in ("region","title","reason",*keys)} for r in records if r.get("job_id")==jid])
+        for filename in ("service-admin-review.csv","support-worker-review.csv"):
+            with (a.review/"pipeline/reviews/jobg8"/filename).open(encoding="utf-8-sig",newline="") as handle:
+                records=[r for r in csv.DictReader(handle) if r.get("job_id") in matches]
+            print(filename, "review states:", dict(Counter(r["decision"] for r in records)))
         raise SystemExit("Guard refused Friday fixture; do not enable skip")
