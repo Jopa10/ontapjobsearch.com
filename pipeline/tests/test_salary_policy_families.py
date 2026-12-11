@@ -9,13 +9,14 @@ class SalaryPolicyFamilyTests(unittest.TestCase):
         cls.thresholds = load_salary_thresholds()
 
     def test_admin_service_has_new_non_london_and_london_points(self):
-        self.assertEqual(37_000, salary_threshold_for_region("Berkshire", self.thresholds, "admin_service"))
+        self.assertEqual(37_000, salary_threshold_for_region("North East", self.thresholds, "admin_service"))
+        self.assertEqual(42_000, salary_threshold_for_region("Berkshire", self.thresholds, "admin_service"))
         self.assertEqual(42_000, salary_threshold_for_region("London", self.thresholds, "admin_service"))
 
     def test_admin_service_jobs_through_new_points_pass_salary_review(self):
         outside_london = assess_salary(
             salary_min="32000", salary_max="36000", salary_period="Annual", salary_text="",
-            region="Berkshire", thresholds=self.thresholds, family="admin_service",
+            region="North East", thresholds=self.thresholds, family="admin_service",
         )
         london = assess_salary(
             salary_min="40000", salary_max="42000", salary_period="Annual", salary_text="",
