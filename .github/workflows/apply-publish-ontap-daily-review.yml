@@ -509,17 +509,12 @@ jobs:
               echo "::warning::Google Indexing API could not be dispatched; published jobs remain live and evening safety net remains available."
               echo "- Google Indexing API dispatch failed after deployment $deployment_run_id." >> "$GITHUB_STEP_SUMMARY"
             fi
-            private_alert_started_epoch="$(date -u +%s)"
-            if gh workflow run send-private-cpc-job-alerts.yml --ref main -f "deployment_run_id=$deployment_run_id"; then
-              if wait_for_dispatched_run "send-private-cpc-job-alerts.yml" "$private_alert_started_epoch"; then
-                echo "Private CPC alert check completed after verified deployment."
-              else
-                echo "::warning::Private CPC alert check failed; published jobs remain live."
-                echo "- Private CPC alert check failed after deployment $deployment_run_id; inspect Send private CPC job alerts after publish." >> "$GITHUB_STEP_SUMMARY"
-              fi
+            if gh workflow run send-private-cpc-job-alerts.yml --ref main -f "deployment_run_id=$deployment_run_id" -f mode=start_one_hour_window; then
+              echo "Dispatched private one-hour alert window after verified Production deployment $deployment_run_id."
+              echo "- Private alert window dispatched; delivery completes independently after the deadline." >> "$GITHUB_STEP_SUMMARY"
             else
-              echo "::warning::Private CPC alert check could not be dispatched; published jobs remain live."
-              echo "- Private CPC alert check could not be dispatched after deployment $deployment_run_id." >> "$GITHUB_STEP_SUMMARY"
+              echo "::warning::Private alert window could not be dispatched; published jobs remain live."
+              echo "- Private alert window dispatch failed after deployment $deployment_run_id." >> "$GITHUB_STEP_SUMMARY"
             fi
             cpc_alert_started_epoch="$(date -u +%s)"
             if gh workflow run send-cpc-job-alerts.yml --ref main -f "report_date=$(date -u +%Y-%m-%d)"; then
