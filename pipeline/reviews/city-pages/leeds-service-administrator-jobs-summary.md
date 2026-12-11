@@ -4,7 +4,7 @@
 - Live route: `/leeds/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 83
+- Effective included jobs: 84
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 83
-- automatic review: 44
-- automatic exclude: 71
-- effective include: 83
-- effective review: 44
-- effective exclude: 71
+- automatic include: 84
+- automatic review: 45
+- automatic exclude: 70
+- effective include: 84
+- effective review: 45
+- effective exclude: 70
 
-## INCLUDE (83)
+## INCLUDE (84)
 
 ---
 action: 
@@ -213,6 +213,18 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225899888
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bookkeeper
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2613573
 reason: Approved Leeds catchment.
 ---
 
@@ -1020,7 +1032,7 @@ job_id: nhs-5771638
 reason: Approved Leeds catchment.
 ---
 
-## REVIEW (44)
+## REVIEW (45)
 
 ---
 action: 
@@ -1378,7 +1390,7 @@ title: Marketing Specialist - Public Relations - Myton
 company: WM Morrisons - Company - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2574979
+job_id: jobg8-2614478
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1494,6 +1506,18 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Sales Ledger
+company: Axon Moore Group Ltd - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2613948
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Ledger Clerk
 company: IPS Finance - Agency - Permanent
 location: Yorkshire
@@ -1550,7 +1574,7 @@ job_id: nhs-5775752
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
-## EXCLUDE (71)
+## EXCLUDE (70)
 
 ---
 action: 
@@ -2173,18 +2197,6 @@ company: Kingdom People - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-2581483
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Assistant
-company: IPS Group - Agency - Permanent
-location: Wakefield
-source: JobG8
-job_id: jobg8-2578561
 reason: Separate employment market.
 ---
 

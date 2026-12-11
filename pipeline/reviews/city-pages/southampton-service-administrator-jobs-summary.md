@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 121
-- automatic exclude: 52
+- automatic review: 120
+- automatic exclude: 51
 - effective include: 12
-- effective review: 121
-- effective exclude: 52
+- effective review: 120
+- effective exclude: 51
 
 ## INCLUDE (12)
 
@@ -168,7 +168,7 @@ job_id: nhs-5774199
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (121)
+## REVIEW (120)
 
 ---
 action: 
@@ -1458,18 +1458,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Service Administrator / Coster
-company: Scania (Great Britain) Limited - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2592677
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Service Advisor
 company: Silcom Recruitment Limited - Agency - Permanent
 location: Hampshire
@@ -1622,7 +1610,7 @@ job_id: jobg8-23643_225900062
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (52)
+## EXCLUDE (51)
 
 ---
 action: 
@@ -1801,18 +1789,6 @@ company: SLR Recruitment - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225915222
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Business Support Administrator
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Portsmouth, PO1 2GJ
-source: NHS Jobs
-job_id: nhs-5760729
 reason: Separate employment market.
 ---
 

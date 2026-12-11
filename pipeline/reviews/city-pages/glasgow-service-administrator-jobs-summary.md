@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 46
+- Effective included jobs: 47
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 46
+- automatic include: 47
 - automatic review: 4
 - automatic exclude: 0
-- effective include: 46
+- effective include: 47
 - effective review: 4
 - effective exclude: 0
 
-## INCLUDE (46)
+## INCLUDE (47)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Anderson Knight - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225759314
+reason: Approved conservative Glasgow launch catchment.
+---
 
 ---
 action: 

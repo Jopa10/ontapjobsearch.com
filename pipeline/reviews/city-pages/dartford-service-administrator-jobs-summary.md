@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 103
+- automatic review: 102
 - automatic exclude: 34
 - effective include: 9
-- effective review: 103
+- effective review: 102
 - effective exclude: 34
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: nhs-5744526
 reason: Exact approved Dartford workplace.
 ---
 
-## REVIEW (103)
+## REVIEW (102)
 
 ---
 action: 
@@ -539,18 +539,6 @@ company: Tate - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225835861
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor- Awaab's Law Specialist
-company: MMP Consultancy - Agency - Contract
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225854617
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 

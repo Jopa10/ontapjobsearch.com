@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 191
+- automatic review: 193
 - automatic exclude: 0
 - effective include: 4
-- effective review: 191
+- effective review: 193
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-108420135
 reason: Exact approved Farnham workplace.
 ---
 
-## REVIEW (191)
+## REVIEW (193)
 
 ---
 action: 
@@ -431,6 +431,30 @@ company: Pertemps Crawley Perms - Agency - Temporary
 location: Redhill
 source: JobG8
 job_id: jobg8-23643_225849881
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Royal Surrey NHS Foundation Trust
+location: Leatherhead, KT22 7AD
+source: NHS Jobs
+job_id: nhs-5781505
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Royal Surrey NHS Foundation Trust
+location: Redhill, RH1 1TA
+source: NHS Jobs
+job_id: nhs-5782369
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1146,18 +1170,6 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Family Support Coordinator
-company: Home-Start Guildford - Agency - Permanent
-location: Guildford
-source: JobG8
-job_id: jobg8-2583355
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Administrator
 company: Howett Thorpe - Agency - Contract
 location: Guildford
@@ -1195,6 +1207,18 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
+company: CMA Recruitment Group - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-2613899
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
 company: Howett Thorpe - Agency - Permanent
 location: Guildford
 source: JobG8
@@ -1219,6 +1243,18 @@ action:
 decision: review
 automatic_decision: review
 title: FInance Assistant
+company: Huntress - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-2613470
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: FInance Assistant
 company: Huntress - Crawley - Agency - Permanent
 location: Surrey
 source: JobG8
@@ -1235,18 +1271,6 @@ company: Pertemps Crawley Perms - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225903493
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Pertemps Crawley Perms 304 - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-2581227
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 64
+- automatic review: 66
 - automatic exclude: 0
 - effective include: 14
-- effective review: 64
+- effective review: 66
 - effective exclude: 0
 
 ## INCLUDE (14)
@@ -192,7 +192,7 @@ job_id: jobg8-23643_225855447
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (64)
+## REVIEW (66)
 
 ---
 action: 
@@ -354,11 +354,35 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Business Support Administrator
+company: Devon Partnership NHS Trust
+location: Newton Abbot, TQ12 4PH
+source: NHS Jobs
+job_id: nhs-5784511
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Clinical Administrator
 company: Hospiscare
 location: Tiverton, EX16 6BL
 source: NHS Jobs
 job_id: nhs-5767844
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Clinical Administrator
+company: Northam Surgery
+location: Devon, EX39 1AZ
+source: NHS Jobs
+job_id: nhs-5785312
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

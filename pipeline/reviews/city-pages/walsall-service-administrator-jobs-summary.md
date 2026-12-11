@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 59
+- automatic review: 58
 - automatic exclude: 0
 - effective include: 8
-- effective review: 59
+- effective review: 58
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225919221
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (59)
+## REVIEW (58)
 
 ---
 action: 
@@ -228,18 +228,6 @@ location: Kingswinford
 source: JobG8
 job_id: jobg8-23643_225876173
 reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: The Royal Wolverhampton NHS Trust
-location: Wolverhampton, WV10 9RU
-source: NHS Jobs
-job_id: nhs-5765234
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -426,18 +414,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Finance Officer
-company: Windsor Academy Trust
-location: Halesowen
-source: Teaching Vacancies
-job_id: teaching-vacancies-finance-officer-windsor-academy-trust
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: HR Administrator
 company: Doocey Group - Agency - Permanent
 location: Tipton
@@ -480,6 +456,18 @@ location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225845326
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medicines Administrator
+company: NHS Black Country Integrated Care Board
+location: Wolverhampton, WV1 1SH, Birmingham, B1 1TT
+source: NHS Jobs
+job_id: nhs-5784425
+reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
 ---
 
 ---

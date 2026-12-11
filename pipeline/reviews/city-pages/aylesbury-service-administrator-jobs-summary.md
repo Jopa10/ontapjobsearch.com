@@ -4,7 +4,7 @@
 - Live route: `/aylesbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 86
+- automatic include: 7
+- automatic review: 87
 - automatic exclude: 0
-- effective include: 8
-- effective review: 86
+- effective include: 7
+- effective review: 87
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -108,19 +108,7 @@ job_id: jobg8-23643_225842810
 reason: Exact approved Aylesbury workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: School Administrator Part Time
-company: Oakley Church of England Combined School
-location: Aylesbury
-source: Teaching Vacancies
-job_id: teaching-vacancies-school-administrator-part-time-oakley-church-of-england-combined-school
-reason: Exact approved Aylesbury workplace.
----
-
-## REVIEW (86)
+## REVIEW (87)
 
 ---
 action: 
@@ -623,6 +611,18 @@ company: MFK Recruitment - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225776201
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Assistant
+company: The Perfume Shop - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2613639
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 119
+- automatic review: 118
 - automatic exclude: 0
 - effective include: 0
-- effective review: 119
+- effective review: 118
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (119)
+## REVIEW (118)
 
 ---
 action: 
@@ -59,18 +59,6 @@ company: Si Recruitment - Agency - Permanent
 location: North Shields
 source: JobG8
 job_id: jobg8-2577374
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-108440152
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 

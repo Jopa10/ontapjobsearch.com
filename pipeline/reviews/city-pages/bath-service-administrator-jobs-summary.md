@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 61
+- automatic review: 65
 - automatic exclude: 0
 - effective include: 5
-- effective review: 61
+- effective review: 65
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225909310
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (61)
+## REVIEW (65)
 
 ---
 action: 
@@ -107,6 +107,18 @@ company: MDE Consultants Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225918556
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-2613393
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -203,6 +215,18 @@ company: Cross Recruit - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225921264
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Client Support Administrator
+company: Titan Wealth Holdings Limited - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-2613865
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -498,6 +522,18 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
+title: Medical Administrator
+company: The Old School Surgery
+location: Bristol, BS16 1QY
+source: NHS Jobs
+job_id: nhs-5784491
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Mortgage Administrator
 company: Walker and Sloan Ltd - Agency - Permanent
 location: Bristol
@@ -623,6 +659,18 @@ company: Hays Business Support - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225890900
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Project Assistant
+company: Riverside Group - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-2613688
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 18
-- automatic review: 18
+- automatic review: 19
 - automatic exclude: 21
 - effective include: 18
-- effective review: 18
+- effective review: 19
 - effective exclude: 21
 
 ## INCLUDE (18)
@@ -240,7 +240,7 @@ job_id: nhs-5769215
 reason: Approved York catchment.
 ---
 
-## REVIEW (18)
+## REVIEW (19)
 
 ---
 action: 
@@ -251,6 +251,18 @@ company: Castle Employment - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-23643_225892946
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant/ MTD Specialist
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Richmond
+source: JobG8
+job_id: jobg8-2611062
 reason: No approved York catchment rule matched; local review required.
 ---
 

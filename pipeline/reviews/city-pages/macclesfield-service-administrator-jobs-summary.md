@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 22
+- automatic review: 21
 - automatic exclude: 0
 - effective include: 3
-- effective review: 22
+- effective review: 21
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225921152
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (22)
+## REVIEW (21)
 
 ---
 action: 
@@ -275,18 +275,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Crewe
 source: JobG8
 job_id: jobg8-2373099
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Kenmore Medical Centre
-location: Wilmslow, SK9 1PA
-source: NHS Jobs
-job_id: nhs-5705068
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

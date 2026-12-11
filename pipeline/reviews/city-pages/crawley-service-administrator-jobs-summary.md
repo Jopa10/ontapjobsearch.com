@@ -702,6 +702,18 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
+title: Finance Assistant (Accounts Payable)
+company: Harvey John - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2611038
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Freelance PR Specialist / Journalist - Press & Media
 company: H2O Recruitment Services Ltd - Agency - Permanent
 location: Sussex
@@ -1099,18 +1111,6 @@ action:
 decision: review
 automatic_decision: review
 title: Sales Administrator
-company: Hamptons - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2459645
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
 company: Travail Employment Group - Agency - Permanent
 location: Sussex
 source: JobG8
@@ -1400,6 +1400,18 @@ reason: The stated workplace belongs outside the approved Crawley employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Conveyancing Secretary
+company: JS Legal Recruitment Ltd - Agency - Permanent
+location: Hastings
+source: JobG8
+job_id: jobg8-2613891
+reason: The stated workplace belongs outside the approved Crawley employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Credit Controller
 company: Alexander Lloyd - Agency - Temporary
 location: Brighton
@@ -1465,18 +1477,6 @@ company: Liberty HR Recruitment - Agency - Permanent
 location: Chichester
 source: JobG8
 job_id: jobg8-23643_225916453
-reason: The stated workplace belongs outside the approved Crawley employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: HR Coordinator
-company: Liberty Recruitment Group - Agency - Permanent
-location: Chichester
-source: JobG8
-job_id: jobg8-108442078
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

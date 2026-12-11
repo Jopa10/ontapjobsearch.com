@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 141
+- Effective included jobs: 139
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 141
-- automatic review: 35
+- automatic include: 139
+- automatic review: 36
 - automatic exclude: 4
-- effective include: 141
-- effective review: 35
+- effective include: 139
+- effective review: 36
 - effective exclude: 4
 
-## INCLUDE (141)
+## INCLUDE (139)
 
 ---
 action: 
@@ -525,18 +525,6 @@ company: Adecco - Agency - Temporary
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225843182
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Services Coordinator
-company: MSI Reproductive Choices UK - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-2605408
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1192,18 +1180,6 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Project Coordinator - Luxury Goods
-company: UK Staffing Group Limited - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225876963
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Purchase Ledger Assistant
 company: Hays Accounts and Finance - Agency - Permanent
 location: Manchester
@@ -1716,7 +1692,7 @@ job_id: jobg8-2608417
 reason: Approved conservative Manchester launch catchment.
 ---
 
-## REVIEW (35)
+## REVIEW (36)
 
 ---
 action: 
@@ -2112,6 +2088,18 @@ location: Lancashire
 source: JobG8
 job_id: jobg8-2578010
 reason: No approved Manchester catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Team Administrator
+company: Greater Manchester Mental Health NHS Foundation Trust
+location: Prestwich, M25 3BL
+source: NHS Jobs
+job_id: nhs-5781896
+reason: Broad regional location; review before Manchester inclusion.
 ---
 
 ---

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 18
+- automatic review: 19
 - automatic exclude: 33
 - effective include: 6
-- effective review: 18
+- effective review: 19
 - effective exclude: 33
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: jobg8-2471566
 reason: Exact approved Harrogate workplace.
 ---
 
-## REVIEW (18)
+## REVIEW (19)
 
 ---
 action: 
@@ -107,6 +107,18 @@ company: Castle Employment - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-23643_225892946
+reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant/ MTD Specialist
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Richmond
+source: JobG8
+job_id: jobg8-2611062
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 

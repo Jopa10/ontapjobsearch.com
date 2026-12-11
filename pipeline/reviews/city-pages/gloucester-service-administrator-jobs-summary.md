@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 62
+- automatic review: 61
 - automatic exclude: 0
 - effective include: 13
-- effective review: 62
+- effective review: 61
 - effective exclude: 0
 
 ## INCLUDE (13)
@@ -180,7 +180,7 @@ job_id: jobg8-23643_225857784
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (62)
+## REVIEW (61)
 
 ---
 action: 
@@ -236,21 +236,9 @@ decision: review
 automatic_decision: review
 title: Accounts Assistant
 company: Forest Peoples Programme - Agency - Permanent
-location: Gloucestershire
+location: Moreton-In-Marsh
 source: JobG8
 job_id: jobg8-2605414
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: HELEN FALLON CONSULTING LTD - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2469825
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

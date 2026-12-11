@@ -52,6 +52,18 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Administrator / Customer Services Professional
+company: Colbern Limited - Agency - Contract
+location: Cardiff
+source: JobG8
+job_id: jobg8-23643_225857828
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Bank Imaging Administrator
 company: Spire Healthcare - Company - Contract
 location: Cardiff
@@ -249,18 +261,6 @@ company: Momentum Security Recruitment - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225908421
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Test Administrator (TIMSS) - Wales - Fully Remote
-company: Pearson Plc - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-2606197
 reason: Approved conservative Cardiff launch catchment.
 ---
 

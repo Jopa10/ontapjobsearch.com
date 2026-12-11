@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 36
+- Effective included jobs: 35
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 36
+- automatic include: 35
 - automatic review: 14
 - automatic exclude: 0
-- effective include: 36
+- effective include: 35
 - effective review: 14
 - effective exclude: 0
 
-## INCLUDE (36)
+## INCLUDE (35)
 
 ---
 action: 
@@ -189,18 +189,6 @@ company: Round Peg Solutions - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225876297
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Scania (Great Britain) Limited - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-2586052
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -522,6 +510,18 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Administrator
+company: The Roxton Practice
+location: Immingham, DN40 1JW, Grimsby, DN329SW
+source: NHS Jobs
+job_id: nhs-5785123
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Bookkeeper and Office Administrator
 company: Blusource - Agency - Permanent
 location: Louth
@@ -539,18 +539,6 @@ company: Blusource Professional Services Ltd - Agency - Permanent
 location: Louth
 source: JobG8
 job_id: jobg8-23643_225906368
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Outwood Academy Brumby
-location: Scunthorpe
-source: Teaching Vacancies
-job_id: teaching-vacancies-finance-assistant-outwood-academy-brumby-scunthorpe-north-lincolnshire
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

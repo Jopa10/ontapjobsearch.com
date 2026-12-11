@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 105
+- automatic review: 108
 - automatic exclude: 0
 - effective include: 4
-- effective review: 105
+- effective review: 108
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225856063
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (105)
+## REVIEW (108)
 
 ---
 action: 
@@ -1122,6 +1122,18 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
+title: Part Time Receptionist
+company: Kings Langley Surgery
+location: Kings Langley, WD4 8ET, Hemel Hempstead, HP3 0HG
+source: NHS Jobs
+job_id: nhs-5785146
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Time Telesales Executive - school hours
 company: Scarlet Selection - Agency - Permanent
 location: Hitchin
@@ -1242,6 +1254,18 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
+title: Safeguarding Administrator
+company: YMCA Chiltern Group - Agency - Permanent
+location: Hertfordshire
+source: JobG8
+job_id: jobg8-2613743
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Administrator
 company: HR Dept (Recruitment Agency) - Agency - Permanent
 location: Hertfordshire
@@ -1259,6 +1283,18 @@ company: Barco Sales - Agency - Permanent
 location: Welwyn Garden City
 source: JobG8
 job_id: jobg8-23643_225873196
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Ledger Assistant
+company: Think Accountancy and Finance - Agency - Permanent
+location: Kings Langley
+source: JobG8
+job_id: jobg8-2613885
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

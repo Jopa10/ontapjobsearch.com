@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 15
 - automatic review: 23
-- automatic exclude: 47
+- automatic exclude: 48
 - effective include: 15
 - effective review: 23
-- effective exclude: 47
+- effective exclude: 48
 
 ## INCLUDE (15)
 
@@ -482,7 +482,7 @@ job_id: jobg8-23643_225913514
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (47)
+## EXCLUDE (48)
 
 ---
 action: 
@@ -548,6 +548,18 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Bid Coordinator
+company: Ridge & Partners LLP - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-108393361
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Oxfordshire
@@ -565,18 +577,6 @@ company: Diocese of Oxford - Agency - Contract
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225919124
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Communications Assistant
-company: Not For Profit People - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2605428
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -745,6 +745,18 @@ company: Experience Oxfordshire - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-2507462
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Assistant
+company: Robert Half - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2613660
 reason: Broad county location; not Oxford-city evidence.
 ---
 

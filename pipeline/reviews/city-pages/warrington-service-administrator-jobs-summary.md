@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 22
-- automatic review: 9
+- automatic review: 10
 - automatic exclude: 5
 - effective include: 22
-- effective review: 9
+- effective review: 10
 - effective exclude: 5
 
 ## INCLUDE (22)
@@ -288,7 +288,7 @@ job_id: jobg8-23643_225856922
 reason: Approved conservative Warrington launch catchment.
 ---
 
-## REVIEW (9)
+## REVIEW (10)
 
 ---
 action: 
@@ -335,6 +335,18 @@ company: Reed - Agency - Permanent
 location: Cheshire
 source: JobG8
 job_id: jobg8-2580654
+reason: No approved Warrington catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Analytics
+company: Reed - Agency - Permanent
+location: Cheshire
+source: JobG8
+job_id: jobg8-2613526
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 

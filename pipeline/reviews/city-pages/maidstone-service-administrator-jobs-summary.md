@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 137
+- automatic review: 136
 - automatic exclude: 0
 - effective include: 9
-- effective review: 137
+- effective review: 136
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-23643_224608378
 reason: Exact approved Maidstone workplace.
 ---
 
-## REVIEW (137)
+## REVIEW (136)
 
 ---
 action: 
@@ -695,18 +695,6 @@ company: Office Angels - Agency - Contract
 location: Dartford
 source: JobG8
 job_id: jobg8-23643_225852784
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor- Awaab's Law Specialist
-company: MMP Consultancy - Agency - Contract
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225854617
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 17
-- automatic review: 61
+- automatic review: 63
 - automatic exclude: 0
 - effective include: 17
-- effective review: 61
+- effective review: 63
 - effective exclude: 0
 
 ## INCLUDE (17)
@@ -228,7 +228,7 @@ job_id: jobg8-23643_225925937
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (61)
+## REVIEW (63)
 
 ---
 action: 
@@ -379,6 +379,18 @@ action:
 decision: review
 automatic_decision: review
 title: Business Support Administrator
+company: Devon Partnership NHS Trust
+location: Newton Abbot, TQ12 4PH
+source: NHS Jobs
+job_id: nhs-5784511
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Support Administrator
 company: Randstad Delivery - Agency - Contract
 location: Plymouth
 source: JobG8
@@ -407,6 +419,18 @@ company: Hospiscare
 location: Tiverton, EX16 6BL
 source: NHS Jobs
 job_id: nhs-5767844
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Clinical Administrator
+company: Northam Surgery
+location: Devon, EX39 1AZ
+source: NHS Jobs
+job_id: nhs-5785312
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

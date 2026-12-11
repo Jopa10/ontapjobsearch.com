@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 4
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
+- automatic include: 4
 - automatic review: 19
 - automatic exclude: 0
-- effective include: 5
+- effective include: 4
 - effective review: 19
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (4)
 
 ---
 action: 
@@ -69,18 +69,6 @@ company: Altrincham Medical Practice
 location: Altrincham, WA14 2DD
 source: NHS Jobs
 job_id: nhs-5764977
-reason: Exact approved Altrincham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Trust Finance Officer - Term Time plus 1 week
-company: Achieve And Learn Trust
-location: Altrincham
-source: Teaching Vacancies
-job_id: teaching-vacancies-trust-finance-officer-term-time-plus-1-week
 reason: Exact approved Altrincham workplace.
 ---
 

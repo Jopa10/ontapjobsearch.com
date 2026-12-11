@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 116
+- automatic review: 115
 - automatic exclude: 0
 - effective include: 3
-- effective review: 116
+- effective review: 115
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225831279
 reason: Exact approved Sunderland workplace.
 ---
 
-## REVIEW (116)
+## REVIEW (115)
 
 ---
 action: 
@@ -95,18 +95,6 @@ company: Si Recruitment - Agency - Permanent
 location: North Shields
 source: JobG8
 job_id: jobg8-2577374
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-108440152
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

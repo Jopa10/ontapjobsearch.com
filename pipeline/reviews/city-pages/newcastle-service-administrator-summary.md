@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 24
-- automatic review: 62
+- automatic review: 61
 - automatic exclude: 33
 - effective include: 24
-- effective review: 62
+- effective review: 61
 - effective exclude: 33
 
 ## INCLUDE (24)
@@ -312,7 +312,7 @@ job_id: jobg8-23643_225921327
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (62)
+## REVIEW (61)
 
 ---
 action: 
@@ -348,18 +348,6 @@ location: North Shields
 source: JobG8
 job_id: jobg8-2577374
 reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-108440152
-reason: Broad location; review before city inclusion.
 ---
 
 ---

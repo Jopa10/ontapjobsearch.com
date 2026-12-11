@@ -1242,18 +1242,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Senior Business Development Executive
-company: VIQU IT Recruitment - Agency - Permanent
-location: Leamington Spa
-source: JobG8
-job_id: jobg8-108398761
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Senior Marketing Executive
 company: TalentTech Recruitment Ltd - Agency - Permanent
 location: Warwickshire
@@ -1379,6 +1367,18 @@ company: Qualify Nation Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2606744
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Volunteer Co-ordinator
+company: Barnardos - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2613735
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

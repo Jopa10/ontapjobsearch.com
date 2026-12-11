@@ -4,7 +4,7 @@
 - Live route: `/portsmouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 19
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
-- automatic review: 166
+- automatic include: 18
+- automatic review: 165
 - automatic exclude: 0
-- effective include: 19
-- effective review: 166
+- effective include: 18
+- effective review: 165
 - effective exclude: 0
 
-## INCLUDE (19)
+## INCLUDE (18)
 
 ---
 action: 
@@ -117,18 +117,6 @@ company: SLR Recruitment - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225915222
-reason: Exact approved Portsmouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Business Support Administrator
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Portsmouth, PO1 2GJ
-source: NHS Jobs
-job_id: nhs-5760729
 reason: Exact approved Portsmouth workplace.
 ---
 
@@ -252,7 +240,7 @@ job_id: jobg8-23643_225856938
 reason: Exact approved Portsmouth workplace.
 ---
 
-## REVIEW (166)
+## REVIEW (165)
 
 ---
 action: 
@@ -2015,18 +2003,6 @@ company: Berry Recruitment - Agency - Permanent
 location: Gosport
 source: JobG8
 job_id: jobg8-23643_225915739
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Administrator / Coster
-company: Scania (Great Britain) Limited - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2592677
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 

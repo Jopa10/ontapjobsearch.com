@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 34
+- automatic review: 35
 - automatic exclude: 0
 - effective include: 7
-- effective review: 34
+- effective review: 35
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225666476
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (34)
+## REVIEW (35)
 
 ---
 action: 
@@ -227,6 +227,18 @@ company: Morson Edge - Agency - Contract
 location: Shropshire
 source: JobG8
 job_id: jobg8-23643_225926242
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Brand Manager
+company: Muller UK & Ireland - Company - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-2614342
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

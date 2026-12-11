@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 175
+- automatic review: 173
 - automatic exclude: 0
 - effective include: 10
-- effective review: 175
+- effective review: 173
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-2538203
 reason: Exact approved Basingstoke workplace.
 ---
 
-## REVIEW (175)
+## REVIEW (173)
 
 ---
 action: 
@@ -527,18 +527,6 @@ company: SLR Recruitment - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225915222
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support Administrator
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Portsmouth, PO1 2GJ
-source: NHS Jobs
-job_id: nhs-5760729
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -2003,18 +1991,6 @@ company: Berry Recruitment - Agency - Permanent
 location: Gosport
 source: JobG8
 job_id: jobg8-23643_225915739
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Administrator / Coster
-company: Scania (Great Britain) Limited - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2592677
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 

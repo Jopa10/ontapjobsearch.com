@@ -1304,18 +1304,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Senior Business Development Executive
-company: VIQU IT Recruitment - Agency - Permanent
-location: Leamington Spa
-source: JobG8
-job_id: jobg8-108398761
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Senior Marketing Executive
 company: TalentTech Recruitment Ltd - Agency - Permanent
 location: Warwickshire
@@ -1393,5 +1381,17 @@ company: Qualify Nation Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2606744
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Volunteer Co-ordinator
+company: Barnardos - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2613735
 reason: Separate employment market.
 ---

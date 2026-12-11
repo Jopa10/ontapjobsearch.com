@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 19
-- automatic review: 83
+- automatic review: 82
 - automatic exclude: 0
 - effective include: 19
-- effective review: 83
+- effective review: 82
 - effective exclude: 0
 
 ## INCLUDE (19)
@@ -252,7 +252,7 @@ job_id: nhs-5782140
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (83)
+## REVIEW (82)
 
 ---
 action: 
@@ -1211,18 +1211,6 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Coalville
 source: JobG8
 job_id: jobg8-23643_225887161
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary HR Administrator
-company: Triumph - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-108444600
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

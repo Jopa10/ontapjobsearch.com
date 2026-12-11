@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 49
+- Effective included jobs: 53
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 49
+- automatic include: 53
 - automatic review: 12
 - automatic exclude: 5
-- effective include: 49
+- effective include: 53
 - effective review: 12
 - effective exclude: 5
 
-## INCLUDE (49)
+## INCLUDE (53)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: MDE Consultants Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225918556
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-2613393
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -105,6 +117,18 @@ company: Cross Recruit - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225921264
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Client Support Administrator
+company: Titan Wealth Holdings Limited - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-2613865
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -364,6 +388,18 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Medical Administrator
+company: The Old School Surgery
+location: Bristol, BS16 1QY
+source: NHS Jobs
+job_id: nhs-5784491
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Mortgage Administrator
 company: Walker and Sloan Ltd - Agency - Permanent
 location: Bristol
@@ -441,6 +477,18 @@ company: Hays Business Support - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225890900
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Project Assistant
+company: Riverside Group - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-2613688
 reason: Approved conservative Bristol launch catchment.
 ---
 

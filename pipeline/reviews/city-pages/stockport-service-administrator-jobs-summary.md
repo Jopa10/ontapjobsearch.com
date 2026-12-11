@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 17
+- automatic review: 16
 - automatic exclude: 0
 - effective include: 7
-- effective review: 17
+- effective review: 16
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225850411
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (17)
+## REVIEW (16)
 
 ---
 action: 
@@ -299,18 +299,6 @@ company: Tradewind Recruitment - Agency - Temporary
 location: Tameside
 source: JobG8
 job_id: jobg8-23643_225890040
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trust Finance Officer - Term Time plus 1 week
-company: Achieve And Learn Trust
-location: Altrincham
-source: Teaching Vacancies
-job_id: teaching-vacancies-trust-finance-officer-term-time-plus-1-week
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 36
+- automatic review: 34
 - automatic exclude: 0
 - effective include: 9
-- effective review: 36
+- effective review: 34
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: nhs-5775399
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (36)
+## REVIEW (34)
 
 ---
 action: 
@@ -143,18 +143,6 @@ company: Malmesbury Park Primary School
 location: Bournemouth
 source: Teaching Vacancies
 job_id: teaching-vacancies-261201b-administrator
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Team Jobs - Commercial - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225858635
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -335,18 +323,6 @@ company: Two Six Recruitment Limited - Agency - Permanent
 location: Bournemouth
 source: JobG8
 job_id: jobg8-2562545
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Coordinator (Nights)
-company: Team Jobs - Commercial - Agency - Temporary
-location: Bournemouth
-source: JobG8
-job_id: jobg8-23643_225894575
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

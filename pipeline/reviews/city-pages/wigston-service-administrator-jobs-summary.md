@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 102
+- automatic review: 101
 - automatic exclude: 0
 - effective include: 0
-- effective review: 102
+- effective review: 101
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (102)
+## REVIEW (101)
 
 ---
 action: 
@@ -1211,18 +1211,6 @@ company: Leicestershire Partnership NHS Trust
 location: Leicester, LE3 1HN
 source: NHS Jobs
 job_id: nhs-5782140
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary HR Administrator
-company: Triumph - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-108444600
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

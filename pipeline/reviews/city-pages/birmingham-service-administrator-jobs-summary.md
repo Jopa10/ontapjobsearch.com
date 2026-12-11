@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 107
+- Effective included jobs: 105
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 107
-- automatic review: 9
+- automatic include: 105
+- automatic review: 8
 - automatic exclude: 6
-- effective include: 107
-- effective review: 9
+- effective include: 105
+- effective review: 8
 - effective exclude: 6
 
-## INCLUDE (107)
+## INCLUDE (105)
 
 ---
 action: 
@@ -225,18 +225,6 @@ company: Carbon 60 - Agency - Contract
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225912365
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator / Customer Advisor
-company: Colbern Limited - Agency - Contract
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225877675
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -669,18 +657,6 @@ company: Reed - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2594076
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: GP Receptionist & Administrator
-company: Shah Zaman Surgery
-location: Birmingham, B35 7QX
-source: NHS Jobs
-job_id: nhs-5737931
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1308,31 +1284,7 @@ job_id: jobg8-2606740
 reason: Approved conservative Birmingham launch catchment.
 ---
 
-## REVIEW (9)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
-company: The Royal Sutton School
-location: Sutton Coldfield
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-the-royal-sutton-school-sutton-coldfield-west-midlands
-reason: No approved Birmingham catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant - Attendance
-company: The Arthur Terry School
-location: Sutton Coldfield
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-attendance-the-arthur-terry-school
-reason: No approved Birmingham catchment rule matched; local review required.
----
+## REVIEW (8)
 
 ---
 action: 
@@ -1379,6 +1331,18 @@ company: Think Recruitment - Agency - Temporary
 location: Shirley
 source: JobG8
 job_id: jobg8-23643_225864104
+reason: No approved Birmingham catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Digital Content & Community Engagement Lead
+company: Little Hearts Matter - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2613766
 reason: No approved Birmingham catchment rule matched; local review required.
 ---
 

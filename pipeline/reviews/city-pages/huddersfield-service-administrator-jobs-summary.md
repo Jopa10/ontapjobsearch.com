@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 20
-- automatic review: 43
+- automatic review: 44
 - automatic exclude: 135
 - effective include: 20
-- effective review: 43
+- effective review: 44
 - effective exclude: 135
 
 ## INCLUDE (20)
@@ -264,7 +264,7 @@ job_id: jobg8-23643_225919168
 reason: Approved Huddersfield catchment.
 ---
 
-## REVIEW (43)
+## REVIEW (44)
 
 ---
 action: 
@@ -610,7 +610,7 @@ title: Marketing Specialist - Public Relations - Myton
 company: WM Morrisons - Company - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2574979
+job_id: jobg8-2614478
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
@@ -719,6 +719,18 @@ company: Avant Homes Ltd - Agency - Permanent
 location: Wetherby
 source: JobG8
 job_id: jobg8-108392828
+reason: No approved Huddersfield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Ledger
+company: Axon Moore Group Ltd - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2613948
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
@@ -1141,6 +1153,18 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225899888
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bookkeeper
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2613573
 reason: Separate employment market.
 ---
 
@@ -2077,18 +2101,6 @@ company: Sharp Consultancy - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2578934
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Assistant
-company: IPS Group - Agency - Permanent
-location: Wakefield
-source: JobG8
-job_id: jobg8-2578561
 reason: Separate employment market.
 ---
 

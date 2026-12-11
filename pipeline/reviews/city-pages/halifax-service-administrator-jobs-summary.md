@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 41
+- automatic review: 42
 - automatic exclude: 148
 - effective include: 9
-- effective review: 41
+- effective review: 42
 - effective exclude: 148
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-2610030
 reason: Exact approved Halifax workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (42)
 
 ---
 action: 
@@ -454,7 +454,7 @@ title: Marketing Specialist - Public Relations - Myton
 company: WM Morrisons - Company - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2574979
+job_id: jobg8-2614478
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -563,6 +563,18 @@ company: Avant Homes Ltd - Agency - Permanent
 location: Wetherby
 source: JobG8
 job_id: jobg8-108392828
+reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Ledger
+company: Axon Moore Group Ltd - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2613948
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -1009,6 +1021,18 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225899888
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bookkeeper
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2613573
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -2005,18 +2029,6 @@ company: Sharp Consultancy - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2578934
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Assistant
-company: IPS Group - Agency - Permanent
-location: Wakefield
-source: JobG8
-job_id: jobg8-2578561
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 

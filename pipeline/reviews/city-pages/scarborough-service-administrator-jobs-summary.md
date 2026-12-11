@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 53
+- automatic review: 54
 - automatic exclude: 0
 - effective include: 4
-- effective review: 53
+- effective review: 54
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: nhs-5777645
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (53)
+## REVIEW (54)
 
 ---
 action: 
@@ -143,6 +143,18 @@ company: Si Recruitment - Agency - Permanent
 location: Northallerton
 source: JobG8
 job_id: jobg8-2462442
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant/ MTD Specialist
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Richmond
+source: JobG8
+job_id: jobg8-2611062
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

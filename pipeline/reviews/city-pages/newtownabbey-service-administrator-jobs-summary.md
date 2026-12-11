@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 12
+- automatic review: 10
 - automatic exclude: 0
 - effective include: 0
-- effective review: 12
+- effective review: 10
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (12)
+## REVIEW (10)
 
 ---
 action: 
@@ -131,30 +131,6 @@ company: Fieldfisher - Agency - Permanent
 location: Belfast
 source: JobG8
 job_id: jobg8-2567489
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Test Administrator (TIMSS) - Northern Ireland - Fully Remote
-company: Pearson Plc - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-2606201
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Test Administrator (TIMSS) - Northern Ireland - Fully Remote
-company: Pearson Plc - Agency - Permanent
-location: Newry
-source: JobG8
-job_id: jobg8-2606204
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

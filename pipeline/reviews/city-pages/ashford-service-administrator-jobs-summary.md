@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 142
+- automatic review: 141
 - automatic exclude: 0
 - effective include: 4
-- effective review: 142
+- effective review: 141
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225852348
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (142)
+## REVIEW (141)
 
 ---
 action: 
@@ -659,18 +659,6 @@ company: Office Angels - Agency - Contract
 location: Dartford
 source: JobG8
 job_id: jobg8-23643_225852784
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor- Awaab's Law Specialist
-company: MMP Consultancy - Agency - Contract
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225854617
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
