@@ -2,5 +2,17 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "git": {
     "deploymentEnabled": false
+  },
+  "functions": {
+    "app/api/job-alerts/route.ts": {
+      "regions": [
+        "lhr1"
+      ]
+    },
+    "app/api/job-alerts/unsubscribe/route.ts": {
+      "regions": [
+        "lhr1"
+      ]
+    }
   }
 }
