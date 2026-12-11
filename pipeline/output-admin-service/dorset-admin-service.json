@@ -109,31 +109,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225858635",
-    "title": "Administrator",
-    "company": "Team Jobs - Commercial - Agency - Permanent",
-    "location": "Dorset",
-    "region": "Dorset",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "28000",
-    "salary_max": "30000",
-    "salary_text": "£28000 - £30000 per year",
-    "posted_date": "",
-    "description": "Administrator\nSalary: 28,000- 30,000 per year\nFull-time Early finish on Fridays\n\nAre you an organised Administrator with a background in construction or solar? We're looking for someone proactive and reliable to support a busy team in the energy sector.\n\nThe role\n- Provide day-to-day administrative support to the team.\n- Maintain accurate records, update systems and manage documentation.\n- Handle telephone and email enquiries professionally.\n- Assist with scheduling, project paperwork and general office tasks.\n- Liaise with colleagues, customers and suppliers to keep work moving smoothly.\n\nAbout you\n- Previous administration experience within construction or solar.\n- Strong organisational skills and attention to detail.\n- Confident communication skills and a helpful approach.\n- Comfortable using Microsoft Office and learning new systems.\n- Able to prioritise tasks and work independently.\n\nWhat's on offer\n- 28,000- 30,000 annual salary.\n- Full-time hours with an early finish every Friday.\n\nInterested? Apply with your CV today.\n\nTJCOM",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?BLJDB6rXdtPKPawlh7hmPL%2bVeHYTSxxmk",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Team Jobs - Commercial",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225859639",
     "title": "Service Advisor (Automotive)",
     "company": "Rise Technical Recruitment - Agency - Permanent",
@@ -759,31 +734,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225894575",
-    "title": "Operations Coordinator (Nights)",
-    "company": "Team Jobs - Commercial - Agency - Temporary",
-    "location": "Dorset",
-    "region": "Dorset",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Temporary",
-    "salary_min": "16.14",
-    "salary_max": "16.14",
-    "salary_text": "£16.14 per hour",
-    "posted_date": "",
-    "description": "Night Operations Coordinator\n\nLocation: Bournemouth, near Bournemouth Airport\nSalary: 16.14 per hour\nHours: 4 on, 4 off shift pattern, including weekends and bank holidays\nWorking Hours: Between 6:30pm - 8:30am\nJob Type: Full-Time, Permanent\n\nTeamJobs are recruiting on behalf of our client for a Night Operations Coordinator to join a busy and fast-paced operations team.\n\nThis is an excellent opportunity for an organised and proactive individual who enjoys problem-solving, coordinating people and managing multiple tasks in a time-sensitive environment. Working as part of a dedicated operations centre, you will play a key role in ensuring service requests are handled efficiently and engineers are deployed effectively.\n\nThe Role\n\nAs a Night Operations Coordinator, you will be responsible for managing incoming faults, coordinating engineer attendance and maintaining accurate system updates to ensure excellent service delivery.\n\nKey Responsibilities\n- Answer incoming calls from engineers, contractors, customers and third parties.\n- Log and update service requests using internal systems.\n- Allocate jobs to engineers based on location, skill set and priority.\n- Monitor and manage shared email inboxes.\n- Ensure urgent faults are escalated and attended within agreed timescales.\n- Update systems with job progress, closures and exceptions.\n- Monitor outstanding tasks and ensure all information is accurate and up to date.\n- Complete reports and maintain operational records.\n- Provide detailed handovers between shifts.\n- Liaise with engineers, contractors and internal teams to resolve issues efficiently.\n\nAbout You\n\nWe're looking for someone who has:\n- Previous administration, scheduling or coordination experience.\n- Excellent organisational skills and attention to detail.\n- Strong communication skills, both verbal and written.\n- The ability to remain calm under pressure and manage a busy workload.\n- Confidence using Microsoft Office and learning new systems.\n- A proactive approach and strong problem-solving skills.\n- The ability to work independently and as part of a team.\n\nWhat's on Offer\n- Full training provided.\n- Hybrid working available after successful completion of training.\n- Friendly and supportive team environment.\n- Long-term career opportunities within a growing business.\n- A varied and fast-paced role where no two shifts are the same.\n\nPlease note: The first six months of training will be office-based. Applicants must have their own transport due to shift times and limited public transport availability.\n\nApply today!\n\nTJCOM",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?qqQnHHpb7CnBKhMqwsihq8wWqzm66KNEs",
-    "source": "JobG8",
-    "working_arrangement": "hybrid",
-    "working_arrangement_text": "Hybrid working",
-    "working_arrangement_evidence": "What's on Offer - Full training provided. - Hybrid working available after successful completion of training. - Friendly and supportive team environment. - Long-term career opportunities within a growing business. - A varied and fast-paced role where no two shifts are the same.",
-    "advertiser_name": "Team Jobs - Commercial",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Hourly",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "2594019",
     "title": "Business Operations Coordinator",
     "company": "Dovetail Recruitment Ltd - Agency - Permanent",
@@ -924,7 +874,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9152-26-00117",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9152-26-00117",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5775399",
@@ -942,7 +896,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9152-26-00097",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9152-26-00097",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5783646",
@@ -960,6 +918,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9405-26-00050",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9405-26-00050",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

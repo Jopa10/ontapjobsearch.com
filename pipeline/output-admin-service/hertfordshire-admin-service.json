@@ -1631,6 +1631,31 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "2613743",
+    "title": "Safeguarding Administrator",
+    "company": "YMCA Chiltern Group - Agency - Permanent",
+    "location": "Hertfordshire",
+    "region": "Hertfordshire",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£26,373 per year (FTE)",
+    "posted_date": "",
+    "description": "YMCA Chiltern Group is seeking an organised, proactive and conscientious Safeguarding Administrator to join its Central Services Team. The role will provide essential administrative and coordination support to the safeguarding function, helping to ensure that safeguarding processes are effective, records are accurate and information is appropriately maintained and managed.\n\nWhat you'll be doing\n\nWorking closely with the Safeguarding Quality and Practice Manager, the postholder will support day-to-day administration of safeguarding activity across the organisation. Typical responsibilities will include maintaining safeguarding records and databases, supporting the administration and tracking of safeguarding concerns and referrals, coordinating meetings, managing correspondence and providing general administrative support to the wider safeguarding teams.\n\nWhat we are looking for\n\nThe successful candidate will be highly organised, detail-focused and able to manage competing priorities whilst maintaining confidentiality and professionalism. They will demonstrate excellent communication and IT skills, a methodical approach to record keeping and the ability to work sensitively with confidential and sensitive information. We are looking for someone who is approachable, reliable, uses their initiative and understands the importance of accuracy, discretion and professional boundaries when working within a safeguarding environment. Previous experience in an administrative role is essential, with experience of safeguarding, social care, or a similar environment being advantageous.\n\nThis is a Permanent Part time role.\n\nHours per week: 20 hours\n\nWorking Pattern: Monday to Friday\n\nSalay: £26,373 FTE (£14,065.60 pro rata) + Benefits",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?8QJ4AeKfiXdlJcTZaMfH7CWYG6BC74xUx",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "YMCA Chiltern Group",
+    "advertiser_type": "Agency",
+    "work_pattern": "Part Time",
+    "salary_period": "Annual",
+    "posted_date_basis": ""
+  },
+  {
     "job_id": "23643_225843444",
     "title": "Supply Chain Coordinator",
     "company": "Tate - Agency - Permanent",
@@ -2021,7 +2046,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0300-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0300-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5769996",
@@ -2039,7 +2068,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9367-26-00039",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9367-26-00039",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5763680",
@@ -2057,7 +2090,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0525-26-00003",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0525-26-00003",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5740447",
@@ -2075,7 +2112,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00023",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00023",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5777014",
@@ -2093,7 +2134,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00207",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00207",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5747905",
@@ -2111,6 +2156,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5191-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5191-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

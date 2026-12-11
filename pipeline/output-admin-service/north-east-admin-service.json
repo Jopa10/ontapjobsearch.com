@@ -550,31 +550,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "108440152",
-    "title": "Accounts Assistant",
-    "company": "SI RECRUITMENT LIMITED - Agency - Permanent",
-    "location": "Tyne And Wear",
-    "region": "North East - Tyneside, Wearside & Northumberland",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "29000",
-    "salary_max": "29000",
-    "salary_text": "£29000 per year",
-    "posted_date": "",
-    "description": "Are you looking to join a friendly, independent accountancy practice where you'll be valued as part of a close-knit team? We're working with a well-established Accountancy Practice in Seaton Delaval that is looking to recruit an Accountant or Accounts Assistant due to continued growth. The practice works with a diverse portfolio of limited companies, sole traders, partnerships and subcontractors click apply for full job details",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?BLJDB6rXdtN3z10PNmpt1yI6%2fu4sLiR2k",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "SI RECRUITMENT LIMITED",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225859244",
     "title": "Finance Assistant",
     "company": "Bernicia - Agency - Permanent",
@@ -1490,7 +1465,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9263-26-00098",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9263-26-00098",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5770248",
@@ -1508,7 +1487,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-00091",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-00091",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5767545",
@@ -1526,7 +1509,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9319-26-00048",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9319-26-00048",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5763721",
@@ -1544,7 +1531,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9155-THAC-1226-07",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9155-THAC-1226-07",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5761737",
@@ -1562,7 +1553,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9263-26-00057",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9263-26-00057",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5760306",
@@ -1580,7 +1575,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2354-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2354-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5781727",
@@ -1598,7 +1597,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9319-26-00069",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9319-26-00069",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5769343",
@@ -1616,7 +1619,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0814-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0814-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5757279",
@@ -1634,7 +1641,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0557-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0557-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5751941",
@@ -1652,6 +1663,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3410-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3410-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

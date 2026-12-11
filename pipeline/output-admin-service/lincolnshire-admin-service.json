@@ -1,33 +1,5 @@
 [
   {
-    "job_id": "teaching-vacancies-finance-assistant-outwood-academy-brumby-scunthorpe-north-lincolnshire",
-    "title": "Finance Assistant",
-    "company": "Outwood Academy Brumby",
-    "location": "Scunthorpe",
-    "region": "Lincolnshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "['full time']",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£28,153 - £29,071 per annum. SCP 9 - 11",
-    "work_pattern": "",
-    "posted_date": "2026-11-27",
-    "closing_date": "2026-12-11",
-    "closing_datetime": "2026-12-11T09:00:00+00:00",
-    "summary": "Finance Assistant with Outwood Academy Brumby in Scunthorpe. ['full time']; £28,153 - £29,071 per annum. SCP 9 - 11.",
-    "description": "Outwood Academy Brumby is recruiting for this vacancy in Scunthorpe.\n\nThe advertised position is Finance Assistant.\n\nThe source lists the employment type as ['full time'].\n\nThe advertised salary or pay scale is £28,153 - £29,071 per annum. SCP 9 - 11.\n\nThe stated application deadline is 2026-12-11T09:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
-    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-outwood-academy-brumby-scunthorpe-north-lincolnshire?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
-    "source": "Teaching Vacancies",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Outwood Academy Brumby",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
     "job_id": "teaching-vacancies-administrator-the-pinchbeck-east-church-of-england-primary-academy",
     "title": "Administrator",
     "company": "The Pinchbeck East Church of England Primary Academy",
@@ -509,31 +481,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "2586052",
-    "title": "Customer Service Advisor",
-    "company": "Scania (Great Britain) Limited - Agency - Permanent",
-    "location": "Lincolnshire",
-    "region": "Lincolnshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£27,295 per year",
-    "posted_date": "",
-    "description": "Company description:\n\nScania Recrutiment Team\n\nJob description:\n\nCustomer Service Advisor - Grimsby Branch\n\nWorking Hours: Week 1: Mon - Fri, 07.00 - 15.30, Week 2: Mon - Fri 08.00 - 16.30\nWeek 3: Mon 09.30 - 13:00, Tue to Fri 10.30 - 18.00 and 1 in 3 Saturdays 08.00 - 12:00\n\nSalary: Starting from £27,295 plus an excellent benefits package, including:\n- In-house training provided to support career progression\n- 25 days holiday + public holidays which increases with service\n- Competitive employer pension\n- Discounts on major retail outlets, including groceries\n- 4x basic salary life insurance\n- Eligibility to receive an annual 'Company Success Payment'\n\nWe have an exciting opportunity for a motivated individual to join our team at Grimsby Branch. As a Customer Service Advisor, you will be at the forefront of customer interaction, and your responsibilities will include building relationships with new and existing customers, coordinating routine servicing, repairs and maintenance, handling queries and raising invoices for work carried out, whilst always keeping our customers up to date. You will have a real passion for delivering a first-class service and an organised approach to your work.\n\nKey Responsibilities:\n- Meet and greet all customers on arrival in a professional and friendly manner.\n- Manage day to day administrative tasks confidently and efficiently.\n- Use initiative and be comfortable working as an individual.\n- Plan, schedule, and coordinate work.\n- Create and process job cards, checking for existing work in progress.\n- Check account detail, available credit and obtain relevant authorisation.\n- Provide timely updates to our customers.\n- Agree timescales for unscheduled work and follow through to completion.\n\nIf you are interested in this exciting opportunity, please apply today.\n\nClosing date: 10/12/2026\n\nPlease note, the closing date for this role is subject to change pending volume of applications.\n\nNext steps:\n1. If you like the sound of this position, please apply today.\n2. A member of the Scania Recruitment team will contact you to discuss your application.\n3. If you are successful at that stage, you will be invited to have a conversation with the hiring manager.\n\nWe understand that every candidate is unique, and we strive to accommodate your needs. If you require any adjustments during the application process, please reach out to our Recruitment Team, we'll be happy to discuss these with you.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?%2bsiGSA7VT9BKIJUiX463HsJRayN6MatAd",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Scania (Great Britain) Limited",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "2585811",
     "title": "Legal Assistant Commercial Property",
     "company": "Reed - Agency - Permanent",
@@ -899,7 +846,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3152-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3152-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5752013",
@@ -917,6 +868,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00329",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00329",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

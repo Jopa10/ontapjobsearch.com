@@ -10214,7 +10214,7 @@
         "Bedfordshire": {
           "service_admin": 49,
           "support_worker": 9,
-          "customer_sales": 11,
+          "customer_sales": 10,
           "legal_assistant_paralegal": 8,
           "marketing": 5,
           "finance_accounts": 19,
@@ -10222,22 +10222,22 @@
           "customer_service_contact_centre": 1
         },
         "Berkshire": {
-          "service_admin": 60,
+          "service_admin": 62,
           "support_worker": 18,
-          "customer_sales": 9,
+          "customer_sales": 10,
           "legal_assistant_paralegal": 3,
           "marketing": 17,
-          "finance_accounts": 18,
-          "hr_recruitment": 6,
+          "finance_accounts": 21,
+          "hr_recruitment": 7,
           "customer_service_contact_centre": 1
         },
         "Bristol & Bath": {
-          "service_admin": 49,
+          "service_admin": 52,
           "support_worker": 10,
           "customer_sales": 16,
           "legal_assistant_paralegal": 3,
           "marketing": 4,
-          "finance_accounts": 17,
+          "finance_accounts": 18,
           "hr_recruitment": 1,
           "customer_service_contact_centre": 2
         },
@@ -10246,7 +10246,7 @@
           "support_worker": 2,
           "customer_sales": 4,
           "legal_assistant_paralegal": 12,
-          "marketing": 11,
+          "marketing": 12,
           "finance_accounts": 30,
           "hr_recruitment": 1,
           "customer_service_contact_centre": 2
@@ -10276,7 +10276,7 @@
           "support_worker": 5,
           "customer_sales": 3,
           "legal_assistant_paralegal": 4,
-          "marketing": 2,
+          "marketing": 3,
           "finance_accounts": 14,
           "hr_recruitment": 0,
           "customer_service_contact_centre": 2
@@ -10284,7 +10284,7 @@
         "Cheshire - West": {
           "service_admin": 17,
           "support_worker": 6,
-          "customer_sales": 0,
+          "customer_sales": 1,
           "legal_assistant_paralegal": 3,
           "marketing": 3,
           "finance_accounts": 2,
@@ -10313,7 +10313,7 @@
         },
         "Cumbria - South": {
           "service_admin": 5,
-          "support_worker": 0,
+          "support_worker": 1,
           "customer_sales": 0,
           "legal_assistant_paralegal": 0,
           "marketing": 0,
@@ -10332,7 +10332,7 @@
           "customer_service_contact_centre": 0
         },
         "Derbyshire": {
-          "service_admin": 48,
+          "service_admin": 49,
           "support_worker": 11,
           "customer_sales": 11,
           "legal_assistant_paralegal": 2,
@@ -10352,7 +10352,7 @@
           "customer_service_contact_centre": 2
         },
         "Dorset": {
-          "service_admin": 33,
+          "service_admin": 31,
           "support_worker": 23,
           "customer_sales": 11,
           "legal_assistant_paralegal": 3,
@@ -10362,27 +10362,27 @@
           "customer_service_contact_centre": 2
         },
         "Essex": {
-          "service_admin": 103,
-          "support_worker": 17,
+          "service_admin": 104,
+          "support_worker": 18,
           "customer_sales": 15,
-          "legal_assistant_paralegal": 20,
+          "legal_assistant_paralegal": 24,
           "marketing": 8,
-          "finance_accounts": 35,
+          "finance_accounts": 37,
           "hr_recruitment": 3,
           "customer_service_contact_centre": 3
         },
         "Gloucestershire": {
-          "service_admin": 59,
+          "service_admin": 58,
           "support_worker": 17,
           "customer_sales": 7,
           "legal_assistant_paralegal": 0,
           "marketing": 3,
-          "finance_accounts": 27,
+          "finance_accounts": 26,
           "hr_recruitment": 1,
           "customer_service_contact_centre": 1
         },
         "Greater Manchester - Manchester & Salford": {
-          "service_admin": 98,
+          "service_admin": 96,
           "support_worker": 14,
           "customer_sales": 9,
           "legal_assistant_paralegal": 23,
@@ -10422,7 +10422,7 @@
           "customer_service_contact_centre": 3
         },
         "Hampshire": {
-          "service_admin": 126,
+          "service_admin": 125,
           "support_worker": 46,
           "customer_sales": 34,
           "legal_assistant_paralegal": 6,
@@ -10442,17 +10442,17 @@
           "customer_service_contact_centre": 0
         },
         "Hertfordshire": {
-          "service_admin": 78,
-          "support_worker": 7,
+          "service_admin": 79,
+          "support_worker": 9,
           "customer_sales": 17,
           "legal_assistant_paralegal": 10,
           "marketing": 7,
-          "finance_accounts": 35,
+          "finance_accounts": 36,
           "hr_recruitment": 6,
           "customer_service_contact_centre": 1
         },
         "Kent": {
-          "service_admin": 91,
+          "service_admin": 90,
           "support_worker": 25,
           "customer_sales": 12,
           "legal_assistant_paralegal": 14,
@@ -10462,7 +10462,7 @@
           "customer_service_contact_centre": 7
         },
         "Lancashire - Blackpool & Fylde": {
-          "service_admin": 6,
+          "service_admin": 7,
           "support_worker": 4,
           "customer_sales": 0,
           "legal_assistant_paralegal": 0,
@@ -10476,7 +10476,7 @@
           "support_worker": 6,
           "customer_sales": 1,
           "legal_assistant_paralegal": 1,
-          "marketing": 6,
+          "marketing": 7,
           "finance_accounts": 6,
           "hr_recruitment": 3,
           "customer_service_contact_centre": 1
@@ -10486,7 +10486,7 @@
           "support_worker": 4,
           "customer_sales": 1,
           "legal_assistant_paralegal": 0,
-          "marketing": 1,
+          "marketing": 3,
           "finance_accounts": 5,
           "hr_recruitment": 1,
           "customer_service_contact_centre": 1
@@ -10512,32 +10512,32 @@
           "customer_service_contact_centre": 1
         },
         "Leicestershire": {
-          "service_admin": 72,
+          "service_admin": 71,
           "support_worker": 11,
           "customer_sales": 10,
           "legal_assistant_paralegal": 2,
           "marketing": 11,
           "finance_accounts": 29,
-          "hr_recruitment": 9,
+          "hr_recruitment": 8,
           "customer_service_contact_centre": 2
         },
         "Lincolnshire": {
-          "service_admin": 32,
+          "service_admin": 31,
           "support_worker": 10,
           "customer_sales": 4,
           "legal_assistant_paralegal": 12,
           "marketing": 2,
           "finance_accounts": 10,
           "hr_recruitment": 2,
-          "customer_service_contact_centre": 2
+          "customer_service_contact_centre": 1
         },
         "London": {
-          "service_admin": 398,
-          "support_worker": 108,
+          "service_admin": 397,
+          "support_worker": 112,
           "customer_sales": 92,
           "legal_assistant_paralegal": 93,
           "marketing": 115,
-          "finance_accounts": 146,
+          "finance_accounts": 145,
           "hr_recruitment": 36,
           "customer_service_contact_centre": 11
         },
@@ -10553,7 +10553,7 @@
         },
         "Merseyside - Sefton": {
           "service_admin": 0,
-          "support_worker": 1,
+          "support_worker": 2,
           "customer_sales": 0,
           "legal_assistant_paralegal": 0,
           "marketing": 1,
@@ -10592,12 +10592,12 @@
           "customer_service_contact_centre": 3
         },
         "North East": {
-          "service_admin": 70,
-          "support_worker": 31,
-          "customer_sales": 14,
+          "service_admin": 68,
+          "support_worker": 29,
+          "customer_sales": 15,
           "legal_assistant_paralegal": 5,
           "marketing": 18,
-          "finance_accounts": 32,
+          "finance_accounts": 31,
           "hr_recruitment": 2,
           "customer_service_contact_centre": 3
         },
@@ -10612,7 +10612,7 @@
           "customer_service_contact_centre": 0
         },
         "North Wales - East": {
-          "service_admin": 15,
+          "service_admin": 13,
           "support_worker": 5,
           "customer_sales": 1,
           "legal_assistant_paralegal": 1,
@@ -10642,7 +10642,7 @@
           "customer_service_contact_centre": 2
         },
         "Northern Ireland - East": {
-          "service_admin": 8,
+          "service_admin": 6,
           "support_worker": 1,
           "customer_sales": 2,
           "legal_assistant_paralegal": 0,
@@ -10662,7 +10662,7 @@
           "customer_service_contact_centre": 1
         },
         "Nottinghamshire": {
-          "service_admin": 54,
+          "service_admin": 55,
           "support_worker": 17,
           "customer_sales": 15,
           "legal_assistant_paralegal": 10,
@@ -10672,7 +10672,7 @@
           "customer_service_contact_centre": 1
         },
         "Oxfordshire": {
-          "service_admin": 56,
+          "service_admin": 57,
           "support_worker": 13,
           "customer_sales": 5,
           "legal_assistant_paralegal": 2,
@@ -10702,7 +10702,7 @@
           "customer_service_contact_centre": 0
         },
         "Scotland Central - Edinburgh & Lothians": {
-          "service_admin": 27,
+          "service_admin": 28,
           "support_worker": 0,
           "customer_sales": 1,
           "legal_assistant_paralegal": 6,
@@ -10752,22 +10752,22 @@
           "customer_service_contact_centre": 0
         },
         "Scotland West - Glasgow": {
-          "service_admin": 36,
+          "service_admin": 37,
           "support_worker": 3,
           "customer_sales": 17,
           "legal_assistant_paralegal": 4,
           "marketing": 3,
-          "finance_accounts": 14,
+          "finance_accounts": 15,
           "hr_recruitment": 6,
           "customer_service_contact_centre": 3
         },
         "Scotland West - Lanarkshire": {
-          "service_admin": 5,
+          "service_admin": 3,
           "support_worker": 1,
           "customer_sales": 0,
           "legal_assistant_paralegal": 2,
           "marketing": 0,
-          "finance_accounts": 1,
+          "finance_accounts": 0,
           "hr_recruitment": 2,
           "customer_service_contact_centre": 0
         },
@@ -10786,7 +10786,7 @@
           "support_worker": 6,
           "customer_sales": 4,
           "legal_assistant_paralegal": 3,
-          "marketing": 6,
+          "marketing": 7,
           "finance_accounts": 14,
           "hr_recruitment": 2,
           "customer_service_contact_centre": 1
@@ -10827,17 +10827,17 @@
           "customer_sales": 16,
           "legal_assistant_paralegal": 12,
           "marketing": 18,
-          "finance_accounts": 52,
-          "hr_recruitment": 10,
+          "finance_accounts": 53,
+          "hr_recruitment": 9,
           "customer_service_contact_centre": 8
         },
         "Sussex": {
           "service_admin": 88,
-          "support_worker": 46,
-          "customer_sales": 17,
-          "legal_assistant_paralegal": 14,
+          "support_worker": 45,
+          "customer_sales": 16,
+          "legal_assistant_paralegal": 15,
           "marketing": 11,
-          "finance_accounts": 31,
+          "finance_accounts": 32,
           "hr_recruitment": 2,
           "customer_service_contact_centre": 1
         },
@@ -10872,7 +10872,7 @@
           "customer_service_contact_centre": 0
         },
         "Wales South - Gwent": {
-          "service_admin": 16,
+          "service_admin": 15,
           "support_worker": 1,
           "customer_sales": 1,
           "legal_assistant_paralegal": 1,
@@ -10902,11 +10902,11 @@
           "customer_service_contact_centre": 0
         },
         "West Midlands - Birmingham & Solihull": {
-          "service_admin": 84,
+          "service_admin": 83,
           "support_worker": 1,
           "customer_sales": 6,
           "legal_assistant_paralegal": 11,
-          "marketing": 14,
+          "marketing": 15,
           "finance_accounts": 33,
           "hr_recruitment": 4,
           "customer_service_contact_centre": 2
@@ -10922,9 +10922,9 @@
           "customer_service_contact_centre": 2
         },
         "West Midlands - Coventry & Warwickshire": {
-          "service_admin": 88,
+          "service_admin": 89,
           "support_worker": 8,
-          "customer_sales": 13,
+          "customer_sales": 12,
           "legal_assistant_paralegal": 3,
           "marketing": 5,
           "finance_accounts": 45,
@@ -10944,7 +10944,7 @@
         "Worcestershire": {
           "service_admin": 34,
           "support_worker": 14,
-          "customer_sales": 6,
+          "customer_sales": 7,
           "legal_assistant_paralegal": 3,
           "marketing": 5,
           "finance_accounts": 11,
@@ -10962,9 +10962,9 @@
           "customer_service_contact_centre": 1
         },
         "Yorkshire - North": {
-          "service_admin": 39,
+          "service_admin": 40,
           "support_worker": 4,
-          "customer_sales": 4,
+          "customer_sales": 5,
           "legal_assistant_paralegal": 6,
           "marketing": 3,
           "finance_accounts": 18,
@@ -10974,7 +10974,7 @@
         "Yorkshire - South": {
           "service_admin": 39,
           "support_worker": 10,
-          "customer_sales": 7,
+          "customer_sales": 6,
           "legal_assistant_paralegal": 12,
           "marketing": 9,
           "finance_accounts": 16,
@@ -10987,8 +10987,8 @@
           "customer_sales": 10,
           "legal_assistant_paralegal": 8,
           "marketing": 12,
-          "finance_accounts": 76,
-          "hr_recruitment": 8,
+          "finance_accounts": 77,
+          "hr_recruitment": 7,
           "customer_service_contact_centre": 6
         }
       }

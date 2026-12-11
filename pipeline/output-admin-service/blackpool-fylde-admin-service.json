@@ -150,6 +150,31 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "108433731",
+    "title": "Stroke Association Support Coordinator",
+    "company": "Stroke Association - Agency - Permanent",
+    "location": "Lytham St. Annes",
+    "region": "Lancashire - Blackpool & Fylde",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "28300",
+    "salary_max": "28300",
+    "salary_text": "£28300 per year",
+    "posted_date": "",
+    "description": "Stroke Association Support Coordinator\nRef: REF000090\nLocation: Home-based, Fylde Coast. However, regular travel will be required as part of this role (Will include team meetings, Home Visits and other work-related meetings).\nSalary: Circa £28,300 per annum FTE (Circa £17,000 per annum actual for 21 hours per week)\nHours: Part-time, 21 hours per week\nContract: 12-month fixed term contract (secondment c click apply for full job details",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?NBiVg7Zq%2b0nVRYDpOpUXeL4R9kwNY23Ke",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Stroke Association",
+    "advertiser_type": "Agency",
+    "work_pattern": "Part Time",
+    "salary_period": "Annual",
+    "posted_date_basis": ""
+  },
+  {
     "job_id": "nhs-5751528",
     "source": "NHS Jobs",
     "title": "Administrator",
@@ -165,6 +190,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9382-26-00031",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9382-26-00031",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

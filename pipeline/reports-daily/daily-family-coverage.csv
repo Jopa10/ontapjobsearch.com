@@ -1,33 +1,33 @@
 ﻿feed_date,region,family,selected_count
 2026-12-11,Bedfordshire,service_admin,49
 2026-12-11,Bedfordshire,support_worker,9
-2026-12-11,Bedfordshire,customer_sales,11
+2026-12-11,Bedfordshire,customer_sales,10
 2026-12-11,Bedfordshire,legal_assistant_paralegal,8
 2026-12-11,Bedfordshire,marketing,5
 2026-12-11,Bedfordshire,finance_accounts,19
 2026-12-11,Bedfordshire,hr_recruitment,2
 2026-12-11,Bedfordshire,customer_service_contact_centre,1
-2026-12-11,Berkshire,service_admin,60
+2026-12-11,Berkshire,service_admin,62
 2026-12-11,Berkshire,support_worker,18
-2026-12-11,Berkshire,customer_sales,9
+2026-12-11,Berkshire,customer_sales,10
 2026-12-11,Berkshire,legal_assistant_paralegal,3
 2026-12-11,Berkshire,marketing,17
-2026-12-11,Berkshire,finance_accounts,18
-2026-12-11,Berkshire,hr_recruitment,6
+2026-12-11,Berkshire,finance_accounts,21
+2026-12-11,Berkshire,hr_recruitment,7
 2026-12-11,Berkshire,customer_service_contact_centre,1
-2026-12-11,Bristol & Bath,service_admin,49
+2026-12-11,Bristol & Bath,service_admin,52
 2026-12-11,Bristol & Bath,support_worker,10
 2026-12-11,Bristol & Bath,customer_sales,16
 2026-12-11,Bristol & Bath,legal_assistant_paralegal,3
 2026-12-11,Bristol & Bath,marketing,4
-2026-12-11,Bristol & Bath,finance_accounts,17
+2026-12-11,Bristol & Bath,finance_accounts,18
 2026-12-11,Bristol & Bath,hr_recruitment,1
 2026-12-11,Bristol & Bath,customer_service_contact_centre,2
 2026-12-11,Buckinghamshire,service_admin,58
 2026-12-11,Buckinghamshire,support_worker,2
 2026-12-11,Buckinghamshire,customer_sales,4
 2026-12-11,Buckinghamshire,legal_assistant_paralegal,12
-2026-12-11,Buckinghamshire,marketing,11
+2026-12-11,Buckinghamshire,marketing,12
 2026-12-11,Buckinghamshire,finance_accounts,30
 2026-12-11,Buckinghamshire,hr_recruitment,1
 2026-12-11,Buckinghamshire,customer_service_contact_centre,2
@@ -51,13 +51,13 @@
 2026-12-11,Cheshire - Warrington & Halton,support_worker,5
 2026-12-11,Cheshire - Warrington & Halton,customer_sales,3
 2026-12-11,Cheshire - Warrington & Halton,legal_assistant_paralegal,4
-2026-12-11,Cheshire - Warrington & Halton,marketing,2
+2026-12-11,Cheshire - Warrington & Halton,marketing,3
 2026-12-11,Cheshire - Warrington & Halton,finance_accounts,14
 2026-12-11,Cheshire - Warrington & Halton,hr_recruitment,0
 2026-12-11,Cheshire - Warrington & Halton,customer_service_contact_centre,2
 2026-12-11,Cheshire - West,service_admin,17
 2026-12-11,Cheshire - West,support_worker,6
-2026-12-11,Cheshire - West,customer_sales,0
+2026-12-11,Cheshire - West,customer_sales,1
 2026-12-11,Cheshire - West,legal_assistant_paralegal,3
 2026-12-11,Cheshire - West,marketing,3
 2026-12-11,Cheshire - West,finance_accounts,2
@@ -80,7 +80,7 @@
 2026-12-11,Cumbria - North,hr_recruitment,0
 2026-12-11,Cumbria - North,customer_service_contact_centre,0
 2026-12-11,Cumbria - South,service_admin,5
-2026-12-11,Cumbria - South,support_worker,0
+2026-12-11,Cumbria - South,support_worker,1
 2026-12-11,Cumbria - South,customer_sales,0
 2026-12-11,Cumbria - South,legal_assistant_paralegal,0
 2026-12-11,Cumbria - South,marketing,0
@@ -95,7 +95,7 @@
 2026-12-11,Cumbria - West,finance_accounts,1
 2026-12-11,Cumbria - West,hr_recruitment,1
 2026-12-11,Cumbria - West,customer_service_contact_centre,0
-2026-12-11,Derbyshire,service_admin,48
+2026-12-11,Derbyshire,service_admin,49
 2026-12-11,Derbyshire,support_worker,11
 2026-12-11,Derbyshire,customer_sales,11
 2026-12-11,Derbyshire,legal_assistant_paralegal,2
@@ -111,7 +111,7 @@
 2026-12-11,Devon,finance_accounts,20
 2026-12-11,Devon,hr_recruitment,6
 2026-12-11,Devon,customer_service_contact_centre,2
-2026-12-11,Dorset,service_admin,33
+2026-12-11,Dorset,service_admin,31
 2026-12-11,Dorset,support_worker,23
 2026-12-11,Dorset,customer_sales,11
 2026-12-11,Dorset,legal_assistant_paralegal,3
@@ -119,23 +119,23 @@
 2026-12-11,Dorset,finance_accounts,11
 2026-12-11,Dorset,hr_recruitment,3
 2026-12-11,Dorset,customer_service_contact_centre,2
-2026-12-11,Essex,service_admin,103
-2026-12-11,Essex,support_worker,17
+2026-12-11,Essex,service_admin,104
+2026-12-11,Essex,support_worker,18
 2026-12-11,Essex,customer_sales,15
-2026-12-11,Essex,legal_assistant_paralegal,20
+2026-12-11,Essex,legal_assistant_paralegal,24
 2026-12-11,Essex,marketing,8
-2026-12-11,Essex,finance_accounts,35
+2026-12-11,Essex,finance_accounts,37
 2026-12-11,Essex,hr_recruitment,3
 2026-12-11,Essex,customer_service_contact_centre,3
-2026-12-11,Gloucestershire,service_admin,59
+2026-12-11,Gloucestershire,service_admin,58
 2026-12-11,Gloucestershire,support_worker,17
 2026-12-11,Gloucestershire,customer_sales,7
 2026-12-11,Gloucestershire,legal_assistant_paralegal,0
 2026-12-11,Gloucestershire,marketing,3
-2026-12-11,Gloucestershire,finance_accounts,27
+2026-12-11,Gloucestershire,finance_accounts,26
 2026-12-11,Gloucestershire,hr_recruitment,1
 2026-12-11,Gloucestershire,customer_service_contact_centre,1
-2026-12-11,Greater Manchester - Manchester & Salford,service_admin,98
+2026-12-11,Greater Manchester - Manchester & Salford,service_admin,96
 2026-12-11,Greater Manchester - Manchester & Salford,support_worker,14
 2026-12-11,Greater Manchester - Manchester & Salford,customer_sales,9
 2026-12-11,Greater Manchester - Manchester & Salford,legal_assistant_paralegal,23
@@ -167,7 +167,7 @@
 2026-12-11,Greater Manchester - Wigan & Bolton,finance_accounts,5
 2026-12-11,Greater Manchester - Wigan & Bolton,hr_recruitment,1
 2026-12-11,Greater Manchester - Wigan & Bolton,customer_service_contact_centre,3
-2026-12-11,Hampshire,service_admin,126
+2026-12-11,Hampshire,service_admin,125
 2026-12-11,Hampshire,support_worker,46
 2026-12-11,Hampshire,customer_sales,34
 2026-12-11,Hampshire,legal_assistant_paralegal,6
@@ -183,15 +183,15 @@
 2026-12-11,Herefordshire,finance_accounts,2
 2026-12-11,Herefordshire,hr_recruitment,0
 2026-12-11,Herefordshire,customer_service_contact_centre,0
-2026-12-11,Hertfordshire,service_admin,78
-2026-12-11,Hertfordshire,support_worker,7
+2026-12-11,Hertfordshire,service_admin,79
+2026-12-11,Hertfordshire,support_worker,9
 2026-12-11,Hertfordshire,customer_sales,17
 2026-12-11,Hertfordshire,legal_assistant_paralegal,10
 2026-12-11,Hertfordshire,marketing,7
-2026-12-11,Hertfordshire,finance_accounts,35
+2026-12-11,Hertfordshire,finance_accounts,36
 2026-12-11,Hertfordshire,hr_recruitment,6
 2026-12-11,Hertfordshire,customer_service_contact_centre,1
-2026-12-11,Kent,service_admin,91
+2026-12-11,Kent,service_admin,90
 2026-12-11,Kent,support_worker,25
 2026-12-11,Kent,customer_sales,12
 2026-12-11,Kent,legal_assistant_paralegal,14
@@ -199,7 +199,7 @@
 2026-12-11,Kent,finance_accounts,38
 2026-12-11,Kent,hr_recruitment,4
 2026-12-11,Kent,customer_service_contact_centre,7
-2026-12-11,Lancashire - Blackpool & Fylde,service_admin,6
+2026-12-11,Lancashire - Blackpool & Fylde,service_admin,7
 2026-12-11,Lancashire - Blackpool & Fylde,support_worker,4
 2026-12-11,Lancashire - Blackpool & Fylde,customer_sales,0
 2026-12-11,Lancashire - Blackpool & Fylde,legal_assistant_paralegal,0
@@ -211,7 +211,7 @@
 2026-12-11,Lancashire - Central,support_worker,6
 2026-12-11,Lancashire - Central,customer_sales,1
 2026-12-11,Lancashire - Central,legal_assistant_paralegal,1
-2026-12-11,Lancashire - Central,marketing,6
+2026-12-11,Lancashire - Central,marketing,7
 2026-12-11,Lancashire - Central,finance_accounts,6
 2026-12-11,Lancashire - Central,hr_recruitment,3
 2026-12-11,Lancashire - Central,customer_service_contact_centre,1
@@ -219,7 +219,7 @@
 2026-12-11,Lancashire - East,support_worker,4
 2026-12-11,Lancashire - East,customer_sales,1
 2026-12-11,Lancashire - East,legal_assistant_paralegal,0
-2026-12-11,Lancashire - East,marketing,1
+2026-12-11,Lancashire - East,marketing,3
 2026-12-11,Lancashire - East,finance_accounts,5
 2026-12-11,Lancashire - East,hr_recruitment,1
 2026-12-11,Lancashire - East,customer_service_contact_centre,1
@@ -239,28 +239,28 @@
 2026-12-11,Lancashire - West,finance_accounts,0
 2026-12-11,Lancashire - West,hr_recruitment,0
 2026-12-11,Lancashire - West,customer_service_contact_centre,1
-2026-12-11,Leicestershire,service_admin,72
+2026-12-11,Leicestershire,service_admin,71
 2026-12-11,Leicestershire,support_worker,11
 2026-12-11,Leicestershire,customer_sales,10
 2026-12-11,Leicestershire,legal_assistant_paralegal,2
 2026-12-11,Leicestershire,marketing,11
 2026-12-11,Leicestershire,finance_accounts,29
-2026-12-11,Leicestershire,hr_recruitment,9
+2026-12-11,Leicestershire,hr_recruitment,8
 2026-12-11,Leicestershire,customer_service_contact_centre,2
-2026-12-11,Lincolnshire,service_admin,32
+2026-12-11,Lincolnshire,service_admin,31
 2026-12-11,Lincolnshire,support_worker,10
 2026-12-11,Lincolnshire,customer_sales,4
 2026-12-11,Lincolnshire,legal_assistant_paralegal,12
 2026-12-11,Lincolnshire,marketing,2
 2026-12-11,Lincolnshire,finance_accounts,10
 2026-12-11,Lincolnshire,hr_recruitment,2
-2026-12-11,Lincolnshire,customer_service_contact_centre,2
-2026-12-11,London,service_admin,398
-2026-12-11,London,support_worker,108
+2026-12-11,Lincolnshire,customer_service_contact_centre,1
+2026-12-11,London,service_admin,397
+2026-12-11,London,support_worker,112
 2026-12-11,London,customer_sales,92
 2026-12-11,London,legal_assistant_paralegal,93
 2026-12-11,London,marketing,115
-2026-12-11,London,finance_accounts,146
+2026-12-11,London,finance_accounts,145
 2026-12-11,London,hr_recruitment,36
 2026-12-11,London,customer_service_contact_centre,11
 2026-12-11,Merseyside - Liverpool,service_admin,25
@@ -272,7 +272,7 @@
 2026-12-11,Merseyside - Liverpool,hr_recruitment,3
 2026-12-11,Merseyside - Liverpool,customer_service_contact_centre,0
 2026-12-11,Merseyside - Sefton,service_admin,0
-2026-12-11,Merseyside - Sefton,support_worker,1
+2026-12-11,Merseyside - Sefton,support_worker,2
 2026-12-11,Merseyside - Sefton,customer_sales,0
 2026-12-11,Merseyside - Sefton,legal_assistant_paralegal,0
 2026-12-11,Merseyside - Sefton,marketing,1
@@ -303,12 +303,12 @@
 2026-12-11,Norfolk,finance_accounts,12
 2026-12-11,Norfolk,hr_recruitment,3
 2026-12-11,Norfolk,customer_service_contact_centre,3
-2026-12-11,North East,service_admin,70
-2026-12-11,North East,support_worker,31
-2026-12-11,North East,customer_sales,14
+2026-12-11,North East,service_admin,68
+2026-12-11,North East,support_worker,29
+2026-12-11,North East,customer_sales,15
 2026-12-11,North East,legal_assistant_paralegal,5
 2026-12-11,North East,marketing,18
-2026-12-11,North East,finance_accounts,32
+2026-12-11,North East,finance_accounts,31
 2026-12-11,North East,hr_recruitment,2
 2026-12-11,North East,customer_service_contact_centre,3
 2026-12-11,North Scotland,service_admin,25
@@ -319,7 +319,7 @@
 2026-12-11,North Scotland,finance_accounts,2
 2026-12-11,North Scotland,hr_recruitment,1
 2026-12-11,North Scotland,customer_service_contact_centre,0
-2026-12-11,North Wales - East,service_admin,15
+2026-12-11,North Wales - East,service_admin,13
 2026-12-11,North Wales - East,support_worker,5
 2026-12-11,North Wales - East,customer_sales,1
 2026-12-11,North Wales - East,legal_assistant_paralegal,1
@@ -343,7 +343,7 @@
 2026-12-11,Northamptonshire,finance_accounts,14
 2026-12-11,Northamptonshire,hr_recruitment,9
 2026-12-11,Northamptonshire,customer_service_contact_centre,2
-2026-12-11,Northern Ireland - East,service_admin,8
+2026-12-11,Northern Ireland - East,service_admin,6
 2026-12-11,Northern Ireland - East,support_worker,1
 2026-12-11,Northern Ireland - East,customer_sales,2
 2026-12-11,Northern Ireland - East,legal_assistant_paralegal,0
@@ -359,7 +359,7 @@
 2026-12-11,Northern Ireland - West,finance_accounts,4
 2026-12-11,Northern Ireland - West,hr_recruitment,0
 2026-12-11,Northern Ireland - West,customer_service_contact_centre,1
-2026-12-11,Nottinghamshire,service_admin,54
+2026-12-11,Nottinghamshire,service_admin,55
 2026-12-11,Nottinghamshire,support_worker,17
 2026-12-11,Nottinghamshire,customer_sales,15
 2026-12-11,Nottinghamshire,legal_assistant_paralegal,10
@@ -367,7 +367,7 @@
 2026-12-11,Nottinghamshire,finance_accounts,30
 2026-12-11,Nottinghamshire,hr_recruitment,1
 2026-12-11,Nottinghamshire,customer_service_contact_centre,1
-2026-12-11,Oxfordshire,service_admin,56
+2026-12-11,Oxfordshire,service_admin,57
 2026-12-11,Oxfordshire,support_worker,13
 2026-12-11,Oxfordshire,customer_sales,5
 2026-12-11,Oxfordshire,legal_assistant_paralegal,2
@@ -391,7 +391,7 @@
 2026-12-11,Scotland - Borders,finance_accounts,2
 2026-12-11,Scotland - Borders,hr_recruitment,0
 2026-12-11,Scotland - Borders,customer_service_contact_centre,0
-2026-12-11,Scotland Central - Edinburgh & Lothians,service_admin,27
+2026-12-11,Scotland Central - Edinburgh & Lothians,service_admin,28
 2026-12-11,Scotland Central - Edinburgh & Lothians,support_worker,0
 2026-12-11,Scotland Central - Edinburgh & Lothians,customer_sales,1
 2026-12-11,Scotland Central - Edinburgh & Lothians,legal_assistant_paralegal,6
@@ -431,20 +431,20 @@
 2026-12-11,Scotland West - Ayrshire,finance_accounts,1
 2026-12-11,Scotland West - Ayrshire,hr_recruitment,0
 2026-12-11,Scotland West - Ayrshire,customer_service_contact_centre,0
-2026-12-11,Scotland West - Glasgow,service_admin,36
+2026-12-11,Scotland West - Glasgow,service_admin,37
 2026-12-11,Scotland West - Glasgow,support_worker,3
 2026-12-11,Scotland West - Glasgow,customer_sales,17
 2026-12-11,Scotland West - Glasgow,legal_assistant_paralegal,4
 2026-12-11,Scotland West - Glasgow,marketing,3
-2026-12-11,Scotland West - Glasgow,finance_accounts,14
+2026-12-11,Scotland West - Glasgow,finance_accounts,15
 2026-12-11,Scotland West - Glasgow,hr_recruitment,6
 2026-12-11,Scotland West - Glasgow,customer_service_contact_centre,3
-2026-12-11,Scotland West - Lanarkshire,service_admin,5
+2026-12-11,Scotland West - Lanarkshire,service_admin,3
 2026-12-11,Scotland West - Lanarkshire,support_worker,1
 2026-12-11,Scotland West - Lanarkshire,customer_sales,0
 2026-12-11,Scotland West - Lanarkshire,legal_assistant_paralegal,2
 2026-12-11,Scotland West - Lanarkshire,marketing,0
-2026-12-11,Scotland West - Lanarkshire,finance_accounts,1
+2026-12-11,Scotland West - Lanarkshire,finance_accounts,0
 2026-12-11,Scotland West - Lanarkshire,hr_recruitment,2
 2026-12-11,Scotland West - Lanarkshire,customer_service_contact_centre,0
 2026-12-11,Scotland West - Renfrewshire & Inverclyde,service_admin,3
@@ -459,7 +459,7 @@
 2026-12-11,Shropshire,support_worker,6
 2026-12-11,Shropshire,customer_sales,4
 2026-12-11,Shropshire,legal_assistant_paralegal,3
-2026-12-11,Shropshire,marketing,6
+2026-12-11,Shropshire,marketing,7
 2026-12-11,Shropshire,finance_accounts,14
 2026-12-11,Shropshire,hr_recruitment,2
 2026-12-11,Shropshire,customer_service_contact_centre,1
@@ -492,15 +492,15 @@
 2026-12-11,Surrey,customer_sales,16
 2026-12-11,Surrey,legal_assistant_paralegal,12
 2026-12-11,Surrey,marketing,18
-2026-12-11,Surrey,finance_accounts,52
-2026-12-11,Surrey,hr_recruitment,10
+2026-12-11,Surrey,finance_accounts,53
+2026-12-11,Surrey,hr_recruitment,9
 2026-12-11,Surrey,customer_service_contact_centre,8
 2026-12-11,Sussex,service_admin,88
-2026-12-11,Sussex,support_worker,46
-2026-12-11,Sussex,customer_sales,17
-2026-12-11,Sussex,legal_assistant_paralegal,14
+2026-12-11,Sussex,support_worker,45
+2026-12-11,Sussex,customer_sales,16
+2026-12-11,Sussex,legal_assistant_paralegal,15
 2026-12-11,Sussex,marketing,11
-2026-12-11,Sussex,finance_accounts,31
+2026-12-11,Sussex,finance_accounts,32
 2026-12-11,Sussex,hr_recruitment,2
 2026-12-11,Sussex,customer_service_contact_centre,1
 2026-12-11,Wales - Mid,service_admin,0
@@ -527,7 +527,7 @@
 2026-12-11,Wales South - Cardiff & Vale,finance_accounts,7
 2026-12-11,Wales South - Cardiff & Vale,hr_recruitment,0
 2026-12-11,Wales South - Cardiff & Vale,customer_service_contact_centre,0
-2026-12-11,Wales South - Gwent,service_admin,16
+2026-12-11,Wales South - Gwent,service_admin,15
 2026-12-11,Wales South - Gwent,support_worker,1
 2026-12-11,Wales South - Gwent,customer_sales,1
 2026-12-11,Wales South - Gwent,legal_assistant_paralegal,1
@@ -551,11 +551,11 @@
 2026-12-11,Wales South - Valleys,finance_accounts,2
 2026-12-11,Wales South - Valleys,hr_recruitment,0
 2026-12-11,Wales South - Valleys,customer_service_contact_centre,0
-2026-12-11,West Midlands - Birmingham & Solihull,service_admin,84
+2026-12-11,West Midlands - Birmingham & Solihull,service_admin,83
 2026-12-11,West Midlands - Birmingham & Solihull,support_worker,1
 2026-12-11,West Midlands - Birmingham & Solihull,customer_sales,6
 2026-12-11,West Midlands - Birmingham & Solihull,legal_assistant_paralegal,11
-2026-12-11,West Midlands - Birmingham & Solihull,marketing,14
+2026-12-11,West Midlands - Birmingham & Solihull,marketing,15
 2026-12-11,West Midlands - Birmingham & Solihull,finance_accounts,33
 2026-12-11,West Midlands - Birmingham & Solihull,hr_recruitment,4
 2026-12-11,West Midlands - Birmingham & Solihull,customer_service_contact_centre,2
@@ -567,9 +567,9 @@
 2026-12-11,West Midlands - Black Country,finance_accounts,17
 2026-12-11,West Midlands - Black Country,hr_recruitment,4
 2026-12-11,West Midlands - Black Country,customer_service_contact_centre,2
-2026-12-11,West Midlands - Coventry & Warwickshire,service_admin,88
+2026-12-11,West Midlands - Coventry & Warwickshire,service_admin,89
 2026-12-11,West Midlands - Coventry & Warwickshire,support_worker,8
-2026-12-11,West Midlands - Coventry & Warwickshire,customer_sales,13
+2026-12-11,West Midlands - Coventry & Warwickshire,customer_sales,12
 2026-12-11,West Midlands - Coventry & Warwickshire,legal_assistant_paralegal,3
 2026-12-11,West Midlands - Coventry & Warwickshire,marketing,5
 2026-12-11,West Midlands - Coventry & Warwickshire,finance_accounts,45
@@ -585,7 +585,7 @@
 2026-12-11,Wiltshire,customer_service_contact_centre,1
 2026-12-11,Worcestershire,service_admin,34
 2026-12-11,Worcestershire,support_worker,14
-2026-12-11,Worcestershire,customer_sales,6
+2026-12-11,Worcestershire,customer_sales,7
 2026-12-11,Worcestershire,legal_assistant_paralegal,3
 2026-12-11,Worcestershire,marketing,5
 2026-12-11,Worcestershire,finance_accounts,11
@@ -599,9 +599,9 @@
 2026-12-11,Yorkshire - East,finance_accounts,12
 2026-12-11,Yorkshire - East,hr_recruitment,1
 2026-12-11,Yorkshire - East,customer_service_contact_centre,1
-2026-12-11,Yorkshire - North,service_admin,39
+2026-12-11,Yorkshire - North,service_admin,40
 2026-12-11,Yorkshire - North,support_worker,4
-2026-12-11,Yorkshire - North,customer_sales,4
+2026-12-11,Yorkshire - North,customer_sales,5
 2026-12-11,Yorkshire - North,legal_assistant_paralegal,6
 2026-12-11,Yorkshire - North,marketing,3
 2026-12-11,Yorkshire - North,finance_accounts,18
@@ -609,7 +609,7 @@
 2026-12-11,Yorkshire - North,customer_service_contact_centre,2
 2026-12-11,Yorkshire - South,service_admin,39
 2026-12-11,Yorkshire - South,support_worker,10
-2026-12-11,Yorkshire - South,customer_sales,7
+2026-12-11,Yorkshire - South,customer_sales,6
 2026-12-11,Yorkshire - South,legal_assistant_paralegal,12
 2026-12-11,Yorkshire - South,marketing,9
 2026-12-11,Yorkshire - South,finance_accounts,16
@@ -620,6 +620,6 @@
 2026-12-11,Yorkshire - West,customer_sales,10
 2026-12-11,Yorkshire - West,legal_assistant_paralegal,8
 2026-12-11,Yorkshire - West,marketing,12
-2026-12-11,Yorkshire - West,finance_accounts,76
-2026-12-11,Yorkshire - West,hr_recruitment,8
+2026-12-11,Yorkshire - West,finance_accounts,77
+2026-12-11,Yorkshire - West,hr_recruitment,7
 2026-12-11,Yorkshire - West,customer_service_contact_centre,6

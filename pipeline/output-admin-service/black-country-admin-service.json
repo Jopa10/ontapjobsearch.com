@@ -1396,25 +1396,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9285-26-00050",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9285-26-00050",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
-  },
-  {
-    "job_id": "nhs-5765234",
-    "source": "NHS Jobs",
-    "title": "Administrator",
-    "company": "The Royal Wolverhampton NHS Trust",
-    "advertiser_name": "The Royal Wolverhampton NHS Trust",
-    "location": "Wolverhampton, WV10 9RU",
-    "region": "West Midlands - Black Country",
-    "salary": "£25272.00",
-    "employment_type": "Permanent",
-    "posted_date": "2026-12-03T08:26:04.845646",
-    "closing_date": "2026-12-11",
-    "description": "IMPORTANT: This role is based on site at the Wolverhampton Science Park. It is not a remote based role. Please note: This vacancy may close early if a high volume of applications is received. PART TIME - 22.5 HOURS A WEEK (between the service hours of 8am & 10pm including weekends & bank holidays) Administration is a key function in the management and day to day functionality of the Adult Community Services nursing teams and the patients they care for. The purpose of this role is to work with and support the Community Nursing teams with their clinical administration functions and all data associated with the management of the Adult Community Services patients. The post holder provides a comprehensive, effective, accurate and timely service for the clinical teams within Adult Community Services. The post holder will have strong IT & communication skills and the ability to multi-task and prioritise, with particular attention to detail. Working closely with clinical, secretarial and operational management team. Responsible for the completion of day to day administrative tasks which enable the team to perform their duties effectively and keep service related data accurate. The post holder will work to high standards of customer service and be sensitive to the needs of each individual, to work on own initiative with broad procedural guidelines, responding to a wide range of needs, to ensure service user satisfaction. The post holder will be required to adopt a flexible approach towards activities undertaken and to respond to any cover requirements due to a colleague's absence from work. Please see attached Job Description/Person Specification for a full detail of role and main responsibilities",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9225-26-00035",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9225-26-00035",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5766107",
@@ -1432,7 +1418,33 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9285-26-00039",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9285-26-00039",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
+  },
+  {
+    "job_id": "nhs-5784425",
+    "source": "NHS Jobs",
+    "title": "Medicines Administrator",
+    "company": "NHS Black Country Integrated Care Board",
+    "advertiser_name": "NHS Black Country Integrated Care Board",
+    "location": "Wolverhampton, WV1 1SH, Birmingham, B1 1TT",
+    "region": "West Midlands - Black Country",
+    "salary": "£25760.00 to £27476.00",
+    "employment_type": "Secondment",
+    "posted_date": "2026-12-11T08:23:12.866124879",
+    "closing_date": "2026-12-25",
+    "description": "Join our Medicines Commissioning and Clinical Policy Team as a Band 3 Medicines Administrator until the end of May 2027. You will provide comprehensive administrative and clerical support, coordinate workstreams and be a key contact for colleagues and external stakeholders. Your work will help deliver a patient-focused service through effective organisation, accurate information and helpful communication. We are looking for an organised, approachable team player with administrative and customer or patient-facing experience, working knowledge of Word, Excel, Outlook and Teams, and an understanding of data protection. You will have NVQ Level 3 in a relevant subject, an equivalent qualification or equivalent demonstrable experience. The role is based at Alpha Tower, Birmingham and Wolverhampton Civic Centre, with travel to other cluster sites as required. Bring your initiative and commitment to supporting services that improve the lives of our communities. PLEASE NOTE: Should we receive a high number of applications, we may close the vacancy before the advertised closing date You will act as a first point of contact, manage enquiries and correspondence, and escalate urgent or sensitive matters appropriately. Duties include organising meetings and diaries, preparing agendas, taking minutes, circulating papers and following up actions; maintaining secure databases, trackers, shared folders and inboxes; checking data and collating information for project and performance reports; and supporting educational events. You will also order equipment and raise and receipt purchase orders, providing cross-cover for administrative colleagues when needed. We need clear verbal and written communication, excellent customer service, sound Microsoft Office skills, attention to accurate records and confidentiality, and an inclusive, collaborative approach. You should be able to prioritise competing deadlines, solve routine problems, work on your own initiative with minimal supervision, remain calm under pressure and recognise when to seek guidance. Job Purpose To deliver an effective and comprehensive level of administrative support to the team Coordination and organisation of team workstreams Provide an excellent level of customer service to internal and external stakeholders, for whom you will be a key contact Deal with a wide range of queries, demonstrating knowledge of the teams functions and responsibilities In carrying out your role, at least one of the agreed strategic anchors should be at the core of everything you do: Commissioning for Value and Outcomes Accelerating Neighbourhood Health at Pace Making the Best Use of Digital Solutions in our Pathways Financial Discipline / 2% Productivity Advancing Health Equity Integrated Partnership You will be accountable for: Delivering an effective level of clerical and finance support and consistently deliver a patient-focused service which promotes good customer service and effective working relationships. To provide and coordinate administrative and secretarial services, including for example, the preparation of agendas and minutes, taking appropriate follow-up action as required Supporting the team with the management of projects, gathering information and undertaking enquiries as and when necessary for the head of the department, teams and the department. Please refer to the full job description and person specification attached",
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/D9118-26-00007",
+    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/D9118-26-00007",
+    "switchability": "OPEN_SWITCH",
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5774381",
@@ -1450,7 +1462,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0801-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0801-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5743880",
@@ -1468,6 +1484,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4252-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4252-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
