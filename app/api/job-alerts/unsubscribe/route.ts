@@ -22,17 +22,18 @@ function decodeToken(token: string, secret: string): string | null {
   }
 }
 
-function htmlResponse(message: string, status = 200) {
+function htmlResponse(message: string, status = 200, serverTiming?: string) {
   const safeMessage = message.replace(/[&<>"]/g, character => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;",
   })[character] || character);
   return new NextResponse(
     `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Job alert preferences</title><body style="font:16px/1.5 Arial,sans-serif;max-width:620px;margin:12vh auto;padding:24px;color:#171717"><h1>Job alert preferences</h1><p>${safeMessage}</p><p><a href="/">Return to Ontap</a></p></body></html>`,
-    { status, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } }
+    { status, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", ...(serverTiming ? { "Server-Timing": serverTiming } : {}) } }
   );
 }
 
 export async function POST(request: NextRequest) {
+  const requestStarted = performance.now();
   const secret = process.env.JOB_ALERTS_UNSUBSCRIBE_SECRET;
   const apiKey = process.env.BREVO_API_KEY;
   const listId = Number(process.env.BREVO_JOB_ALERTS_LIST_ID);
@@ -73,8 +74,10 @@ export async function POST(request: NextRequest) {
       await unsubscribeJobAlertInNeon(email, { env: process.env });
       neonMs = Math.round(performance.now() - neonStarted);
     }
-    console.info("Job alert unsubscribe timing", { brevoMs, neonMs, totalMs: Math.round(performance.now() - started) });
-    return htmlResponse("You’re unsubscribed from Ontap job alerts.");
+    const validationMs = Math.round(started - requestStarted);
+    const totalMs = Math.round(performance.now() - requestStarted);
+    console.info("Job alert unsubscribe timing", { region: process.env.VERCEL_REGION || "unknown", validationMs, brevoMs, neonMs, totalMs });
+    return htmlResponse("You’re unsubscribed from Ontap job alerts.", 200, `validation;dur=${validationMs}, brevo;dur=${brevoMs}, neon;dur=${neonMs}, total;dur=${totalMs}`);
   } catch (error) {
     console.error("CPC alert unsubscribe request failed", error);
     return htmlResponse("We couldn’t update your email preferences just now. Please try again.", 502);

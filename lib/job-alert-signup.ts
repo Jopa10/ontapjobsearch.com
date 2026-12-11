@@ -207,11 +207,18 @@ export async function activateBrevoJobAlertDelivery(
   }
   const email = signup.email.trim().toLowerCase();
   const origin = "https://" + host;
-  const call = (path: string, init: RequestInit = {}) => fetcher(API + path, {
-    ...init, headers: { "api-key": key, "content-type": "application/json", accept: "application/json" },
-    signal: AbortSignal.timeout(8_000), cache: "no-store",
-  });
-  const read = await call("/contacts/" + encodeURIComponent(email));
+  const call = async (operation: string, path: string, init: RequestInit = {}) => {
+    const started = performance.now();
+    try {
+      return await fetcher(API + path, {
+        ...init, headers: { "api-key": key, "content-type": "application/json", accept: "application/json" },
+        signal: AbortSignal.timeout(8_000), cache: "no-store",
+      });
+    } finally {
+      console.info("Job alert Brevo timing", { operation, durationMs: Math.round(performance.now() - started), region: env.VERCEL_REGION || "unknown" });
+    }
+  };
+  const read = await call("read-contact", "/contacts/" + encodeURIComponent(email));
   if (!read.ok && read.status !== 404) throw new Error("Could not check Brevo delivery status.");
   const previous: Contact = read.ok ? await read.json() : {};
   if (previous.email && previous.email.toLowerCase() !== email) throw new Error("Contact identity mismatch.");
@@ -228,12 +235,12 @@ export async function activateBrevoJobAlertDelivery(
     uuid(JSON.stringify(["ontap-signup-confirmation-v2", email, signup.signupAttemptId]));
   const pendingState = retryPending ? state :
     (active && !unchanged ? "pending-updated:" : "pending-saved:") + confirmationKey;
-  const saved = await call("/contacts", {
+  const saved = await call("activate-contact", "/contacts", {
     method: "POST",
     body: JSON.stringify({ email, listIds: [listId], updateEnabled: true, attributes: { [STATE]: pendingState } }),
   });
   if (!saved.ok) throw new Error("Brevo could not activate delivery for this address.");
-  const verified = await call("/contacts/" + encodeURIComponent(email));
+  const verified = await call("verify-contact", "/contacts/" + encodeURIComponent(email));
   const contact: Contact = verified.ok ? await verified.json() : {};
   if (contact.email?.toLowerCase() !== email || contact.emailBlacklisted ||
       !contact.listIds?.includes(listId) || contact.listUnsubscribed?.includes(listId) ||
@@ -246,7 +253,7 @@ export async function activateBrevoJobAlertDelivery(
   const unsubscribe = origin + "/job-alerts/unsubscribe?token=" + tokenPayload + "." + signature;
   const content = confirmationContent(signup, unsubscribe, active === true && !unchanged);
   try {
-    const sent = await call("/smtp/email", {
+    const sent = await call("send-confirmation", "/smtp/email", {
       method: "POST", body: JSON.stringify({
         sender: { name: "Ontap Jobs", email: sender }, to: [{ email }],
         ...content, headers: { idempotencyKey: confirmationKey },
@@ -258,7 +265,7 @@ export async function activateBrevoJobAlertDelivery(
       accepted = error.code === "duplicate_parameter";
     }
     if (!accepted) return { ok: true, confirmationSent: false, subscriptionActive: true, unchanged, alertCount };
-    await call("/contacts/" + encodeURIComponent(email), {
+    await call("mark-confirmation-sent", "/contacts/" + encodeURIComponent(email), {
       method: "PUT", body: JSON.stringify({ attributes: { [STATE]: "sent:" + confirmationKey } }),
     });
     return { ok: true, confirmationSent: true, subscriptionActive: true, unchanged, alertCount };

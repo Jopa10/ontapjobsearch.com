@@ -25,6 +25,7 @@ function signupDevice(userAgent: string | null): "mobile" | "laptop" | "unknown"
 }
 
 export async function POST(request: NextRequest) {
+  const requestStarted = performance.now();
   if (!privateNeonAlertEnabled(process.env)) {
     return NextResponse.json({ error: "Job alerts are not available just yet." }, { status: 503 });
   }
@@ -97,8 +98,11 @@ export async function POST(request: NextRequest) {
     if (!result.confirmationSent && !result.unchanged) {
       console.warn("Alert saved in Neon; signup confirmation is pending retry.");
     }
-    console.info("Job alert signup timing", { saveMs, providerMs, activationMs: Math.round(performance.now() - activationStarted), totalMs: Math.round(performance.now() - started) });
-    return NextResponse.json({ ...result, neonSaved: true, userId: saved.userId });
+    const activationMs = Math.round(performance.now() - activationStarted);
+    const validationMs = Math.round(started - requestStarted);
+    const totalMs = Math.round(performance.now() - requestStarted);
+    console.info("Job alert signup timing", { region: process.env.VERCEL_REGION || "unknown", validationMs, saveMs, providerMs, activationMs, totalMs });
+    return NextResponse.json({ ...result, neonSaved: true, userId: saved.userId }, { headers: { "Server-Timing": `validation;dur=${validationMs}, neon-save;dur=${saveMs}, brevo;dur=${providerMs}, neon-activate;dur=${activationMs}, total;dur=${totalMs}` } });
   } catch (error) {
     if (error instanceof AlertLimitError || error instanceof AlertPreferenceLimitError) return NextResponse.json({ error: error.message }, { status: 409 });
     console.error("Private job-alert signup or Neon write failed");

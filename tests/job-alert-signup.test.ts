@@ -256,3 +256,14 @@ test("Production Neon-first delivery is private, explicitly enabled and uses the
   await assert.rejects(activateBrevoJobAlertDelivery({ ...attempt, email: "jnabon1108@gmail.com" }, { env: prod, alertCount: 1, unchanged: false, fetcher: blocked.fetcher }));
   assert.equal(blocked.calls.length, 0);
 });
+
+
+test("only the signup and unsubscribe API functions are pinned to the London database region", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const config = JSON.parse(await readFile("vercel.json", "utf8"));
+  assert.deepEqual(config.functions, {
+    "app/api/job-alerts/route.ts": { regions: ["lhr1"] },
+    "app/api/job-alerts/unsubscribe/route.ts": { regions: ["lhr1"] },
+  });
+  assert.equal(config.git.deploymentEnabled, false);
+});
