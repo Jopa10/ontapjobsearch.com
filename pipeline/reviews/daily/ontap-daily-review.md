@@ -4,9 +4,9 @@
 > Do not start reviewing yet. Rebuild this review after those source refreshes complete.
 
 review_date: 2026-12-11
-generated_at: 2026-12-11T07:32:28+00:00
+generated_at: 2026-12-11T11:44:13+00:00
 
-**249 job(s) await a human decision; 0 already answered (249 review rows).**
+**251 job(s) await a human decision; 0 already answered (251 review rows).**
 
 Edit only each `action:` line:
 - `action: sel` (or `action: select`) = include the vacancy.
@@ -21,7 +21,7 @@ Edit only each `action:` line:
 
 | Source | Status | Review date | Needs review | Note |
 |---|---|---|---:|---|
-| JobG8 | OK | 2026-12-11 | 249 | — |
+| JobG8 | OK | 2026-12-11 | 251 | — |
 | NEJobs | STALE | 2026-09-18 | 0 | — |
 | VONNE | STALE | 2026-12-10 | 0 | — |
 | Teaching Vacancies | STALE | 2026-12-10 | 0 | — |
@@ -29,7 +29,7 @@ Edit only each `action:` line:
 
 > **Attention:** one or more active source reviews are stale or missing. Those sources contribute no jobs to this file and must not be treated as zero inventory.
 
-## JobG8 — 249 to review
+## JobG8 — 251 to review
 
 ---
 action:
@@ -1109,6 +1109,24 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: administrator; manual review required: Office/finance role salary over £40k
 source_url: 
 hub_fingerprint: cb4cfccca3381433679a1966c6852a7f4cbf4ef11892f02085c02d7cf0ac2193
+---
+
+---
+action:
+POSS | JobG8 | Hampshire | Hampshire | £23.67 per hour (PAYE OR 31.74 Umbrella inside IR35) | Supply Chain Coordinator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 108452774
+title: Supply Chain Coordinator
+employer: 
+location: Hampshire
+region: Hampshire
+salary: £23.67 per hour (PAYE OR 31.74 Umbrella inside IR35)
+closing_date: 
+reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £46,156 exceeds regional review point £37,000
+source_url: 
+hub_fingerprint: cf50743035b97ad7a309c954b8f2e7d39beca563000c391ead06acb84fc5feb9
 ---
 
 ---
@@ -2297,6 +2315,24 @@ closing_date:
 reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
 source_url: 
 hub_fingerprint: 608fca150219f9b0a9181de2f87f8f1bd75d294e59a49d2c933fd8e72dbba6e6
+---
+
+---
+action:
+POSS | JobG8 | London | London | £95 - £130 per daily | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225744702
+title: Learning Support Assistant
+employer: 
+location: London
+region: London
+salary: £95 - £130 per daily
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: b5b3b1d5655ecd6118430980893e7345fc3a9a7377712f4025affa82c8ceb1c7
 ---
 
 ---
