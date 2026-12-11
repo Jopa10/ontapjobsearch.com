@@ -625,12 +625,6 @@ job_id: 2578934
 
 ---
 action:
-SELECTED | Yorkshire - West | Wakefield | no salary in JobG8 salary fields; no supported salary amount found in description | Payroll Assistant
-job_id: 2578561
----
-
----
-action:
 SELECTED | Yorkshire - West | Leeds | no salary in JobG8 salary fields; no supported salary amount found in description | Rates Administrator
 job_id: 2578521
 ---
@@ -851,6 +845,12 @@ SELECTED | Yorkshire - West | Leeds | £30000 - £31200 per year [JobG8 salary f
 job_id: 23643_225925665
 ---
 
+---
+action:
+SELECTED | Yorkshire - West | Leeds | £30,000 - £33,000 per year (FTE) [extracted from description] | Bookkeeper
+job_id: 2613573
+---
+
 ## WEST YORKSHIRE — POSSIBLES
 
 ---
@@ -902,12 +902,6 @@ job_id: 2569252
 ---
 
 ## SOUTH YORKSHIRE — SELECTED
-
----
-action:
-SELECTED | Yorkshire - South | Sheffield | £35000 per year (DOE) [JobG8 salary fields] | Marketing Co-ordinator
-job_id: 23643_225731215
----
 
 ---
 action:
@@ -1135,6 +1129,12 @@ job_id: 23643_225923336
 action:
 SELECTED | Yorkshire - South | Rotherham | £30,000 per year (FTE) [extracted from description] | Part Time Payroll Administrator
 job_id: 2612245
+---
+
+---
+action:
+SELECTED | Yorkshire - South | Sheffield | £35000 per year (DOE) [JobG8 salary fields] | Marketing Co-ordinator
+job_id: 23643_225731215
 ---
 
 ## SOUTH YORKSHIRE — POSSIBLES
@@ -1485,12 +1485,6 @@ job_id: 23643_225921327
 
 ---
 action:
-SELECTED | North East - Tyneside, Wearside & Northumberland | Tyne And Wear | £29000 per year [JobG8 salary fields] | Accounts Assistant
-job_id: 108440152
----
-
----
-action:
 SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | Competitive, dependent on experience [extracted from description] | Bookkeeper
 job_id: 2608223
 ---
@@ -1534,18 +1528,6 @@ job_id: 108392108
 ---
 
 ## LONDON — SELECTED
-
----
-action:
-SELECTED | London | London | no salary in JobG8 salary fields; no supported salary amount found in description | Practice Administrator
-job_id: 23643_225831893
----
-
----
-action:
-SELECTED | London | London | £12.71 - £15.38 per hour [JobG8 salary fields] | Operations Administrator
-job_id: 23643_225831971
----
 
 ---
 action:
@@ -3637,24 +3619,6 @@ job_id: 23643_225922377
 
 ---
 action:
-SELECTED | London | London | £35,000 - £37,000 per year (FTE) [extracted from description] | Finance Officer (Expenditure)
-job_id: 2605411
----
-
----
-action:
-SELECTED | London | London | £35,000 - £37,000 per year (FTE) [extracted from description] | Finance Officer (Income)
-job_id: 2605409
----
-
----
-action:
-SELECTED | London | London | no salary in JobG8 salary fields; no supported salary amount found in description | People Coordinator
-job_id: 2605375
----
-
----
-action:
 SELECTED | London | London | £36000 - £44000 per year [JobG8 salary fields] | Company Secretary Administrator
 job_id: 2608466
 ---
@@ -3921,6 +3885,30 @@ job_id: 23643_225829130
 action:
 SELECTED | London | London | no salary in JobG8 salary fields; no supported salary amount found in description | Travel & Expense Administrator
 job_id: 23643_225830269
+---
+
+---
+action:
+SELECTED | London | London | no salary in JobG8 salary fields; no supported salary amount found in description | Credit Controller
+job_id: 2613490
+---
+
+---
+action:
+SELECTED | London | London | £35,000 per year [extracted from description] | People Coordinator
+job_id: 2613742
+---
+
+---
+action:
+SELECTED | London | London | no salary in JobG8 salary fields; no supported salary amount found in description | Practice Administrator
+job_id: 23643_225831893
+---
+
+---
+action:
+SELECTED | London | London | £12.71 - £15.38 per hour [JobG8 salary fields] | Operations Administrator
+job_id: 23643_225831971
 ---
 
 ## LONDON — POSSIBLES
@@ -4757,12 +4745,6 @@ job_id: 23643_225915739
 
 ---
 action:
-SELECTED | Hampshire | Hampshire | £27,295 per year [extracted from description] | Service Administrator / Coster
-job_id: 2592677
----
-
----
-action:
 SELECTED | Hampshire | Hampshire | £33000 - £38000 per year [JobG8 salary fields] | Service Advisor
 job_id: 2591308
 ---
@@ -4923,6 +4905,12 @@ job_id: 23643_225911492
 action:
 POSS - HAMPSHIRE | Hampshire | Hampshire | £45000 per year [JobG8 salary fields] | Junior Project Coordinator
 job_id: 2566090
+---
+
+---
+action:
+POSS - HAMPSHIRE | Hampshire | Hampshire | £23.67 per hour (PAYE OR 31.74 Umbrella inside IR35) [JobG8 salary fields] | Supply Chain Coordinator
+job_id: 108452774
 ---
 
 ## SURREY — SELECTED
@@ -5451,12 +5439,6 @@ job_id: 23643_225910771
 
 ---
 action:
-SELECTED | Surrey | Surrey | £30000 - £35000 per year [JobG8 salary fields] | Finance Assistant
-job_id: 2581227
----
-
----
-action:
 SELECTED | Surrey | Surrey | no salary in JobG8 salary fields; no supported salary amount found in description | Part time Cash and Invoicing Administrator
 job_id: 2580588
 ---
@@ -5495,12 +5477,6 @@ job_id: 2583926
 action:
 SELECTED | Surrey | Surrey | £25000 per year (Excellent benefits) [JobG8 salary fields] | Administrator
 job_id: 23643_225913689
----
-
----
-action:
-SELECTED | Surrey | Surrey | £26,000 - £28,000 per year [extracted from description] | Family Support Coordinator
-job_id: 2583355
 ---
 
 ---
@@ -5773,6 +5749,18 @@ SELECTED | Surrey | Surrey | £30886 per year [JobG8 salary fields] | Temporary 
 job_id: 23643_225925702
 ---
 
+---
+action:
+SELECTED | Surrey | Surrey | no salary in JobG8 salary fields; no supported salary amount found in description | Finance Assistant
+job_id: 2613899
+---
+
+---
+action:
+SELECTED | Surrey | Surrey | £30000 - £35000 per year [JobG8 salary fields] | FInance Assistant
+job_id: 2613470
+---
+
 ## SURREY — POSSIBLES
 
 ---
@@ -5817,12 +5805,6 @@ job_id: 23643_225850698
 action:
 SELECTED | Kent | Kent | £12.71 per hour [JobG8 salary fields] | Reception/Administrator
 job_id: 23643_225851259
----
-
----
-action:
-SELECTED | Kent | Kent | £30669 per year [JobG8 salary fields] | Customer Service Advisor- Awaab's Law Specialist
-job_id: 23643_225854617
 ---
 
 ---
@@ -6529,12 +6511,6 @@ job_id: 23643_225868963
 
 ---
 action:
-SELECTED | Sussex | Sussex | Competitive | Sales Administrator
-job_id: 2459645
----
-
----
-action:
 SELECTED | Sussex | Sussex | Competitive | Accounts Assistant
 job_id: 2457140
 ---
@@ -6865,12 +6841,6 @@ job_id: 23643_225921773
 
 ---
 action:
-SELECTED | Sussex | Chichester | £35000 per year | HR Coordinator
-job_id: 108442078
----
-
----
-action:
 SELECTED | Sussex | Sussex |  | Bookkeeper
 job_id: 2607603
 ---
@@ -6891,6 +6861,18 @@ job_id: 2611313
 action:
 SELECTED | Sussex | Sussex | £18.5 - £19.5 per hour | Building Safety Levy and Building Control Admin Officer
 job_id: 23643_225830867
+---
+
+---
+action:
+SELECTED | Sussex | Sussex | Competitive | Conveyancing Secretary
+job_id: 2613891
+---
+
+---
+action:
+SELECTED | Sussex | Sussex |  | Finance Assistant (Accounts Payable)
+job_id: 2611038
 ---
 
 ## SUSSEX — POSSIBLES
@@ -7440,6 +7422,12 @@ job_id: 23643_225924658
 action:
 SELECTED | West Midlands - Coventry & Warwickshire | Warwickshire | £13.5 - £15 per hour | On-site Coordinator
 job_id: 23643_225830756
+---
+
+---
+action:
+SELECTED | West Midlands - Coventry & Warwickshire | Warwickshire | £14,062.04 per year | Volunteer Co-ordinator
+job_id: 2613735
 ---
 
 ## COVENTRY & WARWICKSHIRE — POSSIBLES
@@ -8127,6 +8115,18 @@ SELECTED | Berkshire | Berkshire | £30000 per year (Benefits) | Operations Coor
 job_id: 23643_225924099
 ---
 
+---
+action:
+SELECTED | Berkshire | Berkshire | £30000 - £36000 per year | Accounts Assistant
+job_id: 2613484
+---
+
+---
+action:
+SELECTED | Berkshire | Berkshire |  | Credit Controller
+job_id: 2610931
+---
+
 ## BERKSHIRE — POSSIBLES
 
 ---
@@ -8453,6 +8453,24 @@ job_id: 2608607
 action:
 SELECTED | Bristol & Bath | Bristol |  | Shipping coordinator
 job_id: 23643_225925505
+---
+
+---
+action:
+SELECTED | Bristol & Bath | Bristol | £32000 - £36000 per year | Accounts Assistant
+job_id: 2613393
+---
+
+---
+action:
+SELECTED | Bristol & Bath | Bristol | Competitive | Client Support Administrator
+job_id: 2613865
+---
+
+---
+action:
+SELECTED | Bristol & Bath | Bristol | £26,227.5 per year | Project Assistant
+job_id: 2613688
 ---
 
 ## BRISTOL & BATH — POSSIBLES
@@ -9735,12 +9753,6 @@ _No jobs in this group._
 
 ---
 action:
-SELECTED | Derbyshire | Derbyshire | £28000 - £30000 per year (free parking) | Conveyancing Secretary
-job_id: 23643_225831904
----
-
----
-action:
 SELECTED | Derbyshire | Derby | £33000 - £38000 per year | European Road Freight Co-ordinator
 job_id: 23643_225529563
 ---
@@ -10019,6 +10031,18 @@ job_id: 2613376
 action:
 SELECTED | Derbyshire | Derbyshire | Competitive, dependent on experience | Part-Time Credit Controller
 job_id: 23643_225831269
+---
+
+---
+action:
+SELECTED | Derbyshire | Derbyshire | £28359 per year | Adult Learning Programme Coordinator
+job_id: 108411351
+---
+
+---
+action:
+SELECTED | Derbyshire | Derbyshire | £28000 - £30000 per year (free parking) | Conveyancing Secretary
+job_id: 23643_225831904
 ---
 
 ## DERBYSHIRE — POSSIBLES
@@ -10415,12 +10439,6 @@ job_id: 2409717
 
 ---
 action:
-SELECTED | Dorset | Dorset | £28000 - £30000 per year | Administrator
-job_id: 23643_225858635
----
-
----
-action:
 SELECTED | Dorset | Dorset | £35000 per year (Holiday+Pension Benefits) | Service Advisor (Automotive)
 job_id: 23643_225859639
 ---
@@ -10477,12 +10495,6 @@ job_id: 23643_225890624
 action:
 SELECTED | Dorset | Dorset | £12.8 per hour | Customer Care Coordinator
 job_id: 23643_225894649
----
-
----
-action:
-SELECTED | Dorset | Dorset | £16.14 per hour | Operations Coordinator (Nights)
-job_id: 23643_225894575
 ---
 
 ---
@@ -10750,12 +10762,6 @@ job_id: 23643_225869291
 ---
 action:
 SELECTED | Essex | Essex | £26298 per year | Recovery Coordinator
-job_id: 108372997
----
-
----
-action:
-SELECTED | Essex | Essex | £26298 per year | Recovery Coordinator
 job_id: 108373084
 ---
 
@@ -10919,6 +10925,12 @@ job_id: 23643_225895056
 action:
 SELECTED | Essex | Essex | £30000 per year | Credit Controller 6-Month FTC £30k Chelmsford
 job_id: 2537380
+---
+
+---
+action:
+SELECTED | Essex | Essex | £13.76 per hour | Administrator / Customer Advisor
+job_id: 23643_225877675
 ---
 
 ---
@@ -11127,12 +11139,6 @@ job_id: 23643_225918218
 
 ---
 action:
-SELECTED | Essex | Essex | £26,556 - £28,287 per year | Business Support Officer
-job_id: 2583286
----
-
----
-action:
 SELECTED | Essex | Essex | £26500 - £27000 per year (Free parking) | Operations Assistant
 job_id: 23643_225920846
 ---
@@ -11249,6 +11255,18 @@ job_id: 23643_225830209
 action:
 SELECTED | Essex | Essex | £30000 - £35000 per year (one + Com) | Education Delivery Coordinator, Alternative Provision Harlow, Essex
 job_id: 23643_225831081
+---
+
+---
+action:
+SELECTED | Essex | Essex | Competitive | Bookkeeper
+job_id: 2614205
+---
+
+---
+action:
+SELECTED | Essex | Essex | Competitive | Wills and Estates Legal Assistant
+job_id: 2613888
 ---
 
 ## ESSEX — POSSIBLES
@@ -11397,12 +11415,6 @@ job_id: 23643_225872411
 action:
 SELECTED | Gloucestershire | Gloucestershire | £32000 - £35000 per year (Plus Bonus) | Warranty Administrator
 job_id: 23643_223265437
----
-
----
-action:
-SELECTED | Gloucestershire | Gloucestershire |  | Accounts Assistant
-job_id: 2469825
 ---
 
 ---
@@ -11647,12 +11659,6 @@ _No jobs in this group._
 
 ---
 action:
-SELECTED | Greater Manchester - Manchester & Salford | Manchester | £12.71 per hour | Temp Entry Level Customer Service Advisor
-job_id: 23643_225832109
----
-
----
-action:
 SELECTED | Greater Manchester - Manchester & Salford | Manchester | £14.14 per hour | Network Fleet Administrator
 job_id: 23643_225834747
 ---
@@ -11793,12 +11799,6 @@ job_id: 2462690
 action:
 SELECTED | Greater Manchester - Manchester & Salford | Manchester | £12.71 per hour | Medical Administrator
 job_id: 23643_225875205
----
-
----
-action:
-SELECTED | Greater Manchester - Manchester & Salford | Manchester | £26000 - £30000 per year | Project Coordinator - Luxury Goods
-job_id: 23643_225876963
 ---
 
 ---
@@ -12181,12 +12181,6 @@ job_id: 23643_225922179
 
 ---
 action:
-SELECTED | Greater Manchester - Manchester & Salford | Manchester |  | Customer Services Coordinator
-job_id: 2605408
----
-
----
-action:
 SELECTED | Greater Manchester - Manchester & Salford | Manchester | competitive | Workplace Assistant
 job_id: 2608417
 ---
@@ -12231,6 +12225,12 @@ job_id: 23643_225829866
 action:
 SELECTED | Greater Manchester - Manchester & Salford | Manchester | Competitive | Administrator Assistant
 job_id: 23643_225303472
+---
+
+---
+action:
+SELECTED | Greater Manchester - Manchester & Salford | Manchester | £12.71 per hour | Temp Entry Level Customer Service Advisor
+job_id: 23643_225832109
 ---
 
 ## GREATER MANCHESTER - MANCHESTER & SALFORD — POSSIBLES
@@ -13139,6 +13139,12 @@ SELECTED | Hertfordshire | Hertfordshire | £25,420 per year | Receptionist
 job_id: 23643_225830923
 ---
 
+---
+action:
+SELECTED | Hertfordshire | Hertfordshire | £26,373 per year (FTE) | Safeguarding Administrator
+job_id: 2613743
+---
+
 ## HERTFORDSHIRE — POSSIBLES
 
 ---
@@ -13213,6 +13219,12 @@ job_id: 2584054
 action:
 SELECTED | Lancashire - Blackpool & Fylde | Blackpool | £27,500 per year | Onboarding Administrator
 job_id: 2608519
+---
+
+---
+action:
+SELECTED | Lancashire - Blackpool & Fylde | Lytham St. Annes | £28300 per year | Stroke Association Support Coordinator
+job_id: 108433731
 ---
 
 ## LANCASHIRE - BLACKPOOL & FYLDE — POSSIBLES
@@ -13827,12 +13839,6 @@ job_id: 23643_225920361
 
 ---
 action:
-SELECTED | Leicestershire | Leicestershire |  | Temporary HR Administrator
-job_id: 108444600
----
-
----
-action:
 SELECTED | Leicestershire | Leicestershire | £12.71 per hour | Customer Service Advisor
 job_id: 23643_225828301
 ---
@@ -14031,12 +14037,6 @@ job_id: 2578511
 action:
 SELECTED | Lincolnshire | Lincolnshire |  | Supply Chain Administrator
 job_id: 23643_225045899
----
-
----
-action:
-SELECTED | Lincolnshire | Lincolnshire | £27,295 per year | Customer Service Advisor
-job_id: 2586052
 ---
 
 ---
@@ -14781,12 +14781,6 @@ job_id: 23643_225899502
 
 ---
 action:
-SELECTED | North Wales - East | Ruthin | £14.59 per hour | Administrator / Customer Services Professional
-job_id: 23643_225857828
----
-
----
-action:
 SELECTED | North Wales - East | Wrexham | £28,000 per year | Accounts Assistant
 job_id: 2593335
 ---
@@ -14807,12 +14801,6 @@ job_id: 2591796
 action:
 SELECTED | North Wales - East | Colwyn Bay | £14.1 per hour | Finance and Creditors Administrator
 job_id: 23643_225920722
----
-
----
-action:
-SELECTED | North Wales - East | Wrexham |  | Test Administrator (TIMSS) - Wales - Fully Remote
-job_id: 2606200
 ---
 
 ---
@@ -15117,18 +15105,6 @@ job_id: 2582211
 action:
 SELECTED | Northern Ireland - East | Belfast | Competitive | Accounts Assistant
 job_id: 2578303
----
-
----
-action:
-SELECTED | Northern Ireland - East | Newry |  | Test Administrator (TIMSS) - Northern Ireland - Fully Remote
-job_id: 2606204
----
-
----
-action:
-SELECTED | Northern Ireland - East | Belfast |  | Test Administrator (TIMSS) - Northern Ireland - Fully Remote
-job_id: 2606201
 ---
 
 ---
@@ -15477,6 +15453,12 @@ SELECTED | Nottinghamshire | Nottinghamshire | £13.5 per hour | Receptionist
 job_id: 23643_225925864
 ---
 
+---
+action:
+SELECTED | Nottinghamshire | Nottinghamshire | £13.45 per hour | Reception / Front of House
+job_id: 23643_225926333
+---
+
 ## NOTTINGHAMSHIRE — POSSIBLES
 
 ---
@@ -15492,12 +15474,6 @@ job_id: 2569239
 ---
 
 ## OXFORDSHIRE — SELECTED
-
----
-action:
-SELECTED | Oxfordshire | Oxfordshire | £28000 per year | Sales Administrator
-job_id: 23643_225831982
----
 
 ---
 action:
@@ -15829,6 +15805,18 @@ SELECTED | Oxfordshire | Oxfordshire | £13.5 - £14.5 per hour | Office Adminis
 job_id: 23643_225924396
 ---
 
+---
+action:
+SELECTED | Oxfordshire | Oxfordshire |  | Bid Coordinator
+job_id: 108393361
+---
+
+---
+action:
+SELECTED | Oxfordshire | Oxfordshire | £28000 per year | Sales Administrator
+job_id: 23643_225831982
+---
+
 ## OXFORDSHIRE — POSSIBLES
 
 ---
@@ -16001,6 +15989,12 @@ SELECTED | Scotland Central - Edinburgh & Lothians | Edinburgh | £13 per hour |
 job_id: 23643_225828691
 ---
 
+---
+action:
+SELECTED | Scotland Central - Edinburgh & Lothians | Edinburgh | £13.7 per hour | Temporary HR Administrator
+job_id: 23643_225620197
+---
+
 ## SCOTLAND CENTRAL - EDINBURGH & LOTHIANS — POSSIBLES
 
 ---
@@ -16159,6 +16153,12 @@ job_id: 23643_225848101
 action:
 SELECTED | Scotland West - Glasgow | Glasgow | £13.49 - £20.23 per hour | Customer Service Advisor
 job_id: 23643_225845075
+---
+
+---
+action:
+SELECTED | Scotland West - Glasgow | Glasgow | £28000 - £30000 per year (+ Excellent Benefits) | Accounts Assistant
+job_id: 23643_225759314
 ---
 
 ---
@@ -16395,20 +16395,8 @@ job_id: 2569349
 
 ---
 action:
-SELECTED | Scotland West - Lanarkshire | Motherwell | £28000 - £30000 per year (+ Excellent Benefits) | Accounts Assistant
-job_id: 23643_225759314
----
-
----
-action:
 SELECTED | Scotland West - Lanarkshire | Lanark | £26400 per year | HR Administrator
 job_id: 23643_225834005
----
-
----
-action:
-SELECTED | Scotland West - Lanarkshire | Lanark | £12.71 per hour | Activities Coordinator
-job_id: 108403389
 ---
 
 ---
@@ -16711,12 +16699,6 @@ job_id: 23643_225904506
 
 ---
 action:
-SELECTED | Somerset | Somerset | £29999 per year | Facilities Coordinator
-job_id: 108332081
----
-
----
-action:
 SELECTED | Somerset | Somerset | £14.55 per hour | Administrator Immediate Start
 job_id: 23643_225913381
 ---
@@ -16773,6 +16755,12 @@ job_id: 23643_225925298
 action:
 SELECTED | Somerset | Somerset | £29071 - £30071 per year | Payroll Administrator (12 month contract)
 job_id: 23643_225925263
+---
+
+---
+action:
+SELECTED | Somerset | Somerset | £125 - £174 per daily (PAYE/ Umbrella) | Business Support Administrator
+job_id: 23643_225926331
 ---
 
 ## SOMERSET — POSSIBLES
@@ -17665,6 +17653,12 @@ job_id: 23643_225910592
 
 ---
 action:
+SELECTED | Wales South - Cardiff & Vale | Cardiff | £13.47 per hour | Administrator / Customer Services Professional
+job_id: 23643_225857828
+---
+
+---
+action:
 SELECTED | Wales South - Cardiff & Vale | Cardiff | £35,000 per year | Executive Assistant
 job_id: 2585934
 ---
@@ -17679,12 +17673,6 @@ job_id: 23643_225917943
 action:
 SELECTED | Wales South - Cardiff & Vale | Cardiff | £30000 - £32000 per year | Accounts Assistant (Hybrid)
 job_id: 2588492
----
-
----
-action:
-SELECTED | Wales South - Cardiff & Vale | Cardiff |  | Test Administrator (TIMSS) - Wales - Fully Remote
-job_id: 2606197
 ---
 
 ---
@@ -17803,12 +17791,6 @@ job_id: 23643_225919811
 action:
 SELECTED | Wales South - Gwent | Cwmbran | £13.00 - £13.50/hour £13.00 - £13.50 per hour | Event & Office Administrator
 job_id: 23643_225920055
----
-
----
-action:
-SELECTED | Wales South - Gwent | Newport |  | Test Administrator (TIMSS) - Wales - Fully Remote
-job_id: 2606199
 ---
 
 ## WALES SOUTH - GWENT — POSSIBLES
@@ -17954,12 +17936,6 @@ job_id: 2569230
 ---
 
 ## WEST MIDLANDS - BIRMINGHAM & SOLIHULL — SELECTED
-
----
-action:
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham | Competitive | HR & Operations Administrator
-job_id: 23643_225831886
----
 
 ---
 action:
@@ -18169,12 +18145,6 @@ job_id: 23643_225898052
 action:
 SELECTED | West Midlands - Birmingham & Solihull | Shirley | £23000 - £26000 per year | Sales Administrator
 job_id: 23643_225317543
----
-
----
-action:
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham | £12.71 per hour | Administrator / Customer Advisor
-job_id: 23643_225877675
 ---
 
 ---
@@ -18457,6 +18427,12 @@ job_id: 23643_225925396
 action:
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham | £13 - £14 per hour | Office Administrator
 job_id: 23643_225925345
+---
+
+---
+action:
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham | Competitive | HR & Operations Administrator
+job_id: 23643_225831886
 ---
 
 ## WEST MIDLANDS - BIRMINGHAM & SOLIHULL — POSSIBLES
@@ -19599,6 +19575,12 @@ job_id: 23643_225925968
 action:
 SELECTED | Yorkshire - North | Harrogate | £24000 - £27000 per year | Administrator
 job_id: 23643_225830047
+---
+
+---
+action:
+SELECTED | Yorkshire - North | Richmond | Competitive | Accounts Assistant/ MTD Specialist
+job_id: 2611062
 ---
 
 ## YORKSHIRE - NORTH — POSSIBLES
