@@ -125,4 +125,5 @@ jobs:
               print('PASS: absent/invalid worker packages require local fallback; no reports accepted')
           PY
       - name: Scope of verification
-        run: echo 'PASS: private presigned transport, pinned archive, real same-run receipt/artifact handoff and fail-closed fallback; production main-only IAM and publication not exercised.'
+        run: |
+          echo 'PASS: private presigned transport, pinned archive, real same-run receipt/artifact handoff and fail-closed fallback; production main-only IAM and publication not exercised.'
