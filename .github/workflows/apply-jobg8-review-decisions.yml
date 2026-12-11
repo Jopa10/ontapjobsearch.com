@@ -2,6 +2,12 @@ name: Apply JobG8 review decisions
 
 on:
   workflow_dispatch:
+    inputs:
+      review_policy:
+        description: Review policy supplied by the publication orchestrator; audit only
+        required: false
+        default: quarantine
+        type: string
 
 concurrency:
   group: jobg8-daily
@@ -9,6 +15,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: read
   id-token: write
 
 jobs:
@@ -91,6 +98,17 @@ jobs:
               raise SystemExit(f"Restored archive is missing or empty: s3://{bucket}/{key}")
           print(f"Restored validated JobG8 feed: s3://{bucket}/{key}")
           PY
+
+      - name: Audit guarded no-op eligibility without changing publication
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          REVIEW_DATE: ${{ steps.review-date.outputs.date }}
+          REVIEW_POLICY: ${{ inputs.review_policy }}
+        run: |
+          python pipeline/scripts/jobg8_fast_path_evidence.py audit --archive /tmp/jobg8-reviewed.zip --date "$REVIEW_DATE" --policy "$REVIEW_POLICY"
 
       - name: Convert archived JobG8 feed into pipeline input
         run: |
