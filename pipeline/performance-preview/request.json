@@ -1,5 +1,6 @@
 {
   "date": "2026-12-11",
   "approval": "RUN_ISOLATED_PREVIEW",
-  "mode": "duplicate"
+  "mode": "duplicate",
+  "attempt": 2
 }
