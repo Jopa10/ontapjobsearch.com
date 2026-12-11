@@ -2,10 +2,10 @@
 
 review_date: 2026-12-11
 
-- Open Administrative & Clerical rows reviewed: 2011
-- Auto/remembered selected: 333
+- Open Administrative & Clerical rows reviewed: 2010
+- Auto/remembered selected: 332
 - Selected HC Tier A: 175
-- Selected HC Tier B: 158
+- Selected HC Tier B: 157
 - POSS awaiting decision: 1552
 - Excluded: 0
 - HARD_PASS: 126
