@@ -1,0 +1,182 @@
+name: Preview parallel JobG8 selection and reports
+on:
+  push:
+    branches: [preview/jobg8-publication-performance]
+    paths: [pipeline/performance-preview/parallel-request.json]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: jobg8-performance-parallel-preview-only
+  cancel-in-progress: false
+jobs:
+  input:
+    if: github.ref == 'refs/heads/preview/jobg8-publication-performance'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate isolated test request
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path('pipeline/performance-preview/parallel-request.json').read_text())
+          assert r['date']=='2026-12-11' and r['approval']=='RUN_ISOLATED_PREVIEW'
+          PY
+      - uses: actions/checkout@v4
+        with:
+          ref: 543f9403bd4fb5f0ff2fe7a4a3b44f65b01899a1
+          path: replay
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch and validate one shared immutable input
+        working-directory: replay
+        env:
+          SAVED_URL: ${{ secrets.ONTAP_SAVED_FEED_URL }}
+        run: |
+          set -euo pipefail
+          case "$SAVED_URL" in https://*) ;; *) exit 1 ;; esac
+          curl --fail --silent --location --max-time 180 "$SAVED_URL" -o "$RUNNER_TEMP/friday.zip"
+          echo "178d008a52e1fec2529fdd53c5a09ef4bb31abe2f0b64daf75e8a630879a1310  $RUNNER_TEMP/friday.zip" | sha256sum -c -
+          python -m pip install pandas openpyxl
+          rm -f pipeline/input/*.xlsx pipeline/input/*.xls pipeline/input/*.xlsm pipeline/input/*.csv
+          python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/friday.zip" --output pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
+          python pipeline/scripts/validate_jobg8_feed_health.py --input pipeline/input/jobg8.xlsx
+          mkdir -p "$RUNNER_TEMP/shared"
+          cp pipeline/input/jobg8.xlsx "$RUNNER_TEMP/shared/"
+          (cd "$RUNNER_TEMP/shared" && sha256sum jobg8.xlsx > input.sha256)
+          rm "$RUNNER_TEMP/friday.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-input
+          path: ${{ runner.temp }}/shared/
+          retention-days: 1
+          if-no-files-found: error
+  worker:
+    needs: input
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      matrix:
+        stage: [selection, duplicate, coverage]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 543f9403bd4fb5f0ff2fe7a4a3b44f65b01899a1
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas openpyxl
+      - uses: actions/download-artifact@v4
+        with:
+          name: validated-input
+          path: shared
+      - name: Verify immutable input
+        run: |
+          set -euo pipefail
+          (cd shared && sha256sum -c input.sha256)
+          rm -f pipeline/input/*.xlsx pipeline/input/*.xls pipeline/input/*.xlsm pipeline/input/*.csv
+          cp shared/jobg8.xlsx pipeline/input/jobg8.xlsx
+      - name: Run selection (JobG8 only; no external live fetches)
+        if: matrix.stage == 'selection'
+        working-directory: pipeline
+        run: |
+          set -euo pipefail
+          /usr/bin/time -f 'Selection wall seconds: %e' bash -c 'python -m scripts.service_admin_pipeline_north_yorkshire && python -m scripts.enrich_job_metadata --category admin-service && python -m scripts.support_worker_pipeline_live_config && python -m scripts.enrich_job_metadata --category support-worker && python -m scripts.persistent_jobg8_review --refresh-exclusion-report'
+      - name: Run duplicate report independently
+        if: matrix.stage == 'duplicate'
+        run: |
+          set -euo pipefail
+          (cd pipeline && python -m unittest discover -s tests -p 'test_report_jobg8_potential_duplicates.py' -v)
+          /usr/bin/time -f 'Duplicate report wall seconds: %e' python pipeline/scripts/report_jobg8_potential_duplicates.py --input pipeline/input/jobg8.xlsx --output pipeline/reports-daily/potential-jobg8-duplicates.csv
+      - name: Run coverage report independently
+        if: matrix.stage == 'coverage'
+        working-directory: pipeline
+        run: /usr/bin/time -f 'Coverage report wall seconds: %e' python -m scripts.assess_daily_family_coverage
+      - uses: actions/upload-artifact@v4
+        if: matrix.stage == 'selection'
+        with:
+          name: selection-results
+          path: |
+            pipeline/output-admin-service/*.json
+            pipeline/output-support-worker/*.json
+            pipeline/reviews/jobg8/
+            pipeline/reports-daily/decision-report-admin-service.csv
+            pipeline/reports-daily/decision-report-support-worker.csv
+            pipeline/reports-daily/validation-report-admin-service.csv
+            pipeline/reports-daily/validation-report-support-worker.csv
+            pipeline/reports-daily/selection-summary-report-admin-service.csv
+            pipeline/reports-daily/selection-summary-report-support-worker.csv
+          retention-days: 2
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: matrix.stage == 'duplicate'
+        with:
+          name: duplicate-results
+          path: pipeline/reports-daily/potential-jobg8-duplicates.csv
+          retention-days: 2
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: matrix.stage == 'coverage'
+        with:
+          name: coverage-results
+          path: |
+            pipeline/reports-daily/daily-family-coverage.csv
+            pipeline/reports-daily/daily-family-coverage-history.json
+          retention-days: 2
+          if-no-files-found: error
+  join:
+    needs: worker
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: harness
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: f9366ea49084e05b4420d21cd415213fe9afb741
+          path: reference
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas openpyxl
+      - uses: actions/download-artifact@v4
+        with:
+          name: validated-input
+          path: shared
+      - uses: actions/download-artifact@v4
+        with:
+          name: selection-results
+          path: selected
+      - uses: actions/download-artifact@v4
+        with:
+          name: duplicate-results
+          path: reports
+      - uses: actions/download-artifact@v4
+        with:
+          name: coverage-results
+          path: reports
+      - name: Verify independent report outputs
+        run: python harness/pipeline/performance-preview/compare.py reports reference/pipeline/reports-daily reports potential-jobg8-duplicates.csv daily-family-coverage.csv daily-family-coverage-history.json
+      - name: Verify JobG8 scope inventory and review decisions
+        run: python harness/pipeline/performance-preview/parallel_compare.py reference/pipeline selected
+      - name: Join coverage and selection to build category profile
+        run: |
+          set -euo pipefail
+          (cd shared && sha256sum -c input.sha256)
+          python reference/pipeline/scripts/build_jobg8_category_profile.py --input shared/jobg8.xlsx --coverage reports/daily-family-coverage.csv --published-output-dir selected/output-admin-service --published-output-dir selected/output-support-worker --output reports/jobg8-feed-category-profile.csv
+          python harness/pipeline/performance-preview/compare.py reports reference/pipeline/reports-daily reports jobg8-feed-category-profile.csv
+      - name: Record preview scope and limitations
+        run: |
+          echo 'PASS: concurrent JobG8 selection, duplicate, coverage and category profile parity. External-source composition, second review pass, production Neon and Vercel publication are not included in this benchmark.'
