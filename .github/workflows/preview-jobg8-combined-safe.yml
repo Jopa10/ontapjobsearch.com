@@ -106,7 +106,20 @@ jobs:
           (out/'first-inventory.json').write_text(json.dumps(rows))
           print(f'Captured corrected first selection: {len(ids)} unique JobG8 IDs; {len(rows)} scopes')
           PY
-          (cd replay/pipeline && python -m review_hub.master_review build && python -m review_hub.master_review apply --require-complete --write --unresolved-policy withhold --plan "$RUNNER_TEMP/plan.json")
+          (cd replay/pipeline && python - <<'PY'
+          import os
+          from datetime import date
+          from pathlib import Path
+          from review_hub.master_review import build_master, apply_master
+          # Only the isolated replay uses a historical clock. The live CLI
+          # and production date guard are unchanged.
+          today=date.fromisoformat('2026-12-11')
+          build_master(today=today)
+          plan=apply_master(today=today,require_complete=True,write=True,unresolved_policy='withhold',plan_path=Path(os.environ['RUNNER_TEMP'])/'plan.json')
+          assert plan['review_date']==today.isoformat()
+          print('Historical review clock:',plan['review_date'])
+          PY
+          )
           (cd replay && git add -u && if ! git diff --cached --quiet; then git commit -m 'Local-only review reconciliation'; fi)
           PYTHONPATH=harness/pipeline/performance-preview python - <<'PY'
           import json, os, hashlib
@@ -213,8 +226,11 @@ jobs:
           expected=load(control)
           # Candidate: reuse first-pass selected inventory, remove only known
           # external rows and repeat exactly the same composition and enrichment.
-          shutil.copytree(control,candidate)
-          for name,rows in expected.items():
+          shutil.copytree(raw,candidate)
+          first=json.loads((temp/'first-inventory.json').read_text())
+          first_admin={k.split('/',1)[1]:v for k,v in first.items() if k.startswith('admin/')}
+          assert first_admin.keys()==expected.keys(), 'First selection scope set differs from control'
+          for name,rows in first_admin.items():
               unknown={r.get('source') for r in rows}-{*external,'JobG8'}
               assert not unknown, f'Unknown sources in {name}; fast path must fall back'
               base=[r for r in rows if r['source']=='JobG8']
