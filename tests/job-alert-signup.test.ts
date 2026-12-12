@@ -267,3 +267,32 @@ test("only the signup and unsubscribe API functions are pinned to the London dat
   });
   assert.equal(config.git.deploymentEnabled, false);
 });
+
+test("compact signup lookup exactly matches the canonical published inventory", async () => {
+  const { getPublishedJobs, getPublishedJob } = await import("../lib/published-jobs");
+  const { getPublishedSignupJob } = await import("../lib/job-alert-published-jobs");
+  const { isCpcJobAlertEligible } = await import("../lib/cpc-job-alerts");
+  const { readFile } = await import("node:fs/promises");
+  const compact = JSON.parse(await readFile("generated/job-alert-published-jobs.json", "utf8"));
+  const full = getPublishedJobs();
+  assert.equal(Object.keys(compact).length, full.length);
+  assert.ok(full.length > 0);
+  for (const { job_id, source, region, apply_url } of full) {
+    const expected = { job_id, source, region, apply_url };
+    const actual = getPublishedSignupJob(encodeURIComponent(job_id));
+    assert.deepEqual(actual, expected);
+    const original = getPublishedJob(encodeURIComponent(job_id))!;
+    assert.equal(isCpcJobAlertEligible(actual!.source, actual!.apply_url),
+      isCpcJobAlertEligible(original.source, original.apply_url));
+  }
+  for (const id of ["__proto__", "constructor", "toString", "%E0%A4%A", "nonexistent-job-alert-test"]) {
+    assert.equal(getPublishedSignupJob(id), getPublishedJob(id));
+  }
+  const compactBytes = Buffer.byteLength(JSON.stringify(compact));
+  const fullBytes = Buffer.byteLength(JSON.stringify(full));
+  assert.ok(compactBytes < fullBytes, "compact lookup must be smaller than full inventory");
+  console.log("Signup inventory bytes:", compactBytes, "full inventory bytes:", fullBytes);
+  const route = await readFile("app/api/job-alerts/route.ts", "utf8");
+  assert.match(route, /getPublishedSignupJob\(jobId\)/);
+  assert.doesNotMatch(route, /@\/lib\/published-jobs["']/);
+});
