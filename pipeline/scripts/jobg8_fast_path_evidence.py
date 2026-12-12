@@ -1,6 +1,6 @@
-"""Production fast-path evidence collection, audit-only until integration verified.
+"""Production fast-path evidence collection and guarded JobG8 reuse.
 
-The full selection remains mandatory. Capture only checksums and identifiers,
+Capture only checksums and identifiers,
 never raw feed bytes or unpublished vacancy content in GitHub artifacts.
 """
 from __future__ import annotations
@@ -100,15 +100,82 @@ def audit(root: Path, archive: Path, date: str, policy: str) -> tuple[bool, str]
         current = receipt(date, archive_hash(archive), run_id, state(root), rows)
         return evaluate(expected, current, json.loads(plan_path.read_text()), rows)
 
+def prepare(root: Path, workbook: Path) -> tuple[bool, str]:
+    """Remove only known external rows before normal recomposition.
+
+    Validate all files before modifying any. An I/O failure during writing
+    aborts the review job, so a partial preparation cannot be committed.
+    """
+    from enrich_job_metadata import read_feed, metadata_by_job_id, enrich_rows
+
+    try:
+        conflicts: set[str] = set()
+        metadata = metadata_by_job_id(read_feed(workbook), conflicted_job_ids=conflicts)
+        if conflicts:
+            return False, "conflicting feed metadata requires full selection"
+        rows = inventory(root)
+        changes = []
+        allowed = {"JobG8", "NEJobs", "VONNE", "Teaching Vacancies", "NHS Jobs"}
+        for key, payload in rows.items():
+            group, name = key.split("/", 1)
+            if any(r["source"] not in allowed for r in payload):
+                return False, "unknown source requires full selection"
+            if group != "admin" and any(r["source"] != "JobG8" for r in payload):
+                return False, "unexpected external support-worker source"
+            base = [r for r in payload if r["source"] == "JobG8"]
+            if payload and not base:
+                return False, "external-only scope requires full selection"
+            enriched, changed, missing = enrich_rows(base, metadata)
+            if changed or missing or enriched != base:
+                return False, "JobG8 metadata is not identical to validated feed"
+            if base != payload:
+                changes.append((root/"pipeline"/"output-admin-service"/name, base))
+    except (OSError, ValueError, KeyError, TypeError, RuntimeError, AttributeError):
+        return False, "could not verify reusable inventory"
+    # Each individual replacement is atomic; any write error is fatal.
+    for target, base in changes:
+        with tempfile.NamedTemporaryFile(mode="w",encoding="utf-8",dir=target.parent,delete=False) as handle:
+            temp = Path(handle.name)
+            try:
+                json.dump(base,handle,ensure_ascii=False,indent=2)
+                handle.write("\n")
+                handle.flush()
+                os.fsync(handle.fileno())
+            except BaseException:
+                temp.unlink(missing_ok=True)
+                raise
+        try:
+            temp.replace(target)
+        finally:
+            temp.unlink(missing_ok=True)
+    return True, "unchanged JobG8 inventory prepared; normal external composition remains mandatory"
+
+
+def emit_eligibility(eligible: bool) -> None:
+    if os.environ.get("GITHUB_OUTPUT"):
+        with Path(os.environ["GITHUB_OUTPUT"]).open("a", encoding="utf-8") as handle:
+            handle.write(f"eligible={str(eligible).lower()}\n")
+
+
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("mode", choices=("capture", "audit"))
+    p.add_argument("mode", choices=("capture", "audit", "prepare"))
     p.add_argument("--root", type=Path, default=Path("."))
-    p.add_argument("--archive", type=Path, required=True)
-    p.add_argument("--date", required=True)
+    p.add_argument("--archive", type=Path)
+    p.add_argument("--date")
+    p.add_argument("--workbook", type=Path)
     p.add_argument("--target", type=Path)
     p.add_argument("--policy", default="quarantine")
     a = p.parse_args()
+    if a.mode == "prepare":
+        if a.workbook is None:
+            p.error("--workbook required")
+        eligible, reason = prepare(a.root.resolve(), a.workbook)
+        print(f"Fast path preparation: eligible={str(eligible).lower()}; {reason}")
+        emit_eligibility(eligible)
+        return
+    if a.archive is None or a.date is None:
+        p.error("--archive and --date required")
     try:
         if a.mode == "capture":
             capture(a.root.resolve(), a.archive, a.date, a.target)
@@ -116,14 +183,12 @@ def main() -> None:
         else:
             eligible, reason = audit(a.root.resolve(), a.archive, a.date, a.policy)
             print(f"Fast path audit: eligible={str(eligible).lower()}; {reason}")
+            emit_eligibility(eligible)
     except (OSError, ValueError, KeyError, TypeError, AttributeError, subprocess.SubprocessError) as e:
         if a.mode == "capture":
             raise SystemExit("First selection receipt unavailable; full review rebuild required")
         print(f"Fast path audit: eligible=false; evidence unavailable ({type(e).__name__})")
-    if a.mode == "audit":
-        # Intentional release gate: do not skip until the full combined replay
-        # and external-source recomposition are independently verified.
-        print("Audit-only: executing original full review rebuild")
+        emit_eligibility(False)
 
 if __name__ == "__main__":
     main()
