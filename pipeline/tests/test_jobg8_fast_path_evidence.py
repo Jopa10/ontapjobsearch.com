@@ -1,0 +1,100 @@
+import os
+import json
+import tempfile
+from pathlib import Path
+import sys
+import unittest
+from unittest.mock import patch
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
+import jobg8_fast_path_evidence as e
+from jobg8_fast_path_guard import evaluate,receipt
+
+class EvidenceTests(unittest.TestCase):
+    def state(self, *rows):
+        return {"schema_version":1,"completed_cycles":{"2026-12-11":{str(i):{"run_id":r,"completed_at":t} for i,(r,t) in enumerate(rows)}}}
+    def test_latest_eligible_cycle(self):
+        self.assertEqual("20",e.latest_cycle(self.state(("10","2026-12-11T08:00:00+00:00"),("20","2026-12-11T09:00:00+00:00")),"2026-12-11"))
+    def test_premature_or_missing_cycle_fails(self):
+        for state in (self.state(),self.state(("10","2026-12-11T02:00:00+00:00")),self.state(("10","2026-12-10T09:00:00+00:00"))):
+            with self.assertRaises(ValueError):e.latest_cycle(state,"2026-12-11")
+    def test_latest_recovery(self):
+        s=self.state(("10","2026-12-11T08:00:00+00:00"))
+        s["recovery_runs"]={"20":{"date":"2026-12-11","run_id":"20","completed_at":"2026-12-11T09:00:00+00:00"}}
+        self.assertEqual("20",e.latest_cycle(s,"2026-12-11"))
+    def test_run_identity(self):
+        valid={"id":20,"head_branch":"main","path":e.WORKFLOW,"status":"completed","conclusion":"success","event":"workflow_dispatch","run_attempt":2}
+        self.assertEqual("2",e.verify_run(valid,"20"))
+        for k,v in {"id":21,"head_branch":"preview","path":"other.yml","status":"in_progress","conclusion":"failure","event":"push","run_attempt":0}.items():
+            with self.subTest(k=k),self.assertRaises(ValueError):e.verify_run({**valid,k:v},"20")
+    def test_manual_mode_cannot_fast_path(self):
+        with patch.object(e,"command",side_effect=AssertionError("must not access external evidence")):
+            self.assertFalse(e.audit(Path("."),Path("missing"),"2026-12-11","quarantine")[0])
+    def test_prepare_strips_only_external_rows_and_preserves_order(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            admin=root/"pipeline/output-admin-service"
+            support=root/"pipeline/output-support-worker"
+            admin.mkdir(parents=True); support.mkdir(parents=True)
+            rows=[{"job_id":"2","source":"JobG8"},{"job_id":"3","source":"NHS Jobs"},{"job_id":"1","source":"JobG8"}]
+            (admin/"a.json").write_text(json.dumps(rows))
+            (support/"s.json").write_text(json.dumps([rows[0]]))
+            metadata={"2":{},"1":{}}
+            with patch("enrich_job_metadata.read_feed"), patch("enrich_job_metadata.metadata_by_job_id",return_value=metadata):
+                self.assertTrue(e.prepare(root,root/"feed.xlsx")[0])
+            self.assertEqual(json.loads((admin/"a.json").read_text()),[rows[0],rows[2]])
+            self.assertEqual(json.loads((support/"s.json").read_text()),[rows[0]])
+    def test_prepare_falls_back_without_writing_on_invalid_inventory(self):
+        for bad in ({"job_id":"9","source":"unexpected"},{"job_id":"9","source":"NHS Jobs"}):
+            with self.subTest(bad=bad), tempfile.TemporaryDirectory() as directory:
+                root=Path(directory)
+                admin=root/"pipeline/output-admin-service"
+                support=root/"pipeline/output-support-worker"
+                admin.mkdir(parents=True); support.mkdir(parents=True)
+                rows=[{"job_id":"1","source":"JobG8"},{"job_id":"3","source":"NHS Jobs"}]
+                (admin/"a.json").write_text(json.dumps(rows))
+                (admin/"z.json").write_text(json.dumps([bad]))
+                (support/"s.json").write_text(json.dumps([rows[0]]))
+                before=(admin/"a.json").read_bytes()
+                with patch("enrich_job_metadata.read_feed"), patch("enrich_job_metadata.metadata_by_job_id",return_value={"1":{}}):
+                    self.assertFalse(e.prepare(root,root/"feed.xlsx")[0])
+                self.assertEqual((admin/"a.json").read_bytes(),before)
+    def test_prepare_rejects_conflicts_and_metadata_changes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            admin=root/"pipeline/output-admin-service"
+            support=root/"pipeline/output-support-worker"
+            admin.mkdir(parents=True); support.mkdir(parents=True)
+            rows=[{"job_id":"1","source":"JobG8"},{"job_id":"3","source":"NHS Jobs"}]
+            (admin/"a.json").write_text(json.dumps(rows))
+            (support/"s.json").write_text(json.dumps([rows[0]]))
+            before=(admin/"a.json").read_bytes()
+            def conflict(frame,*,conflicted_job_ids):
+                conflicted_job_ids.add("1")
+                return {}
+            with patch("enrich_job_metadata.read_feed"), patch("enrich_job_metadata.metadata_by_job_id",side_effect=conflict):
+                self.assertFalse(e.prepare(root,root/"feed.xlsx")[0])
+            with patch("enrich_job_metadata.read_feed"), patch("enrich_job_metadata.metadata_by_job_id",return_value={"1":{"advertiser_name":"changed"}}):
+                self.assertFalse(e.prepare(root,root/"feed.xlsx")[0])
+            self.assertEqual((admin/"a.json").read_bytes(),before)
+    def test_workflow_keeps_full_rebuild_and_deploy_guard(self):
+        root=Path(__file__).parents[2]/".github/workflows"
+        apply=(root/"apply-jobg8-review-decisions.yml").read_text()
+        self.assertIn("Audit guarded no-op eligibility",apply)
+        self.assertIn("Prepare guarded JobG8 reuse",apply)
+        self.assertEqual(apply.count("steps.prepare-reuse.outputs.eligible != 'true'"),2)
+        self.assertIn("steps.fast-path-audit.outputs.eligible == 'true'",apply)
+        self.assertLess(apply.index("Snapshot last approved NHS state"),apply.index("Prepare guarded JobG8 reuse"))
+        self.assertLess(apply.index("Prepare guarded JobG8 reuse"),apply.index("Reattach approved external-source vacancies"))
+        self.assertIn("python -m external_sources.compose_nhs_admin_daily --write",apply)
+        self.assertIn("--fallback-output-dir",apply)
+        for step in ("Run service-admin pipeline","Run support-worker pipeline","Reattach approved external-source vacancies","Refresh same-feed JobG8 category profile"):
+            self.assertIn(step,apply)
+        daily=(root/"run-full-jobg8-daily-process.yml").read_text()
+        self.assertLess(daily.index("Capture first selection receipt"),daily.index("Push JobG8 commits safely"))
+        self.assertLess(daily.index("Push JobG8 commits safely"),daily.index("Upload metadata-only first selection receipt"))
+        self.assertIn("path: ${{ runner.temp }}/fast-path-receipt/receipt.json",daily)
+        publish=(root/"apply-publish-ontap-daily-review.yml").read_text()
+        self.assertLess(publish.index('dispatch_one "production deployment"'),publish.index('gh workflow run send-private-cpc-job-alerts.yml'))
+if __name__=="__main__":
+    unittest.main()

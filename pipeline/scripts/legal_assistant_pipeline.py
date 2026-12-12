@@ -105,7 +105,7 @@ def _include(title: str, description: str, period: str, salary_min: object, sala
     return False, "outside frozen Legal family boundary"
 
 
-def main() -> int:
+def main(*, salary_holds: frozenset[str] = frozenset()) -> int:
     active_regions = sorted(region for region, category in live_slices() if category == CATEGORY)
     if not active_regions:
         print("Legal Assistant / Paralegal slices: none LIVE; nothing to generate")
@@ -158,6 +158,9 @@ def main() -> int:
         if region not in active:
             continue
 
+        # Review holds apply before dedupe and any slice minimum-count rule.
+        if norm(row.get(COL["job_id"])) in salary_holds:
+            continue
         fingerprint = content_dedupe_key(title, location, raw_description)
         if fingerprint in seen_content:
             continue

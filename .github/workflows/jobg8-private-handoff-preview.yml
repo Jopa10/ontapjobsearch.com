@@ -1,0 +1,129 @@
+name: Isolated private JobG8 handoff smoke test
+on:
+  push:
+    branches: [perf/jobg8-parallel-reports]
+    paths: [.github/workflows/jobg8-private-handoff-preview.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Read private archive and share only receipt
+        env:
+          SAVED_URL: ${{ secrets.ONTAP_SAVED_FEED_URL }}
+        run: |
+          set -euo pipefail
+          curl --fail --silent --location --max-time 180 "$SAVED_URL" -o "$RUNNER_TEMP/friday.zip"
+          echo "178d008a52e1fec2529fdd53c5a09ef4bb31abe2f0b64daf75e8a630879a1310  $RUNNER_TEMP/friday.zip" | sha256sum -c -
+          python pipeline/scripts/jobg8_parallel_reports.py source --archive "$RUNNER_TEMP/friday.zip" --date 2026-12-11 --source-sha 543f9403bd4fb5f0ff2fe7a4a3b44f65b01899a1 --archive-outcome success --directory "$RUNNER_TEMP/report-source"
+          rm "$RUNNER_TEMP/friday.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jobg8-report-source-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/report-source/receipt.json
+          retention-days: 1
+          if-no-files-found: error
+  worker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        stage: [duplicate, coverage]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Wait for receipt during same running workflow
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python pipeline/scripts/jobg8_parallel_reports.py wait-source --directory "$RUNNER_TEMP/report-source" --date 2026-12-11 --source-sha 543f9403bd4fb5f0ff2fe7a4a3b44f65b01899a1 --wait-seconds 180
+          grep -qx 'ready=true' "$GITHUB_OUTPUT"
+      - name: Verify restore with private presigned read transport (no production IAM)
+        env:
+          SAVED_URL: ${{ secrets.ONTAP_SAVED_FEED_URL }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/shim"
+          cat > "$RUNNER_TEMP/shim/aws" <<'SH'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          test "$1" = s3api && test "$2" = get-object
+          test "$3" = --bucket && test "$4" = ontap-jobg8-archive-179402568934-eu-west-2-an
+          test "$5" = --key && test "$6" = jobg8/raw/2026-12-11.zip
+          curl --fail --silent --location --max-time 180 "$SAVED_URL" -o "$7"
+          SH
+          chmod +x "$RUNNER_TEMP/shim/aws"
+          PATH="$RUNNER_TEMP/shim:$PATH" python pipeline/scripts/jobg8_parallel_reports.py restore --receipt "$RUNNER_TEMP/report-source/receipt.json" --archive "$RUNNER_TEMP/friday.zip"
+          rm "$RUNNER_TEMP/friday.zip"
+          echo "PASS: exact private archive restored and verified by production helper"
+      - uses: actions/checkout@v4
+        with:
+          ref: f9366ea49084e05b4420d21cd415213fe9afb741
+          path: reference
+          persist-credentials: false
+      - name: Package previously verified public report outputs
+        env:
+          STAGE: ${{ matrix.stage }}
+        run: python pipeline/scripts/jobg8_parallel_reports.py package --stage "$STAGE" --receipt "$RUNNER_TEMP/report-source/receipt.json" --reports reference/pipeline/reports-daily --directory "$RUNNER_TEMP/report-result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jobg8-report-${{ matrix.stage }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/report-result/
+          retention-days: 1
+          if-no-files-found: error
+  collect:
+    needs: source
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify same-run transfer while workers run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/source" "$RUNNER_TEMP/reports"
+          gh run download "$GITHUB_RUN_ID" --name "jobg8-report-source-$GITHUB_RUN_ATTEMPT" --dir "$RUNNER_TEMP/source"
+          python pipeline/scripts/jobg8_parallel_reports.py collect --receipt "$RUNNER_TEMP/source/receipt.json" --destination "$RUNNER_TEMP/reports" --wait-seconds 300
+          grep -qx 'duplicate=true' "$GITHUB_OUTPUT"
+          grep -qx 'coverage=true' "$GITHUB_OUTPUT"
+          echo "PASS: both same-run report packages accepted"
+      - name: Test fail-closed fallback on unavailable or corrupted packages
+        working-directory: pipeline
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          import tempfile
+          from types import SimpleNamespace
+          from unittest.mock import patch
+          from scripts import jobg8_parallel_reports as r
+          with tempfile.TemporaryDirectory() as t:
+              d=Path(t); receipt=Path(os.environ['RUNNER_TEMP'])/'source/receipt.json'
+              result=d/'outputs'; dest=d/'reports'; dest.mkdir()
+              with patch.dict(os.environ,{'GITHUB_OUTPUT':str(result)}):
+                  with patch.object(r,'download',return_value=False), patch.object(r,'worker_states',return_value={}):
+                      r.collect(SimpleNamespace(receipt=receipt,destination=dest,wait_seconds=0))
+                  assert result.read_text().splitlines()==['duplicate=false','coverage=false']
+                  assert not list(dest.iterdir())
+                  result.unlink()
+                  with patch.object(r,'download',return_value=True),patch.object(r,'worker_states',return_value={}):
+                      r.collect(SimpleNamespace(receipt=receipt,destination=dest,wait_seconds=0))
+                  assert result.read_text().splitlines()==['duplicate=false','coverage=false']
+                  assert not list(dest.iterdir())
+              print('PASS: absent/invalid worker packages require local fallback; no reports accepted')
+          PY
+      - name: Scope of verification
+        run: |
+          echo 'PASS: private presigned transport, pinned archive, real same-run receipt/artifact handoff and fail-closed fallback; production main-only IAM and publication not exercised.'

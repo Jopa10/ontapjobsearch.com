@@ -29,22 +29,29 @@ concurrency:
 
 permissions:
   contents: write
+  actions: read
   id-token: write
 
 jobs:
   resolve-jobg8-daily-cycle:
     name: Resolve JobG8 daily cycle
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     outputs:
       should_run: ${{ steps.cycle.outputs.should_run }}
       cycle: ${{ steps.cycle.outputs.cycle }}
       date: ${{ steps.cycle.outputs.date }}
+      source_sha: ${{ steps.pin.outputs.sha }}
 
     steps:
       - name: Check out current main state
         uses: actions/checkout@v4
         with:
           ref: main
+
+      - name: Pin cycle's repository state
+        id: pin
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Test daily cycle protection and manual recovery
         working-directory: pipeline
@@ -82,7 +89,8 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ needs.resolve-jobg8-daily-cycle.outputs.source_sha }}
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -126,17 +134,6 @@ jobs:
           set -euo pipefail
           python pipeline/scripts/validate_jobg8_feed_health.py --input pipeline/input/jobg8.xlsx
 
-      - name: Test JobG8 potential duplicate detector
-        working-directory: pipeline
-        run: python -m unittest discover -s tests -p 'test_report_jobg8_potential_duplicates.py' -v
-
-      - name: Report potential JobG8 duplicates
-        run: |
-          set -euo pipefail
-          python pipeline/scripts/report_jobg8_potential_duplicates.py \
-            --input pipeline/input/jobg8.xlsx \
-            --output pipeline/reports-daily/potential-jobg8-duplicates.csv
-
       - name: Test JobG8 raw archive rules
         working-directory: pipeline
         run: python -m unittest discover -s tests -p 'test_jobg8_s3_archive.py' -v
@@ -156,6 +153,7 @@ jobs:
           JOBG8_ARCHIVE_BUCKET: ontap-jobg8-archive-179402568934-eu-west-2-an
           JOBG8_ARCHIVE_REGION: eu-west-2
           CYCLE: ${{ needs.resolve-jobg8-daily-cycle.outputs.cycle }}
+          CYCLE_DATE: ${{ needs.resolve-jobg8-daily-cycle.outputs.date }}
         run: |
           set -euo pipefail
           archive_args=(
@@ -163,6 +161,7 @@ jobs:
             --bucket "$JOBG8_ARCHIVE_BUCKET"
             --region "$JOBG8_ARCHIVE_REGION"
             --prefix "jobg8/raw"
+            --date "$CYCLE_DATE"
           )
           if [ "$CYCLE" = "changeover" ]; then
             archive_args+=(--preserve-existing-as pre-changeover)
@@ -173,6 +172,27 @@ jobs:
         if: steps.archive_raw_feed.outcome == 'failure'
         run: |
           echo "::warning title=JobG8 S3 archive failed::Selection and publishing continue from the local feed. The S3 copy was not saved, and the runner's temporary copy disappears when this job ends."
+
+      - name: Prepare metadata-only parallel report receipt
+        id: report-source
+        continue-on-error: true
+        env:
+          ARCHIVE_OUTCOME: ${{ steps.archive_raw_feed.outcome }}
+          CYCLE_DATE: ${{ needs.resolve-jobg8-daily-cycle.outputs.date }}
+          SOURCE_SHA: ${{ needs.resolve-jobg8-daily-cycle.outputs.source_sha }}
+        run: |
+          python pipeline/scripts/jobg8_parallel_reports.py source --archive "$RUNNER_TEMP/jobg8.zip" --date "$CYCLE_DATE" --source-sha "$SOURCE_SHA" --archive-outcome "$ARCHIVE_OUTCOME" --directory "$RUNNER_TEMP/report-source"
+
+      - name: Share only archive identity, never raw feed bytes
+        id: report-source-upload
+        if: steps.report-source.outcome == 'success'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: jobg8-report-source-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/report-source/receipt.json
+          retention-days: 1
+          if-no-files-found: error
 
       - name: Read LIVE slices from register
         id: slice-register
@@ -347,7 +367,30 @@ jobs:
           test -s pipeline/output-support-worker/hampshire-support-worker.json
           test -s pipeline/output-support-worker/london-support-worker.json
 
-      - name: Assess eight governed families across all 78 assessable UK markets
+      - name: Collect and verify independent reports
+        id: collect-reports
+        if: steps.archive_raw_feed.outcome == 'success' && steps.report-source-upload.outcome == 'success'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python pipeline/scripts/jobg8_parallel_reports.py collect --receipt "$RUNNER_TEMP/report-source/receipt.json" --destination pipeline/reports-daily --wait-seconds 900
+
+      - name: Test JobG8 potential duplicate detector
+        if: steps.collect-reports.outputs.duplicate != 'true'
+        working-directory: pipeline
+        run: python -m unittest discover -s tests -p 'test_report_jobg8_potential_duplicates.py' -v
+
+      - name: Report potential JobG8 duplicates (local fallback)
+        if: steps.collect-reports.outputs.duplicate != 'true'
+        run: |
+          set -euo pipefail
+          python pipeline/scripts/report_jobg8_potential_duplicates.py \
+            --input pipeline/input/jobg8.xlsx \
+            --output pipeline/reports-daily/potential-jobg8-duplicates.csv
+
+      - name: Assess eight governed families across all 78 assessable UK markets (local fallback)
+        if: steps.collect-reports.outputs.coverage != 'true'
         working-directory: pipeline
         run: python -m scripts.assess_daily_family_coverage
 
@@ -514,6 +557,19 @@ jobs:
 
           git commit -m "Refresh JobG8 manual review files"
 
+      - name: Capture first selection receipt from exact committed state
+        id: fast-path-receipt
+        if: steps.archive_raw_feed.outcome == 'success'
+        continue-on-error: true
+        env:
+          CYCLE_DATE: ${{ needs.resolve-jobg8-daily-cycle.outputs.date }}
+        run: |
+          set -euo pipefail
+          checkout="$RUNNER_TEMP/fast-path-snapshot"
+          git worktree add --detach "$checkout" HEAD
+          trap 'git worktree remove --force "$checkout"' EXIT
+          python pipeline/scripts/jobg8_fast_path_evidence.py capture --root "$checkout" --archive "$RUNNER_TEMP/jobg8.zip" --date "$CYCLE_DATE" --target "$RUNNER_TEMP/fast-path-receipt/receipt.json"
+
       - name: Push JobG8 commits safely
         run: |
           set -euo pipefail
@@ -546,6 +602,16 @@ jobs:
           echo "::error::JobG8 push was rejected after 3 safe rebase attempts."
           exit 1
 
+
+      - name: Upload metadata-only first selection receipt after successful push
+        if: steps.fast-path-receipt.outcome == 'success'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: jobg8-fast-path-receipt-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/fast-path-receipt/receipt.json
+          retention-days: 2
+          if-no-files-found: error
 
       - name: Prepare Production Neon shadow input
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
@@ -627,6 +693,80 @@ jobs:
 
 
 
+
+  independent-reports:
+    name: Independent JobG8 report (${{ matrix.stage }})
+    needs: resolve-jobg8-daily-cycle
+    if: needs.resolve-jobg8-daily-cycle.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    continue-on-error: true
+    permissions:
+      contents: read
+      actions: read
+      id-token: write
+    strategy:
+      fail-fast: false
+      matrix:
+        stage: [duplicate, coverage]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.resolve-jobg8-daily-cycle.outputs.source_sha }}
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Wait for same-run private archive receipt
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_SHA: ${{ needs.resolve-jobg8-daily-cycle.outputs.source_sha }}
+          CYCLE_DATE: ${{ needs.resolve-jobg8-daily-cycle.outputs.date }}
+        run: |
+          python pipeline/scripts/jobg8_parallel_reports.py wait-source --directory "$RUNNER_TEMP/report-source" --date "$CYCLE_DATE" --source-sha "$SOURCE_SHA" --wait-seconds 360
+      - name: Install report dependencies
+        if: steps.source.outputs.ready == 'true'
+        run: python -m pip install --upgrade pip pandas openpyxl
+      - name: Configure existing private archive access
+        if: steps.source.outputs.ready == 'true'
+        uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: arn:aws:iam::179402568934:role/OntapJobG8ArchiveGitHubRole
+          aws-region: eu-west-2
+      - name: Read exact private S3 feed and verify SHA-256
+        if: steps.source.outputs.ready == 'true'
+        run: |
+          set -euo pipefail
+          python pipeline/scripts/jobg8_parallel_reports.py restore --receipt "$RUNNER_TEMP/report-source/receipt.json" --archive "$RUNNER_TEMP/jobg8.zip"
+          rm -f pipeline/input/*.xlsx pipeline/input/*.xls pipeline/input/*.xlsm pipeline/input/*.csv
+          python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/jobg8.zip" --output pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
+          python pipeline/scripts/validate_jobg8_feed_health.py --input pipeline/input/jobg8.xlsx
+          rm -f "$RUNNER_TEMP/jobg8.zip"
+      - name: Test and generate duplicate report
+        if: steps.source.outputs.ready == 'true' && matrix.stage == 'duplicate'
+        run: |
+          set -euo pipefail
+          (cd pipeline && python -m unittest discover -s tests -p 'test_report_jobg8_potential_duplicates.py' -v)
+          python pipeline/scripts/report_jobg8_potential_duplicates.py --input pipeline/input/jobg8.xlsx --output pipeline/reports-daily/potential-jobg8-duplicates.csv
+      - name: Generate market coverage and rolling history
+        if: steps.source.outputs.ready == 'true' && matrix.stage == 'coverage'
+        working-directory: pipeline
+        run: python -m scripts.assess_daily_family_coverage
+      - name: Package only governed public report files
+        if: steps.source.outputs.ready == 'true'
+        env:
+          STAGE: ${{ matrix.stage }}
+        run: |
+          python pipeline/scripts/jobg8_parallel_reports.py package --stage "$STAGE" --receipt "$RUNNER_TEMP/report-source/receipt.json" --reports pipeline/reports-daily --directory "$RUNNER_TEMP/report-result"
+      - uses: actions/upload-artifact@v4
+        if: steps.source.outputs.ready == 'true'
+        with:
+          name: jobg8-report-${{ matrix.stage }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/report-result/
+          retention-days: 1
+          if-no-files-found: error
 
   neon-production-daily-shadow:
     name: Store selected jobs in Production Neon shadow

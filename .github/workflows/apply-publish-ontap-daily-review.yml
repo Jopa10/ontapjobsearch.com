@@ -318,6 +318,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           PLAN: ${{ runner.temp }}/ontap-review-publish-plan.json
+          REVIEW_POLICY: ${{ steps.mode.outputs.unresolved_policy }}
         run: |
           set -euo pipefail
 
@@ -424,7 +425,11 @@ jobs:
             for attempt in $(seq 1 10); do
               echo "Dispatch attempt $attempt/10 for $source"
               dispatched=false
-              if [ "$approval" = "true" ]; then
+              if [ "$source" = "jobg8" ] && [ "$workflow" = "apply-jobg8-review-decisions.yml" ] && [ "${REVIEW_POLICY:-quarantine}" = "withhold" ]; then
+                if gh workflow run "$workflow" --ref main -f review_policy=withhold; then
+                  dispatched=true
+                fi
+              elif [ "$approval" = "true" ]; then
                 if gh workflow run "$workflow" --ref main -f approval=PUBLISH; then
                   dispatched=true
                 fi

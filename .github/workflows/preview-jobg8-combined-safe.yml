@@ -1,0 +1,330 @@
+name: Combined JobG8 performance and safety replay
+on:
+  push:
+    branches: [perf/jobg8-parallel-reports]
+    paths: [.github/workflows/preview-jobg8-combined-safe.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/perf/jobg8-parallel-reports'
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: harness
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 543f9403bd4fb5f0ff2fe7a4a3b44f65b01899a1
+          path: replay
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          ref: f9366ea49084e05b4420d21cd415213fe9afb741
+          path: reference
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas openpyxl pytest pyyaml boto3
+      - name: Regression test current integrated candidate
+        working-directory: harness/pipeline
+        run: |
+          python -m unittest tests.test_jobg8_fast_path_evidence tests.test_jobg8_cross_family_salary_review -v
+          python -m unittest tests.test_jobg8_parallel_reports tests.test_jobg8_daily_cycle tests.test_jobg8_s3_archive tests.test_report_jobg8_potential_duplicates tests.test_validate_jobg8_feed_health tests.test_build_jobg8_category_profile tests.test_persistent_jobg8_review -v
+          python -m pytest tests/test_apply_publish_fallback_workflow.py tests/test_live_slice_zero_workflow.py tests/test_salary_policy_families.py -q
+      - name: Test unmodified fail-closed guard
+        working-directory: harness/pipeline/performance-preview
+        run: python -m unittest test_guard -v
+      - name: Restore pinned Friday feed and corrected selector
+        env:
+          SAVED_URL: ${{ secrets.ONTAP_SAVED_FEED_URL }}
+        run: |
+          set -euo pipefail
+          for file in jobg8_parallel_reports jobg8_cross_family_salary_review service_admin_pipeline_live_config registered_category_pipeline finance_accounts_pipeline hr_recruitment_pipeline legal_assistant_pipeline marketing_pipeline customer_sales_pipeline; do
+            cp "harness/pipeline/scripts/$file.py" "replay/pipeline/scripts/$file.py"
+          done
+          curl --fail --silent --location --max-time 180 "$SAVED_URL" -o "$RUNNER_TEMP/friday.zip"
+          echo "178d008a52e1fec2529fdd53c5a09ef4bb31abe2f0b64daf75e8a630879a1310  $RUNNER_TEMP/friday.zip" | sha256sum -c -
+          cd replay
+          rm -f pipeline/input/*.xlsx pipeline/input/*.xls pipeline/input/*.xlsm pipeline/input/*.csv
+          python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/friday.zip" --output pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
+          python pipeline/scripts/validate_jobg8_feed_health.py --input pipeline/input/jobg8.xlsx
+          python pipeline/scripts/jobg8_parallel_reports.py source --archive "$RUNNER_TEMP/friday.zip" --date 2026-12-11 --source-sha 543f9403bd4fb5f0ff2fe7a4a3b44f65b01899a1 --archive-outcome success --directory "$RUNNER_TEMP/report-source"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jobg8-report-source-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/report-source/receipt.json
+          retention-days: 1
+          if-no-files-found: error
+      - name: Recreate corrected first selection and collect actual parallel reports
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        working-directory: replay
+        run: |
+          set -euo pipefail
+          /usr/bin/time -f 'Corrected first selection seconds: %e' bash -c 'cd pipeline && python -m scripts.service_admin_pipeline_north_yorkshire && python -m scripts.enrich_job_metadata --category admin-service && python -m scripts.support_worker_pipeline_live_config && python -m scripts.enrich_job_metadata --category support-worker && python -m scripts.persistent_jobg8_review --refresh-exclusion-report'
+          python pipeline/scripts/jobg8_parallel_reports.py collect --receipt "$RUNNER_TEMP/report-source/receipt.json" --destination pipeline/reports-daily --wait-seconds 1200
+          grep -qx 'duplicate=true' "$GITHUB_OUTPUT"
+          grep -qx 'coverage=true' "$GITHUB_OUTPUT"
+          for file in potential-jobg8-duplicates.csv daily-family-coverage.csv daily-family-coverage-history.json; do
+            cmp "pipeline/reports-daily/$file" "../reference/pipeline/reports-daily/$file"
+          done
+          echo 'Both parallel reports exactly match Friday reference.'
+          cp ../reference/pipeline/reviews/external/nhs-jobs-review.csv pipeline/reviews/external/
+          cp ../reference/pipeline/reviews/external/nhs-jobs-summary.md pipeline/reviews/external/
+          cp ../reference/pipeline/reviews/external/nhs-jobs-decisions.csv pipeline/reviews/external/
+          python pipeline/scripts/build_jobg8_category_profile.py --input pipeline/input/jobg8.xlsx --coverage pipeline/reports-daily/daily-family-coverage.csv --published-output-dir pipeline/output-admin-service --published-output-dir pipeline/output-support-worker --output pipeline/reports-daily/jobg8-feed-category-profile.csv
+          mv pipeline/input/jobg8.xlsx "$RUNNER_TEMP/jobg8.xlsx"
+          git config user.name "Isolated preview"
+          git config user.email "preview@example.invalid"
+          git add -u
+          git add pipeline/scripts/jobg8_cross_family_salary_review.py pipeline/scripts/jobg8_parallel_reports.py
+          # These are locally generated decision reports, not raw feed files.
+          git add pipeline/output-admin-service/registered-category-decision-report.csv pipeline/output-admin-service/registered-category-selection-summary.csv
+          git commit -m 'Local-only first corrected selection snapshot'
+          git status --porcelain
+      - name: Rebuild real master review and evaluate unchanged safety guard
+        run: |
+          set -euo pipefail
+          PYTHONPATH=harness/pipeline/performance-preview python - <<'PY'
+          import json, os
+          from pathlib import Path
+          import guard
+          root=Path('replay').resolve()
+          rows=guard.inventory(root)
+          ids={j['job_id'] for jobs in rows.values() for j in jobs if j['source']=='JobG8'}
+          assert len(ids)==4958, f'Unexpected first corrected inventory: {len(ids)}'
+          r=guard.receipt('2026-12-11','178d008a52e1fec2529fdd53c5a09ef4bb31abe2f0b64daf75e8a630879a1310',os.environ['GITHUB_RUN_ID'],guard.state(root),rows)
+          out=Path(os.environ['RUNNER_TEMP'])
+          (out/'first-receipt.json').write_text(json.dumps(r))
+          (out/'first-inventory.json').write_text(json.dumps(rows))
+          print(f'Captured corrected first selection: {len(ids)} unique JobG8 IDs; {len(rows)} scopes')
+          PY
+          (cd replay/pipeline && python - <<'PY'
+          import os
+          from datetime import date
+          from pathlib import Path
+          from review_hub.master_review import build_master, apply_master
+          # Only the isolated replay uses a historical clock. The live CLI
+          # and production date guard are unchanged.
+          today=date.fromisoformat('2026-12-11')
+          build_master(today=today)
+          plan=apply_master(today=today,require_complete=True,write=True,unresolved_policy='withhold',plan_path=Path(os.environ['RUNNER_TEMP'])/'plan.json')
+          assert plan['review_date']==today.isoformat()
+          print('Historical review clock:',plan['review_date'])
+          PY
+          )
+          (cd replay && git add -u && if ! git diff --cached --quiet; then git commit -m 'Local-only review reconciliation'; fi)
+          PYTHONPATH=harness/pipeline/performance-preview python - <<'PY'
+          import json, os, hashlib
+          from pathlib import Path
+          import guard
+          root=Path('replay').resolve(); tmp=Path(os.environ['RUNNER_TEMP'])
+          expected=json.loads((tmp/'first-receipt.json').read_text())
+          rows=guard.inventory(root)
+          with (tmp/'friday.zip').open('rb') as f:
+              sha=hashlib.file_digest(f,'sha256').hexdigest()
+          current=guard.receipt('2026-12-11',sha,os.environ['GITHUB_RUN_ID'],guard.state(root),rows)
+          plan=json.loads((tmp/'plan.json').read_text())
+          allowed,reason=guard.evaluate(expected,current,plan,rows)
+          print(f'Corrected Friday guard: {allowed}; {reason}; held={plan["withheld"]}; actions={plan["actions"]}')
+          (tmp/'guard-result.json').write_text(json.dumps({'allowed':allowed,'reason':reason}))
+          PY
+      - name: Execute second selection as the independent control
+        working-directory: replay
+        run: |
+          set -euo pipefail
+          python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/friday.zip" --output pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
+          cmp pipeline/input/jobg8.xlsx "$RUNNER_TEMP/jobg8.xlsx" || echo 'Workbook container bytes differ; the identical raw ZIP is authoritative.'
+          /usr/bin/time -f 'Corrected second selection seconds: %e' bash -c 'cd pipeline && python -m scripts.service_admin_pipeline_north_yorkshire && cp -a output-admin-service "$RUNNER_TEMP/raw-control-admin" && python -m scripts.enrich_job_metadata --category admin-service && python -m scripts.support_worker_pipeline_live_config && python -m scripts.enrich_job_metadata --category support-worker && python -m scripts.persistent_jobg8_review --refresh-exclusion-report'
+          python pipeline/scripts/build_jobg8_category_profile.py --input pipeline/input/jobg8.xlsx --coverage pipeline/reports-daily/daily-family-coverage.csv --published-output-dir pipeline/output-admin-service --published-output-dir pipeline/output-support-worker --output pipeline/reports-daily/jobg8-feed-category-profile.csv
+          rm -f pipeline/input/jobg8.xlsx "$RUNNER_TEMP/friday.zip"
+      - name: Compare exact ordered scopes and review/decision outputs
+        run: |
+          set -euo pipefail
+          PYTHONPATH=harness/pipeline/performance-preview python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          import guard
+          root=Path('replay').resolve(); tmp=Path(os.environ['RUNNER_TEMP'])
+          a=json.loads((tmp/'first-inventory.json').read_text()); b=guard.inventory(root)
+          assert a.keys()==b.keys()
+          bad=[k for k in a if a[k]!=b[k]]
+          print('Scope payload mismatches:',len(bad),bad[:20])
+          assert not bad, 'Second pass changes inventory'
+          print(f'PASS: {len(a)} scope files match in full, including ordering and payload; {len({j["job_id"] for jobs in b.values() for j in jobs if j["source"]=="JobG8"})} unique JobG8 IDs')
+          changed=subprocess.check_output(['git','-C',str(root),'diff','--name-only','HEAD'],text=True).splitlines()
+          print('Tracked changes after second pass:',changed[:30])
+          assert not changed, 'Second pass changes tracked decisions or outputs'
+          result=json.loads((tmp/'guard-result.json').read_text())
+          assert result['allowed'], result['reason']
+          print('PASS: unchanged guard allows skip and independent second selection confirms exact parity')
+          print('LIMIT: isolated combined JobG8 replay, not a production deployment; external-source live refresh is intentionally not bypassed.')
+          PY
+
+      - name: Compare external-source recomposition against fresh selection
+        working-directory: replay/pipeline
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import csv, json, os, shutil
+          from collections import Counter
+          from datetime import date
+          from pathlib import Path
+          from external_sources import compose_northeast_admin as ne
+          from external_sources import compose_west_yorkshire_admin as wy
+          from external_sources import compose_teaching_vacancies_regional as tv
+          from external_sources import nhs_admin_service as nhs
+          from external_sources.compose_nhs_admin_daily import verify_composition
+          from scripts import enrich_job_metadata as enrich
+
+          temp=Path(os.environ['RUNNER_TEMP'])
+          raw=temp/'raw-control-admin'
+          control=temp/'external-control'
+          candidate=temp/'external-candidate'
+          reference=Path('../../reference/pipeline').resolve()
+          today=date.fromisoformat('2026-12-11')
+          external={ne.NEJOBS_SOURCE, ne.VONNE_SOURCE, wy.SOURCE, nhs.SOURCE}
+          conflicts=set()
+          metadata=enrich.metadata_by_job_id(enrich.read_feed(temp/'jobg8.xlsx'), conflicted_job_ids=conflicts)
+          with (reference/'reviews/external/nhs-jobs-review.csv').open(encoding='utf-8-sig',newline='') as f:
+              nhs_rows=list(csv.DictReader(f))
+
+          def load(folder):
+              return {p.name:json.loads(p.read_text(encoding='utf-8-sig')) for p in sorted(folder.glob('*.json'))}
+
+          def compose(folder):
+              p=folder/ne.DEFAULT_JOBG8_OUTPUT.name
+              rows,_=ne.compose_rows(ne.load_rows(p,required=True),
+                  ne.load_rows(reference/ne.DEFAULT_NEJOBS_OUTPUT,required=False),
+                  ne.load_rows(reference/ne.DEFAULT_VONNE_OUTPUT,required=False),today=today)
+              ne.write_json_atomic(p,rows)
+              p=folder/wy.DEFAULT_JOBG8_OUTPUT.name
+              rows,_=wy.compose_rows(wy.load_rows(p,required=True),
+                  wy.load_rows(reference/wy.DEFAULT_TEACHING_OUTPUT,required=False),today=today)
+              ne.write_json_atomic(p,rows)
+              tv.compose_directory(current_output_dir=folder,snapshot_dir=reference/tv.DEFAULT_OUTPUT_DIR,
+                  evidence_dir=reference/tv.DEFAULT_EVIDENCE_DIR,slice_register=reference/tv.DEFAULT_SLICE_REGISTER,
+                  today=today,write=True,regions=None)
+              nhs_out=folder.parent/(folder.name+'-nhs')
+              nhs.compose_outputs(folder,nhs_rows,nhs_out,today=today)
+              verify_composition(folder,nhs_out)
+              for p in nhs_out.glob('*.json'):
+                  shutil.copy2(p,folder/p.name)
+              enrich.enrich_directory(folder,metadata,write=True,quarantined_job_ids=conflicts)
+
+          # Control: freshly rebuilt raw selector output, then original source
+          # precedence, dedupe, NHS cap and metadata enrichment.
+          shutil.copytree(raw,control)
+          compose(control)
+          expected=load(control)
+          # Candidate: reuse first-pass selected inventory, remove only known
+          # external rows and repeat exactly the same composition and enrichment.
+          shutil.copytree(raw,candidate)
+          first=json.loads((temp/'first-inventory.json').read_text())
+          first_admin={k.split('/',1)[1]:v for k,v in first.items() if k.startswith('admin/')}
+          assert first_admin.keys()==expected.keys(), 'First selection scope set differs from control'
+          for name,rows in first_admin.items():
+              unknown={r.get('source') for r in rows}-{*external,'JobG8'}
+              assert not unknown, f'Unknown sources in {name}; fast path must fall back'
+              base=[r for r in rows if r['source']=='JobG8']
+              if rows and not base:
+                  raise AssertionError(f'External-only scope {name}; fast path must fall back')
+              (candidate/name).write_text(json.dumps(base,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          compose(candidate)
+          actual=load(candidate)
+          assert expected.keys()==actual.keys(), 'Scope set changed during recomposition'
+          bad=[name for name in expected if expected[name]!=actual[name]]
+          counts=Counter(r['source'] for rows in expected.values() for r in rows)
+          print('Frozen Friday source appearances:',dict(counts))
+          print('Metadata-conflicted JobG8 IDs:',len(conflicts))
+          print('External recomposition scope mismatches:',len(bad),bad[:20])
+          assert all(counts.get(source,0)>0 for source in external), 'Not all four external sources exercised'
+          assert not bad, 'Fast-path recomposition differs from full selector control'
+          print(f'PASS: exact ordered payload parity across {len(expected)} scopes with all four external sources')
+          print('LIMIT: frozen source evidence; live NHS refresh and fallback must remain enabled in production.')
+          PY
+          rm -f "$RUNNER_TEMP/jobg8.xlsx"
+
+  reports:
+    name: Independent JobG8 report (${{ matrix.stage }})
+    if: github.ref == 'refs/heads/perf/jobg8-parallel-reports'
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    strategy:
+      fail-fast: false
+      matrix:
+        stage: [duplicate, coverage]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: harness
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 543f9403bd4fb5f0ff2fe7a4a3b44f65b01899a1
+          path: replay
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas openpyxl
+      - name: Wait for validated archive receipt
+        id: receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          python harness/pipeline/scripts/jobg8_parallel_reports.py wait-source --date 2026-12-11 --source-sha 543f9403bd4fb5f0ff2fe7a4a3b44f65b01899a1 --directory "$RUNNER_TEMP/source" --wait-seconds 600
+          grep -qx ready=true "$GITHUB_OUTPUT"
+      - name: Restore and validate private archive via read-only test transport
+        env:
+          SAVED_URL: ${{ secrets.ONTAP_SAVED_FEED_URL }}
+        working-directory: replay
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/shim"
+          cat > "$RUNNER_TEMP/shim/aws" <<'SH'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          test "$1" = s3api && test "$2" = get-object
+          test "$3" = --bucket && test "$4" = ontap-jobg8-archive-179402568934-eu-west-2-an
+          test "$5" = --key && test "$6" = jobg8/raw/2026-12-11.zip
+          curl --fail --silent --location --max-time 180 "$SAVED_URL" -o "$7"
+          SH
+          chmod +x "$RUNNER_TEMP/shim/aws"
+          PATH="$RUNNER_TEMP/shim:$PATH" python ../harness/pipeline/scripts/jobg8_parallel_reports.py restore --receipt "$RUNNER_TEMP/source/receipt.json" --archive "$RUNNER_TEMP/friday.zip"
+          rm -f pipeline/input/*.xlsx pipeline/input/*.xls pipeline/input/*.xlsm pipeline/input/*.csv
+          python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/friday.zip" --output pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
+          python pipeline/scripts/validate_jobg8_feed_health.py --input pipeline/input/jobg8.xlsx
+          rm -f "$RUNNER_TEMP/friday.zip"
+      - name: Execute actual duplicate report
+        if: matrix.stage == 'duplicate'
+        working-directory: replay
+        run: /usr/bin/time -f 'Duplicate wall seconds %e' python pipeline/scripts/report_jobg8_potential_duplicates.py --input pipeline/input/jobg8.xlsx --output pipeline/reports-daily/potential-jobg8-duplicates.csv
+      - name: Execute actual coverage report
+        if: matrix.stage == 'coverage'
+        working-directory: replay/pipeline
+        run: /usr/bin/time -f 'Coverage wall seconds %e' python -m scripts.assess_daily_family_coverage
+      - name: Package only verified report files
+        env:
+          STAGE: ${{ matrix.stage }}
+        run: |
+          python harness/pipeline/scripts/jobg8_parallel_reports.py package --stage "$STAGE" --receipt "$RUNNER_TEMP/source/receipt.json" --reports replay/pipeline/reports-daily --directory "$RUNNER_TEMP/report-result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jobg8-report-${{ matrix.stage }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/report-result/
+          retention-days: 1
+          if-no-files-found: error
+
+# Replay requested after read-only archive access renewal.
+
+# Retry using corrected private archive link; checksum validation remains mandatory.

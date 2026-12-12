@@ -15,6 +15,7 @@ from typing import Any
 from . import service_admin_pipeline_coventry as established
 from .slice_catalog import anchor_town, output_filename
 from .slice_registry import live_slices
+from .jobg8_cross_family_salary_review import salary_review_holds
 
 # Coventry -> Sussex -> guarded service_admin_pipeline proxy.
 core = established.live.core
@@ -120,19 +121,22 @@ def main() -> int:
     if result:
         return result
     from .registered_category_pipeline import run_live_registered_categories
-    result = run_live_registered_categories()
+    # The established selector just generated the authoritative report for this feed.
+    holds = salary_review_holds(core.DECISION_REPORT_PATH)
+    print(f"Cross-family salary review: {len(holds)} unresolved IDs withheld from automatic family selection")
+    result = run_live_registered_categories(salary_holds=holds)
     if result:
         return result
     from .finance_accounts_pipeline import main as run_live_finance_accounts
-    result = run_live_finance_accounts()
+    result = run_live_finance_accounts(salary_holds=holds)
     if result:
         return result
     from .hr_recruitment_pipeline import main as run_live_hr_recruitment
-    result = run_live_hr_recruitment()
+    result = run_live_hr_recruitment(salary_holds=holds)
     if result:
         return result
     from .customer_sales_pipeline import main as run_live_customer_sales
-    result = run_live_customer_sales()
+    result = run_live_customer_sales(salary_holds=holds)
     if result:
         return result
     from .customer_sales_production_refine import main as refine_live_customer_sales
@@ -140,11 +144,11 @@ def main() -> int:
     if result:
         return result
     from .legal_assistant_pipeline import main as run_live_legal_assistant
-    result = run_live_legal_assistant()
+    result = run_live_legal_assistant(salary_holds=holds)
     if result:
         return result
     from .marketing_pipeline import main as run_live_marketing
-    return run_live_marketing()
+    return run_live_marketing(salary_holds=holds)
 
 
 if __name__ == "__main__":

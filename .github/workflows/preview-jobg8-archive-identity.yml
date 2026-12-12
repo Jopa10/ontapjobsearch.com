@@ -1,0 +1,35 @@
+name: Check private JobG8 archive identity
+on:
+  push:
+    branches: [perf/jobg8-parallel-reports]
+    paths: [.github/workflows/preview-jobg8-archive-identity.yml]
+permissions:
+  contents: read
+jobs:
+  identity:
+    if: github.ref == 'refs/heads/perf/jobg8-parallel-reports'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check privately downloaded archive identity without publishing contents
+        env:
+          SAVED_URL: ${{ secrets.ONTAP_SAVED_FEED_URL }}
+        run: |
+          set -euo pipefail
+          curl --fail --silent --location --max-time 180 "$SAVED_URL" -o "$RUNNER_TEMP/archive.zip"
+          python - <<'PY'
+          import hashlib, os, zipfile
+          from pathlib import Path
+          from urllib.parse import urlsplit, unquote
+          key=unquote(urlsplit(os.environ['SAVED_URL']).path)
+          p=Path(os.environ['RUNNER_TEMP'])/'archive.zip'
+          with p.open('rb') as f:
+              digest=hashlib.file_digest(f,'sha256').hexdigest()
+          print('Expected object key:', key.endswith('/jobg8/raw/2026-12-11.zip'))
+          print('Archive byte count:',p.stat().st_size)
+          print('SHA-256:',digest)
+          print('Matches Friday republish:',digest=='178d008a52e1fec2529fdd53c5a09ef4bb31abe2f0b64daf75e8a630879a1310')
+          print('Matches original Friday overnight:',digest=='4902f359d328329a9ce9c0f1b03aabeba5a85e0cf91cc366fa30f35f8dc32046')
+          print('Valid ZIP structure:',zipfile.is_zipfile(p))
+          PY
+          rm -f "$RUNNER_TEMP/archive.zip"

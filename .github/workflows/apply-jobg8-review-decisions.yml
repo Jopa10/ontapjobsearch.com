@@ -2,6 +2,12 @@ name: Apply JobG8 review decisions
 
 on:
   workflow_dispatch:
+    inputs:
+      review_policy:
+        description: Review policy supplied by the publication orchestrator; defaults to full rebuild
+        required: false
+        default: quarantine
+        type: string
 
 concurrency:
   group: jobg8-daily
@@ -9,6 +15,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: read
   id-token: write
 
 jobs:
@@ -92,6 +99,18 @@ jobs:
           print(f"Restored validated JobG8 feed: s3://{bucket}/{key}")
           PY
 
+      - name: Audit guarded no-op eligibility
+        id: fast-path-audit
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          REVIEW_DATE: ${{ steps.review-date.outputs.date }}
+          REVIEW_POLICY: ${{ inputs.review_policy }}
+        run: |
+          python pipeline/scripts/jobg8_fast_path_evidence.py audit --archive /tmp/jobg8-reviewed.zip --date "$REVIEW_DATE" --policy "$REVIEW_POLICY"
+
       - name: Convert archived JobG8 feed into pipeline input
         run: |
           set -euo pipefail
@@ -148,8 +167,15 @@ jobs:
         if: steps.slice-register.outputs.admin_service == 'true'
         run: cp -a pipeline/output-admin-service "$RUNNER_TEMP/approved-admin-service"
 
+      - name: Prepare guarded JobG8 reuse
+        id: prepare-reuse
+        if: steps.fast-path-audit.outcome == 'success' && steps.fast-path-audit.outputs.eligible == 'true' && steps.slice-register.outputs.admin_service == 'true' && steps.slice-register.outputs.support_worker == 'true'
+        run: |
+          set -euo pipefail
+          python pipeline/scripts/jobg8_fast_path_evidence.py prepare --workbook pipeline/input/jobg8.xlsx
+
       - name: Run service-admin pipeline
-        if: steps.slice-register.outputs.admin_service == 'true'
+        if: steps.slice-register.outputs.admin_service == 'true' && steps.prepare-reuse.outputs.eligible != 'true'
         working-directory: pipeline
         run: python -m scripts.service_admin_pipeline_north_yorkshire
 
@@ -183,7 +209,7 @@ jobs:
           test -s pipeline/output-admin-service/coventry-warwickshire-admin-service.json
 
       - name: Run support-worker pipeline
-        if: steps.slice-register.outputs.support_worker == 'true'
+        if: steps.slice-register.outputs.support_worker == 'true' && steps.prepare-reuse.outputs.eligible != 'true'
         working-directory: pipeline
         run: python -m scripts.support_worker_pipeline_live_config
 

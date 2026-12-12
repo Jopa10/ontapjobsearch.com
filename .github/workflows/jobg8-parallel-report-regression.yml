@@ -1,0 +1,57 @@
+name: JobG8 parallel-report regression
+on:
+  push:
+    branches: [perf/jobg8-parallel-reports]
+    paths:
+      - .github/workflows/run-full-jobg8-daily-process.yml
+      - .github/workflows/apply-jobg8-review-decisions.yml
+      - .github/workflows/apply-publish-ontap-daily-review.yml
+      - pipeline/scripts/jobg8_fast_path_evidence.py
+      - pipeline/scripts/jobg8_fast_path_guard.py
+      - pipeline/tests/test_jobg8_fast_path_evidence.py
+      - .github/workflows/jobg8-parallel-report-regression.yml
+      - pipeline/scripts/jobg8_parallel_reports.py
+      - pipeline/tests/test_jobg8_parallel_reports.py
+      - pipeline/tests/test_apply_publish_fallback_workflow.py
+  pull_request:
+    paths:
+      - pipeline/tests/test_apply_publish_fallback_workflow.py
+      - .github/workflows/run-full-jobg8-daily-process.yml
+      - pipeline/scripts/jobg8_parallel_reports.py
+      - pipeline/tests/test_jobg8_parallel_reports.py
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas openpyxl boto3 pyyaml pytest
+      - name: Parse real daily workflow and check worker graph
+        run: |
+          python - <<'PY'
+          import yaml
+          from pathlib import Path
+          w=yaml.safe_load(Path('.github/workflows/run-full-jobg8-daily-process.yml').read_text())
+          jobs=w['jobs']
+          assert jobs['independent-reports']['needs']=='resolve-jobg8-daily-cycle'
+          assert jobs['run-full-jobg8-daily-process']['needs']=='resolve-jobg8-daily-cycle'
+          assert jobs['independent-reports']['strategy']['matrix']['stage']==['duplicate','coverage']
+          assert jobs['independent-reports']['continue-on-error'] is True
+          assert jobs['neon-production-daily-shadow']['needs']==['resolve-jobg8-daily-cycle','run-full-jobg8-daily-process']
+          for name in ('apply-jobg8-review-decisions.yml','apply-publish-ontap-daily-review.yml'):
+              yaml.safe_load((Path('.github/workflows')/name).read_text())
+          print('PASS: graph, fallback, single writer, downstream dependencies')
+          PY
+      - name: Run workflow, handoff, archive and existing guard tests
+        working-directory: pipeline
+        run: |
+          python -m unittest tests.test_jobg8_fast_path_evidence tests.test_jobg8_cross_family_salary_review -v
+          python -m unittest tests.test_jobg8_parallel_reports tests.test_jobg8_daily_cycle tests.test_jobg8_s3_archive tests.test_report_jobg8_potential_duplicates tests.test_validate_jobg8_feed_health tests.test_build_jobg8_category_profile tests.test_persistent_jobg8_review -v
+          python -m pytest tests/test_live_slice_zero_workflow.py tests/test_apply_publish_fallback_workflow.py -q

@@ -1,0 +1,112 @@
+name: Focused external-source recomposition replay
+on:
+  push:
+    branches: [perf/jobg8-parallel-reports]
+    paths: [.github/workflows/preview-jobg8-external-only.yml]
+permissions:
+  contents: read
+jobs:
+  external-parity:
+    if: github.ref == 'refs/heads/perf/jobg8-parallel-reports'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: f9366ea49084e05b4420d21cd415213fe9afb741
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas openpyxl
+      - name: Recompose frozen Friday inventory without rerunning selection
+        working-directory: pipeline
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import csv, json, os, shutil
+          from collections import Counter
+          from datetime import date, datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          from external_sources import compose_northeast_admin as ne
+          from external_sources import compose_west_yorkshire_admin as wy
+          from external_sources import compose_teaching_vacancies_regional as tv
+          from external_sources import nhs_admin_service as nhs
+          from external_sources.compose_nhs_admin_daily import verify_composition
+          from scripts import enrich_job_metadata as enrich
+
+          today=date.fromisoformat('2026-12-11')
+          now=datetime(2026,12,11,11,42,tzinfo=ZoneInfo('Europe/London'))
+          temp=Path(os.environ['RUNNER_TEMP'])
+          reference=Path('output-admin-service')
+          candidate=temp/'candidate'
+          shutil.copytree(reference,candidate)
+          external={ne.NEJOBS_SOURCE,ne.VONNE_SOURCE,wy.SOURCE,nhs.SOURCE}
+          def load(folder):
+              return {p.name:json.loads(p.read_text(encoding='utf-8-sig')) for p in sorted(folder.glob('*.json'))}
+          expected=load(reference)
+          assert expected, 'Missing pinned reference'
+          for name,rows in expected.items():
+              unknown={r.get('source') for r in rows}-{*external,'JobG8'}
+              assert not unknown, f'Unknown source: {name}'
+              base=[r for r in rows if r['source']=='JobG8']
+              assert not rows or base, f'External-only scope: {name}'
+              ne.write_json_atomic(candidate/name,base)
+
+          approved_ne=ne.load_rows(ne.DEFAULT_NEJOBS_OUTPUT,required=True)
+          approved_vonne=ne.load_rows(ne.DEFAULT_VONNE_OUTPUT,required=True)
+          p=candidate/ne.DEFAULT_JOBG8_OUTPUT.name
+          base_ne=ne.load_rows(p,required=True)
+          rows,stats=ne.compose_rows(base_ne,approved_ne,approved_vonne,today=today,now=now)
+          print('Friday NEJobs/VONNE composition:',stats)
+          ne.write_json_atomic(p,rows)
+          p=candidate/wy.DEFAULT_JOBG8_OUTPUT.name
+          rows,stats=wy.compose_rows(wy.load_rows(p,required=True),wy.load_rows(wy.DEFAULT_TEACHING_OUTPUT,required=True),today=today,now=now)
+          print('Friday Teaching Vacancies composition:',stats)
+          ne.write_json_atomic(p,rows)
+          tv.compose_directory(current_output_dir=candidate,snapshot_dir=tv.DEFAULT_OUTPUT_DIR,
+              evidence_dir=tv.DEFAULT_EVIDENCE_DIR,slice_register=tv.DEFAULT_SLICE_REGISTER,
+              today=today,now=now,write=True,regions=None)
+          with Path('reviews/external/nhs-jobs-review.csv').open(encoding='utf-8-sig',newline='') as f:
+              nhs_rows=list(csv.DictReader(f))
+          nhs_out=temp/'nhs'
+          nhs.compose_outputs(candidate,nhs_rows,nhs_out,today=today)
+          verify_composition(candidate,nhs_out)
+          for p in nhs_out.glob('*.json'):
+              shutil.copy2(p,candidate/p.name)
+          # The saved JobG8 output is already enriched. Reapply only the
+          # ordinary external-row enrichment; never change JobG8 metadata.
+          for name,rows in load(candidate).items():
+              enriched=[]
+              for row in rows:
+                  if row['source']=='JobG8':
+                      enriched.append(row)
+                  else:
+                      enriched.extend(enrich.enrich_rows([row],{})[0])
+              ne.write_json_atomic(candidate/name,enriched)
+          actual=load(candidate)
+          assert expected.keys()==actual.keys()
+          bad=[name for name in expected if expected[name]!=actual[name]]
+          print('Reference source appearances:',dict(Counter(r['source'] for rows in expected.values() for r in rows)))
+          print('Recomposed source appearances:',dict(Counter(r['source'] for rows in actual.values() for r in rows)))
+          print('Exact ordered payload mismatches:',len(bad),bad[:20])
+          for name in bad[:10]:
+              a,b=expected[name],actual[name]
+              print(name,'reference rows',len(a),'recomposed rows',len(b),
+                    'reference-only IDs',sorted({r['job_id'] for r in a}-{r['job_id'] for r in b})[:8],
+                    'recomposed-only IDs',sorted({r['job_id'] for r in b}-{r['job_id'] for r in a})[:8])
+          # Actual NEJobs/VONNE snapshots were expired by Friday. Also
+          # exercise their real positive paths on a historical date when both
+          # sources had live approved rows, without pretending they were live Friday.
+          historic=date.fromisoformat('2026-09-05')
+          live,stats=ne.compose_rows(base_ne,approved_ne,approved_vonne,today=historic)
+          print('Historical positive NEJobs/VONNE check:',stats)
+          assert stats['nejobs']>0 and stats['vonne']>0
+          again,_=ne.compose_rows(live,approved_ne,approved_vonne,today=historic)
+          assert live==again, 'NEJobs/VONNE recomposition is not idempotent'
+          assert [r for r in live if r['source']=='JobG8']==base_ne
+          assert not bad, 'Frozen Friday recomposition differs from independently saved output'
+          print('PASS: exact Friday reference parity and positive historical NEJobs/VONNE coverage')
+          print('LIMIT: saved production inventory before salary correction; not a substitute for raw-selector or live NHS refresh regression.')
+          PY
