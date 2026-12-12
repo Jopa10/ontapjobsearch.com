@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 36
+- Effective included jobs: 35
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 36
-- automatic review: 16
-- automatic exclude: 22
-- effective include: 36
-- effective review: 16
-- effective exclude: 22
+- automatic include: 35
+- automatic review: 14
+- automatic exclude: 23
+- effective include: 35
+- effective review: 14
+- effective exclude: 23
 
-## INCLUDE (36)
+## INCLUDE (35)
 
 ---
 action: 
@@ -140,7 +140,7 @@ title: Care Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2575774
+job_id: jobg8-2615302
 reason: Approved Sheffield catchment.
 ---
 
@@ -340,18 +340,6 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Personal Assistant
-company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S10 2JF
-source: NHS Jobs
-job_id: nhs-5765284
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Polish speaking E-Commerce Executive
 company: French Selection - Agency - Permanent
 location: Sheffield
@@ -456,19 +444,7 @@ job_id: jobg8-23643_225923394
 reason: Approved Sheffield catchment.
 ---
 
-## REVIEW (16)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Travail Employment Group - Agency - Permanent
-location: Brinsworth
-source: JobG8
-job_id: jobg8-23643_225903082
-reason: No approved Sheffield catchment rule matched; local review required.
----
+## REVIEW (14)
 
 ---
 action: 
@@ -502,7 +478,7 @@ title: Conveyancing Assistant
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2577711
+job_id: jobg8-2616911
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -538,7 +514,7 @@ title: Family paralegal
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2577121
+job_id: jobg8-2616399
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -610,7 +586,7 @@ title: Probate paralegal
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2582752
+job_id: jobg8-2622286
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -638,19 +614,7 @@ job_id: jobg8-2537953
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2606756
-reason: No approved Sheffield catchment rule matched; local review required.
----
-
-## EXCLUDE (22)
+## EXCLUDE (23)
 
 ---
 action: 
@@ -673,18 +637,6 @@ company: Rullion Managed Services - Agency - Contract
 location: Barnsley
 source: JobG8
 job_id: jobg8-23643_225911741
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Assistant Credit Controller
-company: Elevation Recruitment Group - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-2455660
 reason: Separate employment market.
 ---
 
@@ -824,11 +776,35 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Operations and Project Coordinator
+company: Niyaa People Ltd - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225928079
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Part Time Payroll Administrator
 company: Elevation Recruitment Group - Agency - Permanent
 location: Rotherham
 source: JobG8
 job_id: jobg8-2612245
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator
+company: Edwards & Pearce - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225927825
 reason: Separate employment market.
 ---
 

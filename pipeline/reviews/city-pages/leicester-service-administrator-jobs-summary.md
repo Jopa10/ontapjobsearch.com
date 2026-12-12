@@ -4,7 +4,7 @@
 - Live route: `/leicester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 19
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
-- automatic review: 82
+- automatic include: 18
+- automatic review: 77
 - automatic exclude: 0
-- effective include: 19
-- effective review: 82
+- effective include: 18
+- effective review: 77
 - effective exclude: 0
 
-## INCLUDE (19)
+## INCLUDE (18)
 
 ---
 action: 
@@ -92,19 +92,7 @@ title: Graduate Marketing Executive
 company: Step - Agency - Permanent
 location: Leicester
 source: JobG8
-job_id: jobg8-2581240
-reason: Exact approved Leicester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: HR Administrator
-company: SF Partners - Agency - Contract
-location: Leicester
-source: JobG8
-job_id: jobg8-23643_225828137
+job_id: jobg8-2620579
 reason: Exact approved Leicester workplace.
 ---
 
@@ -252,7 +240,7 @@ job_id: nhs-5782140
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (82)
+## REVIEW (77)
 
 ---
 action: 
@@ -486,18 +474,6 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Bank Quality and Governance Administrator
-company: Spire Healthcare - Company - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225829098
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Bookkeeper/Administrator (P/T)
 company: Evergreen Water Solutions Ltd - Agency - Permanent
 location: Leicestershire
@@ -623,30 +599,6 @@ company: Office Angels - Agency - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225861189
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Jacob Thomas Associates - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225828301
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Coordinator
-company: Approach Personnel Ltd - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225828110
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -823,10 +775,10 @@ action:
 decision: review
 automatic_decision: review
 title: HR Administrator
-company: Aspire People - Agency - Temporary
-location: Leicestershire
+company: Sellick Partnership - Agency - Contract
+location: Loughborough
 source: JobG8
-job_id: jobg8-23643_225829584
+job_id: jobg8-23643_225929843
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -930,18 +882,6 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Part Time Accounts Assistant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2421087
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part Time Sales Ledger Administrator
 company: Provit Recruitment - Agency - Permanent
 location: Leicestershire
@@ -958,7 +898,7 @@ title: Part Time Sales Ledger Administrator
 company: Provit Recruitment - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2580294
+job_id: jobg8-2619325
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -1078,7 +1018,7 @@ title: Purchase Ledger Clerk
 company: Blusource - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2583723
+job_id: jobg8-2622657
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -1211,18 +1151,6 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Coalville
 source: JobG8
 job_id: jobg8-23643_225887161
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2606749
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

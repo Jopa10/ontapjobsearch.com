@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
+- automatic include: 15
 - automatic review: 13
 - automatic exclude: 0
-- effective include: 14
+- effective include: 15
 - effective review: 13
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (15)
 
 ---
 action: 
@@ -105,6 +105,18 @@ company: KFM Recuitment - Agency - Permanent
 location: Hull
 source: JobG8
 job_id: jobg8-23643_225896730
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor
+company: Michael Page - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225926720
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -238,7 +250,7 @@ title: BOM Administrator
 company: Consortium Professional Recruitment - Agency - Permanent
 location: Hessle
 source: JobG8
-job_id: jobg8-2576611
+job_id: jobg8-2616011
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -250,7 +262,7 @@ title: Credit Controller
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Beverley
 source: JobG8
-job_id: jobg8-2613309
+job_id: jobg8-2619872
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

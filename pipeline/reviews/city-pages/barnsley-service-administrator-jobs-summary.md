@@ -4,8 +4,8 @@
 - Live route: `/barnsley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 6
-- Threshold currently met: yes
+- Effective included jobs: 5
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 16
-- automatic exclude: 52
-- effective include: 6
-- effective review: 16
-- effective exclude: 52
+- automatic include: 5
+- automatic review: 14
+- automatic exclude: 53
+- effective include: 5
+- effective review: 14
+- effective exclude: 53
 
-## INCLUDE (6)
+## INCLUDE (5)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Rullion Managed Services - Agency - Contract
 location: Barnsley
 source: JobG8
 job_id: jobg8-23643_225911741
-reason: Approved Barnsley catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant Credit Controller
-company: Elevation Recruitment Group - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-2455660
 reason: Approved Barnsley catchment.
 ---
 
@@ -96,19 +84,7 @@ job_id: jobg8-23643_225846974
 reason: Approved Barnsley catchment.
 ---
 
-## REVIEW (16)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Travail Employment Group - Agency - Permanent
-location: Brinsworth
-source: JobG8
-job_id: jobg8-23643_225903082
-reason: No approved Barnsley catchment rule matched; local review required.
----
+## REVIEW (14)
 
 ---
 action: 
@@ -142,7 +118,7 @@ title: Conveyancing Assistant
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2577711
+job_id: jobg8-2616911
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
@@ -178,7 +154,7 @@ title: Family paralegal
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2577121
+job_id: jobg8-2616399
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
@@ -250,7 +226,7 @@ title: Probate paralegal
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2582752
+job_id: jobg8-2622286
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
@@ -278,19 +254,7 @@ job_id: jobg8-2537953
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2606756
-reason: No approved Barnsley catchment rule matched; local review required.
----
-
-## EXCLUDE (52)
+## EXCLUDE (53)
 
 ---
 action: 
@@ -444,7 +408,7 @@ title: Care Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2575774
+job_id: jobg8-2615302
 reason: Separate employment market.
 ---
 
@@ -704,6 +668,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Operations and Project Coordinator
+company: Niyaa People Ltd - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225928079
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Part time Legal Secretary
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
@@ -729,6 +705,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Payroll Administrator
+company: Edwards & Pearce - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225927825
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Doncaster
 source: JobG8
@@ -745,18 +733,6 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225859246
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Personal Assistant
-company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S10 2JF
-source: NHS Jobs
-job_id: nhs-5765284
 reason: Separate employment market.
 ---
 

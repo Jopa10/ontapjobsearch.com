@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 47
+- Effective included jobs: 51
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 47
+- automatic include: 51
 - automatic review: 4
 - automatic exclude: 0
-- effective include: 47
+- effective include: 51
 - effective review: 4
 - effective exclude: 0
 
-## INCLUDE (47)
+## INCLUDE (51)
 
 ---
 action: 
@@ -44,7 +44,7 @@ title: Accounts Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2580743
+job_id: jobg8-2617296
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -105,6 +105,30 @@ company: Anderson Knight - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_224768911
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bookkeeper
+company: Creideas - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225929467
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bookkeeper
+company: Creideas - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2620221
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -221,6 +245,18 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
+company: ICONIC RESOURCING LTD - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2616508
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
 company: Office Angels - Agency - Permanent
 location: Glasgow
 source: JobG8
@@ -237,18 +273,6 @@ company: Office Angels - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2565846
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Three Bridges Recruitment LTD - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2420413
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -316,18 +340,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2515436
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Finance Officer
 company: Hays Accounts and Finance - Agency - Temporary
 location: Glasgow
@@ -345,6 +357,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2587684
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Officer - Glasgow - Part-Time
+company: Three Bridges Recruitment LTD - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2622479
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -448,6 +472,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Logistics Co-ordinator
+company: Dunwall - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225927250
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Marketing Assistant
 company: We Love Sales - Agency - Permanent
 location: Glasgow
@@ -532,6 +568,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Sales Ledger Administrator
+company: Reed - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2621306
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Temp Credit Controller /Billing Assistant
 company: Michael Page - Agency - Temporary
 location: Glasgow
@@ -606,11 +654,11 @@ reason: No approved Glasgow catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Trainee Business Sales Consultant
-company: The Portfolio Group - Agency - Permanent
-location: Not Specified
+title: Residential Conveyancing Paralegal
+company: qed legal - Agency - Permanent
+location: Lanarkshire
 source: JobG8
-job_id: jobg8-23643_225911420
+job_id: jobg8-2614885
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 
@@ -618,11 +666,11 @@ reason: No approved Glasgow catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Lanarkshire
+title: Trainee Business Sales Consultant
+company: The Portfolio Group - Agency - Permanent
+location: Not Specified
 source: JobG8
-job_id: jobg8-2606746
+job_id: jobg8-23643_225911420
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

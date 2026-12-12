@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 58
+- automatic review: 60
 - automatic exclude: 0
 - effective include: 8
-- effective review: 58
+- effective review: 60
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225919221
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (60)
 
 ---
 action: 
@@ -142,7 +142,7 @@ title: Accounts Assistant
 company: AD Finance - Agency - Permanent
 location: Halesowen
 source: JobG8
-job_id: jobg8-2577091
+job_id: jobg8-2616373
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -166,7 +166,7 @@ title: Accounts Assistant
 company: Robert Half - Agency - Permanent
 location: Wolverhampton
 source: JobG8
-job_id: jobg8-2578115
+job_id: jobg8-2617285
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -210,11 +210,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Assistant
-company: Mitchell Adam - Agency - Permanent
-location: West Midlands
+title: Admin Officer - Wolverhampton
+company: Equitas Group - Agency - Permanent
+location: Wolverhampton
 source: JobG8
-job_id: jobg8-2460612
+job_id: jobg8-23643_225928591
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -334,7 +334,7 @@ title: Credit Controller
 company: Morson Edge - Agency - Permanent
 location: Wolverhampton
 source: JobG8
-job_id: jobg8-2577325
+job_id: jobg8-2616740
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -426,11 +426,23 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: HR Officer - Wolverhampton
+company: Equitas Group - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-23643_225928593
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Immediate Start Accounts Assistant
 company: Mitchell Adam - Agency - Permanent
 location: Dudley
 source: JobG8
-job_id: jobg8-2583125
+job_id: jobg8-2622498
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -563,6 +575,18 @@ company: Prince Personnel Limited - Agency - Permanent
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225796193
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: Greenwell Gleeson - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-2620537
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 101
+- automatic review: 95
 - automatic exclude: 0
 - effective include: 0
-- effective review: 101
+- effective review: 95
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (101)
+## REVIEW (95)
 
 ---
 action: 
@@ -294,18 +294,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Bank Quality and Governance Administrator
-company: Spire Healthcare - Company - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225829098
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Bookkeeper/Administrator (P/T)
 company: Evergreen Water Solutions Ltd - Agency - Permanent
 location: Leicestershire
@@ -431,30 +419,6 @@ company: Office Angels - Agency - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225861189
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Jacob Thomas Associates - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225828301
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Coordinator
-company: Approach Personnel Ltd - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225828110
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -622,7 +586,7 @@ title: Graduate Marketing Executive
 company: Step - Agency - Permanent
 location: Leicester
 source: JobG8
-job_id: jobg8-2581240
+job_id: jobg8-2620579
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -667,22 +631,10 @@ action:
 decision: review
 automatic_decision: review
 title: HR Administrator
-company: Aspire People - Agency - Temporary
-location: Leicestershire
+company: Sellick Partnership - Agency - Contract
+location: Loughborough
 source: JobG8
-job_id: jobg8-23643_225829584
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Administrator
-company: SF Partners - Agency - Contract
-location: Leicester
-source: JobG8
-job_id: jobg8-23643_225828137
+job_id: jobg8-23643_225929843
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -822,18 +774,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Part Time Accounts Assistant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2421087
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part Time Sales Ledger Administrator
 company: Provit Recruitment - Agency - Permanent
 location: Leicestershire
@@ -850,7 +790,7 @@ title: Part Time Sales Ledger Administrator
 company: Provit Recruitment - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2580294
+job_id: jobg8-2619325
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -982,7 +922,7 @@ title: Purchase Ledger Clerk
 company: Blusource - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2583723
+job_id: jobg8-2622657
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -1211,18 +1151,6 @@ company: Leicestershire Partnership NHS Trust
 location: Leicester, LE3 1HN
 source: NHS Jobs
 job_id: nhs-5782140
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2606749
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 19
-- automatic exclude: 21
-- effective include: 18
-- effective review: 19
-- effective exclude: 21
+- automatic include: 16
+- automatic review: 17
+- automatic exclude: 19
+- effective include: 16
+- effective review: 17
+- effective exclude: 19
 
-## INCLUDE (18)
+## INCLUDE (16)
 
 ---
 action: 
@@ -124,18 +124,6 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Education Delivery Coordinator, Alternative Provision North Yorkshire (new Yorkshire office opening early 2027)
-company: AP Education - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-23643_225828358
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Finance Assistant
 company: Michael Page Finance - Agency - Permanent
 location: York
@@ -177,18 +165,6 @@ company: Unity Resourcing Ltd - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-23643_225921996
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Part Time Finance Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2456110
 reason: Approved York catchment.
 ---
 
@@ -240,7 +216,7 @@ job_id: nhs-5769215
 reason: Approved York catchment.
 ---
 
-## REVIEW (19)
+## REVIEW (17)
 
 ---
 action: 
@@ -299,30 +275,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Richmond
 source: JobG8
 job_id: jobg8-2532241
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Junior Accounts Administrator
-company: Pertemps Leeds Commercial - Agency - Permanent
-location: Knaresborough
-source: JobG8
-job_id: jobg8-2591067
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Assistant
-company: Reed - Agency - Permanent
-location: Malton
-source: JobG8
-job_id: jobg8-2458207
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -470,19 +422,7 @@ job_id: jobg8-2522319
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (21)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Si Recruitment - Agency - Permanent
-location: Northallerton
-source: JobG8
-job_id: jobg8-2462442
-reason: Separate employment market.
----
+## EXCLUDE (19)
 
 ---
 action: 
@@ -500,23 +440,23 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Administrator
-company: Travail Employment Group - Agency - Permanent
-location: Harrogate
+title: B2B Marketing Executive
+company: Get-Recruited (UK) Ltd - Agency - Permanent
+location: Yorkshire
 source: JobG8
-job_id: jobg8-23643_225830047
-reason: Separate employment market.
+job_id: jobg8-23643_225921078
+reason: Broad regional label; not York-city evidence.
 ---
 
 ---
 action: 
 decision: exclude
 automatic_decision: exclude
-title: B2B Marketing Executive
-company: Get-Recruited (UK) Ltd - Agency - Permanent
+title: Billing Assistant
+company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-23643_225921078
+job_id: jobg8-2620006
 reason: Broad regional label; not York-city evidence.
 ---
 
@@ -540,7 +480,7 @@ title: Finance Assistant
 company: Elevation Recruitment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2582740
+job_id: jobg8-2622216
 reason: Separate employment market.
 ---
 
@@ -552,7 +492,7 @@ title: Financial Services Administrator
 company: Reed - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2576827
+job_id: jobg8-2616409
 reason: Separate employment market.
 ---
 
@@ -577,18 +517,6 @@ company: Scott Road Medical Centre
 location: Selby, YO8 4BL
 source: NHS Jobs
 job_id: nhs-5756027
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Medical Receptionist
-company: SSP Health
-location: Scarborough, YO11 3LJ
-source: NHS Jobs
-job_id: nhs-5758061
 reason: Separate employment market.
 ---
 

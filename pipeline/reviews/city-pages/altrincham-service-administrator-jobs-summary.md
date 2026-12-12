@@ -4,8 +4,8 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
-- Threshold currently met: yes
+- Effective included jobs: 3
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
+- automatic include: 3
 - automatic review: 19
 - automatic exclude: 0
-- effective include: 4
+- effective include: 3
 - effective review: 19
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (3)
 
 ---
 action: 
@@ -44,7 +44,7 @@ title: Client Servicing Administrator
 company: NJR Recruitment - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2577113
+job_id: jobg8-2616393
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -60,18 +60,6 @@ job_id: jobg8-2591614
 reason: Exact approved Altrincham workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: GP Receptionist
-company: Altrincham Medical Practice
-location: Altrincham, WA14 2DD
-source: NHS Jobs
-job_id: nhs-5764977
-reason: Exact approved Altrincham workplace.
----
-
 ## REVIEW (19)
 
 ---
@@ -82,7 +70,7 @@ title: Accounts Assistant
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Trafford
 source: JobG8
-job_id: jobg8-2575855
+job_id: jobg8-2615470
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -178,7 +166,7 @@ title: Junior Brand Manager
 company: NJR Recruitment - Agency - Permanent
 location: Cheshire
 source: JobG8
-job_id: jobg8-2582748
+job_id: jobg8-2622224
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -226,7 +214,7 @@ title: Part-time Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-2576859
+job_id: jobg8-2616425
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

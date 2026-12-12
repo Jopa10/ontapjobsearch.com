@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 22
-- automatic exclude: 13
+- automatic review: 21
+- automatic exclude: 12
 - effective include: 11
-- effective review: 22
-- effective exclude: 13
+- effective review: 21
+- effective exclude: 12
 
 ## INCLUDE (11)
 
@@ -156,7 +156,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (22)
+## REVIEW (21)
 
 ---
 action: 
@@ -228,18 +228,6 @@ location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225874474
 reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Extra Care Support Worker
-company: SCA Care - Agency - Temporary
-location: New Milton
-source: JobG8
-job_id: jobg8-108321029
-reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ---
@@ -422,7 +410,7 @@ job_id: jobg8-23643_225880731
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (13)
+## EXCLUDE (12)
 
 ---
 action: 
@@ -493,18 +481,6 @@ company: Barchester Healthcare - Company - Permanent
 location: Basingstoke
 source: JobG8
 job_id: jobg8-23643_225913985
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Care Assistant - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-23643_225922098
 reason: Separate employment market.
 ---
 

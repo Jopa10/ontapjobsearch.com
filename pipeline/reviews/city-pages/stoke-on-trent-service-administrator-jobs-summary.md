@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 81
+- automatic review: 80
 - automatic exclude: 0
 - effective include: 4
-- effective review: 81
+- effective review: 80
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -56,7 +56,7 @@ title: Credit Controller
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Stoke-On-Trent
 source: JobG8
-job_id: jobg8-2581235
+job_id: jobg8-2620574
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225840432
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (81)
+## REVIEW (80)
 
 ---
 action: 
@@ -119,6 +119,18 @@ company: Astute Recruitment Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-2590626
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Brampton Recruitment Ltd - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225927487
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -510,11 +522,23 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Human Resources Apprentice (Level 5)
+company: SAFRAN UK - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225927402
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Immediate Start Accounts Payable Clerk
 company: Mitchell Adam - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2582473
+job_id: jobg8-2622036
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -526,7 +550,7 @@ title: Interim Finance Officer
 company: Robertson Bell - Agency - Permanent
 location: Stafford
 source: JobG8
-job_id: jobg8-2582968
+job_id: jobg8-2622362
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -539,18 +563,6 @@ company: Pertemps North Midlands - Agency - Permanent
 location: Tamworth
 source: JobG8
 job_id: jobg8-23643_225839409
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Internal Recruiter / Talent Acquisition
-company: Ruth Wagstaff Recruitment - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-23643_225831827
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -594,18 +606,6 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Internal Sales Executive
-company: SF Partners - Agency - Permanent
-location: Tamworth
-source: JobG8
-job_id: jobg8-23643_225828345
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Junior Accounts Administrator
 company: Novelus Ltd - Agency - Permanent
 location: Cannock
@@ -623,6 +623,18 @@ company: Adullam Homes Housing Association - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225864351
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Logistics & Customer Service Coordinator
+company: Pertemps Black Country Perms - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225926859
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -750,18 +762,6 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Peer Support Facilitator / Buddy Co-ordinator
-company: Recoop - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-108387413
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Procurement Assistant
 company: Nicholas Associates - Agency - Permanent
 location: Tamworth
@@ -774,35 +774,11 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Procurement Coordinator
-company: Veolia - Agency - Permanent
-location: Cannock
-source: JobG8
-job_id: jobg8-23643_225883680
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Project Administrator
 company: Winner Recruitment - Agency - Permanent
 location: Lichfield
 source: JobG8
 job_id: jobg8-23643_225862691
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Project Coordinator
-company: Starkey Recruitment Group - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-23643_225831125
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -923,6 +899,18 @@ company: The Supply Register - Agency - Temporary
 location: Cannock
 source: JobG8
 job_id: jobg8-23643_225894216
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Perfect Placement - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225919075
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

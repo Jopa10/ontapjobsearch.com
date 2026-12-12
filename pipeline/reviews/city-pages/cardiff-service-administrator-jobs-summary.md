@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
+- automatic include: 21
 - automatic review: 2
 - automatic exclude: 0
-- effective include: 20
+- effective include: 21
 - effective review: 2
 - effective exclude: 0
 
-## INCLUDE (20)
+## INCLUDE (21)
 
 ---
 action: 
@@ -261,6 +261,18 @@ company: Momentum Security Recruitment - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225908421
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Coordinator
+company: Veolia - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-23643_225929171
 reason: Approved conservative Cardiff launch catchment.
 ---
 

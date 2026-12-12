@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 10
+- automatic review: 9
 - automatic exclude: 0
 - effective include: 0
-- effective review: 10
+- effective review: 9
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (10)
+## REVIEW (9)
 
 ---
 action: 
@@ -34,7 +34,7 @@ title: Accounts Administrator
 company: Reed - Agency - Permanent
 location: Newtownards
 source: JobG8
-job_id: jobg8-2582211
+job_id: jobg8-2621597
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -70,7 +70,7 @@ title: Client Onboarding Officer
 company: Fieldfisher - Agency - Permanent
 location: Belfast
 source: JobG8
-job_id: jobg8-2582254
+job_id: jobg8-2621655
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -102,18 +102,6 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: Ernest Gordon Recruitment Limited - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225830618
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll & Time Administrator
 company: Morson Edge - Agency - Temporary
 location: Belfast
@@ -126,11 +114,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: PR & Communications - Senior Manager
-company: Fieldfisher - Agency - Permanent
+title: Payroll Administrator
+company: Inventum Group (Formally Wells Tobias) - Agency - Temporary
 location: Belfast
 source: JobG8
-job_id: jobg8-2567489
+job_id: jobg8-23643_225929613
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -138,11 +126,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
+title: PR & Communications - Senior Manager
+company: Fieldfisher - Agency - Permanent
 location: Belfast
 source: JobG8
-job_id: jobg8-2606739
+job_id: jobg8-2567489
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

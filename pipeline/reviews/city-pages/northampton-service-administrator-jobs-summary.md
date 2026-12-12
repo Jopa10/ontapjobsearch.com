@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 15
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
+- automatic include: 11
 - automatic review: 44
 - automatic exclude: 0
-- effective include: 15
+- effective include: 11
 - effective review: 44
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (11)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Debbie Burbage Recruitment - Agency - Permanent
 location: Northampton
 source: JobG8
 job_id: jobg8-2576747
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable Assistant
+company: Broster Buchanan - Agency - Permanent
+location: Northampton
+source: JobG8
+job_id: jobg8-2617243
 reason: Exact approved Northampton workplace.
 ---
 
@@ -57,42 +69,6 @@ company: RG Setsquare - Agency - Temporary
 location: Northampton
 source: JobG8
 job_id: jobg8-23643_225849138
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: EHCP and Student Services Administrator
-company: Northgate School Academy Trust
-location: Northampton
-source: Teaching Vacancies
-job_id: teaching-vacancies-ehcp-and-student-services-administrator
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Entry Level Sales Consultant - Insurance
-company: Impact Recruitment Services - Agency - Permanent
-location: Northampton
-source: JobG8
-job_id: jobg8-23643_225829051
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Head of Telesales
-company: Osborne Appointments - Agency - Permanent
-location: Northampton
-source: JobG8
-job_id: jobg8-23643_225831381
 reason: Exact approved Northampton workplace.
 ---
 
@@ -136,18 +112,6 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Recruitment Administrator
-company: Search Consultancy Ltd - Agency - Contract
-location: Northampton
-source: JobG8
-job_id: jobg8-23643_225828543
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Safeguarding Administrator
 company: Wootton Park School
 location: Northampton
@@ -177,18 +141,6 @@ company: Veolia - Agency - Permanent
 location: Northampton
 source: JobG8
 job_id: jobg8-23643_225883306
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Temporary Purchase Ledger Clerk
-company: Morgan McKinley (Milton Keynes) - Agency - Temporary
-location: Northampton
-source: JobG8
-job_id: jobg8-23643_225831285
 reason: Exact approved Northampton workplace.
 ---
 
@@ -234,35 +186,11 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Admin and Accounts Assistant
-company: Robert Half - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-2459541
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator
 company: Carrington West - Agency - Contract
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225847287
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Impact Recruitment Services - Agency - Contract
-location: Kettering
-source: JobG8
-job_id: jobg8-23643_225828575
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -378,6 +306,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Customer Service Coordinator
+company: Adecco - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225930624
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Services Administrator
 company: Interaction Recruitment - Agency - Permanent
 location: Corby
@@ -407,6 +347,18 @@ company: Interaction Recruitment - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225857338
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Impact Recruitment Services - Agency - Contract
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225927474
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -498,6 +450,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Operations Assistant
+company: ACS Staffing Solutions - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225927076
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Time Bookkeeper
 company: Interaction Recruitment - Agency - Contract
 location: Kettering
@@ -563,18 +527,6 @@ company: Impact Recruitment Services - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225870528
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Clerk
-company: Michael Page - Agency - Contract
-location: Corby
-source: JobG8
-job_id: jobg8-23643_225828843
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

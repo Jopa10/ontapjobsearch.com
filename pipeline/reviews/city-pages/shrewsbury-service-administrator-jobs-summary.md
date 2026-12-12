@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 35
+- automatic include: 6
+- automatic review: 36
 - automatic exclude: 0
-- effective include: 7
-- effective review: 35
+- effective include: 6
+- effective review: 36
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
@@ -44,7 +44,7 @@ title: Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Shrewsbury
 source: JobG8
-job_id: jobg8-2581994
+job_id: jobg8-2621382
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -88,18 +88,6 @@ reason: Exact approved Shrewsbury workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Marketing Manager
-company: Absolute Personnel - Agency - Permanent
-location: Shrewsbury
-source: JobG8
-job_id: jobg8-23643_225828013
-reason: Exact approved Shrewsbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Part-Time Telesales / Appointment Setter
 company: Try Temps Limited - Agency - Permanent
 location: Shrewsbury
@@ -108,7 +96,7 @@ job_id: jobg8-23643_225666476
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (35)
+## REVIEW (36)
 
 ---
 action: 
@@ -118,7 +106,7 @@ title: Accounts Administrator
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Shropshire
 source: JobG8
-job_id: jobg8-2578752
+job_id: jobg8-2618123
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -130,7 +118,7 @@ title: Accounts Assistant
 company: Harwood Recruitment Solutions Limited - Agency - Permanent
 location: Telford
 source: JobG8
-job_id: jobg8-2581155
+job_id: jobg8-2620606
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -491,6 +479,18 @@ company: Cambrian Medical Centre
 location: Oswestry, SY11 1GA
 source: NHS Jobs
 job_id: nhs-5772010
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: People Coordinator
+company: Adecco - Agency - Contract
+location: Telford
+source: JobG8
+job_id: jobg8-23643_225928646
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 26
+- Effective included jobs: 24
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 26
-- automatic review: 6
+- automatic include: 24
+- automatic review: 7
 - automatic exclude: 0
-- effective include: 26
-- effective review: 6
+- effective include: 24
+- effective review: 7
 - effective exclude: 0
 
-## INCLUDE (26)
+## INCLUDE (24)
 
 ---
 action: 
@@ -32,19 +32,7 @@ title: Accounts Assistant
 company: Three Bridges Recruitment LTD - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-2584268
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator - Charity
-company: Search Consultancy Ltd - Agency - Contract
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225828691
+job_id: jobg8-2623322
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -105,18 +93,6 @@ company: Pertemps Glasgow Perms - Agency - Temporary
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225841280
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Three Bridges Recruitment LTD - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2464612
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -212,7 +188,7 @@ title: Legal Personal Assistant
 company: Reed - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-2578429
+job_id: jobg8-2618025
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -260,7 +236,7 @@ title: Payroll Operations Practitioner
 company: LHH Recruitment Solutions - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-2582714
+job_id: jobg8-2622193
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -336,7 +312,7 @@ job_id: jobg8-23643_225917619
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (6)
+## REVIEW (7)
 
 ---
 action: 
@@ -383,6 +359,18 @@ company: G2 Legal Limited - Agency - Permanent
 location: Midlothian
 source: JobG8
 job_id: jobg8-2567508
+reason: No approved Edinburgh catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: paralegal
+company: Kingsgate Recruitment Ltd - Agency - Permanent
+location: Midlothian
+source: JobG8
+job_id: jobg8-2616034
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

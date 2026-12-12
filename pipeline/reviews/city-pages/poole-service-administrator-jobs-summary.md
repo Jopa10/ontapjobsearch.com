@@ -174,6 +174,18 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Business Support Administrator
+company: Team Jobs - Commercial - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-23643_225929113
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Contact Centre Advisor
 company: Stonewater - Agency - Permanent
 location: Dorset
@@ -215,6 +227,18 @@ company: ReQuire Consultancy LTD - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225892209
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: Tate - Agency - Permanent
+location: Bournemouth
+source: JobG8
+job_id: jobg8-23643_225926975
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -354,18 +378,6 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll & Pension Coordinator
-company: Health Sciences University - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2595037
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll Administrator - Hybrid
 company: Sheridan Maine - Agency - Permanent
 location: Dorset
@@ -419,18 +431,6 @@ company: Trethowans - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225907873
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recruitment Coordinator
-company: Rubicon Recruitment - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225830816
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

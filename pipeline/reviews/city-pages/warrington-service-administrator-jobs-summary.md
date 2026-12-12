@@ -76,18 +76,6 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Care Coordinator
-company: Michael Page - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225831531
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Document Controller
 company: Building Careers UK - Agency - Permanent
 location: Warrington
@@ -288,6 +276,18 @@ job_id: jobg8-23643_225856922
 reason: Approved conservative Warrington launch catchment.
 ---
 
+---
+action: 
+decision: include
+automatic_decision: include
+title: TikTok Content Creator Lead
+company: Reed - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2620957
+reason: Approved conservative Warrington launch catchment.
+---
+
 ## REVIEW (10)
 
 ---
@@ -334,7 +334,7 @@ title: Finance Administrator
 company: Reed - Agency - Permanent
 location: Cheshire
 source: JobG8
-job_id: jobg8-2580654
+job_id: jobg8-2620149
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 

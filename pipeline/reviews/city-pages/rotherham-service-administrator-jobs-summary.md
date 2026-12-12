@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 73
+- automatic review: 71
 - automatic exclude: 0
 - effective include: 1
-- effective review: 73
+- effective review: 71
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: jobg8-2612245
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (73)
+## REVIEW (71)
 
 ---
 action: 
@@ -162,30 +162,6 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Travail Employment Group - Agency - Permanent
-location: Brinsworth
-source: JobG8
-job_id: jobg8-23643_225903082
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant Credit Controller
-company: Elevation Recruitment Group - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-2455660
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Billing Administrator
 company: Gibson Hollyhomes - Agency - Permanent
 location: Sheffield
@@ -250,7 +226,7 @@ title: Care Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2575774
+job_id: jobg8-2615302
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -334,7 +310,7 @@ title: Conveyancing Assistant
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2577711
+job_id: jobg8-2616911
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -490,7 +466,7 @@ title: Family paralegal
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2577121
+job_id: jobg8-2616399
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -618,6 +594,18 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Operations and Project Coordinator
+company: Niyaa People Ltd - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225928079
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Paid Social & Digital Campaigns Specialist
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
@@ -647,6 +635,18 @@ company: Beyond Talent Solutions Ltd - Agency - Contract
 location: Brinsworth
 source: JobG8
 job_id: jobg8-23643_225890701
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Edwards & Pearce - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225927825
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -690,18 +690,6 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Personal Assistant
-company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S10 2JF
-source: NHS Jobs
-job_id: nhs-5765284
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Polish speaking E-Commerce Executive
 company: French Selection - Agency - Permanent
 location: Sheffield
@@ -718,7 +706,7 @@ title: Probate paralegal
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2582752
+job_id: jobg8-2622286
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -887,18 +875,6 @@ company: Office Angels - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225923394
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2606756
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

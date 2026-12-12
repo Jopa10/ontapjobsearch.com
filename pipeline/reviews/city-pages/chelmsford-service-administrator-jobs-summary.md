@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 144
+- automatic review: 141
 - automatic exclude: 0
 - effective include: 7
-- effective review: 144
+- effective review: 141
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: nhs-5768991
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (144)
+## REVIEW (141)
 
 ---
 action: 
@@ -210,18 +210,6 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Assistant: catapult your career in this highly regarded privately-owned firm
-company: Reed - Agency - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-2456608
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Payable Assistant
 company: Chalk Hill Group - Agency - Permanent
 location: Basildon
@@ -275,6 +263,18 @@ company: Sutton House Academy
 location: Southend-On-Sea
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-assistant-sutton-house-academy
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant
+company: Office Angels - Agency - Permanent
+location: Ongar
+source: JobG8
+job_id: jobg8-23643_225929099
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -394,7 +394,7 @@ title: Bookkeeper
 company: Pursuit Resources Group - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2578933
+job_id: jobg8-2618251
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -479,6 +479,18 @@ company: Lloyd Recruitment - Epsom - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225843654
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Car Service Centre Service Advisor
+company: ACS Automotive Recruitment - Agency - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-23643_225929255
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -763,34 +775,10 @@ action:
 decision: review
 automatic_decision: review
 title: Document Controller
-company: Cornerstone Project Source Ltd - Agency - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-23643_225838692
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Document Controller
 company: Daniel Owen Ltd - Agency - Permanent
 location: Waltham Abbey
 source: JobG8
 job_id: jobg8-23643_225835059
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Education Delivery Coordinator, Alternative Provision Harlow, Essex
-company: AP Education - Agency - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-23643_225831081
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -803,6 +791,18 @@ company: Pure Resourcing Solutions Limited - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225864263
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Facilities Administrator
+company: Runwood Homes - Company - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-23643_225930302
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -850,7 +850,7 @@ title: Finance Officer
 company: WE Talent - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2575939
+job_id: jobg8-2615613
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -1122,18 +1122,6 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Mortgage Administrator
-company: JLD Recruitment Ltd - Agency - Permanent
-location: Southend-On-Sea
-source: JobG8
-job_id: jobg8-23643_225830209
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Operations Administrator
 company: RecruitAbility Ltd - Agency - Permanent
 location: Essex
@@ -1318,7 +1306,7 @@ title: Payroll Officer
 company: Reed - Agency - Permanent
 location: Southend-On-Sea
 source: JobG8
-job_id: jobg8-2580284
+job_id: jobg8-2619778
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -1471,18 +1459,6 @@ action:
 decision: review
 automatic_decision: review
 title: Receptionist
-company: Avery Healthcare Group Ltd.
-location: Braintree, CM7 5SE
-source: NHS Jobs
-job_id: nhs-5775829
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
 company: Prime Appointments - Agency - Temporary
 location: Essex
 source: JobG8
@@ -1499,18 +1475,6 @@ company: Tradewind Recruitment - Agency - Permanent
 location: Colchester
 source: JobG8
 job_id: jobg8-23643_225883818
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist/Care Navigator
-company: Primary Care Careers
-location: Basildon, SS16 6SA
-source: NHS Jobs
-job_id: nhs-5730220
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -1774,7 +1738,7 @@ title: Service Advisor
 company: Pembrook Resourcing - Agency - Permanent
 location: Grays
 source: JobG8
-job_id: jobg8-2577117
+job_id: jobg8-2616396
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

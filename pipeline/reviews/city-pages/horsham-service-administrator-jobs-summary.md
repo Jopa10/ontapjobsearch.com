@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 91
-- automatic exclude: 38
+- automatic review: 93
+- automatic exclude: 37
 - effective include: 6
-- effective review: 91
-- effective exclude: 38
+- effective review: 93
+- effective exclude: 37
 
 ## INCLUDE (6)
 
@@ -96,7 +96,7 @@ job_id: jobg8-23643_225868146
 reason: Exact approved Horsham workplace.
 ---
 
-## REVIEW (91)
+## REVIEW (93)
 
 ---
 action: 
@@ -154,19 +154,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2582240
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: TPF Recruitment - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2457140
+job_id: jobg8-2621625
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -235,10 +223,10 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: Morgan Mckinley (Crawley) - Agency - Permanent
+company: First Recruitment Services - Agency - Temporary
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225887691
+job_id: jobg8-23643_225928970
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -247,35 +235,11 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: Practice Plus Group - Health in Justice
-location: Lewes, BN7 1EA
-source: NHS Jobs
-job_id: nhs-5764153
-reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Vita Healthcare
-location: Bexhill-on-Sea, TN40 2SD, BEXHILL-ON-SEA, TN40 1JJ, BEXHILL-ON-SEA, TN39 3LR, BATTLE, TN33 9JP
-source: NHS Jobs
-job_id: nhs-5756471
-reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator (Part Time)
-company: Practice Plus Group - Health in Justice
-location: Lewes, BN7 1EA
-source: NHS Jobs
-job_id: nhs-5760753
-reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
+company: Morgan Mckinley (Crawley) - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225887691
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
 ---
@@ -370,7 +334,7 @@ title: Commercial Property Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2576079
+job_id: jobg8-2615575
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -394,7 +358,7 @@ title: Commercial Property Paralegal / Fee Earner
 company: Recruitment Solutions - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2579054
+job_id: jobg8-2618480
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -475,22 +439,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Control
-company: Morgan McKinley - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2577895
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Control
 company: Reed - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2582234
+job_id: jobg8-2621619
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -550,7 +502,7 @@ title: Digital Ad Operations Executive (Trafficking Team)
 company: William Reed - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2579294
+job_id: jobg8-2618802
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -894,6 +846,42 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
+title: Photography Admin Assistant
+company: Recruitment South East - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225928229
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Photography Admin Assistant
+company: Terry Parris Associates - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225928232
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Photography Admin Assistant
+company: Terry Parris Associates Ltd - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2618505
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Porsche Receptionist / Host
 company: Sytner - Company - Permanent
 location: Sussex
@@ -923,6 +911,30 @@ company: Office Angels - Agency - Contract
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225856124
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Private Client Legal Secretary Mat Cover
+company: JS Legal Recruitment Ltd - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2615838
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Private Client Secretary Mat Cover
+company: JS Legal Recruitment Ltd - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225918826
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -960,6 +972,18 @@ location: Burgess Hill
 source: JobG8
 job_id: jobg8-23643_225841315
 reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchasing Administrator
+company: Macfarlane Packaging - Company - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225930383
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
 ---
@@ -1014,30 +1038,6 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist / Administrator
-company: Foundry Healthcare Lewes
-location: Lewes, BN7 2LU, Lewes, BN7 2RD, Lewes, BN8 5QN, Lewes, BN7 1US
-source: NHS Jobs
-job_id: nhs-5759258
-reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Regional marketing Manager
-company: Tria - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225830459
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Administrator
 company: Travail Employment Group - Agency - Permanent
 location: Sussex
@@ -1074,11 +1074,23 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
+title: Sales Ledger & Credit Control Assistant
+company: Alexander Lloyd - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2622725
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Senior Conveyancing Paralegal
 company: Recruitment Solutions - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2579060
+job_id: jobg8-2618486
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -1090,7 +1102,7 @@ title: Senior Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2576707
+job_id: jobg8-2616244
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -1115,6 +1127,18 @@ company: Reed - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-2580453
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor - BMW Watford
+company: Group 1 Automotive - Company - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2620950
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -1158,24 +1182,24 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
-company: Qualify Nation Recruitment - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2606741
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Venue Administration Officer
 company: Lewes Town Council - Agency - Permanent
 location: Lewes
 source: JobG8
 job_id: jobg8-23643_225891152
 reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Weekend Activities Coordinator
+company: Caring Homes Group - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2620289
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
 ---
@@ -1190,7 +1214,7 @@ job_id: jobg8-2473313
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
-## EXCLUDE (38)
+## EXCLUDE (37)
 
 ---
 action: 
@@ -1212,7 +1236,7 @@ title: Accounts Assistant
 company: Morgan McKinley - Agency - Permanent
 location: Crawley
 source: JobG8
-job_id: jobg8-2582747
+job_id: jobg8-2622223
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 
@@ -1280,18 +1304,6 @@ reason: The stated workplace belongs outside the approved Horsham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Building Safety Levy and Building Control Admin Officer
-company: Daniel Owen Ltd - Agency - Temporary
-location: Crawley
-source: JobG8
-job_id: jobg8-23643_225830867
-reason: The stated workplace belongs outside the approved Horsham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Care Administrator
 company: STANFORD MEDICAL CENTRE
 location: Brighton, BN1 6AG
@@ -1320,7 +1332,7 @@ title: Conveyancing Legal Assistant
 company: Recruitment Solutions - Agency - Permanent
 location: Hastings
 source: JobG8
-job_id: jobg8-2579066
+job_id: jobg8-2618492
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 
@@ -1364,11 +1376,23 @@ reason: The stated workplace belongs outside the approved Horsham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Customer Service Advisor - Immediate Start before Xmas
+company: Office Angels - Agency - Contract
+location: Crawley
+source: JobG8
+job_id: jobg8-23643_225930103
+reason: The stated workplace belongs outside the approved Horsham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Digital Marketing Campaign Manager
 company: Brighton & Hove Albion Football Club - Company - Permanent
 location: Brighton
 source: JobG8
-job_id: jobg8-2581724
+job_id: jobg8-2621025
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 
@@ -1464,7 +1488,7 @@ title: Marketing Assistant
 company: Reed - Agency - Permanent
 location: Worthing
 source: JobG8
-job_id: jobg8-2580612
+job_id: jobg8-2620141
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 
@@ -1500,7 +1524,7 @@ title: Payroll Officer
 company: Tony Alan Recruitment - Agency - Permanent
 location: Hove
 source: JobG8
-job_id: jobg8-2583237
+job_id: jobg8-2622684
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 
@@ -1513,18 +1537,6 @@ company: Elite Staffing Solutions - Agency - Permanent
 location: Bognor Regis
 source: JobG8
 job_id: jobg8-23643_225872006
-reason: The stated workplace belongs outside the approved Horsham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist/Administrator
-company: Hove Medical Centre
-location: Hove, BN3 8LD
-source: NHS Jobs
-job_id: nhs-5715234
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 

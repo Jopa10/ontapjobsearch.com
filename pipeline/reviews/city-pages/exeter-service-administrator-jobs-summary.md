@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 17
-- automatic review: 63
+- automatic review: 62
 - automatic exclude: 0
 - effective include: 17
-- effective review: 63
+- effective review: 62
 - effective exclude: 0
 
 ## INCLUDE (17)
@@ -140,7 +140,7 @@ title: HR Ops Support Administrator
 company: Adecco - Agency - Temporary
 location: Exeter
 source: JobG8
-job_id: jobg8-23643_225829775
+job_id: jobg8-23643_225926752
 reason: Exact approved Exeter workplace.
 ---
 
@@ -228,7 +228,7 @@ job_id: jobg8-23643_225925937
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (63)
+## REVIEW (62)
 
 ---
 action: 
@@ -286,7 +286,7 @@ title: Accounts Payable
 company: Michael Page Finance - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2576815
+job_id: jobg8-2616206
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -407,6 +407,18 @@ company: Zachary Daniels Recruitment - Agency - Permanent
 location: Plymouth
 source: JobG8
 job_id: jobg8-23643_225904042
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Coordinator
+company: Nurseplus UK Ltd - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225929597
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -610,7 +622,7 @@ title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Plymouth
 source: JobG8
-job_id: jobg8-2580390
+job_id: jobg8-2619723
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -635,18 +647,6 @@ company: Zachary Daniels Recruitment - Agency - Permanent
 location: Plymouth
 source: JobG8
 job_id: jobg8-23643_225912559
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Hire Desk & Service Coordinator
-company: Recruitment Helpline Ltd - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-108378792
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -874,7 +874,7 @@ title: Private Client Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Tiverton
 source: JobG8
-job_id: jobg8-2578334
+job_id: jobg8-2617461
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -947,18 +947,6 @@ company: Universal Fire & Security - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225767515
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Administrator
-company: Lockhart Recruitment - Agency - Contract
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225829719
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

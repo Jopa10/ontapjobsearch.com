@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 15
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 32
+- automatic include: 16
+- automatic review: 31
 - automatic exclude: 0
-- effective include: 15
-- effective review: 32
+- effective include: 16
+- effective review: 31
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (16)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator Part Time
+company: Keko Personnel Limited - Agency - Permanent
+location: Swindon
+source: JobG8
+job_id: jobg8-23643_225930173
+reason: Exact approved Swindon workplace.
+---
 
 ---
 action: 
@@ -204,7 +216,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (32)
+## REVIEW (31)
 
 ---
 action: 
@@ -238,7 +250,7 @@ title: Accounts Assistant
 company: Office Angels - Agency - Permanent
 location: Wiltshire
 source: JobG8
-job_id: jobg8-2577020
+job_id: jobg8-2616437
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -450,6 +462,18 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
+title: paralegal
+company: Kingsgate Recruitment Ltd - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-2616132
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Time Customer Service Administrator
 company: 911 Staffing Ltd - Agency - Temporary
 location: Wiltshire
@@ -478,7 +502,7 @@ title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Wiltshire
 source: JobG8
-job_id: jobg8-2578066
+job_id: jobg8-2617262
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -492,30 +516,6 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225901974
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk / Finance Administrator
-company: Casali Recruitment - Agency - Permanent
-location: Chippenham
-source: JobG8
-job_id: jobg8-2460874
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: ST Melor House Surgery
-location: Salisbury, SP4 7LT
-source: NHS Jobs
-job_id: nhs-5750874
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

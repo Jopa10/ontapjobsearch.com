@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 66
+- automatic review: 65
 - automatic exclude: 0
 - effective include: 14
-- effective review: 66
+- effective review: 65
 - effective exclude: 0
 
 ## INCLUDE (14)
@@ -128,7 +128,7 @@ title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Plymouth
 source: JobG8
-job_id: jobg8-2580390
+job_id: jobg8-2619723
 reason: Exact approved Plymouth workplace.
 ---
 
@@ -192,7 +192,7 @@ job_id: jobg8-23643_225855447
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (66)
+## REVIEW (65)
 
 ---
 action: 
@@ -262,7 +262,7 @@ title: Accounts Payable
 company: Michael Page Finance - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2576815
+job_id: jobg8-2616206
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -359,6 +359,18 @@ company: Devon Partnership NHS Trust
 location: Newton Abbot, TQ12 4PH
 source: NHS Jobs
 job_id: nhs-5784511
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Coordinator
+company: Nurseplus UK Ltd - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225929597
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -558,18 +570,6 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Hire Desk & Service Coordinator
-company: Recruitment Helpline Ltd - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-108378792
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: HR Administrator
 company: Acorn by Synergie - Agency - Temporary
 location: Barnstaple
@@ -610,7 +610,7 @@ title: HR Ops Support Administrator
 company: Adecco - Agency - Temporary
 location: Exeter
 source: JobG8
-job_id: jobg8-23643_225829775
+job_id: jobg8-23643_225926752
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -826,7 +826,7 @@ title: Private Client Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Tiverton
 source: JobG8
-job_id: jobg8-2578334
+job_id: jobg8-2617461
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -911,18 +911,6 @@ company: Universal Fire & Security - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225767515
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Administrator
-company: Lockhart Recruitment - Agency - Contract
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225829719
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

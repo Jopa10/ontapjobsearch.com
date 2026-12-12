@@ -4,7 +4,7 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 37
+- automatic include: 9
+- automatic review: 34
 - automatic exclude: 0
-- effective include: 10
-- effective review: 37
+- effective include: 9
+- effective review: 34
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (9)
 
 ---
 action: 
@@ -112,18 +112,6 @@ reason: Exact approved Worcester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist/Admin Assistant
-company: Worcestershire Acute Hospitals NHS Trust
-location: Worcester, WR5 1DD, REDDITCH, B98 7UB, KIDDERMINSTER, DY11 6RJ
-source: NHS Jobs
-job_id: nhs-5742633
-reason: Exact approved Worcester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Senior Medical Receptionist Care Navigator
 company: Albany House Surgery
 location: Worcester, WR1 3DU
@@ -144,7 +132,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (37)
+## REVIEW (34)
 
 ---
 action: 
@@ -298,7 +286,7 @@ title: BMW Service Advisor
 company: Sytner Group - Agency - Permanent
 location: Worcestershire
 source: JobG8
-job_id: jobg8-2576816
+job_id: jobg8-2616207
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -311,6 +299,18 @@ company: Autograph Specialist Recruitment - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225924858
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Workforce Staffing Ltd - Agency - Permanent
+location: Bromsgrove
+source: JobG8
+job_id: jobg8-23643_225927911
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -366,18 +366,6 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Credit Processing Administrator
-company: Workforce Staffing Ltd - Agency - Permanent
-location: Bromsgrove
-source: JobG8
-job_id: jobg8-23643_225844877
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Service & Sales Support
 company: Jonathan Lee Recruitment Ltd - Agency - Contract
 location: Worcestershire
@@ -402,18 +390,6 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Education Delivery Coordinator, Alternative Provision West Midlands (new office opening mid-2027)
-company: AP Education - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225831004
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: European Operations Coordinator
 company: Willis Global - Agency - Permanent
 location: Worcestershire
@@ -431,18 +407,6 @@ company: Alliance Personnel - Agency - Contract
 location: Redditch
 source: JobG8
 job_id: jobg8-23643_225887078
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: General Administrator
-company: Workforce Staffing Ltd - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225827696
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -539,18 +503,6 @@ company: Pershore Medical Practice
 location: Pershore, WR10 1PX
 source: NHS Jobs
 job_id: nhs-5783991
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist/Admin
-company: Crabbs Cross Surgery
-location: Redditch, B97 5JX
-source: NHS Jobs
-job_id: nhs-5772694
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

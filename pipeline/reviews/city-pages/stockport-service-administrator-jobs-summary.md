@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 16
+- automatic review: 15
 - automatic exclude: 0
 - effective include: 7
-- effective review: 16
+- effective review: 15
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -68,7 +68,7 @@ title: Part-time Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-2576859
+job_id: jobg8-2616425
 reason: Exact approved Stockport workplace.
 ---
 
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225850411
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (16)
+## REVIEW (15)
 
 ---
 action: 
@@ -118,7 +118,7 @@ title: Accounts Assistant
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Trafford
 source: JobG8
-job_id: jobg8-2575855
+job_id: jobg8-2615470
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -178,7 +178,7 @@ title: Client Servicing Administrator
 company: NJR Recruitment - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2577113
+job_id: jobg8-2616393
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -191,18 +191,6 @@ company: NJR Recruitment - Agency - Permanent
 location: Altrincham
 source: JobG8
 job_id: jobg8-2591614
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: GP Receptionist
-company: Altrincham Medical Practice
-location: Altrincham, WA14 2DD
-source: NHS Jobs
-job_id: nhs-5764977
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -226,7 +214,7 @@ title: Junior Brand Manager
 company: NJR Recruitment - Agency - Permanent
 location: Cheshire
 source: JobG8
-job_id: jobg8-2582748
+job_id: jobg8-2622224
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

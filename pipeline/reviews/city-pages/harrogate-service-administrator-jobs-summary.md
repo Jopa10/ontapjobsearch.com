@@ -4,7 +4,7 @@
 - Live route: `/harrogate/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 19
-- automatic exclude: 33
-- effective include: 6
-- effective review: 19
-- effective exclude: 33
+- automatic include: 5
+- automatic review: 17
+- automatic exclude: 30
+- effective include: 5
+- effective review: 17
+- effective exclude: 30
 
-## INCLUDE (6)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Travail Employment Group - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-23643_225830047
-reason: Exact approved Harrogate workplace.
----
+## INCLUDE (5)
 
 ---
 action: 
@@ -44,7 +32,7 @@ title: Finance Assistant
 company: Elevation Recruitment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2582740
+job_id: jobg8-2622216
 reason: Exact approved Harrogate workplace.
 ---
 
@@ -56,7 +44,7 @@ title: Financial Services Administrator
 company: Reed - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2576827
+job_id: jobg8-2616409
 reason: Exact approved Harrogate workplace.
 ---
 
@@ -96,7 +84,7 @@ job_id: jobg8-2471566
 reason: Exact approved Harrogate workplace.
 ---
 
-## REVIEW (19)
+## REVIEW (17)
 
 ---
 action: 
@@ -155,30 +143,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Richmond
 source: JobG8
 job_id: jobg8-2532241
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Junior Accounts Administrator
-company: Pertemps Leeds Commercial - Agency - Permanent
-location: Knaresborough
-source: JobG8
-job_id: jobg8-2591067
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Assistant
-company: Reed - Agency - Permanent
-location: Malton
-source: JobG8
-job_id: jobg8-2458207
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -326,7 +290,7 @@ job_id: jobg8-2522319
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (33)
+## EXCLUDE (30)
 
 ---
 action: 
@@ -373,18 +337,6 @@ company: Sharp Consultancy - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2571121
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Si Recruitment - Agency - Permanent
-location: Northallerton
-source: JobG8
-job_id: jobg8-2462442
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -440,6 +392,18 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Billing Assistant
+company: Reed - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2620006
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Care Home Administrator
 company: Barchester Healthcare
 location: York, YO19 4QT
@@ -469,18 +433,6 @@ company: Sharp Consultancy - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2532230
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Education Delivery Coordinator, Alternative Provision North Yorkshire (new Yorkshire office opening early 2027)
-company: AP Education - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-23643_225828358
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -548,18 +500,6 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Medical Receptionist
-company: SSP Health
-location: Scarborough, YO11 3LJ
-source: NHS Jobs
-job_id: nhs-5758061
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Office Administrator
 company: Unity Resourcing Ltd - Agency - Permanent
 location: York
@@ -577,18 +517,6 @@ company: Hays Business Support - Agency - Permanent
 location: Northallerton
 source: JobG8
 job_id: jobg8-23643_225923020
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Part Time Finance Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2456110
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

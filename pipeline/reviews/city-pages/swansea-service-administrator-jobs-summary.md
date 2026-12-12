@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 5
+- automatic review: 6
 - automatic exclude: 0
 - effective include: 8
-- effective review: 5
+- effective review: 6
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -76,6 +76,18 @@ reason: Exact approved Swansea workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Office Administrator / Sales Support
+company: Hays Business Support - Agency - Permanent
+location: Swansea
+source: JobG8
+job_id: jobg8-23643_225926832
+reason: Exact approved Swansea workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll & HR Officer
 company: Hoop Recruitment - Agency - Permanent
 location: Swansea
@@ -108,19 +120,7 @@ job_id: jobg8-23643_225907121
 reason: Exact approved Swansea workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Test Administrator (TIMSS) - Wales - Fully Remote
-company: Pearson Plc - Agency - Permanent
-location: Swansea
-source: JobG8
-job_id: jobg8-2606198
-reason: Exact approved Swansea workplace.
----
-
-## REVIEW (5)
+## REVIEW (6)
 
 ---
 action: 
@@ -143,6 +143,18 @@ company: Autograph Specialist Recruitment - Agency - Permanent
 location: Bridgend
 source: JobG8
 job_id: jobg8-23643_225916910
+reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Handler (Casework Officer)
+company: Hays Business Support - Agency - Temporary
+location: Bridgend
+source: JobG8
+job_id: jobg8-23643_225926722
 reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
 ---
 
