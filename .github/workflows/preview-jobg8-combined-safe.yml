@@ -129,9 +129,9 @@ jobs:
           set -euo pipefail
           python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/friday.zip" --output pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
           cmp pipeline/input/jobg8.xlsx "$RUNNER_TEMP/jobg8.xlsx" || echo 'Workbook container bytes differ; the identical raw ZIP is authoritative.'
-          /usr/bin/time -f 'Corrected second selection seconds: %e' bash -c 'cd pipeline && python -m scripts.service_admin_pipeline_north_yorkshire && python -m scripts.enrich_job_metadata --category admin-service && python -m scripts.support_worker_pipeline_live_config && python -m scripts.enrich_job_metadata --category support-worker && python -m scripts.persistent_jobg8_review --refresh-exclusion-report'
+          /usr/bin/time -f 'Corrected second selection seconds: %e' bash -c 'cd pipeline && python -m scripts.service_admin_pipeline_north_yorkshire && cp -a output-admin-service "$RUNNER_TEMP/raw-control-admin" && python -m scripts.enrich_job_metadata --category admin-service && python -m scripts.support_worker_pipeline_live_config && python -m scripts.enrich_job_metadata --category support-worker && python -m scripts.persistent_jobg8_review --refresh-exclusion-report'
           python pipeline/scripts/build_jobg8_category_profile.py --input pipeline/input/jobg8.xlsx --coverage pipeline/reports-daily/daily-family-coverage.csv --published-output-dir pipeline/output-admin-service --published-output-dir pipeline/output-support-worker --output pipeline/reports-daily/jobg8-feed-category-profile.csv
-          rm -f pipeline/input/jobg8.xlsx "$RUNNER_TEMP/friday.zip" "$RUNNER_TEMP/jobg8.xlsx"
+          rm -f pipeline/input/jobg8.xlsx "$RUNNER_TEMP/friday.zip"
       - name: Compare exact ordered scopes and review/decision outputs
         run: |
           set -euo pipefail
@@ -154,6 +154,87 @@ jobs:
           print('PASS: unchanged guard allows skip and independent second selection confirms exact parity')
           print('LIMIT: isolated combined JobG8 replay, not a production deployment; external-source live refresh is intentionally not bypassed.')
           PY
+
+      - name: Compare external-source recomposition against fresh selection
+        working-directory: replay/pipeline
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import csv, json, os, shutil
+          from collections import Counter
+          from datetime import date
+          from pathlib import Path
+          from external_sources import compose_northeast_admin as ne
+          from external_sources import compose_west_yorkshire_admin as wy
+          from external_sources import compose_teaching_vacancies_regional as tv
+          from external_sources import nhs_admin_service as nhs
+          from external_sources.compose_nhs_admin_daily import verify_composition
+          from scripts import enrich_job_metadata as enrich
+
+          temp=Path(os.environ['RUNNER_TEMP'])
+          raw=temp/'raw-control-admin'
+          control=temp/'external-control'
+          candidate=temp/'external-candidate'
+          reference=Path('../../reference/pipeline').resolve()
+          today=date.fromisoformat('2026-12-11')
+          external={ne.NEJOBS_SOURCE, ne.VONNE_SOURCE, wy.SOURCE, nhs.SOURCE}
+          conflicts=set()
+          metadata=enrich.metadata_by_job_id(enrich.read_feed(temp/'jobg8.xlsx'), conflicted_job_ids=conflicts)
+          with (reference/'reviews/external/nhs-jobs-review.csv').open(encoding='utf-8-sig',newline='') as f:
+              nhs_rows=list(csv.DictReader(f))
+
+          def load(folder):
+              return {p.name:json.loads(p.read_text(encoding='utf-8-sig')) for p in sorted(folder.glob('*.json'))}
+
+          def compose(folder):
+              p=folder/ne.DEFAULT_JOBG8_OUTPUT.name
+              rows,_=ne.compose_rows(ne.load_rows(p,required=True),
+                  ne.load_rows(reference/ne.DEFAULT_NEJOBS_OUTPUT,required=False),
+                  ne.load_rows(reference/ne.DEFAULT_VONNE_OUTPUT,required=False),today=today)
+              ne.write_json_atomic(p,rows)
+              p=folder/wy.DEFAULT_JOBG8_OUTPUT.name
+              rows,_=wy.compose_rows(wy.load_rows(p,required=True),
+                  wy.load_rows(reference/wy.DEFAULT_TEACHING_OUTPUT,required=False),today=today)
+              ne.write_json_atomic(p,rows)
+              tv.compose_directory(current_output_dir=folder,snapshot_dir=reference/tv.DEFAULT_OUTPUT_DIR,
+                  evidence_dir=reference/tv.DEFAULT_EVIDENCE_DIR,slice_register=reference/tv.DEFAULT_SLICE_REGISTER,
+                  today=today,write=True,regions=None)
+              nhs_out=folder.parent/(folder.name+'-nhs')
+              nhs.compose_outputs(folder,nhs_rows,nhs_out,today=today)
+              verify_composition(folder,nhs_out)
+              for p in nhs_out.glob('*.json'):
+                  shutil.copy2(p,folder/p.name)
+              enrich.enrich_directory(folder,metadata,write=True,quarantined_job_ids=conflicts)
+
+          # Control: freshly rebuilt raw selector output, then original source
+          # precedence, dedupe, NHS cap and metadata enrichment.
+          shutil.copytree(raw,control)
+          compose(control)
+          expected=load(control)
+          # Candidate: reuse first-pass selected inventory, remove only known
+          # external rows and repeat exactly the same composition and enrichment.
+          shutil.copytree(control,candidate)
+          for name,rows in expected.items():
+              unknown={r.get('source') for r in rows}-{*external,'JobG8'}
+              assert not unknown, f'Unknown sources in {name}; fast path must fall back'
+              base=[r for r in rows if r['source']=='JobG8']
+              if rows and not base:
+                  raise AssertionError(f'External-only scope {name}; fast path must fall back')
+              (candidate/name).write_text(json.dumps(base,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          compose(candidate)
+          actual=load(candidate)
+          assert expected.keys()==actual.keys(), 'Scope set changed during recomposition'
+          bad=[name for name in expected if expected[name]!=actual[name]]
+          counts=Counter(r['source'] for rows in expected.values() for r in rows)
+          print('Frozen Friday source appearances:',dict(counts))
+          print('Metadata-conflicted JobG8 IDs:',len(conflicts))
+          print('External recomposition scope mismatches:',len(bad),bad[:20])
+          assert all(counts.get(source,0)>0 for source in external), 'Not all four external sources exercised'
+          assert not bad, 'Fast-path recomposition differs from full selector control'
+          print(f'PASS: exact ordered payload parity across {len(expected)} scopes with all four external sources')
+          print('LIMIT: frozen source evidence; live NHS refresh and fallback must remain enabled in production.')
+          PY
+          rm -f "$RUNNER_TEMP/jobg8.xlsx"
 
   reports:
     name: Independent JobG8 report (${{ matrix.stage }})
