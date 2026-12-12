@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { privateBrowserAuthorized } from "@/lib/private-alert-browser";
-import { getPublishedJob } from "@/lib/published-jobs";
+import { getPublishedSignupJob } from "@/lib/job-alert-published-jobs";
 import { isCpcJobAlertEligible } from "@/lib/cpc-job-alerts";
 import { AlertLimitError, activateBrevoJobAlertDelivery, PRIVATE_SIGNUP_TEST_EMAILS } from "@/lib/job-alert-signup";
 import { privateNeonAlertEnabled, privateNeonRecipientAllowed } from "@/lib/private-job-alert-test";
@@ -68,7 +68,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: "Enter a valid email, role and location." }, { status: 400 });
   }
 
-  const job = getPublishedJob(jobId);
+  const job = getPublishedSignupJob(jobId);
   if (!job || !isCpcJobAlertEligible(job.source, job.apply_url)) {
     return NextResponse.json({ error: "Alerts are not available for this job." }, { status: 400 });
   }
