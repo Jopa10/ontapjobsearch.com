@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - West
 
-review_date: 2026-12-10
-review_fingerprint: acd7163ac8002cc0580cb8bd77d9760af9f4f03fd82d5d61e69438456a480f78
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Cheshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,15 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
-- Selected: 1
+- Records: 1
+- Selected: 0
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 1
 
 ## SELECTED
 
----
-action: 
-SELECTED | Cheshire - West | Ellesmere Port, North West, CH65 7AQ | Actual £21,778 | 6th Form Administrator
-employer: Ellesmere Port Catholic High School, a Voluntary Academy
-closing_date: 2026-12-11T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 8b4200e08c5c24719e7a6fa483c786eeee508b7d21b1e37e834a2e47b15c754a
-source: Teaching Vacancies
-source_job_id: 6th-form-administrator-ellesmere-port-catholic-high-school-a-voluntary-academy-ellesmere-port-cheshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/6th-form-administrator-ellesmere-port-catholic-high-school-a-voluntary-academy-ellesmere-port-cheshire
----
+- None.
 
 ## POSS — choose SELECT or EXCLUDE
 

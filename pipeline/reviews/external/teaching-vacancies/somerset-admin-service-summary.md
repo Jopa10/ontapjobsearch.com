@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Somerset
 
-review_date: 2026-12-10
-review_fingerprint: 5ac44766e6a2ab73f7ccf642c278d4ba9962ce131006c606d611db299ac0f639
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 6874083550ca4be7cac622bfb23abf63eea36814f7f9ffad12ea37bed044d3b9
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 5
-- Selected: 2
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 2
 
 ## SELECTED
 
@@ -51,6 +51,21 @@ source_job_id: school-receptionist-selworthy-special-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-selworthy-special-school
 ---
 
+---
+action: 
+SELECTED | Somerset | Taunton, South West, TA1 5AU | Grade 15 – NJC point 4 (£26,016) Actual starting salary - £22,278 | SEND Admin Assistant
+employer: The Castle School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 02d4f6bc982798b86fb009a39199658c5449de453f1fd41631d57e87d3ed78fd
+source: Teaching Vacancies
+source_job_id: send-admin-assistant-0ec26965-60c9-41be-b0f7-8541efb78200
+source_url: https://teaching-vacancies.service.gov.uk/jobs/send-admin-assistant-0ec26965-60c9-41be-b0f7-8541efb78200
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 - None.
@@ -62,7 +77,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-s
 ## HARD_PASS
 
 - [Data & Exams Manager](https://teaching-vacancies.service.gov.uk/jobs/data-exams-manager-whitstone) — Excluded senior/management title.
-- [Director of Data and Admissions](https://teaching-vacancies.service.gov.uk/jobs/director-of-data-and-admissions) — Excluded senior/management title.
 - [Learner Support Team Administrator](https://teaching-vacancies.service.gov.uk/jobs/learner-support-team-administrator) — No usable numeric salary.
 
 ## Safety boundary

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-10
+review_date: 2026-12-11
 review_fingerprint: 896dcccf6d0388a385e26272fc49824e159ec974c946f0c7aa0fcd13a3c9a53c
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
+- Records: 12
 - Selected: 6
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
 
@@ -153,7 +153,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-adminis
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-kings-academy-trust) — Excluded senior/management title.
 - [Headteacher's PA](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-saint-paul-s-catholic-high-school) — Out-of-scope occupation: teacher, headteacher.
 - [Level 2 Academy Admin](https://teaching-vacancies.service.gov.uk/jobs/level-2-academy-admin) — Insufficient admin/service evidence.
-- [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-consilium-academies) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

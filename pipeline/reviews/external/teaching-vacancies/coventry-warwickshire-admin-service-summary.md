@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-10
-review_fingerprint: 05d331a9fcc8a1d4a1a7df3c31f9e7234562d8cbf0d2aac06a663bdffa5a2838
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 9b59ab7bad20bae8d329387b89784831a3196051116d826e3576f6b1e531de54
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 2
+- Records: 6
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 2
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 74dc4ab189589d9c82fe21061e16818908080a9c4cdd89346f93d4c033d
 source: Teaching Vacancies
 source_job_id: admin-assistant-woodside-cofe-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-woodside-cofe-primary-school
+---
+
+---
+action: 
+SELECTED | West Midlands - Coventry & Warwickshire | Coventry, West Midlands, CV2 3NR | £26,427.00 - £27,274.00 Annually (FTE) Grade 3, point 5-7 paid pro rata (£22,932 - £23,667) | Administration Assistant
+employer: St John Fisher Catholic Primary School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e9ca95383a82ea71c7f665fcd1cc16697580905fe3e998106e1bed10aebefd66
+source: Teaching Vacancies
+source_job_id: administration-assistant-st-john-fisher-catholic-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-st-john-fisher-catholic-primary-school
 ---
 
 ---
@@ -76,8 +91,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 - [Academy Business Partner](https://teaching-vacancies.service.gov.uk/jobs/academy-business-partner-studley-st-mary-s-cofe-academy-studley-warwickshire) — Insufficient admin/service evidence.
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-castle-phoenix-trust) — Excluded senior/management title.
-- [Data, Exams and Assessment Manager](https://teaching-vacancies.service.gov.uk/jobs/data-exams-and-assessment-manager) — Excluded senior/management title.
-- [Finance Apprentice](https://teaching-vacancies.service.gov.uk/jobs/finance-apprentice-harris-church-of-england-academy-rugby-warwickshire) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

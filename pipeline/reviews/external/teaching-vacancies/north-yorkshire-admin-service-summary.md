@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - North
 
-review_date: 2026-12-10
-review_fingerprint: 059afcda5cdbdb65bb0f43a9d0d40b41ff9123ea3846fd9b8fa54f0bf3bbce54
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 86be5396af3ca3f865bd1b48e0dcfbfb0f51c79a4fce2d5a30076d4c34e196c7
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Yorkshire - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
+- Records: 7
 - Selected: 2
-- POSS awaiting decision: 1
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 5
 
@@ -53,20 +53,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Yorkshire - North | Scarborough, Yorkshire and the Humber, YO11 2JW | £37,563.00 - £40,444.00 Annually (FTE) Grade H Points 25 to 28 (£37,563 to £40,444 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £13,768.54 | Finance Manager (7993)
-employer: Scarborough University Technical College
-closing_date: 2026-12-14T23:59:00+00:00
-reason: Part-time finance requires actual earnings/hours and qualification checks
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 317d8594c62a1f0857c6ef123bad7042648a9605815de11f6fa2b5afc65a9f70
-source: Teaching Vacancies
-source_job_id: finance-manager-7993-scarborough-university-technical-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-manager-7993-scarborough-university-technical-college
----
+- None.
 
 ## EXCLUDED BY REVIEW
 

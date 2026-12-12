@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East - Tees Valley
 
-review_date: 2026-12-10
-review_fingerprint: 3791c7c5765e893e95ab1793a3da57dc5aaed4cb94e4deac391f91d4b18d42f9
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 634769ec269bd656cfca1e5aa7582ae481c5b11756326105224a6625bb1cabeb
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: North East - Tees Valley
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
+- Records: 4
 - Selected: 1
-- POSS awaiting decision: 1
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
 
@@ -38,20 +38,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | North East - Tees Valley | Stockton-on-Tees, North East, TS19 8TF | £21,982 - £22,826 | Admin & Reprographics Assistant
-employer: Outwood Academy Bishopsgarth
-closing_date: 2026-12-11T08:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: UNREGISTERED
-migration_status: 
-factual_fingerprint: 7e61ab7e8140f487e2b2f94e956262061216d506a6ccf00e3816054a3fdb0d83
-source: Teaching Vacancies
-source_job_id: admin-reprographics-assistant-0aebef90-4cbc-4914-b4dd-62e678f1b047
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-reprographics-assistant-0aebef90-4cbc-4914-b4dd-62e678f1b047
----
+- None.
 
 ## EXCLUDED BY REVIEW
 

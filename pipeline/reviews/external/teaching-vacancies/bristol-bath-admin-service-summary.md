@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bristol & Bath
 
-review_date: 2026-12-10
-review_fingerprint: 359c34eb4367a5d2e9676f17e3cc035dd67493a051d9a1cd78a3d662395222c6
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 92195425222611fae1bc742eaced98fbb7cb382f02282d2e48645b5353e68fec
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Bristol & Bath
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 7
+- Records: 13
+- Selected: 8
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 5
 
 ## SELECTED
 
@@ -45,10 +45,25 @@ reason: Clear admin/service title: administration assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: b3ceccc5b57d8b2ce69be1fd0cc0f5f9bfa6296a8bccf22d893614af6b7e6862
+factual_fingerprint: 24423fd8f3edb5370aa8c4fb8308d47be26b0a5f15c2907e1364f6c42d6a39cd
 source: Teaching Vacancies
 source_job_id: administration-assistant-scitt
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-scitt
+---
+
+---
+action: 
+SELECTED | Bristol & Bath | Bristol, South West, BS14 9BU | SCP 4-8 [FTE £26016- £27709, Actual £15120- £16104 | Attendance & Pastoral Team Administrator
+employer: Oasis Academy John Williams
+closing_date: 2027-01-03T12:00:59+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1f4a2a78d8b714c0c8d3e0441b5bdc3e7626c3a4b7a1751e58af024508b9d45a
+source: Teaching Vacancies
+source_job_id: attendance-pastoral-team-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-pastoral-team-administrator
 ---
 
 ---
@@ -137,7 +152,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 ## HARD_PASS
 
 - [Executive Support Assistant](https://teaching-vacancies.service.gov.uk/jobs/executive-support-assistant-hanham-woods-academy) — Insufficient admin/service evidence.
+- [Health and Safety Officer](https://teaching-vacancies.service.gov.uk/jobs/health-and-safety-officer-cabot-learning-federation) — Insufficient admin/service evidence.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-pauls-nursery-school-children-s-centre) — Excluded senior/management title.
+- [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-hanham-woods-academy) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-the-castle-school-bristol-gloucestershire) — Excluded senior/management title.
 
 ## Safety boundary

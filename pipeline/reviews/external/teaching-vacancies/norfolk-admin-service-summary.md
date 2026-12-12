@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-10
-review_fingerprint: a2f41352b212a42a0ca45144cde6ffed771853d1fec2125efc998701e12fb657
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 778fc8587fccd343012368e6d752d4ff536e50ebcb81ef5bec58cacd1ae06904
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -23,17 +23,17 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ---
 action: 
-SELECTED | Norfolk | King's Lynn, East of England, PE31 7DQ | Scale E, Point 8, £14.36/hour, approx £11,222 (£27,709/year FTE based on a 37 hour week. Please note this salary will be pro rata) | Pastoral Support & Attendance Officer (Part-Time)
-employer: Heacham Infant and Nursery School
-closing_date: 2026-12-11T00:00:00+00:00
-reason: Clear admin/service title: attendance officer
+SELECTED | Norfolk | Norwich, East of England, NR4 6PP | £13,608.00 Annually (Actual) | Attendance Administrator
+employer: City of Norwich School, An Ormiston Academy
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 5047a89efdf95d6e9fd2fc1e8288c024f51f99676dfefd4c9220fdde3a0d6e1d
+factual_fingerprint: dca24a49409f178adffe3839a6492a88b162e0fa9d4719a8b186c76ea68dc2e0
 source: Teaching Vacancies
-source_job_id: pastoral-support-attendance-officer-part-time
-source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-support-attendance-officer-part-time
+source_job_id: attendance-administrator-city-of-norwich-school-an-ormiston-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-city-of-norwich-school-an-ormiston-academy
 ---
 
 ---

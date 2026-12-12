@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-10
-review_fingerprint: 9914008d78c647a7056faf7f0157143d9531d6868c317161d81cd333d09b09df
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 5496ee4083f01c35dcfe6c940ca8c6e743782844deaad1a261b6f17cded00f6f
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -15,9 +15,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 - Records: 12
 - Selected: 1
-- POSS awaiting decision: 3
+- POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 7
 
 ## SELECTED
 
@@ -70,6 +70,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 ---
 action: 
+POSS | Cambridgeshire | Peterborough, East of England, PE1 4DZ | £17,836.00 - £18,402.00 Annually (Actual) Grade 4 FTE £25,614-£26,427 | Receptionist
+employer: Greater Peterborough UTC
+closing_date: 2027-01-07T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1812ca6fede205f46d2068a276d3a6a617e98aeedb2bd562254c031955ec1fdf
+source: Teaching Vacancies
+source_job_id: receptionist-greater-peterborough-utc
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-greater-peterborough-utc
+---
+
+---
+action: 
 POSS | Cambridgeshire | Peterborough, East of England, PE7 8HR | £19,985.00 - £22,406.00 Annually (Actual) Grade 7 (£29,541 to £33,119 FTE) | SEN Administration Assistant
 employer: Hampton Gardens Secondary School
 closing_date: 2027-01-04T09:00:00+00:00
@@ -90,7 +105,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administration-as
 ## HARD_PASS
 
 - [Exams and Analytics Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-and-analytics-officer) — Insufficient admin/service evidence.
-- [Exams and Cover Assistant](https://teaching-vacancies.service.gov.uk/jobs/exams-and-cover-assistant) — Insufficient admin/service evidence.
 - [Finance & Operations Manager (School Business Lead)](https://teaching-vacancies.service.gov.uk/jobs/finance-operations-manager-school-business-lead) — Excluded senior/management title.
 - [Personal Assistant to Headteacher and Senior Leadership Team](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-headteacher-and-senior-leadership-team-st-john-fisher-catholic-high-school-peterborough-cambridgeshire) — Excluded senior/management title.
 - [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-7f471f70-6f4d-44e8-955b-d8a74afc83ef) — Insufficient admin/service evidence.

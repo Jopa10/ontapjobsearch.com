@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-10
-review_fingerprint: dde4d7fcd74c8fd94f6698715cce77831e862bec62e9f2beb7619f65dab98ad5
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 26372e72f98061b6b1457d046c337e7481418a24f1c5dae091110b58eb7381ee
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 21
+- Records: 23
 - Selected: 4
-- POSS awaiting decision: 5
+- POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 12
+- Hard pass: 15
 
 ## SELECTED
 
@@ -100,21 +100,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-officer-meynell
 
 ---
 action: 
-POSS | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN12 3JY | £26,016.00 - £26,847.00 Annually (FTE) Grade C Points 4 to 6 (£26,016 to £26,847 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary for this job starts at £14,797.10. | Administration Officer (8097)
-employer: De Warenne Academy
-closing_date: 2026-12-21T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 7ce863ea281fbbaa9f342a5dbb6ba7608a7326fd2e9e2e67d086557d8a66ae42
-source: Teaching Vacancies
-source_job_id: administration-officer-8097
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-officer-8097
----
-
----
-action: 
 POSS | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN3 2DB | £3,782.00 - £4,096.00 Annually (Actual) | Finance Administration Assistant
 employer: Our Lady of Sorrows Catholic Voluntary Academy
 closing_date: 2026-12-14T09:00:00+00:00
@@ -166,12 +151,15 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa
 
 - [029 - Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/029-administration-manager) — Excluded senior/management title.
 - [Administration Officer with First Aid](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-with-first-aid) — Insufficient admin/service evidence.
+- [Business Support Services Manager](https://teaching-vacancies.service.gov.uk/jobs/business-support-services-manager-eckington-school) — Excluded senior/management title.
 - [Curriculum Manager - ESOL](https://teaching-vacancies.service.gov.uk/jobs/curriculum-manager-esol) — Excluded senior/management title.
+- [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-astrea-academy-dearne) — Excluded senior/management title.
 - [Exams Team Leader](https://teaching-vacancies.service.gov.uk/jobs/exams-team-leader-d0de6644-ca57-4dbf-a5fb-bb70df913bc0) — Excluded senior/management title.
+- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-place-partnership-a-multi-academy-trust-rotherham-not-recorded) — Insufficient admin/service evidence.
+- [Finance Manager (Fixed Term Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-fixed-term-maternity-cover-astrea-academy-trust-sheffield-not-recorded) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-mercia-learning-trust) — No usable numeric salary.
 - [Multi-Site Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/multi-site-operations-manager) — Excluded senior/management title.
 - [Personal Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-bradfield-secondary-school-sheffield-south-yorkshire) — No usable numeric salary.
-- [Personal Care Support Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-support-assistant) — Insufficient admin/service evidence.
 - [Safeguarding and Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-welfare-officer-newman-school-rotherham-south-yorkshire) — Insufficient admin/service evidence.
 - [Senior Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-payroll-officer-mercia-learning-trust) — Excluded senior/management title.
 - [Sports Centre and Lettings Supervisor](https://teaching-vacancies.service.gov.uk/jobs/sports-centre-and-lettings-supervisor-forge-valley-school-sixth-form-sheffield-south-yorkshire) — No usable numeric salary.

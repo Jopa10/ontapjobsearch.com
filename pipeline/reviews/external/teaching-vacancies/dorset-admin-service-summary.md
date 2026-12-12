@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-10
-review_fingerprint: d3b6d1b9478644a1fe5e823cab46d0eb62410cf066b9620d434f5b50053d5867
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 940c98a4c2206ce074f2eafc25ad2c187e56a2cb163013064420b9823cc169a2
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 3
-- POSS awaiting decision: 2
+- Records: 11
+- Selected: 4
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 6
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 865db5d43dd6dc2a030f5ff27b02155ace628cced3627019a3c77d52958
 source: Teaching Vacancies
 source_job_id: 261201b-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/261201b-administrator
+---
+
+---
+action: 
+SELECTED | Dorset | Weymouth, South West, DT4 0LQ | £23,404.00 - £24,157.00 Annually (Actual) DSAT3 SCP6-8 (£26,847.00 to £27,710.00 FTE) | Administrator
+employer: Beechcroft St Paul's CofE Primary School
+closing_date: 2026-12-15T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 08ef6467af515a8b1fec8c9da58345ebd78f4a7bbc123d178f99504f3e114789
+source: Teaching Vacancies
+source_job_id: administrator-b69b745f-9a21-44bd-80ff-964b46621143
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-b69b745f-9a21-44bd-80ff-964b46621143
 ---
 
 ---
@@ -70,21 +85,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 ---
 action: 
-POSS | Dorset | Weymouth, South West, DT4 0LQ | £23,404.00 - £24,157.00 Annually (Actual) DSAT3 SCP6-8 (£26,847.00 to £27,710.00 FTE) | Administrator
-employer: Beechcroft St Paul's CofE Primary School
-closing_date: 2026-12-15T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 08ef6467af515a8b1fec8c9da58345ebd78f4a7bbc123d178f99504f3e114789
-source: Teaching Vacancies
-source_job_id: administrator-b69b745f-9a21-44bd-80ff-964b46621143
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-b69b745f-9a21-44bd-80ff-964b46621143
----
-
----
-action: 
 POSS | Dorset | Bournemouth, South West, BH8 9PY | £23,479 to £24,621 (actual salary for 37 hours/week) (FTE £26,847 to £28,153) £13,326 to £13,974 (actual salary for 21 hours/week) (FTE £26,847 to £28,153) | Finance Assistant
 employer: Bournemouth School
 closing_date: 2026-12-14T09:00:00+00:00
@@ -110,7 +110,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-bou
 - [Executive Business Manager](https://teaching-vacancies.service.gov.uk/jobs/executive-business-manager-manorside-academy) — Excluded senior/management title.
 - [Finance and HR Administrator](https://teaching-vacancies.service.gov.uk/jobs/finance-and-hr-administrator-archbishop-wake-church-of-england-primary-school) — No usable numeric salary.
 - [Finance, HR & Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-operations-manager) — Excluded senior/management title.
-- [Governance Officer](https://teaching-vacancies.service.gov.uk/jobs/governance-officer-9cfba07b-ebae-465d-93e4-f4b14e602387) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-10
-review_fingerprint: 1910880bc2b9b32debebfb6be44aad9ef201611e92857e2c5a3409a48748141d
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 413dab76cf74f06e3e4f1918066adce952e066236694810e45f8eb527454ab43
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 19
+- Records: 18
 - Selected: 7
-- POSS awaiting decision: 4
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 8
 
@@ -49,21 +49,6 @@ factual_fingerprint: 9546cd6ec409089fc8549f36b0eb6edc4c445f8c204544631e89e0c1256
 source: Teaching Vacancies
 source_job_id: administrative-assistant-st-bede-s-catholic-voluntary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-st-bede-s-catholic-voluntary-academy
----
-
----
-action: 
-SELECTED | Lincolnshire | Scunthorpe, Yorkshire and the Humber, DN16 1NT | £28,153 - £29,071 per annum. SCP 9 - 11 | Finance Assistant
-employer: Outwood Academy Brumby
-closing_date: 2026-12-11T09:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 00090e1c94e9d92b021b8a3153ff9e3b7ce9d74be9d9d27a9c38996e54c99c6a
-source: Teaching Vacancies
-source_job_id: finance-assistant-outwood-academy-brumby-scunthorpe-north-lincolnshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-outwood-academy-brumby-scunthorpe-north-lincolnshire
 ---
 
 ---
@@ -113,6 +98,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-hr-admini
 
 ---
 action: 
+SELECTED | Lincolnshire | Lincoln, LN5 8RE | PPS8 £27,709 per annum, pro rata to £23,792 per annum | Safeguarding and Family Support Administrator
+employer: The Priory Federation Of Academies
+closing_date: 2026-12-13T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 27c974403dba0b6ba042e1d19f5bddc4b6fddd435ee0f577f9fe07e4710a660f
+source: Teaching Vacancies
+source_job_id: safeguarding-and-family-support-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-family-support-administrator
+---
+
+---
+action: 
 SELECTED | Lincolnshire | Scunthorpe, Yorkshire and the Humber, DN17 1HA | £25,614.00 - £25,614.00 Annually (FTE) Grade B Points 3 (£25,614 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £21,561.31 | Student Receptionist (8044)
 employer: Melior Community Academy
 closing_date: 2027-01-04T23:59:00+00:00
@@ -156,21 +156,6 @@ factual_fingerprint: 512f8a8d3f2f10ec4a804ab8cb6a86fb73749d5c8af6e742e67cb5529fc
 source: Teaching Vacancies
 source_job_id: hr-payroll-administrator-lincolnshire-gateway-academies-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-administrator-lincolnshire-gateway-academies-trust
----
-
----
-action: 
-POSS | Lincolnshire | Grimsby, Yorkshire and the Humber, DN37 9AT | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £21,375.24. | SEN Support Officer (8038)
-employer: Willows Academy
-closing_date: 2026-12-10T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f1451d265874e4da6d3b76ef8ed8593c3619cfee427641b3af8172dab5d5a09a
-source: Teaching Vacancies
-source_job_id: sen-support-officer-8038
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-8038
 ---
 
 ---

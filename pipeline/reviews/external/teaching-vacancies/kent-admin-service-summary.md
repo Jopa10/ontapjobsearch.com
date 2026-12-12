@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-12-10
-review_fingerprint: eff5e8e1862358557fae4c1e23709da12f66a982273d2172d2186705492894d8
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: b7cc704f54aa9ee732209d693bd318875c10453572df325728ff55fbb2dd776d
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 2
+- Records: 7
+- Selected: 3
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 2
@@ -51,21 +51,36 @@ source_job_id: finance-officer-the-norton-knatchbull-school-ashford-kent
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-the-norton-knatchbull-school-ashford-kent
 ---
 
+---
+action: 
+SELECTED | Kent | Rochester, South East, ME2 4YG | Support Staff Pay Group 2 £22,356 - £24,962 (£25,905 - £28,925 FTE) | Receptionist
+employer: Maritime Academy
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 51fac0d7af29fbcc5b011dfc32af6cb6bd0ac99fbae49420e5addc6c73f947de
+source: Teaching Vacancies
+source_job_id: receptionist-maritime-academy-rochester-kent
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-maritime-academy-rochester-kent
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
 action: 
-POSS | Kent | Chatham, ME5 0LB | £21,567.00 - £24,099.00 Annually (FTE) NJC Scale D2 £21,567 - £24,099 [£25,185 - £28,142 FTE) + SEN £1,539 | Finance Assistant
-employer: Fortis Trust
-closing_date: 2026-12-11T23:59:00+00:00
+POSS | Kent | Gravesend, South East, DA11 8AQ | £6,379.00 - £6,570.00 Annually (Actual) Kent Scheme Grade C | Receptionist & Administrator
+employer: Northfleet School for Girls
+closing_date: 2027-01-03T23:59:00+00:00
 reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 8eb351b6b56cf070b56dbc3cb0bda00301b40ed655a02d0acc210659d22a7acd
+factual_fingerprint: b2cb502bfb444ae87122143c43a4a2a7c13e7cbcc48eebcdf11852fc5e5527cd
 source: Teaching Vacancies
-source_job_id: finance-assistant-796d190d-962a-43e3-9277-62295b9be5ee
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-796d190d-962a-43e3-9277-62295b9be5ee
+source_job_id: receptionist-administrator-northfleet-school-for-girls
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-northfleet-school-for-girls
 ---
 
 ---
@@ -90,7 +105,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administra
 ## HARD_PASS
 
 - [Agency/Bank Staff Coordinator](https://teaching-vacancies.service.gov.uk/jobs/agency-bank-staff-coordinator) — Insufficient admin/service evidence.
-- [People Officer- Employee Relations & Compliance](https://teaching-vacancies.service.gov.uk/jobs/people-officer-employee-relations-compliance-the-university-of-kent-academies-trust-gillingham-not-recorded) — Insufficient admin/service evidence.
+- [People Officer- Employee Relations & Compliance](https://teaching-vacancies.service.gov.uk/jobs/people-officer-employee-relations-compliance-0a60239e-db73-4c6a-948a-4d68dc1dc110) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

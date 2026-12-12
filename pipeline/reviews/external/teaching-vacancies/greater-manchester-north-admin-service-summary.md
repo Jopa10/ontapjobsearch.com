@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - North
 
-review_date: 2026-12-10
+review_date: 2026-12-11
 review_fingerprint: 1687ce4cfd975986725a21f642396e38b307d2e733e81eb66ca3b6b523b66f10
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Greater Manchester - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
+- Records: 6
 - Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
@@ -77,6 +77,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-administrator
 ## HARD_PASS
 
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-altus-education-partnership) — Excluded senior/management title.
+- [Lead Governance Professional](https://teaching-vacancies.service.gov.uk/jobs/lead-governance-professional-the-pinnacle-learning-trust) — Excluded senior/management title.
 - [Reception / Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/reception-administration-assistant-lyndhurst-primary-and-nursery-school) — Insufficient admin/service evidence.
 
 ## Safety boundary

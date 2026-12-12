@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-10
-review_fingerprint: a79e9ca78cae42fee39a2a8701499b4a8fb39e1778213231974035f5175093f6
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: aa99e0c0b5e5715f97fbba00c61bc4a7698d3326953889853fb55326eff3b001
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
+- Records: 12
 - Selected: 5
-- POSS awaiting decision: 2
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 6
 
@@ -97,21 +97,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-recepti
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Oxfordshire | Abingdon, South East, OX14 1RF | £27,709.00 - £30,023.00 Annually (Actual) NJC Support Grade 6. SCP-8-13 Actual salary £23,787.11 to £25,773.59 FTE 0.86 | Attendance Administrator
-employer: Larkmead School
-closing_date: 2026-12-11T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 05d4e3d61b9f419dbfc971d4dd61b3b17383e932618732e0ecc2a606e0811cf0
-source: Teaching Vacancies
-source_job_id: attendance-administrator-larkmead-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-larkmead-school
----
 
 ---
 action: 

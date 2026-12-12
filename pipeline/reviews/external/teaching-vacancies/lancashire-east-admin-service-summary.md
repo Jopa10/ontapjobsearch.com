@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - East
 
-review_date: 2026-12-10
-review_fingerprint: 42f2a7ff0fafe07f2bf5319c7baa3a4098efbce7ecdd6d8d71317f616ab30ba5
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 170e82d96226f11e67f0c04fb7cc1ae484f3325f0175f7ab1fd655516c9ade95
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Lancashire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 3
+- Records: 5
+- Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 1
@@ -34,6 +34,21 @@ factual_fingerprint: ab27c9f86db0621f4716fae3585685f966c990e2adcd7770b4487955f88
 source: Teaching Vacancies
 source_job_id: administration-assistant-attendance-and-general-office
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-attendance-and-general-office
+---
+
+---
+action: 
+SELECTED | Lancashire - East | Accrington, North West, BB5 4FF | £27,270.00 Annually (FTE) 8 INSET days per year /26 days annual leave / excellent family friendly policies / use of onsite gym and pool | Attendance Administrator
+employer: Accrington Academy
+closing_date: 2027-01-07T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: cee105fc007f154cfbc0d8b502778e2649dece547e215f420e414f088c2d41fb
+source: Teaching Vacancies
+source_job_id: attendance-administrator-accrington-academy-accrington-lancashire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-accrington-academy-accrington-lancashire
 ---
 
 ---

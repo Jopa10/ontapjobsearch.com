@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-10
-review_fingerprint: 83d652ef1f414affe3a50d5551853eee587b005dedd255336f9de5f240026442
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: b17d27cb625afdecce7e60440f4a43f9c7cb1a828c680b717a32fe51954e684e
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 7
-- POSS awaiting decision: 1
+- Records: 12
+- Selected: 4
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 6
 
 ## SELECTED
-
----
-action: 
-SELECTED | Buckinghamshire | Aylesbury, South East, HP18 9RY | £25,823.00 - £26,522.00 Annually (FTE) Actual Salary £16,526.72 - £16,974.08 Per Annum plus LGPS | Administrative Assistant
-employer: Brill Church of England School
-closing_date: 2026-12-10T23:59:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 04951b8187688769c96e7ef6157311d224b1580f70417f97f0942935fa1a4e5a
-source: Teaching Vacancies
-source_job_id: administrative-assistant-brill-church-of-england-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-brill-church-of-england-school
----
 
 ---
 action: 
@@ -96,37 +81,22 @@ source_job_id: governance-compliance-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-compliance-administrator
 ---
 
----
-action: 
-SELECTED | Buckinghamshire | Aylesbury, South East, HP18 9QY | £24,836.00 - £25,823.00 Annually (FTE) | School Administrator Part Time
-employer: Oakley Church of England Combined School
-closing_date: 2026-12-11T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 94c3feafaff2bc1647b36fb2a1c4a6000dd8807762b3c61e2a1e4e2a302023cf
-source: Teaching Vacancies
-source_job_id: school-administrator-part-time-oakley-church-of-england-combined-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-part-time-oakley-church-of-england-combined-school
----
-
----
-action: 
-SELECTED | Buckinghamshire | Aylesbury, South East, HP18 9QY | £24,836.00 - £25,823.00 Annually (FTE) | School Administrator Part Time
-employer: Oakley Church of England Combined School
-closing_date: 2026-12-11T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 7cd015b1bb8f5ca2c80b4f6cdf0fd898cac3492bebf34f6c0137ca811a2b3786
-source: Teaching Vacancies
-source_job_id: school-administrator-part-time-oakley-church-of-england-combined-school-aylesbury-buckinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-part-time-oakley-church-of-england-combined-school-aylesbury-buckinghamshire
----
-
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Buckinghamshire | Milton Keynes, South East, MK10 9JQ | £16,600.00 Annually (Actual) Term time only, Mandatory training days to be paid in addition | Administrator
+employer: Oakgrove School
+closing_date: 2027-01-11T08:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0c3af5756f3f7d173f129342ed3de85860790c737dc54e598fc6dbfa8e8e1f77
+source: Teaching Vacancies
+source_job_id: administrator-oakgrove-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-oakgrove-school
+---
 
 ---
 action: 

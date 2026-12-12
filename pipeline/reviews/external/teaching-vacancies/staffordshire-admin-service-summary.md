@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Staffordshire
 
-review_date: 2026-12-10
+review_date: 2026-12-11
 review_fingerprint: 46050cf84d77f71ae533ac359919a015fff811123282bf441faca2bdeff1dce4
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Staffordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -64,7 +64,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 - [Attendance Improvement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/attendance-improvement-coordinator-thistley-hough-academy) — Insufficient admin/service evidence.
 - [Business Administration Apprentice Level 3](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-level-3-st-joseph-s-college) — No usable numeric salary.
 - [Data and Insights Officer](https://teaching-vacancies.service.gov.uk/jobs/data-and-insights-officer-community-academies-trust) — Insufficient admin/service evidence.
-- [EHCP Case Coordinator](https://teaching-vacancies.service.gov.uk/jobs/ehcp-case-coordinator) — Insufficient admin/service evidence.
+- [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-kingsmead-school-cannock-staffordshire) — Excluded senior/management title.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-95a3b899-b1b5-4378-9009-e48fcd0df93a) — Insufficient admin/service evidence.
 
 ## Safety boundary

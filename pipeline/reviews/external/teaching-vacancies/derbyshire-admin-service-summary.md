@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-12-10
-review_fingerprint: b51bfe9f0c058b2da8574146df2fdc6916bbf063470137ea3cbe61b114ab44b3
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: f6ebe75ef84f8275c29680794336f9fff2f0eeaf846778821b1b744484f8f90e
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 2
+- Records: 9
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 90f37172c34a1dfe82bdb296311a002a7bfd855bfe025ff8eb91e3bad86
 source: Teaching Vacancies
 source_job_id: admin-assistant-student-services-reception-support-murray-park-community-school-derby-derbyshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-student-services-reception-support-murray-park-community-school-derby-derbyshire
+---
+
+---
+action: 
+SELECTED | Derbyshire | Belper, East Midlands, DE56 0DA | £20,193.00 - £20,557.00 Annually (Actual) DCC Grade 6: Pay Point Range 6-7: £20,193 - £20,557, Actual Salary including Holiday and bank holiday entitlement (Actual salary shown includes holiday and bank holiday entitlement. Candidates with more than five years' continuous service may be entitled to additional holiday pay in line with NJC terms and conditions, which is not included in the quoted figure). | Attendance and Admissions Officer
+employer: Belper School and Sixth Form Centre
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: admissions officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e577cb382e3e8a41abe031f1008e317350eca0838368b2561dab55050a1e68e1
+source: Teaching Vacancies
+source_job_id: attendance-and-admissions-officer-belper-school-and-sixth-form-centre
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-and-admissions-officer-belper-school-and-sixth-form-centre
 ---
 
 ---
@@ -76,6 +91,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reprographics-and-des
 
 - [Admin and Finance Assistant](https://teaching-vacancies.service.gov.uk/jobs/admin-and-finance-assistant-whitecross-nursery-school) — No usable numeric salary.
 - [Human Resources Advisor](https://teaching-vacancies.service.gov.uk/jobs/human-resources-advisor-st-ralph-sherwin-catholic-multi-academy-trust-derby-not-recorded) — Insufficient admin/service evidence.
+- [School Business Assistant (Finance)](https://teaching-vacancies.service.gov.uk/jobs/school-business-assistant-finance-lady-manners-school-bakewell-derbyshire) — Insufficient admin/service evidence.
 - [School Business Officer (Examinations)](https://teaching-vacancies.service.gov.uk/jobs/school-business-officer-examinations-lady-manners-school) — Insufficient admin/service evidence.
 - [SEND Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/send-administration-assistant-f1213147-895b-4699-89d4-41c14e57be51) — Insufficient admin/service evidence.
 

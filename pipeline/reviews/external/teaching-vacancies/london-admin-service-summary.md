@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-10
-review_fingerprint: bb80e21dba6f2e29e748d2a9eb807b5648b1a65d3101395c3a7f65ffbcdf480d
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: f4d59278ce9a8c41fb363d5ab4f86dfe23784161a265296fe7eca598590a6abe
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 74
-- Selected: 16
+- Records: 83
+- Selected: 18
 - POSS awaiting decision: 13
 - Excluded: 0
-- Hard pass: 45
+- Hard pass: 52
 
 ## SELECTED
 
@@ -143,6 +143,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-ass
 
 ---
 action: 
+SELECTED | London | Surbiton, London, KT6 7EY | £20,368.00 | Inclusion Support Administrator
+employer: Tolworth Girls' School and Sixth Form
+closing_date: 2027-01-08T23:59:59+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1c98a179cc68f90c6c5e86860afefdf2aec5535351b5fde841057f249bc53968
+source: Teaching Vacancies
+source_job_id: inclusion-support-administrator-tolworth-girls-school-and-sixth-form
+source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-support-administrator-tolworth-girls-school-and-sixth-form
+---
+
+---
+action: 
 SELECTED | London | London, London, E14 0AF | Between £29,000 and £31,000 per annum | Language School Administrator
 employer: New City College
 closing_date: 2027-01-04T23:59:00+00:00
@@ -259,6 +274,21 @@ factual_fingerprint: c7d8bcad9d0c0c1e4df8f5f7a2cb86251abe151dfe9bf350fcd92ba645f
 source: Teaching Vacancies
 source_job_id: send-administrator-and-coordinator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-and-coordinator
+---
+
+---
+action: 
+SELECTED | London | Enfield, London, EN2 8GH | £28,286.00 - £29,961.00 Annually (Actual) NJC 8-12 | Sixth Form Administrator
+employer: Wren Academy Enfield
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 753e49c04b124b108281a7b0f42de3be5d3080c85ff9c5bb92a873ad88fd8e7d
+source: Teaching Vacancies
+source_job_id: sixth-form-administrator-wren-academy-enfield-enfield
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administrator-wren-academy-enfield-enfield
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -400,6 +430,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-bee
 
 ---
 action: 
+POSS | London | Southall, London, UB1 2GU | £11,025.00 - £11,503.00 Annually (Actual) 14 hrs per week plus 2 inset days. 3 extra days to be taken as leave during term time. | Finance Assistant
+employer: Greenford High School
+closing_date: 2027-01-14T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 343c30b66a2a86bd2608955949cc35d3f1d453109f5c251780d0b7d0137c6a81
+source: Teaching Vacancies
+source_job_id: finance-assistant-greenford-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-greenford-high-school
+---
+
+---
+action: 
 POSS | London | London, London, N8 9JF | £30408 - £30843 | Receptionist
 employer: Hornsey School for Girls
 closing_date: 2026-12-14T09:00:00+00:00
@@ -411,21 +456,6 @@ factual_fingerprint: bd351d55b1f43652a6609a3a91b1e4ced4bfb57698db32405332241d60f
 source: Teaching Vacancies
 source_job_id: receptionist-192cc30d-515a-469b-829c-c67eb490740e
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-192cc30d-515a-469b-829c-c67eb490740e
----
-
----
-action: 
-POSS | London | Stanmore, London, HA7 3JW | £10,743.00 Annually (Actual) 14 hours and 30 minutes per week (Thursday and Friday 7:30am to 3:15pm) , term-time only plus 2 days | Receptionist
-employer: Bentley Wood High School
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 3d791dd1055347a17922a76e6b3b316706217d686ba91d4ca1901846ab9a3226
-source: Teaching Vacancies
-source_job_id: receptionist-2f2bbba8-92f7-4b89-9621-3fdcb282d90b
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-2f2bbba8-92f7-4b89-9621-3fdcb282d90b
 ---
 
 ---
@@ -468,17 +498,23 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Apprenticeships Recruitment Officer](https://teaching-vacancies.service.gov.uk/jobs/apprenticeships-recruitment-officer) — Insufficient admin/service evidence.
 - [Assistant Head of Sixth Form - KS5](https://teaching-vacancies.service.gov.uk/jobs/assistant-head-of-sixth-form-ks5) — Excluded senior/management title.
 - [Behaviour Mentor](https://teaching-vacancies.service.gov.uk/jobs/behaviour-mentor-waltham-forest-college) — Insufficient admin/service evidence.
+- [Clerk to the Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-governors-chessington-school) — Insufficient admin/service evidence.
 - [Communications and Events Assistant](https://teaching-vacancies.service.gov.uk/jobs/communications-and-events-assistant) — Insufficient admin/service evidence.
 - [Communications Development Officer](https://teaching-vacancies.service.gov.uk/jobs/communications-development-officer-saint-john-southworth-catholic-academy-trust) — Insufficient admin/service evidence.
 - [Cover Supervisor](https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-whitefriars-school) — Insufficient admin/service evidence.
+- [Data and Compliance Coordinator](https://teaching-vacancies.service.gov.uk/jobs/data-and-compliance-coordinator) — Insufficient admin/service evidence.
+- [Deputy Data Manager](https://teaching-vacancies.service.gov.uk/jobs/deputy-data-manager) — Excluded senior/management title.
 - [Duke of Edinburgh Coordinator](https://teaching-vacancies.service.gov.uk/jobs/duke-of-edinburgh-coordinator) — Insufficient admin/service evidence.
 - [Education Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/education-welfare-officer-hatch-end-high-school) — Insufficient admin/service evidence.
 - [Employee Relations Caseworker](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-caseworker) — Salary over £50k.
+- [Employee Relations Specialist (x2)](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-specialist-x2) — Salary over £50k.
 - [Employer Engagement Advisor](https://teaching-vacancies.service.gov.uk/jobs/employer-engagement-advisor-capel-manor-college) — Insufficient admin/service evidence.
 - [Examinations and Student Support Officer](https://teaching-vacancies.service.gov.uk/jobs/examinations-and-student-support-officer) — Insufficient admin/service evidence.
+- [Exams Assistant](https://teaching-vacancies.service.gov.uk/jobs/exams-assistant-carshalton-high-school-for-girls) — Insufficient admin/service evidence.
 - [Finance & HR Support Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-support-officer) — No usable numeric salary.
 - [Finance Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-rutlish-school) — No usable numeric salary.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-feec0708-8cac-454f-8890-7daafb1d5429) — Salary over £50k.
+- [First Aider and Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/first-aider-and-administration-assistant) — Insufficient admin/service evidence.
 - [Group Financial Controller](https://teaching-vacancies.service.gov.uk/jobs/group-financial-controller) — Salary over £50k.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-8fc0a6b4-5e0b-4d7f-b5d4-016bc3b41dab) — Excluded senior/management title.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-westminster-city-school-london) — Excluded senior/management title.
@@ -489,7 +525,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Learner Progress Coach - Construction](https://teaching-vacancies.service.gov.uk/jobs/learner-progress-coach-construction) — Out-of-scope occupation: coach.
 - [Learner Services Advisor](https://teaching-vacancies.service.gov.uk/jobs/learner-services-advisor) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
-- [Office Manager and PA to Principal](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-pa-to-principal) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-pimlico-academy) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
 - [PA to Principal and Office Manager](https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-and-office-manager-the-quest-academy) — Excluded senior/management title.
@@ -504,8 +540,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [School Business Manager (SBM)](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-sbm-b85c7374-c434-4199-a93d-42b8a463bb41) — Excluded senior/management title.
 - [School Business Manager - Fixed Term Appointment](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-fixed-term-appointment) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-watling-park-school) — Excluded senior/management title.
+- [Senior Human Resources Business Partner (Part-Time)](https://teaching-vacancies.service.gov.uk/jobs/senior-human-resources-business-partner-part-time) — Excluded senior/management title.
 - [Site Assistant](https://teaching-vacancies.service.gov.uk/jobs/site-assistant-marian-vian-primary-school) — Insufficient admin/service evidence.
-- [Student Support Team Leader](https://teaching-vacancies.service.gov.uk/jobs/student-support-team-leader-riddlesdown-collegiate) — Excluded senior/management title.
+- [Student Referral Centre Officer](https://teaching-vacancies.service.gov.uk/jobs/student-referral-centre-officer) — Insufficient admin/service evidence.
 - [Trainee School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trainee-school-business-manager-parkside-community-primary-school) — Excluded senior/management title.
 - [Website Content and Communications Manager](https://teaching-vacancies.service.gov.uk/jobs/website-content-and-communications-manager) — Confirmed JobG8 duplicate.
 - [Whole School Administrator](https://teaching-vacancies.service.gov.uk/jobs/whole-school-administrator) — No usable numeric salary.

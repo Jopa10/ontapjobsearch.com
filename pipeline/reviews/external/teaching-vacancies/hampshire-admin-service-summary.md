@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-10
+review_date: 2026-12-11
 review_fingerprint: 081e34754f540c746d928c38561fee6abdef5df140b2f698d8b717d1d67310e5
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 11
 - Selected: 5
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 6
 
 ## SELECTED
 
@@ -111,6 +111,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-robert-m
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-city-of-portsmouth-college) — Insufficient admin/service evidence.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-city-of-portsmouth-college-portsmouth-hampshire) — Insufficient admin/service evidence.
 - [People Partner](https://teaching-vacancies.service.gov.uk/jobs/people-partner-hisp-multi-academy-trust-ltd) — Insufficient admin/service evidence.
+- [Social Media and Website Lead](https://teaching-vacancies.service.gov.uk/jobs/social-media-and-website-lead) — Excluded senior/management title.
 
 ## Safety boundary
 

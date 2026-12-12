@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-10
-review_fingerprint: ef3cd90c7ccdf8752024581000629d0d7ffbdba7d8cf37d43cfaad972bc97a66
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: da00e452784325e3814126e9e0e53b2f365a2e00c27ba7587acb0db4349a5bdf
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 22
-- Selected: 7
-- POSS awaiting decision: 6
+- Records: 23
+- Selected: 8
+- POSS awaiting decision: 7
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 8
 
 ## SELECTED
 
@@ -34,36 +34,6 @@ factual_fingerprint: 9e29cf499a37f0614e74e56b01a437e20c066a06c3a8c4a74ed74d06075
 source: Teaching Vacancies
 source_job_id: administration-assistant-032fa836-4e74-4225-82eb-18c54820a0b9
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-032fa836-4e74-4225-82eb-18c54820a0b9
----
-
----
-action: 
-SELECTED | West Midlands - Birmingham & Solihull | Sutton Coldfield, West Midlands, B75 7DY | £25,614 - £27,709 FTE, actual salary £22,426 - £24,260 per annum | Administration Assistant
-employer: The Royal Sutton School
-closing_date: 2026-12-11T09:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e1f042e191dcb153f1beb19a265571f198a49a82df0b8194b6d5c2b2562486ea
-source: Teaching Vacancies
-source_job_id: administration-assistant-the-royal-sutton-school-sutton-coldfield-west-midlands
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-the-royal-sutton-school-sutton-coldfield-west-midlands
----
-
----
-action: 
-SELECTED | West Midlands - Birmingham & Solihull | Sutton Coldfield, West Midlands, B74 4RZ | £25,614 - £27,709 FTE, actual salary £22,426 - £24,260 per annum | Administration Assistant - Attendance
-employer: The Arthur Terry School
-closing_date: 2026-12-11T09:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: b34d12cad76ba4032392c3b26852b211a1a78bf61200c8509ce174f8b00a9335
-source: Teaching Vacancies
-source_job_id: administration-assistant-attendance-the-arthur-terry-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-attendance-the-arthur-terry-school
 ---
 
 ---
@@ -113,6 +83,51 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-su
 
 ---
 action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B10 0EG | £27,709.00 to £29,071.00 per annum (pro rata £19,555.67 to £20,516.90 per annum) | Business Support Officer for Finance
+employer: The Olive School, Small Heath
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: business support officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6ea3667399bff59d5e600c7002e29e0538bca481cbc44df765ce5ae53ad2e1d6
+source: Teaching Vacancies
+source_job_id: business-support-officer-for-finance
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-for-finance
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B10 9BT | £27,709 to £29,071 per annum (pro-rata £20,398.02 to £21,400.65 per annum) | Business Support Officer SEND
+employer: Starbank School
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: business support officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: bc9cb881be9bca05b25a6d3a92325e00e9bb23ba274cccc5ec691b730fd1c4ee
+source: Teaching Vacancies
+source_job_id: business-support-officer-send-starbank-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-send-starbank-school
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B13 8QB | £28,153.00 - £29,542.00 Annually (FTE) Actual salary £25,344.29 (SCP9) - £26,594.71 (SCP12) | Finance Officer
+employer: Queensbridge School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a0434cc2e5fd0622710e66a182834e578aa9215408bfdfc4a5bd486ded19021c
+source: Teaching Vacancies
+source_job_id: finance-officer-queensbridge-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-queensbridge-school
+---
+
+---
+action: 
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B27 7XY | £24,724.00 - £30,571.00 Annually (Actual) | School Administrator with Cover Responsibilities
 employer: Archbishop Ilsley Catholic School
 closing_date: 2026-12-16T17:00:00+00:00
@@ -141,6 +156,21 @@ factual_fingerprint: ad842329ec8848b7053b3f447fbae8476cda6fdbf678343cdc6a42de9a7
 source: Teaching Vacancies
 source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
+---
+
+---
+action: 
+POSS | West Midlands - Birmingham & Solihull | Birmingham, B4 7QD | £28,607.00 - £31,014.00 Annually (FTE) Full Time (37.5 hours per week) will be considered for the right candidate. | Operations Administrator
+employer: Boa Trust
+closing_date: 2027-01-08T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 8f000fc7be3f64d1cb6fae3f8d0b60966dfd6d198ea037b4234f8a5290a9ea1f
+source: Teaching Vacancies
+source_job_id: operations-administrator-boa-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-administrator-boa-trust
 ---
 
 ---
@@ -175,14 +205,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-franc
 
 ---
 action: 
-POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B43 6LN | £26,427.00 - £26,847.00 Annually (FTE) | School Administrator
+POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B43 6LN | £26,427.00 - £26,847.00 Annually (FTE) Pro-rata Salary £12,341.74- £12,537.89 p.a. | School Administrator
 employer: Holy Name Catholic Primary School
 closing_date: 2026-12-14T09:00:00+00:00
 reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 7aea42150eac46fd7fc3ee25ee0c746168439b407f5daec671fd8b7239a7cbb1
+factual_fingerprint: a38b729bc81074af6bc97a0b106e79fdf394661342a1af975e0264f4be131f28
 source: Teaching Vacancies
 source_job_id: school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
@@ -226,12 +256,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-s
 
 - [Administrative Support - SEND and Safeguarding](https://teaching-vacancies.service.gov.uk/jobs/administrative-support-send-and-safeguarding) — Insufficient admin/service evidence.
 - [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-703d0004-3cb7-49e8-a231-89384557a629) — No usable numeric salary.
-- [Cover Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/cover-co-ordinator-langley-school) — Insufficient admin/service evidence.
-- [Data Manager – Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/data-manager-maternity-cover-king-edward-vi-camp-hill-school-for-girls) — Excluded senior/management title.
 - [Finance Systems and Project Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-systems-and-project-manager) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-bloomsbury-nursery-school-birmingham-west-midlands) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-our-lady-of-the-wayside-catholic-primary-school) — Excluded senior/management title.
 - [Regional Commercial Procurement Manager](https://teaching-vacancies.service.gov.uk/jobs/regional-commercial-procurement-manager-510f98c5-b4e9-40fb-8169-32302cef9d1e) — Excluded senior/management title.
+- [School Office Manager](https://teaching-vacancies.service.gov.uk/jobs/school-office-manager-lakey-lane-primary-school-birmingham-west-midlands) — Excluded senior/management title.
 - [Senior School Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-school-administrator-st-anne-s-catholic-primary-school) — Excluded senior/management title.
 
 ## Safety boundary

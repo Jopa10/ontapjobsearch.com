@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Merseyside - Liverpool
 
-review_date: 2026-12-10
-review_fingerprint: 3fb1371cbd917a045c5ba7c5d85a145c3e5b14e982cab9514bdcdb7ed9de66e2
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 74ed5a2fd97a57b5219c81849d6d6409b714d678b182c055b532858347469efb
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Merseyside - Liverpool
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 1
-- Selected: 1
+- Records: 2
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 0
@@ -25,15 +25,30 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 action: 
 SELECTED | Merseyside - Liverpool | Liverpool, North West, L8 9SJ | £24,929.00 - £27,042.00 Annually (Actual) Scale 5, Points 12-17 - Starting Point 12, depending on experience | Attendance Administrator
 employer: King's Leadership Academy, Liverpool
-closing_date: 2027-01-03T23:59:00+00:00
+closing_date: 2027-01-04T23:59:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: c7246544fd33d2253455577c0f1735824b036d4e5c27741ef75a939ef326921f
+factual_fingerprint: 36b41d795a26f00229691e5b5c6c9403090fff533fdba6bc9f97f36c6893820f
 source: Teaching Vacancies
 source_job_id: attendance-administrator-king-s-leadership-academy-liverpool-liverpool-merseyside
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-king-s-leadership-academy-liverpool-liverpool-merseyside
+---
+
+---
+action: 
+SELECTED | Merseyside - Liverpool | Liverpool, North West, L8 9SJ | £32,578.00 - £34,811.00 Annually (FTE) Scale 6, Points 18–22 | Attendance Officer
+employer: King's Leadership Academy, Liverpool
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 451cbc10a58c05bb7aebc1b60203e4d8c936e7c813b12f5f7cae0be3ca4cfa9d
+source: Teaching Vacancies
+source_job_id: attendance-officer-king-s-leadership-academy-liverpool
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-king-s-leadership-academy-liverpool
 ---
 
 ## POSS — choose SELECT or EXCLUDE

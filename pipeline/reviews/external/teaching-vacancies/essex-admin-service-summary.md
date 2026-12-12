@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-10
-review_fingerprint: d54cf119e64e2ff9f117fe342d77ca2f63cf648bc09c6dd63c06e6a241dd7f3c
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 5520c863e10bc9412ee9796f6df08cc0aff17819814096bec7f401a18b4ece5c
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 11
-- Selected: 2
+- Selected: 3
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 6
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 7955d09d38d81f6119fddd5296c7e10bdcf6c0c99cff7535d0b6807d117
 source: Teaching Vacancies
 source_job_id: admin-assistant-sutton-house-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-sutton-house-academy
+---
+
+---
+action: 
+SELECTED | Essex | Colchester, East of England, CO2 9DB | £13,620.00 - £13,837.00 Annually (FTE) | Administrative Assistant
+employer: Paxman Academy
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 8580ff32e63be4f56315b7856a8c932f0316a9607bd84432de5bababa12efcce
+source: Teaching Vacancies
+source_job_id: administrative-assistant-paxman-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-paxman-academy
 ---
 
 ---
@@ -90,7 +105,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/site-administrator-ph
 ## HARD_PASS
 
 - [Business Manager](https://teaching-vacancies.service.gov.uk/jobs/business-manager-bournemouth-park-academy) — Excluded senior/management title.
-- [Director of Human Resources and Operations](https://teaching-vacancies.service.gov.uk/jobs/director-of-human-resources-and-operations-windmill-schools-trust) — Excluded senior/management title.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-bmat-education-harlow-not-recorded) — Salary over £50k.
 - [HR Manager (fixed term contract from 01.04.27)](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-fixed-term-contract-from-01-04-27-southend-high-school-for-boys) — Excluded senior/management title.
 - [Inclusion and Attendance Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/inclusion-and-attendance-administration-assistant) — Insufficient admin/service evidence.

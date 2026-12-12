@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-10
-review_fingerprint: 56f6a246dd6193f1e238e16c5a4edeaef06f83e1fdc2043829cfd3133251e8d7
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 942c547daf3872c9de89a27a3757d0ed653cb27c358fcdae29a6b1bd393cd20b
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 36
-- Selected: 11
+- Records: 39
+- Selected: 13
 - POSS awaiting decision: 7
 - Excluded: 0
-- Hard pass: 18
+- Hard pass: 19
 
 ## SELECTED
 
@@ -124,6 +124,36 @@ factual_fingerprint: 2ccca792fb287c46dbe90ea63264cb79cff30655290fb7d6307b58ee59b
 source: Teaching Vacancies
 source_job_id: pa-to-the-executive-team-heart-of-yorkshire-education-group
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-the-executive-team-heart-of-yorkshire-education-group
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Wakefield, Yorkshire and the Humber, WF1 2DH | £28,316 to £29,754 per annum | People Services Administrator
+employer: Heart of Yorkshire Education Group
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 2acfbc3359d69779413dfc0f12d0d9b95c070105048d2e6bc2434adff3fe3f35
+source: Teaching Vacancies
+source_job_id: people-services-administrator-heart-of-yorkshire-education-group
+source_url: https://teaching-vacancies.service.gov.uk/jobs/people-services-administrator-heart-of-yorkshire-education-group
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS13 1DQ | £29,217.00 - £30,710.00 Annually (Actual) C3 (£29,217 to £30,710), 37 hours per week, term time only plus 10 additional days. Part-time and flexible working requests welcomed. | Personal Assistant (PA) to the Principal
+employer: Leeds West Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: personal assistant, pa to
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 186bf11d1b45c5759ac47b17d1a3ebbc1eb5768f213d98fa2a5e8d2d08ccbc6a
+source: Teaching Vacancies
+source_job_id: personal-assistant-pa-to-the-principal-leeds-west-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-pa-to-the-principal-leeds-west-academy
 ---
 
 ---
@@ -299,13 +329,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 
 ## HARD_PASS
 
-- [Academy Compliance and Premises Manager](https://teaching-vacancies.service.gov.uk/jobs/academy-compliance-and-premises-manager-moor-end-academy) — Out-of-scope occupation: premises manager.
 - [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-north-rigton-church-of-england-primary-school) — Insufficient admin/service evidence.
 - [Data and Exams Assistant (7698)](https://teaching-vacancies.service.gov.uk/jobs/data-and-exams-assistant-7698-the-elland-academy) — Insufficient admin/service evidence.
 - [Data Compliance Officer (8043)](https://teaching-vacancies.service.gov.uk/jobs/data-compliance-officer-8043) — Insufficient admin/service evidence.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-leeds-city-academy-leeds-west-yorkshire) — No usable numeric salary.
 - [Exam Invigilators](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilators-ossett-academy-and-sixth-form-college) — No usable numeric salary.
 - [Finance Manager (8009)](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-8009-delta-academies-trust) — Excluded senior/management title.
+- [HR Administration Support](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-support) — Insufficient admin/service evidence.
 - [Human Resources Assistant](https://teaching-vacancies.service.gov.uk/jobs/human-resources-assistant-white-rose-academies-trust) — Insufficient admin/service evidence.
 - [Human Resources Business Partner (Central HR Team)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-central-hr-team-b55206d0-76f0-4888-a689-a37af52e0913) — Salary over £50k.
 - [Information Governance Coordinator](https://teaching-vacancies.service.gov.uk/jobs/information-governance-coordinator-dixons-academies-trust) — Insufficient admin/service evidence.
@@ -317,6 +347,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-augustine-s-cofe-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-tong-leadership-academy-bradford-west-yorkshire) — Excluded senior/management title.
 - [SEN Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/sen-administration-assistant-878d1d4a-8e79-470f-bab7-838c1aaf3fe9) — Insufficient admin/service evidence.
+- [Work Placement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordinator-34d63b26-f730-44ad-a1b3-58a9db34be76) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

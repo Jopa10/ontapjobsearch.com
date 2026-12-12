@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - East
 
-review_date: 2026-12-10
-review_fingerprint: f6191442853d2b0a322ec42b23b65e1cc38fedb6e21519805d48e85c41113542
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: e27b8ff56c516cdc707416803f4f96680155fab6881e7c7ea42a73675f171785
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Cheshire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 1
+- Records: 4
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
@@ -34,6 +34,21 @@ factual_fingerprint: acb8d851439cec83fa35e0906aead300677b835a9055778b861eab69380
 source: Teaching Vacancies
 source_job_id: admin-assistant-adelaide-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-adelaide-school
+---
+
+---
+action: 
+SELECTED | Cheshire - East | Macclesfield, North West, SK10 4AF | £7,475.00 - £7,968.00 Annually (Actual) NJC Grade 5, SCP 7-11 | VI Support Administrator
+employer: The Fallibroome Academy
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f3c4f41b8acd53f07675cea0b5872f9248a5948478adb66137785f4d2c17b386
+source: Teaching Vacancies
+source_job_id: vi-support-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/vi-support-administrator
 ---
 
 ## POSS — choose SELECT or EXCLUDE

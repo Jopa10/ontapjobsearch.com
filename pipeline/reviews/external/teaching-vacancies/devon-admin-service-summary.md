@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-10
-review_fingerprint: 6b6bc6e5dd315ac5766552fa98cfd884f5002655e4dc7e7fa90bc588a51fdff3
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: ff7661df5e4fc988d5125b90aaa8e8c53e6dac65ee2c26c1f2a69b09bca1b51d
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
-- Selected: 4
-- POSS awaiting decision: 4
+- Records: 19
+- Selected: 5
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 11
 
 ## SELECTED
 
@@ -64,6 +64,21 @@ factual_fingerprint: 19be5e82d6ec1f3a8317bfc494192a670b719ea72c94761756863d5e506
 source: Teaching Vacancies
 source_job_id: finance-officer-ivy-education-trust-teignmouth-not-recorded
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-ivy-education-trust-teignmouth-not-recorded
+---
+
+---
+action: 
+SELECTED | Devon | Plymouth, South West, PL1 5QG | Part Time | Permanent | £21,945 Per Annum (Pro Rata of £27,432) | Learning Support Administrator
+employer: City College Plymouth
+closing_date: 2027-01-07T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 4612be601d4f756ad55a699686a2ea19525a276b8b2372acb8dda9ede57cf0f0
+source: Teaching Vacancies
+source_job_id: learning-support-administrator-city-college-plymouth
+source_url: https://teaching-vacancies.service.gov.uk/jobs/learning-support-administrator-city-college-plymouth
 ---
 
 ---
@@ -128,21 +143,6 @@ source_job_id: hr-administrator-6f083dd8-1a45-492b-95e2-74e5d3845b7e
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-6f083dd8-1a45-492b-95e2-74e5d3845b7e
 ---
 
----
-action: 
-POSS | Devon | Plymouth, South West, PL7 4HJ | £26,427.00 - £27,274.00 Annually (FTE) Actual salary £5959.90 - £6150.92 | Preschool Administrator
-employer: Boringdon Primary School
-closing_date: 2026-12-11T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: deaba82efd1cc352a63efde2083bdecdc1e366b16b71910fb08fd6d95ed944b7
-source: Teaching Vacancies
-source_job_id: preschool-administrator-boringdon-primary-school-plymouth-devon
-source_url: https://teaching-vacancies.service.gov.uk/jobs/preschool-administrator-boringdon-primary-school-plymouth-devon
----
-
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -158,6 +158,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/preschool-administrat
 - [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-ivy-education-trust) — Insufficient admin/service evidence.
 - [Marketing and Fundraising Officer](https://teaching-vacancies.service.gov.uk/jobs/marketing-and-fundraising-officer) — Insufficient admin/service evidence.
 - [Office Manager and People & Culture Administration Lead](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-people-culture-administration-lead) — Excluded senior/management title.
+- [Senior HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-advisor-the-ted-wragg-multi-academy-trust) — Excluded senior/management title.
 - [Trainee Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/trainee-management-accountant) — Insufficient admin/service evidence.
 
 ## Safety boundary

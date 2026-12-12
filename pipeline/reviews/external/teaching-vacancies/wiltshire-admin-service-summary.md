@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-10
-review_fingerprint: 509352bf50d83ea63b4b8e00c89487881da2f07d7f4125d2d67dd284a9ecdf0f
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: ff34ebd7a8d8037319f05fde100d0e49eb01fa6d893d4ede0c1dec57613bcf57
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 5
+- Records: 10
+- Selected: 4
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
@@ -49,21 +49,6 @@ factual_fingerprint: a8e0a0a49f9c23b7c92b99e8abe532409a75d6a40e865f353941ef406ef
 source: Teaching Vacancies
 source_job_id: admin-attendance-officer
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-attendance-officer
----
-
----
-action: 
-SELECTED | Wiltshire | Trowbridge, South West, BA14 0TA | £25,614 - £26,016 per annum pro rata i.e. £3,771 - £3,971 per annum depending on experience | Administration Assistant
-employer: North Bradley CofE Primary School
-closing_date: 2026-12-11T09:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f52f7601b4ed272fc34891a90e8e1562d427c077d3c87bd65093e450dce59bfa
-source: Teaching Vacancies
-source_job_id: administration-assistant-north-bradley-cofe-primary-school-trowbridge-wiltshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-north-bradley-cofe-primary-school-trowbridge-wiltshire
 ---
 
 ---
@@ -151,7 +136,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-admin-past
 
 - [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-2c92a9ed-8748-4391-a9dd-3c01c3134615) — Insufficient admin/service evidence.
 - [Examinations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/examinations-coordinator-hardenhuish-school) — Insufficient admin/service evidence.
-- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-56c9ef4b-60a2-4c75-ba54-7f6bcfb3eb3c) — Insufficient admin/service evidence.
 - [Senior Operations Lead](https://teaching-vacancies.service.gov.uk/jobs/senior-operations-lead-melksham-oak-community-school) — Excluded senior/management title.
 
 ## Safety boundary

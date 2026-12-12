@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-10
-review_fingerprint: 088e5b767a5135f4a541c92fe863f4d370e760c0101f1c9d30d466be72216be3
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 5d301609703e6806d3e62c1e36afbb2cdf903a5b819231d9373b33e03eab2c04
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 3
+- Records: 16
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 11
@@ -34,6 +34,21 @@ factual_fingerprint: c8daef4dac3ea39f27619c6fb2275baffbff02a09eaa4a37a94bd7ed976
 source: Teaching Vacancies
 source_job_id: attendance-officer-wixams-tree-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-wixams-tree-primary-academy
+---
+
+---
+action: 
+SELECTED | Bedfordshire | Luton, LU3 3QN | £21,494.00 - £23,298.00 Annually (Actual) L4 pts 9 - 14 pro rata'd | HR Administrator
+employer: Chiltern Learning Trust
+closing_date: 2027-01-07T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: c3f0d46502c1dc0ee04471c98e9ce79f51149ea653d183d7040ea0ea6f300e87
+source: Teaching Vacancies
+source_job_id: hr-administrator-46cbca95-93ab-420f-8d77-b57820e617da
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-46cbca95-93ab-420f-8d77-b57820e617da
 ---
 
 ---
@@ -70,17 +85,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ---
 action: 
-POSS | Bedfordshire | Luton, East of England, LU2 7AE | £36,581.00 - £38,510.00 Annually (FTE) This is the full time equivalent salary | HR & Payroll Lead
-employer: Cardinal Newman Catholic School A Specialist Science College
-closing_date: 2026-12-10T23:59:00+00:00
-reason: Part-time finance requires actual earnings/hours and qualification checks
+POSS | Bedfordshire | Bedford, East of England, MK42 6BH | £31,015.00 - £33,672.00 Annually (Actual) | School Operations Officer
+employer: Lakeview School
+closing_date: 2026-12-30T09:00:00+00:00
+reason: Borderline school administration title: operations officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: fac6a33907ce32907cc482cf657d032dc1d2f980fb7783b1255db79205934caa
+factual_fingerprint: cae8231ea34d723cb6799ff016ff97e9c7aae486c7da332958708813ecddb72c
 source: Teaching Vacancies
-source_job_id: hr-payroll-lead
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-lead
+source_job_id: school-operations-officer-lakeview-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-operations-officer-lakeview-school
 ---
 
 ## EXCLUDED BY REVIEW
@@ -90,7 +105,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-lead
 ## HARD_PASS
 
 - [Administration, Data and Attendance Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-data-and-attendance-assistant-bramingham-primary-school) — Insufficient admin/service evidence.
-- [Attendance Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-0aafd306-24bd-4142-babf-029988a737dd) — No usable numeric salary.
+- [Attendance Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-1f7ddaa4-0043-4e85-a204-474ea2a871e7) — No usable numeric salary.
 - [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-biddenham-international-school-and-sports-college) — No usable numeric salary.
 - [Finance manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-etonbury-academy) — Excluded senior/management title.
 - [Inclusion Assistant](https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-5dbc5ca7-6503-46fe-a2f1-bb68fd3c3608) — Insufficient admin/service evidence.
@@ -98,8 +113,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-lead
 - [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-de317fe2-2c38-4c7c-a903-fe399843f35c) — No usable numeric salary.
 - [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-f9382eb4-c9b5-447b-846a-08721756cac1) — No usable numeric salary.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-totternhoe-church-of-england-academy) — Excluded senior/management title.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-haynes-lower-school) — Excluded senior/management title.
 - [School Operations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/school-operations-coordinator-f1f6c125-5347-4189-a595-0d41e0045f62) — Insufficient admin/service evidence.
-- [Trust Governance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-governance-manager-bedfordshire-schools-trust-limited) — Excluded senior/management title.
 
 ## Safety boundary
 

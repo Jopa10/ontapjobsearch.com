@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-12-10
+review_date: 2026-12-11
 review_fingerprint: 00097ddf3a4a5c094a96c7579bdd5ae9a4fa48dd6a359abc2762dc4c7ef6124c
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
+- Records: 16
 - Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 13
+- Hard pass: 11
 
 ## SELECTED
 
@@ -104,6 +104,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/organisational-develo
 
 ## HARD_PASS
 
+- [Cluster Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/cluster-finance-manager-st-thomas-more-catholic-school-blaydon) — Excluded senior/management title.
+- [Compliance & Asset Manager](https://teaching-vacancies.service.gov.uk/jobs/compliance-asset-manager) — Excluded senior/management title.
 - [Dual School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/dual-school-business-manager-bishop-wilkinson-catholic-education-trust) — Excluded senior/management title.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-hurworth-school-darlington-county-durham) — No usable numeric salary.
 - [Exams Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-officer-haughton-academy-darlington-county-durham) — No usable numeric salary.
@@ -111,10 +113,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/organisational-develo
 - [Organisational Development and Staff Engagement Officer](https://teaching-vacancies.service.gov.uk/jobs/organisational-development-and-staff-engagement-officer) — Insufficient admin/service evidence.
 - [Payroll Partner](https://teaching-vacancies.service.gov.uk/jobs/payroll-partner-the-education-village-academy-trust) — Insufficient admin/service evidence.
 - [Personal Welfare Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-welfare-assistant) — Insufficient admin/service evidence.
-- [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-heworth-grange-school) — Insufficient admin/service evidence.
-- [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-thornhill-academy) — Insufficient admin/service evidence.
-- [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-washington-academy) — Insufficient admin/service evidence.
-- [Regional HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/regional-hr-advisor-wyvern-academy) — Insufficient admin/service evidence.
 - [Senior Business Development Advisor](https://teaching-vacancies.service.gov.uk/jobs/senior-business-development-advisor) — Excluded senior/management title.
 - [Trust HR Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-hr-manager-framwellgate-school-durham) — Excluded senior/management title.
 

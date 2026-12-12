@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - South
 
-review_date: 2026-12-10
-review_fingerprint: 5fb0b764e788811752666611be1052e256e2ffba11684954d329256a0ec6ad9a
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 4f8e4afe5f344eb47b398bb5f3ec35d9eb946de4b400e63d2d7dec570ecdf1d7
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Greater Manchester - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 2
+- Records: 5
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 4
@@ -34,21 +34,6 @@ factual_fingerprint: d05e3a968907f44514ea94e2fe8766df66063187d04755674cc51535220
 source: Teaching Vacancies
 source_job_id: admin-data-finance-officer
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-data-finance-officer
----
-
----
-action: 
-SELECTED | Greater Manchester - South | Altrincham, WA15 8QW | £25,410.00 - £27,564.00 Annually (Actual) | Trust Finance Officer - Term Time plus 1 week
-employer: Achieve And Learn Trust
-closing_date: 2026-12-11T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: cd38082e53f4f778e54e48dd5f4acdd35fcaaf13500697d9c97ab3be40dfa185
-source: Teaching Vacancies
-source_job_id: trust-finance-officer-term-time-plus-1-week
-source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer-term-time-plus-1-week
 ---
 
 ## POSS — choose SELECT or EXCLUDE

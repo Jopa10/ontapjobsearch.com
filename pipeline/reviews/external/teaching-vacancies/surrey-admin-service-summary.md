@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-10
-review_fingerprint: 274890c4f12fbb3d89226699387f044ec5c6d90e1a10828320273d9d71339114
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: f4879a19cf828931b1a11bda06fee9aee11432a43353ddcf819ca9c26a58bce7
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 3
-- POSS awaiting decision: 2
+- Records: 14
+- Selected: 5
+- POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 5
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Surrey | Woking, South East, GU22 0BB | £16,236.04 Annually (Actual) Full Time Equivalent £25,133 | Admin Assistant
+employer: Barnsbury Primary School and Nursery
+closing_date: 2027-01-04T10:00:00+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 359fc3eb98fd67808db286636ab2f06beedea51ae3b28b1c6e77c8e028ee6b24
+source: Teaching Vacancies
+source_job_id: admin-assistant-barnsbury-primary-school-and-nursery-woking-surrey
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-barnsbury-primary-school-and-nursery-woking-surrey
+---
 
 ---
 action: 
@@ -53,6 +68,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-we
 
 ---
 action: 
+SELECTED | Surrey | Sunbury-on-Thames, South East, TW16 6LY | GLF Associate 2.1 (£13,603.95 - Actual) | Office Assistant
+employer: Springfield Primary School
+closing_date: 2027-01-06T09:30:59+00:00
+reason: Clear admin/service title: office assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0530bbbfa60591a63470406bdf3a17b62bef481cad08601e47f8682d1ac791b4
+source: Teaching Vacancies
+source_job_id: office-assistant-c0875b19-d88a-4546-8e57-9d5f0f8f5214
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-assistant-c0875b19-d88a-4546-8e57-9d5f0f8f5214
+---
+
+---
+action: 
 SELECTED | Surrey | Guildford, South East, GU5 0HX | £24,644.00 Annually (FTE) GST pay scale B: £16,395 Pro rata | Receptionist/Office Administrator
 employer: Bramley CofE Infant School and Nursery
 closing_date: 2026-12-23T23:59:00+00:00
@@ -70,17 +100,47 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-office-a
 
 ---
 action: 
-POSS | Surrey | Epsom, South East, KT17 1NB | GLF Associate 2 (£11,829.52 - £12,561.25 - Actual) | Administration and Attendance Assistant
-employer: Glyn School
-closing_date: 2026-12-16T09:30:59+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
+POSS | Surrey | Camberley, South East, GU16 9RE | £25,879.00 Annually (FTE) £13,915 pro rata | Administration Assistant
+employer: Ravenscote Junior School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: b560e5b85ba2dcca093c59018b6d78097e5dae11e76d416ce055c208b9964961
+factual_fingerprint: d1c2dcdc1d9baa4e2cf7295a587b85242f3c6605764b3d0942f881a51cfa7efd
 source: Teaching Vacancies
-source_job_id: administration-and-attendance-assistant-glyn-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-and-attendance-assistant-glyn-school
+source_job_id: administration-assistant-ravenscote-junior-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ravenscote-junior-school
+---
+
+---
+action: 
+POSS | Surrey | Godalming, South East, GU8 4DX | £29,583-£31,491 | Receptionist
+employer: St Dominic's School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: bd9d5b1e9ea68c972fa1f8c51a5df8bd413df1a1207e740471be785744158656
+source: Teaching Vacancies
+source_job_id: receptionist-st-dominic-s-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-dominic-s-school
+---
+
+---
+action: 
+POSS | Surrey | Godalming, South East, GU8 4DX | S3, scale points 20.1 – 23, depending on experience. FTE: £29,583 - £31,491; Actual: £24,628.23 - £26,216.66 | SEN Administrator
+employer: St Dominic's School
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 4ef01ac6d69fb13aa42cefb06eb9f53356e8ec38a608bfe9ea5fffd748af60e5
+source: Teaching Vacancies
+source_job_id: sen-administrator-0871bbd1-3a74-4a0f-9351-7608ada7c634
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administrator-0871bbd1-3a74-4a0f-9351-7608ada7c634
 ---
 
 ---

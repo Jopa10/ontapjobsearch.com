@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-12-10
-review_fingerprint: edc9281b394094f4544ddea9490f3e89a071f7a96d2116be318f3c9eda7a5598
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: 6f4924e8005a3968d0aef62dce828b7da75d6e71f45423bb9123b142d2820af5
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,27 +13,42 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 20
-- Selected: 5
-- POSS awaiting decision: 6
+- Records: 18
+- Selected: 6
+- POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 7
 
 ## SELECTED
 
 ---
 action: 
-SELECTED | Berkshire | Bracknell, South East, RG42 4FS | £27,346.00 - £29,170.00 Annually (FTE) KGA Pay Band 5, points 6-9 ie £27,346.00pa - £29,170pa plus £753pa Outer London Fringe, pro rata. Actual gross salary £21,833.68pa - £23,250.98pa (inc. OLF). | Administrator for Inclusion
+SELECTED | Berkshire | Bracknell, South East, RG42 4FS | £25,331.00 Annually (FTE) FTE £25,331pa, pro rata plus Outer London Fringe Allowance of £753pa, pro rata. Actual gross salary (inc OLF) £22,171.40pa. | Administration Assistant
 employer: King's Academy Binfield
-closing_date: 2026-12-11T09:00:00+00:00
-reason: Clear admin/service title: administrator
+closing_date: 2026-12-18T09:00:00+00:00
+reason: Clear admin/service title: administration assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 0423422baa680faed363a79720c7e6fd494283f9f92b7c6ca92eac0e92d14a88
+factual_fingerprint: aaa5f81c65d1a7f6416ade753533c27f3798c246ba0d27d9a646273ce315da15
 source: Teaching Vacancies
-source_job_id: administrator-for-inclusion
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-for-inclusion
+source_job_id: administration-assistant-king-s-academy-binfield
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-king-s-academy-binfield
+---
+
+---
+action: 
+SELECTED | Berkshire | Reading, South East, RG4 8LR | Associate 3 actual £14,983 - £17,174 | Administrative Assistant
+employer: Highdown School and Sixth Form Centre
+closing_date: 2026-12-21T09:30:59+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 53d31f63eeeb4b41d9e1493053503d9696427b5064c416c40853f9ec84d2b19f
+source: Teaching Vacancies
+source_job_id: administrative-assistant-highdown-school-and-sixth-form-centre
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-highdown-school-and-sixth-form-centre
 ---
 
 ---
@@ -53,6 +68,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-assistant-58f4
 
 ---
 action: 
+SELECTED | Berkshire | Reading, South East, RG6 5UZ | £25,583.00 - £25,583.00 Annually (FTE) | School Administrator
+employer: Radstock Primary School
+closing_date: 2027-01-07T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 27a4a935dc0791d136a93b6caad37e8b441521d080a3641341f74c089145b1f9
+source: Teaching Vacancies
+source_job_id: school-administrator-9d556d93-bf00-4d4f-969d-baf8de1be7c5
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-9d556d93-bf00-4d4f-969d-baf8de1be7c5
+---
+
+---
+action: 
 SELECTED | Berkshire | Maidenhead, South East, SL6 1BN | £26,583.00 - £27,854.00 Annually (Actual) SCP 8-11, including Fringe. Term Time Only (including 5 INSET days), plus 3 weeks. Full-time, 37 hours per week | School Receptionist
 employer: Forest Bridge School
 closing_date: 2027-01-05T23:59:00+00:00
@@ -64,21 +94,6 @@ factual_fingerprint: 387179e91d9e49101e701dc56f4a148f6ee44569f51717f52c25e04f3ee
 source: Teaching Vacancies
 source_job_id: school-receptionist-145fee50-e12f-48ae-a314-9b848ab902fd
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-145fee50-e12f-48ae-a314-9b848ab902fd
----
-
----
-action: 
-SELECTED | Berkshire | Ascot, South East, SL5 9QY | £20,105.00 Annually (Actual) Scale 4 Point 7, FTE £29,318 | Student Wellbeing Support and Safeguarding Administrator
-employer: Charters School
-closing_date: 2026-12-11T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 3d82736393db26c943f25941a1a23045fb30524082c47eeaefb9a0cc8d47e935
-source: Teaching Vacancies
-source_job_id: student-wellbeing-support-and-safeguarding-administrator-charters-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/student-wellbeing-support-and-safeguarding-administrator-charters-school
 ---
 
 ---
@@ -97,21 +112,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/welfare-assistant-adm
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Berkshire | Reading, South East, RG4 8LR | Associate 3 actual £14,983 - £17,174 | Administrative Assistant
-employer: Highdown School and Sixth Form Centre
-closing_date: 2026-12-21T09:30:59+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 53d31f63eeeb4b41d9e1493053503d9696427b5064c416c40853f9ec84d2b19f
-source: Teaching Vacancies
-source_job_id: administrative-assistant-highdown-school-and-sixth-form-centre
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-highdown-school-and-sixth-form-centre
----
 
 ---
 action: 
@@ -197,10 +197,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration
 - [Federation Business Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-business-officer-alwyn-infant-school) — Insufficient admin/service evidence.
 - [Federation Business Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-business-officer-courthouse-junior-school) — Insufficient admin/service evidence.
 - [Finance Director](https://teaching-vacancies.service.gov.uk/jobs/finance-director-the-westgate-school) — Excluded senior/management title.
-- [Level 3 School Administrator Apprenticeship](https://teaching-vacancies.service.gov.uk/jobs/level-3-school-administrator-apprenticeship-whiteknights-primary-school) — No usable numeric salary.
-- [Medical Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/medical-administrative-assistant-castleview-primary-school) — No usable numeric salary.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-earley-st-peter-s-church-of-england-primary-school) — Excluded senior/management title.
-- [People Business Partner](https://teaching-vacancies.service.gov.uk/jobs/people-business-partner-577f8c2b-fad3-46ff-a8da-e4ded8d22d29) — Insufficient admin/service evidence.
+- [People Business Partner](https://teaching-vacancies.service.gov.uk/jobs/people-business-partner-4c405b0b-7721-4bf0-aa4e-ef9bb41f9139) — Insufficient admin/service evidence.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-eden-girls-school-slough-slough-berkshire) — Excluded senior/management title.
 - [School Development Officer](https://teaching-vacancies.service.gov.uk/jobs/school-development-officer) — Salary over £50k.
 

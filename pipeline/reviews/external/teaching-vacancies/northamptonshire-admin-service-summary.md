@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-12-10
-review_fingerprint: b86c1bb91cb9b374ba8235ad39b1270a9931fc82562b4bb55963b429ed322865
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+review_date: 2026-12-11
+review_fingerprint: eb78ffd47caf8a98bb5dbce1357f0b55d3451434aaf953fa02d9958486a3ee88
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 6
+- Records: 8
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
-
----
-action: 
-SELECTED | Northamptonshire | Northampton, East Midlands, NN2 6LR | £27,709.00 Annually (FTE) | EHCP and Student Services Administrator
-employer: Northgate School Academy Trust
-closing_date: 2026-12-11T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 0be003e3c5d8aa92256a8a3086f6ee16c080fe48738e64e578a5dce552855af8
-source: Teaching Vacancies
-source_job_id: ehcp-and-student-services-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/ehcp-and-student-services-administrator
----
 
 ---
 action: 
@@ -49,21 +34,6 @@ factual_fingerprint: 8aa7b032aa8ba76fb50bc1a701a0c8d066eb348d61baee6d7ed9f1d7cfb
 source: Teaching Vacancies
 source_job_id: examinations-officer-kettering-science-academy-kettering-northamptonshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-kettering-science-academy-kettering-northamptonshire
----
-
----
-action: 
-SELECTED | Northamptonshire | Northampton, East Midlands, NN4 0HZ | £26,847.00 - £27,275.00 Annually (FTE) NJC Scale F6-7 (gross pay £23,081-£23,449) | Safeguarding Administrator
-employer: Wootton Park School
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 47489181704cf72a08b4b81b9a99c956366efb750baf76ebe5479aef4b65c962
-source: Teaching Vacancies
-source_job_id: safeguarding-administrator-wootton-park-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-administrator-wootton-park-school
 ---
 
 ---
@@ -85,12 +55,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-adminis
 action: 
 SELECTED | Northamptonshire | Daventry, East Midlands, NN11 4LJ | £14,440.09 - £15,395.33 Annually (Actual) NJC 8-12 | SEND Administrator
 employer: DSLV E-ACT Academy
-closing_date: 2026-12-21T09:00:00+00:00
+closing_date: 2027-01-04T09:00:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 9227dd00f4e5dcbb7672c4104a7a38ddd883220a15ddf20f069321c4fd8ac398
+factual_fingerprint: 77ef4d84117f248787207c643529f320468077f27ef9c5f10f13d335e20fc5ba
 source: Teaching Vacancies
 source_job_id: send-administrator-dslv-e-act-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-dslv-e-act-academy
@@ -136,7 +106,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-sywell-
 
 - [Casual Mini Bus Driver](https://teaching-vacancies.service.gov.uk/jobs/casual-mini-bus-driver-kingswood-secondary-academy-corby-northamptonshire) — No usable numeric salary.
 - [Governance Professional/Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/governance-professional-clerk-to-governors-bishop-stopford-school) — No usable numeric salary.
-- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-wrenn-school) — Insufficient admin/service evidence.
 - [Student Support Officer](https://teaching-vacancies.service.gov.uk/jobs/student-support-officer-169e0ff0-c729-482c-ae85-4058a250676e) — Insufficient admin/service evidence.
 
 ## Safety boundary

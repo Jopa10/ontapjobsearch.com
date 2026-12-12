@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
-review_date: 2026-12-10
+review_date: 2026-12-11
 review_fingerprint: bc5d00c6be4de8dd029941da5981b0438574681e7da89348a26b08ae4512c1d2
-routing_manifest_sha256: 3025a7d7a7db5d12d1db309986b6f1014227b61c25d77dc0469aa3f1968f13d0
+routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 5
 - Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 2
 
 ## SELECTED
 
@@ -76,6 +76,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-receptionist-ad
 
 ## HARD_PASS
 
+- [Director of Estates and Commercial Operations](https://teaching-vacancies.service.gov.uk/jobs/director-of-estates-and-commercial-operations) — Excluded senior/management title.
 - [Senior Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/senior-administrative-assistant-moulsecoomb-primary-school) — Excluded senior/management title.
 
 ## Safety boundary
