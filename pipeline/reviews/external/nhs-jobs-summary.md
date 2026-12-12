@@ -3,14 +3,26 @@
 review_date: 2026-12-12
 
 - Open Administrative & Clerical rows reviewed: 2084
-- Auto/remembered selected: 321
-- Selected HC Tier A: 165
+- Auto/remembered selected: 322
+- Selected HC Tier A: 166
 - Selected HC Tier B: 156
 - POSS awaiting decision: 1629
 - Excluded: 0
-- HARD_PASS: 134
+- HARD_PASS: 133
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | Wiltshire | Chippenham, SN15 1GG | £31057.00 | Workspace Optimisation Coordinator
+source_job_id: 5764244
+title: Workspace Optimisation Coordinator
+employer: HCRG Care Group
+region: Wiltshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0279-26-00080
+factual_fingerprint: 5a1f0508026bcbd8f1db2005f0289681e92e5f338a93023f974fb112ac4c8644
+---
 
 ---
 action:
@@ -7714,18 +7726,6 @@ region: Bristol & Bath
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A4258-26-00001
 factual_fingerprint: 5e1ea31b9bf6853d716f70de22098e73eb49acb462a14c6427b8cf96807c8d0b
----
-
----
-action:
-POSS | NHS Jobs | Bristol & Bath | Bath, BA1 3NG | £28392.00 to £31157.00 | Band 4 Clinical Services Lead Administrator - Bath
-source_job_id: 5776392
-title: Band 4 Clinical Services Lead Administrator - Bath
-employer: Avon & Wiltshire Mental Health Partnership NHS Trust
-region: Bristol & Bath
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9342-26-00070
-factual_fingerprint: 951cccdb5a12413cc901061dc16197eca8bd27e060b981da6cebd6e14b6e614d
 ---
 
 ---

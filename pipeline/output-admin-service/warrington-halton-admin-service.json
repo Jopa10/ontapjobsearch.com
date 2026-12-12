@@ -425,31 +425,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225831531",
-    "title": "Customer Care Coordinator",
-    "company": "Michael Page - Agency - Permanent",
-    "location": "Warrington",
-    "region": "Cheshire - Warrington & Halton",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "27000",
-    "salary_max": "30000",
-    "salary_text": "£27000 - £30000 per year",
-    "posted_date": "",
-    "description": "As a Customer Care Coordinator in Warrington, you willwork within the After Care Team to provide assistance in managing the defects process across the Development programme. The role will include the logging, monitoring and general management of the 12 months defects process. Engaging with external Contractors to build relationships that ensure the defects process is seamless.\n\nClient Details\n\nThe organisation operates in the Not For Profit sector in Warrington.\n\nDescription\n- Manage incoming customer enquiries across agreed communication channels, providing clear and helpful responses.\n- To support the Development Team in delivering the Development Programme through management of the defects process.\n- To provide excellent customer services to our customers by acting as the first point of contact for all queries and complaints regarding defects.\n- To provide administrative and diagnostic support to the team to ensure all defects are dealt with in a timely and accurate manner.\n- To liaise with internal and external stakeholders to identify any areas for improvement with the defects service.\n- To identify key trends in defects to feed into development scheme and specification reviews.\n- To lead on the implementation of a defects monitoring system & ensure smooth transition for internal and external stakeholders\n- Lead on Torus Developments aftercare arrangements for new build developments\n- To deliver services in line with agreed performance targets.\n\nProfile\n\nA successful 'Customer Care Coordinator' should have:\n- Experience of handling customer enquiries in a Customer Service setting.\n- Ability to communicate clearly and provide accurate information to customers.\n- Confidence in managing several enquiries while keeping records organised.\n- Ability to follow processes and maintain accurate customer information.\n- Experience of coordinating queries with colleagues to support timely outcomes.\n- Good judgement when identifying enquiries that need to be escalated.\n\nJob Offer\n- Permanent Customer Care Coordinator position based in Warrington.\n- Salary of 27,000 to 30,000, dependent on the level of experience.\n\nIf you're interested in this role, apply now.\n\nPeople are at the heart of Michael Page. We are committed to creating an inclusive environment. As an inclusive recruiter we welcome applications from people of all backgrounds, identities and experiences. If you require any adjustments or accommodations during the recruitment process, we'll work with you to ensure you can perform at your best.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?r8ZOrXHhud%2ffzf8eNjQyRWG5UScItQvor",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Michael Page",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225859173",
     "title": "School Administrator - First Aid Trained",
     "company": "Tradewind Recruitment - Agency - Temporary",
@@ -715,7 +690,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2208-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2208-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5761953",
@@ -733,7 +712,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2115-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2115-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5761058",
@@ -751,6 +734,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1548-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1548-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
