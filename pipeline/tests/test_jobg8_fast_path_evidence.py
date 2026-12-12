@@ -1,4 +1,6 @@
 import os
+import json
+import tempfile
 from pathlib import Path
 import sys
 import unittest
@@ -28,10 +30,64 @@ class EvidenceTests(unittest.TestCase):
     def test_manual_mode_cannot_fast_path(self):
         with patch.object(e,"command",side_effect=AssertionError("must not access external evidence")):
             self.assertFalse(e.audit(Path("."),Path("missing"),"2026-12-11","quarantine")[0])
+    def test_prepare_strips_only_external_rows_and_preserves_order(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            admin=root/"pipeline/output-admin-service"
+            support=root/"pipeline/output-support-worker"
+            admin.mkdir(parents=True); support.mkdir(parents=True)
+            rows=[{"job_id":"2","source":"JobG8"},{"job_id":"3","source":"NHS Jobs"},{"job_id":"1","source":"JobG8"}]
+            (admin/"a.json").write_text(json.dumps(rows))
+            (support/"s.json").write_text(json.dumps([rows[0]]))
+            metadata={"2":{},"1":{}}
+            with patch("enrich_job_metadata.read_feed"), patch("enrich_job_metadata.metadata_by_job_id",return_value=metadata):
+                self.assertTrue(e.prepare(root,root/"feed.xlsx")[0])
+            self.assertEqual(json.loads((admin/"a.json").read_text()),[rows[0],rows[2]])
+            self.assertEqual(json.loads((support/"s.json").read_text()),[rows[0]])
+    def test_prepare_falls_back_without_writing_on_invalid_inventory(self):
+        for bad in ({"job_id":"9","source":"unexpected"},{"job_id":"9","source":"NHS Jobs"}):
+            with self.subTest(bad=bad), tempfile.TemporaryDirectory() as directory:
+                root=Path(directory)
+                admin=root/"pipeline/output-admin-service"
+                support=root/"pipeline/output-support-worker"
+                admin.mkdir(parents=True); support.mkdir(parents=True)
+                rows=[{"job_id":"1","source":"JobG8"},{"job_id":"3","source":"NHS Jobs"}]
+                (admin/"a.json").write_text(json.dumps(rows))
+                (admin/"z.json").write_text(json.dumps([bad]))
+                (support/"s.json").write_text(json.dumps([rows[0]]))
+                before=(admin/"a.json").read_bytes()
+                with patch("enrich_job_metadata.read_feed"), patch("enrich_job_metadata.metadata_by_job_id",return_value={"1":{}}):
+                    self.assertFalse(e.prepare(root,root/"feed.xlsx")[0])
+                self.assertEqual((admin/"a.json").read_bytes(),before)
+    def test_prepare_rejects_conflicts_and_metadata_changes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            admin=root/"pipeline/output-admin-service"
+            support=root/"pipeline/output-support-worker"
+            admin.mkdir(parents=True); support.mkdir(parents=True)
+            rows=[{"job_id":"1","source":"JobG8"},{"job_id":"3","source":"NHS Jobs"}]
+            (admin/"a.json").write_text(json.dumps(rows))
+            (support/"s.json").write_text(json.dumps([rows[0]]))
+            before=(admin/"a.json").read_bytes()
+            def conflict(frame,*,conflicted_job_ids):
+                conflicted_job_ids.add("1")
+                return {}
+            with patch("enrich_job_metadata.read_feed"), patch("enrich_job_metadata.metadata_by_job_id",side_effect=conflict):
+                self.assertFalse(e.prepare(root,root/"feed.xlsx")[0])
+            with patch("enrich_job_metadata.read_feed"), patch("enrich_job_metadata.metadata_by_job_id",return_value={"1":{"advertiser_name":"changed"}}):
+                self.assertFalse(e.prepare(root,root/"feed.xlsx")[0])
+            self.assertEqual((admin/"a.json").read_bytes(),before)
     def test_workflow_keeps_full_rebuild_and_deploy_guard(self):
         root=Path(__file__).parents[2]/".github/workflows"
         apply=(root/"apply-jobg8-review-decisions.yml").read_text()
-        self.assertIn("Audit guarded no-op eligibility without changing publication",apply)
+        self.assertIn("Audit guarded no-op eligibility",apply)
+        self.assertIn("Prepare guarded JobG8 reuse",apply)
+        self.assertEqual(apply.count("steps.prepare-reuse.outputs.eligible != 'true'"),2)
+        self.assertIn("steps.fast-path-audit.outputs.eligible == 'true'",apply)
+        self.assertLess(apply.index("Snapshot last approved NHS state"),apply.index("Prepare guarded JobG8 reuse"))
+        self.assertLess(apply.index("Prepare guarded JobG8 reuse"),apply.index("Reattach approved external-source vacancies"))
+        self.assertIn("python -m external_sources.compose_nhs_admin_daily --write",apply)
+        self.assertIn("--fallback-output-dir",apply)
         for step in ("Run service-admin pipeline","Run support-worker pipeline","Reattach approved external-source vacancies","Refresh same-feed JobG8 category profile"):
             self.assertIn(step,apply)
         daily=(root/"run-full-jobg8-daily-process.yml").read_text()
