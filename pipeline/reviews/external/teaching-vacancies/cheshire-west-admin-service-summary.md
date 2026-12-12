@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - West
 
-review_date: 2026-12-11
+review_date: 2026-12-12
 review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
-routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
+routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
 ontap_region: Cheshire - West
 slice_category: admin_service
 slice_status: LIVE

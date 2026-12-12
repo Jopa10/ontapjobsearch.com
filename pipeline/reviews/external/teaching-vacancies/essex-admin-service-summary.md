@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-11
+review_date: 2026-12-12
 review_fingerprint: 5520c863e10bc9412ee9796f6df08cc0aff17819814096bec7f401a18b4ece5c
-routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
+routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - North
 
-review_date: 2026-12-11
+review_date: 2026-12-12
 review_fingerprint: 86be5396af3ca3f865bd1b48e0dcfbfb0f51c79a4fce2d5a30076d4c34e196c7
-routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
+routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
 ontap_region: Yorkshire - North
 slice_category: admin_service
 slice_status: LIVE

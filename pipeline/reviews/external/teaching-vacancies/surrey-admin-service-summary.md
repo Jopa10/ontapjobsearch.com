@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-11
+review_date: 2026-12-12
 review_fingerprint: f4879a19cf828931b1a11bda06fee9aee11432a43353ddcf819ca9c26a58bce7
-routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
+routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
+- Records: 15
 - Selected: 5
 - POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 6
 
 ## SELECTED
 
@@ -165,6 +165,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-adminstrator-sun
 ## HARD_PASS
 
 - [Annual Review Lead](https://teaching-vacancies.service.gov.uk/jobs/annual-review-lead-limpsfield-grange-school) — Excluded senior/management title.
+- [Head](https://teaching-vacancies.service.gov.uk/jobs/head-east-surrey-college) — Excluded senior/management title.
 - [HR Project Lead](https://teaching-vacancies.service.gov.uk/jobs/hr-project-lead-inclusive-education-trust) — Excluded senior/management title.
 - [Human Resources Advisor](https://teaching-vacancies.service.gov.uk/jobs/human-resources-advisor-royal-alexandra-and-albert-school) — No usable numeric salary.
 - [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-south-farnham-educational-trust) — Excluded senior/management title.

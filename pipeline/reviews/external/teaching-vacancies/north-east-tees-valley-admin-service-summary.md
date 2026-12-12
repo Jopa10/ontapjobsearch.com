@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East - Tees Valley
 
-review_date: 2026-12-11
+review_date: 2026-12-12
 review_fingerprint: 634769ec269bd656cfca1e5aa7582ae481c5b11756326105224a6625bb1cabeb
-routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
+routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
 ontap_region: North East - Tees Valley
 slice_category: admin_service
 slice_status: UNREGISTERED

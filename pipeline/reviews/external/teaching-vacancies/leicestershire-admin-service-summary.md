@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Leicestershire
 
-review_date: 2026-12-11
+review_date: 2026-12-12
 review_fingerprint: c9580159420399c21e1c2a3d458bb5b49a625cae5bb3f7f04e3690dc97dce437
-routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
+routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
 ontap_region: Leicestershire
 slice_category: admin_service
 slice_status: LIVE

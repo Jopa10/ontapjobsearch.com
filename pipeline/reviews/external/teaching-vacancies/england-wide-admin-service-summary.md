@@ -12,14 +12,14 @@ Edit only the `action:` line in each unresolved block:
 
 ## TOTALS
 
-- All routed roles: **564**
-- REVIEW NOW (LIVE regions): **544**
-- EDITABLE NOW (no remembered action): **544**
+- All routed roles: **565**
+- REVIEW NOW (LIVE regions): **545**
+- EDITABLE NOW (no remembered action): **545**
 - REMEMBERED / RESOLVED: **0**
 - DEFERRED - REGION NOT LIVE: **20**
 - SELECTED: **181**
 - POSS: **77**
-- HARD PASS / EXCLUDED: **286**
+- HARD PASS / EXCLUDED: **287**
 
 ## BEDFORDSHIRE — SELECTED
 
@@ -422,7 +422,7 @@ action:
 POSS | Cambridgeshire | Peterborough, East of England, PE7 8HR | £19,985.00 - £22,406.00 Annually (Actual) Grade 7 (£29,541 to £33,119 FTE) | SEN Administration Assistant
 employer: Hampton Gardens Secondary School
 closing_date: 2027-01-04T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
+reason: Administrative duties evidenced in description
 factual_fingerprint: e326fed4c3168d0c4d241d03fd3b8472f058f2e23765dedbc035e851323a5458
 source_job_id: sen-administration-assistant-hampton-gardens-secondary-school-peterborough-cambridgeshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administration-assistant-hampton-gardens-secondary-school-peterborough-cambridgeshire
@@ -1005,17 +1005,6 @@ _No jobs in this group._
 
 ---
 action:
-SELECTED | Hampshire | Bordon, South East, GU35 0JB | £13,328.80 Annually (Actual) | Admin Assistant
-employer: Bordon Infant School
-closing_date: 2027-01-02T23:59:00+00:00
-reason: Clear admin/service title: admin assistant
-factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9afe7010
-source_job_id: admin-assistant-bordon-infant-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
----
-
----
-action:
 SELECTED | Hampshire | Farnborough, South East, GU14 8HW | £18,860.07 Annually (Actual) 24644.00 FTE | Administrative Assistant
 employer: Farnborough Grange Nursery & Infant Community School
 closing_date: 2026-12-18T23:59:00+00:00
@@ -1060,7 +1049,16 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-robert-m
 
 ## HAMPSHIRE — POSSIBLES
 
-_No jobs in this group._
+---
+action:
+POSS | Hampshire | Bordon, South East, GU35 0JB | £13,328.80 Annually (Actual) | Admin Assistant
+employer: Bordon Infant School
+closing_date: 2027-01-02T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9afe7010
+source_job_id: admin-assistant-bordon-infant-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
+---
 
 ## HERTFORDSHIRE — SELECTED
 
@@ -2439,6 +2437,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-queen
 
 ---
 action:
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, B4 7QD | £28,607.00 - £31,014.00 Annually (FTE) Full Time (37.5 hours per week) will be considered for the right candidate. | Operations Administrator
+employer: Boa Trust
+closing_date: 2027-01-08T12:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: 8f000fc7be3f64d1cb6fae3f8d0b60966dfd6d198ea037b4234f8a5290a9ea1f
+source_job_id: operations-administrator-boa-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-administrator-boa-trust
+---
+
+---
+action:
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B27 7XY | £24,724.00 - £30,571.00 Annually (Actual) | School Administrator with Cover Responsibilities
 employer: Archbishop Ilsley Catholic School
 closing_date: 2026-12-16T17:00:00+00:00
@@ -2459,17 +2468,6 @@ reason: Possible JobG8 duplicate requires review
 factual_fingerprint: ad842329ec8848b7053b3f447fbae8476cda6fdbf678343cdc6a42de9a70018a
 source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
----
-
----
-action:
-POSS | West Midlands - Birmingham & Solihull | Birmingham, B4 7QD | £28,607.00 - £31,014.00 Annually (FTE) Full Time (37.5 hours per week) will be considered for the right candidate. | Operations Administrator
-employer: Boa Trust
-closing_date: 2027-01-08T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: 8f000fc7be3f64d1cb6fae3f8d0b60966dfd6d198ea037b4234f8a5290a9ea1f
-source_job_id: operations-administrator-boa-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-administrator-boa-trust
 ---
 
 ---

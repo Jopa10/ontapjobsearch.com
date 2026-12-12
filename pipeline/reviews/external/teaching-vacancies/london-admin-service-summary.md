@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-11
+review_date: 2026-12-12
 review_fingerprint: f4d59278ce9a8c41fb363d5ab4f86dfe23784161a265296fe7eca598590a6abe
-routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
+routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE

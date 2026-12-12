@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-11
-review_fingerprint: 5496ee4083f01c35dcfe6c940ca8c6e743782844deaad1a261b6f17cded00f6f
-routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
+review_date: 2026-12-12
+review_fingerprint: 3596a443a48b43760aa93d467d13064fcf713ed6962204a98f2f30ae3bd054f5
+routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -88,8 +88,8 @@ action:
 POSS | Cambridgeshire | Peterborough, East of England, PE7 8HR | £19,985.00 - £22,406.00 Annually (Actual) Grade 7 (£29,541 to £33,119 FTE) | SEN Administration Assistant
 employer: Hampton Gardens Secondary School
 closing_date: 2027-01-04T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
 factual_fingerprint: e326fed4c3168d0c4d241d03fd3b8472f058f2e23765dedbc035e851323a5458

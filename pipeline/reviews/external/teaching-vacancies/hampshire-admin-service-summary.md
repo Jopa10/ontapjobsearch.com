@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-11
-review_fingerprint: 081e34754f540c746d928c38561fee6abdef5df140b2f698d8b717d1d67310e5
-routing_manifest_sha256: 73db74247404a027f1f74f41d8c68ad12316f71eb40441289dfda9ddfdeb308f
+review_date: 2026-12-12
+review_fingerprint: e349b37162d5e248d1553a10642f2f43110c06cb4256edd3edf96eed5ce4b277
+routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,27 +14,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 11
-- Selected: 5
-- POSS awaiting decision: 0
+- Selected: 4
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 6
 
 ## SELECTED
-
----
-action: 
-SELECTED | Hampshire | Bordon, South East, GU35 0JB | £13,328.80 Annually (Actual) | Admin Assistant
-employer: Bordon Infant School
-closing_date: 2027-01-02T23:59:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9afe7010
-source: Teaching Vacancies
-source_job_id: admin-assistant-bordon-infant-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
----
 
 ---
 action: 
@@ -98,7 +83,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-robert-m
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Hampshire | Bordon, South East, GU35 0JB | £13,328.80 Annually (Actual) | Admin Assistant
+employer: Bordon Infant School
+closing_date: 2027-01-02T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9afe7010
+source: Teaching Vacancies
+source_job_id: admin-assistant-bordon-infant-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
+---
 
 ## EXCLUDED BY REVIEW
 
