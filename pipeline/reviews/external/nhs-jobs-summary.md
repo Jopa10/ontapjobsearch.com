@@ -2,11 +2,11 @@
 
 review_date: 2026-12-13
 
-- Open Administrative & Clerical rows reviewed: 2062
-- Auto/remembered selected: 318
-- Selected HC Tier A: 164
+- Open Administrative & Clerical rows reviewed: 2060
+- Auto/remembered selected: 319
+- Selected HC Tier A: 165
 - Selected HC Tier B: 154
-- POSS awaiting decision: 1612
+- POSS awaiting decision: 1609
 - Excluded: 0
 - HARD_PASS: 132
 
@@ -2834,18 +2834,6 @@ factual_fingerprint: 877b02dcaa0dea26bf2987c78400cc1f74091a6a9c1cf06938323afe0e0
 
 ---
 action:
-POSS | NHS Jobs | Lancashire - East | Burnley, BB10 2PQ | £28392.00 to £31157.00 | Deputy Breast Service Administration & Data Manager
-source_job_id: 5781543
-title: Deputy Breast Service Administration & Data Manager
-employer: East Lancashire Hospitals NHS Trust
-region: Lancashire - East
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9435-26-00056
-factual_fingerprint: 87a95bf27d2ef79a60e3ad25de916698b932eed8e23e841e9fbd6337a7989c9a
----
-
----
-action:
 POSS | NHS Jobs | Nottinghamshire | Sutton-in-Ashfield, NG17 4JL | £25760.00 to £27476.00 | Waiting List Co-ordinator - Womens & Childrens
 source_job_id: 5780474
 title: Waiting List Co-ordinator - Womens & Childrens
@@ -3670,18 +3658,6 @@ region: Merseyside - Liverpool
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9287-26-00142
 factual_fingerprint: 8f52be5ad487dd1515dfc1d3ff2165c684955dec6fed2add415d8c3f8e531f0d
----
-
----
-action:
-POSS | NHS Jobs | — | Chelsea, SW3 6JJ | £38488.00 to £46852.00 | Imaging Support Manager
-source_job_id: 5782366
-title: Imaging Support Manager
-employer: The Royal Marsden NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9282-26-00081
-factual_fingerprint: d42cb939bc0a6bda4312aae8b4590edbb8612814a87780d5d40e35f15ede48f1
 ---
 
 ---
@@ -8842,18 +8818,6 @@ region: Leicestershire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2936-26-00000
 factual_fingerprint: e205342571f43129585d8bd0fb8b3329d785c6b69df88390fc9c774f2a11dbe1
----
-
----
-action:
-POSS | NHS Jobs | Hertfordshire | Watford, WD18 0HB | £27106.00 to £28850.00 | Band 3 - Medical Support Secretary, ENT (Ear, Nose and Throat)
-source_job_id: 5774541
-title: Band 3 - Medical Support Secretary, ENT (Ear, Nose and Throat)
-employer: West Hertfordshire Teaching Hospitals NHS Trust
-region: Hertfordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9360-26-00037
-factual_fingerprint: fc0ed49de81cf69178b3840c7b73346e89e8aa14e2efb84c36ed6d639c1c1714
 ---
 
 ---

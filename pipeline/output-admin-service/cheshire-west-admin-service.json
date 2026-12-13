@@ -300,28 +300,28 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "108423573",
-    "title": "People & Culture Coordinator",
-    "company": "ADAPTABLE RECRUITMENT LTD - Agency - Permanent",
+    "job_id": "2626488",
+    "title": "Temporary Accounts Assistant",
+    "company": "NC Associates - Agency - Permanent",
     "location": "Chester",
     "region": "Cheshire - West",
     "country": "UK",
     "category": "Admin/Service – Office Support",
     "employment_type": "Permanent",
-    "salary_min": "30000",
-    "salary_max": "30000",
-    "salary_text": "£30000 per year",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£14.50 Per Hour",
     "posted_date": "",
-    "description": "People & Culture Coordinator\n\nLocation: Chester\nSalary: Up to £30,000\nJob Type: Permanent, Full-Time, On-site\n\nAccountable Recruitment are delighted to be supporting a growing organisation in Chester as they seek to appoint a People & Culture Coordinator to join their HR team click apply for full job details",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?eW9k8KgTdhPjTlFfvbMZpMBw0XgpmUYCj",
+    "description": "Finance Assistant / £14.50 Per Hour / Chester / Temp to Perm Opportunity / Free Parking / Flexible Working Hours / Hybrid Working Potential\n\nFinance Assistant Benefits\n- £14.50 per hour\n- Free Parking\n- Flexible Start and Finish Times\n- Potential for Hybrid Working Following Initial Training\n\nNC Associates are working in partnership with an established organisation based in Chester who are looking to recruit a Finance Assistant to support the Senior Finance Assistant with the smooth running of the day-to-day finance function.\n\nThe Finance Assistant will be involved in a wide range of transactional finance duties, supporting the processing of daily income and payments, purchase and sales ledger, reconciliations and month-end activities. This is a varied, hands-on role within a busy finance team and would suit someone who is organised, proactive and able to manage a varied workload.\n\nFinance Assistant Duties and Responsibilities\n\nProcessing daily income, including SagePay transactions and petty cash.\n\nRaising and recording payments, deposits and refunds on the relevant systems.\n\nManaging day-to-day finance queries and shared and personal inboxes.\n\nProcessing staff expenses and company credit card transactions.\n\nCompleting bank, nominal and ledger reconciliations across multiple accounts.\n\nAssisting with the control of suspense and prepayment accounts.\n\nManaging supplier and customer queries, including purchase and sales ledger calls.\n\nProcessing sales ledger and purchase ledger invoices.\n\nAssisting with credit control, supplier reconciliations and the management of PCNs.\n\nMaintaining accurate ledgers and supporting the day-to-day control and cleansing of Sage.\n\nPosting journals and working through month-end task lists.\n\nProcessing direct debits, sending remittance advice and dealing with related queries.\n\nCarrying out system reconciliations to ensure accuracy.\n\nProviding general administrative support and assisting the wider Finance team when required.\n\nFinance Assistant Experience Required\n\nA minimum of one year's experience working within a finance role.\n\nExperience using accounting software, ideally Sage, with the ability to adapt to new systems.\n\nGood working knowledge of Microsoft Excel and Word.\n\nExperience handling high volumes of data entry whilst working to deadlines.\n\nConfident communicating with suppliers, customers and other third-party contacts.\n\nA proactive and self-motivated approach to workload and task completion.\n\nAbility to work effectively both independently and as part of a team.\n\nThis is a great opportunity to join an established business in a varied finance role, offering flexible working hours and the potential to move towards hybrid working once initial training has been completed. The position is initially temporary with the opportunity to become permanent. Please apply for immediate consideration email\n\nWe are committed to diversity and inclusion. We welcome all applicants of identity, personal characteristics, or background.",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?wcSLro6HHF4bat7YGvcPmgPJrtxFoj1Fm",
     "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "ADAPTABLE RECRUITMENT LTD",
+    "working_arrangement": "hybrid",
+    "working_arrangement_text": "Hybrid working",
+    "working_arrangement_evidence": "Temporary Accounts Assistant Finance Assistant / £14.50 Per Hour / Chester / Temp to Perm Opportunity / Free Parking / Flexible Working Hours / Hybrid Working Potential Finance Assistant Benefits - £14.50 per hour - Free Parking - Flexible Start and Finish Times - Potential for Hybrid Working Following Initial Training NC Associates are working in partnership with an established organisation based in Chester who are looking to recruit a Finance Assistant to support the Senior Finance Assistant with the smooth running of the day-to-day finance function.",
+    "advertiser_name": "NC Associates",
     "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
+    "work_pattern": "Not Specified",
+    "salary_period": "Hourly",
     "posted_date_basis": ""
   },
   {
@@ -415,7 +415,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9210-26-00027",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9210-26-00027",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5779139",
@@ -433,7 +437,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9373-26-00053",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9373-26-00053",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5763053",
@@ -451,6 +459,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9373-26-00024",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9373-26-00024",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
