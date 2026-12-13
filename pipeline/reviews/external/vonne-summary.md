@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-12-12
-review_fingerprint: a62dfbc2d15cb41f8ca744212c572ba5a5cce99e1cbdb018ffab368b3278f417
+review_date: 2026-12-13
+review_fingerprint: 3e0f4b960d34a6bfea20965f20129d7d5bf54c53111492024a51f40a994cd867
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,9 +10,9 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-12T22:37:04+00:00
+Run generated: 2026-12-13T22:06:24+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 1021
+JobG8 comparison rows: 1047
 Approved NEJobs comparison rows: 0
 
 ## Funnel
@@ -22,14 +22,14 @@ Approved NEJobs comparison rows: 0
 - Detail failures/listing fallbacks: 0
 - Obvious hard passes not detail-fetched: 12
 - Tees Valley explicitly excluded: 0
-- Outside or unmapped geography excluded: 1
+- Outside or unmapped geography excluded: 2
 - Generic/derived geography rows requiring review: 1
-- Retained target candidates: 14
+- Retained target candidates: 13
 
 ## Outcomes
 - HC: 0
 - POSS: 5
-- HARD_PASS: 9
+- HARD_PASS: 8
 - Final selected after remembered/manual actions: 0
 - Final POSS awaiting decision: 5
 - Manually excluded: 0
@@ -117,7 +117,6 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173853
 - [Community Debt Adviser - Money Advice Team](https://www.vonne.org.uk/vonne-jobs-details?cid=173840) — insufficient service-admin evidence.
 - [English Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173859) — insufficient service-admin evidence.
 - [Head of Advice Services (Legal and Regulated)](https://www.vonne.org.uk/vonne-jobs-details?cid=173844) — out-of-scope VONNE occupation.
-- [Head of Finance, Governance & Resources](https://www.vonne.org.uk/vonne-jobs-details?cid=173512) — out-of-scope VONNE occupation.
 - [Inclusion Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173847) — out-of-scope VONNE occupation.
 - [Individual Giving Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173850) — out-of-scope VONNE occupation.
 - [Maths Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173858) — insufficient service-admin evidence.
