@@ -1,0 +1,29 @@
+name: JobG8 encoding regression
+on:
+  push:
+    branches: [fix/jobg8-mixed-encoding]
+    paths:
+      - pipeline/scripts/service_admin_pipeline_core.py
+      - pipeline/tests/test_jobg8_encoding_repair.py
+      - .github/workflows/jobg8-encoding-regression.yml
+  pull_request:
+    paths:
+      - pipeline/scripts/service_admin_pipeline_core.py
+      - pipeline/tests/test_jobg8_encoding_repair.py
+permissions:
+  contents: read
+jobs:
+  targeted:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas openpyxl
+      - name: Test mixed Unicode, incomplete fragments and existing salary rules
+        working-directory: pipeline
+        run: python -m unittest tests.test_jobg8_encoding_repair tests.test_salary_policy_families tests.test_jobg8_cross_family_salary_review tests.test_jobg8_daily_cycle -v

@@ -454,6 +454,35 @@ REVIEW_CONTEXT_DEPENDENT_TITLES: set[str] = set()
 
 
 
+# Decode intact UTF-8 punctuation fragments within otherwise valid Unicode.
+# Whole-string conversion fails when an advert mixes correct Unicode and
+# misdecoded Windows-1252/Latin-1 characters.
+_UTF8_CONTINUATION_CHARS = "".join(chr(i) for i in range(0x80, 0xC0)) + "".join(
+    bytes([i]).decode("cp1252", errors="ignore") for i in range(0x80, 0xC0)
+)
+_UTF8_PUNCTUATION_FRAGMENT = re.compile(
+    r"â[" + re.escape(_UTF8_CONTINUATION_CHARS) + r"]{2}"
+)
+
+
+def repair_utf8_punctuation_fragments(text: str) -> str:
+    def decode(match: re.Match[str]) -> str:
+        fragment = match.group()
+        try:
+            raw = bytes(
+                ord(char) if 0x80 <= ord(char) <= 0xBF else char.encode("cp1252")[0]
+                for char in fragment
+            )
+            repaired = raw.decode("utf-8", errors="strict")
+        except (UnicodeEncodeError, UnicodeDecodeError, ValueError, IndexError):
+            return fragment
+        # Only recover the actual Unicode punctuation/symbol/format codepoint
+        # represented by the bytes. Never guess a missing byte.
+        return repaired if len(repaired) == 1 else fragment
+
+    return _UTF8_PUNCTUATION_FRAGMENT.sub(decode, text)
+
+
 def fix_encoding(value: Any) -> Any:
     """
     Repair common mojibake from UTF-8 text misread as Windows/Latin-1.
@@ -482,6 +511,8 @@ def fix_encoding(value: Any) -> Any:
                     text = repaired
             except (UnicodeEncodeError, UnicodeDecodeError):
                 pass
+
+    text = repair_utf8_punctuation_fragments(text)
 
     replacements = {
         "Â£": "£",
@@ -3220,7 +3251,14 @@ def write_outputs(
         if remaining:
             raise SystemExit(
                 "STOP: encoding garbage still present in JSON payload for "
-                f"{region}: {', '.join(remaining)}"
+                f"{region}: {', '.join(remaining)}; "
+                "affected job IDs/fields: " + repr([
+                    (item.get("job_id"), [key for key, value in item.items()
+                        if isinstance(value, str) and any(marker in value for marker in remaining)])
+                    for item in payload
+                    if any(isinstance(value, str) and any(marker in value for marker in remaining)
+                           for value in item.values())
+                ][:20])
             )
 
         with path.open("w", encoding="utf-8") as f:
