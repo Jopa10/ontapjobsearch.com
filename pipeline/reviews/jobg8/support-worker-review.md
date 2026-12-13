@@ -1,6 +1,6 @@
 # Support-worker manual review
 
-feed_date: 2026-12-12
+feed_date: 2026-12-13
 
 Edit only the `action:` line in each block:
 
@@ -189,12 +189,6 @@ job_id: 23643_225836885
 
 ---
 action:
-SELECTED | North East - Tyneside, Wearside & Northumberland | Bedlington | £13.45 per hour | Care Assistant - Care Home
-job_id: 23643_225860635
----
-
----
-action:
 SELECTED | North East - Tyneside, Wearside & Northumberland | Blyth | £12.85 - £14.2 per hour | Support Worker Young People
 job_id: 23643_225864345
 ---
@@ -315,14 +309,8 @@ job_id: 23643_224666062
 
 ---
 action:
-SELECTED | North East - Tyneside, Wearside & Northumberland | Ashington | £12.5 - £13.5 per hour | Residential Support Worker
-job_id: 23643_220177999
----
-
----
-action:
-SELECTED | North East - Tyneside, Wearside & Northumberland | Alnwick | £30000 - £40000 per year (training + Progression) | Personal Assistant (Financial Services)
-job_id: 23643_225834728
+SELECTED | North East - Tyneside, Wearside & Northumberland | Washington | £26,227.50 per annum | Care Assistant
+job_id: 2632011
 ---
 
 ## NORTH EAST - COUNTY DURHAM & DARLINGTON/HARTLEPOOL — SELECTED
@@ -372,6 +360,12 @@ job_id: 23643_225874331
 ---
 
 ## NORTH EAST - COUNTY DURHAM & DARLINGTON/HARTLEPOOL — POSSIBLES
+
+---
+action:
+POSS - NE - Co Durham & Dar/Htlpl | North East - County Durham & Darlington/Hartlepool | Darlington | £12.85 per hour | Female Support Worker (Driver)
+job_id: 108450439
+---
 
 ---
 action:
@@ -545,12 +539,6 @@ job_id: 23643_225908094
 
 ---
 action:
-SELECTED | Sussex | Sussex | £15.79 per hour | Night Care Assistant
-job_id: 23643_225909026
----
-
----
-action:
 SELECTED | Sussex | Battle | £17 - £17.5 per hour | Care Assistant - Complex Care
 job_id: 23643_225911456
 ---
@@ -621,12 +609,6 @@ SELECTED | Sussex | Worthing | £13.5 - £15 per hour | Healthcare Assistant
 job_id: 23643_225928163
 ---
 
----
-action:
-SELECTED | Sussex | Sussex | £12.85 - £18.4 per hour (Holiday Pay) | Healthcare Asst/ Support Worker Selsey
-job_id: 23643_225834909
----
-
 ## SUSSEX — POSSIBLES
 
 _No jobs in this group._
@@ -649,6 +631,18 @@ job_id: 108450367
 action:
 SELECTED | Cumbria - South | Kirkby Stephen | £ | Childrens Residential Support Worker
 job_id: 108450370
+---
+
+---
+action:
+SELECTED | Cumbria - South | Barrow-in-furness | £12.85 per hour | Community Support Worker
+job_id: 108411740
+---
+
+---
+action:
+SELECTED | Cumbria - South | Barrow-in-furness | £12.85 per hour (plus rolled up holiday pay) | Relief Support Worker
+job_id: 108411734
 ---
 
 ## CUMBRIA SOUTH — POSSIBLES
@@ -843,12 +837,6 @@ job_id: 23643_225913983
 
 ---
 action:
-SELECTED | Hampshire | Waterlooville | £12.71 per hour | Care Assistant
-job_id: 2585902
----
-
----
-action:
 SELECTED | Hampshire | Southampton | £13.5 - £14.5 per hour | Support Worker
 job_id: 23643_225914861
 ---
@@ -891,47 +879,29 @@ job_id: 23643_225921487
 
 ---
 action:
-SELECTED | Hampshire | Cosham | £12.85 - £18.4 per hour (Holiday Pay) | Health Asst/Support Worker Portchester
-job_id: 23643_225834671
+SELECTED | Hampshire | Waterlooville | £12.71 per hour | Care Assistant
+job_id: 2624745
 ---
 
 ---
 action:
-SELECTED | Hampshire | Havant | £12.85 - £18.4 per hour (Holiday Pay and SSP) | Healthcare Asst/Support Worker
-job_id: 23643_225834359
+SELECTED | Hampshire | Winchester | £13 - £13.15 per hour | Specialist Care Support Worker
+job_id: 108454840
 ---
 
 ---
 action:
-SELECTED | Hampshire | Emsworth | £12.85 - £18.4 per hour (Holiday Pay) | Healthcare Asst/Support worker Emsworth
-job_id: 23643_225834773
----
-
----
-action:
-SELECTED | Hampshire | Hampshire | £12.85 - £18.4 per hour (Holiday Pay and SSP) | Healthcare Asst/Support Worker Worthing
-job_id: 23643_225833719
----
-
----
-action:
-SELECTED | Hampshire | Cosham | £12.85 - £18.4 per hour (Holiday Pay) | Healthcare Asst/Support Worker Cosham
-job_id: 23643_225834609
----
-
----
-action:
-SELECTED | Hampshire | Hampshire | £12.85 - £18.4 per hour (Holiday Pay and SSP) | Healthcare Asst/Support Worker Waterlooville
-job_id: 23643_225833894
----
-
----
-action:
-SELECTED | Hampshire | Aldershot | £90 - £105 per daily | ASD Support Worker
-job_id: 23643_225834424
+SELECTED | Hampshire | Totton | £13 - £13.15 per hour | Specialist Care Support Worker
+job_id: 108456310
 ---
 
 ## HAMPSHIRE — POSSIBLES
+
+---
+action:
+POSS - HAMPSHIRE | Hampshire | Southampton | £35564 per year | Youth Support Worker
+job_id: 23643_225199243
+---
 
 ---
 action:
@@ -1081,12 +1051,6 @@ job_id: 23643_225928682
 
 ---
 action:
-SELECTED | Berkshire | Slough | £90 - £110 per daily | Behavior Support Assistant - Slough
-job_id: 23643_225835800
----
-
----
-action:
 SELECTED | Berkshire | Slough | £90 - £100 per daily | Behaviour Support Worker - Slough
 job_id: 23643_225928684
 ---
@@ -1136,12 +1100,6 @@ job_id: 23643_225907896
 ---
 
 ## DORSET — SELECTED
-
----
-action:
-SELECTED | Dorset | Poole | £12.7 - £14.5 per hour | Residential Childcare Support Worker
-job_id: 108356418
----
 
 ---
 action:
@@ -1265,14 +1223,14 @@ job_id: 23643_225925170
 
 ---
 action:
-SELECTED | Dorset | Blandford Forum | £13.09 - £16.16 per hour | Twilight Care Assistant
-job_id: 108447428
+SELECTED | Dorset | Dorchester | £13.09 - £15.41 per hour (Competitive) | Care Assistant
+job_id: 108404938
 ---
 
 ---
 action:
-SELECTED | Dorset | Bournemouth | £105 - £140 per daily (negotiable) | Behaviour Support Assistant
-job_id: 23643_225833167
+SELECTED | Dorset | Bournemouth | £13 per hour | Support Worker - Days
+job_id: 23643_225549824
 ---
 
 ## DORSET — POSSIBLES
@@ -1577,12 +1535,6 @@ job_id: 23643_225871268
 
 ---
 action:
-SELECTED | Kent | Sevenoaks | £14.61 per hour | Care Assistant - Care Home
-job_id: 23643_225878141
----
-
----
-action:
 SELECTED | Kent | Sevenoaks | £14.8 per hour | Care Assistant - Bank - Care Home
 job_id: 23643_225854043
 ---
@@ -1687,12 +1639,6 @@ job_id: 23643_225924617
 action:
 SELECTED | Kent | Kent | £12.85 - £18.4 per hour (weekly pay) | Support worker
 job_id: 23643_225924613
----
-
----
-action:
-SELECTED | Kent | Chatham | £92.56 - £95 per daily | Behaviour Support Assistant
-job_id: 23643_225832870
 ---
 
 ---
@@ -2373,12 +2319,6 @@ job_id: 2613773
 
 ---
 action:
-SELECTED | London | London | £15 per hour | Bank Support Worker
-job_id: 2613756
----
-
----
-action:
 SELECTED | London | Hounslow | £12.71 - £14 per hour | Support Worker
 job_id: 23643_225927520
 ---
@@ -2403,26 +2343,8 @@ job_id: 23643_225927969
 
 ---
 action:
-SELECTED | London | City | £13.50 per hour | Residential Support Worker
-job_id: 23643_225835097
----
-
----
-action:
 SELECTED | London | City | £12.71 per hour (+ Holiday pay) | Healthcare Assistant
 job_id: 23643_225930311
----
-
----
-action:
-SELECTED | London | City | £12.71 - £14 per hour | Healthcare Assistant
-job_id: 23643_225835697
----
-
----
-action:
-SELECTED | London | London | £12.71 - £14 per hour | Healthcare Assistant
-job_id: 23643_225835654
 ---
 
 ---
@@ -2441,6 +2363,18 @@ job_id: 2622906
 action:
 SELECTED | London | London | £31,993.56 per annum | Specialist Support Worker -GMH Southwark
 job_id: 2622870
+---
+
+---
+action:
+SELECTED | London | London | £12.75 - £15 per hour | Support Worker
+job_id: 23643_225931116
+---
+
+---
+action:
+SELECTED | London | City | £14.5 per hour | Support Worker
+job_id: 23643_225784358
 ---
 
 ## LONDON — POSSIBLES
@@ -2497,12 +2431,6 @@ job_id: 23643_225882243
 action:
 POSS - LONDON | London | City | £20.45 per hour | Missing From Home Support Worker
 job_id: 23643_225850640
----
-
----
-action:
-POSS - LONDON | London | City | £17 - £19 per hour | Housing Support Worker
-job_id: 23643_225834777
 ---
 
 ---
@@ -2615,18 +2543,6 @@ job_id: 23643_225859359
 
 ---
 action:
-POSS - LONDON | London | Islington | £95 - £100 per daily | Learning Support Assistant
-job_id: 23643_225836607
----
-
----
-action:
-POSS - LONDON | London | Croydon | £100 - £110 per daily | Behaviour Support Worker
-job_id: 23643_225832926
----
-
----
-action:
 POSS - LONDON | London | Harrow | £105 - £140 per daily | Learning Support Assistant
 job_id: 23643_225900015
 ---
@@ -2681,20 +2597,8 @@ job_id: 23643_225925459
 
 ---
 action:
-POSS - LONDON | London | Brent | £105 - £140 per daily | Learning Support Assistant
-job_id: 23643_225833767
----
-
----
-action:
 POSS - LONDON | London | City Of Westminster | £95 - £110 per daily (Depending on experience) | Learning Support Assistant
 job_id: 23643_225927929
----
-
----
-action:
-POSS - LONDON | London | Barnet | £105 - £140 per daily | Learning Support Assistant
-job_id: 23643_225833715
 ---
 
 ## NOTTINGHAMSHIRE — SELECTED
@@ -2955,12 +2859,6 @@ job_id: 23643_225879517
 
 ---
 action:
-SELECTED | Surrey | Cranleigh | £32624 per year | Residential Childcare Support Worker
-job_id: 108372711
----
-
----
-action:
 SELECTED | Surrey | Chertsey | £25850 per year | Support Worker
 job_id: 23643_225880714
 ---
@@ -3039,12 +2937,6 @@ job_id: 2593642
 
 ---
 action:
-SELECTED | Surrey | Dorking | £14.20 - £14.30 per hour | Healthcare Assistant
-job_id: 2594163
----
-
----
-action:
 SELECTED | Surrey | Horley | £17 per hour | Support Worker
 job_id: 23643_225722624
 ---
@@ -3087,8 +2979,14 @@ job_id: 23643_225923606
 
 ---
 action:
-SELECTED | Surrey | Lingfield | £92 - £95 per daily | Classroom support worker
-job_id: 23643_225833112
+SELECTED | Surrey | Leatherhead | £15 per hour | Personal Care Assistant to a Young Sociology Graduate
+job_id: 108320861
+---
+
+---
+action:
+SELECTED | Surrey | Dorking | £14.20 - £14.30 per hour | Healthcare Assistant
+job_id: 2631426
 ---
 
 ## SURREY — POSSIBLES
@@ -3187,14 +3085,20 @@ job_id: 23643_225897842
 
 ---
 action:
-SELECTED | Wiltshire | Swindon | £20982 per year | Mental Health Support Worker
-job_id: 2591573
+SELECTED | Wiltshire | Trowbridge | £14.5 - £16.2 per hour | Support Worker
+job_id: 23643_222679858
 ---
 
 ---
 action:
-SELECTED | Wiltshire | Trowbridge | £14.5 - £16.2 per hour | Support Worker
-job_id: 23643_222679858
+SELECTED | Wiltshire | Swindon | £20982 per year | Mental Health Support Worker
+job_id: 2629706
+---
+
+---
+action:
+SELECTED | Wiltshire | Trowbridge | £13.5 per hour | Support Worker
+job_id: 23643_225836779
 ---
 
 ## WILTSHIRE — POSSIBLES
