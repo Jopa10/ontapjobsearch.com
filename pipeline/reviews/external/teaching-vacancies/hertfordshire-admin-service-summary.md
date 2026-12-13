@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-12-12
+review_date: 2026-12-13
 review_fingerprint: 3548a6d09ea5dbc60401b393ee1a602e154cabfe3ffba4882df0f78e24f635a8
-routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
+routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE

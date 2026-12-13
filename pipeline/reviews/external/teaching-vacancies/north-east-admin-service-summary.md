@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-12-12
+review_date: 2026-12-13
 review_fingerprint: 00097ddf3a4a5c094a96c7579bdd5ae9a4fa48dd6a359abc2762dc4c7ef6124c
-routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
+routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE

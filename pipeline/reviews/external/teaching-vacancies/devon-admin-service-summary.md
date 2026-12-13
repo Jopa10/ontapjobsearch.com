@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-12
+review_date: 2026-12-13
 review_fingerprint: ff7661df5e4fc988d5125b90aaa8e8c53e6dac65ee2c26c1f2a69b09bca1b51d
-routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
+routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 19
+- Records: 18
 - Selected: 5
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 10
 
 ## SELECTED
 
@@ -151,7 +151,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-6f08
 
 - [[261124A] Marketing & Events Coordinator](https://teaching-vacancies.service.gov.uk/jobs/261124a-marketing-events-coordinator) — Insufficient admin/service evidence.
 - [Administrator for Support Teams](https://teaching-vacancies.service.gov.uk/jobs/administrator-for-support-teams-the-ilfracombe-church-of-england-academy) — No usable numeric salary.
-- [Assistant SENDCo](https://teaching-vacancies.service.gov.uk/jobs/assistant-sendco-927cb995-c0f2-4a81-a3ad-7bd2e5cf473c) — Insufficient admin/service evidence.
 - [Cover Supervisor](https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-67779956-2535-4646-92e2-ef6bf563a877) — No usable numeric salary.
 - [Events & Lettings Officer (weekends)](https://teaching-vacancies.service.gov.uk/jobs/events-lettings-officer-weekends) — No usable numeric salary.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-ivy-education-trust-teignmouth-not-recorded) — Insufficient admin/service evidence.

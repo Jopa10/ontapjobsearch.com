@@ -12,14 +12,14 @@ Edit only the `action:` line in each unresolved block:
 
 ## TOTALS
 
-- All routed roles: **565**
-- REVIEW NOW (LIVE regions): **545**
-- EDITABLE NOW (no remembered action): **545**
+- All routed roles: **562**
+- REVIEW NOW (LIVE regions): **543**
+- EDITABLE NOW (no remembered action): **543**
 - REMEMBERED / RESOLVED: **0**
-- DEFERRED - REGION NOT LIVE: **20**
-- SELECTED: **181**
-- POSS: **77**
-- HARD PASS / EXCLUDED: **287**
+- DEFERRED - REGION NOT LIVE: **19**
+- SELECTED: **183**
+- POSS: **75**
+- HARD PASS / EXCLUDED: **285**
 
 ## BEDFORDSHIRE — SELECTED
 
@@ -2240,6 +2240,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-fernh
 
 ---
 action:
+SELECTED | Surrey | Camberley, South East, GU16 9RE | £25,879.00 Annually (FTE) £13,915 pro rata | Administration Assistant
+employer: Ravenscote Junior School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administration assistant
+factual_fingerprint: d1c2dcdc1d9baa4e2cf7295a587b85242f3c6605764b3d0942f881a51cfa7efd
+source_job_id: administration-assistant-ravenscote-junior-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ravenscote-junior-school
+---
+
+---
+action:
 SELECTED | Surrey | Farnham, South East, GU9 8UG | £28,122.00 - £32,375.00 per annum FTE | Attendance Officer
 employer: Weydon School
 closing_date: 2027-01-04T09:00:00+00:00
@@ -2271,18 +2282,18 @@ source_job_id: receptionist-office-administrator-bramley-cofe-infant-school-and-
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-office-administrator-bramley-cofe-infant-school-and-nursery-guildford-surrey
 ---
 
-## SURREY — POSSIBLES
-
 ---
 action:
-POSS | Surrey | Camberley, South East, GU16 9RE | £25,879.00 Annually (FTE) £13,915 pro rata | Administration Assistant
-employer: Ravenscote Junior School
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: d1c2dcdc1d9baa4e2cf7295a587b85242f3c6605764b3d0942f881a51cfa7efd
-source_job_id: administration-assistant-ravenscote-junior-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ravenscote-junior-school
+SELECTED | Surrey | Godalming, South East, GU8 4DX | S3, scale points 20.1 – 23, depending on experience. FTE: £29,583 - £31,491; Actual: £24,628.23 - £26,216.66 | SEN Administrator
+employer: St Dominic's School
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: 4ef01ac6d69fb13aa42cefb06eb9f53356e8ec38a608bfe9ea5fffd748af60e5
+source_job_id: sen-administrator-0871bbd1-3a74-4a0f-9351-7608ada7c634
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administrator-0871bbd1-3a74-4a0f-9351-7608ada7c634
 ---
+
+## SURREY — POSSIBLES
 
 ---
 action:
@@ -2293,17 +2304,6 @@ reason: Possible JobG8 duplicate requires review
 factual_fingerprint: bd9d5b1e9ea68c972fa1f8c51a5df8bd413df1a1207e740471be785744158656
 source_job_id: receptionist-st-dominic-s-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-dominic-s-school
----
-
----
-action:
-POSS | Surrey | Godalming, South East, GU8 4DX | S3, scale points 20.1 – 23, depending on experience. FTE: £29,583 - £31,491; Actual: £24,628.23 - £26,216.66 | SEN Administrator
-employer: St Dominic's School
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: 4ef01ac6d69fb13aa42cefb06eb9f53356e8ec38a608bfe9ea5fffd748af60e5
-source_job_id: sen-administrator-0871bbd1-3a74-4a0f-9351-7608ada7c634
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administrator-0871bbd1-3a74-4a0f-9351-7608ada7c634
 ---
 
 ---
@@ -3121,7 +3121,7 @@ These roles remain visible in the CSV but are not individually marked until the 
 |---|---:|---:|---:|---:|
 | East Midlands / admin_service | 3 | 1 | 0 | 2 |
 | Merseyside - Sefton / admin_service | 3 | 0 | 0 | 3 |
-| North East - Tees Valley / admin_service | 4 | 1 | 0 | 3 |
+| North East - Tees Valley / admin_service | 3 | 0 | 0 | 3 |
 | South West / admin_service | 4 | 1 | 0 | 3 |
 | Wales South -gwent / admin_service | 2 | 1 | 0 | 1 |
 | West Midlands / admin_service | 3 | 2 | 0 | 1 |

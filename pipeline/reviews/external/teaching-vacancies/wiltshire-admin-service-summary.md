@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-12
+review_date: 2026-12-13
 review_fingerprint: ff34ebd7a8d8037319f05fde100d0e49eb01fa6d893d4ede0c1dec57613bcf57
-routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
+routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE

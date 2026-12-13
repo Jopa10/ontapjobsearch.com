@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-12
-review_fingerprint: f4879a19cf828931b1a11bda06fee9aee11432a43353ddcf819ca9c26a58bce7
-routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
+review_date: 2026-12-13
+review_fingerprint: c5a242e5371236effaac4a732d55e668e01e72b4ea040905e0303aa60b61a461
+routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 15
-- Selected: 5
-- POSS awaiting decision: 4
+- Selected: 7
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 6
 
@@ -49,6 +49,21 @@ factual_fingerprint: d66d36a92ec8ae78ec73ca42678c9b23d87ca8757852382f20bcfd8ed10
 source: Teaching Vacancies
 source_job_id: admin-assistant-fernhurst-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-fernhurst-primary-school
+---
+
+---
+action: 
+SELECTED | Surrey | Camberley, South East, GU16 9RE | £25,879.00 Annually (FTE) £13,915 pro rata | Administration Assistant
+employer: Ravenscote Junior School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: d1c2dcdc1d9baa4e2cf7295a587b85242f3c6605764b3d0942f881a51cfa7efd
+source: Teaching Vacancies
+source_job_id: administration-assistant-ravenscote-junior-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ravenscote-junior-school
 ---
 
 ---
@@ -96,22 +111,22 @@ source_job_id: receptionist-office-administrator-bramley-cofe-infant-school-and-
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-office-administrator-bramley-cofe-infant-school-and-nursery-guildford-surrey
 ---
 
-## POSS — choose SELECT or EXCLUDE
-
 ---
 action: 
-POSS | Surrey | Camberley, South East, GU16 9RE | £25,879.00 Annually (FTE) £13,915 pro rata | Administration Assistant
-employer: Ravenscote Junior School
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
+SELECTED | Surrey | Godalming, South East, GU8 4DX | S3, scale points 20.1 – 23, depending on experience. FTE: £29,583 - £31,491; Actual: £24,628.23 - £26,216.66 | SEN Administrator
+employer: St Dominic's School
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: d1c2dcdc1d9baa4e2cf7295a587b85242f3c6605764b3d0942f881a51cfa7efd
+factual_fingerprint: 4ef01ac6d69fb13aa42cefb06eb9f53356e8ec38a608bfe9ea5fffd748af60e5
 source: Teaching Vacancies
-source_job_id: administration-assistant-ravenscote-junior-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ravenscote-junior-school
+source_job_id: sen-administrator-0871bbd1-3a74-4a0f-9351-7608ada7c634
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administrator-0871bbd1-3a74-4a0f-9351-7608ada7c634
 ---
+
+## POSS — choose SELECT or EXCLUDE
 
 ---
 action: 
@@ -126,21 +141,6 @@ factual_fingerprint: bd9d5b1e9ea68c972fa1f8c51a5df8bd413df1a1207e740471be7857441
 source: Teaching Vacancies
 source_job_id: receptionist-st-dominic-s-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-dominic-s-school
----
-
----
-action: 
-POSS | Surrey | Godalming, South East, GU8 4DX | S3, scale points 20.1 – 23, depending on experience. FTE: £29,583 - £31,491; Actual: £24,628.23 - £26,216.66 | SEN Administrator
-employer: St Dominic's School
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 4ef01ac6d69fb13aa42cefb06eb9f53356e8ec38a608bfe9ea5fffd748af60e5
-source: Teaching Vacancies
-source_job_id: sen-administrator-0871bbd1-3a74-4a0f-9351-7608ada7c634
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administrator-0871bbd1-3a74-4a0f-9351-7608ada7c634
 ---
 
 ---
@@ -165,7 +165,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-adminstrator-sun
 ## HARD_PASS
 
 - [Annual Review Lead](https://teaching-vacancies.service.gov.uk/jobs/annual-review-lead-limpsfield-grange-school) — Excluded senior/management title.
-- [Head](https://teaching-vacancies.service.gov.uk/jobs/head-east-surrey-college) — Excluded senior/management title.
+- [Head of People (Human Resources)](https://teaching-vacancies.service.gov.uk/jobs/head-of-people-human-resources) — Excluded senior/management title.
 - [HR Project Lead](https://teaching-vacancies.service.gov.uk/jobs/hr-project-lead-inclusive-education-trust) — Excluded senior/management title.
 - [Human Resources Advisor](https://teaching-vacancies.service.gov.uk/jobs/human-resources-advisor-royal-alexandra-and-albert-school) — No usable numeric salary.
 - [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-south-farnham-educational-trust) — Excluded senior/management title.

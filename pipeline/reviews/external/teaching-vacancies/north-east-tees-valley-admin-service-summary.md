@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East - Tees Valley
 
-review_date: 2026-12-12
-review_fingerprint: 634769ec269bd656cfca1e5aa7582ae481c5b11756326105224a6625bb1cabeb
-routing_manifest_sha256: 999ab658db03ed91d67f72dafa3fc3c9eb91980e4a9ef1bd778dbd6469d0da62
+review_date: 2026-12-13
+review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
 ontap_region: North East - Tees Valley
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,28 +13,15 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 1
+- Records: 3
+- Selected: 0
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
 
 ## SELECTED
 
----
-action: 
-SELECTED | North East - Tees Valley | Middlesbrough, North East, TS1 2AD | £22,680 to £23,040 | School Administrator - Attedance Assistant
-employer: Outwood Academy Riverside
-closing_date: 2026-12-13T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: UNREGISTERED
-migration_status: 
-factual_fingerprint: 12e8ab0bc1f901ee936884f05ce010e74770487d4e7edcc384ac7fd3ed82c5b7
-source: Teaching Vacancies
-source_job_id: school-administrator-attedance-assistant
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-attedance-assistant
----
+- None.
 
 ## POSS — choose SELECT or EXCLUDE
 
