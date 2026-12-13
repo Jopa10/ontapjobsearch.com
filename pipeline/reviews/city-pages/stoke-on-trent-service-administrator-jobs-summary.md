@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 80
+- automatic review: 81
 - automatic exclude: 0
 - effective include: 4
-- effective review: 80
+- effective review: 81
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225840432
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (80)
+## REVIEW (81)
 
 ---
 action: 
@@ -467,6 +467,18 @@ company: Coburg Banks Limited - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225918088
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Digital Marketing Executive
+company: Coburg Banks Limited - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2631707
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

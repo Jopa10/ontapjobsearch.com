@@ -226,7 +226,7 @@ title: HR-Training Administrator
 company: Pfeifer Drako LTD - Agency - Permanent
 location: Crewe
 source: JobG8
-job_id: jobg8-2593497
+job_id: jobg8-2630750
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

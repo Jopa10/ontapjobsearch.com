@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 21
+- Effective included jobs: 19
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
-- automatic review: 2
+- automatic include: 19
+- automatic review: 0
 - automatic exclude: 0
-- effective include: 21
-- effective review: 2
+- effective include: 19
+- effective review: 0
 - effective exclude: 0
 
-## INCLUDE (21)
+## INCLUDE (19)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Yolk Recruitment - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225906290
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant (Hybrid)
-company: Yolk Recruitment Ltd - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-2588492
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -164,7 +152,7 @@ title: Executive Assistant
 company: Corestone Talent - Agency - Permanent
 location: Cardiff
 source: JobG8
-job_id: jobg8-2585934
+job_id: jobg8-2624801
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -232,18 +220,6 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Practice Bookkeeper
-company: Bowen Eldridge Recruitment - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-108165955
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: School Administrator / Office Assistant - Primary Schools
 company: Aspire People - Agency - Temporary
 location: Cardiff
@@ -276,30 +252,6 @@ job_id: jobg8-23643_225929171
 reason: Approved conservative Cardiff launch catchment.
 ---
 
-## REVIEW (2)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Môrwell Talent Solutions - Agency - Permanent
-location: South Glamorgan
-source: JobG8
-job_id: jobg8-2458213
-reason: No approved Cardiff catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Billing Clerk
-company: Robert Half - Agency - Permanent
-location: South Glamorgan
-source: JobG8
-job_id: jobg8-2591544
-reason: No approved Cardiff catchment rule matched; local review required.
----
+## REVIEW (0)
 
 ## EXCLUDE (0)

@@ -4,7 +4,7 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
+- automatic include: 18
 - automatic review: 14
 - automatic exclude: 41
-- effective include: 17
+- effective include: 18
 - effective review: 14
 - effective exclude: 41
 
-## INCLUDE (17)
+## INCLUDE (18)
 
 ---
 action: 
@@ -153,6 +153,18 @@ company: Edwards & Pearce - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225927825
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Administrator
+company: Elevation Recruitment Group - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-2627963
 reason: Approved Doncaster catchment.
 ---
 
@@ -432,7 +444,7 @@ title: Accounts Assistant
 company: Elevation Recruitment Group - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2591657
+job_id: jobg8-2629802
 reason: Separate employment market.
 ---
 

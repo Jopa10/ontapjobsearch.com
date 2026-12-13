@@ -4,7 +4,7 @@
 - Live route: `/bath/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 4
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 76
+- automatic include: 4
+- automatic review: 73
 - automatic exclude: 0
-- effective include: 5
-- effective review: 76
+- effective include: 4
+- effective review: 73
 - effective exclude: 0
 
-## INCLUDE (5)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Red Recruitment - Agency - Temporary
-location: Bath
-source: JobG8
-job_id: jobg8-23643_225835454
-reason: Exact approved Bath workplace.
----
+## INCLUDE (4)
 
 ---
 action: 
@@ -84,7 +72,7 @@ job_id: jobg8-23643_225909310
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (76)
+## REVIEW (73)
 
 ---
 action: 
@@ -454,7 +442,7 @@ title: Finance Administrator
 company: Reed - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2587378
+job_id: jobg8-2625548
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -527,18 +515,6 @@ company: Citizens Advice Bristol - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225883761
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: GP Receptionist
-company: Portishead Medical Group
-location: Bristol, BS20 6AQ
-source: NHS Jobs
-job_id: nhs-5725850
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -646,7 +622,7 @@ title: Mortgage Administrator
 company: Walker and Sloan Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2587282
+job_id: jobg8-2625627
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -694,7 +670,7 @@ title: Patent Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2587985
+job_id: jobg8-2625922
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -706,7 +682,7 @@ title: Payroll Administrator
 company: Autograph Recruitment Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2590673
+job_id: jobg8-2625447
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -810,35 +786,11 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Project Support Officer - Bristol
-company: Rullion Ltd - Agency - Contract
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225836426
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Administrator
 company: Pertemps Bristol Commercial - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2516394
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Greenwell Gleeson - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2590144
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

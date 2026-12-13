@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 132
+- automatic review: 129
 - automatic exclude: 53
 - effective include: 13
-- effective review: 132
+- effective review: 129
 - effective exclude: 53
 
 ## INCLUDE (13)
@@ -180,7 +180,7 @@ job_id: nhs-5774199
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (132)
+## REVIEW (129)
 
 ---
 action: 
@@ -202,7 +202,7 @@ title: Accounts Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2594776
+job_id: jobg8-2631935
 reason: Broad location; review before city inclusion.
 ---
 
@@ -311,18 +311,6 @@ company: Fawkes & Reece London - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225927797
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Huntress - Maidstone - Agency - Temporary
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225833514
 reason: Broad location; review before city inclusion.
 ---
 
@@ -838,7 +826,7 @@ title: Finance and Purchasing Assistant
 company: Howett Thorpe - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2588804
+job_id: jobg8-2626266
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1018,7 +1006,7 @@ title: Marketing Coordinator
 company: Tate Winchester - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2588593
+job_id: jobg8-2626301
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1103,18 +1091,6 @@ company: Office Angels - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225914557
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Onsite Workforce Coordinator (Night Shift)
-company: Adecco - Agency - Contract
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225834850
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1234,7 +1210,7 @@ title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2588051
+job_id: jobg8-2630353
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1402,7 +1378,7 @@ title: Purchase Ledger Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2588717
+job_id: jobg8-2626187
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1618,7 +1594,7 @@ title: Service Advisor
 company: The Solution Auto - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2591308
+job_id: jobg8-2629637
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1727,18 +1703,6 @@ company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
 location: Havant, PO9 2JJ
 source: NHS Jobs
 job_id: nhs-5773243
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Website Content Manager
-company: Tate - Agency - Temporary
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225833335
 reason: Broad location; review before city inclusion.
 ---
 
@@ -2216,18 +2180,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Marketing Executive - Vendor & Demand Generation
-company: 100% IT Recruitment Ltd - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-108354505
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Operations Co-ordinator
 company: Amour Recruitment - Agency - Permanent
 location: Portsmouth
@@ -2257,6 +2209,18 @@ company: 1to1 Group Limited - Agency - Permanent
 location: Basingstoke
 source: JobG8
 job_id: jobg8-2607608
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Executive
+company: 1to1 Group Limited - Agency - Temporary
+location: Basingstoke
+source: JobG8
+job_id: jobg8-108452533
 reason: Separate employment market.
 ---
 

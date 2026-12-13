@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 5
 - automatic review: 14
-- automatic exclude: 53
+- automatic exclude: 54
 - effective include: 5
 - effective review: 14
-- effective exclude: 53
+- effective exclude: 54
 
 ## INCLUDE (5)
 
@@ -254,7 +254,7 @@ job_id: jobg8-2537953
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (53)
+## EXCLUDE (54)
 
 ---
 action: 
@@ -288,7 +288,7 @@ title: Accounts Assistant
 company: Elevation Recruitment Group - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2591657
+job_id: jobg8-2629802
 reason: Separate employment market.
 ---
 
@@ -709,6 +709,18 @@ company: Edwards & Pearce - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225927825
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator
+company: Elevation Recruitment Group - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-2627963
 reason: Separate employment market.
 ---
 

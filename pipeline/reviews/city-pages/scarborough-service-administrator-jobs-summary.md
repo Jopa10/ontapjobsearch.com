@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 49
+- automatic review: 50
 - automatic exclude: 0
 - effective include: 3
-- effective review: 49
+- effective review: 50
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: nhs-5777645
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (49)
+## REVIEW (50)
 
 ---
 action: 
@@ -226,7 +226,7 @@ title: Content Manager
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2594162
+job_id: jobg8-2631425
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -287,6 +287,18 @@ company: Michael Page Finance - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2570466
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Financial Services Administrator
+company: Capital Outsourcing Group Ltd - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-2625000
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -534,18 +546,6 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Sales & Operations Administrator
-company: Lloyd Recruitment - Epsom - Agency - Permanent
-location: Richmond
-source: JobG8
-job_id: jobg8-23643_225833930
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Ledger Assistant
 company: Si Recruitment - Agency - Permanent
 location: Yorkshire
@@ -563,6 +563,18 @@ company: Unity Resourcing Ltd - Agency - Permanent
 location: Knaresborough
 source: JobG8
 job_id: jobg8-23643_225876621
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Secretary
+company: Capital Outsourcing Group Limited - Agency - Permanent
+location: Malton
+source: JobG8
+job_id: jobg8-108447946
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

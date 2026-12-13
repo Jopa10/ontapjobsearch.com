@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 21
+- automatic review: 16
 - automatic exclude: 12
 - effective include: 11
-- effective review: 21
+- effective review: 16
 - effective exclude: 12
 
 ## INCLUDE (11)
@@ -156,7 +156,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (21)
+## REVIEW (16)
 
 ---
 action: 
@@ -178,7 +178,7 @@ title: Care Assistant
 company: Caring Homes Group - Agency - Permanent
 location: Waterlooville
 source: JobG8
-job_id: jobg8-2585902
+job_id: jobg8-2624745
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -246,18 +246,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Health Asst/Support Worker Portchester
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Cosham
-source: JobG8
-job_id: jobg8-23643_225834671
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Healthcare Assistant
 company: Connect2Hampshire - Agency - Temporary
 location: Alton
@@ -306,66 +294,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Healthcare Asst/Support Worker
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Havant
-source: JobG8
-job_id: jobg8-23643_225834359
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Healthcare Asst/Support Worker Cosham
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Cosham
-source: JobG8
-job_id: jobg8-23643_225834609
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Healthcare Asst/Support worker Emsworth
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Emsworth
-source: JobG8
-job_id: jobg8-23643_225834773
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Healthcare Asst/Support Worker Waterlooville
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225833894
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Healthcare Asst/Support Worker Worthing
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225833719
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Homecare Assistant
 company: Nurseplus UK Ltd - Agency - Temporary
 location: Hampshire
@@ -402,6 +330,18 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Specialist Care Support Worker
+company: SCA Care - Agency - Permanent
+location: Totton
+source: JobG8
+job_id: jobg8-108456310
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Support Worker
 company: Key Health - Agency - Permanent
 location: Tadley
@@ -411,18 +351,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ## EXCLUDE (12)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: ASD Support Worker
-company: Academics - Agency - Temporary
-location: Aldershot
-source: JobG8
-job_id: jobg8-23643_225834424
-reason: Separate employment market.
----
 
 ---
 action: 
@@ -529,6 +457,18 @@ company: AA Euro Group - Agency - Temporary
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225896902
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Specialist Care Support Worker
+company: SCA Care - Agency - Permanent
+location: Winchester
+source: JobG8
+job_id: jobg8-108454840
 reason: Separate employment market.
 ---
 

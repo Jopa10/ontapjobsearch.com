@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 64
+- Effective included jobs: 62
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 64
-- automatic review: 12
-- automatic exclude: 5
-- effective include: 64
-- effective review: 12
-- effective exclude: 5
+- automatic include: 62
+- automatic review: 11
+- automatic exclude: 4
+- effective include: 62
+- effective review: 11
+- effective exclude: 4
 
-## INCLUDE (64)
+## INCLUDE (62)
 
 ---
 action: 
@@ -412,18 +412,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: GP Receptionist
-company: Portishead Medical Group
-location: Bristol, BS20 6AQ
-source: NHS Jobs
-job_id: nhs-5725850
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Grant Administrator
 company: Centre for Sustainable Energy - Agency - Contract
 location: Bristol
@@ -512,7 +500,7 @@ title: Mortgage Administrator
 company: Walker and Sloan Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2587282
+job_id: jobg8-2625627
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -536,7 +524,7 @@ title: Payroll Administrator
 company: Autograph Recruitment Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2590673
+job_id: jobg8-2625447
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -609,18 +597,6 @@ company: Riverside Group - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2613688
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Project Support Officer - Bristol
-company: Rullion Ltd - Agency - Contract
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225836426
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -792,7 +768,7 @@ job_id: jobg8-108277024
 reason: Approved conservative Bristol launch catchment.
 ---
 
-## REVIEW (12)
+## REVIEW (11)
 
 ---
 action: 
@@ -850,7 +826,7 @@ title: Finance Administrator
 company: Reed - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2587378
+job_id: jobg8-2625548
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -898,7 +874,7 @@ title: Patent Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2587985
+job_id: jobg8-2625922
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -926,31 +902,7 @@ job_id: jobg8-2534954
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Greenwell Gleeson - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2590144
-reason: No approved Bristol catchment rule matched; local review required.
----
-
-## EXCLUDE (5)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Service Advisor
-company: Red Recruitment - Agency - Temporary
-location: Bath
-source: JobG8
-job_id: jobg8-23643_225835454
-reason: Separate employment market.
----
+## EXCLUDE (4)
 
 ---
 action: 

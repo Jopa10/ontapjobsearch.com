@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 38
+- automatic review: 37
 - automatic exclude: 0
 - effective include: 5
-- effective review: 38
+- effective review: 37
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225915324
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (38)
+## REVIEW (37)
 
 ---
 action: 
@@ -94,7 +94,7 @@ title: Accounts Administrator Temporary
 company: Office Angels - Agency - Permanent
 location: Poole
 source: JobG8
-job_id: jobg8-2594609
+job_id: jobg8-2631854
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -262,7 +262,7 @@ title: Digital Marketing Specialist
 company: Jobshop UK Limited - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2588575
+job_id: jobg8-2626294
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -395,18 +395,6 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225895113
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Reed - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2593608
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

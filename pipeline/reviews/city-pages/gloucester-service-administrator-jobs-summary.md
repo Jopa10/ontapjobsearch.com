@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 61
+- automatic review: 60
 - automatic exclude: 0
 - effective include: 14
-- effective review: 61
+- effective review: 60
 - effective exclude: 0
 
 ## INCLUDE (14)
@@ -192,7 +192,7 @@ job_id: jobg8-23643_225857784
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (61)
+## REVIEW (60)
 
 ---
 action: 
@@ -238,7 +238,7 @@ title: Accounts Admin Assistant (Entry-Level)
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2587448
+job_id: jobg8-2625654
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -346,7 +346,7 @@ title: Administrator (Part-Time)
 company: Adecco - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2586293
+job_id: jobg8-2624931
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -646,7 +646,7 @@ title: Finance Administrator
 company: i2i Recruitment Consultancy - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2586766
+job_id: jobg8-2625170
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -791,18 +791,6 @@ company: Ashley Rees Associates - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-2622084
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchasing and supply chain coordinator
-company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225835071
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

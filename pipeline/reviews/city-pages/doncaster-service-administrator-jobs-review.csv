@@ -10,6 +10,7 @@ include,jobg8-23643_225868127,Facilities and Utilities Coordinator,DB Cargo UK L
 include,jobg8-23643_225813718,Logistics Coordinator,Questech Recruitment Ltd - Agency - Contract,Doncaster,JobG8,include,include,Approved Doncaster catchment.,doncaster,doncaster-service-administrator-jobs
 include,jobg8-23643_225928079,Operations and Project Coordinator,Niyaa People Ltd - Agency - Permanent,Doncaster,JobG8,include,include,Approved Doncaster catchment.,doncaster,doncaster-service-administrator-jobs
 include,jobg8-23643_225927825,Payroll Administrator,Edwards & Pearce - Agency - Permanent,Doncaster,JobG8,include,include,Approved Doncaster catchment.,doncaster,doncaster-service-administrator-jobs
+include,jobg8-2627963,Payroll Administrator,Elevation Recruitment Group - Agency - Permanent,Doncaster,JobG8,include,include,Approved Doncaster catchment.,doncaster,doncaster-service-administrator-jobs
 include,jobg8-2536923,Payroll Administrator,Portfolio Payroll - Agency - Permanent,Doncaster,JobG8,include,include,Approved Doncaster catchment.,doncaster,doncaster-service-administrator-jobs
 include,jobg8-23643_225859246,Payroll Administrator,Portfolio Payroll Limited - Agency - Permanent,Doncaster,JobG8,include,include,Approved Doncaster catchment.,doncaster,doncaster-service-administrator-jobs
 include,jobg8-2587347,Purchase Ledger Clerk (hybrid),Michael Page Finance - Agency - Permanent,Doncaster,JobG8,include,include,Approved Doncaster catchment.,doncaster,doncaster-service-administrator-jobs
@@ -32,7 +33,7 @@ review,jobg8-2565849,Purchase Ledger Clerk,Elevation Recruitment Group - Agency 
 review,jobg8-2537953,Purchase Ledger Clerk,Marks Sattin - Agency - Permanent,Yorkshire,JobG8,review,review,No approved Doncaster catchment rule matched; local review required.,fallback,doncaster-service-administrator-jobs
 exclude,jobg8-23643_225867621,1x Temporary School Administrator,V-Recruit - Agency - Temporary,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,jobg8-2566683,Accounts Assistant,CRA Consulting - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
-exclude,jobg8-2591657,Accounts Assistant,Elevation Recruitment Group - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
+exclude,jobg8-2629802,Accounts Assistant,Elevation Recruitment Group - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,jobg8-23643_225906911,Accounts Assistant,Sue Ross Recruitment Ltd - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,teaching-vacancies-administration-assistant-bradfield-dungworth-primary-school,Administration Assistant,Bradfield Dungworth Primary School,Sheffield,Teaching Vacancies,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,teaching-vacancies-administration-assistant-dobcroft-nursery-infant-school,Administration Assistant,Dobcroft Nursery Infant School,Sheffield,Teaching Vacancies,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs

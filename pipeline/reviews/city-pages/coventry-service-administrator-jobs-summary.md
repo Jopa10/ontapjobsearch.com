@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 21
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
+- automatic include: 20
 - automatic review: 6
-- automatic exclude: 86
-- effective include: 21
+- automatic exclude: 89
+- effective include: 20
 - effective review: 6
-- effective exclude: 86
+- effective exclude: 89
 
-## INCLUDE (21)
+## INCLUDE (20)
 
 ---
 action: 
@@ -32,7 +32,7 @@ title: Accounts Assistant
 company: Counted Recruitment - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2586539
+job_id: jobg8-2625237
 reason: Approved Coventry catchment.
 ---
 
@@ -68,7 +68,7 @@ title: Accounts Payable Clerk
 company: James Andrew Recruitment Solutions (JAR Solutions) - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2590526
+job_id: jobg8-2629345
 reason: Approved Coventry catchment.
 ---
 
@@ -153,18 +153,6 @@ company: DCV Technologies - Agency - Contract
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225903474
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Oakley Recruitment Limited - Agency - Contract
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225836428
 reason: Approved Coventry catchment.
 ---
 
@@ -350,7 +338,7 @@ job_id: jobg8-2578040
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (86)
+## EXCLUDE (89)
 
 ---
 action: 
@@ -528,7 +516,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2593673
+job_id: jobg8-2631086
 reason: Separate employment market.
 ---
 
@@ -1116,7 +1104,7 @@ title: Payroll Officer
 company: Portfolio Payroll - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2593099
+job_id: jobg8-2630989
 reason: Separate employment market.
 ---
 
@@ -1136,11 +1124,47 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Payroll Officer
+company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225931078
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Officer
+company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2625300
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Purchase Ledger Coordinator
 company: Rise Technical Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225886503
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Coordinator
+company: Rise Technical Recruitment Limited - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2626388
 reason: Separate employment market.
 ---
 

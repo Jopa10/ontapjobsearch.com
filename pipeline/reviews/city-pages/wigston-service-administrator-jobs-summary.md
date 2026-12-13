@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 95
+- automatic review: 93
 - automatic exclude: 0
 - effective include: 0
-- effective review: 95
+- effective review: 93
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (95)
+## REVIEW (93)
 
 ---
 action: 
@@ -70,7 +70,7 @@ title: Accounts Administrator
 company: SF Partners - Agency - Permanent
 location: Coalville
 source: JobG8
-job_id: jobg8-2585603
+job_id: jobg8-2624646
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -138,18 +138,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Clerk
-company: RECfinancial - Agency - Temporary
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225835222
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Receivable Clerk
 company: RECfinancial - Agency - Permanent
 location: Leicestershire
@@ -179,18 +167,6 @@ company: Leicestershire Partnership NHS Trust
 location: Leicester, LE5 4QF
 source: NHS Jobs
 job_id: nhs-5779372
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Admin Assistant
-company: University Hospitals of Leicester NHS Trust
-location: Leicester, LE3 9QP
-source: NHS Jobs
-job_id: nhs-5783559
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -311,6 +287,18 @@ company: Cherry Professional - Agency - Permanent
 location: Lutterworth
 source: JobG8
 job_id: jobg8-23643_225838514
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Care Rota Coordinator / Scheduler
+company: New Horizons Care - Agency - Permanent
+location: Leicestershire
+source: JobG8
+job_id: jobg8-108447923
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -499,22 +487,10 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
-company: Optima UK Inc Ltd - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-23643_225834363
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2592516
+job_id: jobg8-2630386
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -943,18 +919,6 @@ action:
 decision: review
 automatic_decision: review
 title: Purchase Ledger Clerk
-company: BTG Recruitment - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2590291
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Leicester
 source: JobG8
@@ -1139,6 +1103,18 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Coalville
 source: JobG8
 job_id: jobg8-23643_225887161
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Operations Coordinator
+company: Otis - Company - Permanent
+location: Leicestershire
+source: JobG8
+job_id: jobg8-108451711
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

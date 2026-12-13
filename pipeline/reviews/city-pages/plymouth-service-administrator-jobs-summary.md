@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 65
+- automatic review: 63
 - automatic exclude: 0
 - effective include: 14
-- effective review: 65
+- effective review: 63
 - effective exclude: 0
 
 ## INCLUDE (14)
@@ -192,7 +192,7 @@ job_id: jobg8-23643_225855447
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (65)
+## REVIEW (63)
 
 ---
 action: 
@@ -322,7 +322,7 @@ title: Block Management & Legal Assistant
 company: AMR - Specialist Property Recruiters - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2587066
+job_id: jobg8-2625483
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -670,7 +670,7 @@ title: Lettings Administrator
 company: AMR - Specialist Property Recruiters - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2587080
+job_id: jobg8-2625488
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -731,30 +731,6 @@ company: Mansell Recruitment Group - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225872187
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Paralegal
-company: Mansell Recruitment Group - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225832843
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Parish Secretary
-company: Avocet Legal - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225833474
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 109
+- Effective included jobs: 106
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 109
-- automatic review: 9
+- automatic include: 106
+- automatic review: 10
 - automatic exclude: 6
-- effective include: 109
-- effective review: 9
+- effective include: 106
+- effective review: 10
 - effective exclude: 6
 
-## INCLUDE (109)
+## INCLUDE (106)
 
 ---
 action: 
@@ -152,7 +152,7 @@ title: Accounts Payable/Accounts Receivable- Interim
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2587960
+job_id: jobg8-2625897
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -448,18 +448,6 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller - Immediate Start
-company: Mitchell Adam - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2586980
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Customer Service Advisor
 company: AM2PM Group - Agency - Permanent
 location: Birmingham
@@ -489,18 +477,6 @@ company: EA Recruitment - Agency - Contract
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225767727
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Representative - Administrator
-company: Adecco - Agency - Temporary
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225833475
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -692,7 +668,7 @@ title: Financial Administrator
 company: Reed - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2594076
+job_id: jobg8-2631529
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -728,7 +704,7 @@ title: HubSpot CRM Executive
 company: Jenkins Recruitment Solutions Ltd - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2587786
+job_id: jobg8-2625858
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -788,7 +764,7 @@ title: Legal PA
 company: The Eventus Recruitment Group - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2593543
+job_id: jobg8-2631171
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -837,18 +813,6 @@ company: Proman - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225915942
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: PA / Administrator
-company: Think Recruitment - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225834720
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1076,7 +1040,7 @@ title: Purchase Ledger Clerk
 company: The Supply Register Ltd - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2586314
+job_id: jobg8-2624989
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1332,7 +1296,7 @@ job_id: jobg8-2610474
 reason: Approved conservative Birmingham launch catchment.
 ---
 
-## REVIEW (9)
+## REVIEW (10)
 
 ---
 action: 
@@ -1379,6 +1343,18 @@ company: Think Recruitment - Agency - Temporary
 location: Shirley
 source: JobG8
 job_id: jobg8-23643_225864104
+reason: No approved Birmingham catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Coordinator
+company: Office Angels - Agency - Permanent
+location: Shirley
+source: JobG8
+job_id: jobg8-23643_225931137
 reason: No approved Birmingham catchment rule matched; local review required.
 ---
 

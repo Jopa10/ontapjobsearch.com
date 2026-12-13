@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 34
+- automatic review: 32
 - automatic exclude: 0
 - effective include: 9
-- effective review: 34
+- effective review: 32
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (34)
+## REVIEW (32)
 
 ---
 action: 
@@ -167,18 +167,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Kidderminster
 source: JobG8
 job_id: jobg8-2608731
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Workforce Staffing Ltd - Agency - Permanent
-location: Droitwich
-source: JobG8
-job_id: jobg8-23643_225835737
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -239,18 +227,6 @@ company: DR & Partners - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225916378
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: NHS Professionals - Company - Temporary
-location: Droitwich
-source: JobG8
-job_id: jobg8-23643_225833989
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

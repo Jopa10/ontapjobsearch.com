@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 36
+- Effective included jobs: 34
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 36
+- automatic include: 34
 - automatic review: 14
 - automatic exclude: 0
-- effective include: 36
+- effective include: 34
 - effective review: 14
 - effective exclude: 0
 
-## INCLUDE (36)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Clerk
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-2588064
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
+## INCLUDE (34)
 
 ---
 action: 
@@ -124,18 +112,6 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
-title: Contract Administrator
-company: Sureserve Group - Company - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-23643_225835176
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Conveyancing Assistant
 company: SJC Partners - Agency - Permanent
 location: Lincolnshire
@@ -152,7 +128,7 @@ title: Conveyancing Assistant - Flexible working 1 office day per week.
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2587320
+job_id: jobg8-2625528
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -236,7 +212,7 @@ title: Legal Assistant Commercial Property
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2585811
+job_id: jobg8-2624696
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -260,7 +236,7 @@ title: Paralegal/Fee Earner - Commercial Property
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2587621
+job_id: jobg8-2625701
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -272,7 +248,7 @@ title: Paralegal/Fee Earner - Conveyancing
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2586704
+job_id: jobg8-2625152
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -284,7 +260,7 @@ title: Paralegal/Fee Earner - Corporate & Commercial
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2587617
+job_id: jobg8-2625697
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -296,7 +272,7 @@ title: Paralegal/Fee Earner - Family
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2587326
+job_id: jobg8-2625534
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -308,7 +284,7 @@ title: Paralegal/Fee Earner - Private Client
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2587625
+job_id: jobg8-2625705
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -320,7 +296,7 @@ title: Paralegal/Fee Earner - Private Client
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2590362
+job_id: jobg8-2628969
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -332,7 +308,7 @@ title: Paralegal/Fee Earner - Private Client
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2590363
+job_id: jobg8-2628970
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -344,7 +320,7 @@ title: Paralegal/Fee Earner - Private Client
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2590365
+job_id: jobg8-2628972
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -356,7 +332,7 @@ title: Paralegal/Fee Earner - Private Client
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2590366
+job_id: jobg8-2628973
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -538,7 +514,7 @@ title: Bookkeeper and Office Administrator
 company: Blusource - Agency - Permanent
 location: Louth
 source: JobG8
-job_id: jobg8-2588781
+job_id: jobg8-2626244
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

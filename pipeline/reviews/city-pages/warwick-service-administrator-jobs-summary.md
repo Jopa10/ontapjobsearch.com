@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 108
+- automatic review: 110
 - automatic exclude: 0
 - effective include: 5
-- effective review: 108
+- effective review: 110
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225673829
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (108)
+## REVIEW (110)
 
 ---
 action: 
@@ -166,7 +166,7 @@ title: Accounts Assistant
 company: Counted Recruitment - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2586539
+job_id: jobg8-2625237
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -262,7 +262,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2593673
+job_id: jobg8-2631086
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -358,7 +358,7 @@ title: Accounts Payable Clerk
 company: James Andrew Recruitment Solutions (JAR Solutions) - Agency - Permanent
 location: Coventry
 source: JobG8
-job_id: jobg8-2590526
+job_id: jobg8-2629345
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -671,18 +671,6 @@ company: Brellis Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225917333
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Oakley Recruitment Limited - Agency - Contract
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225836428
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1030,7 +1018,7 @@ title: Payroll Officer
 company: Portfolio Payroll - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2593099
+job_id: jobg8-2630989
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1050,11 +1038,47 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Officer
+company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225931078
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Officer
+company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2625300
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Coordinator
 company: Rise Technical Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225886503
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Coordinator
+company: Rise Technical Recruitment Limited - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2626388
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

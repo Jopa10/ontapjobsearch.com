@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 5
 - automatic review: 17
-- automatic exclude: 30
+- automatic exclude: 31
 - effective include: 5
 - effective review: 17
-- effective exclude: 30
+- effective exclude: 31
 
 ## INCLUDE (5)
 
@@ -222,11 +222,11 @@ reason: No approved Harrogate employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Sales & Operations Administrator
-company: Lloyd Recruitment - Epsom - Agency - Permanent
-location: Richmond
+title: Sales Support Administrator
+company: Unity Resourcing Ltd - Agency - Permanent
+location: Knaresborough
 source: JobG8
-job_id: jobg8-23643_225833930
+job_id: jobg8-23643_225876621
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -234,11 +234,11 @@ reason: No approved Harrogate employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Sales Support Administrator
-company: Unity Resourcing Ltd - Agency - Permanent
-location: Knaresborough
+title: Secretary
+company: Capital Outsourcing Group Limited - Agency - Permanent
+location: Malton
 source: JobG8
-job_id: jobg8-23643_225876621
+job_id: jobg8-108447946
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -290,7 +290,7 @@ job_id: jobg8-2522319
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (30)
+## EXCLUDE (31)
 
 ---
 action: 
@@ -420,7 +420,7 @@ title: Content Manager
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2594162
+job_id: jobg8-2631425
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -445,6 +445,18 @@ company: Michael Page Finance - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2570466
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Financial Services Administrator
+company: Capital Outsourcing Group Ltd - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-2625000
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

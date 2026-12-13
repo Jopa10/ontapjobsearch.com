@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
+- automatic include: 13
 - automatic review: 22
 - automatic exclude: 48
-- effective include: 14
+- effective include: 13
 - effective review: 22
 - effective exclude: 48
 
-## INCLUDE (14)
+## INCLUDE (13)
 
 ---
 action: 
@@ -93,18 +93,6 @@ company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Oxford
 source: JobG8
 job_id: jobg8-23643_225851331
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Group Credit Controller
-company: Morgan McKinley (Milton Keynes) - Agency - Permanent
-location: Oxford
-source: JobG8
-job_id: jobg8-23643_225835577
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -382,7 +370,7 @@ title: QHSF Administrator
 company: Reading Industrial Pertemps - Agency - Permanent
 location: Wallingford
 source: JobG8
-job_id: jobg8-2587744
+job_id: jobg8-2625783
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -584,18 +572,6 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Digital Marketing Executive, Meta Ads, Google Ads, Oxford, COR7681
-company: Corriculo Ltd - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2586991
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Events & Marketing Executive
 company: Headliners Recruitment - Agency - Permanent
 location: Oxfordshire
@@ -780,7 +756,7 @@ title: Marketing Executive
 company: Plus One Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2588003
+job_id: jobg8-2625860
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -852,7 +828,7 @@ title: Operations Coordinator (Finance, Power BI, Zendesk)
 company: Partnerscale - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2593804
+job_id: jobg8-2631318
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -900,7 +876,7 @@ title: Purchase Ledger Clerk
 company: Page Group - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2585884
+job_id: jobg8-2624727
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -925,6 +901,18 @@ company: Vibe Recruit - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225912588
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchasing Administrator
+company: Vibe Recruit Limited - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-108456085
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -984,7 +972,7 @@ title: Senior Marketing Executive (Temporary contract - Minimum 3-month Assignme
 company: Reed - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2585630
+job_id: jobg8-2624771
 reason: Broad county location; not Oxford-city evidence.
 ---
 

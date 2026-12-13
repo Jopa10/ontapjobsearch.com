@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 71
+- automatic review: 72
 - automatic exclude: 0
 - effective include: 1
-- effective review: 71
+- effective review: 72
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: jobg8-2612245
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (71)
+## REVIEW (72)
 
 ---
 action: 
@@ -70,7 +70,7 @@ title: Accounts Assistant
 company: Elevation Recruitment Group - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2591657
+job_id: jobg8-2629802
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -647,6 +647,18 @@ company: Edwards & Pearce - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225927825
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Elevation Recruitment Group - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-2627963
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

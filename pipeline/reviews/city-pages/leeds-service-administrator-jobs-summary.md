@@ -4,7 +4,7 @@
 - Live route: `/leeds/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 84
+- Effective included jobs: 83
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 84
+- automatic include: 83
 - automatic review: 48
-- automatic exclude: 71
-- effective include: 84
+- automatic exclude: 65
+- effective include: 83
 - effective review: 48
-- effective exclude: 71
+- effective exclude: 65
 
-## INCLUDE (84)
+## INCLUDE (83)
 
 ---
 action: 
@@ -380,7 +380,7 @@ title: Credit Controller
 company: Lucy Walker Recruitment Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2591367
+job_id: jobg8-2629790
 reason: Approved Leeds catchment.
 ---
 
@@ -644,7 +644,7 @@ title: Finance Assistant
 company: Marks Sattin - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2587370
+job_id: jobg8-2625541
 reason: Approved Leeds catchment.
 ---
 
@@ -740,7 +740,7 @@ title: Lettings Coordinator
 company: The People Pod - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2586829
+job_id: jobg8-2625230
 reason: Approved Leeds catchment.
 ---
 
@@ -873,18 +873,6 @@ company: Only FE - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225847794
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Property Customer Service Advisor
-company: Michael Page - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225832523
 reason: Approved Leeds catchment.
 ---
 
@@ -1066,7 +1054,7 @@ title: Accounts Assistant
 company: Headstar - Agency - Permanent
 location: Keighley
 source: JobG8
-job_id: jobg8-2593930
+job_id: jobg8-2631241
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1222,7 +1210,7 @@ title: Credit Controller
 company: Equals One - Agency - Permanent
 location: Keighley
 source: JobG8
-job_id: jobg8-2590426
+job_id: jobg8-2629003
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1243,10 +1231,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: RG Consultancy Ltd - Agency - Permanent
-location: Normanton
+company: JLA Limited - Agency - Permanent
+location: Sowerby Bridge
 source: JobG8
-job_id: jobg8-2594191
+job_id: jobg8-108448424
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1498,7 +1486,7 @@ title: Purchase Ledger Clerk
 company: Headstar - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2593006
+job_id: jobg8-2630678
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1610,7 +1598,7 @@ job_id: nhs-5775752
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
-## EXCLUDE (71)
+## EXCLUDE (65)
 
 ---
 action: 
@@ -1692,7 +1680,7 @@ title: Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Huddersfield
 source: JobG8
-job_id: jobg8-2586543
+job_id: jobg8-2625241
 reason: Separate employment market.
 ---
 
@@ -1713,34 +1701,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Accounts Assistant
-company: RG Consultancy Ltd - Agency - Permanent
-location: Bradford
-source: JobG8
-job_id: jobg8-2594420
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
 company: Sharp Consultancy - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-2532237
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant/Accounts Payable Clerk
-company: RG Consultancy Ltd - Agency - Permanent
-location: Huddersfield
-source: JobG8
-job_id: jobg8-2594456
 reason: Separate employment market.
 ---
 
@@ -1789,18 +1753,6 @@ company: Wilsden Medical Practice
 location: Bradford, BD15 0NJ
 source: NHS Jobs
 job_id: nhs-5769325
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: RG Setsquare - Agency - Temporary
-location: Halifax
-source: JobG8
-job_id: jobg8-23643_225835747
 reason: Separate employment market.
 ---
 
@@ -1933,18 +1885,6 @@ company: Synergem Recruitment - Agency - Permanent
 location: Wakefield
 source: JobG8
 job_id: jobg8-2571897
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Credit Controller 6 month FTC
-company: Michael Page Finance - Agency - Permanent
-location: Bradford
-source: JobG8
-job_id: jobg8-2589794
 reason: Separate employment market.
 ---
 
@@ -2244,7 +2184,7 @@ title: Part Time Purchase Ledger
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Huddersfield
 source: JobG8
-job_id: jobg8-2587078
+job_id: jobg8-2625485
 reason: Separate employment market.
 ---
 
@@ -2336,18 +2276,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Purchasing Administrator
-company: Force Recruitment - Agency - Permanent
-location: Bradford
-source: JobG8
-job_id: jobg8-23643_225834753
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Receptionist/ Telephonist
 company: Elmwood Family Doctors
 location: Huddersfield, HD9 3TR, Holmfirth, HD9 4EN
@@ -2413,18 +2341,6 @@ company: Mitchell Maguire - Agency - Permanent
 location: Huddersfield
 source: JobG8
 job_id: jobg8-23643_225888810
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Executive
-company: AMF Recruitment Ltd - Agency - Permanent
-location: Huddersfield
-source: JobG8
-job_id: jobg8-23643_225833776
 reason: Separate employment market.
 ---
 

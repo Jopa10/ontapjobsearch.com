@@ -56,7 +56,7 @@ title: Financial Services Administrator
 company: NJR Recruitment - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2591614
+job_id: jobg8-2629741
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -142,7 +142,7 @@ title: Financial Services Administrator
 company: Blakemore Recruitment - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-2592689
+job_id: jobg8-2630488
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 17
-- automatic review: 62
+- automatic review: 60
 - automatic exclude: 0
 - effective include: 17
-- effective review: 62
+- effective review: 60
 - effective exclude: 0
 
 ## INCLUDE (17)
@@ -228,7 +228,7 @@ job_id: jobg8-23643_225925937
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (62)
+## REVIEW (60)
 
 ---
 action: 
@@ -358,7 +358,7 @@ title: Block Management & Legal Assistant
 company: AMR - Specialist Property Recruiters - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2587066
+job_id: jobg8-2625483
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -706,7 +706,7 @@ title: Lettings Administrator
 company: AMR - Specialist Property Recruiters - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2587080
+job_id: jobg8-2625488
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -779,30 +779,6 @@ company: Mansell Recruitment Group - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225872187
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Paralegal
-company: Mansell Recruitment Group - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225832843
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Parish Secretary
-company: Avocet Legal - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225833474
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

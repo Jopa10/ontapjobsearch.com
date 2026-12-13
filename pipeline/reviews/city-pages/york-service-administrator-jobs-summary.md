@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
+- automatic include: 17
 - automatic review: 17
 - automatic exclude: 19
-- effective include: 16
+- effective include: 17
 - effective review: 17
 - effective exclude: 19
 
-## INCLUDE (16)
+## INCLUDE (17)
 
 ---
 action: 
@@ -129,6 +129,18 @@ company: Michael Page Finance - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2570466
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Financial Services Administrator
+company: Capital Outsourcing Group Ltd - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-2625000
 reason: Approved York catchment.
 ---
 
@@ -354,11 +366,11 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Sales & Operations Administrator
-company: Lloyd Recruitment - Epsom - Agency - Permanent
-location: Richmond
+title: Sales Support Administrator
+company: Unity Resourcing Ltd - Agency - Permanent
+location: Knaresborough
 source: JobG8
-job_id: jobg8-23643_225833930
+job_id: jobg8-23643_225876621
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -366,11 +378,11 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Sales Support Administrator
-company: Unity Resourcing Ltd - Agency - Permanent
-location: Knaresborough
+title: Secretary
+company: Capital Outsourcing Group Limited - Agency - Permanent
+location: Malton
 source: JobG8
-job_id: jobg8-23643_225876621
+job_id: jobg8-108447946
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -468,7 +480,7 @@ title: Content Manager
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2594162
+job_id: jobg8-2631425
 reason: Broad regional label; not York-city evidence.
 ---
 

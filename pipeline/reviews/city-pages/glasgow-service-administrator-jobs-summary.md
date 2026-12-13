@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 51
+- Effective included jobs: 46
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 51
+- automatic include: 46
 - automatic review: 4
 - automatic exclude: 0
-- effective include: 51
+- effective include: 46
 - effective review: 4
 - effective exclude: 0
 
-## INCLUDE (51)
+## INCLUDE (46)
 
 ---
 action: 
@@ -56,7 +56,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2587391
+job_id: jobg8-2625559
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -69,18 +69,6 @@ company: Contek Recruitment Solutions Ltd - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_224760876
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administration Assistant
-company: Rullion Managed Services - Agency - Temporary
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225836297
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -165,30 +153,6 @@ company: Office Angels - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225863817
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Call Centre Agent - Inbound
-company: Optical Express - Company - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2590079
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Call Centre Agent - Outbound Sales
-company: Optical Express - Company - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2590080
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -341,22 +305,10 @@ action:
 decision: include
 automatic_decision: include
 title: Finance Officer
-company: Hays Accounts and Finance - Agency - Temporary
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225886029
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Officer
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2587684
+job_id: jobg8-2625727
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -417,18 +369,6 @@ company: Pertemps Glasgow Perms - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225848098
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Internal Salesperson
-company: Reed - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2423085
 reason: Approved conservative Glasgow launch catchment.
 ---
 

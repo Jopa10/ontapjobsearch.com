@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 15
-- automatic review: 13
+- automatic review: 14
 - automatic exclude: 0
 - effective include: 15
-- effective review: 13
+- effective review: 14
 - effective exclude: 0
 
 ## INCLUDE (15)
@@ -200,11 +200,11 @@ title: Trainee Graduate Finance Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Hull
 source: JobG8
-job_id: jobg8-2588778
+job_id: jobg8-2626241
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (13)
+## REVIEW (14)
 
 ---
 action: 
@@ -286,7 +286,7 @@ title: Finance Administrator
 company: Heron Foods - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2587287
+job_id: jobg8-2625632
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -322,7 +322,19 @@ title: Graduate Finance Administrator
 company: Heron Foods - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2587281
+job_id: jobg8-2625626
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Elevation Recruitment Group - Agency - Permanent
+location: Goole
+source: JobG8
+job_id: jobg8-2627964
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

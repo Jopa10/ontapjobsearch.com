@@ -130,7 +130,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Telford
 source: JobG8
-job_id: jobg8-2593360
+job_id: jobg8-2630843
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -238,7 +238,7 @@ title: Brand Manager - Health
 company: Muller UK & Ireland - Company - Permanent
 location: Shropshire
 source: JobG8
-job_id: jobg8-2593982
+job_id: jobg8-2631042
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

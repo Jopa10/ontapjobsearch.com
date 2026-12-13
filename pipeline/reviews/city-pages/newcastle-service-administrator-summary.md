@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 23
 - automatic review: 59
-- automatic exclude: 33
+- automatic exclude: 36
 - effective include: 23
 - effective review: 59
-- effective exclude: 33
+- effective exclude: 36
 
 ## INCLUDE (23)
 
@@ -426,6 +426,30 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Assistant Finance Business Partner
+company: Nigel Wright Group - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2624599
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Amble Marina Limited - Agency - Permanent
+location: Northumberland
+source: JobG8
+job_id: jobg8-2625487
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Bookkeeper
 company: RW TALENT SOLUTIONS LTD - Agency - Permanent
 location: Yorkshire
@@ -678,18 +702,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Interim Finance Assistant
-company: Jackson Hogg Ltd - Agency - Temporary
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225833635
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Invoicing Administrator Gateshead
 company: Office Angels - Agency - Contract
 location: Tyne And Wear
@@ -730,7 +742,7 @@ title: Mercedes-Benz Accounts Assistant
 company: Sytner Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2591671
+job_id: jobg8-2629954
 reason: Broad location; review before city inclusion.
 ---
 
@@ -850,7 +862,7 @@ title: Procurement Coordinator
 company: Arup - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2591091
+job_id: jobg8-2629651
 reason: Broad location; review before city inclusion.
 ---
 
@@ -930,18 +942,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Sales Executive
-company: Linear Recruitment Ltd - Agency - Permanent
-location: Cramlington
-source: JobG8
-job_id: jobg8-23643_225834249
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: School Administrator - Temporary - Seaham
 company: Office Angels - Agency - Temporary
 location: Seaham
@@ -1010,7 +1010,19 @@ job_id: jobg8-23643_225876812
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (33)
+## EXCLUDE (36)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Administration Assistant - Own Book Lending
+company: Anglo Scottish Asset Finance - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2631698
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -1104,7 +1116,7 @@ title: Administrator
 company: MTrec Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2590325
+job_id: jobg8-2629056
 reason: Separate employment market.
 ---
 
@@ -1117,6 +1129,18 @@ company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: Darlington, DL3 6HX
 source: NHS Jobs
 job_id: nhs-5770248
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Aftercare Recovery Coordinator
+company: Waythrough - Agency - Permanent
+location: Durham
+source: JobG8
+job_id: jobg8-108453813
 reason: Separate employment market.
 ---
 
@@ -1153,6 +1177,18 @@ company: Si Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2610758
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bookkeeper
+company: SI RECRUITMENT LIMITED - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-108440246
 reason: Separate employment market.
 ---
 
@@ -1284,7 +1320,7 @@ title: Marketing Executive
 company: Kevin Edward Consultancy - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2592475
+job_id: jobg8-2630345
 reason: Separate employment market.
 ---
 
@@ -1344,7 +1380,7 @@ title: Payroll Executive
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2593762
+job_id: jobg8-2631297
 reason: Separate employment market.
 ---
 

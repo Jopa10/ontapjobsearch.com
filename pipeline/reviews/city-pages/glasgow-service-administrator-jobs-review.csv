@@ -1,9 +1,8 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-23643_225759314,Accounts Assistant,Anderson Knight - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-2617296,Accounts Assistant,Michael Page Finance - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
-include,jobg8-2587391,Accounts Assistant,Reed - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
+include,jobg8-2625559,Accounts Assistant,Reed - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_224760876,Accounts Clerk,Contek Recruitment Solutions Ltd - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
-include,jobg8-23643_225836297,Administration Assistant,Rullion Managed Services - Agency - Temporary,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225876768,Administrator - Required Immediately Larkhall,Search Consultancy Ltd - Agency - Contract,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_224768911,Bookkeeper,Anderson Knight - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225929467,Bookkeeper,Creideas - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
@@ -11,8 +10,6 @@ include,jobg8-2620221,Bookkeeper,Creideas - Agency - Permanent,Glasgow,JobG8,inc
 include,jobg8-2607902,Bookkeeper,ICONIC RESOURCING LTD - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225876395,Business Development Executive (Digital Media),Choice Consultants - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225863817,Business Support Assistant,Office Angels - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
-include,jobg8-2590079,Call Centre Agent - Inbound,Optical Express - Company - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
-include,jobg8-2590080,Call Centre Agent - Outbound Sales,Optical Express - Company - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225906669,Commercial Coordinator - Travel,Travel Trade Recruitment Limited - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225888387,Contact Centre Advisor - Working from Home,Adecco - Agency - Temporary,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225912502,Corporate Receptionist,Invictus Group - Agency - Temporary,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
@@ -25,14 +22,12 @@ include,jobg8-23643_225925800,Customer Service Advisor,Red Recruitment - Agency 
 include,jobg8-23643_225845075,Customer Service Advisor,Search Consultancy Ltd - Agency - Contract,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225843217,Customer Service Advisor - Working from Home,Adecco - Agency - Temporary,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225870984,Customer Service Coordinator,Adecco - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
-include,jobg8-23643_225886029,Finance Officer,Hays Accounts and Finance - Agency - Temporary,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
-include,jobg8-2587684,Finance Officer,Hays Specialist Recruitment Limited - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
+include,jobg8-2625727,Finance Officer,Hays Specialist Recruitment Limited - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-2622479,Finance Officer - Glasgow - Part-Time,Three Bridges Recruitment LTD - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225872348,Financial Services Administrator,Michael Page - Agency - Contract,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225872488,HR Administration Assistant - Immediate Start,Search Consultancy Ltd - Agency - Contract,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225888139,HR Administrator,Belcan - Agency - Contract,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225848098,HR Assistant,Pertemps Glasgow Perms - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
-include,jobg8-2423085,Internal Salesperson,Reed - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225704639,Legal Secretary,Creideas - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225897491,Legal Secretary,Michael Page - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-2538793,Legal Secretary,Reed - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs

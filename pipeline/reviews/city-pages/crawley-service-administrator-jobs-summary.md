@@ -4,7 +4,7 @@
 - Live route: `/crawley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 95
+- automatic include: 11
+- automatic review: 92
 - automatic exclude: 31
-- effective include: 10
-- effective review: 95
+- effective include: 11
+- effective review: 92
 - effective exclude: 31
 
-## INCLUDE (10)
+## INCLUDE (11)
 
 ---
 action: 
@@ -57,6 +57,18 @@ company: UK Plumbing Supplies Limited - Agency - Permanent
 location: Crawley
 source: JobG8
 job_id: jobg8-2580363
+reason: Exact approved Crawley workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller & Accounts Assistant
+company: Specialist Recruit - Agency - Permanent
+location: Crawley
+source: JobG8
+job_id: jobg8-2627962
 reason: Exact approved Crawley workplace.
 ---
 
@@ -144,7 +156,7 @@ job_id: jobg8-23643_225864082
 reason: Exact approved Crawley workplace.
 ---
 
-## REVIEW (95)
+## REVIEW (92)
 
 ---
 action: 
@@ -168,18 +180,6 @@ location: Burgess Hill
 source: JobG8
 job_id: jobg8-23643_225892276
 reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2590226
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
 ---
@@ -394,7 +394,7 @@ title: Commercial Property Paralegal
 company: TN Recruits - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2591593
+job_id: jobg8-2629725
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -503,6 +503,30 @@ company: Harvey John - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-2575595
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Michael Page - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225931221
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Michael Page Finance - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2632489
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -646,7 +670,7 @@ title: Finance Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2596222
+job_id: jobg8-2632389
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -714,35 +738,11 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Legal Assistant
-company: Essential Employment - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2507460
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Logistics Coordinator
 company: Veolia - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225892017
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing - Community Coordinator
-company: ASL Technical Ltd - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225836390
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -826,7 +826,7 @@ title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2585932
+job_id: jobg8-2624799
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -850,7 +850,7 @@ title: Payroll Administrator
 company: TN Recruits - Agency - Permanent
 location: Uckfield
 source: JobG8
-job_id: jobg8-2591594
+job_id: jobg8-2629726
 reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -990,18 +990,6 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Project Administrator & CDM Coordinator
-company: Browne Construction - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225835692
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Project Coordinator
 company: Vector Recruitment Solutions Ltd - Agency - Permanent
 location: Battle
@@ -1091,18 +1079,6 @@ company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: East Grinstead
 source: JobG8
 job_id: jobg8-23643_225912354
-reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales & Spares Administrator
-company: Pertemps Crawley - Agency - Temporary
-location: East Grinstead
-source: JobG8
-job_id: jobg8-23643_225836034
 reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -1278,11 +1254,11 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Wellbeing Coordinator
-company: Caring Homes Group - Agency - Permanent
+title: Weekend Receptionist
+company: Barchester Healthcare - Company - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2473313
+job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -1320,7 +1296,7 @@ title: Activities Coordinator
 company: Avon Search & Selection Ltd - Agency - Permanent
 location: Eastbourne
 source: JobG8
-job_id: jobg8-2593660
+job_id: jobg8-2631074
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 
@@ -1356,7 +1332,7 @@ title: Bookkeeper
 company: Window Mart - Agency - Permanent
 location: Horsham
 source: JobG8
-job_id: jobg8-2586616
+job_id: jobg8-2629261
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 
@@ -1640,11 +1616,11 @@ reason: The stated workplace belongs outside the approved Crawley employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Service Advisor
-company: Auto Skills UK - Agency - Permanent
-location: Worthing
+title: Telesales Executive
+company: Michael Page - Agency - Permanent
+location: Hove
 source: JobG8
-job_id: jobg8-23643_225835746
+job_id: jobg8-23643_225931220
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

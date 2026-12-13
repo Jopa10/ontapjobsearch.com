@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 87
+- automatic review: 86
 - automatic exclude: 0
 - effective include: 7
-- effective review: 87
+- effective review: 86
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225842810
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (87)
+## REVIEW (86)
 
 ---
 action: 
@@ -178,7 +178,7 @@ title: Accounts Payable Assistant
 company: Wade Macdonald - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2590522
+job_id: jobg8-2628186
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -203,6 +203,18 @@ company: Reed - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2609593
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Agincare Group - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-108450074
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -246,18 +258,6 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Automotive Sales Administrator
-company: Local Car and Van Rental Ltd - Agency - Permanent
-location: Princes Risborough
-source: JobG8
-job_id: jobg8-23643_225833476
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Billing Administrator
 company: JR Recruitment - Agency - Permanent
 location: Buckinghamshire
@@ -275,18 +275,6 @@ company: Agria Pet Insurance - Agency - Contract
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225882926
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support Assistant
-company: Opus People Solutions Ltd - Agency - Temporary
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-23643_225836384
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -358,7 +346,7 @@ title: Credit Control
 company: Michael Page Finance - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2594489
+job_id: jobg8-2631637
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -550,7 +538,7 @@ title: Finance Assistant
 company: Wade Macdonald - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2587865
+job_id: jobg8-2625987
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -586,7 +574,7 @@ title: Legal Secretary
 company: Office Angels - Agency - Permanent
 location: Milton Keynes
 source: JobG8
-job_id: jobg8-2594083
+job_id: jobg8-2631536
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -658,19 +646,7 @@ title: Marketing Communications Executive
 company: Michael Page Marketing - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2590534
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: Brand Recruitment - Agency - Permanent
-location: Buckingham
-source: JobG8
-job_id: jobg8-23643_225836468
+job_id: jobg8-2629353
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -706,7 +682,7 @@ title: Mortgage Administrator
 company: Tate & Harriss - Property Recruitment - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2590979
+job_id: jobg8-2629440
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -886,7 +862,7 @@ title: Payroll Assistant
 company: Reed - Agency - Permanent
 location: Milton Keynes
 source: JobG8
-job_id: jobg8-2590397
+job_id: jobg8-2628976
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -922,7 +898,7 @@ title: Purchase Ledger Assistant
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Milton Keynes
 source: JobG8
-job_id: jobg8-2586789
+job_id: jobg8-2625193
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -1019,6 +995,18 @@ company: Oxford Health NHS Trust
 location: High Wycombe, HP13 6LA
 source: NHS Jobs
 job_id: nhs-5776695
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Content Executive
+company: The Perfume Shop - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2632025
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 41
+- Effective included jobs: 40
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 41
+- automatic include: 40
 - automatic review: 8
 - automatic exclude: 0
-- effective include: 41
+- effective include: 40
 - effective review: 8
 - effective exclude: 0
 
-## INCLUDE (41)
+## INCLUDE (40)
 
 ---
 action: 
@@ -200,7 +200,7 @@ title: Housing Disrepair Fee Earner / Paralegal
 company: Standard 8 - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2588746
+job_id: jobg8-2624840
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -212,7 +212,7 @@ title: Housing Disrepair Paralegal
 company: Time Recruitment - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2587949
+job_id: jobg8-2625888
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -452,7 +452,7 @@ title: Sales Ledger
 company: Reed - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2586460
+job_id: jobg8-2625011
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -477,18 +477,6 @@ company: Zachary Daniels Recruitment - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225918982
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Supply Chain Administrator
-company: S&B Herba Foods Ltd - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225836454
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -550,7 +538,7 @@ title: Brand & Marketing Manager
 company: Zachary Daniels - Agency - Permanent
 location: Merseyside
 source: JobG8
-job_id: jobg8-2586301
+job_id: jobg8-2624940
 reason: Broad county location; review before Liverpool inclusion.
 ---
 
@@ -610,7 +598,7 @@ title: Purchase Ledger Clerk
 company: Michael Page Finance - Agency - Permanent
 location: Merseyside
 source: JobG8
-job_id: jobg8-2590424
+job_id: jobg8-2629001
 reason: Broad county location; review before Liverpool inclusion.
 ---
 

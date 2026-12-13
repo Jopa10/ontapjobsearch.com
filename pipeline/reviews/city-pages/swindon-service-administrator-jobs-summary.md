@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 16
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
+- automatic include: 17
 - automatic review: 31
 - automatic exclude: 0
-- effective include: 16
+- effective include: 17
 - effective review: 31
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (17)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Receivable
+company: Reed - Agency - Permanent
+location: Swindon
+source: JobG8
+job_id: jobg8-2626487
+reason: Exact approved Swindon workplace.
+---
 
 ---
 action: 
@@ -80,7 +92,19 @@ title: Collections Analyst / Credit Controller
 company: Quality Start - Agency - Permanent
 location: Swindon
 source: JobG8
-job_id: jobg8-2574215
+job_id: jobg8-2630815
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Collections Analyst / Credit Controller
+company: Quality Start - Agency - Permanent
+location: Swindon
+source: JobG8
+job_id: jobg8-2630816
 reason: Exact approved Swindon workplace.
 ---
 
@@ -105,18 +129,6 @@ company: Reed - Agency - Permanent
 location: Swindon
 source: JobG8
 job_id: jobg8-2578291
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Administrator
-company: Siamo Recruitment a division of Siamo Group - Agency - Temporary
-location: Swindon
-source: JobG8
-job_id: jobg8-23643_225835635
 reason: Exact approved Swindon workplace.
 ---
 
@@ -274,7 +286,7 @@ title: Accounts Assistant / Office Administrator
 company: Accountability Recruitment - Agency - Permanent
 location: Salisbury
 source: JobG8
-job_id: jobg8-2590407
+job_id: jobg8-2628986
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -370,7 +382,7 @@ title: Commercial Property Legal Assistant
 company: Yolk Recruitment Ltd - Agency - Permanent
 location: Wiltshire
 source: JobG8
-job_id: jobg8-2593492
+job_id: jobg8-2630974
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 

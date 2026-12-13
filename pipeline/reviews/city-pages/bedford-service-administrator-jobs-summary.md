@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 62
+- automatic review: 61
 - automatic exclude: 0
 - effective include: 10
-- effective review: 62
+- effective review: 61
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -45,18 +45,6 @@ company: Vision Recruitment Ltd - Agency - Permanent
 location: Bedford
 source: JobG8
 job_id: jobg8-23643_225919166
-reason: Exact approved Bedford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant Logistics Coordinator
-company: Matchtech - Agency - Contract
-location: Bedford
-source: JobG8
-job_id: jobg8-23643_225832461
 reason: Exact approved Bedford workplace.
 ---
 
@@ -93,6 +81,18 @@ company: Reed - Agency - Permanent
 location: Bedford
 source: JobG8
 job_id: jobg8-2621657
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Reed - Agency - Permanent
+location: Bedford
+source: JobG8
+job_id: jobg8-2627986
 reason: Exact approved Bedford workplace.
 ---
 
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225851894
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (62)
+## REVIEW (61)
 
 ---
 action: 
@@ -155,18 +155,6 @@ company: Macfarlane Packaging - Company - Permanent
 location: Leighton Buzzard
 source: JobG8
 job_id: jobg8-23643_225904593
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Administrator
-company: Hello Recruitment Associates - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225833851
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -334,7 +322,7 @@ title: Bookkeeper
 company: Hello Recruitment Associates Ltd - Agency - Permanent
 location: Leighton Buzzard
 source: JobG8
-job_id: jobg8-2585618
+job_id: jobg8-2624660
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -430,7 +418,7 @@ title: Conveyancing Legal Assistant
 company: Reed - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2592192
+job_id: jobg8-2630111
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -442,7 +430,7 @@ title: Credit Control
 company: Reed - Agency - Permanent
 location: Luton
 source: JobG8
-job_id: jobg8-2594683
+job_id: jobg8-2631776
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -694,7 +682,7 @@ title: Paralegal/Fee Earner - Private Client
 company: Reed - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2587622
+job_id: jobg8-2625702
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

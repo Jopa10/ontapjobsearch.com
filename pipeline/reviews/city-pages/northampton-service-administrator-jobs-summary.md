@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 44
+- automatic include: 9
+- automatic review: 45
 - automatic exclude: 0
-- effective include: 11
-- effective review: 44
+- effective include: 9
+- effective review: 45
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (9)
 
 ---
 action: 
@@ -76,35 +76,11 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Internal Sales Account Manager
-company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
-location: Northampton
-source: JobG8
-job_id: jobg8-23643_225833346
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: IT Project Coordinator
 company: P3M Recruitment - Agency - Contract
 location: Northampton
 source: JobG8
 job_id: jobg8-23643_225912142
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Lead Generator (Progression to Sales Executive)
-company: Ernest Gordon Recruitment Limited - Agency - Permanent
-location: Northampton
-source: JobG8
-job_id: jobg8-23643_225835195
 reason: Exact approved Northampton workplace.
 ---
 
@@ -156,7 +132,7 @@ job_id: jobg8-23643_225841092
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (44)
+## REVIEW (45)
 
 ---
 action: 
@@ -234,6 +210,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Bookkeeper
+company: Debbie Burbage Recruitment - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2628949
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Administrator
 company: Debbie Burbage Recruitment - Agency - Permanent
 location: Northamptonshire
@@ -274,7 +262,7 @@ title: Conveyancing Legal Assistant
 company: Reed - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2592191
+job_id: jobg8-2630110
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -490,7 +478,7 @@ title: Payroll & HR Administrator
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Daventry
 source: JobG8
-job_id: jobg8-2586297
+job_id: jobg8-2624935
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -550,7 +538,7 @@ title: Pricing Coordinator
 company: City Plumbing - Company - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2593499
+job_id: jobg8-2630767
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -562,7 +550,7 @@ title: Procurement Administrator (Helicopters)
 company: Ernest Gordon Recruitment Limited - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2590530
+job_id: jobg8-2629349
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

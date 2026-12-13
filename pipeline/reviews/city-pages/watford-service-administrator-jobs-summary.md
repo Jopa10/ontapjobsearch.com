@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 100
+- automatic review: 96
 - automatic exclude: 0
 - effective include: 6
-- effective review: 100
+- effective review: 96
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,19 +96,7 @@ job_id: jobg8-23643_225874408
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (100)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: CMR Recruitment Ltd - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225835989
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
+## REVIEW (96)
 
 ---
 action: 
@@ -154,7 +142,7 @@ title: Accounts Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2586380
+job_id: jobg8-2625117
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -202,7 +190,7 @@ title: Accounts Assistant - Entry level
 company: Accountancy Action - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2585860
+job_id: jobg8-2624705
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -502,7 +490,7 @@ title: Conveyancing Paralegal
 company: Eclectic Recruitment - Agency - Permanent
 location: Hertford
 source: JobG8
-job_id: jobg8-2593656
+job_id: jobg8-2631071
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -527,18 +515,6 @@ company: Abacus Consulting - Agency - Permanent
 location: Ware
 source: JobG8
 job_id: jobg8-23643_225886866
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Abacus Consulting - Agency - Permanent
-location: Ware
-source: JobG8
-job_id: jobg8-2590256
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -574,7 +550,7 @@ title: Credit Controller
 company: Michael Page Finance - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2594570
+job_id: jobg8-2631836
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -610,7 +586,7 @@ title: Credit Controller
 company: Randstad Finance - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2596221
+job_id: jobg8-2632387
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -810,35 +786,11 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
-title: Family Legal Secretary
-company: qed legal - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2587031
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Family Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2588656
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: CMR Recruitment Ltd - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225835982
+job_id: jobg8-2626172
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -934,7 +886,7 @@ title: Legal Accounts Assistant
 company: Mission 4 Recruitment Ltd - Agency - Permanent
 location: Hertford
 source: JobG8
-job_id: jobg8-2593493
+job_id: jobg8-2630975
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -970,7 +922,7 @@ title: Marketing Executive
 company: Pure Resourcing Limited - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2591919
+job_id: jobg8-2629932
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -1086,6 +1038,18 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Part-Time Finance Assistant Admin Assistant
+company: Twenty Two Business Support & Development - Agency - Permanent
+location: Hertfordshire
+source: JobG8
+job_id: jobg8-2625516
+reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part-Time Finance Business Partner
 company: Robertson Bell - Agency - Permanent
 location: Hertfordshire
@@ -1126,7 +1090,7 @@ title: Private Client Paralegal
 company: Reed - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2587327
+job_id: jobg8-2625535
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -1139,18 +1103,6 @@ company: Mission 4 Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225911384
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Berry Recruitment - Agency - Temporary
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225833988
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
