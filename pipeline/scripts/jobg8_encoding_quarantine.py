@@ -40,7 +40,7 @@ def quarantine(workbook: Path, original: Path, audit: Path) -> int:
         rows = sheet.iter_rows(values_only=True)
         headers = tuple(next(rows))
         id_col = core.COL["job_id"]
-        if not {id_col, *(core.COL[field] for field in FIELDS)}.issubset(headers):
+        if not {id_col, core.COL["title"], core.COL["advertiser_name"]}.issubset(headers):
             raise ValueError("Missing expected JobG8 text fields")
         bad: dict[str, set[str]] = {}
         total = 0
