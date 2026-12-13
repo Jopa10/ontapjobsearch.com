@@ -144,6 +144,15 @@ jobs:
               )
           PY
 
+      - name: Quarantine irreparable vacancy encoding before selection
+        run: |
+          set -euo pipefail
+          (cd pipeline && python -m unittest tests.test_jobg8_encoding_quarantine -v)
+          PYTHONPATH=pipeline python -m scripts.jobg8_encoding_quarantine \
+            --workbook pipeline/input/jobg8.xlsx \
+            --original "$RUNNER_TEMP/jobg8-unfiltered.xlsx" \
+            --audit pipeline/reports-daily/jobg8-encoding-quarantine.csv
+
       - name: Read LIVE slices from register
         id: slice-register
         run: |
@@ -229,6 +238,16 @@ jobs:
           test -s pipeline/output-support-worker/hampshire-support-worker.json
           test -s pipeline/output-support-worker/london-support-worker.json
 
+      - name: Restore original feed for supplier reporting and verify quarantined IDs
+        run: |
+          set -euo pipefail
+          if [ -f "$RUNNER_TEMP/jobg8-unfiltered.xlsx" ]; then
+            mv "$RUNNER_TEMP/jobg8-unfiltered.xlsx" pipeline/input/jobg8.xlsx
+          fi
+          PYTHONPATH=pipeline python -m scripts.jobg8_encoding_quarantine_verify \
+            --audit pipeline/reports-daily/jobg8-encoding-quarantine.csv \
+            --output pipeline/output-admin-service --output pipeline/output-support-worker
+
       - name: Refresh same-feed JobG8 category profile
         run: |
           cd pipeline
@@ -261,6 +280,7 @@ jobs:
             "pipeline/reports-daily/decision-report-support-worker.csv"
             "pipeline/reports-daily/validation-report-support-worker.csv"
             "pipeline/reports-daily/selection-summary-report-support-worker.csv"
+            "pipeline/reports-daily/jobg8-encoding-quarantine.csv"
             "pipeline/reports-daily/jobg8-feed-category-profile.csv"
             "pipeline/reviews/jobg8/service-admin-review.csv"
             "pipeline/reviews/jobg8/service-admin-review.md"
@@ -286,6 +306,7 @@ jobs:
             $0 !~ /^pipeline\/output-admin-service\/.*\.json$/ &&
             $0 !~ /^pipeline\/output-support-worker\/.*\.json$/ &&
             $0 !~ /^pipeline\/reports-daily\/(decision-report|validation-report|selection-summary-report)-(admin-service|support-worker)\.csv$/ &&
+            $0 != "pipeline/reports-daily/jobg8-encoding-quarantine.csv" &&
             $0 != "pipeline/reports-daily/jobg8-feed-category-profile.csv" &&
             $0 != "pipeline/reviews/jobg8/service-admin-review.csv" &&
             $0 != "pipeline/reviews/jobg8/service-admin-review.md" &&

@@ -194,6 +194,15 @@ jobs:
           retention-days: 1
           if-no-files-found: error
 
+      - name: Quarantine irreparable vacancy encoding before selection
+        run: |
+          set -euo pipefail
+          (cd pipeline && python -m unittest tests.test_jobg8_encoding_quarantine -v)
+          PYTHONPATH=pipeline python -m scripts.jobg8_encoding_quarantine \
+            --workbook pipeline/input/jobg8.xlsx \
+            --original "$RUNNER_TEMP/jobg8-unfiltered.xlsx" \
+            --audit pipeline/reports-daily/jobg8-encoding-quarantine.csv
+
       - name: Read LIVE slices from register
         id: slice-register
         run: |
@@ -367,6 +376,16 @@ jobs:
           test -s pipeline/output-support-worker/hampshire-support-worker.json
           test -s pipeline/output-support-worker/london-support-worker.json
 
+      - name: Restore original feed for supplier reporting and verify quarantined IDs
+        run: |
+          set -euo pipefail
+          if [ -f "$RUNNER_TEMP/jobg8-unfiltered.xlsx" ]; then
+            mv "$RUNNER_TEMP/jobg8-unfiltered.xlsx" pipeline/input/jobg8.xlsx
+          fi
+          PYTHONPATH=pipeline python -m scripts.jobg8_encoding_quarantine_verify \
+            --audit pipeline/reports-daily/jobg8-encoding-quarantine.csv \
+            --output pipeline/output-admin-service --output pipeline/output-support-worker
+
       - name: Collect and verify independent reports
         id: collect-reports
         if: steps.archive_raw_feed.outcome == 'success' && steps.report-source-upload.outcome == 'success'
@@ -511,7 +530,7 @@ jobs:
             exit 0
           fi
 
-          unexpected_files="$({ printf '%s\n' "$staged_files" | awk '$0 !~ /^pipeline\/output-admin-service\/.*\.json$/ && $0 !~ /^pipeline\/output-support-worker\/.*\.json$/ && $0 !~ /^pipeline\/reports-daily\/(decision-report|validation-report|selection-summary-report)-(admin-service|support-worker)\.csv$/ && $0 != "pipeline/reports-daily/potential-jobg8-duplicates.csv" && $0 != "pipeline/reports-daily/daily-family-coverage.csv" && $0 != "pipeline/reports-daily/daily-family-coverage-history.json" && $0 != "pipeline/reports-daily/jobg8-feed-category-profile.csv" && $0 != "pipeline/reports-daily/jobg8-daily-cycle-state.json" && $0 != "pipeline/reviews/external/nhs-jobs-review.csv" && $0 != "pipeline/reviews/external/nhs-jobs-summary.md" && $0 != "pipeline/reviews/external/nhs-jobs-decisions.csv"'; } || true)"
+          unexpected_files="$({ printf '%s\n' "$staged_files" | awk '$0 !~ /^pipeline\/output-admin-service\/.*\.json$/ && $0 !~ /^pipeline\/output-support-worker\/.*\.json$/ && $0 !~ /^pipeline\/reports-daily\/(decision-report|validation-report|selection-summary-report)-(admin-service|support-worker)\.csv$/ && $0 != "pipeline/reports-daily/potential-jobg8-duplicates.csv" && $0 != "pipeline/reports-daily/daily-family-coverage.csv" && $0 != "pipeline/reports-daily/daily-family-coverage-history.json" && $0 != "pipeline/reports-daily/jobg8-encoding-quarantine.csv" && $0 != "pipeline/reports-daily/jobg8-feed-category-profile.csv" && $0 != "pipeline/reports-daily/jobg8-daily-cycle-state.json" && $0 != "pipeline/reviews/external/nhs-jobs-review.csv" && $0 != "pipeline/reviews/external/nhs-jobs-summary.md" && $0 != "pipeline/reviews/external/nhs-jobs-decisions.csv"'; } || true)"
           if [ -n "$unexpected_files" ]; then
             echo "::error::Refusing to commit files outside JobG8 daily output folders. Staged files:"
             printf '%s\n' "$unexpected_files"
