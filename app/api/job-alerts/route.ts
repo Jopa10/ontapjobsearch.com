@@ -90,7 +90,7 @@ export async function POST(request: NextRequest) {
     const alert = { email, role, location, salary, region: !pilot && body.includeRegion === true && job.region !== location ? job.region : "", jobId: job.job_id, source: job.source };
     const saved = await saveJobAlertSignupToNeon({
       ...alert, signupAttemptId, signupDevice: signupDevice(request.headers.get("user-agent")), consentText: JOB_ALERT_CONSENT_TEXT,
-      consentVersion: JOB_ALERT_CONSENT_VERSION, consentSource: "apply_job_alert_signup",
+      consentVersion: JOB_ALERT_CONSENT_VERSION, consentSource: pilot ? "leeds_public_pilot_signup" : "apply_job_alert_signup",
     }, { env: process.env });
     const saveMs = Math.round(performance.now() - started);
     const providerStarted = performance.now();
