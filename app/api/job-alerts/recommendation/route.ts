@@ -1,11 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
+import { productionAlertUnsubscribeEnabled } from "@/lib/leeds-alert-pilot";
 import { productionPrivateAlertEnabled } from "@/lib/private-job-alert-test";
 import { decodeRecommendation } from "@/lib/email-recommendation-token";
 import { recordRecommendationActivity } from "@/lib/neon-email-alerts";
 
 export const runtime = "nodejs";
 export async function POST(request: NextRequest) {
-  if (!productionPrivateAlertEnabled(process.env) || request.headers.get("origin") !== new URL(request.url).origin) {
+  if ((!productionPrivateAlertEnabled(process.env) && !productionAlertUnsubscribeEnabled(process.env)) || request.headers.get("origin") !== new URL(request.url).origin) {
     return new NextResponse(null, { status: 403 });
   }
   const body = await request.json().catch(() => null);
