@@ -337,7 +337,7 @@ export async function recordRecommendationActivity(
        SELECT $1,$2,now(),r.subscriber_id,r.id,r.recommended_job_id,r.user_id,r.user_email_id,'email',$3 || ':' || r.id::text
        FROM ontap_shadow.job_recommendations r
        JOIN ontap_shadow.emails_sent e ON e.id=r.email_id AND e.user_email_id=r.user_email_id
-       JOIN ontap_shadow.user_emails ue ON ue.id=r.user_email_id AND (ue.email_key='jpbt801@gmail.com' OR r.reason='leeds_public_alert_match')
+       JOIN ontap_shadow.user_emails ue ON ue.id=r.user_email_id AND (ue.email_key='jpbt801@gmail.com' OR r.reason IN ('leeds_public_alert_match','leeds_public_manual_addition'))
        JOIN ontap_shadow.jobs j ON j.id=r.recommended_job_id
        WHERE e.idempotency_key=$4 AND e.status='sent' AND j.public_id=$5
        ON CONFLICT (provider_event_id) DO NOTHING`,
