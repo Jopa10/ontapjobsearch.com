@@ -3,10 +3,10 @@
 > **NOT READY TO REVIEW — waiting for: NEJobs, VONNE, Teaching Vacancies**
 > Do not start reviewing yet. Rebuild this review after those source refreshes complete.
 
-review_date: 2026-12-13
-generated_at: 2026-12-13T12:22:56+00:00
+review_date: 2026-12-14
+generated_at: 2026-12-14T08:06:36+00:00
 
-**244 job(s) await a human decision; 0 already answered (244 review rows).**
+**242 job(s) await a human decision; 0 already answered (242 review rows).**
 
 Edit only each `action:` line:
 - `action: sel` (or `action: select`) = include the vacancy.
@@ -21,15 +21,15 @@ Edit only each `action:` line:
 
 | Source | Status | Review date | Needs review | Note |
 |---|---|---|---:|---|
-| JobG8 | OK | 2026-12-13 | 244 | — |
+| JobG8 | OK | 2026-12-14 | 242 | — |
 | NEJobs | STALE | 2026-09-18 | 0 | — |
-| VONNE | STALE | 2026-12-12 | 0 | — |
-| Teaching Vacancies | STALE | 2026-12-12 | 0 | — |
-| NHS Jobs | OK | 2026-12-13 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
+| VONNE | STALE | 2026-12-13 | 0 | — |
+| Teaching Vacancies | STALE | 2026-12-13 | 0 | — |
+| NHS Jobs | OK | 2026-12-14 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
 
 > **Attention:** one or more active source reviews are stale or missing. Those sources contribute no jobs to this file and must not be treated as zero inventory.
 
-## JobG8 — 244 to review
+## JobG8 — 242 to review
 
 ---
 action:
@@ -915,6 +915,24 @@ hub_fingerprint: 734ba14237034123f78413edaf0bf88f235a58030522375884db013bebd6fed
 
 ---
 action:
+POSS | JobG8 | Gloucestershire | Gloucestershire | £45000 per year | Finance Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 108277826
+title: Finance Manager
+employer: 
+location: Gloucestershire
+region: Gloucestershire
+salary: £45000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+source_url: 
+hub_fingerprint: cc45560fe64252c2ce6a99523daeafb369098eefe36827ea3b497729c6bb250e
+---
+
+---
+action:
 POSS | JobG8 | Greater Manchester - Manchester & Salford | Manchester | £43149 per year (Excellent Benefits) | Charity Office Manager
 source_key: jobg8
 source: JobG8
@@ -1163,24 +1181,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: f0929bad38c31872b98aa4f088ba2250fda6637c2bd1e5ed846848fd4dea8133
----
-
----
-action:
-POSS | JobG8 | Hampshire | Southampton | £35564 per year | Youth Support Worker
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 23643_225199243
-title: Youth Support Worker
-employer: 
-location: Southampton
-region: Hampshire
-salary: £35564 per year
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: dc046429648ea4fb6f08dbdcbd0864dcda82fb17a220deed3a3164c83d435bd3
 ---
 
 ---
@@ -1487,6 +1487,24 @@ closing_date:
 reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
 source_url: 
 hub_fingerprint: 504be2715d2d404bab7bcd2e060952447d087af2cb309b5e4f4f6eb10750c81f
+---
+
+---
+action:
+POSS | JobG8 | Leicestershire | Leicestershire | £40000 per year | HGV Parts Coordinator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 108457532
+title: HGV Parts Coordinator
+employer: 
+location: Leicestershire
+region: Leicestershire
+salary: £40000 per year
+closing_date: 
+reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £40,000 exceeds regional review point £37,000
+source_url: 
+hub_fingerprint: ac8f1ba0674a69c42a13da29e16a0e6baceac96777cf47e0bd30f8f6b400bfe2
 ---
 
 ---
@@ -2009,24 +2027,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 4437511e4582ef427067a27fbb2fa4c377ad4093efd171fbaa3f8dec04351f14
----
-
----
-action:
-POSS | JobG8 | London | London | £21 per hour | Accounts Assistant (Part Time)
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2605538
-title: Accounts Assistant (Part Time)
-employer: 
-location: London
-region: London
-salary: £21 per hour
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: accounts assistant; manual review required: salary over £40k under normal selection rules
-source_url: 
-hub_fingerprint: 4e4642917ad672a8c207ee839dfdb74e775818798e4b6353534e2f52852b7473
 ---
 
 ---
@@ -2607,24 +2607,6 @@ hub_fingerprint: efdc9c2a031eea33e8815640f95b01903649bdf4ba8d328d686a385fb4b3cff
 
 ---
 action:
-POSS | JobG8 | London | London | £18835 per year | Service Manager
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 108442219
-title: Service Manager
-employer: 
-location: London
-region: London
-salary: £18835 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
-source_url: 
-hub_fingerprint: 2e61aa232153e92c5b32411702e24b95eecc0dd929541f281ee9bb8dd261f768
----
-
----
-action:
 POSS | JobG8 | London | London | £18834 per year (Leave, benefits, discount) | Service Manager
 source_key: jobg8
 source: JobG8
@@ -2855,24 +2837,6 @@ closing_date:
 reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
 source_url: 
 hub_fingerprint: 6062d8cbe7dd4dc957be8d43c7be5ee922f35798b8922c7cda57450d9fe770e7
----
-
----
-action:
-POSS | JobG8 | London | Wembley | £21 per hour | Accounts Assistant (Part Time)
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2605537
-title: Accounts Assistant (Part Time)
-employer: 
-location: Wembley
-region: London
-salary: £21 per hour
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: accounts assistant; manual review required: salary over £40k under normal selection rules
-source_url: 
-hub_fingerprint: eef79b4665b4b64bff01a49a18bdc197226c2f4242c946baadfe4b31548eab83
 ---
 
 ---
