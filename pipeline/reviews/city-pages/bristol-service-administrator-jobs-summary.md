@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 62
+- Effective included jobs: 61
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 62
+- automatic include: 61
 - automatic review: 11
-- automatic exclude: 4
-- effective include: 62
+- automatic exclude: 5
+- effective include: 61
 - effective review: 11
-- effective exclude: 4
+- effective exclude: 5
 
-## INCLUDE (62)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: *Officer Administrator (FTC)
-company: Nova Primary School
-location: Bristol
-source: Teaching Vacancies
-job_id: teaching-vacancies-officer-administrator-ftc
-reason: Approved conservative Bristol launch catchment.
----
+## INCLUDE (61)
 
 ---
 action: 
@@ -177,18 +165,6 @@ company: Clear Legal & Financial Recruitment - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2608607
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Cover Administrator
-company: Wellsway School
-location: Bristol
-source: Teaching Vacancies
-job_id: teaching-vacancies-cover-administrator-wellsway-school
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -501,6 +477,18 @@ company: Walker and Sloan Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2625627
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Operations & Resource Planner
+company: Smartsearch Recruitment Ltd - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-108456657
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -902,7 +890,7 @@ job_id: jobg8-2534954
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
-## EXCLUDE (4)
+## EXCLUDE (5)
 
 ---
 action: 
@@ -913,6 +901,18 @@ company: Thrive Group - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-23643_225856830
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Part Time Site Administrator
+company: Bucks & Berks Recruitment PLC - Agency - Permanent
+location: Bath
+source: JobG8
+job_id: jobg8-108445248
 reason: Separate employment market.
 ---
 

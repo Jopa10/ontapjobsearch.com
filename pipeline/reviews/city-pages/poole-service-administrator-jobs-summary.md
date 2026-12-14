@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 33
+- automatic review: 32
 - automatic exclude: 0
 - effective include: 9
-- effective review: 33
+- effective review: 32
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: nhs-5775399
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (33)
+## REVIEW (32)
 
 ---
 action: 
@@ -347,18 +347,6 @@ company: Two Six Recruitment Limited - Agency - Permanent
 location: Bournemouth
 source: JobG8
 job_id: jobg8-2562545
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: P0328 - Stores & Logistics Coordinator (Portland)
-company: Trinity Resource Solutions - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2605812
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

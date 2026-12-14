@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 40
+- Effective included jobs: 41
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 40
+- automatic include: 41
 - automatic review: 8
 - automatic exclude: 0
-- effective include: 40
+- effective include: 41
 - effective review: 8
 - effective exclude: 0
 
-## INCLUDE (40)
+## INCLUDE (41)
 
 ---
 action: 
@@ -261,6 +261,18 @@ company: The Language Business - Language Recruitment Specialists - Agency - Per
 location: Liverpool
 source: JobG8
 job_id: jobg8-2579134
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Junior Accounts Assistant
+company: Spotlightjobs - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2637438
 reason: Approved conservative Liverpool launch catchment.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/crawley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
+- automatic include: 10
 - automatic review: 92
 - automatic exclude: 31
-- effective include: 11
+- effective include: 10
 - effective review: 92
 - effective exclude: 31
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -129,18 +129,6 @@ company: Office Angels - Agency - Temporary
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225862878
-reason: Exact approved Crawley workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Special Educational Needs Administrator
-company: Southgate Primary
-location: Crawley
-source: Teaching Vacancies
-job_id: teaching-vacancies-special-educational-needs-administrator-southgate-primary
 reason: Exact approved Crawley workplace.
 ---
 

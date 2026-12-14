@@ -210,6 +210,18 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Payable Clerk
+company: Barhale - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-108453962
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Admin Officer - Wolverhampton
 company: Equitas Group - Agency - Permanent
 location: Wolverhampton
@@ -228,18 +240,6 @@ location: Kingswinford
 source: JobG8
 job_id: jobg8-23643_225876173
 reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Attendance Officer and Administrator
-company: Woodside Primary School and Nursery
-location: Dudley
-source: Teaching Vacancies
-job_id: teaching-vacancies-attendance-officer-and-administrator-woodside-primary-school-and-nursery
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

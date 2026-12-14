@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 13
 - automatic review: 92
-- automatic exclude: 29
+- automatic exclude: 28
 - effective include: 13
 - effective review: 92
-- effective exclude: 29
+- effective exclude: 28
 
 ## INCLUDE (13)
 
@@ -1286,7 +1286,7 @@ job_id: jobg8-23643_225931154
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (29)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -1597,18 +1597,6 @@ company: Office Angels - Agency - Temporary
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225862878
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Special Educational Needs Administrator
-company: Southgate Primary
-location: Crawley
-source: Teaching Vacancies
-job_id: teaching-vacancies-special-educational-needs-administrator-southgate-primary
 reason: Separate employment market.
 ---
 

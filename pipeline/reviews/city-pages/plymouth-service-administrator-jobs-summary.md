@@ -4,7 +4,7 @@
 - Live route: `/plymouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
+- automatic include: 13
 - automatic review: 63
 - automatic exclude: 0
-- effective include: 14
+- effective include: 13
 - effective review: 63
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (13)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Build Recruitment - Agency - Temporary
 location: Plymouth
 source: JobG8
 job_id: jobg8-23643_225872817
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Attendance Officer
-company: Sir John Hunt Community Sports College
-location: Plymouth
-source: Teaching Vacancies
-job_id: teaching-vacancies-attendance-officer-0e5d31f2-67c3-41f3-9789-ad44364e871d
 reason: Exact approved Plymouth workplace.
 ---
 
@@ -462,6 +450,18 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: Pivotal Partnerships - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225931400
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Controller - Part Time
 company: Mego Employment - Agency - Permanent
 location: Devon
@@ -503,18 +503,6 @@ company: Hawk 3 Talent Solutions - Agency - Permanent
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225903772
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Motofix Accident Repair Centres - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225885511
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -683,18 +671,6 @@ company: DX Group - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225848422
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Market Research Analyst (Insights Coordinator)
-company: University of Exeter Students' Guild - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-2605387
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -875,6 +851,18 @@ company: Adecco - Agency - Temporary
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225839214
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: Pivotal Partnerships - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225931403
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

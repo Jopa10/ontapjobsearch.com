@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 26
-- automatic review: 67
+- automatic review: 66
 - automatic exclude: 0
 - effective include: 26
-- effective review: 67
+- effective review: 66
 - effective exclude: 0
 
 ## INCLUDE (26)
@@ -336,7 +336,7 @@ job_id: jobg8-23643_225923448
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (67)
+## REVIEW (66)
 
 ---
 action: 
@@ -630,18 +630,6 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
-title: Digital Marketing Specialist (Paid Media & Performance)
-company: Key Partnership Recruitment Limited - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2605811
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Document Controller
 company: Munnelly Support Services - Agency - Permanent
 location: Buckinghamshire
@@ -683,6 +671,18 @@ company: Wade Macdonald - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2625987
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: GTM Marketing Manager
+company: Softcat - Company - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-8148_4213
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -1031,18 +1031,6 @@ company: Supply Desk - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225919042
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Administrator
-company: Oxford Health NHS Trust
-location: High Wycombe, HP13 6LA
-source: NHS Jobs
-job_id: nhs-5776695
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

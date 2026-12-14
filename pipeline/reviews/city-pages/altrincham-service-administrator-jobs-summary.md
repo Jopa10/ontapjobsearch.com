@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 19
+- automatic review: 18
 - automatic exclude: 0
 - effective include: 3
-- effective review: 19
+- effective review: 18
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-2629741
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (19)
+## REVIEW (18)
 
 ---
 action: 
@@ -119,18 +119,6 @@ company: Ernest Gordon Recruitment Limited - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225883258
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support Officer
-company: Manchester University NHS Foundation Trust
-location: Urmston, M41 5SL
-source: NHS Jobs
-job_id: nhs-5771247
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

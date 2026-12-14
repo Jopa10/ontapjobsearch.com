@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 136
+- Effective included jobs: 130
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 136
+- automatic include: 130
 - automatic review: 35
 - automatic exclude: 4
-- effective include: 136
+- effective include: 130
 - effective review: 35
 - effective exclude: 4
 
-## INCLUDE (136)
+## INCLUDE (130)
 
 ---
 action: 
@@ -273,18 +273,6 @@ company: Gibson Hollyhomes - Agency - Temporary
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225918036
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Business Support Officer - Attendance & Admissions
-company: The Olive School, Manchester
-location: Manchester
-source: Teaching Vacancies
-job_id: teaching-vacancies-business-support-officer-attendance-admissions-the-olive-school-manchester
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -585,18 +573,6 @@ company: NMS Recruit Ltd t/a Russell Taylor Group - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225928697
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Document Controller
-company: Russell Taylor Group Ltd - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-108457581
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1252,30 +1228,6 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist
-company: Greater Manchester Mental Health NHS Foundation Trust
-location: Manchester, M25 3BL
-source: NHS Jobs
-job_id: nhs-5780029
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist
-company: Manchester University NHS Foundation Trust
-location: Manchester, M23 9LT
-source: NHS Jobs
-job_id: nhs-5771600
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Receptionist - Ad Hoc Dates
 company: Search Consultancy Ltd - Agency - Contract
 location: Manchester
@@ -1408,18 +1360,6 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: School Data Administrator
-company: Camberwell Park Specialist Support School
-location: Manchester
-source: Teaching Vacancies
-job_id: teaching-vacancies-school-data-administrator
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: School Finance Assistant
 company: Tradewind Recruitment - Agency - Permanent
 location: Manchester
@@ -1461,18 +1401,6 @@ company: Aspire People - Agency - Temporary
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225849873
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior Administrator
-company: Greater Manchester Mental Health NHS Foundation Trust
-location: Manchester, M23 9GP
-source: NHS Jobs
-job_id: nhs-5779147
 reason: Approved conservative Manchester launch catchment.
 ---
 

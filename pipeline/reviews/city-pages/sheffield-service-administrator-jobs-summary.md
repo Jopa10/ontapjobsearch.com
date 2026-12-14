@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 35
+- Effective included jobs: 34
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 35
+- automatic include: 34
 - automatic review: 14
 - automatic exclude: 24
-- effective include: 35
+- effective include: 34
 - effective review: 14
 - effective exclude: 24
 
-## INCLUDE (35)
+## INCLUDE (34)
 
 ---
 action: 
@@ -141,18 +141,6 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2615302
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Clerical Officer
-company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S10 2TB
-source: NHS Jobs
-job_id: nhs-5764355
 reason: Approved Sheffield catchment.
 ---
 

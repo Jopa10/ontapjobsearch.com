@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 17
-- automatic review: 60
+- automatic review: 59
 - automatic exclude: 0
 - effective include: 17
-- effective review: 60
+- effective review: 59
 - effective exclude: 0
 
 ## INCLUDE (17)
@@ -228,7 +228,7 @@ job_id: jobg8-23643_225925937
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (60)
+## REVIEW (59)
 
 ---
 action: 
@@ -335,18 +335,6 @@ company: Lockhart Recruitment - Agency - Contract
 location: Exmouth
 source: JobG8
 job_id: jobg8-23643_225904187
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Attendance Officer
-company: Sir John Hunt Community Sports College
-location: Plymouth
-source: Teaching Vacancies
-job_id: teaching-vacancies-attendance-officer-0e5d31f2-67c3-41f3-9789-ad44364e871d
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -510,6 +498,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: Pivotal Partnerships - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225931400
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Controller - Part Time
 company: Mego Employment - Agency - Permanent
 location: Devon
@@ -551,18 +551,6 @@ company: Countrywide HQ - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2612265
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Motofix Accident Repair Centres - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225885511
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -719,18 +707,6 @@ company: DX Group - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225848422
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Market Research Analyst (Insights Coordinator)
-company: University of Exeter Students' Guild - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-2605387
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -911,6 +887,18 @@ company: G2 Legal Limited - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2607296
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: Pivotal Partnerships - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225931403
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

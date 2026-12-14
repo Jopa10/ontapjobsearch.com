@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 37
+- automatic review: 36
 - automatic exclude: 0
 - effective include: 5
-- effective review: 37
+- effective review: 36
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225915324
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (37)
+## REVIEW (36)
 
 ---
 action: 
@@ -335,18 +335,6 @@ company: Vent Group - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-23643_225877156
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: P0328 - Stores & Logistics Coordinator (Portland)
-company: Trinity Resource Solutions - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2605812
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

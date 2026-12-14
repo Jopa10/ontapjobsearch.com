@@ -202,7 +202,7 @@ title: Accounts Assistant
 company: NLB Solutions - Agency - Permanent
 location: Luton
 source: JobG8
-job_id: jobg8-2605894
+job_id: jobg8-2637576
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

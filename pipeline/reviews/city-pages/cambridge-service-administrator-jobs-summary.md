@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 55
+- Effective included jobs: 54
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 55
+- automatic include: 54
 - automatic review: 10
 - automatic exclude: 23
-- effective include: 55
+- effective include: 54
 - effective review: 10
 - effective exclude: 23
 
-## INCLUDE (55)
+## INCLUDE (54)
 
 ---
 action: 
@@ -369,18 +369,6 @@ company: Eclectic Recruitment - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225917978
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Office Administrator
-company: Swaffham Prior Church of England Primary School
-location: Cambridge
-source: Teaching Vacancies
-job_id: teaching-vacancies-office-administrator-6bbd8b34-e657-4eca-8ed8-31f0e14419f7
 reason: Approved conservative Cambridge launch catchment.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 184
+- automatic review: 185
 - automatic exclude: 0
 - effective include: 11
-- effective review: 184
+- effective review: 185
 - effective exclude: 0
 
 ## INCLUDE (11)
@@ -156,7 +156,7 @@ job_id: jobg8-2538203
 reason: Exact approved Basingstoke workplace.
 ---
 
-## REVIEW (184)
+## REVIEW (185)
 
 ---
 action: 
@@ -1919,6 +1919,18 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-2626187
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: Michael Page Finance - Agency - Permanent
+location: Southampton
+source: JobG8
+job_id: jobg8-2634119
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 

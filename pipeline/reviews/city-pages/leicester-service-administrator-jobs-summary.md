@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 77
+- automatic review: 76
 - automatic exclude: 0
 - effective include: 16
-- effective review: 77
+- effective review: 76
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -216,7 +216,7 @@ job_id: nhs-5782140
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (77)
+## REVIEW (76)
 
 ---
 action: 
@@ -1115,18 +1115,6 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Coalville
 source: JobG8
 job_id: jobg8-23643_225887161
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Operations Coordinator
-company: Otis - Company - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-108451711
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

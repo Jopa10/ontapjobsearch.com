@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 98
+- automatic review: 96
 - automatic exclude: 0
 - effective include: 4
-- effective review: 98
+- effective review: 96
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225856063
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (98)
+## REVIEW (96)
 
 ---
 action: 
@@ -239,18 +239,6 @@ company: Falcon Green Personnel - Agency - Permanent
 location: Potters Bar
 source: JobG8
 job_id: jobg8-23643_225922717
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Attendance Officer
-company: St George's School
-location: Harpenden
-source: Teaching Vacancies
-job_id: teaching-vacancies-attendance-officer-st-george-s-school-harpenden-hertfordshire
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -1067,18 +1055,6 @@ company: Twenty Two Business Support & Development - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2625516
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part-Time Finance Business Partner
-company: Robertson Bell - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-2605616
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

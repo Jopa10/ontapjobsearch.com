@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 20
 - automatic review: 6
-- automatic exclude: 89
+- automatic exclude: 90
 - effective include: 20
 - effective review: 6
-- effective exclude: 89
+- effective exclude: 90
 
 ## INCLUDE (20)
 
@@ -338,7 +338,7 @@ job_id: jobg8-2578040
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (89)
+## EXCLUDE (90)
 
 ---
 action: 
@@ -949,6 +949,18 @@ company: HCRG Care Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2618469
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Inventory & Supply Chain Coordinator
+company: Asset Appointments - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225931369
 reason: Separate employment market.
 ---
 

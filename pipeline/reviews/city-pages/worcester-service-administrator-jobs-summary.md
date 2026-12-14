@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 32
+- automatic review: 31
 - automatic exclude: 0
 - effective include: 9
-- effective review: 32
+- effective review: 31
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (32)
+## REVIEW (31)
 
 ---
 action: 
@@ -455,18 +455,6 @@ company: Alliance Personnel - Agency - Permanent
 location: Redditch
 source: JobG8
 job_id: jobg8-23643_225896606
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Herefordshire and Worcestershire Health and Care NHS Trust
-location: Evesham, WR11 1JT
-source: NHS Jobs
-job_id: nhs-5763445
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

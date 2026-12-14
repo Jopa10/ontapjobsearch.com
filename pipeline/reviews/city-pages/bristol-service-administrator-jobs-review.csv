@@ -1,5 +1,4 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
-include,teaching-vacancies-officer-administrator-ftc,*Officer Administrator (FTC),Nova Primary School,Bristol,Teaching Vacancies,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-23643_225918556,Accounts Assistant,MDE Consultants Ltd - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-2613393,Accounts Assistant,Reed - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-2617002,Accounts Assistant/Accounts Prep,Autograph Recruitment Ltd - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
@@ -12,7 +11,6 @@ include,jobg8-23643_225921264,Care Coordinator,Cross Recruit - Agency - Permanen
 include,nhs-5785868,Care Navigator/ Medical Receptionist,West Walk Surgery,"Bristol, BS37 4AX",NHS Jobs,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-2613865,Client Support Administrator,Titan Wealth Holdings Limited - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-2608607,Commercial Assistant,Clear Legal & Financial Recruitment - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
-include,teaching-vacancies-cover-administrator-wellsway-school,Cover Administrator,Wellsway School,Bristol,Teaching Vacancies,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-23643_225871194,Credit Control Supervisor,Morgan McKinley (South West) - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-23643_225893274,Credit Controller,Artis Recruitment - Agency - Contract,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-23643_225841763,Credit Controller,Morgan McKinley (South West) - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
@@ -39,6 +37,7 @@ include,jobg8-23643_225848420,Legal Secretary Employment Law,Harwood Recruitment
 include,jobg8-23643_225839394,Logistics Operations Coordinator,Freight Personnel - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,nhs-5784491,Medical Administrator,The Old School Surgery,"Bristol, BS16 1QY",NHS Jobs,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-2625627,Mortgage Administrator,Walker and Sloan Ltd - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
+include,jobg8-108456657,Operations & Resource Planner,Smartsearch Recruitment Ltd - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-2593339,Part Time Accounts Assistant,Reed - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-2625447,Payroll Administrator,Autograph Recruitment Ltd - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
 include,jobg8-23643_225891304,Payroll Administrator,Autograph Specialist Recruitment - Agency - Permanent,Bristol,JobG8,include,include,Approved conservative Bristol launch catchment.,bristol,bristol-service-administrator-jobs
@@ -73,6 +72,7 @@ review,jobg8-2625922,Patent Paralegal,G2 Legal Limited - Agency - Permanent,Some
 review,jobg8-23643_225868407,Payroll Administrator,Reed Technology - Agency - Permanent,Yatton,JobG8,review,review,No approved Bristol catchment rule matched; local review required.,fallback,bristol-service-administrator-jobs
 review,jobg8-2534954,PPC Specialist,Moxie and Mettle Limited - Agency - Permanent,Somerset,JobG8,review,review,No approved Bristol catchment rule matched; local review required.,fallback,bristol-service-administrator-jobs
 exclude,jobg8-23643_225856830,Legal Assistant (Family),Thrive Group - Agency - Permanent,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs
+exclude,jobg8-108445248,Part Time Site Administrator,Bucks & Berks Recruitment PLC - Agency - Permanent,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs
 exclude,jobg8-2620726,Payroll Assistant,Reed - Agency - Permanent,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs
 exclude,jobg8-23643_225903590,Payroll Assistant,Reed Technology - Agency - Permanent,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs
 exclude,jobg8-23643_225909310,Weekend Receptionist,Barchester Healthcare - Company - Permanent,Bath,JobG8,exclude,exclude,Separate employment market.,bath,bristol-service-administrator-jobs

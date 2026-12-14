@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 110
+- automatic review: 111
 - automatic exclude: 0
 - effective include: 5
-- effective review: 110
+- effective review: 111
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225673829
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (110)
+## REVIEW (111)
 
 ---
 action: 
@@ -839,6 +839,18 @@ company: HCRG Care Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2618469
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Inventory & Supply Chain Coordinator
+company: Asset Appointments - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225931369
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

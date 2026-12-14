@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 4
 - automatic review: 129
-- automatic exclude: 62
+- automatic exclude: 63
 - effective include: 4
 - effective review: 129
-- effective exclude: 62
+- effective exclude: 63
 
 ## INCLUDE (4)
 
@@ -1622,7 +1622,7 @@ job_id: jobg8-23643_225900062
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
-## EXCLUDE (62)
+## EXCLUDE (63)
 
 ---
 action: 
@@ -2245,6 +2245,18 @@ company: Hunter James Recruitment Ltd - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225865157
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: Michael Page Finance - Agency - Permanent
+location: Southampton
+source: JobG8
+job_id: jobg8-2634119
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 

@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 5
 - automatic review: 14
-- automatic exclude: 54
+- automatic exclude: 53
 - effective include: 5
 - effective review: 14
-- effective exclude: 54
+- effective exclude: 53
 
 ## INCLUDE (5)
 
@@ -254,7 +254,7 @@ job_id: jobg8-2537953
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (54)
+## EXCLUDE (53)
 
 ---
 action: 
@@ -409,18 +409,6 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2615302
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Clerical Officer
-company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S10 2TB
-source: NHS Jobs
-job_id: nhs-5764355
 reason: Separate employment market.
 ---
 

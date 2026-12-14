@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 6
 - automatic review: 91
-- automatic exclude: 37
+- automatic exclude: 36
 - effective include: 6
 - effective review: 91
-- effective exclude: 37
+- effective exclude: 36
 
 ## INCLUDE (6)
 
@@ -1190,7 +1190,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
-## EXCLUDE (37)
+## EXCLUDE (36)
 
 ---
 action: 
@@ -1585,18 +1585,6 @@ company: Office Angels - Agency - Temporary
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225852881
-reason: The stated workplace belongs outside the approved Horsham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Special Educational Needs Administrator
-company: Southgate Primary
-location: Crawley
-source: Teaching Vacancies
-job_id: teaching-vacancies-special-educational-needs-administrator-southgate-primary
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 

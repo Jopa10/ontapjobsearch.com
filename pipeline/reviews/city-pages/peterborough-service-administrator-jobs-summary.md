@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 16
 - automatic review: 10
-- automatic exclude: 62
+- automatic exclude: 61
 - effective include: 16
 - effective review: 10
-- effective exclude: 62
+- effective exclude: 61
 
 ## INCLUDE (16)
 
@@ -338,7 +338,7 @@ job_id: jobg8-23643_225915879
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (62)
+## EXCLUDE (61)
 
 ---
 action: 
@@ -745,18 +745,6 @@ company: Eclectic Recruitment - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225917978
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Office Administrator
-company: Swaffham Prior Church of England Primary School
-location: Cambridge
-source: Teaching Vacancies
-job_id: teaching-vacancies-office-administrator-6bbd8b34-e657-4eca-8ed8-31f0e14419f7
 reason: Separate employment market.
 ---
 

@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 8
 - automatic review: 129
-- automatic exclude: 58
+- automatic exclude: 59
 - effective include: 8
 - effective review: 129
-- effective exclude: 58
+- effective exclude: 59
 
 ## INCLUDE (8)
 
@@ -1670,7 +1670,7 @@ job_id: jobg8-23643_225900062
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
-## EXCLUDE (58)
+## EXCLUDE (59)
 
 ---
 action: 
@@ -2257,6 +2257,18 @@ company: Hunter James Recruitment Ltd - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225865157
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: Michael Page Finance - Agency - Permanent
+location: Southampton
+source: JobG8
+job_id: jobg8-2634119
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 

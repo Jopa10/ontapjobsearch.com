@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 83
-- automatic review: 48
+- automatic review: 46
 - automatic exclude: 65
 - effective include: 83
-- effective review: 48
+- effective review: 46
 - effective exclude: 65
 
 ## INCLUDE (83)
@@ -1020,7 +1020,7 @@ job_id: nhs-5771638
 reason: Approved Leeds catchment.
 ---
 
-## REVIEW (48)
+## REVIEW (46)
 
 ---
 action: 
@@ -1398,18 +1398,6 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Specialist - Public Relations - Myton
-company: WM Morrisons - Company - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2614478
-reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medical Receptionist
 company: Oaklands Health Centre
 location: Holmfirth, HD9 3TP
@@ -1463,18 +1451,6 @@ company: IPS Finance - Agency - Permanent
 location: Durkar
 source: JobG8
 job_id: jobg8-23643_225902251
-reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Post 16 Attendance Officer
-company: Ilkley Grammar School
-location: Ilkley
-source: Teaching Vacancies
-job_id: teaching-vacancies-post-16-attendance-officer-9d4f60d7-37cc-4d53-a15e-0734e2ff4994
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 

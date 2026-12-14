@@ -4,7 +4,7 @@
 - Live route: `/bath/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 73
+- automatic include: 5
+- automatic review: 72
 - automatic exclude: 0
-- effective include: 4
-- effective review: 73
+- effective include: 5
+- effective review: 72
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Thrive Group - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-23643_225856830
+reason: Exact approved Bath workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Part Time Site Administrator
+company: Bucks & Berks Recruitment PLC - Agency - Permanent
+location: Bath
+source: JobG8
+job_id: jobg8-108445248
 reason: Exact approved Bath workplace.
 ---
 
@@ -72,19 +84,7 @@ job_id: jobg8-23643_225909310
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (73)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: *Officer Administrator (FTC)
-company: Nova Primary School
-location: Bristol
-source: Teaching Vacancies
-job_id: teaching-vacancies-officer-administrator-ftc
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
+## REVIEW (72)
 
 ---
 action: 
@@ -263,18 +263,6 @@ company: Clear Legal & Financial Recruitment - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2608607
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Cover Administrator
-company: Wellsway School
-location: Bristol
-source: Teaching Vacancies
-job_id: teaching-vacancies-cover-administrator-wellsway-school
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -623,6 +611,18 @@ company: Walker and Sloan Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2625627
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations & Resource Planner
+company: Smartsearch Recruitment Ltd - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-108456657
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

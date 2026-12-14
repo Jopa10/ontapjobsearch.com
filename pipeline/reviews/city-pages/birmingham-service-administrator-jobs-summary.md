@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 106
+- Effective included jobs: 105
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 106
+- automatic include: 105
 - automatic review: 10
-- automatic exclude: 6
-- effective include: 106
+- automatic exclude: 7
+- effective include: 105
 - effective review: 10
-- effective exclude: 6
+- effective exclude: 7
 
-## INCLUDE (106)
+## INCLUDE (105)
 
 ---
 action: 
@@ -273,18 +273,6 @@ company: Blue Moon Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_224965814
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Business Administrator
-company: Birmingham and Solihull Women's Aid - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2622849
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1418,7 +1406,7 @@ job_id: jobg8-23643_225868059
 reason: Broad regional location; review before Birmingham inclusion.
 ---
 
-## EXCLUDE (6)
+## EXCLUDE (7)
 
 ---
 action: 
@@ -1429,6 +1417,18 @@ company: AD Finance - Agency - Permanent
 location: Solihull
 source: JobG8
 job_id: jobg8-2548612
+reason: Separate exact-city market at launch.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: PA and Executive Team Administrator
+company: The Recruitment Duo - Agency - Permanent
+location: Solihull
+source: JobG8
+job_id: jobg8-23643_225931361
 reason: Separate exact-city market at launch.
 ---
 

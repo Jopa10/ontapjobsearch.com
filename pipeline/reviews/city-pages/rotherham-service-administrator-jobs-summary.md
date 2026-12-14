@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 72
+- automatic review: 71
 - automatic exclude: 0
 - effective include: 1
-- effective review: 72
+- effective review: 71
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: jobg8-2612245
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (72)
+## REVIEW (71)
 
 ---
 action: 
@@ -227,18 +227,6 @@ company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2615302
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Clerical Officer
-company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S10 2TB
-source: NHS Jobs
-job_id: nhs-5764355
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

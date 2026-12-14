@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 45
+- automatic review: 43
 - automatic exclude: 141
 - effective include: 10
-- effective review: 45
+- effective review: 43
 - effective exclude: 141
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-2610030
 reason: Exact approved Halifax workplace.
 ---
 
-## REVIEW (45)
+## REVIEW (43)
 
 ---
 action: 
@@ -486,18 +486,6 @@ reason: No approved Halifax employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Specialist - Public Relations - Myton
-company: WM Morrisons - Company - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2614478
-reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medical Receptionist
 company: Oaklands Health Centre
 location: Holmfirth, HD9 3TP
@@ -551,18 +539,6 @@ company: IPS Finance - Agency - Permanent
 location: Durkar
 source: JobG8
 job_id: jobg8-23643_225902251
-reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Post 16 Attendance Officer
-company: Ilkley Grammar School
-location: Ilkley
-source: Teaching Vacancies
-job_id: teaching-vacancies-post-16-attendance-officer-9d4f60d7-37cc-4d53-a15e-0734e2ff4994
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 

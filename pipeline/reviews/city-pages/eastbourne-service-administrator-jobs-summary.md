@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 4
 - automatic review: 91
-- automatic exclude: 39
+- automatic exclude: 38
 - effective include: 4
 - effective review: 91
-- effective exclude: 39
+- effective exclude: 38
 
 ## INCLUDE (4)
 
@@ -1166,7 +1166,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
-## EXCLUDE (39)
+## EXCLUDE (38)
 
 ---
 action: 
@@ -1597,18 +1597,6 @@ company: Office Angels - Agency - Temporary
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225852881
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Special Educational Needs Administrator
-company: Southgate Primary
-location: Crawley
-source: Teaching Vacancies
-job_id: teaching-vacancies-special-educational-needs-administrator-southgate-primary
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 

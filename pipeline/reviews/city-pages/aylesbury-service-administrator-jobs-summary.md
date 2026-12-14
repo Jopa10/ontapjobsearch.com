@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 86
+- automatic review: 85
 - automatic exclude: 0
 - effective include: 7
-- effective review: 86
+- effective review: 85
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225842810
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (86)
+## REVIEW (85)
 
 ---
 action: 
@@ -474,18 +474,6 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Digital Marketing Specialist (Paid Media & Performance)
-company: Key Partnership Recruitment Limited - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2605811
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Document Controller
 company: Munnelly Support Services - Agency - Permanent
 location: Buckinghamshire
@@ -539,6 +527,18 @@ company: Wade Macdonald - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2625987
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: GTM Marketing Manager
+company: Softcat - Company - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-8148_4213
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -983,18 +983,6 @@ company: Supply Desk - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225919042
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Administrator
-company: Oxford Health NHS Trust
-location: High Wycombe, HP13 6LA
-source: NHS Jobs
-job_id: nhs-5776695
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

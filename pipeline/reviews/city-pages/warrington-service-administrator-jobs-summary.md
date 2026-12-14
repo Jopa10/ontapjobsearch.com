@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 22
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 22
+- automatic include: 21
 - automatic review: 10
 - automatic exclude: 5
-- effective include: 22
+- effective include: 21
 - effective review: 10
 - effective exclude: 5
 
-## INCLUDE (22)
+## INCLUDE (21)
 
 ---
 action: 
@@ -129,18 +129,6 @@ company: The Surgery
 location: Warrington, WA1 3RB
 source: NHS Jobs
 job_id: nhs-5761058
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Medical Receptionist/Administrator
-company: Birchwood Medical Centre
-location: Warrington, WA3 7PJ
-source: NHS Jobs
-job_id: nhs-5761953
 reason: Approved conservative Warrington launch catchment.
 ---
 
