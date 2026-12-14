@@ -1,0 +1,155 @@
+name: Send Leeds public pilot alerts
+
+on:
+  workflow_dispatch:
+    inputs:
+      report_date:
+        description: UTC date of the newly published jobs report (YYYY-MM-DD)
+        required: true
+        type: string
+      deployment_run_id:
+        description: Verified Production deployment run ID
+        required: true
+        type: string
+      mode:
+        description: Dry run unless delivery explicitly approved
+        type: choice
+        default: dry_run
+        options: [dry_run, deliver]
+
+concurrency:
+  group: leeds-public-pilot-delivery
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  send:
+    name: Match and deliver Leeds pilot digests
+    if: github.ref == 'refs/heads/main' && vars.CPC_JOB_ALERTS_LEEDS_PILOT_ENABLED == 'true' && vars.CPC_JOB_ALERTS_LEEDS_SENDER_READY == 'true' && vars.CPC_JOB_ALERTS_LIVE_ENABLED != 'true'
+    environment: ontap-brevo-private-test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci --ignore-scripts
+      - name: Test CPC job matching
+        working-directory: pipeline
+        run: |
+          python -m unittest discover -s tests -p 'test_send_cpc_job_alerts.py' -v
+          python -m unittest discover -s tests -p 'test_leeds_pilot_alerts.py' -v
+
+      - name: Confirm feature and Brevo configuration
+        id: config
+        env:
+          ALERTS_ENABLED: ${{ vars.CPC_JOB_ALERTS_LEEDS_PILOT_ENABLED }}
+          SENDER_READY: ${{ vars.CPC_JOB_ALERTS_LEEDS_SENDER_READY }}
+          LIVE_ENABLED: ${{ vars.CPC_JOB_ALERTS_LIVE_ENABLED }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_LIST_ID: "3"
+          BREVO_SENDER_EMAIL: jobs@ontapjobsearch.com
+          UNSUBSCRIBE_SECRET: ${{ secrets.JOB_ALERTS_UNSUBSCRIBE_SECRET }}
+        run: |
+          if [ "$ALERTS_ENABLED" != "true" ] || [ "$SENDER_READY" != "true" ] || [ "$LIVE_ENABLED" = "true" ]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "CPC job alerts are disabled or the live release gate is off; no email was sent." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if [ -z "$BREVO_API_KEY" ] || [ -z "$BREVO_LIST_ID" ] || [ -z "$BREVO_SENDER_EMAIL" ] || [ -z "$UNSUBSCRIBE_SECRET" ]; then
+            echo "::error::CPC alerts are enabled but required Brevo settings are missing."
+            exit 1
+          fi
+          echo "enabled=true" >> "$GITHUB_OUTPUT"
+
+      - name: Verify eligible live Production receipt
+        if: steps.config.outputs.enabled == 'true'
+        id: receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOYMENT_RUN_ID: ${{ inputs.deployment_run_id }}
+          REPORT_DATE: ${{ inputs.report_date }}
+        run: |
+          set -euo pipefail
+          [[ "$DEPLOYMENT_RUN_ID" =~ ^[0-9]+$ ]]
+          gh run view "$DEPLOYMENT_RUN_ID" --json name,headBranch,conclusion,status,createdAt > "$RUNNER_TEMP/live-alert-run.json"
+          gh run download "$DEPLOYMENT_RUN_ID" --name verified-production-sha --dir "$RUNNER_TEMP/live-alert-receipt"
+          python - <<'PY'
+          import json, os, re, urllib.request
+          from pathlib import Path
+          from pipeline.scripts.jobg8_daily_cycle import eligible_deployment, london_now
+          tmp = Path(os.environ["RUNNER_TEMP"])
+          now = london_now()
+          run = json.loads((tmp / "live-alert-run.json").read_text())
+          if os.environ["REPORT_DATE"] != now.date().isoformat() or not eligible_deployment(run, now):
+              raise SystemExit("UK time safeguard: premature or stale Production deployment")
+          sha = (tmp / "live-alert-receipt/verified-production-sha.txt").read_text().strip()
+          if not re.fullmatch(r"[0-9a-f]{40}", sha):
+              raise SystemExit("Invalid Production receipt")
+          req = urllib.request.Request("https://www.ontapjobsearch.com/api/deployment-version?alert=" + os.environ["GITHUB_RUN_ID"], headers={"Cache-Control": "no-cache"})
+          with urllib.request.urlopen(req, timeout=20) as response:
+              if json.load(response).get("version") != sha:
+                  raise SystemExit("Production changed; no email sent")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"sha={sha}\n")
+          PY
+      - name: Check out exact deployed inventory
+        if: steps.config.outputs.enabled == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.receipt.outputs.sha }}
+          path: published-inputs
+          persist-credentials: false
+          sparse-checkout: |
+            app
+            pipeline/reports-daily
+      - name: Match and optionally send daily Leeds alerts
+        if: steps.config.outputs.enabled == 'true'
+        env:
+          CPC_JOB_ALERTS_LEEDS_PILOT_ENABLED: ${{ vars.CPC_JOB_ALERTS_LEEDS_PILOT_ENABLED }}
+          CPC_JOB_ALERTS_LEEDS_SENDER_READY: ${{ vars.CPC_JOB_ALERTS_LEEDS_SENDER_READY }}
+          ONTAP_NEON_PROD_NEON_PROJECT_ID: curly-frog-14746520
+          ONTAP_NEON_PROD_DATABASE_URL: ${{ secrets.ONTAP_NEON_PROD_DATABASE_URL }}
+          REPORT_DATE: ${{ inputs.report_date }}
+          VERIFIED_SHA: ${{ steps.receipt.outputs.sha }}
+          MODE: ${{ inputs.mode }}
+          CPC_JOB_ALERTS_LIVE_ENABLED: ${{ vars.CPC_JOB_ALERTS_LIVE_ENABLED }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_JOB_ALERTS_LIST_ID: "3"
+          BREVO_SENDER_EMAIL: jobs@ontapjobsearch.com
+          JOB_ALERTS_UNSUBSCRIBE_SECRET: ${{ secrets.JOB_ALERTS_UNSUBSCRIBE_SECRET }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os, urllib.request
+          from pathlib import Path
+          from pipeline.scripts.jobg8_daily_cycle import valid_morning_marker, load_state, london_now
+          date = london_now().date().isoformat()
+          if not valid_morning_marker(load_state(Path("published-inputs/pipeline/reports-daily/jobg8-daily-cycle-state.json")), date):
+              raise SystemExit("UK time safeguard: deployed inventory has no valid morning feed receipt")
+          sha = (Path(os.environ["RUNNER_TEMP"]) / "live-alert-receipt/verified-production-sha.txt").read_text().strip()
+          req = urllib.request.Request("https://www.ontapjobsearch.com/api/deployment-version?alert-final=" + os.environ["GITHUB_RUN_ID"], headers={"Cache-Control": "no-cache"})
+          with urllib.request.urlopen(req, timeout=20) as response:
+              if json.load(response).get("version") != sha:
+                  raise SystemExit("Production changed before delivery")
+          PY
+          args=(--date "$REPORT_DATE" --sha "$VERIFIED_SHA" --app-dir published-inputs/app --reports-dir published-inputs/pipeline/reports-daily)
+          case "$MODE" in
+            dry_run|"") ;;
+            deliver) args+=(--deliver) ;;
+            *) exit 1 ;;
+          esac
+          python pipeline/scripts/send_leeds_pilot_alerts.py "${args[@]}"
