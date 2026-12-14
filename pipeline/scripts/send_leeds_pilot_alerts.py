@@ -9,12 +9,16 @@ import hmac
 import json
 import os
 import subprocess
+import sys
 import urllib.parse
 import urllib.request
 import uuid
 from pathlib import Path
 
-from send_cpc_job_alerts import (
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from scripts.send_cpc_job_alerts import (
     BrevoNotFound, DeliveryError, MAX_JOBS_PER_EMAIL, _brevo_request, _email_html,
     _unsubscribe_token, is_cpc_job, matching_jobs, new_cpc_jobs,
 )
@@ -136,7 +140,7 @@ def main():
             or env.get("CPC_JOB_ALERTS_LIVE_ENABLED") == "true"
             or env.get("BREVO_JOB_ALERTS_LIST_ID") != "3"):
         raise DeliveryError("Public pilot disabled or wrong environment.")
-    from jobg8_daily_cycle import load_state, london_now, valid_morning_marker
+    from scripts.jobg8_daily_cycle import load_state, london_now, valid_morning_marker
     if args.date != london_now().date().isoformat() or not valid_morning_marker(
             load_state(args.reports_dir / "jobg8-daily-cycle-state.json"), args.date):
         raise DeliveryError("Valid morning feed receipt required.")
