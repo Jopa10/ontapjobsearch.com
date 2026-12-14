@@ -1,5 +1,6 @@
 import { createHash, randomUUID } from "node:crypto";
 import { Pool } from "pg";
+import { leedsPilotPreferences, publicLeedsPilotEnabled, productionAlertUnsubscribeEnabled } from "./leeds-alert-pilot";
 import { ALERT_SIGNUP_TEST_BRANCH, productionPrivateAlertEnabled, privateNeonRecipientAllowed } from "./private-job-alert-test";
 
 type Env = Record<string, string | undefined>;
@@ -24,9 +25,12 @@ type Signup = {
 
 const globalPool = globalThis as typeof globalThis & { __ontapAlertSignupPool?: Pool };
 
-function requireAlertDatabase(env: Env, email: string): string {
+function requireAlertDatabase(env: Env, email: string, operation: "private" | "signup" | "unsubscribe" = "private"): string {
   if (env.VERCEL_ENV === "production") {
-    if (!productionPrivateAlertEnabled(env) || !privateNeonRecipientAllowed(env, email) ||
+    const allowed = (productionPrivateAlertEnabled(env) && privateNeonRecipientAllowed(env, email)) ||
+      (operation === "signup" && publicLeedsPilotEnabled(env)) ||
+      (operation === "unsubscribe" && productionAlertUnsubscribeEnabled(env));
+    if (!allowed ||
         env.ONTAP_NEON_PROD_NEON_PROJECT_ID !== "curly-frog-14746520") {
       throw new Error("Production Neon alert access requires the approved private test.");
     }
@@ -77,7 +81,8 @@ export async function saveJobAlertSignupToNeon(
   signup: Signup,
   { env, pool, now = () => new Date() }: { env: Env; pool?: AlertDbPool; now?: () => Date },
 ): Promise<{ userId: string; userEmailId: string; subscriberId: string; preferenceId: string; consentId: string; alertCount: number; unchanged: boolean }> {
-  const url = requireAlertDatabase(env, signup.email);
+  if (publicLeedsPilotEnabled(env) && !leedsPilotPreferences(signup)) throw new Error("Pilot preferences must be Leeds only.");
+  const url = requireAlertDatabase(env, signup.email, "signup");
   const db = pool || poolFor(url);
   const connectStarted = performance.now();
   const client = await db.connect();
@@ -237,7 +242,7 @@ export async function unsubscribeJobAlertInNeon(
   email: string,
   { env, pool, now = () => new Date() }: { env: Env; pool?: AlertDbPool; now?: () => Date },
 ): Promise<void> {
-  const url = requireAlertDatabase(env, email);
+  const url = requireAlertDatabase(env, email, "unsubscribe");
   const connectStarted = performance.now();
   const client = await (pool || poolFor(url)).connect();
   const connectedAt = performance.now();
@@ -295,7 +300,7 @@ export async function activateJobAlertSignupInNeon(
   email: string,
   { env, pool }: { env: Env; pool?: AlertDbPool },
 ): Promise<void> {
-  const url = requireAlertDatabase(env, email);
+  const url = requireAlertDatabase(env, email, "signup");
   const connectStarted = performance.now();
   const client = await (pool || poolFor(url)).connect();
   const connectedAt = performance.now();
