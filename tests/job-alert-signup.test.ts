@@ -277,8 +277,8 @@ test("compact signup lookup exactly matches the canonical published inventory", 
   const full = getPublishedJobs();
   assert.equal(Object.keys(compact).length, full.length);
   assert.ok(full.length > 0);
-  for (const { job_id, source, region, apply_url } of full) {
-    const expected = { job_id, source, region, apply_url };
+  for (const { job_id, source, region, location, apply_url } of full) {
+    const expected = { job_id, source, region, location, apply_url };
     const actual = getPublishedSignupJob(encodeURIComponent(job_id));
     assert.deepEqual(actual, expected);
     const original = getPublishedJob(encodeURIComponent(job_id))!;
@@ -310,7 +310,8 @@ test("public Leeds pilot policy is geographically restricted and disabled by def
   assert.equal(leedsPilotJob({ ...job, apply_url: "https://example.com/apply" }), false);
   const env = { VERCEL_ENV: "production", BREVO_JOB_ALERTS_LIST_ID: "3" };
   assert.equal(publicLeedsPilotEnabled(env), false);
-  const enabled = { ...env, CPC_JOB_ALERTS_LEEDS_PILOT_ENABLED: "true" };
+  const enabled = { ...env, CPC_JOB_ALERTS_LEEDS_PILOT_ENABLED: "true", CPC_JOB_ALERTS_LEEDS_SENDER_READY: "true" };
+  assert.equal(publicLeedsPilotEnabled({ ...enabled, CPC_JOB_ALERTS_LEEDS_SENDER_READY: "false" }), false);
   assert.equal(publicLeedsPilotEnabled(enabled), true);
   assert.equal(publicLeedsPilotEnabled({ ...enabled, CPC_JOB_ALERTS_LIVE_ENABLED: "true" }), false);
   assert.equal(publicLeedsPilotEnabled({ ...enabled, VERCEL_ENV: "preview" }), false);
