@@ -1,6 +1,6 @@
 import { createHmac, randomBytes } from "node:crypto";
 import { leedsPilotDbClient } from "./neon-email-alerts";
-import { leedsPilotPreferences, publicLeedsPilotEnabled } from "./leeds-alert-pilot";
+import { leedsPilotPreferences, publicLeedsPilotEnabled, leedsBrowserTestEnabled, leedsBrowserTestRecipient, leedsPilotOrigin } from "./leeds-alert-pilot";
 
 type Env = Record<string, string | undefined>;
 export type PendingLeedsSignup = {
@@ -21,6 +21,7 @@ export async function requestLeedsSignup(signup: PendingLeedsSignup, clientKey: 
   const secret = env.JOB_ALERTS_UNSUBSCRIBE_SECRET;
   if (!secret || !publicLeedsPilotEnabled(env) || !leedsPilotPreferences(signup) ||
       !env.BREVO_API_KEY || !env.BREVO_SENDER_EMAIL) throw new Error("Pilot signup disabled.");
+  if (leedsBrowserTestEnabled(env) && !leedsBrowserTestRecipient(env,signup.email)) throw new Error("Unapproved test inbox.");
   const token = randomBytes(32).toString("hex");
   const tokenHash = hash("leeds-token:" + token, secret);
   const emailHash = hash("leeds-address:" + signup.email.toLowerCase(), secret);
@@ -52,7 +53,7 @@ export async function requestLeedsSignup(signup: PendingLeedsSignup, clientKey: 
     await client.query("ROLLBACK").catch(() => undefined);
     throw error;
   } finally { client.release(); }
-  const link = "https://www.ontapjobsearch.com/api/job-alerts/leeds-confirm?token=" + token;
+  const link = leedsPilotOrigin(env) + "/api/job-alerts/leeds-confirm?token=" + token;
   const response = await fetch("https://api.brevo.com/v3/smtp/email", {
     method: "POST", headers: {"api-key":env.BREVO_API_KEY,"content-type":"application/json"},
     body: JSON.stringify({
