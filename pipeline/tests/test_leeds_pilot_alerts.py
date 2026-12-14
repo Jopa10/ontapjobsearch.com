@@ -21,6 +21,19 @@ class LeedsPilotTests(unittest.TestCase):
         self.assertEqual(recipient_matches({**self.a,"preferences":[{**self.a["preferences"][0],"region":"Yorkshire - West"}]},self.jobs),[])
         self.assertEqual(recipient_matches({**self.a,"preferences":[]},self.jobs),[])
 
+    def test_manual_only_and_subscriber_isolation(self):
+        inventory={j["job_id"]:j for j in self.jobs}
+        a={**self.a,"manualIds":["accounts","outside","noncpc"]}
+        b={**self.b,"manualIds":[]}
+        selected=recipient_matches(a,[],inventory)
+        self.assertEqual([(j["job_id"],p) for j,p in selected],[("accounts",None)])
+        self.assertTrue(selected[0][0]["_alert_manual_addition"])
+        self.assertEqual(recipient_matches(b,[],inventory),[])
+        # Manual addition of an automatically matched vacancy takes precedence without duplication.
+        both=recipient_matches({**self.a,"manualIds":["reception"]},self.jobs,inventory)
+        self.assertEqual([(j["job_id"],p) for j,p in both],[("reception",None)])
+        self.assertEqual(recipient_matches({**a,"preferences":[]},[],inventory),[])
+
     def test_daily_key_is_per_address_and_date(self):
         self.assertNotEqual(daily_key(self.a,"2026-12-14"),daily_key(self.b,"2026-12-14"))
         self.assertNotEqual(daily_key(self.a,"2026-12-14"),daily_key(self.a,"2026-12-15"))
