@@ -296,3 +296,23 @@ test("compact signup lookup exactly matches the canonical published inventory", 
   assert.match(route, /getPublishedSignupJob\(jobId\)/);
   assert.doesNotMatch(route, /@\/lib\/published-jobs["']/);
 });
+
+test("public Leeds pilot policy is geographically restricted and disabled by default", async () => {
+  const { leedsPilotJob, leedsPilotLocation, publicLeedsPilotEnabled } = await import("../lib/leeds-alert-pilot");
+  const job = { location: "Leeds", source: "JobG8", apply_url: "https://www.jobg8.com/Traffic.aspx?test=1" };
+  assert.equal(leedsPilotJob(job), true);
+  assert.equal(leedsPilotJob({ ...job, location: " leeds " }), true);
+  for (const location of ["Bradford", "Manchester", "West Yorkshire", "Leeds, Kent", ""]) {
+    assert.equal(leedsPilotLocation(location), false);
+    assert.equal(leedsPilotJob({ ...job, location }), false);
+  }
+  assert.equal(leedsPilotJob({ ...job, source: "NHS" }), false);
+  assert.equal(leedsPilotJob({ ...job, apply_url: "https://example.com/apply" }), false);
+  const env = { VERCEL_ENV: "production", BREVO_JOB_ALERTS_LIST_ID: "3" };
+  assert.equal(publicLeedsPilotEnabled(env), false);
+  const enabled = { ...env, CPC_JOB_ALERTS_LEEDS_PILOT_ENABLED: "true" };
+  assert.equal(publicLeedsPilotEnabled(enabled), true);
+  assert.equal(publicLeedsPilotEnabled({ ...enabled, CPC_JOB_ALERTS_LIVE_ENABLED: "true" }), false);
+  assert.equal(publicLeedsPilotEnabled({ ...enabled, VERCEL_ENV: "preview" }), false);
+  assert.equal(publicLeedsPilotEnabled({ ...enabled, BREVO_JOB_ALERTS_LIST_ID: "2" }), false);
+});
