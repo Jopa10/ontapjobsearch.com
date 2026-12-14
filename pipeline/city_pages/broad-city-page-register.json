@@ -334,5 +334,54 @@
     "region": "Greater Manchester - South",
     "route": "/trafford/jobs",
     "lifecycle_state": "active"
+  },
+  {
+    "display_name": "Mansfield",
+    "slug": "mansfield",
+    "region": "Nottinghamshire",
+    "route": "/mansfield/jobs",
+    "lifecycle_state": "active"
+  },
+  {
+    "display_name": "Aberdeen",
+    "slug": "aberdeen",
+    "region": "North Scotland",
+    "route": "/aberdeen/jobs",
+    "lifecycle_state": "active"
+  },
+  {
+    "display_name": "Camberley",
+    "slug": "camberley",
+    "region": "Surrey",
+    "route": "/camberley/jobs",
+    "lifecycle_state": "active"
+  },
+  {
+    "display_name": "Rochdale",
+    "slug": "rochdale",
+    "region": "Greater Manchester - North",
+    "route": "/rochdale/jobs",
+    "lifecycle_state": "active"
+  },
+  {
+    "display_name": "Oldbury",
+    "slug": "oldbury",
+    "region": "West Midlands - Black Country",
+    "route": "/oldbury/jobs",
+    "lifecycle_state": "active"
+  },
+  {
+    "display_name": "Penwortham",
+    "slug": "penwortham",
+    "region": "Lancashire - Central",
+    "route": "/penwortham/jobs",
+    "lifecycle_state": "active"
+  },
+  {
+    "display_name": "Telford",
+    "slug": "telford",
+    "region": "Shropshire",
+    "route": "/telford/jobs",
+    "lifecycle_state": "active"
   }
 ]
