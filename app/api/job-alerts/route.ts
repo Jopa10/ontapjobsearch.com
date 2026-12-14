@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { privateBrowserAuthorized } from "@/lib/private-alert-browser";
 import { getPublishedSignupJob } from "@/lib/job-alert-published-jobs";
+import { leedsPilotJob, leedsPilotPreferences, publicLeedsPilotEnabled } from "@/lib/leeds-alert-pilot";
 import { isCpcJobAlertEligible } from "@/lib/cpc-job-alerts";
 import { AlertLimitError, activateBrevoJobAlertDelivery, PRIVATE_SIGNUP_TEST_EMAILS } from "@/lib/job-alert-signup";
 import { privateNeonAlertEnabled, privateNeonRecipientAllowed } from "@/lib/private-job-alert-test";
@@ -26,10 +27,11 @@ function signupDevice(userAgent: string | null): "mobile" | "laptop" | "unknown"
 
 export async function POST(request: NextRequest) {
   const requestStarted = performance.now();
-  if (!privateNeonAlertEnabled(process.env)) {
+  const pilot = publicLeedsPilotEnabled(process.env);
+  if (!pilot && !privateNeonAlertEnabled(process.env)) {
     return NextResponse.json({ error: "Job alerts are not available just yet." }, { status: 503 });
   }
-  if (process.env.VERCEL_ENV === "production" && !privateBrowserAuthorized(request)) {
+  if (!pilot && process.env.VERCEL_ENV === "production" && !privateBrowserAuthorized(request)) {
     return NextResponse.json({ error: "Private testing only." }, { status: 403 });
   }
   const origin = request.headers.get("origin");
@@ -56,7 +58,7 @@ export async function POST(request: NextRequest) {
 
   const email = shortText(body.email, 254).toLowerCase();
   const signupAttemptId = shortText(body.signupAttemptId, 36);
-  if (!privateNeonRecipientAllowed(process.env, email) || !PRIVATE_SIGNUP_TEST_EMAILS.includes(email) || !isValidJobAlertConsent(body.consent, signupAttemptId)) {
+  if ((!pilot && (!privateNeonRecipientAllowed(process.env, email) || !PRIVATE_SIGNUP_TEST_EMAILS.includes(email))) || !isValidJobAlertConsent(body.consent, signupAttemptId)) {
     return NextResponse.json({ error: "Please confirm consent to job-alert emails and check your details." }, { status: 400 });
   }
   const jobId = shortText(body.jobId, 100);
@@ -73,6 +75,10 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: "Alerts are not available for this job." }, { status: 400 });
   }
 
+  if (pilot && (!leedsPilotJob(job) || !leedsPilotPreferences({ location }) || body.includeRegion === true)) {
+    return NextResponse.json({ error: "The pilot currently supports Leeds jobs and Leeds preferences only." }, { status: 400 });
+  }
+
   const apiKey = process.env.BREVO_API_KEY;
   const listId = Number(process.env.BREVO_JOB_ALERTS_LIST_ID);
   if (!apiKey || !Number.isInteger(listId) || listId <= 0) {
@@ -81,7 +87,7 @@ export async function POST(request: NextRequest) {
 
   const started = performance.now();
   try {
-    const alert = { email, role, location, salary, region: body.includeRegion === true && job.region !== location ? job.region : "", jobId: job.job_id, source: job.source };
+    const alert = { email, role, location, salary, region: !pilot && body.includeRegion === true && job.region !== location ? job.region : "", jobId: job.job_id, source: job.source };
     const saved = await saveJobAlertSignupToNeon({
       ...alert, signupAttemptId, signupDevice: signupDevice(request.headers.get("user-agent")), consentText: JOB_ALERT_CONSENT_TEXT,
       consentVersion: JOB_ALERT_CONSENT_VERSION, consentSource: "apply_job_alert_signup",
