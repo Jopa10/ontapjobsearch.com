@@ -16,7 +16,8 @@ export function leedsBrowserTestEnabled(env: Record<string,string|undefined>): b
   return env.VERCEL_ENV==="preview" && env.VERCEL_GIT_COMMIT_REF===TEST_BRANCH &&
     env.LEEDS_BROWSER_TEST_ENABLED==="true" && env.CPC_JOB_ALERTS_LIVE_ENABLED!=="true" &&
     Number.isInteger(list) && list>0 && list!==3 &&
-    Boolean(env.LEEDS_BROWSER_TEST_EMAILS?.trim());
+    Boolean(env.LEEDS_BROWSER_TEST_EMAILS?.trim()) && Boolean(env.LEEDS_BROWSER_TEST_DATABASE_URL) &&
+    Boolean(env.JOB_ALERTS_UNSUBSCRIBE_SECRET);
 }
 export function leedsBrowserTestRecipient(env: Record<string,string|undefined>,email:string): boolean {
   return leedsBrowserTestEnabled(env) && email.toLowerCase()!=="jpbt801@gmail.com" &&
