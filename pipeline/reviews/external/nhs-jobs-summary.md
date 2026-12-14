@@ -14,6 +14,42 @@ Edit only each `action:` line for POSS rows. Unchanged decisions are restored by
 
 ---
 action:
+POSS | NHS Jobs | Merseyside - Liverpool | Liverpool, L9 7AL | £25272.00 | Clinic Clerk - Diabetes and Endocrinology
+source_job_id: 5787051
+title: Clinic Clerk - Diabetes and Endocrinology
+employer: Liverpool University Hospitals NHS Foundation Trust
+region: Merseyside - Liverpool
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9287-26-00171
+factual_fingerprint: b88767dab39b5b451baa50e40173273908098196b18a6095a19a53650ddd1b57
+---
+
+---
+action:
+POSS | NHS Jobs | Cambridgeshire | Cambridge, CB20QQ | £28392.00 to £31157.00 | Medical Secretary
+source_job_id: 5786953
+title: Medical Secretary
+employer: Cambridge University Hospital NHS Foundation Trust
+region: Cambridgeshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9180-26-00103
+factual_fingerprint: f2c7c3f18d803cc16cc934441f4b29e5597065c96fb641385cd419b23afb0dce
+---
+
+---
+action:
+POSS | NHS Jobs | London | Croydon, CR7 7YE | £53751.00 to £60651.00 | Assistant Service Manager Frailty
+source_job_id: 5784464
+title: Assistant Service Manager Frailty
+employer: Croydon Health Services NHS Trust
+region: London
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9199-26-00027
+factual_fingerprint: 9edb6c52c5867f2e58ebb53ed7c4e5445e59c01958a2a873e06ab2030072dc69
+---
+
+---
+action:
 POSS | NHS Jobs | West Midlands - Birmingham & Solihull | Birmingham, B9 5SS | £28392.00 to £31157.00 | Band 4 PA/Senior Administrator
 source_job_id: 5763851
 title: Band 4 PA/Senior Administrator
@@ -309,7 +345,7 @@ employer: Aneurin Bevan University Health Board
 region: Wales South - Gwent
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9040-26-00085
-factual_fingerprint: 604a7c13fa03eeb692fc8074eaa0d8bdb0f9ed7202b7d776aec12fbfb8b2adbe
+factual_fingerprint: 48fc1cd55580b8f0700f88fe204528bc89c83cdd4c3b97b05b2f74e35f82c482
 ---
 
 ---
@@ -478,18 +514,6 @@ region: West Midlands - Birmingham & Solihull
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0314-26-00083
 factual_fingerprint: d1329cb2b7eac70672d4cce8a40925688d262926aba8080a64ac247f895a273f
----
-
----
-action:
-POSS | NHS Jobs | Merseyside - Liverpool | LIVERPOOL, L87SS | £28392.00 to £31157.00 | Bereavement and Mortuary Support Officer
-source_job_id: 5786546
-title: Bereavement and Mortuary Support Officer
-employer: Liverpool Women's NHS Foundation Trust
-region: Merseyside - Liverpool
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9159-26-00018
-factual_fingerprint: 80a0eb1c1d54403cb623008e801102c97549d5aceb945b9b3fcd514335ad2f4b
 ---
 
 ---
@@ -933,7 +957,7 @@ employer: Frimley Health NHS Foundation Trust
 region: Berkshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9151-26-00134
-factual_fingerprint: 57eeef30454d36f67b04fdd536003a63d11c238746491d77194065193affdab5
+factual_fingerprint: 0d388e520e1b663893ba6a29bce2f523149372cb05b01468d73d466463669709
 ---
 
 ---
@@ -1258,18 +1282,6 @@ region: Suffolk
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9179-26-00046
 factual_fingerprint: ed1a9a3d250e0240dba2de33423912d80a3cd10ad22ce4e9b89ed77fc4a83da3
----
-
----
-action:
-POSS | NHS Jobs | Cumbria - North | Carlisle, CA3 0HA | £25760.00 to £27476.00 | Patient Care Advisor
-source_job_id: 5785737
-title: Patient Care Advisor
-employer: North Cumbria Integrated Care NHS Foundation Trust
-region: Cumbria - North
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9262-26-00139
-factual_fingerprint: 7a368beee71a2b15af1eac1607e348d97fd56490216cd7ae94e176a9e22e1012
 ---
 
 ---
@@ -2266,18 +2278,6 @@ region: Sussex
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-00086
 factual_fingerprint: 0129b837c0490bb4df2d19658bbf049cd20c0a101add92845ea140b282a9dba5
----
-
----
-action:
-POSS | NHS Jobs | London | London, E13 8AF | £28392.00 to £31157.00 | ADHD Administrator
-source_job_id: 5780635
-title: ADHD Administrator
-employer: East London NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9363-26-00118
-factual_fingerprint: 8533a60fb15aa5f5af4690a37adfc48acba2a236a835be43cc433325359573eb
 ---
 
 ---
@@ -17109,7 +17109,7 @@ employer: NHS Wales Shared Services Partnership
 region: Wales South - Cardiff & Vale
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M9043-26-0264
-factual_fingerprint: b93c5ce9d81581bebc934138f3f084b5935d0af8ee883a1751b7e901a7f87917
+factual_fingerprint: 39799720fabba7816675405495e747e93e499c3b7333a51e5bca0c9406dae59e
 ---
 
 ---
