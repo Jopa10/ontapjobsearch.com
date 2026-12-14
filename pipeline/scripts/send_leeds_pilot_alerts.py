@@ -12,6 +12,7 @@ import subprocess
 import sys
 import time
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 import urllib.parse
 import urllib.request
 import uuid
@@ -159,6 +160,21 @@ def main():
         if window["status"] == "open":
             deadline = datetime.fromisoformat(window["deadline"].replace("Z", "+00:00"))
             print("Leeds manual selection window closes at " + deadline.isoformat(), flush=True)
+            if window.get("newWindow"):
+                roster_at_open = json.loads(db("read"))
+                if roster_at_open:
+                    try:
+                        count = sum(len(recipient_matches(r, jobs)) for r in roster_at_open)
+                        local = deadline.astimezone(ZoneInfo("Europe/London"))
+                        _brevo_request("POST", "/smtp/email", env["BREVO_API_KEY"], {
+                            "headers": {"idempotencyKey": str(uuid.uuid5(uuid.NAMESPACE_URL, "ontap-leeds-operator:" + args.date))},
+                            "sender": {"name": "Ontap Jobs", "email": env["BREVO_SENDER_EMAIL"]},
+                            "to": [{"email": "john@ontapcreative.co.uk"}],
+                            "subject": "Ontap – Leeds public selection window open",
+                            "textContent": f"Confirmed subscribers: {len(roster_at_open)}. Automatic recommendations: {count}. Deadline: {local:%H:%M %Z}. Open https://www.ontapjobsearch.com/leeds-alert-dashboard and save any manual selections before the deadline.",
+                        })
+                    except Exception:
+                        print("Warning: Leeds operator notification unconfirmed; delivery window remains active.", flush=True)
             time.sleep(max(0, (deadline - datetime.now(timezone.utc)).total_seconds()) + 1)
         verify_live(args.sha)
         db("close", date=args.date, sha=args.sha)
