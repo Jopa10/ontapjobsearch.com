@@ -400,6 +400,31 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "108457440",
+    "title": "Insurance Administrator",
+    "company": "Places for People - Company - Permanent",
+    "location": "Northwich",
+    "region": "Cheshire - West",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "27999",
+    "salary_max": "27999",
+    "salary_text": "£27999 per year",
+    "posted_date": "",
+    "description": "About the Role\n\nAre you detail-oriented, financially savvy, and ready to make a real impact at one of the Uks largest property management companies? We're looking for an Insurance Administrator to join our insurance team at RMG. This is a fantastic opportunity to grow your career in insurance while supporting key business operations and ensuring our clients receive exceptional service click apply for full job details",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?NBiVg7Zq%2b0mtWQQigcjpZ4esFNVT4ihMe",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Places for People",
+    "advertiser_type": "Company",
+    "work_pattern": "Not Specified",
+    "salary_period": "Annual",
+    "posted_date_basis": ""
+  },
+  {
     "job_id": "nhs-5783419",
     "source": "NHS Jobs",
     "title": "Clerical Officer",
@@ -415,7 +440,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9210-26-00027",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9210-26-00027",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5779139",
@@ -433,24 +462,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9373-26-00053",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9373-26-00053",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
-  },
-  {
-    "job_id": "nhs-5763053",
-    "source": "NHS Jobs",
-    "title": "Administrative Support Officer",
-    "company": "Cheshire and Wirral Partnership NHS Foundation Trust",
-    "advertiser_name": "Cheshire and Wirral Partnership NHS Foundation Trust",
-    "location": "Chester, CH1 4DS",
-    "region": "Cheshire - West",
-    "salary": "£25272.00",
-    "employment_type": "Permanent",
-    "posted_date": "2026-12-01T14:59:10.781803095",
-    "closing_date": "2026-12-13",
-    "description": "CWP are excited to offer the opportunity to work as an Administrative Support Officer to join our Chester Central Care Community Team based at the Fountains Health Centre in Chester. We are a hardworking but happy professional team providing care and support to patients across the Western Cheshire footprint. The Trust currently supports the Real Living Wage (RLW) hourly rate as set by the Living Wage Federation and will apply a pay supplement if the national A4C hourly rate falls below this. This post is part time 22.5 hours per week. Working as part of the team you will undertake a range of clerical tasks, including processing of referrals, scanning/photocopying and uploading documents to electronic records, answering telephone calls and forwarding/redirecting calls, arranging meetings and taking meeting notes). Within this role you will have contact with patients, carers, families, and other health professionals. The successful candidate will have excellent communication and organisational skills, a flexible 'can do' approach, and a professional, friendly and welcoming manner. o To undertake a full range of administrative/reception responsibilities.o Good communication skills are essential as the post holder will need to liaise directly with patients, carers, families and other professionals.o A working knowledge of general office procedures and Microsoft packages is required, but full training will be provided on CWP systems. Please download a copy of the job description for full details. Please download a copy of the job description (see documents to download section below) for full details of the main responsibilities for this role. At CWP, our recruitment selection processes are based on both competence (see person specification for details) and values. CWP recruits people that can demonstrate the Trusts Values in their everyday life and we use a values-based approach in our interviews, which explores not only what you do but how and why you do it. Before applying, we encourage you to review the Trusts Values and think about how these align with your own personal values. The supporting information section in your application should reflect your understanding of the Trusts Values and associated behaviours and you should provide examples from your work experience and/or personal life which demonstrate these values through your behaviours. An applicant guide to help and support you through your recruitment journey can be accessed at the bottom of this page. Further help and support for completing your application can be accessed via our website. If you need any further guidance to help you complete your application, contact our recruitment team via email at: cwp.recruitment@nhs.net or by calling 01244 393100. If you have a disability that meets the definition set out in the Equality Act 2010, and you can show that you meet the essential criteria described in the person specification for an available position, please answer YES to the question: Do you wish to be considered under the Guaranteed Interview Scheme? Please inform the team if you have any special support needs to be considered as part of the interview and selection processes. The trust offers a Guaranteed Interview Scheme to any armed forces community applicants who meet the essential criteria for the post and encourages applications from armed forces reservists or cadet force adult volunteers. Please note applicants will be required to pay for their DBS check. Costs are deducted from salary following appointment. You are encouraged to enrol for the DBS Update Service. A small annual fee of £15 per year applies. New entrants to the NHS will commence on the minimum of the scale stated above. Applicants are advised to apply early as if a large number of applications are received for this post we reserve the right to close the vacancy prior to the advertised date. Good luck with your application. We hope to welcome you to Team CWP very soon!",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9373-26-00024",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9373-26-00024",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

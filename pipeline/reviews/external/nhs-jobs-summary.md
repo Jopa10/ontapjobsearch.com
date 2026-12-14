@@ -2,15 +2,51 @@
 
 review_date: 2026-12-14
 
-- Open Administrative & Clerical rows reviewed: 1878
+- Open Administrative & Clerical rows reviewed: 1881
 - Auto/remembered selected: 300
 - Selected HC Tier A: 154
 - Selected HC Tier B: 146
-- POSS awaiting decision: 1450
+- POSS awaiting decision: 1453
 - Excluded: 0
 - HARD_PASS: 128
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | West Midlands - Birmingham & Solihull | Birmingham, B9 5SS | £28392.00 to £31157.00 | Band 4 PA/Senior Administrator
+source_job_id: 5763851
+title: Band 4 PA/Senior Administrator
+employer: University Hospitals Birmingham NHS Foundation Trust
+region: West Midlands - Birmingham & Solihull
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C0020-26-00089
+factual_fingerprint: 93e150567b7b386e8376fb52130a2d3028aeaa71d9001611094c2111818178d4
+---
+
+---
+action:
+POSS | NHS Jobs | Yorkshire - West | Leeds, LS1 3EX | £25760.00 to £27476.00 | Admin Coordinator, Cardiac Diagnostics Admin
+source_job_id: 5786926
+title: Admin Coordinator, Cardiac Diagnostics Admin
+employer: Leeds Teaching Hospitals
+region: Yorkshire - West
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9298-26-00135
+factual_fingerprint: 3ced8ad401012997f27f0a7ab6bea9c15dd8cd91a2b637cf38d36b6a477cb0e8
+---
+
+---
+action:
+POSS | NHS Jobs | — | Boscastle, PL35 0BG | £12.71 | Delivery Driver
+source_job_id: 5786898
+title: Delivery Driver
+employer: Bottreaux Surgery
+region: 
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1497-DELIVERY
+factual_fingerprint: d9d7933077cd2ebcd866e0094a56216c645059eb20d5a29234be955ef031455d
+---
 
 ---
 action:

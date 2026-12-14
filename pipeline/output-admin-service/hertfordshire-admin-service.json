@@ -1,33 +1,5 @@
 [
   {
-    "job_id": "teaching-vacancies-attendance-officer-st-george-s-school-harpenden-hertfordshire",
-    "title": "Attendance Officer",
-    "company": "St George's School",
-    "location": "Harpenden",
-    "region": "Hertfordshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "['full time']",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£23,607.00 - £24,724.00 Annually (Actual) H4 Grade plus fringe",
-    "work_pattern": "",
-    "posted_date": "2026-12-02",
-    "closing_date": "2026-12-13",
-    "closing_datetime": "2026-12-13T23:59:00+00:00",
-    "summary": "Attendance Officer with St George's School in Harpenden. ['full time']; £23,607.00 - £24,724.00 Annually (Actual) H4 Grade plus fringe.",
-    "description": "St George's School is recruiting for this vacancy in Harpenden.\n\nThe advertised position is Attendance Officer.\n\nThe source lists the employment type as ['full time'].\n\nThe advertised salary or pay scale is £23,607.00 - £24,724.00 Annually (Actual) H4 Grade plus fringe.\n\nThe stated application deadline is 2026-12-13T23:59:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
-    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-st-george-s-school-harpenden-hertfordshire?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
-    "source": "Teaching Vacancies",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "St George's School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
     "job_id": "23643_225847704",
     "title": "HR Administrator",
     "company": "Morson Edge - Agency - Contract",
@@ -1003,31 +975,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "2605616",
-    "title": "Part-Time Finance Business Partner",
-    "company": "Robertson Bell - Agency - Permanent",
-    "location": "Hertfordshire",
-    "region": "Hertfordshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "",
-    "posted_date": "",
-    "description": "Part-time, 3 days a week Finance Business Partnering opportunity offering adaptable working hours and a hybrid arrangement for an experienced finance professional to take ownership of the finance business partnering relationship allowing you to balance your career with other commitments while supporting a reputable Housing Association.\n\nThe Role\n- Leading the budgeting and forecasting process for the asset function, ensuring assumptions are robust and supported by reliable financial information.\n- Working with operational managers to monitor expenditure, investigate variances and provide meaningful financial insight.\n- Supporting the management of annual operational and capital expenditure.\n- Improving financial processes, data quality and reporting, introducing greater financial discipline and accountability.\n- Building effective relationships with operational stakeholders, helping non-finance colleagues understand their financial responsibilities.\n\nThe Person\n- Proven experience in a Finance Business Partner or similar management accounting position, with responsibility for budgeting, forecasting and financial performance management.\n- Experience supporting operational or asset-intensive functions, ideally within social housing, property services, construction, local government or a related environment.\n- The ability to build credibility with senior operational stakeholders, challenge financial assumptions and influence decision-making.\n- Strong analytical skills, with the ability to interpret financial information and translate data into practical recommendations.\n- Experience improving financial processes, reporting and budgetary controls, with the confidence to introduce greater structure and accountability.\n- A proactive and adaptable approach, with the ability to work independently and take ownership of your area of responsibility.\n\nPlease apply ASAP as this job may close before the advert ends.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?BLJDB6rXdtNEPTdSAeFFrRnVIcJ7SdlTk",
-    "source": "JobG8",
-    "working_arrangement": "hybrid",
-    "working_arrangement_text": "Hybrid working",
-    "working_arrangement_evidence": "Part-Time Finance Business Partner Part-time, 3 days a week Finance Business Partnering opportunity offering adaptable working hours and a hybrid arrangement for an experienced finance professional to take ownership of the finance business partnering relationship allowing you to balance your career with other commitments while supporting a reputable Housing Association.",
-    "advertiser_name": "Robertson Bell",
-    "advertiser_type": "Agency",
-    "work_pattern": "Part Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225922717",
     "title": "Administrator- Data Centre - Potters Bar",
     "company": "Falcon Green Personnel - Agency - Permanent",
@@ -1793,7 +1740,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0644-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0644-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5785146",
@@ -1811,7 +1762,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0644-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0644-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5777074",
@@ -1829,7 +1784,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0300-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0300-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5769996",
@@ -1847,7 +1806,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9367-26-00039",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9367-26-00039",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5763680",
@@ -1865,7 +1828,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0525-26-00003",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0525-26-00003",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5740447",
@@ -1883,7 +1850,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00023",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00023",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5777014",
@@ -1901,7 +1872,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00207",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00207",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5747905",
@@ -1919,6 +1894,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5191-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5191-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

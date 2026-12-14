@@ -809,31 +809,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "2605812",
-    "title": "P0328 - Stores & Logistics Coordinator (Portland)",
-    "company": "Trinity Resource Solutions - Agency - Permanent",
-    "location": "Dorset",
-    "region": "Dorset",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "",
-    "posted_date": "",
-    "description": "Our client is a British engineering company that designs and builds defence electronics and communications systems used by the UK Armed Forces and NATO. They've been doing it for over 40 years, and their Portland stores needs a second pair of hands.\nThe Opportunity\n- Booking in, labelling and putting away stock in racking and the yard\n- Picking and kitting parts for production, so builds start on time\n- Raising Works Orders in the ERP system and sorting out BOM issues with the team\n- Cycle counts and stock takes, making sure the system matches the shelf\n- Packing, weighing and labelling outgoing orders\n- Helping clear out obsolete government equipment to free up space\n- Being the go-to contact for contractors on site\nYou'll need\n- A sharp eye for detail and basic numeracy\n- Confidence on a PC (Excel, Outlook, stock systems)\n- To be comfortable dealing with military and civilian customers\n- A clean driving licence\nStores experience helps, but it isn't essential. Full training is given. Ex-forces logistics, warehouse or manufacturing stores backgrounds are all welcome.\nApply here or send your CV in confidence. We'll share the client's name once there's mutual interest.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?BLJDB6rXdtO0ZpZ7qqSok%2bejjIKsGR7Fk",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Trinity Resource Solutions",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225925987",
     "title": "Sales Project Coordinator",
     "company": "Streamline Search - Agency - Permanent",
@@ -874,7 +849,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9152-26-00117",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9152-26-00117",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5775399",
@@ -892,7 +871,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9152-26-00097",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9152-26-00097",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5783646",
@@ -910,6 +893,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9405-26-00050",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9405-26-00050",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
