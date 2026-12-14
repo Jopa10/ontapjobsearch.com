@@ -43,14 +43,14 @@ try {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !/^[a-f0-9]{40}$/.test(sha)) throw new Error("Invalid window receipt.");
     await client.query("BEGIN");
     await client.query("SELECT pg_advisory_xact_lock(hashtext($1))", ["ontap-leeds-window:" + date]);
-    await client.query(`INSERT INTO ontap_shadow.leeds_pilot_windows(report_date,inventory_sha)
+    const opened = await client.query(`INSERT INTO ontap_shadow.leeds_pilot_windows(report_date,inventory_sha)
       VALUES ($1,$2) ON CONFLICT(report_date) DO NOTHING`, [date,sha]);
     const result = await client.query(`SELECT inventory_sha,status,opened_at+interval '1 hour' AS deadline
       FROM ontap_shadow.leeds_pilot_windows WHERE report_date=$1`, [date]);
     const row=result.rows[0];
     if (!row || row.inventory_sha!==sha) throw new Error("Window inventory changed.");
     await client.query("COMMIT");
-    console.log(JSON.stringify({status:row.status,deadline:row.deadline}));
+    console.log(JSON.stringify({status:row.status,deadline:row.deadline,newWindow:opened.rowCount===1}));
   } else if (payload.action === "close") {
     const {date,sha}=payload;
     await client.query("BEGIN");
