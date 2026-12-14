@@ -25,11 +25,11 @@ type Signup = {
 
 const globalPool = globalThis as typeof globalThis & { __ontapAlertSignupPool?: Pool };
 
-function requireAlertDatabase(env: Env, email: string, operation: "private" | "signup" | "unsubscribe" = "private"): string {
+function requireAlertDatabase(env: Env, email: string, operation: "private" | "signup" | "unsubscribe" | "tracking" = "private"): string {
   if (env.VERCEL_ENV === "production") {
     const allowed = (productionPrivateAlertEnabled(env) && privateNeonRecipientAllowed(env, email)) ||
       (operation === "signup" && publicLeedsPilotEnabled(env)) ||
-      (operation === "unsubscribe" && productionAlertUnsubscribeEnabled(env));
+      ((operation === "unsubscribe" || operation === "tracking") && productionAlertUnsubscribeEnabled(env));
     if (!allowed ||
         env.ONTAP_NEON_PROD_NEON_PROJECT_ID !== "curly-frog-14746520") {
       throw new Error("Production Neon alert access requires the approved private test.");
@@ -329,7 +329,7 @@ export async function activateJobAlertSignupInNeon(
 export async function recordRecommendationActivity(
   send: string, job: string, event: "email_job_click" | "apply_click", env: Env,
 ): Promise<boolean> {
-  const client = await poolFor(requireAlertDatabase(env, "jpbt801@gmail.com")).connect();
+  const client = await poolFor(requireAlertDatabase(env, "jpbt801@gmail.com", "tracking")).connect();
   try {
     const result = await client.query(
       `INSERT INTO ontap_shadow.activity_events
@@ -337,7 +337,7 @@ export async function recordRecommendationActivity(
        SELECT $1,$2,now(),r.subscriber_id,r.id,r.recommended_job_id,r.user_id,r.user_email_id,'email',$3 || ':' || r.id::text
        FROM ontap_shadow.job_recommendations r
        JOIN ontap_shadow.emails_sent e ON e.id=r.email_id AND e.user_email_id=r.user_email_id
-       JOIN ontap_shadow.user_emails ue ON ue.id=r.user_email_id AND ue.email_key='jpbt801@gmail.com'
+       JOIN ontap_shadow.user_emails ue ON ue.id=r.user_email_id AND (ue.email_key='jpbt801@gmail.com' OR r.reason='leeds_public_alert_match')
        JOIN ontap_shadow.jobs j ON j.id=r.recommended_job_id
        WHERE e.idempotency_key=$4 AND e.status='sent' AND j.public_id=$5
        ON CONFLICT (provider_event_id) DO NOTHING`,
