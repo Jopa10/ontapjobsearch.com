@@ -355,3 +355,9 @@ export async function privateAlertDashboard(email: string, sha: string, ids: str
     return result.rows[0]?.dashboard;
   } finally { client.release(); }
 }
+
+/** Use the same approved Production host and limited web role; no public database access outside the pilot. */
+export async function leedsPilotDbClient(env: Env): Promise<DbClient> {
+  if (!publicLeedsPilotEnabled(env)) throw new Error("Leeds pilot disabled.");
+  return poolFor(requireAlertDatabase(env, "", "signup")).connect();
+}
