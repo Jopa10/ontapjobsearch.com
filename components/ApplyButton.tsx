@@ -131,7 +131,7 @@ export default function ApplyButton({
         const result = (await response.json().catch(() => null)) as { error?: string } | null;
         throw new Error(result?.error || "We couldn’t save your alert right now.");
       }
-      trackClick("alert_signup_saved");
+      trackClick(pilot ? "alert_verification_requested" : "alert_signup_saved");
       setState("saved");
     } catch (error) {
       setErrorMessage(error instanceof Error ? error.message : "We couldn’t save your alert right now.");
@@ -154,10 +154,10 @@ export default function ApplyButton({
             {state === "saved" || state === "failed" ? (
               <div style={{ paddingTop: 22 }}>
                 <h2 id="job-alert-result" style={{ margin: "0 42px 8px 0", fontSize: 25, lineHeight: 1.25 }}>
-                  {state === "saved" ? "Your alert is saved" : "Your alert wasn’t saved"}
+                  {state === "saved" ? (pilot ? "Check your email" : "Your alert is saved") : "Your alert wasn’t saved"}
                 </h2>
                 <p role="status" style={{ color: "#475569", lineHeight: 1.5 }}>
-                  {state === "saved" ? "Your alert is saved alongside your existing alerts. Matches are combined into one daily email, with duplicate jobs removed. Unsubscribe stops all alerts." : errorMessage + " You can still continue to the employer without an alert."}
+                  {state === "saved" ? (pilot ? "We have requested a confirmation email. Confirm your address to activate your Leeds alert. You can continue to the employer now." : "Your alert is saved alongside your existing alerts. Matches are combined into one daily email, with duplicate jobs removed. Unsubscribe stops all alerts.") : errorMessage + " You can still continue to the employer without an alert."}
                 </p>
                 {state === "failed" ? <button type="button" onClick={() => setState("editing")} style={{ marginRight: 14, padding: "11px 15px", border: "1px solid #cbd5e1", borderRadius: 7, background: "#fff", color: "#1d4ed8", font: "inherit", cursor: "pointer" }}>Try again</button> : null}
                 <button type="button" onClick={continueToEmployer} style={{ marginTop: 10, border: 0, borderRadius: 7, padding: "12px 15px", background: "#1d4ed8", color: "#fff", font: "inherit", fontWeight: 700, cursor: "pointer" }}>Continue to the employer</button>
