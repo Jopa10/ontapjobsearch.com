@@ -1,3 +1,4 @@
+import { randomUUID } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { privateBrowserAuthorized } from "@/lib/private-alert-browser";
 import { getPublishedSignupJob } from "@/lib/job-alert-published-jobs";
@@ -45,7 +46,9 @@ export async function POST(request: NextRequest) {
 
   let body: unknown;
   try {
-    body = await request.json();
+    const raw = await request.text();
+    if (Buffer.byteLength(raw, "utf8") > MAX_BODY_BYTES) return NextResponse.json({error:"Request is too large."},{status:413});
+    body = JSON.parse(raw);
   } catch {
     return NextResponse.json({ error: "Please check your details and try again." }, { status: 400 });
   }
@@ -90,7 +93,7 @@ export async function POST(request: NextRequest) {
   try {
     const alert = { email, role, location, salary, region: !pilot && body.includeRegion === true && job.region !== location ? job.region : "", jobId: job.job_id, source: job.source };
     if (pilot) {
-      await requestLeedsSignup({ email,role,location,salary,jobId:job.job_id,source:job.source,signupAttemptId,
+      await requestLeedsSignup({ email,role,location,salary,jobId:job.job_id,source:job.source,signupAttemptId:randomUUID(),
         signupDevice:signupDevice(request.headers.get("user-agent")) }, pilotClientKey(request.headers), process.env);
       return NextResponse.json({ ok:true, verificationRequired:true }, { status:202 });
     }
