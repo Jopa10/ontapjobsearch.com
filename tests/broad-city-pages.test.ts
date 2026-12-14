@@ -10,8 +10,8 @@ import {
   locationCandidates,
 } from '../lib/broad-city-pages';
 
-test('registers the forty-eight approved permanent broad city routes', () => {
-  assert.equal(broadCityDefinitions.length, 48);
+test('registers the fifty-five approved permanent broad city routes', () => {
+  assert.equal(broadCityDefinitions.length, 55);
   assert.deepEqual(
     broadCityDefinitions.map((city) => city.route),
     [
@@ -62,7 +62,14 @@ test('registers the forty-eight approved permanent broad city routes', () => {
       "/dundee/jobs",
       "/wirral/jobs",
       "/luton/jobs",
-      "/trafford/jobs"
+      "/trafford/jobs",
+      "/mansfield/jobs",
+      "/aberdeen/jobs",
+      "/camberley/jobs",
+      "/rochdale/jobs",
+      "/oldbury/jobs",
+      "/penwortham/jobs",
+      "/telford/jobs"
     ]
   );
   assert.ok(broadCityDefinitions.every((city) => city.lifecycle_state === 'active'));
