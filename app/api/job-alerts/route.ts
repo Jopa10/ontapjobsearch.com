@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { privateBrowserAuthorized } from "@/lib/private-alert-browser";
 import { getPublishedSignupJob } from "@/lib/job-alert-published-jobs";
+import { requestLeedsSignup, pilotClientKey, PilotRateLimitError } from "@/lib/leeds-pilot-signup";
 import { leedsPilotJob, leedsPilotPreferences, publicLeedsPilotEnabled } from "@/lib/leeds-alert-pilot";
 import { isCpcJobAlertEligible } from "@/lib/cpc-job-alerts";
 import { AlertLimitError, activateBrevoJobAlertDelivery, PRIVATE_SIGNUP_TEST_EMAILS } from "@/lib/job-alert-signup";
@@ -88,6 +89,11 @@ export async function POST(request: NextRequest) {
   const started = performance.now();
   try {
     const alert = { email, role, location, salary, region: !pilot && body.includeRegion === true && job.region !== location ? job.region : "", jobId: job.job_id, source: job.source };
+    if (pilot) {
+      await requestLeedsSignup({ email,role,location,salary,jobId:job.job_id,source:job.source,signupAttemptId,
+        signupDevice:signupDevice(request.headers.get("user-agent")) }, pilotClientKey(request.headers), process.env);
+      return NextResponse.json({ ok:true, verificationRequired:true }, { status:202 });
+    }
     const saved = await saveJobAlertSignupToNeon({
       ...alert, signupAttemptId, signupDevice: signupDevice(request.headers.get("user-agent")), consentText: JOB_ALERT_CONSENT_TEXT,
       consentVersion: JOB_ALERT_CONSENT_VERSION, consentSource: pilot ? "leeds_public_pilot_signup" : "apply_job_alert_signup",
@@ -110,6 +116,7 @@ export async function POST(request: NextRequest) {
     console.info("Job alert signup timing", { region: process.env.VERCEL_REGION || "unknown", validationMs, saveMs, providerMs, activationMs, totalMs });
     return NextResponse.json({ ...result, neonSaved: true, userId: saved.userId }, { headers: { "Server-Timing": `validation;dur=${validationMs}, neon-save;dur=${saveMs}, brevo;dur=${providerMs}, neon-activate;dur=${activationMs}, total;dur=${totalMs}` } });
   } catch (error) {
+    if (error instanceof PilotRateLimitError) return NextResponse.json({error:error.message},{status:429});
     if (error instanceof AlertLimitError || error instanceof AlertPreferenceLimitError) return NextResponse.json({ error: error.message }, { status: 409 });
     console.error("Private job-alert signup or Neon write failed");
     return NextResponse.json({ error: "We couldn't save your alert just now. Please try again." }, { status: 502 });
