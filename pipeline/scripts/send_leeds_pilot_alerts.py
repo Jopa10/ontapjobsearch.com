@@ -10,6 +10,8 @@ import json
 import os
 import subprocess
 import sys
+import time
+from datetime import datetime, timezone
 import urllib.parse
 import urllib.request
 import uuid
@@ -20,7 +22,7 @@ if __package__ in (None, ""):
 
 from scripts.send_cpc_job_alerts import (
     BrevoNotFound, DeliveryError, MAX_JOBS_PER_EMAIL, _brevo_request, _email_html,
-    _unsubscribe_token, is_cpc_job, matching_jobs, new_cpc_jobs,
+    _unsubscribe_token, is_cpc_job, matching_jobs, new_cpc_jobs, all_published_cpc_jobs,
 )
 
 ORIGIN = "https://www.ontapjobsearch.com"
@@ -32,7 +34,7 @@ def leeds_job(job):
             and is_cpc_job(str(job.get("source") or ""), str(job.get("apply_url") or "")))
 
 
-def recipient_matches(recipient, jobs):
+def recipient_matches(recipient, jobs, published=None):
     if str(recipient.get("email") or "").casefold() == PRIVATE_EMAIL:
         return []
     preferences = recipient.get("preferences")
@@ -44,6 +46,12 @@ def recipient_matches(recipient, jobs):
                 and str(p.get("location") or "").strip().casefold() == "leeds"
                 and not p.get("region") and p.get("preferenceId")]
     matches = {}
+    if not eligible:
+        return []
+    for job_id in recipient.get('manualIds', []):
+        job = (published or {}).get(job_id)
+        if job and leeds_job(job):
+            matches[job_id] = ({**job, '_alert_manual_addition': True}, None)
     for p in eligible:
         attributes = {"ALERT_ROLE": p["role"], "ALERT_LOCATION": "Leeds", "ALERT_SALARY": p["salary"]}
         for job in matching_jobs(attributes, [j for j in jobs if leeds_job(j)]):
@@ -89,8 +97,8 @@ def deliver(recipient, matches, date, sha, api_key, secret, sender):
         return False
     verify_live(sha)
     key = daily_key(recipient, date)
-    recommendations = [{"publicId": str(job["job_id"]), "preferenceId": p} for job, p in matches]
-    if db("reserve", recipient=recipient, key=key, matches=recommendations) != "reserved":
+    recommendations = [{"publicId": str(job["job_id"]), "preferenceId": p, "manual": p is None} for job, p in matches]
+    if db("reserve", recipient=recipient, key=key, matches=recommendations, date=date, sha=sha) != "reserved":
         return False
     try:
         verify_live(sha)
@@ -146,11 +154,20 @@ def main():
         raise DeliveryError("Valid morning feed receipt required.")
     verify_live(args.sha)
     jobs = new_cpc_jobs(args.reports_dir / f"newly-published-jobs-{args.date}.csv", args.app_dir, args.date)
-    roster = json.loads(db("read"))
+    if args.deliver:
+        window = json.loads(db("window", date=args.date, sha=args.sha))
+        if window["status"] == "open":
+            deadline = datetime.fromisoformat(window["deadline"].replace("Z", "+00:00"))
+            print("Leeds manual selection window closes at " + deadline.isoformat(), flush=True)
+            time.sleep(max(0, (deadline - datetime.now(timezone.utc)).total_seconds()) + 1)
+        verify_live(args.sha)
+        db("close", date=args.date, sha=args.sha)
+    roster = json.loads(db("read", date=args.date, sha=args.sha))
+    published = all_published_cpc_jobs(args.app_dir)
     sent = errors = eligible = 0
     for recipient in roster:
         try:
-            matches = recipient_matches(recipient, jobs)
+            matches = recipient_matches(recipient, jobs, published)
             eligible += bool(matches)
             if matches and args.deliver:
                 sent += deliver(recipient, matches, args.date, args.sha,
