@@ -227,6 +227,7 @@ export async function activateBrevoJobAlertDelivery(
   if (previous.email && previous.email.toLowerCase() !== email) throw new Error("Contact identity mismatch.");
   if (previous.emailBlacklisted) throw new Error("This address is blocked from email. Check its Brevo status.");
 
+  if (leedsBrowserTestEnabled(env) && previous.listIds?.includes(3)) throw new Error("Existing live alert contact excluded from browser testing.");
   const attrs = previous.attributes || {};
   const active = previous.listIds?.includes(listId) && !previous.listUnsubscribed?.includes(listId);
   const state = String(attrs[STATE] || "");
