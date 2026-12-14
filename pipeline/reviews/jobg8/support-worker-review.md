@@ -1,6 +1,6 @@
 # Support-worker manual review
 
-feed_date: 2026-12-13
+feed_date: 2026-12-14
 
 Edit only the `action:` line in each block:
 
@@ -899,12 +899,6 @@ job_id: 108456310
 
 ---
 action:
-POSS - HAMPSHIRE | Hampshire | Southampton | £35564 per year | Youth Support Worker
-job_id: 23643_225199243
----
-
----
-action:
 POSS - HAMPSHIRE | Hampshire | Portsmouth | £96 - £105 per daily | Learning Support Assistant
 job_id: 23643_225096597
 ---
@@ -1229,8 +1223,8 @@ job_id: 108404938
 
 ---
 action:
-SELECTED | Dorset | Bournemouth | £13 per hour | Support Worker - Days
-job_id: 23643_225549824
+SELECTED | Dorset | Dorchester | £13999 per year | Domestic Care Assistant
+job_id: 108458879
 ---
 
 ## DORSET — POSSIBLES
@@ -1361,6 +1355,12 @@ job_id: 23643_225923416
 action:
 SELECTED | Essex | Colchester | £13.5 - £15.5 per hour | Children'S Residential Support Worker
 job_id: 23643_225926421
+---
+
+---
+action:
+SELECTED | Essex | Canvey Island | £13 per hour | Ambulance Care Assistant
+job_id: 108458516
 ---
 
 ## ESSEX — POSSIBLES
@@ -1645,6 +1645,12 @@ job_id: 23643_225924613
 action:
 SELECTED | Kent | Deal | £12.85 - £18.4 per hour | Healthcare Assistant
 job_id: 23643_225929526
+---
+
+---
+action:
+SELECTED | Kent | Dover | £14.8 per hour (plus rolled up holiday pay) | Female Bengali-Speaking Relief Extra Care Worker
+job_id: 108359815
 ---
 
 ## KENT — POSSIBLES
@@ -2025,12 +2031,6 @@ job_id: 23643_225837949
 
 ---
 action:
-SELECTED | London | City | £13.5 - £15.33 per hour | Support Worker
-job_id: 23643_225836916
----
-
----
-action:
 SELECTED | London | London | £12.71 - £13 per hour (Incentive (Based on Performance)) | Healthcare Assistant Support Worker
 job_id: 23643_225888070
 ---
@@ -2313,12 +2313,6 @@ job_id: 2613779
 
 ---
 action:
-SELECTED | London | London | £18,470.40 per annum | Specialist Behavioural Support worker
-job_id: 2613773
----
-
----
-action:
 SELECTED | London | Hounslow | £12.71 - £14 per hour | Support Worker
 job_id: 23643_225927520
 ---
@@ -2369,12 +2363,6 @@ job_id: 2622870
 action:
 SELECTED | London | London | £12.75 - £15 per hour | Support Worker
 job_id: 23643_225931116
----
-
----
-action:
-SELECTED | London | City | £14.5 per hour | Support Worker
-job_id: 23643_225784358
 ---
 
 ## LONDON — POSSIBLES
@@ -2979,12 +2967,6 @@ job_id: 23643_225923606
 
 ---
 action:
-SELECTED | Surrey | Leatherhead | £15 per hour | Personal Care Assistant to a Young Sociology Graduate
-job_id: 108320861
----
-
----
-action:
 SELECTED | Surrey | Dorking | £14.20 - £14.30 per hour | Healthcare Assistant
 job_id: 2631426
 ---
@@ -3093,12 +3075,6 @@ job_id: 23643_222679858
 action:
 SELECTED | Wiltshire | Swindon | £20982 per year | Mental Health Support Worker
 job_id: 2629706
----
-
----
-action:
-SELECTED | Wiltshire | Trowbridge | £13.5 per hour | Support Worker
-job_id: 23643_225836779
 ---
 
 ## WILTSHIRE — POSSIBLES
