@@ -317,3 +317,21 @@ test("public Leeds pilot policy is geographically restricted and disabled by def
   assert.equal(publicLeedsPilotEnabled({ ...enabled, VERCEL_ENV: "preview" }), false);
   assert.equal(publicLeedsPilotEnabled({ ...enabled, BREVO_JOB_ALERTS_LIST_ID: "2" }), false);
 });
+
+test("public Leeds verification keeps consent and provider activation behind the one-time confirmation", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const signup = await readFile("app/api/job-alerts/route.ts","utf8");
+  const verify = await readFile("app/api/job-alerts/leeds-confirm/route.ts","utf8");
+  const pending = await readFile("lib/leeds-pilot-signup.ts","utf8");
+  assert.ok(signup.indexOf("await requestLeedsSignup(") < signup.indexOf("await saveJobAlertSignupToNeon("));
+  assert.match(signup,/verificationRequired:true/);
+  assert.match(verify,/export async function GET/);
+  assert.doesNotMatch(verify.split("export async function POST")[0],/await claimLeedsSignup/);
+  assert.ok(verify.indexOf("await claimLeedsSignup") < verify.indexOf("await saveJobAlertSignupToNeon"));
+  assert.match(pending,/claimed_at IS NULL AND expires_at>now\(\)/);
+  assert.match(pending,/FOR UPDATE/);
+  assert.match(pending,/pg_advisory_xact_lock/);
+  assert.match(pending,/address_count\) >= 3/);
+  assert.match(pending,/client_count\) >= 15/);
+  assert.match(pending,/total\) >= 100/);
+});
