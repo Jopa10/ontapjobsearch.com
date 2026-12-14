@@ -1,8 +1,8 @@
 # Ontap daily regional overview
 
-Production source commit: `e4dad78dae5892b26e01e96c02558c434cbe6f24`
+Production source commit: `a8140318bf0a1b2e7e6f959a24fe86f20491af78`
 
-Generated: 2026-12-13T12:52:35+00:00
+Generated: 2026-12-14T08:39:02+00:00
 
 [Download this overview as Excel](./daily-region-overview.xlsx)
 
@@ -10,56 +10,56 @@ Generated: 2026-12-13T12:52:35+00:00
 
 | Measure | Count |
 |---|---:|
-| Unique live jobs | 5,131 |
-| Unique JobG8 jobs | 4,837 |
-| Unique non-JobG8 jobs | 294 |
-| Regional/category slice placements | 6,412 |
-| Jobs appearing on multiple slices | 1,262 |
-| Extra slice placements | 1,281 |
+| Unique live jobs | 5,096 |
+| Unique JobG8 jobs | 4,830 |
+| Unique non-JobG8 jobs | 266 |
+| Regional/category slice placements | 6,378 |
+| Jobs appearing on multiple slices | 1,263 |
+| Extra slice placements | 1,282 |
 | Unique jobs outside governed slices | 0 |
 | Jobs found in non-LIVE slices | 0 |
 
-**Reconciliation: 5,131 unique jobs + 1,281 extra slice placements = 6,412 regional/category slice placements.**
+**Reconciliation: 5,096 unique jobs + 1,282 extra slice placements = 6,378 regional/category slice placements.**
 
-Latest source-count CSV: `pipeline/reports-daily/live-job-source-count-2026-12-13.csv` — **STALE — CSV says 5,283 for 2026-12-13**.
+Latest source-count CSV: `pipeline/reports-daily/live-job-source-count-2026-12-14.csv` — **STALE — CSV says 5,145 for 2026-12-14**.
 
 ### Provider breakdown
 
 | Provider | Unique live jobs | Jobs on 2+ slices | Extra slice placements |
 |---|---:|---:|---:|
-| JobG8 | 4,837 | 1,262 | 1,281 |
-| NHS Jobs | 237 | 0 | 0 |
-| Teaching Vacancies | 57 | 0 | 0 |
+| JobG8 | 4,830 | 1,263 | 1,282 |
+| NHS Jobs | 223 | 0 | 0 |
+| Teaching Vacancies | 43 | 0 | 0 |
 
 ## JOBG8 FEED RECEIVED
 
-**JobG8 jobs received: 43,758** (feed date: 2026-12-13)
+**JobG8 jobs received: 43,767** (feed date: 2026-12-14)
 
 | JobG8 classification | Jobs received | Ontap jobs classified/published |
 |---|---:|---:|
-| Education | 8,915 | 93 |
-| Transport & Logistics | 6,385 | 117 |
-| Accounting | 6,106 | 1,306 |
-| Healthcare & Medical | 4,943 | 446 |
-| I.T. & Communications | 3,736 | 22 |
-| Sales & Marketing | 3,536 | 852 |
-| Legal | 2,302 | 430 |
-| Administration | 1,529 | 952 |
-| HR / Recruitment | 1,417 | 165 |
-| Real Estate & Property | 1,345 | 72 |
-| Banking & Financial Services | 1,313 | 48 |
-| Call Centre / CustomerService | 686 | 293 |
-| Insurance & Superannuation | 671 | 16 |
-| Community & Sport | 507 | 57 |
-| Government & Defence | 255 | 2 |
-| Advert / Media / Entertainment | 112 | 10 |
-| Total across classifications | 43,758 | 4,881 |
+| Education | 8,918 | 93 |
+| Transport & Logistics | 6,360 | 118 |
+| Accounting | 6,120 | 1,308 |
+| Healthcare & Medical | 4,911 | 443 |
+| I.T. & Communications | 3,761 | 22 |
+| Sales & Marketing | 3,543 | 846 |
+| Legal | 2,303 | 430 |
+| Administration | 1,531 | 952 |
+| HR / Recruitment | 1,424 | 165 |
+| Real Estate & Property | 1,344 | 71 |
+| Banking & Financial Services | 1,320 | 48 |
+| Call Centre / CustomerService | 688 | 291 |
+| Insurance & Superannuation | 671 | 17 |
+| Community & Sport | 504 | 57 |
+| Government & Defence | 253 | 2 |
+| Advert / Media / Entertainment | 116 | 11 |
+| Total across classifications | 43,767 | 4,874 |
 
 ## JOBG8 XML RECONCILIATION
 
 | Check | XML feed total | Sum of ‘Jobs received’ | Difference (sum − XML) | Result |
 |---|---:|---:|---:|---|
-| JobG8 feed categories | 43,758 | 43,758 | 0 | **PASS** |
+| JobG8 feed categories | 43,767 | 43,767 | 0 | **PASS** |
 
 **JobG8 feed reconciliation: PASS.** Difference is 0 jobs (summed categories minus XML total).
 
@@ -69,6 +69,7 @@ Saved history contains 10 of the latest 10 feed dates. Older feed totals were no
 
 | Feed date | JobG8 jobs received | Ontap jobs classified/published |
 |---|---:|---:|
+| 2026-12-14 | 43,767 | 4,874 |
 | 2026-12-13 | 43,758 | 4,881 |
 | 2026-12-12 | 44,436 | 4,977 |
 | 2026-12-11 | 43,546 | 4,964 |
@@ -78,39 +79,38 @@ Saved history contains 10 of the latest 10 feed dates. Older feed totals were no
 | 2026-12-07 | 45,298 | 5,288 |
 | 2026-12-06 | 45,296 | 5,285 |
 | 2026-12-05 | 45,554 | 5,344 |
-| 2026-12-04 | 43,010 | 4,927 |
 
 ## JOBG8 LAST 10 FEED DATES — SELECTED JOBS BY CLASSIFICATION
 
 Each dated column shows Ontap jobs classified/published in that JobG8 classification.
 
-| JobG8 classification | 2026-12-13 | 2026-12-12 | 2026-12-11 | 2026-12-10 | 2026-12-09 | 2026-12-08 | 2026-12-07 | 2026-12-06 | 2026-12-05 | 2026-12-04 |
+| JobG8 classification | 2026-12-14 | 2026-12-13 | 2026-12-12 | 2026-12-11 | 2026-12-10 | 2026-12-09 | 2026-12-08 | 2026-12-07 | 2026-12-06 | 2026-12-05 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Accounting | 1306 | 1316 | 1305 | 1304 | 1441 | 1399 | 1377 | 1385 | 1377 | 1132 |
-| Administration | 952 | 983 | 991 | 1011 | 1065 | 1048 | 1045 | 1040 | 1066 | 1053 |
-| Advert / Media / Entertainment | 10 | 11 | 8 | 11 | 12 | 16 | 16 | 16 | 15 | 15 |
-| Banking & Financial Services | 48 | 47 | 48 | 48 | 51 | 46 | 46 | 46 | 44 | 43 |
-| Call Centre / CustomerService | 293 | 306 | 299 | 313 | 323 | 323 | 385 | 387 | 393 | 375 |
-| Community & Sport | 57 | 54 | 49 | 52 | 52 | 54 | 51 | 54 | 51 | 53 |
-| Education | 93 | 97 | 89 | 87 | 81 | 82 | 83 | 84 | 85 | 84 |
-| Government & Defence | 2 | 2 | 2 | 3 | 3 | 4 | 3 | 3 | 3 | 4 |
-| Healthcare & Medical | 446 | 458 | 460 | 453 | 469 | 470 | 480 | 486 | 482 | 476 |
-| HR / Recruitment | 165 | 172 | 176 | 184 | 184 | 173 | 169 | 169 | 175 | 175 |
-| I.T. & Communications | 22 | 23 | 23 | 22 | 21 | 19 | 19 | 19 | 19 | 23 |
-| Insurance & Superannuation | 16 | 16 | 17 | 19 | 22 | 21 | 23 | 23 | 22 | 21 |
-| Legal | 430 | 433 | 416 | 401 | 457 | 435 | 434 | 435 | 438 | 349 |
-| Real Estate & Property | 72 | 73 | 72 | 74 | 78 | 79 | 80 | 79 | 80 | 88 |
-| Sales & Marketing | 852 | 864 | 883 | 904 | 949 | 939 | 940 | 922 | 957 | 907 |
-| Transport & Logistics | 117 | 122 | 126 | 130 | 136 | 136 | 137 | 137 | 137 | 129 |
+| Accounting | 1308 | 1306 | 1316 | 1305 | 1304 | 1441 | 1399 | 1377 | 1385 | 1377 |
+| Administration | 952 | 952 | 983 | 991 | 1011 | 1065 | 1048 | 1045 | 1040 | 1066 |
+| Advert / Media / Entertainment | 11 | 10 | 11 | 8 | 11 | 12 | 16 | 16 | 16 | 15 |
+| Banking & Financial Services | 48 | 48 | 47 | 48 | 48 | 51 | 46 | 46 | 46 | 44 |
+| Call Centre / CustomerService | 291 | 293 | 306 | 299 | 313 | 323 | 323 | 385 | 387 | 393 |
+| Community & Sport | 57 | 57 | 54 | 49 | 52 | 52 | 54 | 51 | 54 | 51 |
+| Education | 93 | 93 | 97 | 89 | 87 | 81 | 82 | 83 | 84 | 85 |
+| Government & Defence | 2 | 2 | 2 | 2 | 3 | 3 | 4 | 3 | 3 | 3 |
+| Healthcare & Medical | 443 | 446 | 458 | 460 | 453 | 469 | 470 | 480 | 486 | 482 |
+| HR / Recruitment | 165 | 165 | 172 | 176 | 184 | 184 | 173 | 169 | 169 | 175 |
+| I.T. & Communications | 22 | 22 | 23 | 23 | 22 | 21 | 19 | 19 | 19 | 19 |
+| Insurance & Superannuation | 17 | 16 | 16 | 17 | 19 | 22 | 21 | 23 | 23 | 22 |
+| Legal | 430 | 430 | 433 | 416 | 401 | 457 | 435 | 434 | 435 | 438 |
+| Real Estate & Property | 71 | 72 | 73 | 72 | 74 | 78 | 79 | 80 | 79 | 80 |
+| Sales & Marketing | 846 | 852 | 864 | 883 | 904 | 949 | 939 | 940 | 922 | 957 |
+| Transport & Logistics | 118 | 117 | 122 | 126 | 130 | 136 | 136 | 137 | 137 | 137 |
 
 ## PAGES
 
-**Published/indexable URLs: 5,521** — 5,131 individual job pages, 265 regional/category pages, 117 city pages and 8 core pages.
+**Published/indexable URLs: 5,486** — 5,096 individual job pages, 265 regional/category pages, 117 city pages and 8 core pages.
 
 | Level | Page type | Area | Family | URL | Page count | Live jobs | In sitemap |
 |---|---|---|---|---|---:|---:|---|
-| Summary | All published/indexable URLs | Sitewide |  |  | 5,521 |  | Yes |
-| Summary | Individual job | Sitewide |  | /jobs/[id] | 5,131 | 5,131 | Yes |
+| Summary | All published/indexable URLs | Sitewide |  |  | 5,486 |  | Yes |
+| Summary | Individual job | Sitewide |  | /jobs/[id] | 5,096 | 5,096 | Yes |
 | Summary | Regional/category | Sitewide |  | Multiple | 265 |  | Yes |
 | Summary | City | Sitewide |  | Multiple | 117 |  | Yes |
 | Summary | Core | Sitewide |  | Multiple | 8 |  | Yes |
@@ -135,40 +135,40 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Detail | Regional/category | Sussex | Support Worker | /sussex/support-worker | 1 | 38 | Yes |
 | Detail | Regional/category | Cumbria South | Support Worker | /cumbria-south/support-worker | 1 | 5 | Yes |
 | Detail | Regional/category | Hampshire | Support Worker | /hampshire/support-worker | 1 | 39 | Yes |
-| Detail | Regional/category | West Yorkshire | Service Administrator Jobs | /west-yorkshire/service-administrator-jobs | 1 | 152 | Yes |
-| Detail | Regional/category | South Yorkshire | Service Administrator Jobs | /south-yorkshire/service-administrator-jobs | 1 | 49 | Yes |
+| Detail | Regional/category | West Yorkshire | Service Administrator Jobs | /west-yorkshire/service-administrator-jobs | 1 | 151 | Yes |
+| Detail | Regional/category | South Yorkshire | Service Administrator Jobs | /south-yorkshire/service-administrator-jobs | 1 | 48 | Yes |
 | Detail | Regional/category | North Yorkshire | Service Administrator Jobs | /north-yorkshire/service-administrator-jobs | 1 | 41 | Yes |
 | Detail | Regional/category | North East | Service Administrator Jobs | /north-east/service-administrator-jobs | 1 | 71 | Yes |
-| Detail | Regional/category | London | Service Administrator Jobs | /london/service-administrator-jobs | 1 | 415 | Yes |
+| Detail | Regional/category | London | Service Administrator Jobs | /london/service-administrator-jobs | 1 | 412 | Yes |
 | Detail | Regional/category | London | Central Service Administrator Jobs | /london/central-service-administrator-jobs | 1 |  | Yes |
 | Detail | Regional/category | London | North Service Administrator Jobs | /london/north-service-administrator-jobs | 1 |  | Yes |
 | Detail | Regional/category | London | East Service Administrator Jobs | /london/east-service-administrator-jobs | 1 |  | Yes |
 | Detail | Regional/category | London | South Service Administrator Jobs | /london/south-service-administrator-jobs | 1 |  | Yes |
 | Detail | Regional/category | London | West Service Administrator Jobs | /london/west-service-administrator-jobs | 1 |  | Yes |
 | Detail | Regional/category | Hampshire | Service Administrator Jobs | /hampshire/service-administrator-jobs | 1 | 142 | Yes |
-| Detail | Regional/category | Coventry Warwickshire | Service Administrator Jobs | /coventry-warwickshire/service-administrator-jobs | 1 | 93 | Yes |
+| Detail | Regional/category | Coventry Warwickshire | Service Administrator Jobs | /coventry-warwickshire/service-administrator-jobs | 1 | 94 | Yes |
 | Detail | Regional/category | Surrey | Service Administrator Jobs | /surrey/service-administrator-jobs | 1 | 149 | Yes |
 | Detail | Regional/category | Kent | Service Administrator Jobs | /kent/service-administrator-jobs | 1 | 103 | Yes |
-| Detail | Regional/category | Sussex | Service Administrator Jobs | /sussex/service-administrator-jobs | 1 | 98 | Yes |
+| Detail | Regional/category | Sussex | Service Administrator Jobs | /sussex/service-administrator-jobs | 1 | 97 | Yes |
 | Detail | City | Newcastle | admin and office jobs | /newcastle/service-administrator-jobs | 1 | 23 | Yes |
 | Detail | City | Southampton | support worker jobs | /southampton/support-worker | 1 | 11 | Yes |
-| Detail | City | Sheffield | admin and office jobs | /sheffield/service-administrator-jobs | 1 | 35 | Yes |
+| Detail | City | Sheffield | admin and office jobs | /sheffield/service-administrator-jobs | 1 | 34 | Yes |
 | Detail | City | Leeds | admin and office jobs | /leeds/service-administrator-jobs | 1 | 83 | Yes |
 | Detail | City | Coventry | admin and office jobs | /coventry/service-administrator-jobs | 1 | 20 | Yes |
-| Detail | City | Southampton | admin and office jobs | /southampton/service-administrator-jobs | 1 | 13 | Yes |
+| Detail | City | Southampton | admin and office jobs | /southampton/service-administrator-jobs | 1 | 14 | Yes |
 | Detail | City | Brighton & Hove | admin and office jobs | /brighton-hove/service-administrator-jobs | 1 | 13 | Yes |
 | Detail | City | Bradford | admin and office jobs | /bradford/service-administrator-jobs | 1 | 22 | Yes |
 | Detail | City | Huddersfield | admin and office jobs | /huddersfield/service-administrator-jobs | 1 | 18 | Yes |
 | Detail | City | York | admin and office jobs | /york/service-administrator-jobs | 1 | 17 | Yes |
 | Detail | City | Barnsley | admin and office jobs | /barnsley/service-administrator-jobs | 1 | 5 | Yes |
 | Detail | City | Doncaster | admin and office jobs | /doncaster/service-administrator-jobs | 1 | 18 | Yes |
-| Detail | City | Bristol | admin and office jobs | /bristol/service-administrator-jobs | 1 | 62 | Yes |
-| Detail | City | Manchester | admin and office jobs | /manchester/service-administrator-jobs | 1 | 136 | Yes |
-| Detail | City | Cambridge | admin and office jobs | /cambridge/service-administrator-jobs | 1 | 55 | Yes |
-| Detail | City | Birmingham | admin and office jobs | /birmingham/service-administrator-jobs | 1 | 106 | Yes |
+| Detail | City | Bristol | admin and office jobs | /bristol/service-administrator-jobs | 1 | 61 | Yes |
+| Detail | City | Manchester | admin and office jobs | /manchester/service-administrator-jobs | 1 | 130 | Yes |
+| Detail | City | Cambridge | admin and office jobs | /cambridge/service-administrator-jobs | 1 | 54 | Yes |
+| Detail | City | Birmingham | admin and office jobs | /birmingham/service-administrator-jobs | 1 | 105 | Yes |
 | Detail | City | Peterborough | admin and office jobs | /peterborough/service-administrator-jobs | 1 | 16 | Yes |
-| Detail | City | Warrington | admin and office jobs | /warrington/service-administrator-jobs | 1 | 22 | Yes |
-| Detail | City | Liverpool | admin and office jobs | /liverpool/service-administrator-jobs | 1 | 40 | Yes |
+| Detail | City | Warrington | admin and office jobs | /warrington/service-administrator-jobs | 1 | 21 | Yes |
+| Detail | City | Liverpool | admin and office jobs | /liverpool/service-administrator-jobs | 1 | 41 | Yes |
 | Detail | City | Hull | admin and office jobs | /hull/service-administrator-jobs | 1 | 15 | Yes |
 | Detail | City | Oxford | admin and office jobs | /oxford/service-administrator-jobs | 1 | 13 | Yes |
 | Detail | City | Belfast | admin and office jobs | /belfast/service-administrator-jobs | 1 | 6 | Yes |
@@ -189,7 +189,7 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Detail | City | Leicester | admin and office jobs | /leicester/service-administrator-jobs | 1 | 16 | Yes |
 | Detail | City | Maidstone | admin and office jobs | /maidstone/service-administrator-jobs | 1 | 9 | Yes |
 | Detail | City | Newtownabbey | admin and office jobs | /newtownabbey/service-administrator-jobs | 1 | 0 | Yes |
-| Detail | City | Plymouth | admin and office jobs | /plymouth/service-administrator-jobs | 1 | 14 | Yes |
+| Detail | City | Plymouth | admin and office jobs | /plymouth/service-administrator-jobs | 1 | 13 | Yes |
 | Detail | City | Sunderland | admin and office jobs | /sunderland/service-administrator-jobs | 1 | 2 | Yes |
 | Detail | City | Worcester | admin and office jobs | /worcester/service-administrator-jobs | 1 | 9 | Yes |
 | Detail | City | Altrincham | admin and office jobs | /altrincham/service-administrator-jobs | 1 | 3 | Yes |
@@ -208,14 +208,14 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Detail | City | Stockport | admin and office jobs | /stockport/service-administrator-jobs | 1 | 7 | Yes |
 | Detail | City | Swansea | admin and office jobs | /swansea/service-administrator-jobs | 1 | 8 | Yes |
 | Detail | City | Walsall | admin and office jobs | /walsall/service-administrator-jobs | 1 | 8 | Yes |
-| Detail | City | Bath | admin and office jobs | /bath/service-administrator-jobs | 1 | 4 | Yes |
+| Detail | City | Bath | admin and office jobs | /bath/service-administrator-jobs | 1 | 5 | Yes |
 | Detail | City | Eastleigh | admin and office jobs | /eastleigh/service-administrator-jobs | 1 | 4 | Yes |
 | Detail | City | Harrogate | admin and office jobs | /harrogate/service-administrator-jobs | 1 | 5 | Yes |
 | Detail | City | Watford | admin and office jobs | /watford/service-administrator-jobs | 1 | 6 | Yes |
-| Detail | City | Crawley | admin and office jobs | /crawley/service-administrator-jobs | 1 | 11 | Yes |
+| Detail | City | Crawley | admin and office jobs | /crawley/service-administrator-jobs | 1 | 10 | Yes |
 | Detail | City | Swindon | admin and office jobs | /swindon/service-administrator-jobs | 1 | 17 | Yes |
 | Detail | City | Horsham | admin and office jobs | /horsham/service-administrator-jobs | 1 | 6 | Yes |
-| Detail | City | Lincoln | admin and office jobs | /lincoln/service-administrator-jobs | 1 | 34 | Yes |
+| Detail | City | Lincoln | admin and office jobs | /lincoln/service-administrator-jobs | 1 | 33 | Yes |
 | Detail | City | Eastbourne | admin and office jobs | /eastbourne/service-administrator-jobs | 1 | 4 | Yes |
 | Detail | City | Fareham | admin and office jobs | /fareham/service-administrator-jobs | 1 | 8 | Yes |
 | Detail | City | Halifax | admin and office jobs | /halifax/service-administrator-jobs | 1 | 10 | Yes |
@@ -271,29 +271,29 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Detail | Regional/category | Northern Ireland - East | Admin & Customer Service | /job-search/northern-ireland-east/service-administrator-jobs | 1 | 6 | Yes |
 | Detail | Regional/category | London | Customer Service & Contact Centre | /job-search/london/customer-service-jobs | 1 | 11 | Yes |
 | Detail | Regional/category | London | HR & Recruitment | /job-search/london/hr-recruitment-jobs | 1 | 34 | Yes |
-| Detail | Regional/category | Greater Manchester - Manchester & Salford | Admin & Customer Service | /job-search/manchester-salford/service-administrator-jobs | 1 | 107 | Yes |
+| Detail | Regional/category | Greater Manchester - Manchester & Salford | Admin & Customer Service | /job-search/manchester-salford/service-administrator-jobs | 1 | 101 | Yes |
 | Detail | Regional/category | London | Finance & Accounts | /job-search/london/finance-accounts-jobs | 1 | 146 | Yes |
 | Detail | Regional/category | Oxfordshire | Admin & Customer Service | /job-search/oxfordshire/service-administrator-jobs | 1 | 61 | Yes |
 | Detail | Regional/category | Bristol & Bath | Admin & Customer Service | /job-search/bristol-bath/service-administrator-jobs | 1 | 60 | Yes |
 | Detail | Regional/category | Essex | Admin & Customer Service | /job-search/essex/service-administrator-jobs | 1 | 108 | Yes |
 | Detail | Regional/category | Hampshire | Customer Service & Contact Centre | /job-search/hampshire/customer-service-jobs | 1 | 10 | Yes |
-| Detail | Regional/category | Cambridgeshire | Admin & Customer Service | /job-search/cambridgeshire/service-administrator-jobs | 1 | 56 | Yes |
+| Detail | Regional/category | Cambridgeshire | Admin & Customer Service | /job-search/cambridgeshire/service-administrator-jobs | 1 | 55 | Yes |
 | Detail | Regional/category | Gloucestershire | Admin & Customer Service | /job-search/gloucestershire/service-administrator-jobs | 1 | 64 | Yes |
-| Detail | Regional/category | London | Support Worker | /job-search/london/support-worker | 1 | 114 | Yes |
-| Detail | Regional/category | Devon | Finance & Accounts | /job-search/devon/finance-accounts-jobs | 1 | 20 | Yes |
-| Detail | Regional/category | Dorset | Admin & Customer Service | /job-search/dorset/service-administrator-jobs | 1 | 37 | Yes |
+| Detail | Regional/category | London | Support Worker | /job-search/london/support-worker | 1 | 111 | Yes |
+| Detail | Regional/category | Devon | Finance & Accounts | /job-search/devon/finance-accounts-jobs | 1 | 21 | Yes |
+| Detail | Regional/category | Dorset | Admin & Customer Service | /job-search/dorset/service-administrator-jobs | 1 | 36 | Yes |
 | Detail | Regional/category | Staffordshire | Customer Service & Contact Centre | /job-search/staffordshire/customer-service-jobs | 1 | 3 | Yes |
-| Detail | Regional/category | Devon | Admin & Customer Service | /job-search/devon/service-administrator-jobs | 1 | 68 | Yes |
+| Detail | Regional/category | Devon | Admin & Customer Service | /job-search/devon/service-administrator-jobs | 1 | 67 | Yes |
 | Detail | Regional/category | Surrey | Customer Service & Contact Centre | /job-search/surrey/customer-service-jobs | 1 | 7 | Yes |
 | Detail | Regional/category | Wiltshire | Admin & Customer Service | /job-search/wiltshire/service-administrator-jobs | 1 | 44 | Yes |
 | Detail | Regional/category | Northamptonshire | Admin & Customer Service | /job-search/northamptonshire/service-administrator-jobs | 1 | 44 | Yes |
 | Detail | Regional/category | Berkshire | Admin & Customer Service | /job-search/berkshire/service-administrator-jobs | 1 | 62 | Yes |
-| Detail | Regional/category | Nottinghamshire | Admin & Customer Service | /job-search/nottinghamshire/service-administrator-jobs | 1 | 66 | Yes |
-| Detail | Regional/category | Buckinghamshire | Admin & Customer Service | /job-search/buckinghamshire/service-administrator-jobs | 1 | 63 | Yes |
-| Detail | Regional/category | Surrey | Support Worker | /job-search/surrey/support-worker | 1 | 28 | Yes |
+| Detail | Regional/category | Nottinghamshire | Admin & Customer Service | /job-search/nottinghamshire/service-administrator-jobs | 1 | 63 | Yes |
+| Detail | Regional/category | Buckinghamshire | Admin & Customer Service | /job-search/buckinghamshire/service-administrator-jobs | 1 | 62 | Yes |
+| Detail | Regional/category | Surrey | Support Worker | /job-search/surrey/support-worker | 1 | 27 | Yes |
 | Detail | Regional/category | Greater Manchester - Manchester & Salford | Customer Service & Contact Centre | /job-search/manchester-salford/customer-service-jobs | 1 | 6 | Yes |
 | Detail | Regional/category | Hampshire | HR & Recruitment | /job-search/hampshire/hr-recruitment-jobs | 1 | 8 | Yes |
-| Detail | Regional/category | Hertfordshire | Admin & Customer Service | /job-search/hertfordshire/service-administrator-jobs | 1 | 79 | Yes |
+| Detail | Regional/category | Hertfordshire | Admin & Customer Service | /job-search/hertfordshire/service-administrator-jobs | 1 | 77 | Yes |
 | Detail | Regional/category | Staffordshire | Admin & Customer Service | /job-search/staffordshire/service-administrator-jobs | 1 | 73 | Yes |
 | Detail | Regional/category | Norfolk | Admin & Customer Service | /job-search/norfolk/service-administrator-jobs | 1 | 48 | Yes |
 | Detail | Regional/category | Sussex | Finance & Accounts | /job-search/sussex/finance-accounts-jobs | 1 | 32 | Yes |
@@ -303,31 +303,31 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Detail | Regional/category | Sussex | Customer Service & Contact Centre | /job-search/sussex/customer-service-jobs | 1 | 1 | Yes |
 | Detail | Regional/category | West Midlands - Birmingham & Solihull | Admin & Customer Service | /job-search/birmingham-solihull/service-administrator-jobs | 1 | 86 | Yes |
 | Detail | Regional/category | Yorkshire - West | HR & Recruitment | /job-search/west-yorkshire/hr-recruitment-jobs | 1 | 6 | Yes |
-| Detail | Regional/category | Greater Manchester - South | Admin & Customer Service | /job-search/greater-manchester-south/service-administrator-jobs | 1 | 18 | Yes |
-| Detail | Regional/category | Hampshire | Finance & Accounts | /job-search/hampshire/finance-accounts-jobs | 1 | 56 | Yes |
+| Detail | Regional/category | Greater Manchester - South | Admin & Customer Service | /job-search/greater-manchester-south/service-administrator-jobs | 1 | 17 | Yes |
+| Detail | Regional/category | Hampshire | Finance & Accounts | /job-search/hampshire/finance-accounts-jobs | 1 | 57 | Yes |
 | Detail | Regional/category | North East | Finance & Accounts | /job-search/north-east/finance-accounts-jobs | 1 | 32 | Yes |
 | Detail | Regional/category | West Midlands - Birmingham & Solihull | Finance & Accounts | /job-search/birmingham-solihull/finance-accounts-jobs | 1 | 34 | Yes |
-| Detail | Regional/category | Wiltshire | Support Worker | /job-search/wiltshire/support-worker | 1 | 9 | Yes |
-| Detail | Regional/category | Somerset | Admin & Customer Service | /job-search/somerset/service-administrator-jobs | 1 | 32 | Yes |
-| Detail | Regional/category | London | Customer Sales & Sales Advisor | /job-search/london/customer-sales-jobs | 1 | 85 | Yes |
+| Detail | Regional/category | Wiltshire | Support Worker | /job-search/wiltshire/support-worker | 1 | 8 | Yes |
+| Detail | Regional/category | Somerset | Admin & Customer Service | /job-search/somerset/service-administrator-jobs | 1 | 33 | Yes |
+| Detail | Regional/category | London | Customer Sales & Sales Advisor | /job-search/london/customer-sales-jobs | 1 | 84 | Yes |
 | Detail | Regional/category | Yorkshire - West | Customer Sales & Sales Advisor | /job-search/west-yorkshire/customer-sales-jobs | 1 | 9 | Yes |
-| Detail | Regional/category | Greater Manchester - Manchester & Salford | Customer Sales & Sales Advisor | /job-search/manchester-salford/customer-sales-jobs | 1 | 7 | Yes |
-| Detail | Regional/category | Leicestershire | Admin & Customer Service | /job-search/leicestershire/service-administrator-jobs | 1 | 69 | Yes |
-| Detail | Regional/category | Cheshire - Warrington & Halton | Admin & Customer Service | /job-search/warrington-halton/service-administrator-jobs | 1 | 30 | Yes |
+| Detail | Regional/category | Greater Manchester - Manchester & Salford | Customer Sales & Sales Advisor | /job-search/manchester-salford/customer-sales-jobs | 1 | 6 | Yes |
+| Detail | Regional/category | Leicestershire | Admin & Customer Service | /job-search/leicestershire/service-administrator-jobs | 1 | 68 | Yes |
+| Detail | Regional/category | Cheshire - Warrington & Halton | Admin & Customer Service | /job-search/warrington-halton/service-administrator-jobs | 1 | 29 | Yes |
 | Detail | Regional/category | Cornwall | Admin & Customer Service | /job-search/cornwall/service-administrator-jobs | 1 | 6 | Yes |
 | Detail | Regional/category | Suffolk | Admin & Customer Service | /job-search/suffolk/service-administrator-jobs | 1 | 58 | Yes |
 | Detail | Regional/category | Derbyshire | Admin & Customer Service | /job-search/derbyshire/service-administrator-jobs | 1 | 46 | Yes |
 | Detail | Regional/category | Cheshire - East | Admin & Customer Service | /job-search/cheshire-east/service-administrator-jobs | 1 | 20 | Yes |
-| Detail | Regional/category | Lincolnshire | Admin & Customer Service | /job-search/lincolnshire/service-administrator-jobs | 1 | 36 | Yes |
-| Detail | Regional/category | Merseyside - Liverpool | Admin & Customer Service | /job-search/merseyside-liverpool/service-administrator-jobs | 1 | 28 | Yes |
+| Detail | Regional/category | Lincolnshire | Admin & Customer Service | /job-search/lincolnshire/service-administrator-jobs | 1 | 34 | Yes |
+| Detail | Regional/category | Merseyside - Liverpool | Admin & Customer Service | /job-search/merseyside-liverpool/service-administrator-jobs | 1 | 29 | Yes |
 | Detail | Regional/category | Shropshire | Admin & Customer Service | /job-search/shropshire/service-administrator-jobs | 1 | 32 | Yes |
 | Detail | Regional/category | Greater Manchester - Wigan & Bolton | Admin & Customer Service | /job-search/wigan-bolton/service-administrator-jobs | 1 | 16 | Yes |
-| Detail | Regional/category | West Midlands - Black Country | Admin & Customer Service | /job-search/black-country/service-administrator-jobs | 1 | 58 | Yes |
+| Detail | Regional/category | West Midlands - Black Country | Admin & Customer Service | /job-search/black-country/service-administrator-jobs | 1 | 57 | Yes |
 | Detail | Regional/category | London | Legal Assistant & Paralegal | /job-search/london/paralegal-jobs | 1 | 91 | Yes |
 | Detail | Regional/category | Suffolk | Legal Assistant & Paralegal | /job-search/suffolk/paralegal-jobs | 1 | 16 | Yes |
 | Detail | Regional/category | Essex | Legal Assistant & Paralegal | /job-search/essex/paralegal-jobs | 1 | 23 | Yes |
 | Detail | Regional/category | Norfolk | Legal Assistant & Paralegal | /job-search/norfolk/paralegal-jobs | 1 | 21 | Yes |
-| Detail | Regional/category | London | Marketing | /job-search/london/marketing-jobs | 1 | 114 | Yes |
+| Detail | Regional/category | London | Marketing | /job-search/london/marketing-jobs | 1 | 113 | Yes |
 | Detail | Regional/category | Surrey | Marketing | /job-search/surrey/marketing-jobs | 1 | 23 | Yes |
 | Detail | Regional/category | Greater Manchester - North | Finance & Accounts | /job-search/greater-manchester-north/finance-accounts-jobs | 1 | 17 | Yes |
 | Detail | Regional/category | Scotland Central - Fife | Admin & Customer Service | /job-search/fife/service-administrator-jobs | 1 | 8 | Yes |
@@ -343,9 +343,9 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Detail | Regional/category | Essex | HR & Recruitment | /job-search/essex/hr-recruitment-jobs | 1 | 3 | Yes |
 | Detail | Regional/category | Cheshire - West | Admin & Customer Service | /job-search/cheshire-west/service-administrator-jobs | 1 | 19 | Yes |
 | Detail | Regional/category | Scotland Central - Edinburgh & Lothians | Admin & Customer Service | /job-search/edinburgh-lothians/service-administrator-jobs | 1 | 24 | Yes |
-| Detail | Regional/category | Worcestershire | Admin & Customer Service | /job-search/worcestershire/service-administrator-jobs | 1 | 37 | Yes |
+| Detail | Regional/category | Worcestershire | Admin & Customer Service | /job-search/worcestershire/service-administrator-jobs | 1 | 36 | Yes |
 | Detail | Regional/category | Berkshire | Marketing | /job-search/berkshire/marketing-jobs | 1 | 17 | Yes |
-| Detail | Regional/category | Kent | Support Worker | /job-search/kent/support-worker | 1 | 23 | Yes |
+| Detail | Regional/category | Kent | Support Worker | /job-search/kent/support-worker | 1 | 24 | Yes |
 | Detail | Regional/category | North East | Customer Sales & Sales Advisor | /job-search/north-east/customer-sales-jobs | 1 | 15 | Yes |
 | Detail | Regional/category | Oxfordshire | Support Worker | /job-search/oxfordshire/support-worker | 1 | 15 | Yes |
 | Detail | Regional/category | Yorkshire - North | Finance & Accounts | /job-search/north-yorkshire/finance-accounts-jobs | 1 | 16 | Yes |
@@ -358,7 +358,7 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Detail | Regional/category | Hertfordshire | Customer Sales & Sales Advisor | /job-search/hertfordshire/customer-sales-jobs | 1 | 15 | Yes |
 | Detail | Regional/category | Kent | Customer Sales & Sales Advisor | /job-search/kent/customer-sales-jobs | 1 | 12 | Yes |
 | Detail | Regional/category | Scotland West - Glasgow | Customer Sales & Sales Advisor | /job-search/glasgow/customer-sales-jobs | 1 | 15 | Yes |
-| Detail | Regional/category | Surrey | Customer Sales & Sales Advisor | /job-search/surrey/customer-sales-jobs | 1 | 15 | Yes |
+| Detail | Regional/category | Surrey | Customer Sales & Sales Advisor | /job-search/surrey/customer-sales-jobs | 1 | 14 | Yes |
 | Detail | Regional/category | Sussex | Customer Sales & Sales Advisor | /job-search/sussex/customer-sales-jobs | 1 | 17 | Yes |
 | Detail | Regional/category | Bristol & Bath | Marketing | /job-search/bristol-bath/marketing-jobs | 1 | 4 | Yes |
 | Detail | Regional/category | Gloucestershire | Marketing | /job-search/gloucestershire/marketing-jobs | 1 | 1 | Yes |
@@ -376,8 +376,8 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Detail | Regional/category | Cheshire - Warrington & Halton | Finance & Accounts | /job-search/warrington-halton/finance-accounts-jobs | 1 | 14 | Yes |
 | Detail | Regional/category | Buckinghamshire | Customer Service & Contact Centre | /job-search/buckinghamshire/customer-service-jobs | 1 | 2 | Yes |
 | Detail | Regional/category | North East | Customer Service & Contact Centre | /job-search/north-east/customer-service-jobs | 1 | 3 | Yes |
-| Detail | Regional/category | Devon | Customer Sales & Sales Advisor | /job-search/devon/customer-sales-jobs | 1 | 9 | Yes |
-| Detail | Regional/category | Hampshire | Customer Sales & Sales Advisor | /job-search/hampshire/customer-sales-jobs | 1 | 37 | Yes |
+| Detail | Regional/category | Devon | Customer Sales & Sales Advisor | /job-search/devon/customer-sales-jobs | 1 | 8 | Yes |
+| Detail | Regional/category | Hampshire | Customer Sales & Sales Advisor | /job-search/hampshire/customer-sales-jobs | 1 | 35 | Yes |
 | Detail | Regional/category | Greater Manchester - South | Marketing | /job-search/greater-manchester-south/marketing-jobs | 1 | 2 | Yes |
 | Detail | Regional/category | Northern Ireland - East | Marketing | /job-search/northern-ireland-east/marketing-jobs | 1 | 1 | Yes |
 | Detail | Regional/category | Yorkshire - North | Marketing | /job-search/north-yorkshire/marketing-jobs | 1 | 3 | Yes |
@@ -403,7 +403,7 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Detail | Regional/category | Wiltshire | Finance & Accounts | /job-search/wiltshire/finance-accounts-jobs | 1 | 13 | Yes |
 | Detail | Regional/category | Yorkshire - South | Finance & Accounts | /job-search/south-yorkshire/finance-accounts-jobs | 1 | 17 | Yes |
 | Detail | Regional/category | Norfolk | Marketing | /job-search/norfolk/marketing-jobs | 1 | 10 | Yes |
-| Detail | Regional/category | Yorkshire - West | Marketing | /job-search/west-yorkshire/marketing-jobs | 1 | 15 | Yes |
+| Detail | Regional/category | Yorkshire - West | Marketing | /job-search/west-yorkshire/marketing-jobs | 1 | 14 | Yes |
 | Detail | Regional/category | West Midlands - Birmingham & Solihull | Legal Assistant & Paralegal | /job-search/birmingham-solihull/paralegal-jobs | 1 | 14 | Yes |
 | Detail | Regional/category | Yorkshire - North | Legal Assistant & Paralegal | /job-search/north-yorkshire/paralegal-jobs | 1 | 5 | Yes |
 | Detail | Regional/category | Yorkshire - West | Legal Assistant & Paralegal | /job-search/west-yorkshire/paralegal-jobs | 1 | 9 | Yes |
@@ -420,8 +420,8 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Detail | Regional/category | Hampshire | Legal Assistant & Paralegal | /job-search/hampshire/paralegal-jobs | 1 | 7 | Yes |
 | Detail | Regional/category | Herefordshire | Admin & Customer Service | /job-search/herefordshire/service-administrator-jobs | 1 | 6 | Yes |
 | Detail | Regional/category | Lancashire - East | Admin & Customer Service | /job-search/lancashire-east/service-administrator-jobs | 1 | 12 | Yes |
-| Detail | Regional/category | Lincolnshire | Finance & Accounts | /job-search/lincolnshire/finance-accounts-jobs | 1 | 10 | Yes |
-| Detail | Regional/category | Merseyside - Liverpool | Finance & Accounts | /job-search/merseyside-liverpool/finance-accounts-jobs | 1 | 13 | Yes |
+| Detail | Regional/category | Lincolnshire | Finance & Accounts | /job-search/lincolnshire/finance-accounts-jobs | 1 | 9 | Yes |
+| Detail | Regional/category | Merseyside - Liverpool | Finance & Accounts | /job-search/merseyside-liverpool/finance-accounts-jobs | 1 | 14 | Yes |
 | Detail | Regional/category | Nottinghamshire | Marketing | /job-search/nottinghamshire/marketing-jobs | 1 | 11 | Yes |
 | Detail | Regional/category | Oxfordshire | Legal Assistant & Paralegal | /job-search/oxfordshire/paralegal-jobs | 1 | 3 | Yes |
 | Detail | Regional/category | Somerset | Finance & Accounts | /job-search/somerset/finance-accounts-jobs | 1 | 9 | Yes |
@@ -463,14 +463,14 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Detail | Regional/category | Norfolk | Customer Sales & Sales Advisor | /job-search/norfolk/customer-sales-jobs | 1 | 13 | Yes |
 | Detail | Regional/category | Scotland West - Glasgow | Legal Assistant & Paralegal | /job-search/glasgow/paralegal-jobs | 1 | 5 | Yes |
 | Detail | Regional/category | Yorkshire - South | Marketing | /job-search/south-yorkshire/marketing-jobs | 1 | 8 | Yes |
-| Detail | Regional/category | West Midlands - Black Country | Finance & Accounts | /job-search/black-country/finance-accounts-jobs | 1 | 17 | Yes |
+| Detail | Regional/category | West Midlands - Black Country | Finance & Accounts | /job-search/black-country/finance-accounts-jobs | 1 | 18 | Yes |
 | Detail | Regional/category | Leicestershire | HR & Recruitment | /job-search/leicestershire/hr-recruitment-jobs | 1 | 7 | Yes |
 | Detail | Regional/category | Suffolk | HR & Recruitment | /job-search/suffolk/hr-recruitment-jobs | 1 | 1 | Yes |
 | Detail | Regional/category | Merseyside - Wirral | Admin & Customer Service | /job-search/merseyside-wirral/service-administrator-jobs | 1 | 3 | Yes |
 | Detail | Regional/category | Scotland West - Lanarkshire | Admin & Customer Service | /job-search/lanarkshire/service-administrator-jobs | 1 | 6 | Yes |
 | Detail | Regional/category | Berkshire | Support Worker | /job-search/berkshire/support-worker | 1 | 22 | Yes |
 | Detail | Regional/category | Dorset | Support Worker | /job-search/dorset/support-worker | 1 | 22 | Yes |
-| Detail | Regional/category | Essex | Support Worker | /job-search/essex/support-worker | 1 | 17 | Yes |
+| Detail | Regional/category | Essex | Support Worker | /job-search/essex/support-worker | 1 | 18 | Yes |
 | Detail | Regional/category | Greater Manchester - Manchester & Salford | Support Worker | /job-search/manchester-salford/support-worker | 1 | 14 | Yes |
 | Detail | Regional/category | Nottinghamshire | Support Worker | /job-search/nottinghamshire/support-worker | 1 | 14 | Yes |
 | Detail | Regional/category | Derbyshire | Customer Sales & Sales Advisor | /job-search/derbyshire/customer-sales-jobs | 1 | 12 | Yes |
@@ -494,20 +494,20 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Detail | Regional/category | Devon | Legal Assistant & Paralegal | /job-search/devon/paralegal-jobs | 1 | 7 | Yes |
 | Detail | Regional/category | Scotland West - Glasgow | Finance & Accounts | /job-search/glasgow/finance-accounts-jobs | 1 | 17 | Yes |
 | Detail | Regional/category | West Midlands - Coventry & Warwickshire | Customer Service & Contact Centre | /job-search/coventry-warwickshire/customer-service-jobs | 1 | 6 | Yes |
-| Detail | Regional/category | Cumbria - South | Admin & Customer Service | /job-search/cumbria-south/service-administrator-jobs | 1 | 4 | Yes |
+| Detail | Regional/category | Cumbria - South | Admin & Customer Service | /job-search/cumbria-south/service-administrator-jobs | 1 | 3 | Yes |
 | Detail | Regional/category | Scotland West - Ayrshire | Admin & Customer Service | /job-search/ayrshire/service-administrator-jobs | 1 | 2 | Yes |
 | Detail | Regional/category | Shropshire | Customer Sales & Sales Advisor | /job-search/shropshire/customer-sales-jobs | 1 | 4 | Yes |
 | Detail | Regional/category | Staffordshire | Customer Sales & Sales Advisor | /job-search/staffordshire/customer-sales-jobs | 1 | 6 | Yes |
 | Detail | Regional/category | North Scotland | Legal Assistant & Paralegal | /job-search/north-scotland/paralegal-jobs | 1 | 2 | Yes |
 | Detail | Regional/category | Wiltshire | Legal Assistant & Paralegal | /job-search/wiltshire/paralegal-jobs | 1 | 5 | Yes |
 | Detail | Regional/category | Derbyshire | Marketing | /job-search/derbyshire/marketing-jobs | 1 | 3 | Yes |
-| Detail | Regional/category | Suffolk | Marketing | /job-search/suffolk/marketing-jobs | 1 | 3 | Yes |
+| Detail | Regional/category | Suffolk | Marketing | /job-search/suffolk/marketing-jobs | 1 | 2 | Yes |
 | Detail | Regional/category | Oxfordshire | HR & Recruitment | /job-search/oxfordshire/hr-recruitment-jobs | 1 | 2 | Yes |
 | Detail | Regional/category | Dorset | Customer Service & Contact Centre | /job-search/dorset/customer-service-jobs | 1 | 3 | Yes |
 
 ## CITY OPPORTUNITIES
 
-**547 mapped towns/localities with live jobs or an existing city page.** Counts use all 5,131 unique live Ontap jobs across every role and provider: 2,812 have an exact recognised town/locality and 2,319 have only broader or unrecognised location evidence. CREATE means 4+ current Service Admin jobs and no existing city page; London is held separately.
+**546 mapped towns/localities with live jobs or an existing city page.** Counts use all 5,096 unique live Ontap jobs across every role and provider: 2,787 have an exact recognised town/locality and 2,309 have only broader or unrecognised location evidence. CREATE means 4+ current Service Admin jobs and no existing city page; London is held separately.
 
 | Status | Town/city/locality | Region | All live jobs | Existing pages | Current routes | Service admin | Support worker | Sales advisor | Paralegal | Marketing | Finance / Accounts | HR / Recruitment | CS / Contact centre | Other / unclassified |
 |---|---|---|---:|---:|---||---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -515,12 +515,11 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | CREATE | Aberdeen | North Scotland | 12 | 0 |  | 11 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Camberley | Surrey | 10 | 0 |  | 7 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Rochdale | Greater Manchester - North | 10 | 0 |  | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| CREATE | Epsom | Surrey | 9 | 0 |  | 5 | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| CREATE | Evesham | Worcestershire | 9 | 0 |  | 4 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Oldbury | West Midlands - Black Country | 9 | 0 |  | 8 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | CREATE | Penwortham | Lancashire - Central | 9 | 0 |  | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Telford | Shropshire | 9 | 0 |  | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Bury | Greater Manchester - North | 8 | 0 |  | 5 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
+| CREATE | Epsom | Surrey | 8 | 0 |  | 5 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Loughborough | Leicestershire | 8 | 0 |  | 6 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
 | CREATE | Wellington | Shropshire | 8 | 0 |  | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Blackpool | Lancashire - Blackpool & Fylde | 7 | 0 |  | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -533,22 +532,21 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | CREATE | Leighton Buzzard | Bedfordshire | 6 | 0 |  | 5 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Southend-on-sea | Essex | 6 | 0 |  | 4 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Tamworth | Staffordshire | 6 | 0 |  | 4 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
+| CREATE | Taunton | Somerset | 6 | 0 |  | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Widnes | Cheshire - Warrington & Halton | 6 | 0 |  | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Bridgend | Wales South - Swansea Bay | 5 | 0 |  | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Burnley | Lancashire - East | 5 | 0 |  | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Cannock | Staffordshire | 5 | 0 |  | 4 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| CREATE | Dover | Kent | 5 | 0 |  | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Ely | Cambridgeshire | 5 | 0 |  | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Oswestry | Shropshire | 5 | 0 |  | 4 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
 | CREATE | Rayleigh | Essex | 5 | 0 |  | 4 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Runcorn | Cheshire - Warrington & Halton | 5 | 0 |  | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Shirley | West Midlands - Birmingham & Solihull | 5 | 0 |  | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Staines | Surrey | 5 | 0 |  | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| CREATE | Taunton | Somerset | 5 | 0 |  | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| CREATE | Worksop | Nottinghamshire | 5 | 0 |  | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Bicester | Oxfordshire | 4 | 0 |  | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Bury St Edmunds | Suffolk | 4 | 0 |  | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Cullompton | Devon | 4 | 0 |  | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| CREATE | Dover | Kent | 4 | 0 |  | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Ellesmere Port | Cheshire - West | 4 | 0 |  | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Grimsby | Lincolnshire | 4 | 0 |  | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Keighley | Yorkshire - West | 4 | 0 |  | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -559,16 +557,16 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | CREATE | Rogerstone | Wales South -gwent | 4 | 0 |  | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Sowerby Bridge | Yorkshire - West | 4 | 0 |  | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | CREATE | Wigan | Greater Manchester - Wigan & Bolton | 4 | 0 |  | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| LIVE PAGE | Manchester | Greater Manchester - Manchester & Salford | 146 | 1 | /manchester/service-administrator-jobs | 101 | 7 | 2 | 11 | 13 | 8 | 4 | 0 | 0 |
-| LIVE PAGE | Birmingham | West Midlands - Birmingham & Solihull | 106 | 1 | /birmingham/service-administrator-jobs | 74 | 0 | 0 | 10 | 11 | 10 | 1 | 0 | 0 |
+| LIVE PAGE | Manchester | Greater Manchester - Manchester & Salford | 139 | 1 | /manchester/service-administrator-jobs | 95 | 7 | 1 | 11 | 13 | 8 | 4 | 0 | 0 |
+| LIVE PAGE | Birmingham | West Midlands - Birmingham & Solihull | 105 | 1 | /birmingham/service-administrator-jobs | 73 | 0 | 0 | 10 | 11 | 10 | 1 | 0 | 0 |
 | LIVE PAGE | Leeds | Yorkshire - West | 85 | 1 | /leeds/service-administrator-jobs | 69 | 0 | 2 | 0 | 5 | 5 | 3 | 1 | 0 |
-| LIVE PAGE | Bristol | Bristol & Bath | 69 | 1 | /bristol/service-administrator-jobs | 51 | 0 | 13 | 2 | 1 | 2 | 0 | 0 | 0 |
+| LIVE PAGE | Bristol | Bristol & Bath | 68 | 1 | /bristol/service-administrator-jobs | 50 | 0 | 13 | 2 | 1 | 2 | 0 | 0 | 0 |
 | LIVE PAGE | Glasgow | Scotland West - Glasgow | 47 | 1 | /glasgow/service-administrator-jobs | 38 | 0 | 3 | 4 | 1 | 1 | 0 | 0 | 0 |
-| LIVE PAGE | Liverpool | Merseyside - Liverpool | 40 | 1 | /liverpool/service-administrator-jobs | 28 | 0 | 0 | 3 | 5 | 4 | 0 | 0 | 0 |
-| LIVE PAGE | Nottingham | Nottinghamshire | 38 | 1 | /nottingham/jobs | 13 | 7 | 7 | 3 | 0 | 8 | 0 | 0 | 0 |
-| LIVE PAGE | Sheffield | Yorkshire - South | 38 | 1 | /sheffield/service-administrator-jobs | 23 | 3 | 0 | 7 | 3 | 2 | 0 | 0 | 0 |
-| LIVE PAGE | Cambridge | Cambridgeshire | 28 | 1 | /cambridge/service-administrator-jobs | 24 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
-| LIVE PAGE | Southampton | Hampshire | 28 | 2 | /southampton/service-administrator-jobs, /southampton/support-worker | 9 | 11 | 5 | 1 | 0 | 2 | 0 | 0 | 0 |
+| LIVE PAGE | Liverpool | Merseyside - Liverpool | 41 | 1 | /liverpool/service-administrator-jobs | 29 | 0 | 0 | 3 | 5 | 4 | 0 | 0 | 0 |
+| LIVE PAGE | Nottingham | Nottinghamshire | 37 | 1 | /nottingham/jobs | 12 | 7 | 7 | 3 | 0 | 8 | 0 | 0 | 0 |
+| LIVE PAGE | Sheffield | Yorkshire - South | 37 | 1 | /sheffield/service-administrator-jobs | 22 | 3 | 0 | 7 | 3 | 2 | 0 | 0 | 0 |
+| LIVE PAGE | Southampton | Hampshire | 29 | 2 | /southampton/service-administrator-jobs, /southampton/support-worker | 9 | 11 | 5 | 1 | 0 | 3 | 0 | 0 | 0 |
+| LIVE PAGE | Cambridge | Cambridgeshire | 27 | 1 | /cambridge/service-administrator-jobs | 23 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Newcastle | North East - Tyneside, Wearside & Northumberland | 27 | 1 | /newcastle/service-administrator-jobs | 18 | 3 | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Bradford | Yorkshire - West | 26 | 1 | /bradford/service-administrator-jobs | 19 | 3 | 2 | 0 | 1 | 1 | 0 | 0 | 0 |
 | LIVE PAGE | Milton Keynes | Buckinghamshire | 26 | 1 | /milton-keynes/service-administrator-jobs | 16 | 0 | 0 | 8 | 0 | 2 | 0 | 0 | 0 |
@@ -578,38 +576,38 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | LIVE PAGE | Huddersfield | Yorkshire - West | 22 | 1 | /huddersfield/service-administrator-jobs | 17 | 2 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Oxford | Oxfordshire | 22 | 1 | /oxford/service-administrator-jobs | 11 | 7 | 3 | 1 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Portsmouth | Hampshire | 22 | 1 | /portsmouth/service-administrator-jobs | 17 | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| LIVE PAGE | Warrington | Cheshire - Warrington & Halton | 22 | 1 | /warrington/service-administrator-jobs | 19 | 0 | 0 | 0 | 2 | 1 | 0 | 0 | 0 |
 | LIVE PAGE | Coventry | West Midlands - Coventry & Warwickshire | 21 | 1 | /coventry/service-administrator-jobs | 16 | 0 | 4 | 0 | 1 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Guildford | Surrey | 21 | 1 | /guildford/jobs | 10 | 1 | 6 | 2 | 0 | 2 | 0 | 0 | 0 |
 | LIVE PAGE | Leicester | Leicestershire | 21 | 1 | /leicester/service-administrator-jobs | 9 | 0 | 7 | 0 | 3 | 1 | 1 | 0 | 0 |
+| LIVE PAGE | Warrington | Cheshire - Warrington & Halton | 21 | 1 | /warrington/service-administrator-jobs | 18 | 0 | 0 | 0 | 2 | 1 | 0 | 0 | 0 |
 | LIVE PAGE | Doncaster | Yorkshire - South | 20 | 1 | /doncaster/service-administrator-jobs | 16 | 2 | 0 | 1 | 0 | 1 | 0 | 0 | 0 |
 | LIVE PAGE | Exeter | Devon | 20 | 1 | /exeter/service-administrator-jobs | 15 | 0 | 4 | 1 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Cardiff | Wales South - Cardiff & Vale | 19 | 1 | /cardiff/service-administrator-jobs | 19 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| LIVE PAGE | Chester | Cheshire - West | 17 | 1 | /chester/jobs | 15 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Derby | Derbyshire | 17 | 1 | /derby/jobs | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Peterborough | Cambridgeshire | 17 | 1 | /peterborough/service-administrator-jobs | 16 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Swindon | Wiltshire | 17 | 1 | /swindon/service-administrator-jobs | 13 | 1 | 0 | 0 | 0 | 3 | 0 | 0 | 0 |
 | LIVE PAGE | York | Yorkshire - North | 17 | 1 | /york/service-administrator-jobs | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Brighton & Hove | Sussex | 16 | 1 | /brighton-hove/service-administrator-jobs | 7 | 5 | 1 | 2 | 1 | 0 | 0 | 0 | 0 |
-| LIVE PAGE | Crawley | Sussex | 16 | 1 | /crawley/service-administrator-jobs | 9 | 2 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
-| LIVE PAGE | Dudley | West Midlands - Black Country | 16 | 1 | /dudley/jobs | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| LIVE PAGE | Chester | Cheshire - West | 16 | 1 | /chester/jobs | 14 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Basingstoke | Hampshire | 15 | 1 | /basingstoke/service-administrator-jobs | 4 | 3 | 4 | 0 | 2 | 2 | 0 | 0 | 0 |
-| LIVE PAGE | Bournemouth | Dorset | 15 | 1 | /bournemouth/service-administrator-jobs | 5 | 6 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Colchester | Essex | 15 | 1 | /colchester/jobs | 8 | 4 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
+| LIVE PAGE | Crawley | Sussex | 15 | 1 | /crawley/service-administrator-jobs | 8 | 2 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
+| LIVE PAGE | Dudley | West Midlands - Black Country | 15 | 1 | /dudley/jobs | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Gloucester | Gloucestershire | 15 | 1 | /gloucester/service-administrator-jobs | 11 | 0 | 1 | 0 | 0 | 3 | 0 | 0 | 0 |
 | LIVE PAGE | Hull | Yorkshire - East | 15 | 1 | /hull/service-administrator-jobs | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Luton | Bedfordshire | 15 | 1 | /luton/jobs | 7 | 0 | 6 | 1 | 0 | 1 | 0 | 0 | 0 |
 | LIVE PAGE | Wakefield | Yorkshire - West | 15 | 1 | /wakefield/jobs | 12 | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| LIVE PAGE | Bournemouth | Dorset | 14 | 1 | /bournemouth/service-administrator-jobs | 5 | 5 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Maidstone | Kent | 14 | 1 | /maidstone/service-administrator-jobs | 7 | 4 | 1 | 2 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Northampton | Northamptonshire | 14 | 1 | /northampton/service-administrator-jobs | 8 | 0 | 5 | 0 | 0 | 1 | 0 | 0 | 0 |
-| LIVE PAGE | Plymouth | Devon | 14 | 1 | /plymouth/service-administrator-jobs | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Poole | Dorset | 14 | 1 | /poole/service-administrator-jobs | 9 | 2 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
+| LIVE PAGE | Plymouth | Devon | 13 | 1 | /plymouth/service-administrator-jobs | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Fareham | Hampshire | 12 | 1 | /fareham/service-administrator-jobs | 4 | 2 | 4 | 0 | 0 | 2 | 0 | 0 | 0 |
-| LIVE PAGE | Leatherhead | Surrey | 12 | 1 | /leatherhead/jobs | 8 | 2 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Bedford | Bedfordshire | 11 | 1 | /bedford/service-administrator-jobs | 8 | 0 | 2 | 0 | 0 | 1 | 0 | 0 | 0 |
 | LIVE PAGE | Bolton | Greater Manchester - Wigan & Bolton | 11 | 1 | /bolton/jobs | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Dartford | Kent | 11 | 1 | /dartford/service-administrator-jobs | 10 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Halifax | Yorkshire - West | 11 | 1 | /halifax/service-administrator-jobs | 9 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
+| LIVE PAGE | Leatherhead | Surrey | 11 | 1 | /leatherhead/jobs | 8 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Carlisle | Cumbria - North | 10 | 1 | /carlisle/jobs | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Chelmsford | Essex | 10 | 1 | /chelmsford/service-administrator-jobs | 4 | 2 | 3 | 1 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Chesterfield | Derbyshire | 10 | 1 | /chesterfield/jobs | 8 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
@@ -628,24 +626,24 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | LIVE PAGE | Walsall | West Midlands - Black Country | 8 | 1 | /walsall/service-administrator-jobs | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Aylesbury | Buckinghamshire | 7 | 1 | /aylesbury/service-administrator-jobs | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Canterbury | Kent | 7 | 1 | /canterbury/jobs | 3 | 1 | 1 | 0 | 0 | 2 | 0 | 0 | 0 |
-| LIVE PAGE | High Wycombe | Buckinghamshire | 7 | 1 | /high-wycombe/jobs | 6 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | LIVE PAGE | Horsham | Sussex | 7 | 1 | /horsham/service-administrator-jobs | 4 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Newport | Wales South -gwent | 7 | 1 | /newport/jobs | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Preston | Lancashire - Central | 7 | 1 | /preston/jobs | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Rugby | West Midlands - Coventry & Warwickshire | 7 | 1 | /rugby/jobs | 6 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Shrewsbury | Shropshire | 7 | 1 | /shrewsbury/service-administrator-jobs | 3 | 0 | 3 | 0 | 1 | 0 | 0 | 0 | 0 |
+| LIVE PAGE | Solihull | West Midlands - Birmingham & Solihull | 7 | 1 | /solihull/jobs | 6 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
 | LIVE PAGE | Stafford | Staffordshire | 7 | 1 | /stafford/jobs | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Stevenage | Hertfordshire | 7 | 1 | /stevenage/jobs | 5 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Stockport | Greater Manchester - South | 7 | 1 | /stockport/service-administrator-jobs | 6 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | LIVE PAGE | Barnsley | Yorkshire - South | 6 | 1 | /barnsley/service-administrator-jobs | 4 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
+| LIVE PAGE | Bath | Bristol & Bath | 6 | 1 | /bath/service-administrator-jobs | 5 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Belfast | Northern Ireland - East | 6 | 1 | /belfast/service-administrator-jobs | 3 | 0 | 0 | 0 | 1 | 0 | 2 | 0 | 0 |
 | LIVE PAGE | Blackburn | Lancashire - East | 6 | 1 | /blackburn/jobs | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Eastleigh | Hampshire | 6 | 1 | /eastleigh/service-administrator-jobs | 3 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Hertford | Hertfordshire | 6 | 1 | /hertford/jobs | 5 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| LIVE PAGE | Solihull | West Midlands - Birmingham & Solihull | 6 | 1 | /solihull/jobs | 5 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |
+| LIVE PAGE | High Wycombe | Buckinghamshire | 6 | 1 | /high-wycombe/jobs | 5 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | LIVE PAGE | Abingdon | Oxfordshire | 5 | 1 | /abingdon/jobs | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Ashford | Kent | 5 | 1 | /ashford/service-administrator-jobs | 2 | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
-| LIVE PAGE | Bath | Bristol & Bath | 5 | 1 | /bath/service-administrator-jobs | 4 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Durham | North East - County Durham & Darlington/Hartlepool | 5 | 1 | /durham/jobs | 4 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Harrogate | Yorkshire - North | 5 | 1 | /harrogate/service-administrator-jobs | 4 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | LIVE PAGE | Macclesfield | Cheshire - East | 5 | 1 | /macclesfield/service-administrator-jobs | 3 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -684,8 +682,8 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | HOLD – LONDON | Hounslow | London | 6 | 0 |  | 1 | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | HOLD – LONDON | Romford | London | 6 | 0 |  | 5 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | HOLD – LONDON | Surbiton | London | 6 | 0 |  | 4 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
-| HOLD – LONDON | Sutton | London | 6 | 0 |  | 2 | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | HOLD – LONDON | Kingston Upon Thames | London | 5 | 0 |  | 3 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 |
+| HOLD – LONDON | Sutton | London | 5 | 0 |  | 1 | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | HOLD – LONDON | Barking | London | 4 | 0 |  | 3 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | HOLD – LONDON | Beckenham | London | 4 | 0 |  | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | HOLD – LONDON | Erith | London | 4 | 0 |  | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -728,6 +726,7 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | HOLD – LONDON | West Drayton | London | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Tunbridge Wells | Kent | 10 | 0 |  | 3 | 4 | 1 | 1 | 1 | 0 | 0 | 0 | 0 |
 | MONITOR | Andover | Hampshire | 8 | 0 |  | 3 | 1 | 2 | 0 | 0 | 1 | 0 | 1 | 0 |
+| MONITOR | Evesham | Worcestershire | 8 | 0 |  | 3 | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Heanor | Derbyshire | 8 | 0 |  | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Slough | Berkshire | 8 | 0 |  | 2 | 5 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Hastings | Sussex | 7 | 0 |  | 2 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -735,7 +734,6 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Washington | North East - Tyneside, Wearside & Northumberland | 6 | 0 |  | 2 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Windsor | Berkshire | 6 | 0 |  | 3 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Worthing | Sussex | 6 | 0 |  | 1 | 4 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
-| MONITOR | Alton | Hampshire | 5 | 0 |  | 1 | 1 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Fetcham | Surrey | 5 | 0 |  | 0 | 2 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Heywood | Greater Manchester - North | 5 | 0 |  | 0 | 0 | 0 | 0 | 0 | 5 | 0 | 0 | 0 |
 | MONITOR | Leamington Spa | West Midlands - Coventry & Warwickshire | 5 | 0 |  | 2 | 0 | 2 | 0 | 1 | 0 | 0 | 0 | 0 |
@@ -750,6 +748,7 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Chippenham | Wiltshire | 4 | 0 |  | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Cramlington | North East - Tyneside, Wearside & Northumberland | 4 | 0 |  | 3 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Didcot | Oxfordshire | 4 | 0 |  | 3 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MONITOR | Dorchester | Dorset | 4 | 0 |  | 1 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Farnborough | Hampshire | 4 | 0 |  | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Ferndown | Dorset | 4 | 0 |  | 1 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Fleet | Hampshire | 4 | 0 |  | 1 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -760,9 +759,9 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Sevenoaks | Kent | 4 | 0 |  | 1 | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Sutton-in-ashfield | Nottinghamshire | 4 | 0 |  | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 |
 | MONITOR | Tonbridge | Kent | 4 | 0 |  | 2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
-| MONITOR | Trowbridge | Wiltshire | 4 | 0 |  | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Winchester | Hampshire | 4 | 0 |  | 2 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | MONITOR | Yate | Bristol & Bath | 4 | 0 |  | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MONITOR | Alton | Hampshire | 3 | 0 |  | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Bagshot | Surrey | 3 | 0 |  | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Banbury | Oxfordshire | 3 | 0 |  | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Bedlington | North East - Tyneside, Wearside & Northumberland | 3 | 0 |  | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -772,7 +771,6 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Colwyn Bay | North Wales - East | 3 | 0 |  | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Cranleigh | Surrey | 3 | 0 |  | 1 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 |
 | MONITOR | Cwmbran | Wales South - Gwent | 3 | 0 |  | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| MONITOR | Dorchester | Dorset | 3 | 0 |  | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Elgin | North Scotland | 3 | 0 |  | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Gillingham | Kent | 3 | 0 |  | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Gosport | Hampshire | 3 | 0 |  | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -798,8 +796,8 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Stratford-upon-avon | West Midlands - Coventry & Warwickshire | 3 | 0 |  | 2 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Sudbury | Suffolk | 3 | 0 |  | 2 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | MONITOR | Tewkesbury | Gloucestershire | 3 | 0 |  | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MONITOR | Trowbridge | Wiltshire | 3 | 0 |  | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Truro | Cornwall | 3 | 0 |  | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| MONITOR | Urmston | Greater Manchester - South | 3 | 0 |  | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Wallingford | Oxfordshire | 3 | 0 |  | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Wantage | Oxfordshire | 3 | 0 |  | 0 | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | MONITOR | Welwyn Garden City | Hertfordshire | 3 | 0 |  | 0 | 0 | 2 | 0 | 1 | 0 | 0 | 0 | 0 |
@@ -808,11 +806,13 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Wilmslow | Cheshire - East | 3 | 0 |  | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Witham | Essex | 3 | 0 |  | 2 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | MONITOR | Wokingham | Berkshire | 3 | 0 |  | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MONITOR | Worksop | Nottinghamshire | 3 | 0 |  | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Aldershot | Hampshire | 2 | 0 |  | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Barnstaple | devon | 2 | 0 |  | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Battle | Sussex | 2 | 0 |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Bellshill | Scotland West - Lanarkshire | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Brierley Hill | West Midlands - Black Country | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MONITOR | Canvey Island | Essex | 2 | 0 |  | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Castleford | Yorkshire - West | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Caterham | Surrey | 2 | 0 |  | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Chatham | Kent | 2 | 0 |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -833,14 +833,12 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Grantham | Lincolnshire | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Grays | Essex | 2 | 0 |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Harlow | Essex | 2 | 0 |  | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 |
-| MONITOR | Harpenden | Hertfordshire | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Hartlepool | North East - County Durham & Darlington/Hartlepool | 2 | 0 |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Havant | Hampshire | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Hook Norton | Oxfordshire | 2 | 0 |  | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Horley | Surrey | 2 | 0 |  | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Ilminster | Somerset | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Immingham | Lincolnshire | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| MONITOR | Kendal | Cumbria - South | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Keynsham | Bristol & Bath | 2 | 0 |  | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Knaphill | Surrey | 2 | 0 |  | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Knaresborough | Yorkshire - North | 2 | 0 |  | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
@@ -870,13 +868,13 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | St. Albans | Hertfordshire | 2 | 0 |  | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Stirling | Scotland Central - Falkirk & Stirling | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Stone | Staffordshire | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| MONITOR | Stowmarket | Suffolk | 2 | 0 |  | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
 | MONITOR | Swanley | Kent | 2 | 0 |  | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Tadcaster | Yorkshire - North | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Tadworth | Surrey | 2 | 0 |  | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
 | MONITOR | Tiptree | Essex | 2 | 0 |  | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Tiverton | Devon | 2 | 0 |  | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Totton | Hampshire | 2 | 0 |  | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MONITOR | Urmston | Greater Manchester - South | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Wallsend | North East - Tyneside, Wearside & Northumberland | 2 | 0 |  | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | MONITOR | Waterlooville | Hampshire | 2 | 0 |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | West Bromwich | West Midlands - Black Country | 2 | 0 |  | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -919,7 +917,6 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Burnham-on-sea | Somerset | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Bury St. Edmunds | Suffolk | 1 | 0 |  | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Camborne | Cornwall | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| MONITOR | Canvey Island | Essex | 1 | 0 |  | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Cheadle | Greater Manchester - South | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Chelmsley Wood | West Midlands - Birmingham & Solihull | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Chichester | Sussex | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -954,6 +951,7 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Halesworth | Suffolk | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Halstead | Essex | 1 | 0 |  | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Hamilton | Scotland West - Lanarkshire | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MONITOR | Harpenden | Hertfordshire | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Harwell | Oxfordshire | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Harwich | Essex | 1 | 0 |  | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Hebburn | North East - Tyneside, Wearside & Northumberland | 1 | 0 |  | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -964,10 +962,10 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Holmfirth | Yorkshire - West | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Hook | Hampshire | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Hythe | Kent | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| MONITOR | Ilkley | Yorkshire - West | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Inverness | North Scotland | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Irchester | Northamptonshire | 1 | 0 |  | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Irvine | Scotland West - Ayrshire | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MONITOR | Kendal | Cumbria - South | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Kidderminster | Worcestershire | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Kilmarnock | Scotland West - Ayrshire | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Kirkby Stephen | Cumbria - South | 1 | 0 |  | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -998,6 +996,7 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Newtownards | Northern Ireland - East | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Normanton | Yorkshire - West | 1 | 0 |  | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | North Walsham | Norfolk | 1 | 0 |  | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MONITOR | Northwich | Cheshire - West | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Okehampton | Devon | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Ongar | Essex | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Otley | Yorkshire - West | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1026,11 +1025,11 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Sleaford | Lincolnshire | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Smethwick | West Midlands - Black Country | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Snodland | Kent | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| MONITOR | Spalding | Lincolnshire | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Stansted | Essex | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Stapleford | Nottinghamshire | 1 | 0 |  | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Staplehurst | Kent | 1 | 0 |  | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Stourbridge | West Midlands - Black Country | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MONITOR | Stowmarket | Suffolk | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Stroud | Gloucestershire | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Sunbury-on-thames | Surrey | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Sutton Coldfield | West Midlands - Birmingham & Solihull | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1059,7 +1058,7 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | MONITOR | Wymondham | Norfolk | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | MONITOR | Yatton | Bristol & Bath | 1 | 0 |  | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-> LIVE counts come directly from the current published `app/` JSON, deduplicated within each canonical region/family slice while preserving legitimate appearances in more than one family. This is the live-site authority for the reconciliation above; the dated source-count CSV is shown only as a freshness cross-check. The overview covers all 78 assessable UK markets; LIVE status remains controlled only by the slice register. Before same-feed 78-market coverage has run, NOT LIVE Admin/Support and Customer Service may fall back to the latest all-region Module 2 profile (2026-08-17), and Service Admin may also add current Teaching Vacancies regional candidate output. `—` means not assessed / no current source; it does NOT mean zero. NOT LIVE Service Admin and Support Worker were assessed from the same JobG8 daily feed (2026-12-13) used by the production family run, across 78 UK markets with the config-driven production wrappers, persistent review decisions and canonical geo. NOT LIVE Sales Advisor was assessed from that same feed across 78 UK markets using the governed Customer Sales classifier, canonical geo, campaign dedupe and final production QA. Sales diagnostic counts are evidence only and never activate a slice automatically; LIVE Sales Advisor counts continue to come from the current published Customer Sales configured-slice JSON. NOT LIVE Paralegal, Marketing, Finance / Accounts and HR / Recruitment were assessed from that same feed across 78, 78, 78 and 78 UK markets respectively, using their governed production boundaries and canonical geo. NOT LIVE Customer Service / Contact Centre was assessed from that same feed across 78 UK markets using its governed exact-title, salary and geography rules. All diagnostic counts are evidence only and never activate a slice automatically. Rolling family history stores one snapshot per feed date, replaces same-date reruns, retains the latest 14 feed dates and is used only as decision evidence for NOT LIVE slices.
+> LIVE counts come directly from the current published `app/` JSON, deduplicated within each canonical region/family slice while preserving legitimate appearances in more than one family. This is the live-site authority for the reconciliation above; the dated source-count CSV is shown only as a freshness cross-check. The overview covers all 78 assessable UK markets; LIVE status remains controlled only by the slice register. Before same-feed 78-market coverage has run, NOT LIVE Admin/Support and Customer Service may fall back to the latest all-region Module 2 profile (2026-08-17), and Service Admin may also add current Teaching Vacancies regional candidate output. `—` means not assessed / no current source; it does NOT mean zero. NOT LIVE Service Admin and Support Worker were assessed from the same JobG8 daily feed (2026-12-14) used by the production family run, across 78 UK markets with the config-driven production wrappers, persistent review decisions and canonical geo. NOT LIVE Sales Advisor was assessed from that same feed across 78 UK markets using the governed Customer Sales classifier, canonical geo, campaign dedupe and final production QA. Sales diagnostic counts are evidence only and never activate a slice automatically; LIVE Sales Advisor counts continue to come from the current published Customer Sales configured-slice JSON. NOT LIVE Paralegal, Marketing, Finance / Accounts and HR / Recruitment were assessed from that same feed across 78, 78, 78 and 78 UK markets respectively, using their governed production boundaries and canonical geo. NOT LIVE Customer Service / Contact Centre was assessed from that same feed across 78 UK markets using its governed exact-title, salary and geography rules. All diagnostic counts are evidence only and never activate a slice automatically. Rolling family history stores one snapshot per feed date, replaces same-date reruns, retains the latest 14 feed dates and is used only as decision evidence for NOT LIVE slices.
 
 ## LIVE
 
@@ -1068,37 +1067,37 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Bedfordshire | 53 |  | 10 | 9 |  | 20 |  |  |
 | Berkshire | 61 | 22 | 11 | 4 | 17 | 22 | 6 |  |
 | Bristol & Bath | 69 |  | 17 | 5 | 4 | 23 |  |  |
-| Buckinghamshire | 73 |  |  | 13 | 12 | 31 | CHECK | 2 |
-| Cambridgeshire | 81 |  | 6 | 22 | 5 | 24 |  |  |
+| Buckinghamshire | 72 |  |  | 13 | 12 | 31 | CHECK | 2 |
+| Cambridgeshire | 80 |  | 6 | 22 | 5 | 24 |  |  |
 | Cheshire - East | 20 |  | 4 |  |  | 10 |  |  |
-| Cheshire - Warrington & Halton | 33 |  |  |  | 4 | 14 |  |  |
+| Cheshire - Warrington & Halton | 32 |  |  |  | 4 | 14 |  |  |
 | Cheshire - West | 19 |  |  |  | 4 | CHECK |  |  |
 | Cornwall | 6 |  |  |  |  | CHECK |  |  |
 | Cumbria - North | 14 |  |  |  |  |  |  |  |
-| Cumbria - South | 4 | 5 |  |  |  |  |  |  |
+| Cumbria - South | 3 | 5 |  |  |  |  |  |  |
 | Cumbria - West |  |  |  |  |  |  |  |  |
 | Derbyshire | 46 |  | 12 |  | 3 | 10 |  |  |
-| Devon | 70 |  | 9 | 7 |  | 20 |  |  |
-| Dorset | 37 | 22 | 10 |  | 2 | 10 |  | 3 |
-| Essex | 108 | 17 | 13 | 23 | 8 | 36 | 3 |  |
+| Devon | 69 |  | 8 | 7 |  | 21 |  |  |
+| Dorset | 36 | 22 | 10 |  | 2 | 10 |  | 3 |
+| Essex | 108 | 18 | 13 | 23 | 8 | 36 | 3 |  |
 | Gloucestershire | 66 |  | 10 | CHECK | 1 | 27 | 1 |  |
-| Greater Manchester - Manchester & Salford | 141 | 14 | 7 | 24 | 25 | 30 | 8 | 6 |
+| Greater Manchester - Manchester & Salford | 135 | 14 | 6 | 24 | 25 | 30 | 8 | 6 |
 | Greater Manchester - North | 24 |  |  |  |  | 17 |  |  |
-| Greater Manchester - South | 19 |  |  |  | 2 | 7 |  |  |
+| Greater Manchester - South | 18 |  |  |  | 2 | 7 |  |  |
 | Greater Manchester - Wigan & Bolton | 16 |  |  |  |  | CHECK |  |  |
-| Hampshire | 158 | 39 | 37 | 7 | 11 | 56 | 8 | 10 |
+| Hampshire | 159 | 39 | 35 | 7 | 11 | 57 | 8 | 10 |
 | Herefordshire | 6 |  |  |  |  | CHECK |  |  |
-| Hertfordshire | 81 |  | 15 | 9 | 7 | 32 |  | 1 |
-| Kent | 106 | 23 | 12 | 12 | 13 | 37 |  | 6 |
+| Hertfordshire | 79 |  | 15 | 9 | 7 | 32 |  | 1 |
+| Kent | 106 | 24 | 12 | 12 | 13 | 37 |  | 6 |
 | Lancashire - Blackpool & Fylde | 8 |  |  |  |  |  |  |  |
 | Lancashire - Central | 23 |  |  |  |  | CHECK |  |  |
 | Lancashire - East | 12 |  |  |  |  | CHECK |  |  |
 | Lancashire - North |  |  |  |  |  |  |  |  |
 | Lancashire - West |  |  |  |  |  |  |  |  |
-| Leicestershire | 75 |  | 11 |  | 10 | 24 | 7 |  |
-| Lincolnshire | 45 |  |  | 9 |  | 10 |  |  |
-| London | 414 | 112 | 83 | 90 | 113 | 146 | 34 | 11 |
-| Merseyside - Liverpool | 40 |  |  | 7 | 6 | 13 |  |  |
+| Leicestershire | 74 |  | 11 |  | 10 | 24 | 7 |  |
+| Lincolnshire | 43 |  |  | 9 |  | 9 |  |  |
+| London | 411 | 109 | 82 | 90 | 112 | 146 | 34 | 11 |
+| Merseyside - Liverpool | 41 |  |  | 7 | 6 | 14 |  |  |
 | Merseyside - Sefton |  |  |  |  |  |  |  |  |
 | Merseyside - St Helens & Knowsley | 7 |  |  |  |  |  |  |  |
 | Merseyside - Wirral | 3 |  |  |  |  | CHECK |  |  |
@@ -1110,7 +1109,7 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Northamptonshire | 45 |  | 6 |  | 2 | 14 |  |  |
 | Northern Ireland - East | 9 |  |  |  | 1 | CHECK | 2 |  |
 | Northern Ireland - West |  |  |  |  |  |  |  |  |
-| Nottinghamshire | 66 | 14 | 13 | 12 | 11 | 28 | 1 |  |
+| Nottinghamshire | 63 | 14 | 13 | 12 | 11 | 28 | 1 |  |
 | Oxfordshire | 62 | 15 | 6 | 3 | 13 | 20 | 2 |  |
 | Rutland |  |  |  |  |  |  |  |  |
 | Scotland - Borders |  |  |  |  |  |  |  |  |
@@ -1123,11 +1122,11 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Scotland West - Lanarkshire | 6 |  |  |  |  |  |  |  |
 | Scotland West - Renfrewshire & Inverclyde |  |  |  |  |  |  |  |  |
 | Shropshire | 35 |  | 4 |  | 6 | 13 |  |  |
-| Somerset | 32 |  | 7 |  |  | 9 |  |  |
+| Somerset | 33 |  | 7 |  |  | 9 |  |  |
 | Staffordshire | 72 |  | 6 |  | 3 | 14 | 4 | 3 |
-| Suffolk | 57 |  | 3 | 14 | 3 | 24 | 1 |  |
-| Surrey | 149 | 28 | 15 | 13 | 23 | 46 | 10 | 7 |
-| Sussex | 108 | 38 | 17 | 16 | 8 | 32 | 2 | 1 |
+| Suffolk | 57 |  | 3 | 14 | 2 | 24 | 1 |  |
+| Surrey | 149 | 27 | 14 | 13 | 23 | 46 | 10 | 7 |
+| Sussex | 107 | 38 | 17 | 16 | 8 | 32 | 2 | 1 |
 | Wales - Mid |  |  |  |  |  |  |  |  |
 | Wales - West |  |  |  |  |  |  |  |  |
 | Wales South - Cardiff & Vale | 19 |  |  |  |  | CHECK |  |  |
@@ -1135,14 +1134,14 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Wales South - Swansea Bay | 14 |  |  |  |  |  |  |  |
 | Wales South - Valleys | 6 |  |  |  |  |  |  |  |
 | West Midlands - Birmingham & Solihull | 118 |  |  | 14 | 14 | 34 | 4 |  |
-| West Midlands - Black Country | 58 |  |  |  |  | 17 | 4 |  |
-| West Midlands - Coventry & Warwickshire | 92 |  | 12 | 4 | 3 | 45 | 2 | 6 |
-| Wiltshire | 45 | 9 |  | 5 |  | 13 |  |  |
-| Worcestershire | 37 |  | 7 |  |  | 11 |  |  |
+| West Midlands - Black Country | 57 |  |  |  |  | 18 | 4 |  |
+| West Midlands - Coventry & Warwickshire | 93 |  | 12 | 4 | 3 | 45 | 2 | 6 |
+| Wiltshire | 45 | 8 |  | 5 |  | 13 |  |  |
+| Worcestershire | 36 |  | 7 |  |  | 11 |  |  |
 | Yorkshire - East | 22 |  |  |  |  | 13 |  |  |
 | Yorkshire - North | 42 |  |  | 5 | 3 | 16 |  |  |
-| Yorkshire - South | 64 | 10 |  | 12 | 8 | 17 |  |  |
-| Yorkshire - West | 171 | 9 | 9 | 9 | 15 | 73 | 6 | 5 |
+| Yorkshire - South | 63 | 10 |  | 12 | 8 | 17 |  |  |
+| Yorkshire - West | 170 | 9 | 9 | 9 | 14 | 73 | 6 | 5 |
 
 ## NOT LIVE
 
@@ -1150,83 +1149,83 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 
 | Region | Service admin | Support worker | Sales advisor | Paralegal | Marketing | Finance / Accounts | HR / Recruitment | CS / Contact centre |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Bedfordshire |  | 10 / 8.8 / 14/14 |  |  | 5 / 4.3 / 1/14 |  | 2 / 1.1 / 0/14 | 1 / 1.7 / 0/14 |
-| Berkshire |  |  |  |  |  |  |  | 1 / 3.1 / 0/14 |
-| Bristol & Bath |  | 13 / 9.6 / 14/14 |  |  |  |  | 1 / 1.9 / 0/14 | 1 / 1.9 / 0/14 |
-| Buckinghamshire |  | 2 / 3.4 / 0/14 | 4 / 4.1 / 0/14 |  |  |  |  |  |
-| Cambridgeshire |  | 8 / 6.4 / 12/14 |  |  |  |  | 1 / 1.6 / 0/14 | 1 / 1.3 / 0/14 |
-| Cheshire - East |  | 6 / 5.6 / 5/14 |  | 0 / 0.0 / 0/14 | 2 / 1.1 / 0/14 |  | 2 / 1.6 / 0/14 | 1 / 1.0 / 0/14 |
-| Cheshire - Warrington & Halton |  | 4 / 5.4 / 7/14 | 3 / 3.4 / 0/14 | 3 / 3.3 / 0/14 |  |  | 1 / 0.1 / 0/14 | 1 / 1.9 / 0/14 |
-| Cheshire - West |  | 6 / 7.4 / 13/14 | 3 / 1.4 / 0/14 | 3 / 2.3 / 0/14 |  |  | 2 / 1.4 / 0/14 | 2 / 1.2 / 0/14 |
-| Cornwall |  | 5 / 5.4 / 5/14 | 1 / 1.2 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |  | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Cumbria - North |  | 6 / 5.8 / 11/14 | 1 / 2.2 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 7 / 4.5 / 5/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Cumbria - South |  |  | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 2 / 1.6 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Cumbria - West | 2 / 1.3 / 0/14 | 7 / 8.5 / 14/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.3 / 0/14 | 1 / 1.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Derbyshire |  | 12 / 10.0 / 14/14 |  | 1 / 2.7 / 0/14 |  |  | 3 / 6.0 / 9/14 | 1 / 1.7 / 0/14 |
-| Devon |  | 22 / 24.1 / 14/14 |  |  | 4 / 3.6 / 1/14 |  | 6 / 5.1 / 7/14 | 2 / 2.1 / 0/14 |
-| Dorset |  |  |  | 3 / 2.9 / 0/14 |  |  | 2 / 2.5 / 0/14 |  |
-| Essex |  |  |  |  |  |  |  | 3 / 2.1 / 0/14 |
-| Gloucestershire |  | 18 / 18.6 / 14/14 |  |  |  |  |  | 1 / 1.6 / 0/14 |
+| Bedfordshire |  | 10 / 9.0 / 14/14 |  |  | 5 / 4.5 / 1/14 |  | 2 / 1.3 / 0/14 | 1 / 1.5 / 0/14 |
+| Berkshire |  |  |  |  |  |  |  | 1 / 2.9 / 0/14 |
+| Bristol & Bath |  | 11 / 9.6 / 14/14 |  |  |  |  | 1 / 1.7 / 0/14 | 1 / 1.8 / 0/14 |
+| Buckinghamshire |  | 2 / 3.3 / 0/14 | 4 / 4.2 / 0/14 |  |  |  |  |  |
+| Cambridgeshire |  | 8 / 6.9 / 13/14 |  |  |  |  | 1 / 1.6 / 0/14 | 1 / 1.2 / 0/14 |
+| Cheshire - East |  | 6 / 5.7 / 6/14 |  | 0 / 0.0 / 0/14 | 2 / 1.2 / 0/14 |  | 2 / 1.6 / 0/14 | 1 / 1.0 / 0/14 |
+| Cheshire - Warrington & Halton |  | 4 / 5.2 / 6/14 | 3 / 3.6 / 0/14 | 3 / 3.5 / 0/14 |  |  | 1 / 0.2 / 0/14 | 1 / 1.9 / 0/14 |
+| Cheshire - West |  | 6 / 7.5 / 14/14 | 3 / 1.5 / 0/14 | 3 / 2.4 / 0/14 |  |  | 2 / 1.5 / 0/14 | 2 / 1.4 / 0/14 |
+| Cornwall |  | 5 / 5.6 / 5/14 | 1 / 1.3 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |  | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Cumbria - North |  | 6 / 6.1 / 12/14 | 1 / 2.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 7 / 4.9 / 6/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Cumbria - South |  |  | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 2 / 1.7 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Cumbria - West | 2 / 1.4 / 0/14 | 7 / 8.4 / 14/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.4 / 0/14 | 1 / 1.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Derbyshire |  | 12 / 10.4 / 14/14 |  | 1 / 2.7 / 0/14 |  |  | 3 / 5.8 / 8/14 | 1 / 1.6 / 0/14 |
+| Devon |  | 22 / 24.7 / 14/14 |  |  | 4 / 3.9 / 1/14 |  | 6 / 5.3 / 8/14 | 1 / 2.1 / 0/14 |
+| Dorset |  |  |  | 3 / 3.0 / 0/14 |  |  | 2 / 2.5 / 0/14 |  |
+| Essex |  |  |  |  |  |  |  | 3 / 2.2 / 0/14 |
+| Gloucestershire |  | 18 / 18.7 / 14/14 |  |  |  |  |  | 1 / 1.6 / 0/14 |
 | Greater Manchester - Manchester & Salford |  |  |  |  |  |  |  |  |
-| Greater Manchester - North |  | 8 / 8.3 / 13/14 | 0 / 3.1 / 0/14 | 1 / 0.9 / 0/14 | 0 / 0.1 / 0/14 |  | 0 / 0.1 / 0/14 | 4 / 3.4 / 0/14 |
-| Greater Manchester - South |  | 2 / 1.9 / 0/14 | 0 / 0.6 / 0/14 | 0 / 0.6 / 0/14 |  |  | 1 / 1.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Greater Manchester - Wigan & Bolton |  | 6 / 4.9 / 3/14 | 0 / 0.8 / 0/14 | 2 / 2.4 / 0/14 | 0 / 0.1 / 0/14 |  | 1 / 1.0 / 0/14 | 3 / 3.6 / 0/14 |
+| Greater Manchester - North |  | 8 / 8.7 / 14/14 | 0 / 2.9 / 0/14 | 1 / 1.0 / 0/14 | 0 / 0.1 / 0/14 |  | 0 / 0.1 / 0/14 | 4 / 3.5 / 0/14 |
+| Greater Manchester - South |  | 2 / 2.0 / 0/14 | 0 / 0.5 / 0/14 | 0 / 0.6 / 0/14 |  |  | 1 / 1.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Greater Manchester - Wigan & Bolton |  | 6 / 5.0 / 4/14 | 0 / 0.7 / 0/14 | 1 / 2.4 / 0/14 | 0 / 0.1 / 0/14 |  | 1 / 1.0 / 0/14 | 3 / 3.5 / 0/14 |
 | Hampshire |  |  |  |  |  |  |  |  |
-| Herefordshire |  | 4 / 3.2 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.2 / 0/14 | 0 / 0.2 / 0/14 |  | 0 / 0.3 / 0/14 | 0 / 0.0 / 0/14 |
-| Hertfordshire |  | 10 / 7.2 / 13/14 |  |  |  |  | 6 / 5.2 / 5/14 |  |
-| Kent |  |  |  |  |  |  | 4 / 3.3 / 0/14 |  |
-| Lancashire - Blackpool & Fylde |  | 4 / 3.6 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 7 / 3.6 / 6/14 | 4 / 2.2 / 0/14 | 1 / 0.2 / 0/14 | 0 / 0.0 / 0/14 |
-| Lancashire - Central |  | 5 / 6.1 / 12/14 | 0 / 2.3 / 0/14 | 1 / 1.0 / 0/14 | 6 / 4.7 / 4/14 |  | 3 / 2.6 / 0/14 | 1 / 1.0 / 0/14 |
-| Lancashire - East |  | 4 / 4.6 / 2/14 | 1 / 1.8 / 0/14 | 0 / 0.0 / 0/14 | 2 / 2.4 / 0/14 |  | 1 / 1.6 / 0/14 | 1 / 1.8 / 0/14 |
-| Lancashire - North | 4 / 3.8 / 0/14 | 3 / 2.1 / 0/14 | 0 / 1.3 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Lancashire - West | 3 / 2.4 / 0/14 | 2 / 1.9 / 0/14 | 1 / 0.9 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.1 / 0/14 | 0 / 0.2 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.2 / 0/14 |
-| Leicestershire |  | 11 / 8.2 / 13/14 |  | 2 / 2.5 / 0/14 |  |  |  | 0 / 1.9 / 0/14 |
-| Lincolnshire |  | 12 / 9.0 / 14/14 | 4 / 6.3 / 9/14 |  | 2 / 1.6 / 0/14 |  | 2 / 1.1 / 0/14 | 1 / 1.8 / 0/14 |
+| Herefordshire |  | 5 / 3.4 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.3 / 0/14 | 0 / 0.2 / 0/14 |  | 0 / 0.2 / 0/14 | 0 / 0.0 / 0/14 |
+| Hertfordshire |  | 10 / 7.8 / 14/14 |  |  |  |  | 6 / 5.4 / 6/14 |  |
+| Kent |  |  |  |  |  |  | 4 / 3.4 / 0/14 |  |
+| Lancashire - Blackpool & Fylde |  | 4 / 3.7 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 7 / 4.1 / 7/14 | 4 / 2.5 / 0/14 | 1 / 0.3 / 0/14 | 0 / 0.0 / 0/14 |
+| Lancashire - Central |  | 5 / 6.1 / 12/14 | 0 / 2.1 / 0/14 | 1 / 1.0 / 0/14 | 7 / 5.2 / 5/14 |  | 3 / 2.8 / 0/14 | 1 / 1.0 / 0/14 |
+| Lancashire - East |  | 5 / 4.6 / 2/14 | 1 / 1.7 / 0/14 | 0 / 0.0 / 0/14 | 2 / 2.5 / 0/14 |  | 1 / 1.7 / 0/14 | 1 / 1.7 / 0/14 |
+| Lancashire - North | 4 / 3.9 / 0/14 | 3 / 2.2 / 0/14 | 0 / 1.2 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Lancashire - West | 3 / 2.5 / 0/14 | 2 / 2.0 / 0/14 | 1 / 1.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.1 / 0/14 | 0 / 0.2 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.3 / 0/14 |
+| Leicestershire |  | 11 / 8.7 / 14/14 |  | 2 / 2.5 / 0/14 |  |  |  | 0 / 1.7 / 0/14 |
+| Lincolnshire |  | 12 / 9.4 / 14/14 | 4 / 6.3 / 9/14 |  | 2 / 1.7 / 0/14 |  | 2 / 1.2 / 0/14 | 1 / 1.8 / 0/14 |
 | London |  |  |  |  |  |  |  |  |
-| Merseyside - Liverpool |  | 1 / 1.0 / 0/14 | 1 / 0.9 / 0/14 |  |  |  | 3 / 3.1 / 0/14 | 0 / 1.0 / 0/14 |
-| Merseyside - Sefton | 0 / 0.2 / 0/14 | 1 / 1.6 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.3 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Merseyside - St Helens & Knowsley |  | 0 / 0.0 / 0/14 | 3 / 3.1 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.6 / 0/14 | 2 / 3.4 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Merseyside - Wirral |  | 3 / 4.1 / 1/14 | 1 / 1.1 / 0/14 | 1 / 0.9 / 0/14 | 0 / 0.0 / 0/14 |  | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Norfolk |  | 5 / 5.6 / 5/14 |  |  |  |  | 3 / 3.7 / 0/14 | 3 / 3.8 / 0/14 |
+| Merseyside - Liverpool |  | 1 / 1.1 / 0/14 | 1 / 1.0 / 0/14 |  |  |  | 3 / 3.1 / 0/14 | 0 / 0.9 / 0/14 |
+| Merseyside - Sefton | 0 / 0.1 / 0/14 | 1 / 1.6 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.4 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Merseyside - St Helens & Knowsley |  | 0 / 0.0 / 0/14 | 3 / 3.3 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.6 / 0/14 | 2 / 3.3 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Merseyside - Wirral |  | 3 / 4.0 / 1/14 | 1 / 1.1 / 0/14 | 1 / 0.9 / 0/14 | 0 / 0.0 / 0/14 |  | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Norfolk |  | 5 / 5.7 / 5/14 |  |  |  |  | 3 / 3.7 / 0/14 | 3 / 3.8 / 0/14 |
 | North East |  |  |  |  |  |  |  |  |
-| North Scotland |  | 3 / 3.2 / 0/14 |  |  | 0 / 0.0 / 0/14 | 1 / 0.8 / 0/14 | 1 / 0.3 / 0/14 | 0 / 0.0 / 0/14 |
-| North Wales - East |  | 7 / 10.4 / 10/14 | 1 / 0.6 / 0/14 | 2 / 1.0 / 0/14 | 1 / 1.0 / 0/14 | 4 / 4.2 / 0/14 | 0 / 0.2 / 0/14 | 1 / 1.5 / 0/14 |
-| North Wales - West | 3 / 3.6 / 0/14 | 2 / 2.6 / 0/14 | 1 / 0.9 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 3 / 1.0 / 0/14 | 1 / 1.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Northamptonshire |  | 9 / 8.7 / 13/14 |  | 4 / 2.0 / 0/14 |  |  | 7 / 8.1 / 14/14 | 2 / 2.4 / 0/14 |
-| Northern Ireland - East |  | 1 / 0.9 / 0/14 | 3 / 2.1 / 0/14 | 0 / 0.1 / 0/14 |  |  |  | 2 / 2.1 / 0/14 |
-| Northern Ireland - West | 9 / 7.4 / 13/14 | 0 / 0.3 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 4 / 2.9 / 0/14 | 0 / 0.0 / 0/14 | 1 / 1.3 / 0/14 |
+| North Scotland |  | 3 / 3.2 / 0/14 |  |  | 0 / 0.0 / 0/14 | 1 / 0.9 / 0/14 | 1 / 0.4 / 0/14 | 0 / 0.0 / 0/14 |
+| North Wales - East |  | 7 / 10.0 / 10/14 | 1 / 0.6 / 0/14 | 2 / 1.1 / 0/14 | 1 / 1.1 / 0/14 | 4 / 4.4 / 0/14 | 0 / 0.1 / 0/14 | 1 / 1.4 / 0/14 |
+| North Wales - West | 3 / 3.6 / 0/14 | 2 / 2.6 / 0/14 | 1 / 0.9 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 2 / 1.1 / 0/14 | 1 / 1.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Northamptonshire |  | 9 / 9.1 / 14/14 |  | 4 / 2.3 / 0/14 |  |  | 7 / 8.0 / 14/14 | 2 / 2.4 / 0/14 |
+| Northern Ireland - East |  | 1 / 0.9 / 0/14 | 3 / 2.2 / 0/14 | 0 / 0.1 / 0/14 |  |  |  | 2 / 2.1 / 0/14 |
+| Northern Ireland - West | 9 / 7.7 / 14/14 | 0 / 0.2 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 4 / 3.1 / 0/14 | 0 / 0.0 / 0/14 | 1 / 1.2 / 0/14 |
 | Nottinghamshire |  |  |  |  |  |  |  | 1 / 1.1 / 0/14 |
 | Oxfordshire |  |  |  |  |  |  |  | 5 / 4.6 / 1/14 |
 | Rutland | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.4 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Scotland - Borders | 5 / 3.4 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.1 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 2 / 1.9 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Scotland Central - Edinburgh & Lothians |  | 0 / 0.3 / 0/14 | 0 / 1.0 / 0/14 |  | 0 / 0.7 / 0/14 |  | 0 / 0.1 / 0/14 | 0 / 0.0 / 0/14 |
-| Scotland Central - Falkirk & Stirling |  | 0 / 0.0 / 0/14 | 1 / 1.3 / 0/14 | 1 / 0.9 / 0/14 | 0 / 0.0 / 0/14 | 3 / 2.3 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Scotland Central - Fife |  | 3 / 2.9 / 0/14 | 3 / 2.3 / 0/14 | 1 / 1.4 / 0/14 | 0 / 0.0 / 0/14 | 4 / 4.4 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Scotland - Borders | 5 / 3.6 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.1 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 2 / 2.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Scotland Central - Edinburgh & Lothians |  | 0 / 0.3 / 0/14 | 1 / 1.0 / 0/14 |  | 0 / 0.7 / 0/14 |  | 0 / 0.1 / 0/14 | 0 / 0.0 / 0/14 |
+| Scotland Central - Falkirk & Stirling |  | 0 / 0.0 / 0/14 | 1 / 1.4 / 0/14 | 1 / 0.9 / 0/14 | 0 / 0.0 / 0/14 | 3 / 2.5 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Scotland Central - Fife |  | 3 / 3.0 / 0/14 | 3 / 2.4 / 0/14 | 1 / 1.4 / 0/14 | 0 / 0.0 / 0/14 | 4 / 4.6 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
 | Scotland Central - Tayside |  | 0 / 0.0 / 0/14 | 1 / 0.8 / 0/14 | 1 / 0.9 / 0/14 | 0 / 0.0 / 0/14 | 1 / 1.0 / 0/14 | 0 / 0.0 / 0/14 | 1 / 1.0 / 0/14 |
-| Scotland West - Ayrshire |  | 0 / 1.6 / 0/14 | 2 / 0.6 / 0/14 | 0 / 0.8 / 0/14 | 0 / 0.0 / 0/14 | 1 / 1.8 / 0/14 | 0 / 0.2 / 0/14 | 0 / 0.0 / 0/14 |
-| Scotland West - Glasgow |  | 2 / 3.1 / 0/14 |  |  |  |  | 6 / 5.6 / 9/14 | 3 / 3.2 / 0/14 |
-| Scotland West - Lanarkshire |  | 1 / 1.0 / 0/14 | 0 / 0.5 / 0/14 | 2 / 1.2 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.9 / 0/14 | 1 / 1.1 / 0/14 | 0 / 0.0 / 0/14 |
-| Scotland West - Renfrewshire & Inverclyde | 3 / 2.3 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.3 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.5 / 0/14 | 0 / 0.2 / 0/14 | 0 / 0.0 / 0/14 |
-| Shropshire |  | 5 / 5.8 / 12/14 |  | 3 / 2.4 / 0/14 |  |  | 3 / 1.9 / 0/14 | 1 / 1.1 / 0/14 |
-| Somerset |  | 23 / 20.9 / 14/14 |  | 1 / 0.1 / 0/14 | 4 / 1.4 / 0/14 |  | 1 / 0.9 / 0/14 | 2 / 1.9 / 0/14 |
-| Staffordshire |  | 2 / 3.5 / 2/14 |  | 2 / 1.8 / 0/14 |  |  |  |  |
-| Suffolk |  | 12 / 10.0 / 14/14 |  |  |  |  |  | 1 / 1.6 / 0/14 |
+| Scotland West - Ayrshire |  | 0 / 1.4 / 0/14 | 2 / 0.8 / 0/14 | 0 / 0.8 / 0/14 | 0 / 0.0 / 0/14 | 1 / 1.7 / 0/14 | 0 / 0.1 / 0/14 | 0 / 0.0 / 0/14 |
+| Scotland West - Glasgow |  | 2 / 3.1 / 0/14 |  |  |  |  | 6 / 5.7 / 10/14 | 3 / 3.2 / 0/14 |
+| Scotland West - Lanarkshire |  | 1 / 1.0 / 0/14 | 0 / 0.5 / 0/14 | 2 / 1.4 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.9 / 0/14 | 1 / 1.1 / 0/14 | 0 / 0.0 / 0/14 |
+| Scotland West - Renfrewshire & Inverclyde | 3 / 2.4 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.4 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.6 / 0/14 | 0 / 0.1 / 0/14 | 0 / 0.0 / 0/14 |
+| Shropshire |  | 5 / 5.9 / 12/14 |  | 3 / 2.6 / 0/14 |  |  | 3 / 2.0 / 0/14 | 1 / 1.1 / 0/14 |
+| Somerset |  | 21 / 21.8 / 14/14 |  | 1 / 0.2 / 0/14 | 4 / 1.6 / 0/14 |  | 1 / 1.0 / 0/14 | 2 / 1.9 / 0/14 |
+| Staffordshire |  | 2 / 3.4 / 2/14 |  | 2 / 1.9 / 0/14 |  |  |  |  |
+| Suffolk |  | 12 / 10.1 / 14/14 |  |  |  |  |  | 1 / 1.4 / 0/14 |
 | Surrey |  |  |  |  |  |  |  |  |
 | Sussex |  |  |  |  |  |  |  |  |
-| Wales - Mid | 0 / 0.7 / 0/14 | 3 / 2.8 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.7 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Wales - West | 0 / 0.0 / 0/14 | 3 / 3.1 / 0/14 | 2 / 1.6 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Wales South - Cardiff & Vale |  | 0 / 0.0 / 0/14 | 1 / 0.6 / 0/14 | 1 / 1.4 / 0/14 | 1 / 1.4 / 0/14 |  | 0 / 0.0 / 0/14 | 0 / 0.1 / 0/14 |
-| Wales South - Gwent |  | 1 / 0.9 / 0/14 | 1 / 1.1 / 0/14 | 1 / 1.2 / 0/14 | 0 / 0.9 / 0/14 | 2 / 1.6 / 0/14 | 1 / 1.0 / 0/14 | 0 / 0.1 / 0/14 |
-| Wales South - Swansea Bay |  | 5 / 4.4 / 2/14 | 0 / 0.1 / 0/14 | 1 / 1.5 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.9 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
-| Wales South - Valleys |  | 2 / 2.0 / 0/14 | 0 / 0.0 / 0/14 | 1 / 1.0 / 0/14 | 0 / 0.0 / 0/14 | 2 / 1.1 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.1 / 0/14 |
-| West Midlands - Birmingham & Solihull |  | 0 / 1.1 / 0/14 | 6 / 3.6 / 3/14 |  |  |  |  | 3 / 2.2 / 0/14 |
-| West Midlands - Black Country |  | 1 / 3.6 / 0/14 | 4 / 3.1 / 0/14 | 1 / 0.7 / 0/14 | 0 / 0.0 / 0/14 |  |  | 2 / 3.2 / 0/14 |
-| West Midlands - Coventry & Warwickshire |  | 6 / 5.6 / 7/14 |  |  |  |  |  |  |
-| Wiltshire |  |  | 6 / 3.6 / 3/14 |  | 5 / 3.8 / 0/14 |  | 1 / 1.4 / 0/14 | 1 / 1.0 / 0/14 |
-| Worcestershire |  | 14 / 11.6 / 12/14 |  | 3 / 3.4 / 0/14 | 5 / 4.3 / 0/14 |  | 1 / 0.4 / 0/14 | 0 / 0.8 / 0/14 |
-| Yorkshire - East |  | 2 / 1.6 / 0/14 | 3 / 2.6 / 0/14 | 3 / 2.2 / 0/14 | 3 / 2.6 / 0/14 |  | 1 / 1.0 / 0/14 | 1 / 0.4 / 0/14 |
-| Yorkshire - North |  | 4 / 3.4 / 0/14 | 5 / 4.1 / 1/14 |  |  |  | 2 / 2.3 / 0/14 | 2 / 1.7 / 0/14 |
-| Yorkshire - South |  |  | 7 / 6.8 / 11/14 |  |  |  | 2 / 2.1 / 0/14 | 2 / 3.0 / 1/14 |
+| Wales - Mid | 0 / 0.7 / 0/14 | 3 / 2.9 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.7 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Wales - West | 0 / 0.0 / 0/14 | 3 / 3.1 / 0/14 | 2 / 1.7 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Wales South - Cardiff & Vale |  | 0 / 0.0 / 0/14 | 1 / 0.7 / 0/14 | 1 / 1.5 / 0/14 | 1 / 1.4 / 0/14 |  | 0 / 0.0 / 0/14 | 0 / 0.1 / 0/14 |
+| Wales South - Gwent |  | 1 / 1.0 / 0/14 | 1 / 1.1 / 0/14 | 1 / 1.3 / 0/14 | 0 / 0.9 / 0/14 | 2 / 1.7 / 0/14 | 1 / 1.0 / 0/14 | 0 / 0.1 / 0/14 |
+| Wales South - Swansea Bay |  | 3 / 4.5 / 2/14 | 0 / 0.1 / 0/14 | 1 / 1.6 / 0/14 | 0 / 0.0 / 0/14 | 1 / 0.9 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.0 / 0/14 |
+| Wales South - Valleys |  | 2 / 2.0 / 0/14 | 0 / 0.0 / 0/14 | 1 / 1.0 / 0/14 | 0 / 0.0 / 0/14 | 2 / 1.3 / 0/14 | 0 / 0.0 / 0/14 | 0 / 0.1 / 0/14 |
+| West Midlands - Birmingham & Solihull |  | 0 / 1.0 / 0/14 | 7 / 4.1 / 4/14 |  |  |  |  | 3 / 2.1 / 0/14 |
+| West Midlands - Black Country |  | 1 / 3.4 / 0/14 | 4 / 3.1 / 0/14 | 1 / 0.8 / 0/14 | 0 / 0.0 / 0/14 |  |  | 2 / 3.1 / 0/14 |
+| West Midlands - Coventry & Warwickshire |  | 6 / 5.9 / 8/14 |  |  |  |  |  |  |
+| Wiltshire |  |  | 6 / 4.0 / 4/14 |  | 5 / 4.1 / 0/14 |  | 1 / 1.3 / 0/14 | 1 / 1.0 / 0/14 |
+| Worcestershire |  | 14 / 12.1 / 12/14 |  | 3 / 3.6 / 0/14 | 5 / 4.4 / 0/14 |  | 1 / 0.5 / 0/14 | 0 / 0.7 / 0/14 |
+| Yorkshire - East |  | 2 / 1.6 / 0/14 | 3 / 2.7 / 0/14 | 3 / 2.4 / 0/14 | 2 / 2.6 / 0/14 |  | 1 / 1.0 / 0/14 | 1 / 0.5 / 0/14 |
+| Yorkshire - North |  | 4 / 3.3 / 0/14 | 5 / 4.4 / 1/14 |  |  |  | 2 / 2.4 / 0/14 | 2 / 1.8 / 0/14 |
+| Yorkshire - South |  |  | 7 / 7.1 / 12/14 |  |  |  | 2 / 2.2 / 0/14 | 2 / 2.9 / 1/14 |
 | Yorkshire - West |  |  |  |  |  |  |  |  |
 
 ## HEADLINE
@@ -1234,6 +1233,6 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 | Measure | Service admin | Support worker | Sales advisor | Paralegal | Marketing | Finance / Accounts | HR / Recruitment | CS / Contact centre |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Live regions | 67 / 78 | 16 / 78 | 32 / 78 | 31 / 78 | 35 / 78 | 53 / 78 | 20 / 78 | 13 / 78 |
-| Live slice placements | 3528 | 404 | 415 + 1 CHECK | 388 + 1 CHECK | 389 | 1117 + 10 CHECK | 107 + 1 CHECK | 64 |
+| Live slice placements | 3503 | 401 | 409 + 1 CHECK | 388 + 1 CHECK | 386 | 1120 + 10 CHECK | 107 + 1 CHECK | 64 |
 
 **Live slices: 267 / 624.**
