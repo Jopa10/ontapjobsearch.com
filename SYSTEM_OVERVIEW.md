@@ -1,11 +1,13 @@
 # Ontap System Overview
 
-**Last updated:** 2 December 2026
-**Status:** Production/site baseline reconciled on 31 October 2026; activation register updated through 26 November 2026; Neon Preview verification updated through 21 November 2026. Production publishing uses a verified Neon snapshot, with the GitHub files available as a fallback. External service settings and current live deployment require separate verification. The 25/day JobG8 part-time Indexing API priority is active on main. Daily Job Listing URL performance is collected automatically for the weekly Google report.
+**Last updated:** 14 December 2026
+**Status:** Production/site baseline reconciled on 31 October 2026; activation register updated through 14 December 2026; Neon Preview verification updated through 21 November 2026. Production publishing uses a verified Neon snapshot, with the GitHub files available as a fallback. External service settings and current live deployment require separate verification. The 25/day JobG8 part-time Indexing API priority is active on main. Daily Job Listing URL performance is collected automatically for the weekly Google report.
 
 This is the short owner view of how Ontap is organised. It mirrors the five canonical system buckets in `SYSTEM_MAP.md`.
 
 ## Recent canonical changes
+
+- 14 December 2026 — **Owner-approved location expansion for the next normal verified publication:** seven permanent broad office-job routes (Mansfield, Aberdeen, Camberley, Rochdale, Oldbury, Penwortham and Telford) are added using existing exact-location and approved-nearby rules. Five region/family pairs are registered LIVE: Admin & Business Support (internal `admin_service`) in Northern Ireland - West; Sales Advisor in Lincolnshire and Yorkshire - South; HR / Recruitment in Northamptonshire and Scotland West - Glasgow. Northern Ireland - West uses the existing assessed `northern-ireland-west` slug and Derry anchor. Based on the 14 December daily overview; registers now contain 55 broad city routes and 272 LIVE regional/family pairs. Activation is configuration only; actual published inventory depends on the next successful normal feed, verified publisher and deployment. No change to selection, core-family positioning, workflow timing, Neon, indexing or email safeguards.
 
 - 9 December 2026 — **Neon email integration (PR #390):** reconciled private Preview signup, identity, consent, matching, recording and one-hour manual selection from PR #345 onto current main. Private regression workflow 48280180609 passed; public signup and delivery remain disabled. Preview-only safeguards and approved recipient retained. Production migrations 005–007, Production-specific signup/sender wiring, real delivery and Apply attribution verification, and the Leeds operator dashboard remain release gates. Existing native post-publish private sender pin is not changed by this PR; historical entries below describe earlier implementation, not proof of current Production Neon email operation.
 
