@@ -1,0 +1,42 @@
+name: Leeds pilot database regression
+on:
+  pull_request:
+    paths:
+      - 'pipeline/config/leeds-public-pilot.sql'
+      - 'pipeline/tests/leeds-pilot-db-regression.sql'
+      - 'lib/leeds-pilot-signup.ts'
+      - 'pipeline/scripts/leeds_pilot_neon.mjs'
+      - 'app/api/job-alerts/leeds-dashboard/route.ts'
+      - '.github/workflows/leeds-pilot-db-regression.yml'
+permissions:
+  contents: read
+jobs:
+  isolated-database:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: local-test-only
+          POSTGRES_DB: leeds_regression
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install PostgreSQL client
+        run: sudo apt-get update -qq && sudo apt-get install -y postgresql-client
+      - name: Apply migration and run isolated checks
+        env:
+          PGHOST: 127.0.0.1
+          PGPORT: 5432
+          PGUSER: postgres
+          PGPASSWORD: local-test-only
+          PGDATABASE: leeds_regression
+        run: psql -X -v ON_ERROR_STOP=1 -f pipeline/tests/leeds-pilot-db-regression.sql
