@@ -9,7 +9,7 @@ const canonicalIdsTarget = path.join(process.cwd(), "generated", "published-job-
 
 const publishedJobs = getPublishedJobs();
 const signupJobsTarget = path.join(process.cwd(), "generated", "job-alert-published-jobs.json");
-const signupJobs = Object.fromEntries(publishedJobs.map(({ job_id, source, region, apply_url }) => [job_id, { job_id, source, region, apply_url }]));
+const signupJobs = Object.fromEntries(publishedJobs.map(({ job_id, source, region, location, apply_url }) => [job_id, { job_id, source, region, location, apply_url }]));
 
 const jobs = publishedJobs.map((job) => {
   const searchData = buildPublishedJobSearchData(job);
