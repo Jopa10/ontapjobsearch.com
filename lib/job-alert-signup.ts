@@ -1,6 +1,6 @@
 import { createHash, createHmac } from "node:crypto";
 import { privateTestEnabled, privateNeonAlertEnabled, privateNeonRecipientAllowed } from "./private-job-alert-test";
-import { leedsPilotPreferences, publicLeedsPilotEnabled } from "./leeds-alert-pilot";
+import { leedsPilotPreferences, publicLeedsPilotEnabled, leedsBrowserTestEnabled, leedsBrowserTestRecipient } from "./leeds-alert-pilot";
 import { JOB_ALERT_CONSENT_VERSION } from "./job-alert-consent";
 
 export const PRIVATE_SIGNUP_TEST_EMAILS: readonly string[] = ["jpbt801@gmail.com", "jnabon1108@gmail.com", "elbt801@gmail.com"];
@@ -194,6 +194,7 @@ export async function activateBrevoJobAlertDelivery(
   { env: Env; alertCount: number; unchanged: boolean; fetcher?: typeof fetch; now?: () => Date },
 ): Promise<{ ok: true; confirmationSent: boolean; subscriptionActive: boolean; unchanged: boolean; alertCount: number }> {
   const pilot = publicLeedsPilotEnabled(env) && leedsPilotPreferences(signup);
+  if (leedsBrowserTestEnabled(env) && !leedsBrowserTestRecipient(env,signup.email)) throw new Error("Unapproved test inbox.");
   if (!pilot && (!privateNeonAlertEnabled(env) || !privateNeonRecipientAllowed(env, signup.email) ||
       !PRIVATE_SIGNUP_TEST_EMAILS.includes(signup.email.trim().toLowerCase()))) {
     throw new Error("Brevo alert delivery is restricted to the private Preview signup.");
@@ -203,7 +204,7 @@ export async function activateBrevoJobAlertDelivery(
   const sender = env.BREVO_SENDER_EMAIL;
   const listId = Number(env.BREVO_JOB_ALERTS_LIST_ID);
   const host = env.VERCEL_ENV === "production" ? "www.ontapjobsearch.com" : env.VERCEL_URL;
-  if (!key || !secret || !sender || listId !== 3 || !host ||
+  if (!key || !secret || !sender || (!leedsBrowserTestEnabled(env) && listId !== 3) || !host ||
       (env.VERCEL_ENV !== "production" && !/^[a-z0-9-]+\.vercel\.app$/i.test(host))) {
     throw new Error("Private Preview email settings are incomplete.");
   }
