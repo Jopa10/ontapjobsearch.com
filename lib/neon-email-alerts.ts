@@ -1,6 +1,6 @@
 import { createHash, randomUUID } from "node:crypto";
 import { Pool } from "pg";
-import { leedsPilotPreferences, publicLeedsPilotEnabled, productionAlertUnsubscribeEnabled } from "./leeds-alert-pilot";
+import { leedsPilotPreferences, publicLeedsPilotEnabled, productionAlertUnsubscribeEnabled, leedsBrowserTestEnabled, leedsBrowserTestRecipient } from "./leeds-alert-pilot";
 import { ALERT_SIGNUP_TEST_BRANCH, productionPrivateAlertEnabled, privateNeonRecipientAllowed } from "./private-job-alert-test";
 
 type Env = Record<string, string | undefined>;
@@ -26,6 +26,15 @@ type Signup = {
 const globalPool = globalThis as typeof globalThis & { __ontapAlertSignupPool?: Pool };
 
 function requireAlertDatabase(env: Env, email: string, operation: "private" | "signup" | "unsubscribe" | "tracking" = "private"): string {
+  if (leedsBrowserTestEnabled(env)) {
+    if (!["signup","unsubscribe","tracking"].includes(operation) || (email && !leedsBrowserTestRecipient(env,email))) throw new Error("Unapproved test recipient.");
+    const url=env.LEEDS_BROWSER_TEST_DATABASE_URL;
+    if (!url) throw new Error("Isolated browser test database not configured.");
+    const u=new URL(url);
+    if (u.username!=="ontap_prod_email_web" || !/^ep-misty-tooth-zagkjvuz(?:-pooler)?\.c-2\.eu-west-2\.aws\.neon\.tech$/.test(u.hostname) ||
+       u.pathname!=="/neondb" || !["require","verify-full"].includes(u.searchParams.get("sslmode")||"")) throw new Error("Isolated browser test database host required.");
+    return url;
+  }
   if (env.VERCEL_ENV === "production") {
     const allowed = (productionPrivateAlertEnabled(env) && privateNeonRecipientAllowed(env, email)) ||
       (operation === "signup" && publicLeedsPilotEnabled(env)) ||
