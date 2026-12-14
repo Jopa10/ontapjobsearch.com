@@ -1,7 +1,7 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { unsubscribeJobAlertInNeon } from "@/lib/neon-email-alerts";
-import { productionAlertUnsubscribeEnabled } from "@/lib/leeds-alert-pilot";
+import { productionAlertUnsubscribeEnabled, leedsBrowserTestEnabled, leedsBrowserTestRecipient } from "@/lib/leeds-alert-pilot";
 import { ALERT_SIGNUP_TEST_BRANCH, productionPrivateAlertEnabled, privateNeonRecipientAllowed } from "@/lib/private-job-alert-test";
 
 export const runtime = "nodejs";
@@ -51,6 +51,7 @@ export async function POST(request: NextRequest) {
   }
 
   const email = decodeToken(token, secret);
+  if (process.env.VERCEL_GIT_COMMIT_REF === "test/leeds-public-pilot-browser-dec14" && (!email || !leedsBrowserTestRecipient(process.env,email))) return htmlResponse("This test unsubscribe link is invalid.",400);
   if (!email || (process.env.VERCEL_ENV === "production" && !privateNeonRecipientAllowed(process.env, email) && !productionAlertUnsubscribeEnabled(process.env))) return htmlResponse("This unsubscribe link is invalid.", 400);
 
   const started = performance.now();
@@ -70,7 +71,7 @@ export async function POST(request: NextRequest) {
       return htmlResponse("We couldn’t update your email preferences just now. Please try again.", 502);
     }
     if ((process.env.VERCEL_ENV === "preview" &&
-        process.env.VERCEL_GIT_COMMIT_REF === ALERT_SIGNUP_TEST_BRANCH) || productionPrivateAlertEnabled(process.env) || productionAlertUnsubscribeEnabled(process.env)) {
+        process.env.VERCEL_GIT_COMMIT_REF === ALERT_SIGNUP_TEST_BRANCH) || productionPrivateAlertEnabled(process.env) || productionAlertUnsubscribeEnabled(process.env) || leedsBrowserTestEnabled(process.env)) {
       const neonStarted = performance.now();
       await unsubscribeJobAlertInNeon(email, { env: process.env });
       neonMs = Math.round(performance.now() - neonStarted);
