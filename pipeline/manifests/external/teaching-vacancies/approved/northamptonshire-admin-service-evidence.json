@@ -1,22 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:13+00:00",
+  "generated_at": "2026-12-15T10:24:00+00:00",
   "source": "Teaching Vacancies",
   "region": "Northamptonshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "5df068f851b08abb863a0f568c6407372afdcf73bbf619cb32717fc98819af2e",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "febf8aeddab881ec7070676521864f691dbf675816fcb2945d2955b24db4f48b",
-  "summary_md_sha256": "70fa8bd8d2ba71001cea33a94a11d99b3a08f6fcce5b781e41f6a76830179d9a",
-  "approved_snapshot_sha256": "0e19209973539797f6bc54986f7f36bd2a31132fb82cc3e22c5d5829e22f1220",
-  "approved_rows": 5,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "a13cb520a5d8858795db38eae7960c999c805baed67024992ed8fab0bb75aa1d",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "78758f47e7c789f7d610a51927bdec4242260a51fdb2088334b5d957996dabe8",
+  "summary_md_sha256": "d99fe1a89fc0c87cd46c57beba1fe937e4b65b4258b7163e908db10c6540fe11",
+  "approved_snapshot_sha256": "ff9d1d7d0d443907ebdc5bee8d213fad0eceac377fb049aa7bdb6fffd2e403bd",
+  "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-attendance-officer-the-parker-e-act-academy-daventry-northamptonshire",
-    "teaching-vacancies-finance-assistant-abbeyfield-school-northampton-northamptonshire",
-    "teaching-vacancies-administrator-pastoral",
-    "teaching-vacancies-ehcp-and-student-services-administrator",
-    "teaching-vacancies-safeguarding-administrator-wootton-park-school"
+    "teaching-vacancies-send-administrator-dslv-e-act-academy",
+    "teaching-vacancies-school-office-administrator-cover-coordinator-a276e029-8b11-4d22-9f57-91fe7747f60b",
+    "teaching-vacancies-send-administrator-moulton-primary-school-northampton-northamptonshire"
   ]
 }

@@ -1,20 +1,22 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:10+00:00",
+  "generated_at": "2026-12-15T10:23:58+00:00",
   "source": "Teaching Vacancies",
   "region": "Greater Manchester - Manchester & Salford",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "17a1e2f6bf548febebcbba52c77524aa9e2db2442def319820ead16069c99457",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "a8f908c7db3cf220decb6eefa0406de0ccd30dd1e3c0c6c6981bc867cd9cb13f",
-  "summary_md_sha256": "1953750ae1d6eb622204210bae07d269178e1c7d25473e7ac171bffa4d0ac351",
-  "approved_snapshot_sha256": "5971f4af92d58e034ad70453db8c9082ec2eb08b06ff5556453d0ee0c27a4556",
-  "approved_rows": 3,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "6cfaed6bb807202b8f4640b37a59d7b5666551d74055c73e5701d9e040b7ae98",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "79e3afb39b283dd795b4ffb1277df58f17734f2845c25f288e9f5840e7c028aa",
+  "summary_md_sha256": "59d78bd3836159663b56023aa176b12a34a2756c52ff8b3cfdbabc2f96cbdfa8",
+  "approved_snapshot_sha256": "ad935fe95ebdcf417342e143879c47a08e743a36c5cd1a8d0ae6cc8bf1051a8f",
+  "approved_rows": 5,
   "approved_job_ids": [
-    "teaching-vacancies-administration-assistant-piper-hill-high-school",
-    "teaching-vacancies-business-support-officer-attendance-admissions-the-olive-school-manchester",
-    "teaching-vacancies-school-data-administrator"
+    "teaching-vacancies-trust-finance-assistant-kings-academy-trust",
+    "teaching-vacancies-admin-and-finance-officer-chs-south",
+    "teaching-vacancies-academy-administrator-l3-dixons-brooklands-academy-manchester-greater-manchester",
+    "teaching-vacancies-admin-and-finance-officer-pioneer-house-high-school",
+    "teaching-vacancies-send-administrator-william-hulme-s-grammar-school-manchester"
   ]
 }

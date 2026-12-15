@@ -1,23 +1,24 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:08+00:00",
+  "generated_at": "2026-12-15T10:23:57+00:00",
   "source": "Teaching Vacancies",
   "region": "Bristol & Bath",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "80b975b1bed3d9dd26e201bf6b733fd9c916d7541afb2a26197fbde25608e813",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "acab751a63a84feee012a3cdf70b39f85191aa4e48fda201bd4a35700c3588c5",
-  "summary_md_sha256": "51f23d06c7da716b8f0e6113f4226d6053d71abb3bdfaf3b7f4215b7f1c4f479",
-  "approved_snapshot_sha256": "74fd9ab95fff8f655ed3de8cee5a25a3d5798617264d5609b8715a7444c4cb43",
-  "approved_rows": 6,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "b8ca892067f6b1e6667d9b173f8362c56ade5e37a9caf63d7c5fac8525e25c51",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "b3f1a92556dc8b3a860e2f254e4b06681e88b6fb0f8f992b960210b5601def4d",
+  "summary_md_sha256": "af761334e737f956171557f3a4a311facd679c2de75a83dcabca3fb33a97201a",
+  "approved_snapshot_sha256": "b5b7a9f39e6710381a64ef9f175c1dd0432a029059141f6906724d616045753b",
+  "approved_rows": 7,
   "approved_job_ids": [
-    "teaching-vacancies-school-administrator-9a743689-f06f-4d48-a1e9-e6d50eeadb67",
-    "teaching-vacancies-admin-and-attendance-officer-avanti-gardens-school",
-    "teaching-vacancies-sixth-form-administrator-role-part-time",
-    "teaching-vacancies-student-receptionist-orchard-school-bristol",
-    "teaching-vacancies-officer-administrator-ftc",
-    "teaching-vacancies-cover-administrator-wellsway-school"
+    "teaching-vacancies-administration-assistant-scitt",
+    "teaching-vacancies-administration-assistant-pastoral",
+    "teaching-vacancies-attendance-pastoral-team-administrator",
+    "teaching-vacancies-school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol",
+    "teaching-vacancies-send-administrator-250c2370-257c-44e4-a46b-416a6da254a6",
+    "teaching-vacancies-school-administrator-school-office-level-2-st-bonaventure-s-catholic-primary-school",
+    "teaching-vacancies-education-administrator"
   ]
 }

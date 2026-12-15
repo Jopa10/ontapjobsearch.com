@@ -1,21 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:11+00:00",
+  "generated_at": "2026-12-15T10:23:59+00:00",
   "source": "Teaching Vacancies",
   "region": "Hertfordshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "dc82dc1e6b585e14aae7f0aff13492ceaf44d97893587c9d6df29cda81e57774",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "826d9864016a7a781713aa17b3ae6984dbee724c089efd6a8a1d9c2316e44c05",
-  "summary_md_sha256": "17c8ed0e89ce7a668dbafffbddf1579e269a8176bbfbfb23b35836b0cb0f185d",
-  "approved_snapshot_sha256": "30fcf2fda77bbacb7435c5f5254569ca83df0556df722c3fa4e019f789276095",
-  "approved_rows": 4,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "a731273045071478872b8c82c834e32cdddd8d4ce6bfa3963fdcb5b2a6a7d9f5",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "a3038e37bffa868285e56099b9cdcea65c265b9ff95642c5250121c6508c8e7a",
+  "summary_md_sha256": "63c5ee46dbdf1dd82e95884a54533847e94f0a099326f19565791ef41647ae6b",
+  "approved_snapshot_sha256": "1bea3e9d54bc8ec2ccd3c0072a04fbc14d0827573a9dc83271506d751f0f3ff7",
+  "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-receptionist-admin-assistant-and-student-support-coordinator-a96d33a6-ddb8-4421-94e2-5ae16fc9de94",
-    "teaching-vacancies-attendance-officer-king-james-academy-royston-royston-hertfordshire",
-    "teaching-vacancies-sixth-form-learning-mentor-administrative-assistant",
-    "teaching-vacancies-attendance-officer-st-george-s-school-harpenden-hertfordshire"
+    "teaching-vacancies-academy-administrator-0edfde2b-7ea8-4c97-9259-5c24e711a39b",
+    "teaching-vacancies-admin-assistant-nicholas-breakspear-catholic-school-st-albans-hertfordshire",
+    "teaching-vacancies-careers-administrator-sir-john-lawes-school"
   ]
 }

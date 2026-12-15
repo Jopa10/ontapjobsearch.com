@@ -1,18 +1,16 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-11-04T19:27:55+00:00",
+  "generated_at": "2026-12-15T10:24:00+00:00",
   "source": "Teaching Vacancies",
   "region": "Merseyside - St Helens & Knowsley",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-11-04",
-  "review_fingerprint": "445b098c1cdae5824be3228d86c61b052614cc03499f7bbc5b9075ea990c3862",
-  "routing_manifest_sha256": "16f5b6b6283acae42b2657a9a626e61db54104671845d28b53a46f8a01a9ad72",
-  "review_csv_sha256": "39078eff684d1a08a81ae0eb8c40456ac36231ddeb4f37f0e7dec552ebf3ca88",
-  "summary_md_sha256": "0b7e9726ef1e5beb52af5adc22a07577ec7f135a8a270563a9b70a27b30c7343",
-  "approved_snapshot_sha256": "1caf974ccb4ea2e9809558a6e355774fa57c4a5b32f4ba0eb96e17d49eb1ca98",
-  "approved_rows": 1,
-  "approved_job_ids": [
-    "teaching-vacancies-sixth-form-admin-assistant-part-time-rainhill-high-school-prescot-merseyside"
-  ]
+  "review_date": "2026-12-15",
+  "review_fingerprint": "474e03242de32cca282ff6889c2d59c20861391f170aeee2cbf49b3fbc9cff23",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "46569d72b808f160005c428dbb41bc308d8b68b17a6214aa7622e7a35e91a322",
+  "summary_md_sha256": "85fde2ea3eb54c82ce9c4e8b7a170f50998c1580c5486c36a02e6085d0c7b3eb",
+  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "approved_rows": 0,
+  "approved_job_ids": []
 }

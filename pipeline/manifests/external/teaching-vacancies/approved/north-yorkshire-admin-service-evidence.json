@@ -1,16 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:16+00:00",
+  "generated_at": "2026-12-15T10:24:01+00:00",
   "source": "Teaching Vacancies",
   "region": "Yorkshire - North",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "1577d2a5f98880fd41161fc8bd8247f4d9a4497305931296ec36e9925bd6c581",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "2c65e9cfde14b59111ed806af675a096962aecf89f8605f9e414376add90fc05",
-  "summary_md_sha256": "648a30dd190d80d076ad2d66970b35eeccbbc9487cb68be3b797053849f7590b",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-15",
+  "review_fingerprint": "52049dbfef8fa9fa2285260dd50e1e3a530747d4a7de3bee4965a69d1f815038",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "c9e375db030acca13bb21f784ad9d5105ddc0126429fb74c5df38d9f0313ee3f",
+  "summary_md_sha256": "385f07a9df721fa2902aa0e2d7815887f759f0f038a43b9d2757435e5580b78e",
+  "approved_snapshot_sha256": "1b7879274a4e8e43ba156f372154c57a0d4abdadae0bf4e4807ac0e270fc949f",
+  "approved_rows": 3,
+  "approved_job_ids": [
+    "teaching-vacancies-receptionist-administrator-1da4461d-18d1-455d-a44a-b4ef88539c08",
+    "teaching-vacancies-pastoral-administrator-malton-school",
+    "teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3"
+  ]
 }

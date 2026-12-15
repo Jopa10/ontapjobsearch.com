@@ -1,18 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:13+00:00",
+  "generated_at": "2026-12-15T10:23:59+00:00",
   "source": "Teaching Vacancies",
   "region": "Merseyside - Liverpool",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "7707ab27b42cfbc73a6ce438671ea9a53cb847ee51062d8cfdfe406d93d3c7e9",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "52e118fd18a45abc37c44d2120192351e1732686b8f9b4e4132565d69fb8bfcd",
-  "summary_md_sha256": "e7924c6b0129b58f4b50f5c0fa8c5e985193ea177bb779744494c1feee6e9a0f",
-  "approved_snapshot_sha256": "395f995ea06a3f43b04764592e992535947e41c160d309feeacba17830abf226",
-  "approved_rows": 1,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "a23647416bfa84213e080d9b00224a330194b8849ee85fe0e859c4bb81877c41",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "f0b347e2890a20befbeaad11260a8daab84f1526594fd03e909b30576d089904",
+  "summary_md_sha256": "a0fea6058721ec2a9f773f8cef7b069d8fa1253bbda18f9491b8c00994b5749b",
+  "approved_snapshot_sha256": "e48e9ef8374f1a2ee2b4d8b57017452078723b60f45d2b486a20ee7743778f43",
+  "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-receptionist-administrator-deyes-high-school"
+    "teaching-vacancies-attendance-administrator-king-s-leadership-academy-liverpool-liverpool-merseyside",
+    "teaching-vacancies-attendance-officer-king-s-leadership-academy-liverpool"
   ]
 }

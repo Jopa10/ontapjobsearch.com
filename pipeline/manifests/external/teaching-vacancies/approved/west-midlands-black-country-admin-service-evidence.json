@@ -1,22 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:15+00:00",
+  "generated_at": "2026-12-15T10:24:01+00:00",
   "source": "Teaching Vacancies",
   "region": "West Midlands - Black Country",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "0bcb7e24543a49ebf483ca1475bfa09d10177b72cf5c837921ad98cb8aac6843",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "4bae955cb4523b49aabc711d241674bca9dc1b34abdb410385739ab3ab17bf17",
-  "summary_md_sha256": "e4835301d5ce67d5d4fd24b50946b406136b6d922a9ba80574a9ab18c065277d",
-  "approved_snapshot_sha256": "94433352c03f21447ab87b1859f79743a76cdd23991308118165b1064ed7edff",
-  "approved_rows": 5,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "0142f4dac207289ed595f16a39ec582bee74e6629349d992a8dd2d222244379c",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "6bb06347994ce93d11d98ce16fef7b14a6ab8a8bc22321b0cda0bbc9bf2e3ad5",
+  "summary_md_sha256": "91be1051616828f9e7d1ff44196fa780bb67a7b67a4624e8697a983ec2e9679f",
+  "approved_snapshot_sha256": "803d2470fa5db7d123e30c81786c52a06d47cc4648c3d2a89ed29a4a8a4089f2",
+  "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-receptionist-with-administration",
-    "teaching-vacancies-administration-assistant-rufford-primary-school",
-    "teaching-vacancies-administration-assistant-level-2-huntingtree-primary-school-halesowen-west-midlands",
-    "teaching-vacancies-finance-officer-windsor-academy-trust",
-    "teaching-vacancies-attendance-officer-and-administrator-woodside-primary-school-and-nursery"
+    "teaching-vacancies-academy-administrator-edgar-stammers-primary-academy",
+    "teaching-vacancies-administrative-assistant-maternity-cover-fallings-park-primary-school",
+    "teaching-vacancies-safeguarding-and-wellbeing-administrator"
   ]
 }

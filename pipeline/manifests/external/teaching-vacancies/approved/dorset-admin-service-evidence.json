@@ -1,19 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:10+00:00",
+  "generated_at": "2026-12-15T10:23:58+00:00",
   "source": "Teaching Vacancies",
   "region": "Dorset",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "8e2e0a5ba53dda93830c36560f0d933c62a507a8af878a585a36406bc54260fe",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "2ebca958593af5754cafba0f886c96abe99db6ae7b71dca3b315bfbbb4a8acb8",
-  "summary_md_sha256": "90888d018a6d4d5a00f6cb8a9d431ad50d9bb0e01280451bd0c67485a799e1eb",
-  "approved_snapshot_sha256": "fc9772e9853a9175554a351f706687fc29e708be8e087f501acc45f3f5f0ad2c",
+  "review_date": "2026-12-15",
+  "review_fingerprint": "5209be50dd2587f6490a707d32854a26814e536a5ee5f7a2aad356c77af90808",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "0c6435b33741fdf8cfbd2c7384b6479bdf4f36813819d7be52aca7f9c4c286cf",
+  "summary_md_sha256": "5c572bb3603996abfe2ea1914fef85d87860f6e695799333d7d5ef70c555e7e3",
+  "approved_snapshot_sha256": "78ba439be1c06d4f62920d0feacf838091b4195b87b82dc49780630b44f12995",
   "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-finance-assistant-bournemouth-school-bournemouth-dorset",
+    "teaching-vacancies-office-administrator-longspee-academy",
     "teaching-vacancies-261201b-administrator",
     "teaching-vacancies-administrator-castleman-learning-network"
   ]

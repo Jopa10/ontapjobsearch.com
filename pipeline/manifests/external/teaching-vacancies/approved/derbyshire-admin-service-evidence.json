@@ -1,16 +1,21 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:10+00:00",
+  "generated_at": "2026-12-15T10:23:58+00:00",
   "source": "Teaching Vacancies",
   "region": "Derbyshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "2dd457c1a11447f8ea6d116a85bda55b823b0d74364ea964db50d76c0b9c8320",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "80578f553c0126c05b8479fb101656adbf1fe88640ebd3a9c8efee3dfe7c19f5",
-  "summary_md_sha256": "f99e6105d53e33f5a5664c078dfb7ba4327622cb2c6bfa04812a193df9d7908f",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-15",
+  "review_fingerprint": "932d5ee89e5b6644160eb12f7ac22cb9bd4f0d1baf4ed3a7e539a186539e62ce",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "e67ec539acfa992b51382660ba125ed048e55e881949aa6a8b2487871b948840",
+  "summary_md_sha256": "9b5ad2972cd787132ff4379da99f41133cd66361cbe6535fa13f6107c049a59a",
+  "approved_snapshot_sha256": "33df723a2f7d989eb465932bc1c2e17b6aeed49283f58cf316510176cbfab8aa",
+  "approved_rows": 4,
+  "approved_job_ids": [
+    "teaching-vacancies-admin-assistant-student-services-reception-support-murray-park-community-school-derby-derbyshire",
+    "teaching-vacancies-attendance-and-admissions-officer-belper-school-and-sixth-form-centre",
+    "teaching-vacancies-student-receptionist-lees-brook-academy",
+    "teaching-vacancies-pa-to-the-headteacher-city-of-derby-academy"
+  ]
 }

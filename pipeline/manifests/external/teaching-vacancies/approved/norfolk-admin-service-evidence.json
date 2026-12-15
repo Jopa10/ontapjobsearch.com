@@ -1,16 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:13+00:00",
+  "generated_at": "2026-12-15T10:24:00+00:00",
   "source": "Teaching Vacancies",
   "region": "Norfolk",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "a89c2980560bff8e0477ae90d0a1ec25c5e60c138a85aaad647456e0370c1875",
-  "summary_md_sha256": "25f07560ddcd8d42f8f87b267b2712bc81209ca048804072dea52c799aeace9b",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-15",
+  "review_fingerprint": "778fc8587fccd343012368e6d752d4ff536e50ebcb81ef5bec58cacd1ae06904",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "8efb9c138b47240e169ed6523d8c297217be5e93aa51503ac8e4c8590e40d11d",
+  "summary_md_sha256": "eb8d10095d10b5d39bce125d3c8a9e2639e0d48c1610b2e29780a93d89d0cde9",
+  "approved_snapshot_sha256": "e34515d7fd4b6f51c0a72aa1c2b6aeb26b77a4dfa782d17afa379818c81e9d8b",
+  "approved_rows": 2,
+  "approved_job_ids": [
+    "teaching-vacancies-school-receptionist-clenchwarton-primary-school",
+    "teaching-vacancies-attendance-administrator-city-of-norwich-school-an-ormiston-academy"
+  ]
 }

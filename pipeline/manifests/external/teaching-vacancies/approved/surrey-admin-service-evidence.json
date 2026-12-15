@@ -1,19 +1,25 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:15+00:00",
+  "generated_at": "2026-12-15T10:24:01+00:00",
   "source": "Teaching Vacancies",
   "region": "Surrey",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "7953618e40fa46cc4d2986050dcb4d2a901860d826414d9664a311260d75618e",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "132955b5da487a70d83ed37ac0349694715a978bfdc36589e2776c80f9c4ff80",
-  "summary_md_sha256": "d76accc811d3dc875a092601f0cee69bdc0ae6485f4ae545c3616c20a9a41b90",
-  "approved_snapshot_sha256": "895e4908727011215bdd1ece6acfb797cfe6021351eb3836cb6cb6d0082a2797",
-  "approved_rows": 2,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "1d663ae3c6abecc65df31549031629150423f7f7849551adb19f35058e3ded9b",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "534b9cee13dda0662789a1a38893392b486ae7f773f5e5b0e08c99e890c66266",
+  "summary_md_sha256": "c282b2d617c6d85a934390032f459c6db65ddb04d4843d30ad1b53d054580011",
+  "approved_snapshot_sha256": "e1bcd01ddbaf8da9b328560cb254fd87fd0bd160ecb12b7db1801d4c59436017",
+  "approved_rows": 8,
   "approved_job_ids": [
-    "teaching-vacancies-office-admin-assistant-kingfield-primary-school",
-    "teaching-vacancies-admin-assistant-barnsbury-primary-school-and-nursery"
+    "teaching-vacancies-receptionist-office-administrator-bramley-cofe-infant-school-and-nursery-guildford-surrey",
+    "teaching-vacancies-admin-assistant-fernhurst-primary-school",
+    "teaching-vacancies-people-administrator-46cc97d5-2dfc-4cf8-80d0-e1acebfe7304",
+    "teaching-vacancies-sen-administrator-0871bbd1-3a74-4a0f-9351-7608ada7c634",
+    "teaching-vacancies-admin-assistant-barnsbury-primary-school-and-nursery-woking-surrey",
+    "teaching-vacancies-administration-assistant-ravenscote-junior-school",
+    "teaching-vacancies-attendance-officer-weydon-school",
+    "teaching-vacancies-office-assistant-c0875b19-d88a-4546-8e57-9d5f0f8f5214"
   ]
 }

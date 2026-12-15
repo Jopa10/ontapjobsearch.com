@@ -1,21 +1,22 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:12+00:00",
+  "generated_at": "2026-12-15T10:23:59+00:00",
   "source": "Teaching Vacancies",
   "region": "Lincolnshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "8dc7b673f4b969a54403e845e32b7b177121d842d196539945501b9ebd22c232",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "449de9cf22b959437880a52018c6f8de1ac0456147d12ac00b11bf792598371c",
-  "summary_md_sha256": "8db1719925d21f1ec23749fefda106c18f5da6437b4dbb4c9575cd96fecf211c",
-  "approved_snapshot_sha256": "052f0569687ed9decf67eb60b5c1a334251d11afeb5801df85b3bc6a2367c6e5",
-  "approved_rows": 4,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "42cbaf0d626d865faaca6e2f00d74e562cca7520bb0610f47143d0e87131759e",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "17767956f1f3c4da3ffc26ad3f085410b13183612a949aa725f599f9d05ba1e9",
+  "summary_md_sha256": "8bfac5a36df7526d9e2e69270089796c34427c15237fefe294b94023df9ecbff",
+  "approved_snapshot_sha256": "dfc9c14c7328a8677ae5bb8c27d94dc1c2d074bd5fae03ec3f162ead8d86fc7c",
+  "approved_rows": 5,
   "approved_job_ids": [
-    "teaching-vacancies-receptionist-welcome-ambassador",
-    "teaching-vacancies-finance-assistant-outwood-academy-brumby-scunthorpe-north-lincolnshire",
-    "teaching-vacancies-administrator-the-pinchbeck-east-church-of-england-primary-academy",
-    "teaching-vacancies-academy-administrator-626e151c-54bb-4c21-b73f-2575dcabbe05"
+    "teaching-vacancies-inclusion-administrator-st-peter-and-st-paul-catholic-voluntary-academy",
+    "teaching-vacancies-academy-administrator-626e151c-54bb-4c21-b73f-2575dcabbe05",
+    "teaching-vacancies-administrative-assistant-st-bede-s-catholic-voluntary-academy",
+    "teaching-vacancies-student-receptionist-8044",
+    "teaching-vacancies-recruitment-hr-administrator"
   ]
 }
