@@ -103,6 +103,42 @@ def test_field_audit_blocks_in_scope_blank_salary():
         validate_core_fields([vacancy])
 
 
+def test_excluded_manager_without_salary_does_not_block_review():
+    from external_sources.teaching_vacancies_etl import process as audited_process
+
+    manager = Vacancy(
+        source_job_id="excluded-office-manager",
+        title="PA to Principal / Office Manager",
+        employer="Example Academy",
+        location="Leeds, West Yorkshire, LS1 1AA",
+    )
+    admin = Vacancy(
+        source_job_id="valid-admin",
+        title="Receptionist",
+        employer="Another Academy",
+        location="Leeds, West Yorkshire, LS1 1AA",
+        salary_text="£25,000",
+    )
+    rows = audited_process([manager, admin], [])
+    assert len(rows) == 2
+    assert manager.geography_status == "IN_SCOPE"
+    assert manager.classification == "HARD_PASS"
+    assert final_decision_for(manager, empty_manual_decisions()) == "HARD_PASS"
+    assert manager.salary_text == ""
+    assert admin.classification == "HC"
+
+
+def test_missing_salary_on_potentially_selectable_row_still_blocks():
+    vacancy = Vacancy(
+        source_job_id="missing-pay-review",
+        title="Finance Assistant",
+        geography_status="IN_SCOPE",
+        classification="POSS",
+    )
+    with pytest.raises(ValueError, match="field audit failed"):
+        validate_core_fields([vacancy])
+
+
 def test_geography_and_classification():
     vacancy = Vacancy(
         title="Administrative Assistant",
