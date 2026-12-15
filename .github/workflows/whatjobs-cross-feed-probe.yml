@@ -1,11 +1,10 @@
-name: WhatJobs isolated cross-feed overlap probe
+name: WhatJobs isolated published-inventory overlap probe
 on:
   push:
     branches: ['test/whatjobs-feed-probe-20261215']
     paths: ['.github/workflows/whatjobs-cross-feed-probe.yml']
 permissions:
   contents: read
-  id-token: write
 jobs:
   selection-probe:
     if: github.ref == 'refs/heads/test/whatjobs-feed-probe-20261215'
@@ -22,20 +21,16 @@ jobs:
           python-version: '3.12'
       - name: Install selector dependencies
         run: python -m pip install pandas openpyxl
-      - name: Configure read-only access to the exact JobG8 archive
-        uses: aws-actions/configure-aws-credentials@v6
+      - name: Check out Tuesday's verified production source (read-only)
+        uses: actions/checkout@v4
         with:
-          role-to-assume: arn:aws:iam::179402568934:role/OntapJobG8ArchiveGitHubRole
-          aws-region: eu-west-2
-          role-duration-seconds: 3600
-          inline-session-policy: '{"Version":"2012-10-17","Statement":[{"Effect":"Allow","Action":"s3:GetObject","Resource":"arn:aws:s3:::ontap-jobg8-archive-179402568934-eu-west-2-an/jobg8/raw/2026-12-15.zip"}]}'
-      - name: Retrieve exact archived JobG8 feed
-        shell: bash
-        run: |
-          set -euo pipefail
-          aws s3api get-object --bucket ontap-jobg8-archive-179402568934-eu-west-2-an --key jobg8/raw/2026-12-15.zip "$RUNNER_TEMP/jobg8-overlap.zip" >/dev/null
-          test -s "$RUNNER_TEMP/jobg8-overlap.zip"
-          echo 'JobG8 archive for 2026-12-15 retrieved (read-only)'
+          ref: d82e61720b6f178af6ad8e7c7db9e3996a6ef2cd
+          path: published-reference
+          persist-credentials: false
+          sparse-checkout: |
+            app
+            pipeline/scripts/live_job_source_counter.py
+          sparse-checkout-cone-mode: false
       - name: Adapt and assess in memory (aggregate only)
         working-directory: pipeline
         env:
@@ -131,34 +126,38 @@ jobs:
                   return set(zip(tokens,tokens[1:],tokens[2:]))
               def overlap(a,b):
                   return len(a&b)/len(a|b) if a and b else 0
-              archive=Path(os.environ['RUNNER_TEMP'])/'jobg8-overlap.zip'
+              from scripts.live_job_source_counter import _iter_job_rows, canonical_source
+              from scripts.live_job_source_counter import collect_live_inventory
+              from scripts.live_job_source_counter import _row_is_live
+              app=Path.cwd().parent/'published-reference'/'app'
+              if not app.is_dir(): raise RuntimeError('published snapshot missing')
+              as_of=dt.date(2026,12,15)
+              inventory=collect_live_inventory(app,as_of=as_of)
+              canonical_count=sum(j.source=='JobG8' for j in inventory.jobs)
               fp_index=set(); blocks=collections.defaultdict(list); title_loc=collections.defaultdict(list)
-              raw_count=0
-              with zipfile.ZipFile(archive) as z:
-                  names=[name for name in z.namelist() if Path(name).name.lower()=='jobs.xml']
-                  if len(names)!=1: raise RuntimeError('unexpected archive schema')
-                  with z.open(names[0]) as stream:
-                      stack=[]
-                      for event,node in ET.iterparse(stream,events=('start','end')):
-                          if event=='start': stack.append(node); continue
-                          if tag(node.tag)=='job':
-                              direct={tag(c.tag):txt(c) for c in node}
-                              title=direct.get('position',''); employer=direct.get('advertisername','')
-                              locs={direct.get('area',''),direct.get('location','')}-{''}
-                              raw=direct.get('description',''); desc=clean(raw)
-                              raw_count+=1
-                              fp_index.update(keys(title,locs,raw)); fp_index.update(keys(title,locs,desc))
-                              t=n(title); emp=company(employer)
-                              if t and locs and desc:
-                                  item=(emp,shingles(desc))
-                                  for loc in {n(l) for l in locs if n(l)}:
-                                      title_loc[(t,loc)].append(item)
-                                      if emp: blocks[(t,loc,emp)].append(item)
-                              if len(stack)>1: stack[-2].remove(node)
-                              node.clear()
-                          stack.pop()
-              if not 5000<=raw_count<=60000: raise RuntimeError('unexpected JobG8 archive count')
-              print('JOBG8_ARCHIVE_DATE 2026-12-15 rows',raw_count,flush=True)
+              raw_ids=set(); raw_count=0; usable=0; seen_variants=set()
+              for _, row in _iter_job_rows(app):
+                  if canonical_source(row.get('source'))!='JobG8' or not _row_is_live(row,as_of=as_of): continue
+                  raw_count+=1
+                  raw_ids.add(str(row.get('job_id') or ''))
+                  title=str(row.get('title') or '')
+                  employer=str(row.get('advertiser_name') or row.get('company') or '')
+                  locs={str(row.get(k) or '') for k in ('area','location','town')}-{''}
+                  raw=str(row.get('full_description') or row.get('description') or '')
+                  desc=clean(raw)
+                  variant=(title,employer,tuple(sorted(locs)),raw)
+                  if variant in seen_variants: continue
+                  seen_variants.add(variant)
+                  fp_index.update(keys(title,locs,raw)); fp_index.update(keys(title,locs,desc))
+                  t=n(title); emp=company(employer)
+                  if t and locs and desc:
+                      usable+=1
+                      item=(emp,shingles(desc))
+                      for loc in {n(l) for l in locs if n(l)}:
+                          title_loc[(t,loc)].append(item)
+                          if emp: blocks[(t,loc,emp)].append(item)
+              if not raw_count or not canonical_count or not usable: raise RuntimeError('empty published JobG8 reference')
+              print('JOBG8_PUBLISHED_REFERENCE 2026-12-15 SHA d82e61720b6f178af6ad8e7c7db9e3996a6ef2cd canonical count via file collector',canonical_count,'distinct source IDs',len(raw_ids),'JSON placements',raw_count,'usable distinct variants',usable,'owner verified overview count 3311',flush=True)
               union=set().union(*all_ids.values()); live_union=set().union(*live_sets.values())
               candidates=(union-holds)&fresh
               statuses={}
@@ -187,7 +186,7 @@ jobs:
                   subset=members&candidates
                   counts=collections.Counter(statuses[j] for j in subset)
                   print('CROSS_FEED',family,'candidates',len(subset),dict(counts),flush=True)
-              print('OVERLAP_LIMITATIONS Exact title and location blocks; no exhaustive fuzzy title or employer-alias search. No-match is provisional, not proof of a unique vacancy. Raw archive includes rejected and unpublished JobG8 records.',flush=True)
+              print('OVERLAP_LIMITATIONS Exact title and location blocks; no exhaustive fuzzy title or employer-alias search. No-match is provisional, not proof of a unique vacancy. Published inventory only: excludes rejected/unpublished raw JobG8 records. Snapshot may differ from canonical deployed count; both counts reported.',flush=True)
           def main():
               url=os.environ.get('WHATJOBS_FEED_URL','').strip()
               if not url.startswith('https://feeds.whatjobs.com/'): raise RuntimeError('feed configuration')
