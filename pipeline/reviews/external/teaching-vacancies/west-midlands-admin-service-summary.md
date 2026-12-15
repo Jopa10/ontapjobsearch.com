@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands
 
-review_date: 2026-12-13
-review_fingerprint: 622fbd91d7a2500b8df388bfb67e3376667257df803fd2649b1acd3c92bc41f5
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 4748b9f60f414a78b91719600c0bf71dc617ec385b7b8495a1e6bf02aed67667
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: West Midlands
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 2
+- Records: 2
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 1
@@ -34,21 +34,6 @@ factual_fingerprint: ad967318c13344db435674f9178f9414ad4c976957b457d83d07e2b8f40
 source: Teaching Vacancies
 source_job_id: office-administrator-and-attendance-officer
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-and-attendance-officer
----
-
----
-action: 
-SELECTED | West Midlands | Burntwood, West Midlands, WS7 2DB | £34,811.00 - £39,481.00 Annually (FTE) Actual Salary : Grade 8 (22-27) £30,299 - £34,284 per annum | PA to Headteacher
-employer: Chase Terrace Academy
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Clear admin/service title: pa to
-jobg8_check: NO_MATCH
-slice_status: UNREGISTERED
-migration_status: 
-factual_fingerprint: ea37a2a91cb5c3dc4cad695312f9d8c8202c56348ac059c6caef595212ac536d
-source: Teaching Vacancies
-source_job_id: pa-to-headteacher-chase-terrace-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-headteacher-chase-terrace-academy
 ---
 
 ## POSS — choose SELECT or EXCLUDE

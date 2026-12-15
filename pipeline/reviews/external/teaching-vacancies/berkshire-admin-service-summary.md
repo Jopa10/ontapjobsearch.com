@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-12-13
-review_fingerprint: 6f4924e8005a3968d0aef62dce828b7da75d6e71f45423bb9123b142d2820af5
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: bc790368afbbec7c7e3370fca37967b71acd741810edceac5727014d8c18b5f0
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 18
-- Selected: 6
+- Selected: 7
 - POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 6
 
 ## SELECTED
 
@@ -64,6 +64,21 @@ factual_fingerprint: a775bcffed75f9a6290089d5dee919c3693761eb9946cc0b220d3e10cbb
 source: Teaching Vacancies
 source_job_id: office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca
+---
+
+---
+action: 
+SELECTED | Berkshire | Bracknell, South East, RG45 7HD | £26,367.00 - £27,600.00 Annually (FTE) Actual annual salary £19,583.33- £20499.10 | Receptionist/ Administrator
+employer: Wildmoor Heath School
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 8ef8c29a1ca426dc2fbfadb820ae7e0dbea0d408d9a58a61a8989236ab1ae34f
+source: Teaching Vacancies
+source_job_id: receptionist-administrator-6acae9c8-db0c-481d-9ed1-974b4b74f0b6
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-6acae9c8-db0c-481d-9ed1-974b4b74f0b6
 ---
 
 ---
@@ -199,7 +214,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration
 - [Finance Director](https://teaching-vacancies.service.gov.uk/jobs/finance-director-the-westgate-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-earley-st-peter-s-church-of-england-primary-school) — Excluded senior/management title.
 - [People Business Partner](https://teaching-vacancies.service.gov.uk/jobs/people-business-partner-4c405b0b-7721-4bf0-aa4e-ef9bb41f9139) — Insufficient admin/service evidence.
-- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-eden-girls-school-slough-slough-berkshire) — Excluded senior/management title.
 - [School Development Officer](https://teaching-vacancies.service.gov.uk/jobs/school-development-officer) — Salary over £50k.
 
 ## Safety boundary

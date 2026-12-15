@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 41
+- Effective included jobs: 25
 - Threshold currently met: yes
 
 ## How to review
@@ -15,24 +15,24 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 41
-- automatic review: 8
+- automatic include: 25
+- automatic review: 0
 - automatic exclude: 0
-- effective include: 41
-- effective review: 8
+- effective include: 25
+- effective review: 0
 - effective exclude: 0
 
-## INCLUDE (41)
+## INCLUDE (25)
 
 ---
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
+title: Attendance Administrator
+company: King's Leadership Academy, Liverpool
 location: Liverpool
-source: JobG8
-job_id: jobg8-2575698
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-administrator-king-s-leadership-academy-liverpool-liverpool-merseyside
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -40,35 +40,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Assistant
-company: Michael Page Finance - Agency - Permanent
+title: Attendance Officer
+company: King's Leadership Academy, Liverpool
 location: Liverpool
-source: JobG8
-job_id: jobg8-2579159
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Spotlightjobs - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2521094
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Assistant
-company: Resourcery Group - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2568385
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-king-s-leadership-academy-liverpool
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -148,18 +124,6 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Advisor - Working from Home
-company: Adecco - Agency - Temporary
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225843152
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Document Controller
 company: CSS - Agency - Permanent
 location: Liverpool
@@ -172,59 +136,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Executive Assistant
-company: Adecco - Agency - Temporary
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225925921
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Financial Services Administrator
 company: Search Consultancy Ltd - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225920832
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Housing Disrepair Fee Earner / Paralegal
-company: Standard 8 - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2624840
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Housing Disrepair Paralegal
-company: Time Recruitment - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2625888
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: HR Administrator
-company: Adecco - Agency - Contract
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225877517
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -256,47 +172,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: International eCommerce & Marketing Executive
-company: The Language Business - Language Recruitment Specialists - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2579134
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Junior Accounts Assistant
-company: Spotlightjobs - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2637438
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Marketing Manager
 company: Construction Resources - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225896512
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Operations Administrator
-company: Stafforce Ports - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225843535
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -376,78 +256,6 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Project Administrator - Onboarding
-company: Michael Page - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225902810
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Project Administrator - Onboarding
-company: Page Group - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2619301
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Project Assistant
-company: Riverside Group - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2609600
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger
-company: Adecco - Agency - Temporary
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225881909
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase ledger clerk
-company: Adele Carr Recruitment Limited - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2608465
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger Clerk
-company: Michael Page - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225886915
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Receptionist / Admin
 company: WESTMINSTER MEDICAL CENTRE
 location: Liverpool, L4 3TT
@@ -460,11 +268,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Sales Ledger
-company: Reed - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2625011
+title: Receptionist and Administrator
+company: GP Practice Riverside
+location: Liverpool, L8 6QP, Liverpool, L7 6HD
+source: NHS Jobs
+job_id: nhs-5790008
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -516,102 +324,6 @@ job_id: jobg8-23643_225905807
 reason: Approved conservative Liverpool launch catchment.
 ---
 
-## REVIEW (8)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable
-company: Adele Carr Recruitment Limited - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2572063
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Clerk
-company: NC Associates - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2570082
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Brand & Marketing Manager
-company: Zachary Daniels - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2624940
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Corporate Paralegal
-company: Morgan Spencer - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2533491
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Corporate Paralegal (Liverpool)
-company: Larbey Evans - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2507463
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Housing Disrepair Paralegal
-company: G2 Legal Limited - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2607804
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: paralegal
-company: Kingsgate Recruitment Ltd - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2616086
-reason: Broad county location; review before Liverpool inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Michael Page Finance - Agency - Permanent
-location: Merseyside
-source: JobG8
-job_id: jobg8-2629001
-reason: Broad county location; review before Liverpool inclusion.
----
+## REVIEW (0)
 
 ## EXCLUDE (0)

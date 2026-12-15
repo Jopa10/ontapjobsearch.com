@@ -4,7 +4,7 @@
 - Live route: `/portsmouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 18
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 178
+- automatic include: 16
+- automatic review: 137
 - automatic exclude: 0
-- effective include: 18
-- effective review: 178
+- effective include: 16
+- effective review: 137
 - effective exclude: 0
 
-## INCLUDE (18)
+## INCLUDE (16)
 
 ---
 action: 
@@ -40,11 +40,11 @@ reason: Exact approved Portsmouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Assistant
-company: CMA Recruitment Group - Agency - Permanent
+title: Administrative Assistant
+company: The Flying Bull Academy
 location: Portsmouth
-source: JobG8
-job_id: jobg8-2620641
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-the-flying-bull-academy
 reason: Exact approved Portsmouth workplace.
 ---
 
@@ -69,18 +69,6 @@ company: Dynamite Recruitment - Agency - Temporary
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225863590
-reason: Exact approved Portsmouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Bookkeeper
-company: CMA Recruitment Group - Agency - Permanent
-location: Portsmouth
-source: JobG8
-job_id: jobg8-2607918
 reason: Exact approved Portsmouth workplace.
 ---
 
@@ -160,18 +148,6 @@ reason: Exact approved Portsmouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Experienced Bookkeeper
-company: Morris Crocker - Agency - Permanent
-location: Portsmouth
-source: JobG8
-job_id: jobg8-2515433
-reason: Exact approved Portsmouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Facilities Executive Front of house (Part-Time)
 company: Dynamite Recruitment - Agency - Permanent
 location: Portsmouth
@@ -236,11 +212,11 @@ title: Vehicle Support Coordinator
 company: Lloyd Recruitment - Epsom - Agency - Permanent
 location: Portsmouth
 source: JobG8
-job_id: jobg8-23643_225856938
+job_id: jobg8-23643_225932341
 reason: Exact approved Portsmouth workplace.
 ---
 
-## REVIEW (178)
+## REVIEW (137)
 
 ---
 action: 
@@ -259,34 +235,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2631935
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
 company: Odin Careers Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225842869
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2619996
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -335,18 +287,6 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Fareham
 source: JobG8
 job_id: jobg8-23643_225878507
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Agincare Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108403752
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -426,6 +366,18 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Administrative Assistant
+company: Farnborough Grange Nursery & Infant Community School
+location: Farnborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-farnborough-grange-nursery-infant-community-school
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator
 company: Boden Group - Agency - Contract
 location: Hampshire
@@ -455,6 +407,18 @@ company: Fawkes & Reece London - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225927797
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Inclusion
+location: Aldershot, GU11 3HU
+source: NHS Jobs
+job_id: nhs-5787196
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -534,35 +498,23 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Attendance Officer
+company: Weston Park Primary School
+location: Southampton
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-weston-park-primary-school
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: AV Account Manager
 company: Northamber PLC - Agency - Permanent
 location: Basingstoke
 source: JobG8
 job_id: jobg8-23643_224173384
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2505512
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2571402
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -594,23 +546,11 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper
-company: Reed - Agency - Permanent
+title: Brand Manager
+company: The Work Shop Resourcing Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2615148
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Reed - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2619981
+job_id: jobg8-23643_225855164
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -630,35 +570,23 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Business Support Coordinator
-company: Adecco - Agency - Permanent
-location: Fareham
-source: JobG8
-job_id: jobg8-23643_225850260
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Client Bookkeeper
-company: Accountability Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2573801
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Client Experience Coordinator
 company: Tate - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225897904
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Communications Manager
+company: Proclinical - Agency - Contract
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225934828
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -703,18 +631,6 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Chalk Hill Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2532534
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -727,46 +643,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2571744
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: Tech Connect Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225845612
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2430604
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Wade Macdonald - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2570088
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -906,18 +786,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Representative
-company: Everywhen, part of the Ardonagh Group - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2516382
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Success Account Manager
 company: Workshop Recruitment - Agency - Permanent
 location: Alton
@@ -1006,7 +874,7 @@ title: Document Controller
 company: Wild Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-23643_225929047
+job_id: jobg8-23643_225934637
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1050,30 +918,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: Reed - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2615203
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Administrator
-company: Reed - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2618818
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Administrator- Sage 200
 company: Office Angels - Agency - Temporary
 location: Andover
@@ -1098,47 +942,11 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Finance and Purchasing Assistant
-company: Howett Thorpe - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2626266
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Assistant
 company: Howett Thorpe - Agency - Contract
 location: Basingstoke
 source: JobG8
 job_id: jobg8-23643_225887339
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Howett Thorpe - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2611430
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Financial Services Administrator
-company: Premier Jobs UK Limited - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2461915
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1170,18 +978,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Global Amazon PPC Executive
-company: Michael Page Marketing - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2623433
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: HR Administrator
 company: Reality HR - Agency - Permanent
 location: Hampshire
@@ -1199,6 +995,18 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225899152
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Co-Ordinator
+company: Huntress - Bracknell - Agency - Permanent
+location: Aldershot
+source: JobG8
+job_id: jobg8-23643_225932122
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1242,18 +1050,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Internal Sales - Renewable Energy
-company: ARM - Agency - Permanent
-location: Fareham
-source: JobG8
-job_id: jobg8-23643_225836889
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Internal Sales Coordinator
 company: Macfarlane Packaging - Company - Permanent
 location: Fareham
@@ -1267,10 +1063,10 @@ action:
 decision: review
 automatic_decision: review
 title: Internal Sales Executive
-company: The Work Shop - Agency - Permanent
-location: Eastleigh
+company: Faith Recruitment - Agency - Permanent
+location: Aldershot
 source: JobG8
-job_id: jobg8-2430919
+job_id: jobg8-23643_225932678
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1302,18 +1098,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Legal Assistant - Wills Trust & Probate Team
-company: 360 Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2507697
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal PA
 company: Elite-HR - Agency - Permanent
 location: Hampshire
@@ -1326,35 +1110,11 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Legal Secretary (Residential Conveyancing)
-company: SJC Partners - Agency - Permanent
+title: Marketing & Communications Manager
+company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2589460
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Secretary or Paralegal - Agricultural, Commercial & Residential Property
-company: 360 Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2592432
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator
-company: 1to1 Group Limited - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2587901
+job_id: jobg8-23643_225933775
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1367,18 +1127,6 @@ company: Tate - Agency - Temporary
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225915740
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator
-company: Tate Winchester - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2626301
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1403,18 +1151,6 @@ company: 100 Percent - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225856136
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive - Brand Services and Demand Generation
-company: 100% IT Recruitment Ltd - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2592474
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1458,18 +1194,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Mortgage Administrator
-company: LJ Recruitment - Agency - Permanent
-location: Gosport
-source: JobG8
-job_id: jobg8-2580990
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Network Scheduler
 company: Eaton - Agency - Permanent
 location: Hampshire
@@ -1495,18 +1219,6 @@ action:
 decision: review
 automatic_decision: review
 title: Operations Coordinator
-company: Adecco - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225897542
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Coordinator
 company: Personnel Selection - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -1523,18 +1235,6 @@ company: Wild Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225925661
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: paralegal
-company: Kingsgate Recruitment Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2616036
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1602,18 +1302,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: Portfolio Payroll - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2630353
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
@@ -1639,46 +1327,10 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2570821
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2573280
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Temporary
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225869915
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2580093
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1699,34 +1351,10 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Executive
-company: 1to1 Group Limited - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2607608
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Executive
 company: 1to1 Group Limited - Agency - Temporary
 location: Basingstoke
 source: JobG8
 job_id: jobg8-108452533
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Specialist
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2577657
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1819,22 +1447,10 @@ action:
 decision: review
 automatic_decision: review
 title: Purchase Ledger
-company: CMA Recruitment Group - Agency - Permanent
-location: Fareham
+company: CMA Recruitment Group - Agency - Temporary
+location: Winchester
 source: JobG8
-job_id: jobg8-2611095
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2619900
+job_id: jobg8-23643_225838415
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1844,9 +1460,9 @@ decision: review
 automatic_decision: review
 title: Purchase Ledger
 company: CMA Recruitment Group - Agency - Temporary
-location: Winchester
+location: Fareham
 source: JobG8
-job_id: jobg8-23643_225838415
+job_id: jobg8-23643_225924824
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1866,59 +1482,11 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger 3 month Temporary Potential for Perm
-company: Office Angels - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2538175
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Administrator
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2620165
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225903223
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2626187
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Michael Page Finance - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2634119
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -1939,18 +1507,6 @@ action:
 decision: review
 automatic_decision: review
 title: Purchase Ledger Clerk
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2592876
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
 company: Venture Recruitment Partners - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -1962,11 +1518,11 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Purchasing Assistant / Purchasing Administrator
-company: Smartsearch Recruitment - Agency - Contract
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225846375
+title: Receptionist
+company: Robert May's School
+location: Hook
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-robert-may-s-school
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -2034,18 +1590,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Sales Coordinator
-company: Adecco - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225928518
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Executive
 company: Collide Joinery Recruitment - Agency - Permanent
 location: Colden Common
@@ -2063,18 +1607,6 @@ company: Office Angels - Agency - Permanent
 location: Basingstoke
 source: JobG8
 job_id: jobg8-23643_225859852
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Executive x 2
-company: Office Angels - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2538203
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -2118,11 +1650,11 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: School First Aider / Administration Assistant
-company: AWD online - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2609794
+title: SEND Administrator
+company: Brockenhurst College
+location: Brockenhurst
+source: Teaching Vacancies
+job_id: teaching-vacancies-send-administrator-brockenhurst-college
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -2130,11 +1662,11 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: SEO & PPC Manager
-company: TALENT SEARCH LIMITED - Agency - Permanent
+title: Senior HR Assistant
+company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2609872
+job_id: jobg8-23643_225933754
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -2178,30 +1710,6 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Service Advisor
-company: The Solution Auto - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2629637
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor - Ford Basingstoke
-company: Group 1 Automotive - Company - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2616613
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Service Coordinator/Administrator
 company: Workshop Recruitment - Agency - Permanent
 location: Hampshire
@@ -2231,18 +1739,6 @@ company: Tate - Agency - Temporary
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225912795
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Team Administrator
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Southampton, SO16 4XE
-source: NHS Jobs
-job_id: nhs-5774202
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -2315,18 +1811,6 @@ company: Cowell Recruitment - Agency - Permanent
 location: Fareham
 source: JobG8
 job_id: jobg8-23643_225892521
-reason: No exact Portsmouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Training Coordinator
-company: Dynamite Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225887727
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 

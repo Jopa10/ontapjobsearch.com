@@ -1,19 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:10+00:00",
+  "generated_at": "2026-12-15T10:23:58+00:00",
   "source": "Teaching Vacancies",
   "region": "Gloucestershire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "1b338686bbdac09be6337b178700e1d0df21a10181149e31e58a19c2adf6f38a",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "5c23c9b6a489ae068675f89108a8431a7a6874bcff9ece0cc8ed06ae7efeb587",
-  "summary_md_sha256": "4a7f108161c8b24dd6958de0ff07b43039a4a1f7347c01c62af7c40b9d79b82b",
-  "approved_snapshot_sha256": "efc6790e1da2836b76aec078cd6e785d1158cee3ba9067bb07ebdc525375bf17",
-  "approved_rows": 2,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "6656dfe3c08fc47ea3a6c9c23518bcadc6ab5d4342e236e69bdf72407dfd2cfe",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "dd9ed26cb8deff004fb1e0b3b8b1584c0956679482ee6fc8daadc0b6cf57e90f",
+  "summary_md_sha256": "1894a1228a8389fc05183c4844338206a412262e27ca8419df61135228e458cf",
+  "approved_snapshot_sha256": "aa21840fcd2ebfec222da9fb54c29e62dcc45afbe1ab2131f4e7949feb7ac5f6",
+  "approved_rows": 1,
   "approved_job_ids": [
-    "teaching-vacancies-hr-admin-assistant-waterwells-primary-academy",
-    "teaching-vacancies-b045-onboarding-administrator"
+    "teaching-vacancies-data-exams-officer-sgs-forest-high-school"
   ]
 }

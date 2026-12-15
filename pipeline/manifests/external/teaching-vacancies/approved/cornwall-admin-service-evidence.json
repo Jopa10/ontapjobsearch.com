@@ -1,18 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:09+00:00",
+  "generated_at": "2026-12-15T10:23:57+00:00",
   "source": "Teaching Vacancies",
   "region": "Cornwall",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "e455e19d29f2150c0f00788ef5bdc672808452cfd8a51c231fd688de11f223bd",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "e31d0c2b26b7f625940c179c8fb7f39d3bb07de3ab37b14b325e5534e670748a",
-  "summary_md_sha256": "8319804b9c7eca65aafce2b2f6985f97d6abb0d5f7077e17c7f0c6e754f56e6d",
-  "approved_snapshot_sha256": "e39d05c22ea7a53ab22c2fe82fb141d9601d841db4926dde2402ded6ec15ba08",
-  "approved_rows": 2,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "df63f65612666a158a980c0fd8f62dc01c4a542a0d5689f9d776cea48e7a713e",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "829a550aa7846420c78bbfe5418a399173eba54717cb9d3503a575dcb7f94667",
+  "summary_md_sha256": "bb3b002eaeb890d9f32777a694402603287400c0ca5de6fce634a4d02b58e1f2",
+  "approved_snapshot_sha256": "32060133d564aa62b17505535342114b6c3487a1deba5680ed4fafda6f441c89",
+  "approved_rows": 4,
   "approved_job_ids": [
+    "teaching-vacancies-business-administrator-apprentice-newquay-tretherras",
+    "teaching-vacancies-administration-assistant-north-cornwall-alternative-provision-academy",
     "teaching-vacancies-trust-administrator-special-partnership-trust",
     "teaching-vacancies-trust-governance-administrator-special-partnership-trust-truro-not-recorded"
   ]

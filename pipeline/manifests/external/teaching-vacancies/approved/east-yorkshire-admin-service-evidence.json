@@ -1,18 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:16+00:00",
+  "generated_at": "2026-12-15T10:24:01+00:00",
   "source": "Teaching Vacancies",
   "region": "Yorkshire - East",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "412d84dc890777f9ecd9230ebbb65711ab2f05e9a437be212bed706d038759ec",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "79e29b51980ff5eb820173041215f01f2833df23c85e72268ee446fa9992caec",
-  "summary_md_sha256": "34fa6e3902a8291d139152a66ab53f5fee6d504621ce9c50174b98c3cddd516e",
-  "approved_snapshot_sha256": "5ed030e77d84ffa525e1cf0fe2a7a0b458998c048beb7315dc56845ecb3049df",
-  "approved_rows": 1,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "cf498f091fa22c38c6cc8a3d3ea8440cf17d150097a1d8ee7729891fe73d7f1a",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "2ea1df44493a0497e9c7c236f3bd1da4e5c68c7b030884ebbb2f0b9d9bc075e9",
+  "summary_md_sha256": "3b23092c65f7003ceff56cf78f778df9be93f1cbc0cd86c1fbd3ef1b082c15c6",
+  "approved_snapshot_sha256": "1d95387de3b8d04287a10a142de9717dfcd9c9acb2afea425f9f5fee90db5ba4",
+  "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-receptionist-administrator-msa"
+    "teaching-vacancies-school-administrator-st-james-church-of-england-academy-hull",
+    "teaching-vacancies-exams-officer-holderness-academy-hull"
   ]
 }

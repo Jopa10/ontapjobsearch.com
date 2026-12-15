@@ -1,20 +1,21 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:15+00:00",
+  "generated_at": "2026-12-15T10:24:01+00:00",
   "source": "Teaching Vacancies",
   "region": "West Midlands - Coventry & Warwickshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "dd3a567513858d4423097a0d8a5bc99cad0159a33fac7a025f6594af317dd9a6",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "cb0ea2d865b28ca0983031daca1cef5ba91ccc1b2c0e06746bc91dec3e53e789",
-  "summary_md_sha256": "d3c11a6ff077f5838011ff49be212cb3cb0a0b79a607e71666522b3451104345",
-  "approved_snapshot_sha256": "5456a8daaa02a9e07ed84b347e3d42c1c05df5cf3ee29921a935574a5e6b1b5b",
-  "approved_rows": 3,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "5684bd9d43b660f11e32a89c4edef12e2ccdb1b4cc75caed6e50c64ccc3d4645",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "6d2c7ab5289e4b8a1b44370c80db2d0aebee888d74ac9f1b842c76d3a77a12a8",
+  "summary_md_sha256": "64cfa27402f30242ec846e1eb722ae049dad216ebd1ec47fe24bd6df74817fd8",
+  "approved_snapshot_sha256": "9ab4052913d3c021bcbe63db677f6efebb9a3d8c8e84563df2d5b4f86f1b256a",
+  "approved_rows": 4,
   "approved_job_ids": [
-    "teaching-vacancies-administration-assistant-etone-college-nuneaton-warwickshire",
-    "teaching-vacancies-receptionist-henry-hinde-school",
-    "teaching-vacancies-admin-assistant-woodside-cofe-primary-school"
+    "teaching-vacancies-admin-assistant-woodside-cofe-primary-school",
+    "teaching-vacancies-administration-assistant-st-john-fisher-catholic-primary-school",
+    "teaching-vacancies-attendance-officer-shipston-high-school-shipston-on-stour-warwickshire",
+    "teaching-vacancies-receptionist-administrator-seva-school"
   ]
 }

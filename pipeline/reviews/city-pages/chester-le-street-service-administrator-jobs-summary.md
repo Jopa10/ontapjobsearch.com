@@ -16,27 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 118
+- automatic review: 79
 - automatic exclude: 0
 - effective include: 0
-- effective review: 118
+- effective review: 79
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (118)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Administration Assistant - Own Book Lending
-company: Anglo Scottish Asset Finance - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2631698
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
+## REVIEW (79)
 
 ---
 action: 
@@ -59,66 +47,6 @@ company: Paul Card Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225908468
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Si Recruitment - Agency - Permanent
-location: North Shields
-source: JobG8
-job_id: jobg8-2616763
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable
-company: Nigel Wright Group - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2610053
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2619720
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: RW TALENT SOLUTIONS LTD - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2589943
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Si Recruitment - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2359477
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -223,18 +151,6 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: Adecco - Agency - Contract
-location: Blyth
-source: JobG8
-job_id: jobg8-23643_225911316
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
 company: Interaction Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
@@ -259,10 +175,10 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: MTrec Recruitment - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2629056
+company: New College Durham
+location: Durham
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrator-new-college-durham
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -318,107 +234,11 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Assistant Finance Business Partner
-company: Nigel Wright Group - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2624599
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Audit & Accounts Assistant
-company: Reed - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-2518804
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: B2B SALES LEAD GENERATOR
 company: Independent Utility Advice - Agency - Permanent
 location: Newcastle Upon Tyne
 source: JobG8
 job_id: jobg8-23643_225708082
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Amble Marina Limited - Agency - Permanent
-location: Northumberland
-source: JobG8
-job_id: jobg8-2625487
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Cameron James - Agency - Permanent
-location: Darlington
-source: JobG8
-job_id: jobg8-2546617
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Reed - Agency - Permanent
-location: Darlington
-source: JobG8
-job_id: jobg8-2608223
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: RW TALENT SOLUTIONS LTD - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2567787
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Si Recruitment - Agency - Permanent
-location: Cramlington
-source: JobG8
-job_id: jobg8-2610724
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Si Recruitment - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2610758
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -474,6 +294,18 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
+title: Care Coordinator
+company: Gillespie Recruitment Ltd - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-23643_225932749
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Care Home Administrator
 company: Gillespie Recruitment Ltd - Agency - Permanent
 location: Washington
@@ -498,35 +330,11 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Client Administrator - Financial Services
-company: Reed - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2502755
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Conveyancing Assistant
 company: Adkins & Cheurfi Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225867693
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Control
-company: Nigel Wright Group - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2503898
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -547,10 +355,10 @@ action:
 decision: review
 automatic_decision: review
 title: Customer Service Advisor
-company: Focus Resourcing - Agency - Permanent
+company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
 location: Newcastle
 source: JobG8
-job_id: jobg8-23643_225904130
+job_id: jobg8-23643_225934313
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -558,11 +366,11 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Advisor - Working from Home
-company: Adecco - Agency - Temporary
-location: Tyne And Wear
+title: Customer Service Advisor
+company: Focus Resourcing - Agency - Permanent
+location: Newcastle
 source: JobG8
-job_id: jobg8-23643_225843269
+job_id: jobg8-23643_225904130
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -583,10 +391,10 @@ action:
 decision: review
 automatic_decision: review
 title: Customer Service Representative
-company: MTrec Recruitment - Agency - Permanent
-location: Wallsend
+company: Randstad Technologies Recruitment - Agency - Contract
+location: Newcastle Upon Tyne
 source: JobG8
-job_id: jobg8-2502673
+job_id: jobg8-23643_225932125
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -606,47 +414,11 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Digital Designer
-company: Nigel Wright Group - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2610876
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Digital Marketing Officer
 company: SRG - Agency - Contract
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225867486
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital Marketing Officer
-company: SRG - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2570474
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital PR Consultant
-company: BMC Recruitment Group - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2592469
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -714,18 +486,6 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Engineering Administrator
-company: MTrec Recruitment - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2610726
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Enrichment Coordinator
 company: Education Matters Group - Agency - Permanent
 location: Northumberland
@@ -762,11 +522,11 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: Robert Walters - Agency - Permanent
-location: Tyne And Wear
+title: Finance Assistant
+company: Bernicia - Agency - Permanent
+location: Ashington
 source: JobG8
-job_id: jobg8-2609562
+job_id: jobg8-23643_225859244
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -775,10 +535,34 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
-company: Bernicia - Agency - Permanent
-location: Ashington
+company: Penn Gregory Recruitment Ltd - Agency - Permanent
+location: County Durham
 source: JobG8
-job_id: jobg8-23643_225859244
+job_id: jobg8-23643_225932513
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Coordinator
+company: Hays Accounts and Finance - Agency - Contract
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225932314
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Officer
+company: Parkdean Resorts - Company - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-29110_22163
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -798,23 +582,11 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Financial Services Administrator
-company: Reed - Agency - Permanent
-location: Durham
+title: Helpdesk Administrator
+company: Branta Consulting Limited - Agency - Permanent
+location: Newcastle Upon Tyne
 source: JobG8
-job_id: jobg8-2577013
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Graduate Paralegal - Housing Disrepair
-company: Standard 8 - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2613049
+job_id: jobg8-23643_225932892
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -858,47 +630,11 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Executive
-company: Kevin Edward Consultancy - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2630345
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: Reed - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2618427
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager
-company: Ascent Resourcing Limited - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2569056
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Manager
-company: MTrec Recruitment - Agency - Permanent
+company: MTrec Ltd Technical - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2612124
+job_id: jobg8-23643_225925462
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -918,47 +654,23 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
+title: Medical Receptionist
+company: Grangewood Surgery
+location: Houghton le Spring, DH4 4RB
+source: NHS Jobs
+job_id: nhs-5789921
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Mercedes-Benz Accounts Assistant
 company: Sytner - Company - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225916886
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Mercedes-Benz Accounts Assistant
-company: Sytner Group - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2629954
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: paralegal
-company: Kingsgate Recruitment Ltd - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2616090
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Paralegal
-company: Nigel Wright Group - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2622236
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -979,46 +691,10 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
-company: Portfolio Payroll - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-2616602
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Newcastle
 source: JobG8
 job_id: jobg8-23643_225911072
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Clerk
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2618236
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Executive
-company: Achieve Professionals - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2618232
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -1050,18 +726,6 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Executive
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2631297
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll Officer
 company: Transaction Recruitment - Agency - Permanent
 location: County Durham
@@ -1074,47 +738,11 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: PPC & SEO Account Executive Permanent - North Tyneside
-company: Office Angels - Agency - Permanent
-location: Newcastle Upon Tyne
-source: JobG8
-job_id: jobg8-2616770
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: PPC Manager
 company: Jackson Hogg Ltd - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225907089
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: PPC Manager
-company: Ronald James - Agency - Permanent
-location: County Down
-source: JobG8
-job_id: jobg8-2620578
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: PR & Communications Specialist
-company: BMC Recruitment Group - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2616694
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -1147,30 +775,6 @@ action:
 decision: review
 automatic_decision: review
 title: Procurement Coordinator
-company: AMS CWS - Agency - Temporary
-location: Newcastle Upon Tyne
-source: JobG8
-job_id: jobg8-108437312
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Procurement Coordinator
-company: Arup - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2629651
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Procurement Coordinator
 company: Arup CWS - Agency - Temporary
 location: Newcastle Upon Tyne
 source: JobG8
@@ -1194,35 +798,11 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Assistant
-company: Si Recruitment - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2543825
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: RW TALENT SOLUTIONS LTD - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2593529
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Recruitment Resourcer
 company: Daniel Owen Ltd - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-23643_225911223
+job_id: jobg8-23643_225932938
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -1242,11 +822,11 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Residential Conveyancing Paralegal
-company: eNL Legal Recruitment - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2539591
+title: Safeguarding Support Administrator
+company: Caedmon Community Primary School
+location: Gateshead
+source: Teaching Vacancies
+job_id: teaching-vacancies-safeguarding-support-administrator
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -1283,18 +863,6 @@ company: Macfarlane Packaging - Company - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225879908
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Scheduler/ Planner
-company: Adecco - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-23643_225916983
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -1339,18 +907,6 @@ action:
 decision: review
 automatic_decision: review
 title: Strategic Planner
-company: BMC Recruitment Group - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-2594144
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Strategic Planner
 company: BMC Recruitment Group Ltd - Agency - Permanent
 location: Newcastle
 source: JobG8
@@ -1387,34 +943,10 @@ action:
 decision: review
 automatic_decision: review
 title: Temporary Marketing Assistant - Newcastle City Centre
-company: Office Angels - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2573404
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Marketing Assistant - Newcastle City Centre
 company: Office Angels - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225869962
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Marketing Communications Executive - North Tyneside
-company: Office Angels - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2587360
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 

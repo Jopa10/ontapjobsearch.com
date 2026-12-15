@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - North
 
-review_date: 2026-12-13
-review_fingerprint: 86be5396af3ca3f865bd1b48e0dcfbfb0f51c79a4fce2d5a30076d4c34e196c7
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 52049dbfef8fa9fa2285260dd50e1e3a530747d4a7de3bee4965a69d1f815038
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Yorkshire - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 2
+- Records: 8
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 5
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Yorkshire - North | Malton, Yorkshire and the Humber, YO17 7NH | £25,949—£26,847 per annum FTE | Pastoral Administrator
+employer: Malton School
+closing_date: 2027-01-07T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 8802a7fb110db7b7dca01424aaaaeface8dd2915c445801c2f78f8bbdc300d98
+source: Teaching Vacancies
+source_job_id: pastoral-administrator-malton-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-administrator-malton-school
+---
 
 ---
 action: 
@@ -61,8 +76,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ## HARD_PASS
 
+- [Business Support](https://teaching-vacancies.service.gov.uk/jobs/business-support-springwater-academy) — Insufficient admin/service evidence.
 - [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-all-saints-church-of-england-school) — Insufficient admin/service evidence.
-- [Governance Assistant](https://teaching-vacancies.service.gov.uk/jobs/governance-assistant-ebor-academy-trust) — Insufficient admin/service evidence.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-73a5f63c-7ed6-4ba0-b757-bba84afb460e) — Excluded senior/management title.
 - [Trust Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-finance-manager-pathfinder-multi-academy-trust-york-not-recorded) — Excluded senior/management title.
 - [Trust Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/trust-payroll-officer-pathfinder-multi-academy-trust) — Insufficient admin/service evidence.

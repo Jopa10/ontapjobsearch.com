@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - Warrington & Halton
 
-review_date: 2026-12-13
-review_fingerprint: bccadd166c95d87d88caff92e3d4135b62dabc359a170594bdaec95b3c7a9459
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 97a5059523aa0a60407dc42c8e2a7c44e00666130a5eaebc42b03e8a802e4000
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Cheshire - Warrington & Halton
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
+- Records: 5
 - Selected: 0
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
@@ -42,17 +42,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-recept
 
 ---
 action: 
-POSS | Cheshire - Warrington & Halton | Warrington, North West, WA2 0LN | £18,435.00 - £18,728.00 Annually (Actual) | Adnministrative Support Officer (General Admin Role)
+POSS | Cheshire - Warrington & Halton | Warrington, North West, WA2 0LN | £18,435.00 - £18,728.00 Annually (Actual) | Administrative Support Officer (General Admin Role)
 employer: Padgate Academy
 closing_date: 2027-01-07T12:00:00+00:00
 reason: Administrative duties evidenced in description
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 40e4bf7820697efc84e39ab40de0ef155bff02e30ac39cc3aceb300fa7a399df
+factual_fingerprint: bfea8a947f6329a528b26fbc320b0ac7d7aec9be6eacb05cfd69938227a68bb7
 source: Teaching Vacancies
-source_job_id: adnministrative-support-officer-general-admin-role
-source_url: https://teaching-vacancies.service.gov.uk/jobs/adnministrative-support-officer-general-admin-role
+source_job_id: administrative-support-officer-general-admin-role
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-support-officer-general-admin-role
 ---
 
 ## EXCLUDED BY REVIEW
@@ -62,7 +62,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/adnministrative-suppo
 ## HARD_PASS
 
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-the-great-schools-trust-warrington-not-recorded) — Excluded senior/management title.
-- [EHCP Caseworker (S300)](https://teaching-vacancies.service.gov.uk/jobs/ehcp-caseworker-s300) — Insufficient admin/service evidence.
 - [Governance and Compliance Officer](https://teaching-vacancies.service.gov.uk/jobs/governance-and-compliance-officer-the-great-schools-trust) — Insufficient admin/service evidence.
 - [Trust Governance Clerk](https://teaching-vacancies.service.gov.uk/jobs/trust-governance-clerk) — No usable numeric salary.
 

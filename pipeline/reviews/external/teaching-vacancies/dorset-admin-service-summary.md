@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-13
-review_fingerprint: 940c98a4c2206ce074f2eafc25ad2c187e56a2cb163013064420b9823cc169a2
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 5209be50dd2587f6490a707d32854a26814e536a5ee5f7a2aad356c77af90808
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
+- Records: 9
 - Selected: 4
-- POSS awaiting decision: 1
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 5
 
 ## SELECTED
 
@@ -83,20 +83,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Dorset | Bournemouth, South West, BH8 9PY | £23,479 to £24,621 (actual salary for 37 hours/week) (FTE £26,847 to £28,153) £13,326 to £13,974 (actual salary for 21 hours/week) (FTE £26,847 to £28,153) | Finance Assistant
-employer: Bournemouth School
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a91e755ccb2413ad4de4e56932e3bcb567cc2e9a4ee9c5d99459cd85fd3d7db8
-source: Teaching Vacancies
-source_job_id: finance-assistant-bournemouth-school-bournemouth-dorset
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-bournemouth-school-bournemouth-dorset
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -109,7 +96,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-bou
 - [Business Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-the-bishop-of-winchester-academy) — No usable numeric salary.
 - [Executive Business Manager](https://teaching-vacancies.service.gov.uk/jobs/executive-business-manager-manorside-academy) — Excluded senior/management title.
 - [Finance and HR Administrator](https://teaching-vacancies.service.gov.uk/jobs/finance-and-hr-administrator-archbishop-wake-church-of-england-primary-school) — No usable numeric salary.
-- [Finance, HR & Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-operations-manager) — Excluded senior/management title.
 
 ## Safety boundary
 

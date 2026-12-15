@@ -4,7 +4,7 @@
 - Live route: `/southampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 129
-- automatic exclude: 53
-- effective include: 14
-- effective review: 129
-- effective exclude: 53
+- automatic include: 11
+- automatic review: 94
+- automatic exclude: 48
+- effective include: 11
+- effective review: 94
+- effective exclude: 48
 
-## INCLUDE (14)
+## INCLUDE (11)
 
 ---
 action: 
@@ -64,11 +64,11 @@ reason: Approved Southampton catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Representative
-company: Everywhen, part of the Ardonagh Group - Agency - Permanent
+title: Attendance Officer
+company: Weston Park Primary School
 location: Southampton
-source: JobG8
-job_id: jobg8-2516382
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-weston-park-primary-school
 reason: Approved Southampton catchment.
 ---
 
@@ -81,18 +81,6 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225899152
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2580093
 reason: Approved Southampton catchment.
 ---
 
@@ -148,30 +136,6 @@ reason: Approved Southampton catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Purchase Ledger Clerk
-company: Michael Page Finance - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2634119
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Team Administrator
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Southampton, SO16 4XE
-source: NHS Jobs
-job_id: nhs-5774202
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Temporary Receptionist
 company: CCA Recruitment Group - Agency - Temporary
 location: Southampton
@@ -192,7 +156,7 @@ job_id: nhs-5774199
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (129)
+## REVIEW (94)
 
 ---
 action: 
@@ -211,34 +175,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2631935
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
 company: Odin Careers Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225842869
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2619996
 reason: Broad location; review before city inclusion.
 ---
 
@@ -263,18 +203,6 @@ company: Michael Page - Agency - Temporary
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225912835
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Agincare Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108403752
 reason: Broad location; review before city inclusion.
 ---
 
@@ -379,30 +307,6 @@ action:
 decision: review
 automatic_decision: review
 title: Bookkeeper
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2505512
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2571402
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
 company: CMA Recruitment Group - Agency - Temporary
 location: Hampshire
 source: JobG8
@@ -426,23 +330,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper
-company: Reed - Agency - Permanent
+title: Brand Manager
+company: The Work Shop Resourcing Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2615148
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Reed - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2619981
+job_id: jobg8-23643_225855164
 reason: Broad location; review before city inclusion.
 ---
 
@@ -462,11 +354,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Client Bookkeeper
-company: Accountability Recruitment - Agency - Permanent
+title: Client Experience Coordinator
+company: Tate - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2573801
+job_id: jobg8-23643_225897904
 reason: Broad location; review before city inclusion.
 ---
 
@@ -474,11 +366,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Client Experience Coordinator
-company: Tate - Agency - Permanent
+title: Communications Manager
+company: Proclinical - Agency - Contract
 location: Hampshire
 source: JobG8
-job_id: jobg8-23643_225897904
+job_id: jobg8-23643_225934828
 reason: Broad location; review before city inclusion.
 ---
 
@@ -499,18 +391,6 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Chalk Hill Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2532534
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -523,46 +403,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2571744
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: Tech Connect Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225845612
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2430604
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Wade Macdonald - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2570088
 reason: Broad location; review before city inclusion.
 ---
 
@@ -754,7 +598,7 @@ title: Document Controller
 company: Wild Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-23643_225929047
+job_id: jobg8-23643_225934637
 reason: Broad location; review before city inclusion.
 ---
 
@@ -798,59 +642,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: Reed - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2615203
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Administrator
-company: Reed - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2618818
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance and Purchasing Assistant
 company: Howett Thorpe - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225906423
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance and Purchasing Assistant
-company: Howett Thorpe - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2626266
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Financial Services Administrator
-company: Premier Jobs UK Limited - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2461915
 reason: Broad location; review before city inclusion.
 ---
 
@@ -864,18 +660,6 @@ location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225926232
 reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Global Amazon PPC Executive
-company: Michael Page Marketing - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2623433
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -942,18 +726,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Legal Assistant - Wills Trust & Probate Team
-company: 360 Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2507697
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal PA
 company: Elite-HR - Agency - Permanent
 location: Hampshire
@@ -966,35 +738,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Legal Secretary (Residential Conveyancing)
-company: SJC Partners - Agency - Permanent
+title: Marketing & Communications Manager
+company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2589460
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Secretary or Paralegal - Agricultural, Commercial & Residential Property
-company: 360 Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2592432
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator
-company: 1to1 Group Limited - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2587901
+job_id: jobg8-23643_225933775
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1007,18 +755,6 @@ company: Tate - Agency - Temporary
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225915740
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator
-company: Tate Winchester - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2626301
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1074,18 +810,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Mortgage Administrator
-company: LJ Recruitment - Agency - Permanent
-location: Gosport
-source: JobG8
-job_id: jobg8-2580990
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Network Scheduler
 company: Eaton - Agency - Permanent
 location: Hampshire
@@ -1111,18 +835,6 @@ action:
 decision: review
 automatic_decision: review
 title: Operations Coordinator
-company: Adecco - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225897542
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Coordinator
 company: Personnel Selection - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -1139,18 +851,6 @@ company: Wild Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225925661
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: paralegal
-company: Kingsgate Recruitment Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2616036
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1218,18 +918,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: Portfolio Payroll - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2630353
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
@@ -1255,30 +943,6 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2570821
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2573280
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Temporary
 location: Hampshire
 source: JobG8
@@ -1295,18 +959,6 @@ company: Workshop Recruitment - Agency - Contract
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225885937
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Specialist
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2577657
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1338,59 +990,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2619900
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger 3 month Temporary Potential for Perm
-company: Office Angels - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2538175
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Administrator
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2620165
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225903223
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2626187
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1411,18 +1015,6 @@ action:
 decision: review
 automatic_decision: review
 title: Purchase Ledger Clerk
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2592876
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
 company: Venture Recruitment Partners - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -1434,12 +1026,12 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Purchasing Assistant / Purchasing Administrator
-company: Smartsearch Recruitment - Agency - Contract
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225846375
-reason: Broad location; review before city inclusion.
+title: Receptionist
+company: Robert May's School
+location: Hook
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-robert-may-s-school
+reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ---
@@ -1494,18 +1086,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Sales Coordinator
-company: Adecco - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225928518
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Executive
 company: Collide Joinery Recruitment - Agency - Permanent
 location: Colden Common
@@ -1542,23 +1122,23 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: School First Aider / Administration Assistant
-company: AWD online - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2609794
-reason: Broad location; review before city inclusion.
+title: SEND Administrator
+company: Brockenhurst College
+location: Brockenhurst
+source: Teaching Vacancies
+job_id: teaching-vacancies-send-administrator-brockenhurst-college
+reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: SEO & PPC Manager
-company: TALENT SEARCH LIMITED - Agency - Permanent
+title: Senior HR Assistant
+company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2609872
+job_id: jobg8-23643_225933754
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1595,30 +1175,6 @@ company: Silcom Recruitment Limited - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225869473
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: The Solution Auto - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2629637
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor - Ford Basingstoke
-company: Group 1 Automotive - Company - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2616613
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1698,18 +1254,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Training Coordinator
-company: Dynamite Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225887727
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Ward Clerk
 company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
 location: Havant, PO9 2JJ
@@ -1742,7 +1286,7 @@ job_id: jobg8-23643_225900062
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (53)
+## EXCLUDE (48)
 
 ---
 action: 
@@ -1753,18 +1297,6 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225916069
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Portsmouth
-source: JobG8
-job_id: jobg8-2620641
 reason: Separate employment market.
 ---
 
@@ -1820,6 +1352,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Administrative Assistant
+company: Farnborough Grange Nursery & Infant Community School
+location: Farnborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-farnborough-grange-nursery-infant-community-school
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrative Assistant
+company: The Flying Bull Academy
+location: Portsmouth
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-the-flying-bull-academy
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Administrator
 company: Amour Recruitment - Agency - Permanent
 location: Portsmouth
@@ -1857,6 +1413,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Administrator
+company: Inclusion
+location: Aldershot, GU11 3HU
+source: NHS Jobs
+job_id: nhs-5787196
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
 company: Mulberry Recruitment - Agency - Permanent
 location: Farnborough
 source: JobG8
@@ -1873,18 +1441,6 @@ company: Northamber PLC - Agency - Permanent
 location: Basingstoke
 source: JobG8
 job_id: jobg8-23643_224173384
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Bookkeeper
-company: CMA Recruitment Group - Agency - Permanent
-location: Portsmouth
-source: JobG8
-job_id: jobg8-2607918
 reason: Separate employment market.
 ---
 
@@ -1921,18 +1477,6 @@ company: SLR Recruitment - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225915222
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Business Support Coordinator
-company: Adecco - Agency - Permanent
-location: Fareham
-source: JobG8
-job_id: jobg8-23643_225850260
 reason: Separate employment market.
 ---
 
@@ -2036,18 +1580,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Experienced Bookkeeper
-company: Morris Crocker - Agency - Permanent
-location: Portsmouth
-source: JobG8
-job_id: jobg8-2515433
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Facilities Executive Front of house (Part-Time)
 company: Dynamite Recruitment - Agency - Permanent
 location: Portsmouth
@@ -2096,18 +1628,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Finance Assistant
-company: Howett Thorpe - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2611430
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Freight Coordinator
 company: WR Logistics - Agency - Permanent
 location: Eastleigh
@@ -2120,11 +1640,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Internal Sales - Renewable Energy
-company: ARM - Agency - Permanent
-location: Fareham
+title: HR Co-Ordinator
+company: Huntress - Bracknell - Agency - Permanent
+location: Aldershot
 source: JobG8
-job_id: jobg8-23643_225836889
+job_id: jobg8-23643_225932122
 reason: Separate employment market.
 ---
 
@@ -2145,10 +1665,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Internal Sales Executive
-company: The Work Shop - Agency - Permanent
-location: Eastleigh
+company: Faith Recruitment - Agency - Permanent
+location: Aldershot
 source: JobG8
-job_id: jobg8-2430919
+job_id: jobg8-23643_225932678
 reason: Separate employment market.
 ---
 
@@ -2180,18 +1700,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Marketing Executive - Brand Services and Demand Generation
-company: 100% IT Recruitment Ltd - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2592474
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Operations Co-ordinator
 company: Amour Recruitment - Agency - Permanent
 location: Portsmouth
@@ -2209,18 +1717,6 @@ company: Dynamite Recruitment - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225865997
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Executive
-company: 1to1 Group Limited - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2607608
 reason: Separate employment market.
 ---
 
@@ -2277,10 +1773,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Purchase Ledger
-company: CMA Recruitment Group - Agency - Permanent
-location: Fareham
+company: CMA Recruitment Group - Agency - Temporary
+location: Winchester
 source: JobG8
-job_id: jobg8-2611095
+job_id: jobg8-23643_225838415
 reason: Separate employment market.
 ---
 
@@ -2290,9 +1786,9 @@ decision: exclude
 automatic_decision: exclude
 title: Purchase Ledger
 company: CMA Recruitment Group - Agency - Temporary
-location: Winchester
+location: Fareham
 source: JobG8
-job_id: jobg8-23643_225838415
+job_id: jobg8-23643_225924824
 reason: Separate employment market.
 ---
 
@@ -2317,18 +1813,6 @@ company: Office Angels - Agency - Permanent
 location: Basingstoke
 source: JobG8
 job_id: jobg8-23643_225859852
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Executive x 2
-company: Office Angels - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2538203
 reason: Separate employment market.
 ---
 
@@ -2376,6 +1860,6 @@ title: Vehicle Support Coordinator
 company: Lloyd Recruitment - Epsom - Agency - Permanent
 location: Portsmouth
 source: JobG8
-job_id: jobg8-23643_225856938
+job_id: jobg8-23643_225932341
 reason: Separate employment market.
 ---

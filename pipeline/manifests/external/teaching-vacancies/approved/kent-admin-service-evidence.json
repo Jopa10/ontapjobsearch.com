@@ -1,18 +1,21 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:12+00:00",
+  "generated_at": "2026-12-15T10:23:59+00:00",
   "source": "Teaching Vacancies",
   "region": "Kent",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "89ad61cecc98e8fa77f2ef83a376eb4afc05231ee7e75ba10384033a2e663315",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "13523da50f3e7ef10886d80646a4742635c55f87d269abf21e9a91081726892a",
-  "summary_md_sha256": "cd22c2926a867ea74dcebad49e6d91bebbb38755d57f2cb5d23a0eb4744a8afc",
-  "approved_snapshot_sha256": "56dc1c78dcff379ed97c4eabeba7fb034b8baeb6252ff23918036b8fd5dc7ed0",
-  "approved_rows": 1,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "1fc4a0a87ab3f00de68d6dc85a9199ae67e863bad70142c0f0b7f28053494440",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "0f565bacaac9f958f6b28b1326ab4dc9afe85c01b84ccc5c27a5d350be8743d4",
+  "summary_md_sha256": "2c36e7f3a7a697a801bbd7bb02a756dd48d4a7414cbe0c08e64e15f0a0e46b93",
+  "approved_snapshot_sha256": "3a129925da6217637d57c9e734eb38a0f1441b057fff81c822a3a3fad0ccfb97",
+  "approved_rows": 4,
   "approved_job_ids": [
-    "teaching-vacancies-reprographics-and-admin-assistant-st-john-fisher-catholic-comprehensive-school"
+    "teaching-vacancies-finance-officer-the-norton-knatchbull-school-ashford-kent",
+    "teaching-vacancies-receptionist-and-administrative-assistant-new-horizons-children-s-academy",
+    "teaching-vacancies-attendance-officer-vulnerable-groups",
+    "teaching-vacancies-receptionist-maritime-academy-rochester-kent"
   ]
 }

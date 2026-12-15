@@ -1,20 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:16+00:00",
+  "generated_at": "2026-12-15T10:24:01+00:00",
   "source": "Teaching Vacancies",
   "region": "Worcestershire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "e69fe6abeabd0c7f5a5fb25c41cdd353e7f41c9fb5c4e31459ddd680340895ae",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "7a9f931cdebd0642d18907bf43180f977d9330cc99da04c650a4279579168249",
-  "summary_md_sha256": "be88ddee072270b462537c531404d8334c98069559669c776a687007edcdc43d",
-  "approved_snapshot_sha256": "00782b554a0c8c46ce824967c6abe69788d635b75d1c07c1f32f54ebeeb49629",
-  "approved_rows": 3,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "f4e6e0464b6eb8585b743695232474f5e39f4049e25c7bafbe2415a62e402ac3",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "5cebc60292b46395c6a60c7a6d2f438195ce3996bb34a686ab461d335c2a2afc",
+  "summary_md_sha256": "efb90dd30bc975719bcbfa693740cc5d54b5598464adc634f048935edc4a1298",
+  "approved_snapshot_sha256": "a7164c54d9665fe137b1d940df7c1978ddf202c1bfc75226f3f2976a6640dd9f",
+  "approved_rows": 1,
   "approved_job_ids": [
-    "teaching-vacancies-receptionist-the-aspire-academy",
-    "teaching-vacancies-admin-finance-assistant-st-barnabas-cofe-primary-drakes-broughton",
-    "teaching-vacancies-office-administrator-st-peter-s-catholic-first-school"
+    "teaching-vacancies-academy-administrator-tenbury-high-ormiston-academy"
   ]
 }

@@ -1,20 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:14+00:00",
+  "generated_at": "2026-12-15T10:24:00+00:00",
   "source": "Teaching Vacancies",
   "region": "Oxfordshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "b541972c8194e6f50fb04e29d5fd3aa5d9a25c1bb8e0106a1b0cedd26bb2860d",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "6da45dcf7daac744c702e9f5b91f7287ef376a2c12a55351b64a6f581d2fd6b8",
-  "summary_md_sha256": "e4ca2c4cb5a87d9e4b51a8482e69ac282e22375e82fe74c1a95befc7b1918760",
-  "approved_snapshot_sha256": "be2c6542d7a3e9adc9599e6dc39cb098a03cb172cb65e22cb2d2b69856821b4c",
-  "approved_rows": 3,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "7e661735c9879456028b5ba997db70552f046b30384bddda6da979c693d2fc73",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "f71711b8fa3e72c3deb8362a8d2dc376dfe0cdf5548990195bac9db2098a4bf5",
+  "summary_md_sha256": "18538f8797ec0018e080ac328f7f60379073f26d3226fcc383fae8eff8abfec4",
+  "approved_snapshot_sha256": "aca8d572b6debb6ea64cda6514e5cfc8bada7c00c024d717a7b77d84fed20372",
+  "approved_rows": 6,
   "approved_job_ids": [
-    "teaching-vacancies-administrator-and-receptionist-didcot-girls-school",
-    "teaching-vacancies-attendance-administrator-larkmead-school",
-    "teaching-vacancies-school-office-administrator-blewbury-church-of-england-primary-school"
+    "teaching-vacancies-school-office-receptionist-administrative-assistant-lord-williams-s-school-thame-oxfordshire",
+    "teaching-vacancies-cover-and-general-administrator-bartholomew-school",
+    "teaching-vacancies-part-time-receptionist-bartholomew-school",
+    "teaching-vacancies-inclusion-administrator-819c3c60-8927-40f6-9f71-2ca0025c149c",
+    "teaching-vacancies-safeguarding-administrator-maternity-cover",
+    "teaching-vacancies-receptionist-administrator-the-oxford-academy"
   ]
 }

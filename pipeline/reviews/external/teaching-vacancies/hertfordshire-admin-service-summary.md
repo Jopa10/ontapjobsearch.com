@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-12-13
-review_fingerprint: 3548a6d09ea5dbc60401b393ee1a602e154cabfe3ffba4882df0f78e24f635a8
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: a731273045071478872b8c82c834e32cdddd8d4ce6bfa3963fdcb5b2a6a7d9f5
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
+- Records: 9
 - Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -53,17 +53,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-nicho
 
 ---
 action: 
-SELECTED | Hertfordshire | Harpenden, East of England, AL5 4TD | £23,607.00 - £24,724.00 Annually (Actual) H4 Grade plus fringe | Attendance Officer
-employer: St George's School
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Clear admin/service title: attendance officer
+SELECTED | Hertfordshire | Harpenden, East of England, AL5 4QP | £9,425.00 Annually (Actual) H3 + fringe pro rata | Careers Administrator
+employer: Sir John Lawes School
+closing_date: 2027-01-08T09:00:00+00:00
+reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 67b36a6d23e81c296026da9f36c95584e0af539b63e25bb77543897209dcaba8
+factual_fingerprint: 4e35a540a28b5b2c3f0d6d6bb7dc52896bbd23f9ae5cf827bb5e06dffa4c5987
 source: Teaching Vacancies
-source_job_id: attendance-officer-st-george-s-school-harpenden-hertfordshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-st-george-s-school-harpenden-hertfordshire
+source_job_id: careers-administrator-sir-john-lawes-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/careers-administrator-sir-john-lawes-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -89,6 +89,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-reprog
 
 ## HARD_PASS
 
+- [Attendance Administrator](https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-barnwell-school-stevenage-hertfordshire) — No usable numeric salary.
 - [Finance and Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-and-operations-manager-saint-joan-of-arc-catholic-school) — Excluded senior/management title.
 - [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-679d091b-6408-471f-9d5c-33bae5bf3974) — No usable numeric salary.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-b7fde43d-c4a1-46ad-9550-4d309b038219) — Excluded senior/management title.

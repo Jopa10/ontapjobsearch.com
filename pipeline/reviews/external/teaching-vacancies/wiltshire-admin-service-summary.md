@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-13
-review_fingerprint: ff34ebd7a8d8037319f05fde100d0e49eb01fa6d893d4ede0c1dec57613bcf57
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 48d086a0b99356929454ddc9ca9800a316319b31e6933f86ea5bfe76d7d31ef3
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 4
+- Records: 8
+- Selected: 3
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 2
 
 ## SELECTED
 
@@ -49,21 +49,6 @@ factual_fingerprint: a8e0a0a49f9c23b7c92b99e8abe532409a75d6a40e865f353941ef406ef
 source: Teaching Vacancies
 source_job_id: admin-attendance-officer
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-attendance-officer
----
-
----
-action: 
-SELECTED | Wiltshire | Devizes, South West, SN10 3AH | £26,017.00 - £26,847.00 Annually (FTE) Salary dependent on experience | Administration Assistant
-employer: Southbroom St James Academy
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 7ff5f17c94401e67b86fdaca42a3ef1911d869ecef3b63d4e7276c06afa6268c
-source: Teaching Vacancies
-source_job_id: administration-assistant-southbroom-st-james-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-southbroom-st-james-academy
 ---
 
 ---
@@ -135,7 +120,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-admin-past
 ## HARD_PASS
 
 - [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-2c92a9ed-8748-4391-a9dd-3c01c3134615) — Insufficient admin/service evidence.
-- [Examinations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/examinations-coordinator-hardenhuish-school) — Insufficient admin/service evidence.
 - [Senior Operations Lead](https://teaching-vacancies.service.gov.uk/jobs/senior-operations-lead-melksham-oak-community-school) — Excluded senior/management title.
 
 ## Safety boundary

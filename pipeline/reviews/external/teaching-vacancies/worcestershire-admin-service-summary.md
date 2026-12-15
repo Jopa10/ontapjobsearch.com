@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Worcestershire
 
-review_date: 2026-12-13
-review_fingerprint: 0e58aa772a1d1a3bb46bffc5fed765a3d6ac1a014e0ced81232a318bbbae8e75
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: f4e6e0464b6eb8585b743695232474f5e39f4049e25c7bafbe2415a62e402ac3
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Worcestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 2
+- Records: 2
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 1
@@ -34,21 +34,6 @@ factual_fingerprint: a1a42731aab8250d96cb390409ef5e912fcf63a02b6bebdd6f4c6a14263
 source: Teaching Vacancies
 source_job_id: academy-administrator-tenbury-high-ormiston-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-tenbury-high-ormiston-academy
----
-
----
-action: 
-SELECTED | Worcestershire | Bromsgrove, West Midlands, B61 7LH | £13,974.00 - £14,194.00 Annually (Actual) NJC Grade SC2 Points 3 (plus uplift for Real Living Wage to SCP 4) | Office Administrator
-employer: St Peter's Catholic First School
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Clear admin/service title: administrator, office administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e0abb62f22f00e0a45681049f2be026318be1c5e9b3def6109c9a37a39a74db3
-source: Teaching Vacancies
-source_job_id: office-administrator-st-peter-s-catholic-first-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-peter-s-catholic-first-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE

@@ -1,18 +1,21 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:12+00:00",
+  "generated_at": "2026-12-15T10:23:59+00:00",
   "source": "Teaching Vacancies",
   "region": "Lancashire - East",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "2f59c2777e10a7f98a1f453b1cae487041c993f5f834a16ddd196eecacaa448e",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "e0c7018d7fb493cfc98b659741b5b6590e0df554cd5ded3140352de96377d2db",
-  "summary_md_sha256": "7810525c79091b5285d99e798278c35767d057daf6b2a3d0084c22c3b0ce7b03",
-  "approved_snapshot_sha256": "705dff97db3bcf0cfaf98d529e36208482bdbcc16343bd90f77cceb3611af33f",
-  "approved_rows": 1,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "170e82d96226f11e67f0c04fb7cc1ae484f3325f0175f7ab1fd655516c9ade95",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "b2e4279a336786a7d11dff7e6f5d39b1aefddf33c9d540473d885a7f5f07b831",
+  "summary_md_sha256": "7673ecf78cd1f45ce7fe57cbc48c16f6eceddef0501d33a11970a0c7fd042035",
+  "approved_snapshot_sha256": "fed967a121987c3278da91df71c573a43366997bdfe63a7584c0943d6f97bd65",
+  "approved_rows": 4,
   "approved_job_ids": [
-    "teaching-vacancies-administration-assistant-attendance-and-general-office"
+    "teaching-vacancies-administration-assistant-attendance-and-general-office",
+    "teaching-vacancies-divisional-administrator",
+    "teaching-vacancies-receptionist-74f3abcd-c344-4bd4-a511-5335222ca7d3",
+    "teaching-vacancies-attendance-administrator-accrington-academy-accrington-lancashire"
   ]
 }

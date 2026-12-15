@@ -1,25 +1,21 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:16+00:00",
+  "generated_at": "2026-12-15T10:24:02+00:00",
   "source": "Teaching Vacancies",
   "region": "Yorkshire - South",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "34e6257bad4153e941cb84f32a288427f2f792f3862b1f90a57a6a064a170c6a",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "1bc2a565f664254216e99b37352baccb415d3f8160129be3906e22b6e3c5eea2",
-  "summary_md_sha256": "6b19e39d542388b1ee6d0a77239a66c8e58568b560dedffc5fc1a406ce346fdd",
-  "approved_snapshot_sha256": "8a7ba6234d7fdf4c1044624b74b2a2fb06da35451e6e800b446c9f9ea3c3e6b3",
-  "approved_rows": 8,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "33caa08e5386dfb83c7964db171eb2ee73803623538db8861825dfec46239c09",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "c5dda19721ecb51f41c21bb15bc2eb16044367ec89ec41febdb748b032aa48c7",
+  "summary_md_sha256": "6697400888e981dcec983ca23f4597f304e57347cc0ca88a859b55302053622a",
+  "approved_snapshot_sha256": "d04d246ad688e9666acc5aee9808a2fd7064b3cd62748520060bd764c14acaf1",
+  "approved_rows": 4,
   "approved_job_ids": [
-    "teaching-vacancies-admin-assistant-at-brampton-cortonwood-infant-school",
-    "teaching-vacancies-administration-assistant-astrea-academy-woodfields",
-    "teaching-vacancies-finance-administrator-sheffield-park-academy-sheffield-south-yorkshire",
-    "teaching-vacancies-receptionist-trinity-academy-doncaster-south-yorkshire",
-    "teaching-vacancies-administration-assistant-bradfield-dungworth-primary-school",
-    "teaching-vacancies-finance-admin-assistant-st-joseph-s-catholic-primary-school-sheffield-south-yorkshire",
     "teaching-vacancies-administration-assistant-dobcroft-nursery-infant-school",
-    "teaching-vacancies-receptionist-stocksbridge-junior-school-sheffield-south-yorkshire"
+    "teaching-vacancies-administration-assistant-6f6163cf-9767-477a-86df-bba876aba53a",
+    "teaching-vacancies-administrative-assistant-stocksbridge-junior-school",
+    "teaching-vacancies-receptionist-admin-assistant-31009fe4-5772-4936-8c25-09cdbe707c09"
   ]
 }

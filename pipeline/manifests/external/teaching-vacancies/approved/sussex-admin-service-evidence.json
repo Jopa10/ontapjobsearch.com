@@ -1,19 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:15+00:00",
+  "generated_at": "2026-12-15T10:24:01+00:00",
   "source": "Teaching Vacancies",
   "region": "Sussex",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "14cf78864db6b72b4a6d84ec018a9b68c042a9a9921baab39d0b9f3c533eebbc",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "9c7c1390e7a54e68be89893151f98bd34c6070dafd13f70b447a17a1c83a3c0f",
-  "summary_md_sha256": "9566398120a9f7571142c5a8c79f58a13dc81795e1d465ad6c2b60fe559f767d",
-  "approved_snapshot_sha256": "8caf0c22114acc211d66506455ea1bb3cb7209b58449e6b3d019f9710d06b4a3",
-  "approved_rows": 2,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "bc5d00c6be4de8dd029941da5981b0438574681e7da89348a26b08ae4512c1d2",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "a0ec36b2d211a19ac86b27eb3d35a7327247e99797fae64aa2c10d01cc82fba8",
+  "summary_md_sha256": "8ce0f6b51644aad470b59f0c8267d4dd62596ab2bb0a96f0a9c4cff9c27a4bba",
+  "approved_snapshot_sha256": "02e7be3857c3bad2e5163dc7205f2ee43d409cb28d00b309674b60b8124c6314",
+  "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-special-educational-needs-administrator-southgate-primary",
+    "teaching-vacancies-administration-and-finance-assistant-moulsecoomb-primary-school",
+    "teaching-vacancies-safeguarding-support-administrator-varndean-college",
     "teaching-vacancies-trust-receptionist-admin-assistant"
   ]
 }

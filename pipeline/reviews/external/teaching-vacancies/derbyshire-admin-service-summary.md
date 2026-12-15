@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-12-13
-review_fingerprint: f6ebe75ef84f8275c29680794336f9fff2f0eeaf846778821b1b744484f8f90e
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 932d5ee89e5b6644160eb12f7ac22cb9bd4f0d1baf4ed3a7e539a186539e62ce
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 9
-- Selected: 3
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
 
@@ -66,6 +66,21 @@ source_job_id: pa-to-the-headteacher-city-of-derby-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-the-headteacher-city-of-derby-academy
 ---
 
+---
+action: 
+SELECTED | Derbyshire | Derby, East Midlands, DE21 4QX | From to £22,730 £23,459 | Student Receptionist
+employer: Lees Brook Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 38c9deb00511f7e75849abf11fc743b5d2bc849d1d35fc940804cf5ca133e1b3
+source: Teaching Vacancies
+source_job_id: student-receptionist-lees-brook-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/student-receptionist-lees-brook-academy
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -90,9 +105,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reprographics-and-des
 ## HARD_PASS
 
 - [Admin and Finance Assistant](https://teaching-vacancies.service.gov.uk/jobs/admin-and-finance-assistant-whitecross-nursery-school) — No usable numeric salary.
-- [Human Resources Advisor](https://teaching-vacancies.service.gov.uk/jobs/human-resources-advisor-st-ralph-sherwin-catholic-multi-academy-trust-derby-not-recorded) — Insufficient admin/service evidence.
+- [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-ashwood-spencer-academy-derby-derbyshire) — Excluded senior/management title.
 - [School Business Assistant (Finance)](https://teaching-vacancies.service.gov.uk/jobs/school-business-assistant-finance-lady-manners-school-bakewell-derbyshire) — Insufficient admin/service evidence.
-- [School Business Officer (Examinations)](https://teaching-vacancies.service.gov.uk/jobs/school-business-officer-examinations-lady-manners-school) — Insufficient admin/service evidence.
 - [SEND Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/send-administration-assistant-f1213147-895b-4699-89d4-41c14e57be51) — Insufficient admin/service evidence.
 
 ## Safety boundary

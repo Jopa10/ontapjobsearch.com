@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Gloucestershire
 
-review_date: 2026-12-13
-review_fingerprint: 60f624da008a361434033cab2bb48caab59702a5d014659de3a558e69400cd95
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 6656dfe3c08fc47ea3a6c9c23518bcadc6ab5d4342e236e69bdf72407dfd2cfe
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Gloucestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 2
+- Records: 4
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
 
 ## SELECTED
-
----
-action: 
-SELECTED | Gloucestershire | Gloucester, South West, GL2 5JQ | £27,398.38 - £28,518.70 Annually (Actual) | B045 Onboarding Administrator
-employer: Gloucestershire College
-closing_date: 2026-12-14T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6442ed7b0b885d4ddd562833ba1289ea9782b15366d42e0585bc66812fcf19f3
-source: Teaching Vacancies
-source_job_id: b045-onboarding-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/b045-onboarding-administrator
----
 
 ---
 action: 

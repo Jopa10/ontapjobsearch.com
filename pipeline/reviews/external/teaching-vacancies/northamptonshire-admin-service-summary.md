@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-12-13
-review_fingerprint: eb78ffd47caf8a98bb5dbce1357f0b55d3451434aaf953fa02d9958486a3ee88
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: a13cb520a5d8858795db38eae7960c999c805baed67024992ed8fab0bb75aa1d
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
-- Selected: 4
-- POSS awaiting decision: 1
+- Records: 10
+- Selected: 3
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
-
----
-action: 
-SELECTED | Northamptonshire | Kettering, East Midlands, NN15 7AA | £28,368.00 - £30,277.00 Annually (Actual) BWT Grade 6, Point 16-18 | Examinations Officer
-employer: Kettering Science Academy
-closing_date: 2026-12-14T06:00:00+00:00
-reason: Clear admin/service title: examinations officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 8aa7b032aa8ba76fb50bc1a701a0c8d066eb348d61baee6d7ed9f1d7cfbb5eda
-source: Teaching Vacancies
-source_job_id: examinations-officer-kettering-science-academy-kettering-northamptonshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-kettering-science-academy-kettering-northamptonshire
----
 
 ---
 action: 
@@ -68,20 +53,35 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-ds
 
 ---
 action: 
-SELECTED | Northamptonshire | Northampton, East Midlands, NN6 8QE | £20,789.00 Annually (Actual) NJC Scale G points 8-12. Starting point 8 £27,709 FTE, Actual Salary £20,789 | Sixth Form Study Supervisor and Administrator
-employer: Guilsborough Academy
-closing_date: 2026-12-14T09:00:00+00:00
+SELECTED | Northamptonshire | Northampton, East Midlands, NN3 7SW | £27,709.00 Annually (FTE) | SEND Administrator
+employer: Moulton Primary School
+closing_date: 2027-01-08T23:59:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: ed9cacf08d62d0209f7f87a3f62b240835d4cda2cd704be2a03be9626d9c8ded
+factual_fingerprint: e07f4ea03ef7928403229edabc5633f014dbb74b333e2f16b1f9ed9f6412a1d8
 source: Teaching Vacancies
-source_job_id: sixth-form-study-supervisor-and-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-study-supervisor-and-administrator
+source_job_id: send-administrator-moulton-primary-school-northampton-northamptonshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-moulton-primary-school-northampton-northamptonshire
 ---
 
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Northamptonshire | Kettering, East Midlands, NN14 1HD | £26,846.00 - £27,274.00 Annually (FTE) Will be pro-rata | Administrator
+employer: Isham Church of England Primary School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9508885b8dc8416b40296e4328ca82f7073dbff1a4e51a6e651d33949b264e24
+source: Teaching Vacancies
+source_job_id: administrator-isham-church-of-england-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-isham-church-of-england-primary-school
+---
 
 ---
 action: 
@@ -98,6 +98,21 @@ source_job_id: administrator-sywell-church-of-england-primary-school-northampton
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-sywell-church-of-england-primary-school-northampton-northamptonshire
 ---
 
+---
+action: 
+POSS | Northamptonshire | Kettering, East Midlands, NN16 9NS | £16,424.04 - £17,314.50 Annually (Actual) Salary: £16,424.04 – £17,314.50 per annum (actual), equivalent to £25,896 – £27,300 FTE, depending on skills and experience. | Finance Assistant
+employer: Kettering Buccleuch Academy
+closing_date: 2027-01-14T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ff9f9268145b6021fd9d70c3c3db135e67b3d91706f27906d9a3bbcaaf06dbd3
+source: Teaching Vacancies
+source_job_id: finance-assistant-kettering-buccleuch-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-kettering-buccleuch-academy
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -106,6 +121,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-sywell-
 
 - [Casual Mini Bus Driver](https://teaching-vacancies.service.gov.uk/jobs/casual-mini-bus-driver-kingswood-secondary-academy-corby-northamptonshire) — No usable numeric salary.
 - [Governance Professional/Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/governance-professional-clerk-to-governors-bishop-stopford-school) — No usable numeric salary.
+- [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-rowan-gate-primary-school-four-sites-wellingborough-northamptonshire) — Insufficient admin/service evidence.
 - [Student Support Officer](https://teaching-vacancies.service.gov.uk/jobs/student-support-officer-169e0ff0-c729-482c-ae85-4058a250676e) — Insufficient admin/service evidence.
 
 ## Safety boundary

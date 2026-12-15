@@ -172,10 +172,11 @@ jobs:
           missing_pay = [
               row["source_job_id"]
               for row in in_scope
-              if not row["salary_text"].strip()
+              if row["final_decision"] != "HARD_PASS"
+              and not row["salary_text"].strip()
           ]
           assert not missing_pay, (
-              "In-scope Teaching Vacancies rows have blank salary/pay scale: "
+              "Potentially selectable Teaching Vacancies rows have blank salary/pay scale: "
               + ", ".join(missing_pay)
           )
 

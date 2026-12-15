@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
+- Effective included jobs: 2
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
-- automatic review: 18
+- automatic include: 2
+- automatic review: 11
 - automatic exclude: 0
-- effective include: 3
-- effective review: 18
+- effective include: 2
+- effective review: 11
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (2)
 
 ---
 action: 
@@ -40,39 +40,15 @@ reason: Exact approved Altrincham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Client Servicing Administrator
-company: NJR Recruitment - Agency - Permanent
+title: Document Controller
+company: Conrad Consulting Ltd - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2616393
+job_id: jobg8-23643_225935035
 reason: Exact approved Altrincham workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Financial Services Administrator
-company: NJR Recruitment - Agency - Permanent
-location: Altrincham
-source: JobG8
-job_id: jobg8-2629741
-reason: Exact approved Altrincham workplace.
----
-
-## REVIEW (18)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Adele Carr Recruitment Limited - Agency - Permanent
-location: Trafford
-source: JobG8
-job_id: jobg8-2615470
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
+## REVIEW (11)
 
 ---
 action: 
@@ -90,11 +66,11 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Assistant
-company: RG Consultancy Ltd - Agency - Permanent
-location: Dukinfield
-source: JobG8
-job_id: jobg8-2613020
+title: Admin Data & Finance Officer
+company: St Philip's Catholic Primary School, a Voluntary Academy
+location: Stockport
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-data-finance-officer
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -126,35 +102,11 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Financial Services Administrator
-company: Blakemore Recruitment - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2630488
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: HR Administrator
 company: Jobwise Ltd - Agency - Temporary
 location: Hyde
 source: JobG8
 job_id: jobg8-23643_225917558
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Junior Brand Manager
-company: NJR Recruitment - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2622224
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -175,18 +127,6 @@ action:
 decision: review
 automatic_decision: review
 title: Part-Time Bookkeeper
-company: Hiring People - Agency - Permanent
-location: Urmston
-source: JobG8
-job_id: jobg8-2521923
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part-Time Bookkeeper
 company: Hiringpeople.co.uk - Agency - Permanent
 location: Urmston
 source: JobG8
@@ -199,46 +139,10 @@ action:
 decision: review
 automatic_decision: review
 title: Part-time Payroll Administrator
-company: Portfolio Payroll - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2616425
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part-time Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225910946
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll and Finance Administrator (12 Month FTC)
-company: 360 Resourcing Solutions - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2589724
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Executive
-company: Robert Walters - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2522434
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

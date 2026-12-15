@@ -4,8 +4,8 @@
 - Live route: `/macclesfield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
-- Threshold currently met: no
+- Effective included jobs: 5
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
-- automatic review: 21
+- automatic include: 5
+- automatic review: 8
 - automatic exclude: 0
-- effective include: 3
-- effective review: 21
+- effective include: 5
+- effective review: 8
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (5)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Hays Business Support - Agency - Contract
 location: Macclesfield
 source: JobG8
 job_id: jobg8-23643_225888025
+reason: Exact approved Macclesfield workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: School Business Administrator
+company: Whirley Primary School
+location: Macclesfield
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-business-administrator-whirley-primary-school
 reason: Exact approved Macclesfield workplace.
 ---
 
@@ -60,125 +72,29 @@ job_id: jobg8-23643_225921152
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (21)
+---
+action: 
+decision: include
+automatic_decision: include
+title: VI Support Administrator
+company: The Fallibroome Academy
+location: Macclesfield
+source: Teaching Vacancies
+job_id: teaching-vacancies-vi-support-administrator
+reason: Exact approved Macclesfield workplace.
+---
+
+## REVIEW (8)
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Assistant
-company: Acorn by Synergie - Agency - Permanent
+title: Admin Assistant
+company: Adelaide School
 location: Crewe
-source: JobG8
-job_id: jobg8-23643_225839807
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Adecco - Agency - Permanent
-location: Middlewich
-source: JobG8
-job_id: jobg8-23643_225849436
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Adecco - Agency - Permanent
-location: Middlewich
-source: JobG8
-job_id: jobg8-2504565
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Axon Moore Group Ltd - Agency - Permanent
-location: Alderley Edge
-source: JobG8
-job_id: jobg8-2622199
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Wilmslow
-source: JobG8
-job_id: jobg8-2539856
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: RG Consultancy Ltd - Agency - Permanent
-location: Crewe
-source: JobG8
-job_id: jobg8-2612807
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: VRS-UK - Agency - Contract
-location: Cheshire
-source: JobG8
-job_id: jobg8-23643_225867140
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Audit & Accounts Assistant
-company: Reed - Agency - Permanent
-location: Nantwich
-source: JobG8
-job_id: jobg8-2518795
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Control Clerk
-company: Michael Page Finance - Agency - Permanent
-location: Crewe
-source: JobG8
-job_id: jobg8-2620908
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Time Recruitment - Agency - Permanent
-location: Wilmslow
-source: JobG8
-job_id: jobg8-2592249
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-assistant-adelaide-school
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -203,30 +119,6 @@ company: Forrest Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-23643_225871932
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant - Sales Ledger
-company: Axon Moore Group Ltd - Agency - Permanent
-location: Knutsford
-source: JobG8
-job_id: jobg8-2593639
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR-Training Administrator
-company: Pfeifer Drako LTD - Agency - Permanent
-location: Crewe
-source: JobG8
-job_id: jobg8-2630750
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -270,18 +162,6 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Clerk
-company: Michael Page Finance - Agency - Permanent
-location: Crewe
-source: JobG8
-job_id: jobg8-2373099
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Advisor
 company: CCA Recruitment Group - Agency - Permanent
 location: Knutsford
@@ -299,18 +179,6 @@ company: Hays Business Support - Agency - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-23643_225918140
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: WVE Coordinator
-company: Adecco - Agency - Temporary
-location: Crewe
-source: JobG8
-job_id: jobg8-23643_225922393
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

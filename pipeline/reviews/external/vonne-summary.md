@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-12-13
-review_fingerprint: 3e0f4b960d34a6bfea20965f20129d7d5bf54c53111492024a51f40a994cd867
+review_date: 2026-12-15
+review_fingerprint: ad640c2f917cce77da648695bed20b108b21ff582a56331ca021c6b9d3addcce
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,9 +10,9 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-13T22:06:24+00:00
+Run generated: 2026-12-15T02:28:24+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 1047
+JobG8 comparison rows: 817
 Approved NEJobs comparison rows: 0
 
 ## Funnel
@@ -28,10 +28,10 @@ Approved NEJobs comparison rows: 0
 
 ## Outcomes
 - HC: 0
-- POSS: 5
-- HARD_PASS: 8
+- POSS: 4
+- HARD_PASS: 9
 - Final selected after remembered/manual actions: 0
-- Final POSS awaiting decision: 5
+- Final POSS awaiting decision: 4
 - Manually excluded: 0
 ## Detail diagnostics
 - No unresolved detail-page failures.
@@ -54,19 +54,6 @@ tracking_key: vonne-173857
 vacancy_fingerprint: 15954a7505bc78144a84e78d3f2212f3818b37ced3c6e4ae0ec79ffc3c418ec8
 source_job_id: 173857
 source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173857
----
----
-action:
-POSS | North East - Tyneside, Wearside & Northumberland | Gateshead | £33,323 | Energy Team Leader
-employer: Citizens Advice Gateshead
-closing_date: 18 December 2026
-geography: CONFIRMED — location: exact area
-reason: annualised upper salary £33,323 exceeds North East review point £30,000
-source: VONNE
-tracking_key: vonne-173839
-vacancy_fingerprint: cc820d9942fa6eb3356f50165f5cc79523d9a26d10be0f46cdfecb8bc11c49df
-source_job_id: 173839
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173839
 ---
 ---
 action:
@@ -118,6 +105,7 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173853
 - [English Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173859) — insufficient service-admin evidence.
 - [Head of Advice Services (Legal and Regulated)](https://www.vonne.org.uk/vonne-jobs-details?cid=173844) — out-of-scope VONNE occupation.
 - [Inclusion Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173847) — out-of-scope VONNE occupation.
+- [Independent Advocate](https://www.vonne.org.uk/vonne-jobs-details?cid=173863) — insufficient service-admin evidence.
 - [Individual Giving Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173850) — out-of-scope VONNE occupation.
 - [Maths Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173858) — insufficient service-admin evidence.
 - [Wellbeing Facilitator](https://www.vonne.org.uk/vonne-jobs-details?cid=173855) — insufficient service-admin evidence.

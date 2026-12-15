@@ -1,19 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:13+00:00",
+  "generated_at": "2026-12-15T10:24:00+00:00",
   "source": "Teaching Vacancies",
   "region": "North East",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "59f83a8e13cc6cf2396acb26052334874155aeeeb078e3065c86493f460095e4",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "77f0b90e2abcf0fc87f4352e9ffd1570e062e88d63b656e3226556cffe1f6318",
-  "summary_md_sha256": "3202089bd69f7e06aa93db2bd4c27d016f1b4769b3ead878b732150ae0e1e5d7",
-  "approved_snapshot_sha256": "6cda64faa65a7d25c473d0af4d616e26916e009175dda9e62a39bf03b03a073a",
+  "review_date": "2026-12-15",
+  "review_fingerprint": "73ea123c8d476fa9914094623086d5dd2336c250d778f316bd091ab5107989f9",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "cc6e51a98f7e26773d3715b5eda8f215d6a8ff375044dd2f56fce38562759932",
+  "summary_md_sha256": "2560ea31c30036286d0ad01425ccd6b73b4b4ad548675311737b50de6493e9b3",
+  "approved_snapshot_sha256": "c92991d494217de585d385d2636b07f562f8b27133a86e390eb106b42f27e912",
   "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-administrative-assistant-st-joseph-s-catholic-primary-school-hartlepool",
-    "teaching-vacancies-examinations-officer-whickham-school"
+    "teaching-vacancies-administrator-new-college-durham",
+    "teaching-vacancies-safeguarding-support-administrator"
   ]
 }

@@ -1,20 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:12+00:00",
+  "generated_at": "2026-12-15T10:23:59+00:00",
   "source": "Teaching Vacancies",
   "region": "Leicestershire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "b9e2692d75e457d061c00cf57caa8a1f17ee84e6af0bdbdb1ccb9edfdeb23f87",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "e831c539b00f6882f482b6ee4aa7dcc1fd5b0ea84fc385cabe48e26729137938",
-  "summary_md_sha256": "32ac024a8460665ef0eb3b22946966186f8f67be441749ca65454b2ca2370792",
-  "approved_snapshot_sha256": "4f63dd27b44c8c27bafba9fd82cad9f63e334326595d1ceab13d3bf2d373d38e",
+  "review_date": "2026-12-15",
+  "review_fingerprint": "c9580159420399c21e1c2a3d458bb5b49a625cae5bb3f7f04e3690dc97dce437",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "b067eab8d077b8c973760c1b2c945ae1296e32edc40948dd39a5c350cf161dd3",
+  "summary_md_sha256": "2344eef270492f8403fd80a5122e5106ab332d8bb4fccb0b1749848a9091b85a",
+  "approved_snapshot_sha256": "c1b30243c67f066cbae7d61f141e04990e6120684c09c22296ccc0cbb5b9d330",
   "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-receptionist-administrator-heath-lane-academy",
-    "teaching-vacancies-administration-assistant-part-time-iveshead-school",
-    "teaching-vacancies-inclusion-administrator-send"
+    "teaching-vacancies-administrative-assistant-glenfield-primary-school",
+    "teaching-vacancies-administrative-assistant-glenfield-primary-school-leicester-leicestershire",
+    "teaching-vacancies-sen-learning-support-assistant-and-sen-admin-assistant"
   ]
 }

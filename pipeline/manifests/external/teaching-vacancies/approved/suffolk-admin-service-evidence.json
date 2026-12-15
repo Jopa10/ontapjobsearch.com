@@ -1,23 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:14+00:00",
+  "generated_at": "2026-12-15T10:24:01+00:00",
   "source": "Teaching Vacancies",
   "region": "Suffolk",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "46b29907d512e2361de3a390a0b643764a99887797f04d16de4ed41c9d5efb22",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "30559bac014cb5340568eac9286be74491d04ffdf32097e5e5594c835948e62e",
-  "summary_md_sha256": "d37a8b5b52bd74b2a8037396830cdf4dae6ad9cc65f0a18f7bb211a6d0c04be4",
-  "approved_snapshot_sha256": "c287a6124a9db3fc1506f651578bbeb8cadea5d708cc45a5a6789ab8dca347a0",
-  "approved_rows": 6,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "30f00c4c8132449e17fa748f02df63c7b392ac1278688e8a591351f131d2f2f6",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "3e75f8ae574f749217514c43b4e596c7c0aaad2cca730ebe0589c641f82f4964",
+  "summary_md_sha256": "e8f090190da61533c7c4a7655368b2c40b6cfde3abb3e097faa0d42068c000de",
+  "approved_snapshot_sha256": "e14831fca3132625749157679ba578350ef98a239dde43a6fcc17922e2024149",
+  "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-curriculum-administrator-one-sixth-form-college",
-    "teaching-vacancies-examinations-officer-5c03bed0-c587-4b17-afeb-2ca29fd336b1",
-    "teaching-vacancies-sixth-form-and-send-administrator",
-    "teaching-vacancies-administration-assistant-attendance-ormiston-denes-academy-lowestoft-suffolk",
     "teaching-vacancies-examinations-officer-dca5b21d-7b1f-4d7e-8523-3add04ee1d6f",
-    "teaching-vacancies-school-administrator-maternity-cover-the-oaks-primary-school"
+    "teaching-vacancies-school-administrator-maternity-cover-the-oaks-primary-school",
+    "teaching-vacancies-executive-personal-assistant-eastern-education-group-trust-bury-st-edmunds-not-recorded"
   ]
 }

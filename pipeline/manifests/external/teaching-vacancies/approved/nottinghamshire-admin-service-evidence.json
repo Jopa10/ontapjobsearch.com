@@ -1,20 +1,22 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:14+00:00",
+  "generated_at": "2026-12-15T10:24:00+00:00",
   "source": "Teaching Vacancies",
   "region": "Nottinghamshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "a20fcb6a439b42494f802fb9bd847091c82b3915acfe7ae45ae1783f71bc4f0f",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "9d88515bd8339b5e606b2195229414c90a09768c699c37f222d613c707886a41",
-  "summary_md_sha256": "94e28fffe277f1ce42a5098b812c5508808676dfb9c1cbc606afb4f48c852651",
-  "approved_snapshot_sha256": "82f1d23e24892ba9e236dde91509d90a359e8dd5a826c8c00e12e588abde6827",
-  "approved_rows": 3,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "ac5b78a613fe8618f59f1878b7a1f6de665f0f0209c793aaca6e5b694f9f3358",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "343155768eba93be4b9d74029ac4564cae69a45ac42408b67d8a06610b4660d9",
+  "summary_md_sha256": "4071ff962a8c8bcbd40b64e1c3709c9775963fa4a2c6666cb75e48c08be771c7",
+  "approved_snapshot_sha256": "8db5181faef80783abf2172e4ca044a72d69b48360e6c23c013eb85a1ea697f7",
+  "approved_rows": 5,
   "approved_job_ids": [
-    "teaching-vacancies-student-services-administrator-aldercar-high-school",
+    "teaching-vacancies-administrator-secondary-site-nottingham-academy",
     "teaching-vacancies-receptionist-admin-assistant-the-newark-academy",
-    "teaching-vacancies-administrative-assistant-the-elizabethan-academy"
+    "teaching-vacancies-send-administrator-ashfield-comprehensive-school",
+    "teaching-vacancies-administrative-assistant-the-elizabethan-academy",
+    "teaching-vacancies-administration-assistant-yeoman-park-academy"
   ]
 }

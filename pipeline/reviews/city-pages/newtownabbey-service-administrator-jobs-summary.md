@@ -16,39 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 9
+- automatic review: 6
 - automatic exclude: 0
 - effective include: 0
-- effective review: 9
+- effective review: 6
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (9)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Administrator
-company: Reed - Agency - Permanent
-location: Newtownards
-source: JobG8
-job_id: jobg8-2621597
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Lisburn
-source: JobG8
-job_id: jobg8-2578303
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
+## REVIEW (6)
 
 ---
 action: 
@@ -66,11 +42,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Client Onboarding Officer
-company: Fieldfisher - Agency - Permanent
-location: Belfast
+title: Customer Service Administrator
+company: OBR Executive Search - Agency - Permanent
+location: Lisburn
 source: JobG8
-job_id: jobg8-2621655
+job_id: jobg8-23643_225865938
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -78,11 +54,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Administrator
-company: OBR Executive Search - Agency - Permanent
-location: Lisburn
+title: Customer Service Advisor
+company: Teleperformance Ltd - Agency - Permanent
+location: Belfast
 source: JobG8
-job_id: jobg8-23643_225865938
+job_id: jobg8-2646162
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -119,18 +95,6 @@ company: Inventum Group (Formally Wells Tobias) - Agency - Temporary
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225929613
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: PR & Communications - Senior Manager
-company: Fieldfisher - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-2567489
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

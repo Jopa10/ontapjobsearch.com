@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-13
+review_date: 2026-12-15
 review_fingerprint: 778fc8587fccd343012368e6d752d4ff536e50ebcb81ef5bec58cacd1ae06904
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
+- Records: 8
 - Selected: 2
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
 
@@ -93,7 +93,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-753c
 - [Project Coordinator (CETEC)](https://teaching-vacancies.service.gov.uk/jobs/project-coordinator-cetec) — No usable numeric salary.
 - [Shell Project Coordinator](https://teaching-vacancies.service.gov.uk/jobs/shell-project-coordinator) — No usable numeric salary.
 - [Strategic Talent Development Partner](https://teaching-vacancies.service.gov.uk/jobs/strategic-talent-development-partner) — No usable numeric salary.
-- [Trust Data Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-data-manager-wymondham-college) — Excluded senior/management title.
 
 ## Safety boundary
 

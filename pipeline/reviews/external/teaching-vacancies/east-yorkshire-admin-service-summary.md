@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - East
 
-review_date: 2026-12-13
-review_fingerprint: b7e97abdc489b9ad569ba9177f1e9d4a89cc8152628624e07e816d0a1123a226
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: cf498f091fa22c38c6cc8a3d3ea8440cf17d150097a1d8ee7729891fe73d7f1a
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Yorkshire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
+- Records: 2
 - Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 0
 
 ## SELECTED
 
@@ -38,17 +38,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-holdern
 
 ---
 action: 
-SELECTED | Yorkshire - East | Hull, Yorkshire and the Humber, HU11 4PR | £25,614.00 - £26,427.00 Annually (FTE) 9 hours as Receptionist Administrator & 3 hours as MSA | Receptionist Administrator & MSA
-employer: Sproatley Endowed Church of England Academy
-closing_date: 2026-12-14T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
+SELECTED | Yorkshire - East | Hull, Yorkshire and the Humber, HU7 6BD | £19,711.00 - £20,020.00 Annually (Actual) Salary shown above is pro rata, based on an Full Time Equivalent of £25,614 to £26,016 (Grade C, Scale Points 03-04) | School Administrator
+employer: St James' Church of England Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 9b880807c9f11fd2476a1d4a32c26d0148a3f54543af7b86dfd644bf4163b17c
+factual_fingerprint: 34b75190413f67594f8ec79eec3069a3cc0d0180be349eccb2404459912fb33a
 source: Teaching Vacancies
-source_job_id: receptionist-administrator-msa
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-msa
+source_job_id: school-administrator-st-james-church-of-england-academy-hull
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-st-james-church-of-england-academy-hull
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -61,7 +61,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ## HARD_PASS
 
-- [Human Resources Business Partner (HRBP)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-hrbp) — Salary over £50k.
+- None.
 
 ## Safety boundary
 

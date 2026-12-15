@@ -1,20 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:14+00:00",
+  "generated_at": "2026-12-15T10:24:00+00:00",
   "source": "Teaching Vacancies",
   "region": "Somerset",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "74a43113d1be5449d9877da394c63f09de9d090600ac13d3f8d2193ac2b2098d",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "ec1eac89238600e1e7f176e2cbf7839bc8605229c6860b56125a5de8d2acbaad",
-  "summary_md_sha256": "1843b1aa1454ed6116a0538a3c309eb6fc52734a0d2240b188afb203441dc1d5",
-  "approved_snapshot_sha256": "1ddc1a670d2546a70a183b5c0dcf92f693fec0262c083071d738480aba649925",
-  "approved_rows": 3,
+  "review_date": "2026-12-15",
+  "review_fingerprint": "0e8ba92a16166d774781509fcc75671c606f6051d4a8417cae3e4cb8653712a8",
+  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
+  "review_csv_sha256": "6c4be3b890b16d5e020d5b9e88b5ebfe058b28ed432766b65d94c9992e25d62a",
+  "summary_md_sha256": "86b192628f3d0f82f4fcf1b2661b35af17b51b15ab05a59eab4835a4bfd9a29d",
+  "approved_snapshot_sha256": "4759486d20a00758deff9eb1f12fe92ef18395be16621d19a9a0337c8cf91b11",
+  "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-payroll-administrator-writhlington-school-radstock-somerset",
-    "teaching-vacancies-payroll-administrator-writhlington-school",
-    "teaching-vacancies-receptionist-haygrove-school"
+    "teaching-vacancies-school-receptionist-selworthy-special-school",
+    "teaching-vacancies-send-admin-assistant-0ec26965-60c9-41be-b0f7-8541efb78200"
   ]
 }

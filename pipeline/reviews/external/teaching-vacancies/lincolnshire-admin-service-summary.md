@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-13
-review_fingerprint: 413dab76cf74f06e3e4f1918066adce952e066236694810e45f8eb527454ab43
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 42cbaf0d626d865faaca6e2f00d74e562cca7520bb0610f47143d0e87131759e
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
-- Selected: 7
-- POSS awaiting decision: 3
+- Records: 15
+- Selected: 5
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 8
 
@@ -68,21 +68,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrat
 
 ---
 action: 
-SELECTED | Lincolnshire | Spalding, East Midlands, PE11 1LG | £19,297.00 - £20,620.00 Annually (Actual) | Receptionist/Administration Assistant
-employer: Monkshouse Primary Academy
-closing_date: 2026-12-14T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 0548b89dcd6a5c26b6f54cbd5423d5ee657270a1bf4e8031ae07f36e27a811d8
-source: Teaching Vacancies
-source_job_id: receptionist-administration-assistant-monkshouse-primary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administration-assistant-monkshouse-primary-academy
----
-
----
-action: 
 SELECTED | Lincolnshire | Sleaford, East Midlands, NG34 7PP | £14,742.00 - £15,714.00 Annually (Actual) NJC Scale 4, pts 7-11 | Recruitment & HR Administrator
 employer: St George's Academy
 closing_date: 2027-01-07T09:00:00+00:00
@@ -94,21 +79,6 @@ factual_fingerprint: daddc75c0bec004c965f15b0d740af362df0fde663609d4657805f8d8c2
 source: Teaching Vacancies
 source_job_id: recruitment-hr-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-hr-administrator
----
-
----
-action: 
-SELECTED | Lincolnshire | Lincoln, LN5 8RE | PPS8 £27,709 per annum, pro rata to £23,792 per annum | Safeguarding and Family Support Administrator
-employer: The Priory Federation Of Academies
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 27c974403dba0b6ba042e1d19f5bddc4b6fddd435ee0f577f9fe07e4710a660f
-source: Teaching Vacancies
-source_job_id: safeguarding-and-family-support-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-family-support-administrator
 ---
 
 ---
@@ -127,21 +97,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-receptionist-
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Lincolnshire | Spalding, East Midlands, PE11 3RP | £11,876.98 - £12,455.21 Annually (Actual) | Administrator
-employer: The Pinchbeck East Church of England Primary Academy
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 88d29e07150346dde8ecf9bad7d1736c0dc105789195364674da654407b41992
-source: Teaching Vacancies
-source_job_id: administrator-the-pinchbeck-east-church-of-england-primary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-the-pinchbeck-east-church-of-england-primary-academy
----
 
 ---
 action: 

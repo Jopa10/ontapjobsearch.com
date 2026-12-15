@@ -145,3 +145,35 @@ def test_jobg8_review_apply_recomposes_nhs_before_committing() -> None:
         "pipeline/reviews/external/nhs-jobs-decisions.csv",
     ):
         assert path in workflow
+
+
+def test_all_nhs_and_jobg8_writers_share_non_cancelling_queue() -> None:
+    """Regression for 15 Dec: standalone NHS review raced JobG8's commit."""
+    import re
+
+    root = Path(__file__).parents[2] / ".github/workflows"
+    writers = (
+        "run-full-jobg8-daily-process.yml",
+        "apply-jobg8-review-decisions.yml",
+        "refresh-nhs-admin-service-review.yml",
+        "publish-reviewed-nhs-admin-service.yml",
+    )
+    for name in writers:
+        workflow = (root / name).read_text(encoding="utf-8")
+        # Require the lock at workflow level, not on only one job or step.
+        block = re.search(r"(?m)^concurrency:\n((?:[ \t]+[^\n]*\n)+)", workflow)
+        assert block, name
+        settings = dict(
+            line.strip().split(": ", 1)
+            for line in block.group(1).splitlines()
+            if line.strip() and not line.lstrip().startswith("#")
+        )
+        assert settings == {
+            "group": "jobg8-daily",
+            "cancel-in-progress": "false",
+            "queue": "max",
+        }, name
+    for name in writers[:2]:
+        workflow = (root / name).read_text(encoding="utf-8")
+        assert "compose_nhs_admin_daily --write" in workflow
+        assert '--fallback-output-dir "$RUNNER_TEMP/approved-admin-service"' in workflow

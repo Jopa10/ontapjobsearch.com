@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-12-13
-review_fingerprint: 00097ddf3a4a5c094a96c7579bdd5ae9a4fa48dd6a359abc2762dc4c7ef6124c
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 73ea123c8d476fa9914094623086d5dd2336c250d778f316bd091ab5107989f9
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 4
+- Records: 14
+- Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 11
 
 ## SELECTED
-
----
-action: 
-SELECTED | North East | Hartlepool, North East, TS25 3BG | £20,060.00 - £20,841.00 Annually (Actual) | Administrative Assistant
-employer: St Teresa's Catholic Primary School
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 3c1937323ee1d4cba9e93c0d4594c9fe7a3375d1d68e39147412b7b9964e5a82
-source: Teaching Vacancies
-source_job_id: administrative-assistant-st-teresa-s-catholic-primary-school-hartlepool
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-st-teresa-s-catholic-primary-school-hartlepool
----
 
 ---
 action: 
@@ -49,21 +34,6 @@ factual_fingerprint: 59ee4835d30a348ff50a74b271920224098fafba8ed103a4fe17e80c73b
 source: Teaching Vacancies
 source_job_id: administrator-new-college-durham
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-new-college-durham
----
-
----
-action: 
-SELECTED | North East | Darlington, North East, DL1 2AN | Band 2 SCP 4 - Actual Annual Salary: £23,449.97 | Pupil Receptionist
-employer: Haughton Academy
-closing_date: 2026-12-14T12:00:59+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f73b53bcdb936ae3db34b05f86ed0c9bf17e0c186d5908550240362f26a296b7
-source: Teaching Vacancies
-source_job_id: pupil-receptionist-haughton-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/pupil-receptionist-haughton-academy
 ---
 
 ---
@@ -106,6 +76,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/organisational-develo
 
 - [Cluster Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/cluster-finance-manager-st-thomas-more-catholic-school-blaydon) — Excluded senior/management title.
 - [Compliance & Asset Manager](https://teaching-vacancies.service.gov.uk/jobs/compliance-asset-manager) — Excluded senior/management title.
+- [Data & Information Governance Technician](https://teaching-vacancies.service.gov.uk/jobs/data-information-governance-technician-neat-academy-trust) — Out-of-scope occupation: technician.
 - [Dual School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/dual-school-business-manager-bishop-wilkinson-catholic-education-trust) — Excluded senior/management title.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-hurworth-school-darlington-county-durham) — No usable numeric salary.
 - [Exams Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-officer-haughton-academy-darlington-county-durham) — No usable numeric salary.
@@ -113,7 +84,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/organisational-develo
 - [Organisational Development and Staff Engagement Officer](https://teaching-vacancies.service.gov.uk/jobs/organisational-development-and-staff-engagement-officer) — Insufficient admin/service evidence.
 - [Payroll Partner](https://teaching-vacancies.service.gov.uk/jobs/payroll-partner-the-education-village-academy-trust) — Insufficient admin/service evidence.
 - [Personal Welfare Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-welfare-assistant) — Insufficient admin/service evidence.
-- [Senior Business Development Advisor](https://teaching-vacancies.service.gov.uk/jobs/senior-business-development-advisor) — Excluded senior/management title.
 - [Trust HR Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-hr-manager-framwellgate-school-durham) — Excluded senior/management title.
 
 ## Safety boundary

@@ -4,8 +4,8 @@
 - Live route: `/belfast/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 6
-- Threshold currently met: yes
+- Effective included jobs: 5
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 3
+- automatic include: 5
+- automatic review: 1
 - automatic exclude: 0
-- effective include: 6
-- effective review: 3
+- effective include: 5
+- effective review: 1
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (5)
 
 ---
 action: 
@@ -40,11 +40,11 @@ reason: Approved conservative Belfast launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Client Onboarding Officer
-company: Fieldfisher - Agency - Permanent
+title: Customer Service Advisor
+company: Teleperformance Ltd - Agency - Permanent
 location: Belfast
 source: JobG8
-job_id: jobg8-2621655
+job_id: jobg8-2646162
 reason: Approved conservative Belfast launch catchment.
 ---
 
@@ -84,43 +84,7 @@ job_id: jobg8-23643_225929613
 reason: Approved conservative Belfast launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: PR & Communications - Senior Manager
-company: Fieldfisher - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-2567489
-reason: Approved conservative Belfast launch catchment.
----
-
-## REVIEW (3)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Administrator
-company: Reed - Agency - Permanent
-location: Newtownards
-source: JobG8
-job_id: jobg8-2621597
-reason: No approved Belfast catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Lisburn
-source: JobG8
-job_id: jobg8-2578303
-reason: No approved Belfast catchment rule matched; local review required.
----
+## REVIEW (1)
 
 ---
 action: 

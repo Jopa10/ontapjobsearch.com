@@ -4,7 +4,7 @@
 - Live route: `/bath/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 4
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 72
+- automatic include: 4
+- automatic review: 53
 - automatic exclude: 0
-- effective include: 5
-- effective review: 72
+- effective include: 4
+- effective review: 53
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (4)
 
 ---
 action: 
@@ -53,18 +53,6 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll Assistant
-company: Reed - Agency - Permanent
-location: Bath
-source: JobG8
-job_id: jobg8-2620726
-reason: Exact approved Bath workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Assistant
 company: Reed Technology - Agency - Permanent
 location: Bath
 source: JobG8
@@ -84,7 +72,7 @@ job_id: jobg8-23643_225909310
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (72)
+## REVIEW (53)
 
 ---
 action: 
@@ -95,42 +83,6 @@ company: MDE Consultants Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225918556
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2613393
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant/Accounts Prep
-company: Autograph Recruitment Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2617002
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Clerk
-company: SF Partners - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2619229
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -150,11 +102,11 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Receivable Clerk
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2591219
+title: Administration Assistant (Pastoral)
+company: Hanham Woods Academy
+location: Bristol
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-pastoral
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -162,11 +114,23 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Administrator - Note Taker
-company: Adecco - Agency - Temporary
-location: Yate
-source: JobG8
-job_id: jobg8-23643_225905249
+title: Administration Assistant (SCITT)
+company: Cabot Learning Federation
+location: Bristol
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-scitt
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Sirona care & health CIC
+location: Bristol, BS6 6AU
+source: NHS Jobs
+job_id: nhs-5789497
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -179,6 +143,18 @@ company: Inspired Recruitment - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-108407606
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Attendance & Pastoral Team Administrator
+company: Oasis Academy John Williams
+location: Bristol
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-pastoral-team-administrator
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -210,18 +186,6 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Business Support Officer
-company: Adecco - Agency - Temporary
-location: Yate
-source: JobG8
-job_id: jobg8-23643_225888144
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Care Coordinator
 company: Cross Recruit - Agency - Permanent
 location: Bristol
@@ -239,30 +203,6 @@ company: West Walk Surgery
 location: Bristol, BS37 4AX
 source: NHS Jobs
 job_id: nhs-5785868
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Client Support Administrator
-company: Titan Wealth Holdings Limited - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2613865
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Commercial Assistant
-company: Clear Legal & Financial Recruitment - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2608607
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -307,58 +247,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Morgan McKinley - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2492445
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: The Recruitment Solution (London) Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2620615
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: The Recruitment Solution - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225929628
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Sales Advisor
-company: hireful - Company - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225893581
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Countrywide HQ - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2623422
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -414,47 +306,11 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: eCommerce Marketing Executive
-company: ADLIB - Agency - Permanent
+title: Education Administrator
+company: Amplify Education
 location: Bristol
-source: JobG8
-job_id: jobg8-2620503
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Administrator
-company: Reed - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2625548
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance and Business Support Assistant
-company: Robert Half - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2539594
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance and HR Assistant
-company: AWD online - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2617199
+source: Teaching Vacancies
+job_id: teaching-vacancies-education-administrator
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -467,18 +323,6 @@ company: Artis Recruitment - Agency - Contract
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225902352
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Artis Recruitment - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2618141
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -515,6 +359,18 @@ company: Centre for Sustainable Energy - Agency - Contract
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225877648
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: Milestones Trust - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-2646183
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -606,30 +462,6 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Mortgage Administrator
-company: Walker and Sloan Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2625627
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations & Resource Planner
-company: Smartsearch Recruitment Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-108456657
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Operations Coordinator
 company: Project Start Recruitment Solutions - Agency - Permanent
 location: Yate
@@ -642,71 +474,11 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Paralegal
-company: Kingsgate Recruitment Ltd - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2616279
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part Time Accounts Assistant
-company: Reed - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2593339
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Patent Paralegal
-company: G2 Legal Limited - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2625922
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Autograph Recruitment Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2625447
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll Administrator
 company: Autograph Specialist Recruitment - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225891304
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Reed - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2571425
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -750,47 +522,11 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: PPC Specialist
-company: Moxie and Mettle Limited - Agency - Permanent
-location: Somerset
-source: JobG8
-job_id: jobg8-2534954
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Project Administrator
 company: Hays Business Support - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225890900
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Project Assistant
-company: Riverside Group - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2613688
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Administrator
-company: Pertemps Bristol Commercial - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2516394
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -834,11 +570,47 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Service Advisor
-company: Pembrook Resourcing - Agency - Permanent
+title: School Administrator
+company: St Nicholas of Tolentine Catholic Primary School
+location: Bristol
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Administrator
+company: TeacherActive - Agency - Temporary
 location: Bristol
 source: JobG8
-job_id: jobg8-2380846
+job_id: jobg8-23643_225934673
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Administrator (School Office Level 2)
+company: St Bonaventure's Catholic Primary School
+location: Bristol
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-school-office-level-2-st-bonaventure-s-catholic-primary-school
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: SEND Administrator
+company: Chipping Sodbury School
+location: Bristol
+source: Teaching Vacancies
+job_id: teaching-vacancies-send-administrator-250c2370-257c-44e4-a46b-416a6da254a6
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -899,18 +671,6 @@ company: LJ Recruitment - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225927349
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Team Administrator
-company: LJ Recruitment - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2616652
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
