@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-13
-review_fingerprint: 9b59ab7bad20bae8d329387b89784831a3196051116d826e3576f6b1e531de54
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 5684bd9d43b660f11e32a89c4edef12e2ccdb1b4cc75caed6e50c64ccc3d4645
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 3
+- Records: 7
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 2
@@ -64,6 +64,21 @@ factual_fingerprint: d71e6fc661d622b2313965952f1a1c8d0973e96c295ea7a826608ffc323
 source: Teaching Vacancies
 source_job_id: attendance-officer-shipston-high-school-shipston-on-stour-warwickshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-shipston-high-school-shipston-on-stour-warwickshire
+---
+
+---
+action: 
+SELECTED | West Midlands - Coventry & Warwickshire | Coventry, West Midlands, CV2 2TB | £27,274.30 - £28,153.38 Annually (Actual) | Receptionist & Administrator
+employer: Seva School
+closing_date: 2027-03-05T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b90f52979f15dc33864c97dfa75ae5b08bcfede813896797ed1312935a22ebca
+source: Teaching Vacancies
+source_job_id: receptionist-administrator-seva-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-seva-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE

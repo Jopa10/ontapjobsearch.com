@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - South
 
-review_date: 2026-12-13
+review_date: 2026-12-15
 review_fingerprint: 4f8e4afe5f344eb47b398bb5f3ec35d9eb946de4b400e63d2d7dec570ecdf1d7
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Greater Manchester - South
 slice_category: admin_service
 slice_status: LIVE

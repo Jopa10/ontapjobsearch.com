@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-13
-review_fingerprint: b17d27cb625afdecce7e60440f4a43f9c7cb1a828c680b717a32fe51954e684e
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 5bc2ed8b91ddbc300a75e6ad1cac116125844a249bdd2045eb7279addcaf114f
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 4
+- Records: 13
+- Selected: 3
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 8
 
 ## SELECTED
-
----
-action: 
-SELECTED | Buckinghamshire | Milton Keynes, South East, MK5 7ZT | Salary: 5DT Grade 5 £28,608 - £32,046 pro rata, £24,826 - £27,809 actual | Attendance Officer
-employer: Shenley Brook End School
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Clear admin/service title: attendance officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 620c66c054b1d201f386d2ba60d023e83b48864ae4852693698552851313a456
-source: Teaching Vacancies
-source_job_id: attendance-officer-shenley-brook-end-school-milton-keynes-buckinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-shenley-brook-end-school-milton-keynes-buckinghamshire
----
 
 ---
 action: 
@@ -120,9 +105,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-offic
 ## HARD_PASS
 
 - [Business Assistant](https://teaching-vacancies.service.gov.uk/jobs/business-assistant-stanton-school-milton-keynes-buckinghamshire) — No usable numeric salary.
+- [Data Analyst](https://teaching-vacancies.service.gov.uk/jobs/data-analyst-creative-education-trust) — No usable numeric salary.
+- [Director of HR](https://teaching-vacancies.service.gov.uk/jobs/director-of-hr-cressex-community-school) — Excluded senior/management title.
+- [Director of HR](https://teaching-vacancies.service.gov.uk/jobs/director-of-hr-wycombe-high-school) — Excluded senior/management title.
 - [Examination Manager](https://teaching-vacancies.service.gov.uk/jobs/examination-manager-holmer-green-senior-school-high-wycombe-buckinghamshire) — Excluded senior/management title.
 - [Personal Assistant to the Executive Headteacher](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-the-executive-headteacher) — No usable numeric salary.
-- [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-loughton-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-hanslope-primary-school) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-stocklake-park-community-school) — Excluded senior/management title.
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - North
 
-review_date: 2026-12-13
-review_fingerprint: 1687ce4cfd975986725a21f642396e38b307d2e733e81eb66ca3b6b523b66f10
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: b1dbff68f9054938a3c632b0001f503d7e9f121976607b35f385cf96cedf08c0
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Greater Manchester - North
 slice_category: admin_service
 slice_status: LIVE
@@ -14,27 +14,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 6
-- Selected: 3
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
-
----
-action: 
-SELECTED | Greater Manchester - North | Oldham, North West, OL9 0BN | £31,514 - £34,979 | Exams Officer
-employer: North Chadderton School
-closing_date: 2026-12-14T12:00:00+00:00
-reason: Clear admin/service title: exams officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 97bd2bcaa08f5466c9ac797ef4fe96a9caae5d6ab4566337e0c5d048c7169896
-source: Teaching Vacancies
-source_job_id: exams-officer-north-chadderton-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-north-chadderton-school
----
 
 ---
 action: 
@@ -79,6 +64,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-administrator
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-altus-education-partnership) — Excluded senior/management title.
 - [Lead Governance Professional](https://teaching-vacancies.service.gov.uk/jobs/lead-governance-professional-the-pinnacle-learning-trust) — Excluded senior/management title.
 - [Reception / Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/reception-administration-assistant-lyndhurst-primary-and-nursery-school) — Insufficient admin/service evidence.
+- [Teacher Training and Development Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/teacher-training-and-development-administration-officer) — Out-of-scope occupation: teacher.
 
 ## Safety boundary
 

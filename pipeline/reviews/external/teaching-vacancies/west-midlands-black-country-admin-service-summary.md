@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-13
-review_fingerprint: 5a69fd26561cb1ff04345d1ca56864a04012fc027ffcbb47c7528c56db24692e
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 0142f4dac207289ed595f16a39ec582bee74e6629349d992a8dd2d222244379c
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -13,27 +13,27 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 4
+- Records: 7
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
 ---
 action: 
-SELECTED | West Midlands - Black Country | Stourbridge, West Midlands, DY9 7NR | £24,147 - £26,320 | Administration Assistant
-employer: Rufford Primary School
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Clear admin/service title: administration assistant
+SELECTED | West Midlands - Black Country | Walsall, West Midlands, WS3 1RQ | £27,273.98 - £29,069.92 Annually (FTE) Actually salary - £20569.38 - £21923.84 | Academy Administrator
+employer: Edgar Stammers Primary Academy
+closing_date: 2026-12-24T23:59:00+00:00
+reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: facc2a9e7e0bb90a19eeec5cdfe99164fae16bd04b29a7037de9bc61f8badb39
+factual_fingerprint: f1432e009abc5d8cb79fa76aef8c5e8eb1373e425de95f62925f67633a6d834b
 source: Teaching Vacancies
-source_job_id: administration-assistant-rufford-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-rufford-primary-school
+source_job_id: academy-administrator-edgar-stammers-primary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-edgar-stammers-primary-academy
 ---
 
 ---
@@ -49,21 +49,6 @@ factual_fingerprint: 34a3d96653bbd7bcba3fc2942843c40c0a76b3b104507e2f6dddce1bc3e
 source: Teaching Vacancies
 source_job_id: administrative-assistant-maternity-cover-fallings-park-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-maternity-cover-fallings-park-primary-school
----
-
----
-action: 
-SELECTED | West Midlands - Black Country | Dudley, West Midlands, DY2 0SN | £10,790.00 - £11,209.00 Annually (Actual) Grade 4 | Attendance Officer and Administrator
-employer: Woodside Primary School and Nursery
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Clear admin/service title: administrator, attendance officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ec5d43a97834760e63693e2cc013802c7d5ad9048cb5a78b40d5fc72e7ebf93b
-source: Teaching Vacancies
-source_job_id: attendance-officer-and-administrator-woodside-primary-school-and-nursery
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-and-administrator-woodside-primary-school-and-nursery
 ---
 
 ---
@@ -107,7 +92,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-cheslyn-
 - [2 day Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/2-day-personal-care-assistant) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-tameside-primary-academy) — Excluded senior/management title.
 - [Resources Manager](https://teaching-vacancies.service.gov.uk/jobs/resources-manager-queen-mary-s-grammar-school) — Excluded senior/management title.
-- [School Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/school-operations-manager-priory-primary-school) — Excluded senior/management title.
 
 ## Safety boundary
 

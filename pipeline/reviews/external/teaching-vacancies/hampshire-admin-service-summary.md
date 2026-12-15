@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-13
-review_fingerprint: e349b37162d5e248d1553a10642f2f43110c06cb4256edd3edf96eed5ce4b277
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: d01208e762250045d1524ae01a76c84acdd5da7a88fc118cfc31c8df4034b98f
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 4
+- Records: 12
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 6
@@ -81,6 +81,21 @@ source_job_id: receptionist-robert-may-s-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-robert-may-s-school
 ---
 
+---
+action: 
+SELECTED | Hampshire | Brockenhurst, South East, SO42 7ZE | £26,202 - £28,435 | SEND Administrator
+employer: Brockenhurst College
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7570184bec90ed08f6e6ee0cd6f54390c4f4fadb15548279851b0dc60d94d299
+source: Teaching Vacancies
+source_job_id: send-administrator-brockenhurst-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-brockenhurst-college
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -104,8 +119,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordo
 
 ## HARD_PASS
 
-- [Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-medina-primary-school) — No usable numeric salary.
 - [Assistant Examination Officer](https://teaching-vacancies.service.gov.uk/jobs/assistant-examination-officer-brighton-hill-community-school) — Insufficient admin/service evidence.
+- [Director of Human Resources (HR)](https://teaching-vacancies.service.gov.uk/jobs/director-of-human-resources-hr) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-city-of-portsmouth-college) — Insufficient admin/service evidence.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-city-of-portsmouth-college-portsmouth-hampshire) — Insufficient admin/service evidence.
 - [People Partner](https://teaching-vacancies.service.gov.uk/jobs/people-partner-hisp-multi-academy-trust-ltd) — Insufficient admin/service evidence.

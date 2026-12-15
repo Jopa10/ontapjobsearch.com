@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Staffordshire
 
-review_date: 2026-12-13
-review_fingerprint: 46050cf84d77f71ae533ac359919a015fff811123282bf441faca2bdeff1dce4
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 097f2f2b41ba6b2604cc6249e49fd253f2f710c8eda738f915b89d1632f72249
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Staffordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 2
+- Records: 5
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 4
 
 ## SELECTED
-
----
-action: 
-SELECTED | Staffordshire | Stoke-on-Trent, West Midlands, ST7 4DL | Grade 6, SCP 20 – 24 - £28,153 - £31,015 FTE | Admin Assistant
-employer: Kidsgrove Secondary School
-closing_date: 2026-12-14T09:00:59+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e540cda4de1da50521c8ee8393a87ffbba57813b324d461a2dc44ad39bffe070
-source: Teaching Vacancies
-source_job_id: admin-assistant-91521a9d-77dc-4ee4-8a72-9c177f1be569
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-91521a9d-77dc-4ee4-8a72-9c177f1be569
----
 
 ---
 action: 

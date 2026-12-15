@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Shropshire
 
-review_date: 2026-12-13
-review_fingerprint: afd5de855acb72200840b6b105f85a5b9713aa88b072d756d08c6b3a56c34b16
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 369d309222259aa3d87e263188814dfcc554bd3f59982b9c57e01bc308d7dd49
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Shropshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 2
+- Records: 5
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 4
 
 ## SELECTED
 
@@ -36,21 +36,6 @@ source_job_id: administrative-assistant-greenfields-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-greenfields-primary-school
 ---
 
----
-action: 
-SELECTED | Shropshire | Oswestry, West Midlands, SY10 7BD | £14,266.00 Annually (Actual) Term time only plus one week | Administrator and reception
-employer: St Martins School (3-16 Learning Community)
-closing_date: 2026-12-14T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 870e373c6c14943d4ce7e7de75a0dd87324fa8593332b6e4ec3f9b15f5cc0639
-source: Teaching Vacancies
-source_job_id: administrator-and-reception-st-martins-school-3-16-learning-community
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-and-reception-st-martins-school-3-16-learning-community
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 - None.
@@ -63,6 +48,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-and-rec
 
 - [Administrative Officer](https://teaching-vacancies.service.gov.uk/jobs/administrative-officer-greenfields-primary-school) — Insufficient admin/service evidence.
 - [Administrator](https://teaching-vacancies.service.gov.uk/jobs/administrator-eebd71d6-3243-430d-978b-7b7532585801) — No usable numeric salary.
+- [Business Support Administrator](https://teaching-vacancies.service.gov.uk/jobs/business-support-administrator-wilfred-owen-primary-school-shrewsbury-shropshire) — No usable numeric salary.
+- [HR Administrator](https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-shrewsbury-college) — No usable numeric salary.
 
 ## Safety boundary
 

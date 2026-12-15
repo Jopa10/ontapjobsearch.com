@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-12-13
-review_fingerprint: 40eb7872a563c642a47464ea0f613fdba66f2ea874c7345ac7d8f83b9d9fbf17
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: ac5b78a613fe8618f59f1878b7a1f6de665f0f0209c793aaca6e5b694f9f3358
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 3
-- POSS awaiting decision: 1
+- Records: 16
+- Selected: 5
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 8
 
 ## SELECTED
 
@@ -53,6 +53,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action: 
+SELECTED | Nottinghamshire | Nottingham, East Midlands, NG3 7EB | £22,934.00 - £25,229.00 Annually (Actual) GAT 4/5, 37 hours per week, 39 weeks per year | Administrator - Secondary Site
+employer: Nottingham Academy
+closing_date: 2027-01-04T08:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9da7d9afe30e5322b81df14116259e6dbd15cd083658609a956afdc0fe3186fe
+source: Teaching Vacancies
+source_job_id: administrator-secondary-site-nottingham-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-secondary-site-nottingham-academy
+---
+
+---
+action: 
 SELECTED | Nottinghamshire | Newark, East Midlands, NG24 3AL | Scale 3 (£26,427 - £26,847 pro rata, £22,691 - £23,052 actual per year) | Receptionist/Admin Assistant
 employer: The Newark Academy
 closing_date: 2027-01-04T09:00:00+00:00
@@ -66,7 +81,37 @@ source_job_id: receptionist-admin-assistant-the-newark-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-the-newark-academy
 ---
 
+---
+action: 
+SELECTED | Nottinghamshire | Nottingham, East Midlands, NG17 8HP | £22,278.00 - £23,356.00 Annually (Actual) Grade 2: £22,278 - £23,356 actual salary per annum (£26,016 - £27,274 FTE) | SEND Administrator
+employer: Ashfield Comprehensive School
+closing_date: 2027-01-04T08:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6fc31e90b4a698aab58a3cf65a4bc59f68d1de11859fc93fe59417b5c28e6929
+source: Teaching Vacancies
+source_job_id: send-administrator-ashfield-comprehensive-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-ashfield-comprehensive-school
+---
+
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Nottinghamshire | Nottingham, East Midlands, NG17 8HP | £22,279.00 - £23,356.00 Annually (Actual) Grade 2: £22,279 - £23,356 pro rata per annum (£26,016 - £27,274 FTE) | Administrator
+employer: Ashfield Comprehensive School
+closing_date: 2027-01-03T16:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7fd8b55ee50ef2537681a24b25038d05af5491a43ecd575a5b5ac501c4050f56
+source: Teaching Vacancies
+source_job_id: administrator-ashfield-comprehensive-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-ashfield-comprehensive-school
+---
 
 ---
 action: 
@@ -83,6 +128,21 @@ source_job_id: administrator-the-bramble-academy-mansfield-nottinghamshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-the-bramble-academy-mansfield-nottinghamshire
 ---
 
+---
+action: 
+POSS | Nottinghamshire | Nottingham, East Midlands, NG10 4WT | £21,567.00 - £22,610.00 Annually (Actual) Grade 2: £21,567 - £22,610 actual salary per annum pro rata (£25,185 - £26,403 FTE) | Receptionist
+employer: Wilsthorpe School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 27ad1ffdbf0b87e9c835bf5f2700878a253b5bedf51c2d46f5448e2bdf774683
+source: Teaching Vacancies
+source_job_id: receptionist-419f4bcb-6243-452b-beba-feec8444718c
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-419f4bcb-6243-452b-beba-feec8444718c
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -90,13 +150,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-the-bra
 ## HARD_PASS
 
 - [Business Team Leader](https://teaching-vacancies.service.gov.uk/jobs/business-team-leader-horizons-academy) — Excluded senior/management title.
-- [Education Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/education-welfare-officer-the-trinity-catholic-school-a-voluntary-academy) — Insufficient admin/service evidence.
 - [Family Support Worker](https://teaching-vacancies.service.gov.uk/jobs/family-support-worker-the-trinity-catholic-school-a-voluntary-academy) — Insufficient admin/service evidence.
 - [Fundraising Manager](https://teaching-vacancies.service.gov.uk/jobs/fundraising-manager-diverse-academies-trust) — Excluded senior/management title.
+- [Healthcare Assistant / Administrator](https://teaching-vacancies.service.gov.uk/jobs/healthcare-assistant-administrator-23e41970-931b-4372-ab51-f339433fe0f4) — No usable numeric salary.
 - [Inclusion Administrator](https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-outwood-academy-portland-worksop-nottinghamshire) — No usable numeric salary.
-- [Inclusion Centre and SEMH Intervention Leader](https://teaching-vacancies.service.gov.uk/jobs/inclusion-centre-and-semh-intervention-leader) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-margaret-clitherow-catholic-primary-school) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-patrick-s-catholic-primary-and-nursery-school) — Excluded senior/management title.
 - [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-alderman-pounder-infant-and-nursery-school) — Insufficient admin/service evidence.
 - [Trust SEND Administration and Funding Officer](https://teaching-vacancies.service.gov.uk/jobs/trust-send-administration-and-funding-officer) — Insufficient admin/service evidence.
 

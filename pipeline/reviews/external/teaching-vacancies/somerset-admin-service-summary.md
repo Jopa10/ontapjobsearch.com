@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Somerset
 
-review_date: 2026-12-13
-review_fingerprint: 6874083550ca4be7cac622bfb23abf63eea36814f7f9ffad12ea37bed044d3b9
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 0e8ba92a16166d774781509fcc75671c606f6051d4a8417cae3e4cb8653712a8
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 3
+- Records: 6
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 4
 
 ## SELECTED
-
----
-action: 
-SELECTED | Somerset | Yeovil, South West, BA21 4NH | £22705 - £23433 per annum actual | Administrative Officer/Receptionist
-employer: Buckler's Mead School
-closing_date: 2026-12-14T09:00:59+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 7c7a785469b9f0b4cf18035742571331639c2651989b3b9921cf8963fc5a0ee1
-source: Teaching Vacancies
-source_job_id: administrative-officer-receptionist-buckler-s-mead-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-officer-receptionist-buckler-s-mead-school
----
 
 ---
 action: 
@@ -78,6 +63,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-admin-assistant-
 
 - [Data & Exams Manager](https://teaching-vacancies.service.gov.uk/jobs/data-exams-manager-whitstone) — Excluded senior/management title.
 - [Learner Support Team Administrator](https://teaching-vacancies.service.gov.uk/jobs/learner-support-team-administrator) — No usable numeric salary.
+- [Positive Behaviour Support Practitioner and Administrator](https://teaching-vacancies.service.gov.uk/jobs/positive-behaviour-support-practitioner-and-administrator-chilton-trinity-school-bridgwater-somerset) — No usable numeric salary.
+- [Receptionist & Pastoral Support](https://teaching-vacancies.service.gov.uk/jobs/receptionist-pastoral-support) — No usable numeric salary.
 
 ## Safety boundary
 

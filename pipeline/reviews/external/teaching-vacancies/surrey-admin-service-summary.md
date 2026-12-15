@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-13
-review_fingerprint: c5a242e5371236effaac4a732d55e668e01e72b4ea040905e0303aa60b61a461
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 1d663ae3c6abecc65df31549031629150423f7f7849551adb19f35058e3ded9b
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 7
-- POSS awaiting decision: 2
+- Records: 16
+- Selected: 8
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 5
 
 ## SELECTED
 
@@ -98,6 +98,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-assistant-c087
 
 ---
 action: 
+SELECTED | Surrey | Epsom, South East, KT19 9SE | GLF Specialist (£25,572.24 - Actual) | People Administrator
+employer: Danetree Primary School
+closing_date: 2027-01-03T23:59:59+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9e80139b84994202bbc1c6bf6353b0db9eeb56063bc71167d9caab418b7aeb84
+source: Teaching Vacancies
+source_job_id: people-administrator-46cc97d5-2dfc-4cf8-80d0-e1acebfe7304
+source_url: https://teaching-vacancies.service.gov.uk/jobs/people-administrator-46cc97d5-2dfc-4cf8-80d0-e1acebfe7304
+---
+
+---
+action: 
 SELECTED | Surrey | Guildford, South East, GU5 0HX | £24,644.00 Annually (FTE) GST pay scale B: £16,395 Pro rata | Receptionist/Office Administrator
 employer: Bramley CofE Infant School and Nursery
 closing_date: 2026-12-23T23:59:00+00:00
@@ -127,6 +142,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administrator-087
 ---
 
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Surrey | Weybridge, South East, KT13 8UZ | £34,659.00 - £36,943.00 Annually (FTE) Actual Salary: £9,786 - £10,430 per annum | Clerk to the Local Advisory Board
+employer: Heathside School
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 956a87598c0d5967edda132a409bc8fdceb063667fc73b7426bb3c00c2d397aa
+source: Teaching Vacancies
+source_job_id: clerk-to-the-local-advisory-board-heathside-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-local-advisory-board-heathside-school
+---
 
 ---
 action: 
@@ -167,7 +197,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-adminstrator-sun
 - [Annual Review Lead](https://teaching-vacancies.service.gov.uk/jobs/annual-review-lead-limpsfield-grange-school) — Excluded senior/management title.
 - [Head of People (Human Resources)](https://teaching-vacancies.service.gov.uk/jobs/head-of-people-human-resources) — Excluded senior/management title.
 - [HR Project Lead](https://teaching-vacancies.service.gov.uk/jobs/hr-project-lead-inclusive-education-trust) — Excluded senior/management title.
-- [Human Resources Advisor](https://teaching-vacancies.service.gov.uk/jobs/human-resources-advisor-royal-alexandra-and-albert-school) — No usable numeric salary.
 - [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-south-farnham-educational-trust) — Excluded senior/management title.
 - [Sports Facilities and Lettings Assistant (Weekends)](https://teaching-vacancies.service.gov.uk/jobs/sports-facilities-and-lettings-assistant-weekends) — Insufficient admin/service evidence.
 

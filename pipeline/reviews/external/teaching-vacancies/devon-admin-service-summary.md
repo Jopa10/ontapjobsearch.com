@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-13
-review_fingerprint: ff7661df5e4fc988d5125b90aaa8e8c53e6dac65ee2c26c1f2a69b09bca1b51d
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 9afc8730ae1785a06ce302bc0e2576324a19205afa8b6d8bc5dbc33e8478c509
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
-- Selected: 5
-- POSS awaiting decision: 3
+- Records: 14
+- Selected: 4
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 9
 
 ## SELECTED
-
----
-action: 
-SELECTED | Devon | Plymouth, South West, PL5 4AA | £27,514.56 - £29,871.68 Annually (Actual) | Attendance Officer
-employer: Sir John Hunt Community Sports College
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Clear admin/service title: attendance officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f45a0b43e0a876482399dc3cd26c6b99d459661509d432a42106692412757f37
-source: Teaching Vacancies
-source_job_id: attendance-officer-0e5d31f2-67c3-41f3-9789-ad44364e871d
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-0e5d31f2-67c3-41f3-9789-ad44364e871d
----
 
 ---
 action: 
@@ -100,36 +85,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ---
 action: 
-POSS | Devon | Plymouth, South West, PL5 4AA | £24,478.59 - £26,957.46 Annually (Actual) | Administrator
-employer: Sir John Hunt Community Sports College
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: dfa6baab2bba06597a0c54ef9bfada9b2fe1c4b8fbcc46bfc474baa59b72c34f
-source: Teaching Vacancies
-source_job_id: administrator-sir-john-hunt-community-sports-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-sir-john-hunt-community-sports-college
----
-
----
-action: 
-POSS | Devon | Okehampton, EX20 1PU | £31,525.00 - £34,811.00 Annually (FTE) NJC Grade E. Range 16 to 22 | Finance Assistant
-employer: Dartmoor Multi Academy Trust
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 560e8f0f35cde818093b1cf28ca4ca6d469e30cca46a889b28627b23a85524e0
-source: Teaching Vacancies
-source_job_id: finance-assistant-dartmoor-multi-academy-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-dartmoor-multi-academy-trust
----
-
----
-action: 
 POSS | Devon | Plymouth, South West, PL6 5YB | £14,800.00 - £16,299.00 Annually (Actual) WeST Grade D SCP 8-14 | HR Administrator
 employer: Eggbuckland Community College
 closing_date: 2026-12-15T23:59:00+00:00
@@ -156,7 +111,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-6f08
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-ivy-education-trust-teignmouth-not-recorded) — Insufficient admin/service evidence.
 - [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-ivy-education-trust) — Insufficient admin/service evidence.
 - [Marketing and Fundraising Officer](https://teaching-vacancies.service.gov.uk/jobs/marketing-and-fundraising-officer) — Insufficient admin/service evidence.
-- [Office Manager and People & Culture Administration Lead](https://teaching-vacancies.service.gov.uk/jobs/office-manager-and-people-culture-administration-lead) — Excluded senior/management title.
 - [Senior HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-advisor-the-ted-wragg-multi-academy-trust) — Excluded senior/management title.
 - [Trainee Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/trainee-management-accountant) — Insufficient admin/service evidence.
 

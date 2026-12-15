@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-13
-review_fingerprint: 26372e72f98061b6b1457d046c337e7481418a24f1c5dae091110b58eb7381ee
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 33caa08e5386dfb83c7964db171eb2ee73803623538db8861825dfec46239c09
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 23
+- Records: 21
 - Selected: 4
-- POSS awaiting decision: 4
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 15
+- Hard pass: 14
 
 ## SELECTED
 
@@ -38,21 +38,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
-SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S6 6HE | £26,427 | Administration Assistant
-employer: Bradfield Dungworth Primary School
-closing_date: 2026-12-14T12:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 4b597f05ed0faa05a883db11a5be7e7acb624d72a1cf86d5c9db48d41b21696c
-source: Teaching Vacancies
-source_job_id: administration-assistant-bradfield-dungworth-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-bradfield-dungworth-primary-school
----
-
----
-action: 
 SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S7 2LN | £26,427 pro rata | Administration Assistant
 employer: Dobcroft Nursery Infant School
 closing_date: 2026-12-16T12:00:00+00:00
@@ -68,17 +53,32 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
-SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S25 2QD | £13,097.00 - £13,959.00 Annually (Actual) Band E Point 7 - 11 | Finance & Admin Assistant
-employer: St Joseph's Catholic Primary School
-closing_date: 2026-12-14T23:59:00+00:00
-reason: Clear admin/service title: admin assistant
+SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S36 1AS | £23,458.00 - £25,409.00 Annually (Actual) Grade 4 SCP 7 to 12 | Administrative Assistant
+employer: Stocksbridge Junior School
+closing_date: 2027-01-13T23:59:00+00:00
+reason: Clear admin/service title: administrative assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 8b0aa232fe425256eeeff98dd3150244656f4d0cfbffccdf4089e00f02783c41
+factual_fingerprint: 3c65134d42ec27a7e8512de47d5d0e762c537b11d1ea0a3e8bb413afc27cb0af
 source: Teaching Vacancies
-source_job_id: finance-admin-assistant-st-joseph-s-catholic-primary-school-sheffield-south-yorkshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-admin-assistant-st-joseph-s-catholic-primary-school-sheffield-south-yorkshire
+source_job_id: administrative-assistant-stocksbridge-junior-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-stocksbridge-junior-school
+---
+
+---
+action: 
+SELECTED | Yorkshire - South | Rotherham, S65 2JW | £22,971.00 - £23,336.00 Annually (Actual) Temporary with a view to permanent following successful probation period | Receptionist & Admin Assistant
+employer: Willow Tree Academy
+closing_date: 2027-01-15T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: d849af0794110c375700229952058398795b36b0f1616cfdbf4c9ff6014706b6
+source: Teaching Vacancies
+source_job_id: receptionist-admin-assistant-31009fe4-5772-4936-8c25-09cdbe707c09
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-31009fe4-5772-4936-8c25-09cdbe707c09
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -96,21 +96,6 @@ factual_fingerprint: 19908a91c936862abb90991f12716e7b4bcc19b3d1688c9c69d5e592a87
 source: Teaching Vacancies
 source_job_id: admin-officer-meynell-nursery-primary-school-sheffield-south-yorkshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-officer-meynell-nursery-primary-school-sheffield-south-yorkshire
----
-
----
-action: 
-POSS | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN3 2DB | £3,782.00 - £4,096.00 Annually (Actual) | Finance Administration Assistant
-employer: Our Lady of Sorrows Catholic Voluntary Academy
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f3f65d252042c995cafedd2340b9ac9bfc00b2eb113249120186f5aa02d0c929
-source: Teaching Vacancies
-source_job_id: finance-administration-assistant-our-lady-of-sorrows-catholic-voluntary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administration-assistant-our-lady-of-sorrows-catholic-voluntary-academy
 ---
 
 ---
@@ -150,7 +135,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa
 ## HARD_PASS
 
 - [029 - Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/029-administration-manager) — Excluded senior/management title.
-- [Administration Officer with First Aid](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-with-first-aid) — Insufficient admin/service evidence.
 - [Business Support Services Manager](https://teaching-vacancies.service.gov.uk/jobs/business-support-services-manager-eckington-school) — Excluded senior/management title.
 - [Curriculum Manager - ESOL](https://teaching-vacancies.service.gov.uk/jobs/curriculum-manager-esol) — Excluded senior/management title.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-astrea-academy-dearne) — Excluded senior/management title.
@@ -163,7 +147,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa
 - [Safeguarding and Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-welfare-officer-newman-school-rotherham-south-yorkshire) — Insufficient admin/service evidence.
 - [Senior Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-payroll-officer-mercia-learning-trust) — Excluded senior/management title.
 - [Sports Centre and Lettings Supervisor](https://teaching-vacancies.service.gov.uk/jobs/sports-centre-and-lettings-supervisor-forge-valley-school-sixth-form-sheffield-south-yorkshire) — No usable numeric salary.
-- [Strategic Attendance and Family Engagement Lead](https://teaching-vacancies.service.gov.uk/jobs/strategic-attendance-and-family-engagement-lead-holy-trinity-catholic-and-church-of-england-school) — Excluded senior/management title.
+- [Trust Data Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-data-manager-brighter-futures-learning-partnership-trust) — Excluded senior/management title.
 
 ## Safety boundary
 

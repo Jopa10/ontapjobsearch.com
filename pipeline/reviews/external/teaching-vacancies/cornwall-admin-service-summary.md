@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-12-13
-review_fingerprint: b35318c319a1b2bfc25e60c6b639f4f9a1ae8618186d6245ad6c05ef576a109e
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: df63f65612666a158a980c0fd8f62dc01c4a542a0d5689f9d776cea48e7a713e
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
+- Records: 10
 - Selected: 4
-- POSS awaiting decision: 0
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 5
 
@@ -83,7 +83,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-governance-admi
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Cornwall | Liskeard, PL14 3EA | £26,016.00 - £26,016.00 Annually (FTE) | Assistant Governance Professional
+employer: South East Cornwall Multi Academy Regional Trust
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Borderline school administration title: governance professional
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6dc7d0ba3fe04611217cca101741851364d4dade834cb5cab30c9a4da89d01e4
+source: Teaching Vacancies
+source_job_id: assistant-governance-professional-south-east-cornwall-multi-academy-regional-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/assistant-governance-professional-south-east-cornwall-multi-academy-regional-trust
+---
 
 ## EXCLUDED BY REVIEW
 

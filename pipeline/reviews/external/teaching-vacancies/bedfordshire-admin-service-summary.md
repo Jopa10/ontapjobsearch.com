@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-13
-review_fingerprint: 5d301609703e6806d3e62c1e36afbb2cdf903a5b819231d9373b33e03eab2c04
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 4048c068ec810b54f3438e80fe982f222124a04af44b4910bf4384c56f8d3d32
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 4
+- Records: 11
+- Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 8
 
 ## SELECTED
-
----
-action: 
-SELECTED | Bedfordshire | Bedford, East of England, MK42 6BA | £27,305.00 Annually (FTE) £14,595 actual | Attendance Officer
-employer: Wixams Tree Primary Academy
-closing_date: 2027-01-29T23:59:00+00:00
-reason: Clear admin/service title: attendance officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c8daef4dac3ea39f27619c6fb2275baffbff02a09eaa4a37a94bd7ed976bb086
-source: Teaching Vacancies
-source_job_id: attendance-officer-wixams-tree-primary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-wixams-tree-primary-academy
----
 
 ---
 action: 
@@ -49,21 +34,6 @@ factual_fingerprint: c3f0d46502c1dc0ee04471c98e9ce79f51149ea653d183d7040ea0ea6f3
 source: Teaching Vacancies
 source_job_id: hr-administrator-46cbca95-93ab-420f-8d77-b57820e617da
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-46cbca95-93ab-420f-8d77-b57820e617da
----
-
----
-action: 
-SELECTED | Bedfordshire | Dunstable, East of England, LU5 6NX | Grade: 2B. NJC Levels 3 – 5 Salary £25,614 - £26,427 (pro-rated) £20,724-£21,382 actual salary for 35 hours per week – term time only plus 5 training days | Receptionist/School Office Administrator – Term Time Only
-employer: Harlington Upper School
-closing_date: 2026-12-14T08:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: db987e12549c52c7a3a6cd683287eb3febce7224b3d115f5529d6eb90bc54e3e
-source: Teaching Vacancies
-source_job_id: receptionist-school-office-administrator-term-time-only-harlington-upper-school-dunstable-bedfordshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-school-office-administrator-term-time-only-harlington-upper-school-dunstable-bedfordshire
 ---
 
 ---
@@ -104,10 +74,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-operations-off
 
 ## HARD_PASS
 
-- [Administration, Data and Attendance Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-data-and-attendance-assistant-bramingham-primary-school) — Insufficient admin/service evidence.
-- [Attendance Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-1f7ddaa4-0043-4e85-a204-474ea2a871e7) — No usable numeric salary.
 - [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-biddenham-international-school-and-sports-college) — No usable numeric salary.
-- [Finance manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-etonbury-academy) — Excluded senior/management title.
 - [Inclusion Assistant](https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-5dbc5ca7-6503-46fe-a2f1-bb68fd3c3608) — Insufficient admin/service evidence.
 - [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-19b46523-74fd-44b3-8178-dad8bd45b980) — No usable numeric salary.
 - [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-de317fe2-2c38-4c7c-a903-fe399843f35c) — No usable numeric salary.

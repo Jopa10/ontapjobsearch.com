@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-13
-review_fingerprint: d6f95edee6d45b06a0377918463c3214f4723eadd1e33bb91fcc0351207d7db4
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 30f00c4c8132449e17fa748f02df63c7b392ac1278688e8a591351f131d2f2f6
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -53,6 +53,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-
 
 ---
 action: 
+SELECTED | Suffolk | Bury St. Edmunds, IP33 3RL | £27,639 - £30,078 per annum (Dependent on qualifications and experience) | Executive Personal Assistant
+employer: Eastern Education Group Trust
+closing_date: 2027-01-15T08:00:00+00:00
+reason: Clear admin/service title: personal assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9c6e7321e381816af3c36f4152b8bc4b1d37cddff95823df3cd8e9e527ad4014
+source: Teaching Vacancies
+source_job_id: executive-personal-assistant-eastern-education-group-trust-bury-st-edmunds-not-recorded
+source_url: https://teaching-vacancies.service.gov.uk/jobs/executive-personal-assistant-eastern-education-group-trust-bury-st-edmunds-not-recorded
+---
+
+---
+action: 
 SELECTED | Suffolk | Ipswich, East of England, IP2 0NR | £26,016.00 - £26,847.00 Annually (FTE) Grade 3, Point 4 to Point 6 | School Administrator Maternity cover
 employer: The Oaks Primary School
 closing_date: 2026-12-31T23:59:00+00:00
@@ -64,21 +79,6 @@ factual_fingerprint: e61aeee316b9cb58a2e0846d6c34bacf5a7ec4c9e7dcb07d262161cb5a1
 source: Teaching Vacancies
 source_job_id: school-administrator-maternity-cover-the-oaks-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-maternity-cover-the-oaks-primary-school
----
-
----
-action: 
-SELECTED | Suffolk | Bury St Edmunds, East of England, IP32 6RH | £26,016.00 - £26,847.00 Annually (FTE) | Sixth Form and SEND Administrator
-employer: St Benedict's Catholic School
-closing_date: 2026-12-14T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: b81bb82ce613e6ad649d2911c2483b8686c0ba152673862960c8b8d91feee92e
-source: Teaching Vacancies
-source_job_id: sixth-form-and-send-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-and-send-administrator
 ---
 
 ## POSS — choose SELECT or EXCLUDE

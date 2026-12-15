@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-13
-review_fingerprint: 08a80d6bad2b8f955e12264aebe49d43434c6db5ce0c9e99ca6e04837c1c3d9c
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: bafa85ac39a7aa01fc001a7115f7b8c8ee005dced26ae837a5287795b8595358
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 23
-- Selected: 9
+- Records: 24
+- Selected: 10
 - POSS awaiting decision: 6
 - Excluded: 0
 - Hard pass: 8
 
 ## SELECTED
-
----
-action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B36 0SZ | £27,709 - £30,515 | Administration Assistant
-employer: Smith's Wood Primary Academy
-closing_date: 2026-12-15T12:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 9e29cf499a37f0614e74e56b01a437e20c066a06c3a8c4a74ed74d0607510e8c
-source: Teaching Vacancies
-source_job_id: administration-assistant-032fa836-4e74-4225-82eb-18c54820a0b9
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-032fa836-4e74-4225-82eb-18c54820a0b9
----
 
 ---
 action: 
@@ -79,6 +64,21 @@ factual_fingerprint: 148a3ef5ecc9fac2f033cd2737d811b0301d6dae11ebc1919f55b30e850
 source: Teaching Vacancies
 source_job_id: attendance-officer-sutton-park-primary-sutton-coldfield-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-sutton-park-primary-sutton-coldfield-west-midlands
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B91 3WR | £25,626.00 - £26,453.00 Annually (FTE) £13,903 - £14,352 actual salary | Bursary Admission Administrator
+employer: Solihull Sixth Form College
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ef1ce712cc2da362465aae4027255e7d1acd687b750f60b48b967e774b949fc7
+source: Teaching Vacancies
+source_job_id: bursary-admission-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/bursary-admission-administrator
 ---
 
 ---
@@ -139,6 +139,21 @@ factual_fingerprint: 8f000fc7be3f64d1cb6fae3f8d0b60966dfd6d198ea037b4234f8a5290a
 source: Teaching Vacancies
 source_job_id: operations-administrator-boa-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-administrator-boa-trust
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B30 1HW | £22,493.00 - £24,332.00 Annually (Actual) Grade 2: SCP 3 to 8 Annual Salary (FTE): £25,614 - £27,709 Actual Salary (TTO): £22,493-£24,332 | School Administrative Assistant
+employer: Kings Norton Girls' School
+closing_date: 2027-01-04T08:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: be874bfaeaddb7ad6eeddb5efb36eaa9a3734835e17807a405672e29ef52e417
+source: Teaching Vacancies
+source_job_id: school-administrative-assistant-kings-norton-girls-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrative-assistant-kings-norton-girls-school
 ---
 
 ---
@@ -207,12 +222,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-franc
 action: 
 POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B43 6LN | £26,427.00 - £26,847.00 Annually (FTE) Pro-rata Salary £12,341.74- £12,537.89 p.a. | School Administrator
 employer: Holy Name Catholic Primary School
-closing_date: 2026-12-14T09:00:00+00:00
+closing_date: 2027-01-04T10:00:00+00:00
 reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: a38b729bc81074af6bc97a0b106e79fdf394661342a1af975e0264f4be131f28
+factual_fingerprint: ddbc46b33069cc7ee12d42bb5fc9e4b4ef8b420ef5937934d82a29888c6e3e3e
 source: Teaching Vacancies
 source_job_id: school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-holy-name-catholic-primary-school-birmingham-west-midlands
@@ -256,11 +271,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-s
 
 - [Administrative Support - SEND and Safeguarding](https://teaching-vacancies.service.gov.uk/jobs/administrative-support-send-and-safeguarding) — Insufficient admin/service evidence.
 - [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-703d0004-3cb7-49e8-a231-89384557a629) — No usable numeric salary.
-- [Finance Systems and Project Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-systems-and-project-manager) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-bloomsbury-nursery-school-birmingham-west-midlands) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-our-lady-of-the-wayside-catholic-primary-school) — Excluded senior/management title.
 - [Regional Commercial Procurement Manager](https://teaching-vacancies.service.gov.uk/jobs/regional-commercial-procurement-manager-510f98c5-b4e9-40fb-8169-32302cef9d1e) — Excluded senior/management title.
 - [School Office Manager](https://teaching-vacancies.service.gov.uk/jobs/school-office-manager-lakey-lane-primary-school-birmingham-west-midlands) — Excluded senior/management title.
+- [SENIOR ACADEMY ADMINISTRATOR](https://teaching-vacancies.service.gov.uk/jobs/senior-academy-administrator-heathlands-primary-academy-birmingham-west-midlands) — Excluded senior/management title.
 - [Senior School Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-school-administrator-st-anne-s-catholic-primary-school) — Excluded senior/management title.
 
 ## Safety boundary

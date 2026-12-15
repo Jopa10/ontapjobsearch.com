@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-13
-review_fingerprint: 896dcccf6d0388a385e26272fc49824e159ec974c946f0c7aa0fcd13a3c9a53c
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 6cfaed6bb807202b8f4640b37a59d7b5666551d74055c73e5701d9e040b7ae98
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 6
-- POSS awaiting decision: 2
+- Records: 11
+- Selected: 5
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -53,32 +53,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-and-finance-off
 
 ---
 action: 
-SELECTED | Greater Manchester - Manchester & Salford | Manchester, North West, M8 0DF | £27,709.00 to £29,071.00 per annum (pro rata £12,222.29 to £12,823.06 per annum) | Business Support Officer - Attendance & Admissions
-employer: The Olive School, Manchester
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Clear admin/service title: business support officer
+SELECTED | Greater Manchester - Manchester & Salford | Manchester, North West, M23 0FF | Grade 4 - £27,274 - £29,071 | Admin and Finance Officer
+employer: Pioneer House High School
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 9798ea926ebefe9e88fbe7278edd5902e0983e8cff52251011e111b2a5e7d21a
+factual_fingerprint: 95884ea35d347548d997bb14878f26a41a10e8539cae38ed368d2fa018195f98
 source: Teaching Vacancies
-source_job_id: business-support-officer-attendance-admissions-the-olive-school-manchester
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-attendance-admissions-the-olive-school-manchester
----
-
----
-action: 
-SELECTED | Greater Manchester - Manchester & Salford | Manchester, North West, M40 9GJ | The starting pro rata salary is £30,203 and the full time equivalent is £34,237. | School Data Administrator
-employer: Camberwell Park Specialist Support School
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Clear admin/service title: administrator, data administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: dc93b2eb3d46d93b34daad67ce644a14783d5ef874e9da99421899a946b0253a
-source: Teaching Vacancies
-source_job_id: school-data-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-data-administrator
+source_job_id: admin-and-finance-officer-pioneer-house-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-and-finance-officer-pioneer-house-high-school
 ---
 
 ---
@@ -115,21 +100,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-assista
 
 ---
 action: 
-POSS | Greater Manchester - Manchester & Salford | Manchester, North West, M28 0SY | £25,820.00 - £28,323.00 Annually (FTE) United Learning Band 2 Vocational Payscale points 1 - 5 | Business Admin Apprentice - Data & Exams
-employer: The Lowry Academy
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 51702665f8293b72e270974d4f5c6951a5f39a2a21822e082c1ebd807854ad1e
-source: Teaching Vacancies
-source_job_id: business-admin-apprentice-data-exams-the-lowry-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-admin-apprentice-data-exams-the-lowry-academy
----
-
----
-action: 
 POSS | Greater Manchester - Manchester & Salford | Manchester, North West, M43 7LJ | £22,806 - £23,920 (Actual salary) | Reception and Administration Assistant
 employer: Laurus Ryecroft
 closing_date: 2027-01-05T09:00:59+00:00
@@ -153,6 +123,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-adminis
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-kings-academy-trust) — Excluded senior/management title.
 - [Headteacher's PA](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-saint-paul-s-catholic-high-school) — Out-of-scope occupation: teacher, headteacher.
 - [Level 2 Academy Admin](https://teaching-vacancies.service.gov.uk/jobs/level-2-academy-admin) — Insufficient admin/service evidence.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-the-orchards) — Excluded senior/management title.
 
 ## Safety boundary
 

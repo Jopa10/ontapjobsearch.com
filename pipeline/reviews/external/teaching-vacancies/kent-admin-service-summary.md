@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-12-13
-review_fingerprint: b7cc704f54aa9ee732209d693bd318875c10453572df325728ff55fbb2dd776d
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 1fc4a0a87ab3f00de68d6dc85a9199ae67e863bad70142c0f0b7f28053494440
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 7
-- Selected: 3
-- POSS awaiting decision: 2
+- Selected: 4
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 2
 
@@ -66,6 +66,21 @@ source_job_id: receptionist-maritime-academy-rochester-kent
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-maritime-academy-rochester-kent
 ---
 
+---
+action: 
+SELECTED | Kent | Chatham, South East, ME4 6NR | Support Staff Pay Group 2 £22,365 - £24,962 (£25,905 - £28,925 FTE) | Receptionist and Administrative Assistant
+employer: New Horizons Children's Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0c67b5cbd6faf8399df14a6d64d1d47a3123854678d13049151ce80b7567afb1
+source: Teaching Vacancies
+source_job_id: receptionist-and-administrative-assistant-new-horizons-children-s-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrative-assistant-new-horizons-children-s-academy
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -81,21 +96,6 @@ factual_fingerprint: b2cb502bfb444ae87122143c43a4a2a7c13e7cbcc48eebcdf11852fc5e5
 source: Teaching Vacancies
 source_job_id: receptionist-administrator-northfleet-school-for-girls
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-northfleet-school-for-girls
----
-
----
-action: 
-POSS | Kent | Chatham, South East, ME4 6JB | Support Staff Pay Group 4 £27,234 - £31,424 (£30,871 - £35,620 FTE) | Sixth Form Administration Assistant
-employer: Holcombe Grammar School
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 0f8facb58bbb563f254fa95be9a10c70eaed6cef862e8c505357b9c54901404c
-source: Teaching Vacancies
-source_job_id: sixth-form-administration-assistant-holcombe-grammar-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administration-assistant-holcombe-grammar-school
 ---
 
 ## EXCLUDED BY REVIEW

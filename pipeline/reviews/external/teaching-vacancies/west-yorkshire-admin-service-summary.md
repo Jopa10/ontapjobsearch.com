@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-13
-review_fingerprint: 942c547daf3872c9de89a27a3757d0ed653cb27c358fcdae29a6b1bd393cd20b
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 9a9c89996d36b6f9c03d268d036810069a477edd748d728f92a49cdd8ba45b70
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 39
-- Selected: 13
-- POSS awaiting decision: 7
+- Records: 42
+- Selected: 16
+- POSS awaiting decision: 8
 - Excluded: 0
-- Hard pass: 19
+- Hard pass: 18
 
 ## SELECTED
 
@@ -49,6 +49,21 @@ factual_fingerprint: aff4547a77b233a185d0df50e062708f00fcc25d21f533e7e4ec694180c
 source: Teaching Vacancies
 source_job_id: administration-assistant-horbury-academy-wakefield-west-yorkshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-horbury-academy-wakefield-west-yorkshire
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Batley, WF17 0BJ | £12,142.00 Annually (Actual) Grade 5 | Administration Assistant (Community Spaces)
+employer: Batley Multi Academy Trust
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 1367b2ac6521f6d45fccac97f5d0b3adbf8419b4ae9512ac8c0243f644932ca6
+source: Teaching Vacancies
+source_job_id: administration-assistant-community-spaces
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-community-spaces
 ---
 
 ---
@@ -109,6 +124,36 @@ factual_fingerprint: 38e1955bac53fceaf60b988adb1809c5105966f19c218f50647dc63e697
 source: Teaching Vacancies
 source_job_id: examinations-officer-greenhead-college
 source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-greenhead-college
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD4 7QS | £31,088.00 Annually (Actual) | Exams Officer
+employer: Bradford Academy
+closing_date: 2027-01-06T23:59:00+00:00
+reason: Clear admin/service title: exams officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 6390c443dd729c31773f35b8df0ca1fc40b4ca4c93daab0551ea4918eb6f2734
+source: Teaching Vacancies
+source_job_id: exams-officer-2e25a385-67de-4761-969e-366b1cbc59b3
+source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-2e25a385-67de-4761-969e-366b1cbc59b3
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD9 6RB | £25,001.00 - £27,515.00 Annually (Actual) Band 7 SCP 11-17 | Office Administrator (with responsibility for Attendance and First Aid)
+employer: Lady Royd Primary School
+closing_date: 2027-01-07T09:00:00+00:00
+reason: Clear admin/service title: administrator, office administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 6a8cdc99908b049e11ed487c6c375fc3eee6cab112a80a501d8add2f451a5fe2
+source: Teaching Vacancies
+source_job_id: office-administrator-with-responsibility-for-attendance-and-first-aid-lady-royd-primary-school-bradford
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-with-responsibility-for-attendance-and-first-aid-lady-royd-primary-school-bradford
 ---
 
 ---
@@ -310,6 +355,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-fie
 
 ---
 action: 
+POSS | Yorkshire - West | Wakefield, Yorkshire and the Humber, WF1 2DH | £28,316 to £29,754 | Receptionist
+employer: Heart of Yorkshire Education Group
+closing_date: 2027-01-08T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 38b6191b82a2cfe967511bb43fe22f16a1995c46100bf7026fa62afe15e67537
+source: Teaching Vacancies
+source_job_id: receptionist-heart-of-yorkshire-education-group
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-heart-of-yorkshire-education-group
+---
+
+---
+action: 
 POSS | Yorkshire - West | Bradford, Yorkshire and the Humber, BD4 0LS | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 12 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £23,156.51. | SEN Support Officer (SENSO) (8082)
 employer: Ryecroft Primary Academy
 closing_date: 2027-01-01T23:59:00+00:00
@@ -334,7 +394,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [Data Compliance Officer (8043)](https://teaching-vacancies.service.gov.uk/jobs/data-compliance-officer-8043) — Insufficient admin/service evidence.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-leeds-city-academy-leeds-west-yorkshire) — No usable numeric salary.
 - [Exam Invigilators](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilators-ossett-academy-and-sixth-form-college) — No usable numeric salary.
-- [Finance Manager (8009)](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-8009-delta-academies-trust) — Excluded senior/management title.
 - [HR Administration Support](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-support) — Insufficient admin/service evidence.
 - [Human Resources Assistant](https://teaching-vacancies.service.gov.uk/jobs/human-resources-assistant-white-rose-academies-trust) — Insufficient admin/service evidence.
 - [Human Resources Business Partner (Central HR Team)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-central-hr-team-b55206d0-76f0-4888-a689-a37af52e0913) — Salary over £50k.
@@ -342,7 +401,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-397c2f2d-ad90-4166-84b6-608e3f6de121) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-beckfoot-priestthorpe-primary-school-nursery) — Excluded senior/management title.
 - [PA and Office Manager (8028)](https://teaching-vacancies.service.gov.uk/jobs/pa-and-office-manager-8028) — Excluded senior/management title.
-- [PA to Principal & Office Manager](https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-office-manager-outwood-academy-freeston) — Excluded senior/management title.
+- [PA to Principal & Office Manager](https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-office-manager-outwood-academy-freeston-normanton) — Excluded senior/management title.
 - [Receptionist / Administrator](https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-lawnswood-school-leeds-west-yorkshire) — No usable numeric salary.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-augustine-s-cofe-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-tong-leadership-academy-bradford-west-yorkshire) — Excluded senior/management title.

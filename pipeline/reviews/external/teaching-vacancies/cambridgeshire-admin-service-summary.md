@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-13
-review_fingerprint: 3596a443a48b43760aa93d467d13064fcf713ed6962204a98f2f30ae3bd054f5
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: fd257e5ea115d2fba49431ff83dfddfebe1bd2b30fe7f2a2c6e65c2810b65d35
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 11
 - Selected: 1
-- POSS awaiting decision: 4
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 7
 
@@ -23,17 +23,17 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ---
 action: 
-SELECTED | Cambridgeshire | Peterborough, East of England, PE2 5RQ | £22,377.00 - £22,731.00 Annually (Actual) OAT Grade 2, SCP 4 - 5 | Administrator
-employer: Ormiston Bushfield Academy
-closing_date: 2026-12-14T23:59:00+00:00
-reason: Clear admin/service title: administrator
+SELECTED | Cambridgeshire | Peterborough, East of England, PE7 8HR | £22,793.23 - £24,688.69 Annually (Actual) Grade 6 - £27,273 to £29,541 FTE | Admin Assistant – Trips & Visits
+employer: Hampton Gardens Secondary School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: admin assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 231c091dbb024d8fb8b9ed16014a45a185d21542451eb39fb17ea07fd45173bb
+factual_fingerprint: 3180b6835690bdd873559c659e163613c29a9104e7b00cdf9bb6fe126abfbc93
 source: Teaching Vacancies
-source_job_id: administrator-ormiston-bushfield-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-ormiston-bushfield-academy
+source_job_id: admin-assistant-trips-visits-hampton-gardens-secondary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-trips-visits-hampton-gardens-secondary-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -51,21 +51,6 @@ factual_fingerprint: a658e5f777bb5afe8af501c638f2066e82c984d82e21c3fbf6125cbf2fe
 source: Teaching Vacancies
 source_job_id: legal-support-officer-meridian-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/legal-support-officer-meridian-trust
----
-
----
-action: 
-POSS | Cambridgeshire | Cambridge, East of England, CB25 0LG | Point 3 (£25,614 FTE) | Office Administrator
-employer: Swaffham Prior Church of England Primary School
-closing_date: 2026-12-13T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 43a5e51f1d214a93ceb946562807f0e5a302c2d96b50ecc95727bdcc27bc003e
-source: Teaching Vacancies
-source_job_id: office-administrator-22b80f2d-ce0e-4bda-99a2-7fe4d46f4aa9
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-22b80f2d-ce0e-4bda-99a2-7fe4d46f4aa9
 ---
 
 ---
@@ -106,7 +91,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administration-as
 
 - [Exams and Analytics Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-and-analytics-officer) — Insufficient admin/service evidence.
 - [Finance & Operations Manager (School Business Lead)](https://teaching-vacancies.service.gov.uk/jobs/finance-operations-manager-school-business-lead) — Excluded senior/management title.
-- [Personal Assistant to Headteacher and Senior Leadership Team](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-headteacher-and-senior-leadership-team-st-john-fisher-catholic-high-school-peterborough-cambridgeshire) — Excluded senior/management title.
+- [Internal Compliance Officer](https://teaching-vacancies.service.gov.uk/jobs/internal-compliance-officer) — Insufficient admin/service evidence.
 - [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-7f471f70-6f4d-44e8-955b-d8a74afc83ef) — Insufficient admin/service evidence.
 - [Resolutions and Complaints Manager](https://teaching-vacancies.service.gov.uk/jobs/resolutions-and-complaints-manager) — Excluded senior/management title.
 - [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-walpole-highway-primary-school-wisbech-cambridgeshire) — No usable numeric salary.

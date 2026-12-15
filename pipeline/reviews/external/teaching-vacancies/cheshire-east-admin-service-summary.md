@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - East
 
-review_date: 2026-12-13
-review_fingerprint: e27b8ff56c516cdc707416803f4f96680155fab6881e7c7ea42a73675f171785
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 8cb3e37464b82f516f5e033f621039ec27433c29e4cbb41271958a27e71ab39a
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Cheshire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 2
+- Records: 6
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: acb8d851439cec83fa35e0906aead300677b835a9055778b861eab69380
 source: Teaching Vacancies
 source_job_id: admin-assistant-adelaide-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-adelaide-school
+---
+
+---
+action: 
+SELECTED | Cheshire - East | Macclesfield, North West, SK10 3JL | £23,532.00 - £25,083.00 Annually (Actual) Would consider Grade 6 for exceptional or additional skills | School Business Administrator
+employer: Whirley Primary School
+closing_date: 2027-01-06T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: d6b089bc19f2a283027d4f251fb68d0796d8d0c4c39007c1e57d03a7640ef699
+source: Teaching Vacancies
+source_job_id: school-business-administrator-whirley-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-business-administrator-whirley-primary-school
 ---
 
 ---
@@ -61,6 +76,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/vi-support-administra
 
 ## HARD_PASS
 
+- [Office Lead](https://teaching-vacancies.service.gov.uk/jobs/office-lead-the-macclesfield-academy) — Excluded senior/management title.
 - [School Care Club Worker - Level 2](https://teaching-vacancies.service.gov.uk/jobs/school-care-club-worker-level-2-3b046ec9-baea-44b2-a317-d8d9f90abdb2) — Insufficient admin/service evidence.
 - [Trust Finance and Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/trust-finance-and-payroll-officer-youth-engagement-schools-trust) — Insufficient admin/service evidence.
 

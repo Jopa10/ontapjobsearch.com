@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-13
-review_fingerprint: aa99e0c0b5e5715f97fbba00c61bc4a7698d3326953889853fb55326eff3b001
-routing_manifest_sha256: 2c42d1cba153d9bce1fafc96e3b5ed1d1c3a998e745cebdc14c18204276ed9cd
+review_date: 2026-12-15
+review_fingerprint: 7e661735c9879456028b5ba997db70552f046b30384bddda6da979c693d2fc73
+routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 12
-- Selected: 5
-- POSS awaiting decision: 1
+- Selected: 6
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 6
 
@@ -68,17 +68,32 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-receptionis
 
 ---
 action: 
-SELECTED | Oxfordshire | Didcot, South East, OX11 9QB | £26,017.00 Annually (FTE) | School Office Administrator
-employer: Blewbury Church of England Primary School
-closing_date: 2026-12-14T23:59:00+00:00
-reason: Clear admin/service title: administrator, office administrator
+SELECTED | Oxfordshire | Oxford, South East, OX4 6JZ | £12,858.00 - £13,922.00 Annually (Actual) £27,710 - £30,025 FTE | Receptionist/Administrator
+employer: The Oxford Academy
+closing_date: 2027-01-10T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 88c360173d23ed42b890b0700642591ff6f8700949ed6d1ffd2fd760b3e444a5
+factual_fingerprint: 00f535d46d5bc5ac3f37c73663b2d8c4426efe9dac3db38f84c7aec42a67948f
 source: Teaching Vacancies
-source_job_id: school-office-administrator-blewbury-church-of-england-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-administrator-blewbury-church-of-england-primary-school
+source_job_id: receptionist-administrator-the-oxford-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-the-oxford-academy
+---
+
+---
+action: 
+SELECTED | Oxfordshire | Faringdon, South East, SN7 7LB | £27,709.00 - £30,023.00 Annually (FTE) Fixed Term - Maternity Cover; NJC grade 6, Actual annual salary in the region of £18,837 to £20,410 | Safeguarding Administrator - Maternity Cover
+employer: Faringdon Community College
+closing_date: 2027-01-05T08:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5beca941b58b8c9df2e271a30007d26095ab204fa2884325f8389b5184837710
+source: Teaching Vacancies
+source_job_id: safeguarding-administrator-maternity-cover
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-administrator-maternity-cover
 ---
 
 ---
@@ -98,20 +113,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-recepti
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Oxfordshire | Witney, South East, OX28 4AX | £27,709.00 - £29,542.00 Annually (FTE) | School Administration Officer
-employer: The Henry Box School
-closing_date: 2026-12-14T09:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: b29c168b4b8ad2b3115c10e0de9d071d9b5ef386ee25ab0fe0ed96b1bf1ce365
-source: Teaching Vacancies
-source_job_id: school-administration-officer-the-henry-box-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administration-officer-the-henry-box-school
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
