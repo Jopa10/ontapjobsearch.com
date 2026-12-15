@@ -8,6 +8,12 @@ on:
         required: true
         type: string
 
+concurrency:
+  # Serialize all NHS/JobG8 review and output writers; never replace a queued run.
+  group: jobg8-daily
+  cancel-in-progress: false
+  queue: max
+
 permissions:
   contents: write
 
