@@ -2,15 +2,75 @@
 
 review_date: 2026-12-15
 
-- Open Administrative & Clerical rows reviewed: 1947
-- Auto/remembered selected: 305
+- Open Administrative & Clerical rows reviewed: 1951
+- Auto/remembered selected: 304
 - Selected HC Tier A: 157
-- Selected HC Tier B: 148
-- POSS awaiting decision: 1508
+- Selected HC Tier B: 147
+- POSS awaiting decision: 1513
 - Excluded: 0
 - HARD_PASS: 134
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | London | Bromley, Kent, BR2 0EP | £33262.00 to £36027.00 | Digital Asset, Software Licensing and Procurement officer
+source_job_id: 5784769
+title: Digital Asset, Software Licensing and Procurement officer
+employer: South London and Maudsley NHS Foundation Trust
+region: London
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9334-26-00092
+factual_fingerprint: 1166210fd8a058f2de2a279fd19492adb945cd5654456bdce7602111ca505732
+---
+
+---
+action:
+POSS | NHS Jobs | Yorkshire - North | York, YO31 8HE | £28392.00 to £31157.00 | Pathology IT Technician
+source_job_id: 5790230
+title: Pathology IT Technician
+employer: York and Scarborough Teaching Hospitals NHS Foundation Trust
+region: Yorkshire - North
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9419-26-00073
+factual_fingerprint: f9344c7d1edae63050ec5cc473e8e696a273bca8216059ffc2a10e5aefcb6365
+---
+
+---
+action:
+POSS | NHS Jobs | Shropshire | Oswestry, SY10 7AG | £25760.00 to £27476.00 | Support Medical Secretary
+source_job_id: 5790240
+title: Support Medical Secretary
+employer: Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust
+region: Shropshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9224-26-00044
+factual_fingerprint: 097aa63b05cdb2e4765821c1790aad6da59adc14ab807b34dda10d062cbe2613
+---
+
+---
+action:
+POSS | NHS Jobs | Suffolk | Beccles, NR34 9NQ | £25272.00 to £25272.00 | Operational Administrator
+source_job_id: 5790258
+title: Operational Administrator
+employer: East Coast Community Healthcare CIC
+region: Suffolk
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B9849-26-00012
+factual_fingerprint: 5829d2e2acd03b6e2fc5b910833e7d3b66ce699cb648b9bc7bbf3b6f508a3894
+---
+
+---
+action:
+POSS | NHS Jobs | London | London, SE5 9RS | Negotiable | Executive Director of Strategy and Improvement
+source_job_id: 5790243
+title: Executive Director of Strategy and Improvement
+employer: King's College Hospital NHS Foundation Trust
+region: London
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9213-26-00088
+factual_fingerprint: b718b6eb17e7ccc8a99bbcfedbb17d823fc5f481d593e9c7cd9045376d7b8423
+---
 
 ---
 action:
@@ -6021,7 +6081,7 @@ employer: Greater Manchester Mental Health NHS Foundation Trust
 region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9437-26-00096
-factual_fingerprint: 17035c0eed80c0d5ae734152e8f3cbc9ee6d55b94eb70256b516ea160ea6d875
+factual_fingerprint: 367c7afbbcbd0a1835bedb7d0fd54787200ffc04a0d013370adce9dc6369872f
 ---
 
 ---
@@ -9849,7 +9909,7 @@ employer: Cambridge University Hospital NHS Foundation Trust
 region: Cambridgeshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9180-26-00004
-factual_fingerprint: d4c30441272bae1ec0103249c19bee7beb2bc3375e37c87fb0067d72c7ac54d1
+factual_fingerprint: c48e6551a793cad1a7cb78b6a2664ad2cbced9adadb893b36d305f4926900e78
 ---
 
 ---
@@ -12669,7 +12729,7 @@ employer: York and Scarborough Teaching Hospitals NHS Foundation Trust
 region: Yorkshire - North
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9419-26-00042
-factual_fingerprint: 4dd7cbcd45beeced832cbd6bf1e2848105cac615e89cbc840a3330294eeb6b81
+factual_fingerprint: 0890829401d558bf98a04f74f4b4d121d7bebcfb568a3b27339288097e0425e5
 ---
 
 ---
