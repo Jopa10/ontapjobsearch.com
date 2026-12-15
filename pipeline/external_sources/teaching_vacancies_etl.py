@@ -163,16 +163,17 @@ def load_jobg8(path: Path) -> list[dict]:
 
 
 def validate_core_fields(vacancies: list[poc.Vacancy]) -> None:
-    """Block an accepted regional review when core pay information is blank."""
+    """Require core pay on potentially selectable rows; retain rejected rows for audit."""
     missing_pay = [
         vacancy.source_job_id or vacancy.title
         for vacancy in vacancies
         if vacancy.geography_status == "IN_SCOPE"
+        and vacancy.classification != "HARD_PASS"
         and not poc.clean(vacancy.salary_text)
     ]
     if missing_pay:
         raise ValueError(
-            "Teaching Vacancies field audit failed: in-scope adverts have no "
+            "Teaching Vacancies field audit failed: potentially selectable in-scope adverts have no "
             "salary or pay scale after structured and visible-page extraction: "
             + ", ".join(sorted(missing_pay))
         )
