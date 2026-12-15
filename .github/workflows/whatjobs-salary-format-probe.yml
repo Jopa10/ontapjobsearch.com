@@ -1,0 +1,150 @@
+name: WhatJobs isolated salary format probe
+on:
+  push:
+    branches: ['test/whatjobs-feed-probe-20261215']
+    paths: ['.github/workflows/whatjobs-salary-format-probe.yml']
+permissions:
+  contents: read
+jobs:
+  salary-format:
+    if: github.ref == 'refs/heads/test/whatjobs-feed-probe-20261215'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Assess salary format without logging individual adverts
+        env:
+          WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import collections, decimal, gzip, html, os, re, sys, tempfile, urllib.request, xml.etree.ElementTree as ET
+          from html.parser import HTMLParser
+          def tag(s): return s.rsplit('}',1)[-1].casefold()
+          def txt(e): return ''.join(e.itertext()).strip()
+          class Plain(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True); self.parts=[]
+              def handle_data(self,s): self.parts.append(s)
+              def handle_starttag(self,t,a):
+                  if t in ('p','div','br','li','tr'): self.parts.append(' ')
+              def handle_endtag(self,t):
+                  if t in ('p','div','li','tr'): self.parts.append(' ')
+          def plain(s):
+              p=Plain(); p.feed(html.unescape(s)); return re.sub(r'\s+',' ',' '.join(p.parts))
+          PERIODS={'annual':r'(?:annual(?:ly)?|year(?:ly)?|annum|p\.?\s*a\.?)','hourly':r'(?:hour(?:ly)?|hrs?|p\s*/?\s*h|p\.h\.)','daily':r'(?:day|daily|p\s*/?\s*d)','weekly':r'(?:week(?:ly)?|p\s*/?\s*w)','monthly':r'(?:month(?:ly)?|p\s*/?\s*m)'}
+          def period(s):
+              s=s.casefold().strip()
+              s=re.sub(r'^(?:per|an?|each)\s+','',s)
+              return next((k for k,p in PERIODS.items() if re.fullmatch(p,s)),'')
+          def amount(s):
+              s=s.strip().replace(',','')
+              if not re.fullmatch(r'\d+(?:\.\d+)?',s): return None
+              try:
+                  v=decimal.Decimal(s)
+                  return v if v.is_finite() and v>0 else None
+              except decimal.InvalidOperation: return None
+          A=r'(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?'
+          P=r'(?:(?:per|an?|each)\s+(?:annum|year|hour|hr|day|week|month)s?|annually|yearly|hourly|daily|weekly|monthly|p\.?\s*a\.?|p\s*/?\s*[hdwm])'
+          pattern=re.compile(r'(?:£\s*|GBP\s*)(?P<a>'+A+r')\s*(?P<ak>[kK])?(?:\s*(?:-|–|—|to)\s*(?:£\s*|GBP\s*)?(?P<b>'+A+r')\s*(?P<bk>[kK])?)?\s*(?P<p>'+P+r')\b',re.I)
+          loose=re.compile(r'(?:£\s*|GBP\s*)(?P<a>'+A+r')\s*(?P<ak>[kK])?(?:\s*(?:-|–|—|to)\s*(?:£\s*|GBP\s*)?(?P<b>'+A+r')\s*(?P<bk>[kK])?)?',re.I)
+          core=re.compile(r'\b(admin(?:istrator|istration|istrative)?|receptionist|secretary|executive assistant|office assistant|business support|personal assistant|accounts?|accountant|bookkeeper|credit controller|payroll|finance|paralegal|legal assistant|legal secretary|conveyancing assistant|marketing|seo|social media|communications)\b',re.I)
+          buckets={'all':collections.Counter(),'core_title_match':collections.Counter()}
+          structures=collections.Counter()
+          attrs=collections.Counter()
+          seen=set()
+          factors={'hourly':1950,'daily':260,'weekly':52,'monthly':12}
+          def values(m):
+              a=amount(m.group('a')); b=amount(m.group('b') or '')
+              if a and m.group('ak'): a*=1000
+              if b and m.group('bk'): b*=1000
+              return {v for v in (a,b) if v}
+          def sizebucket(n):
+              if n<100: return 'under_100'
+              if n<1000: return '100_to_999'
+              if n<10000: return '1000_to_9999'
+              if n<20000: return '10000_to_19999'
+              if n<50000: return '20000_to_49999'
+              return '50000_plus'
+          def main():
+              url=os.environ.get('WHATJOBS_FEED_URL','').strip()
+              if not url.startswith('https://feeds.whatjobs.com/'): raise RuntimeError('feed configuration')
+              with tempfile.TemporaryFile() as raw:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Ontap-Feed-Probe/1.0','Accept-Encoding':'identity'}),timeout=60) as resp:
+                      size=0
+                      while chunk:=resp.read(1024*1024):
+                          size+=len(chunk)
+                          if size>500*1024*1024: raise RuntimeError('size limit')
+                          raw.write(chunk)
+                  raw.seek(0)
+                  with gzip.GzipFile(fileobj=raw) as stream:
+                      stack=[]
+                      for event,node in ET.iterparse(stream,events=('start','end')):
+                          if event=='start': stack.append(node); continue
+                          direct={tag(c.tag):c for c in node}
+                          if tag(node.tag) in {'job','vacancy','listing','posting','advert','position','item'} and 'title' in direct and 'id' in direct:
+                              jid=txt(direct['id'])
+                              if jid and jid not in seen:
+                                  seen.add(jid)
+                                  fields=collections.defaultdict(list)
+                                  periods=set()
+                                  for e in node.iter():
+                                      k=tag(e.tag)
+                                      if k.startswith('salary') or k in ('currency','payperiod','paytype'):
+                                          structures[k]+=1
+                                          for key,v in e.attrib.items():
+                                              attrs[k+'@'+tag(key)]+=1
+                                              if tag(key) in ('period','type','unit','frequency','salaryperiod','salarytype','payperiod'):
+                                                  p=period(v)
+                                                  if p: periods.add(p)
+                                          if len(e)==0: fields[k].append(txt(e))
+                                  for k in ('salaryperiod','salarytype','payperiod','paytype'):
+                                      periods.update(p for v in fields[k] if (p:=period(v)))
+                                  lo=next((v for v in fields['salaryfrom'] if v),'')
+                                  hi=next((v for v in fields['salaryto'] if v),'')
+                                  low=amount(lo); high=amount(hi); numbers={v for v in (low,high) if v}
+                                  description=plain(txt(direct['description'])) if 'description' in direct else ''
+                                  title=txt(direct['title'])
+                                  matches=[(period(m.group('p')),values(m)) for m in pattern.finditer(description)]
+                                  matches=[(p,vs) for p,vs in matches if p and vs]
+                                  both={p for p,vs in matches if numbers and numbers<=vs}
+                                  partial={p for p,vs in matches if numbers&vs}
+                                  annualised={p for p,vs in matches if p in factors and numbers and numbers<={v*factors[p] for v in vs}}
+                                  inverse={p for p,vs in matches if p in factors and numbers and {v*factors[p] for v in numbers}<=vs}
+                                  no_period_amount=any(numbers and numbers<=values(m) for m in loose.finditer(description))
+                                  for group in ('all','core_title_match') if core.search(title) else ('all',):
+                                      c=buckets[group]; c['unique_rows']+=1
+                                      c['any_structured_amount_text']+=int(bool(lo or hi))
+                                      c['any_positive_numeric_amount']+=int(bool(numbers))
+                                      c['both_positive_numeric_amounts']+=int(bool(low and high))
+                                      c['malformed_nonempty_amount']+=int(bool((lo and not low) or (hi and not high)))
+                                      c['reversed_range']+=int(bool(low and high and low>high))
+                                      c['description_explicit_salary_period']+=int(bool(matches))
+                                      c['structured_period_known']+=int(len(periods)==1)
+                                      c['structured_period_conflict']+=int(len(periods)>1)
+                                      c['no_structured_amount_explicit_description']+=int(not numbers and bool(matches))
+                                      if numbers:
+                                          c['max_numeric_bucket_'+sizebucket(max(numbers))]+=1
+                                          if not periods:
+                                              c['numeric_without_structured_period']+=1
+                                              c['exact_same_amounts_one_description_period']+=int(len(both)==1)
+                                              c['exact_same_amounts_conflicting_periods']+=int(len(both)>1)
+                                              c['partial_match_only']+=int(not both and bool(partial))
+                                              c['matches_annualised_description']+=int(bool(annualised))
+                                              c['matches_inverse_annualised_description']+=int(bool(inverse))
+                                              c['amount_match_without_explicit_period_match']+=int(no_period_amount and not partial)
+                                              c['explicit_description_salary_but_no_exact_amount_match']+=int(bool(matches) and not partial)
+                                              c['no_explicit_description_salary_period']+=int(not matches)
+                                              if len(both)==1:
+                                                  p=next(iter(both))
+                                                  c['exact_match_period_'+p]+=1
+                                                  c['exact_'+p+'_max_bucket_'+sizebucket(max(numbers))]+=1
+                              if len(stack)>1: stack[-2].remove(node)
+                              node.clear()
+                          stack.pop()
+              for group,c in buckets.items(): print('SALARY_PROFILE',group,dict(sorted(c.items())),flush=True)
+              print('SALARY_ELEMENT_COUNTS',dict(structures))
+              print('SALARY_ATTRIBUTE_NAMES_ONLY',dict(attrs))
+              print('No raw adverts, supplier identities, rate values or individual salaries logged.')
+          try: main()
+          except Exception as exc: sys.exit('Salary probe failed: '+type(exc).__name__)
+          PY
