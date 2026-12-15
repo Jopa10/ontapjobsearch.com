@@ -1,0 +1,94 @@
+name: WhatJobs isolated database contract
+on:
+  push:
+    branches: ['test/whatjobs-feed-probe-20261215']
+    paths: ['.github/workflows/whatjobs-database-contract.yml']
+permissions:
+  contents: read
+jobs:
+  database-contract:
+    if: github.ref == 'refs/heads/test/whatjobs-feed-probe-20261215'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: preview
+          POSTGRES_PASSWORD: local-fixture-only
+          POSTGRES_DB: preview
+        ports:
+          - 5432:5432
+        options: --health-cmd "pg_isready -U preview -d preview" --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 42f88713d023bd21776ea8fc4afd710f39d75903
+          persist-credentials: false
+          sparse-checkout: database/shadow
+      - name: Apply existing schema to disposable local PostgreSQL
+        env:
+          PGPASSWORD: local-fixture-only
+        run: |
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 -f database/shadow/001_initial.sql
+      - name: Exercise two-supplier identity, attribution and rollback
+        env:
+          PGPASSWORD: local-fixture-only
+        run: |
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 <<'SQL'
+          SET search_path TO ontap_shadow, public;
+          INSERT INTO suppliers(code,name) VALUES ('jobg8','JobG8'),('whatjobs','WhatJobs');
+          INSERT INTO jobs(id,public_id,title,first_seen,last_seen,publication_status)
+          VALUES ('00000000-0000-4000-8000-000000000001','legacy-id','Accounts Assistant','2026-12-14','2026-12-15','published'),
+          ('00000000-0000-4000-8000-000000000002','whatjobs-fixture-id','Payroll Assistant','2026-12-15','2026-12-15','withheld');
+          INSERT INTO supplier_adverts(id,supplier_id,supplier_job_id,job_id,title,apply_url,content_hash,first_seen,last_seen)
+          SELECT '00000000-0000-4000-8000-000000000011',id,'same-supplier-ref','00000000-0000-4000-8000-000000000001','Accounts Assistant','https://example.invalid/jobg8?tracking=old','j','2026-12-14','2026-12-15' FROM suppliers WHERE code='jobg8';
+          INSERT INTO supplier_adverts(id,supplier_id,supplier_job_id,job_id,title,apply_url,content_hash,first_seen,last_seen)
+          SELECT '00000000-0000-4000-8000-000000000012',id,'same-supplier-ref','00000000-0000-4000-8000-000000000002','Payroll Assistant','https://example.invalid/whatjobs?tracking=new','w','2026-12-15','2026-12-15' FROM suppliers WHERE code='whatjobs';
+          INSERT INTO supplier_adverts(id,supplier_id,supplier_job_id,job_id,title,apply_url,content_hash,first_seen,last_seen,match_method)
+          SELECT '00000000-0000-4000-8000-000000000013',id,'overlapping-ref','00000000-0000-4000-8000-000000000001','Accounts Assistant','https://example.invalid/whatjobs?tracking=duplicate','d','2026-12-15','2026-12-15','exact_content' FROM suppliers WHERE code='whatjobs';
+          UPDATE jobs SET preferred_advert_id=CASE public_id WHEN 'legacy-id' THEN '00000000-0000-4000-8000-000000000011'::uuid ELSE '00000000-0000-4000-8000-000000000012'::uuid END;
+          CREATE TEMP TABLE incumbent_before AS SELECT to_jsonb(j) job,to_jsonb(a) advert FROM jobs j JOIN supplier_adverts a ON a.id=j.preferred_advert_id WHERE j.public_id='legacy-id';
+          INSERT INTO feed_runs(id,supplier_id,feed_key,feed_date,source_checksum,status,received_count,published_count,completed_at)
+          SELECT '00000000-0000-4000-8000-000000000021',id,'fixture-15','2026-12-15','j','accepted',1,1,now() FROM suppliers WHERE code='jobg8';
+          INSERT INTO feed_runs(id,supplier_id,feed_key,feed_date,source_checksum,status,received_count,published_count,completed_at)
+          SELECT '00000000-0000-4000-8000-000000000022',id,'fixture-15','2026-12-15','w','accepted',2,0,now() FROM suppliers WHERE code='whatjobs';
+          INSERT INTO advert_appearances(advert_id,seen_on,supplier_id,feed_run_id)
+          SELECT a.id,'2026-12-15',a.supplier_id,f.id FROM supplier_adverts a JOIN feed_runs f ON f.supplier_id=a.supplier_id;
+          INSERT INTO selection_decisions(id,advert_id,feed_run_id,scope,decision,reason,rules_revision)
+          VALUES ('00000000-0000-4000-8000-000000000031','00000000-0000-4000-8000-000000000011','00000000-0000-4000-8000-000000000021','daily_selected','include','existing','fixture'),
+          ('00000000-0000-4000-8000-000000000032','00000000-0000-4000-8000-000000000012','00000000-0000-4000-8000-000000000022','preview_selected','include','selected','fixture'),
+          ('00000000-0000-4000-8000-000000000033','00000000-0000-4000-8000-000000000013','00000000-0000-4000-8000-000000000022','preview_selected','exclude','incumbent_duplicate','fixture');
+          DO $$
+          BEGIN
+            IF (SELECT count(*) FROM supplier_adverts WHERE supplier_job_id='same-supplier-ref')<>2 THEN RAISE EXCEPTION 'supplier identity collision'; END IF;
+            IF (SELECT count(*) FROM supplier_adverts WHERE job_id='00000000-0000-4000-8000-000000000001')<>2 THEN RAISE EXCEPTION 'duplicate attribution lost'; END IF;
+            BEGIN
+              INSERT INTO advert_appearances(advert_id,seen_on,supplier_id,feed_run_id)
+              SELECT '00000000-0000-4000-8000-000000000012','2026-12-16',id,'00000000-0000-4000-8000-000000000021' FROM suppliers WHERE code='whatjobs';
+              RAISE EXCEPTION 'cross supplier appearance not rejected';
+            EXCEPTION WHEN foreign_key_violation THEN NULL;
+            END;
+          END $$;
+          -- A failed supplier transaction must never change the other supplier.
+          BEGIN;
+          UPDATE supplier_adverts SET apply_url='https://example.invalid/failed' WHERE supplier_id=(SELECT id FROM suppliers WHERE code='whatjobs');
+          ROLLBACK;
+          DO $$ BEGIN
+            IF EXISTS (SELECT 1 FROM supplier_adverts WHERE apply_url='https://example.invalid/failed') THEN RAISE EXCEPTION 'rollback failed'; END IF;
+          END $$;
+          -- Expiry and update use supplier-scoped identities, not raw IDs globally.
+          UPDATE supplier_adverts SET availability='expired',inactive_since='2026-12-16' WHERE supplier_id=(SELECT id FROM suppliers WHERE code='whatjobs') AND supplier_job_id='overlapping-ref';
+          UPDATE supplier_adverts SET apply_url='https://example.invalid/whatjobs?tracking=updated',last_seen='2026-12-16'
+          WHERE supplier_id=(SELECT id FROM suppliers WHERE code='whatjobs') AND supplier_job_id='same-supplier-ref';
+          DO $$
+          BEGIN
+            IF EXISTS (SELECT 1 FROM incumbent_before b CROSS JOIN jobs j JOIN supplier_adverts a ON a.id=j.preferred_advert_id WHERE j.public_id='legacy-id' AND (to_jsonb(j)<>b.job OR to_jsonb(a)<>b.advert)) THEN RAISE EXCEPTION 'incumbent changed'; END IF;
+            IF (SELECT count(*) FROM jobs WHERE public_id='whatjobs-fixture-id')<>1 THEN RAISE EXCEPTION 'public ID changed'; END IF;
+            IF (SELECT count(*) FROM supplier_adverts a JOIN suppliers s ON s.id=a.supplier_id WHERE s.code='whatjobs' AND a.availability='expired')<>1 THEN RAISE EXCEPTION 'expiry mismatch'; END IF;
+            IF (SELECT count(*) FROM supplier_adverts a JOIN suppliers s ON s.id=a.supplier_id WHERE s.code='jobg8' AND a.availability='seen')<>1 THEN RAISE EXCEPTION 'JobG8 changed'; END IF;
+            IF (SELECT count(*) FROM jobs WHERE publication_status='published')<>1 THEN RAISE EXCEPTION 'unexpected publication'; END IF;
+          END $$;
+          SELECT 'DATABASE_CONTRACT PASS: supplier identity, shared canonical job, distinct Apply links, feed run isolation, update, expiry and rollback; incumbent unchanged' AS result;
+          SQL
+          echo "Disposable PostgreSQL only. No Neon credentials, production writer, deployment, indexing or emails."
