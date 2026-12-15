@@ -6,8 +6,10 @@ on:
     - cron: '5 10 * * *'
 
 concurrency:
-  group: nhs-admin-service-review
+  # Serialize all NHS/JobG8 review and output writers; never replace a queued run.
+  group: jobg8-daily
   cancel-in-progress: false
+  queue: max
 
 permissions:
   contents: write
