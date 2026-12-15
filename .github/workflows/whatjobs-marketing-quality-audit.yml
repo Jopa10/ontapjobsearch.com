@@ -1,0 +1,264 @@
+name: WhatJobs isolated Marketing quality audit
+on:
+  push:
+    branches: ['test/whatjobs-feed-probe-20261215']
+    paths: ['.github/workflows/whatjobs-marketing-quality-audit.yml']
+permissions:
+  contents: read
+jobs:
+  selection-probe:
+    if: github.ref == 'refs/heads/test/whatjobs-feed-probe-20261215'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 4d582b9628290efe07848440986b7f0f6ab6421b
+          persist-credentials: false
+          sparse-checkout: pipeline
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install selector dependencies
+        run: python -m pip install pandas openpyxl
+      - name: Audit Marketing quality only (aggregate only)
+        working-directory: pipeline
+        env:
+          WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
+        shell: bash
+        run: |
+          python - <<'PY'
+          import collections, contextlib, datetime as dt, gzip, hashlib, html, json, os, re, sys, tempfile, urllib.request, xml.etree.ElementTree as ET
+          from pathlib import Path
+          import pandas as pd
+          from scripts import assess_daily_family_coverage as cov
+          from scripts import jobg8_family_discovery as disc
+          admin=cov.admin
+          C=admin.COL
+          def tag(x): return x.rsplit('}',1)[-1].lower()
+          def txt(x): return ''.join(x.itertext()).strip()
+          def period(s):
+              s=s.strip().casefold()
+              groups={'annual':{'annual','annually','annum','year','yearly','per year','per annum','pa','p.a.'},'hourly':{'hourly','hour','hr','per hour','per hr','ph','p/h','an hour'},'daily':{'daily','day','per day','pd','p/d'},'weekly':{'weekly','week','per week'},'monthly':{'monthly','month','per month'}}
+              return next((k for k,v in groups.items() if s in v),'')
+          def amount(s):
+              if not re.fullmatch(r'\d+(?:,\d{3})*(?:\.\d+)?',s.strip()): return None
+              v=float(s.replace(',',''))
+              return v if v>0 else None
+          # Diagnostic inference only; existing Ontap thresholds remain authoritative.
+          PAY_AMOUNT=r'(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?'
+          PAY_PERIOD=r'(?:(?:per|an?|each)\s+(?:annum|year|hour|hr|day|week|month)|annually|yearly|hourly|daily|weekly|monthly|p\.?\s*a\.?|p\s*/?\s*[hdwm])'
+          PAY=re.compile(r'(?:£\s*|GBP\s*)(?P<a>'+PAY_AMOUNT+r')\s*(?P<ak>[kK])?(?:\s*(?:-|–|—|to)\s*(?:£\s*|GBP\s*)?(?P<b>'+PAY_AMOUNT+r')\s*(?P<bk>[kK])?)?\s*(?P<p>'+PAY_PERIOD+r')\b',re.I)
+          def canonical_period(s):
+              s=re.sub(r'\s+',' ',s.strip().casefold())
+              s=re.sub(r'^(?:per|an?|each)\s+','',s)
+              return {'p.a.':'annual','p.a':'annual','pa':'annual','ph':'hourly','p/h':'hourly','pd':'daily','p/d':'daily','pw':'weekly','p/w':'weekly','pm':'monthly','p/m':'monthly'}.get(s) or period(s)
+          def salary_basis(lo,hi,explicit,description):
+              lv,hv=amount(lo),amount(hi)
+              numbers={v for v in (lv,hv) if v is not None}
+              if (lo and lv is None) or (hi and hv is None) or (lv and hv and lv>hv):
+                  return '', 'malformed'
+              if not numbers: return '', 'no_structured_amount'
+              plain=re.sub(r'<[^>]*>',' ',html.unescape(description))
+              advert=[]
+              for m in PAY.finditer(plain):
+                  vals={float(m.group('a').replace(',',''))*(1000 if m.group('ak') else 1)}
+                  if m.group('b'): vals.add(float(m.group('b').replace(',',''))*(1000 if m.group('bk') else 1))
+                  p=canonical_period(m.group('p'))
+                  if p: advert.append((p,vals))
+              matches={p for p,vals in advert if numbers & vals}
+              advert_periods={p for p,vals in advert}
+              if len(explicit)>1 or len(matches)>1: return '', 'conflicting_periods'
+              if explicit:
+                  p=next(iter(explicit))
+                  if matches and matches!={p}: return '', 'conflicting_periods'
+                  if advert_periods and advert_periods!={p}: return '', 'conflicting_advert_period'
+                  return p,'structured_confirmed'
+              if len(matches)==1:
+                  p=next(iter(matches))
+                  if advert_periods!={p}: return '', 'conflicting_advert_period'
+                  return p,'description_confirmed'
+              # Do not presume if the description has a different explicit rate.
+              if advert_periods: return '', 'description_amount_mismatch'
+              # Broad bands, both endpoints must agree; atypical rates are withheld.
+              if all(v>=10000 for v in numbers): return 'annual','inferred_annual'
+              if all(8<=v<100 for v in numbers): return 'hourly','inferred_hourly'
+              return '', 'ambiguous_amount'
+          assert salary_basis('25000','30000',set(),'')==('annual','inferred_annual')
+          assert salary_basis('12','15',set(),'')==('hourly','inferred_hourly')
+          assert salary_basis('250','250',set(),'£250 per day')==('daily','description_confirmed')
+          assert salary_basis('250','250',set(),'£250 per week')==('weekly','description_confirmed')
+          assert salary_basis('250','250',set(),'')==('','ambiguous_amount')
+          assert salary_basis('25000','30000',set(),'£25,000 per year and £15 per hour')[0]==''
+          assert salary_basis('12','25000',set(),'')[0]==''
+          assert salary_basis('25000','30000',set(),'£40,000 per annum')[0]==''
+          assert salary_basis('','',set(),'')[1]=='no_structured_amount'
+          print('SALARY_BASIS_SYNTHETIC_CHECKS 9 passed',flush=True)
+          def dateval(s):
+              try:
+                  if re.fullmatch(r'\d{10}|\d{13}',s):
+                      return dt.datetime.fromtimestamp(int(s)/(1000 if len(s)==13 else 1),dt.timezone.utc)
+                  v=dt.datetime.fromisoformat(s.replace('Z','+00:00'))
+                  return v.replace(tzinfo=dt.timezone.utc) if v.tzinfo is None else v
+              except (ValueError,OverflowError,OSError): return None
+          def main():
+              url=os.environ.get('WHATJOBS_FEED_URL','').strip()
+              if not url.startswith('https://feeds.whatjobs.com/'): raise RuntimeError('feed configuration')
+              regions,rollups=cov._load_region_config()
+              cov._prepare_family_module(admin,regions)
+              geo=Path('geo/geo_lookup.xlsx')
+              lookup=admin.build_lookup(admin.read_xlsx_sheet(geo))
+              fallback=admin.build_location_fallback_lookup(admin.read_xlsx_sheet(geo,sheet_name='LocationFallback'))
+              area_lookup,fallback_lookup=disc.load_geo_lookups(geo)
+              rows=[]; seen=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}; source_by_id={}
+              now=dt.datetime.now(dt.timezone.utc)
+              with tempfile.TemporaryFile() as raw:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Ontap-Feed-Probe/1.0','Accept-Encoding':'identity'}),timeout=60) as resp:
+                      size=0
+                      while chunk:=resp.read(1024*1024):
+                          size+=len(chunk)
+                          if size>500*1024*1024: raise RuntimeError('feed size limit')
+                          raw.write(chunk)
+                  raw.seek(0)
+                  with gzip.GzipFile(fileobj=raw) as stream:
+                      stack=[]
+                      for event,node in ET.iterparse(stream,events=('start','end')):
+                          if event=='start': stack.append(node); continue
+                          direct={tag(c.tag):c for c in node}
+                          if tag(node.tag) in {'job','vacancy','listing','posting','advert','position','item'} and 'title' in direct and 'id' in direct:
+                              stats['raw_rows']+=1
+                              def g(k): return txt(direct[k]) if k in direct else ''
+                              def leaves(k,scope=node): return [txt(e) for e in scope.iter() if tag(e.tag)==k and txt(e)]
+                              ident=g('id')
+                              if not ident or ident in seen: stats['missing_or_repeated_id']+=1
+                              else:
+                                  seen.add(ident); jid='whatjobs:'+ident
+                                  locs=direct.get('locations')
+                                  cities=set(leaves('city',locs)) if locs is not None else set()
+                                  city=next(iter(cities)) if len(cities)==1 else ''
+                                  if len(cities)>1: stats['multiple_distinct_cities']+=1
+                                  if not city: stats['no_single_city']+=1
+                                  area=city if admin.norm_key(city) in lookup else ''
+                                  if city and (area or admin.norm_key(city) in fallback): stats['admin_geo_resolved']+=1
+                                  description=g('description')
+                                  lo=next(iter(leaves('salaryfrom')),''); hi=next(iter(leaves('salaryto')),'')
+                                  lo_v,hi_v=amount(lo),amount(hi)
+                                  explicit={canonical_period(v) for v in leaves('salaryperiod')+leaves('salarytype')}-{''}
+                                  pay_period,basis=salary_basis(lo,hi,explicit,description)
+                                  basis_by_id[jid]=basis
+                                  source_by_id[jid]=g('feedid') or next(iter(leaves('feedid')),'')
+                                  stats['salary_basis_'+basis]+=1
+                                  if not pay_period and (lo or hi): holds.add(jid)
+                                  posted=dateval(g('timeposted'))
+                                  if posted is not None and 0<=(now-posted).days<=5: fresh.add(jid)
+                                  company=direct.get('company')
+                                  employer=next(iter(leaves('name',company)),'') if company is not None else ''
+                                  if not employer and company is not None and not len(company): employer=txt(company)
+                                  rows.append({C['job_id']:jid,C['title']:g('title'),C['advertiser_name']:employer,C['advertiser_type']:'',C['employment_type']:g('jobtype'),C['area']:area,C['location']:city,C['apply_url']:g('urldeeplink'),C['description']:description,C['salary_min']:str(lo_v) if lo_v and pay_period else '',C['salary_max']:str(hi_v) if hi_v and pay_period else '',C['salary_period']:pay_period,C['salary_additional']:'','/Job/PostedDate':posted.isoformat() if posted else ''})
+                              if len(stack)>1: stack[-2].remove(node)
+                              node.clear()
+                          stack.pop()
+              if not rows: raise RuntimeError('no records')
+              stats['unique_rows']=len(rows); stats['unresolved_structured_salary']=len(holds); stats['fresh_0_to_5_days']=len(fresh)
+              print('ADAPTER',dict(stats),flush=True)
+              module=cov.marketing
+              cfg=module._load_config()
+              active={r for r,c in module.live_slices() if c==module.CATEGORY}
+              broad=disc.compile_many(cfg['broad_title_patterns'])
+              context=disc.compile_many(cfg['description_title_context_patterns'])
+              # Safe prefilter: classifier cannot accept a title outside BOTH these sets.
+              title_classes=[
+                  ('marketing assistant/admin/coordinator',r'\bmarketing\s+(?:assistant|administrator|coordinator)\b'),
+                  ('marketing executive/officer',r'\bmarketing\s+(?:executive|officer)\b'),
+                  ('graduate/apprentice/trainee',r'\b(?:graduate|apprentice|trainee|intern)\b'),
+                  ('manager/lead/senior',r'\b(?:manager|mgr|lead|senior|head|director|principal)\b'),
+                  ('social/content/PR/communications',r'\b(?:social media|content|copywriter|copy writer|communications?|public relations|pr|press officer)\b'),
+                  ('SEO/PPC/CRM/ecommerce/brand',r'\b(?:seo|ppc|crm|e-?commerce|brand|paid media|campaign)\b'),
+                  ('other explicit marketing',r'\bmarketing\b'),
+                  ('other digital/media/research',r'\b(?:digital|media|research|insight|advertising|engagement)\b'),
+              ]
+              title_classes=[(k,re.compile(v,re.I)) for k,v in title_classes]
+              flags={
+                  'manager_or_senior':r'\b(?:manager|mgr|lead|senior|head|director|principal)\b',
+                  'technical_or_IT_title':r'\b(?:developer|engineer|architect|programmer|software|data scientist|IT support|cyber|technical support)\b',
+                  'sales_or_business_development_title':r'\b(?:sales|business development|telesales|field promoter)\b',
+                  'teacher_training_title':r'\b(?:teacher|tutor|lecturer|trainer|training course)\b',
+                  'self_employed_or_commission_only_copy':r'\b(?:self[- ]employed|commission[- ]only|no base salary|uncapped commission only)\b',
+                  'remote_or_work_from_home_copy':r'\b(?:fully remote|work from home|home[- ]based|remote working)\b',
+              }
+              flags={k:re.compile(v,re.I) for k,v in flags.items()}
+              summary=collections.Counter(); reasons=collections.Counter(); categories=collections.Counter()
+              flag_counts=collections.Counter(); source_counts=collections.Counter(); salary_counts=collections.Counter()
+              combinations=collections.Counter(); content_groups=collections.defaultdict(list); in_region_seen=set(); source_ids=set()
+              def mark(row,reason):
+                  jid=row[C['job_id']]
+                  title=module.norm(row[C['title']]); desc=module.norm(row[C['description']])
+                  label=next((k for k,p in title_classes if p.search(title)),'other')
+                  categories[label]+=1; reasons[reason]+=1
+                  salary_counts[basis_by_id[jid]]+=1
+                  source=source_by_id[jid] or '(missing)'
+                  source_counts[source]+=1
+                  flagged=[]
+                  for key,pattern in flags.items():
+                      target=desc if key.endswith('_copy') else title
+                      if pattern.search(target): flag_counts[key]+=1; flagged.append(key)
+                  combinations[(label,reason,basis_by_id[jid],bool(flagged))]+=1
+                  # Same title + verbatim normalised copy, ignoring geography. No hashes persisted.
+                  clean=module.clean_description(desc)
+                  basis=re.sub(r'\W+',' ',clean.casefold()).strip()
+                  if len(basis)>=150:
+                      fp=hashlib.sha256((re.sub(r'\W+',' ',title.casefold()).strip()+'|'+basis).encode()).digest()
+                      content_groups[fp].append((row[C['location']],source))
+              for row in rows:
+                  jid=row[C['job_id']]
+                  title=module.norm(row[C['title']]); desc=module.norm(row[C['description']])
+                  if not title or not desc: continue
+                  if not (disc.any_match(broad,title) or disc.any_match(context,title)): continue
+                  summary['title_prefilter_pass']+=1
+                  if jid not in fresh: continue
+                  if jid in holds: continue
+                  summary['fresh_salary_adapter_clear']+=1
+                  ok,reason=module.classify(title,desc,row[C['salary_period']],row[C['salary_min']],row[C['salary_max']],cfg)
+                  if not ok: continue
+                  summary['classifier_pass']+=1
+                  region=module.ontap_region(row[C['area']],row[C['location']],area_lookup,fallback_lookup)
+                  region=rollups.get(region,region)
+                  if region not in active: continue
+                  summary['active_mapped_region']+=1
+                  if not row[C['apply_url']].lower().startswith('http') or not module.clean_description(desc): continue
+                  fp=module.content_dedupe_key(title,row[C['location']],desc)
+                  if fp in in_region_seen: summary['same_location_content_repeat']+=1; continue
+                  in_region_seen.add(fp)
+                  summary['audited_candidates']+=1
+                  mark(row,reason)
+              repeated=[group for group in content_groups.values() if len(group)>1]
+              multireg=[group for group in repeated if len({loc for loc,source in group})>1]
+              source_multi=[group for group in repeated if len({source for loc,source in group})>1]
+              report={
+                  'scope':'fresh Marketing classifier passes in active mapped regions; BEFORE final geography conflict checks and cross-family holds; not final selectable counts',
+                  'feed':dict(stats),'funnel':dict(summary),
+                  'classifier_reason':dict(reasons),'title_band':dict(categories),
+                  'quality_flags_nonexclusive':dict(flag_counts),'salary_basis':dict(salary_counts),
+                  'anonymous_source_concentration':{'distinct_sources':len(source_counts),'top_5_counts':sorted(source_counts.values(),reverse=True)[:5]},
+                  'repeated_content':{'groups':len(repeated),'candidate_rows':sum(map(len,repeated)),
+                      'excess_rows_if_collapsed':sum(len(x)-1 for x in repeated),
+                      'multiple_location_groups':len(multireg),'multiple_location_rows':sum(map(len,multireg)),
+                      'multiple_source_groups':len(source_multi),'largest_group':max(map(len,repeated),default=0)},
+                  'aggregate_cube':[{'title_band':k[0],'classifier_reason':k[1],'salary_basis':k[2],'any_quality_flag':k[3],'count':v} for k,v in sorted(combinations.items())],
+              }
+              assert sum(categories.values())==summary['audited_candidates']==sum(reasons.values())
+              for k,v in report.items():
+                  if k!='aggregate_cube': print('MARKETING_AUDIT',k,json.dumps(v,sort_keys=True),flush=True)
+              out=Path(os.environ['RUNNER_TEMP'])/'whatjobs-marketing-aggregate.json'
+              out.write_text(json.dumps(report,indent=2),encoding='utf-8')
+              print('Aggregate report only; no individual vacancy data or supplier identities retained.',flush=True)
+          try: main()
+          except Exception as exc: sys.exit('Marketing diagnostic failed: '+type(exc).__name__)
+          PY
+      - name: Retain aggregate-only report
+        uses: actions/upload-artifact@v4
+        with:
+          name: whatjobs-marketing-aggregate
+          path: ${{ runner.temp }}/whatjobs-marketing-aggregate.json
+          retention-days: 7
+          if-no-files-found: error
