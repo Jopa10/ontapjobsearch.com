@@ -1,0 +1,114 @@
+name: WhatJobs isolated daily writer and reader
+on:
+  push:
+    branches: ['test/whatjobs-feed-probe-20261215']
+    paths: ['.github/workflows/whatjobs-daily-writer-reader.yml','pipeline/whatjobs-preview/daily-supplier-preview.mjs']
+permissions:
+  contents: read
+jobs:
+  writer-reader:
+    if: github.ref == 'refs/heads/test/whatjobs-feed-probe-20261215'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: preview
+          POSTGRES_PASSWORD: local-fixture-only
+          POSTGRES_DB: preview
+        ports:
+          - 5432:5432
+        options: --health-cmd "pg_isready -U preview -d preview" --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: pipeline/whatjobs-preview
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 42f88713d023bd21776ea8fc4afd710f39d75903
+          path: governed
+          sparse-checkout: database/shadow
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare disposable schema
+        env:
+          PGPASSWORD: local-fixture-only
+        run: |
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 -f governed/database/shadow/001_initial.sql
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 <<'SQL'
+          CREATE TABLE ontap_shadow.daily_publication_scopes(feed_date date NOT NULL,scope text NOT NULL,jobg8_ids jsonb NOT NULL,PRIMARY KEY(feed_date,scope));
+          CREATE TABLE ontap_shadow.daily_refresh_receipts(feed_date date PRIMARY KEY);
+          SQL
+      - name: Test governed JobG8 writer alongside isolated second-supplier writer
+        working-directory: governed/database/shadow/harness
+        run: |
+          npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+          cp "$GITHUB_WORKSPACE/pipeline/whatjobs-preview/daily-supplier-preview.mjs" .
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {createHash} from 'node:crypto';
+          import pg from 'pg';
+          import {contentHash,stableId} from './importer.mjs';
+          import {upsertSelectedMaster} from './daily-master-snapshot.mjs';
+          import {readCurrentPublication} from './current-publication.mjs';
+          import {writeWhatJobs,readWhatJobs,composeFromDatabase} from './daily-supplier-preview.mjs';
+          const c=new pg.Client({host:'127.0.0.1',port:5432,user:'preview',password:'local-fixture-only',database:'preview'});
+          await c.connect();
+          try{
+            const scope='finance_accounts:Yorkshire - West', admin='admin_service:Yorkshire - West';
+            const allowed=new Set([scope,admin]);
+            const raw={'/Job/Position':'Accounts Assistant','/Job/AdvertiserName':'Example A','/Job/Location':'Leeds','/Job/ApplicationURL':'https://example.invalid/jobg8?original=1'};
+            const old={job_id:'existing-1',source:'JobG8',title:'Accounts Assistant',apply_url:raw['/Job/ApplicationURL']};
+            const external={job_id:'other-existing',source:'NHS',title:'Office Assistant',apply_url:'https://example.invalid/nhs'};
+            const incumbent={[scope]:[old,external],[admin]:[old]};
+            const scopes=[{scope,jobg8Ids:['existing-1']},{scope:admin,jobg8Ids:['existing-1']}];
+            async function primary(date){
+              const snapshot={feedDate:date,archiveSha256:'fixture',productionWorkflowRunId:123,productionAppCommit:'fixture',productionRunCommit:'fixture',rawFeedJobNodes:1,selectedIds:1,records:[{public_id:'existing-1',raw_payload:raw,payload_sha256:contentHash(raw),source_row_position:1}]};
+              await c.query('BEGIN');
+              await upsertSelectedMaster(c,{snapshot,scopes,source:{payloadPackageSha256:contentHash(snapshot)}});
+              for(const s of scopes)await c.query('INSERT INTO ontap_shadow.daily_publication_scopes VALUES($1,$2,$3)',[date,s.scope,JSON.stringify(s.jobg8Ids)]);
+              await c.query('INSERT INTO ontap_shadow.daily_refresh_receipts VALUES($1)',[date]);
+              await c.query('COMMIT');
+            }
+            const id=ref=>'whatjobs-'+createHash('sha256').update(ref).digest('hex');
+            const record=(ref='existing-1',position=1,overrides={})=>({providerId:ref,publicId:id(ref),position,scopes:[scope,admin],display:{job_id:id(ref),source:'WhatJobs',title:'Payroll Assistant',company:'Example B',location:'Leeds',region:'Yorkshire - West',category:'Finance / Accounts',description:'Process payroll and related accounts records.',apply_url:'https://example.invalid/whatjobs?tracking=keep',posted_date:'2026-12-15',...overrides}});
+            const pkg=(date='2026-12-15',records=[record()])=>({date,records,sourceHealthy:true,receivedCount:100,limit:60,rulesRevision:'fixture'});
+            await primary('2026-12-15');
+            const before=await readCurrentPublication(c);
+            const one=await writeWhatJobs(c,pkg(),allowed);
+            assert.equal(one.replayed,false);
+            assert.equal((await writeWhatJobs(c,pkg(),allowed)).replayed,true);
+            assert.deepEqual(await readCurrentPublication(c),before);
+            const combined=await composeFromDatabase(c,incumbent,{sourceHealthy:true,expectedRunId:one.runId});
+            assert.equal(combined.isolated,false);assert.deepEqual(combined.outputs[scope],[...incumbent[scope],record().display]);assert.deepEqual(combined.outputs[admin],[...incumbent[admin],record().display]);
+            assert.deepEqual((await composeFromDatabase(c,incumbent,{sourceHealthy:false,expectedRunId:one.runId})).outputs,incumbent);
+            assert.deepEqual((await composeFromDatabase(c,incumbent,{sourceHealthy:true,expectedRunId:'wrong'})).outputs,incumbent);
+            await assert.rejects(writeWhatJobs(c,pkg('2026-12-15',[record('existing-1',1,{title:'Changed same day'})]),allowed));
+            await assert.rejects(writeWhatJobs(c,{...pkg(),sourceHealthy:false},allowed));
+            assert.deepEqual(await readCurrentPublication(c),before);
+            // Force an error on the second row, after the first has been inserted.
+            const collision=record('collision',2);
+            await c.query("INSERT INTO ontap_shadow.jobs(id,public_id,title,first_seen,last_seen) VALUES($1,$2,'Fixture collision','2026-12-15','2026-12-15')",[stableId('unrelated-fixture'),collision.publicId]);
+            await assert.rejects(writeWhatJobs(c,pkg('2026-12-16',[record('rollback-first'),collision]),allowed));
+            assert.equal(await readWhatJobs(c,'2026-12-16'),null);
+            assert.equal((await c.query("SELECT count(*)::int n FROM ontap_shadow.jobs WHERE public_id=$1",[id('rollback-first')])).rows[0].n,0);
+            await primary('2026-12-16');
+            assert.deepEqual((await composeFromDatabase(c,incumbent,{sourceHealthy:true,expectedRunId:one.runId})).outputs,incumbent);
+            const two=await writeWhatJobs(c,pkg('2026-12-16',[record('existing-1',1,{apply_url:'https://example.invalid/whatjobs?tracking=updated'})]),allowed);
+            assert.equal(two.records[0].publicId,one.records[0].publicId);
+            assert.equal((await composeFromDatabase(c,incumbent,{sourceHealthy:true,expectedRunId:two.runId})).outputs[scope].at(-1).apply_url,two.records[0].display.apply_url);
+            await assert.rejects(writeWhatJobs(c,pkg(),allowed));
+            const after=await readCurrentPublication(c);
+            assert.deepEqual(after.records,before.records);assert.deepEqual(after.scopes,before.scopes);
+            // Corrupt the secondary payload to prove the reader fails closed.
+            await c.query("UPDATE ontap_shadow.supplier_adverts SET apply_url='https://example.invalid/corrupt' WHERE supplier_id=(SELECT id FROM ontap_shadow.suppliers WHERE code='whatjobs')");
+            assert.deepEqual((await composeFromDatabase(c,incumbent,{sourceHealthy:true,expectedRunId:two.runId})).outputs,incumbent);
+            assert.deepEqual(await readCurrentPublication(c),after);
+            console.log('WRITER_READER_PASS: actual JobG8 master writer and reader, independent WhatJobs receipt, retry, collision rollback, stable update, stale day rejection, corrupt readback fallback, unchanged incumbent scopes and Apply URLs');
+            console.log('No production Neon, remote database, deploy, indexing or email access.');
+          }finally{await c.end();}
+          JS
