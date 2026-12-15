@@ -1,0 +1,56 @@
+name: WhatJobs isolated selection policy parity
+on:
+  push:
+    branches: ['test/whatjobs-feed-probe-20261215']
+    paths: ['.github/workflows/whatjobs-policy-parity.yml']
+permissions:
+  contents: read
+jobs:
+  policy-parity:
+    if: github.ref == 'refs/heads/test/whatjobs-feed-probe-20261215'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 42f88713d023bd21776ea8fc4afd710f39d75903
+          persist-credentials: false
+          sparse-checkout: |
+            pipeline
+            tests
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install existing selector dependencies
+        run: python -m pip install pandas openpyxl
+      - name: Run current governed Marketing regression tests
+        run: python -m unittest discover -s tests -p test_marketing_pipeline.py -v
+      - name: Verify canonical WhatJobs salary periods and Marketing boundary
+        working-directory: pipeline
+        run: |
+          python - <<'PY'
+          from scripts.marketing_pipeline import classify
+          from scripts.jobg8_family_discovery import annualise
+          for period,amount,expected in [('annual',30000,30000),('hourly',15,29250),('daily',250,65000),('weekly',500,26000),('monthly',2500,30000)]:
+              assert annualise(amount,period)==expected, period
+          desc='Deliver digital marketing campaigns, email marketing and website content.'
+          cases=[
+              ('Marketing Manager','annual',30000,45000,True),
+              ('Marketing Manager','annual',45000,51000,False),
+              ('Digital Marketing Executive','annual',28000,35000,True),
+              ('Senior Marketing Executive','annual',30000,40000,True),
+              ('Trainee Digital Marketing Manager','annual',28000,32000,True),
+              ('Senior Manager - CRM','annual',30000,40000,False),
+              ('Head of Marketing','annual',30000,40000,False),
+              ('Python Developer - Digital Marketing','annual',30000,40000,False),
+              ('Marketing Executive','hourly',12,18,True),
+              ('Marketing Executive','daily',200,250,False),
+              ('Marketing Executive','weekly',500,600,True),
+              ('Marketing Executive','monthly',2500,3000,True),
+          ]
+          for title,period,low,high,expected in cases:
+              actual,reason=classify(title,desc,period,low,high)
+              assert actual==expected,(title,period,reason)
+              print('Synthetic case passed:',title,period,expected)
+          print('POLICY_PARITY 5 annualisation checks and 12 classification checks passed')
+          PY
