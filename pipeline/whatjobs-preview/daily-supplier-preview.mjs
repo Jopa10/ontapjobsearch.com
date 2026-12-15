@@ -1,0 +1,119 @@
+// Temporary preview contract: no connection creation, production credentials or deployment.
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {gzipSync,gunzipSync} from 'node:zlib';
+import {stableId,contentHash} from './importer.mjs';
+import {readCurrentPublication} from './current-publication.mjs';
+
+const source='WhatJobs', code='whatjobs';
+const publicId=ref=>'whatjobs-'+createHash('sha256').update(ref).digest('hex');
+const sort=v=>[...v].sort();
+const day=v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)&&new Date(v+'T00:00:00Z').toISOString().slice(0,10)===v;
+const canon=v=>Array.isArray(v)?v.map(canon):v&&typeof v==='object'?Object.fromEntries(Object.keys(v).sort().map(k=>[k,canon(v[k])])):v;
+const equal=(a,b)=>assert.deepEqual(canon(a),canon(b));
+function validate(pkg, allowedScopes){
+ assert.ok(day(pkg.date)&&typeof pkg.rulesRevision==='string'&&pkg.rulesRevision);
+ assert.equal(pkg.sourceHealthy,true);
+ assert.ok(Number.isSafeInteger(pkg.receivedCount)&&pkg.receivedCount>=0);
+ assert.ok(Number.isSafeInteger(pkg.limit)&&pkg.limit>=0);
+ assert.ok(Array.isArray(pkg.records)&&pkg.records.length<=pkg.limit&&pkg.records.length<=pkg.receivedCount);
+ const ids=new Set(),refs=new Set(),positions=new Set();
+ for(const r of pkg.records){
+  assert.ok(typeof r.providerId==='string'&&r.providerId.trim()===r.providerId&&r.providerId);
+  assert.ok(!refs.has(r.providerId));refs.add(r.providerId);
+  assert.equal(r.publicId,publicId(r.providerId));assert.ok(!ids.has(r.publicId));ids.add(r.publicId);
+  assert.ok(Number.isSafeInteger(r.position)&&r.position>0&&!positions.has(r.position));positions.add(r.position);
+  assert.ok(r.scopes.length>0&&new Set(r.scopes).size===r.scopes.length&&r.scopes.every(s=>allowedScopes.has(s)));
+  assert.equal(r.display.source,source);assert.equal(r.display.job_id,r.publicId);
+  for(const k of ['title','company','location','description','apply_url'])assert.ok(typeof r.display[k]==='string'&&r.display[k].trim());
+  const u=new URL(r.display.apply_url);assert.ok(['https:','http:'].includes(u.protocol)&&!u.username&&!u.password);
+  assert.ok(day(r.display.posted_date));
+  const age=(Date.parse(pkg.date)-Date.parse(r.display.posted_date))/86400000;assert.ok(age>=0&&age<=5);
+  if(r.display.closing_date){assert.ok(day(r.display.closing_date)&&r.display.closing_date>=pkg.date);}
+ }
+}
+async function guard(c){
+ const q=(await c.query("SELECT current_database() db,current_user role,inet_server_addr()::text addr")).rows[0];
+ assert.equal(q.db,'preview');assert.equal(q.role,'preview');assert.ok(q.addr&&(/^(127\.|172\.|192\.168\.|10\.)/.test(q.addr)||q.addr==='::1'));
+}
+// Read only the exact accepted receipt, never an older feed on a failed day.
+export async function readWhatJobs(c,date){
+ const run=(await c.query("SELECT f.id,f.source_checksum,f.diagnostics FROM ontap_shadow.feed_runs f JOIN ontap_shadow.suppliers s ON s.id=f.supplier_id WHERE s.code=$1 AND f.feed_date=$2 AND f.status='accepted' AND f.feed_key=$3",[code,date,'preview-selected:'+date])).rows[0];
+ if(!run)return null;
+ const rows=(await c.query("SELECT j.public_id AS \"publicId\",a.supplier_job_id AS \"providerId\",aa.source_row_position AS position,a.raw_payload AS display,a.apply_url,a.content_hash,aa.payload_sha256,d.evidence->'scopes' AS scopes FROM ontap_shadow.feed_runs f JOIN ontap_shadow.advert_appearances aa ON aa.feed_run_id=f.id AND aa.supplier_id=f.supplier_id JOIN ontap_shadow.supplier_adverts a ON a.id=aa.advert_id AND a.supplier_id=f.supplier_id JOIN ontap_shadow.jobs j ON j.id=a.job_id JOIN ontap_shadow.selection_decisions d ON d.advert_id=a.id AND d.feed_run_id=f.id AND d.scope='preview_selected' AND d.decision='include' WHERE f.id=$1 AND aa.seen_on=$2 ORDER BY aa.source_row_position",[run.id,date])).rows;
+ const records=rows.map(({apply_url,content_hash,payload_sha256,...r})=>{
+  assert.ok(r.display&&r.display.source===source&&r.display.job_id===r.publicId);
+  assert.equal(r.publicId,publicId(r.providerId));assert.equal(apply_url,r.display.apply_url);
+  assert.equal(contentHash(r.display),content_hash);assert.equal(payload_sha256,content_hash);
+  return r;
+ });
+ assert.equal(records.length,run.diagnostics.selectedCount);
+ assert.equal(contentHash(records),run.diagnostics.recordsHash);
+ return {date,runId:run.id,records};
+}
+// Deliberately independent supplier transaction. Same-day changed packages require
+// an explicit supersession design; selected-only absence is NOT proof of expiry.
+export async function writeWhatJobs(c,pkg,allowedScopes){
+ await guard(c);validate(pkg,allowedScopes);
+ const records=[...pkg.records].sort((a,b)=>a.position-b.position);
+ const checksum=contentHash({...pkg,records});
+ await c.query('BEGIN');
+ try{
+  await c.query("SELECT pg_advisory_xact_lock(hashtext('ontap_shadow:whatjobs-preview'))");
+  const supplier=(await c.query("INSERT INTO ontap_shadow.suppliers(code,name) VALUES($1,$2) ON CONFLICT(code) DO UPDATE SET name=excluded.name RETURNING id",[code,source])).rows[0].id;
+  const latest=(await c.query("SELECT max(feed_date)::text AS date FROM ontap_shadow.feed_runs WHERE supplier_id=$1 AND status='accepted'",[supplier])).rows[0].date;
+  assert.ok(!latest||pkg.date>=latest,'out-of-order snapshot');
+  const key='preview-selected:'+pkg.date,runId=stableId('run:whatjobs:'+key);
+  const prior=(await c.query('SELECT source_checksum,status FROM ontap_shadow.feed_runs WHERE supplier_id=$1 AND feed_key=$2',[supplier,key])).rows[0];
+  if(prior){
+   assert.equal(prior.status,'accepted');assert.equal(prior.source_checksum,checksum,'changed same-day package');
+   const result=await readWhatJobs(c,pkg.date);equal(result.records,records);
+   await c.query('COMMIT');return {replayed:true,...result};
+  }
+  await c.query("INSERT INTO ontap_shadow.feed_runs(id,supplier_id,feed_key,feed_date,source_checksum,status,received_count,published_count,rules_revision,diagnostics) VALUES($1,$2,$3,$4,$5,'staged',$6,0,$7,$8)",[runId,supplier,key,pkg.date,checksum,pkg.receivedCount,pkg.rulesRevision,JSON.stringify({selectedCount:records.length,recordsHash:contentHash(records),previewOnly:true})]);
+  for(const r of records){
+   const d=r.display,jid=stableId('job:whatjobs:'+r.providerId),aid=stableId('advert:whatjobs:'+r.providerId),hash=contentHash(d);
+   const existing=(await c.query('SELECT a.id,a.job_id,j.public_id FROM ontap_shadow.supplier_adverts a JOIN ontap_shadow.jobs j ON j.id=a.job_id WHERE a.supplier_id=$1 AND a.supplier_job_id=$2',[supplier,r.providerId])).rows[0];
+   if(existing){assert.equal(existing.id,aid);assert.equal(existing.job_id,jid);assert.equal(existing.public_id,r.publicId);}
+   await c.query("INSERT INTO ontap_shadow.jobs(id,public_id,title,employer,location,region,role_family,first_seen,last_seen,publication_status) VALUES($1,$2,$3,$4,$5,$6,$7,$8,$8,'withheld') ON CONFLICT(id) DO UPDATE SET title=excluded.title,employer=excluded.employer,location=excluded.location,region=excluded.region,role_family=excluded.role_family,last_seen=excluded.last_seen WHERE jobs.public_id=excluded.public_id",[jid,r.publicId,d.title,d.company,d.location,d.region??null,d.category??null,pkg.date]);
+   await c.query("INSERT INTO ontap_shadow.supplier_adverts(id,supplier_id,supplier_job_id,job_id,title,advertiser_name,location,apply_url,raw_payload,content_hash,first_seen,last_seen,availability) VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$11,'seen') ON CONFLICT(supplier_id,supplier_job_id) DO UPDATE SET title=excluded.title,advertiser_name=excluded.advertiser_name,location=excluded.location,apply_url=excluded.apply_url,raw_payload=excluded.raw_payload,content_hash=excluded.content_hash,last_seen=excluded.last_seen,inactive_since=NULL,availability='seen' WHERE supplier_adverts.job_id=excluded.job_id",[aid,supplier,r.providerId,jid,d.title,d.company,d.location,d.apply_url,JSON.stringify(d),hash,pkg.date]);
+   await c.query('UPDATE ontap_shadow.jobs SET preferred_advert_id=$1 WHERE id=$2 AND (preferred_advert_id IS NULL OR preferred_advert_id=$1)',[aid,jid]);
+   await c.query('INSERT INTO ontap_shadow.advert_appearances(advert_id,seen_on,supplier_id,feed_run_id,source_row_position,payload_sha256) VALUES($1,$2,$3,$4,$5,$6)',[aid,pkg.date,supplier,runId,r.position,hash]);
+   await c.query("INSERT INTO ontap_shadow.selection_decisions(id,advert_id,feed_run_id,scope,decision,reason,rules_revision,evidence) VALUES($1,$2,$3,'preview_selected','include','Composed and approved in isolated preview',$4,$5)",[stableId('whatjobs-preview:'+runId+':'+aid),aid,runId,pkg.rulesRevision,JSON.stringify({scopes:r.scopes})]);
+  }
+  await c.query("UPDATE ontap_shadow.feed_runs SET status='accepted',completed_at=now() WHERE id=$1",[runId]);
+  const result=await readWhatJobs(c,pkg.date);equal(result.records,records);
+  await c.query('COMMIT');return {replayed:false,...result};
+ }catch(e){await c.query('ROLLBACK');throw e;}
+}
+// Preserve all incumbent rows and scope order. Existing JobG8 reader remains authority.
+export async function composeFromDatabase(c,incumbent,{sourceHealthy,expectedRunId}){
+ await guard(c);
+ const primary=await readCurrentPublication(c);
+ const original=structuredClone(incumbent);
+ const byId=new Map(primary.records.map(r=>[r.public_id,r.raw_payload['/Job/ApplicationURL']]));
+ assert.deepEqual(sort(new Set(Object.values(original).flat().filter(r=>r.source==='JobG8').map(r=>r.job_id))),sort(byId.keys()));
+ for(const s of primary.scopes){
+  assert.ok(Array.isArray(original[s.scope]));
+  const j=original[s.scope].filter(r=>r.source==='JobG8');
+  assert.deepEqual(j.map(r=>r.job_id),s.jobg8_ids);
+  for(const r of j)assert.equal(r.apply_url,byId.get(r.job_id));
+ }
+ if(!sourceHealthy||!expectedRunId)return {outputs:original,isolated:true};
+ try{
+  const second=await readWhatJobs(c,primary.feedDate);
+  assert.ok(second&&second.runId===expectedRunId);
+  const occupied=new Set(Object.values(original).flat().map(r=>r.job_id));
+  const out=structuredClone(original);
+  for(const r of second.records){
+   assert.ok(!occupied.has(r.publicId));
+   for(const s of r.scopes){assert.ok(Object.hasOwn(out,s));out[s].push(structuredClone(r.display));}
+   occupied.add(r.publicId);
+  }
+  const raw=Buffer.from(JSON.stringify(out));
+  const compressed=gzipSync(raw);
+  assert.equal(createHash('sha256').update(gunzipSync(compressed)).digest('hex'),createHash('sha256').update(raw).digest('hex'));
+  for(const s of Object.keys(original))equal(out[s].slice(0,original[s].length),original[s]);
+  return {outputs:out,isolated:false,compressedBytes:compressed.length};
+ }catch{return {outputs:original,isolated:true};}
+}
