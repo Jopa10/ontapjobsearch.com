@@ -1,0 +1,95 @@
+name: WhatJobs commercial trial preflight
+on:
+  push:
+    branches: ['test/whatjobs-feed-probe-20261215']
+    paths: ['.github/workflows/whatjobs-commercial-preflight.yml']
+permissions:
+  contents: read
+jobs:
+  safeguards:
+    if: github.ref == 'refs/heads/test/whatjobs-feed-probe-20261215'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 42f88713d023bd21776ea8fc4afd710f39d75903
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Exercise existing source attribution and indexing policy locally
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          # Exercise the exact source-group and fallback implementations, without
+          # importing the executable submit script or invoking any Google API.
+          s=Path('scripts/google-indexing-submit.ts').read_text()
+          begin=s.index('function sourceGroup(')
+          end=s.index('function fingerprint(',begin)
+          original=s[begin:end]
+          old="id.startsWith('teaching-vacancies-') ||"
+          assert old in original
+          corrected=original.replace(old,"id.startsWith('whatjobs-') || "+old,1)
+          Path('lib/whatjobs-indexing-preview.ts').write_text(
+              "import type { IndexingSource } from './google-indexing-policy';\n"+
+              corrected.replace('function sourceGroup','export function sourceGroup').replace('function inferSourceFromUrl','export function inferSourceFromUrl'))
+          Path('lib/whatjobs-indexing-before.ts').write_text(
+              "import type { IndexingSource } from './google-indexing-policy';\n"+
+              original.replace('function sourceGroup','export function sourceGroup').replace('function inferSourceFromUrl','export function inferSourceFromUrl'))
+          PY
+          cat > whatjobs-commercial-preview.test.ts <<'TS'
+          import assert from 'node:assert/strict';
+          import {test} from 'node:test';
+          import {buildApplyClickParameters} from './lib/apply-click-tracking';
+          import {isCpcJobAlertEligible} from './lib/cpc-job-alerts';
+          import {selectIndexingCandidates,type IndexingCandidate} from './lib/google-indexing-policy';
+          import {sourceGroup,inferSourceFromUrl} from './lib/whatjobs-indexing-preview';
+          import {inferSourceFromUrl as oldInference} from './lib/whatjobs-indexing-before';
+          const w='https://example.invalid/jobs/whatjobs-fixture';
+          const j='https://example.invalid/jobs/12345';
+          const dest='https://example.invalid/apply?tracking=fixture';
+          test('WhatJobs click attribution preserves supplier and exact destination',()=>{
+            const p=buildApplyClickParameters({job_id:'whatjobs-fixture',title:'Accounts Assistant',employer:'Example',location:'Leeds',region:'Yorkshire - West',source:'WhatJobs',apply_url:dest},'/jobs/whatjobs-fixture');
+            assert.equal(p.job_source,'WhatJobs');
+            assert.equal(p.link_url,dest);assert.equal(p.destination_url,dest);
+            assert.equal(p.job_id,'whatjobs-fixture');
+          });
+          test('WhatJobs is excluded from existing JobG8-only email signup gate',()=>{
+            assert.equal(isCpcJobAlertEligible('WhatJobs',dest),false);
+            assert.equal(isCpcJobAlertEligible('WhatJobs','https://www.jobg8.com/Traffic.aspx?fixture'),false);
+            assert.equal(isCpcJobAlertEligible('JobG8','https://www.jobg8.com/Traffic.aspx?fixture'),true);
+          });
+          test('source recovery regression: correct WhatJobs without changing incumbent source inference',()=>{
+            assert.equal(oldInference(w),'jobg8'); // existing defect
+            assert.equal(sourceGroup('WhatJobs'),'other');
+            assert.equal(inferSourceFromUrl(w),'other');
+            assert.equal(inferSourceFromUrl(j),'jobg8');
+            assert.equal(inferSourceFromUrl('https://example.invalid/jobs/nhs-fixture'),'nhs');
+            for(const prefix of ['nejobs-','vonne-','teaching-vacancies-'])assert.equal(inferSourceFromUrl('https://example.invalid/jobs/'+prefix+'fixture'),'other');
+          });
+          function candidate(i:number,source:'jobg8'|'other',pt=false):IndexingCandidate{
+            return {url:'https://example.invalid/jobs/'+source+'-'+i,type:'URL_UPDATED',source,lane:source==='jobg8'?'new_jobg8':'new_non_jobg8',postedDate:'2026-12-15',qualityScore:0,deletionRisk:0,partTimeJobG8Priority:pt};
+          }
+          const cfg={dailyQuota:200,newNonJobg8Reserve:20,deletionReserve:20,partTimeJobG8DailyLimit:25,selectionDate:'2026-12-15'};
+          test('existing indexing priority is not displaced by a second source',()=>{
+            const primary=Array.from({length:220},(_,i)=>candidate(i,'jobg8',i<25));
+            const secondary=Array.from({length:60},(_,i)=>candidate(i,'other'));
+            const a=selectIndexingCandidates(primary,[],cfg);
+            const b=selectIndexingCandidates([...primary,...secondary],[],cfg);
+            assert.equal(a.length,200);assert.deepEqual(b,a);
+            assert.equal(b.filter(x=>x.partTimeJobG8Priority).length,25);
+          });
+          test('when spare quota exists, existing non-JobG8 ceiling remains 20',()=>{
+            const primary=Array.from({length:100},(_,i)=>candidate(i,'jobg8',i<25));
+            const secondary=Array.from({length:60},(_,i)=>candidate(i,'other'));
+            const chosen=selectIndexingCandidates([...primary,...secondary],[],cfg);
+            assert.equal(chosen.filter(x=>x.source==='jobg8').length,100);
+            assert.equal(chosen.filter(x=>x.source==='other').length,20);
+          });
+          TS
+          npx --no-install tsx --test whatjobs-commercial-preview.test.ts
+          echo "PREVIEW_ONLY: no commercial cap approved; no indexing quota, email eligibility or production configuration changed."
+      - name: Run existing frontend policy regressions
+        run: npx --no-install tsx --test tests/google-indexing-policy.test.ts tests/cpc-job-alerts.test.ts tests/apply-button.test.tsx
