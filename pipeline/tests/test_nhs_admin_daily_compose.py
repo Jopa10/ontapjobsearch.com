@@ -149,7 +149,7 @@ def test_jobg8_review_apply_recomposes_nhs_before_committing() -> None:
 
 def test_all_nhs_and_jobg8_writers_share_non_cancelling_queue() -> None:
     """Regression for 15 Dec: standalone NHS review raced JobG8's commit."""
-    import yaml
+    import re
 
     root = Path(__file__).parents[2] / ".github/workflows"
     writers = (
@@ -159,13 +159,20 @@ def test_all_nhs_and_jobg8_writers_share_non_cancelling_queue() -> None:
         "publish-reviewed-nhs-admin-service.yml",
     )
     for name in writers:
-        workflow = yaml.safe_load((root / name).read_text(encoding="utf-8"))
-        lock = workflow["concurrency"]
-        assert lock["group"] == "jobg8-daily", name
-        assert lock["cancel-in-progress"] is False, name
-        assert lock["queue"] == "max", name
-        # All writers acquire the lock before checkout or selection starts.
-        assert "concurrency" in workflow and "jobs" in workflow
+        workflow = (root / name).read_text(encoding="utf-8")
+        # Require the lock at workflow level, not on only one job or step.
+        block = re.search(r"(?m)^concurrency:\n((?:[ \t]+[^\n]*\n)+)", workflow)
+        assert block, name
+        settings = dict(
+            line.strip().split(": ", 1)
+            for line in block.group(1).splitlines()
+            if line.strip() and not line.lstrip().startswith("#")
+        )
+        assert settings == {
+            "group": "jobg8-daily",
+            "cancel-in-progress": "false",
+            "queue": "max",
+        }, name
     for name in writers[:2]:
         workflow = (root / name).read_text(encoding="utf-8")
         assert "compose_nhs_admin_daily --write" in workflow
