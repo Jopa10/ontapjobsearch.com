@@ -1,0 +1,73 @@
+name: WhatJobs isolated composition contract
+on:
+  push:
+    branches: ['test/whatjobs-feed-probe-20261215']
+    paths: ['.github/workflows/whatjobs-composition-contract.yml','pipeline/whatjobs-preview/**']
+permissions:
+  contents: read
+jobs:
+  compose-test:
+    if: github.ref == 'refs/heads/test/whatjobs-feed-probe-20261215'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: pipeline/whatjobs-preview
+      - uses: actions/checkout@v4
+        with:
+          ref: 42f88713d023bd21776ea8fc4afd710f39d75903
+          path: governed
+          persist-credentials: false
+          sparse-checkout: pipeline
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas openpyxl
+      - name: Exercise composition with synthetic adverts only
+        run: |
+          PYTHONPATH="$GITHUB_WORKSPACE/governed/pipeline:$GITHUB_WORKSPACE/pipeline/whatjobs-preview" python - <<'PY'
+          from compose_preview import compose_preview, stable_id
+          from datetime import date
+          from copy import deepcopy
+          base=[dict(job_id="existing-1",source="JobG8",title="Accounts Assistant",company="Example A",location="Leeds",region="West Yorkshire",category="Finance",description="Existing accounts role with invoicing, reconciliation and ledger work. "*4,apply_url="https://example.invalid/jobg8?a=1")]
+          baseline=deepcopy(base)
+          scopes={("West Yorkshire","Finance"),("West Yorkshire","Admin")}
+          def row(provider_id="a",**kw):
+              r=dict(provider_id=provider_id,source="WhatJobs",title="Payroll Assistant",company="Example B",location="Leeds",region="West Yorkshire",category="Finance",description="New payroll role processing wages, pension contributions and employee queries. "*4,apply_url="https://example.invalid/whatjobs?tracking=keep",posted_date="2026-12-15",selection_approved=True,salary_hold=False)
+              r.update(kw)
+              return r
+          def run(rows,limit=10,healthy=True,day=date(2026,12,15)):
+              result,receipt=compose_preview(base,rows,active_scopes=scopes,as_of=day,limit=limit,source_healthy=healthy)
+              assert base==baseline and result[:len(base)]==baseline
+              return result,receipt
+          out,c=run([row()])
+          assert c["accepted_unique"]==1 and out[-1]["job_id"]==stable_id("a") and out[-1]["source"]=="WhatJobs" and out[-1]["apply_url"]==row()["apply_url"]
+          assert out[-1]["job_id"]!=base[0]["job_id"]
+          assert run([row(apply_url="https://example.invalid/changed")])[0][-1]["job_id"]==out[-1]["job_id"]
+          assert run([row(),row()])[1]["accepted_placements"]==1
+          assert run([row(),row(category="Admin")])[1]["accepted_placements"]==2
+          assert run([row(),row(company="Different")])[1]["conflicting_source_id"]==2
+          same={k:base[0][k] for k in ("title","company","location","description")}
+          assert run([row(**same)])[1]["exact_content_held"]==1
+          same["description"]="Different wording of the accounts vacancy."
+          assert run([row(**same)])[1]["possible_factual_match_held"]==1
+          assert run([row(),row("b")])[1]["exact_content_held"]==1
+          assert run([row(category="Unsupported")])[1]["invalid_or_unapproved"]==1
+          assert run([row(salary_hold=True)])[1]["accepted_unique"]==0
+          assert run([row(selection_approved=False)])[1]["accepted_unique"]==0
+          assert run([row(posted_date="2026-12-09")])[1]["accepted_unique"]==0
+          assert run([row(posted_date="2026-12-16")])[1]["accepted_unique"]==0
+          assert run([row(closing_date="2026-12-14")])[1]["accepted_unique"]==0
+          assert run([row(apply_url="javascript:bad")])[1]["accepted_unique"]==0
+          assert run([row(source="JobG8")])[1]["accepted_unique"]==0
+          assert run([row()],limit=0)[1]["accepted_unique"]==0
+          assert run([row()],healthy=False)[0]==baseline
+          assert run(None)[0]==baseline
+          assert run([row()]+[row(str(i),salary_hold=True) for i in range(16)])[0]==baseline
+          assert run([row()]+[row(str(i),salary_hold=True) for i in range(15)])[1]["accepted_unique"]==1
+          assert run([row(),row("b",title="Finance Officer",description="Finance officer work and report preparation. "*5)],limit=1)[1]["accepted_unique"]==1
+          print("COMPOSITION_CONTRACT PASS: incumbent rows, namespaced ID stability, attribution, tracking URLs, duplicates, multi-scope membership, expiry, approval, trial cap, malformed rows, 15-row threshold and source outage")
+          print("No live feeds, database, production workflows, publishing or deployment accessed.")
+          PY
