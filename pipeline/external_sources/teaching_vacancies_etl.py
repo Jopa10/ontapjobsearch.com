@@ -4,7 +4,7 @@ Teaching Vacancies' JobPosting JSON-LD does not always contain pay information,
 even when the public advert displays either a Full time equivalent salary or a
 Pay scale. This runner keeps the bounded POC behaviour, adds visible-page
 fallbacks, retries transient source errors, requires two matching discovery
-sweeps, and blocks incomplete or core-field-deficient reviews.
+sweeps, and withholds individual pay-deficient adverts while blocking incomplete reviews.
 """
 from __future__ import annotations
 
@@ -163,18 +163,24 @@ def load_jobg8(path: Path) -> list[dict]:
 
 
 def validate_core_fields(vacancies: list[poc.Vacancy]) -> None:
-    """Require core pay on potentially selectable rows; retain rejected rows for audit."""
-    missing_pay = [
-        vacancy.source_job_id or vacancy.title
-        for vacancy in vacancies
-        if vacancy.geography_status == "IN_SCOPE"
-        and vacancy.classification != "HARD_PASS"
-        and not poc.clean(vacancy.salary_text)
-    ]
+    """Withhold and audit each in-scope advert lacking pay; do not stop the batch."""
+    missing_pay = []
+    reason = "Missing salary or pay scale after structured and visible-page extraction"
+    for vacancy in vacancies:
+        if vacancy.geography_status != "IN_SCOPE" or poc.clean(vacancy.salary_text):
+            continue
+        missing_pay.append(vacancy.source_job_id or vacancy.title)
+        # Preserve the original exclusion reason, if any, for audit.
+        previous = vacancy.classification_reason
+        vacancy.classification = "HARD_PASS"
+        if previous and reason not in previous:
+            vacancy.classification_reason = f"{previous}; {reason}"
+        elif not previous:
+            vacancy.classification_reason = reason
     if missing_pay:
-        raise ValueError(
-            "Teaching Vacancies field audit failed: potentially selectable in-scope adverts have no "
-            "salary or pay scale after structured and visible-page extraction: "
+        print(
+            "::warning title=Teaching Vacancies missing pay::"
+            f"Withheld {len(missing_pay)} in-scope advert(s): "
             + ", ".join(sorted(missing_pay))
         )
 
