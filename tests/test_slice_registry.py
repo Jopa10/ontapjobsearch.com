@@ -36,6 +36,36 @@ class SliceRegistryTests(unittest.TestCase):
         for (region, category), route in approved.items():
             self.assertEqual(dynamic_route(region, category), route)
 
+    def test_14_december_owner_approved_expansion(self):
+        import json
+
+        approved = {
+            ("Northern Ireland - West", "admin_service"): "/job-search/northern-ireland-west/service-administrator-jobs",
+            ("Lincolnshire", "customer_sales"): "/job-search/lincolnshire/customer-sales-jobs",
+            ("Yorkshire - South", "customer_sales"): "/job-search/south-yorkshire/customer-sales-jobs",
+            ("Northamptonshire", "hr_recruitment"): "/job-search/northamptonshire/hr-recruitment-jobs",
+            ("Scotland West - Glasgow", "hr_recruitment"): "/job-search/glasgow/hr-recruitment-jobs",
+        }
+        self.assertTrue(set(approved).issubset(live_slices()))
+        for pair, route in approved.items():
+            self.assertEqual(dynamic_route(*pair), route)
+        expected = {
+            "Mansfield": "Nottinghamshire",
+            "Aberdeen": "North Scotland",
+            "Camberley": "Surrey",
+            "Rochdale": "Greater Manchester - North",
+            "Oldbury": "West Midlands - Black Country",
+            "Penwortham": "Lancashire - Central",
+            "Telford": "Shropshire",
+        }
+        rows = json.loads((PIPELINE_DIR / "city_pages" / "broad-city-page-register.json").read_text(encoding="utf-8"))
+        self.assertEqual(len({row["route"] for row in rows}), len(rows))
+        by_name = {row["display_name"]: row for row in rows}
+        for name, region in expected.items():
+            self.assertEqual(by_name[name]["region"], region)
+            self.assertEqual(by_name[name]["route"], f"/{name.lower()}/jobs")
+            self.assertEqual(by_name[name]["lifecycle_state"], "active")
+
     def test_register_has_unique_valid_region_category_rows(self):
         records = load_slice_register()
         pairs = {(row.region, row.category) for row in records}
@@ -116,6 +146,8 @@ class SliceRegistryTests(unittest.TestCase):
         self.assertEqual(
             sales_regions,
             {
+                "Lincolnshire",
+                "Yorkshire - South",
                 "Shropshire",
                 "Staffordshire",
                 "Cheshire - East",
@@ -324,6 +356,8 @@ class SliceRegistryTests(unittest.TestCase):
         self.assertEqual(
             hr_regions,
             {
+                "Northamptonshire",
+                "Scotland West - Glasgow",
                 "Oxfordshire",
                 "Leicestershire",
                 "Suffolk",

@@ -124,6 +124,7 @@
     "Lancashire - Blackpool & Fylde": { "slug": "blackpool-fylde", "anchor_town": "Blackpool" },
     "North Wales - East": { "slug": "north-wales-east", "anchor_town": "Wrexham" },
     "Scotland Central - Falkirk & Stirling": { "slug": "falkirk-stirling", "anchor_town": "Stirling" },
-    "Wales South - Gwent": { "slug": "gwent", "anchor_town": "Newport" }
+    "Wales South - Gwent": { "slug": "gwent", "anchor_town": "Newport" },
+    "Northern Ireland - West": { "slug": "northern-ireland-west", "anchor_town": "Derry" }
   }
 }
