@@ -2,15 +2,39 @@
 
 review_date: 2026-12-15
 
-- Open Administrative & Clerical rows reviewed: 1951
+- Open Administrative & Clerical rows reviewed: 1952
 - Auto/remembered selected: 304
 - Selected HC Tier A: 157
 - Selected HC Tier B: 147
-- POSS awaiting decision: 1513
+- POSS awaiting decision: 1514
 - Excluded: 0
 - HARD_PASS: 134
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | Bristol & Bath | Bristol, BS4 5BJ | £25760.00 to £27476.00 | Band 3 Clinical Services Administrator - Bristol
+source_job_id: 5790357
+title: Band 3 Clinical Services Administrator - Bristol
+employer: Avon & Wiltshire Mental Health Partnership NHS Trust
+region: Bristol & Bath
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9342-26-00092
+factual_fingerprint: 9f7c76143656ecd5b07b51dbc6bfd7c5105f709d37229efdc566d7cad5699fec
+---
+
+---
+action:
+POSS | NHS Jobs | Cumbria - North | Carlisle, CA1 2SE | £28392.00 to £31157.00 | MATCH Hub Coordinator
+source_job_id: 5784185
+title: MATCH Hub Coordinator
+employer: North Cumbria Integrated Care NHS Foundation Trust
+region: Cumbria - North
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9262-26-00136
+factual_fingerprint: 422fd8f025890f0dab33e86c43081d3eae6536f97ff1617055469d294bd5031f
+---
 
 ---
 action:
@@ -802,18 +826,6 @@ region: Hertfordshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5985-26-00004
 factual_fingerprint: 31a77a4ea9e283a0ba7eb5c9fa84ab7f6194409c7ca6eed054aa5f1dc7f5f403
----
-
----
-action:
-POSS | NHS Jobs | London | Harrow, HA1 3UJ | £33262.00 to £36027.00 | Patient Pathway Coordinator - Rheumatology
-source_job_id: 5781322
-title: Patient Pathway Coordinator - Rheumatology
-employer: London North West University Healthcare NHS Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9337-26-00051
-factual_fingerprint: 93efc8ce5b837e85b76146539878b31dd636ff17b40bddac54c4dfc1003f1dc2
 ---
 
 ---
