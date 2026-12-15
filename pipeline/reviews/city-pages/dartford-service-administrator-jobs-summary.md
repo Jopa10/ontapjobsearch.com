@@ -4,7 +4,7 @@
 - Live route: `/dartford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 98
-- automatic exclude: 35
-- effective include: 10
-- effective review: 98
-- effective exclude: 35
+- automatic include: 9
+- automatic review: 64
+- automatic exclude: 26
+- effective include: 9
+- effective review: 64
+- effective exclude: 26
 
-## INCLUDE (10)
+## INCLUDE (9)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Right Match Recruitment Group Limited - Agency - Contract
 location: Dartford
 source: JobG8
 job_id: jobg8-23643_225873952
-reason: Exact approved Dartford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: RIGHT MATCH RECRUITMENT GROUP LIMITED - Agency - Permanent
-location: Dartford
-source: JobG8
-job_id: jobg8-2580357
 reason: Exact approved Dartford workplace.
 ---
 
@@ -88,11 +76,11 @@ reason: Exact approved Dartford workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Assistant 9.30am - 2.30pm Must have XERO Dartford
-company: Office Angels - Agency - Permanent
-location: Dartford
-source: JobG8
-job_id: jobg8-2577693
+title: GP Receptionist
+company: Pilgrims Way Surgery
+location: Dartford, DA1 1QY
+source: NHS Jobs
+job_id: nhs-5763210
 reason: Exact approved Dartford workplace.
 ---
 
@@ -104,7 +92,7 @@ title: GP Receptionist
 company: Pilgrims Way Surgery
 location: Dartford, DA1 1QY
 source: NHS Jobs
-job_id: nhs-5763210
+job_id: nhs-5788636
 reason: Exact approved Dartford workplace.
 ---
 
@@ -144,19 +132,7 @@ job_id: nhs-5744526
 reason: Exact approved Dartford workplace.
 ---
 
-## REVIEW (98)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accountancy Administrator Xero Essential &;32k
-company: Office Angels - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2622142
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
+## REVIEW (64)
 
 ---
 action: 
@@ -186,18 +162,6 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Accounts and Office Administrator
-company: Premier Work Support - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2618724
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Assistant
 company: Michael Page - Agency - Temporary
 location: Kent
@@ -210,47 +174,11 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable
-company: Michael Page Finance - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2630193
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Payable Assistant
 company: Michael Page - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225913167
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2621489
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable/Payroll Assistant
-company: JMF Associates - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2621284
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -318,30 +246,6 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper
-company: Farrer Barnes Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2616571
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: TPF Recruitment - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2505500
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Business Development Executive
 company: Insight Select - Agency - Permanent
 location: Swanley
@@ -359,18 +263,6 @@ company: Connect2Kent - Agency - Temporary
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225902711
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Chartered Company Secretary
-company: Fresh People - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2629485
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -402,71 +294,11 @@ reason: No approved Dartford employment-market rule matched the stated location;
 action: 
 decision: review
 automatic_decision: review
-title: Company Secretarial Assistant
-company: TPF Recruitment - Agency - Permanent
-location: West Malling
-source: JobG8
-job_id: jobg8-23643_225887310
-reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Company Secretarial Assistant
-company: TPF Recruitment - Agency - Permanent
-location: West Malling
-source: JobG8
-job_id: jobg8-2629705
-reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Company Secretary - Qualified or PQ - Canterbury - Financial Services - Urgent
-company: Hawke Search - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2596552
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Company Secretary - Qualified or PQ - Canterbury - Financial Services.
-company: Hawke Search - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2525704
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Contract Coordinator
 company: Town & Country Housing Group - Agency - Temporary
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225890098
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Legal Secretary
-company: G2 Legal Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2524778
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -486,47 +318,11 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Court of Protection Paralegal
-company: Recruitment Solutions - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2618769
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Court of Protection Paralegal - Competitive salary - Full or Part time
-company: qed legal - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2615190
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Controller
 company: Michael Page - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225868497
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Michael Page Finance - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2571635
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -582,6 +378,18 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
+title: Data Entry Administration
+company: New Appointments Group - Agency - Temporary
+location: Hythe
+source: JobG8
+job_id: jobg8-23643_225933306
+reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Document Controller
 company: CSC Recruitment Ltd - Agency - Permanent
 location: Kent
@@ -630,48 +438,12 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Experienced Property Bookkeeper
-company: Recruitment Solutions - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2515437
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Export Sales Account Manager
 company: Netbox Recruitment - Agency - Permanent
 location: Northfleet
 source: JobG8
 job_id: jobg8-23643_225856081
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Family Legal Secretary
-company: Recruitment Solutions - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2572256
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Administrator Dover &;28k
-company: Office Angels - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2507961
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
 ---
@@ -690,11 +462,11 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Finance and Admin Assistant
-company: Farrer Barnes Limited - Agency - Permanent
+title: Finance Assistant
+company: Michael Page - Agency - Temporary
 location: Kent
 source: JobG8
-job_id: jobg8-2616590
+job_id: jobg8-23643_225934243
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -708,66 +480,6 @@ location: Tonbridge
 source: JobG8
 job_id: jobg8-23643_225887214
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Office Angels - Agency - Permanent
-location: Tonbridge
-source: JobG8
-job_id: jobg8-2629584
-reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Reed - Agency - Permanent
-location: Hythe
-source: JobG8
-job_id: jobg8-2616974
-reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant (Payroll & Accounts Payable)
-company: Cobb & Jones Recruitment Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2629537
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Financial Services Administrator - Level 4 qualified
-company: Astral Recruitment - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2565855
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Float Legal Secretary Commercial & Residential Property Ashford
-company: TN Recruits - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2620390
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
 ---
@@ -810,35 +522,11 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Junior Private Client Secretary
-company: Recruitment Solutions - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2618488
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Secretary
 company: Brachers - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225883334
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Secretary Family
-company: Recruitment Solutions - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2629571
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -863,30 +551,6 @@ company: BJF Group - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225924026
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator - Great B2B Projects - Canterbury
-company: Hawke Search - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2596565
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Mortgage Administrator
-company: Mortgage Advice Bureau (MAB) - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2586730
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -930,35 +594,11 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Part Time Purchase Ledger Clerk
-company: Cobb & Jones Recruitment Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2609237
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part-Time (20hrs) Digital Marketing / Social Media Executive
 company: Office Angels - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225925576
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part-time Practice Bookkeeper
-company: Farrer Barnes Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2611203
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -1002,18 +642,6 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: People Engagement Officer
-company: Reed - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2570125
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Performance Marketing Manager
 company: Diamond Search Recruitment Ltd - Agency - Permanent
 location: Margate
@@ -1031,18 +659,6 @@ company: New Appointments Group - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225887400
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Performance Marketing Manager
-company: Trapeze Recruitment Services Limited - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2629248
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -1206,35 +822,11 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Senior Marketing Executive
-company: TN Recruits - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2610986
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Service Administrator Temp Start ASAP Strood
 company: Office Angels - Agency - Temporary
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225850944
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: Prima Hatfield Associates - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2433341
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -1267,35 +859,11 @@ action:
 decision: review
 automatic_decision: review
 title: Temporary Finance Assistant
-company: Office Angels - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-2570657
-reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Finance Assistant
 company: Office Angels - Agency - Temporary
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225867658
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Term Time School Finance Officer
-company: Farrer Barnes Limited - Agency - Permanent
-location: Tonbridge
-source: JobG8
-job_id: jobg8-2571732
-reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -1314,6 +882,18 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
+title: Volunteer Coordinator
+company: The Big Cat Sanctuary - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225934942
+reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Works Planner/ Scheduler
 company: RG Setsquare - Agency - Permanent
 location: Kent
@@ -1322,31 +902,7 @@ job_id: jobg8-23643_225850698
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
-## EXCLUDE (35)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Farrer Barnes Limited - Agency - Permanent
-location: Canterbury
-source: JobG8
-job_id: jobg8-2616584
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant (Practice)
-company: Farrer Barnes Limited - Agency - Permanent
-location: Ashford
-source: JobG8
-job_id: jobg8-2620407
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
+## EXCLUDE (26)
 
 ---
 action: 
@@ -1357,18 +913,6 @@ company: Huntress - Maidstone - Agency - Temporary
 location: Chatham
 source: JobG8
 job_id: jobg8-23643_225842765
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: Kent and Medway Mental Health NHS Trust
-location: Maidstone, ME14 5DY
-source: NHS Jobs
-job_id: nhs-5760083
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 
@@ -1400,23 +944,11 @@ reason: The stated workplace belongs outside the approved Dartford employment ma
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Bookkeeper
-company: Reed - Agency - Permanent
-location: Tunbridge Wells
-source: JobG8
-job_id: jobg8-2618439
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Bookkeeper
-company: Reed - Agency - Permanent
-location: Ashford
-source: JobG8
-job_id: jobg8-2627929
+title: Attendance Officer (Vulnerable Groups)
+company: The Robert Napier School
+location: Gillingham
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-vulnerable-groups
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 
@@ -1441,18 +973,6 @@ company: Huntress - Maidstone - Agency - Temporary
 location: West Malling
 source: JobG8
 job_id: jobg8-23643_225842377
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Clerical Officer
-company: Maidstone and Tunbridge Wells NHS Trust
-location: Maidstone, ME16 9QQ
-source: NHS Jobs
-job_id: nhs-5786414
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 
@@ -1508,11 +1028,11 @@ reason: The stated workplace belongs outside the approved Dartford employment ma
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Family Legal Secretary
-company: GerrardWhite - Agency - Permanent
+title: Finance & Administration Assistant
+company: Hiringpeople.co.uk - Agency - Permanent
 location: Maidstone
 source: JobG8
-job_id: jobg8-2576053
+job_id: jobg8-23643_225932713
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 
@@ -1520,35 +1040,11 @@ reason: The stated workplace belongs outside the approved Dartford employment ma
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Family Legal Secretary
-company: Reed - Agency - Permanent
-location: Folkestone
-source: JobG8
-job_id: jobg8-2573162
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Assistant
-company: Reed - Agency - Permanent
-location: Tunbridge Wells
-source: JobG8
-job_id: jobg8-2618036
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing & Campaigns Coordinator
-company: Fresh People - Agency - Permanent
-location: Canterbury
-source: JobG8
-job_id: jobg8-2629295
+title: Finance Officer
+company: The Norton Knatchbull School
+location: Ashford
+source: Teaching Vacancies
+job_id: teaching-vacancies-finance-officer-the-norton-knatchbull-school-ashford-kent
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 
@@ -1628,35 +1124,11 @@ reason: The stated workplace belongs outside the approved Dartford employment ma
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Part-Time Legal Secretary
-company: Recruitment Solutions - Agency - Permanent
+title: PA to the Chair, CEO and CFO
+company: Office Angels - Agency - Permanent
 location: Tunbridge Wells
 source: JobG8
-job_id: jobg8-2618496
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Practice Bookkeeper
-company: Farrer Barnes Limited - Agency - Permanent
-location: Folkestone
-source: JobG8
-job_id: jobg8-2628995
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Private Client Legal Secretary
-company: qed legal - Agency - Permanent
-location: Sevenoaks
-source: JobG8
-job_id: jobg8-2534288
+job_id: jobg8-23643_225933607
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 
@@ -1681,6 +1153,30 @@ company: Len Valley Practice
 location: Maidstone, ME17 2QF
 source: NHS Jobs
 job_id: nhs-5755486
+reason: The stated workplace belongs outside the approved Dartford employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: Maritime Academy
+location: Rochester
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-maritime-academy-rochester-kent
+reason: The stated workplace belongs outside the approved Dartford employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist and Administrative Assistant
+company: New Horizons Children's Academy
+location: Chatham
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-and-administrative-assistant-new-horizons-children-s-academy
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 
@@ -1717,29 +1213,5 @@ company: Veolia - Agency - Permanent
 location: Rochester
 source: JobG8
 job_id: jobg8-23643_225897313
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Trainee Payroll Admin - Fantastic Canterbury firm - Great Training.
-company: Hawke Search - Agency - Permanent
-location: Canterbury
-source: JobG8
-job_id: jobg8-2525701
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Trainee Payroll Admin - Fantastic Canterbury firm - Great Training...
-company: Hawke Search - Agency - Permanent
-location: Canterbury
-source: JobG8
-job_id: jobg8-2596553
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---

@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 32
+- automatic include: 8
+- automatic review: 24
 - automatic exclude: 0
-- effective include: 9
-- effective review: 32
+- effective include: 8
+- effective review: 24
 - effective exclude: 0
 
-## INCLUDE (9)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Administrator Temporary
-company: Office Angels - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-2631854
-reason: Exact approved Poole workplace.
----
+## INCLUDE (8)
 
 ---
 action: 
@@ -57,18 +45,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-2592091
-reason: Exact approved Poole workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-2569526
 reason: Exact approved Poole workplace.
 ---
 
@@ -112,6 +88,18 @@ reason: Exact approved Poole workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Office Administrator
+company: Longspee Academy
+location: Poole
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-longspee-academy
+reason: Exact approved Poole workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales Project Coordinator
 company: Streamline Search - Agency - Permanent
 location: Poole
@@ -132,7 +120,7 @@ job_id: nhs-5775399
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (32)
+## REVIEW (24)
 
 ---
 action: 
@@ -186,11 +174,11 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Contact Centre Advisor
-company: Stonewater - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225911378
+title: Business Support for Children in Care
+company: Dorset HealthCare University NHS Foundation Trust
+location: Dorchester, DT2 9TB
+source: NHS Jobs
+job_id: nhs-5784566
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -198,11 +186,11 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Conveyancing Legal Assistant
-company: 360 Recruitment - Agency - Permanent
-location: Wimborne
+title: Contact Centre Advisor
+company: Stonewater - Agency - Permanent
+location: Dorset
 source: JobG8
-job_id: jobg8-2409717
+job_id: jobg8-23643_225911378
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -258,35 +246,11 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Digital Marketing Specialist
-company: Jobshop UK Limited - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2626294
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Document Controller
 company: Madigan Gill - Agency - Temporary
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225887270
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Bournemouth School
-location: Bournemouth
-source: Teaching Vacancies
-job_id: teaching-vacancies-finance-assistant-bournemouth-school-bournemouth-dorset
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -306,35 +270,11 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: Rubicon Recruitment - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2612101
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: IT Administrator
 company: Office Angels - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225890624
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Accounts Assistant
-company: Reed - Agency - Permanent
-location: Ferndown
-source: JobG8
-job_id: jobg8-2524538
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -366,59 +306,11 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator - Hybrid
-company: Sheridan Maine - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2611596
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: Chalk Hill Group - Agency - Permanent
-location: Christchurch
-source: JobG8
-job_id: jobg8-2569797
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: CMA Recruitment Group - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225895113
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Receptionist
 company: Trethowans - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225907873
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Resourcing Administrator
-company: Adecco - Agency - Temporary
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225839223
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

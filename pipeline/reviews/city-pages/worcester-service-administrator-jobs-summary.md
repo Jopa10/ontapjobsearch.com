@@ -4,7 +4,7 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 31
+- automatic include: 7
+- automatic review: 27
 - automatic exclude: 0
-- effective include: 9
-- effective review: 31
+- effective include: 7
+- effective review: 27
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (7)
 
 ---
 action: 
@@ -45,30 +45,6 @@ company: Four Squared Recruitment Ltd - Agency - Permanent
 location: Worcester
 source: JobG8
 job_id: jobg8-23643_225881893
-reason: Exact approved Worcester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Counted Recruitment - Agency - Permanent
-location: Worcester
-source: JobG8
-job_id: jobg8-2578718
-reason: Exact approved Worcester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Worcester
-source: JobG8
-job_id: jobg8-2537904
 reason: Exact approved Worcester workplace.
 ---
 
@@ -100,11 +76,11 @@ reason: Exact approved Worcester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Quality Administrator
-company: Adecco - Agency - Contract
-location: Worcester
-source: JobG8
-job_id: jobg8-23643_225873435
+title: Receptionist/Administration Assistant
+company: Herefordshire and Worcestershire Health and Care NHS Trust
+location: Worcester, WR5 1JG
+source: NHS Jobs
+job_id: nhs-5787344
 reason: Exact approved Worcester workplace.
 ---
 
@@ -132,7 +108,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (31)
+## REVIEW (27)
 
 ---
 action: 
@@ -150,35 +126,23 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Academy Administrator
+company: Tenbury High Ormiston Academy
+location: Tenbury Wells
+source: Teaching Vacancies
+job_id: teaching-vacancies-academy-administrator-tenbury-high-ormiston-academy
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Assistant
 company: Hays Accounts and Finance - Agency - Permanent
 location: Tenbury Wells
 source: JobG8
 job_id: jobg8-23643_225880523
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Kidderminster
-source: JobG8
-job_id: jobg8-2608731
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Receivable Co-ordinator
-company: Four Squared Recruitment Ltd - Agency - Contract
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225838733
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -251,18 +215,6 @@ company: Sytner - Company - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225901202
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: BMW Service Advisor
-company: Sytner Group - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-2616207
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -354,18 +306,6 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Document Controller
-company: Linear Recruitment Ltd - Agency - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225853209
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: European Operations Coordinator
 company: Willis Global - Agency - Permanent
 location: Worcestershire
@@ -407,18 +347,6 @@ company: Jonathan Lee Recruitment Ltd - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225911763
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Office Administrator
-company: St Peter's Catholic First School
-location: Bromsgrove
-source: Teaching Vacancies
-job_id: teaching-vacancies-office-administrator-st-peter-s-catholic-first-school
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

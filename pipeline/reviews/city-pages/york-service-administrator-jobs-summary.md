@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 17
-- automatic exclude: 19
-- effective include: 17
-- effective review: 17
-- effective exclude: 19
+- automatic include: 13
+- automatic review: 10
+- automatic exclude: 12
+- effective include: 13
+- effective review: 10
+- effective exclude: 12
 
-## INCLUDE (17)
+## INCLUDE (13)
 
 ---
 action: 
@@ -53,22 +53,10 @@ action:
 decision: include
 automatic_decision: include
 title: Accounts Assistant
-company: Headstar - Agency - Permanent
+company: Persimmon Homes - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2613023
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Sharp Consultancy - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2571121
+job_id: jobg8-108457593
 reason: Approved York catchment.
 ---
 
@@ -112,42 +100,6 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller
-company: Sharp Consultancy - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2532230
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Michael Page Finance - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2570466
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Financial Services Administrator
-company: Capital Outsourcing Group Ltd - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2625000
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Flight Operations Coordinator
 company: Kube Recruitment Solutions Ltd - Agency - Permanent
 location: York
@@ -184,11 +136,11 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Purchase Ledger Administrator
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
+title: Receptionist Administrator
+company: Haxby Road Primary Academy
 location: York
-source: JobG8
-job_id: jobg8-2573850
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-1da4461d-18d1-455d-a44a-b4ef88539c08
 reason: Approved York catchment.
 ---
 
@@ -228,7 +180,7 @@ job_id: nhs-5769215
 reason: Approved York catchment.
 ---
 
-## REVIEW (17)
+## REVIEW (10)
 
 ---
 action: 
@@ -239,18 +191,6 @@ company: Castle Employment - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-23643_225892946
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant/ MTD Specialist
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Richmond
-source: JobG8
-job_id: jobg8-2611062
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -282,35 +222,11 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: finance assistant
-company: Michael Page Finance - Agency - Permanent
-location: Richmond
-source: JobG8
-job_id: jobg8-2532241
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Assistant / Secretary
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Bedale
-source: JobG8
-job_id: jobg8-2593894
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing & Communications Assistant
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Knaresborough
-source: JobG8
-job_id: jobg8-2592928
+title: Pastoral Administrator
+company: Malton School
+location: Malton
+source: Teaching Vacancies
+job_id: teaching-vacancies-pastoral-administrator-malton-school
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -323,30 +239,6 @@ company: Search Consultancy Ltd - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-23643_225851297
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Property Paralegal
-company: G2 Legal Limited - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-2581215
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger
-company: Si Recruitment - Agency - Permanent
-location: Ripon
-source: JobG8
-job_id: jobg8-2573720
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -402,18 +294,6 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Service Administrator
-company: Ripon Farm Services - Agency - Permanent
-location: Tadcaster
-source: JobG8
-job_id: jobg8-2581936
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Temporary Accounts Assistant
 company: Castle Employment - Agency - Permanent
 location: Malton
@@ -422,19 +302,7 @@ job_id: jobg8-23643_225925968
 reason: No approved York catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Customer Services Executive / Accounts Assistant
-company: Office Angels - Agency - Permanent
-location: Richmond
-source: JobG8
-job_id: jobg8-2522319
-reason: No approved York catchment rule matched; local review required.
----
-
-## EXCLUDE (19)
+## EXCLUDE (12)
 
 ---
 action: 
@@ -458,54 +326,6 @@ location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225921078
 reason: Broad regional label; not York-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Billing Assistant
-company: Reed - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2620006
-reason: Broad regional label; not York-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Content Manager
-company: Elevation Recruitment Group - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2631425
-reason: Broad regional label; not York-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Assistant
-company: Elevation Recruitment Group - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2622216
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Financial Services Administrator
-company: Reed - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2616409
-reason: Separate employment market.
 ---
 
 ---
@@ -572,18 +392,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Officer FTC
-company: Portfolio Payroll - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2607338
-reason: Broad regional label; not York-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: People Operations Coordinator
 company: KD Recruitment - Agency - Permanent
 location: Scarborough
@@ -608,24 +416,12 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Purchase Ledger Clerk
-company: hireful. - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2577253
-reason: Broad regional label; not York-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchase Ledger Clerk
-company: Ripon Farm Services - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2582397
-reason: Broad regional label; not York-city evidence.
+title: Receptionist Administrator
+company: Braeburn Primary and Nursery Academy
+location: Scarborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3
+reason: Separate employment market.
 ---
 
 ---
@@ -638,18 +434,6 @@ location: Scarborough, YO12 6QL
 source: NHS Jobs
 job_id: nhs-5763707
 reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Ledger Assistant
-company: Si Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2576285
-reason: Broad regional label; not York-city evidence.
 ---
 
 ---

@@ -4,7 +4,7 @@
 - Live route: `/fareham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 8
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 129
-- automatic exclude: 59
-- effective include: 8
-- effective review: 129
-- effective exclude: 59
+- automatic include: 6
+- automatic review: 94
+- automatic exclude: 53
+- effective include: 6
+- effective review: 94
+- effective exclude: 53
 
-## INCLUDE (8)
+## INCLUDE (6)
 
 ---
 action: 
@@ -64,30 +64,6 @@ reason: Exact approved Fareham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Business Support Coordinator
-company: Adecco - Agency - Permanent
-location: Fareham
-source: JobG8
-job_id: jobg8-23643_225850260
-reason: Exact approved Fareham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Internal Sales - Renewable Energy
-company: ARM - Agency - Permanent
-location: Fareham
-source: JobG8
-job_id: jobg8-23643_225836889
-reason: Exact approved Fareham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Internal Sales Coordinator
 company: Macfarlane Packaging - Company - Permanent
 location: Fareham
@@ -101,10 +77,10 @@ action:
 decision: include
 automatic_decision: include
 title: Purchase Ledger
-company: CMA Recruitment Group - Agency - Permanent
+company: CMA Recruitment Group - Agency - Temporary
 location: Fareham
 source: JobG8
-job_id: jobg8-2611095
+job_id: jobg8-23643_225924824
 reason: Exact approved Fareham workplace.
 ---
 
@@ -120,7 +96,7 @@ job_id: jobg8-23643_225892521
 reason: Exact approved Fareham workplace.
 ---
 
-## REVIEW (129)
+## REVIEW (94)
 
 ---
 action: 
@@ -139,34 +115,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2631935
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
 company: Odin Careers Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225842869
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2619996
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -191,18 +143,6 @@ company: Michael Page - Agency - Temporary
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225912835
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Agincare Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108403752
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -307,30 +247,6 @@ action:
 decision: review
 automatic_decision: review
 title: Bookkeeper
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2505512
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2571402
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
 company: CMA Recruitment Group - Agency - Temporary
 location: Hampshire
 source: JobG8
@@ -354,23 +270,11 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper
-company: Reed - Agency - Permanent
+title: Brand Manager
+company: The Work Shop Resourcing Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2615148
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Reed - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2619981
+job_id: jobg8-23643_225855164
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -390,11 +294,11 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Client Bookkeeper
-company: Accountability Recruitment - Agency - Permanent
+title: Client Experience Coordinator
+company: Tate - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2573801
+job_id: jobg8-23643_225897904
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -402,11 +306,11 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Client Experience Coordinator
-company: Tate - Agency - Permanent
+title: Communications Manager
+company: Proclinical - Agency - Contract
 location: Hampshire
 source: JobG8
-job_id: jobg8-23643_225897904
+job_id: jobg8-23643_225934828
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -427,18 +331,6 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Chalk Hill Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2532534
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -451,46 +343,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2571744
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: Tech Connect Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225845612
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2430604
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Wade Macdonald - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2570088
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -682,7 +538,7 @@ title: Document Controller
 company: Wild Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-23643_225929047
+job_id: jobg8-23643_225934637
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -726,59 +582,11 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: Reed - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2615203
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Administrator
-company: Reed - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2618818
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance and Purchasing Assistant
 company: Howett Thorpe - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225906423
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance and Purchasing Assistant
-company: Howett Thorpe - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2626266
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Financial Services Administrator
-company: Premier Jobs UK Limited - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2461915
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -792,18 +600,6 @@ location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225926232
 reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Global Amazon PPC Executive
-company: Michael Page Marketing - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2623433
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
 ---
@@ -870,18 +666,6 @@ reason: No approved Fareham employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Legal Assistant - Wills Trust & Probate Team
-company: 360 Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2507697
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal PA
 company: Elite-HR - Agency - Permanent
 location: Hampshire
@@ -894,35 +678,11 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Legal Secretary (Residential Conveyancing)
-company: SJC Partners - Agency - Permanent
+title: Marketing & Communications Manager
+company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2589460
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Secretary or Paralegal - Agricultural, Commercial & Residential Property
-company: 360 Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2592432
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator
-company: 1to1 Group Limited - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2587901
+job_id: jobg8-23643_225933775
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -935,18 +695,6 @@ company: Tate - Agency - Temporary
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225915740
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Coordinator
-company: Tate Winchester - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2626301
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -1002,18 +750,6 @@ reason: No approved Fareham employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Mortgage Administrator
-company: LJ Recruitment - Agency - Permanent
-location: Gosport
-source: JobG8
-job_id: jobg8-2580990
-reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Network Scheduler
 company: Eaton - Agency - Permanent
 location: Hampshire
@@ -1039,18 +775,6 @@ action:
 decision: review
 automatic_decision: review
 title: Operations Coordinator
-company: Adecco - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225897542
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Coordinator
 company: Personnel Selection - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -1067,18 +791,6 @@ company: Wild Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225925661
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: paralegal
-company: Kingsgate Recruitment Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2616036
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -1146,18 +858,6 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: Portfolio Payroll - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2630353
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
@@ -1183,30 +883,6 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2570821
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2573280
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Assistant
 company: CMA Recruitment Group - Agency - Temporary
 location: Hampshire
 source: JobG8
@@ -1223,18 +899,6 @@ company: Workshop Recruitment - Agency - Contract
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225885937
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Specialist
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2577657
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -1266,59 +930,11 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2619900
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger 3 month Temporary Potential for Perm
-company: Office Angels - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2538175
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Administrator
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2620165
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225903223
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2626187
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -1339,18 +955,6 @@ action:
 decision: review
 automatic_decision: review
 title: Purchase Ledger Clerk
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2592876
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
 company: Venture Recruitment Partners - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -1362,12 +966,12 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Purchasing Assistant / Purchasing Administrator
-company: Smartsearch Recruitment - Agency - Contract
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225846375
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
+title: Receptionist
+company: Robert May's School
+location: Hook
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-robert-may-s-school
+reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -1422,18 +1026,6 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Sales Coordinator
-company: Adecco - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225928518
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Executive
 company: Collide Joinery Recruitment - Agency - Permanent
 location: Colden Common
@@ -1470,23 +1062,23 @@ reason: No approved Fareham employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: School First Aider / Administration Assistant
-company: AWD online - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2609794
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
+title: SEND Administrator
+company: Brockenhurst College
+location: Brockenhurst
+source: Teaching Vacancies
+job_id: teaching-vacancies-send-administrator-brockenhurst-college
+reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: SEO & PPC Manager
-company: TALENT SEARCH LIMITED - Agency - Permanent
+title: Senior HR Assistant
+company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2609872
+job_id: jobg8-23643_225933754
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -1523,30 +1115,6 @@ company: Silcom Recruitment Limited - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225869473
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: The Solution Auto - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2629637
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor - Ford Basingstoke
-company: Group 1 Automotive - Company - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2616613
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -1626,18 +1194,6 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Training Coordinator
-company: Dynamite Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225887727
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Ward Clerk
 company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
 location: Havant, PO9 2JJ
@@ -1670,7 +1226,7 @@ job_id: jobg8-23643_225900062
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
-## EXCLUDE (59)
+## EXCLUDE (53)
 
 ---
 action: 
@@ -1681,18 +1237,6 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225916069
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: CMA Recruitment Group - Agency - Permanent
-location: Portsmouth
-source: JobG8
-job_id: jobg8-2620641
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -1748,6 +1292,30 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Administrative Assistant
+company: Farnborough Grange Nursery & Infant Community School
+location: Farnborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-farnborough-grange-nursery-infant-community-school
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrative Assistant
+company: The Flying Bull Academy
+location: Portsmouth
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-the-flying-bull-academy
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Administrator
 company: Amour Recruitment - Agency - Permanent
 location: Portsmouth
@@ -1765,6 +1333,18 @@ company: Dynamite Recruitment - Agency - Temporary
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225863590
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
+company: Inclusion
+location: Aldershot, GU11 3HU
+source: NHS Jobs
+job_id: nhs-5787196
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -1796,11 +1376,11 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: AV Account Manager
-company: Northamber PLC - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-23643_224173384
+title: Attendance Officer
+company: Weston Park Primary School
+location: Southampton
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-weston-park-primary-school
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -1808,11 +1388,11 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Bookkeeper
-company: CMA Recruitment Group - Agency - Permanent
-location: Portsmouth
+title: AV Account Manager
+company: Northamber PLC - Agency - Permanent
+location: Basingstoke
 source: JobG8
-job_id: jobg8-2607918
+job_id: jobg8-23643_224173384
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -1916,18 +1496,6 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Customer Service Representative
-company: Everywhen, part of the Ardonagh Group - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2516382
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Customer Support Coordinator
 company: Dynamite Recruitment - Agency - Temporary
 location: Eastleigh
@@ -1957,18 +1525,6 @@ company: Morris Crocker - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225853739
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Experienced Bookkeeper
-company: Morris Crocker - Agency - Permanent
-location: Portsmouth
-source: JobG8
-job_id: jobg8-2515433
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -2024,18 +1580,6 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Finance Assistant
-company: Howett Thorpe - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2611430
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Freight Coordinator
 company: WR Logistics - Agency - Permanent
 location: Eastleigh
@@ -2060,11 +1604,23 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Internal Sales Executive
-company: The Work Shop - Agency - Permanent
-location: Eastleigh
+title: HR Co-Ordinator
+company: Huntress - Bracknell - Agency - Permanent
+location: Aldershot
 source: JobG8
-job_id: jobg8-2430919
+job_id: jobg8-23643_225932122
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Internal Sales Executive
+company: Faith Recruitment - Agency - Permanent
+location: Aldershot
+source: JobG8
+job_id: jobg8-23643_225932678
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -2096,18 +1652,6 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Marketing Executive - Brand Services and Demand Generation
-company: 100% IT Recruitment Ltd - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2592474
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Operations Co-ordinator
 company: Amour Recruitment - Agency - Permanent
 location: Portsmouth
@@ -2125,30 +1669,6 @@ company: Dynamite Recruitment - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225865997
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2580093
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Executive
-company: 1to1 Group Limited - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2607608
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -2264,18 +1784,6 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Purchase Ledger Clerk
-company: Michael Page Finance - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2634119
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Sales Administrator
 company: Gi Group - Agency - Permanent
 location: Andover
@@ -2300,35 +1808,11 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Sales Executive x 2
-company: Office Angels - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-2538203
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Sales Support Administrator
 company: Office Angels - Agency - Temporary
 location: Andover
 source: JobG8
 job_id: jobg8-23643_225860370
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Team Administrator
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Southampton, SO16 4XE
-source: NHS Jobs
-job_id: nhs-5774202
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -2364,7 +1848,7 @@ title: Vehicle Support Coordinator
 company: Lloyd Recruitment - Epsom - Agency - Permanent
 location: Portsmouth
 source: JobG8
-job_id: jobg8-23643_225856938
+job_id: jobg8-23643_225932341
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 

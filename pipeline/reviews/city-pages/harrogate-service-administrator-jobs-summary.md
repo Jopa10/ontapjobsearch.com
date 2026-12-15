@@ -4,8 +4,8 @@
 - Live route: `/harrogate/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
-- Threshold currently met: yes
+- Effective included jobs: 3
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,38 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 17
-- automatic exclude: 31
-- effective include: 5
-- effective review: 17
-- effective exclude: 31
+- automatic include: 3
+- automatic review: 10
+- automatic exclude: 22
+- effective include: 3
+- effective review: 10
+- effective exclude: 22
 
-## INCLUDE (5)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Elevation Recruitment Group - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2622216
-reason: Exact approved Harrogate workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Financial Services Administrator
-company: Reed - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2616409
-reason: Exact approved Harrogate workplace.
----
+## INCLUDE (3)
 
 ---
 action: 
@@ -84,7 +60,7 @@ job_id: jobg8-2471566
 reason: Exact approved Harrogate workplace.
 ---
 
-## REVIEW (17)
+## REVIEW (10)
 
 ---
 action: 
@@ -95,18 +71,6 @@ company: Castle Employment - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-23643_225892946
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant/ MTD Specialist
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Richmond
-source: JobG8
-job_id: jobg8-2611062
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -138,35 +102,11 @@ reason: No approved Harrogate employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: finance assistant
-company: Michael Page Finance - Agency - Permanent
-location: Richmond
-source: JobG8
-job_id: jobg8-2532241
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Assistant / Secretary
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Bedale
-source: JobG8
-job_id: jobg8-2593894
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing & Communications Assistant
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Knaresborough
-source: JobG8
-job_id: jobg8-2592928
+title: Pastoral Administrator
+company: Malton School
+location: Malton
+source: Teaching Vacancies
+job_id: teaching-vacancies-pastoral-administrator-malton-school
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -179,30 +119,6 @@ company: Search Consultancy Ltd - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-23643_225851297
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Property Paralegal
-company: G2 Legal Limited - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-2581215
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger
-company: Si Recruitment - Agency - Permanent
-location: Ripon
-source: JobG8
-job_id: jobg8-2573720
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -258,18 +174,6 @@ reason: No approved Harrogate employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Service Administrator
-company: Ripon Farm Services - Agency - Permanent
-location: Tadcaster
-source: JobG8
-job_id: jobg8-2581936
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Temporary Accounts Assistant
 company: Castle Employment - Agency - Permanent
 location: Malton
@@ -278,19 +182,7 @@ job_id: jobg8-23643_225925968
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Customer Services Executive / Accounts Assistant
-company: Office Angels - Agency - Permanent
-location: Richmond
-source: JobG8
-job_id: jobg8-2522319
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
-## EXCLUDE (31)
+## EXCLUDE (22)
 
 ---
 action: 
@@ -321,22 +213,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Accounts Assistant
-company: Headstar - Agency - Permanent
+company: Persimmon Homes - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2613023
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Sharp Consultancy - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2571121
+job_id: jobg8-108457593
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -392,71 +272,11 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Billing Assistant
-company: Reed - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2620006
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Care Home Administrator
 company: Barchester Healthcare
 location: York, YO19 4QT
 source: NHS Jobs
 job_id: nhs-5780253
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Content Manager
-company: Elevation Recruitment Group - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2631425
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Credit Controller
-company: Sharp Consultancy - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2532230
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Assistant
-company: Michael Page Finance - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2570466
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Financial Services Administrator
-company: Capital Outsourcing Group Ltd - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-2625000
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -536,18 +356,6 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Officer FTC
-company: Portfolio Payroll - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2607338
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: People Operations Coordinator
 company: KD Recruitment - Agency - Permanent
 location: Scarborough
@@ -560,35 +368,23 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Purchase Ledger Administrator
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
+title: Receptionist Administrator
+company: Braeburn Primary and Nursery Academy
+location: Scarborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist Administrator
+company: Haxby Road Primary Academy
 location: York
-source: JobG8
-job_id: jobg8-2573850
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchase Ledger Clerk
-company: hireful. - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2577253
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchase Ledger Clerk
-company: Ripon Farm Services - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2582397
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-1da4461d-18d1-455d-a44a-b4ef88539c08
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -601,18 +397,6 @@ company: York and Scarborough Teaching Hospitals NHS Foundation Trust
 location: Scarborough, YO12 6QL
 source: NHS Jobs
 job_id: nhs-5763707
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Ledger Assistant
-company: Si Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2576285
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

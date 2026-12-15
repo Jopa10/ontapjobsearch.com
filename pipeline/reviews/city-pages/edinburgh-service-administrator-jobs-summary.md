@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 24
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 24
-- automatic review: 7
+- automatic include: 16
+- automatic review: 3
 - automatic exclude: 0
-- effective include: 24
-- effective review: 7
+- effective include: 16
+- effective review: 3
 - effective exclude: 0
 
-## INCLUDE (24)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Three Bridges Recruitment LTD - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2623322
-reason: Approved conservative Edinburgh launch catchment.
----
+## INCLUDE (16)
 
 ---
 action: 
@@ -57,18 +45,6 @@ company: Search Consultancy Ltd - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225917256
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Conveyancing Paralegal
-company: Reed - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2567655
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -160,83 +136,11 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Junior Planner (Trainee)
-company: IDEX Consulting Ltd - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2610008
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Legal PA / Secretary
-company: Creideas - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2611656
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Legal Personal Assistant
-company: Reed - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2618025
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal
-company: Robert Half - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2613336
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Part Time Administrator / Customer Service
 company: Michael Page - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225917040
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Administrator
-company: Si Recruitment - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2610730
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Operations Practitioner
-company: LHH Recruitment Solutions - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-2622193
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -312,7 +216,7 @@ job_id: jobg8-23643_225917619
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (7)
+## REVIEW (3)
 
 ---
 action: 
@@ -335,54 +239,6 @@ company: Saica Group - Agency - Permanent
 location: Livingston
 source: JobG8
 job_id: jobg8-23643_225862992
-reason: No approved Edinburgh catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal PA
-company: Creideas - Agency - Permanent
-location: Midlothian
-source: JobG8
-job_id: jobg8-2580346
-reason: No approved Edinburgh catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal PA
-company: G2 Legal Limited - Agency - Permanent
-location: Midlothian
-source: JobG8
-job_id: jobg8-2567508
-reason: No approved Edinburgh catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: paralegal
-company: Kingsgate Recruitment Ltd - Agency - Permanent
-location: Midlothian
-source: JobG8
-job_id: jobg8-2616034
-reason: No approved Edinburgh catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Team Leader
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Dalkeith
-source: JobG8
-job_id: jobg8-2613340
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

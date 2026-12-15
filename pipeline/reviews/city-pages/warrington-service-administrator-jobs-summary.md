@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 21
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
-- automatic review: 10
-- automatic exclude: 5
-- effective include: 21
-- effective review: 10
-- effective exclude: 5
+- automatic include: 14
+- automatic review: 4
+- automatic exclude: 3
+- effective include: 14
+- effective review: 4
+- effective exclude: 3
 
-## INCLUDE (21)
+## INCLUDE (14)
 
 ---
 action: 
@@ -33,42 +33,6 @@ company: Pertemps North West and North Wales - Agency - Temporary
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225838315
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Assistant
-company: Reed - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2629435
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Robert Walters - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2567054
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Tribal Tech Limited - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2568758
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -93,18 +57,6 @@ company: The Solution Auto - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225844068
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Adele Carr Recruitment Limited - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2631117
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -173,34 +125,10 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll Administrator
-company: Brookson - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2611375
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Administrator
 company: JGA Recruitment - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225824091
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Project & Contracts Administrator
-company: Zachary Daniels - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2629989
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -264,31 +192,7 @@ job_id: jobg8-23643_225856922
 reason: Approved conservative Warrington launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: TikTok Content Creator Lead
-company: Reed - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-2620957
-reason: Approved conservative Warrington launch catchment.
----
-
-## REVIEW (10)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: RG Consultancy Ltd - Agency - Permanent
-location: Widnes
-source: JobG8
-job_id: jobg8-2572290
-reason: No approved Warrington catchment rule matched; local review required.
----
+## REVIEW (4)
 
 ---
 action: 
@@ -318,66 +222,6 @@ reason: No approved Warrington catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: Reed - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2620149
-reason: No approved Warrington catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Analytics
-company: Reed - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2613526
-reason: No approved Warrington catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Senior Administrator
-company: Butler Rose - Agency - Permanent
-location: Widnes
-source: JobG8
-job_id: jobg8-2610100
-reason: No approved Warrington catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk (Temp)
-company: Adele Carr Recruitment Limited - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2630395
-reason: No approved Warrington catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Ledger Clerk
-company: NC Associates - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2537905
-reason: No approved Warrington catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: School Administrator - First Aid Trained
 company: Tradewind Recruitment - Agency - Temporary
 location: Widnes
@@ -398,7 +242,7 @@ job_id: jobg8-23643_225917470
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (5)
+## EXCLUDE (3)
 
 ---
 action: 
@@ -433,29 +277,5 @@ company: Castlefields Health Centre
 location: Runcorn, WA7 2ST
 source: NHS Jobs
 job_id: nhs-5783573
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Administrator
-company: Butler Rose - Agency - Permanent
-location: Runcorn
-source: JobG8
-job_id: jobg8-2506723
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Administrator
-company: Reed - Agency - Permanent
-location: Runcorn
-source: JobG8
-job_id: jobg8-2573550
 reason: Separate employment market.
 ---

@@ -4,8 +4,8 @@
 - Live route: `/warwick/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
-- Threshold currently met: yes
+- Effective included jobs: 3
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 111
+- automatic include: 3
+- automatic review: 84
 - automatic exclude: 0
-- effective include: 5
-- effective review: 111
+- effective include: 3
+- effective review: 84
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (3)
 
 ---
 action: 
@@ -33,30 +33,6 @@ company: Brellis Recruitment - Agency - Permanent
 location: Warwick
 source: JobG8
 job_id: jobg8-23643_225854433
-reason: Exact approved Warwick workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: BRELLIS RECRUITMENT LIMITED - Agency - Permanent
-location: Warwick
-source: JobG8
-job_id: jobg8-2517417
-reason: Exact approved Warwick workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Reed - Agency - Permanent
-location: Warwick
-source: JobG8
-job_id: jobg8-2622204
 reason: Exact approved Warwick workplace.
 ---
 
@@ -84,55 +60,7 @@ job_id: jobg8-23643_225673829
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (111)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Administrator
-company: INFORM RECRUITMENT LTD - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2617947
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Administrator PART TIME
-company: Reed - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2532947
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: 3 Point Recruitment - Agency - Permanent
-location: Rugby
-source: JobG8
-job_id: jobg8-2571001
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: AD Finance - Agency - Permanent
-location: Leamington Spa
-source: JobG8
-job_id: jobg8-2609874
-reason: No exact Warwick workplace matched; local geographic review is required.
----
+## REVIEW (84)
 
 ---
 action: 
@@ -151,130 +79,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: Cameo Consultancy Recruitment Ltd - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2622686
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Counted Recruitment - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-2625237
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225837792
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2573229
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: LHH Recruitment Solutions - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2573734
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Rugby
-source: JobG8
-job_id: jobg8-2507223
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Mitchell Adam - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2607740
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Mitchell Adam - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2619209
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-2470174
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2631086
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: SF Partners - Agency - Permanent
-location: Nuneaton
-source: JobG8
-job_id: jobg8-2610457
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -318,47 +126,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable
-company: Mitchell Adam - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2620143
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Payable Assistant
 company: Michael Page - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225838157
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Mitchell Adam - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2607657
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Clerk
-company: James Andrew Recruitment Solutions (JAR Solutions) - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-2629345
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -378,11 +150,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Activity Coordinator
-company: Cygnet - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2501870
+title: Admin Assistant
+company: Woodside CofE Primary School
+location: Atherstone
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-assistant-woodside-cofe-primary-school
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -390,11 +162,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Admin Assistant
-company: Woodside CofE Primary School
-location: Atherstone
+title: Administration Assistant
+company: St John Fisher Catholic Primary School
+location: Coventry
 source: Teaching Vacancies
-job_id: teaching-vacancies-admin-assistant-woodside-cofe-primary-school
+job_id: teaching-vacancies-administration-assistant-st-john-fisher-catholic-primary-school
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -474,6 +246,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Attendance Officer
+company: Shipston High School
+location: Shipston-on-Stour
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-shipston-high-school-shipston-on-stour-warwickshire
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: BMW Trainee Service Advisor
 company: Sytner - Company - Permanent
 location: Warwickshire
@@ -486,35 +270,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: BMW Trainee Service Advisor
-company: Sytner Group - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2581198
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Bookkeeper
 company: Bennett and Game Recruitment LTD - Agency - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225829551
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Reed - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-2470173
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -594,18 +354,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: SF Partners - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-2571773
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Account Executive
 company: DCV Technologies - Agency - Contract
 location: Coventry
@@ -678,6 +426,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Customer Service Advisor
+company: Opus People Solutions Ltd - Agency - Temporary
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225933282
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Coordinator
 company: The Caraires Consultancy - Agency - Permanent
 location: Southam
@@ -739,30 +499,6 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
-company: Reed - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2585564
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Robert Half - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2505108
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
 company: The Shakespeare Hospice - Agency - Permanent
 location: Warwickshire
 source: JobG8
@@ -810,35 +546,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Immediate Start Credit Controller
-company: Mitchell Adam - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2562568
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Inside Sales Representative
 company: Innovo Global Talent - Agency - Permanent
 location: Nuneaton
 source: JobG8
 job_id: jobg8-23643_225911767
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Internal Communications & Employee Engagement Lead
-company: HCRG Care Group - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2618469
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -894,6 +606,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Medical Receptionist
+company: Rother House Medical Centre
+location: Stratford-upon-avon, CV37 6PP
+source: NHS Jobs
+job_id: nhs-5789490
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office & Facilities Coordinator
 company: Edwards Employment Solutions Ltd - Agency - Permanent
 location: Warwickshire
@@ -942,47 +666,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Paralegal
-company: Kingsgate Recruitment Ltd - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2616287
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part time Accounts Assistant
 company: Four Squared Recruitment Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225861993
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part-Time Accounts Assistant
-company: Hays Specialist Recruitment Limited - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2580124
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part-Time Bookkeeper
-company: 3 Point Recruitment - Agency - Permanent
-location: Leamington Spa
-source: JobG8
-job_id: jobg8-2618194
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1027,18 +715,6 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Officer
-company: Portfolio Payroll - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2630989
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Officer
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Warwickshire
 source: JobG8
@@ -1062,18 +738,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Officer
-company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2625300
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Coordinator
 company: Rise Technical Recruitment - Agency - Permanent
 location: Warwickshire
@@ -1086,35 +750,35 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Coordinator
-company: Rise Technical Recruitment Limited - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2626388
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Executive
-company: Mitchell Adam - Agency - Permanent
-location: Rugby
-source: JobG8
-job_id: jobg8-2616579
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchasing & Accounts Administrator
 company: Pertemps Coventry - Agency - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225899131
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Shipston Medical Centre
+location: Shipston on Stour, CV36 4BQ, Shipston-on-stour, CV36 4AX
+source: NHS Jobs
+job_id: nhs-5787999
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist & Administrator
+company: Seva School
+location: Coventry
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-seva-school
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1163,18 +827,6 @@ company: Plus One Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225867904
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Reed - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-2613337
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1302,6 +954,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Senior Recruitment Partner
+company: Vectis Recruitment - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225935250
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Coordinator
 company: YG Engineering Ltd - Agency - Permanent
 location: Warwickshire
@@ -1379,18 +1043,6 @@ company: SF Partners - Agency - Permanent
 location: Bidford-On-Avon
 source: JobG8
 job_id: jobg8-23643_225872949
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Trainee Accounts Administrator
-company: SF Partners - Agency - Permanent
-location: Bidford-On-Avon
-source: JobG8
-job_id: jobg8-2578040
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 17
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 31
+- automatic include: 11
+- automatic review: 21
 - automatic exclude: 0
-- effective include: 17
-- effective review: 31
+- effective include: 11
+- effective review: 21
 - effective exclude: 0
 
-## INCLUDE (17)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Receivable
-company: Reed - Agency - Permanent
-location: Swindon
-source: JobG8
-job_id: jobg8-2626487
-reason: Exact approved Swindon workplace.
----
+## INCLUDE (11)
 
 ---
 action: 
@@ -45,6 +33,18 @@ company: Keko Personnel Limited - Agency - Permanent
 location: Swindon
 source: JobG8
 job_id: jobg8-23643_225930173
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Care Coordinator
+company: First City Nursing and Care - Agency - Permanent
+location: Swindon
+source: JobG8
+job_id: jobg8-23643_225933042
 reason: Exact approved Swindon workplace.
 ---
 
@@ -88,47 +88,11 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Collections Analyst / Credit Controller
-company: Quality Start - Agency - Permanent
-location: Swindon
-source: JobG8
-job_id: jobg8-2630815
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Collections Analyst / Credit Controller
-company: Quality Start - Agency - Permanent
-location: Swindon
-source: JobG8
-job_id: jobg8-2630816
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Corporate Receptionist
 company: Catch 22 - Agency - Temporary
 location: Swindon
 source: JobG8
 job_id: jobg8-23643_225870809
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Control Administrator
-company: Reed - Agency - Permanent
-location: Swindon
-source: JobG8
-job_id: jobg8-2578291
 reason: Exact approved Swindon workplace.
 ---
 
@@ -184,42 +148,6 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Italian or French Speaking Accounts Receivable Credit Controller
-company: French Selection UK - Agency - Permanent
-location: Swindon
-source: JobG8
-job_id: jobg8-2592438
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Pupil Services Administrator
-company: Drove Primary School
-location: Swindon
-source: Teaching Vacancies
-job_id: teaching-vacancies-pupil-services-administrator-drove-primary-school-swindon-wiltshire
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger Clerk
-company: Robert Half - Agency - Permanent
-location: Swindon
-source: JobG8
-job_id: jobg8-2588384
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Train Planner
 company: Ford & Stanley Select - Agency - Permanent
 location: Swindon
@@ -228,7 +156,19 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (31)
+## REVIEW (21)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: [261210] Administrator
+company: SAIL (Salisbury Academy for Inspirational Learning)
+location: Salisbury
+source: Teaching Vacancies
+job_id: teaching-vacancies-261210-administrator
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
 
 ---
 action: 
@@ -252,42 +192,6 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225910974
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Office Angels - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2616437
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Robert Half - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2574406
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant / Office Administrator
-company: Accountability Recruitment - Agency - Permanent
-location: Salisbury
-source: JobG8
-job_id: jobg8-2628986
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -330,18 +234,6 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper/Payroll
-company: Michael Page Finance - Agency - Permanent
-location: Marlborough
-source: JobG8
-job_id: jobg8-2580377
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Business Administrator - Part Time
 company: Siamo Recruitment a division of Siamo Group - Agency - Temporary
 location: Chippenham
@@ -371,30 +263,6 @@ company: Yolk Recruitment - Agency - Permanent
 location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225908520
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Commercial Property Legal Assistant
-company: Yolk Recruitment Ltd - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2630974
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Robert Half - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2501865
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -438,54 +306,6 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: Legal Assistant - Commercial Property
-company: 360 Recruitment - Agency - Permanent
-location: Marlborough
-source: JobG8
-job_id: jobg8-2612220
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Assistant - Commercial Property
-company: 360 Recruitment - Agency - Permanent
-location: Marlborough
-source: JobG8
-job_id: jobg8-2612222
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Assistant - Family
-company: 360 Recruitment - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2538797
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: paralegal
-company: Kingsgate Recruitment Ltd - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2616132
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part Time Customer Service Administrator
 company: 911 Staffing Ltd - Agency - Temporary
 location: Wiltshire
@@ -511,10 +331,10 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
-company: Portfolio Payroll - Agency - Permanent
+company: Portfolio Payroll Limited - Agency - Temporary
 location: Wiltshire
 source: JobG8
-job_id: jobg8-2617262
+job_id: jobg8-23643_225901974
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -522,12 +342,12 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Temporary
-location: Wiltshire
-source: JobG8
-job_id: jobg8-23643_225901974
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+title: Progress Coach and Interventions Administrator
+company: St Laurence School
+location: Bradford-on-Avon
+source: Teaching Vacancies
+job_id: teaching-vacancies-progress-coach-and-interventions-administrator
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -587,18 +407,6 @@ company: Manucomm Recruitment Ltd - Agency - Permanent
 location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225867930
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Wellbeing Coordinator
-company: Caring Homes Group - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2590550
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 19
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
+- automatic include: 15
 - automatic review: 0
 - automatic exclude: 0
-- effective include: 19
+- effective include: 15
 - effective review: 0
 - effective exclude: 0
 
-## INCLUDE (19)
+## INCLUDE (15)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Fawkes & Reece London - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-23643_225932789
+reason: Approved conservative Cardiff launch catchment.
+---
 
 ---
 action: 
@@ -76,47 +88,11 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Business Administrator
-company: Four Elms Medical centre
-location: Cardiff, CF24 2HB
-source: NHS Jobs
-job_id: nhs-5764213
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Business Support Officer
 company: BRC - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225925655
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Commission Payments Administrator
-company: Finlink Ltd - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-2570665
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Reed - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-2570485
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -136,23 +112,11 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Advisor - Working from Home
-company: Adecco - Agency - Temporary
+title: Document Controller
+company: Fawkes & Reece London - Agency - Permanent
 location: Cardiff
 source: JobG8
-job_id: jobg8-23643_225843206
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Executive Assistant
-company: Corestone Talent - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-2624801
+job_id: jobg8-23643_225932953
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -177,18 +141,6 @@ company: Yolk Recruitment - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225864828
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Yolk Recruitment Ltd - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-2508707
 reason: Approved conservative Cardiff launch catchment.
 ---
 

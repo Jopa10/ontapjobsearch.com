@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 16
-- automatic exclude: 12
+- automatic review: 15
+- automatic exclude: 11
 - effective include: 11
-- effective review: 16
-- effective exclude: 12
+- effective review: 15
+- effective exclude: 11
 
 ## INCLUDE (11)
 
@@ -156,7 +156,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (16)
+## REVIEW (15)
 
 ---
 action: 
@@ -167,18 +167,6 @@ company: Care First UK Recruitment Solutions - Agency - Permanent
 location: Totton
 source: JobG8
 job_id: jobg8-23643_225919689
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Care Assistant
-company: Caring Homes Group - Agency - Permanent
-location: Waterlooville
-source: JobG8
-job_id: jobg8-2624745
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -240,6 +228,18 @@ location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225920255
 reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Healthcare Assistant
+company: Avon Search & Selection - Agency - Permanent
+location: Waterlooville
+source: JobG8
+job_id: jobg8-23643_225933738
+reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ---
@@ -330,18 +330,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Specialist Care Support Worker
-company: SCA Care - Agency - Permanent
-location: Totton
-source: JobG8
-job_id: jobg8-108456310
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Support Worker
 company: Key Health - Agency - Permanent
 location: Tadley
@@ -350,19 +338,7 @@ job_id: jobg8-23643_225880731
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (12)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Care Assistant
-company: Avon Search & Selection Ltd - Agency - Permanent
-location: Fareham
-source: JobG8
-job_id: jobg8-2566896
-reason: Separate employment market.
----
+## EXCLUDE (11)
 
 ---
 action: 

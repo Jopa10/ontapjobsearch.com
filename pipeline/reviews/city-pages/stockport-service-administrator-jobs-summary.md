@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 14
+- automatic include: 5
+- automatic review: 8
 - automatic exclude: 0
-- effective include: 7
-- effective review: 14
+- effective include: 5
+- effective review: 8
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (5)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Baseline Recruit Ltd - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225766980
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Admin Data & Finance Officer
+company: St Philip's Catholic Primary School, a Voluntary Academy
+location: Stockport
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-data-finance-officer
 reason: Exact approved Stockport workplace.
 ---
 
@@ -52,47 +64,11 @@ reason: Exact approved Stockport workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Financial Services Administrator
-company: Blakemore Recruitment - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2630488
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Part-time Payroll Administrator
-company: Portfolio Payroll - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2616425
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Part-time Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225910946
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Executive
-company: Robert Walters - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-2522434
 reason: Exact approved Stockport workplace.
 ---
 
@@ -108,31 +84,7 @@ job_id: jobg8-23643_225850411
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (14)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Adele Carr Recruitment Limited - Agency - Permanent
-location: Trafford
-source: JobG8
-job_id: jobg8-2615470
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: RG Consultancy Ltd - Agency - Permanent
-location: Dukinfield
-source: JobG8
-job_id: jobg8-2613020
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
+## REVIEW (8)
 
 ---
 action: 
@@ -162,23 +114,11 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Client Servicing Administrator
-company: NJR Recruitment - Agency - Permanent
+title: Document Controller
+company: Conrad Consulting Ltd - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2616393
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Financial Services Administrator
-company: NJR Recruitment - Agency - Permanent
-location: Altrincham
-source: JobG8
-job_id: jobg8-2629741
+job_id: jobg8-23643_225935035
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -191,18 +131,6 @@ company: Jobwise Ltd - Agency - Temporary
 location: Hyde
 source: JobG8
 job_id: jobg8-23643_225917558
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Junior Brand Manager
-company: NJR Recruitment - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2622224
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -223,34 +151,10 @@ action:
 decision: review
 automatic_decision: review
 title: Part-Time Bookkeeper
-company: Hiring People - Agency - Permanent
-location: Urmston
-source: JobG8
-job_id: jobg8-2521923
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part-Time Bookkeeper
 company: Hiringpeople.co.uk - Agency - Permanent
 location: Urmston
 source: JobG8
 job_id: jobg8-23643_225855896
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll and Finance Administrator (12 Month FTC)
-company: 360 Resourcing Solutions - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2589724
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
