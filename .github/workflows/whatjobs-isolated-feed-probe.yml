@@ -18,7 +18,7 @@ jobs:
         shell: bash
         run: |
           python3 - <<'PY'
-          import collections, gzip, os, re, sys, tempfile, urllib.request, xml.etree.ElementTree as ET
+          import collections, datetime as dt, decimal, gzip, os, re, sys, tempfile, urllib.request, xml.etree.ElementTree as ET
           url = os.environ.get('WHATJOBS_FEED_URL', '')
           if not url:
               sys.exit('WHATJOBS_FEED_URL repository secret is missing. Configure it and rerun this job.')
@@ -38,6 +38,39 @@ jobs:
           fields = collections.Counter()
           nonempty = collections.Counter()
           matches = collections.Counter()
+          profiles = {'all': collections.Counter(), 'core_title_match': collections.Counter()}
+          suppliers = {'all': collections.Counter(), 'core_title_match': collections.Counter()}
+          ids = set()
+          duplicate_ids = 0
+          now = dt.datetime.now(dt.timezone.utc)
+          def number(s):
+              try:
+                  n = decimal.Decimal(s.strip())
+                  return n if n.is_finite() else None
+              except decimal.InvalidOperation:
+                  return None
+          def age(s):
+              try:
+                  if re.fullmatch(r'\d{10}|\d{13}', s):
+                      t = int(s) / (1000 if len(s) == 13 else 1)
+                      d = dt.datetime.fromtimestamp(t, dt.timezone.utc)
+                  else:
+                      try:
+                          d = dt.datetime.fromisoformat(s.replace('Z', '+00:00'))
+                      except ValueError:
+                          d = next((v for fmt in ('%d/%m/%Y','%Y-%m-%d %H:%M:%S','%d %b %Y','%Y%m%d') for v in [parse_date(s, fmt)] if v), None)
+                          if d is None:
+                              return None
+                      if d.tzinfo is None:
+                          d = d.replace(tzinfo=dt.timezone.utc)
+                  return (now-d).days
+              except (ValueError, OverflowError, OSError):
+                  return None
+          def parse_date(s, fmt):
+              try:
+                  return dt.datetime.strptime(s, fmt)
+              except ValueError:
+                  return None
           total = 0
           any_match = 0
           size = 0
@@ -84,6 +117,37 @@ jobs:
                                       matches[family] += 1
                                       hit = True
                               any_match += int(hit)
+                              leaves = collections.defaultdict(list)
+                              for node in elem.iter():
+                                  if len(node) == 0:
+                                      leaves[tag(node.tag)].append((node.text or '').strip())
+                                  for key, value in node.attrib.items():
+                                      leaves[tag(key)].append(value.strip())
+                              def get(key):
+                                  return next((v for v in leaves.get(key, []) if v), '')
+                              ident = get('id')
+                              if ident:
+                                  duplicate_ids += int(ident in ids)
+                                  ids.add(ident)
+                              for segment in (['all','core_title_match'] if hit else ['all']):
+                                  p = profiles[segment]
+                                  p['records'] += 1
+                                  for key in ('cpc','cpagoal','feedid','currency','salaryfrom','salaryto','salaryperiod','salarytype','salarydetails','employmentstatus','professionalexperiencemonth','minimumeducationqualification','jobtype','timeposted'):
+                                      value = get(key)
+                                      p[key + '_present'] += int(key in leaves)
+                                      p[key + '_nonempty'] += int(bool(value))
+                                      n = number(value)
+                                      if key in ('cpc','cpagoal','salaryfrom','salaryto'):
+                                          p[key + '_numeric'] += int(n is not None)
+                                          p[key + '_positive'] += int(n is not None and n > 0)
+                                  p['currency_GBP'] += int(get('currency').upper() in ('GBP','£'))
+                                  p['part_time_keyword'] += int(bool(re.search(r'\bpart[\s_-]*time\b', ' '.join([title,get('jobtype'),get('employmentstatus')]), re.I)))
+                                  p['graduate_or_apprentice_title'] += int(bool(re.search(r'\b(graduate|apprentice(?:ship)?|trainee|school leaver)\b',title,re.I)))
+                                  d = age(get('timeposted'))
+                                  bucket = 'unknown' if d is None else 'future' if d < 0 else '0_1' if d <= 1 else '2_5' if d <= 5 else '6_14' if d <= 14 else '15_plus'
+                                  p['posting_age_' + bucket] += 1
+                                  if get('feedid'):
+                                      suppliers[segment][get('feedid')] += 1
                               if len(stack) > 1:
                                   stack[-2].remove(elem)
                               elem.clear()
@@ -102,5 +166,10 @@ jobs:
           for family in families:
               print(f'  {family}: {matches[family]}')
           print(f'Any broad family match: {any_match}')
+          print(f'Unique nonempty feed IDs: {len(ids)}; repeated vacancy ID rows: {duplicate_ids}')
+          for segment, p in profiles.items():
+              print('Profile', segment, dict(sorted(p.items())))
+              print('Anonymous supplier counts', segment, 'distinct=',len(suppliers[segment]),'largest ten=',sorted(suppliers[segment].values(),reverse=True)[:10])
+          print('No commercial rate values, supplier identifiers or vacancy content printed.')
           print('Read-only probe complete; no application URLs visited, no raw feed retained.')
           PY
