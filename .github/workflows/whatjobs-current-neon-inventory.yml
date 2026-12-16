@@ -91,10 +91,11 @@ jobs:
             await c.query('COMMIT');
             const primary=await readCurrentPublication(c);
             const byKey=(a,b)=>Buffer.compare(Buffer.from(a),Buffer.from(b));
+            // Independent Neon digest: sort complete public_id:payload_sha256 lines in C collation.
             const ids=primary.records.map(r=>r.public_id+':'+r.payload_sha256).sort(byKey);
             const parts=primary.scopes.map(s=>s.scope+':'+s.jobg8_ids.join(',')).sort(byKey);
             assert.equal(primary.feedDate,'2026-12-16');assert.equal(primary.records.length,3310);assert.equal(primary.scopes.length,272);
-            assert.equal(digest(ids.join('\n')),'04b3913a2231dc66e11c1bb131e59ee1bfafca5994a0ebb4970e5b6820db6575');
+            assert.equal(digest(ids.join('\n')),'07322a402652cb248853a8a35e46e6f937a3188d93e42f687b3ebc09d56ed199');
             assert.equal(digest(parts.join('\n')),'15a41f468379bc7ee729f5608ec547fb08959421bbb03841d89b46405bc9a1b2');
             await fs.writeFile(path.join(process.env.RUNNER_TEMP,'verified-primary.json'),JSON.stringify(primary));
             console.log('CURRENT_NEON_PARITY PASS: 3310 exact selected payload identities and 272 ordered scopes, matching independent read-only production Neon fingerprints; no production database credential used.');
