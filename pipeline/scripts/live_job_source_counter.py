@@ -288,6 +288,54 @@ def collect_live_inventory(
     )
 
 
+def collect_published_inventory(app_dir: Path, **_kwargs: object) -> LiveInventory:
+    """Read the website generator's canonical inventory, not raw copy counts.
+
+    Both operational reports and the verified overview use the same generated
+    IDs. A city-only stale row or a deduplicated alias is never a new vacancy.
+    The generator is the authority for published membership (not a new expiry
+    or selection policy in the reporting layer).
+    """
+    root = app_dir.parent
+    published = json.loads((root / "generated/published-jobs.json").read_text(encoding="utf-8"))
+    aliases = json.loads((root / "generated/published-job-canonical-ids.json").read_text(encoding="utf-8"))
+    if not isinstance(published, list) or not isinstance(aliases, dict):
+        raise ValueError("Invalid generated canonical published inventory")
+    canonical = {row["job_id"]: row for row in published}
+    if len(canonical) != len(published):
+        raise ValueError("Duplicate IDs in generated canonical published inventory")
+    jobs: dict[str, LiveJob] = {}
+    placements: list[LivePlacement] = []
+    files: set[Path] = set()
+    for path, row in _iter_job_rows(app_dir):
+        job_id = _text(row["job_id"])
+        canonical_id = aliases.get(job_id, job_id)
+        if canonical_id not in canonical:
+            continue
+        source_file = path.relative_to(root).as_posix()
+        files.add(path)
+        placements.append(LivePlacement(
+            canonical_id, job_id, str(row.get("region") or "Unspecified"),
+            str(row.get("category") or "Unspecified"),
+            canonical_source(row.get("source")), source_file,
+        ))
+        if canonical_id not in jobs:
+            item = canonical[canonical_id]
+            jobs[canonical_id] = LiveJob(
+                canonical_id, item["title"], item["location"], item["region"],
+                item["category"], canonical_source(item["source"]),
+                item["apply_url"], source_file,
+            )
+    missing = canonical.keys() - jobs.keys()
+    if missing:
+        raise RuntimeError(f"Published jobs lack source placements: {sorted(missing)[:5]}")
+    repeated = Counter(row.canonical_job_id for row in placements)
+    return LiveInventory(
+        list(jobs.values()), placements, len(files), len(placements) - len(jobs),
+        sum(count > 1 for count in repeated.values()),
+    )
+
+
 def _provider_field(source: str) -> str:
     slug = re.sub(r"[^a-z0-9]+", "_", source.lower()).strip("_") or "unknown"
     return f"{slug}_jobs"
@@ -424,7 +472,9 @@ def _write_history(
             writer.writerow(by_date[row_date])
 
 
-def build_reports(app_dir: Path, reports_dir: Path, report_date: str) -> CountResult:
+def build_reports(
+    app_dir: Path, reports_dir: Path, report_date: str, *, canonical: bool = False,
+) -> CountResult:
     try:
         report_day = date.fromisoformat(report_date)
     except ValueError as exc:
@@ -432,11 +482,13 @@ def build_reports(app_dir: Path, reports_dir: Path, report_date: str) -> CountRe
 
     london_now = datetime.now(ZoneInfo("Europe/London"))
     report_now = london_now if report_day == london_now.date() else None
-    jobs, job_file_count, duplicate_rows_ignored = collect_live_jobs(
-        app_dir,
-        as_of=report_day,
-        now=report_now,
+    inventory = (
+        collect_published_inventory(app_dir)
+        if canonical else collect_live_inventory(app_dir, as_of=report_day, now=report_now)
     )
+    jobs = inventory.jobs
+    job_file_count = inventory.job_json_files
+    duplicate_rows_ignored = inventory.duplicate_rows_ignored
     source_counts: Counter[str] = Counter(job.source for job in jobs)
     region_category_counts: Counter[tuple[str, str, str]] = Counter(
         (job.source, job.region, job.category) for job in jobs
@@ -485,9 +537,11 @@ def main() -> int:
         "--reports-dir", type=Path, default=Path("pipeline/reports-daily")
     )
     parser.add_argument("--date", default=_default_report_date())
+    parser.add_argument("--canonical", action="store_true",
+                        help="Count the generated canonical website inventory")
     args = parser.parse_args()
 
-    result = build_reports(args.app_dir, args.reports_dir, args.date)
+    result = build_reports(args.app_dir, args.reports_dir, args.date, canonical=args.canonical)
     print(f"## Live job source count — {result.report_date}")
     print()
     print(f"- Final published job JSON files: {result.job_json_files}")
