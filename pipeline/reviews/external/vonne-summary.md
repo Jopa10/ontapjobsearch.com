@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
 review_date: 2026-12-16
-review_fingerprint: ad640c2f917cce77da648695bed20b108b21ff582a56331ca021c6b9d3addcce
+review_fingerprint: b3e46ec2ce01ccea4a060acf0bcd2869f73c77a85db3ddbde450224400cdefe3
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,9 +10,9 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-16T02:33:06+00:00
+Run generated: 2026-12-16T17:30:02+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 790
+JobG8 comparison rows: 750
 Approved NEJobs comparison rows: 0
 
 ## Funnel
@@ -103,7 +103,7 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173853
 - [Children & Young People’s Outreach Counsellor/Play Therapist (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173851) — insufficient service-admin evidence.
 - [Community Debt Adviser - Money Advice Team](https://www.vonne.org.uk/vonne-jobs-details?cid=173840) — insufficient service-admin evidence.
 - [English Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173859) — insufficient service-admin evidence.
-- [Head of Advice Services (Legal and Regulated)](https://www.vonne.org.uk/vonne-jobs-details?cid=173844) — out-of-scope VONNE occupation.
+- [Head of Advice Services (Legal and Regulated)](https://www.vonne.org.uk/vonne-jobs-details?cid=173844) — confirmed JobG8 duplicate.
 - [Inclusion Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173847) — out-of-scope VONNE occupation.
 - [Independent Advocate](https://www.vonne.org.uk/vonne-jobs-details?cid=173863) — insufficient service-admin evidence.
 - [Individual Giving Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173850) — out-of-scope VONNE occupation.
