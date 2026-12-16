@@ -153,7 +153,14 @@ def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_h
         matches=[]
         for previous,other in supplier_blocks.get(supplier_key(row),[]):
             if words(previous.get('location'))==words(row.get('location')): continue
-            score=len(sh&other)/len(sh|other) if other else 0
+            if len(other)<40: continue
+            overlap=len(sh&other)
+            score=overlap/len(sh|other)
+            # One feed variant often adds a short boilerplate suffix. If the
+            # shorter text is almost wholly contained and lengths comparable,
+            # preserve that strong evidence rather than missing the template.
+            if min(len(sh),len(other))/max(len(sh),len(other))>=.80:
+                score=max(score,overlap/min(len(sh),len(other)))
             if score>=.92: matches.append((score,previous))
         return sorted(matches,key=lambda x:(-x[0],x[1]['job_id']))[0] if matches else None
     additions = []
