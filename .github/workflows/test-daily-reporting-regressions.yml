@@ -1,0 +1,66 @@
+name: Test daily reporting and status safeguards
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/test-daily-reporting-regressions.yml'
+      - '.github/workflows/ontap-daily-status.yml'
+      - '.github/workflows/publish-verified-pages.yml'
+      - 'pipeline/scripts/owner_daily_status*.py'
+      - 'pipeline/scripts/live_job_source_counter.py'
+      - 'pipeline/scripts/published_job_daily_ledger.py'
+      - 'pipeline/scripts/build_verified_region_overview.py'
+      - 'pipeline/tests/test_owner_daily_status.py'
+      - 'pipeline/tests/test_published_job_daily_ledger.py'
+      - 'tests/test_live_job_source_counter.py'
+
+permissions:
+  contents: read
+
+jobs:
+  reporting-regression:
+    name: Verify canonical counts, daily ledger and UK status guards
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Run isolated reporting and status regressions
+        run: |
+          python -m pip install pytest openpyxl
+          PYTHONPATH=.:pipeline python -m pytest -q tests/test_live_job_source_counter.py pipeline/tests/test_published_job_daily_ledger.py pipeline/tests/test_owner_daily_status.py
+
+      - name: Build canonical inventory from the PR checkout only
+        run: npm exec --yes --package=tsx -- tsx scripts/generate-search-index.ts
+
+      - name: Reconcile temporary CSV to the exact canonical website inventory
+        run: |
+          set -euo pipefail
+          reports="$(mktemp -d)"
+          report_date="$(TZ=Europe/London date +%F)"
+          python pipeline/scripts/live_job_source_counter.py --app-dir app --reports-dir "$reports" --date "$report_date" --canonical
+          PYTHONPATH=pipeline python - "$reports/live-job-source-count-$report_date.csv" <<'PY'
+          from collections import Counter
+          import csv
+          import json
+          from pathlib import Path
+          import sys
+          from scripts.build_verified_region_overview import published_inventory
+          from scripts.live_job_source_counter import canonical_source
+
+          jobs = json.loads(Path("generated/published-jobs.json").read_text())
+          overview = published_inventory(Path("app"))
+          assert {job.job_id for job in overview.jobs} == {job["job_id"] for job in jobs}
+          expected = Counter(canonical_source(job["source"]) for job in jobs)
+          with open(sys.argv[1], encoding="utf-8") as handle:
+              rows = list(csv.DictReader(handle))
+          assert int(next(row["count"] for row in rows if row["level"] == "total")) == len(jobs)
+          actual = {row["source"]: int(row["count"]) for row in rows if row["level"] == "provider"}
+          assert actual == dict(expected), (actual, expected)
+          print(f"PASS: {len(jobs)} canonical vacancies and every provider count reconcile")
+          PY
