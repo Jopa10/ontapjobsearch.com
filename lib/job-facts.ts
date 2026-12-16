@@ -34,7 +34,7 @@ function text(value: unknown): string {
 
 export function sourceLabel(value: string): string {
   const source = text(value);
-  if (!source) return "";
+  if (!source || ['jobg8','whatjobs'].includes(source.toLowerCase())) return "";
   if (source.toLowerCase() === "nejobs") return "North East Jobs";
   return source;
 }

@@ -26,8 +26,8 @@ full-feed performance/selection/retention test and explicit approval.
    No supplier name added to visitor-facing display; existing internal source attribution is preserved.
 
 Initial feed selection is deliberately bounded and deterministic (160 candidates per core family at
-250 cap; scales to 320/480 per family). An eligible shortfall produces fewer records, never fabricated
-vacancies. The same-date receipt is immutable; changed same-date feed packages fail closed. Missed
+250 cap; scales to 320/480 per family). Previously published WhatJobs rows that are still present, fresh, and selector-approved are considered first after all dedupe checks, to avoid needless churn during the ramp. A feed under 5,000 rows or a fall of more than half from the previous accepted feed is treated as a supplier-only outage. An eligible shortfall produces fewer records, never fabricated
+vacancies. The same-date receipt is immutable; changed same-date feed packages fail closed. A deterministic independent sample of up to 50 accepted rows is audited daily for title-variant matches, with additional flags recorded as review evidence, not automatically excluded. Missed
 duplicate review flags and withheld evidence are available for periodic sample audits. Raw archive access
 remains separately permission-controlled; current master readback is the production dedupe input.
 Before permission to go live, verify seller compensation and consent for live trial, test the actual

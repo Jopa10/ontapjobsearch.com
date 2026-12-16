@@ -57,7 +57,7 @@ def content_key(row):
     return content_dedupe_key(row["title"], row["location"], desc)
 
 
-def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_healthy, audit=None):
+def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_healthy, audit=None, retained_ids=()):
     """Return in-memory rows and aggregate receipt. Never modifies baseline.
 
     Trial policy: retain existing published source/ID/URL; hold exact or factual
@@ -137,7 +137,8 @@ def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_h
         return None
     additions = []
     accepted_ids = set()
-    for job_id, group in sorted(eligible.items(), key=lambda item: (-date.fromisoformat(item[1][0]["posted_date"]).toordinal(), item[0])):
+    retained=set(retained_ids)
+    for job_id, group in sorted(eligible.items(), key=lambda item: (item[0] not in retained, -date.fromisoformat(item[1][0]["posted_date"]).toordinal(), item[0])):
         first = group[0]
         if job_id in occupied_ids:
             counts["id_collision_held"] += 1

@@ -108,3 +108,10 @@ test("formatters reject uncertain dates and clean salaries", () => {
   assert.equal(formatJobDate("31/07/2026"), "");
   assert.equal(formatSalary("£27000 - £29000 per year"), "£27,000 - £29,000 per year");
 });
+
+test("does not expose commercial supplier names in jobseeker-facing source cues",()=>{
+  assert.equal(sourceLabel("JobG8"),"");
+  assert.equal(sourceLabel("WhatJobs"),"");
+  assert.equal(sourceLabel("NEJobs"),"North East Jobs");
+  assert.equal(buildJobFacts({company:"Example",source:"WhatJobs"}).some(f=>f.value==="WhatJobs"),false);
+});

@@ -105,6 +105,11 @@ export async function writeWhatJobs(c,pkg,allowedScopes,{production=false,expect
   const supplier=(await c.query("INSERT INTO ontap_shadow.suppliers(code,name) VALUES($1,$2) ON CONFLICT(code) DO UPDATE SET name=excluded.name RETURNING id",[code,source])).rows[0].id;
   const latest=(await c.query("SELECT max(feed_date)::text AS date FROM ontap_shadow.feed_runs WHERE supplier_id=$1 AND status='accepted'",[supplier])).rows[0].date;
   assert.ok(!latest||pkg.date>=latest,'out-of-order snapshot');
+  if(production){
+   assert.ok(pkg.receivedCount>=5000,'Unexpectedly small WhatJobs feed');
+   const recent=(await c.query("SELECT received_count FROM ontap_shadow.feed_runs WHERE supplier_id=$1 AND status='accepted' AND feed_date<$2 ORDER BY feed_date DESC LIMIT 1",[supplier,pkg.date])).rows[0];
+   if(recent)assert.ok(pkg.receivedCount>=recent.received_count/2,'WhatJobs feed has shrunk more than 50%; isolate this supplier');
+  }
   const key='whatjobs-selected:'+pkg.date,runId=stableId('run:whatjobs:'+key);
   const prior=(await c.query('SELECT source_checksum,status FROM ontap_shadow.feed_runs WHERE supplier_id=$1 AND feed_key=$2',[supplier,key])).rows[0];
   if(prior){

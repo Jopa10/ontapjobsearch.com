@@ -43,6 +43,13 @@ export async function reconcileWhatJobs(client,source){
     const changed=await client.query("UPDATE ontap_shadow.jobs j SET publication_status=CASE WHEN j.public_id=ANY($2::text[]) THEN 'published' ELSE 'withheld' END WHERE EXISTS (SELECT 1 FROM ontap_shadow.supplier_adverts a WHERE a.job_id=j.id AND a.supplier_id=$1) AND (j.public_id=ANY($2::text[]) OR j.publication_status='published') AND j.publication_status IS DISTINCT FROM CASE WHEN j.public_id=ANY($2::text[]) THEN 'published' ELSE 'withheld' END",[supplier.id,ids]);
     const readback=await client.query("SELECT DISTINCT j.public_id FROM ontap_shadow.jobs j JOIN ontap_shadow.supplier_adverts a ON a.job_id=j.id WHERE a.supplier_id=$1 AND j.publication_status='published' ORDER BY j.public_id",[supplier.id]);
     assert.deepEqual(readback.rows.map(r=>r.public_id).sort(),ids);
+    if(ids.length){
+      const run=(await client.query("SELECT id FROM ontap_shadow.feed_runs WHERE supplier_id=$1 AND status='accepted' AND feed_key LIKE 'whatjobs-selected:%' ORDER BY feed_date DESC LIMIT 1",[supplier.id])).rows[0];
+      assert.ok(run,'Missing accepted WhatJobs feed run');
+      const runIds=(await client.query("SELECT DISTINCT j.public_id FROM ontap_shadow.selection_decisions d JOIN ontap_shadow.supplier_adverts a ON a.id=d.advert_id JOIN ontap_shadow.jobs j ON j.id=a.job_id WHERE d.feed_run_id=$1 AND d.scope='whatjobs_selected' AND d.decision='include' ORDER BY j.public_id",[run.id])).rows.map(r=>r.public_id).sort();
+      assert.deepEqual(runIds,ids,'Verified WhatJobs set differs from accepted feed receipt');
+      await client.query('UPDATE ontap_shadow.feed_runs SET published_count=$1 WHERE id=$2',[ids.length,run.id]);
+    }
     await client.query('COMMIT');
     return {status:'passed',published:ids.length,changed:changed.rowCount};
   }catch(e){await client.query('ROLLBACK');throw e;}

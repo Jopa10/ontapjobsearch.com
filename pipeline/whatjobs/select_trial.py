@@ -168,6 +168,7 @@ def main():
     t.mkdir(parents=True,exist_ok=True)
     website=json.loads((root/'generated/published-jobs.json').read_text())
     assert website
+    retained_ids={r['job_id'] for r in website if r.get('source')=='WhatJobs'}
     website=[r for r in website if r.get('source')!='WhatJobs']
     canonical_ids={r['job_id'] for r in website}
     aliases=json.loads((root/'generated/published-job-canonical-ids.json').read_text())
@@ -218,6 +219,9 @@ def main():
                 pools[cat].append(row)
     def order(row): return hashlib.sha256(row[C['job_id']].encode()).digest()
     sampled={row[C['job_id']]:row for cat,pool in pools.items() for row in sorted(pool,key=order)[:160*(args.limit//250)]}
+    for pool in pools.values():
+        for row in pool:
+            if stable_id(row[C['job_id']].split(':',1)[1]) in retained_ids: sampled[row[C['job_id']]]=row
     assert sampled and all(pools.get(k) for k in family_keys)
     print('BOUNDED_SAMPLE',len(sampled),'pool counts',dict((k,len(v)) for k,v in pools.items()),flush=True)
     df=pd.DataFrame(list(sampled.values())); admin.validate_job_columns(df)
@@ -241,7 +245,7 @@ def main():
         candidates.append(dict(provider_id=jid.split(':',1)[1],source='WhatJobs',
             title=row[C['title']],company=row[C['advertiser_name']],advertiser_name=row[C['advertiser_name']],
             location=row[C['location']],region=region,category=files[(region,cat)][1],
-            description=desc,apply_url=row[C['apply_url']],posted_date=posted.date().isoformat(),
+            description=desc,apply_url=row[C['apply_url']],posted_date=posted.date().isoformat(),posted_date_basis='source',
             salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],salary_period=row[C['salary_period']],
             salary_text=salary_text,employment_type=row[C['employment_type']],country='UK',
             selection_approved=True,salary_hold=False))
@@ -266,12 +270,14 @@ def main():
     # Exclude raw published alias collisions too, rather than relying on canonical IDs alone.
     candidates=[r for r in candidates if stable_id(r['provider_id']) not in baseline_aliases]
     audit=[]
-    combined,receipt=compose_preview(baseline,candidates,active_scopes=scopes,as_of=now.date(),limit=args.limit,source_healthy=True,audit=audit)
+    combined,receipt=compose_preview(baseline,candidates,active_scopes=scopes,as_of=now.date(),limit=args.limit,source_healthy=True,audit=audit,retained_ids=retained_ids)
     print('COMPOSITION_DIAGNOSTIC',dict(receipt),'audit_count',len(audit),flush=True)
     assert combined[:len(baseline)]==baseline, 'incumbent changed'
     assert 0<receipt.get('accepted_unique',0)<=args.limit, 'no eligible additions; inspect aggregate receipt'
     assert compose_preview(baseline,None,active_scopes=scopes,as_of=now.date(),limit=args.limit,source_healthy=False)[0]==baseline
     additions=combined[len(baseline):]
+    from sample_audit import sample_audit
+    print('MISSED_DUPLICATE_SAMPLE',sample_audit(jobg8_baseline,additions,audit),flush=True)
     additions_by_scope=collections.defaultdict(list)
     for row in additions:
         assert row['source']=='WhatJobs' and row['job_id']==stable_id(row['provider_id'])

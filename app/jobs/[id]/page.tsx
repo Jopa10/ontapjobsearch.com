@@ -42,7 +42,7 @@ export function generateStaticParams() {
 }
 
 function isExternalSource(source: string) {
-  return Boolean(source && source.toLowerCase() !== "jobg8");
+  return Boolean(source.trim() && !["jobg8", "whatjobs"].includes(source.trim().toLowerCase()));
 }
 
 function isNhsSource(source: string) {
