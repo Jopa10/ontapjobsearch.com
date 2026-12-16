@@ -2,13 +2,13 @@
 
 review_date: 2026-12-16
 
-- Open Administrative & Clerical rows reviewed: 1956
-- Auto/remembered selected: 311
-- Selected HC Tier A: 167
-- Selected HC Tier B: 144
-- POSS awaiting decision: 1519
+- Open Administrative & Clerical rows reviewed: 1946
+- Auto/remembered selected: 309
+- Selected HC Tier A: 166
+- Selected HC Tier B: 143
+- POSS awaiting decision: 1512
 - Excluded: 0
-- HARD_PASS: 126
+- HARD_PASS: 125
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
 
@@ -206,18 +206,6 @@ factual_fingerprint: ec6cf3664178fd733c3efed4d228f764e9aa11f3bb13ba505d875fe3fb3
 
 ---
 action:
-POSS | NHS Jobs | West Midlands - Coventry & Warwickshire | Coventry, CV2 2DX | £39959.00 to £48117.00 | Operational Support Manager
-source_job_id: 5791663
-title: Operational Support Manager
-employer: University Hospitals Coventry and Warwickshire NHS Trust
-region: West Midlands - Coventry & Warwickshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9218-26-00116
-factual_fingerprint: 6f2cf1c6457bf811055f8ed3e45f16551ed9f5645cb7cecbddd6a98cd73e8e13
----
-
----
-action:
 POSS | NHS Jobs | Oxfordshire | Bicester, OX26 3HA | £32000.00 to £37000.00 | Facilities Officer
 source_job_id: 5792442
 title: Facilities Officer
@@ -386,18 +374,6 @@ factual_fingerprint: 34a3e1b9d58673aa6638d307bb8c3f394904a0a2fcb1c25cc32590a408a
 
 ---
 action:
-POSS | NHS Jobs | Sussex | Worthing, BN11 1HS | £39959.00 to £48117.00 | Corporate Governance Officer
-source_job_id: 5792112
-title: Corporate Governance Officer
-employer: Sussex Partnership NHS Foundation Trust
-region: Sussex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-00106
-factual_fingerprint: b9727f5a5f9ce45c49f10056600076871ef71400d2301b1c17ac92600cf915af
----
-
----
-action:
 POSS | NHS Jobs | Merseyside - Liverpool | Liverpool, L14 3PE | £28392.00 to £31157.00 | Cath Lab Stock Management Co-ordinator
 source_job_id: 5791995
 title: Cath Lab Stock Management Co-ordinator
@@ -514,18 +490,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9491-26-00012
 factual_fingerprint: 1ac6d9bb694bed5688bbaa565c1c3d066702ffe29af5e515e2fc0b76d9776b54
----
-
----
-action:
-POSS | NHS Jobs | London | London, E8 2FP | £31554.00 to £33270.00 | Administrator and Receptionist
-source_job_id: 5791915
-title: Administrator and Receptionist
-employer: Homerton Healthcare NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9293-26-00058
-factual_fingerprint: 2eb705a83b0f0afca4610021b117b8b6d4b5ba8283a8196f1c4e86effb389ee6
 ---
 
 ---
@@ -1982,18 +1946,6 @@ factual_fingerprint: 4c840abc45400d19dcfda1a1a8828fac0a620fb0d57bbe881e4f64e7efb
 
 ---
 action:
-POSS | NHS Jobs | — | The London Borough of Hackney & City of London, E9 6SR | £66274.00 to £73496.00 | Operational Lead - Homerton Sexual Health Services
-source_job_id: 5789759
-title: Operational Lead - Homerton Sexual Health Services
-employer: Homerton Healthcare NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9293-26-00057
-factual_fingerprint: 9944318eead72236f66a1156bb07c5fe88c99fffe6f3b542c9db04eb5866c1a3
----
-
----
-action:
 POSS | NHS Jobs | — | Buxted, TN22 5FD | Negotiable | GP Practice Manager
 source_job_id: 5789732
 title: GP Practice Manager
@@ -2901,7 +2853,7 @@ employer: Royal Free London NHS Foundation Trust
 region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9391-26-00226
-factual_fingerprint: ab86c8061879cfc31f344e37ab3b7714d19c1380f4aa2af537475f8e638b062d
+factual_fingerprint: c8496e6870ce732c673d8103e047b5dcc1688836986ece0f6d9a951d7f501446
 ---
 
 ---
@@ -3334,18 +3286,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9363-26-00133
 factual_fingerprint: a8ed811c45414c4cf83572ceadcadadb99f3e272242e0b18f2d9a9f8aaa379ee
----
-
----
-action:
-POSS | NHS Jobs | London | LONDON, E1 8DE | £66274.00 to £73496.00 | Improvement Advisor
-source_job_id: 5785374
-title: Improvement Advisor
-employer: East London NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9363-26-00132
-factual_fingerprint: a4c2e4241882f3632d802cf603a575bf76197062a10f1ef283cffa583847d74d
 ---
 
 ---
@@ -4606,18 +4546,6 @@ region: Cornwall
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9156-26-00034
 factual_fingerprint: d3c4450dc12d8e714ced9a32d42203e8ebd9b46e9e687d3f35dd6fd83c4597ed
----
-
----
-action:
-POSS | NHS Jobs | Shropshire | Oswestry, SY10 7AG | £49387.00 to £56515.00 | Service Desk Manager
-source_job_id: 5786094
-title: Service Desk Manager
-employer: Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust
-region: Shropshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9224-26-00038
-factual_fingerprint: 52db06ac28148a576f9c882eb86d7db43e0b36bcef9ec42496b7bb03ced0fb55
 ---
 
 ---
@@ -16629,7 +16557,7 @@ employer: NHS West Yorkshire Integrated Care Board
 region: Yorkshire - West
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/D9475-ICB-698
-factual_fingerprint: 31fef311daae11f272c554a8fab8115c5ad640aa43bea893f7575d675e8a7b8b
+factual_fingerprint: d1fd273875a4173047ab4b0630a7ada91147b1ba45d56232015971542c67abf0
 ---
 
 ---
@@ -17710,18 +17638,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1772-26-00000
 factual_fingerprint: 867fffb407702f601240d02e77945350d8e36578ea8055f750caf6a6bc702c78
----
-
----
-action:
-POSS | NHS Jobs | London | London, W9 1NH | £30000.00 | Assistant Practice Manager - Fixed Term
-source_job_id: 5739499
-title: Assistant Practice Manager - Fixed Term
-employer: Operose Health
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0327-26-00000
-factual_fingerprint: c608f6c1337c728969f6f2edc0e239c3e1060fdd61aaec930ea7ee22c3412e3e
 ---
 
 ---
