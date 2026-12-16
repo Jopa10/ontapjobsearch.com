@@ -11,6 +11,7 @@ from urllib.parse import urlsplit
 
 from external_sources.compose_northeast_admin import factual_fingerprint, normalise
 from scripts.jobg8_family_discovery import content_dedupe_key
+from scripts.report_jobg8_potential_duplicates import _normalise_words, _normalise_advertiser
 
 SOURCE = "WhatJobs"
 MAX_BAD_ROWS = 15
@@ -56,7 +57,7 @@ def content_key(row):
     return content_dedupe_key(row["title"], row["location"], desc)
 
 
-def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_healthy):
+def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_healthy, audit=None):
     """Return in-memory rows and aggregate receipt. Never modifies baseline.
 
     Trial policy: retain existing published source/ID/URL; hold exact or factual
@@ -70,6 +71,9 @@ def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_h
     counts = Counter()
     if not source_healthy or not isinstance(selected, list):
         return original, {"source_isolated": 1, "accepted_unique": 0}
+    if audit is not None:
+        if not isinstance(audit, list) or audit:
+            raise ValueError('audit must be an empty list')
     by_id = defaultdict(list)
     for row in selected:
         try:
@@ -93,29 +97,72 @@ def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_h
         counts.update({"source_isolated": 1, "accepted_unique": 0})
         return original, dict(counts)
     occupied_ids = {r["job_id"] for r in original}
-    factual = {fp for r in original if all(fp := factual_fingerprint(r))}
-    content = {key for r in original if (key := content_key(r))}
+    # Keep representative identities, not advert content, in persisted audit rows.
+    factual = {}
+    content = {}
+    occupied = {}
+    similarity_blocks = defaultdict(list)
+    def words(v): return _normalise_words(v or "")
+    def shingles(row):
+        tokens = words(row.get("full_description") or row.get("description")).split()[:600]
+        return set(zip(tokens, tokens[1:], tokens[2:]))
+    def employer(row): return _normalise_advertiser(row.get("company") or row.get("advertiser_name") or "")
+    def block(row): return (words(row.get("title")), words(row.get("location")))
+    for r in sorted(original, key=lambda r: (r.get("source") != "JobG8", str(r["job_id"]))):
+        occupied.setdefault(r["job_id"], r)
+        fp = factual_fingerprint(r)
+        if all(fp): factual.setdefault(fp, r)
+        key = content_key(r)
+        if key: content.setdefault(key, r)
+        if audit is not None and r.get("source") == "JobG8" and all(block(r)):
+            similarity_blocks[block(r)].append((r, employer(r), shingles(r)))
+    def note(first, matched, method, decision, reason, score=None):
+        if audit is None: return
+        audit.append(dict(providerId=first["provider_id"], candidateId=stable_id(first["provider_id"]),
+            matchedId=matched["job_id"], matchedSource=matched["source"], matchType=method,
+            decision=decision, reason=reason, similarityScore=score))
+    def flag_similarity(first):
+        if audit is None: return None
+        sh = shingles(first)
+        emp = employer(first)
+        matches = []
+        for r, other_emp, other_sh in similarity_blocks.get(block(first), []):
+            score = len(sh & other_sh)/len(sh | other_sh) if sh and other_sh else 0
+            same = bool(emp and emp == other_emp)
+            if same or score >= .60:
+                matches.append((same and score >= .85, score, str(r["job_id"]), r))
+        if matches:
+            strong, score, _, r = sorted(matches, key=lambda m: (-int(m[0]), -m[1], m[2]))[0]
+            return (r, round(score, 6), "strong_same_employer_content_match" if strong else "possible_match_review")
+        return None
     additions = []
     accepted_ids = set()
     for job_id, group in sorted(eligible.items(), key=lambda item: (-date.fromisoformat(item[1][0]["posted_date"]).toordinal(), item[0])):
         first = group[0]
         if job_id in occupied_ids:
             counts["id_collision_held"] += 1
+            note(first, occupied[job_id], "identity", "held", "id_collision_held")
             continue
         key = content_key(first)
         if key and key in content:
             counts["exact_content_held"] += 1
+            note(first, content[key], "exact_content", "held", "exact_content_held")
             continue
         fp = factual_fingerprint(first)
         if fp in factual:
             counts["possible_factual_match_held"] += 1
+            note(first, factual[fp], "factual", "held", "possible_factual_match_held")
             continue
+        flagged = flag_similarity(first)
+        if flagged:
+            matched, score, reason = flagged
+            note(first, matched, "similarity", "review", reason, score)
         if len(accepted_ids) >= limit:
             counts["over_trial_cap"] += 1
             continue
         accepted_ids.add(job_id)
         if key:
-            content.add(key)
+            content[key] = {**first, "job_id": job_id}
         # Keep distinct source IDs with same factual headline only if content
         # differs; factual blocks against incumbents stay conservative.
         for row in sorted(group, key=lambda r: (r["region"], r["category"])):
