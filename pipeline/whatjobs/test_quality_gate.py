@@ -53,4 +53,10 @@ def test_same_supplier_factual_and_template_variants_held_not_different_employer
     assert len(audit)==2
     assert {x['matchedSource'] for x in audit}=={'WhatJobs'}
     assert any(x['reason']=='same_supplier_template_held' and x['similarityScore']>=.92 for x in audit)
-    assert any(x['matchType'] in ('factual','exact_content') for x in audit)
+    # The retained representative can be in either town, in which case both
+    # others correctly match its near-identical template. Separately assert
+    # the factual hold when only same-town variants are present.
+    town_audit=[]
+    same_town,_=compose_preview([], [a,b],active_scopes={('Test','Finance')},as_of=date(2026,12,16),limit=250,source_healthy=True,audit=town_audit)
+    assert len(same_town)==1 and len(town_audit)==1
+    assert town_audit[0]['matchType'] in ('factual','exact_content')
