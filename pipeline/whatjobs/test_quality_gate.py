@@ -60,3 +60,19 @@ def test_same_supplier_factual_and_template_variants_held_not_different_employer
     same_town,_=compose_preview([], [a,b],active_scopes={('Test','Finance')},as_of=date(2026,12,16),limit=250,source_healthy=True,audit=town_audit)
     assert len(same_town)==1 and len(town_audit)==1
     assert town_audit[0]['matchType'] in ('factual','exact_content')
+
+def test_candidate_funded_training_is_not_a_vacancy():
+    title='HR Administrator Placement Programme – No Experience Needed'
+    desc='This is a self-funded programme that leads to employment, fees apply. Complete the programme and get a job, or get your course fees back.'
+    assert title_hold(title,desc)=='candidate_funded_training_programme'
+    assert title_hold('Trainee Accounts Assistant','Training course fees apply. Access recruitment support after training.')=='candidate_funded_training_programme'
+    assert title_hold('Junior Administrator','You must pay for your own training before joining the programme.')=='candidate_funded_training_programme'
+    assert title_hold(title,'This is a self-<b>funded</b> programme; fees apply.')=='candidate_funded_training_programme'
+    for title,desc in [
+        ('Junior Content Creator Apprentice','Paid apprenticeship; employer-funded training and no fees apply. '+DESCRIPTION),
+        ('Trainee Office Administrator','Employer pays all course fees. No training fees apply. We will pay for your training. '+DESCRIPTION),
+        ('Video Editor - Promotional Content','Produce promotional video for social media campaigns. '+DESCRIPTION),
+        ('Creative Content Producer','Collaborate with marketing teams on campaigns and brand messaging. '+DESCRIPTION),
+        ('Content Writer','Write marketing materials and SEO website copy. '+DESCRIPTION),
+    ]:
+        assert not title_hold(title,desc),title

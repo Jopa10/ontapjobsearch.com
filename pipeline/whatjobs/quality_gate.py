@@ -4,6 +4,7 @@ Family discovery is not permission to publish. Reuse the existing owner salary,
 language and title rules; hold ambiguous provider data rather than changing
 JobG8 policy or fabricating facts.
 """
+import html
 import re
 import pandas as pd
 from scripts import service_admin_pipeline_core as admin
@@ -17,7 +18,19 @@ PAYMENTS_SPECIALIST=re.compile(r'\bpayments?\s+(?:manager|specialist|lead|strate
 BAD_FEED_TEXT=re.compile(r'\b(?:xdjnayx|xwwtmva)\b',re.I)
 SNIPPET=re.compile(r'please click on the apply button to read the full job description|considering applying for this job\s+do not delay',re.I)
 
+# Candidate-funded training adverts are not actual vacancies. Match explicit
+# candidate payment in a training context; do not exclude ordinary paid apprenticeships.
+TRAINING_CONTEXT=re.compile(r'\b(?:training|course|programme|program|bootcamp|qualification|tuition)\b',re.I)
+CANDIDATE_PAYMENT=re.compile(r'\b(?:self[-\s]funded|(?:candidate|learner|student)[-\s]funded|(?<!no )(?<!zero )(?:course|training|tuition) fees (?:apply|are payable|must be paid)|(?:you (?:must|will need to|are required to)|candidates? (?:must|will need to)) (?:pay|cover|fund) (?:for )?(?:your own|your|their own|their) (?:training|course|tuition|qualification)|(?:spread|finance) the cost of your (?:training|course)|(?:course|training) fees back)\b',re.I)
+GENERIC_FEE=re.compile(r'(?<!no )(?<!zero )(?<!no course )(?<!no training )(?<!no tuition )\bfees apply\b',re.I)
+
+def candidate_funded_training(title,description):
+    plain=re.sub(r'\s+',' ',re.sub(r'<[^>]*>',' ',html.unescape(title+' '+description))).strip()
+    return bool(TRAINING_CONTEXT.search(plain) and (CANDIDATE_PAYMENT.search(plain) or (TRAINING_CONTEXT.search(title) and GENERIC_FEE.search(plain))))
+
 def title_hold(title,description):
+    if candidate_funded_training(title,description):
+        return 'candidate_funded_training_programme'
     if admin.absolute_hard_fail_hits(admin.normalise_title_for_register(title)):
         return 'owner_absolute_title_exclusion'
     if admin.LANGUAGE_REQUIRED_DESCRIPTION_RE.search(description):
