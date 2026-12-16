@@ -137,5 +137,24 @@ class PublishedJobDailyLedgerTests(unittest.TestCase):
             self.assertEqual(self._read_csv(daily), [])
 
 
+    def test_canonical_ledger_does_not_mark_stale_city_copy_or_alias_as_new(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            app_dir, reports_dir, generated = root / "app", root / "reports", root / "generated"
+            generated.mkdir()
+            self._write_jobs(app_dir, [self._job("A")])
+            (generated / "published-jobs.json").write_text(json.dumps([self._job("A")]))
+            (generated / "published-job-canonical-ids.json").write_text("{}")
+            update_ledger(app_dir, reports_dir, "2026-12-15", canonical=True)
+            self._write_jobs(app_dir, [self._job("A"), self._job("B"), self._job("alias")])
+            city = app_dir / "_city-pages" / "leeds"
+            city.mkdir(parents=True)
+            (city / "jobs.json").write_text(json.dumps([self._job("stale")]))
+            (generated / "published-jobs.json").write_text(json.dumps([self._job("A"), self._job("B")]))
+            (generated / "published-job-canonical-ids.json").write_text(json.dumps({"alias": "B"}))
+            _, _, _, rows = update_ledger(app_dir, reports_dir, "2026-12-16", canonical=True)
+            self.assertEqual([row["job_id"] for row in rows], ["B"])
+
+
 if __name__ == "__main__":
     unittest.main()

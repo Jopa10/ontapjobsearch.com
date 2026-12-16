@@ -10,6 +10,7 @@ from pipeline.scripts.live_job_source_counter import (
     build_reports,
     canonical_source,
     collect_live_inventory,
+    collect_published_inventory,
     collect_live_jobs,
 )
 
@@ -181,6 +182,62 @@ class LiveJobSourceCounterTests(unittest.TestCase):
             self.assertEqual(rows[0]["jobg8_jobs"], "2")
             self.assertEqual(rows[0]["external_jobs"], "1")
             self.assertEqual(rows[0]["nejobs_jobs"], "1")
+
+    def test_canonical_report_excludes_city_only_and_alias_records(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            app = root / "app"
+            reports = root / "reports"
+            generated = root / "generated"
+            app.mkdir()
+            generated.mkdir()
+            city = app / "_city-pages" / "leeds"
+            city.mkdir(parents=True)
+            current = [_job("canonical"), _job("alias"), _job("partner", source="NHS Jobs")]
+            (app / "jobs.json").write_text(json.dumps(current), encoding="utf-8")
+            (city / "jobs.json").write_text(json.dumps([_job("stale")]), encoding="utf-8")
+            (generated / "published-jobs.json").write_text(
+                json.dumps([current[0], current[2]]), encoding="utf-8",
+            )
+            (generated / "published-job-canonical-ids.json").write_text(
+                json.dumps({"alias": "canonical"}), encoding="utf-8",
+            )
+            inventory = collect_published_inventory(app)
+            self.assertEqual({job.job_id for job in inventory.jobs}, {"canonical", "partner"})
+            self.assertEqual(len(inventory.placements), 3)
+            result = build_reports(app, reports, "2026-12-16", canonical=True)
+            self.assertEqual(result.total_live_jobs, 2)
+            self.assertEqual(result.jobg8_jobs, 1)
+            self.assertEqual(result.source_counts["NHS Jobs"], 1)
+            self.assertEqual(result.duplicate_rows_ignored, 1)
+
+    def test_canonical_report_refuses_missing_source_placement(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "app").mkdir()
+            (root / "generated").mkdir()
+            (root / "generated/published-jobs.json").write_text(json.dumps([_job("missing")]))
+            (root / "generated/published-job-canonical-ids.json").write_text("{}")
+            with self.assertRaisesRegex(RuntimeError, "lack source placements"):
+                collect_published_inventory(root / "app")
+
+    def test_reports_follow_city_refresh_and_use_one_canonical_inventory(self) -> None:
+        workflow = (Path(__file__).resolve().parents[1] / ".github/workflows/publish-verified-pages.yml").read_text()
+        ordered = [
+            "name: Derive and publish city pages",
+            "name: Enforce permanent active city pages",
+            "name: Enforce JobG8 Accountant exclusion after city-page build",
+            "name: Generate the same canonical website inventory",
+            "name: Build private live-job source report",
+            "name: Build daily newly-published job ledger",
+            "name: Commit city-page outputs and reconciled reports",
+        ]
+        positions = [workflow.index(label) for label in ordered]
+        self.assertEqual(positions, sorted(positions))
+        self.assertEqual(workflow.count("--canonical | tee"), 2)
+        final_commit = workflow[positions[-1]:workflow.index("name: Upload downloadable live-job source report")]
+        self.assertIn('git add -- "$daily_report" "$history_report" "$new_jobs_report" "$first_seen_report"', final_commit)
+        self.assertNotIn("git add -A -- generated", final_commit)
 
     def test_conflicting_sources_for_same_job_id_stop_the_report(self) -> None:
         with tempfile.TemporaryDirectory() as temp:

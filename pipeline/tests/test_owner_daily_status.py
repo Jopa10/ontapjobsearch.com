@@ -5,6 +5,7 @@ from pathlib import Path
 
 from review_hub.contracts import SourceResult
 from scripts import owner_daily_status as status
+from scripts.owner_daily_status_phase import checkpoint
 
 
 TODAY = date(2026, 8, 24)
@@ -31,8 +32,9 @@ def run(
     *,
     event: str = "workflow_dispatch",
     conclusion: str = "success",
+    hour: int = 10,
 ) -> status.Run:
-    created = datetime(2026, 8, 24, 10, minute, tzinfo=timezone.utc)
+    created = datetime(2026, 8, 24, hour, minute, tzinfo=timezone.utc)
     return status.Run(
         workflow=workflow,
         event=event,
@@ -61,19 +63,19 @@ def evidence(tmp_path: Path) -> tuple[Path, Path]:
 
 
 def completed_runs(*, automatic: bool = False) -> list[status.Run]:
+    hour = 11 if automatic else 10  # 12:00/11:00 London in August.
     apply = run(
-        status.APPLY_WORKFLOW,
-        0,
-        event="schedule" if automatic else "workflow_dispatch",
+        status.APPLY_WORKFLOW, 0,
+        event="schedule" if automatic else "workflow_dispatch", hour=hour,
     )
     children = [
-        run(workflow, index + 1)
+        run(workflow, index + 1, hour=hour)
         for index, workflow in enumerate(status.SOURCE_PUBLISHERS)
     ]
     return children + [
         apply,
-        run(status.VERIFIED_WORKFLOW, 10),
-        run(status.DEPLOY_WORKFLOW, 15, event="workflow_run"),
+        run(status.VERIFIED_WORKFLOW, 10, hour=hour),
+        run(status.DEPLOY_WORKFLOW, 15, event="workflow_run", hour=hour),
     ]
 
 
@@ -186,3 +188,68 @@ def test_owner_workflow_runs_at_both_checkpoints_and_after_key_events() -> None:
         "deploy-vercel-after-publish.yml",
     ):
         assert publisher in workflow
+
+
+def test_scheduled_checkpoints_use_actual_london_time() -> None:
+    early = datetime(2026, 12, 16, 4, 18, tzinfo=timezone.utc)
+    second = datetime(2026, 12, 16, 5, 53, tzinfo=timezone.utc)
+    assert checkpoint("schedule", "15 9 * * *", "", early) == (True, False)
+    assert checkpoint("schedule", "15 12 * * *", "", second) == (True, False)
+    assert checkpoint("schedule", "15 9 * * *", "", early.replace(hour=9, minute=15)) == (False, False)
+    assert checkpoint("schedule", "15 12 * * *", "", second.replace(hour=12, minute=15)) == (False, True)
+    # Summer clock: 08:15 UTC is 09:15 London.
+    summer = datetime(2026, 8, 24, 8, 15, tzinfo=timezone.utc)
+    assert checkpoint("schedule", "15 9 * * *", "", summer) == (False, False)
+    # A genuine deployment result must still be checked immediately.
+    assert checkpoint("workflow_run", "", status.DEPLOY_WORKFLOW, early) == (False, True)
+    assert checkpoint("workflow_run", "", "Ontap daily review", early) == (True, False)
+
+
+def test_successful_premature_or_noop_apply_is_not_a_publication(tmp_path: Path) -> None:
+    skipped = [
+        run(status.APPLY_WORKFLOW, 14, event="schedule", hour=4),
+        run(status.APPLY_WORKFLOW, 50, event="schedule", hour=11),
+    ]
+    result = build(tmp_path, skipped, require_publish=False)
+    assert result.publish_state == "NOT YET PUBLISHED"
+    assert result.exit_code == 0
+
+
+def test_later_successful_backup_skip_does_not_replace_verified_publish(tmp_path: Path) -> None:
+    runs = completed_runs() + [run(status.APPLY_WORKFLOW, 50, event="schedule", hour=11)]
+    result = build(tmp_path, runs)
+    assert result.publish_state == "PUBLISHED SUCCESSFULLY"
+    assert result.publish_mode == "MANUAL"
+    assert result.exit_code == 0
+
+
+def test_deployment_before_page_run_is_not_a_verified_publication(tmp_path: Path) -> None:
+    runs = [item for item in completed_runs() if item.workflow != status.DEPLOY_WORKFLOW]
+    runs.append(run(status.DEPLOY_WORKFLOW, 8))
+    result = build(tmp_path, runs)
+    assert result.publish_state == "PUBLISH INCOMPLETE"
+    assert result.exit_code == 1
+    assert "Production deployment verified | **MISSING**" in result.markdown
+
+
+def test_real_publication_in_progress_is_not_premature_failure(tmp_path: Path) -> None:
+    runs = [run(status.APPLY_WORKFLOW, 0, conclusion=""), run(status.SOURCE_PUBLISHERS[0], 1)]
+    result = build(tmp_path, runs, require_publish=False)
+    assert result.publish_state == "IN PROGRESS"
+    assert result.exit_code == 0
+
+
+def test_verified_deploy_counts_while_apply_is_still_finishing(tmp_path: Path) -> None:
+    runs = [item for item in completed_runs() if item.workflow != status.APPLY_WORKFLOW]
+    runs.append(run(status.APPLY_WORKFLOW, 0, conclusion=""))
+    result = build(tmp_path, runs)
+    assert result.publish_state == "PUBLISHED SUCCESSFULLY"
+    assert result.exit_code == 0
+
+
+def test_failed_real_deployment_is_still_red_before_deadline(tmp_path: Path) -> None:
+    runs = [item for item in completed_runs() if item.workflow != status.DEPLOY_WORKFLOW]
+    runs.append(run(status.DEPLOY_WORKFLOW, 15, conclusion="failure"))
+    result = build(tmp_path, runs, require_publish=False)
+    assert result.publish_state == "PUBLISH INCOMPLETE"
+    assert result.exit_code == 1

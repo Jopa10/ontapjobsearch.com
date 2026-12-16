@@ -12,6 +12,11 @@ from scripts.live_job_source_counter import LiveInventory, LiveJob, LivePlacemen
 
 
 def published_inventory(app_dir: Path, **_kwargs) -> LiveInventory:
+    # The control script can report on a deployment from before the shared
+    # canonical loader was introduced. Keep the existing compatible fallback.
+    from scripts import live_job_source_counter as counter
+    if hasattr(counter, "collect_published_inventory"):
+        return counter.collect_published_inventory(app_dir, **_kwargs)
     root = app_dir.parent
     published = json.loads((root / 'generated/published-jobs.json').read_text())
     aliases = json.loads((root / 'generated/published-job-canonical-ids.json').read_text())

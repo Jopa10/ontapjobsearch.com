@@ -37,36 +37,6 @@ jobs:
       - name: Enforce JobG8 Accountant exclusion before live counts
         run: python pipeline/scripts/enforce_jobg8_accountant_exclusion.py --app-dir app
 
-      - name: Build private live-job source report
-        id: live-count
-        run: |
-          set -euo pipefail
-          report_date="$(date -u +%F)"
-          report_file="$(mktemp)"
-          python pipeline/scripts/live_job_source_counter.py \
-            --app-dir app \
-            --reports-dir pipeline/reports-daily \
-            --date "$report_date" | tee "$report_file"
-          cat "$report_file" >> "$GITHUB_STEP_SUMMARY"
-          echo "report_date=$report_date" >> "$GITHUB_OUTPUT"
-
-      - name: Test daily published job ledger
-        working-directory: pipeline
-        run: |
-          python -m unittest discover -s tests -p 'test_published_job_daily_ledger.py' -v
-
-      - name: Build daily newly-published job ledger
-        id: new-jobs
-        working-directory: pipeline
-        run: |
-          set -euo pipefail
-          report_file="$(mktemp)"
-          python -m scripts.published_job_daily_ledger \
-            --app-dir ../app \
-            --reports-dir reports-daily \
-            --date "${{ steps.live-count.outputs.report_date }}" | tee "$report_file"
-          cat "$report_file" >> "$GITHUB_STEP_SUMMARY"
-
       - name: Update displayed publish date
         run: |
           set -euo pipefail
@@ -96,7 +66,7 @@ jobs:
           print(f"Displayed publish date: {label}")
           PY
 
-      - name: Commit approved live JSON changes and private count reports
+      - name: Commit approved live JSON changes
         id: commit
         run: |
           set -euo pipefail
@@ -120,29 +90,17 @@ jobs:
             "app/west-yorkshire/support-worker.json"
           )
           status_file="config/job-page-status.ts"
-          daily_report="pipeline/reports-daily/live-job-source-count-${{ steps.live-count.outputs.report_date }}.csv"
-          history_report="pipeline/reports-daily/live-job-source-history.csv"
-          new_jobs_report="pipeline/reports-daily/newly-published-jobs-${{ steps.live-count.outputs.report_date }}.csv"
-          first_seen_report="pipeline/reports-daily/published-job-first-seen-history.csv"
 
           git add -- \
             "${approved_paths[@]}" \
-            "$status_file" \
-            "$daily_report" \
-            "$history_report" \
-            "$new_jobs_report" \
-            "$first_seen_report"
+            "$status_file"
           staged_files="$(git diff --cached --name-only)"
           if [ -z "$staged_files" ]; then
             echo "created=false" >> "$GITHUB_OUTPUT"
-            echo "No approved live JSON, display-date or live-job report changes to commit" | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "No approved live JSON or display-date changes to commit" | tee -a "$GITHUB_STEP_SUMMARY"
           else
             unexpected_files="$({ printf '%s\n' "$staged_files" | awk \
               -v status="$status_file" \
-              -v daily="$daily_report" \
-              -v history="$history_report" \
-              -v newjobs="$new_jobs_report" \
-              -v firstseen="$first_seen_report" \
               '$0 !~ /^app\/_city-pages\/configured-slices\// &&
                $0 != "app/coventry-warwickshire/service-administrator-jobs.json" &&
                $0 != "app/hampshire/service-administrator-jobs.json" &&
@@ -160,11 +118,7 @@ jobs:
                $0 != "app/south-yorkshire/support-worker.json" &&
                $0 != "app/sussex/support-worker.json" &&
                $0 != "app/west-yorkshire/support-worker.json" &&
-               $0 != status &&
-               $0 != daily &&
-               $0 != history &&
-               $0 != newjobs &&
-               $0 != firstseen'; } || true)"
+               $0 != status'; } || true)"
             if [ -n "$unexpected_files" ]; then
               echo "::error::Refusing to commit unexpected staged paths:"
               printf '%s\n' "$unexpected_files"
@@ -258,18 +212,63 @@ jobs:
       - name: Enforce JobG8 Accountant exclusion after city-page build
         run: python pipeline/scripts/enforce_jobg8_accountant_exclusion.py --app-dir app
 
-      - name: Commit city-page outputs
+      - name: Set up Node for the canonical published inventory
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Generate the same canonical website inventory as the regional overview
+        run: npm exec --yes --package=tsx -- tsx scripts/generate-search-index.ts
+
+      - name: Build private live-job source report
+        id: live-count
         run: |
           set -euo pipefail
-          if [ -z "$(git status --porcelain -- pipeline/reviews/city-pages app/_city-pages)" ]; then
-            echo "No city-page changes to commit" | tee -a "$GITHUB_STEP_SUMMARY"
+          report_date="$(TZ=Europe/London date +%F)"
+          report_file="$(mktemp)"
+          python pipeline/scripts/live_job_source_counter.py \
+            --app-dir app \
+            --reports-dir pipeline/reports-daily \
+            --date "$report_date" --canonical | tee "$report_file"
+          cat "$report_file" >> "$GITHUB_STEP_SUMMARY"
+          echo "report_date=$report_date" >> "$GITHUB_OUTPUT"
+
+      - name: Test daily published job ledger
+        working-directory: pipeline
+        run: |
+          python -m unittest discover -s tests -p 'test_published_job_daily_ledger.py' -v
+
+      - name: Build daily newly-published job ledger
+        id: new-jobs
+        working-directory: pipeline
+        run: |
+          set -euo pipefail
+          report_file="$(mktemp)"
+          python -m scripts.published_job_daily_ledger \
+            --app-dir ../app \
+            --reports-dir reports-daily \
+            --date "${{ steps.live-count.outputs.report_date }}" --canonical | tee "$report_file"
+          cat "$report_file" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit city-page outputs and reconciled reports
+        run: |
+          set -euo pipefail
+          daily_report="pipeline/reports-daily/live-job-source-count-${{ steps.live-count.outputs.report_date }}.csv"
+          history_report="pipeline/reports-daily/live-job-source-history.csv"
+          new_jobs_report="pipeline/reports-daily/newly-published-jobs-${{ steps.live-count.outputs.report_date }}.csv"
+          first_seen_report="pipeline/reports-daily/published-job-first-seen-history.csv"
+          git add -A -- pipeline/reviews/city-pages app/_city-pages
+          git add -- "$daily_report" "$history_report" "$new_jobs_report" "$first_seen_report"
+          staged_files="$(git diff --cached --name-only)"
+          if [ -z "$staged_files" ]; then
+            echo "No city-page or report changes to commit" | tee -a "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
-
-          git add -A -- pipeline/reviews/city-pages app/_city-pages
-          staged_files="$(git diff --cached --name-only)"
           unexpected_files="$({ printf '%s\n' "$staged_files" | awk \
-            '$0 !~ /^pipeline\/reviews\/city-pages\// && $0 !~ /^app\/_city-pages\//'; } || true)"
+            -v daily="$daily_report" -v history="$history_report" \
+            -v newjobs="$new_jobs_report" -v firstseen="$first_seen_report" \
+            '$0 !~ /^pipeline\/reviews\/city-pages\// && $0 !~ /^app\/_city-pages\// &&
+             $0 != daily && $0 != history && $0 != newjobs && $0 != firstseen'; } || true)"
           if [ -n "$unexpected_files" ]; then
             echo "::error::Refusing to commit unexpected city-page paths:"
             printf '%s\n' "$unexpected_files"
