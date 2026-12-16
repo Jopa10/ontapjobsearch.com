@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — East Midlands
 
-review_date: 2026-12-15
-review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: bb457d2fccfc281668d367c49e406f951e1af5f339790a88cd4ed8d6ce85244e
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: East Midlands
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,15 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 0
+- Records: 4
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
 
 ## SELECTED
 
-- None.
+---
+action: 
+SELECTED | East Midlands | Burton-on-Trent, West Midlands, DE13 8SU | £26,847.00 - £27,274.00 Annually (FTE) Actual salary Grade 4 (SCP 6-7) £13,164.73 - £13,374.12 per annum | Administrative Assistant
+employer: Needwood CofE Primary School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: UNREGISTERED
+migration_status: 
+factual_fingerprint: e6b517faf4d3fd51cdbb51bc976f7763477fe6b9fedd9aefab9eb2c7e95f2e3f
+source: Teaching Vacancies
+source_job_id: administrative-assistant-needwood-cofe-primary-school-burton-on-trent-staffordshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-needwood-cofe-primary-school-burton-on-trent-staffordshire
+---
 
 ## POSS — choose SELECT or EXCLUDE
 

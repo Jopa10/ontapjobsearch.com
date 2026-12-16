@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-15
-review_fingerprint: 778fc8587fccd343012368e6d752d4ff536e50ebcb81ef5bec58cacd1ae06904
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: f8aaaeb98a561a0f45e76bf1691c9a39d9fc92e9f584c8b23bc2c639a7606ddf
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
-- Selected: 2
+- Records: 9
+- Selected: 3
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 4
@@ -34,6 +34,21 @@ factual_fingerprint: dca24a49409f178adffe3839a6492a88b162e0fa9d4719a8b186c76ea68
 source: Teaching Vacancies
 source_job_id: attendance-administrator-city-of-norwich-school-an-ormiston-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-city-of-norwich-school-an-ormiston-academy
+---
+
+---
+action: 
+SELECTED | Norfolk | King's Lynn, East of England, PE32 2NS | £20,512.00 - £22,254.00 Annually (Actual) | Exams Officer
+employer: Litcham School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: exams officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 32a939b7ca53c216ea23c5d922bcdddbfba524823a8b42409121b92c515befab
+source: Teaching Vacancies
+source_job_id: exams-officer-litcham-school-king-s-lynn-norfolk
+source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-litcham-school-king-s-lynn-norfolk
 ---
 
 ---

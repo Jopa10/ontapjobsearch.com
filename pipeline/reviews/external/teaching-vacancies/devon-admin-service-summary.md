@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-15
-review_fingerprint: 9afc8730ae1785a06ce302bc0e2576324a19205afa8b6d8bc5dbc33e8478c509
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 91350c67d195dacb29bdaae547fd30f3b921614a4d5984046021f58286cf8993
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 4
-- POSS awaiting decision: 1
+- Records: 17
+- Selected: 5
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 12
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Devon | Plymouth, PL4 8QZ | £23,819.00 - £26,231.00 Annually (Actual) Grade D. | Attendance Administrator
+employer: Learning Academies Trust
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ca75b2a6ad73de222c0da537acfe525c8ed10440b89b1e5c38002f58e3ced127
+source: Teaching Vacancies
+source_job_id: attendance-administrator-learning-academies-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-learning-academies-trust
+---
 
 ---
 action: 
@@ -83,20 +98,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Devon | Plymouth, South West, PL6 5YB | £14,800.00 - £16,299.00 Annually (Actual) WeST Grade D SCP 8-14 | HR Administrator
-employer: Eggbuckland Community College
-closing_date: 2026-12-15T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 5b1aaef2143736ee03e06ae7f8707d5d8596f2ba8d3024ebff9ace53b819f746
-source: Teaching Vacancies
-source_job_id: hr-administrator-6f083dd8-1a45-492b-95e2-74e5d3845b7e
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-6f083dd8-1a45-492b-95e2-74e5d3845b7e
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -106,11 +108,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-6f08
 
 - [[261124A] Marketing & Events Coordinator](https://teaching-vacancies.service.gov.uk/jobs/261124a-marketing-events-coordinator) — Insufficient admin/service evidence.
 - [Administrator for Support Teams](https://teaching-vacancies.service.gov.uk/jobs/administrator-for-support-teams-the-ilfracombe-church-of-england-academy) — No usable numeric salary.
+- [Attendance Support Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-support-officer-holsworthy-community-college-holsworthy-devon) — Insufficient admin/service evidence.
 - [Cover Supervisor](https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-67779956-2535-4646-92e2-ef6bf563a877) — No usable numeric salary.
 - [Events & Lettings Officer (weekends)](https://teaching-vacancies.service.gov.uk/jobs/events-lettings-officer-weekends) — No usable numeric salary.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-ivy-education-trust-teignmouth-not-recorded) — Insufficient admin/service evidence.
 - [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-ivy-education-trust) — Insufficient admin/service evidence.
 - [Marketing and Fundraising Officer](https://teaching-vacancies.service.gov.uk/jobs/marketing-and-fundraising-officer) — Insufficient admin/service evidence.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-morley-meadow-primary-school-plymouth) — Excluded senior/management title.
+- [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-d63ca99f-c067-4a02-b400-60c7083c9ba3) — No usable numeric salary.
 - [Senior HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-advisor-the-ted-wragg-multi-academy-trust) — Excluded senior/management title.
 - [Trainee Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/trainee-management-accountant) — Insufficient admin/service evidence.
 

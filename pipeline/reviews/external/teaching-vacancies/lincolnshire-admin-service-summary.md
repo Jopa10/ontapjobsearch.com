@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-15
-review_fingerprint: 42cbaf0d626d865faaca6e2f00d74e562cca7520bb0610f47143d0e87131759e
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: e6d591d734669aef1044c7766990c625f620824ca9d2e7b4ee298cf3c60158af
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,27 +13,27 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 5
-- POSS awaiting decision: 2
+- Records: 18
+- Selected: 6
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
 ---
 action: 
-SELECTED | Lincolnshire | Boston, East Midlands, PE20 1JS | £26,016.00 - £26,016.00 Annually (FTE) NJC 4: £26,016 - pro rata £13,896.42 per annum | Academy Administrator
-employer: Thomas Middlecott Academy
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Clear admin/service title: administrator
+SELECTED | Lincolnshire | Spalding, East Midlands, PE11 2PN | £21,906.00 - £22,961.00 Annually (Actual) Grade 3, term time only plus 5 inset days (working 39 weeks a year plus holiday allowance equating to 44.474 paid weeks per year) | Administration Assistant
+employer: Springwell Alternative Academy Spalding
+closing_date: 2027-01-03T12:00:00+00:00
+reason: Clear admin/service title: administration assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 2eff567a11c18a3fef6a30434f478c687dbefd7c333c102098a43c8026212d2e
+factual_fingerprint: b9206cea8e95c81422712f9889da1d3ac5cbaf7950c7d547a680fa5bc5b65941
 source: Teaching Vacancies
-source_job_id: academy-administrator-626e151c-54bb-4c21-b73f-2575dcabbe05
-source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-626e151c-54bb-4c21-b73f-2575dcabbe05
+source_job_id: administration-assistant-d4511382-bb55-43ca-bdf6-23c4ca5f1f62
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-d4511382-bb55-43ca-bdf6-23c4ca5f1f62
 ---
 
 ---
@@ -53,14 +53,29 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action: 
-SELECTED | Lincolnshire | Lincoln, East Midlands, LN6 7SX | £20,092.00 - £22,793.00 Annually (Actual) | Inclusion Administrator
+SELECTED | Lincolnshire | Skegness, East Midlands, PE24 5LS | £13,385.00 - £14,746.00 Annually (Actual) G5.12 (£28,153 FTE) to G5.15 (£31,015 FTE) | HR & Finance Administrator
+employer: Chapel St Leonards Primary School
+closing_date: 2027-01-15T23:59:00+00:00
+reason: Clear admin/service title: administrator, finance administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ba318fc6ba5ea322d74d2174e439d8a3542f212dcf69155ee8db3de7188340fc
+source: Teaching Vacancies
+source_job_id: hr-finance-administrator-chapel-st-leonards-primary-school-skegness-lincolnshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-finance-administrator-chapel-st-leonards-primary-school-skegness-lincolnshire
+---
+
+---
+action: 
+SELECTED | Lincolnshire | Lincoln, East Midlands, LN6 7SX | £23,155.00 - £24,281.00 Annually (Actual) | Inclusion Administrator
 employer: St Peter and St Paul, Catholic Voluntary Academy
 closing_date: 2026-12-17T09:00:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 5dce64fbffd337808cbe64aa0f2119d85c8ec38ceb6a9f6cfe127b5abae7b289
+factual_fingerprint: 6d67b4636a8a607875aedd14836043036eb313f703edb054ee68b02ed35d331d
 source: Teaching Vacancies
 source_job_id: inclusion-administrator-st-peter-and-st-paul-catholic-voluntary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-st-peter-and-st-paul-catholic-voluntary-academy
@@ -97,6 +112,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-receptionist-
 ---
 
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Lincolnshire | Louth, LN11 8RS | £25,899.00 - £27,254.00 Annually (FTE) Term Time Only | Governance Professional
+employer: Inspire Connected Communities Trust
+closing_date: 2027-01-29T23:59:00+00:00
+reason: Borderline school administration title: governance professional
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: cd4187115ba9776794180c69b6a15d58447a68270ca1e59463b91e4d070a75f2
+source: Teaching Vacancies
+source_job_id: governance-professional-inspire-connected-communities-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-professional-inspire-connected-communities-trust
+---
 
 ---
 action: 
@@ -141,6 +171,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-e6664367-3eb0-42c0-9724-283bf6ac70a0) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-lincolnshire-gateway-academies-trust) — Insufficient admin/service evidence.
 - [Purchase Ledger Clerk](https://teaching-vacancies.service.gov.uk/jobs/purchase-ledger-clerk-the-priory-federation-of-academies-lincoln-not-recorded) — Insufficient admin/service evidence.
+- [SEND Admin](https://teaching-vacancies.service.gov.uk/jobs/send-admin-sir-robert-pattinson-academy-lincoln-lincolnshire) — No usable numeric salary.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-94639f43-afdf-4d30-814e-ee88e46739ac) — Excluded senior/management title.
 
 ## Safety boundary

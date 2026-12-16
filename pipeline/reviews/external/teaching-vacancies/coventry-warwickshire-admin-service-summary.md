@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-15
-review_fingerprint: 5684bd9d43b660f11e32a89c4edef12e2ccdb1b4cc75caed6e50c64ccc3d4645
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 8cf2c1575bc574ae2fd820ac29d06ff3250f58f4e36687e9f4a68e86ceae93ae
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -70,12 +70,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-sh
 action: 
 SELECTED | West Midlands - Coventry & Warwickshire | Coventry, West Midlands, CV2 2TB | £27,274.30 - £28,153.38 Annually (Actual) | Receptionist & Administrator
 employer: Seva School
-closing_date: 2027-03-05T23:59:00+00:00
+closing_date: 2026-12-31T23:59:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: b90f52979f15dc33864c97dfa75ae5b08bcfede813896797ed1312935a22ebca
+factual_fingerprint: 10fa4e0220c19648db93cfa5396584fdaf528081c2ba38c3a88097d0d86a34b6
 source: Teaching Vacancies
 source_job_id: receptionist-administrator-seva-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-seva-school

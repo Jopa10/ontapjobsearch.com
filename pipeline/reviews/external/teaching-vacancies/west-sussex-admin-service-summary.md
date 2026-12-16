@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Sussex
 
-review_date: 2026-12-15
+review_date: 2026-12-16
 review_fingerprint: 62c6d1a22da99cfa7d280bfaa80cbcaac69ff883fefe0df5804a1906242d4d12
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: West Sussex
 slice_category: admin_service
 slice_status: UNREGISTERED

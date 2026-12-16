@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-12-15
-review_fingerprint: ac5b78a613fe8618f59f1878b7a1f6de665f0f0209c793aaca6e5b694f9f3358
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: b5a3b272bf87a664263df31f52cbf263c4d73a670540e0995773651b323ab348
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 5
-- POSS awaiting decision: 3
+- Records: 19
+- Selected: 6
+- POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -64,6 +64,21 @@ factual_fingerprint: 9da7d9afe30e5322b81df14116259e6dbd15cd083658609a956afdc0fe3
 source: Teaching Vacancies
 source_job_id: administrator-secondary-site-nottingham-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-secondary-site-nottingham-academy
+---
+
+---
+action: 
+SELECTED | Nottinghamshire | Newark, East Midlands, NG23 5LF | £26,427.00 FTE (Actual Salary £11,244) | Office Administrative Assistant
+employer: Flintham Primary School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 2fa4b6ec16657ac6457e425454e79c94f8244535fbf11f4992b001f4b6d188ec
+source: Teaching Vacancies
+source_job_id: office-administrative-assistant-flintham-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrative-assistant-flintham-primary-school
 ---
 
 ---
@@ -130,6 +145,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-the-bra
 
 ---
 action: 
+POSS | Nottinghamshire | Nottingham, East Midlands, NG8 2FT | £25,666.00 - £27,970.00 Annually (FTE) | Finance Administrator
+employer: Fernwood School
+closing_date: 2027-01-18T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b2b7189e5da09c2692ea7e388f1dbfa251e09cecbbfa2bbb02d5d36472e65e6a
+source: Teaching Vacancies
+source_job_id: finance-administrator-fernwood-school-nottingham-nottinghamshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administrator-fernwood-school-nottingham-nottinghamshire
+---
+
+---
+action: 
 POSS | Nottinghamshire | Nottingham, East Midlands, NG10 4WT | £21,567.00 - £22,610.00 Annually (Actual) Grade 2: £21,567 - £22,610 actual salary per annum pro rata (£25,185 - £26,403 FTE) | Receptionist
 employer: Wilsthorpe School
 closing_date: 2027-01-04T09:00:00+00:00
@@ -149,6 +179,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-419f4bcb
 
 ## HARD_PASS
 
+- [Attendance Liaison Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-liaison-officer-the-trinity-catholic-school-a-voluntary-academy) — Insufficient admin/service evidence.
 - [Business Team Leader](https://teaching-vacancies.service.gov.uk/jobs/business-team-leader-horizons-academy) — Excluded senior/management title.
 - [Family Support Worker](https://teaching-vacancies.service.gov.uk/jobs/family-support-worker-the-trinity-catholic-school-a-voluntary-academy) — Insufficient admin/service evidence.
 - [Fundraising Manager](https://teaching-vacancies.service.gov.uk/jobs/fundraising-manager-diverse-academies-trust) — Excluded senior/management title.

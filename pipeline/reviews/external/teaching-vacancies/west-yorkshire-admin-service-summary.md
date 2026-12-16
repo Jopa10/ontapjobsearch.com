@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-15
-review_fingerprint: 9a9c89996d36b6f9c03d268d036810069a477edd748d728f92a49cdd8ba45b70
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 1945f876388bebcad658b722b059d10ad609a67ca7a3dc3192d80b3ae8fb4412
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 42
-- Selected: 16
-- POSS awaiting decision: 8
+- Records: 45
+- Selected: 20
+- POSS awaiting decision: 7
 - Excluded: 0
 - Hard pass: 18
 
@@ -143,6 +143,51 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-2e25a38
 
 ---
 action: 
+SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS19 6LX | £35,570.00 - £37,563.00 Annually (Actual) Full Time, All Year Round | Exams Officer
+employer: Benton Park School
+closing_date: 2027-01-06T08:00:00+00:00
+reason: Clear admin/service title: exams officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: ee6dc9e7f199497b936c861a01d28f58ac46e39585701aa47e31dc1d38e55139
+source: Teaching Vacancies
+source_job_id: exams-officer-benton-park-school-leeds-west-yorkshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-benton-park-school-leeds-west-yorkshire
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Knottingley, Yorkshire and the Humber, WF11 0BZ | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent). The minimum actual pro rata salary per annum for this job starts at £26,362.80 | Exams Officer (8111)
+employer: De Lacy Academy
+closing_date: 2026-12-29T23:59:00+00:00
+reason: Clear admin/service title: exams officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 683b805bf9212e0576c32346b94e212b328c8f4f8a6e6d17c0ed72026ec2c9e5
+source: Teaching Vacancies
+source_job_id: exams-officer-8111
+source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-8111
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Brighouse, Yorkshire and the Humber, HD6 3JT | £27,274.00 - £29,071.00 Annually (FTE) NJC Scale Points 7 – 11: £27,274- £29,071 per annum (FTE). The actual salary will be £18,853 - £20,095 per annum based on working 35 hours, term time only. | Finance Assistant
+employer: Field Lane Primary School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 11a6390e672d66f6b903dcd09a7bf0bce2caebd1a7b0f4f7629db0d59a28327d
+source: Teaching Vacancies
+source_job_id: finance-assistant-field-lane-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-field-lane-primary-school
+---
+
+---
+action: 
 SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD9 6RB | £25,001.00 - £27,515.00 Annually (Actual) Band 7 SCP 11-17 | Office Administrator (with responsibility for Attendance and First Aid)
 employer: Lady Royd Primary School
 closing_date: 2027-01-07T09:00:00+00:00
@@ -199,6 +244,21 @@ factual_fingerprint: 186bf11d1b45c5759ac47b17d1a3ebbc1eb5768f213d98fa2a5e8d2d08c
 source: Teaching Vacancies
 source_job_id: personal-assistant-pa-to-the-principal-leeds-west-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-pa-to-the-principal-leeds-west-academy
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS10 1HW | Salary: C3 SCP 19-22 £33,119 - £34,811 Actual Salary: £28,485 - £29,940 | Personal Assistant (PA) to the Principal
+employer: The Ruth Gorse Academy
+closing_date: 2027-12-15T09:00:00+00:00
+reason: Clear admin/service title: personal assistant, pa to
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 061905fec12644d5adfd51162b8eefd2dc11f46ca2c1fc316cec9cb26f820dd1
+source: Teaching Vacancies
+source_job_id: personal-assistant-pa-to-the-principal-the-ruth-gorse-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-pa-to-the-principal-the-ruth-gorse-academy
 ---
 
 ---
@@ -265,21 +325,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ---
 action: 
-POSS | Yorkshire - West | Brighouse, Yorkshire and the Humber, HD6 3XB | £26,427.00 - £26,847.00 Annually (FTE) NJC points 5-6: £26,427 - £26,847 full time equivalent. The actual salary will be £23,862 - £24,059 based on working 37 hours term time only including training days, plus 10 days. | Administration Assistant
-employer: Rastrick High School
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 89179bde54cd3cf5c99b3d67cab0d326c4596ec3e7f511bced0516cb4ca6b006
-source: Teaching Vacancies
-source_job_id: administration-assistant-e6481ad9-b70d-4030-bb81-7ee2f9297c3e
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-e6481ad9-b70d-4030-bb81-7ee2f9297c3e
----
-
----
-action: 
 POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS10 4HU | £20,839.00 - £21,842.00 Annually (Actual) A3-B1, SCP 3-6 (£25,614 - £26,846 per annum FTE) | Administrative Assistant
 employer: Middleton Primary School
 closing_date: 2027-01-04T09:00:00+00:00
@@ -340,17 +385,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administrator
 
 ---
 action: 
-POSS | Yorkshire - West | Brighouse, Yorkshire and the Humber, HD6 3JT | £27,274.00 - £29,071.00 Annually (FTE) NJC Scale Points 7 – 11: £27,274- £29,071 per annum (FTE). The actual salary will be £18,853 - £20,095 per annum based on working 35 hours, term time only. | Finance Assistant
-employer: Field Lane Primary School
-closing_date: 2027-01-10T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
+POSS | Yorkshire - West | Batley, WF17 0BJ | £14,749.00 Annually (Actual) Grade 7 | Governance Professional (X2 - Job Share)
+employer: Batley Multi Academy Trust
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Borderline school administration title: governance professional
+jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: NEW_REVIEW
-factual_fingerprint: 11a6390e672d66f6b903dcd09a7bf0bce2caebd1a7b0f4f7629db0d59a28327d
+factual_fingerprint: be8452f02411a2fd056f2f32b214d8dcd4df2cceb9d35de92b892cb4e0fe80da
 source: Teaching Vacancies
-source_job_id: finance-assistant-field-lane-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-field-lane-primary-school
+source_job_id: governance-professional-x2-job-share
+source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-professional-x2-job-share
 ---
 
 ---
@@ -389,7 +434,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 
 ## HARD_PASS
 
-- [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-north-rigton-church-of-england-primary-school) — Insufficient admin/service evidence.
 - [Data and Exams Assistant (7698)](https://teaching-vacancies.service.gov.uk/jobs/data-and-exams-assistant-7698-the-elland-academy) — Insufficient admin/service evidence.
 - [Data Compliance Officer (8043)](https://teaching-vacancies.service.gov.uk/jobs/data-compliance-officer-8043) — Insufficient admin/service evidence.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-leeds-city-academy-leeds-west-yorkshire) — No usable numeric salary.
@@ -406,6 +450,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-augustine-s-cofe-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-tong-leadership-academy-bradford-west-yorkshire) — Excluded senior/management title.
 - [SEN Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/sen-administration-assistant-878d1d4a-8e79-470f-bab7-838c1aaf3fe9) — Insufficient admin/service evidence.
+- [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-leodis-academies-trust-wakefield-not-recorded) — Excluded senior/management title.
 - [Work Placement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordinator-34d63b26-f730-44ad-a1b3-58a9db34be76) — Insufficient admin/service evidence.
 
 ## Safety boundary

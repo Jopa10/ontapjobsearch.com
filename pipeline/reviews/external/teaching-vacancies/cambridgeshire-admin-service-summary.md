@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-15
-review_fingerprint: fd257e5ea115d2fba49431ff83dfddfebe1bd2b30fe7f2a2c6e65c2810b65d35
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: cb15b3eed47dc77f9e014df704096b3cf27b289ec89a813f6eba5fa3ef931d01
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 1
+- Records: 12
+- Selected: 2
 - POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 7
@@ -34,6 +34,21 @@ factual_fingerprint: 3180b6835690bdd873559c659e163613c29a9104e7b00cdf9bb6fe126ab
 source: Teaching Vacancies
 source_job_id: admin-assistant-trips-visits-hampton-gardens-secondary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-trips-visits-hampton-gardens-secondary-school
+---
+
+---
+action: 
+SELECTED | Cambridgeshire | Ely, East of England, CB6 2WL | £8,706.00 Annually (Actual) Meridian Trust Support Staff Pay Scale (Grade 3) | Administrative Assistant
+employer: Lantern Community Primary School
+closing_date: 2027-01-06T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 762196367270814a6b202d5570a219cd5cf1e2896f7d1f274dbd99d0ebd286b1
+source: Teaching Vacancies
+source_job_id: administrative-assistant-80921842-5121-4957-9517-26934c10442d
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-80921842-5121-4957-9517-26934c10442d
 ---
 
 ## POSS — choose SELECT or EXCLUDE

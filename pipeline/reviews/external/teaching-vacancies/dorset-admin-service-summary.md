@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-15
-review_fingerprint: 5209be50dd2587f6490a707d32854a26814e536a5ee5f7a2aad356c77af90808
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 56741dedb247c29fa8accb5cbbb31d27f09d38c62c9a42644e2af96908679383
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 4
+- Records: 8
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 5
@@ -34,21 +34,6 @@ factual_fingerprint: 865db5d43dd6dc2a030f5ff27b02155ace628cced3627019a3c77d52958
 source: Teaching Vacancies
 source_job_id: 261201b-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/261201b-administrator
----
-
----
-action: 
-SELECTED | Dorset | Weymouth, South West, DT4 0LQ | £23,404.00 - £24,157.00 Annually (Actual) DSAT3 SCP6-8 (£26,847.00 to £27,710.00 FTE) | Administrator
-employer: Beechcroft St Paul's CofE Primary School
-closing_date: 2026-12-15T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 08ef6467af515a8b1fec8c9da58345ebd78f4a7bbc123d178f99504f3e114789
-source: Teaching Vacancies
-source_job_id: administrator-b69b745f-9a21-44bd-80ff-964b46621143
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-b69b745f-9a21-44bd-80ff-964b46621143
 ---
 
 ---

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-15
-review_fingerprint: 33caa08e5386dfb83c7964db171eb2ee73803623538db8861825dfec46239c09
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 7c13cab07cc1e962bfcdf36969fd13e42f460a5e98643790135cb570cc3d46bf
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 21
-- Selected: 4
+- Records: 25
+- Selected: 5
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 14
+- Hard pass: 17
 
 ## SELECTED
 
@@ -81,6 +81,21 @@ source_job_id: receptionist-admin-assistant-31009fe4-5772-4936-8c25-09cdbe707c09
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-31009fe4-5772-4936-8c25-09cdbe707c09
 ---
 
+---
+action: 
+SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S2 1SN | £25,896.00 - £25,896.00 Annually (FTE) £25,896.00 FTE gross per annum – if 52w or £24,063.36 gross per annum if 42w Contract: Full-Time, 52 or 42 Weeks Per Year - Part-time Working will be considered for the right candidate (but no less than 0.8 FTE, 30 hours per week) | Receptionist & Administrator
+employer: Sheffield Park Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: add184e53f693f4f8c19d95de8912fdf9de01fffc5059d3a3d3286f3a7ee3bba
+source: Teaching Vacancies
+source_job_id: receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -136,15 +151,18 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa
 
 - [029 - Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/029-administration-manager) — Excluded senior/management title.
 - [Business Support Services Manager](https://teaching-vacancies.service.gov.uk/jobs/business-support-services-manager-eckington-school) — Excluded senior/management title.
-- [Curriculum Manager - ESOL](https://teaching-vacancies.service.gov.uk/jobs/curriculum-manager-esol) — Excluded senior/management title.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-astrea-academy-dearne) — Excluded senior/management title.
 - [Exams Team Leader](https://teaching-vacancies.service.gov.uk/jobs/exams-team-leader-d0de6644-ca57-4dbf-a5fb-bb70df913bc0) — Excluded senior/management title.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-place-partnership-a-multi-academy-trust-rotherham-not-recorded) — Insufficient admin/service evidence.
 - [Finance Manager (Fixed Term Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-fixed-term-maternity-cover-astrea-academy-trust-sheffield-not-recorded) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-mercia-learning-trust) — No usable numeric salary.
+- [Human Resources (HR) Business Partner](https://teaching-vacancies.service.gov.uk/jobs/human-resources-hr-business-partner) — Salary over £50k.
 - [Multi-Site Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/multi-site-operations-manager) — Excluded senior/management title.
 - [Personal Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-bradfield-secondary-school-sheffield-south-yorkshire) — No usable numeric salary.
+- [Pupil Premium Extracurricular Visits Coordinator](https://teaching-vacancies.service.gov.uk/jobs/pupil-premium-extracurricular-visits-coordinator-10875bd0-8b05-4810-8076-69124cf16f42) — No usable numeric salary.
 - [Safeguarding and Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-welfare-officer-newman-school-rotherham-south-yorkshire) — Insufficient admin/service evidence.
+- [School Business Manager at Wath Central Primary School](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-at-wath-central-primary-school) — Excluded senior/management title.
+- [School Office Manager](https://teaching-vacancies.service.gov.uk/jobs/school-office-manager-walkley-primary-school) — Excluded senior/management title.
 - [Senior Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-payroll-officer-mercia-learning-trust) — Excluded senior/management title.
 - [Sports Centre and Lettings Supervisor](https://teaching-vacancies.service.gov.uk/jobs/sports-centre-and-lettings-supervisor-forge-valley-school-sixth-form-sheffield-south-yorkshire) — No usable numeric salary.
 - [Trust Data Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-data-manager-brighter-futures-learning-partnership-trust) — Excluded senior/management title.

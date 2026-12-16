@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-15
-review_fingerprint: 30f00c4c8132449e17fa748f02df63c7b392ac1278688e8a591351f131d2f2f6
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: f918c6add3d18814cd78582fea1dd2755feb1c5ee382a4c210de32a5ac2ccace
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,43 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 4
+- Records: 7
+- Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 4
 
 ## SELECTED
-
----
-action: 
-SELECTED | Suffolk | Lowestoft, East of England, NR32 4AH | £25,339.97 - £26,598.65 Annually (Actual) | Administration Assistant - Attendance
-employer: Ormiston Denes Academy
-closing_date: 2026-12-15T09:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 9b516a966bc3779342355aabf55abd7f5fa27034596a3eba12bba6b8cd6dd39e
-source: Teaching Vacancies
-source_job_id: administration-assistant-attendance-ormiston-denes-academy-lowestoft-suffolk
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-attendance-ormiston-denes-academy-lowestoft-suffolk
----
-
----
-action: 
-SELECTED | Suffolk | Ipswich, East of England, IP1 6SG | £26,677.00 Annually (Actual) | Examinations Officer
-employer: Ormiston Endeavour Academy
-closing_date: 2026-12-15T23:59:00+00:00
-reason: Clear admin/service title: examinations officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e1a010d170c7842112c75fcf22984978161fc79b7527ce7614813b7ea2511d3e
-source: Teaching Vacancies
-source_job_id: examinations-officer-dca5b21d-7b1f-4d7e-8523-3add04ee1d6f
-source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-dca5b21d-7b1f-4d7e-8523-3add04ee1d6f
----
 
 ---
 action: 

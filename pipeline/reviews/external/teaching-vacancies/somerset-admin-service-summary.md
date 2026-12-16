@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Somerset
 
-review_date: 2026-12-15
-review_fingerprint: 0e8ba92a16166d774781509fcc75671c606f6051d4a8417cae3e4cb8653712a8
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: d1e18175edc387deee1c9e38c745fe659661bcdcbfb4ddd08a92e93991877639
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
+- Records: 7
 - Selected: 2
-- POSS awaiting decision: 0
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 4
 
@@ -53,7 +53,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-admin-assistant-
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Somerset | Radstock, South West, BA3 3NQ | £20,017 - £20,996 | Trust Estates Administration Assistant
+employer: Writhlington School
+closing_date: 2027-01-03T23:59:59+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 343fb1d6e0f495570cb60de38d63cf5c029b049c899599d7d11a12da8004e741
+source: Teaching Vacancies
+source_job_id: trust-estates-administration-assistant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-estates-administration-assistant
+---
 
 ## EXCLUDED BY REVIEW
 

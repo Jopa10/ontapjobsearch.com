@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-12-15
+review_date: 2026-12-16
 review_fingerprint: df63f65612666a158a980c0fd8f62dc01c4a542a0d5689f9d776cea48e7a713e
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 11
 - Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 6
 
 ## SELECTED
 
@@ -105,6 +105,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/assistant-governance-
 ## HARD_PASS
 
 - [Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/administration-manager-king-charles-church-of-england-primary-school) — Excluded senior/management title.
+- [Cover lead](https://teaching-vacancies.service.gov.uk/jobs/cover-lead-88be7642-b453-41ab-8314-63e75f41b432) — Excluded senior/management title.
 - [Finance and Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-assistant-richard-lander-school) — No usable numeric salary.
 - [Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/minibus-driver-104babdb-863b-4900-8121-25129beb540f) — No usable numeric salary.
 - [People Lead](https://teaching-vacancies.service.gov.uk/jobs/people-lead-009c253c-4233-40ec-9be3-f0aee0de2eee) — Excluded senior/management title.

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Leicestershire
 
-review_date: 2026-12-15
-review_fingerprint: c9580159420399c21e1c2a3d458bb5b49a625cae5bb3f7f04e3690dc97dce437
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: e9e0eec8c982e23befa8e8f7a4bd6987d4de85d4e1ba193501a32a1d75f5b778
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Leicestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 3
+- Records: 8
+- Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
 
@@ -53,6 +53,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action: 
+SELECTED | Leicestershire | Leicester, East Midlands, LE9 6PT | Grade 7 point 11 currently £27,717.00 | Careers Co-ordinator & Administrator
+employer: Thomas Estley Community College
+closing_date: 2027-01-13T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 054e2f88ce6301037014f9adf1ffd86a6aac2ec2d899d10e80e2dec20492f223
+source: Teaching Vacancies
+source_job_id: careers-co-ordinator-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/careers-co-ordinator-administrator
+---
+
+---
+action: 
 SELECTED | Leicestershire | Market Harborough, East Midlands, LE16 9QH | £15,042.00 Annually (Actual) Grade 5 | SEN Learning Support Assistant and SEN Admin Assistant
 employer: Market Harborough Church of England Academy
 closing_date: 2027-01-11T09:00:00+00:00
@@ -76,6 +91,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-learning-support-
 
 ## HARD_PASS
 
+- [Payroll & Pensions Officer - Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/payroll-pensions-officer-maternity-cover) — Insufficient admin/service evidence.
 - [Receptionist Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrative-assistant-avanti-fields-school) — No usable numeric salary.
 - [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-29caa445-7add-4363-912f-9757c1195469) — Excluded senior/management title.
 - [Wraparound Care Club Manager (EXS031BC)](https://teaching-vacancies.service.gov.uk/jobs/wraparound-care-club-manager-exs031bc) — Excluded senior/management title.

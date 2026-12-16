@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-15
-review_fingerprint: bafa85ac39a7aa01fc001a7115f7b8c8ee005dced26ae837a5287795b8595358
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 21e617d7057fb8c218170c2e12bffe6be640e499601f165bd51e5a0ea38073a5
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 24
-- Selected: 10
-- POSS awaiting decision: 6
+- Records: 27
+- Selected: 11
+- POSS awaiting decision: 8
 - Excluded: 0
 - Hard pass: 8
 
@@ -128,17 +128,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-queen
 
 ---
 action: 
-SELECTED | West Midlands - Birmingham & Solihull | Birmingham, B4 7QD | £28,607.00 - £31,014.00 Annually (FTE) Full Time (37.5 hours per week) will be considered for the right candidate. | Operations Administrator
-employer: Boa Trust
-closing_date: 2027-01-08T12:00:00+00:00
-reason: Clear admin/service title: administrator
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, B9 5QA | Salary Grade 3 Term time + Two weeks (summer term) SCP 9-22 Salary £28,153 - £34,811 Pro rata Approx. actual £25,954 | HR and Finance Admin Assistant.
+employer: The Waverley Education Foundation Ltd
+closing_date: 2027-01-08T10:00:00+00:00
+reason: Clear admin/service title: admin assistant
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 8f000fc7be3f64d1cb6fae3f8d0b60966dfd6d198ea037b4234f8a5290a9ea1f
+factual_fingerprint: fdcf8539a84235beedb6dee0e9b694377b4a51bc7e19a84acfaa6029823d4cf4
 source: Teaching Vacancies
-source_job_id: operations-administrator-boa-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-administrator-boa-trust
+source_job_id: hr-and-finance-admin-assistant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-and-finance-admin-assistant
 ---
 
 ---
@@ -154,6 +154,21 @@ factual_fingerprint: be874bfaeaddb7ad6eeddb5efb36eaa9a3734835e17807a405672e29ef5
 source: Teaching Vacancies
 source_job_id: school-administrative-assistant-kings-norton-girls-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrative-assistant-kings-norton-girls-school
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B8 3QF | £21,775.00 - £23,933.00 Annually (Actual) | School Administrator (Romanian Speaking)
+employer: Highfield Junior and Infant School
+closing_date: 2027-01-05T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7839d5b90115b8846251003ebf7dbe2f6b271e13bf2640434e7daaccc0ce1e84
+source: Teaching Vacancies
+source_job_id: school-administrator-romanian-speaking
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-romanian-speaking
 ---
 
 ---
@@ -175,6 +190,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ---
 action: 
+POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B23 6QL | £25,614.00 - £27,709.00 Annually (FTE) | Office Administrator
+employer: Abbey Catholic Primary School
+closing_date: 2027-01-06T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: acb7b24a03527b6a17026da42276306448432fc6996c9ef5ff73c25139ab2522
+source: Teaching Vacancies
+source_job_id: office-administrator-abbey-catholic-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-abbey-catholic-primary-school
+---
+
+---
+action: 
 POSS | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B91 3NZ | £25,614.00 - £26,427.00 Annually (FTE) | Office Administrator
 employer: St Augustine's Catholic Primary School
 closing_date: 2027-01-05T12:00:00+00:00
@@ -186,6 +216,21 @@ factual_fingerprint: ad842329ec8848b7053b3f447fbae8476cda6fdbf678343cdc6a42de9a7
 source: Teaching Vacancies
 source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
+---
+
+---
+action: 
+POSS | West Midlands - Birmingham & Solihull | Birmingham, B4 7QD | £28,607.00 - £31,014.00 Annually (FTE) Full Time (37.5 hours per week) will be considered for the right candidate. | Operations Administrator
+employer: Boa Trust
+closing_date: 2027-01-08T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 8f000fc7be3f64d1cb6fae3f8d0b60966dfd6d198ea037b4234f8a5290a9ea1f
+source: Teaching Vacancies
+source_job_id: operations-administrator-boa-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-administrator-boa-trust
 ---
 
 ---

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Merseyside - Liverpool
 
-review_date: 2026-12-15
-review_fingerprint: a23647416bfa84213e080d9b00224a330194b8849ee85fe0e859c4bb81877c41
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 59c82eba7ca5ec7e31bbb42b3022d6b462a086a72fd50be65e75339566ebef43
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Merseyside - Liverpool
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 2
+- Records: 6
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 0
+- Hard pass: 2
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Merseyside - Liverpool | Liverpool, North West, L25 5JF | £25,583.00 Annually (FTE) | Admin Assistant
+employer: Bishop Martin Church of England Primary School, Woolton
+closing_date: 2026-12-18T12:00:00+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 35e63bcc3a80a4b821a461dcabba946bf01c7cd4b592b859713906b00659bed7
+source: Teaching Vacancies
+source_job_id: admin-assistant-bishop-martin-church-of-england-primary-school-woolton
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bishop-martin-church-of-england-primary-school-woolton
+---
 
 ---
 action: 
@@ -74,7 +89,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-services-assi
 
 ## HARD_PASS
 
-- None.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-bishop-martin-church-of-england-primary-school-woolton-liverpool-merseyside) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-the-beacon-church-of-england-primary-school) — Excluded senior/management title.
 
 ## Safety boundary
 

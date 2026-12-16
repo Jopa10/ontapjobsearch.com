@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Gloucestershire
 
-review_date: 2026-12-15
-review_fingerprint: 6656dfe3c08fc47ea3a6c9c23518bcadc6ab5d4342e236e69bdf72407dfd2cfe
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 8943fba3a47477bbefc72cf061b33431f8aea60b1f19663681084d08e9d650bb
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Gloucestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 1
+- Records: 8
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 6
 
 ## SELECTED
 
@@ -36,6 +36,21 @@ source_job_id: data-exams-officer-sgs-forest-high-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/data-exams-officer-sgs-forest-high-school
 ---
 
+---
+action: 
+SELECTED | Gloucestershire | Stroud, South West, GL5 4AH | FTE Salary: Up to £25,572.00 | MIS Data Administrator
+employer: South Gloucestershire and Stroud College
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Clear admin/service title: administrator, data administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 65e5dfb2a5a7b8fe75458d4317eda54ab22cb89b6584ed24bedc7548446b7770
+source: Teaching Vacancies
+source_job_id: mis-data-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/mis-data-administrator
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 - None.
@@ -46,9 +61,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/data-exams-officer-sg
 
 ## HARD_PASS
 
+- [B000b People (HR) Advisor](https://teaching-vacancies.service.gov.uk/jobs/b000b-people-hr-advisor) — Insufficient admin/service evidence.
 - [Customer Experience Officer (Reception)](https://teaching-vacancies.service.gov.uk/jobs/customer-experience-officer-reception) — Insufficient admin/service evidence.
 - [Finance Officer - Accounting Technician](https://teaching-vacancies.service.gov.uk/jobs/finance-officer-accounting-technician-corinium-education-trust) — Out-of-scope occupation: technician.
 - [HR Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-apprentice-the-athelstan-trust) — Insufficient admin/service evidence.
+- [Power BI and Report Writer](https://teaching-vacancies.service.gov.uk/jobs/power-bi-and-report-writer) — Insufficient admin/service evidence.
+- [Systems Developer](https://teaching-vacancies.service.gov.uk/jobs/systems-developer-south-gloucestershire-and-stroud-college) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

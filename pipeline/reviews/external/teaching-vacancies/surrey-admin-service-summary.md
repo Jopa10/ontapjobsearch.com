@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-15
-review_fingerprint: 1d663ae3c6abecc65df31549031629150423f7f7849551adb19f35058e3ded9b
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 3d0a8f19b869c1192e3841aaab517cce59258c6d24ce9bdd2b87228dd2473109
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 8
+- Records: 18
+- Selected: 9
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 6
 
 ## SELECTED
 
@@ -113,6 +113,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/people-administrator-
 
 ---
 action: 
+SELECTED | Surrey | Epsom, South East, KT17 3DS | £26,803 to £27,934 | Quality Administrator
+employer: North East Surrey College of Technology
+closing_date: 2027-01-01T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 56e29974088402133a32efec139502a70118be82e7d856e2fb60e5229bc43ca0
+source: Teaching Vacancies
+source_job_id: quality-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/quality-administrator
+---
+
+---
+action: 
 SELECTED | Surrey | Guildford, South East, GU5 0HX | £24,644.00 Annually (FTE) GST pay scale B: £16,395 Pro rata | Receptionist/Office Administrator
 employer: Bramley CofE Infant School and Nursery
 closing_date: 2026-12-23T23:59:00+00:00
@@ -197,6 +212,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-adminstrator-sun
 - [Annual Review Lead](https://teaching-vacancies.service.gov.uk/jobs/annual-review-lead-limpsfield-grange-school) — Excluded senior/management title.
 - [Head of People (Human Resources)](https://teaching-vacancies.service.gov.uk/jobs/head-of-people-human-resources) — Excluded senior/management title.
 - [HR Project Lead](https://teaching-vacancies.service.gov.uk/jobs/hr-project-lead-inclusive-education-trust) — Excluded senior/management title.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-connaught-junior-school-bagshot-surrey) — Excluded senior/management title.
 - [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-south-farnham-educational-trust) — Excluded senior/management title.
 - [Sports Facilities and Lettings Assistant (Weekends)](https://teaching-vacancies.service.gov.uk/jobs/sports-facilities-and-lettings-assistant-weekends) — Insufficient admin/service evidence.
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-15
-review_fingerprint: 3fcd1a0d585884854f72e5f69a4d9082a4c32073543ffbbc28ce6ea599676559
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: ab481d77f768c23708c604e8a59e7c2527fd1db46244d2b87b9619e91d32c5e5
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 70
+- Records: 73
 - Selected: 15
 - POSS awaiting decision: 11
 - Excluded: 0
-- Hard pass: 44
+- Hard pass: 47
 
 ## SELECTED
 
@@ -49,6 +49,21 @@ factual_fingerprint: 1e65d365c83815c765ea66bb3896999f2e0207e5a0776b2cb985d33a0b8
 source: Teaching Vacancies
 source_job_id: admin-assistant-receptionist-london-south-east-academies-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-receptionist-london-south-east-academies-trust
+---
+
+---
+action: 
+SELECTED | London | London, London, SE18 1HE | £29,562.00 Annually (FTE) Pro rota for Term Time Only is £25,770 | Administrative Assistant
+employer: Bannockburn Primary School
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: bd8f8c8083c44eac4ceed404826bbac12368ddaca6d3423009d30be62d68e6c3
+source: Teaching Vacancies
+source_job_id: administrative-assistant-bannockburn-primary-school-london
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-bannockburn-primary-school-london
 ---
 
 ---
@@ -154,21 +169,6 @@ factual_fingerprint: 469551a69c6089f7c9fb925aed8d088fe6cb14cb0a52dfdfd6e22da9b7d
 source: Teaching Vacancies
 source_job_id: music-department-administrator-the-cardinal-vaughan-memorial-rc-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/music-department-administrator-the-cardinal-vaughan-memorial-rc-school
----
-
----
-action: 
-SELECTED | London | Harrow, HA3 8SZ | £23,267.44 Annually (Actual) | Pegasus HR Administrator (Term time + 1 week )
-employer: The Pegasus Partnership Trust
-closing_date: 2026-12-15T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: aac35e3f9b9ed09a6ca93366a83fff658253afe6b31d59871e7257ffae4fbb9e
-source: Teaching Vacancies
-source_job_id: pegasus-hr-administrator-term-time-1-week
-source_url: https://teaching-vacancies.service.gov.uk/jobs/pegasus-hr-administrator-term-time-1-week
 ---
 
 ---
@@ -287,25 +287,10 @@ reason: Administrative duties evidenced in description
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 000af9b9d8e811ea2bc6bc85bb929c48c042eb100d9f45fb774c20f15a310d08
+factual_fingerprint: c1d97492f278c5d200494498ca43c153d7d2c319cfb32f4f909916a6b7a5ba2b
 source: Teaching Vacancies
-source_job_id: administration-officer-23accfd5-6454-44d6-9b5e-ca24c3245ed9
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-officer-23accfd5-6454-44d6-9b5e-ca24c3245ed9
----
-
----
-action: 
-POSS | London | London, London, SE18 1HE | £29,562.00 Annually (FTE) Pro rota for Term Time Only is £25,770 | Administrative Assistant
-employer: Bannockburn Primary School
-closing_date: 2027-01-04T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: bd8f8c8083c44eac4ceed404826bbac12368ddaca6d3423009d30be62d68e6c3
-source: Teaching Vacancies
-source_job_id: administrative-assistant-bannockburn-primary-school-london
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-bannockburn-primary-school-london
+source_job_id: administration-officer-9a036e50-f3dd-4ece-a25f-6a2dc9d41428
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-officer-9a036e50-f3dd-4ece-a25f-6a2dc9d41428
 ---
 
 ---
@@ -400,6 +385,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ---
 action: 
+POSS | London | Bromley, London, BR2 9EH | £28,897.90 - £29,640.00 Annually (Actual) NJC Scale 3 Points 5 - 7 | Sixth Form Attendance & Administration Assistant
+employer: Orion Ravensbourne
+closing_date: 2026-12-31T12:00:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 3952299945c94d463feda53d2a1f8fc18825477ae5f2c53c786d84892bfed2b0
+source: Teaching Vacancies
+source_job_id: sixth-form-attendance-administration-assistant-orion-ravensbourne
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-attendance-administration-assistant-orion-ravensbourne
+---
+
+---
+action: 
 POSS | London | London, SE14 5SF | £34,029.00 - £40,153.00 Annually (FTE) | Trust Finance Officer
 employer: Haberdashers' Aske's Federation Trust
 closing_date: 2026-12-31T23:59:00+00:00
@@ -419,17 +419,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 
 ## HARD_PASS
 
+- [0.6 Tutor Coordinator – Acting and Theatre](https://teaching-vacancies.service.gov.uk/jobs/0-6-tutor-coordinator-acting-and-theatre) — No usable numeric salary.
 - [Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-st-gregory-s-catholic-science-college) — No usable numeric salary.
 - [Apprenticeships Recruitment Officer](https://teaching-vacancies.service.gov.uk/jobs/apprenticeships-recruitment-officer) — Insufficient admin/service evidence.
+- [Building and Facilities Manager](https://teaching-vacancies.service.gov.uk/jobs/building-and-facilities-manager-galleywall-primary-city-of-london-academy) — Excluded senior/management title.
 - [Clerk to the Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-governors-chessington-school) — Insufficient admin/service evidence.
 - [Communications and Events Assistant](https://teaching-vacancies.service.gov.uk/jobs/communications-and-events-assistant) — Insufficient admin/service evidence.
 - [Communications Development Officer](https://teaching-vacancies.service.gov.uk/jobs/communications-development-officer-saint-john-southworth-catholic-academy-trust) — Insufficient admin/service evidence.
-- [Data and Compliance Coordinator](https://teaching-vacancies.service.gov.uk/jobs/data-and-compliance-coordinator) — Insufficient admin/service evidence.
+- [Data and Compliance Coordinator](https://teaching-vacancies.service.gov.uk/jobs/data-and-compliance-coordinator-dysart-school-surbiton-surrey) — Insufficient admin/service evidence.
 - [Deputy Data Manager](https://teaching-vacancies.service.gov.uk/jobs/deputy-data-manager) — Excluded senior/management title.
-- [Employee Relations Caseworker](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-caseworker) — Salary over £50k.
+- [EA to the CEO & Senior Directors](https://teaching-vacancies.service.gov.uk/jobs/ea-to-the-ceo-senior-directors) — Excluded senior/management title.
 - [Employee Relations Specialist (x2)](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-specialist-x2) — Salary over £50k.
 - [Employer Engagement Advisor](https://teaching-vacancies.service.gov.uk/jobs/employer-engagement-advisor-capel-manor-college) — Insufficient admin/service evidence.
 - [Examinations and Student Support Officer](https://teaching-vacancies.service.gov.uk/jobs/examinations-and-student-support-officer) — Insufficient admin/service evidence.
+- [Exams and Data Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-and-data-officer-oasis-academy-silvertown) — No usable numeric salary.
 - [Exams Assistant](https://teaching-vacancies.service.gov.uk/jobs/exams-assistant-carshalton-high-school-for-girls) — Insufficient admin/service evidence.
 - [Finance & HR Support Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-support-officer) — No usable numeric salary.
 - [Finance Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-rutlish-school) — No usable numeric salary.
@@ -441,16 +444,16 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-ernest-bevin-academy-london) — Excluded senior/management title.
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-phoenix-school) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
-- [Learner Services Advisor](https://teaching-vacancies.service.gov.uk/jobs/learner-services-advisor) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-pimlico-academy) — Excluded senior/management title.
+- [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
 - [Part-time HR Officer](https://teaching-vacancies.service.gov.uk/jobs/part-time-hr-officer-hampstead-school) — Insufficient admin/service evidence.
 - [People Manager](https://teaching-vacancies.service.gov.uk/jobs/people-manager-oasis-community-learning) — Excluded senior/management title.
 - [Project Manager](https://teaching-vacancies.service.gov.uk/jobs/project-manager-capel-manor-college) — Excluded senior/management title.
 - [Receptionist](https://teaching-vacancies.service.gov.uk/jobs/receptionist-harris-federation) — Confirmed JobG8 duplicate.
-- [Safer Recruitment Compliance Manager](https://teaching-vacancies.service.gov.uk/jobs/safer-recruitment-compliance-manager) — Excluded senior/management title.
+- [Safer Recruitment Compliance Manager](https://teaching-vacancies.service.gov.uk/jobs/safer-recruitment-compliance-manager) — Confirmed JobG8 duplicate.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-arts-and-media-school-islington) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-regina-coeli-catholic-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-sherwood-school) — Excluded senior/management title.

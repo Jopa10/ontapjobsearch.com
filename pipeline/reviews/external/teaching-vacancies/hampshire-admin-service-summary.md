@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-15
-review_fingerprint: d01208e762250045d1524ae01a76c84acdd5da7a88fc118cfc31c8df4034b98f
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 5b5650adb8085a301f4ccc4ae675f48011dd56a50fe1a82be341d9f9c6da74ed
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,27 +14,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 12
-- Selected: 5
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
-
----
-action: 
-SELECTED | Hampshire | Farnborough, South East, GU14 8HW | £18,860.07 Annually (Actual) 24644.00 FTE | Administrative Assistant
-employer: Farnborough Grange Nursery & Infant Community School
-closing_date: 2026-12-18T23:59:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 658d32068aa975ae282cfae054b7a57d0b8344f54c73c309618602b8eb4e60ee
-source: Teaching Vacancies
-source_job_id: administrative-assistant-farnborough-grange-nursery-infant-community-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-farnborough-grange-nursery-infant-community-school
----
 
 ---
 action: 
@@ -119,6 +104,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordo
 
 ## HARD_PASS
 
+- [Administration Manager & Personal Assistant (PA) to the Headteacher](https://teaching-vacancies.service.gov.uk/jobs/administration-manager-personal-assistant-pa-to-the-headteacher) — Excluded senior/management title.
 - [Assistant Examination Officer](https://teaching-vacancies.service.gov.uk/jobs/assistant-examination-officer-brighton-hill-community-school) — Insufficient admin/service evidence.
 - [Director of Human Resources (HR)](https://teaching-vacancies.service.gov.uk/jobs/director-of-human-resources-hr) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-city-of-portsmouth-college) — Insufficient admin/service evidence.

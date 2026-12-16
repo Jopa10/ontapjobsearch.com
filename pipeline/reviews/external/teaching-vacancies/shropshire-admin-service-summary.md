@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Shropshire
 
-review_date: 2026-12-15
+review_date: 2026-12-16
 review_fingerprint: 369d309222259aa3d87e263188814dfcc554bd3f59982b9c57e01bc308d7dd49
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Shropshire
 slice_category: admin_service
 slice_status: LIVE

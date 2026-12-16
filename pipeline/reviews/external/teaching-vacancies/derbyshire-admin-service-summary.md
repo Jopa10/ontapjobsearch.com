@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-12-15
-review_fingerprint: 932d5ee89e5b6644160eb12f7ac22cb9bd4f0d1baf4ed3a7e539a186539e62ce
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 77c41b92b802515af48e9be15dbea693409391c7c60c5bf88001f06530e7bd30
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
+- Records: 12
 - Selected: 4
-- POSS awaiting decision: 1
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -85,6 +85,36 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-receptionist-
 
 ---
 action: 
+POSS | Derbyshire | Derby, East Midlands, DE23 2FS | £23,121.00 - £24,234.00 Annually (Actual) NJC3 - NJC6 | Inclusion Administration Assistant
+employer: Derby Moor Spencer Academy
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5232f9433b80897e0a1a3935a15d507ed2e0320f0c415285e74122c2f6662d51
+source: Teaching Vacancies
+source_job_id: inclusion-administration-assistant-derby-moor-spencer-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administration-assistant-derby-moor-spencer-academy
+---
+
+---
+action: 
+POSS | Derbyshire | Bakewell, East Midlands, DE45 1JA | £26,016.00 - £26,427.00 Annually (FTE) Actual Salary £19,656 to £19,967 per annum | Inclusion Assistant (re-advertisement)
+employer: Lady Manners School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 16352c30b93fedf7e5b694dc70d6fd08c020448a1f68b27cf30ee399af7c600d
+source: Teaching Vacancies
+source_job_id: inclusion-assistant-re-advertisement
+source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-re-advertisement
+---
+
+---
+action: 
 POSS | Derbyshire | Belper, East Midlands, DE56 0DA | £11,558.00 - £11,740.00 Annually (Actual) Salary includes payment for holiday and bank holiday entitalment . Salary is paid in 12 equal monthly instalments throughout the year, | Reprographics and Design Officer
 employer: Belper School and Sixth Form Centre
 closing_date: 2027-01-06T09:00:00+00:00
@@ -105,6 +135,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reprographics-and-des
 ## HARD_PASS
 
 - [Admin and Finance Assistant](https://teaching-vacancies.service.gov.uk/jobs/admin-and-finance-assistant-whitecross-nursery-school) — No usable numeric salary.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-e0e16cb6-ba92-4e37-b6de-864782e45712) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-ashwood-spencer-academy-derby-derbyshire) — Excluded senior/management title.
 - [School Business Assistant (Finance)](https://teaching-vacancies.service.gov.uk/jobs/school-business-assistant-finance-lady-manners-school-bakewell-derbyshire) — Insufficient admin/service evidence.
 - [SEND Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/send-administration-assistant-f1213147-895b-4699-89d4-41c14e57be51) — Insufficient admin/service evidence.

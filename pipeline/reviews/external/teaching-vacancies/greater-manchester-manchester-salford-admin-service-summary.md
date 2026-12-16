@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-15
+review_date: 2026-12-16
 review_fingerprint: 6cfaed6bb807202b8f4640b37a59d7b5666551d74055c73e5701d9e040b7ae98
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
+- Records: 12
 - Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 6
 
 ## SELECTED
 
@@ -124,6 +124,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-adminis
 - [Headteacher's PA](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-saint-paul-s-catholic-high-school) — Out-of-scope occupation: teacher, headteacher.
 - [Level 2 Academy Admin](https://teaching-vacancies.service.gov.uk/jobs/level-2-academy-admin) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-the-orchards) — Excluded senior/management title.
+- [Project Coordinator: Early Years Stronger Practice Hub](https://teaching-vacancies.service.gov.uk/jobs/project-coordinator-early-years-stronger-practice-hub-bright-futures-educational-trust) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

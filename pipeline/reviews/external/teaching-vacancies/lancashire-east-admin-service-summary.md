@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - East
 
-review_date: 2026-12-15
-review_fingerprint: 170e82d96226f11e67f0c04fb7cc1ae484f3325f0175f7ab1fd655516c9ade95
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 437bd0a63e47ccaf4710597f450ecd05a5f5531b18ca5936ca08ffb5466412c0
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Lancashire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 4
+- Records: 6
+- Selected: 5
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 1
@@ -34,6 +34,21 @@ factual_fingerprint: ab27c9f86db0621f4716fae3585685f966c990e2adcd7770b4487955f88
 source: Teaching Vacancies
 source_job_id: administration-assistant-attendance-and-general-office
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-attendance-and-general-office
+---
+
+---
+action: 
+SELECTED | Lancashire - East | Burnley, North West, BB12 0AN | Up to £28,771 | Administrator (Central Services)
+employer: Burnley College
+closing_date: 2027-01-18T17:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 8115df7107e6c71e5cb8f159b5a6fdd3f2143b13cfbd7ea44ba602f17e27ccad
+source: Teaching Vacancies
+source_job_id: administrator-central-services
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-central-services
 ---
 
 ---

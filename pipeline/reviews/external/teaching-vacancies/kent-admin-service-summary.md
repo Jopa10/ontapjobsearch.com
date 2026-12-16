@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-12-15
-review_fingerprint: 1fc4a0a87ab3f00de68d6dc85a9199ae67e863bad70142c0f0b7f28053494440
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: c06258d5a2080c8f7d4354fb917267b4137b6de2b6bd3e41d2f77384d108c892
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 4
+- Records: 10
+- Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
@@ -38,6 +38,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-vu
 
 ---
 action: 
+SELECTED | Kent | Canterbury, South East, CT1 1SU | BCAT 6 £26,082 - £27,125 (FTE £27,904 - £29,020) | Attendance Officer and Cover Officer
+employer: Barton Manor School
+closing_date: 2027-01-07T09:00:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 313320c692ba9edfd7e4a7cc5cf202aa977ce331958959b3d418aea82254f134
+source: Teaching Vacancies
+source_job_id: attendance-officer-and-cover-officer-barton-manor-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-and-cover-officer-barton-manor-school
+---
+
+---
+action: 
 SELECTED | Kent | Ashford, South East, TN24 0QJ | £32,140.00 Annually (Actual) KSF - £32,140 | Finance Officer
 employer: The Norton Knatchbull School
 closing_date: 2027-01-03T09:00:00+00:00
@@ -49,6 +64,21 @@ factual_fingerprint: eac220331aaa36bdfac7e8098b4c7115f6bf9aa0dc769f0cf9ec2d40482
 source: Teaching Vacancies
 source_job_id: finance-officer-the-norton-knatchbull-school-ashford-kent
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-the-norton-knatchbull-school-ashford-kent
+---
+
+---
+action: 
+SELECTED | Kent | Rochester, South East, ME2 4QN | £26,016.00 - £29,071.00 Annually (FTE) Actual Salary Between £11,464 - £12,811 | Nursery Admissions & Admin Assistant
+employer: Hilltop Primary School
+closing_date: 2027-01-01T09:00:00+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5e1ba45af8517dd3cfab6beee51944662d63760102923c6c705133e347062d07
+source: Teaching Vacancies
+source_job_id: nursery-admissions-admin-assistant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/nursery-admissions-admin-assistant
 ---
 
 ---
@@ -106,6 +136,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 - [Agency/Bank Staff Coordinator](https://teaching-vacancies.service.gov.uk/jobs/agency-bank-staff-coordinator) — Insufficient admin/service evidence.
 - [People Officer- Employee Relations & Compliance](https://teaching-vacancies.service.gov.uk/jobs/people-officer-employee-relations-compliance-0a60239e-db73-4c6a-948a-4d68dc1dc110) — Insufficient admin/service evidence.
+- [Senior Attendance and Admissions Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-attendance-and-admissions-officer) — Excluded senior/management title.
 
 ## Safety boundary
 

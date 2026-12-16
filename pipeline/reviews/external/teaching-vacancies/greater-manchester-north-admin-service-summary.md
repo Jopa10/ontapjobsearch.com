@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - North
 
-review_date: 2026-12-15
-review_fingerprint: b1dbff68f9054938a3c632b0001f503d7e9f121976607b35f385cf96cedf08c0
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: e8b4f246cfe4d079a8cd034ad683fdb55b55c8f3d830b03485908404eba3c4c5
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Greater Manchester - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,43 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 2
+- Records: 8
+- Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 4
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Greater Manchester - North | Oldham, North West, OL2 6SJ | £15,016 | Administration Assistant
+employer: Fir Bank Primary School
+closing_date: 2027-01-22T12:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 2a1e9874cbee0e2053420f8cde053a2cb0291d22a51f093b7447093d23f20a1d
+source: Teaching Vacancies
+source_job_id: administration-assistant-fir-bank-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-fir-bank-primary-school
+---
+
+---
+action: 
+SELECTED | Greater Manchester - North | Rochdale, North West, OL16 4XA | £22,419.00 - £23,196.00 Annually (Actual) | Administrator
+employer: Kingsway Park High School
+closing_date: 2026-12-18T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 82d8f7295f74e8d671143e2bce926588d8d1e2a0fa11aa9348a28c09cce7c6c1
+source: Teaching Vacancies
+source_job_id: administrator-kingsway-park-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-kingsway-park-high-school
+---
 
 ---
 action: 

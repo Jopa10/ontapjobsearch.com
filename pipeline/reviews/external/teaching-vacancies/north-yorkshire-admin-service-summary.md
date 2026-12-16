@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - North
 
-review_date: 2026-12-15
-review_fingerprint: 52049dbfef8fa9fa2285260dd50e1e3a530747d4a7de3bee4965a69d1f815038
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 38eef53552c734d78d5b15af3df89358548d1af0fba1bfca66e504d6b145c2cc
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Yorkshire - North
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 8
-- Selected: 3
+- Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
 
@@ -66,6 +66,21 @@ source_job_id: receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3
 ---
 
+---
+action: 
+SELECTED | Yorkshire - North | Tadcaster, Yorkshire and the Humber, LS24 9NB | £8,805.00 - £9,234.00 Annually (Actual) Grade E (Point 6-9) | Safeguarding/Vulnerable Learner Administrator.
+employer: Tadcaster Grammar School
+closing_date: 2027-01-07T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f286719fa6d7c3604fb0b7c509f8e79f19e3f6d544809221859909f492cd56f3
+source: Teaching Vacancies
+source_job_id: safeguarding-vulnerable-learner-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-vulnerable-learner-administrator
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 - None.
@@ -77,7 +92,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 ## HARD_PASS
 
 - [Business Support](https://teaching-vacancies.service.gov.uk/jobs/business-support-springwater-academy) — Insufficient admin/service evidence.
-- [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-all-saints-church-of-england-school) — Insufficient admin/service evidence.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-73a5f63c-7ed6-4ba0-b757-bba84afb460e) — Excluded senior/management title.
 - [Trust Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-finance-manager-pathfinder-multi-academy-trust-york-not-recorded) — Excluded senior/management title.
 - [Trust Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/trust-payroll-officer-pathfinder-multi-academy-trust) — Insufficient admin/service evidence.

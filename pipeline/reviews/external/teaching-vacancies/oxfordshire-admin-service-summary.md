@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-15
-review_fingerprint: 7e661735c9879456028b5ba997db70552f046b30384bddda6da979c693d2fc73
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: c4c0eee05be0cdaef63aa7e4bcb636fb1d8e7f058e6123f122da35b1030849ee
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 6
-- POSS awaiting decision: 0
+- Records: 13
+- Selected: 5
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 6
 
@@ -96,24 +96,37 @@ source_job_id: safeguarding-administrator-maternity-cover
 source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-administrator-maternity-cover
 ---
 
+## POSS — choose SELECT or EXCLUDE
+
 ---
 action: 
-SELECTED | Oxfordshire | Thame, South East, OX9 2AQ | £22,261.00 Annually (Actual) Actual salary based on 37 hours per week, term-time only. The full-time equivalent salary is £26,429 - £27,275. | School Office Receptionist & Administrative Assistant
-employer: Lord Williams's School
-closing_date: 2026-12-15T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
+POSS | Oxfordshire | Oxford, South East, OX33 1QH | £4,946.00 - £5,359.00 Annually (Actual) Grade 6 Pro rata £4946 - £5359 (Full time equivalent £27710 - £30025) | Access Arrangements Coordinator
+employer: Wheatley Park School
+closing_date: 2027-01-06T09:00:00+00:00
+reason: Administrative duties evidenced in description
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 53543b0a732ebe0d9562c70159cfd228735254427dc492b222635175995a6f3d
+factual_fingerprint: 79c417ce70bff09fb73416e30218352d7d2d6a1e23020f5cc8f548381ee0e9f2
 source: Teaching Vacancies
-source_job_id: school-office-receptionist-administrative-assistant-lord-williams-s-school-thame-oxfordshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-receptionist-administrative-assistant-lord-williams-s-school-thame-oxfordshire
+source_job_id: access-arrangements-coordinator-wheatley-park-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/access-arrangements-coordinator-wheatley-park-school
 ---
 
-## POSS — choose SELECT or EXCLUDE
-
-- None.
+---
+action: 
+POSS | Oxfordshire | Wantage, South East, OX12 0GR | £26,016.00 - £26,427.00 Annually (FTE) £15076- £15,315 | Receptionist
+employer: St Johns CofE Academy
+closing_date: 2027-01-08T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 72d652dd3dd0c83a3f0b519d8f0ed0cb3b575e5a2d990a17d7fc4d721f2ceb9e
+source: Teaching Vacancies
+source_job_id: receptionist-st-johns-cofe-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-johns-cofe-academy
+---
 
 ## EXCLUDED BY REVIEW
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-12-15
+review_date: 2026-12-16
 review_fingerprint: a13cb520a5d8858795db38eae7960c999c805baed67024992ed8fab0bb75aa1d
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 12
 - Selected: 3
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 6
 
 ## SELECTED
 
@@ -119,7 +119,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-ket
 
 ## HARD_PASS
 
+- [Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-hall-meadow-primary-school-kettering-northamptonshire) — No usable numeric salary.
 - [Casual Mini Bus Driver](https://teaching-vacancies.service.gov.uk/jobs/casual-mini-bus-driver-kingswood-secondary-academy-corby-northamptonshire) — No usable numeric salary.
+- [Chief Finance and Operating Officer (CFOO)](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-and-operating-officer-cfoo) — Excluded senior/management title.
 - [Governance Professional/Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/governance-professional-clerk-to-governors-bishop-stopford-school) — No usable numeric salary.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-rowan-gate-primary-school-four-sites-wellingborough-northamptonshire) — Insufficient admin/service evidence.
 - [Student Support Officer](https://teaching-vacancies.service.gov.uk/jobs/student-support-officer-169e0ff0-c729-482c-ae85-4058a250676e) — Insufficient admin/service evidence.

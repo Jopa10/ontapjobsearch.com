@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-15
+review_date: 2026-12-16
 review_fingerprint: 5bc2ed8b91ddbc300a75e6ad1cac116125844a249bdd2045eb7279addcaf114f
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
+- Records: 15
 - Selected: 3
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 10
 
 ## SELECTED
 
@@ -105,11 +105,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-offic
 ## HARD_PASS
 
 - [Business Assistant](https://teaching-vacancies.service.gov.uk/jobs/business-assistant-stanton-school-milton-keynes-buckinghamshire) — No usable numeric salary.
+- [Curriculum Administrator Apprentice](https://teaching-vacancies.service.gov.uk/jobs/curriculum-administrator-apprentice-buckinghamshire-college-group-aylesbury-buckinghamshire) — No usable numeric salary.
 - [Data Analyst](https://teaching-vacancies.service.gov.uk/jobs/data-analyst-creative-education-trust) — No usable numeric salary.
 - [Director of HR](https://teaching-vacancies.service.gov.uk/jobs/director-of-hr-cressex-community-school) — Excluded senior/management title.
 - [Director of HR](https://teaching-vacancies.service.gov.uk/jobs/director-of-hr-wycombe-high-school) — Excluded senior/management title.
 - [Examination Manager](https://teaching-vacancies.service.gov.uk/jobs/examination-manager-holmer-green-senior-school-high-wycombe-buckinghamshire) — Excluded senior/management title.
 - [Personal Assistant to the Executive Headteacher](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-the-executive-headteacher) — No usable numeric salary.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-elizabeth-woodville-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-hanslope-primary-school) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-stocklake-park-community-school) — Excluded senior/management title.
 

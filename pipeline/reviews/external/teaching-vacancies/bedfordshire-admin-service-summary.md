@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-15
-review_fingerprint: 4048c068ec810b54f3438e80fe982f222124a04af44b4910bf4384c56f8d3d32
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 0c67f9bf26bff5ad1360e6fc99417ee510081fae831570f60ad9dffd6e824d11
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 2
+- Records: 12
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 8
@@ -34,6 +34,21 @@ factual_fingerprint: c3f0d46502c1dc0ee04471c98e9ce79f51149ea653d183d7040ea0ea6f3
 source: Teaching Vacancies
 source_job_id: hr-administrator-46cbca95-93ab-420f-8d77-b57820e617da
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-46cbca95-93ab-420f-8d77-b57820e617da
+---
+
+---
+action: 
+SELECTED | Bedfordshire | Luton, East of England, LU1 1LZ | £22,063.00 - £22,412.00 Annually (Actual) NJC Level 2 Point 4-5 | Receptionist and Admin Assistant
+employer: Dallow Primary School
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9c27d8d2396f9bf8ea9f61f65fe9f91a16c68e444c024a7f1fcf8ce030f7d64d
+source: Teaching Vacancies
+source_job_id: receptionist-and-admin-assistant-702c717a-c78d-4af7-9169-cb9d2fb4265b
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-admin-assistant-702c717a-c78d-4af7-9169-cb9d2fb4265b
 ---
 
 ---

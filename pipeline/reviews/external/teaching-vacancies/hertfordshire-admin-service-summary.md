@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-12-15
+review_date: 2026-12-16
 review_fingerprint: a731273045071478872b8c82c834e32cdddd8d4ce6bfa3963fdcb5b2a6a7d9f5
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -91,9 +91,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-reprog
 
 - [Attendance Administrator](https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-barnwell-school-stevenage-hertfordshire) — No usable numeric salary.
 - [Finance and Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-and-operations-manager-saint-joan-of-arc-catholic-school) — Excluded senior/management title.
-- [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-679d091b-6408-471f-9d5c-33bae5bf3974) — No usable numeric salary.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-b7fde43d-c4a1-46ad-9550-4d309b038219) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-lodge-farm-primary-school-stevenage-hertfordshire) — Excluded senior/management title.
+- [Sixth Form Manager](https://teaching-vacancies.service.gov.uk/jobs/sixth-form-manager-roundwood-park-school) — Excluded senior/management title.
 
 ## Safety boundary
 

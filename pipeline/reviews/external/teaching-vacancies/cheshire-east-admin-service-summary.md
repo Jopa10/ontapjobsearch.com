@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - East
 
-review_date: 2026-12-15
-review_fingerprint: 8cb3e37464b82f516f5e033f621039ec27433c29e4cbb41271958a27e71ab39a
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: 8dd39d7ed770e60fde5706108760ce3843a0d87a260eb5528dec0a9a61f07666
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: Cheshire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 3
+- Records: 7
+- Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
@@ -34,6 +34,21 @@ factual_fingerprint: acb8d851439cec83fa35e0906aead300677b835a9055778b861eab69380
 source: Teaching Vacancies
 source_job_id: admin-assistant-adelaide-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-adelaide-school
+---
+
+---
+action: 
+SELECTED | Cheshire - East | Congleton, North West, CW12 1NT | £19,080.71 - £20,337.88 Annually (Actual) Support | SCP7 - SCP11 | Pastoral Administrator and Bridge Supervisor
+employer: Eaton Bank Academy
+closing_date: 2027-01-04T08:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 98fe4ef61f4363c26f4c9d5acaa5b4f45d00be69ed003f0fc7ce4d74160c272c
+source: Teaching Vacancies
+source_job_id: pastoral-administrator-and-bridge-supervisor
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-administrator-and-bridge-supervisor
 ---
 
 ---

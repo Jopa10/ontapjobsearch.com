@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-15
-review_fingerprint: 0142f4dac207289ed595f16a39ec582bee74e6629349d992a8dd2d222244379c
-routing_manifest_sha256: e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8
+review_date: 2026-12-16
+review_fingerprint: dd8f50e12910836dc192ce38daa209b6090707d4720fab8c9a109b4b6f831a53
+routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -25,12 +25,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 action: 
 SELECTED | West Midlands - Black Country | Walsall, West Midlands, WS3 1RQ | £27,273.98 - £29,069.92 Annually (FTE) Actually salary - £20569.38 - £21923.84 | Academy Administrator
 employer: Edgar Stammers Primary Academy
-closing_date: 2026-12-24T23:59:00+00:00
+closing_date: 2027-01-08T23:59:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: f1432e009abc5d8cb79fa76aef8c5e8eb1373e425de95f62925f67633a6d834b
+factual_fingerprint: acacd1948b921714c32252750a7295b375ae20add6f2a0948196e6b8a73fcf7d
 source: Teaching Vacancies
 source_job_id: academy-administrator-edgar-stammers-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-edgar-stammers-primary-academy
