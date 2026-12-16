@@ -1,6 +1,6 @@
 # Support-worker manual review
 
-feed_date: 2026-12-15
+feed_date: 2026-12-16
 
 Edit only the `action:` line in each block:
 
@@ -81,12 +81,6 @@ job_id: 23643_225881537
 
 ---
 action:
-POSS - YORKSHIRE - WEST | Yorkshire - West | Wakefield | £100 - £110 per daily | Behaviour Support Worker
-job_id: 23643_225895903
----
-
----
-action:
 POSS - YORKSHIRE - WEST | Yorkshire - West | Wakefield | £95 - £120 per daily | Behaviour Support Worker
 job_id: 23643_225897656
 ---
@@ -95,18 +89,6 @@ job_id: 23643_225897656
 action:
 POSS - YORKSHIRE - WEST | Yorkshire - West | Halifax | £95 - £120 per daily | Behaviour Support Worker
 job_id: 23643_225871655
----
-
----
-action:
-POSS - YORKSHIRE - WEST | Yorkshire - West | Halifax | £100 - £110 per daily | Behaviour Support Worker
-job_id: 23643_225923158
----
-
----
-action:
-POSS - YORKSHIRE - WEST | Yorkshire - West | Batley | £100 - £110 per daily | Behaviour Support Worker
-job_id: 23643_225895869
 ---
 
 ## SOUTH YORKSHIRE — SELECTED
@@ -215,12 +197,6 @@ job_id: 23643_225853590
 
 ---
 action:
-SELECTED | North East - Tyneside, Wearside & Northumberland | Washington | £12.71 - £13.6 per hour | Support Worker
-job_id: 23643_225844159
----
-
----
-action:
 SELECTED | North East - Tyneside, Wearside & Northumberland | Newcastle Upon Tyne | £12 - £14 per hour | Support Worker (Valid PMVA Required)
 job_id: 23643_225888841
 ---
@@ -233,20 +209,8 @@ job_id: 23643_225892826
 
 ---
 action:
-SELECTED | North East - Tyneside, Wearside & Northumberland | Bedlington | £13.45 per hour | Night Care Assistant
-job_id: 23643_225892830
----
-
----
-action:
 SELECTED | North East - Tyneside, Wearside & Northumberland | Newcastle Upon Tyne | £13.45 per hour | Female Enabling Support Worker
 job_id: 23643_225893261
----
-
----
-action:
-SELECTED | North East - Tyneside, Wearside & Northumberland | Bedlington | £15.07 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225895448
 ---
 
 ---
@@ -269,8 +233,20 @@ job_id: 2583453
 
 ---
 action:
-SELECTED | North East - Tyneside, Wearside & Northumberland | Tyne And Wear | £12.75 - £14.25 per hour (partial mileage paid) | British Sign Language Support Worker - Brain Injury Rehabilitation
-job_id: 23643_224666062
+SELECTED | North East - Tyneside, Wearside & Northumberland | Washington | £12.71 - £13.6 per hour | Support Worker
+job_id: 23643_225844159
+---
+
+---
+action:
+SELECTED | North East - Tyneside, Wearside & Northumberland | Bedlington | £15.07 per hour | Care Assistant - Bank - Care Home
+job_id: 23643_225895448
+---
+
+---
+action:
+SELECTED | North East - Tyneside, Wearside & Northumberland | Bedlington | £13.45 per hour | Night Care Assistant
+job_id: 23643_225892830
 ---
 
 ## NORTH EAST - COUNTY DURHAM & DARLINGTON/HARTLEPOOL — SELECTED
@@ -340,12 +316,6 @@ job_id: 23643_225919064
 ---
 
 ## SUSSEX — SELECTED
-
----
-action:
-SELECTED | Sussex | Sussex | £12.21 - £13.5 per hour | Support Worker
-job_id: 23643_225844147
----
 
 ---
 action:
@@ -469,12 +439,6 @@ job_id: 23643_225893103
 
 ---
 action:
-SELECTED | Sussex | Southwick | £14.8 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225897855
----
-
----
-action:
 SELECTED | Sussex | Lancing | £13.68 - £28.22 per hour | Adult Support Worker
 job_id: 23643_225899215
 ---
@@ -577,8 +541,32 @@ job_id: 23643_225932946
 
 ---
 action:
-SELECTED | Sussex | Bognor Regis | £25999 per year | Night Recovery Support Worker
-job_id: 108424483
+SELECTED | Sussex | Peacehaven | £16.5 per hour (Benefits + holiday pay) | Female Support Worker
+job_id: 108419904
+---
+
+---
+action:
+SELECTED | Sussex | Sussex | £12.21 - £13.5 per hour | Support Worker
+job_id: 23643_225844147
+---
+
+---
+action:
+SELECTED | Sussex | Southwick | £14.8 per hour | Care Assistant - Bank - Care Home
+job_id: 23643_225897855
+---
+
+---
+action:
+SELECTED | Sussex | Sussex | £17 per hour | Healthcare Assistant - Cannulation Skills
+job_id: 23643_225938815
+---
+
+---
+action:
+SELECTED | Sussex | Sussex | £14.5 per hour | Night Care Assistant
+job_id: 23643_225938103
 ---
 
 ## SUSSEX — POSSIBLES
@@ -719,24 +707,6 @@ job_id: 23643_225850050
 
 ---
 action:
-SELECTED | Hampshire | Alton | £13.31 - £24.61 per hour | Healthcare Assistant
-job_id: 23643_225842652
----
-
----
-action:
-SELECTED | Hampshire | Hampshire | £15.35 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225889368
----
-
----
-action:
-SELECTED | Hampshire | Hampshire | £13.79 per hour | Night Care Assistant
-job_id: 23643_225889369
----
-
----
-action:
 SELECTED | Hampshire | Basingstoke | £13.5 - £22 per hour | Care Assistant
 job_id: 23643_225896963
 ---
@@ -761,12 +731,6 @@ job_id: 23643_225896902
 
 ---
 action:
-SELECTED | Hampshire | Hampshire | £13.99 per hour | Care Assistant - Care Home
-job_id: 23643_225904319
----
-
----
-action:
 SELECTED | Hampshire | Basingstoke | £17 per hour | Care Worker
 job_id: 23643_225904266
 ---
@@ -775,18 +739,6 @@ job_id: 23643_225904266
 action:
 SELECTED | Hampshire | Southampton | £26,986 per annum | Emergency Bed Support Worker
 job_id: 2583364
----
-
----
-action:
-SELECTED | Hampshire | Basingstoke | £14.8 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225913985
----
-
----
-action:
-SELECTED | Hampshire | Hedge End | £13.81 per hour | Part Time Care Assistant
-job_id: 23643_225913983
 ---
 
 ---
@@ -839,14 +791,50 @@ job_id: 108454840
 
 ---
 action:
-SELECTED | Hampshire | Portsmouth | £14 per hour | Care Assistant
-job_id: 23643_225838028
+SELECTED | Hampshire | Waterlooville | £13 - £13.2 per hour | Healthcare Assistant
+job_id: 23643_225933738
 ---
 
 ---
 action:
-SELECTED | Hampshire | Waterlooville | £13 - £13.2 per hour | Healthcare Assistant
-job_id: 23643_225933738
+SELECTED | Hampshire | Alton | £13.31 - £24.61 per hour | Healthcare Assistant
+job_id: 23643_225842652
+---
+
+---
+action:
+SELECTED | Hampshire | Fareham | £26000 - £28000 per year | Post 16 Support worker
+job_id: 23643_225938565
+---
+
+---
+action:
+SELECTED | Hampshire | Hampshire | £13.79 per hour | Night Care Assistant
+job_id: 23643_225889369
+---
+
+---
+action:
+SELECTED | Hampshire | Hampshire | £15.35 per hour | Care Assistant - Bank - Care Home
+job_id: 23643_225889368
+---
+
+---
+action:
+SELECTED | Hampshire | Basingstoke | £14.8 per hour | Care Assistant - Bank - Care Home
+job_id: 23643_225913985
+---
+
+---
+action:
+SELECTED | Hampshire | Hampshire | £13.99 per hour | Care Assistant - Care Home
+job_id: 23643_225904319
+---
+
+---
+action:
+SELECTED | Hampshire | Hedge End | £13.81 per hour | Part Time Care Assistant
+job_id: 23643_225913983
 ---
 
 ## HAMPSHIRE — POSSIBLES
@@ -917,12 +905,6 @@ job_id: 23643_225750315
 action:
 SELECTED | Berkshire | Berkshire | £14 per hour | Support Worker
 job_id: 23643_225628787
----
-
----
-action:
-SELECTED | Berkshire | Newbury | £12.71 - £13.82 per hour | Support Worker
-job_id: 23643_225844143
 ---
 
 ---
@@ -1005,6 +987,12 @@ job_id: 23643_225928687
 
 ---
 action:
+SELECTED | Berkshire | Newbury | £12.71 - £13.82 per hour | Support Worker
+job_id: 23643_225844143
+---
+
+---
+action:
 SELECTED | Berkshire | Wokingham | £14.8 per hour | Care Assistant - Bank - Care Home
 job_id: 23643_225935263
 ---
@@ -1045,6 +1033,12 @@ job_id: 23643_225856884
 action:
 POSS - BERKSHIRE | Berkshire | Windsor | £90 - £100 per daily | Learning Support Assistant
 job_id: 23643_225907896
+---
+
+---
+action:
+POSS - BERKSHIRE | Berkshire | Berkshire | £17.5 per hour | Learning Support Assistant
+job_id: 23643_225936495
 ---
 
 ## DORSET — SELECTED
@@ -1147,12 +1141,6 @@ job_id: 23643_225911264
 
 ---
 action:
-SELECTED | Dorset | Dorset | £14.7 per hour | Care Assistant - Care Home
-job_id: 23643_225917010
----
-
----
-action:
 SELECTED | Dorset | Ferndown | £13.81 per hour | Care Assistant - Care Home
 job_id: 23643_225922423
 ---
@@ -1179,6 +1167,30 @@ job_id: 108356418
 action:
 SELECTED | Dorset | Dorset | £14.7 per hour | Night Care Assistant
 job_id: 23643_225840106
+---
+
+---
+action:
+SELECTED | Dorset | Poole | £27800 per year | Night Support Worker
+job_id: 23643_225935907
+---
+
+---
+action:
+SELECTED | Dorset | Poole | £27800 per year | Offender Support Worker
+job_id: 23643_225935936
+---
+
+---
+action:
+SELECTED | Dorset | Dorchester | £12.79 - £14.5 per hour | Residential Childcare Support Worker
+job_id: 108408513
+---
+
+---
+action:
+SELECTED | Dorset | Dorset | £14.7 per hour | Care Assistant - Care Home
+job_id: 23643_225917010
 ---
 
 ## DORSET — POSSIBLES
@@ -1208,12 +1220,6 @@ job_id: 23643_225754044
 ---
 
 ## ESSEX — SELECTED
-
----
-action:
-SELECTED | Essex | Maldon | £28000 - £32000 per year | Community Support Worker
-job_id: 23643_225846662
----
 
 ---
 action:
@@ -1329,6 +1335,24 @@ SELECTED | Essex | Clacton-on-sea | £12.85 - £17.5 per hour | Youth Support Wo
 job_id: 23643_225934260
 ---
 
+---
+action:
+SELECTED | Essex | Tiptree | £28392 - £33025 per year | Children'S Residential Support Worker
+job_id: 23643_224867152
+---
+
+---
+action:
+SELECTED | Essex | Essex | £28392 - £33025 per year | Children's Residential Support Worker
+job_id: 23643_225769389
+---
+
+---
+action:
+SELECTED | Essex | Maldon | £28000 - £32000 per year | Community Support Worker
+job_id: 23643_225846662
+---
+
 ## ESSEX — POSSIBLES
 
 ---
@@ -1375,12 +1399,6 @@ job_id: 23643_225853971
 
 ---
 action:
-POSS - ESSEX | Essex | Canvey Island | £90 - £110 per daily | Learning Support Assistant
-job_id: 23643_225840770
----
-
----
-action:
 POSS - ESSEX | Essex | Epping | £100 - £120 per daily | Learning Support Assistant
 job_id: 23643_225934082
 ---
@@ -1409,12 +1427,6 @@ job_id: 23643_225886001
 action:
 SELECTED | Greater Manchester - Manchester & Salford | Salford | £14.24 - £17 per hour | Night Support Worker
 job_id: 23643_225854660
----
-
----
-action:
-SELECTED | Greater Manchester - Manchester & Salford | Manchester | £14 - £17.5 per hour (Weekly Pay) | Healthcare Assistant
-job_id: 23643_225751015
 ---
 
 ---
@@ -1463,6 +1475,12 @@ job_id: 23643_225917974
 action:
 SELECTED | Greater Manchester - Manchester & Salford | Salford | £112 - £113 per daily | Support Worker
 job_id: 23643_225923292
+---
+
+---
+action:
+SELECTED | Greater Manchester - Manchester & Salford | Manchester | £14 - £17.5 per hour (Weekly Pay) | Healthcare Assistant
+job_id: 23643_225751015
 ---
 
 ## GREATER MANCHESTER - MANCHESTER & SALFORD — POSSIBLES
@@ -1555,12 +1573,6 @@ job_id: 23643_225664483
 
 ---
 action:
-SELECTED | Kent | Kent | £12.71 - £13 per hour (Incentive (Based on Performance)) | Healthcare Assistant Support Worker
-job_id: 23643_225844251
----
-
----
-action:
 SELECTED | Kent | Chatham | £12.71 - £14.25 per hour | Waking Night Residential Support Worker - Clifton House
 job_id: 23643_225893046
 ---
@@ -1569,12 +1581,6 @@ job_id: 23643_225893046
 action:
 SELECTED | Kent | Maidstone | £12.7 - £12.8 per hour | Carer Support Worker
 job_id: 23643_225898501
----
-
----
-action:
-SELECTED | Kent | Kent | £15.35 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225897859
 ---
 
 ---
@@ -1621,12 +1627,6 @@ job_id: 108359815
 
 ---
 action:
-SELECTED | Kent | Northfleet | £20982 per year (Leave, benefits, discount) | Support Worker
-job_id: 23643_225838346
----
-
----
-action:
 SELECTED | Kent | Kent | £12.71 - £17.16 per hour (Negotiable) | Support Worker
 job_id: 23643_225933343
 ---
@@ -1637,12 +1637,36 @@ SELECTED | Kent | Canterbury | £12.71 - £17.16 per hour (Negotiable) | Support
 job_id: 23643_225933334
 ---
 
+---
+action:
+SELECTED | Kent | Canterbury | £26000 - £28000 per year | Post 16 Support worker
+job_id: 23643_225938593
+---
+
+---
+action:
+SELECTED | Kent | Kent | £12.71 - £13 per hour (Incentive (Based on Performance)) | Healthcare Assistant Support Worker
+job_id: 23643_225844251
+---
+
+---
+action:
+SELECTED | Kent | Sevenoaks | £14.61 per hour | Care Assistant - Care Home
+job_id: 23643_225939140
+---
+
+---
+action:
+SELECTED | Kent | Kent | £15.35 per hour | Care Assistant - Bank - Care Home
+job_id: 23643_225897859
+---
+
 ## KENT — POSSIBLES
 
 ---
 action:
-POSS - KENT | Kent | Kent | £18 - £20 per hour | Children's Support Worker
-job_id: 23643_225844545
+POSS - KENT | Kent | Northfleet | £13.85 per hour (+ Benefits) | Housing Support Worker
+job_id: 23643_225864529
 ---
 
 ---
@@ -1665,8 +1689,8 @@ job_id: 23643_225924616
 
 ---
 action:
-POSS - KENT | Kent | Northfleet | £13.85 per hour (+ Benefits) | Housing Support Worker
-job_id: 23643_225864529
+POSS - KENT | Kent | Kent | £18 - £20 per hour | Children's Support Worker
+job_id: 23643_225844545
 ---
 
 ---
@@ -1913,72 +1937,6 @@ job_id: 23643_225613200
 
 ---
 action:
-SELECTED | London | Twickenham | £14 - £18 per hour | Domiciliary Care Assistant
-job_id: 23643_219770629
----
-
----
-action:
-SELECTED | London | London | £27000 - £28000 per year | Children's Residential Support Worker
-job_id: 23643_225844140
----
-
----
-action:
-SELECTED | London | Greenford | £13.5 per hour (£50 sleep in supplement) | Children's Residential Support Worker
-job_id: 23643_225844155
----
-
----
-action:
-SELECTED | London | City | £13.9 per hour | Care Assistant - Fessey House
-job_id: 23643_225844855
----
-
----
-action:
-SELECTED | London | City | £14.5 per hour | Healthcare Assistant
-job_id: 23643_225845597
----
-
----
-action:
-SELECTED | London | London | £97 - £125 per daily | Behaviour Support Assistant
-job_id: 23643_225844655
----
-
----
-action:
-SELECTED | London | City | £13.92 per hour | Care Assistant - OK4U
-job_id: 23643_225843809
----
-
----
-action:
-SELECTED | London | City | £12.71 - £15 per hour | Support Worker
-job_id: 23643_225842727
----
-
----
-action:
-SELECTED | London | City | £12.71 - £15 per hour | Support Worker
-job_id: 23643_225842753
----
-
----
-action:
-SELECTED | London | London | £88.8 - £103 per daily | Behaviour Support Assistant
-job_id: 23643_225842400
----
-
----
-action:
-SELECTED | London | Harrow | £95 - £105 per daily | Behaviour Support Assistant
-job_id: 23643_225842418
----
-
----
-action:
 SELECTED | London | London | £12.71 - £13 per hour (Incentive (Based on Performance)) | Healthcare Assistant Support Worker
 job_id: 23643_225888070
 ---
@@ -1987,12 +1945,6 @@ job_id: 23643_225888070
 action:
 SELECTED | London | Hammersmith And Fulham | £13.5 - £15 per hour | Domiciliary Care Assistant
 job_id: 23643_225890770
----
-
----
-action:
-SELECTED | London | Harrow | £14 per hour | Enabling Support Worker
-job_id: 23643_225892722
 ---
 
 ---
@@ -2077,12 +2029,6 @@ job_id: 23643_225680522
 action:
 SELECTED | London | London | £114 - £129 per daily | Learning Support Worker - Urgent requirement
 job_id: 23643_225903044
----
-
----
-action:
-SELECTED | London | Bexley | £12.75 - £13 per hour (WEEKLY PAY) | Support Worker
-job_id: 23643_225802333
 ---
 
 ---
@@ -2285,12 +2231,6 @@ job_id: 23643_225930311
 
 ---
 action:
-SELECTED | London | London | £31,993.56 per annum | Specialist Support Worker -GMH Southwark
-job_id: 2622870
----
-
----
-action:
 SELECTED | London | London | £12.75 - £15 per hour | Support Worker
 job_id: 23643_225931116
 ---
@@ -2315,38 +2255,8 @@ job_id: 23643_225478438
 
 ---
 action:
-SELECTED | London | Borehamwood | £14 - £16 per hour | Care Assistant / Support Partner
-job_id: 23643_225838622
----
-
----
-action:
-SELECTED | London | City | £12.85 - £18.4 per hour | Support Worker
-job_id: 23643_225838845
----
-
----
-action:
-SELECTED | London | City | £13.2 per hour | Domiciliary Care Worker
-job_id: 23643_225838317
----
-
----
-action:
-SELECTED | London | City | £12 - £15 per hour (rate increase) | Care Assistant
-job_id: 23643_225837949
----
-
----
-action:
 SELECTED | London | City | £12.71 - £17.16 per hour (Negotiable) | Support Worker
 job_id: 23643_225933275
----
-
----
-action:
-SELECTED | London | City | £15 - £16 per hour | Care Worker
-job_id: 23643_225840069
 ---
 
 ---
@@ -2359,6 +2269,114 @@ job_id: 23643_225934648
 action:
 SELECTED | London | London | £23,088.00 per annum | Waking Night Support Worker
 job_id: 2646242
+---
+
+---
+action:
+SELECTED | London | City | £13.50 per hour | Children's Residential Support Worker
+job_id: 23643_225936683
+---
+
+---
+action:
+SELECTED | London | London | £28808 per year | Family Support Worker
+job_id: 23643_225936542
+---
+
+---
+action:
+SELECTED | London | City | £13.92 per hour | Care Assistant - OK4U
+job_id: 23643_225843809
+---
+
+---
+action:
+SELECTED | London | City | £12.71 - £15 per hour | Support Worker
+job_id: 23643_225842727
+---
+
+---
+action:
+SELECTED | London | City | £12.71 - £15 per hour | Support Worker
+job_id: 23643_225842753
+---
+
+---
+action:
+SELECTED | London | London | £88.8 - £103 per daily | Behaviour Support Assistant
+job_id: 23643_225842400
+---
+
+---
+action:
+SELECTED | London | Harrow | £95 - £105 per daily | Behaviour Support Assistant
+job_id: 23643_225842418
+---
+
+---
+action:
+SELECTED | London | Twickenham | £14 - £18 per hour | Domiciliary Care Assistant
+job_id: 23643_219770629
+---
+
+---
+action:
+SELECTED | London | City | £15 - £18 per hour | Early Help Support Worker (children, young people & families)
+job_id: 23643_225928376
+---
+
+---
+action:
+SELECTED | London | London | £27000 - £28000 per year | Children's Residential Support Worker
+job_id: 23643_225844140
+---
+
+---
+action:
+SELECTED | London | Greenford | £13.5 per hour (£50 sleep in supplement) | Children's Residential Support Worker
+job_id: 23643_225844155
+---
+
+---
+action:
+SELECTED | London | City | £13.9 per hour | Care Assistant - Fessey House
+job_id: 23643_225844855
+---
+
+---
+action:
+SELECTED | London | City | £14.5 per hour | Healthcare Assistant
+job_id: 23643_225845597
+---
+
+---
+action:
+SELECTED | London | London | £13.21 per hour | Care Assistant - Care Home
+job_id: 23643_225937400
+---
+
+---
+action:
+SELECTED | London | London | £97 - £125 per daily | Behaviour Support Assistant
+job_id: 23643_225844655
+---
+
+---
+action:
+SELECTED | London | Edmonton | £27000 - £30000 per year | Residential Childrens Support Worker
+job_id: 23643_225938342
+---
+
+---
+action:
+SELECTED | London | City | £13.45 per hour | Care Assistant Nights
+job_id: 108403820
+---
+
+---
+action:
+SELECTED | London | Wembley | £13 per hour (plus travel time paid.) | Home Care Worker
+job_id: 108298921
 ---
 
 ## LONDON — POSSIBLES
@@ -2377,12 +2395,6 @@ job_id: 23643_225879947
 
 ---
 action:
-POSS - LONDON | London | London | £18.8 per hour | Support Worker KT2
-job_id: 23643_225845061
----
-
----
-action:
 POSS - LONDON | London | London | £19 per hour | Social Care Worker
 job_id: 23643_225404276
 ---
@@ -2391,6 +2403,18 @@ job_id: 23643_225404276
 action:
 POSS - LONDON | London | London | £25 - £27 per hour | Housing Support Officer
 job_id: 23643_225900005
+---
+
+---
+action:
+POSS - LONDON | London | London | £18.8 per hour | Support Worker KT2
+job_id: 23643_225845061
+---
+
+---
+action:
+POSS - LONDON | London | London | £38000 - £43000 per year | Personal Assistant to the Executive Team
+job_id: 23643_225937673
 ---
 
 ---
@@ -2409,6 +2433,12 @@ job_id: 23643_225882243
 action:
 POSS - LONDON | London | City | £20.45 per hour | Missing From Home Support Worker
 job_id: 23643_225850640
+---
+
+---
+action:
+POSS - LONDON | London | City | £27976 per year | Housing Support Worker
+job_id: 23643_225936902
 ---
 
 ---
@@ -2473,12 +2503,6 @@ job_id: 23643_225744702
 
 ---
 action:
-POSS - LONDON | London | London | £14 - £16 per hour | Learning Support Assistant
-job_id: 23643_225838112
----
-
----
-action:
 POSS - LONDON | London | London | £90 - £100 per daily | Learning Support Assistant
 job_id: 23643_225933348
 ---
@@ -2487,6 +2511,12 @@ job_id: 23643_225933348
 action:
 POSS - LONDON | London | London | £114 - £129 per daily | Learning Support Assistant
 job_id: 23643_225934634
+---
+
+---
+action:
+POSS - LONDON | London | London | £100 - £120 per daily | Learning Support Assistant
+job_id: 23643_225939080
 ---
 
 ---
@@ -2527,12 +2557,6 @@ job_id: 23643_225859359
 
 ---
 action:
-POSS - LONDON | London | Harrow | £105 - £140 per daily | Learning Support Assistant
-job_id: 23643_225900015
----
-
----
-action:
 POSS - LONDON | London | Bexley | £110 - £125 per daily | Behaviour Support Worker
 job_id: 23643_225893481
 ---
@@ -2541,6 +2565,12 @@ job_id: 23643_225893481
 action:
 POSS - LONDON | London | Lambeth | £95 - £115 per daily | Learning Support Assistant
 job_id: 23643_225924122
+---
+
+---
+action:
+POSS - LONDON | London | Harrow | £105 - £140 per daily | Learning Support Assistant
+job_id: 23643_225900015
 ---
 
 ---
@@ -2559,12 +2589,6 @@ job_id: 23643_225911102
 action:
 POSS - LONDON | London | Southwark | £100 - £110 per daily | Behaviour Support Worker
 job_id: 23643_225915202
----
-
----
-action:
-POSS - LONDON | London | Southwark | £110 - £125 per daily | Behaviour Support Worker
-job_id: 23643_225839054
 ---
 
 ---
@@ -2765,6 +2789,12 @@ SELECTED | Oxfordshire | Wantage | £90 - £110 per daily | Autism Support Worke
 job_id: 23643_225928689
 ---
 
+---
+action:
+SELECTED | Oxfordshire | Wallingford | £15 per hour | Care Assistant
+job_id: 108402433
+---
+
 ## OXFORDSHIRE — POSSIBLES
 
 ---
@@ -2837,12 +2867,6 @@ job_id: 23643_225881869
 
 ---
 action:
-SELECTED | Surrey | Surrey | £15.5 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225883911
----
-
----
-action:
 SELECTED | Surrey | Caterham | £27570 per year | Support Worker - Complex Care
 job_id: 23643_225857969
 ---
@@ -2863,12 +2887,6 @@ job_id: 23643_225851150
 action:
 SELECTED | Surrey | Dorking | £14.2 - £14.3 per hour | Healthcare Assistant
 job_id: 23643_225888427
----
-
----
-action:
-SELECTED | Surrey | Oxted | £14.8 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225897852
 ---
 
 ---
@@ -2937,18 +2955,42 @@ SELECTED | Surrey | Camberley | £90 - £105 per daily | ASD Support Worker
 job_id: 23643_225923606
 ---
 
+---
+action:
+SELECTED | Surrey | Epsom | £13.5 per hour | Care Assistant - Care Home
+job_id: 23643_225939142
+---
+
+---
+action:
+SELECTED | Surrey | Surrey | £15.5 per hour | Care Assistant - Bank - Care Home
+job_id: 23643_225883911
+---
+
+---
+action:
+SELECTED | Surrey | Oxted | £14.8 per hour | Care Assistant - Bank - Care Home
+job_id: 23643_225897852
+---
+
 ## SURREY — POSSIBLES
 
 ---
 action:
-POSS - SURREY | Surrey | Knaphill | £18 - £20 per hour | Children's Support Worker
-job_id: 23643_225844588
+POSS - SURREY | Surrey | Guildford | £12.85 - £18.4 per hour (weekly pay* Higher rate for Bank Holi) | Housing Support Worker
+job_id: 23643_225938462
 ---
 
 ---
 action:
 POSS - SURREY | Surrey | Knaphill | £18.5 - £20.5 per hour | Waking Night Support Worker GU22
 job_id: 23643_225812877
+---
+
+---
+action:
+POSS - SURREY | Surrey | Knaphill | £18 - £20 per hour | Children's Support Worker
+job_id: 23643_225844588
 ---
 
 ---
@@ -2977,12 +3019,6 @@ job_id: 23643_225853168
 
 ---
 action:
-POSS - SURREY | Surrey | Oxted | £95 - £100 per daily | Learning Support Assistant
-job_id: 23643_225928549
----
-
----
-action:
 POSS - SURREY | Surrey | Camberley | £90 - £100 per daily | Learning Support Assistant
 job_id: 23643_225903735
 ---
@@ -2993,25 +3029,13 @@ POSS - SURREY | Surrey | Haslemere | £95 - £100 per daily | Learning Support A
 job_id: 23643_225915425
 ---
 
+---
+action:
+POSS - SURREY | Surrey | Oxted | £95 - £100 per daily | Learning Support Assistant
+job_id: 23643_225928549
+---
+
 ## WILTSHIRE — SELECTED
-
----
-action:
-SELECTED | Wiltshire | Wiltshire | £13.81 per hour | Care Assistant - Care Home
-job_id: 23643_225867568
----
-
----
-action:
-SELECTED | Wiltshire | Chippenham | £15 - £20 per hour | Healthcare Assistant
-job_id: 23643_225844568
----
-
----
-action:
-SELECTED | Wiltshire | Trowbridge | £95 - £110 per daily | Child Support Worker - Trowbridge
-job_id: 23643_225844267
----
 
 ---
 action:
@@ -3043,7 +3067,31 @@ SELECTED | Wiltshire | Devizes | £13999 per year | Support Worker
 job_id: 108462537
 ---
 
+---
+action:
+SELECTED | Wiltshire | Chippenham | £15 - £20 per hour | Healthcare Assistant
+job_id: 23643_225844568
+---
+
+---
+action:
+SELECTED | Wiltshire | Wiltshire | £13.81 per hour | Care Assistant - Care Home
+job_id: 23643_225867568
+---
+
+---
+action:
+SELECTED | Wiltshire | Trowbridge | £95 - £110 per daily | Child Support Worker - Trowbridge
+job_id: 23643_225844267
+---
+
 ## WILTSHIRE — POSSIBLES
+
+---
+action:
+POSS - WILTSHIRE | Wiltshire | Trowbridge | £16.2 per hour | Care Assistant - Bank - Care Home
+job_id: 23643_225895021
+---
 
 ---
 action:
@@ -3053,8 +3101,8 @@ job_id: 23643_225867563
 
 ---
 action:
-POSS - WILTSHIRE | Wiltshire | Trowbridge | £16.2 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225895021
+POSS - WILTSHIRE | Wiltshire | Salisbury | £92.63 - £110 per daily | Learning Support Assistant
+job_id: 23643_225938422
 ---
 
 <!-- ONTAP_PERSISTENT_DECISIONS_V1
