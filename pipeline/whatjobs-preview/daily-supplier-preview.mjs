@@ -32,6 +32,26 @@ function validate(pkg, allowedScopes){
   if(r.display.closing_date){assert.ok(day(r.display.closing_date)&&r.display.closing_date>=pkg.date);}
  }
 }
+function auditRows(pkg){
+ assert.ok(Array.isArray(pkg.duplicateDecisions));
+ assert.ok(pkg.duplicateDecisions.length<=pkg.receivedCount);
+ const ids=new Set(),accepted=new Set(pkg.records.map(r=>r.publicId));
+ const reasons={identity:['id_collision_held'],exact_content:['exact_content_held'],factual:['possible_factual_match_held'],similarity:['strong_same_employer_content_match','possible_match_review']};
+ return pkg.duplicateDecisions.map(r=>{
+  assert.deepEqual(Object.keys(r).sort(),['providerId','candidateId','matchedId','matchedSource','matchType','decision','reason','similarityScore'].sort());
+  for(const k of ['providerId','candidateId','matchedId','matchedSource','matchType','decision','reason'])assert.ok(typeof r[k]==='string'&&r[k].trim());
+  assert.equal(r.candidateId,publicId(r.providerId));assert.ok(!ids.has(r.candidateId));ids.add(r.candidateId);
+  assert.ok(Object.hasOwn(reasons,r.matchType)&&reasons[r.matchType].includes(r.reason));
+  if(r.matchType==='similarity'){
+   assert.equal(r.decision,'review');assert.equal(r.matchedSource,'JobG8');
+   assert.ok(Number.isFinite(r.similarityScore)&&r.similarityScore>=0&&r.similarityScore<=1);
+  }else{assert.equal(r.decision,'held');assert.equal(r.similarityScore,null);assert.ok(!accepted.has(r.candidateId));}
+  return r;
+ }).sort((a,b)=>a.candidateId.localeCompare(b.candidateId));
+}
+async function readDuplicateDecisions(c,runId){
+ return (await c.query(`SELECT provider_id AS "providerId",candidate_id AS "candidateId",matched_id AS "matchedId",matched_source AS "matchedSource",match_type AS "matchType",decision,reason,similarity_score AS "similarityScore" FROM ontap_shadow.whatjobs_duplicate_decisions WHERE feed_run_id=$1 ORDER BY candidate_id`,[runId])).rows;
+}
 async function guard(c){
  const q=(await c.query("SELECT current_database() db,current_user role,inet_server_addr()::text addr")).rows[0];
  assert.equal(q.db,'preview');assert.equal(q.role,'preview');assert.ok(q.addr&&(/^(127\.|172\.|192\.168\.|10\.)/.test(q.addr)||q.addr==='::1'));
@@ -49,14 +69,18 @@ export async function readWhatJobs(c,date){
  });
  assert.equal(records.length,run.diagnostics.selectedCount);
  assert.equal(contentHash(records),run.diagnostics.recordsHash);
- return {date,runId:run.id,records};
+ const duplicateDecisions=await readDuplicateDecisions(c,run.id);
+ assert.equal(duplicateDecisions.length,run.diagnostics.duplicateCount);
+ assert.equal(contentHash(duplicateDecisions),run.diagnostics.duplicateHash);
+ return {date,runId:run.id,records,duplicateDecisions};
 }
 // Deliberately independent supplier transaction. Same-day changed packages require
 // an explicit supersession design; selected-only absence is NOT proof of expiry.
 export async function writeWhatJobs(c,pkg,allowedScopes){
  await guard(c);validate(pkg,allowedScopes);
  const records=[...pkg.records].sort((a,b)=>a.position-b.position);
- const checksum=contentHash({...pkg,records});
+ const duplicateDecisions=auditRows(pkg);
+ const checksum=contentHash({...pkg,records,duplicateDecisions});
  await c.query('BEGIN');
  try{
   await c.query("SELECT pg_advisory_xact_lock(hashtext('ontap_shadow:whatjobs-preview'))");
@@ -67,10 +91,10 @@ export async function writeWhatJobs(c,pkg,allowedScopes){
   const prior=(await c.query('SELECT source_checksum,status FROM ontap_shadow.feed_runs WHERE supplier_id=$1 AND feed_key=$2',[supplier,key])).rows[0];
   if(prior){
    assert.equal(prior.status,'accepted');assert.equal(prior.source_checksum,checksum,'changed same-day package');
-   const result=await readWhatJobs(c,pkg.date);equal(result.records,records);
+   const result=await readWhatJobs(c,pkg.date);equal(result.records,records);equal(result.duplicateDecisions,duplicateDecisions);
    await c.query('COMMIT');return {replayed:true,...result};
   }
-  await c.query("INSERT INTO ontap_shadow.feed_runs(id,supplier_id,feed_key,feed_date,source_checksum,status,received_count,published_count,rules_revision,diagnostics) VALUES($1,$2,$3,$4,$5,'staged',$6,0,$7,$8)",[runId,supplier,key,pkg.date,checksum,pkg.receivedCount,pkg.rulesRevision,JSON.stringify({selectedCount:records.length,recordsHash:contentHash(records),previewOnly:true})]);
+  await c.query("INSERT INTO ontap_shadow.feed_runs(id,supplier_id,feed_key,feed_date,source_checksum,status,received_count,published_count,rules_revision,diagnostics) VALUES($1,$2,$3,$4,$5,'staged',$6,0,$7,$8)",[runId,supplier,key,pkg.date,checksum,pkg.receivedCount,pkg.rulesRevision,JSON.stringify({selectedCount:records.length,recordsHash:contentHash(records),duplicateCount:duplicateDecisions.length,duplicateHash:contentHash(duplicateDecisions),previewOnly:true})]);
   for(const r of records){
    const d=r.display,jid=stableId('job:whatjobs:'+r.providerId),aid=stableId('advert:whatjobs:'+r.providerId),hash=contentHash(d);
    const existing=(await c.query('SELECT a.id,a.job_id,j.public_id FROM ontap_shadow.supplier_adverts a JOIN ontap_shadow.jobs j ON j.id=a.job_id WHERE a.supplier_id=$1 AND a.supplier_job_id=$2',[supplier,r.providerId])).rows[0];
@@ -81,8 +105,11 @@ export async function writeWhatJobs(c,pkg,allowedScopes){
    await c.query('INSERT INTO ontap_shadow.advert_appearances(advert_id,seen_on,supplier_id,feed_run_id,source_row_position,payload_sha256) VALUES($1,$2,$3,$4,$5,$6)',[aid,pkg.date,supplier,runId,r.position,hash]);
    await c.query("INSERT INTO ontap_shadow.selection_decisions(id,advert_id,feed_run_id,scope,decision,reason,rules_revision,evidence) VALUES($1,$2,$3,'preview_selected','include','Composed and approved in isolated preview',$4,$5)",[stableId('whatjobs-preview:'+runId+':'+aid),aid,runId,pkg.rulesRevision,JSON.stringify({scopes:r.scopes})]);
   }
+  for(const d of duplicateDecisions){
+   await c.query('INSERT INTO ontap_shadow.whatjobs_duplicate_decisions(feed_run_id,provider_id,candidate_id,matched_id,matched_source,match_type,decision,reason,similarity_score) VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9)',[runId,d.providerId,d.candidateId,d.matchedId,d.matchedSource,d.matchType,d.decision,d.reason,d.similarityScore]);
+  }
   await c.query("UPDATE ontap_shadow.feed_runs SET status='accepted',completed_at=now() WHERE id=$1",[runId]);
-  const result=await readWhatJobs(c,pkg.date);equal(result.records,records);
+  const result=await readWhatJobs(c,pkg.date);equal(result.records,records);equal(result.duplicateDecisions,duplicateDecisions);
   await c.query('COMMIT');return {replayed:false,...result};
  }catch(e){await c.query('ROLLBACK');throw e;}
 }

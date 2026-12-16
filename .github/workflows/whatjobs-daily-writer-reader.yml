@@ -2,7 +2,7 @@ name: WhatJobs isolated daily writer and reader
 on:
   push:
     branches: ['test/whatjobs-feed-probe-20261215']
-    paths: ['.github/workflows/whatjobs-daily-writer-reader.yml','pipeline/whatjobs-preview/daily-supplier-preview.mjs']
+    paths: ['.github/workflows/whatjobs-daily-writer-reader.yml','pipeline/whatjobs-preview/daily-supplier-preview.mjs','pipeline/whatjobs-preview/duplicate-decisions.sql']
 permissions:
   contents: read
 jobs:
@@ -39,6 +39,7 @@ jobs:
           PGPASSWORD: local-fixture-only
         run: |
           psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 -f governed/database/shadow/001_initial.sql
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 -f pipeline/whatjobs-preview/duplicate-decisions.sql
           psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 <<'SQL'
           CREATE TABLE ontap_shadow.daily_publication_scopes(feed_date date NOT NULL,scope text NOT NULL,jobg8_ids jsonb NOT NULL,PRIMARY KEY(feed_date,scope));
           CREATE TABLE ontap_shadow.daily_refresh_receipts(feed_date date PRIMARY KEY);
@@ -76,11 +77,21 @@ jobs:
             }
             const id=ref=>'whatjobs-'+createHash('sha256').update(ref).digest('hex');
             const record=(ref='existing-1',position=1,overrides={})=>({providerId:ref,publicId:id(ref),position,scopes:[scope,admin],display:{job_id:id(ref),source:'WhatJobs',title:'Payroll Assistant',company:'Example B',location:'Leeds',region:'Yorkshire - West',category:'Finance / Accounts',description:'Process payroll and related accounts records.',apply_url:'https://example.invalid/whatjobs?tracking=keep',posted_date:'2026-12-15',...overrides}});
-            const pkg=(date='2026-12-15',records=[record()])=>({date,records,sourceHealthy:true,receivedCount:100,limit:60,rulesRevision:'fixture'});
+            const held={providerId:'held-example',candidateId:id('held-example'),matchedId:'existing-1',matchedSource:'JobG8',matchType:'exact_content',decision:'held',reason:'exact_content_held',similarityScore:null};
+            const review={...held,providerId:'existing-1',candidateId:id('existing-1'),matchType:'similarity',decision:'review',reason:'possible_match_review',similarityScore:0.73};
+            const pkg=(date='2026-12-15',records=[record()])=>({date,records,sourceHealthy:true,receivedCount:100,limit:60,rulesRevision:'fixture',duplicateDecisions:[held,review]});
             await primary('2026-12-15');
             const before=await readCurrentPublication(c);
             const one=await writeWhatJobs(c,pkg(),allowed);
             assert.equal(one.replayed,false);
+            assert.equal(one.duplicateDecisions.length,2);
+            assert.deepEqual(one.duplicateDecisions.find(x=>x.decision==='held'),held);
+            assert.deepEqual(one.duplicateDecisions.find(x=>x.decision==='review'),review);
+            assert.equal((await c.query('SELECT count(*)::int n FROM ontap_shadow.jobs WHERE public_id=$1',[held.candidateId])).rows[0].n,0);
+            await assert.rejects(writeWhatJobs(c,{...pkg(),duplicateDecisions:[{...held,similarityScore:0.1}]},allowed));
+            await assert.rejects(writeWhatJobs(c,{...pkg(),duplicateDecisions:[{...held,reason:'possible_factual_match_held'}]},allowed));
+            await assert.rejects(writeWhatJobs(c,{...pkg(),duplicateDecisions:[{...held,providerId:'existing-1',candidateId:id('existing-1')}]},allowed));
+            await assert.rejects(writeWhatJobs(c,{...pkg(),duplicateDecisions:[held]},allowed));
             assert.equal((await writeWhatJobs(c,pkg(),allowed)).replayed,true);
             assert.deepEqual(await readCurrentPublication(c),before);
             const combined=await composeFromDatabase(c,incumbent,{sourceHealthy:true,expectedRunId:one.runId});
@@ -100,6 +111,11 @@ jobs:
             assert.deepEqual((await composeFromDatabase(c,incumbent,{sourceHealthy:true,expectedRunId:one.runId})).outputs,incumbent);
             const two=await writeWhatJobs(c,pkg('2026-12-16',[record('existing-1',1,{apply_url:'https://example.invalid/whatjobs?tracking=updated'})]),allowed);
             assert.equal(two.records[0].publicId,one.records[0].publicId);
+            assert.equal((await c.query('SELECT count(*)::int n FROM ontap_shadow.whatjobs_duplicate_decisions')).rows[0].n,4);
+            assert.deepEqual((await readWhatJobs(c,'2026-12-15')).duplicateDecisions,one.duplicateDecisions);
+            await c.query('UPDATE ontap_shadow.whatjobs_duplicate_decisions SET similarity_score=0.2 WHERE feed_run_id=$1 AND match_type=$2',[two.runId,'similarity']);
+            assert.equal((await composeFromDatabase(c,incumbent,{sourceHealthy:true,expectedRunId:two.runId})).isolated,true);
+            await c.query('UPDATE ontap_shadow.whatjobs_duplicate_decisions SET similarity_score=0.73 WHERE feed_run_id=$1 AND match_type=$2',[two.runId,'similarity']);
             assert.equal((await composeFromDatabase(c,incumbent,{sourceHealthy:true,expectedRunId:two.runId})).outputs[scope].at(-1).apply_url,two.records[0].display.apply_url);
             await assert.rejects(writeWhatJobs(c,pkg(),allowed));
             const after=await readCurrentPublication(c);
@@ -108,7 +124,7 @@ jobs:
             await c.query("UPDATE ontap_shadow.supplier_adverts SET apply_url='https://example.invalid/corrupt' WHERE supplier_id=(SELECT id FROM ontap_shadow.suppliers WHERE code='whatjobs')");
             assert.deepEqual((await composeFromDatabase(c,incumbent,{sourceHealthy:true,expectedRunId:two.runId})).outputs,incumbent);
             assert.deepEqual(await readCurrentPublication(c),after);
-            console.log('WRITER_READER_PASS: actual JobG8 master writer and reader, independent WhatJobs receipt, retry, collision rollback, stable update, stale day rejection, corrupt readback fallback, unchanged incumbent scopes and Apply URLs');
+            console.log('WRITER_READER_PASS: actual JobG8 master writer and reader, independent WhatJobs receipt, retry, collision rollback, stable update, stale day rejection, corrupt readback fallback, unchanged incumbent scopes and Apply URLs; durable duplicate evidence, same-day replay, decision validation and corrupt-audit fallback');
             console.log('No production Neon, remote database, deploy, indexing or email access.');
           }finally{await c.end();}
           JS

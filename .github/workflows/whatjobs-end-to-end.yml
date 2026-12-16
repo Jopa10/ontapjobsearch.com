@@ -299,7 +299,8 @@ jobs:
               # Test-only cap, not a commercial decision. All original rows must be unchanged.
               # Exclude raw published alias collisions too, rather than relying on canonical IDs alone.
               candidates=[r for r in candidates if stable_id(r['provider_id']) not in baseline_aliases]
-              combined,receipt=compose_preview(baseline,candidates,active_scopes=scopes,as_of=now.date(),limit=60,source_healthy=True)
+              audit=[]
+              combined,receipt=compose_preview(baseline,candidates,active_scopes=scopes,as_of=now.date(),limit=60,source_healthy=True,audit=audit)
               assert combined[:len(baseline)]==baseline and receipt.get('accepted_unique',0)>0
               assert compose_preview(baseline,None,active_scopes=scopes,as_of=now.date(),limit=60,source_healthy=False)[0]==baseline
               additions=combined[len(baseline):]
@@ -342,7 +343,7 @@ jobs:
                       scopes=[scope for scope,_ in variants],display=display))
               t=Path(os.environ['RUNNER_TEMP'])
               (t/'second-package.json').write_text(json.dumps(dict(date=now.date().isoformat(),
-                  records=package,sourceHealthy=True,receivedCount=len(rows),limit=60,
+                  records=package,duplicateDecisions=audit,sourceHealthy=True,receivedCount=len(rows),limit=60,
                   rulesRevision='42f88713d023bd21776ea8fc4afd710f39d75903')))
               (t/'primary-replay.json').write_text(json.dumps(incumbent))
               (t/'scope-manifest.json').write_text(json.dumps(dict(paths=paths,scope_info=scope_info)))
@@ -356,6 +357,7 @@ jobs:
           PGPASSWORD: local-fixture-only
         run: |
           psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 -f database/shadow/001_initial.sql
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 -f preview-contract/pipeline/whatjobs-preview/duplicate-decisions.sql
           psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 <<'SQL'
           CREATE TABLE ontap_shadow.daily_publication_scopes(feed_date date NOT NULL,scope text NOT NULL,jobg8_ids jsonb NOT NULL,PRIMARY KEY(feed_date,scope));
           CREATE TABLE ontap_shadow.daily_refresh_receipts(feed_date date PRIMARY KEY);
@@ -393,6 +395,8 @@ jobs:
             const before=await readCurrentPublication(c);
             const allowed=new Set(Object.keys(manifest.paths));
             const saved=await writeWhatJobs(c,pkg,allowed);
+            assert.deepEqual(saved.duplicateDecisions,[...pkg.duplicateDecisions].sort((a,b)=>a.candidateId.localeCompare(b.candidateId)));
+            console.log('DUPLICATE_DECISION_READBACK PASS:',saved.duplicateDecisions.length,'individual records');
             assert.equal((await writeWhatJobs(c,pkg,allowed)).replayed,true);
             const result=await composeFromDatabase(c,incumbent,{sourceHealthy:true,expectedRunId:saved.runId});
             assert.equal(result.isolated,false);
