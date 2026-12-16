@@ -105,6 +105,7 @@ def _latest(
     *,
     event: str | None = None,
     after: datetime | None = None,
+    before: datetime | None = None,
     conclusion: str | None = None,
 ) -> Run | None:
     matches = [
@@ -113,6 +114,7 @@ def _latest(
         if run.workflow == workflow
         and (event is None or run.event == event)
         and (after is None or run.created_at >= after)
+        and (before is None or run.created_at < before)
         and (conclusion is None or run.conclusion == conclusion)
     ]
     return max(matches, key=lambda run: run.created_at) if matches else None
@@ -219,79 +221,89 @@ def build_status(
         for label, result, evidence in readiness_rows
     )
 
-    manual = _latest(
-        runs,
-        APPLY_WORKFLOW,
-        event="workflow_dispatch",
-        conclusion="success",
+    # A green orchestrator can be a safeguarded no-op. Use actual morning
+    # times and downstream work, and do not let the later backup skip replace
+    # the apply run which produced the verified page/deployment pair.
+    def on_time(run: Run) -> bool:
+        local = run.created_at.astimezone(LONDON)
+        cutoff = 1145 if run.workflow == APPLY_WORKFLOW and run.event == "schedule" else 730
+        return local.hour * 100 + local.minute >= cutoff
+
+    publication_runs = [run for run in runs if on_time(run)]
+    page = _latest(publication_runs, VERIFIED_WORKFLOW)
+    attempts = sorted(
+        (run for run in publication_runs if run.workflow == APPLY_WORKFLOW),
+        key=lambda run: run.created_at,
     )
-    automatic = _latest(
-        runs,
-        APPLY_WORKFLOW,
-        event="schedule",
-        conclusion="success",
-    )
-    if manual:
-        anchor = manual
-        mode = "MANUAL"
-    elif automatic:
-        anchor = automatic
-        mode = "AUTOMATIC"
+    real_attempts = []
+    for index, attempt in enumerate(attempts):
+        following = attempts[index + 1].created_at if index + 1 < len(attempts) else None
+        evidence = any(
+            run.workflow in (*SOURCE_PUBLISHERS, VERIFIED_WORKFLOW)
+            and run.created_at >= attempt.created_at
+            and (following is None or run.created_at < following)
+            for run in publication_runs
+        )
+        if evidence or attempt.status != "completed" or attempt.conclusion != "success":
+            real_attempts.append(attempt)
+
+    # The latest real page run is publication evidence even if the apply
+    # orchestrator is still finishing downstream dispatch/cleanup.
+    if page is not None:
+        candidates = [attempt for attempt in real_attempts if attempt.created_at <= page.created_at]
+        anchor = max(candidates, key=lambda run: run.created_at, default=None)
+        # A directly initiated verified-page publish can also prove deployment;
+        # do not fabricate an orchestrator or treat it as a manual review.
+        if anchor is None:
+            anchor = page
+            mode = "DIRECT"
+        else:
+            mode = "AUTOMATIC" if anchor.event == "schedule" else "MANUAL"
+        # Report a newer *real* attempt rather than silently ignoring it.
+        latest_attempt = max(real_attempts, key=lambda run: run.created_at, default=None)
+        if latest_attempt and latest_attempt.created_at > page.created_at:
+            anchor = latest_attempt
+            page = None
+            mode = "AUTOMATIC" if anchor.event == "schedule" else "MANUAL"
     else:
-        anchor = None
-        mode = ""
+        anchor = max(real_attempts, key=lambda run: run.created_at, default=None)
+        mode = ("AUTOMATIC" if anchor.event == "schedule" else "MANUAL") if anchor else ""
 
     lines.extend(["", "## 2. PUBLISH STATUS"])
     if anchor is None:
-        latest_attempt = _latest(runs, APPLY_WORKFLOW)
-        if latest_attempt and latest_attempt.status != "completed":
-            publish_state = "IN PROGRESS"
-            lines.extend(
-                [
-                    "",
-                    "**IN PROGRESS — the daily publish has started but has not completed.**",
-                    "",
-                    _link("Open the current publish run", latest_attempt.url),
-                ]
-            )
-        elif latest_attempt:
-            publish_state = "FAILED"
-            lines.extend(
-                [
-                    "",
-                    "**PUBLISH FAILED — today's apply/publish run did not succeed.**",
-                    "",
-                    _link("Open the failed publish run", latest_attempt.url),
-                ]
-            )
-        else:
-            publish_state = "NOT YET PUBLISHED"
-            lines.extend(
-                [
-                    "",
-                    "**NOT YET PUBLISHED — no successful manual or automatic publish is recorded today.**",
-                ]
-            )
+        publish_state = "NOT YET PUBLISHED"
+        lines.extend([
+            "",
+            "**NOT YET PUBLISHED — no actual page publication is recorded today.**",
+        ])
         exit_code = 1 if (require_publish or not ready) else 0
         return DailyStatus("\n".join(lines) + "\n", ready, publish_state, mode, exit_code)
 
     publication_rows: list[tuple[str, str, str]] = []
     source_ok = True
     for workflow in SOURCE_PUBLISHERS:
-        run = _latest(runs, workflow, after=anchor.created_at)
+        run = _latest(
+            publication_runs, workflow, after=anchor.created_at,
+            before=page.created_at if page else None,
+        )
         result, evidence = _run_result(run)
         ok = result == "SUCCESS"
         source_ok = source_ok and ok
         publication_rows.append((workflow, "OK" if ok else result, evidence))
 
-    verified = _latest(runs, VERIFIED_WORKFLOW, after=anchor.created_at)
+    verified = page
     verified_result, verified_evidence = _run_result(verified)
     verified_ok = verified_result == "SUCCESS"
     publication_rows.append(
         ("Verified pages produced", "OK" if verified_ok else verified_result, verified_evidence)
     )
 
-    deployed = _latest(runs, DEPLOY_WORKFLOW, after=anchor.created_at)
+    # The deploy workflow only succeeds after its verified Production SHA
+    # artifact has been produced. It must follow the successful page run.
+    deployed = (
+        _latest(publication_runs, DEPLOY_WORKFLOW, after=verified.updated_at)
+        if verified_ok and verified is not None else None
+    )
     deploy_result, deploy_evidence = _run_result(deployed)
     deploy_ok = deploy_result == "SUCCESS"
     publication_rows.append(
@@ -318,6 +330,8 @@ def build_status(
                 f"**PUBLISHED SUCCESSFULLY — automatic publish completed at {completion} "
                 "because no successful manual publish was recorded before 11:45.**"
             )
+        elif mode == "DIRECT":
+            headline = f"**PUBLISHED SUCCESSFULLY — verified direct publication at {completion}.**"
         else:
             headline = f"**PUBLISHED SUCCESSFULLY — manual review published at {completion}.**"
     elif critical_complete:
@@ -326,19 +340,27 @@ def build_status(
             "**PUBLISHED WITH A SOURCE HELD — production updated, but at least one "
             "source publisher needs attention.**"
         )
-    else:
+    elif (
+        anchor.conclusion == "failure"
+        or verified_result == "FAILURE"
+        or deploy_result == "FAILURE"
+        or require_publish
+    ):
         publish_state = "PUBLISH INCOMPLETE"
         headline = (
             "**PUBLISH INCOMPLETE — verified pages and production deployment have not "
             "both completed successfully.**"
         )
+    else:
+        publish_state = "IN PROGRESS"
+        headline = "**IN PROGRESS — waiting for verified pages and Production deployment.**"
 
     lines.extend(
         [
             "",
             headline,
             "",
-            f"Publication mode: **{mode}** — {_link('open apply/publish run', anchor.url)}",
+            f"Publication mode: **{mode}** — {_link('open publication run', anchor.url)}",
             "",
             "| Publication check | Result | Evidence |",
             "|---|---|---|",
@@ -349,7 +371,7 @@ def build_status(
         for label, result, evidence in publication_rows
     )
 
-    exit_code = 0 if ready and complete else 1
+    exit_code = 0 if ready and (complete or (publish_state == "IN PROGRESS" and not require_publish)) else 1
     return DailyStatus("\n".join(lines) + "\n", ready, publish_state, mode, exit_code)
 
 
