@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
-from scripts.live_job_source_counter import LiveJob, collect_live_jobs
+from scripts.live_job_source_counter import LiveJob, collect_live_jobs, collect_published_inventory
 
 
 FIELDS = [
@@ -78,6 +78,8 @@ def update_ledger(
     app_dir: Path,
     reports_dir: Path,
     report_date: str,
+    *,
+    canonical: bool = False,
 ) -> tuple[Path, Path, bool, list[dict[str, str]]]:
     try:
         report_day = date.fromisoformat(report_date)
@@ -86,7 +88,10 @@ def update_ledger(
 
     london_now = datetime.now(ZoneInfo("Europe/London"))
     report_now = london_now if report_day == london_now.date() else None
-    jobs, _, _ = collect_live_jobs(app_dir, as_of=report_day, now=report_now)
+    if canonical:
+        jobs = collect_published_inventory(app_dir).jobs
+    else:
+        jobs, _, _ = collect_live_jobs(app_dir, as_of=report_day, now=report_now)
 
     history_path = reports_dir / "published-job-first-seen-history.csv"
     daily_path = reports_dir / f"newly-published-jobs-{report_date}.csv"
@@ -151,12 +156,15 @@ def main() -> int:
         "--reports-dir", type=Path, default=Path("pipeline/reports-daily")
     )
     parser.add_argument("--date", default=_default_report_date())
+    parser.add_argument("--canonical", action="store_true",
+                        help="Track the generated canonical website inventory")
     args = parser.parse_args()
 
     history_path, daily_path, baseline_initialized, daily_rows = update_ledger(
         args.app_dir,
         args.reports_dir,
         args.date,
+        canonical=args.canonical,
     )
 
     print(f"## Newly published job ledger — {args.date}")
