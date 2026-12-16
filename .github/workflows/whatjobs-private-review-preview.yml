@@ -1,0 +1,185 @@
+name: Build private WhatJobs 250-vacancy review preview
+on:
+  push:
+    branches: ['preview/whatjobs-250-review-20261216']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  trial:
+    if: github.ref == 'refs/heads/preview/whatjobs-250-review-20261216'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: preview
+          POSTGRES_PASSWORD: local-fixture-only
+          POSTGRES_DB: preview
+        ports:
+          - 5432:5432
+        options: --health-cmd "pg_isready -U preview -d preview" --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install and check all existing reporting, indexing and CPC eligibility safeguards
+        run: |
+          python -m pip install pandas openpyxl pytest
+          python -m py_compile pipeline/whatjobs/*.py
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx --no-install tsx --test tests/google-indexing-policy.test.ts tests/cpc-job-alerts.test.ts tests/apply-click-tracking.test.ts tests/job-facts.test.ts
+          PYTHONPATH=.:pipeline python -m pytest -q tests/test_live_job_source_counter.py pipeline/tests/test_published_job_daily_ledger.py pipeline/tests/test_owner_daily_status.py pipeline/whatjobs/test_sample_audit.py
+          node --test database/shadow/harness/reconcile-publication-status.test.mjs
+          npx --no-install tsx scripts/generate-search-index.ts
+          cp generated/published-jobs.json "$RUNNER_TEMP/baseline-published.json"
+          cp generated/published-job-canonical-ids.json "$RUNNER_TEMP/baseline-aliases.json"
+      - name: Download only the existing selected-master input from the verified JobG8 run
+        uses: actions/download-artifact@v4
+        with:
+          name: ontap-prod-daily-input-49744375340
+          run-id: 49744375340
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/verified-master
+      - name: Replay selected master into disposable PostgreSQL and verify against current Neon fingerprints
+        env:
+          PGPASSWORD: local-fixture-only
+        run: |
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 -f database/shadow/001_initial.sql
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 -f database/shadow/007_whatjobs_duplicate_decisions.sql
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 <<'SQL'
+          CREATE TABLE ontap_shadow.daily_publication_scopes(feed_date date NOT NULL,scope text NOT NULL,jobg8_ids jsonb NOT NULL,PRIMARY KEY(feed_date,scope));
+          CREATE TABLE ontap_shadow.daily_refresh_receipts(feed_date date PRIMARY KEY);
+          SQL
+          cd database/shadow/harness
+          npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import fs from 'node:fs/promises';
+          import path from 'node:path';
+          import {createHash} from 'node:crypto';
+          import pg from 'pg';
+          import {upsertSelectedMaster} from './daily-master-snapshot.mjs';
+          import {readCurrentPublication} from './current-publication.mjs';
+          const dir=path.join(process.env.RUNNER_TEMP,'verified-master');
+          const digest=x=>createHash('sha256').update(x).digest('hex');
+          const buf=await fs.readFile(path.join(dir,'selected-review-payloads.json'));
+          const snapshot=JSON.parse(buf),source=JSON.parse(await fs.readFile(path.join(dir,'daily-source.json'),'utf8'));
+          const scopes=JSON.parse(await fs.readFile(path.join(dir,'daily-scopes.json'),'utf8'));
+          assert.equal(digest(buf),source.payloadPackageSha256);
+          assert.equal(snapshot.feedDate,'2026-12-16');
+          assert.equal(snapshot.productionWorkflowRunId,49744375340);
+          assert.equal(snapshot.records.length,3310);
+          assert.ok(snapshot.records.every(r=>r.decision==='SELECTED'));
+          const c=new pg.Client({host:'127.0.0.1',port:5432,user:'preview',password:'local-fixture-only',database:'preview'});
+          await c.connect();
+          try{
+            await c.query('BEGIN');
+            await upsertSelectedMaster(c,{snapshot,scopes,source});
+            for(const s of scopes)await c.query('INSERT INTO ontap_shadow.daily_publication_scopes VALUES($1,$2,$3)',[snapshot.feedDate,s.scope,JSON.stringify(s.jobg8Ids)]);
+            await c.query('INSERT INTO ontap_shadow.daily_refresh_receipts VALUES($1)',[snapshot.feedDate]);
+            await c.query('COMMIT');
+            const primary=await readCurrentPublication(c);
+            const byKey=(a,b)=>Buffer.compare(Buffer.from(a),Buffer.from(b));
+            // Independent Neon digest: sort complete public_id:payload_sha256 lines in C collation.
+            const ids=primary.records.map(r=>r.public_id+':'+r.payload_sha256).sort(byKey);
+            const parts=primary.scopes.map(s=>s.scope+':'+s.jobg8_ids.join(',')).sort(byKey);
+            assert.equal(primary.feedDate,'2026-12-16');assert.equal(primary.records.length,3310);assert.equal(primary.scopes.length,272);
+            assert.equal(digest(ids.join('\n')),'07322a402652cb248853a8a35e46e6f937a3188d93e42f687b3ebc09d56ed199');
+            assert.equal(digest(parts.join('\n')),'15a41f468379bc7ee729f5608ec547fb08959421bbb03841d89b46405bc9a1b2');
+            await fs.writeFile(path.join(process.env.RUNNER_TEMP,'verified-primary.json'),JSON.stringify(primary));
+            console.log('CURRENT_NEON_PARITY PASS: 3310 exact selected payload identities and 272 ordered scopes, matching independent read-only production Neon fingerprints; no production database credential used.');
+          }finally{await c.end();}
+          JS
+      - name: Read current master through the actual production-stage entry point (local only)
+        run: node database/shadow/harness/whatjobs-stage.mjs read "$RUNNER_TEMP/primary.json"
+      - name: Use current selector module with the real feed and exact verified master
+        working-directory: pipeline
+        env:
+          WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
+        run: PYTHONPATH=. python whatjobs/select_trial.py --primary "$RUNNER_TEMP/primary.json" --website-root .. --output-dir "$RUNNER_TEMP/whatjobs" --limit 250 --rules-revision "$(git rev-parse HEAD)"
+      - name: Exercise actual stage writer and idempotent readback on disposable PostgreSQL
+        run: |
+          node database/shadow/harness/whatjobs-stage.mjs write "$RUNNER_TEMP/primary.json" "$RUNNER_TEMP/whatjobs/second-package.json" "$RUNNER_TEMP/whatjobs-ready.json"
+          node database/shadow/harness/whatjobs-stage.mjs write "$RUNNER_TEMP/primary.json" "$RUNNER_TEMP/whatjobs/second-package.json" "$RUNNER_TEMP/whatjobs-ready.json"
+      - name: Reject stale or mismatched receipt without touching canonical inventory
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP'])
+          receipt=json.loads((t/'whatjobs-ready.json').read_text())
+          assert len(receipt['records'])==250
+          receipt['date']='2000-01-01'
+          (t/'stale-whatjobs.json').write_text(json.dumps(receipt))
+          PY
+          if PYTHONPATH=pipeline python pipeline/whatjobs/apply_trial.py --receipt "$RUNNER_TEMP/stale-whatjobs.json" --limit 250; then
+            echo "::error::Stale receipt was not rejected"; exit 1
+          fi
+          cmp generated/published-jobs.json "$RUNNER_TEMP/baseline-published.json"
+      - name: Stage actual supplier receipt in temporary checkout and rerun city and canonical generation
+        run: PYTHONPATH=pipeline python pipeline/whatjobs/apply_trial.py --receipt "$RUNNER_TEMP/whatjobs-ready.json" --limit 250
+      - name: Confirm PR411 canonical reports reconcile precisely
+        run: |
+          reports="$(mktemp -d)"
+          report_date="$(TZ=Europe/London date +%F)"
+          python pipeline/scripts/live_job_source_counter.py --app-dir app --reports-dir "$reports" --date "$report_date" --canonical
+          PYTHONPATH=pipeline python - "$reports/live-job-source-count-$report_date.csv" <<'PY'
+          import json,csv,sys,os
+          from collections import Counter
+          from pathlib import Path
+          from scripts.build_verified_region_overview import published_inventory
+          from scripts.live_job_source_counter import canonical_source
+          t=Path(os.environ['RUNNER_TEMP'])
+          old=json.loads((t/'baseline-published.json').read_text())
+          new=json.loads(Path('generated/published-jobs.json').read_text())
+          assert len(new)==len(old)+250
+          expected=Counter(canonical_source(j['source']) for j in new)
+          assert expected['WhatJobs']==250
+          assert {j.job_id for j in published_inventory(Path('app')).jobs}=={j['job_id'] for j in new}
+          rows=list(csv.DictReader(open(sys.argv[1],encoding='utf-8')))
+          assert int(next(r['count'] for r in rows if r['level']=='total'))==len(new)
+          assert {r['source']:int(r['count']) for r in rows if r['level']=='provider'}==dict(expected)
+          print('PRODUCTION_TRIAL_CANONICAL_REPORTS_PASS',dict(expected),len(new))
+          PY
+      - name: Prepare private review directory and disable tracking and write APIs in preview checkout
+        run: |
+          python - <<'PY'
+          import json,html
+          from pathlib import Path
+          jobs=json.loads(Path('generated/published-jobs.json').read_text())
+          sample=[j for j in jobs if j['source']=='WhatJobs']
+          assert len(sample)==250
+          esc=lambda s:html.escape(str(s or ''),quote=True)
+          rows=''.join('<li><a href="/jobs/'+esc(j['job_id'])+'">'+esc(j['title'])+'</a> — '+esc(j.get('company'))+' · '+esc(j.get('location'))+' · '+esc(j.get('salary'))+'</li>' for j in sample)
+          Path('public/whatjobs-review.html').write_text('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ontap private WhatJobs trial</title><style>body{font:16px system-ui;max-width:850px;margin:36px auto;padding:0 18px;line-height:1.6}li{padding:5px 0}</style><h1>WhatJobs: private 250-vacancy review</h1><p>3,947 total vacancies. These 250 links are the new supplier vacancies. Review titles, locations, salary, descriptions and the Apply destination without submitting applications. The ordinary site has no supplier label.</p><p><a href="/">Open the preview homepage</a></p><ol>'+rows+'</ol></html>')
+          p=Path('vercel.json');v=json.loads(p.read_text());v.pop('functions',None);v['framework']='nextjs';v['buildCommand']='npm run build';v['headers']=v.get('headers',[])+[{'source':'/(.*)','headers':[{'key':'X-Robots-Tag','value':'noindex, nofollow'}]}];p.write_text(json.dumps(v,indent=2))
+          p=Path('app/layout.tsx');s=p.read_text();assert 'if (automationPattern.test(currentWindow.navigator.userAgent))' in s;s=s.replace('if (automationPattern.test(currentWindow.navigator.userAgent))','if (true)');s=s.replace('<Analytics />','');p.write_text(s)
+          PY
+          # Do not expose production-capable APIs in this review-only checkout.
+          rm -rf app/api
+      - name: Deploy explicitly to Vercel Preview only
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_PROJECT_ID: prj_sLI0SohbF03NrRFj6yZyuN8mOOZB
+          VERCEL_ORG_ID: team_xjm8VOa1951ZXxawa7UFF2gd
+        run: |
+          set -euo pipefail
+          test -n "$VERCEL_TOKEN"
+          npm install --no-save --ignore-scripts --no-audit --no-fund --prefix "$RUNNER_TEMP/vercel-cli" vercel@65.14.0
+          cli="$RUNNER_TEMP/vercel-cli/node_modules/.bin/vercel"
+          "$cli" deploy --yes --target=preview --token="$VERCEL_TOKEN" --scope ontap1 > "$RUNNER_TEMP/whatjobs-preview.log" 2>&1 || { cat "$RUNNER_TEMP/whatjobs-preview.log"; exit 1; }
+          cat "$RUNNER_TEMP/whatjobs-preview.log"
+          url="$(grep -Eo 'https://[^[:space:]]+\.vercel\.app' "$RUNNER_TEMP/whatjobs-preview.log" | tail -1)"
+          test -n "$url"
+          "$cli" curl /whatjobs-review.html --deployment "$url" --scope ontap1 > "$RUNNER_TEMP/whatjobs-review-response.html"
+          grep -q 'WhatJobs: private 250-vacancy review' "$RUNNER_TEMP/whatjobs-review-response.html"
+          echo "PRIVATE_REVIEW_URL=$url/whatjobs-review.html"
+          echo "[Open WhatJobs review]($url/whatjobs-review.html)" >> "$GITHUB_STEP_SUMMARY"
