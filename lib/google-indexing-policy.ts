@@ -67,6 +67,7 @@ export type SelectionConfig = {
   newNonJobg8Reserve: number;
   deletionReserve: number;
   partTimeJobG8DailyLimit: number;
+  whatJobsDailyLimit?: number;
 };
 
 export function pacificDate(now: Date): string {
@@ -147,6 +148,9 @@ export function selectIndexingCandidates(
   );
   const selectedKeys = new Set<string>();
   const selected: IndexingCandidate[] = [];
+  const isWhatJobsUrl = (url: string) => /\/job\/whatjobs-[0-9a-f]{64}(?:[/?#]|$)/i.test(url) || /\/whatjobs-[0-9a-f]{64}(?:[/?#]|$)/i.test(url);
+  const whatJobsCap = config.whatJobsDailyLimit ?? 10;
+  const previousWhatJobs = previousAttempts.filter(a => a.type === 'URL_UPDATED' && isWhatJobsUrl(a.url)).length;
   const previousDeletions = previousAttempts.filter((attempt) => attempt.type === 'URL_DELETED').length;
   const previousNonJobG8 = previousAttempts.filter(
     (attempt) => attempt.source ? attempt.source !== 'jobg8' : attempt.lane === 'new_non_jobg8'
@@ -230,6 +234,7 @@ export function selectIndexingCandidates(
   for (const candidate of available) {
     if (isJobG8(candidate) || candidate.lane === 'deletion' || selectedKeys.has(attemptKey(candidate.type, candidate.url))) continue;
     if (remainingDaily() <= 0 || selected.filter((item) => !isJobG8(item) && item.lane !== 'deletion').length >= nonJobG8Remaining) break;
+    if (isWhatJobsUrl(candidate.url) && previousWhatJobs + selected.filter(i => i.type === 'URL_UPDATED' && isWhatJobsUrl(i.url)).length >= whatJobsCap) continue;
     selected.push(candidate);
     selectedKeys.add(attemptKey(candidate.type, candidate.url));
   }

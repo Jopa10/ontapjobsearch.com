@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import pg from 'pg';
 import { gzipSync, gunzipSync } from 'node:zlib';
 import { readCurrentPublication } from './current-publication.mjs';
+import { readWhatJobs } from './whatjobs-trial-writer.mjs';
 
 const EXPECTED = {
   host: 'ep-green-sunset-zaycl73a-pooler.c-2.eu-west-2.aws.neon.tech',
@@ -99,6 +100,21 @@ try {
   }
   assert.equal(scopes.length, publication.scopes.length, 'Published scope count differs from Neon');
 
+  const whatJobsRows=rows.filter(r=>r.source==='WhatJobs');
+  if(whatJobsRows.length){
+    const saved=await readWhatJobs(client,publication.feedDate);
+    assert.ok(saved,'Missing current verified WhatJobs receipt');
+    const expected=new Map(saved.records.map(r=>[r.publicId,r]));
+    const placements=new Set();
+    for(const row of whatJobsRows){
+      const entry=expected.get(row.public_id);
+      assert.ok(entry&&entry.scopes.includes(row.scope),'WhatJobs row outside verified receipt');
+      const core=({region,category,...rest})=>rest;
+      assert.deepEqual(core(row.display),core(entry.display),'WhatJobs display differs from verified supplier receipt');
+      placements.add(row.public_id+'\u0000'+row.scope);
+    }
+    assert.equal(placements.size,saved.records.reduce((n,r)=>n+r.scopes.length,0),'WhatJobs scope placement mismatch');
+  }
   const serialized = Buffer.from(JSON.stringify(rows), 'utf8');
   const compressed = gzipSync(serialized, { level: 9 });
   const digest = hash(serialized);

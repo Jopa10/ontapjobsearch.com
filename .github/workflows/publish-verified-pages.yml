@@ -5,6 +5,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
   publish-verified-pages:
@@ -220,6 +221,31 @@ jobs:
       - name: Generate the same canonical website inventory as the regional overview
         run: npm exec --yes --package=tsx -- tsx scripts/generate-search-index.ts
 
+      - name: Optionally stage verified WhatJobs rows before canonical reporting
+        id: whatjobs
+        if: github.ref == 'refs/heads/main' && vars.ONTAP_WHATJOBS_TRIAL_ENABLED == 'true' && vars.ONTAP_WHATJOBS_COMMERCIAL_APPROVED == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WHATJOBS_LIMIT: ${{ vars.ONTAP_WHATJOBS_MAX_LIVE }}
+        run: |
+          set -euo pipefail
+          case "$WHATJOBS_LIMIT" in 250|500|750) ;; *) exit 1 ;; esac
+          # Never wait for the supplier; if no ready run exists the normal publication continues.
+          run_id="$(gh run list --workflow whatjobs-stage.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')"
+          if [ -z "$run_id" ]; then
+            echo "::warning::No ready WhatJobs trial receipt; continuing ordinary publication." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          ready="$(mktemp -d)"
+          if ! gh run download "$run_id" --name whatjobs-ready --dir "$ready"; then
+            echo "::warning::No downloadable verified WhatJobs receipt; continuing ordinary publication." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          PYTHONPATH=pipeline python pipeline/whatjobs/apply_trial.py --receipt "$ready/whatjobs-ready.json" --limit "$WHATJOBS_LIMIT"
+          echo "applied=true" >> "$GITHUB_OUTPUT"
+          echo "WhatJobs canonical staging and city derivation verified." >> "$GITHUB_STEP_SUMMARY"
+
       - name: Build private live-job source report
         id: live-count
         run: |
@@ -258,6 +284,9 @@ jobs:
           new_jobs_report="pipeline/reports-daily/newly-published-jobs-${{ steps.live-count.outputs.report_date }}.csv"
           first_seen_report="pipeline/reports-daily/published-job-first-seen-history.csv"
           git add -A -- pipeline/reviews/city-pages app/_city-pages
+          if [ "${{ steps.whatjobs.outputs.applied }}" = "true" ]; then
+            git add -- "app/coventry-warwickshire/service-administrator-jobs.json" "app/hampshire/service-administrator-jobs.json" "app/kent/service-administrator-jobs.json" "app/london/service-administrator-jobs.json" "app/north-east/service-administrator-jobs.json" "app/north-yorkshire/service-administrator-jobs.json" "app/south-yorkshire/service-administrator-jobs.json" "app/surrey/service-administrator-jobs.json" "app/sussex/service-administrator-jobs.json" "app/west-yorkshire/service-administrator-jobs.json"
+          fi
           git add -- "$daily_report" "$history_report" "$new_jobs_report" "$first_seen_report"
           staged_files="$(git diff --cached --name-only)"
           if [ -z "$staged_files" ]; then
@@ -268,7 +297,17 @@ jobs:
             -v daily="$daily_report" -v history="$history_report" \
             -v newjobs="$new_jobs_report" -v firstseen="$first_seen_report" \
             '$0 !~ /^pipeline\/reviews\/city-pages\// && $0 !~ /^app\/_city-pages\// &&
-             $0 != daily && $0 != history && $0 != newjobs && $0 != firstseen'; } || true)"
+             $0 != daily && $0 != history && $0 != newjobs && $0 != firstseen &&
+             $0 != "app/coventry-warwickshire/service-administrator-jobs.json" &&
+             $0 != "app/hampshire/service-administrator-jobs.json" &&
+             $0 != "app/kent/service-administrator-jobs.json" &&
+             $0 != "app/london/service-administrator-jobs.json" &&
+             $0 != "app/north-east/service-administrator-jobs.json" &&
+             $0 != "app/north-yorkshire/service-administrator-jobs.json" &&
+             $0 != "app/south-yorkshire/service-administrator-jobs.json" &&
+             $0 != "app/surrey/service-administrator-jobs.json" &&
+             $0 != "app/sussex/service-administrator-jobs.json" &&
+             $0 != "app/west-yorkshire/service-administrator-jobs.json"'; } || true)"
           if [ -n "$unexpected_files" ]; then
             echo "::error::Refusing to commit unexpected city-page paths:"
             printf '%s\n' "$unexpected_files"
