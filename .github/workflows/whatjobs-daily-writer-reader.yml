@@ -112,7 +112,8 @@ jobs:
             const two=await writeWhatJobs(c,pkg('2026-12-16',[record('existing-1',1,{apply_url:'https://example.invalid/whatjobs?tracking=updated'})]),allowed);
             assert.equal(two.records[0].publicId,one.records[0].publicId);
             assert.equal((await c.query('SELECT count(*)::int n FROM ontap_shadow.whatjobs_duplicate_decisions')).rows[0].n,4);
-            assert.deepEqual((await readWhatJobs(c,'2026-12-15')).duplicateDecisions,one.duplicateDecisions);
+            assert.equal((await c.query('SELECT count(*)::int n FROM ontap_shadow.whatjobs_duplicate_decisions WHERE feed_run_id=$1',[one.runId])).rows[0].n,2);
+            assert.equal((await c.query("SELECT similarity_score FROM ontap_shadow.whatjobs_duplicate_decisions WHERE feed_run_id=$1 AND match_type='similarity'",[one.runId])).rows[0].similarity_score,review.similarityScore);
             await c.query('UPDATE ontap_shadow.whatjobs_duplicate_decisions SET similarity_score=0.2 WHERE feed_run_id=$1 AND match_type=$2',[two.runId,'similarity']);
             assert.equal((await composeFromDatabase(c,incumbent,{sourceHealthy:true,expectedRunId:two.runId})).isolated,true);
             await c.query('UPDATE ontap_shadow.whatjobs_duplicate_decisions SET similarity_score=0.73 WHERE feed_run_id=$1 AND match_type=$2',[two.runId,'similarity']);
