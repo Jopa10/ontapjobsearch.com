@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 21
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
+- automatic include: 15
 - automatic review: 38
-- automatic exclude: 20
-- effective include: 21
+- automatic exclude: 25
+- effective include: 15
 - effective review: 38
-- effective exclude: 20
+- effective exclude: 25
 
-## INCLUDE (21)
+## INCLUDE (15)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Kinetic PLC - Agency - Temporary
 location: Newcastle Upon Tyne
 source: JobG8
 job_id: jobg8-23643_225914467
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administration Assistant
-company: Cumbria, Northumberland, Tyne and wear (CNTW) NHS Foundation Trust
-location: Gateshead, NE10 8DX
-source: NHS Jobs
-job_id: nhs-5761737
 reason: Approved Newcastle catchment.
 ---
 
@@ -88,18 +76,6 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller
-company: Forrest Recruitment - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-23643_225838262
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Customer Service Advisor
 company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
 location: Newcastle
@@ -136,18 +112,6 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Representative - Call Centre - Banking
-company: Global Technology Solutions Ltd - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-2586154
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Finance & Operations Assistant
 company: Halcion Express Ltd - Agency - Permanent
 location: Newcastle
@@ -165,18 +129,6 @@ company: Branta Consulting Limited - Agency - Permanent
 location: Newcastle Upon Tyne
 source: JobG8
 job_id: jobg8-23643_225932892
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Medical Receptionist
-company: Betts Avenue Medical Centre
-location: Newcastle Upon Tyne, NE15 6TQ
-source: NHS Jobs
-job_id: nhs-5769343
 reason: Approved Newcastle catchment.
 ---
 
@@ -208,18 +160,6 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Procurement Coordinator
-company: Arup CWS - Agency - Temporary
-location: Newcastle Upon Tyne
-source: JobG8
-job_id: jobg8-108442195
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Safeguarding Support Administrator
 company: Caedmon Community Primary School
 location: Gateshead
@@ -237,18 +177,6 @@ company: Jackson Hogg Ltd - Agency - Permanent
 location: Newcastle Upon Tyne
 source: JobG8
 job_id: jobg8-23643_225907115
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior Customer Care Administrator
-company: Northumbria Healthcare NHS Foundation Trust
-location: Newcastle upon Tyne, NE20 9SD
-source: NHS Jobs
-job_id: nhs-5781727
 reason: Approved Newcastle catchment.
 ---
 
@@ -324,6 +252,18 @@ location: Northumberland
 source: JobG8
 job_id: jobg8-23643_225920455
 reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin assistant
+company: CJ Facilities Management LTD - Agency - Temporary
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225938988
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -462,18 +402,6 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Document Controller
-company: Proactive Global - Agency - Permanent
-location: Cramlington
-source: JobG8
-job_id: jobg8-23643_225840564
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Enrichment Coordinator
 company: Education Matters Group - Agency - Permanent
 location: Northumberland
@@ -503,18 +431,6 @@ company: Hays Accounts and Finance - Agency - Contract
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225932314
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Officer
-company: Parkdean Resorts - Company - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-29110_22163
 reason: Broad location; review before city inclusion.
 ---
 
@@ -552,6 +468,18 @@ location: Houghton le Spring, DH4 4RB
 source: NHS Jobs
 job_id: nhs-5789921
 reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Receptionist
+company: Staff Partners Business - Agency - Temporary
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225938557
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -612,18 +540,6 @@ location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225885790
 reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Practice Administrator
-company: Gas House Lane Surgery
-location: Morpeth, NE61 1JX
-source: NHS Jobs
-job_id: nhs-5751941
-reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
 ---
@@ -702,6 +618,18 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Site Administrator
+company: We Are Footprint - Agency - Contract
+location: Northumberland
+source: JobG8
+job_id: jobg8-23643_225815942
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Temporary Administrator - Gosforth
 company: Office Angels - Agency - Temporary
 location: Tyne And Wear
@@ -734,7 +662,7 @@ job_id: jobg8-23643_225876812
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (20)
+## EXCLUDE (25)
 
 ---
 action: 
@@ -944,11 +872,71 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Medical Receptionist/Administrator
+company: Whinfield Medical Practice
+location: Darlington, DL1 3RT
+source: NHS Jobs
+job_id: nhs-5791535
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Payroll Officer
 company: Transaction Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225916975
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: DURHAM, DH1 5TW
+source: NHS Jobs
+job_id: nhs-5791495
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: DURHAM, DH1 5TW
+source: NHS Jobs
+job_id: nhs-5791543
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: CHESTER LE STREET, DH3 3AT
+source: NHS Jobs
+job_id: nhs-5791602
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: BISHOP AUCKLAND, DL14 6AD
+source: NHS Jobs
+job_id: nhs-5791692
 reason: Separate employment market.
 ---
 

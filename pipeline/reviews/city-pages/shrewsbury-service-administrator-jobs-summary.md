@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
+- automatic include: 7
 - automatic review: 23
 - automatic exclude: 0
-- effective include: 6
+- effective include: 7
 - effective review: 23
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (7)
 
 ---
 action: 
@@ -93,6 +93,18 @@ company: Try Temps Limited - Agency - Permanent
 location: Shrewsbury
 source: JobG8
 job_id: jobg8-23643_225666476
+reason: Exact approved Shrewsbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Purchase Ledger Clerk
+company: Seymour John Ltd - Agency - Permanent
+location: Shrewsbury
+source: JobG8
+job_id: jobg8-23643_225937027
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -175,10 +187,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Prince Personnel Limited - Agency - Temporary
-location: Shropshire
+company: Muller Dairy - Company - Permanent
+location: Telford
 source: JobG8
-job_id: jobg8-108454058
+job_id: jobg8-108401110
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

@@ -368,18 +368,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Care Assistant
-company: S.N.G Healthcare Group Ltd - Agency - Temporary
-location: Portsmouth
-source: JobG8
-job_id: jobg8-23643_225838028
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Care Assistant - Bank - Care Home
 company: Barchester Healthcare - Company - Permanent
 location: Basingstoke
@@ -421,6 +409,18 @@ company: Hamberley Care Management Limited - Company - Permanent
 location: Eastleigh
 source: JobG8
 job_id: jobg8-23643_225861138
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Post 16 Support worker
+company: Sakura Care Ltd - Agency - Permanent
+location: Fareham
+source: JobG8
+job_id: jobg8-23643_225938565
 reason: Separate employment market.
 ---
 

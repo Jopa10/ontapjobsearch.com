@@ -122,6 +122,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "St Thomas Becket Catholic School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -147,6 +150,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Moulton Primary School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -172,31 +178,6 @@
     "advertiser_type": "Agency",
     "work_pattern": "Full Time",
     "salary_period": "Annual",
-    "posted_date_basis": "ontap_first_published"
-  },
-  {
-    "job_id": "23643_225841092",
-    "title": "Warehouse Administrator - Immediate Start",
-    "company": "Impact Recruitment Services - Agency - Temporary",
-    "location": "Northampton",
-    "region": "Northamptonshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Temporary",
-    "salary_min": "12.71",
-    "salary_max": "12.71",
-    "salary_text": "£12.71 per hour",
-    "posted_date": "2026-11-17",
-    "description": "Warehouse Administrator\n\nImmediate Start Temporary to Permanent Northampton\n\nPay: 12.71 per hour\nHours: Monday to Friday, 9am - 6pm\nLocation: Northampton\n\nWe're looking for a Warehouse Administrator to join a busy warehouse operation in Northampton. This is an immediate start opportunity, with the potential to become permanent for the right person.\n\nYou'll be supporting the onboarding of new warehouse employees, making sure all paperwork, inductions and system access are completed accurately and efficiently.\n\nThe Role:\n- Processing new starters and completing onboarding paperwork.\n- Preparing and checking new starter documentation.\n- Carrying out inductions for new employees.\n- Setting new starters up on relevant systems and online portals.\n- Providing general administrative support to the warehouse team.\n- Helping ensure new employees are ready to start work.\n\nAbout You:\n- Previous administration experience would be beneficial.\n- Confident communicating with people at all levels.\n- Organised, reliable and good attention to detail.\n- Comfortable working in a busy, fast-paced warehouse environment.\n- Approachable and happy dealing with new starters on a daily basis.\n\nThe Details:\n- 12.71 per hour.\n- Monday to Friday, 9am - 6pm.\n- One-hour unpaid lunch break.\n- Temporary to permanent opportunity.\n- Immediate start available - interviews taking place ASAP.\n\nInterested?\n\nIf you're available immediately and looking for an administration role in a busy warehouse environment, we'd love to hear from you.\n\nImpact Recruitment are a recruitment agency working on behalf of our client.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?r8ZOrXHhud873n1orLwqqDHtsrNAlx44r",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Impact Recruitment Services",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Hourly",
     "posted_date_basis": "ontap_first_published"
   }
 ]

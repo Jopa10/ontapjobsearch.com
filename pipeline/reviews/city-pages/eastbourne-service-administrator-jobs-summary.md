@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 64
-- automatic exclude: 29
+- automatic review: 61
+- automatic exclude: 28
 - effective include: 4
-- effective review: 64
-- effective exclude: 29
+- effective review: 61
+- effective exclude: 28
 
 ## INCLUDE (4)
 
@@ -72,7 +72,7 @@ job_id: teaching-vacancies-trust-receptionist-admin-assistant
 reason: Exact approved Eastbourne workplace.
 ---
 
-## REVIEW (64)
+## REVIEW (61)
 
 ---
 action: 
@@ -131,18 +131,6 @@ company: Grafters Recruitment Consultants Ltd - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225914338
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Operations Resources Limited - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108019280
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -678,18 +666,6 @@ reason: No approved Eastbourne employment-market rule matched the stated locatio
 action: 
 decision: review
 automatic_decision: review
-title: Property Coordinator - Immediate Start
-company: Office Angels - Agency - Temporary
-location: Burgess Hill
-source: JobG8
-job_id: jobg8-23643_225841315
-reason: No approved Eastbourne employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchasing Administrator
 company: Macfarlane Packaging - Company - Permanent
 location: Sussex
@@ -786,18 +762,6 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: Service Advisor
-company: Excel Resourcing - Agency - Contract
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225840605
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Stores and Purchasing Assistant
 company: Terry Parris Associates - Agency - Permanent
 location: Sussex
@@ -842,7 +806,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
-## EXCLUDE (29)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -877,6 +841,18 @@ company: The Best Connection - Agency - Contract
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225903868
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrative Works Coordinator
+company: Hatched Recruitment Group - Agency - Temporary
+location: Brighton
+source: JobG8
+job_id: jobg8-23643_225939333
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 
@@ -937,18 +913,6 @@ company: STANFORD MEDICAL CENTRE
 location: Brighton, BN1 6AG
 source: NHS Jobs
 job_id: nhs-5766036
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Contracts Administrator
-company: Matchtech - Agency - Contract
-location: Brighton
-source: JobG8
-job_id: jobg8-23643_225838562
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 
@@ -1057,18 +1021,6 @@ company: TELECOM ACQUISITIONS LTD - Agency - Permanent
 location: Horsham
 source: JobG8
 job_id: jobg8-2557656
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Internal Sales Executive
-company: Get-Recruited (UK) Ltd - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-23643_225841200
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 15
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 6
-- automatic exclude: 28
-- effective include: 15
-- effective review: 6
-- effective exclude: 28
+- automatic include: 16
+- automatic review: 8
+- automatic exclude: 27
+- effective include: 16
+- effective review: 8
+- effective exclude: 27
 
-## INCLUDE (15)
+## INCLUDE (16)
 
 ---
 action: 
@@ -88,6 +88,18 @@ reason: Approved Doncaster catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service & Account Executive
+company: Travail Employment Group - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225800042
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Advisor
 company: EE - Company - Permanent
 location: Doncaster
@@ -100,11 +112,11 @@ reason: Approved Doncaster catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Data Coordinator
-company: Encircle Marketing - Agency - Permanent
+title: Facilities and Utilities Coordinator
+company: DB Cargo UK Limited - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-23643_225840526
+job_id: jobg8-23643_225868127
 reason: Approved Doncaster catchment.
 ---
 
@@ -112,11 +124,11 @@ reason: Approved Doncaster catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Facilities and Utilities Coordinator
-company: DB Cargo UK Limited - Agency - Permanent
+title: Internal Sales Executive
+company: Stafforce Recruitment - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-23643_225868127
+job_id: jobg8-23643_225869402
 reason: Approved Doncaster catchment.
 ---
 
@@ -172,11 +184,11 @@ reason: Approved Doncaster catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Recruitment Administrator (FE College)
-company: Rise Technical Recruitment - Agency - Contract
+title: Sales Executive
+company: Austin Banks - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-23643_225838511
+job_id: jobg8-23643_225886524
 reason: Approved Doncaster catchment.
 ---
 
@@ -204,7 +216,7 @@ job_id: jobg8-23643_225923336
 reason: Approved Doncaster catchment.
 ---
 
-## REVIEW (6)
+## REVIEW (8)
 
 ---
 action: 
@@ -246,6 +258,18 @@ reason: No approved Doncaster catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: HR and Recruitment Administrator
+company: Ariya Neurocare - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225937837
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior AEO Marketing Executive
 company: Back TO Work - Agency - Permanent
 location: Yorkshire
@@ -278,7 +302,19 @@ job_id: jobg8-23643_225893428
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
-## EXCLUDE (28)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Executive (Office Based)
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225907693
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+## EXCLUDE (27)
 
 ---
 action: 
@@ -601,17 +637,5 @@ company: Office Angels - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225923394
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Training Coordinator
-company: Anonymous - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-23643_225846974
 reason: Separate employment market.
 ---

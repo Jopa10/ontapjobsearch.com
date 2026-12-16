@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
+- automatic include: 15
 - automatic review: 7
-- automatic exclude: 64
-- effective include: 16
+- automatic exclude: 61
+- effective include: 15
 - effective review: 7
-- effective exclude: 64
+- effective exclude: 61
 
-## INCLUDE (16)
+## INCLUDE (15)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: St John Fisher Catholic Primary School
 location: Coventry
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-st-john-fisher-catholic-primary-school
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Bookkeeper
-company: Bennett and Game Recruitment LTD - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225829551
 reason: Approved Coventry catchment.
 ---
 
@@ -302,7 +290,7 @@ job_id: jobg8-23643_225872949
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (64)
+## EXCLUDE (61)
 
 ---
 action: 
@@ -333,18 +321,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Accounts Assistant
-company: Gleeson Recruitment Group - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225837792
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
 company: SF Partners - Agency - Temporary
 location: Nuneaton
 source: JobG8
@@ -361,18 +337,6 @@ company: Inform Recruitment Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225860548
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Payable Assistant
-company: Michael Page - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225838157
 reason: Separate employment market.
 ---
 
@@ -409,18 +373,6 @@ company: Personnel Solutions (Midlands) Ltd - Agency - Temporary
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225869327
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: Randstad Construction and Property - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225840354
 reason: Separate employment market.
 ---
 
@@ -680,6 +632,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Jaguar Land Rover Service Advisor
+company: Sytner - Company - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225937450
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Legal Secretary - Commercial Property
 company: Talentwise Solutions Legal Recruitment Ltd - Agency - Permanent
 location: Warwickshire
@@ -697,6 +661,18 @@ company: Hatched Recruitment Group - Agency - Temporary
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225916827
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Manager
+company: Harris Hill Charity Recruitment Specialists - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2656468
 reason: Separate employment market.
 ---
 
@@ -781,18 +757,6 @@ company: Four Squared Recruitment Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225861993
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Administrator
-company: Four Squared Recruitment Ltd - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225843412
 reason: Separate employment market.
 ---
 
@@ -925,18 +889,6 @@ company: Plus One Recruitment - Agency - Permanent
 location: Stratford-Upon-Avon
 source: JobG8
 job_id: jobg8-23643_225886600
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: School Administrator
-company: Lotus Recruitment Ltd - Agency - Contract
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225841480
 reason: Separate employment market.
 ---
 

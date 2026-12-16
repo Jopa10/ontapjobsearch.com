@@ -4,8 +4,8 @@
 - Live route: `/scarborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
-- Threshold currently met: yes
+- Effective included jobs: 2
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
+- automatic include: 2
 - automatic review: 31
 - automatic exclude: 0
-- effective include: 4
+- effective include: 2
 - effective review: 31
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (2)
 
 ---
 action: 
@@ -45,30 +45,6 @@ company: Braeburn Primary and Nursery Academy
 location: Scarborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3
-reason: Exact approved Scarborough workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Relief Ward Clerk
-company: York and Scarborough Teaching Hospitals NHS Foundation Trust
-location: Scarborough, YO12 6QL
-source: NHS Jobs
-job_id: nhs-5763707
-reason: Exact approved Scarborough workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Team Administrator
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Scarborough, North Yorkshire, YO11 3EG
-source: NHS Jobs
-job_id: nhs-5777645
 reason: Exact approved Scarborough workplace.
 ---
 
@@ -203,6 +179,18 @@ company: Unity Resourcing Ltd - Agency - Permanent
 location: Ripon
 source: JobG8
 job_id: jobg8-23643_225887003
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Education Delivery Coordinator, Alternative Provision North Yorkshire (new Yorkshire office opening early 2027)
+company: AP Education - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225938829
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -407,18 +395,6 @@ company: hireful - Company - Permanent
 location: Tadcaster
 source: JobG8
 job_id: jobg8-23643_225875220
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor For Geely
-company: Stoneacre Motor Group. - Company - Permanent
-location: York
-source: JobG8
-job_id: jobg8-108387679
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

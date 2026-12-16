@@ -4,7 +4,7 @@
 - Live route: `/barnsley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 4
+- Effective included jobs: 3
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 6
-- automatic exclude: 39
-- effective include: 4
-- effective review: 6
-- effective exclude: 39
+- automatic include: 3
+- automatic review: 8
+- automatic exclude: 40
+- effective include: 3
+- effective review: 8
+- effective exclude: 40
 
-## INCLUDE (4)
+## INCLUDE (3)
 
 ---
 action: 
@@ -60,19 +60,7 @@ job_id: nhs-5778475
 reason: Approved Barnsley catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Training Coordinator
-company: Anonymous - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-23643_225846974
-reason: Approved Barnsley catchment.
----
-
-## REVIEW (6)
+## REVIEW (8)
 
 ---
 action: 
@@ -114,6 +102,18 @@ reason: No approved Barnsley catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: HR and Recruitment Administrator
+company: Ariya Neurocare - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225937837
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior AEO Marketing Executive
 company: Back TO Work - Agency - Permanent
 location: Yorkshire
@@ -146,7 +146,19 @@ job_id: jobg8-23643_225893428
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (39)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Executive (Office Based)
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225907693
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+## EXCLUDE (40)
 
 ---
 action: 
@@ -320,11 +332,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Customer Service Advisor
-company: EE - Company - Permanent
+title: Customer Service & Account Executive
+company: Travail Employment Group - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-20279_63174-153faf593eb64b88272f45adeaa28d87
+job_id: jobg8-23643_225800042
 reason: Separate employment market.
 ---
 
@@ -332,11 +344,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Data Coordinator
-company: Encircle Marketing - Agency - Permanent
+title: Customer Service Advisor
+company: EE - Company - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-23643_225840526
+job_id: jobg8-20279_63174-153faf593eb64b88272f45adeaa28d87
 reason: Separate employment market.
 ---
 
@@ -397,6 +409,18 @@ company: Sloan Medical Centre
 location: Sheffield, S8 0YH, Sheffield, S141AB
 source: NHS Jobs
 job_id: nhs-5762062
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Internal Sales Executive
+company: Stafforce Recruitment - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225869402
 reason: Separate employment market.
 ---
 
@@ -524,18 +548,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Recruitment Administrator (FE College)
-company: Rise Technical Recruitment - Agency - Contract
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225838511
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Repairs Administrator
 company: Hamilton Woods - Agency - Temporary
 location: Sheffield
@@ -553,6 +565,18 @@ company: Nicholas Associates - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225890020
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Sales Executive
+company: Austin Banks - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225886524
 reason: Separate employment market.
 ---
 

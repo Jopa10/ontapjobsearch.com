@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 84
+- automatic review: 80
 - automatic exclude: 0
 - effective include: 3
-- effective review: 84
+- effective review: 80
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225673829
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (84)
+## REVIEW (80)
 
 ---
 action: 
@@ -71,18 +71,6 @@ company: Cameo Consultancy - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225913834
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Gleeson Recruitment Group - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225837792
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -119,18 +107,6 @@ company: Inform Recruitment Ltd - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225860548
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Michael Page - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225838157
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -199,18 +175,6 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: Randstad Construction and Property - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225840354
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
 company: SVB Solutions - Agency - Permanent
 location: Warwickshire
 source: JobG8
@@ -263,18 +227,6 @@ company: Sytner - Company - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225874432
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Bennett and Game Recruitment LTD - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225829551
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -570,6 +522,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Jaguar Land Rover Service Advisor
+company: Sytner - Company - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225937450
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Secretary - Commercial Property
 company: Talentwise Solutions Legal Recruitment Ltd - Agency - Permanent
 location: Warwickshire
@@ -587,6 +551,18 @@ company: Hatched Recruitment Group - Agency - Temporary
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225916827
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Manager
+company: Harris Hill Charity Recruitment Specialists - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2656468
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -683,18 +659,6 @@ company: Arden Personnel - Agency - Permanent
 location: Alcester
 source: JobG8
 job_id: jobg8-23643_225880093
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Four Squared Recruitment Ltd - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225843412
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -875,18 +839,6 @@ company: Workforce Staffing Ltd - Agency - Contract
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225928901
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Administrator
-company: Lotus Recruitment Ltd - Agency - Contract
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225841480
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

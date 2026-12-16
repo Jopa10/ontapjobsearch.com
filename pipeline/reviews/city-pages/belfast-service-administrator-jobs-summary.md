@@ -40,11 +40,11 @@ reason: Approved conservative Belfast launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Advisor
-company: Teleperformance Ltd - Agency - Permanent
+title: Administrator
+company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
 location: Belfast
 source: JobG8
-job_id: jobg8-2646162
+job_id: jobg8-23643_225935446
 reason: Approved conservative Belfast launch catchment.
 ---
 

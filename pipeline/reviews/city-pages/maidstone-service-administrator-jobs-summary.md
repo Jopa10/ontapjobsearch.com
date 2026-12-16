@@ -4,7 +4,7 @@
 - Live route: `/maidstone/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 92
+- automatic include: 6
+- automatic review: 95
 - automatic exclude: 0
-- effective include: 7
-- effective review: 92
+- effective include: 6
+- effective review: 95
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: The Best Connection - Agency - Permanent
 location: Maidstone
 source: JobG8
 job_id: jobg8-23643_225897031
-reason: Exact approved Maidstone workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Clinical Administrator
-company: Len Valley Practice
-location: Maidstone, ME17 2QF
-source: NHS Jobs
-job_id: nhs-5675481
 reason: Exact approved Maidstone workplace.
 ---
 
@@ -108,7 +96,7 @@ job_id: jobg8-23643_224608378
 reason: Exact approved Maidstone workplace.
 ---
 
-## REVIEW (92)
+## REVIEW (95)
 
 ---
 action: 
@@ -187,18 +175,6 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: Forward Trust - Agency - Contract
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225838904
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
 company: Huntress - Maidstone - Agency - Temporary
 location: Chatham
 source: JobG8
@@ -222,11 +198,47 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Administrator Strood Temp to Perm
+company: Office Angels - Agency - Temporary
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225938698
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator Temporary Start ASAP Strood
 company: Office Angels - Agency - Temporary
 location: Rochester
 source: JobG8
 job_id: jobg8-23643_225854982
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator/Receptionist
+company: Faversham Medical Group
+location: Faversham, ME13 8QR, Faversham, ME13 8FH
+source: NHS Jobs
+job_id: nhs-5791926
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Air and Ocean Freight Coordinator
+company: WR Logistics - Agency - Permanent
+location: Dartford
+source: JobG8
+job_id: jobg8-23643_225938930
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -306,6 +318,18 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Business Support Assistant
+company: Oxleas NHS Foundation Trust
+location: Dartford, DA2 7WG
+source: NHS Jobs
+job_id: nhs-5791042
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Support Officer
 company: Connect2Kent - Agency - Temporary
 location: Kent
@@ -335,18 +359,6 @@ company: Office Angels - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225860551
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Client Project Coordinator
-company: New Appointments Group - Agency - Permanent
-location: Ramsgate
-source: JobG8
-job_id: jobg8-23643_225875392
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -546,6 +558,18 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: European Freight Coordinator
+company: Michael Page - Agency - Permanent
+location: Dartford
+source: JobG8
+job_id: jobg8-23643_225936704
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Export Sales Account Manager
 company: Netbox Recruitment - Agency - Permanent
 location: Northfleet
@@ -702,18 +726,6 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: M&E Document Controller / Project Coordinator
-company: BJF Group - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225924026
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager (Maternity Cover)
 company: Michael Page - Agency - Contract
 location: Tunbridge Wells
@@ -762,6 +774,30 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: New Business Development Executive
+company: Jump IT Recruitment - Agency - Permanent
+location: Tunbridge Wells
+source: JobG8
+job_id: jobg8-23643_225938826
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Ocean Freight Coordinator
+company: WR Logistics - Agency - Permanent
+location: Dartford
+source: JobG8
+job_id: jobg8-23643_225938899
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: OFFICE ADMINISTRATOR
 company: Clark James Recruitment - Agency - Permanent
 location: Kent
@@ -803,18 +839,6 @@ company: Office Angels - Agency - Permanent
 location: Tunbridge Wells
 source: JobG8
 job_id: jobg8-23643_225933607
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Paid Media Executive - (4 - day week)
-company: Kairos Recruitment - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225838615
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -931,18 +955,6 @@ action:
 decision: review
 automatic_decision: review
 title: Purchase Ledger Clerk
-company: Michael Page - Agency - Permanent
-location: London
-source: JobG8
-job_id: jobg8-23643_225838330
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
 company: New Appointments Group - Agency - Permanent
 location: Kent
 source: JobG8
@@ -1014,6 +1026,18 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Receptionist / Administrator (Care Coordinator)
+company: Faversham Medical Group
+location: Faversham, ME13 8QR, Faversham, ME13 8FH
+source: NHS Jobs
+job_id: nhs-5790826
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist and Administrative Assistant
 company: New Horizons Children's Academy
 location: Chatham
@@ -1043,18 +1067,6 @@ company: Howells Solutions Limited - Agency - Permanent
 location: Sittingbourne
 source: JobG8
 job_id: jobg8-23643_225842794
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Insight Select - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225840083
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1103,6 +1115,18 @@ company: Academics - Agency - Contract
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225910434
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Security Administrator
+company: Morson Edge - Agency - Contract
+location: Rochester
+source: JobG8
+job_id: jobg8-23643_225938034
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 

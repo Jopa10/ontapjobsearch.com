@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 65
-- automatic exclude: 20
+- automatic review: 62
+- automatic exclude: 19
 - effective include: 12
-- effective review: 65
-- effective exclude: 20
+- effective review: 62
+- effective exclude: 19
 
 ## INCLUDE (12)
 
@@ -52,6 +52,18 @@ reason: Approved Brighton & Hove catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Administrative Works Coordinator
+company: Hatched Recruitment Group - Agency - Temporary
+location: Brighton
+source: JobG8
+job_id: jobg8-23643_225939333
+reason: Approved Brighton & Hove catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Business Development Executive
 company: Blocktech MEP - Agency - Permanent
 location: Brighton
@@ -69,18 +81,6 @@ company: STANFORD MEDICAL CENTRE
 location: Brighton, BN1 6AG
 source: NHS Jobs
 job_id: nhs-5766036
-reason: Approved Brighton & Hove catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Contracts Administrator
-company: Matchtech - Agency - Contract
-location: Brighton
-source: JobG8
-job_id: jobg8-23643_225838562
 reason: Approved Brighton & Hove catchment.
 ---
 
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225931220
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (65)
+## REVIEW (62)
 
 ---
 action: 
@@ -227,18 +227,6 @@ company: Grafters Recruitment Consultants Ltd - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225914338
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Operations Resources Limited - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108019280
 reason: Broad location; review before city inclusion.
 ---
 
@@ -786,18 +774,6 @@ reason: No approved Brighton & Hove catchment rule matched; local review require
 action: 
 decision: review
 automatic_decision: review
-title: Property Coordinator - Immediate Start
-company: Office Angels - Agency - Temporary
-location: Burgess Hill
-source: JobG8
-job_id: jobg8-23643_225841315
-reason: No approved Brighton & Hove catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchasing Administrator
 company: Macfarlane Packaging - Company - Permanent
 location: Sussex
@@ -894,18 +870,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Service Advisor
-company: Excel Resourcing - Agency - Contract
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225840605
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Stores and Purchasing Assistant
 company: Terry Parris Associates - Agency - Permanent
 location: Sussex
@@ -950,7 +914,7 @@ job_id: jobg8-23643_225931154
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (20)
+## EXCLUDE (19)
 
 ---
 action: 
@@ -1081,18 +1045,6 @@ company: TELECOM ACQUISITIONS LTD - Agency - Permanent
 location: Horsham
 source: JobG8
 job_id: jobg8-2557656
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Internal Sales Executive
-company: Get-Recruited (UK) Ltd - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-23643_225841200
 reason: Separate employment market.
 ---
 

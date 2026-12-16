@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 34
+- automatic include: 7
+- automatic review: 37
 - automatic exclude: 0
-- effective include: 8
-- effective review: 34
+- effective include: 7
+- effective review: 37
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -108,19 +108,7 @@ job_id: jobg8-23643_225883306
 reason: Exact approved Northampton workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Warehouse Administrator - Immediate Start
-company: Impact Recruitment Services - Agency - Temporary
-location: Northampton
-source: JobG8
-job_id: jobg8-23643_225841092
-reason: Exact approved Northampton workplace.
----
-
-## REVIEW (34)
+## REVIEW (37)
 
 ---
 action: 
@@ -215,6 +203,18 @@ company: SolviT Recruitment Ltd - Agency - Temporary
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225877347
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Administrator
+company: PSR Solutions - Agency - Contract
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225936822
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -390,6 +390,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Administrator
+company: Interaction Recruitment - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225936510
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll and Benefits Officer
 company: Michael Page - Agency - Permanent
 location: Northamptonshire
@@ -443,6 +455,18 @@ company: Avery Healthcare Group Ltd.
 location: Northamptonshire, NN1 5BU
 source: NHS Jobs
 job_id: nhs-5763897
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Parklands Surgery
+location: Rushden, NN10 9EB
+source: NHS Jobs
+job_id: nhs-5792256
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

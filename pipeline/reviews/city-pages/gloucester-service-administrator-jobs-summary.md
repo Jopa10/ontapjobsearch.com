@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 49
+- automatic review: 48
 - automatic exclude: 0
 - effective include: 8
-- effective review: 49
+- effective review: 48
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225857784
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (49)
+## REVIEW (48)
 
 ---
 action: 
@@ -318,6 +318,18 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Client Services Account Manager
+company: Rise Technical Recruitment - Agency - Permanent
+location: Cheltenham
+source: JobG8
+job_id: jobg8-23643_225935447
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Client Services Administrator
 company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
@@ -347,18 +359,6 @@ company: Noriker Power Ltd - Agency - Permanent
 location: Cheltenham
 source: JobG8
 job_id: jobg8-23643_225893333
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Four Squared Recruitment Ltd - Agency - Temporary
-location: Cheltenham
-source: JobG8
-job_id: jobg8-23643_225892182
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -486,6 +486,18 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Italian or French Speaking Accounts Receivable Credit Controller
+company: French Selection - Agency - Permanent
+location: Cirencester
+source: JobG8
+job_id: jobg8-23643_225848322
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior Accounts Assistant
 company: Travail Employment Group - Agency - Permanent
 location: Gloucestershire
@@ -606,35 +618,23 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Sales Administrator
+company: Travail Employment Group - Agency - Temporary
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-23643_225938978
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Executive
 company: Involve Recruitment - Agency - Permanent
 location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225854076
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Support Administrator
-company: Autograph Specialist Recruitment - Agency - Permanent
-location: Lydney
-source: JobG8
-job_id: jobg8-23643_225837697
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Support Coordinator
-company: Autograph Specialist Recruitment - Agency - Permanent
-location: Lydney
-source: JobG8
-job_id: jobg8-23643_225837752
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -683,18 +683,6 @@ company: Gloucestershire Health and Care NHS Foundation Trust
 location: Tewkesbury, GL20 5QN
 source: NHS Jobs
 job_id: nhs-5772338
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Warehouse Assistant & Administrator
-company: First Choice Recruitment Services - Agency - Permanent
-location: Tewkesbury
-source: JobG8
-job_id: jobg8-23643_225892382
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

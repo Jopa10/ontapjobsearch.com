@@ -4,7 +4,7 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 27
+- automatic include: 6
+- automatic review: 29
 - automatic exclude: 0
-- effective include: 7
-- effective review: 27
+- effective include: 6
+- effective review: 29
 - effective exclude: 0
 
-## INCLUDE (7)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administration Assistant
-company: Herefordshire and Worcestershire Health and Care NHS Trust
-location: Worcester, WR4 9NX
-source: NHS Jobs
-job_id: nhs-5762874
-reason: Exact approved Worcester workplace.
----
+## INCLUDE (6)
 
 ---
 action: 
@@ -108,7 +96,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (27)
+## REVIEW (29)
 
 ---
 action: 
@@ -191,6 +179,18 @@ company: DR & Partners - Agency - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225916378
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator / Customer Advisor
+company: Colbern Limited - Agency - Contract
+location: Redditch
+source: JobG8
+job_id: jobg8-23643_225877675
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -299,6 +299,18 @@ company: Jonathan Lee Recruitment Ltd - Agency - Contract
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225883516
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Education Delivery Coordinator, Alternative Provision West Midlands (new office opening mid-2027)
+company: AP Education - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225938846
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 16
+- Effective included jobs: 19
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 38
+- automatic include: 19
+- automatic review: 42
 - automatic exclude: 0
-- effective include: 16
-- effective review: 38
+- effective include: 19
+- effective review: 42
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (19)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225883863
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator / Customer Services Professional
+company: Colbern Limited - Agency - Contract
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-23643_225857828
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -112,6 +124,18 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Learning Coordinator
+company: Bletchley Park Trust Limited - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-23643_225939076
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Marketing and Content Coordinator
 company: MFK Recruitment - Agency - Permanent
 location: Milton Keynes
@@ -172,6 +196,18 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Scheduler
+company: Daniel Owen Ltd - Agency - Contract
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-23643_225936235
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: School Finance Officer
 company: Tradewind Recruitment - Agency - Permanent
 location: Milton Keynes
@@ -216,7 +252,7 @@ job_id: jobg8-23643_225923448
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (38)
+## REVIEW (42)
 
 ---
 action: 
@@ -251,18 +287,6 @@ company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225880906
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Agincare Group - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-108450074
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -359,6 +383,18 @@ company: Quality Personnel - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225912629
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Coordinator
+company: Daniel Owen Ltd - Agency - Temporary
+location: High Wycombe
+source: JobG8
+job_id: jobg8-23643_225937830
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -510,6 +546,18 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Partner Marketing Manager (9 Month FTC)
+company: Softcat - Company - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-8148_4187
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Administrator
 company: Addington Ball - Agency - Permanent
 location: Buckinghamshire
@@ -558,11 +606,35 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Programmes and Partnerships Coordinator - VICTA Sport
+company: VICTA - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2656469
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist
 company: Buckinghamshire Healthcare NHS Trust
 location: Aylesbury, HP21 8AL
 source: NHS Jobs
 job_id: nhs-5766503
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales & Office Administrator
+company: Quality Personnel - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225927052
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -635,6 +707,18 @@ company: Supply Desk - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225919042
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Social Housing Planner / Coordinator
+company: Daniel Owen Ltd - Agency - Temporary
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225936484
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

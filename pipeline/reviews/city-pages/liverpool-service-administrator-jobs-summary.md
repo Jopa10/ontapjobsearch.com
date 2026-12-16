@@ -88,6 +88,18 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Complaints Officer (Financial Services)
+company: Search Consultancy Ltd - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225937958
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Complex Care Coordinator
 company: Premier Recruitment Solutions Ltd - Agency - Permanent
 location: Liverpool
@@ -225,18 +237,6 @@ company: Construction Resources - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225853253
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Personal Assistant
-company: Liverpool University Hospitals NHS Foundation Trust
-location: Liverpool, L9 7AL
-source: NHS Jobs
-job_id: nhs-5765031
 reason: Approved conservative Liverpool launch catchment.
 ---
 

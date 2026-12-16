@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
+- automatic include: 12
 - automatic review: 4
-- automatic exclude: 3
-- effective include: 14
+- automatic exclude: 2
+- effective include: 12
 - effective review: 4
-- effective exclude: 3
+- effective exclude: 2
 
-## INCLUDE (14)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Pertemps North West and North Wales - Agency - Temporary
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225838315
-reason: Approved conservative Warrington launch catchment.
----
+## INCLUDE (12)
 
 ---
 action: 
@@ -172,18 +160,6 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Sales Administrator
-company: Faith Recruitment - Agency - Temporary
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225893930
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Security Receptionist
 company: Momentum Security Recruitment - Agency - Permanent
 location: Warrington
@@ -198,11 +174,11 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: review
 automatic_decision: review
-title: Booking Administrator
-company: Recruit4staff LTD - Agency - Temporary
+title: Depot Administrator
+company: Hough Green Garage Ltd - Agency - Permanent
 location: Widnes
 source: JobG8
-job_id: jobg8-23643_225841036
+job_id: jobg8-23643_225882119
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
@@ -210,11 +186,11 @@ reason: No approved Warrington catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Depot Administrator
-company: Hough Green Garage Ltd - Agency - Permanent
-location: Widnes
-source: JobG8
-job_id: jobg8-23643_225882119
+title: Medical Receptionist
+company: Lakeside Surgery
+location: Lymm, WA13 0QE
+source: NHS Jobs
+job_id: nhs-5792161
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
@@ -242,7 +218,7 @@ job_id: jobg8-23643_225917470
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (3)
+## EXCLUDE (2)
 
 ---
 action: 
@@ -253,18 +229,6 @@ company: Staff Selection UK Ltd - Agency - Temporary
 location: Runcorn
 source: JobG8
 job_id: jobg8-23643_225843375
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Fleet Coordinator
-company: Bis Henderson - Agency - Permanent
-location: Runcorn
-source: JobG8
-job_id: jobg8-23643_225863088
 reason: Separate employment market.
 ---
 

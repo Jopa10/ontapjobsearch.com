@@ -1,11 +1,11 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-23643_225876582,Accounts Assistant,H-Seventeen - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225843257,Accounts Assistant,Hays Accounts and Finance - Agency - Temporary,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
+include,jobg8-23643_225938996,Admin assistant,CJ Facilities Management LTD - Agency - Temporary,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,teaching-vacancies-administration-assistant-finance-and-hr,Administration Assistant – Finance and HR,Bruntcliffe Academy,Leeds,Teaching Vacancies,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225868390,Administrative Assistant,Talent-UK Ltd - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225801332,Administrator,Ambitions Personnel - Agency - Temporary,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225883418,Administrator,Concept Recruitment Group Ltd - Agency - Temporary,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
-include,jobg8-23643_225841308,Administrator,Gi Group - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225933746,Administrator,Huntress - Leeds - Agency - Contract,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225867292,Administrator,Lucy Walker Recruitment - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225903464,Administrator,Search Consultancy Ltd - Agency - Contract,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
@@ -13,7 +13,6 @@ include,jobg8-23643_225913367,Administrator,Search Consultancy Ltd - Agency - Co
 include,jobg8-23643_225864397,Bank Medical Records Administrator,Spire Healthcare - Company - Temporary,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225872556,Billing Administrator,Gibson Hollyhomes - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225899888,Bookkeeper,Hays Accounts and Finance - Agency - Temporary,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
-include,jobg8-23643_225839316,Business Support Coordinator,Lucy Walker Recruitment - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225918124,Candidate Manager / Resourcer,Prospero Group Internal - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225710556,Care Coordinator,Olive Recruit - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225906729,Community Health Administrator,Heart Research UK - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
@@ -22,8 +21,7 @@ include,jobg8-23643_225916830,Credit Controller,Lucy Walker Recruitment - Agency
 include,jobg8-23643_225885902,Credit Controller,Michael Page - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225926679,Customer Experience Advisor,Michael Page - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225867169,Customer Service Administrator,Huntress - Leeds - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
-include,jobg8-23643_225837476,Customer Service Advisor,Search Consultancy Ltd - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
-include,jobg8-23643_225838707,Customer Service Advisor,Search Consultancy Ltd - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
+include,jobg8-23643_225937111,Customer Service Advisor,Michael Page - Agency - Temporary,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225908892,Customer Service Advisors,Michael Page - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225883958,Customer Service Assistant,Ambitions Personnel - Agency - Temporary,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225841974,Customer Service Assistants,Michael Page - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
@@ -47,10 +45,10 @@ include,jobg8-23643_225915672,Receptionist,Search Consultancy Ltd - Agency - Tem
 include,nhs-5763007,Receptionist / Care Navigator,Arthington Medical Centre,"Leeds, LS10 2JJ",NHS Jobs,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,teaching-vacancies-receptionist-admin-assistant-mount-st-mary-s-catholic-high-school-leeds-west-yorkshire,Receptionist/Admin Assistant,Mount St Mary's Catholic High School,Leeds,Teaching Vacancies,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,teaching-vacancies-receptionist-administrator-e1996982-db9e-411d-a00a-c892f0dc095f,Receptionist/Administrator,Meadowfield Primary School,Leeds,Teaching Vacancies,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
+include,nhs-5780735,Receptionist/Care Navigator,Conway Medical Centre,"Leeds, LS8 5DE, LEEDS, LS10 2PE",NHS Jobs,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225878885,Recruitment Administrator / Personal Assistant,Social Personnel - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225861266,Recruitment Compliance Manager,Michelle Waterworth Recruitment - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225935194,Recruitment Coordinator,Lucy Walker Recruitment - Agency - Temporary,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
-include,jobg8-23643_225182930,Senior Social Media Executive,Focus 5 Recruitment Ltd - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225880377,SEO Copywriter,You Platforms - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225910620,Team Administrator,Lucy Walker Recruitment - Agency - Permanent,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
 include,jobg8-23643_225911529,Temporary Administrator,Morson Edge - Agency - Contract,Leeds,JobG8,include,include,Approved Leeds catchment.,leeds,leeds-service-administrator-jobs
@@ -62,15 +60,14 @@ review,jobg8-23643_225854890,Administrator,E3 Recruitment - Agency - Permanent,L
 review,teaching-vacancies-attendance-admissions-officer-highfield-school-ossett-west-yorkshire,Attendance & Admissions Officer,Highfield School,Ossett,Teaching Vacancies,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
 review,jobg8-23643_225910508,Bank Medical Secretary,Spire Healthcare - Company - Temporary,Elland,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
 review,jobg8-23643_225877114,Billing Administrator,Axon Moore - Agency - Temporary,Yorkshire,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
+review,jobg8-23643_225938472,Bookkeeper / Administrator,Rotherwood - Agency - Permanent,Silsden,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
 review,jobg8-23643_225860285,Call Handler,Arc Recruitment - Agency - Temporary,Brighouse,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
 review,jobg8-23643_225926768,Contact Centre Advisor,Michael Page - Agency - Permanent,Morley,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
 review,jobg8-23643_225930264,Creative Communications Officer,Michael Page - Agency - Permanent,Yorkshire,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
-review,jobg8-23643_225838909,Credit Controller,Castle Employment - Agency - Permanent,Batley,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
 review,jobg8-23643_225886978,Credit Controller,Grandma Wild's - Agency - Permanent,Keighley,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
-review,jobg8-108448424,Credit Controller,JLA Limited - Agency - Permanent,Sowerby Bridge,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
-review,jobg8-108325768,Credit controller,Robert Walters - Agency - Permanent,Sowerby Bridge,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
 review,jobg8-23643_225859001,Credit Controller,Search Consultancy Ltd - Agency - Permanent,Sowerby Bridge,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
 review,jobg8-23643_225923389,Customer Service Administrator,Huntress - Leeds - Agency - Permanent,Morley,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
+review,jobg8-23643_225937863,Design & Advertising Executive,Michael Page - Agency - Permanent,Yorkshire,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
 review,jobg8-23643_225896025,Financial Query Coordinator,Search Consultancy Ltd - Agency - Contract,Sowerby Bridge,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
 review,jobg8-108407993,German Speaking Credit Controller,Beyond Talent Solutions Limited - Agency - Permanent,Yorkshire,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
 review,jobg8-23643_225932297,Group Accounts Assistant,Michael Page - Agency - Permanent,Featherstone,JobG8,review,review,No approved Leeds catchment rule matched; local review required.,fallback,leeds-service-administrator-jobs
@@ -104,7 +101,6 @@ exclude,jobg8-23643_225892090,Executive Assistant and Business Support Co-ordina
 exclude,jobg8-23643_225844703,Finance Administrator,Saddleworth Parish Council - Agency - Permanent,Huddersfield,JobG8,exclude,exclude,Separate employment market.,huddersfield,leeds-service-administrator-jobs
 exclude,jobg8-23643_225930283,Finance Officer,Hatched Recruitment Group - Agency - Temporary,Bradford,JobG8,exclude,exclude,Separate employment market.,bradford,leeds-service-administrator-jobs
 exclude,jobg8-23643_225888482,Financial Services Administrator,Huntress - Leeds - Agency - Permanent,Wakefield,JobG8,exclude,exclude,Separate employment market.,wakefield,leeds-service-administrator-jobs
-exclude,jobg8-23643_224812865,Freight Forwarding Administrator,HTE Recruitment - Agency - Permanent,Bradford,JobG8,exclude,exclude,Separate employment market.,bradford,leeds-service-administrator-jobs
 exclude,nhs-5759642,GP Receptionist,FARROW MEDICAL CENTRE,"Bradford, BD3 0HX",NHS Jobs,exclude,exclude,Separate employment market.,bradford,leeds-service-administrator-jobs
 exclude,jobg8-23643_225843966,Graduate HR and Payroll Administrator,Office Angels - Agency - Permanent,Bradford,JobG8,exclude,exclude,Separate employment market.,bradford,leeds-service-administrator-jobs
 exclude,jobg8-23643_225892164,Housing Paralegal,Citizens Advice Bradford - Agency - Permanent,Yorkshire,JobG8,exclude,exclude,Separate employment market.,context:bradford,leeds-service-administrator-jobs
@@ -116,7 +112,6 @@ exclude,jobg8-23643_224879760,key account coordinator - freight forwarding,HTE R
 exclude,jobg8-23643_225772737,Load Planner,Arc Recruitment - Agency - Permanent,Halifax,JobG8,exclude,exclude,Separate employment market.,halifax,leeds-service-administrator-jobs
 exclude,jobg8-23643_225907035,Logistics Coordinator,Cubed Resourcing - Agency - Temporary,Dewsbury,JobG8,exclude,exclude,Separate employment market.,dewsbury,leeds-service-administrator-jobs
 exclude,jobg8-23643_225927280,Marketing and Sales Administrator,Get-Recruited (UK) Ltd - Agency - Permanent,Halifax,JobG8,exclude,exclude,Separate employment market.,halifax,leeds-service-administrator-jobs
-exclude,nhs-5761998,Medical Receptionist,Kensington Partnership,"Bradford, BD8 9LB",NHS Jobs,exclude,exclude,Separate employment market.,bradford,leeds-service-administrator-jobs
 exclude,teaching-vacancies-office-administrator-with-responsibility-for-attendance-and-first-aid-lady-royd-primary-school-bradford,Office Administrator (with responsibility for Attendance and First Aid),Lady Royd Primary School,Bradford,Teaching Vacancies,exclude,exclude,Separate employment market.,bradford,leeds-service-administrator-jobs
 exclude,teaching-vacancies-pa-to-the-executive-team-heart-of-yorkshire-education-group,PA to the Executive Team,Heart of Yorkshire Education Group,Wakefield,Teaching Vacancies,exclude,exclude,Separate employment market.,wakefield,leeds-service-administrator-jobs
 exclude,jobg8-23643_225893658,Payroll Officer,Portfolio Payroll Limited - Agency - Permanent,Wakefield,JobG8,exclude,exclude,Separate employment market.,wakefield,leeds-service-administrator-jobs
@@ -125,6 +120,7 @@ exclude,teaching-vacancies-people-services-administrator-heart-of-yorkshire-educ
 exclude,teaching-vacancies-personal-assistant-to-slt-eden-boys-leadership-academy-bradford,Personal Assistant to SLT,"Eden Boys' Leadership Academy, Bradford",Bradford,Teaching Vacancies,exclude,exclude,Separate employment market.,bradford,leeds-service-administrator-jobs
 exclude,jobg8-23643_225915214,Purchasing & Commercial Coordinator,Edwards Employment Solutions Ltd - Agency - Permanent,Huddersfield,JobG8,exclude,exclude,Separate employment market.,huddersfield,leeds-service-administrator-jobs
 exclude,nhs-5782055,Receptionist/ Telephonist,Elmwood Family Doctors,"Huddersfield, HD9 3TR, Holmfirth, HD9 4EN",NHS Jobs,exclude,exclude,Separate employment market.,huddersfield,leeds-service-administrator-jobs
+exclude,jobg8-23643_225004750,Recruitment Associate,Evolve Selection - Agency - Permanent,Wakefield,JobG8,exclude,exclude,Separate employment market.,wakefield,leeds-service-administrator-jobs
 exclude,jobg8-23643_225844921,Responsible Financial Officer,Saddleworth Parish Council - Agency - Permanent,Huddersfield,JobG8,exclude,exclude,Separate employment market.,huddersfield,leeds-service-administrator-jobs
 exclude,jobg8-23643_225868674,Sales Administrator,Concept Recruitment Group Ltd - Agency - Permanent,Bradford,JobG8,exclude,exclude,Separate employment market.,bradford,leeds-service-administrator-jobs
 exclude,jobg8-23643_225851079,Sales Administrator,E3 Recruitment - Agency - Contract,Huddersfield,JobG8,exclude,exclude,Separate employment market.,huddersfield,leeds-service-administrator-jobs

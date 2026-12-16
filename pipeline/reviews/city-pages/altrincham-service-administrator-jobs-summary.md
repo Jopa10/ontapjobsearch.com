@@ -102,6 +102,18 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Extra Care Support Coordinator
+company: Creative Support - Agency - Permanent
+location: Ashton-under-lyne
+source: JobG8
+job_id: jobg8-108459034
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: HR Administrator
 company: Jobwise Ltd - Agency - Temporary
 location: Hyde
@@ -143,18 +155,6 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225910946
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Scheme Coordinator
-company: Irwell Valley Homes - Agency - Permanent
-location: Sale
-source: JobG8
-job_id: jobg8-23643_225840417
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

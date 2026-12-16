@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 21
+- automatic include: 10
+- automatic review: 23
 - automatic exclude: 0
-- effective include: 11
-- effective review: 21
+- effective include: 10
+- effective review: 23
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -124,18 +124,6 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Digital Project Coordinator
-company: ZPos Ltd - Agency - Permanent
-location: Swindon
-source: JobG8
-job_id: jobg8-23643_225841511
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: HR Administrator
 company: Tate - Agency - Permanent
 location: Swindon
@@ -156,7 +144,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (21)
+## REVIEW (23)
 
 ---
 action: 
@@ -215,6 +203,18 @@ company: Old Sarum Primary School
 location: Salisbury
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-attendance-officer
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Aftersales Customer Support Advisor
+company: The Solution Auto - Agency - Permanent
+location: Salisbury
+source: JobG8
+job_id: jobg8-23643_225937456
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -306,6 +306,30 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
+title: Legal Assistant (Commercial Property)
+company: Thrive Group - Agency - Permanent
+location: Chippenham
+source: JobG8
+job_id: jobg8-23643_225936078
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Secretary (commercial property)
+company: Thrive Group - Agency - Permanent
+location: Chippenham
+source: JobG8
+job_id: jobg8-23643_225935982
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Time Customer Service Administrator
 company: 911 Staffing Ltd - Agency - Temporary
 location: Wiltshire
@@ -384,18 +408,6 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225795775
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: Thrive Group - Agency - Permanent
-location: Corsham
-source: JobG8
-job_id: jobg8-23643_225916150
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

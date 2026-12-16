@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 82
+- automatic review: 79
 - automatic exclude: 0
 - effective include: 0
-- effective review: 82
+- effective review: 79
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (82)
+## REVIEW (79)
 
 ---
 action: 
@@ -102,18 +102,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Assistant
-company: The Portfolio Group - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225840456
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Payable Administrator
 company: Eaton Syalon Ltd - Agency - Contract
 location: Leicestershire
@@ -143,18 +131,6 @@ company: Clarence Recruitment - Agency - Contract
 location: Leicester
 source: JobG8
 job_id: jobg8-23643_225899170
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Admin Assistant
-company: Leicestershire Partnership NHS Trust
-location: Leicester, LE5 4QF
-source: NHS Jobs
-job_id: nhs-5779372
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -211,10 +187,10 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: Parker Jones Group Ltd - Company - Permanent
+company: JT Recruit - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-23643_225882081
+job_id: jobg8-23643_225455602
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -275,18 +251,6 @@ company: Evergreen Water Solutions Ltd - Agency - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225900188
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support Administrator
-company: Cherry Professional - Agency - Permanent
-location: Lutterworth
-source: JobG8
-job_id: jobg8-23643_225838514
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -570,11 +534,11 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: HR Administrator
-company: SF Partners - Agency - Temporary
-location: Leicestershire
+title: HR and Payroll
+company: Loom Talent - Agency - Permanent
+location: Leicester
 source: JobG8
-job_id: jobg8-23643_225841270
+job_id: jobg8-23643_225933885
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -582,11 +546,11 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: HR and Payroll
-company: Loom Talent - Agency - Permanent
-location: Leicester
+title: HR Assistant
+company: The Portfolio Group - Agency - Permanent
+location: Leicestershire
 source: JobG8
-job_id: jobg8-23643_225933885
+job_id: jobg8-23643_225936834
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -647,30 +611,6 @@ company: GCS Associates - Agency - Permanent
 location: Leicester
 source: JobG8
 job_id: jobg8-23643_225843081
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: Employal - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225840099
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: Precision People - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-23643_225845339
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -810,6 +750,18 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Purchase Ledger Clerk
+company: SF Partners - Agency - Permanent
+location: Leicester
+source: JobG8
+job_id: jobg8-23643_225939253
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchasing Administrator
 company: Precision People - Agency - Temporary
 location: Loughborough
@@ -935,6 +887,18 @@ company: Fairfield School of Business Ltd - Agency - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-108392013
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Coordinator
+company: Travail Employment Group - Agency - Contract
+location: Leicestershire
+source: JobG8
+job_id: jobg8-23643_225937511
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

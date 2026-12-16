@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
+- automatic include: 7
 - automatic review: 24
 - automatic exclude: 0
-- effective include: 8
+- effective include: 7
 - effective review: 24
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: Venture Recruitment Partners - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-23643_225915348
-reason: Exact approved Poole workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Holt Engineering - Agency - Contract
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225840344
 reason: Exact approved Poole workplace.
 ---
 
@@ -131,6 +119,18 @@ company: Malmesbury Park Primary School
 location: Bournemouth
 source: Teaching Vacancies
 job_id: teaching-vacancies-261201b-administrator
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Build Recruitment - Agency - Permanent
+location: Shaftesbury
+source: JobG8
+job_id: jobg8-23643_225935682
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -227,18 +227,6 @@ company: Tate - Agency - Permanent
 location: Bournemouth
 source: JobG8
 job_id: jobg8-23643_225926975
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital Account Manager
-company: Rubicon Recruitment - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225866461
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

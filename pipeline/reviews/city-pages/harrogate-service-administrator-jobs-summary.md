@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 3
 - automatic review: 10
-- automatic exclude: 22
+- automatic exclude: 20
 - effective include: 3
 - effective review: 10
-- effective exclude: 22
+- effective exclude: 20
 
 ## INCLUDE (3)
 
@@ -182,7 +182,7 @@ job_id: jobg8-23643_225925968
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (22)
+## EXCLUDE (20)
 
 ---
 action: 
@@ -277,6 +277,18 @@ company: Barchester Healthcare
 location: York, YO19 4QT
 source: NHS Jobs
 job_id: nhs-5780253
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Education Delivery Coordinator, Alternative Provision North Yorkshire (new Yorkshire office opening early 2027)
+company: AP Education - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225938829
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -392,47 +404,11 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Relief Ward Clerk
-company: York and Scarborough Teaching Hospitals NHS Foundation Trust
-location: Scarborough, YO12 6QL
-source: NHS Jobs
-job_id: nhs-5763707
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Secretary
 company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-23643_225918495
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Service Advisor For Geely
-company: Stoneacre Motor Group. - Company - Permanent
-location: York
-source: JobG8
-job_id: jobg8-108387679
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Team Administrator
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Scarborough, North Yorkshire, YO11 3EG
-source: NHS Jobs
-job_id: nhs-5777645
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

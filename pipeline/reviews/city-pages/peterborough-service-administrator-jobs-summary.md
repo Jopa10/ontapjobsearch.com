@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
+- automatic include: 13
 - automatic review: 2
-- automatic exclude: 23
-- effective include: 12
+- automatic exclude: 25
+- effective include: 13
 - effective review: 2
-- effective exclude: 23
+- effective exclude: 25
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -33,6 +33,30 @@ company: Hampton Gardens Secondary School
 location: Peterborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-assistant-trips-visits-hampton-gardens-secondary-school
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Cambridgeshire and Peterborough NHS Foundation Trust
+location: Peterborough, PE1 1HJ
+source: NHS Jobs
+job_id: nhs-5791467
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Commercial Administrator
+company: Lovell - Agency - Permanent
+location: Peterborough
+source: JobG8
+job_id: jobg8-23643_225896855
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -69,18 +93,6 @@ company: Infinity Recruitment Consultancy Limited - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225893690
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: credit controller
-company: Michael Page - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225841337
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -194,7 +206,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (23)
+## EXCLUDE (25)
 
 ---
 action: 
@@ -345,6 +357,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Maintenance Administrator
+company: Coyle Personnel - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-23643_225939197
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Maintenance Administrator
 company: Curve Recruitment - Agency - Permanent
 location: Cambridge
 source: JobG8
@@ -469,5 +493,17 @@ company: S&B Herba Foods Ltd - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225895211
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Supporter Journey Content Manager - FTC
+company: Alzheimer's Research UK - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2656439
 reason: Separate employment market.
 ---

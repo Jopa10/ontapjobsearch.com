@@ -1,6 +1,7 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-23643_225759314,Accounts Assistant,Anderson Knight - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_224760876,Accounts Clerk,Contek Recruitment Solutions Ltd - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
+include,jobg8-23643_225936119,Administrator,Randstad Construction and Property - Agency - Temporary,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225876768,Administrator - Required Immediately Larkhall,Search Consultancy Ltd - Agency - Contract,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_224768911,Bookkeeper,Anderson Knight - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225929467,Bookkeeper,Creideas - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
@@ -27,8 +28,10 @@ include,jobg8-23643_225897491,Legal Secretary,Michael Page - Agency - Permanent,
 include,jobg8-23643_225927250,Logistics Co-ordinator,Dunwall - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225920851,Marketing Assistant,We Love Sales - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225848101,Recruitment Administrator - Immediate Start,Search Consultancy Ltd - Agency - Contract,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
+include,jobg8-23643_225869619,Recruitment Research Specialist,Gillespie People Solutions - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
+include,jobg8-23643_225851249,Recruitment Resourcer - Healthcare Division,Search Consultancy Ltd - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
+include,jobg8-23643_225847057,Recruitment Resourcer - M&E,Search Consultancy Ltd - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225849864,Sales Administrator,Office Angels - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
-include,jobg8-23643_225841550,Sales Administrator - Hillington Immediate Start,Search Consultancy Ltd - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225904011,Sales Development Representative,Search Consultancy Ltd - Agency - Permanent,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225892124,Temporary Receptionist,Office Angels - Agency - Temporary,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs
 include,jobg8-23643_225860464,Temporary Receptionist / Showroom Host,Office Angels - Agency - Temporary,Glasgow,JobG8,include,include,Approved conservative Glasgow launch catchment.,glasgow,glasgow-service-administrator-jobs

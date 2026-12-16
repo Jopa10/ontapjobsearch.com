@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 77
+- automatic review: 76
 - automatic exclude: 0
 - effective include: 2
-- effective review: 77
+- effective review: 76
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: nhs-5763721
 reason: Exact approved Sunderland workplace.
 ---
 
-## REVIEW (77)
+## REVIEW (76)
 
 ---
 action: 
@@ -102,11 +102,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Admin Assistant
-company: Kinetic PLC - Agency - Temporary
-location: Newcastle Upon Tyne
+title: Admin assistant
+company: CJ Facilities Management LTD - Agency - Temporary
+location: Tyne And Wear
 source: JobG8
-job_id: jobg8-23643_225914467
+job_id: jobg8-23643_225938988
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -114,11 +114,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Administration Assistant
-company: Cumbria, Northumberland, Tyne and wear (CNTW) NHS Foundation Trust
-location: Gateshead, NE10 8DX
-source: NHS Jobs
-job_id: nhs-5761737
+title: Admin Assistant
+company: Kinetic PLC - Agency - Temporary
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-23643_225914467
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -342,18 +342,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Forrest Recruitment - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-23643_225838262
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Service Advisor
 company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
 location: Newcastle
@@ -395,18 +383,6 @@ company: Randstad Technologies Recruitment - Agency - Contract
 location: Newcastle Upon Tyne
 source: JobG8
 job_id: jobg8-23643_225932125
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Representative - Call Centre - Banking
-company: Global Technology Solutions Ltd - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-2586154
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -467,18 +443,6 @@ company: Matchtech - Agency - Permanent
 location: Northumberland
 source: JobG8
 job_id: jobg8-23643_225911308
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Document Controller
-company: Proactive Global - Agency - Permanent
-location: Cramlington
-source: JobG8
-job_id: jobg8-23643_225840564
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -551,18 +515,6 @@ company: Hays Accounts and Finance - Agency - Contract
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225932314
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Officer
-company: Parkdean Resorts - Company - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-29110_22163
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -643,10 +595,10 @@ action:
 decision: review
 automatic_decision: review
 title: Medical Receptionist
-company: Betts Avenue Medical Centre
-location: Newcastle Upon Tyne, NE15 6TQ
+company: Grangewood Surgery
+location: Houghton le Spring, DH4 4RB
 source: NHS Jobs
-job_id: nhs-5769343
+job_id: nhs-5789921
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -655,10 +607,22 @@ action:
 decision: review
 automatic_decision: review
 title: Medical Receptionist
-company: Grangewood Surgery
-location: Houghton le Spring, DH4 4RB
+company: Staff Partners Business - Agency - Temporary
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225938557
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Receptionist/Administrator
+company: Whinfield Medical Practice
+location: Darlington, DL1 3RT
 source: NHS Jobs
-job_id: nhs-5789921
+job_id: nhs-5791535
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -762,35 +726,59 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Practice Administrator
-company: Gas House Lane Surgery
-location: Morpeth, NE61 1JX
-source: NHS Jobs
-job_id: nhs-5751941
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Procurement Coordinator
-company: Arup CWS - Agency - Temporary
-location: Newcastle Upon Tyne
-source: JobG8
-job_id: jobg8-108442195
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Project Administrator
 company: Daniel Owen Ltd - Agency - Contract
 location: Blyth
 source: JobG8
 job_id: jobg8-23643_225860288
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: DURHAM, DH1 5TW
+source: NHS Jobs
+job_id: nhs-5791495
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: DURHAM, DH1 5TW
+source: NHS Jobs
+job_id: nhs-5791543
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: CHESTER LE STREET, DH3 3AT
+source: NHS Jobs
+job_id: nhs-5791602
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: BISHOP AUCKLAND, DL14 6AD
+source: NHS Jobs
+job_id: nhs-5791692
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -894,11 +882,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Senior Customer Care Administrator
-company: Northumbria Healthcare NHS Foundation Trust
-location: Newcastle upon Tyne, NE20 9SD
-source: NHS Jobs
-job_id: nhs-5781727
+title: Site Administrator
+company: We Are Footprint - Agency - Contract
+location: Northumberland
+source: JobG8
+job_id: jobg8-23643_225815942
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

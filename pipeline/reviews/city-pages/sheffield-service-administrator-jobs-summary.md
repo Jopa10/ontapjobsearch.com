@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 22
-- automatic review: 6
+- automatic review: 8
 - automatic exclude: 21
 - effective include: 22
-- effective review: 6
+- effective review: 8
 - effective exclude: 21
 
 ## INCLUDE (22)
@@ -288,7 +288,7 @@ job_id: jobg8-23643_225923394
 reason: Approved Sheffield catchment.
 ---
 
-## REVIEW (6)
+## REVIEW (8)
 
 ---
 action: 
@@ -330,6 +330,18 @@ reason: No approved Sheffield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: HR and Recruitment Administrator
+company: Ariya Neurocare - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225937837
+reason: No approved Sheffield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior AEO Marketing Executive
 company: Back TO Work - Agency - Permanent
 location: Yorkshire
@@ -359,6 +371,18 @@ company: SARIA - Agency - Permanent
 location: Bentley
 source: JobG8
 job_id: jobg8-23643_225893428
+reason: No approved Sheffield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Executive (Office Based)
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225907693
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -440,11 +464,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Customer Service Advisor
-company: EE - Company - Permanent
+title: Customer Service & Account Executive
+company: Travail Employment Group - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-20279_63174-153faf593eb64b88272f45adeaa28d87
+job_id: jobg8-23643_225800042
 reason: Separate employment market.
 ---
 
@@ -452,11 +476,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Data Coordinator
-company: Encircle Marketing - Agency - Permanent
+title: Customer Service Advisor
+company: EE - Company - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-23643_225840526
+job_id: jobg8-20279_63174-153faf593eb64b88272f45adeaa28d87
 reason: Separate employment market.
 ---
 
@@ -481,6 +505,18 @@ company: York Road Surgery
 location: Rotherham, S65 1PW
 source: NHS Jobs
 job_id: nhs-5752538
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Internal Sales Executive
+company: Stafforce Recruitment - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225869402
 reason: Separate employment market.
 ---
 
@@ -572,11 +608,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Recruitment Administrator (FE College)
-company: Rise Technical Recruitment - Agency - Contract
+title: Sales Executive
+company: Austin Banks - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-23643_225838511
+job_id: jobg8-23643_225886524
 reason: Separate employment market.
 ---
 
@@ -601,17 +637,5 @@ company: Michael Page - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225923336
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Training Coordinator
-company: Anonymous - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-23643_225846974
 reason: Separate employment market.
 ---

@@ -42,11 +42,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Administrator
-company: OBR Executive Search - Agency - Permanent
-location: Lisburn
+title: Administrator
+company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
+location: Belfast
 source: JobG8
-job_id: jobg8-23643_225865938
+job_id: jobg8-23643_225935446
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -54,11 +54,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Advisor
-company: Teleperformance Ltd - Agency - Permanent
-location: Belfast
+title: Customer Service Administrator
+company: OBR Executive Search - Agency - Permanent
+location: Lisburn
 source: JobG8
-job_id: jobg8-2646162
+job_id: jobg8-23643_225865938
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

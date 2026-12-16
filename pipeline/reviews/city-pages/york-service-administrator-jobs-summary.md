@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 13
 - automatic review: 10
-- automatic exclude: 12
+- automatic exclude: 10
 - effective include: 13
 - effective review: 10
-- effective exclude: 12
+- effective exclude: 10
 
 ## INCLUDE (13)
 
@@ -100,6 +100,18 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Education Delivery Coordinator, Alternative Provision North Yorkshire (new Yorkshire office opening early 2027)
+company: AP Education - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225938829
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Flight Operations Coordinator
 company: Kube Recruitment Solutions Ltd - Agency - Permanent
 location: York
@@ -153,18 +165,6 @@ company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-23643_225918495
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Advisor For Geely
-company: Stoneacre Motor Group. - Company - Permanent
-location: York
-source: JobG8
-job_id: jobg8-108387679
 reason: Approved York catchment.
 ---
 
@@ -302,7 +302,7 @@ job_id: jobg8-23643_225925968
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (12)
+## EXCLUDE (10)
 
 ---
 action: 
@@ -422,28 +422,4 @@ location: Scarborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3
 reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Relief Ward Clerk
-company: York and Scarborough Teaching Hospitals NHS Foundation Trust
-location: Scarborough, YO12 6QL
-source: NHS Jobs
-job_id: nhs-5763707
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Team Administrator
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Scarborough, North Yorkshire, YO11 3EG
-source: NHS Jobs
-job_id: nhs-5777645
-reason: Broad county/region label; not York-city evidence.
 ---

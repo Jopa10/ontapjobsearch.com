@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 28
+- automatic review: 27
 - automatic exclude: 0
 - effective include: 4
-- effective review: 28
+- effective review: 27
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225915324
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (28)
+## REVIEW (27)
 
 ---
 action: 
@@ -107,6 +107,18 @@ company: Venture Recruitment Partners - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-23643_225915348
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Build Recruitment - Agency - Permanent
+location: Shaftesbury
+source: JobG8
+job_id: jobg8-23643_225935682
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -191,30 +203,6 @@ company: ReQuire Consultancy LTD - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225892209
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Holt Engineering - Agency - Contract
-location: Poole
-source: JobG8
-job_id: jobg8-23643_225840344
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital Account Manager
-company: Rubicon Recruitment - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-23643_225866461
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

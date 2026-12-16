@@ -122,6 +122,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Thurleigh Primary School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -148,24 +151,5 @@
     "work_pattern": "Full Time",
     "salary_period": "Annual",
     "posted_date_basis": "ontap_first_published"
-  },
-  {
-    "job_id": "nhs-5778358",
-    "source": "NHS Jobs",
-    "title": "Medical Receptionist",
-    "company": "Linden Road Surgery",
-    "advertiser_name": "Linden Road Surgery",
-    "location": "Bedford, MK40 2DQ",
-    "region": "Bedfordshire",
-    "salary": "Negotiable",
-    "employment_type": "Permanent",
-    "posted_date": "2026-12-08T16:25:18.981531906",
-    "closing_date": "2026-12-15",
-    "description": "Our Reception Team is responsible for making initial patient contact an effective one whether on front desk or via telephone in an efficient and professional manner. Within the day to day role duties will include communication face to face and via telephone with patients, opening and closing the surgery, checking email, actioning blood and test results, actioning system connect, booking appointments, sign-posting patients to relevant members of staff, assisting patients to access the on-line service, dealing with deliveries, booking clinics, booking home visits, changing clinics, liaising with all members of the team plus general admin duties. The ideal candidate must be an enthusiastic, motivated individual who is able to work as part of a team, previous Reception & Customer Service experience and knowledge of System 1 would be useful. Experience of working as a Medical Receptionist is desirable but no essential as full training will be given",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2243-26-00000",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A2243-26-00000",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "posted_date_basis": "source"
   }
 ]

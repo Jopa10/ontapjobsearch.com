@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 14
+- automatic include: 18
+- automatic review: 19
 - automatic exclude: 0
-- effective include: 16
-- effective review: 14
+- effective include: 18
+- effective review: 19
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (18)
 
 ---
 action: 
@@ -172,6 +172,18 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Repairs Administrator
+company: Hamilton Woods - Agency - Temporary
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-23643_225936410
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales and Purchasing Office Administrator
 company: Edwards & Pearce - Agency - Permanent
 location: Lincolnshire
@@ -216,7 +228,19 @@ job_id: jobg8-23643_225045899
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
-## REVIEW (14)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Telesales Executive
+company: GBR Recruitment Limited - Agency - Permanent
+location: Lincoln
+source: JobG8
+job_id: jobg8-23643_225935661
+reason: Exact approved Lincoln workplace.
+---
+
+## REVIEW (19)
 
 ---
 action: 
@@ -263,6 +287,30 @@ company: St Bede's Catholic Voluntary Academy
 location: Scunthorpe
 source: Teaching Vacancies
 job_id: teaching-vacancies-administrative-assistant-st-bede-s-catholic-voluntary-academy
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: ARC Group - Agency - Permanent
+location: Grantham
+source: JobG8
+job_id: jobg8-23643_225937086
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Stafforce Ports - Agency - Temporary
+location: Stallingborough
+source: JobG8
+job_id: jobg8-23643_225936740
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -318,11 +366,35 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist - Care Home
-company: Barchester Healthcare
-location: Grantham, NG31 9DN
+title: GP Receptionist
+company: West Common Lane Teaching Practice
+location: Scunthorpe, DN17 1YH, Scunthorpe, DN16 2SZ
 source: NHS Jobs
-job_id: nhs-5752013
+job_id: nhs-5791750
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Internal Sales Executive
+company: SFR Recruitment Solutions - Agency - Permanent
+location: Scunthorpe
+source: JobG8
+job_id: jobg8-23643_225889109
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Internal Sales Executive - Electrical Wholesale
+company: Effective Recruitment Solutions Ltd - Agency - Permanent
+location: Grimsby
+source: JobG8
+job_id: jobg8-23643_225882618
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -335,6 +407,18 @@ company: St George's Academy
 location: Sleaford
 source: Teaching Vacancies
 job_id: teaching-vacancies-recruitment-hr-administrator
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Representative (Office Based)
+company: Ernest Gordon Recruitment - Agency - Permanent
+location: Bourne
+source: JobG8
+job_id: jobg8-108379019
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

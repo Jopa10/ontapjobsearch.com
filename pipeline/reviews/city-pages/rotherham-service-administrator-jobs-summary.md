@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 47
+- automatic review: 49
 - automatic exclude: 0
 - effective include: 2
-- effective review: 47
+- effective review: 49
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: teaching-vacancies-receptionist-admin-assistant-31009fe4-5772-4936-8c25-
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (47)
+## REVIEW (49)
 
 ---
 action: 
@@ -258,11 +258,11 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Advisor
-company: EE - Company - Permanent
+title: Customer Service & Account Executive
+company: Travail Employment Group - Agency - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-20279_63174-153faf593eb64b88272f45adeaa28d87
+job_id: jobg8-23643_225800042
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -270,11 +270,11 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Data Coordinator
-company: Encircle Marketing - Agency - Permanent
+title: Customer Service Advisor
+company: EE - Company - Permanent
 location: Doncaster
 source: JobG8
-job_id: jobg8-23643_225840526
+job_id: jobg8-20279_63174-153faf593eb64b88272f45adeaa28d87
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -335,6 +335,30 @@ company: Sloan Medical Centre
 location: Sheffield, S8 0YH, Sheffield, S141AB
 source: NHS Jobs
 job_id: nhs-5762062
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR and Recruitment Administrator
+company: Ariya Neurocare - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225937837
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Internal Sales Executive
+company: Stafforce Recruitment - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225869402
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -510,18 +534,6 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Recruitment Administrator (FE College)
-company: Rise Technical Recruitment - Agency - Contract
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225838511
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Repairs Administrator
 company: Hamilton Woods - Agency - Temporary
 location: Sheffield
@@ -539,6 +551,30 @@ company: Nicholas Associates - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225890020
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Executive
+company: Austin Banks - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-23643_225886524
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Executive (Office Based)
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225907693
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -599,18 +635,6 @@ company: Office Angels - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225923394
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Training Coordinator
-company: Anonymous - Agency - Permanent
-location: Barnsley
-source: JobG8
-job_id: jobg8-23643_225846974
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
+- automatic include: 10
 - automatic review: 46
 - automatic exclude: 0
-- effective include: 9
+- effective include: 10
 - effective review: 46
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (10)
 
 ---
 action: 
@@ -57,6 +57,18 @@ company: Interaction Recruitment - Agency - Temporary
 location: Walsall
 source: JobG8
 job_id: jobg8-23643_225881012
+reason: Exact approved Walsall workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Income Billing Officer
+company: Belmont Recruitment - Agency - Contract
+location: Walsall
+source: JobG8
+job_id: jobg8-23643_225936366
 reason: Exact approved Walsall workplace.
 ---
 
@@ -318,18 +330,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Learner Resourcer
-company: Nova Training - Company - Permanent
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-23643_225845326
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medicines Administrator
 company: NHS Black Country Integrated Care Board
 location: Wolverhampton, WV1 1SH, Birmingham, B1 1TT
@@ -383,18 +383,6 @@ company: MET Recruitment UK LTD - Agency - Permanent
 location: Oldbury
 source: JobG8
 job_id: jobg8-23643_225917292
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Primary School Administrator
-company: Smile Education Recruitment - Agency - Temporary
-location: Smethwick
-source: JobG8
-job_id: jobg8-23643_225838770
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -582,6 +570,18 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Sales Administrator
+company: Trinity Commercial - Agency - Contract
+location: Dudley
+source: JobG8
+job_id: jobg8-23643_225938812
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales and Business Support Administrator
 company: Glen Callum Associates Ltd - Agency - Permanent
 location: Stourbridge
@@ -623,6 +623,18 @@ company: Aspire People - Agency - Temporary
 location: Dudley
 source: JobG8
 job_id: jobg8-23643_225917299
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Co-Ordinator
+company: Black Cat Recruitment Ltd - Agency - Permanent
+location: Wednesbury
+source: JobG8
+job_id: jobg8-23643_225936003
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

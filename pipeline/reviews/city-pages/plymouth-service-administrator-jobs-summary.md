@@ -4,7 +4,7 @@
 - Live route: `/plymouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 41
+- automatic include: 10
+- automatic review: 40
 - automatic exclude: 0
-- effective include: 11
-- effective review: 41
+- effective include: 10
+- effective review: 40
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -88,18 +88,6 @@ reason: Exact approved Plymouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Assistant
-company: TQR Consultancy Ltd - Agency - Permanent
-location: Plymouth
-source: JobG8
-job_id: jobg8-23643_225839290
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Graduate Buying Admin Assistant
 company: Zachary Daniels Recruitment - Agency - Permanent
 location: Plymouth
@@ -156,7 +144,7 @@ job_id: jobg8-23643_225855447
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (40)
 
 ---
 action: 
@@ -179,18 +167,6 @@ company: The Supply Register - Agency - Temporary
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225921162
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Avocet Legal - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225838630
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

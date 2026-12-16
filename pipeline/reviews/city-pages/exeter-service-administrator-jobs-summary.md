@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 40
+- automatic review: 38
 - automatic exclude: 0
 - effective include: 12
-- effective review: 40
+- effective review: 38
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225925937
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (40)
+## REVIEW (38)
 
 ---
 action: 
@@ -191,18 +191,6 @@ company: The Supply Register - Agency - Temporary
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225921162
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Avocet Legal - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225838630
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -419,18 +407,6 @@ company: Pontoon - Agency - Temporary
 location: Plymouth
 source: JobG8
 job_id: jobg8-23643_225915161
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: TQR Consultancy Ltd - Agency - Permanent
-location: Plymouth
-source: JobG8
-job_id: jobg8-23643_225839290
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

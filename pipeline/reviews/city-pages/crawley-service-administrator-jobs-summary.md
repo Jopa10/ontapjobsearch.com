@@ -4,7 +4,7 @@
 - Live route: `/crawley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 65
+- automatic include: 7
+- automatic review: 62
 - automatic exclude: 24
-- effective include: 8
-- effective review: 65
+- effective include: 7
+- effective review: 62
 - effective exclude: 24
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -76,18 +76,6 @@ reason: Exact approved Crawley workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Internal Sales Executive
-company: Get-Recruited (UK) Ltd - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-23643_225841200
-reason: Exact approved Crawley workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales Executive
 company: Get-Recruited (UK) Ltd - Agency - Permanent
 location: Crawley
@@ -120,7 +108,7 @@ job_id: jobg8-23643_225864082
 reason: Exact approved Crawley workplace.
 ---
 
-## REVIEW (65)
+## REVIEW (62)
 
 ---
 action: 
@@ -179,18 +167,6 @@ company: Grafters Recruitment Consultants Ltd - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225914338
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Operations Resources Limited - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108019280
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -726,18 +702,6 @@ reason: No approved Crawley employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Property Coordinator - Immediate Start
-company: Office Angels - Agency - Temporary
-location: Burgess Hill
-source: JobG8
-job_id: jobg8-23643_225841315
-reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchasing Administrator
 company: Macfarlane Packaging - Company - Permanent
 location: Sussex
@@ -846,18 +810,6 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Service Advisor
-company: Excel Resourcing - Agency - Contract
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225840605
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Stores and Purchasing Assistant
 company: Terry Parris Associates - Agency - Permanent
 location: Sussex
@@ -944,6 +896,18 @@ reason: The stated workplace belongs outside the approved Crawley employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Administrative Works Coordinator
+company: Hatched Recruitment Group - Agency - Temporary
+location: Brighton
+source: JobG8
+job_id: jobg8-23643_225939333
+reason: The stated workplace belongs outside the approved Crawley employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Administrator / Receptionist
 company: South Downs Health and Care Ltd (SDHC)
 location: Eastbourne, BN20 7SS
@@ -1009,18 +973,6 @@ company: STANFORD MEDICAL CENTRE
 location: Brighton, BN1 6AG
 source: NHS Jobs
 job_id: nhs-5766036
-reason: The stated workplace belongs outside the approved Crawley employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Contracts Administrator
-company: Matchtech - Agency - Contract
-location: Brighton
-source: JobG8
-job_id: jobg8-23643_225838562
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

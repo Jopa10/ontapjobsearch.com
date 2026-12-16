@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 43
+- automatic include: 6
+- automatic review: 39
 - automatic exclude: 0
-- effective include: 7
-- effective review: 43
+- effective include: 6
+- effective review: 39
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
@@ -64,18 +64,6 @@ reason: Exact approved Bedford workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Medical Receptionist
-company: Linden Road Surgery
-location: Bedford, MK40 2DQ
-source: NHS Jobs
-job_id: nhs-5778358
-reason: Exact approved Bedford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Receptionist / Administration Assistant
 company: Allstaff - Agency - Permanent
 location: Bedford
@@ -108,7 +96,7 @@ job_id: jobg8-23643_225851894
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (43)
+## REVIEW (39)
 
 ---
 action: 
@@ -498,30 +486,6 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225838509
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Procurement Assistant
-company: Rise 10 Talent Ltd - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225855073
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Clerk
 company: Interaction Recruitment - Agency - Permanent
 location: Bedfordshire
@@ -563,30 +527,6 @@ company: FS1 Recruitment - Agency - Temporary
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_225905835
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Shefford Health Centre
-location: Shefford, SG17 5FS
-source: NHS Jobs
-job_id: nhs-5702636
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Advancing People - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225854401
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 80
+- automatic review: 78
 - automatic exclude: 0
 - effective include: 5
-- effective review: 80
+- effective review: 78
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5772715
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (80)
+## REVIEW (78)
 
 ---
 action: 
@@ -191,18 +191,6 @@ company: Focus Resourcing - Agency - Temporary
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225851009
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator / Customer Advisor
-company: Colbern Limited - Agency - Contract
-location: Essex
-source: JobG8
-job_id: jobg8-23643_225877675
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -378,11 +366,35 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Data Administrator
+company: RecruitAbility Ltd - Agency - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-23643_225935621
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Data Administrator - ePOS
 company: Its Lolly - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-2608121
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Education Delivery Coordinator, Alternative Provision Harlow, Essex
+company: AP Education - Agency - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-23643_225938849
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -510,18 +522,6 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Coordinator
-company: Just Temps - Agency - Contract
-location: Colchester
-source: JobG8
-job_id: jobg8-23643_225885911
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Executive - FTC 18 months
 company: HR GO Recruitment - Agency - Permanent
 location: Essex
@@ -551,18 +551,6 @@ company: Time Appointments - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225915327
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Secretary
-company: Staff Partners Business - Agency - Temporary
-location: Billericay
-source: JobG8
-job_id: jobg8-23643_225916925
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -726,18 +714,6 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Property Coordinator
-company: GVR Solutions Ltd - Agency - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-23643_225840078
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchasing Administrator
 company: Morson Edge - Agency - Contract
 location: Essex
@@ -775,6 +751,18 @@ action:
 decision: review
 automatic_decision: review
 title: Receptionist
+company: Avery Healthcare Group Ltd.
+location: Braintree, CM7 5SE
+source: NHS Jobs
+job_id: nhs-5790908
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
 company: Prime Appointments - Agency - Temporary
 location: Essex
 source: JobG8
@@ -791,18 +779,6 @@ company: Tradewind Recruitment - Agency - Permanent
 location: Colchester
 source: JobG8
 job_id: jobg8-23643_225883818
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recruiter
-company: Prime Appointments - Agency - Temporary
-location: Essex
-source: JobG8
-job_id: jobg8-23643_225892261
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

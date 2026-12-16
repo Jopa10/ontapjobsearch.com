@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 19
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
+- automatic include: 21
 - automatic review: 2
-- automatic exclude: 16
-- effective include: 19
+- automatic exclude: 17
+- effective include: 21
 - effective review: 2
-- effective exclude: 16
+- effective exclude: 17
 
-## INCLUDE (19)
+## INCLUDE (21)
 
 ---
 action: 
@@ -149,6 +149,18 @@ action:
 decision: include
 automatic_decision: include
 title: Maintenance Administrator
+company: Coyle Personnel - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-23643_225939197
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Maintenance Administrator
 company: Curve Recruitment - Agency - Permanent
 location: Cambridge
 source: JobG8
@@ -252,6 +264,18 @@ job_id: jobg8-23643_225895211
 reason: Approved conservative Cambridge launch catchment.
 ---
 
+---
+action: 
+decision: include
+automatic_decision: include
+title: Supporter Journey Content Manager - FTC
+company: Alzheimer's Research UK - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2656439
+reason: Approved conservative Cambridge launch catchment.
+---
+
 ## REVIEW (2)
 
 ---
@@ -278,7 +302,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (16)
+## EXCLUDE (17)
 
 ---
 action: 
@@ -301,6 +325,30 @@ company: Cambridgeshire and Peterborough NHS Foundation Trust
 location: Huntingdon, PE29 6FN
 source: NHS Jobs
 job_id: nhs-5767880
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
+company: Cambridgeshire and Peterborough NHS Foundation Trust
+location: Peterborough, PE1 1HJ
+source: NHS Jobs
+job_id: nhs-5791467
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Commercial Administrator
+company: Lovell - Agency - Permanent
+location: Peterborough
+source: JobG8
+job_id: jobg8-23643_225896855
 reason: Separate employment market.
 ---
 
@@ -337,18 +385,6 @@ company: Infinity Recruitment Consultancy Limited - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225893690
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: credit controller
-company: Michael Page - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225841337
 reason: Separate employment market.
 ---
 
