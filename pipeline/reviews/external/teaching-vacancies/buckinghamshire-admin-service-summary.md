@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
 review_date: 2026-12-16
-review_fingerprint: 5bc2ed8b91ddbc300a75e6ad1cac116125844a249bdd2045eb7279addcaf114f
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 0282027849ffdd990e11c9c0b4e4561f93b226e198f0cbd011dee2ef4cdb1019
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 15
-- Selected: 3
+- Selected: 2
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 11
 
 ## SELECTED
 
@@ -49,21 +49,6 @@ factual_fingerprint: 3eaf76acf7f2f061f6db31a7b02f02f46936c69af43aa0f4ace6e30ad2f
 source: Teaching Vacancies
 source_job_id: exams-officer-kents-hill-park-all-through-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-kents-hill-park-all-through-school
----
-
----
-action: 
-SELECTED | Buckinghamshire | Aylesbury, HP21 8PE | £27,805.00 - £29,826.00 Annually (Actual) Bucks Pay Range 3 £27,805 - £29,826 (Annual Actual) (Full time equivalent: £29,114 - £31,230) | Governance & Compliance Administrator
-employer: Insignis Academy Trust
-closing_date: 2026-12-16T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 3a082d06cbdf21afb024feeb0dcdfc1406346cd0529e86320069fc5cc29fc75d
-source: Teaching Vacancies
-source_job_id: governance-compliance-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-compliance-administrator
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -107,6 +92,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-offic
 - [Business Assistant](https://teaching-vacancies.service.gov.uk/jobs/business-assistant-stanton-school-milton-keynes-buckinghamshire) — No usable numeric salary.
 - [Curriculum Administrator Apprentice](https://teaching-vacancies.service.gov.uk/jobs/curriculum-administrator-apprentice-buckinghamshire-college-group-aylesbury-buckinghamshire) — No usable numeric salary.
 - [Data Analyst](https://teaching-vacancies.service.gov.uk/jobs/data-analyst-creative-education-trust) — No usable numeric salary.
+- [Director of Estates](https://teaching-vacancies.service.gov.uk/jobs/director-of-estates-kingsbridge-educational-trust) — Excluded senior/management title.
 - [Director of HR](https://teaching-vacancies.service.gov.uk/jobs/director-of-hr-cressex-community-school) — Excluded senior/management title.
 - [Director of HR](https://teaching-vacancies.service.gov.uk/jobs/director-of-hr-wycombe-high-school) — Excluded senior/management title.
 - [Examination Manager](https://teaching-vacancies.service.gov.uk/jobs/examination-manager-holmer-green-senior-school-high-wycombe-buckinghamshire) — Excluded senior/management title.

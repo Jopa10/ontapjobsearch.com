@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
 review_date: 2026-12-16
-review_fingerprint: a13cb520a5d8858795db38eae7960c999c805baed67024992ed8fab0bb75aa1d
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 93d35f12d47dd0a8b73dc2a8660f620af87d3f8d0d337fa6ba76f80105ffa207
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -15,9 +15,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 - Records: 12
 - Selected: 3
-- POSS awaiting decision: 3
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
 
@@ -85,21 +85,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-isham-c
 
 ---
 action: 
-POSS | Northamptonshire | Northampton, East Midlands, NN6 0AW | £26,846.00 - £27,274.00 Annually (FTE) Pro rata to £21,819.63 to £22,167.49 | Administrator
-employer: Sywell Church of England Primary School
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 35f041c47ef165f8f936f478903970d1debc76ec51aee5ae9c16b3f0fa4bb8fd
-source: Teaching Vacancies
-source_job_id: administrator-sywell-church-of-england-primary-school-northampton-northamptonshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-sywell-church-of-england-primary-school-northampton-northamptonshire
----
-
----
-action: 
 POSS | Northamptonshire | Kettering, East Midlands, NN16 9NS | £16,424.04 - £17,314.50 Annually (Actual) Salary: £16,424.04 – £17,314.50 per annum (actual), equivalent to £25,896 – £27,300 FTE, depending on skills and experience. | Finance Assistant
 employer: Kettering Buccleuch Academy
 closing_date: 2027-01-14T23:59:00+00:00
@@ -120,6 +105,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-ket
 ## HARD_PASS
 
 - [Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-hall-meadow-primary-school-kettering-northamptonshire) — No usable numeric salary.
+- [Attendance Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-kettering-park-infant-academy) — No usable numeric salary.
 - [Casual Mini Bus Driver](https://teaching-vacancies.service.gov.uk/jobs/casual-mini-bus-driver-kingswood-secondary-academy-corby-northamptonshire) — No usable numeric salary.
 - [Chief Finance and Operating Officer (CFOO)](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-and-operating-officer-cfoo) — Excluded senior/management title.
 - [Governance Professional/Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/governance-professional-clerk-to-governors-bishop-stopford-school) — No usable numeric salary.

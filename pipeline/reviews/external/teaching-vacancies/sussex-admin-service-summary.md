@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
 review_date: 2026-12-16
-review_fingerprint: bc5d00c6be4de8dd029941da5981b0438574681e7da89348a26b08ae4512c1d2
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 619f1a431d2420991377aec5b87263b741b58cbba8483f5cbecef618bbb7ca75
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 3
+- Records: 6
+- Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
@@ -34,6 +34,21 @@ factual_fingerprint: e0325f7fb29cef2b412c01a3dbd98a4fdda42e82e3914ea712b578bdae4
 source: Teaching Vacancies
 source_job_id: administration-and-finance-assistant-moulsecoomb-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-and-finance-assistant-moulsecoomb-primary-school
+---
+
+---
+action: 
+SELECTED | Sussex | Crawley, South East, RH10 6DG | £6,864.95 | People Administrator
+employer: Southgate Primary
+closing_date: 2027-01-03T23:59:59+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: fbaa6b767aeb79fddd5dd1acb5dd8419cdd2b445bf9ee152a334f5fb8c6cdca5
+source: Teaching Vacancies
+source_job_id: people-administrator-southgate-primary
+source_url: https://teaching-vacancies.service.gov.uk/jobs/people-administrator-southgate-primary
 ---
 
 ---

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
 review_date: 2026-12-16
-review_fingerprint: 8cf2c1575bc574ae2fd820ac29d06ff3250f58f4e36687e9f4a68e86ceae93ae
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: d550004f5a8305122ef45dc40fb8f83727a57d0c9511cfe6393e1b3316b2d907
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
+- Records: 9
 - Selected: 4
-- POSS awaiting decision: 1
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
@@ -70,18 +70,33 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-sh
 action: 
 SELECTED | West Midlands - Coventry & Warwickshire | Coventry, West Midlands, CV2 2TB | £27,274.30 - £28,153.38 Annually (Actual) | Receptionist & Administrator
 employer: Seva School
-closing_date: 2026-12-31T23:59:00+00:00
+closing_date: 2027-01-05T23:59:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 10fa4e0220c19648db93cfa5396584fdaf528081c2ba38c3a88097d0d86a34b6
+factual_fingerprint: d6cf17951be2590ca720879882ebfbb415e1d7b6af3ebbc2d1b79c495a5ea05d
 source: Teaching Vacancies
 source_job_id: receptionist-administrator-seva-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-seva-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | West Midlands - Coventry & Warwickshire | Leamington Spa, West Midlands, CV31 2LJ | £22,278.00 - £22,630.00 Annually (Actual) Band D - SCP 4 -5 | Office Administrator
+employer: St Joseph's Catholic Primary Academy
+closing_date: 2027-01-15T16:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e9b5e198287153c649b550a3a6e06aa15013f13f52c8f12842899dfd205d4a6c
+source: Teaching Vacancies
+source_job_id: office-administrator-st-joseph-s-catholic-primary-academy-leamington-spa-warwickshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-joseph-s-catholic-primary-academy-leamington-spa-warwickshire
+---
 
 ---
 action: 
@@ -106,6 +121,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 - [Academy Business Partner](https://teaching-vacancies.service.gov.uk/jobs/academy-business-partner-studley-st-mary-s-cofe-academy-studley-warwickshire) — Insufficient admin/service evidence.
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-castle-phoenix-trust) — Excluded senior/management title.
+- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-etone-college-nuneaton-warwickshire) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

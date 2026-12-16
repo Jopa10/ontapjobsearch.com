@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
 review_date: 2026-12-16
-review_fingerprint: c4c0eee05be0cdaef63aa7e4bcb636fb1d8e7f058e6123f122da35b1030849ee
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 16bb7ede54d330479e54d1f5aa67f0706378bf2c8ebaa64101f0eab99fe0ca74
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
+- Records: 16
 - Selected: 5
-- POSS awaiting decision: 2
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 8
 
 ## SELECTED
 
@@ -115,6 +115,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/access-arrangements-c
 
 ---
 action: 
+POSS | Oxfordshire | Faringdon, SN7 7LB | £30,023.00 - £32,045.00 Monthly Support Staff NJC Grade 7. 2.25 hours per week per school. Actual Annual Salary in the region of £1,530 - £1,633 | Clerk to Local Governing Commitee
+employer: Cambrian Learning Trust
+closing_date: 2027-01-15T23:59:00+00:00
+reason: Salary period needs verification
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: bde6bfe308b1bdb9c722818ce80f9bce7377dd9ec02b9e22f2dcede57f9da917
+source: Teaching Vacancies
+source_job_id: clerk-to-local-governing-commitee
+source_url: https://teaching-vacancies.service.gov.uk/jobs/clerk-to-local-governing-commitee
+---
+
+---
+action: 
 POSS | Oxfordshire | Wantage, South East, OX12 0GR | £26,016.00 - £26,427.00 Annually (FTE) £15076- £15,315 | Receptionist
 employer: St Johns CofE Academy
 closing_date: 2027-01-08T23:59:00+00:00
@@ -135,7 +150,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-johns
 ## HARD_PASS
 
 - [Cover Administrator](https://teaching-vacancies.service.gov.uk/jobs/cover-administrator-carterton-community-college) — No usable numeric salary.
+- [Exams and Exams Access Arrangement Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-and-exams-access-arrangement-manager) — Excluded senior/management title.
 - [Exams Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-manager-faringdon-community-college-faringdon-oxfordshire) — Excluded senior/management title.
+- [Governance Clerk](https://teaching-vacancies.service.gov.uk/jobs/governance-clerk-lord-williams-s-school-thame-oxfordshire) — Insufficient admin/service evidence.
 - [HR Business Partner](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-cambrian-learning-trust-faringdon-not-recorded) — Insufficient admin/service evidence.
 - [School Services Manager](https://teaching-vacancies.service.gov.uk/jobs/school-services-manager-8fb08698-fe15-4599-b5cd-848adfb3636b) — Excluded senior/management title.
 - [School Transport – Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/school-transport-minibus-driver-orion-academy) — Insufficient admin/service evidence.

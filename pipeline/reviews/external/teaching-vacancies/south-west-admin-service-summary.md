@@ -2,7 +2,7 @@
 
 review_date: 2026-12-16
 review_fingerprint: 56beac0a87e174ae05929bef249730e7550b82d33139197b6fee51eea054a9e9
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: South West
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 5
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
 
@@ -47,8 +47,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 ## HARD_PASS
 
 - [Assistant Exams and Data Coordinator](https://teaching-vacancies.service.gov.uk/jobs/assistant-exams-and-data-coordinator) — Insufficient admin/service evidence.
+- [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-two-bridges-academy-alveston-south-gloucestershire) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-1f76b409-a5b1-457d-91ba-26a513d715e0) — Excluded senior/management title.
-- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-wellington-academy) — Excluded senior/management title.
+- [School Office Manager](https://teaching-vacancies.service.gov.uk/jobs/school-office-manager-the-wellington-academy) — Excluded senior/management title.
 
 ## Safety boundary
 

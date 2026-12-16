@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
 review_date: 2026-12-16
-review_fingerprint: a731273045071478872b8c82c834e32cdddd8d4ce6bfa3963fdcb5b2a6a7d9f5
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 1b46638199abf0abec33e72f43946ec1befa48bdc3c86673fdeb8ff83bb53950
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 3
+- Records: 11
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 5
@@ -49,6 +49,36 @@ factual_fingerprint: 9cae94f35e5a810af246f3c01973ca6743e47da4c4e69873bd5569d1d06
 source: Teaching Vacancies
 source_job_id: admin-assistant-nicholas-breakspear-catholic-school-st-albans-hertfordshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-nicholas-breakspear-catholic-school-st-albans-hertfordshire
+---
+
+---
+action: 
+SELECTED | Hertfordshire | Hemel Hempstead, East of England, HP2 4BX | £26,367.00 - £27,181.00 Annually (FTE) 8:30am - 12:00pm (Monday - Friday) | Administration Assistant
+employer: Broadfield Academy
+closing_date: 2027-01-05T23:59:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: eec6d62b9781067c073f1d45925411a7a7908132cb649f70a477b4c4be63c188
+source: Teaching Vacancies
+source_job_id: administration-assistant-broadfield-academy-hemel-hempstead-hertfordshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-broadfield-academy-hemel-hempstead-hertfordshire
+---
+
+---
+action: 
+SELECTED | Hertfordshire | Hemel Hempstead, East of England, HP2 5JS | £26,427.00 - £28,153.00 Annually (FTE) | Administration Assistant/Office Administrator
+employer: Hobletts Manor Infants' School
+closing_date: 2027-01-17T23:59:00+00:00
+reason: Clear admin/service title: administrator, office administrator, administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6c53bb91f6a348cc54796549d84e7cd6a3a2f7c9859885dfa4bea116d06f2cbd
+source: Teaching Vacancies
+source_job_id: administration-assistant-office-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-office-administrator
 ---
 
 ---

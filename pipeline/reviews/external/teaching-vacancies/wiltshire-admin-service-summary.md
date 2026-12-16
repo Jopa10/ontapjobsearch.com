@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
 review_date: 2026-12-16
-review_fingerprint: edc7edbee8ff8f695f5e508d58ae2b53c039e41824b2af040c5f41605fc717aa
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: fe03fdeab79762201d22370a19b68e4fe379b510f43e38cdb9d64a987d6f65b3
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
+- Records: 10
 - Selected: 4
-- POSS awaiting decision: 3
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 4
 
@@ -111,21 +111,6 @@ factual_fingerprint: 014ea7fa943d6ba08aebfe751fbe22e3b467b10eae74b6afbcc12f624e6
 source: Teaching Vacancies
 source_job_id: payroll-administrator-ascend-learning-trust-swindon-not-recorded
 source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-administrator-ascend-learning-trust-swindon-not-recorded
----
-
----
-action: 
-POSS | Wiltshire | Devizes, South West, SN10 4EB | £30,023 - £32,046 per annum pro rata i.e. £22,683 - £24,762 per annum depending on experience | Sixth Form Admin & Pastoral Assistant
-employer: Lavington School
-closing_date: 2026-12-16T09:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: efe5285f8d99346ea06a4fe5b63cbfcf57b029347c22cf70763b8a4edf254ba4
-source: Teaching Vacancies
-source_job_id: sixth-form-admin-pastoral-assistant
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-admin-pastoral-assistant
 ---
 
 ## EXCLUDED BY REVIEW

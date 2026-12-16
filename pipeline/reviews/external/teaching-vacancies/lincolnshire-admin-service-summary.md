@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
 review_date: 2026-12-16
-review_fingerprint: e6d591d734669aef1044c7766990c625f620824ca9d2e7b4ee298cf3c60158af
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 9b33d2b4773edcc5526fa2a94c0777b9b48de6bff33703edd58b822a5e098072
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
-- Selected: 6
+- Records: 20
+- Selected: 7
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 10
 
 ## SELECTED
 
@@ -49,6 +49,21 @@ factual_fingerprint: 9546cd6ec409089fc8549f36b0eb6edc4c445f8c204544631e89e0c1256
 source: Teaching Vacancies
 source_job_id: administrative-assistant-st-bede-s-catholic-voluntary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-st-bede-s-catholic-voluntary-academy
+---
+
+---
+action: 
+SELECTED | Lincolnshire | Lincoln, LN5 8RE | PPS6, £26,847 per annum | Apprenticeships Administrator
+employer: The Priory Federation Of Academies
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 72639ed771884758794f1f754745b979f747cef0699c2502fe55ced0103038ed
+source: Teaching Vacancies
+source_job_id: apprenticeships-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/apprenticeships-administrator
 ---
 
 ---
@@ -168,6 +183,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-franklin-sixth-form-college-grimsby-lincolnshire) — Excluded senior/management title.
 - [Clerical Assistant & Opal Playleader MSA – linked role](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-opal-playleader-msa-linked-role-welton-st-mary-s-church-of-england-primary-academy) — Insufficient admin/service evidence.
 - [Clerical Assistant - Morton Church of England Primary](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-morton-church-of-england-primary) — Insufficient admin/service evidence.
+- [Exams & Data Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-data-manager-stamford-welland-academy) — Excluded senior/management title.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-e6664367-3eb0-42c0-9724-283bf6ac70a0) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-lincolnshire-gateway-academies-trust) — Insufficient admin/service evidence.
 - [Purchase Ledger Clerk](https://teaching-vacancies.service.gov.uk/jobs/purchase-ledger-clerk-the-priory-federation-of-academies-lincoln-not-recorded) — Insufficient admin/service evidence.

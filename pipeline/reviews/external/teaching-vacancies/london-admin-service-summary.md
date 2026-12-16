@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
 review_date: 2026-12-16
-review_fingerprint: ab481d77f768c23708c604e8a59e7c2527fd1db46244d2b87b9619e91d32c5e5
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 815bf3a4413839dc616927ea12b5863a2c6631c3009fcb43e503ed166d1db7b9
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 73
-- Selected: 15
-- POSS awaiting decision: 11
+- Records: 79
+- Selected: 17
+- POSS awaiting decision: 16
 - Excluded: 0
-- Hard pass: 47
+- Hard pass: 46
 
 ## SELECTED
-
----
-action: 
-SELECTED | London | Loughton, East of England, IG10 1HR | £9,338.44 Annually (Actual) | Admin Assistant
-employer: Staples Road Primary School
-closing_date: 2027-01-01T23:59:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: de90e85f5cb746f680441df5ebb359e8e93fc9eab4b5f8cbac16dd27dc31688e
-source: Teaching Vacancies
-source_job_id: admin-assistant-staples-road-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-staples-road-primary-school
----
 
 ---
 action: 
@@ -94,6 +79,36 @@ factual_fingerprint: 3a72d046fb92af21cf9bb355ff80c9c2545c0c5aeaf75c169df1a5a105c
 source: Teaching Vacancies
 source_job_id: attendance-officer-copthall-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-copthall-school
+---
+
+---
+action: 
+SELECTED | London | London, SE14 5SF | £27,861.00 - £29,794.00 Annually (FTE) Band 2, S7 – Band 3 S10 £27,861 - £29,794 (Inner London, pro rata to reflect part time) | Communications and Business Administrator
+employer: Haberdashers' Aske's Federation Trust
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: eae28958403710a02eed9f8201796d2cd67dc24383be4bb6fd90a65b36db858d
+source: Teaching Vacancies
+source_job_id: communications-and-business-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/communications-and-business-administrator
+---
+
+---
+action: 
+SELECTED | London | London, London, SE9 5EQ | £33,609 | Examinations Officer
+employer: Harris Academy Greenwich
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Clear admin/service title: examinations officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f660a444cd60a6a0010bcede089652a6263591239df536eb92705145582142e1
+source: Teaching Vacancies
+source_job_id: examinations-officer-harris-academy-greenwich
+source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-harris-academy-greenwich
 ---
 
 ---
@@ -173,14 +188,29 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/music-department-admi
 
 ---
 action: 
+SELECTED | London | Romford, London, RM3 0TS | £22,581.00 - £23,566.00 Annually (Actual) Scale 4, points 7-10 | Pastoral Administrative Assistant
+employer: Redden Court School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 83853bfa06d9e0184eed62ca25e07886e3de76e84eeeaefb1445d6a59a484288
+source: Teaching Vacancies
+source_job_id: pastoral-administrative-assistant-redden-court-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-administrative-assistant-redden-court-school
+---
+
+---
+action: 
 SELECTED | London | Hayes, London, UB3 1JA | £23,878.00 - £24,220.00 Annually (Actual) | Receptionist & Administration Assistant
 employer: Lake Farm Park Academy
-closing_date: 2026-12-31T12:00:00+00:00
+closing_date: 2027-01-31T12:00:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 46c32748029bc430ecfee6330a82d9a04d3754370e2e706c4ef45654c8ca5b35
+factual_fingerprint: 0e601cc23a9adcf6b5c55283842e1447d8cda49f6fda6582bb129fea070214f0
 source: Teaching Vacancies
 source_job_id: receptionist-administration-assistant-lake-farm-park-academy-hayes-middlesex
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administration-assistant-lake-farm-park-academy-hayes-middlesex
@@ -199,6 +229,21 @@ factual_fingerprint: f17810304cee4a59a51f02a7c9a2f9a954f0af1cf030d0541ca0567ad42
 source: Teaching Vacancies
 source_job_id: receptionist-admin-assistant-the-john-roan-school-london
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-the-john-roan-school-london
+---
+
+---
+action: 
+SELECTED | London | London, London, SE4 2BS | Scale 4, Point 8 £33,513 full-time equivalent (FTE), pro rata for term-time-only working | Receptionist/Administrative Assistant
+employer: Beecroft Garden Primary
+closing_date: 2026-12-31T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 45c868b1c5102cce3297a5ed4f82178ead622aede13d16785833a022fbb37ea2
+source: Teaching Vacancies
+source_job_id: receptionist-administrative-assistant-beecroft-garden-primary-london
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrative-assistant-beecroft-garden-primary-london
 ---
 
 ---
@@ -231,21 +276,6 @@ source_job_id: sixth-form-administrator-wren-academy-enfield-enfield
 source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administrator-wren-academy-enfield-enfield
 ---
 
----
-action: 
-SELECTED | London | London, SE14 5SF | £27,861.00 - £29,794.00 Annually (FTE) Band 2, S7 – Band 3 S10 £27,861 - £29,794 (Inner London, pro rata to reflect part time | Social Media and Business Administrator
-employer: Haberdashers' Aske's Federation Trust
-closing_date: 2027-01-04T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 62f10e3689c3d238a6f7b8b8a4691a4420ff2b223b5c305b830d87ec871abf4e
-source: Teaching Vacancies
-source_job_id: social-media-and-business-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/social-media-and-business-administrator
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -261,6 +291,21 @@ factual_fingerprint: 3dbcb42715e5581d7f2ff22e2fe9d3dd657fe4ec2348656214466e48aaf
 source: Teaching Vacancies
 source_job_id: accountant-part-time
 source_url: https://teaching-vacancies.service.gov.uk/jobs/accountant-part-time
+---
+
+---
+action: 
+POSS | London | Loughton, East of England, IG10 1HR | £9,338.44 Annually (Actual) | Admin Assistant
+employer: Staples Road Primary School
+closing_date: 2027-01-01T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: de90e85f5cb746f680441df5ebb359e8e93fc9eab4b5f8cbac16dd27dc31688e
+source: Teaching Vacancies
+source_job_id: admin-assistant-staples-road-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-staples-road-primary-school
 ---
 
 ---
@@ -370,6 +415,51 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-gre
 
 ---
 action: 
+POSS | London | Beckenham, London, BR3 3BP | £15,511.00 - £16,188.00 Annually (Actual) | Finance Officer
+employer: Langley Park School for Boys
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: cac6cecd31e64a1ae1205b0708e9a29a48fbfeb812abd46be9bb27a1148fbc38
+source: Teaching Vacancies
+source_job_id: finance-officer-langley-park-school-for-boys
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langley-park-school-for-boys
+---
+
+---
+action: 
+POSS | London | London, London, SW11 6BF | £30,222 - £31,976 per year | Receptionist
+employer: Ark Bolingbroke Academy
+closing_date: 2027-01-04T00:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b98b77e3091387713f7e7ed42b6d331a3942daf0e4c6ad16621142849aa5fbd1
+source: Teaching Vacancies
+source_job_id: receptionist-ark-bolingbroke-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-ark-bolingbroke-academy
+---
+
+---
+action: 
+POSS | London | Romford, RM6 4TR | £31,284.00 - £32,653.00 Annually (FTE) OUTL4 (SCP 7-10) | Recruitment Administrator
+employer: Astrum Multi Academy Trust
+closing_date: 2027-01-06T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 2473a92812d179fdf8a729a4e7d660d44c0827309c45da936abfae32211eb398
+source: Teaching Vacancies
+source_job_id: recruitment-administrator-astrum-multi-academy-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-administrator-astrum-multi-academy-trust
+---
+
+---
+action: 
 POSS | London | Bromley, London, BR1 4QX | £23,416.00 - £27,239.00 Annually (Actual) Full Time Equivalent £25,703 - £29,900 | School Administrator
 employer: Burnt Ash Primary School
 closing_date: 2026-12-18T23:59:00+00:00
@@ -385,14 +475,29 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ---
 action: 
-POSS | London | Bromley, London, BR2 9EH | £28,897.90 - £29,640.00 Annually (Actual) NJC Scale 3 Points 5 - 7 | Sixth Form Attendance & Administration Assistant
+POSS | London | London, London, N11 1NP | £5,239.00 - £5,545.00 Annually (Actual) | SEND Administrative Support Assistant (1 Day per Week (7.5 hours))
+employer: St Andrew the Apostle Greek Orthodox School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 99689d66903474f60f08f556c71c2d2b6974065f2bf6f4e9cec9eae9baeacd7d
+source: Teaching Vacancies
+source_job_id: send-administrative-support-assistant-1-day-per-week-7-5-hours
+source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrative-support-assistant-1-day-per-week-7-5-hours
+---
+
+---
+action: 
+POSS | London | Bromley, London, BR2 9EH | £26,008.00 - £26,760.00 Annually (Actual) NJC Scale 3 Points 5 - 7 | Sixth Form Attendance & Administration Assistant
 employer: Orion Ravensbourne
 closing_date: 2026-12-31T12:00:00+00:00
 reason: Administrative duties evidenced in description
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 3952299945c94d463feda53d2a1f8fc18825477ae5f2c53c786d84892bfed2b0
+factual_fingerprint: 572bf4bc732f678eb8b1f37e99af6708b0799ef9f27febd4fe55a68022b5bea0
 source: Teaching Vacancies
 source_job_id: sixth-form-attendance-administration-assistant-orion-ravensbourne
 source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-attendance-administration-assistant-orion-ravensbourne
@@ -421,9 +526,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 
 - [0.6 Tutor Coordinator – Acting and Theatre](https://teaching-vacancies.service.gov.uk/jobs/0-6-tutor-coordinator-acting-and-theatre) — No usable numeric salary.
 - [Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-st-gregory-s-catholic-science-college) — No usable numeric salary.
-- [Apprenticeships Recruitment Officer](https://teaching-vacancies.service.gov.uk/jobs/apprenticeships-recruitment-officer) — Insufficient admin/service evidence.
+- [Attendance Manager](https://teaching-vacancies.service.gov.uk/jobs/attendance-manager-981da960-089e-41f3-a1bb-738857fdfcf6) — Excluded senior/management title.
 - [Building and Facilities Manager](https://teaching-vacancies.service.gov.uk/jobs/building-and-facilities-manager-galleywall-primary-city-of-london-academy) — Excluded senior/management title.
 - [Clerk to the Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-governors-chessington-school) — Insufficient admin/service evidence.
+- [Clerk to the Local Advisory Boards/Governing Bodies](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-local-advisory-boards-governing-bodies-chessington-school) — Insufficient admin/service evidence.
 - [Communications and Events Assistant](https://teaching-vacancies.service.gov.uk/jobs/communications-and-events-assistant) — Insufficient admin/service evidence.
 - [Communications Development Officer](https://teaching-vacancies.service.gov.uk/jobs/communications-development-officer-saint-john-southworth-catholic-academy-trust) — Insufficient admin/service evidence.
 - [Data and Compliance Coordinator](https://teaching-vacancies.service.gov.uk/jobs/data-and-compliance-coordinator-dysart-school-surbiton-surrey) — Insufficient admin/service evidence.
@@ -445,7 +551,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-phoenix-school) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-pimlico-academy) — Excluded senior/management title.
 - [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
@@ -459,7 +564,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-sherwood-school) — Excluded senior/management title.
 - [School Operations & Office Manager](https://teaching-vacancies.service.gov.uk/jobs/school-operations-office-manager) — Excluded senior/management title.
 - [School Services Assistant](https://teaching-vacancies.service.gov.uk/jobs/school-services-assistant-gladstone-park-primary-school) — Insufficient admin/service evidence.
-- [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-watling-park-school) — Excluded senior/management title.
 - [Senior Human Resources Business Partner (Part-Time)](https://teaching-vacancies.service.gov.uk/jobs/senior-human-resources-business-partner-part-time) — Excluded senior/management title.
 - [Site Assistant](https://teaching-vacancies.service.gov.uk/jobs/site-assistant-marian-vian-primary-school) — Insufficient admin/service evidence.
 - [Student Referral Centre Officer](https://teaching-vacancies.service.gov.uk/jobs/student-referral-centre-officer) — Insufficient admin/service evidence.

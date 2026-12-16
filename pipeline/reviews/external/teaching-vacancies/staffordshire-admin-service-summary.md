@@ -2,7 +2,7 @@
 
 review_date: 2026-12-16
 review_fingerprint: 097f2f2b41ba6b2604cc6249e49fd253f2f710c8eda738f915b89d1632f72249
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Staffordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -47,9 +47,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 ## HARD_PASS
 
 - [Attendance Improvement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/attendance-improvement-coordinator-thistley-hough-academy) — Insufficient admin/service evidence.
-- [Data and Insights Officer](https://teaching-vacancies.service.gov.uk/jobs/data-and-insights-officer-community-academies-trust) — Insufficient admin/service evidence.
+- [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-the-howard-primary-school) — Insufficient admin/service evidence.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-kingsmead-school-cannock-staffordshire) — Excluded senior/management title.
-- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-95a3b899-b1b5-4378-9009-e48fcd0df93a) — Insufficient admin/service evidence.
+- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-4f413e8d-7e1c-49e1-aaf0-63e95366db3e) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

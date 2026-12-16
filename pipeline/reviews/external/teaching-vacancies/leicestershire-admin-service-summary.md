@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Leicestershire
 
 review_date: 2026-12-16
-review_fingerprint: e9e0eec8c982e23befa8e8f7a4bd6987d4de85d4e1ba193501a32a1d75f5b778
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 9cefa3595674e1ff6edbf34d03d39d3d84bb491ee28379572ac43b2c2e89c021
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Leicestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
+- Records: 9
 - Selected: 4
-- POSS awaiting decision: 0
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 4
 
@@ -83,7 +83,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-learning-support-
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Leicestershire | Loughborough, East Midlands, LE11 4SQ | £34,811.00 Annually (FTE) | Exams and Data Officer
+employer: Charnwood College
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Borderline school administration title: data officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 00fa91fa97de984eafd55524105d6c88ab0f263bad2c9742e20b96dfac99a5ca
+source: Teaching Vacancies
+source_job_id: exams-and-data-officer-charnwood-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-and-data-officer-charnwood-college
+---
 
 ## EXCLUDED BY REVIEW
 

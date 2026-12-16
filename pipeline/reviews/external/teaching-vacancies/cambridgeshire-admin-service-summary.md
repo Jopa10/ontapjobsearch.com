@@ -2,7 +2,7 @@
 
 review_date: 2026-12-16
 review_fingerprint: cb15b3eed47dc77f9e014df704096b3cf27b289ec89a813f6eba5fa3ef931d01
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 13
 - Selected: 2
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 8
 
 ## SELECTED
 
@@ -111,6 +111,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administration-as
 - [Resolutions and Complaints Manager](https://teaching-vacancies.service.gov.uk/jobs/resolutions-and-complaints-manager) — Excluded senior/management title.
 - [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-walpole-highway-primary-school-wisbech-cambridgeshire) — No usable numeric salary.
 - [Senior Data Assistant](https://teaching-vacancies.service.gov.uk/jobs/senior-data-assistant) — Excluded senior/management title.
+- [Trust Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-finance-manager-hampton-academies-trust) — Excluded senior/management title.
 
 ## Safety boundary
 

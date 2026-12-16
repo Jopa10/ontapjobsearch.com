@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
 review_date: 2026-12-16
-review_fingerprint: 1945f876388bebcad658b722b059d10ad609a67ca7a3dc3192d80b3ae8fb4412
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 659af77e7cba92940ec46c39ff1be33654e0a10883e4b26d3d51ffdc5c0a299f
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 45
-- Selected: 20
-- POSS awaiting decision: 7
+- Records: 48
+- Selected: 21
+- POSS awaiting decision: 8
 - Excluded: 0
-- Hard pass: 18
+- Hard pass: 19
 
 ## SELECTED
 
@@ -98,6 +98,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-admissions
 
 ---
 action: 
+SELECTED | Yorkshire - West | Wakefield, WF2 6LD | £26,288.26 Annually (Actual) Grade 6 SCP 12-17 FTE £29542 - £32046 | Business Support Officer - HR
+employer: Waterton Academy Trust
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: business support officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 8c4bbb568c592f7a6f42225fe9fc975af8a626c7f6068dd258bbcba879cd3416
+source: Teaching Vacancies
+source_job_id: business-support-officer-hr-waterton-academy-trust-wakefield-not-recorded
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-hr-waterton-academy-trust-wakefield-not-recorded
+---
+
+---
+action: 
 SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS9 8PN | C1 (SCP 12-17) £29,541 - £32,046 Actual Salary: £27,363 – £29,684 | Data, Systems and Admissions Officer
 employer: Richmond Hill Academy
 closing_date: 2027-01-03T15:00:00+00:00
@@ -135,10 +150,10 @@ reason: Clear admin/service title: exams officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: NEW_REVIEW
-factual_fingerprint: 6390c443dd729c31773f35b8df0ca1fc40b4ca4c93daab0551ea4918eb6f2734
+factual_fingerprint: 8c96cb902126fbec60753712e9c215d8b137dfd0f0adfa62cc09af0e56656248
 source: Teaching Vacancies
-source_job_id: exams-officer-2e25a385-67de-4761-969e-366b1cbc59b3
-source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-2e25a385-67de-4761-969e-366b1cbc59b3
+source_job_id: exams-officer-88f7de57-3e50-40c3-b184-802add894bca
+source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-88f7de57-3e50-40c3-b184-802add894bca
 ---
 
 ---
@@ -325,6 +340,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ---
 action: 
+POSS | Yorkshire - West | Dewsbury, Yorkshire and the Humber, WF12 0HE | £20,222.00 - £20,543.00 Annually (Actual) Band C SCP 5-6 | Admin Assistant
+employer: Thornhill Community Academy, A Share Academy
+closing_date: 2027-01-06T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 28e69e200a684245ec78c48ea9772088c873ed735373ae2635ee63cf5a14d1fb
+source: Teaching Vacancies
+source_job_id: admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
+---
+
+---
+action: 
 POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS10 4HU | £20,839.00 - £21,842.00 Annually (Actual) A3-B1, SCP 3-6 (£25,614 - £26,846 per annum FTE) | Administrative Assistant
 employer: Middleton Primary School
 closing_date: 2027-01-04T09:00:00+00:00
@@ -451,6 +481,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-tong-leadership-academy-bradford-west-yorkshire) — Excluded senior/management title.
 - [SEN Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/sen-administration-assistant-878d1d4a-8e79-470f-bab7-838c1aaf3fe9) — Insufficient admin/service evidence.
 - [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-leodis-academies-trust-wakefield-not-recorded) — Excluded senior/management title.
+- [Trust Payroll and Pensions Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-payroll-and-pensions-manager) — Excluded senior/management title.
 - [Work Placement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordinator-34d63b26-f730-44ad-a1b3-58a9db34be76) — Insufficient admin/service evidence.
 
 ## Safety boundary

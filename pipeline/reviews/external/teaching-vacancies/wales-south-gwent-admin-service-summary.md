@@ -2,7 +2,7 @@
 
 review_date: 2026-12-16
 review_fingerprint: 9be6dc3e393b0e757165dc67d47a67dc5d8248dd94c1bd2e364d67cc2659b0ba
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Wales South -gwent
 slice_category: admin_service
 slice_status: UNREGISTERED

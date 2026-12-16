@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
 review_date: 2026-12-16
-review_fingerprint: 3d0a8f19b869c1192e3841aaab517cce59258c6d24ce9bdd2b87228dd2473109
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: d3aa163a3e4f946edafff5e0f55b9b9cede92b76191f7ed55becc53794a72909
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
-- Selected: 9
+- Records: 20
+- Selected: 10
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
 
@@ -143,6 +143,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-office-a
 
 ---
 action: 
+SELECTED | Surrey | Staines, South East, TW18 3HD | FTE - £28,546 (actual £24,934) | School Administrator (Maternity Cover)
+employer: Hythe Primary School
+closing_date: 2027-01-31T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0fda8f66b0ff844f2ddc65ed192089a1680c9f2a4bf79f3b34ae82b77047c824
+source: Teaching Vacancies
+source_job_id: school-administrator-maternity-cover-hythe-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-maternity-cover-hythe-primary-school
+---
+
+---
+action: 
 SELECTED | Surrey | Godalming, South East, GU8 4DX | S3, scale points 20.1 – 23, depending on experience. FTE: £29,583 - £31,491; Actual: £24,628.23 - £26,216.66 | SEN Administrator
 employer: St Dominic's School
 closing_date: 2027-01-03T23:59:00+00:00
@@ -175,14 +190,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-local-ad
 
 ---
 action: 
-POSS | Surrey | Godalming, South East, GU8 4DX | £29,583-£31,491 | Receptionist
+POSS | Surrey | Godalming, South East, GU8 4DX | Grade S3, scale point 20.1 – 23; FTE £29,583.00 - £31,491.00; Actual: £25,331.89 - £26,965.71; Dependent on qualifications and experience | Receptionist
 employer: St Dominic's School
 closing_date: 2027-01-10T23:59:00+00:00
 reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: bd9d5b1e9ea68c972fa1f8c51a5df8bd413df1a1207e740471be785744158656
+factual_fingerprint: 2d2d277d53e59b1e98d7fc4335f993ad5efa75f534d6e986dd52dbd3adc1fa4e
 source: Teaching Vacancies
 source_job_id: receptionist-st-dominic-s-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-dominic-s-school
@@ -210,6 +225,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-adminstrator-sun
 ## HARD_PASS
 
 - [Annual Review Lead](https://teaching-vacancies.service.gov.uk/jobs/annual-review-lead-limpsfield-grange-school) — Excluded senior/management title.
+- [Clerk to the Local Advisory Boards / Governing Bodies](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-local-advisory-boards-governing-bodies) — No usable numeric salary.
 - [Head of People (Human Resources)](https://teaching-vacancies.service.gov.uk/jobs/head-of-people-human-resources) — Excluded senior/management title.
 - [HR Project Lead](https://teaching-vacancies.service.gov.uk/jobs/hr-project-lead-inclusive-education-trust) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-connaught-junior-school-bagshot-surrey) — Excluded senior/management title.

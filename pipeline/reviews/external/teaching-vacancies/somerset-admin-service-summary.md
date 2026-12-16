@@ -2,7 +2,7 @@
 
 review_date: 2026-12-16
 review_fingerprint: d1e18175edc387deee1c9e38c745fe659661bcdcbfb4ddd08a92e93991877639
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE

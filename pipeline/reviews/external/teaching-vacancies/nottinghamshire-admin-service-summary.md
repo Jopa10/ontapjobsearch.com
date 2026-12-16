@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
 review_date: 2026-12-16
-review_fingerprint: b5a3b272bf87a664263df31f52cbf263c4d73a670540e0995773651b323ab348
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: e8990311056f4116316b4eb7e11112531677cabdf11e59997e98423d0803e7d5
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 19
-- Selected: 6
+- Records: 18
+- Selected: 5
 - POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 9
@@ -64,21 +64,6 @@ factual_fingerprint: 9da7d9afe30e5322b81df14116259e6dbd15cd083658609a956afdc0fe3
 source: Teaching Vacancies
 source_job_id: administrator-secondary-site-nottingham-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-secondary-site-nottingham-academy
----
-
----
-action: 
-SELECTED | Nottinghamshire | Newark, East Midlands, NG23 5LF | £26,427.00 FTE (Actual Salary £11,244) | Office Administrative Assistant
-employer: Flintham Primary School
-closing_date: 2027-01-11T09:00:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2fa4b6ec16657ac6457e425454e79c94f8244535fbf11f4992b001f4b6d188ec
-source: Teaching Vacancies
-source_job_id: office-administrative-assistant-flintham-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrative-assistant-flintham-primary-school
 ---
 
 ---

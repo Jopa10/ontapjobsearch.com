@@ -2,7 +2,7 @@
 
 review_date: 2026-12-16
 review_fingerprint: e8b4f246cfe4d079a8cd034ad683fdb55b55c8f3d830b03485908404eba3c4c5
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Greater Manchester - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
+- Records: 9
 - Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -91,6 +91,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-administrator
 
 ## HARD_PASS
 
+- [Business Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/business-operations-manager-holcombe-brook-primary-school) — Excluded senior/management title.
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-altus-education-partnership) — Excluded senior/management title.
 - [Lead Governance Professional](https://teaching-vacancies.service.gov.uk/jobs/lead-governance-professional-the-pinnacle-learning-trust) — Excluded senior/management title.
 - [Reception / Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/reception-administration-assistant-lyndhurst-primary-and-nursery-school) — Insufficient admin/service evidence.

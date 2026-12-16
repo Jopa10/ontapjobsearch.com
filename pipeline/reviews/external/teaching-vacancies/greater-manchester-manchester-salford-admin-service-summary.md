@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
 review_date: 2026-12-16
-review_fingerprint: 6cfaed6bb807202b8f4640b37a59d7b5666551d74055c73e5701d9e040b7ae98
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: e0a6d87ead52a643ebf2b7c8c52970cc88a37f1cebee0d6e235d6371e0905085
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 5
+- Records: 11
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 6
@@ -79,21 +79,6 @@ factual_fingerprint: af36cafd2028a788cda570918834a0aa30c6900ee48d1d6a6a0618471f7
 source: Teaching Vacancies
 source_job_id: send-administrator-william-hulme-s-grammar-school-manchester
 source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-william-hulme-s-grammar-school-manchester
----
-
----
-action: 
-SELECTED | Greater Manchester - Manchester & Salford | Eccles, M30 0BG | £26,846.00 - £28,153.00 Annually (FTE) NJC Scale 6 - 9 | Trust Finance Assistant
-employer: Kings Academy Trust
-closing_date: 2026-12-16T12:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 5b5b710d18bec1212a6d620e3a9c5a7b49883dea6ebb40b692129f580a2c2987
-source: Teaching Vacancies
-source_job_id: trust-finance-assistant-kings-academy-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-assistant-kings-academy-trust
 ---
 
 ## POSS — choose SELECT or EXCLUDE

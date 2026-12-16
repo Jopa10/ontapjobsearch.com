@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
 review_date: 2026-12-16
-review_fingerprint: 0c67f9bf26bff5ad1360e6fc99417ee510081fae831570f60ad9dffd6e824d11
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 193f94d515635afac5744f58b421cc326bac176d91e73ccf6d3ea47247d65198
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 3
+- Records: 14
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Bedfordshire | Dunstable, East of England, LU6 3BU | Actual Salary £14,440.74 for Term time only working - 23 1/4 hours a week | Business Support Assistant
+employer: Queensbury Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: business support assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 88515785fe488a38c85d214873c63ec0a54157a919eb9cb141f22c0220011038
+source: Teaching Vacancies
+source_job_id: business-support-assistant-fe4c1a13-3244-4d95-94e7-394d54fc72a8
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-assistant-fe4c1a13-3244-4d95-94e7-394d54fc72a8
+---
 
 ---
 action: 
@@ -96,6 +111,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-operations-off
 - [Local Governing Board Administrator](https://teaching-vacancies.service.gov.uk/jobs/local-governing-board-administrator-f9382eb4-c9b5-447b-846a-08721756cac1) — No usable numeric salary.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-totternhoe-church-of-england-academy) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-haynes-lower-school) — Excluded senior/management title.
+- [School Office Receptionist / Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-office-receptionist-administrator-greys-education-centre) — No usable numeric salary.
 - [School Operations Coordinator](https://teaching-vacancies.service.gov.uk/jobs/school-operations-coordinator-f1f6c125-5347-4189-a595-0d41e0045f62) — Insufficient admin/service evidence.
 
 ## Safety boundary

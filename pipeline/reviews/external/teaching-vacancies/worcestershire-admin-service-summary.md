@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Worcestershire
 
 review_date: 2026-12-16
-review_fingerprint: f4e6e0464b6eb8585b743695232474f5e39f4049e25c7bafbe2415a62e402ac3
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: aa06f2ed75c161bc1652e1d0dbf25a42528c010e7385783b6535d7ce1f06b245
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Worcestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -23,17 +23,17 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ---
 action: 
-SELECTED | Worcestershire | Tenbury Wells, West Midlands, WR15 8XA | £16,329.00 - £16,587.00 Annually (Actual) Full Time Salary - £26,016 - £26,427 | Academy Administrator
-employer: Tenbury High Ormiston Academy
-closing_date: 2026-12-16T12:00:00+00:00
-reason: Clear admin/service title: administrator
+SELECTED | Worcestershire | Bromsgrove, West Midlands, B60 3NL | £8,122.68 Annually (Actual) Scale 2 (SCP 3-4) | Part-Time Student Receptionist/Main Receptionist
+employer: South Bromsgrove High
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: a1a42731aab8250d96cb390409ef5e912fcf63a02b6bebdd6f4c6a1426379aac
+factual_fingerprint: 6cebc716af4bad675a0b8cbe718462eb57c0c447d4509b12bd77a6542515020a
 source: Teaching Vacancies
-source_job_id: academy-administrator-tenbury-high-ormiston-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-tenbury-high-ormiston-academy
+source_job_id: part-time-student-receptionist-main-receptionist-south-bromsgrove-high
+source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-student-receptionist-main-receptionist-south-bromsgrove-high
 ---
 
 ## POSS — choose SELECT or EXCLUDE

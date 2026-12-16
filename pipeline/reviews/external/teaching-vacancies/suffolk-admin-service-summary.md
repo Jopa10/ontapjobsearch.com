@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
 review_date: 2026-12-16
-review_fingerprint: f918c6add3d18814cd78582fea1dd2755feb1c5ee382a4c210de32a5ac2ccace
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 26e2d377d3d2d58e45b9c61047c0b2aed9278e964e747e8c2d8c7297ec42be8b
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 2
-- POSS awaiting decision: 1
+- Records: 6
+- Selected: 3
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Suffolk | Ipswich, East of England, IP4 3EJ | £12,468.00 Annually (Actual) | Administrative Assistant
+employer: Rushmere Hall Primary School
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 153d42624eedc8f0e4ef6e25195ba77266efad9c18fd2b9848d8be7b20a4d2c5
+source: Teaching Vacancies
+source_job_id: administrative-assistant-rushmere-hall-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-rushmere-hall-primary-school
+---
 
 ---
 action: 
@@ -53,20 +68,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Suffolk | Bury St. Edmunds, East of England, IP28 8WL | £25,614–£26,016 FTE per annum, £7,788.04–£7,910.27 pro rata, plus paid holiday entitlement. | Office Administrator
-employer: The Pines Primary School
-closing_date: 2026-12-16T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ba80c9550d91f6afcb0c2ef74695bc4ca06244f8677434398d4c1935db851a92
-source: Teaching Vacancies
-source_job_id: office-administrator-the-pines-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-the-pines-primary-school
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -77,7 +79,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 - [Curriculum and Capacity Planning Lead](https://teaching-vacancies.service.gov.uk/jobs/curriculum-and-capacity-planning-lead) — Excluded senior/management title.
 - [Head of Estates](https://teaching-vacancies.service.gov.uk/jobs/head-of-estates-east-anglian-schools-trust-ltd) — Excluded senior/management title.
 - [HR Assistant Apprentice](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-apprentice-955a6ae7-fad2-43ce-b390-b65349b1cbe1) — Insufficient admin/service evidence.
-- [SEND Officer](https://teaching-vacancies.service.gov.uk/jobs/send-officer-east-coast-college) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

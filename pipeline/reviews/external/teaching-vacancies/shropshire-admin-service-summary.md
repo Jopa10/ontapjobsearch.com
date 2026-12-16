@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Shropshire
 
 review_date: 2026-12-16
-review_fingerprint: 369d309222259aa3d87e263188814dfcc554bd3f59982b9c57e01bc308d7dd49
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Shropshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,15 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 1
+- Records: 3
+- Selected: 0
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
----
-action: 
-SELECTED | Shropshire | Shrewsbury, West Midlands, SY1 2AH | £17,619.00 - £17,899.00 Annually (Actual) | Administrative Assistant
-employer: Greenfields Primary School
-closing_date: 2026-12-16T12:00:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 668b9537c6de6980210f10bf6a67aab34ef24381dd50ca654df1b36a0c30aecb
-source: Teaching Vacancies
-source_job_id: administrative-assistant-greenfields-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-greenfields-primary-school
----
+- None.
 
 ## POSS — choose SELECT or EXCLUDE
 
@@ -46,7 +33,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ## HARD_PASS
 
-- [Administrative Officer](https://teaching-vacancies.service.gov.uk/jobs/administrative-officer-greenfields-primary-school) — Insufficient admin/service evidence.
 - [Administrator](https://teaching-vacancies.service.gov.uk/jobs/administrator-eebd71d6-3243-430d-978b-7b7532585801) — No usable numeric salary.
 - [Business Support Administrator](https://teaching-vacancies.service.gov.uk/jobs/business-support-administrator-wilfred-owen-primary-school-shrewsbury-shropshire) — No usable numeric salary.
 - [HR Administrator](https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-shrewsbury-college) — No usable numeric salary.

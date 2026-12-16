@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
 review_date: 2026-12-16
-review_fingerprint: 7c13cab07cc1e962bfcdf36969fd13e42f460a5e98643790135cb570cc3d46bf
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 980dc854ed96206b5c030126300f43b9533221ed06e40f59728d1486483e6469
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 25
+- Records: 26
 - Selected: 5
-- POSS awaiting decision: 3
+- POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 17
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN3 3QF | £22,035.00 - £22,381.00 Annually (Actual) | Admin Assistant
+employer: The McAuley Catholic High School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: abcb058de030aa45cf3b0d62e28f1f40554f4b76bf9e9800b94962c1db45be52
+source: Teaching Vacancies
+source_job_id: admin-assistant-the-mcauley-catholic-high-school-doncaster-south-yorkshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-the-mcauley-catholic-high-school-doncaster-south-yorkshire
+---
 
 ---
 action: 
@@ -34,21 +49,6 @@ factual_fingerprint: b02d3dbaecd17c990eb9273d240610d9d9f0bc03a241ac28650bb389e11
 source: Teaching Vacancies
 source_job_id: administration-assistant-6f6163cf-9767-477a-86df-bba876aba53a
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-6f6163cf-9767-477a-86df-bba876aba53a
----
-
----
-action: 
-SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S7 2LN | £26,427 pro rata | Administration Assistant
-employer: Dobcroft Nursery Infant School
-closing_date: 2026-12-16T12:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 81b7db450392d6b853aff3cd54459f4166c8610fa7f12d523eacdd872ebca374
-source: Teaching Vacancies
-source_job_id: administration-assistant-dobcroft-nursery-infant-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-dobcroft-nursery-infant-school
 ---
 
 ---
@@ -130,6 +130,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-7673
 
 ---
 action: 
+POSS | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN12 3LZ | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £22,215.66. | SEN Support Officer (SENSO) (7956)
+employer: Morley Place Academy
+closing_date: 2027-01-08T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: cbd83a71230468e811fca2f9fd826350d0066475d1a077689175c5b298406214
+source: Teaching Vacancies
+source_job_id: sen-support-officer-senso-7956-morley-place-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-senso-7956-morley-place-academy
+---
+
+---
+action: 
 POSS | Yorkshire - South | Sheffield, Yorkshire and the Humber, S26 4SF | £23,199.00 - £23,315.00 Annually (Actual) Band D Points 6 - 7. Based on full time salary of £26,340 - £26,472 - pay award pending. (plus an additional 1 week of pay if the appointee has 5 years or more continuous service with the Local Authority) | SEND Administrator
 employer: Aston Academy
 closing_date: 2027-01-11T23:59:00+00:00
@@ -150,6 +165,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa
 ## HARD_PASS
 
 - [029 - Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/029-administration-manager) — Excluded senior/management title.
+- [Attendance & Admissions Manager](https://teaching-vacancies.service.gov.uk/jobs/attendance-admissions-manager-westfield-school-sheffield) — Excluded senior/management title.
 - [Business Support Services Manager](https://teaching-vacancies.service.gov.uk/jobs/business-support-services-manager-eckington-school) — Excluded senior/management title.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-astrea-academy-dearne) — Excluded senior/management title.
 - [Exams Team Leader](https://teaching-vacancies.service.gov.uk/jobs/exams-team-leader-d0de6644-ca57-4dbf-a5fb-bb70df913bc0) — Excluded senior/management title.
@@ -160,7 +176,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa
 - [Multi-Site Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/multi-site-operations-manager) — Excluded senior/management title.
 - [Personal Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-bradfield-secondary-school-sheffield-south-yorkshire) — No usable numeric salary.
 - [Pupil Premium Extracurricular Visits Coordinator](https://teaching-vacancies.service.gov.uk/jobs/pupil-premium-extracurricular-visits-coordinator-10875bd0-8b05-4810-8076-69124cf16f42) — No usable numeric salary.
-- [Safeguarding and Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-welfare-officer-newman-school-rotherham-south-yorkshire) — Insufficient admin/service evidence.
 - [School Business Manager at Wath Central Primary School](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-at-wath-central-primary-school) — Excluded senior/management title.
 - [School Office Manager](https://teaching-vacancies.service.gov.uk/jobs/school-office-manager-walkley-primary-school) — Excluded senior/management title.
 - [Senior Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-payroll-officer-mercia-learning-trust) — Excluded senior/management title.

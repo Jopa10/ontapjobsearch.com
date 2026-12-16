@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - East
 
 review_date: 2026-12-16
-review_fingerprint: 437bd0a63e47ccaf4710597f450ecd05a5f5531b18ca5936ca08ffb5466412c0
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 134f57103d81de68eb4fe685955273f619a5b2794c52e4d04bd6e2d653878798
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Lancashire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 5
+- Records: 7
+- Selected: 6
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 1
@@ -64,6 +64,21 @@ factual_fingerprint: cee105fc007f154cfbc0d8b502778e2649dece547e215f420e414f088c2
 source: Teaching Vacancies
 source_job_id: attendance-administrator-accrington-academy-accrington-lancashire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-accrington-academy-accrington-lancashire
+---
+
+---
+action: 
+SELECTED | Lancashire - East | Rossendale, North West, BB4 6SJ | £26,016.00 - £26,847.00 Annually (FTE) Grade 4 SCP 4-6 , £12,724 - £13,144 pro rata | Business Support Officer
+employer: All Saints' Roman Catholic High School, a Voluntary Academy
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: business support officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1bc040db09a21f75c714fd442707c2e3d4420a3f9f9e36372b9ace6cc2e55c22
+source: Teaching Vacancies
+source_job_id: business-support-officer-5d3a1ca9-fbd8-4c1a-9cfb-de019678bcfd
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-5d3a1ca9-fbd8-4c1a-9cfb-de019678bcfd
 ---
 
 ---

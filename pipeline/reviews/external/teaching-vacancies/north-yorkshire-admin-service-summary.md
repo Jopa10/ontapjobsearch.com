@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - North
 
 review_date: 2026-12-16
-review_fingerprint: 38eef53552c734d78d5b15af3df89358548d1af0fba1bfca66e504d6b145c2cc
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: d2d8fe85f67a6f12015428a3dcf71ef26fa270b0b6a02bb5288fde2106755219
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Yorkshire - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
-- Selected: 4
+- Records: 9
+- Selected: 5
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 4
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Yorkshire - North | York, Yorkshire and the Humber, YO24 4JW | £18,454-£19,982 | Business Support Officer
+employer: Our Lady Queen of Martyrs Catholic Primary School - a Catholic Voluntary Academy
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: business support officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 14be280f4359ea7e3ccc35a8343c3be6d84dff402389577e9e576e009eaf9bc8
+source: Teaching Vacancies
+source_job_id: business-support-officer-our-lady-queen-of-martyrs-catholic-primary-school-a-catholic-voluntary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-our-lady-queen-of-martyrs-catholic-primary-school-a-catholic-voluntary-academy
+---
 
 ---
 action: 

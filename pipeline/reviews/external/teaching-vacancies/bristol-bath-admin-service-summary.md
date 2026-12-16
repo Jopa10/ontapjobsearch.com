@@ -2,7 +2,7 @@
 
 review_date: 2026-12-16
 review_fingerprint: 12e8be6e118a879713f9175c5b228c2cbdb1311105cf53a84fe8acaee53b0763
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Bristol & Bath
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 11
 - Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 4
 
 ## SELECTED
 
@@ -138,7 +138,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 - [Health and Safety Officer](https://teaching-vacancies.service.gov.uk/jobs/health-and-safety-officer-cabot-learning-federation) — Insufficient admin/service evidence.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-pauls-nursery-school-children-s-centre) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-hanham-woods-academy) — Excluded senior/management title.
-- [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-the-castle-school-bristol-gloucestershire) — Excluded senior/management title.
 
 ## Safety boundary
 

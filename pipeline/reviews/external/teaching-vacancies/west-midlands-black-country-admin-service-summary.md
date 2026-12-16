@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
 review_date: 2026-12-16
-review_fingerprint: dd8f50e12910836dc192ce38daa209b6090707d4720fab8c9a109b4b6f831a53
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 2fb2a6efc1257b89c1412f913a800a2e969a27372245095badd6ca4d30d6c5b7
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
+- Records: 9
 - Selected: 3
-- POSS awaiting decision: 1
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
 
@@ -70,6 +70,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-well
 
 ---
 action: 
+POSS | West Midlands - Black Country | Dudley, West Midlands, DY1 4AS | FTE Salary: £31,868 - £34,621 per annum | Payroll Officer - full time and part time considered
+employer: Dudley College of Technology
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Part-time finance requires actual earnings/hours and qualification checks
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 2e8a76c722bb6759b9aaaf43fe1b0dc867e927c3a99faa5e3266ca0cc9724091
+source: Teaching Vacancies
+source_job_id: payroll-officer-full-time-and-part-time-considered
+source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-officer-full-time-and-part-time-considered
+---
+
+---
+action: 
 POSS | West Midlands - Black Country | Walsall, West Midlands, WS6 7JQ | £22,477.00 - £23,564.00 Annually (Actual) | Receptionist
 employer: Cheslyn Hay Academy
 closing_date: 2027-01-04T16:00:00+00:00
@@ -90,6 +105,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-cheslyn-
 ## HARD_PASS
 
 - [2 day Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/2-day-personal-care-assistant) — Insufficient admin/service evidence.
+- [Occupational Health Nurse – 0.6](https://teaching-vacancies.service.gov.uk/jobs/occupational-health-nurse-0-6) — Out-of-scope occupation: nurse.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-tameside-primary-academy) — Excluded senior/management title.
 - [Resources Manager](https://teaching-vacancies.service.gov.uk/jobs/resources-manager-queen-mary-s-grammar-school) — Excluded senior/management title.
 

@@ -2,7 +2,7 @@
 
 review_date: 2026-12-16
 review_fingerprint: 434a14444bbf243de412da3294e7f465b292439d98b180ec4dfd179b15991b54
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
+- Records: 10
 - Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 8
 
 ## SELECTED
 
@@ -68,6 +68,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to
 - [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-plume-school-maldon-essex) — Excluded senior/management title.
 - [Senior PA to Leadership Team and Inclusion Coordinator](https://teaching-vacancies.service.gov.uk/jobs/senior-pa-to-leadership-team-and-inclusion-coordinator-anglo-european-school-ingatestone-essex) — Excluded senior/management title.
 - [Support Manager](https://teaching-vacancies.service.gov.uk/jobs/support-manager-2bfc52ed-2a5d-4c93-8854-73ea3f951c6f) — Excluded senior/management title.
+- [Trust Data and Performance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-data-and-performance-manager-south-east-essex-academy-trust-benfleet-not-recorded) — Excluded senior/management title.
 
 ## Safety boundary
 

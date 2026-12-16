@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
 review_date: 2026-12-16
-review_fingerprint: df63f65612666a158a980c0fd8f62dc01c4a542a0d5689f9d776cea48e7a713e
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 659e7f564bea66b3441bd9e8eb781be91e440cd483f3d44d632357682d0a3118
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 4
+- Records: 13
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
 
@@ -49,6 +49,21 @@ factual_fingerprint: a11268fa8264cb32e5aaf291c0324aeb4c76cd99411ee0dbe1ae5464b66
 source: Teaching Vacancies
 source_job_id: business-administrator-apprentice-newquay-tretherras
 source_url: https://teaching-vacancies.service.gov.uk/jobs/business-administrator-apprentice-newquay-tretherras
+---
+
+---
+action: 
+SELECTED | Cornwall | Camborne, South West, TR14 7PP | £25,947.00 - £27,845.00 Annually (FTE) | General Administrator
+employer: Camborne Science and International Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 20eadfbd08190cb5f84a01d8fd45dbfa71c97ede339d4587feb2010f06d7948e
+source: Teaching Vacancies
+source_job_id: general-administrator-camborne-science-and-international-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/general-administrator-camborne-science-and-international-academy
 ---
 
 ---
@@ -109,6 +124,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/assistant-governance-
 - [Finance and Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-assistant-richard-lander-school) — No usable numeric salary.
 - [Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/minibus-driver-104babdb-863b-4900-8121-25129beb540f) — No usable numeric salary.
 - [People Lead](https://teaching-vacancies.service.gov.uk/jobs/people-lead-009c253c-4233-40ec-9be3-f0aee0de2eee) — Excluded senior/management title.
+- [Specialist Administrator](https://teaching-vacancies.service.gov.uk/jobs/specialist-administrator-mounts-bay-academy-penzance-cornwall) — No usable numeric salary.
 - [Trust Specialist for HR (Advisor)](https://teaching-vacancies.service.gov.uk/jobs/trust-specialist-for-hr-advisor) — Insufficient admin/service evidence.
 
 ## Safety boundary

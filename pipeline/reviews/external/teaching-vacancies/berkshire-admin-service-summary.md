@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
 review_date: 2026-12-16
-review_fingerprint: bc790368afbbec7c7e3370fca37967b71acd741810edceac5727014d8c18b5f0
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 99e4ced7f14446b2536093d6481c0da832a5425f7bcff91ef58754a1cbf41032
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
+- Records: 19
 - Selected: 7
 - POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
 
@@ -53,17 +53,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action: 
-SELECTED | Berkshire | WINDSOR, South East, SL4 3RU | £18,445.00 - £18,479.00 Annually (Actual) Hours 8.30-2.30 Mon-Thurs 8.15-3.45 Fri. Half hour lunch | Office Assistant
-employer: Oakfield First School
-closing_date: 2026-12-31T23:59:00+00:00
-reason: Clear admin/service title: office assistant
+SELECTED | Berkshire | Reading, South East, RG6 7HS | £11,196.00 Annually (Actual) Grade 4 (SCP 7-11), 18 hours per week, TTO plus 2 INSET days, FTE Salary £27,274 per annum | Inclusion and Finance Administrator
+employer: Maiden Erlegh School
+closing_date: 2027-01-08T09:00:00+00:00
+reason: Clear admin/service title: administrator, finance administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: a775bcffed75f9a6290089d5dee919c3693761eb9946cc0b220d3e10cbbdb36e
+factual_fingerprint: d2cd3f027b363ba829e4d490d9359c8b9a8eb8e18585d37f73806e672661a0ce
 source: Teaching Vacancies
-source_job_id: office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca
+source_job_id: inclusion-and-finance-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-and-finance-administrator
 ---
 
 ---
@@ -115,12 +115,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-1
 action: 
 SELECTED | Berkshire | Slough, South East, SL2 5BA | £22,274.00 - £22,957.00 Annually (Actual) | Welfare Assistant & Administrator
 employer: James Elliman Academy
-closing_date: 2026-12-31T23:59:00+00:00
+closing_date: 2027-01-31T23:59:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 7e17fcac9c3fcc09d1efc81c9fb3758fa90a1707f6aafe5ed2500f178032bcfb
+factual_fingerprint: 008fce9bc28f885d5e1785591210f11c90e49c703ab15e705e557f01b210446c
 source: Teaching Vacancies
 source_job_id: welfare-assistant-administrator-james-elliman-academy-slough-berkshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/welfare-assistant-administrator-james-elliman-academy-slough-berkshire
@@ -213,7 +213,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration
 - [Federation Business Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-business-officer-courthouse-junior-school) — Insufficient admin/service evidence.
 - [Finance Director](https://teaching-vacancies.service.gov.uk/jobs/finance-director-the-westgate-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-earley-st-peter-s-church-of-england-primary-school) — Excluded senior/management title.
-- [People Business Partner](https://teaching-vacancies.service.gov.uk/jobs/people-business-partner-4c405b0b-7721-4bf0-aa4e-ef9bb41f9139) — Insufficient admin/service evidence.
+- [People Business Partner](https://teaching-vacancies.service.gov.uk/jobs/people-business-partner-4dc0e516-67d9-40a9-a93a-9398e2c3efdc) — Insufficient admin/service evidence.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-inkpen-primary-school) — Excluded senior/management title.
 - [School Development Officer](https://teaching-vacancies.service.gov.uk/jobs/school-development-officer) — Salary over £50k.
 
 ## Safety boundary

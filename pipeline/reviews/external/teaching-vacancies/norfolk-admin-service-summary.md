@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
 review_date: 2026-12-16
-review_fingerprint: f8aaaeb98a561a0f45e76bf1691c9a39d9fc92e9f584c8b23bc2c639a7606ddf
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 039da9d635519e80be7dd7a5ec62a295386c76441e78ba3523e3acfbbf002abf
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -15,9 +15,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 - Records: 9
 - Selected: 3
-- POSS awaiting decision: 2
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -83,21 +83,6 @@ source_job_id: apprenticeship-data-officer
 source_url: https://teaching-vacancies.service.gov.uk/jobs/apprenticeship-data-officer
 ---
 
----
-action: 
-POSS | Norfolk | Wymondham, East of England, NR18 9SZ | £21,329- £23,144 actual pa | HR Administrator
-employer: Wymondham College
-closing_date: 2027-02-07T00:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 01d96fe6fdd43ae93016d7ee2e1a0675094b9513e90b14d64111ee0767c74469
-source: Teaching Vacancies
-source_job_id: hr-administrator-753c6787-3b54-48f4-9e4b-451a5a43da9b
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-753c6787-3b54-48f4-9e4b-451a5a43da9b
----
-
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -106,6 +91,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-753c
 
 - [Dog Grooming Technician](https://teaching-vacancies.service.gov.uk/jobs/dog-grooming-technician) — Out-of-scope occupation: technician.
 - [Project Coordinator (CETEC)](https://teaching-vacancies.service.gov.uk/jobs/project-coordinator-cetec) — No usable numeric salary.
+- [SEND Administrator](https://teaching-vacancies.service.gov.uk/jobs/send-administrator-king-s-lynn-academy) — No usable numeric salary.
 - [Shell Project Coordinator](https://teaching-vacancies.service.gov.uk/jobs/shell-project-coordinator) — No usable numeric salary.
 - [Strategic Talent Development Partner](https://teaching-vacancies.service.gov.uk/jobs/strategic-talent-development-partner) — No usable numeric salary.
 

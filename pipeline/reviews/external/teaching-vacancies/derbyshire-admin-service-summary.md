@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
 review_date: 2026-12-16
-review_fingerprint: 77c41b92b802515af48e9be15dbea693409391c7c60c5bf88001f06530e7bd30
-routing_manifest_sha256: e55c36cac4f36e00cfe4240a671f1853cf29654be5dfe375a46e3a367609d24b
+review_fingerprint: 3ce58a3774cd150370933da9b6d45bc56e2668ea5e764e253645dd46dc8302df
+routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 11
 - Selected: 4
-- POSS awaiting decision: 3
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 5
 
@@ -111,21 +111,6 @@ factual_fingerprint: 16352c30b93fedf7e5b694dc70d6fd08c020448a1f68b27cf30ee399af7
 source: Teaching Vacancies
 source_job_id: inclusion-assistant-re-advertisement
 source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-re-advertisement
----
-
----
-action: 
-POSS | Derbyshire | Belper, East Midlands, DE56 0DA | £11,558.00 - £11,740.00 Annually (Actual) Salary includes payment for holiday and bank holiday entitalment . Salary is paid in 12 equal monthly instalments throughout the year, | Reprographics and Design Officer
-employer: Belper School and Sixth Form Centre
-closing_date: 2027-01-06T09:00:00+00:00
-reason: Salary period needs verification
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: fabca6ac6d9af0ecfb2e3b2c87e72318abae1220ee1a3791a8f05054c28c042f
-source: Teaching Vacancies
-source_job_id: reprographics-and-design-officer-belper-school-and-sixth-form-centre
-source_url: https://teaching-vacancies.service.gov.uk/jobs/reprographics-and-design-officer-belper-school-and-sixth-form-centre
 ---
 
 ## EXCLUDED BY REVIEW
