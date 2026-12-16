@@ -36,14 +36,16 @@ function auditRows(pkg){
  assert.ok(Array.isArray(pkg.duplicateDecisions));
  assert.ok(pkg.duplicateDecisions.length<=pkg.receivedCount);
  const ids=new Set(),accepted=new Set(pkg.records.map(r=>r.publicId));
- const reasons={identity:['id_collision_held'],exact_content:['exact_content_held'],factual:['possible_factual_match_held'],similarity:['strong_same_employer_content_match','possible_match_review']};
+ const reasons={identity:['id_collision_held'],exact_content:['exact_content_held'],factual:['possible_factual_match_held'],similarity:['strong_same_employer_content_match','possible_match_review','same_supplier_template_held']};
  return pkg.duplicateDecisions.map(r=>{
   assert.deepEqual(Object.keys(r).sort(),['providerId','candidateId','matchedId','matchedSource','matchType','decision','reason','similarityScore'].sort());
   for(const k of ['providerId','candidateId','matchedId','matchedSource','matchType','decision','reason'])assert.ok(typeof r[k]==='string'&&r[k].trim());
   assert.equal(r.candidateId,publicId(r.providerId));assert.ok(!ids.has(r.candidateId));ids.add(r.candidateId);
   assert.ok(Object.hasOwn(reasons,r.matchType)&&reasons[r.matchType].includes(r.reason));
   if(r.matchType==='similarity'){
-   assert.equal(r.decision,'review');assert.equal(r.matchedSource,'JobG8');
+   if(r.reason==='same_supplier_template_held'){
+    assert.equal(r.decision,'held');assert.equal(r.matchedSource,'WhatJobs');assert.ok(!accepted.has(r.candidateId));
+   }else{assert.equal(r.decision,'review');assert.equal(r.matchedSource,'JobG8');}
    assert.ok(Number.isFinite(r.similarityScore)&&r.similarityScore>=0&&r.similarityScore<=1);
   }else{assert.equal(r.decision,'held');assert.equal(r.similarityScore,null);assert.ok(!accepted.has(r.candidateId));}
   return r;

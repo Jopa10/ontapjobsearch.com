@@ -25,11 +25,14 @@ full-feed performance/selection/retention test and explicit approval.
    WhatJobs URL updates cannot exceed ten daily attempts within the existing combined non-JobG8 allowance.
    No supplier name added to visitor-facing display; existing internal source attribution is preserved.
 
-Initial feed selection is deliberately bounded and deterministic (160 candidates per core family at
-250 cap; scales to 320/480 per family). Previously published WhatJobs rows that are still present, fresh, and selector-approved are considered first after all dedupe checks, to avoid needless churn during the ramp. A feed under 5,000 rows or a fall of more than half from the previous accepted feed is treated as a supplier-only outage. An eligible shortfall produces fewer records, never fabricated
+Initial feed selection is deliberately bounded and deterministic (240 candidates per core family at
+250 cap; scales to 480/720 per family). Previously published WhatJobs rows that are still present, fresh, and selector-approved are considered first after all dedupe checks, to avoid needless churn during the ramp. A feed under 5,000 rows or a fall of more than half from the previous accepted feed is treated as a supplier-only outage. An eligible shortfall produces fewer records, never fabricated
 vacancies. The same-date receipt is immutable; changed same-date feed packages fail closed. A deterministic independent sample of up to 50 accepted rows is audited daily for title-variant matches, with additional flags recorded as review evidence, not automatically excluded. Missed
 duplicate review flags and withheld evidence are available for periodic sample audits. Raw archive access
 remains separately permission-controlled; current master readback is the production dedupe input.
 Before permission to go live, verify seller compensation and consent for live trial, test the actual
 publisher/Neon round-trip and failure isolation, review retention/storage growth and check production role
 privileges. No production environment or schedule is changed by this draft.
+
+## Visual-review corrections (16 December)
+Family discovery is not final approval. The WhatJobs-only final gate reapplies owner language/title exclusions, conservative management/seniority review, regional salary review and existing salary range/part-time handling. It holds explicit location conflicts and observed feed junk/truncation rather than rewriting employer text. Same-provider factual matches and high-confidence (>=92% normalized three-word shingle similarity) same-advertiser/title cross-town templates are held with matched identity, evidence type and score when applicable. Legitimate separate vacancies can be reviewed later; no arbitrary Placements24 quota is imposed. The sample is widened to improve eligible coverage. No production selection code changed.

@@ -7,11 +7,11 @@ CREATE TABLE ontap_shadow.whatjobs_duplicate_decisions (
   matched_source text NOT NULL CHECK (length(matched_source)>0),
   match_type text NOT NULL CHECK (match_type IN ('identity','exact_content','factual','similarity')),
   decision text NOT NULL CHECK (decision IN ('held','review')),
-  reason text NOT NULL CHECK (reason IN ('id_collision_held','exact_content_held','possible_factual_match_held','strong_same_employer_content_match','possible_match_review')),
+  reason text NOT NULL CHECK (reason IN ('id_collision_held','exact_content_held','possible_factual_match_held','strong_same_employer_content_match','possible_match_review','same_supplier_template_held')),
   similarity_score double precision CHECK (similarity_score BETWEEN 0 AND 1),
   created_at timestamptz NOT NULL DEFAULT now(),
   PRIMARY KEY (feed_run_id,candidate_id),
-  CHECK ((match_type='similarity' AND decision='review' AND similarity_score IS NOT NULL)
+  CHECK ((match_type='similarity' AND similarity_score IS NOT NULL AND ((decision='review' AND reason IN ('strong_same_employer_content_match','possible_match_review')) OR (decision='held' AND reason='same_supplier_template_held' AND matched_source='WhatJobs')))
       OR (match_type<>'similarity' AND decision='held' AND similarity_score IS NULL))
 );
 CREATE INDEX whatjobs_duplicate_candidate ON ontap_shadow.whatjobs_duplicate_decisions(candidate_id);

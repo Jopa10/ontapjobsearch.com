@@ -8,6 +8,7 @@ from copy import deepcopy
 from datetime import date
 from hashlib import sha256
 from urllib.parse import urlsplit
+import re
 
 from external_sources.compose_northeast_admin import factual_fingerprint, normalise
 from scripts.jobg8_family_discovery import content_dedupe_key
@@ -135,6 +136,26 @@ def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_h
             strong, score, _, r = sorted(matches, key=lambda m: (-int(m[0]), -m[1], m[2]))[0]
             return (r, round(score, 6), "strong_same_employer_content_match" if strong else "possible_match_review")
         return None
+    # Same-provider factual and high-similarity template holds are conservative
+    # trial review decisions. Different employers or genuinely different short
+    # payloads are never blocked merely because a title is repeated.
+    supplier_blocks=defaultdict(list)
+    def template(row):
+        text=words(row.get('full_description') or row.get('description'))
+        for place in sorted({words(row.get('location')),words(row.get('region'))},key=len,reverse=True):
+            if place: text=re.sub(r'\b'+re.escape(place)+r'\b','locationtoken',text)
+        tokens=text.split()[:600]
+        return set(zip(tokens,tokens[1:],tokens[2:]))
+    def supplier_key(row): return (employer(row),words(row.get('title')))
+    def supplier_template_match(row):
+        sh=template(row)
+        if len(sh)<40: return None
+        matches=[]
+        for previous,other in supplier_blocks.get(supplier_key(row),[]):
+            if words(previous.get('location'))==words(row.get('location')): continue
+            score=len(sh&other)/len(sh|other) if other else 0
+            if score>=.92: matches.append((score,previous))
+        return sorted(matches,key=lambda x:(-x[0],x[1]['job_id']))[0] if matches else None
     additions = []
     accepted_ids = set()
     retained=set(retained_ids)
@@ -154,6 +175,12 @@ def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_h
             counts["possible_factual_match_held"] += 1
             note(first, factual[fp], "factual", "held", "possible_factual_match_held")
             continue
+        template_match=supplier_template_match(first)
+        if template_match:
+            score,matched=template_match
+            counts['same_supplier_template_held']+=1
+            note(first,matched,'similarity','held','same_supplier_template_held',round(score,6))
+            continue
         flagged = flag_similarity(first)
         if flagged:
             matched, score, reason = flagged
@@ -164,8 +191,9 @@ def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_h
         accepted_ids.add(job_id)
         if key:
             content[key] = {**first, "job_id": job_id}
-        # Keep distinct source IDs with same factual headline only if content
-        # differs; factual blocks against incumbents stay conservative.
+        representative={**first,'job_id':job_id}
+        factual[fp]=representative
+        supplier_blocks[supplier_key(first)].append((representative,template(first)))
         for row in sorted(group, key=lambda r: (r["region"], r["category"])):
             new = deepcopy(row)
             new["job_id"] = job_id

@@ -203,11 +203,21 @@ def main():
         'legal_assistant_paralegal':r'\b(?:paralegal|legal assistant|legal secretary|conveyancing assistant)\b',
         'marketing':r'\b(?:marketing|communications|social media|content|ecommerce|seo|ppc)\b',
     }
+    from quality_gate import title_hold, eligibility_hold
+    from scripts.customer_sales_production_refine import load_location_lookup
+    quality_geo=load_location_lookup(geo)
+    # Explicit alias for the verified Northwest Wales location mismatch.
+    quality_geo.extend([('anglesey','North Wales - West')])
+    quality_holds=collections.Counter()
     pools=collections.defaultdict(list)
     for row in rows:
         jid=row[C['job_id']]
         if jid not in fresh or jid in holds or jid in repeated: continue
         if not row[C['advertiser_name']] or not row[C['location']] or not row[C['description']]: continue
+        reason=title_hold(row[C['title']],row[C['description']])
+        if reason:
+            quality_holds[reason]+=1
+            continue
         try:
             url=urlsplit(row[C['apply_url']])
             if url.scheme not in ('https','http') or not url.hostname or url.username or url.password: continue
@@ -218,7 +228,7 @@ def main():
             if (region,cat) in files and re.search(pattern,row[C['title']],re.I):
                 pools[cat].append(row)
     def order(row): return hashlib.sha256(row[C['job_id']].encode()).digest()
-    sampled={row[C['job_id']]:row for cat,pool in pools.items() for row in sorted(pool,key=order)[:160*(args.limit//250)]}
+    sampled={row[C['job_id']]:row for cat,pool in pools.items() for row in sorted(pool,key=order)[:240*(args.limit//250)]}
     for pool in pools.values():
         for row in pool:
             if stable_id(row[C['job_id']].split(':',1)[1]) in retained_ids: sampled[row[C['job_id']]]=row
@@ -241,6 +251,10 @@ def main():
         desc=admin.clean_description(row[C['description']])
         if not desc: return
         salary_text,_=admin.build_salary_details(pd.Series(row))
+        reason=eligibility_hold(row,region,cat,desc,salary_text,quality_geo)
+        if reason:
+            quality_holds[reason]+=1
+            return
         posted=dateval(row['/Job/PostedDate'])
         candidates.append(dict(provider_id=jid.split(':',1)[1],source='WhatJobs',
             title=row[C['title']],company=row[C['advertiser_name']],advertiser_name=row[C['advertiser_name']],
@@ -266,6 +280,7 @@ def main():
             if ll and (module.location_conflict(title,desc,region,ll) or module._based_in_conflict(desc,region,ll)): continue
             append(row,region,cat)
     print('REAL_SELECTED_SAMPLE',len({r['provider_id'] for r in candidates}),'placements',len(candidates),'selector errors',len(errors),flush=True)
+    print('FINAL_QUALITY_HOLDS',dict(quality_holds),flush=True)
     # Test-only cap, not a commercial decision. All original rows must be unchanged.
     # Exclude raw published alias collisions too, rather than relying on canonical IDs alone.
     candidates=[r for r in candidates if stable_id(r['provider_id']) not in baseline_aliases]
@@ -288,6 +303,8 @@ def main():
         additions_by_scope[key].append(row)
     assert 0<len({r['job_id'] for r in additions})<=args.limit
     expected={r['job_id']:r['apply_url'] for r in additions}
+    unique_additions={r['job_id']:r for r in additions}
+    print('FINAL_ADVERTISER_COUNTS',dict(collections.Counter(r['company'] for r in unique_additions.values()).most_common(15)),flush=True)
     print('REAL_COMPOSITION',dict(receipt),'families',dict(collections.Counter(r['category'] for r in additions)),flush=True)
     # Pass only ephemeral runner-local data to the database step.
     # Compose only from the exact governed database readback, keeping all scoped JobG8 IDs in order.

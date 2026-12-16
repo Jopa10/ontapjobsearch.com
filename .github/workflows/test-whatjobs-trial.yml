@@ -45,7 +45,7 @@ jobs:
           python -m py_compile pipeline/whatjobs/*.py
           npm ci --ignore-scripts --no-audit --no-fund
           npx --no-install tsx --test tests/google-indexing-policy.test.ts tests/cpc-job-alerts.test.ts tests/apply-click-tracking.test.ts tests/job-facts.test.ts
-          PYTHONPATH=.:pipeline python -m pytest -q tests/test_live_job_source_counter.py pipeline/tests/test_published_job_daily_ledger.py pipeline/tests/test_owner_daily_status.py pipeline/whatjobs/test_sample_audit.py
+          PYTHONPATH=.:pipeline python -m pytest -q tests/test_live_job_source_counter.py pipeline/tests/test_published_job_daily_ledger.py pipeline/tests/test_owner_daily_status.py pipeline/whatjobs/test_sample_audit.py pipeline/whatjobs/test_quality_gate.py
           node --test database/shadow/harness/reconcile-publication-status.test.mjs
           npx --no-install tsx scripts/generate-search-index.ts
           cp generated/published-jobs.json "$RUNNER_TEMP/baseline-published.json"
