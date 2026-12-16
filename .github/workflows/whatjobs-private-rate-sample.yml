@@ -1,0 +1,74 @@
+name: WhatJobs private advert-rate sample
+on:
+  push:
+    branches: ['test/whatjobs-feed-probe-20261215']
+    paths: ['.github/workflows/whatjobs-private-rate-sample.yml']
+permissions:
+  contents: read
+jobs:
+  encrypted-sample:
+    if: github.ref == 'refs/heads/test/whatjobs-feed-probe-20261215'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Extract three actual ads and return encrypted sample only
+        env:
+          WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
+        run: |
+          umask 077
+          cat > "$RUNNER_TEMP/sample-public.pem" <<'KEY'
+          -----BEGIN PUBLIC KEY-----
+          MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEA6XvWxzbYlJ6IUG9A761z
+          Ayjd/xm9hD4wUKAS/3Zn9TUj0hphPF6jfI0IULZ+2yLZnVjtEC/IezDLbUxLpWXg
+          0K6sOXAwdY+68hFVHydDGGpimgxitFqqgssEbLXxcfqagRaZwnvJrIDiZIEKOgkQ
+          2jVGt7fjXAU0B2SaxnYx+XUMor7HkPfdLLw4YJ65BLO44VMKT8tTracykLJOiRip
+          V8eudp0rjRn3lf/xqay5mLV9GasNGw0L0RxUi9dDNxoCuhe+C/httEZRrvlznCm6
+          0PxlHocnrmc/SZRdERTdzP9OgHBrK750QASV7nNbKAwIqFkezWgcxfmuy4cHjN0+
+          vDTy5ZxSchRdXHxSNy/slx7CzYAMS2rLq6jOSHs6hcVfQ+oFLGEy3AwDNkpSPbxY
+          OpE7fshWlYILUNMFIlF3ZJWU/KVk+eC8DlvhFHts2EGszypaqY3ivFHdvvzO3PeU
+          zKrCkJ20nHHplr5f8fqCkmOA0duyeDg1+ugGJzyq0j1tAgMBAAE=
+          -----END PUBLIC KEY-----
+          KEY
+          python - <<'PY'
+          import os,urllib.request,gzip,xml.etree.ElementTree as ET,re,decimal,json,subprocess,base64,statistics
+          from pathlib import Path
+          def main():
+              key=Path(os.environ['RUNNER_TEMP'])/'sample-public.pem'
+              tag=lambda x:x.rsplit('}',1)[-1].lower()
+              patterns={'finance':r'\b(?:accounts assistant|finance assistant)\b','legal':r'\b(?:legal assistant|paralegal)\b','marketing':r'\b(?:marketing executive|marketing assistant)\b'}
+              pools={k:[] for k in patterns}
+              def val(x):
+                  try:
+                      v=decimal.Decimal(x)
+                      return v if v.is_finite() and v>0 else None
+                  except: return None
+              with urllib.request.urlopen(urllib.request.Request(os.environ['WHATJOBS_FEED_URL'],headers={'User-Agent':'Ontap-Feed-Probe/1.0','Accept-Encoding':'identity'}),timeout=60) as r:
+                  with gzip.GzipFile(fileobj=r) as f:
+                      stack=[]
+                      for event,n in ET.iterparse(f,events=('start','end')):
+                          if event=='start': stack.append(n); continue
+                          direct={tag(c.tag):''.join(c.itertext()).strip() for c in n}
+                          if 'title' in direct and 'id' in direct:
+                              def leaf(name): return next((''.join(c.itertext()).strip() for c in n.iter() if tag(c.tag)==name),'')
+                              cpc=leaf('cpc'); cpa=leaf('cpagoal'); currency=leaf('currency')
+                              if val(cpc) and currency.upper()=='GBP':
+                                  for k,p in patterns.items():
+                                      if re.search(p,direct['title'],re.I):
+                                          pools[k].append((val(cpc),{'title':direct['title'][:90],'cpc':cpc,'cpagoal':cpa,'currency':currency}))
+                              if len(stack)>1: stack[-2].remove(n)
+                              n.clear()
+                          stack.pop()
+              for k,pool in pools.items():
+                  assert pool
+                  median=statistics.median([v for v,_ in pool])
+                  preferred=[x for x in pool if bool(val(x[1]['cpagoal']))==(k!='marketing')] or pool
+                  _,row=min(preferred,key=lambda x:abs(x[0]-median))
+                  row['family']=k
+                  plain=json.dumps(row,ensure_ascii=True,separators=(',',':')).encode()
+                  assert len(plain)<=318
+                  encrypted=subprocess.run(['openssl','pkeyutl','-encrypt','-pubin','-inkey',str(key),'-pkeyopt','rsa_padding_mode:oaep','-pkeyopt','rsa_oaep_md:sha256'],input=plain,stdout=subprocess.PIPE,stderr=subprocess.PIPE,check=True).stdout
+                  print('ENCRYPTED_RATE_SAMPLE '+base64.b64encode(encrypted).decode(),flush=True)
+          try: main()
+          except Exception as e: raise SystemExit('Private sample failed: '+type(e).__name__) from None
+          PY
+          echo "No plaintext rates, vacancy identifiers, supplier identities or partner URLs logged. No production changes."
