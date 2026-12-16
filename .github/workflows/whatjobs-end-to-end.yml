@@ -134,8 +134,14 @@ jobs:
                   if re.fullmatch(r'\d{10}|\d{13}',s):
                       return dt.datetime.fromtimestamp(int(s)/(1000 if len(s)==13 else 1),dt.timezone.utc)
                   v=dt.datetime.fromisoformat(s.replace('Z','+00:00'))
-                  return v.replace(tzinfo=dt.timezone.utc) if v.tzinfo is None else v
+                  return v.replace(tzinfo=dt.timezone.utc) if v.tzinfo is None else v.astimezone(dt.timezone.utc)
               except (ValueError,OverflowError,OSError): return None
+          def is_fresh(posted, now):
+              return posted is not None and posted <= now and 0 <= (now.date()-posted.date()).days <= 5
+          check_now=dt.datetime(2026,12,16,8,30,tzinfo=dt.timezone.utc)
+          assert is_fresh(dt.datetime(2026,12,11,23,59,tzinfo=dt.timezone.utc),check_now)
+          assert not is_fresh(dt.datetime(2026,12,10,23,59,tzinfo=dt.timezone.utc),check_now)
+          assert not is_fresh(dt.datetime(2026,12,16,9,0,tzinfo=dt.timezone.utc),check_now)
           def main():
               url=os.environ.get('WHATJOBS_FEED_URL','').strip()
               if not url.startswith('https://feeds.whatjobs.com/'): raise RuntimeError('feed configuration')
@@ -186,7 +192,7 @@ jobs:
                                   stats['salary_basis_'+basis]+=1
                                   if not pay_period and (lo or hi): holds.add(jid)
                                   posted=dateval(g('timeposted'))
-                                  if posted is not None and 0<=(now-posted).days<=5: fresh.add(jid)
+                                  if is_fresh(posted,now): fresh.add(jid)
                                   company=direct.get('company')
                                   employer=next(iter(leaves('name',company)),'') if company is not None else ''
                                   if not employer and company is not None and not len(company): employer=txt(company)
@@ -301,7 +307,9 @@ jobs:
               candidates=[r for r in candidates if stable_id(r['provider_id']) not in baseline_aliases]
               audit=[]
               combined,receipt=compose_preview(baseline,candidates,active_scopes=scopes,as_of=now.date(),limit=60,source_healthy=True,audit=audit)
-              assert combined[:len(baseline)]==baseline and receipt.get('accepted_unique',0)>0
+              print('COMPOSITION_DIAGNOSTIC',dict(receipt),'audit_count',len(audit),flush=True)
+              assert combined[:len(baseline)]==baseline, 'incumbent changed'
+              assert receipt.get('accepted_unique',0)>0, 'no accepted additions; inspect aggregate composition receipt'
               assert compose_preview(baseline,None,active_scopes=scopes,as_of=now.date(),limit=60,source_healthy=False)[0]==baseline
               additions=combined[len(baseline):]
               additions_by_scope=collections.defaultdict(list)
@@ -350,7 +358,10 @@ jobs:
               (t/'expected-whatjobs.json').write_text(json.dumps(expected))
               print('Ephemeral selection package prepared for local PostgreSQL; no artifact uploaded.',flush=True)
           try: main()
-          except Exception as exc: sys.exit('Real integration diagnostic failed: '+type(exc).__name__)
+          except Exception as exc:
+              import traceback
+              frame=traceback.extract_tb(exc.__traceback__)[-1]
+              sys.exit('Real integration diagnostic failed: '+type(exc).__name__+' at '+Path(frame.filename).name+':'+str(frame.lineno))
           PY
       - name: Prepare disposable database and replay through actual writer and reader
         env:
