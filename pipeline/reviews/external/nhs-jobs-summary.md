@@ -14,6 +14,18 @@ Edit only each `action:` line for POSS rows. Unchanged decisions are restored by
 
 ---
 action:
+POSS | NHS Jobs | — | Sandwell/Birmingham, B71 4HJ | £66582.00 to £77368.00 | Directorate General Manager - Theatres, Pain, and Anaesthetics
+source_job_id: 5792753
+title: Directorate General Manager - Theatres, Pain, and Anaesthetics
+employer: Sandwell and West Birmingham NHS Trust
+region: 
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9381-26-00056
+factual_fingerprint: 79a71f5b832f1000e1a0b4196c38c81f1284714b78a0a0bf2745fb835b277c24
+---
+
+---
+action:
 POSS | NHS Jobs | Sussex | Hastings, TN34 3AA | £28392.00 to £31157.00 | Team PA - Triage
 source_job_id: 5792703
 title: Team PA - Triage
@@ -45,7 +57,7 @@ employer: Milton Keynes University Hospital NHS Foundation Trust
 region: Buckinghamshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9430-26-00042
-factual_fingerprint: 8da07ffd22cf250a2650bc2593ef112e9d4f5299576c147727324741049cf01d
+factual_fingerprint: ae9f0bf88591985a54686d332c8516b7473643f81ab05e4c4062e9f5b3a70de6
 ---
 
 ---
@@ -4905,7 +4917,7 @@ employer: South Central Ambulance Service NHS Foundation Trust
 region: 
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9195-26-00055
-factual_fingerprint: b1395430f30dde173516c6adb37e8717f0c6b777f6db6b61455c60982b632544
+factual_fingerprint: 7b9c8518f8ee5cd54183e6ba277f2ee38d552cbba8f8a6569aaf80f63f866484
 ---
 
 ---
@@ -7330,18 +7342,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9152-26-00115
 factual_fingerprint: a6871d9cc11bbd921a17afefdd711e4a5b5b7f831d04f6dd4b111acb34337075
----
-
----
-action:
-POSS | NHS Jobs | Cheshire - Warrington & Halton | Warrington, WA4 4AB | £49387.00 to £56515.00 | Project Manager (Innovation and Industry)
-source_job_id: 5778521
-title: Project Manager (Innovation and Industry)
-employer: Liverpool Heart and Chest Hospital
-region: Cheshire - Warrington & Halton
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9410-26-00013
-factual_fingerprint: aac3a175f68a44dff0730d1300634314750427accb8f1455bb4386a5dabddd8b
 ---
 
 ---
@@ -11121,7 +11121,7 @@ employer: Dorset County Hospital NHS Foundation Trust
 region: Dorset
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9405-26-00036
-factual_fingerprint: 37a5cc18543879402f0ab6d7aa54d7b68233cba1501985ec9818c2602aa724ee
+factual_fingerprint: fb949e6f11203906923584cc1d9389b4ecce3a25dcf367d6a7ac40d472e7a685
 ---
 
 ---
@@ -11697,7 +11697,7 @@ employer: South Western Ambulance Service NHS Foundation Trust
 region: Devon
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9202-26-00018
-factual_fingerprint: ea0c33220114a429e925227a2d0a31af3bc6e313a76de25f780fdbd725e19c07
+factual_fingerprint: 5c3834d772518c583e9fd009bbf793364cb370ada12fbc12adc46061d7389c28
 ---
 
 ---
