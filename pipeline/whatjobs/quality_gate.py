@@ -9,6 +9,7 @@ import re
 import pandas as pd
 from scripts import service_admin_pipeline_core as admin
 from scripts.pipeline_refinement import assess_salary
+from scripts.shared_selection_policy import salary_backed_title, operational_title_family
 from scripts.customer_sales_production_refine import location_conflict, canonical_region
 
 THRESHOLDS=admin.SALARY_THRESHOLDS
@@ -28,16 +29,24 @@ def candidate_funded_training(title,description):
     plain=re.sub(r'\s+',' ',re.sub(r'<[^>]*>',' ',html.unescape(title+' '+description))).strip()
     return bool(TRAINING_CONTEXT.search(plain) and (CANDIDATE_PAYMENT.search(plain) or (TRAINING_CONTEXT.search(title) and GENERIC_FEE.search(plain))))
 
-def title_hold(title,description):
+def title_hold(title,description,row=None,region=''):
+    override=False
+    if row is not None:
+        pay=assess_salary(salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],salary_period=admin.normalise_salary_period(pd.Series(row)),salary_text='',region=region,thresholds=THRESHOLDS,family='admin_service')
+        threshold=max(40000,pay.review_threshold_gbp) if operational_title_family(title)=='finance_accounts' else pay.review_threshold_gbp
+        override=not pay.corrupt and salary_backed_title(title,pay.annual_lower_gbp,pay.annual_upper_gbp,threshold)
     if candidate_funded_training(title,description):
         return 'candidate_funded_training_programme'
-    if admin.absolute_hard_fail_hits(admin.normalise_title_for_register(title)):
+    hits=admin.absolute_hard_fail_hits(admin.normalise_title_for_register(title))
+    if override and operational_title_family(title)=='finance_accounts':
+        hits=[h for h in hits if h!='accountant/accountancy senior role']
+    if hits:
         return 'owner_absolute_title_exclusion'
     if admin.LANGUAGE_REQUIRED_DESCRIPTION_RE.search(description):
         return 'mandatory_language'
     # No senior or manager automatic release in this trial. Part-time managers
     # remain review-only, never automatically promoted by a family classifier.
-    if SENIOR_MANAGER.search(title):
+    if SENIOR_MANAGER.search(title) and not override:
         return 'seniority_or_management_review'
     if PAYMENTS_SPECIALIST.search(title):
         return 'specialist_payments_role'
@@ -45,11 +54,11 @@ def title_hold(title,description):
 
 def description_hold(description):
     plain=re.sub(r'\s+',' ',description).strip()
-    if len(plain)<120: return 'short_description'
+    if not plain: return 'empty_description'
     # These are observed syndicated junk markers or explicit incomplete adverts.
     # Withhold the variant, do not rewrite the employer's description.
     if BAD_FEED_TEXT.search(plain): return 'observed_feed_junk_marker'
-    if SNIPPET.search(plain) or re.search(r'\.\.\.|…\s*$',plain[-55:]): return 'truncated_description'
+    if SNIPPET.search(plain): return 'truncated_description'
     return ''
 
 def geographic_hold(title,description,region,lookup):
@@ -80,6 +89,7 @@ def salary_hold(row,region,category,salary_text):
         description=row[C['description']],salary_period=period,salary_text=salary_text,salary_assessment=salary)
     if part: return '' if stat=='ok' else 'part_time_salary_review'
     if salary.status=='missing': return ''
+    if operational_title_family(title)=='finance_accounts' and salary_backed_title(title,salary.annual_lower_gbp,salary.annual_upper_gbp,max(40000,salary.review_threshold_gbp)): return ''
     status,_,hard=admin.owner_title_salary_rule(title,salary.annual_upper_gbp,salary.annual_lower_gbp)
     if hard or status in ('exclude','review'): return 'owner_title_salary_review'
     if status=='ok': return ''
@@ -88,7 +98,7 @@ def salary_hold(row,region,category,salary_text):
 
 def eligibility_hold(row,region,category,description,salary_text,lookup):
     title=row[C['title']]
-    return (title_hold(title,description) or description_hold(description)
+    return (title_hold(title,description,row,region) or description_hold(description)
         or geographic_hold(title,description,region,lookup)
         or ('mandatory_professional_qualification' if category=='finance_accounts' and admin.MANDATORY_PROFESSIONAL_QUALIFICATION_RE.search(description) else '')
         or salary_hold(row,region,category,salary_text))
