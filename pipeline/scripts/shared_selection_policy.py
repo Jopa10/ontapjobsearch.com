@@ -55,3 +55,13 @@ def mapped_place(mapping, key):
 def duplicate_provider_decision(previous, current):
     """Only byte-equivalent logical records may share a provider ID."""
     return "identical" if previous == current else "conflicting"
+
+def listing_date_allowed(posted, as_of):
+    """Missing source date remains live-feed eligible; never invent a date."""
+    from datetime import date
+    try:
+        start = date.fromisoformat(str(posted)[:10])
+        end = date.fromisoformat(str(as_of)[:10])
+    except ValueError:
+        return True
+    return 0 <= (end-start).days <= LISTING_MAX_AGE_DAYS
