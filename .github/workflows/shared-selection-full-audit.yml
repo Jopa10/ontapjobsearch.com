@@ -4,6 +4,9 @@ on:
     branches: ['audit/shared-selection-policy-20261217']
     paths:
       - '.github/workflows/shared-selection-full-audit.yml'
+concurrency:
+  group: shared-selection-counterfactual-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
   actions: read
@@ -156,7 +159,7 @@ jobs:
               print(name, r['summary']['qualified_unique'], 'qualified, advertisers excluding P24 and GL:',
                     sum(x['qualified_unique'] for x in r['advertisers'] if x['advertiser_key'] not in ('placements24','glinc')))
           def load(name):
-              with (root/name/'all-distinct-feed-decisions.csv').open() as f: return list(csv.DictReader(f))
+              with (root/name/'all-distinct-feed-decisions.csv').open(encoding='utf-8-sig') as f: return list(csv.DictReader(f))
           before,after=load('baseline'),load('revised')
           key=next(k for k in ('stable_id','public_id','job_id','candidate_id','whatjobs_id') if k in before[0])
           original={r[key]:r for r in before}
