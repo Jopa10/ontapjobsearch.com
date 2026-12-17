@@ -2,6 +2,11 @@ name: Shared selection policy regression (audit branch only)
 on:
   push:
     branches: ['audit/shared-selection-policy-20261217']
+    paths-ignore:
+      - '.github/workflows/shared-selection-full-audit.yml'
+concurrency:
+  group: shared-selection-regression-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
