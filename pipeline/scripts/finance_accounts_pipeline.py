@@ -46,7 +46,7 @@ from .service_admin_pipeline_core import (
     get_posted_date,
     norm_key,
 )
-from .shared_selection_policy import operational_title_family, salary_backed_title
+from .shared_selection_policy import operational_title_family, salary_backed_title, explicit_salary_fields
 from .service_admin_pipeline_core import MANDATORY_PROFESSIONAL_QUALIFICATION_RE, LANGUAGE_REQUIRED_DESCRIPTION_RE, SALARY_THRESHOLDS
 from .pipeline_refinement import assess_salary
 from .shared_selection_policy import listing_date_allowed
@@ -106,6 +106,11 @@ def classify(
         re.IGNORECASE,
     ):
         return False, "accountant roles are excluded regardless of working hours"
+    parsed_lo,parsed_hi,explicit_period=explicit_salary_fields(salary_min,salary_max)
+    if explicit_period:
+        pay=assess_salary(salary_min=salary_min,salary_max=salary_max,salary_period=period,salary_text='',region=region,thresholds=SALARY_THRESHOLDS,family='admin_service')
+        if pay.corrupt: return False, 'conflicting structured salary periods'
+        salary_min,salary_max,period=parsed_lo,parsed_hi,explicit_period
     hard_max = float(cfg.get("hard_salary_max", 45000))
     values = (
         annualise(salary_min, period),
