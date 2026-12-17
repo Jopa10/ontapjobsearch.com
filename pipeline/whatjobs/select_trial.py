@@ -6,7 +6,7 @@ from scripts import assess_daily_family_coverage as cov
 from scripts import jobg8_family_discovery as disc
 from scripts import service_admin_pipeline as geo_admin
 from scripts import jobg8_geo_resolver as geo_resolver
-from scripts.shared_selection_policy import LISTING_MAX_AGE_DAYS, duplicate_provider_decision
+from scripts.shared_selection_policy import LISTING_MAX_AGE_DAYS, duplicate_provider_decision, explicit_salary_fields
 from selection_scope import live_scope_entries, region_aliases, publication_prefix
 from scripts import report_jobg8_potential_duplicates as dup
 admin=cov.admin
@@ -220,20 +220,23 @@ def main():
                         lo=next(iter(leaves('salaryfrom')),''); hi=next(iter(leaves('salaryto')),'')
                         raw_lo,raw_hi=lo,hi
                         raw_pay_by_id[jid]=(raw_lo,raw_hi)
+                        lo,hi,field_period=explicit_salary_fields(lo,hi)
                         lo,hi=normalize_salary_field(lo),normalize_salary_field(hi)
                         if (lo,hi)!=(raw_lo,raw_hi): stats['salary_fields_normalized']+=1
                         lo_v,hi_v=amount(lo),amount(hi)
                         explicit={canonical_period(v) for v in leaves('salaryperiod')+leaves('salarytype')}-{''}
+                        if field_period: explicit.add(field_period)
                         pay_period,basis=salary_basis(lo,hi,explicit,description)
                         basis_by_id[jid]=basis
                         stats['salary_basis_'+basis]+=1
                         if not pay_period and (lo or hi): holds.add(jid)
                         posted=dateval(g('timeposted'))
-                        if is_fresh(posted,now): fresh.add(jid)
+                        closing=next((v for key in ('closingdate','expirydate','expirationdate','dateexpires') if (v:=dateval(g(key)))),None)
+                        if is_fresh(posted,now) and (closing is None or closing.date()>=now.date()): fresh.add(jid)
                         company=direct.get('company')
                         employer=next(iter(leaves('name',company)),'') if company is not None else ''
                         if not employer and company is not None and not len(company): employer=txt(company)
-                        rows.append({C['job_id']:jid,C['title']:g('title'),C['advertiser_name']:employer,C['advertiser_type']:'',C['employment_type']:g('jobtype'),C['area']:area,C['location']:city,C['apply_url']:g('urldeeplink'),C['description']:description,C['salary_min']:str(lo_v) if lo_v and pay_period else '',C['salary_max']:str(hi_v) if hi_v and pay_period else '',C['salary_period']:pay_period,C['salary_additional']:'','/Job/PostalCode':next(iter(postal)) if len(postal)==1 else '', '/Job/PostedDate':posted.isoformat() if posted else ''})
+                        rows.append({C['job_id']:jid,C['title']:g('title'),C['advertiser_name']:employer,C['advertiser_type']:'',C['employment_type']:g('jobtype'),C['area']:area,C['location']:city,C['apply_url']:g('urldeeplink'),C['description']:description,C['salary_min']:str(lo_v) if lo_v and pay_period else '',C['salary_max']:str(hi_v) if hi_v and pay_period else '',C['salary_period']:pay_period,C['salary_additional']:'','/Job/PostalCode':next(iter(postal)) if len(postal)==1 else '', '/Job/PostedDate':posted.isoformat() if posted else '', '/Job/ClosingDate':closing.date().isoformat() if closing else ''})
                     if len(stack)>1: stack[-2].remove(node)
                     node.clear()
                 stack.pop()
@@ -396,7 +399,7 @@ def main():
         candidates.append(dict(provider_id=jid.split(':',1)[1],source='WhatJobs',
             title=row[C['title']],company=row[C['advertiser_name']],advertiser_name=row[C['advertiser_name']],
             location=row[C['location']],region=region,category=files[(region,cat)][1],
-            description=desc,apply_url=row[C['apply_url']],posted_date=posted.date().isoformat(),posted_date_basis='source',
+            description=desc,apply_url=row[C['apply_url']],posted_date=posted.date().isoformat(),posted_date_basis='source',closing_date=row.get('/Job/ClosingDate',''),
             salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],salary_period=row[C['salary_period']],
             salary_text=salary_text,employment_type=row[C['employment_type']],country='UK',
             selection_approved=True,salary_hold=False))
