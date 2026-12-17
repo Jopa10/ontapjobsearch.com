@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 23
+- automatic include: 11
+- automatic review: 22
 - automatic exclude: 0
-- effective include: 10
-- effective review: 23
+- effective include: 11
+- effective review: 22
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (11)
 
 ---
 action: 
@@ -136,6 +136,18 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Public Health Nursing Business Support Administrator
+company: Connect2Swindon - Agency - Temporary
+location: Swindon
+source: JobG8
+job_id: jobg8-23643_225940920
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Train Planner
 company: Ford & Stanley Select - Agency - Permanent
 location: Swindon
@@ -144,7 +156,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (23)
+## REVIEW (22)
 
 ---
 action: 
@@ -216,18 +228,6 @@ location: Salisbury
 source: JobG8
 job_id: jobg8-23643_225937456
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Automobile Service Advisor (auto Service Advisor)
-company: People Solutions - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-108284094
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
 ---

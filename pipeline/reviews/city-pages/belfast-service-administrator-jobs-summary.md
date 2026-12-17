@@ -4,8 +4,8 @@
 - Live route: `/belfast/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 5
-- Threshold currently met: no
+- Effective included jobs: 7
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 1
+- automatic include: 7
+- automatic review: 2
 - automatic exclude: 0
-- effective include: 5
-- effective review: 1
+- effective include: 7
+- effective review: 2
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (7)
 
 ---
 action: 
@@ -52,11 +52,35 @@ reason: Approved conservative Belfast launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Assistant
-company: Hatched Recruitment Group - Agency - Temporary
+title: Administrator
+company: McLaughlin & Harvey - Agency - Permanent
 location: Belfast
 source: JobG8
-job_id: jobg8-23643_225842545
+job_id: jobg8-23643_225943233
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Business Support Administrator
+company: Hatched Recruitment Group - Agency - Contract
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225942122
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll & Time Administrator
+company: Guidant Global - Agency - Temporary
+location: Belfast
+source: JobG8
+job_id: jobg8-108463866
 reason: Approved conservative Belfast launch catchment.
 ---
 
@@ -84,7 +108,19 @@ job_id: jobg8-23643_225929613
 reason: Approved conservative Belfast launch catchment.
 ---
 
-## REVIEW (1)
+## REVIEW (2)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Rise Technical Recruitment - Agency - Permanent
+location: Antrim
+source: JobG8
+job_id: jobg8-23643_225941970
+reason: No approved Belfast catchment rule matched; local review required.
+---
 
 ---
 action: 

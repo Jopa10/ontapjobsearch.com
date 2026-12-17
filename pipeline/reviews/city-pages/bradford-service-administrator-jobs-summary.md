@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 15
 - automatic review: 29
-- automatic exclude: 85
+- automatic exclude: 83
 - effective include: 15
 - effective review: 29
-- effective exclude: 85
+- effective exclude: 83
 
 ## INCLUDE (15)
 
@@ -112,18 +112,6 @@ reason: Approved Bradford catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Graduate HR and Payroll Administrator
-company: Office Angels - Agency - Permanent
-location: Bradford
-source: JobG8
-job_id: jobg8-23643_225843966
-reason: Approved Bradford catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Internal Sales
 company: Kingdom People - Agency - Permanent
 location: Bradford
@@ -141,6 +129,18 @@ company: HTE Recruitment - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-23643_224879760
+reason: Approved Bradford catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Medical Receptionist
+company: Kensington Partnership
+location: Bradford, BD8 9LB
+source: NHS Jobs
+job_id: nhs-5795089
 reason: Approved Bradford catchment.
 ---
 
@@ -227,18 +227,6 @@ company: Batley Multi Academy Trust
 location: Batley
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-community-spaces
-reason: No approved Bradford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: 4Recruitment Services - Agency - Temporary
-location: Castleford
-source: JobG8
-job_id: jobg8-23643_225846484
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -438,6 +426,30 @@ reason: No approved Bradford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Logistics Administrator
+company: THH Recruitment - Agency - Permanent
+location: Ossett
+source: JobG8
+job_id: jobg8-23643_225941487
+reason: No approved Bradford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Assistant
+company: Get-Recruited (UK) Ltd - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-23643_225940014
+reason: No approved Bradford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Medical Receptionist
 company: Oaklands Health Centre
 location: Holmfirth, HD9 3TP
@@ -534,18 +546,6 @@ reason: No approved Bradford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Sales Ledger Clerk
-company: IPS Finance - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-23643_225846220
-reason: No approved Bradford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: School Administrator / Receptionist
 company: Academics - Agency - Contract
 location: Wetherby
@@ -554,7 +554,7 @@ job_id: jobg8-23643_225925039
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (85)
+## EXCLUDE (83)
 
 ---
 action: 
@@ -589,18 +589,6 @@ company: H-Seventeen - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225876582
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Hays Accounts and Finance - Agency - Temporary
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225843257
 reason: Separate employment market.
 ---
 
@@ -836,18 +824,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Care Coordinator
-company: Olive Recruit - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225710556
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Community Health Administrator
 company: Heart Research UK - Agency - Permanent
 location: Leeds
@@ -877,18 +853,6 @@ company: Lucy Walker Recruitment - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225916830
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Credit Controller
-company: Michael Page - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225885902
 reason: Separate employment market.
 ---
 
@@ -945,6 +909,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Customer Service Advisor
+company: Huntress - Leeds - Agency - Temporary
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225943673
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor
 company: Michael Page - Agency - Temporary
 location: Leeds
 source: JobG8
@@ -973,18 +949,6 @@ company: Ambitions Personnel - Agency - Temporary
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225883958
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Service Assistants
-company: Michael Page - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225841974
 reason: Separate employment market.
 ---
 
@@ -1076,11 +1040,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Finance Administrator
-company: Saddleworth Parish Council - Agency - Permanent
-location: Huddersfield
+title: Finance Assistant
+company: Harris Hill Charity Recruitment Specialists - Agency - Permanent
+location: Leeds
 source: JobG8
-job_id: jobg8-23643_225844703
+job_id: jobg8-2665447
 reason: Separate employment market.
 ---
 
@@ -1220,6 +1184,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Marketing Assistant
+company: Lucy Walker Recruitment - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225940262
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Operations Administrator
 company: Search Consultancy Ltd - Agency - Contract
 location: Leeds
@@ -1249,18 +1225,6 @@ company: Heart of Yorkshire Education Group
 location: Wakefield
 source: Teaching Vacancies
 job_id: teaching-vacancies-pa-to-the-executive-team-heart-of-yorkshire-education-group
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Paid Media Manager
-company: Michael Page - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225871666
 reason: Separate employment market.
 ---
 
@@ -1472,11 +1436,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Responsible Financial Officer
-company: Saddleworth Parish Council - Agency - Permanent
+title: Sales Administrator
+company: E3 Recruitment - Agency - Contract
 location: Huddersfield
 source: JobG8
-job_id: jobg8-23643_225844921
+job_id: jobg8-23643_225851079
 reason: Separate employment market.
 ---
 
@@ -1485,10 +1449,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Sales Administrator
-company: E3 Recruitment - Agency - Contract
-location: Huddersfield
+company: Stafforce Recruitment - Agency - Contract
+location: Leeds
 source: JobG8
-job_id: jobg8-23643_225851079
+job_id: jobg8-23643_225942072
 reason: Separate employment market.
 ---
 
@@ -1513,6 +1477,18 @@ company: You Platforms - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225880377
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Service Coordinator
+company: Engineering Personnel Ltd - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225943097
 reason: Separate employment market.
 ---
 

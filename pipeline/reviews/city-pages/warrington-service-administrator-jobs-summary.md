@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
+- automatic include: 10
 - automatic review: 4
-- automatic exclude: 2
-- effective include: 12
+- automatic exclude: 1
+- effective include: 10
 - effective review: 4
-- effective exclude: 2
+- effective exclude: 1
 
-## INCLUDE (12)
+## INCLUDE (10)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Construction Site Administrator
+company: Caval Limited - Agency - Temporary
+location: Warrington
+source: JobG8
+job_id: jobg8-23643_225942827
+reason: Approved conservative Warrington launch catchment.
+---
 
 ---
 action: 
@@ -33,30 +45,6 @@ company: Building Careers UK - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225906962
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: eCommerce Co-Ordinator
-company: The Solution Auto - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225844068
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: RK Accountancy - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225845688
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -81,18 +69,6 @@ company: Daniel Owen Ltd - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225895960
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paid Media Manager
-company: Zachary Daniels Recruitment - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225844724
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -136,11 +112,11 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Purchasing Administrator
-company: Faith Recruitment - Agency - Temporary
+title: Records Administrator
+company: Meridian Business Support - Agency - Temporary
 location: Warrington
 source: JobG8
-job_id: jobg8-23643_225877412
+job_id: jobg8-23643_225907747
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -148,11 +124,11 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Records Administrator
-company: Meridian Business Support - Agency - Temporary
+title: Sales Administrator
+company: Hoot Recruit - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-23643_225907747
+job_id: jobg8-23643_225941143
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -218,19 +194,7 @@ job_id: jobg8-23643_225917470
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (2)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: Staff Selection UK Ltd - Agency - Temporary
-location: Runcorn
-source: JobG8
-job_id: jobg8-23643_225843375
-reason: Separate employment market.
----
+## EXCLUDE (1)
 
 ---
 action: 

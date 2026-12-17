@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 50
+- Effective included jobs: 47
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 50
-- automatic review: 4
-- automatic exclude: 4
-- effective include: 50
-- effective review: 4
-- effective exclude: 4
+- automatic include: 47
+- automatic review: 6
+- automatic exclude: 3
+- effective include: 47
+- effective review: 6
+- effective exclude: 3
 
-## INCLUDE (50)
+## INCLUDE (47)
 
 ---
 action: 
@@ -81,18 +81,6 @@ company: Sirona care & health CIC
 location: Bristol, BS6 6AU
 source: NHS Jobs
 job_id: nhs-5789497
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Atlassian BitBucket/Git Administrator (Outside ir35)
-company: Inspired Recruitment - Agency - Temporary
-location: Bristol
-source: JobG8
-job_id: jobg8-108407606
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -185,18 +173,6 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: Morgan McKinley (South West) - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225841763
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
 company: The Recruitment Solution - Agency - Permanent
 location: Bristol
 source: JobG8
@@ -280,18 +256,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: HR Administrator
-company: Milestones Trust - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2646183
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Interim Administrator
 company: Hays Accounts and Finance - Agency - Temporary
 location: Bristol
@@ -364,11 +328,11 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Operations & Resource Planner
-company: Smartsearch Recruitment Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-108456657
+title: Outpatient Receptionist
+company: Bristol NHS Foundation Trust
+location: Bristol, BS2 8HW
+source: NHS Jobs
+job_id: nhs-5792815
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -436,6 +400,18 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Quality Assurance Administrator
+company: Manucomm Recruitment Ltd - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225942121
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist
 company: Office Angels - Agency - Temporary
 location: Bristol
@@ -477,6 +453,18 @@ company: Etre Professional Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225885962
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales Administrator
+company: Marstep Resourcing Solutions - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225943907
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -544,18 +532,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Service Advisor
-company: The Solution Auto - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225844132
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Coordinator
 company: Jones Lang LaSalle Limited - Agency - Permanent
 location: Bristol
@@ -612,19 +588,7 @@ job_id: jobg8-23643_225915723
 reason: Approved conservative Bristol launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Telesales Executive / Appointment Setter
-company: Effective Recruitment Solutions Ltd - Agency - Temporary
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225844746
-reason: Approved conservative Bristol launch catchment.
----
-
-## REVIEW (4)
+## REVIEW (6)
 
 ---
 action: 
@@ -654,6 +618,30 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Membership Aquisition Marketing Manager
+company: Forestry England - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2665461
+reason: No approved Bristol catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Membership Retention Marketing Manager
+company: Forestry England - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2665463
+reason: No approved Bristol catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Operations Coordinator
 company: Project Start Recruitment Solutions - Agency - Permanent
 location: Yate
@@ -674,7 +662,7 @@ job_id: jobg8-23643_225868407
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
-## EXCLUDE (4)
+## EXCLUDE (3)
 
 ---
 action: 
@@ -685,18 +673,6 @@ company: Thrive Group - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-23643_225856830
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Part Time Site Administrator
-company: Bucks & Berks Recruitment PLC - Agency - Permanent
-location: Bath
-source: JobG8
-job_id: jobg8-108445248
 reason: Separate employment market.
 ---
 

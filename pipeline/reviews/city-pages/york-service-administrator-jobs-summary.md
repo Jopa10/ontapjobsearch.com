@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 13
 - automatic review: 10
-- automatic exclude: 10
+- automatic exclude: 11
 - effective include: 13
 - effective review: 10
-- effective exclude: 10
+- effective exclude: 11
 
 ## INCLUDE (13)
 
@@ -45,18 +45,6 @@ company: FS Recruitment Services - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-23643_225925608
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Persimmon Homes - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-108457593
 reason: Approved York catchment.
 ---
 
@@ -112,18 +100,6 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Flight Operations Coordinator
-company: Kube Recruitment Solutions Ltd - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-108436176
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Legal Assistant - Residential Property
 company: Search Consultancy Ltd - Agency - Permanent
 location: York
@@ -160,11 +136,35 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
+title: School Administrator - part time
+company: Empowering Learning - Agency - Contract
+location: York
+source: JobG8
+job_id: jobg8-23643_225942457
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Secretary
 company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-23643_225918495
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Security / Receptionist
+company: Sodexo - Company - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225940821
 reason: Approved York catchment.
 ---
 
@@ -282,18 +282,6 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Service Administrator
-company: hireful - Company - Permanent
-location: Tadcaster
-source: JobG8
-job_id: jobg8-23643_225875220
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Temporary Accounts Assistant
 company: Castle Employment - Agency - Permanent
 location: Malton
@@ -302,7 +290,31 @@ job_id: jobg8-23643_225925968
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (10)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Digital Marketing Executive/ Marketing Coordinator
+company: Hays Business Support - Agency - Temporary
+location: Knaresborough
+source: JobG8
+job_id: jobg8-23643_225940985
+reason: No approved York catchment rule matched; local review required.
+---
+
+## EXCLUDE (11)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Travail Employment Group - Agency - Permanent
+location: Harrogate
+source: JobG8
+job_id: jobg8-23643_225941763
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -332,24 +344,24 @@ reason: Broad regional label; not York-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Legal Secretary
-company: KD Recruitment - Agency - Permanent
-location: Yorkshire
+title: Bookkeeper
+company: TSA Surveying Ltd - Agency - Permanent
+location: Harrogate
 source: JobG8
-job_id: jobg8-23643_225907346
-reason: Broad regional label; not York-city evidence.
+job_id: jobg8-23643_225942997
+reason: Separate employment market.
 ---
 
 ---
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Medical Administrator
-company: Scott Road Medical Centre
-location: Selby, YO8 4BL
-source: NHS Jobs
-job_id: nhs-5756027
-reason: Separate employment market.
+title: Legal Secretary
+company: KD Recruitment - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-23643_225907346
+reason: Broad regional label; not York-city evidence.
 ---
 
 ---

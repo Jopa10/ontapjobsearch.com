@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 46
+- automatic include: 9
+- automatic review: 44
 - automatic exclude: 0
-- effective include: 10
-- effective review: 46
+- effective include: 9
+- effective review: 44
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (9)
 
 ---
 action: 
@@ -88,18 +88,6 @@ reason: Exact approved Walsall workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Medical Receptionist
-company: Little London Surgery
-location: Walsall, WS1 3EP
-source: NHS Jobs
-job_id: nhs-5743880
-reason: Exact approved Walsall workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Medical Receptionist / admin
 company: High Street Surgery
 location: Walsall, WS6 7AB
@@ -144,7 +132,7 @@ job_id: jobg8-23643_225919221
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (46)
+## REVIEW (44)
 
 ---
 action: 
@@ -179,6 +167,18 @@ company: Extra Recruitment - Agency - Contract
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225848402
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk - temp
+company: Gleeson Recruitment Group - Agency - Temporary
+location: West Midlands
+source: JobG8
+job_id: jobg8-23643_225943198
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -342,18 +342,6 @@ reason: The stated location is broader or less specific than the approved Walsal
 action: 
 decision: review
 automatic_decision: review
-title: PFI Customer Service Advisor - West Bromwich
-company: Office Angels - Agency - Temporary
-location: West Bromwich
-source: JobG8
-job_id: jobg8-23643_225845643
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Planner/Coordintor
 company: Think Recruitment - Agency - Temporary
 location: Brierley Hill
@@ -395,18 +383,6 @@ company: Major Recruitment Oldbury - Agency - Permanent
 location: Oldbury
 source: JobG8
 job_id: jobg8-23643_225882329
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Production Administrator
-company: Prince Personnel Limited - Agency - Permanent
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-23643_225796193
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -642,23 +618,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Talent Acquisition Consultant
-company: Michael Page - Agency - Contract
-location: Oldbury
-source: JobG8
-job_id: jobg8-23643_225846416
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Team Administrator
 company: Black Country Healthcare NHS Foundation Trust
-location: HALESOWEN, B63 2UR
+location: Halesowen, B63 4SG
 source: NHS Jobs
-job_id: nhs-5766107
+job_id: nhs-5775288
 reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
 ---
 
@@ -668,9 +632,9 @@ decision: review
 automatic_decision: review
 title: Team Administrator
 company: Black Country Healthcare NHS Foundation Trust
-location: Halesowen, B63 4SG
+location: Oldbury, B69 1EJ
 source: NHS Jobs
-job_id: nhs-5775288
+job_id: nhs-5785208
 reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
 ---
 

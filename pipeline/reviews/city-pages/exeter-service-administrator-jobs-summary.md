@@ -4,7 +4,7 @@
 - Live route: `/exeter/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 38
+- automatic include: 11
+- automatic review: 39
 - automatic exclude: 0
-- effective include: 12
-- effective review: 38
+- effective include: 11
+- effective review: 39
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (11)
 
 ---
 action: 
@@ -100,18 +100,6 @@ reason: Exact approved Exeter workplace.
 action: 
 decision: include
 automatic_decision: include
-title: HR Operations Administrator
-company: Portfolio HR & Reward - Agency - Temporary
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225842816
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Legal PA
 company: Office Angels - Agency - Permanent
 location: Exeter
@@ -168,7 +156,7 @@ job_id: jobg8-23643_225925937
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (38)
+## REVIEW (39)
 
 ---
 action: 
@@ -270,6 +258,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Call Handler - Customer Service
+company: Hays Construction and Property - Agency - Temporary
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225939997
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Care Coordinator
 company: Nurseplus UK Ltd - Agency - Permanent
 location: Devon
@@ -299,18 +299,6 @@ company: Northam Surgery
 location: Devon, EX39 1AZ
 source: NHS Jobs
 job_id: nhs-5785312
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Commercial Administrator
-company: Rock Solid Processing Ltd - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225899087
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -390,6 +378,30 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Dental Receptionist
+company: Livewell Southwest
+location: PLYMOUTH, PL4 8NF
+source: NHS Jobs
+job_id: nhs-5793513
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Dental Receptionist
+company: Livewell Southwest
+location: PLYMOUTH, PL4 8NF
+source: NHS Jobs
+job_id: nhs-5794985
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Estates Administrator
 company: Dartmoor Multi Academy Trust
 location: Okehampton
@@ -462,18 +474,6 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Investigations Administrator
-company: Pertemps Plymouth - Agency - Temporary
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225844323
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Learning Support Administrator
 company: City College Plymouth
 location: Plymouth
@@ -498,11 +498,11 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Mental Health Act Administrator and Medical Secretary
-company: Elysium Healthcare
-location: Cullompton, EX15 1EA
-source: NHS Jobs
-job_id: nhs-5744439
+title: Office Administrator
+company: Randstad Delivery - Agency - Contract
+location: Plymouth
+source: JobG8
+job_id: jobg8-23643_225865789
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -511,10 +511,10 @@ action:
 decision: review
 automatic_decision: review
 title: Office Administrator
-company: Randstad Delivery - Agency - Contract
-location: Plymouth
+company: Rock Solid Processing Ltd - Agency - Permanent
+location: Devon
 source: JobG8
-job_id: jobg8-23643_225865789
+job_id: jobg8-23643_225899087
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

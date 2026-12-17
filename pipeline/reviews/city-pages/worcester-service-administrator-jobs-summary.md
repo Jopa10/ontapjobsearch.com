@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 29
+- automatic review: 28
 - automatic exclude: 0
 - effective include: 6
-- effective review: 29
+- effective review: 28
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (29)
+## REVIEW (28)
 
 ---
 action: 
@@ -114,35 +114,11 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Academy Administrator
-company: Tenbury High Ormiston Academy
-location: Tenbury Wells
-source: Teaching Vacancies
-job_id: teaching-vacancies-academy-administrator-tenbury-high-ormiston-academy
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Assistant
 company: Hays Accounts and Finance - Agency - Permanent
 location: Tenbury Wells
 source: JobG8
 job_id: jobg8-23643_225880523
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
-company: Herefordshire and Worcestershire Health and Care NHS Trust
-location: Malvern, WR14 1EX
-source: NHS Jobs
-job_id: nhs-5766719
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -431,6 +407,18 @@ company: Build Recruitment - Agency - Permanent
 location: Evesham
 source: JobG8
 job_id: jobg8-23643_225876169
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Administrator
+company: Smile Education Recruitment - Agency - Temporary
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225939988
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

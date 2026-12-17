@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 61
-- automatic exclude: 28
+- automatic review: 58
+- automatic exclude: 26
 - effective include: 4
-- effective review: 61
-- effective exclude: 28
+- effective review: 58
+- effective exclude: 26
 
 ## INCLUDE (4)
 
@@ -72,7 +72,7 @@ job_id: teaching-vacancies-trust-receptionist-admin-assistant
 reason: Exact approved Eastbourne workplace.
 ---
 
-## REVIEW (61)
+## REVIEW (58)
 
 ---
 action: 
@@ -262,18 +262,6 @@ title: Conveyancing Assistant
 company: Gerrard White - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225845996
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Assistant
-company: Gerrard White - Agency - Permanent
-location: Sussex
-source: JobG8
 job_id: jobg8-23643_225847990
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
@@ -311,18 +299,6 @@ company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225855415
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Administrator
-company: Travail Employment Group - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225868963
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -498,18 +474,6 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist - Immediate Start
-company: Office Angels - Agency - Contract
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225844780
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Onboarding Coordinator
 company: UK Power Networks (Operations) Ltd - Company - Contract
 location: Sussex
@@ -606,18 +570,6 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
-title: Porsche Receptionist / Host
-company: Sytner - Company - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225893395
-reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Porsche Service Administrator
 company: Sytner - Company - Permanent
 location: Sussex
@@ -647,6 +599,18 @@ company: JS Legal Recruitment Ltd - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225918826
+reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Project Administrator & CDM Coordinator
+company: Browne Construction - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225940575
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
@@ -806,7 +770,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
-## EXCLUDE (28)
+## EXCLUDE (26)
 
 ---
 action: 
@@ -889,18 +853,6 @@ company: Blocktech MEP - Agency - Permanent
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225935302
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Business Development Executive (B2B Telesales)
-company: Global 4 Communications Ltd - Agency - Permanent
-location: Horsham
-source: JobG8
-job_id: jobg8-23643_224583753
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 
@@ -1021,18 +973,6 @@ company: TELECOM ACQUISITIONS LTD - Agency - Permanent
 location: Horsham
 source: JobG8
 job_id: jobg8-2557656
-reason: The stated workplace belongs outside the approved Eastbourne employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Project Administrator
-company: Elite Staffing Solutions - Agency - Permanent
-location: Bognor Regis
-source: JobG8
-job_id: jobg8-23643_225872006
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 

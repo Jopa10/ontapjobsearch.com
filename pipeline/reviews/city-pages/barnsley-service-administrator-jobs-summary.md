@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 8
-- automatic exclude: 40
+- automatic review: 11
+- automatic exclude: 41
 - effective include: 3
-- effective review: 8
-- effective exclude: 40
+- effective review: 11
+- effective exclude: 41
 
 ## INCLUDE (3)
 
@@ -60,7 +60,7 @@ job_id: nhs-5778475
 reason: Approved Barnsley catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (11)
 
 ---
 action: 
@@ -114,11 +114,47 @@ reason: No approved Barnsley catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Interim Operations Coordinator
+company: Slice Solutions - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225941384
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior AEO Marketing Executive
 company: Back TO Work - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225923590
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: Elix Sourcing Solutions - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225942771
+reason: No approved Barnsley catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part-Time Finance Assistant
+company: Sewell Wallis Ltd - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225939207
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
@@ -158,7 +194,7 @@ job_id: jobg8-23643_225907693
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (40)
+## EXCLUDE (41)
 
 ---
 action: 
@@ -181,18 +217,6 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225906911
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administration Assistant
-company: Dobcroft Nursery Infant School
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-dobcroft-nursery-infant-school
 reason: Separate employment market.
 ---
 
@@ -289,6 +313,18 @@ company: Sheffield Teaching Hospitals NHS Foundation Trust
 location: Sheffield, S5 7AU
 source: NHS Jobs
 job_id: nhs-5786968
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Clerical Officer
+company: Sheffield Teaching Hospitals NHS Foundation Trust
+location: Sheffield, S10 2JF
+source: NHS Jobs
+job_id: nhs-5792760
 reason: Separate employment market.
 ---
 
@@ -457,6 +493,18 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225731215
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Executive
+company: Sue Ross Recruitment Ltd - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225941768
 reason: Separate employment market.
 ---
 

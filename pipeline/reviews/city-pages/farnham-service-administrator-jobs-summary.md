@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 143
+- automatic review: 141
 - automatic exclude: 0
 - effective include: 2
-- effective review: 143
+- effective review: 141
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: jobg8-108420135
 reason: Exact approved Farnham workplace.
 ---
 
-## REVIEW (143)
+## REVIEW (141)
 
 ---
 action: 
@@ -71,18 +71,6 @@ company: Michael Page - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225886544
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Howett Thorpe - Agency - Temporary
-location: Bagshot
-source: JobG8
-job_id: jobg8-23643_225845228
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -366,18 +354,6 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper
-company: Fletcher George - Agency - Permanent
-location: Camberley
-source: JobG8
-job_id: jobg8-23643_225855004
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Business Administration Apprentice
 company: Starting Off Ltd - Agency - Permanent
 location: Surrey
@@ -606,18 +582,6 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Advisor - Pre Caller
-company: Gi Group - Agency - Temporary
-location: Surrey
-source: JobG8
-job_id: jobg8-23643_225842237
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Service Coordinator
 company: 5Q Consultancy - Agency - Permanent
 location: Guildford
@@ -671,18 +635,6 @@ company: Michael Page - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225851935
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital Marketing Manager
-company: Rainbow Trust Children's Charity - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-2622898
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -803,18 +755,6 @@ company: Ernest Gordon Recruitment Limited - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225933708
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant - Temporary
-company: Michael Page - Agency - Temporary
-location: Surrey
-source: JobG8
-job_id: jobg8-23643_225843424
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -947,18 +887,6 @@ company: Tate - Agency - Permanent
 location: Reigate
 source: JobG8
 job_id: jobg8-23643_225863731
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: Optima Recruitment - Agency - Contract
-location: Leatherhead
-source: JobG8
-job_id: jobg8-23643_225843063
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1254,18 +1182,6 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Programme & Asset Coordinator
-company: The Children's Trust - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-108440867
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Project Administrator
 company: First Recruitment Group - Agency - Contract
 location: Surrey
@@ -1327,10 +1243,10 @@ action:
 decision: review
 automatic_decision: review
 title: Receptionist
-company: Goldsworth Medical Practice
-location: Woking, GU22 7XL, Woking, GU21 3LQ
-source: NHS Jobs
-job_id: nhs-5789505
+company: 2i Recruit Ltd - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-23643_225941635
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1339,10 +1255,10 @@ action:
 decision: review
 automatic_decision: review
 title: Receptionist
-company: Hillview Medical Centre
-location: Woking, GU22 7QP, Woking, GU21 3LQ
+company: Goldsworth Medical Practice
+location: Woking, GU22 7XL, Woking, GU21 3LQ
 source: NHS Jobs
-job_id: nhs-5729180
+job_id: nhs-5789505
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1415,6 +1331,18 @@ company: Hamberley Care Management Limited - Company - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225846994
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist / Administrator
+company: Huntress - Crawley - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-23643_225940033
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1554,6 +1482,18 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Sales Coordinator
+company: Huntress - Crawley - Agency - Permanent
+location: Horley
+source: JobG8
+job_id: jobg8-23643_225940062
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Executive
 company: Morgan McKinley (Guildford) - Agency - Permanent
 location: Fetcham
@@ -1627,6 +1567,18 @@ action:
 decision: review
 automatic_decision: review
 title: Senior Administrator
+company: North West Surrey Integrated Care Services
+location: Woking, GU22 7HS, WEYBRIDGE, KT13 8DW
+source: NHS Jobs
+job_id: nhs-5792185
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Administrator
 company: Surrey and Borders Partnership NHS Foundation Trust
 location: Guildford, GU2 7LX
 source: NHS Jobs
@@ -1674,11 +1626,35 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Service Planning Coordinator
+company: Parkside - Agency - Temporary
+location: Surrey
+source: JobG8
+job_id: jobg8-23643_225942052
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Social Creative Manager
 company: Michael Page - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225889174
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Talent Acquisition Specialist
+company: YourRecruit - Agency - Permanent
+location: Epsom
+source: JobG8
+job_id: jobg8-23643_225941772
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

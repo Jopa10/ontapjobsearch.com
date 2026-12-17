@@ -247,18 +247,6 @@ action:
 decision: review
 automatic_decision: review
 title: Healthcare Assistant
-company: Connect2Hampshire - Agency - Temporary
-location: Alton
-source: JobG8
-job_id: jobg8-23643_225842652
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Healthcare Assistant
 company: Excelsis Healthcare Recruitment - Agency - Permanent
 location: Lyndhurst
 source: JobG8
@@ -338,6 +326,18 @@ job_id: jobg8-23643_225880731
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
+---
+action: 
+decision: review
+automatic_decision: review
+title: Support Worker
+company: Nurseplus UK Ltd - Agency - Temporary
+location: Alton
+source: JobG8
+job_id: jobg8-23643_225943120
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
 ## EXCLUDE (11)
 
 ---
@@ -361,18 +361,6 @@ company: R&V Recruitment Ltd - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225896972
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Care Assistant - Bank - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-23643_225913985
 reason: Separate employment market.
 ---
 
@@ -468,6 +456,18 @@ title: Support Worker - Full Time
 company: Enham Trust - Agency - Permanent
 location: Andover
 source: JobG8
-job_id: jobg8-23643_225881662
+job_id: jobg8-23643_225943648
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Support Worker - Part Time Hours
+company: Enham Trust - Agency - Permanent
+location: Andover
+source: JobG8
+job_id: jobg8-23643_225943668
 reason: Separate employment market.
 ---

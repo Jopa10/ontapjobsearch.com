@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 48
+- automatic include: 10
+- automatic review: 45
 - automatic exclude: 0
-- effective include: 8
-- effective review: 48
+- effective include: 10
+- effective review: 45
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (10)
 
 ---
 action: 
@@ -120,7 +120,31 @@ job_id: jobg8-23643_225857784
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (48)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: Travail Employment Group - Agency - Temporary
+location: Gloucester
+source: JobG8
+job_id: jobg8-23643_225940277
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales Support Coordinator
+company: i2i Recruitment - Agency - Permanent
+location: Gloucester
+source: JobG8
+job_id: jobg8-23643_225941230
+reason: Exact approved Gloucester workplace.
+---
+
+## REVIEW (45)
 
 ---
 action: 
@@ -282,18 +306,6 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper/Accounts Assistant
-company: Jobsworth Recruitment Solutions LTD - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225845383
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Care Coordinator
 company: Red Recruitment - Agency - Permanent
 location: Gloucestershire
@@ -335,18 +347,6 @@ company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225851905
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Client Servicing Administrator (SJP)
-company: Ellis James Partners Ltd - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225850095
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -438,18 +438,6 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Factory Administrator
-company: Travail Employment Group - Agency - Temporary
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225846334
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Admin
 company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
@@ -527,18 +515,6 @@ company: Enmase Group - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225862860
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Receptionist
-company: Beeches Green Surgery
-location: Stroud, GL5 4BH
-source: NHS Jobs
-job_id: nhs-5736383
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -642,11 +618,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: School Support & Administrator
-company: Elementa Support Services - Agency - Contract
+title: Sales Support Executive
+company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-23643_225843158
+job_id: jobg8-23643_225940245
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -659,6 +635,18 @@ company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225868954
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Social Worker
+company: Sheldon Phillips Ltd - Agency - Permanent
+location: Cheltenham
+source: JobG8
+job_id: jobg8-23643_225940957
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

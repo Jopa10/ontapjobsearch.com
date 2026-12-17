@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 95
-- automatic exclude: 53
+- automatic review: 92
+- automatic exclude: 50
 - effective include: 3
-- effective review: 95
-- effective exclude: 53
+- effective review: 92
+- effective exclude: 50
 
 ## INCLUDE (3)
 
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225911839
 reason: Exact approved Eastleigh workplace.
 ---
 
-## REVIEW (95)
+## REVIEW (92)
 
 ---
 action: 
@@ -71,18 +71,6 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225918206
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Odin Careers Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225842869
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -294,6 +282,18 @@ reason: The stated location is broader or less specific than the approved Eastle
 action: 
 decision: review
 automatic_decision: review
+title: Contract Administrator
+company: Veolia - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225942606
+reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Counselling Coordinator
 company: Macular Society - Agency - Permanent
 location: Hampshire
@@ -311,30 +311,6 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225868614
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Tech Connect Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225845612
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Care Coordinator
-company: Blue Arrow- Contact Centre - Agency - Temporary
-location: Hampshire
-source: JobG8
-job_id: jobg8-108402378
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -539,18 +515,6 @@ company: Venture Recruitment Partners - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225924202
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Administrator
-company: Dynamite Recruitment - Agency - Contract
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225849967
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -815,18 +779,6 @@ company: 2i Recruit Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225891413
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll & Billing Administrator
-company: Source 4 - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225845609
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -1146,6 +1098,18 @@ reason: The stated location is broader or less specific than the approved Eastle
 action: 
 decision: review
 automatic_decision: review
+title: Technical Administrator
+company: Wild Recruitment - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225940045
+reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Temporary Recruitment Administrator
 company: Insignis - Agency - Contract
 location: Hampshire
@@ -1202,7 +1166,7 @@ job_id: jobg8-23643_225900062
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
-## EXCLUDE (53)
+## EXCLUDE (50)
 
 ---
 action: 
@@ -1261,18 +1225,6 @@ company: Barchester Healthcare
 location: Winchester, SO21 2RT
 source: NHS Jobs
 job_id: nhs-5778031
-reason: The stated workplace belongs outside the approved Eastleigh employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Admin Assistant - Care Home
-company: Barchester Healthcare
-location: Southampton, SO30 2ZS
-source: NHS Jobs
-job_id: nhs-5757421
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1496,18 +1448,6 @@ reason: The stated workplace belongs outside the approved Eastleigh employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Experienced Bookkeeper
-company: Morris Crocker - Agency - Permanent
-location: Portsmouth
-source: JobG8
-job_id: jobg8-23643_225853739
-reason: The stated workplace belongs outside the approved Eastleigh employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Facilities Executive Front of house (Part-Time)
 company: Dynamite Recruitment - Agency - Permanent
 location: Portsmouth
@@ -1580,6 +1520,18 @@ reason: The stated workplace belongs outside the approved Eastleigh employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: HR Coordinator
+company: Liberty HR Recruitment - Agency - Permanent
+location: Portsmouth
+source: JobG8
+job_id: jobg8-23643_225943774
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Internal Sales Coordinator
 company: Macfarlane Packaging - Company - Permanent
 location: Fareham
@@ -1645,18 +1597,6 @@ company: 1to1 Group Limited - Agency - Temporary
 location: Basingstoke
 source: JobG8
 job_id: jobg8-108452533
-reason: The stated workplace belongs outside the approved Eastleigh employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll/Finance Assistant
-company: CMA Recruitment Group - Agency - Temporary
-location: Portsmouth
-source: JobG8
-job_id: jobg8-23643_225843613
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1777,18 +1717,6 @@ company: Office Angels - Agency - Temporary
 location: Andover
 source: JobG8
 job_id: jobg8-23643_225860370
-reason: The stated workplace belongs outside the approved Eastleigh employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Telesales Representative
-company: Mulberry Recruitment - Agency - Permanent
-location: Farnborough
-source: JobG8
-job_id: jobg8-23643_225842599
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 

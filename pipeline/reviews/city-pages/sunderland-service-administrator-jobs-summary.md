@@ -4,7 +4,7 @@
 - Live route: `/sunderland/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 2
+- Effective included jobs: 1
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
-- automatic review: 76
+- automatic include: 1
+- automatic review: 77
 - automatic exclude: 0
-- effective include: 2
-- effective review: 76
+- effective include: 1
+- effective review: 77
 - effective exclude: 0
 
-## INCLUDE (2)
+## INCLUDE (1)
 
 ---
 action: 
@@ -36,19 +36,7 @@ job_id: jobg8-23643_225896338
 reason: Exact approved Sunderland workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrative Assistant
-company: South Tyneside and Sunderland NHS Foundation Trust
-location: Sunderland, SR4 7TP, South Shields,, NE34 0PL, DURHAM, DH1 1HP
-source: NHS Jobs
-job_id: nhs-5763721
-reason: Exact approved Sunderland workplace.
----
-
-## REVIEW (76)
+## REVIEW (77)
 
 ---
 action: 
@@ -151,6 +139,18 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: Barker Ross - Agency - Temporary
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225942763
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: Interaction Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
@@ -167,18 +167,6 @@ company: Moorlands Surgery
 location: Darlington, DL3 9JP
 source: NHS Jobs
 job_id: nhs-5760306
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: New College Durham
-location: Durham
-source: Teaching Vacancies
-job_id: teaching-vacancies-administrator-new-college-durham
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -330,6 +318,18 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Clinical Administrator
+company: North Tees & Hartlepool NHS Foundation Trust
+location: Hartlepool, TS24 9AH
+source: NHS Jobs
+job_id: nhs-5794677
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Conveyancing Assistant
 company: Adkins & Cheurfi Recruitment - Agency - Permanent
 location: County Durham
@@ -390,11 +390,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Digital Marketing Officer
-company: SRG - Agency - Contract
-location: County Durham
+title: Direct Marketing Executive
+company: Executive Compass - Agency - Permanent
+location: Tyne And Wear
 source: JobG8
-job_id: jobg8-23643_225867486
+job_id: jobg8-23643_225941995
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -570,18 +570,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Invoicing Administrator Gateshead
-company: Office Angels - Agency - Contract
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225842069
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager
 company: MTrec Ltd Technical - Agency - Permanent
 location: Yorkshire
@@ -618,11 +606,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist/Administrator
-company: Whinfield Medical Practice
-location: Darlington, DL1 3RT
-source: NHS Jobs
-job_id: nhs-5791535
+title: Mercedes-Benz Accounts Assistant
+company: Sytner - Company - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225916886
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -630,11 +618,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Mercedes-Benz Accounts Assistant
-company: Sytner - Company - Permanent
+title: Part-Time Administrator
+company: KES Solutions UK - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-23643_225916886
+job_id: jobg8-23643_225941231
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -779,6 +767,18 @@ company: County Durham & Darlington NHS Foundation Trust
 location: BISHOP AUCKLAND, DL14 6AD
 source: NHS Jobs
 job_id: nhs-5791692
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Northumbria Healthcare NHS Foundation Trust
+location: North Shields, NE29 8NH
+source: NHS Jobs
+job_id: nhs-5793128
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

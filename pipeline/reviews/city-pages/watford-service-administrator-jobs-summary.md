@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 66
+- automatic review: 63
 - automatic exclude: 0
 - effective include: 3
-- effective review: 66
+- effective review: 63
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225874408
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (66)
+## REVIEW (63)
 
 ---
 action: 
@@ -132,18 +132,6 @@ location: Potters Bar
 source: JobG8
 job_id: jobg8-23643_225934753
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Berry Recruitment - Agency - Contract
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225844969
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
 ---
@@ -228,18 +216,6 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225898682
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support Officer
-company: Akkodis - Agency - Contract
-location: Stevenage
-source: JobG8
-job_id: jobg8-23643_225846028
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -474,6 +450,18 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
+title: Document Controller / Induction Coordinator
+company: Carmichael UK - Agency - Permanent
+location: Rickmansworth
+source: JobG8
+job_id: jobg8-23643_225943473
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Executive Assistant
 company: Morson Edge - Agency - Contract
 location: Hertfordshire
@@ -623,18 +611,6 @@ company: Staff Partners Business - Agency - Temporary
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225934198
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Coordinator (Supply Chain / Logistics)
-company: Ernest Gordon Recruitment Limited - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225845865
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -816,18 +792,6 @@ location: Hemel Hempstead
 source: JobG8
 job_id: jobg8-23643_225934541
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: Pembrook Resourcing - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225744718
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
 ---

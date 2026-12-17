@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 14
 - automatic review: 2
 - automatic exclude: 25
-- effective include: 13
+- effective include: 14
 - effective review: 2
 - effective exclude: 25
 
-## INCLUDE (13)
+## INCLUDE (14)
 
 ---
 action: 
@@ -148,6 +148,18 @@ reason: Approved conservative Peterborough launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Medical Receptionist/ Administrator
+company: Dr Laliwala and Partners
+location: Peterborough, PE5 7AF
+source: NHS Jobs
+job_id: nhs-5793113
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Project Administrator
 company: Interaction Recruitment - Agency - Temporary
 location: Peterborough
@@ -212,35 +224,11 @@ reason: No approved Peterborough catchment rule matched; local review required.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Accounts Assistant
-company: EC Resourcing - Agency - Contract
-location: Cambridge
-source: JobG8
-job_id: jobg8-23643_225846603
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Accounts Payable
 company: Michael Page - Agency - Temporary
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-23643_225898575
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Payable Officer
-company: Eclectic Recruitment - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-23643_225846373
 reason: Separate employment market.
 ---
 
@@ -277,6 +265,18 @@ company: Cambridgeshire and Peterborough NHS Foundation Trust
 location: Cambridge, CB2 0QQ
 source: NHS Jobs
 job_id: nhs-5788382
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: CRM Lifecycle Specialist - FTC
+company: Alzheimer's Research UK - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2665465
 reason: Separate employment market.
 ---
 
@@ -481,6 +481,18 @@ company: Randstad Education - Agency - Temporary
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225860463
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Sheltered Housing Coordinator
+company: BDS (Northern) Limited - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-23643_225941549
 reason: Separate employment market.
 ---
 

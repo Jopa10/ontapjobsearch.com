@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 19
-- automatic review: 42
+- automatic review: 37
 - automatic exclude: 0
 - effective include: 19
-- effective review: 42
+- effective review: 37
 - effective exclude: 0
 
 ## INCLUDE (19)
@@ -252,19 +252,7 @@ job_id: jobg8-23643_225923448
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (42)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Vitae Financial Recruitment - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-23643_225844573
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
+## REVIEW (37)
 
 ---
 action: 
@@ -287,18 +275,6 @@ company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225880906
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrative Assistant
-company: Oxford Health NHS Trust
-location: High Wycombe, HP11 1NH
-source: NHS Jobs
-job_id: nhs-5772168
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -450,6 +426,18 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
+title: Customer Service Coordinator
+company: Orion Electrotech - Engineering & Technical - Agency - Permanent
+location: Marlow
+source: JobG8
+job_id: jobg8-23643_225941430
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Executive
 company: Trinity Resource Solutions - Agency - Permanent
 location: Marlow
@@ -479,18 +467,6 @@ company: Trinity Resource Solutions - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225895484
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Governance & Compliance Administrator
-company: Insignis Academy Trust
-location: Aylesbury
-source: Teaching Vacancies
-job_id: teaching-vacancies-governance-compliance-administrator
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -546,18 +522,6 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
-title: Partner Marketing Manager (9 Month FTC)
-company: Softcat - Company - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-8148_4187
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll Administrator
 company: Addington Ball - Agency - Permanent
 location: Buckinghamshire
@@ -599,30 +563,6 @@ company: Trinity Resource Solutions - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225895469
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Programmes and Partnerships Coordinator - VICTA Sport
-company: VICTA - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2656469
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Buckinghamshire Healthcare NHS Trust
-location: Aylesbury, HP21 8AL
-source: NHS Jobs
-job_id: nhs-5766503
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -678,18 +618,6 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
-title: School Administrator
-company: Tradewind Recruitment - Agency - Temporary
-location: Aylesbury
-source: JobG8
-job_id: jobg8-23643_225842810
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: School Administrator - Little Kingshill
 company: Supply Desk - Agency - Temporary
 location: Buckinghamshire
@@ -707,6 +635,18 @@ company: Supply Desk - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225919042
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Administrator
+company: Executive Network Group - Agency - Permanent
+location: Buckingham
+source: JobG8
+job_id: jobg8-23643_225941447
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

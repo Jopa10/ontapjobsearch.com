@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 15
-- automatic review: 38
-- automatic exclude: 25
+- automatic review: 41
+- automatic exclude: 22
 - effective include: 15
-- effective review: 38
-- effective exclude: 25
+- effective review: 41
+- effective exclude: 22
 
 ## INCLUDE (15)
 
@@ -204,7 +204,7 @@ job_id: jobg8-23643_225921327
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (38)
+## REVIEW (41)
 
 ---
 action: 
@@ -283,6 +283,18 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: Barker Ross - Agency - Temporary
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225942763
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: Sellick Partnership - Agency - Contract
 location: Tyne And Wear
 source: JobG8
@@ -347,6 +359,18 @@ company: Kevin Theobald Employment Agency - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225804279
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Direct Marketing Executive
+company: Executive Compass - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225941995
 reason: Broad location; review before city inclusion.
 ---
 
@@ -438,18 +462,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Invoicing Administrator Gateshead
-company: Office Angels - Agency - Contract
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225842069
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager
 company: MTrec Ltd Technical - Agency - Permanent
 location: Yorkshire
@@ -491,6 +503,18 @@ company: Sytner - Company - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225916886
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part-Time Administrator
+company: KES Solutions UK - Agency - Temporary
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225941231
 reason: Broad location; review before city inclusion.
 ---
 
@@ -551,6 +575,18 @@ company: Daniel Owen Ltd - Agency - Contract
 location: Blyth
 source: JobG8
 job_id: jobg8-23643_225860288
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Northumbria Healthcare NHS Foundation Trust
+location: North Shields, NE29 8NH
+source: NHS Jobs
+job_id: nhs-5793128
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -662,7 +698,7 @@ job_id: jobg8-23643_225876812
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (25)
+## EXCLUDE (22)
 
 ---
 action: 
@@ -692,18 +728,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Administrative Assistant
-company: South Tyneside and Sunderland NHS Foundation Trust
-location: Sunderland, SR4 7TP, South Shields,, NE34 0PL, DURHAM, DH1 1HP
-source: NHS Jobs
-job_id: nhs-5763721
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Administrator
 company: Interaction Recruitment - Agency - Permanent
 location: County Durham
@@ -721,18 +745,6 @@ company: Moorlands Surgery
 location: Darlington, DL3 9JP
 source: NHS Jobs
 job_id: nhs-5760306
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: New College Durham
-location: Durham
-source: Teaching Vacancies
-job_id: teaching-vacancies-administrator-new-college-durham
 reason: Separate employment market.
 ---
 
@@ -788,23 +800,23 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Conveyancing Assistant
-company: Adkins & Cheurfi Recruitment - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-23643_225867693
-reason: Separate employment market.
+title: Clinical Administrator
+company: North Tees & Hartlepool NHS Foundation Trust
+location: Hartlepool, TS24 9AH
+source: NHS Jobs
+job_id: nhs-5794677
+reason: Outside Newcastle catchment.
 ---
 
 ---
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Digital Marketing Officer
-company: SRG - Agency - Contract
+title: Conveyancing Assistant
+company: Adkins & Cheurfi Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-23643_225867486
+job_id: jobg8-23643_225867693
 reason: Separate employment market.
 ---
 
@@ -865,18 +877,6 @@ company: Blue Moon Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225871090
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Medical Receptionist/Administrator
-company: Whinfield Medical Practice
-location: Darlington, DL1 3RT
-source: NHS Jobs
-job_id: nhs-5791535
 reason: Separate employment market.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 64
+- automatic review: 61
 - automatic exclude: 0
 - effective include: 5
-- effective review: 64
+- effective review: 61
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-23643_225934541
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (64)
+## REVIEW (61)
 
 ---
 action: 
@@ -143,18 +143,6 @@ company: Romans Recruitment Group Ltd - Agency - Permanent
 location: Potters Bar
 source: JobG8
 job_id: jobg8-23643_225934753
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Berry Recruitment - Agency - Contract
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225844969
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -239,18 +227,6 @@ company: Irwin & Colton - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225898682
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support Officer
-company: Akkodis - Agency - Contract
-location: Stevenage
-source: JobG8
-job_id: jobg8-23643_225846028
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -486,6 +462,18 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
+title: Document Controller / Induction Coordinator
+company: Carmichael UK - Agency - Permanent
+location: Rickmansworth
+source: JobG8
+job_id: jobg8-23643_225943473
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Executive Assistant
 company: Morson Edge - Agency - Contract
 location: Hertfordshire
@@ -654,18 +642,6 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
-title: Operations Coordinator (Supply Chain / Logistics)
-company: Ernest Gordon Recruitment Limited - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225845865
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Part Time Accounts Assistant
 company: Tate - Agency - Permanent
 location: Hertfordshire
@@ -815,18 +791,6 @@ company: Barco Sales - Agency - Permanent
 location: Welwyn Garden City
 source: JobG8
 job_id: jobg8-23643_225873196
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: Pembrook Resourcing - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-23643_225744718
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

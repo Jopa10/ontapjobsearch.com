@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 62
-- automatic exclude: 24
+- automatic review: 59
+- automatic exclude: 22
 - effective include: 7
-- effective review: 62
-- effective exclude: 24
+- effective review: 59
+- effective exclude: 22
 
 ## INCLUDE (7)
 
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225864082
 reason: Exact approved Crawley workplace.
 ---
 
-## REVIEW (62)
+## REVIEW (59)
 
 ---
 action: 
@@ -298,18 +298,6 @@ title: Conveyancing Assistant
 company: Gerrard White - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225845996
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Assistant
-company: Gerrard White - Agency - Permanent
-location: Sussex
-source: JobG8
 job_id: jobg8-23643_225847990
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
@@ -347,18 +335,6 @@ company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225855415
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Administrator
-company: Travail Employment Group - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225868963
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -534,18 +510,6 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist - Immediate Start
-company: Office Angels - Agency - Contract
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225844780
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Onboarding Coordinator
 company: UK Power Networks (Operations) Ltd - Company - Contract
 location: Sussex
@@ -642,18 +606,6 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Porsche Receptionist / Host
-company: Sytner - Company - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225893395
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Porsche Service Administrator
 company: Sytner - Company - Permanent
 location: Sussex
@@ -683,6 +635,18 @@ company: JS Legal Recruitment Ltd - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225918826
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Project Administrator & CDM Coordinator
+company: Browne Construction - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225940575
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -854,7 +818,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
-## EXCLUDE (24)
+## EXCLUDE (22)
 
 ---
 action: 
@@ -956,18 +920,6 @@ reason: The stated workplace belongs outside the approved Crawley employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Business Development Executive (B2B Telesales)
-company: Global 4 Communications Ltd - Agency - Permanent
-location: Horsham
-source: JobG8
-job_id: jobg8-23643_224583753
-reason: The stated workplace belongs outside the approved Crawley employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Care Administrator
 company: STANFORD MEDICAL CENTRE
 location: Brighton, BN1 6AG
@@ -1057,18 +1009,6 @@ company: Park Practice
 location: Eastbourne, BN22 9PQ
 source: NHS Jobs
 job_id: nhs-5740365
-reason: The stated workplace belongs outside the approved Crawley employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Project Administrator
-company: Elite Staffing Solutions - Agency - Permanent
-location: Bognor Regis
-source: JobG8
-job_id: jobg8-23643_225872006
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 11
+- automatic review: 9
 - automatic exclude: 0
 - effective include: 2
-- effective review: 11
+- effective review: 9
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: jobg8-23643_225935035
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (11)
+## REVIEW (9)
 
 ---
 action: 
@@ -95,18 +95,6 @@ company: Ernest Gordon Recruitment Limited - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225883258
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Extra Care Support Coordinator
-company: Creative Support - Agency - Permanent
-location: Ashton-under-lyne
-source: JobG8
-job_id: jobg8-108459034
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -167,18 +155,6 @@ company: Tradewind Recruitment - Agency - Temporary
 location: Tameside
 source: JobG8
 job_id: jobg8-23643_225890040
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service & Installations Coordinator
-company: Barlow Wood Ltd - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225850411
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

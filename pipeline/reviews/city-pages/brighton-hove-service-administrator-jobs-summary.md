@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 62
-- automatic exclude: 19
+- automatic review: 59
+- automatic exclude: 17
 - effective include: 12
-- effective review: 62
-- effective exclude: 19
+- effective review: 59
+- effective exclude: 17
 
 ## INCLUDE (12)
 
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225931220
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (62)
+## REVIEW (59)
 
 ---
 action: 
@@ -358,18 +358,6 @@ title: Conveyancing Assistant
 company: Gerrard White - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225845996
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Assistant
-company: Gerrard White - Agency - Permanent
-location: Sussex
-source: JobG8
 job_id: jobg8-23643_225847990
 reason: Broad location; review before city inclusion.
 ---
@@ -407,18 +395,6 @@ company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225855415
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Administrator
-company: Travail Employment Group - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225868963
 reason: Broad location; review before city inclusion.
 ---
 
@@ -606,18 +582,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist - Immediate Start
-company: Office Angels - Agency - Contract
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225844780
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Onboarding Coordinator
 company: UK Power Networks (Operations) Ltd - Company - Contract
 location: Sussex
@@ -714,18 +678,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Porsche Receptionist / Host
-company: Sytner - Company - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225893395
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Porsche Service Administrator
 company: Sytner - Company - Permanent
 location: Sussex
@@ -755,6 +707,18 @@ company: JS Legal Recruitment Ltd - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225918826
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Project Administrator & CDM Coordinator
+company: Browne Construction - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225940575
 reason: Broad location; review before city inclusion.
 ---
 
@@ -914,7 +878,7 @@ job_id: jobg8-23643_225931154
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (19)
+## EXCLUDE (17)
 
 ---
 action: 
@@ -973,18 +937,6 @@ company: The Best Connection - Agency - Permanent
 location: Worthing
 source: JobG8
 job_id: jobg8-23643_225916214
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Business Development Executive (B2B Telesales)
-company: Global 4 Communications Ltd - Agency - Permanent
-location: Horsham
-source: JobG8
-job_id: jobg8-23643_224583753
 reason: Separate employment market.
 ---
 
@@ -1057,18 +1009,6 @@ company: Park Practice
 location: Eastbourne, BN22 9PQ
 source: NHS Jobs
 job_id: nhs-5740365
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Project Administrator
-company: Elite Staffing Solutions - Agency - Permanent
-location: Bognor Regis
-source: JobG8
-job_id: jobg8-23643_225872006
 reason: Separate employment market.
 ---
 

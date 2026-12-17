@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 17
+- automatic include: 13
+- automatic review: 16
 - automatic exclude: 32
-- effective include: 12
-- effective review: 17
+- effective include: 13
+- effective review: 16
 - effective exclude: 32
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -92,7 +92,19 @@ title: Customer Service Assistant
 company: Ritz Recruitment - Agency - Temporary
 location: Oxford
 source: JobG8
-job_id: jobg8-23643_225932254
+job_id: jobg8-23643_225941007
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Assistant
+company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Temporary
+location: Oxford
+source: JobG8
+job_id: jobg8-23643_225941983
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -168,19 +180,7 @@ job_id: teaching-vacancies-receptionist-administrator-the-oxford-academy
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (17)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Admin Assistant - Care Home
-company: Barchester Healthcare
-location: Chipping Norton, OX7 5YF
-source: NHS Jobs
-job_id: nhs-5778786
-reason: No approved Oxford catchment rule matched; local review required.
----
+## REVIEW (16)
 
 ---
 action: 
@@ -306,18 +306,6 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Project Co-ordinator
-company: Daniel Owen Ltd - Agency - Permanent
-location: Bicester
-source: JobG8
-job_id: jobg8-23643_225845708
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Safeguarding Administrator - Maternity Cover
 company: Faringdon Community College
 location: Faringdon
@@ -374,6 +362,18 @@ job_id: jobg8-23643_225913514
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Customer Relationship Administrator
+company: Planet Recruitment - Agency - Temporary
+location: Didcot
+source: JobG8
+job_id: jobg8-23643_225943486
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
 ## EXCLUDE (32)
 
 ---
@@ -404,6 +404,18 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Care Coordinator
+company: Care Outlook Ltd - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-108423753
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Communications Assistant
 company: Diocese of Oxford - Agency - Contract
 location: Oxfordshire
@@ -421,18 +433,6 @@ company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225874616
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Credit Controller
-company: Gigaclear - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225844699
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -512,18 +512,6 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Finance Assistant - Sales Ledger
-company: Plus One Recruitment - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225929174
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: H&S Administrator (ISO 9001)
 company: Ernest Gordon Recruitment Limited - Agency - Permanent
 location: Oxfordshire
@@ -536,11 +524,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: International Payroll Specialist - Part Time
-company: Portfolio Payroll Limited - Agency - Permanent
+title: HR Administrator
+company: Preservica - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225846492
+job_id: jobg8-23643_225941253
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -613,6 +601,18 @@ company: Focus Resourcing - Agency - Temporary
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225924396
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Office Coordinator
+company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-23643_225941045
 reason: Broad county location; not Oxford-city evidence.
 ---
 

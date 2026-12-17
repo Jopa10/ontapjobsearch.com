@@ -4,8 +4,8 @@
 - Live route: `/aylesbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
-- Threshold currently met: yes
+- Effective included jobs: 2
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 56
+- automatic include: 2
+- automatic review: 54
 - automatic exclude: 0
-- effective include: 5
-- effective review: 56
+- effective include: 2
+- effective review: 54
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (2)
 
 ---
 action: 
@@ -40,18 +40,6 @@ reason: Exact approved Aylesbury workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Governance & Compliance Administrator
-company: Insignis Academy Trust
-location: Aylesbury
-source: Teaching Vacancies
-job_id: teaching-vacancies-governance-compliance-administrator
-reason: Exact approved Aylesbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Medical Receptionist
 company: Primary Care Management Solutions Ltd
 location: Aylesbury, HP21 8TR
@@ -60,31 +48,7 @@ job_id: nhs-5717360
 reason: Exact approved Aylesbury workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist
-company: Buckinghamshire Healthcare NHS Trust
-location: Aylesbury, HP21 8AL
-source: NHS Jobs
-job_id: nhs-5766503
-reason: Exact approved Aylesbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: School Administrator
-company: Tradewind Recruitment - Agency - Temporary
-location: Aylesbury
-source: JobG8
-job_id: jobg8-23643_225842810
-reason: Exact approved Aylesbury workplace.
----
-
-## REVIEW (56)
+## REVIEW (54)
 
 ---
 action: 
@@ -95,18 +59,6 @@ company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225883863
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Vitae Financial Recruitment - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-23643_225844573
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -131,18 +83,6 @@ company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225880906
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrative Assistant
-company: Oxford Health NHS Trust
-location: High Wycombe, HP11 1NH
-source: NHS Jobs
-job_id: nhs-5772168
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -354,6 +294,18 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Customer Service Coordinator
+company: Orion Electrotech - Engineering & Technical - Agency - Permanent
+location: Marlow
+source: JobG8
+job_id: jobg8-23643_225941430
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Executive
 company: Trinity Resource Solutions - Agency - Permanent
 location: Marlow
@@ -498,18 +450,6 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Partner Marketing Manager (9 Month FTC)
-company: Softcat - Company - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-8148_4187
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll Administrator
 company: Addington Ball - Agency - Permanent
 location: Buckinghamshire
@@ -551,18 +491,6 @@ company: Trinity Resource Solutions - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225895469
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Programmes and Partnerships Coordinator - VICTA Sport
-company: VICTA - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2656469
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -671,6 +599,18 @@ company: Supply Desk - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225919042
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Administrator
+company: Executive Network Group - Agency - Permanent
+location: Buckingham
+source: JobG8
+job_id: jobg8-23643_225941447
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

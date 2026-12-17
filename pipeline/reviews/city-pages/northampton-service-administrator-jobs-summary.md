@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 37
+- automatic include: 13
+- automatic review: 39
 - automatic exclude: 0
-- effective include: 7
-- effective review: 37
+- effective include: 13
+- effective review: 39
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (13)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: RG Setsquare - Agency - Temporary
 location: Northampton
 source: JobG8
 job_id: jobg8-23643_225899163
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Admin Officer (Northampton)
+company: RG Setsquare - Agency - Contract
+location: Northampton
+source: JobG8
+job_id: jobg8-23643_225943836
 reason: Exact approved Northampton workplace.
 ---
 
@@ -57,6 +69,66 @@ company: P3M Recruitment - Agency - Contract
 location: Northampton
 source: JobG8
 job_id: jobg8-23643_225912142
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: Northamptonshire Healthcare Foundation Trust
+location: Northampton, NN1 5DG
+source: NHS Jobs
+job_id: nhs-5790885
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: Northamptonshire Healthcare Foundation Trust
+location: Northampton, NN1 5DG
+source: NHS Jobs
+job_id: nhs-5790965
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: Northamptonshire Healthcare Foundation Trust
+location: Northampton, NN1 5DG
+source: NHS Jobs
+job_id: nhs-5791040
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: Northamptonshire Healthcare Foundation Trust
+location: Northampton, NN1 5DG
+source: NHS Jobs
+job_id: nhs-5793936
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: Northamptonshire Healthcare Foundation Trust
+location: Northampton, NN1 5DG
+source: NHS Jobs
+job_id: nhs-5794246
 reason: Exact approved Northampton workplace.
 ---
 
@@ -108,7 +180,7 @@ job_id: jobg8-23643_225883306
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (37)
+## REVIEW (39)
 
 ---
 action: 
@@ -179,18 +251,6 @@ company: Provit Recruitment - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225913129
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Administrator
-company: Debbie Burbage Recruitment - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-23643_225843293
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -299,6 +359,18 @@ company: Back TO Work - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225924268
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Logistics Planner - Nights 4 on 4 off
+company: Barker Ross - Agency - Contract
+location: Corby
+source: JobG8
+job_id: jobg8-23643_225940143
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -438,6 +510,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Project & Sales Coordinator
+company: Ford & Stanley Select - Agency - Permanent
+location: Corby
+source: JobG8
+job_id: jobg8-23643_225940941
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Project Co-Ordinator
 company: ACS Staffing Solutions - Agency - Permanent
 location: Northamptonshire
@@ -463,10 +547,10 @@ action:
 decision: review
 automatic_decision: review
 title: Receptionist
-company: Parklands Surgery
-location: Rushden, NN10 9EB
-source: NHS Jobs
-job_id: nhs-5792256
+company: Barker Ross - Agency - Temporary
+location: Corby
+source: JobG8
+job_id: jobg8-23643_225940303
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -474,11 +558,11 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Recruitment Operations Coordinator
-company: R&V Recruitment Ltd - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-23643_225448713
+title: Receptionist
+company: Parklands Surgery
+location: Rushden, NN10 9EB
+source: NHS Jobs
+job_id: nhs-5792256
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -491,6 +575,18 @@ company: Osborne Appointments - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225916064
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Executive
+company: Wallace Hind Selection LTD - Agency - Permanent
+location: Irchester
+source: JobG8
+job_id: jobg8-23643_225940116
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

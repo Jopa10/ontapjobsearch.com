@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 110
+- Effective included jobs: 111
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 110
-- automatic review: 4
-- automatic exclude: 5
-- effective include: 110
-- effective review: 4
-- effective exclude: 5
+- automatic include: 111
+- automatic review: 3
+- automatic exclude: 6
+- effective include: 111
+- effective review: 3
+- effective exclude: 6
 
-## INCLUDE (110)
+## INCLUDE (111)
 
 ---
 action: 
@@ -140,18 +140,6 @@ title: Admin Assistant
 company: NHS Professionals - Company - Temporary
 location: Manchester
 source: JobG8
-job_id: jobg8-23643_225842536
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Admin Assistant
-company: NHS Professionals - Company - Temporary
-location: Manchester
-source: JobG8
 job_id: jobg8-23643_225924528
 reason: Approved conservative Manchester launch catchment.
 ---
@@ -249,6 +237,18 @@ company: Hyde Group - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225303472
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Area Works Coordinator
+company: The Guinness Partnership - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225940195
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -477,18 +477,6 @@ company: Gapp Search Limited - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225855934
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Document Controller
-company: J. Murphy & Sons Ltd - Company - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225850390
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1060,6 +1048,18 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Repairs Scheduler
+company: Sellick Partnership - Agency - Contract
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225941554
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales and Lettings Administrator / Progressor
 company: Stevenson Whyte - Agency - Permanent
 location: Manchester
@@ -1125,6 +1125,18 @@ company: The Channel Recruiter - Agency - Contract
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225911813
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Scheduler Planner / Planning Co-ordinator
+company: Sodexo - Company - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225941599
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1252,6 +1264,18 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Service Delivery Coordinator - HMRC Manchester
+company: Sodexo - Company - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225940570
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Social Media Executive
 company: Tagged Resources Ltd - Agency - Permanent
 location: Manchester
@@ -1300,18 +1324,6 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Talent Acquisition Advisor
-company: Inventum Group (Formally Wells Tobias) - Agency - Temporary
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225911084
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Technical Services Administrator
 company: Aspire Recruitment - Agency - Temporary
 location: Manchester
@@ -1344,7 +1356,7 @@ job_id: jobg8-23643_225848321
 reason: Approved conservative Manchester launch catchment.
 ---
 
-## REVIEW (4)
+## REVIEW (3)
 
 ---
 action: 
@@ -1382,19 +1394,7 @@ job_id: nhs-5781896
 reason: Broad regional location; review before Manchester inclusion.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Trust Finance Assistant
-company: Kings Academy Trust
-location: Eccles
-source: Teaching Vacancies
-job_id: teaching-vacancies-trust-finance-assistant-kings-academy-trust
-reason: No approved Manchester catchment rule matched; local review required.
----
-
-## EXCLUDE (5)
+## EXCLUDE (6)
 
 ---
 action: 
@@ -1430,6 +1430,18 @@ location: Tyldesley, Manchester, M29 8AL
 source: NHS Jobs
 job_id: nhs-5783247
 reason: Outside the conservative exact-city launch catchment.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Planner
+company: Liberty Gas Group - Company - Permanent
+location: Salford
+source: JobG8
+job_id: jobg8-23643_225943747
+reason: Separate exact-city market at launch.
 ---
 
 ---

@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 6
+- automatic review: 9
 - automatic exclude: 0
 - effective include: 0
-- effective review: 6
+- effective review: 9
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (6)
+## REVIEW (9)
 
 ---
 action: 
@@ -54,6 +54,42 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
+title: Administrator
+company: McLaughlin & Harvey - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225943233
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Rise Technical Recruitment - Agency - Permanent
+location: Antrim
+source: JobG8
+job_id: jobg8-23643_225941970
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Support Administrator
+company: Hatched Recruitment Group - Agency - Contract
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225942122
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Administrator
 company: OBR Executive Search - Agency - Permanent
 location: Lisburn
@@ -66,11 +102,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Assistant
-company: Hatched Recruitment Group - Agency - Temporary
+title: Payroll & Time Administrator
+company: Guidant Global - Agency - Temporary
 location: Belfast
 source: JobG8
-job_id: jobg8-23643_225842545
+job_id: jobg8-108463866
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/plymouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 40
+- automatic include: 12
+- automatic review: 38
 - automatic exclude: 0
-- effective include: 10
-- effective review: 40
+- effective include: 12
+- effective review: 38
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (12)
 
 ---
 action: 
@@ -69,6 +69,30 @@ company: Yolk Recruitment - Agency - Permanent
 location: Plymouth
 source: JobG8
 job_id: jobg8-23643_225869458
+reason: Exact approved Plymouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Dental Receptionist
+company: Livewell Southwest
+location: PLYMOUTH, PL4 8NF
+source: NHS Jobs
+job_id: nhs-5793513
+reason: Exact approved Plymouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Dental Receptionist
+company: Livewell Southwest
+location: PLYMOUTH, PL4 8NF
+source: NHS Jobs
+job_id: nhs-5794985
 reason: Exact approved Plymouth workplace.
 ---
 
@@ -144,7 +168,7 @@ job_id: jobg8-23643_225855447
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (40)
+## REVIEW (38)
 
 ---
 action: 
@@ -234,6 +258,18 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Call Handler - Customer Service
+company: Hays Construction and Property - Agency - Temporary
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225939997
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Care Coordinator
 company: Nurseplus UK Ltd - Agency - Permanent
 location: Devon
@@ -263,18 +299,6 @@ company: Northam Surgery
 location: Devon, EX39 1AZ
 source: NHS Jobs
 job_id: nhs-5785312
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Commercial Administrator
-company: Rock Solid Processing Ltd - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225899087
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -414,35 +438,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: HR Operations Administrator
-company: Portfolio HR & Reward - Agency - Temporary
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225842816
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Interim Accounts Payable Opportunity - Could go Perm
 company: Hays Accounts and Finance - Agency - Temporary
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225883123
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Investigations Administrator
-company: Pertemps Plymouth - Agency - Temporary
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225844323
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -474,11 +474,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Mental Health Act Administrator and Medical Secretary
-company: Elysium Healthcare
-location: Cullompton, EX15 1EA
-source: NHS Jobs
-job_id: nhs-5744439
+title: Office Administrator
+company: Rock Solid Processing Ltd - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225899087
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

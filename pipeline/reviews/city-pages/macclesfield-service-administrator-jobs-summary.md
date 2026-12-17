@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 8
+- automatic review: 7
 - automatic exclude: 0
 - effective include: 5
-- effective review: 8
+- effective review: 7
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: teaching-vacancies-vi-support-administrator
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (8)
+## REVIEW (7)
 
 ---
 action: 
@@ -155,18 +155,6 @@ company: Hawk 3 Talent Solutions - Agency - Permanent
 location: Crewe
 source: JobG8
 job_id: jobg8-23643_225850437
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Advisor
-company: CCA Recruitment Group - Agency - Permanent
-location: Knutsford
-source: JobG8
-job_id: jobg8-23643_225844578
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

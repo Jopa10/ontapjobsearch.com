@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 38
+- Effective included jobs: 40
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 38
+- automatic include: 40
 - automatic review: 4
 - automatic exclude: 0
-- effective include: 38
+- effective include: 40
 - effective review: 4
 - effective exclude: 0
 
-## INCLUDE (38)
+## INCLUDE (40)
 
 ---
 action: 
@@ -93,6 +93,18 @@ company: Creideas - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225929467
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bookkeeper
+company: Search Consultancy Ltd - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225941185
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -244,18 +256,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Advisor
-company: Search Consultancy Ltd - Agency - Contract
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225845075
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Customer Service Advisor - Banking
 company: CCA Recruitment Group - Agency - Permanent
 location: Glasgow
@@ -357,6 +357,30 @@ company: We Love Sales - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225920851
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Project Administrator
+company: ERSG Ltd - Agency - Contract
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225943699
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Purchase Ledger Clerk (Temp)
+company: Michael Page - Agency - Temporary
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225942005
 reason: Approved conservative Glasgow launch catchment.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 24
+- automatic review: 25
 - automatic exclude: 0
 - effective include: 7
-- effective review: 24
+- effective review: 25
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: nhs-5775399
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (24)
+## REVIEW (25)
 
 ---
 action: 
@@ -174,18 +174,6 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Business Support for Children in Care
-company: Dorset HealthCare University NHS Foundation Trust
-location: Dorchester, DT2 9TB
-source: NHS Jobs
-job_id: nhs-5784566
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Contact Centre Advisor
 company: Stonewater - Agency - Permanent
 location: Dorset
@@ -227,6 +215,18 @@ company: Tate - Agency - Permanent
 location: Bournemouth
 source: JobG8
 job_id: jobg8-23643_225926975
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Executive
+company: Team Jobs - Commercial - Agency - Permanent
+location: Bournemouth
+source: JobG8
+job_id: jobg8-23643_225942833
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -323,6 +323,18 @@ company: Dorset County Hospital NHS Foundation Trust
 location: Dorchester, DT1 2JY
 source: NHS Jobs
 job_id: nhs-5783646
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Administrator
+company: Airedale Group - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-23643_225940172
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

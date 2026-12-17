@@ -4,7 +4,7 @@
 - Live route: `/horsham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 4
+- Effective included jobs: 3
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 61
-- automatic exclude: 28
-- effective include: 4
-- effective review: 61
-- effective exclude: 28
+- automatic include: 3
+- automatic review: 58
+- automatic exclude: 27
+- effective include: 3
+- effective review: 58
+- effective exclude: 27
 
-## INCLUDE (4)
+## INCLUDE (3)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Window Mart - Agency - Permanent
 location: Horsham
 source: JobG8
 job_id: jobg8-23643_225898134
-reason: Exact approved Horsham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Business Development Executive (B2B Telesales)
-company: Global 4 Communications Ltd - Agency - Permanent
-location: Horsham
-source: JobG8
-job_id: jobg8-23643_224583753
 reason: Exact approved Horsham workplace.
 ---
 
@@ -72,7 +60,7 @@ job_id: jobg8-23643_225868146
 reason: Exact approved Horsham workplace.
 ---
 
-## REVIEW (61)
+## REVIEW (58)
 
 ---
 action: 
@@ -262,18 +250,6 @@ title: Conveyancing Assistant
 company: Gerrard White - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225845996
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Assistant
-company: Gerrard White - Agency - Permanent
-location: Sussex
-source: JobG8
 job_id: jobg8-23643_225847990
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
@@ -311,18 +287,6 @@ company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225855415
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Administrator
-company: Travail Employment Group - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225868963
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -498,18 +462,6 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist - Immediate Start
-company: Office Angels - Agency - Contract
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225844780
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Onboarding Coordinator
 company: UK Power Networks (Operations) Ltd - Company - Contract
 location: Sussex
@@ -606,18 +558,6 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Porsche Receptionist / Host
-company: Sytner - Company - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225893395
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Porsche Service Administrator
 company: Sytner - Company - Permanent
 location: Sussex
@@ -647,6 +587,18 @@ company: JS Legal Recruitment Ltd - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225918826
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Project Administrator & CDM Coordinator
+company: Browne Construction - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225940575
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -806,7 +758,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
-## EXCLUDE (28)
+## EXCLUDE (27)
 
 ---
 action: 
@@ -1021,18 +973,6 @@ company: Park Practice
 location: Eastbourne, BN22 9PQ
 source: NHS Jobs
 job_id: nhs-5740365
-reason: The stated workplace belongs outside the approved Horsham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Project Administrator
-company: Elite Staffing Solutions - Agency - Permanent
-location: Bognor Regis
-source: JobG8
-job_id: jobg8-23643_225872006
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 

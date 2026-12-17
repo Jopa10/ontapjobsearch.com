@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 19
+- automatic include: 17
+- automatic review: 18
 - automatic exclude: 0
-- effective include: 18
-- effective review: 19
+- effective include: 17
+- effective review: 18
 - effective exclude: 0
 
-## INCLUDE (18)
+## INCLUDE (17)
 
 ---
 action: 
@@ -136,6 +136,18 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Office Administrator / Stock Clerk
+company: Barker Ross - Agency - Contract
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-23643_225943134
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Order Processing Coordinator
 company: Red Recruitment 247 - Agency - Permanent
 location: Lincolnshire
@@ -153,18 +165,6 @@ company: Blusource Professional Services Ltd - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225871599
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-23643_225874291
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -208,18 +208,6 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
-title: Service Coordinator
-company: Ernest Gordon Recruitment Limited - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-23643_225845196
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Supply Chain Administrator
 company: Round Peg Solutions - Agency - Permanent
 location: Lincolnshire
@@ -240,7 +228,7 @@ job_id: jobg8-23643_225935661
 reason: Exact approved Lincoln workplace.
 ---
 
-## REVIEW (19)
+## REVIEW (18)
 
 ---
 action: 
@@ -251,18 +239,6 @@ company: Thomas Middlecott Academy
 location: Boston
 source: Teaching Vacancies
 job_id: teaching-vacancies-academy-administrator-626e151c-54bb-4c21-b73f-2575dcabbe05
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Account Coordinator
-company: Gi Group - Agency - Permanent
-location: Scunthorpe
-source: JobG8
-job_id: jobg8-23643_225843380
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

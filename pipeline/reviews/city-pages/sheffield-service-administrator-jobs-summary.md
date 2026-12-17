@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 22
+- Effective included jobs: 23
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 22
-- automatic review: 8
+- automatic include: 23
+- automatic review: 11
 - automatic exclude: 21
-- effective include: 22
-- effective review: 8
+- effective include: 23
+- effective review: 11
 - effective exclude: 21
 
-## INCLUDE (22)
+## INCLUDE (23)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225906911
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administration Assistant
-company: Dobcroft Nursery Infant School
-location: Sheffield
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-dobcroft-nursery-infant-school
 reason: Approved Sheffield catchment.
 ---
 
@@ -105,6 +93,18 @@ company: Sheffield Teaching Hospitals NHS Foundation Trust
 location: Sheffield, S5 7AU
 source: NHS Jobs
 job_id: nhs-5786968
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Clerical Officer
+company: Sheffield Teaching Hospitals NHS Foundation Trust
+location: Sheffield, S10 2JF
+source: NHS Jobs
+job_id: nhs-5792760
 reason: Approved Sheffield catchment.
 ---
 
@@ -189,6 +189,18 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225731215
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Marketing Executive
+company: Sue Ross Recruitment Ltd - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225941768
 reason: Approved Sheffield catchment.
 ---
 
@@ -288,7 +300,7 @@ job_id: jobg8-23643_225923394
 reason: Approved Sheffield catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (11)
 
 ---
 action: 
@@ -342,11 +354,47 @@ reason: No approved Sheffield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Interim Operations Coordinator
+company: Slice Solutions - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225941384
+reason: No approved Sheffield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior AEO Marketing Executive
 company: Back TO Work - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225923590
+reason: No approved Sheffield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: Elix Sourcing Solutions - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225942771
+reason: No approved Sheffield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part-Time Finance Assistant
+company: Sewell Wallis Ltd - Agency - Permanent
+location: Brinsworth
+source: JobG8
+job_id: jobg8-23643_225939207
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 

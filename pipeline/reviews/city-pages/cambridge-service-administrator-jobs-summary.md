@@ -17,24 +17,12 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 21
 - automatic review: 2
-- automatic exclude: 17
+- automatic exclude: 18
 - effective include: 21
 - effective review: 2
-- effective exclude: 17
+- effective exclude: 18
 
 ## INCLUDE (21)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: EC Resourcing - Agency - Contract
-location: Cambridge
-source: JobG8
-job_id: jobg8-23643_225846603
-reason: Approved conservative Cambridge launch catchment.
----
 
 ---
 action: 
@@ -45,18 +33,6 @@ company: Michael Page - Agency - Temporary
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-23643_225898575
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Officer
-company: Eclectic Recruitment - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-23643_225846373
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -81,6 +57,18 @@ company: Cambridgeshire and Peterborough NHS Foundation Trust
 location: Cambridge, CB2 0QQ
 source: NHS Jobs
 job_id: nhs-5788382
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: CRM Lifecycle Specialist - FTC
+company: Alzheimer's Research UK - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2665465
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -256,6 +244,18 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Sheltered Housing Coordinator
+company: BDS (Northern) Limited - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-23643_225941549
+reason: Approved conservative Cambridge launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Supply Chain Administrator
 company: S&B Herba Foods Ltd - Agency - Permanent
 location: Cambridge
@@ -302,7 +302,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (17)
+## EXCLUDE (18)
 
 ---
 action: 
@@ -457,6 +457,18 @@ company: Hicks Group practice
 location: Huntingdon, PE29 3EZ, HUNTINGDON, PE29 2JH
 source: NHS Jobs
 job_id: nhs-4186221
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Medical Receptionist/ Administrator
+company: Dr Laliwala and Partners
+location: Peterborough, PE5 7AF
+source: NHS Jobs
+job_id: nhs-5793113
 reason: Separate employment market.
 ---
 

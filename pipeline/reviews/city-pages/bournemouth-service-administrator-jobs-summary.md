@@ -4,7 +4,7 @@
 - Live route: `/bournemouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
+- automatic include: 5
 - automatic review: 27
 - automatic exclude: 0
-- effective include: 4
+- effective include: 5
 - effective review: 27
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Tate - Agency - Permanent
 location: Bournemouth
 source: JobG8
 job_id: jobg8-23643_225926975
+reason: Exact approved Bournemouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Executive
+company: Team Jobs - Commercial - Agency - Permanent
+location: Bournemouth
+source: JobG8
+job_id: jobg8-23643_225942833
 reason: Exact approved Bournemouth workplace.
 ---
 
@@ -155,18 +167,6 @@ company: Team Jobs - Commercial - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225929113
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support for Children in Care
-company: Dorset HealthCare University NHS Foundation Trust
-location: Dorchester, DT2 9TB
-source: NHS Jobs
-job_id: nhs-5784566
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -323,6 +323,18 @@ company: Dorset County Hospital NHS Foundation Trust
 location: Dorchester, DT1 2JY
 source: NHS Jobs
 job_id: nhs-5783646
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Administrator
+company: Airedale Group - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-23643_225940172
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
