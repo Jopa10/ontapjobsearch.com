@@ -1,0 +1,344 @@
+import argparse, collections, contextlib, datetime as dt, gzip, hashlib, html, json, os, re, sys, tempfile, urllib.request, xml.etree.ElementTree as ET
+from pathlib import Path
+from zoneinfo import ZoneInfo
+import pandas as pd
+from scripts import assess_daily_family_coverage as cov
+from scripts import jobg8_family_discovery as disc
+from scripts import report_jobg8_potential_duplicates as dup
+admin=cov.admin
+C=admin.COL
+def tag(x): return x.rsplit('}',1)[-1].lower()
+def txt(x): return ''.join(x.itertext()).strip()
+def period(s):
+    s=s.strip().casefold()
+    groups={'annual':{'annual','annually','annum','year','yearly','per year','per annum','pa','p.a.'},'hourly':{'hourly','hour','hr','per hour','per hr','ph','p/h','an hour'},'daily':{'daily','day','per day','pd','p/d'},'weekly':{'weekly','week','per week'},'monthly':{'monthly','month','per month'}}
+    return next((k for k,v in groups.items() if s in v),'')
+def amount(s):
+    if not re.fullmatch(r'\d+(?:,\d{3})*(?:\.\d+)?',s.strip()): return None
+    v=float(s.replace(',',''))
+    return v if v>0 else None
+# Diagnostic inference only; existing Ontap thresholds remain authoritative.
+PAY_AMOUNT=r'(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?'
+PAY_PERIOD=r'(?:(?:per|an?|each)\s+(?:annum|year|hour|hr|day|week|month)|annually|yearly|hourly|daily|weekly|monthly|p\.?\s*a\.?|p\s*/?\s*[hdwm])'
+PAY=re.compile(r'(?:£\s*|GBP\s*)(?P<a>'+PAY_AMOUNT+r')\s*(?P<ak>[kK])?(?:\s*(?:-|–|—|to)\s*(?:£\s*|GBP\s*)?(?P<b>'+PAY_AMOUNT+r')\s*(?P<bk>[kK])?)?\s*(?P<p>'+PAY_PERIOD+r')\b',re.I)
+def canonical_period(s):
+    s=re.sub(r'\s+',' ',s.strip().casefold())
+    s=re.sub(r'^(?:per|an?|each)\s+','',s)
+    return {'p.a.':'annual','p.a':'annual','pa':'annual','ph':'hourly','p/h':'hourly','pd':'daily','p/d':'daily','pw':'weekly','p/w':'weekly','pm':'monthly','p/m':'monthly'}.get(s) or period(s)
+def salary_basis(lo,hi,explicit,description):
+    lv,hv=amount(lo),amount(hi)
+    numbers={v for v in (lv,hv) if v is not None}
+    if (lo and lv is None) or (hi and hv is None) or (lv and hv and lv>hv):
+        return '', 'malformed'
+    if not numbers: return '', 'no_structured_amount'
+    plain=re.sub(r'<[^>]*>',' ',html.unescape(description))
+    advert=[]
+    for m in PAY.finditer(plain):
+        vals={float(m.group('a').replace(',',''))*(1000 if m.group('ak') else 1)}
+        if m.group('b'): vals.add(float(m.group('b').replace(',',''))*(1000 if m.group('bk') else 1))
+        p=canonical_period(m.group('p'))
+        if p: advert.append((p,vals))
+    matches={p for p,vals in advert if numbers & vals}
+    advert_periods={p for p,vals in advert}
+    if len(explicit)>1 or len(matches)>1: return '', 'conflicting_periods'
+    if explicit:
+        p=next(iter(explicit))
+        if matches and matches!={p}: return '', 'conflicting_periods'
+        if advert_periods and advert_periods!={p}: return '', 'conflicting_advert_period'
+        return p,'structured_confirmed'
+    if len(matches)==1:
+        p=next(iter(matches))
+        if advert_periods!={p}: return '', 'conflicting_advert_period'
+        return p,'description_confirmed'
+    # Do not presume if the description has a different explicit rate.
+    if advert_periods: return '', 'description_amount_mismatch'
+    # Broad bands, both endpoints must agree; atypical rates are withheld.
+    if all(v>=10000 for v in numbers): return 'annual','inferred_annual'
+    if all(8<=v<100 for v in numbers): return 'hourly','inferred_hourly'
+    return '', 'ambiguous_amount'
+assert salary_basis('25000','30000',set(),'')==('annual','inferred_annual')
+assert salary_basis('12','15',set(),'')==('hourly','inferred_hourly')
+assert salary_basis('250','250',set(),'£250 per day')==('daily','description_confirmed')
+assert salary_basis('250','250',set(),'£250 per week')==('weekly','description_confirmed')
+assert salary_basis('250','250',set(),'')==('','ambiguous_amount')
+assert salary_basis('25000','30000',set(),'£25,000 per year and £15 per hour')[0]==''
+assert salary_basis('12','25000',set(),'')[0]==''
+assert salary_basis('25000','30000',set(),'£40,000 per annum')[0]==''
+assert salary_basis('','',set(),'')[1]=='no_structured_amount'
+print('SALARY_BASIS_SYNTHETIC_CHECKS 9 passed',flush=True)
+def dateval(s):
+    try:
+        if re.fullmatch(r'\d{10}|\d{13}',s):
+            return dt.datetime.fromtimestamp(int(s)/(1000 if len(s)==13 else 1),dt.timezone.utc)
+        v=dt.datetime.fromisoformat(s.replace('Z','+00:00'))
+        return v.replace(tzinfo=dt.timezone.utc) if v.tzinfo is None else v.astimezone(dt.timezone.utc)
+    except (ValueError,OverflowError,OSError): return None
+def is_fresh(posted, now):
+    return posted is not None and posted <= now and 0 <= (now.date()-posted.date()).days <= 5
+check_now=dt.datetime(2026,12,16,8,30,tzinfo=dt.timezone.utc)
+assert is_fresh(dt.datetime(2026,12,11,23,59,tzinfo=dt.timezone.utc),check_now)
+assert not is_fresh(dt.datetime(2026,12,10,23,59,tzinfo=dt.timezone.utc),check_now)
+assert not is_fresh(dt.datetime(2026,12,16,9,0,tzinfo=dt.timezone.utc),check_now)
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--primary',required=True,type=Path)
+    parser.add_argument('--website-root',required=True,type=Path)
+    parser.add_argument('--output-dir',required=True,type=Path)
+    parser.add_argument('--limit',type=int,choices=(250,500,750),required=True)
+    parser.add_argument('--rules-revision',required=True)
+    args=parser.parse_args()
+    url=os.environ.get('WHATJOBS_FEED_URL','').strip()
+    if not url.startswith('https://feeds.whatjobs.com/'): raise RuntimeError('feed configuration')
+    regions,rollups=cov._load_region_config()
+    cov._prepare_family_module(admin,regions)
+    geo=Path('geo/geo_lookup.xlsx')
+    lookup=admin.build_lookup(admin.read_xlsx_sheet(geo))
+    fallback=admin.build_location_fallback_lookup(admin.read_xlsx_sheet(geo,sheet_name='LocationFallback'))
+    area_lookup,fallback_lookup=disc.load_geo_lookups(geo)
+    rows=[]; seen=set(); repeated=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}
+    now=dt.datetime.now(ZoneInfo('Europe/London'))
+    with tempfile.TemporaryFile() as raw:
+        with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Ontap-Feed-Probe/1.0','Accept-Encoding':'identity'}),timeout=60) as resp:
+            size=0
+            while chunk:=resp.read(1024*1024):
+                size+=len(chunk)
+                if size>500*1024*1024: raise RuntimeError('feed size limit')
+                raw.write(chunk)
+        raw.seek(0)
+        with gzip.GzipFile(fileobj=raw) as stream:
+            stack=[]
+            for event,node in ET.iterparse(stream,events=('start','end')):
+                if event=='start': stack.append(node); continue
+                direct={tag(c.tag):c for c in node}
+                if tag(node.tag) in {'job','vacancy','listing','posting','advert','position','item'} and 'title' in direct and 'id' in direct:
+                    stats['raw_rows']+=1
+                    def g(k): return txt(direct[k]) if k in direct else ''
+                    def leaves(k,scope=node): return [txt(e) for e in scope.iter() if tag(e.tag)==k and txt(e)]
+                    ident=g('id')
+                    if not ident or ident in seen:
+                        stats['missing_or_repeated_id']+=1
+                        if ident: repeated.add('whatjobs:'+ident)
+                    else:
+                        seen.add(ident); jid='whatjobs:'+ident
+                        locs=direct.get('locations')
+                        cities=set(leaves('city',locs)) if locs is not None else set()
+                        city=next(iter(cities)) if len(cities)==1 else ''
+                        if len(cities)>1: stats['multiple_distinct_cities']+=1
+                        if not city: stats['no_single_city']+=1
+                        area=city if admin.norm_key(city) in lookup else ''
+                        if city and (area or admin.norm_key(city) in fallback): stats['admin_geo_resolved']+=1
+                        description=g('description')
+                        lo=next(iter(leaves('salaryfrom')),''); hi=next(iter(leaves('salaryto')),'')
+                        lo_v,hi_v=amount(lo),amount(hi)
+                        explicit={canonical_period(v) for v in leaves('salaryperiod')+leaves('salarytype')}-{''}
+                        pay_period,basis=salary_basis(lo,hi,explicit,description)
+                        basis_by_id[jid]=basis
+                        stats['salary_basis_'+basis]+=1
+                        if not pay_period and (lo or hi): holds.add(jid)
+                        posted=dateval(g('timeposted'))
+                        if is_fresh(posted,now): fresh.add(jid)
+                        company=direct.get('company')
+                        employer=next(iter(leaves('name',company)),'') if company is not None else ''
+                        if not employer and company is not None and not len(company): employer=txt(company)
+                        rows.append({C['job_id']:jid,C['title']:g('title'),C['advertiser_name']:employer,C['advertiser_type']:'',C['employment_type']:g('jobtype'),C['area']:area,C['location']:city,C['apply_url']:g('urldeeplink'),C['description']:description,C['salary_min']:str(lo_v) if lo_v and pay_period else '',C['salary_max']:str(hi_v) if hi_v and pay_period else '',C['salary_period']:pay_period,C['salary_additional']:'','/Job/PostedDate':posted.isoformat() if posted else ''})
+                    if len(stack)>1: stack[-2].remove(node)
+                    node.clear()
+                stack.pop()
+    if not rows: raise RuntimeError('no records')
+    stats['unique_rows']=len(rows); stats['unresolved_structured_salary']=len(holds); stats['fresh_0_to_5_days']=len(fresh)
+    print('ADAPTER',dict(stats),flush=True)
+    from scripts.slice_catalog import category_meta, dynamic_data_path, region_slug, route_slug
+    from scripts.live_job_source_counter import _iter_job_rows, canonical_source
+    from compose_trial import compose_preview, stable_id
+    from urllib.parse import urlsplit
+    primary=json.loads(args.primary.read_text())
+    assert primary['feedDate']==now.date().isoformat()
+    baseline=[]
+    for record in primary['records']:
+        raw=record['raw_payload']
+        desc=admin.clean_description(raw.get('/Job/Description') or '')
+        baseline.append(dict(job_id=record['public_id'],source='JobG8',title=raw['/Job/Position'],
+            company=raw['/Job/AdvertiserName'],location=raw['/Job/Location'],description=desc,
+            full_description=raw['/Job/Description'],apply_url=raw['/Job/ApplicationURL']))
+    assert baseline and len({r['job_id'] for r in baseline})==len(baseline)
+    assert all(r['title'] and r['company'] and r['location'] and r['description'] and r['apply_url'] for r in baseline)
+    jobg8_baseline=baseline[:]
+    root=args.website_root.resolve()
+    t=args.output_dir
+    t.mkdir(parents=True,exist_ok=True)
+    website=json.loads((root/'generated/published-jobs.json').read_text())
+    assert website
+    retained_ids={r['job_id'] for r in website if r.get('source')=='WhatJobs'}
+    website=[r for r in website if r.get('source')!='WhatJobs']
+    canonical_ids={r['job_id'] for r in website}
+    aliases=json.loads((root/'generated/published-job-canonical-ids.json').read_text())
+    baseline_aliases={k for k,v in aliases.items() if v in canonical_ids} | {r['job_id'] for r in baseline}
+    # Both the exact current Neon master and the current canonical website are incumbent.
+    # The latter additionally protects existing external suppliers and canonical aliases.
+    baseline=jobg8_baseline+website
+    registered=cov._load_statuses()
+    family_keys=('admin_service','finance_accounts','legal_assistant_paralegal','marketing')
+    if not any(c=='admin_service' for r,c in registered):
+        family_keys=('service_admin',*family_keys[1:])
+    admin_key=family_keys[0]
+    files={}; scopes=set()
+    for entry in primary['scopes']:
+        cat,region=entry['scope'].split(':',1)
+        if not entry['jobg8_ids'] or cat not in family_keys or registered.get((region,cat))!='LIVE': continue
+        label=category_meta(cat)['category_label']
+        slug=region_slug(region); cat_slug=route_slug(cat)
+        static=root/'app'/slug/(cat_slug+'.json')
+        dynamic=root/dynamic_data_path(region,cat)
+        path=static if (root/'app'/slug/cat_slug/'page.tsx').is_file() and static.is_file() else dynamic
+        if not path.is_file(): continue
+        existing=json.loads(path.read_text())
+        if not isinstance(existing,list) or not existing: continue
+        files[(region,cat)]=(path,label)
+        scopes.add((region,label))
+    assert files and all(any(c==f for r,c in files) for f in family_keys)
+    # Bounded deterministic sample, independently stratified by broad title band.
+    patterns={
+        admin_key:r'\b(?:administrator|administrative assistant|office assistant|business support|receptionist|executive assistant|personal assistant)\b',
+        'finance_accounts':r'\b(?:accounts assistant|finance assistant|credit controller|bookkeeper|payroll|accounts administrator)\b',
+        'legal_assistant_paralegal':r'\b(?:paralegal|legal assistant|legal secretary|conveyancing assistant)\b',
+        'marketing':r'\b(?:marketing|communications|social media|content|ecommerce|seo|ppc)\b',
+    }
+    from quality_gate import title_hold, eligibility_hold
+    from scripts.customer_sales_production_refine import load_location_lookup
+    quality_geo=load_location_lookup(geo)
+    # Explicit alias for the verified Northwest Wales location mismatch.
+    quality_geo.extend([('anglesey','North Wales - West')])
+    quality_holds=collections.Counter()
+    pools=collections.defaultdict(list)
+    for row in rows:
+        jid=row[C['job_id']]
+        if jid not in fresh or jid in holds or jid in repeated: continue
+        if not row[C['advertiser_name']] or not row[C['location']] or not row[C['description']]: continue
+        reason=title_hold(row[C['title']],row[C['description']])
+        if reason:
+            quality_holds[reason]+=1
+            continue
+        try:
+            url=urlsplit(row[C['apply_url']])
+            if url.scheme not in ('https','http') or not url.hostname or url.username or url.password: continue
+        except ValueError: continue
+        region=disc.ontap_region(row[C['area']],row[C['location']],area_lookup,fallback_lookup)
+        region=rollups.get(region,region)
+        for cat,pattern in patterns.items():
+            if (region,cat) in files and re.search(pattern,row[C['title']],re.I):
+                pools[cat].append(row)
+    def order(row): return hashlib.sha256(row[C['job_id']].encode()).digest()
+    sampled={row[C['job_id']]:row for cat,pool in pools.items() for row in sorted(pool,key=order)[:240*(args.limit//250)]}
+    for pool in pools.values():
+        for row in pool:
+            if stable_id(row[C['job_id']].split(':',1)[1]) in retained_ids: sampled[row[C['job_id']]]=row
+    assert sampled and all(pools.get(k) for k in family_keys)
+    print('BOUNDED_SAMPLE',len(sampled),'pool counts',dict((k,len(v)) for k,v in pools.items()),flush=True)
+    df=pd.DataFrame(list(sampled.values())); admin.validate_job_columns(df)
+    admin.CURRENT_FEED_DATE=now.date().isoformat()
+    with open(os.devnull,'w') as sink,contextlib.redirect_stdout(sink),contextlib.redirect_stderr(sink):
+        title_register=admin.load_title_register()
+        if not title_register: raise RuntimeError('title register missing')
+        outputs,reports=admin.process(df,lookup,fallback,{},set(),title_register)
+        selected,_=admin.anchor_sort_and_select(outputs,reports,manual_rerun_mode=False,previously_selected_ids=set())
+    salary_holds={r['job_id'] for r in reports if r.get('salary_review_status')=='review' and (r.get('selector_outcome')=='DAILY_REVIEW' or r.get('selection_status')=='POSSIBLE_SELECTION')}
+    errors={r['job_id'] for r in reports if r.get('decision')=='REVIEW_ERROR'}
+    candidates=[]
+    def append(row,region,cat):
+        if (region,cat) not in files: return
+        jid=row[C['job_id']]
+        if jid in errors or jid in salary_holds or jid in holds: return
+        desc=admin.clean_description(row[C['description']])
+        if not desc: return
+        salary_text,_=admin.build_salary_details(pd.Series(row))
+        reason=eligibility_hold(row,region,cat,desc,salary_text,quality_geo)
+        if reason:
+            quality_holds[reason]+=1
+            return
+        posted=dateval(row['/Job/PostedDate'])
+        candidates.append(dict(provider_id=jid.split(':',1)[1],source='WhatJobs',
+            title=row[C['title']],company=row[C['advertiser_name']],advertiser_name=row[C['advertiser_name']],
+            location=row[C['location']],region=region,category=files[(region,cat)][1],
+            description=desc,apply_url=row[C['apply_url']],posted_date=posted.date().isoformat(),posted_date_basis='source',
+            salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],salary_period=row[C['salary_period']],
+            salary_text=salary_text,employment_type=row[C['employment_type']],country='UK',
+            selection_approved=True,salary_hold=False))
+    for region,jobs in selected.items():
+        for item in jobs:
+            if item['job_id'] in sampled: append(sampled[item['job_id']],region,admin_key)
+    for module in (cov.finance,cov.legal,cov.marketing):
+        cat=module.CATEGORY; cfg=module._load_config()
+        ll=module.load_location_lookup(geo) if module in (cov.finance,cov.marketing) else []
+        classify=module._include if module is cov.legal else module.classify
+        for row in sampled.values():
+            title=module.norm(row[C['title']]); desc=module.norm(row[C['description']])
+            region=module.ontap_region(row[C['area']],row[C['location']],area_lookup,fallback_lookup)
+            region=rollups.get(region,region)
+            if (region,cat) not in files: continue
+            ok,_=classify(title,desc,row[C['salary_period']],row[C['salary_min']],row[C['salary_max']],cfg)
+            if not ok: continue
+            if ll and (module.location_conflict(title,desc,region,ll) or module._based_in_conflict(desc,region,ll)): continue
+            append(row,region,cat)
+    print('REAL_SELECTED_SAMPLE',len({r['provider_id'] for r in candidates}),'placements',len(candidates),'selector errors',len(errors),flush=True)
+    print('FINAL_QUALITY_HOLDS',dict(quality_holds),flush=True)
+    # Test-only cap, not a commercial decision. All original rows must be unchanged.
+    # Exclude raw published alias collisions too, rather than relying on canonical IDs alone.
+    candidates=[r for r in candidates if stable_id(r['provider_id']) not in baseline_aliases]
+    audit=[]
+    combined,receipt=compose_preview(baseline,candidates,active_scopes=scopes,as_of=now.date(),limit=args.limit,source_healthy=True,audit=audit,retained_ids=retained_ids)
+    print('COMPOSITION_DIAGNOSTIC',dict(receipt),'audit_count',len(audit),flush=True)
+    assert combined[:len(baseline)]==baseline, 'incumbent changed'
+    assert 0<receipt.get('accepted_unique',0)<=args.limit, 'no eligible additions; inspect aggregate receipt'
+    assert compose_preview(baseline,None,active_scopes=scopes,as_of=now.date(),limit=args.limit,source_healthy=False)[0]==baseline
+    additions=combined[len(baseline):]
+    from sample_audit import sample_audit
+    print('MISSED_DUPLICATE_SAMPLE',sample_audit(jobg8_baseline,additions,audit),flush=True)
+    additions_by_scope=collections.defaultdict(list)
+    for row in additions:
+        assert row['source']=='WhatJobs' and row['job_id']==stable_id(row['provider_id'])
+        assert row['apply_url'] in {x['apply_url'] for x in candidates if x['provider_id']==row['provider_id']}
+        scope=(row['region'],row['category'])
+        key=next(k for k,v in files.items() if (k[0],v[1])==scope)
+        row={k:v for k,v in row.items() if k!='provider_id'}
+        additions_by_scope[key].append(row)
+    assert 0<len({r['job_id'] for r in additions})<=args.limit
+    expected={r['job_id']:r['apply_url'] for r in additions}
+    unique_additions={r['job_id']:r for r in additions}
+    print('FINAL_ADVERTISER_COUNTS',dict(collections.Counter(r['company'] for r in unique_additions.values()).most_common(15)),flush=True)
+    print('REAL_COMPOSITION',dict(receipt),'families',dict(collections.Counter(r['category'] for r in additions)),flush=True)
+    # Pass only ephemeral runner-local data to the database step.
+    # Compose only from the exact governed database readback, keeping all scoped JobG8 IDs in order.
+    paths={}; scope_info={}; by_id={r['job_id']:r for r in jobg8_baseline}
+    incumbent={entry['scope']:[by_id[jid] for jid in entry['jobg8_ids']] for entry in primary['scopes']}
+    for (region,cat),(path,label) in files.items():
+        scope=cat+':'+region
+        paths[scope]=str(path.relative_to(root))
+        scope_info[scope]={'region':region,'category':label}
+    grouped=collections.defaultdict(list)
+    for key,extra in additions_by_scope.items():
+        scope=key[1]+':'+key[0]
+        for row in extra: grouped[row['job_id']].append((scope,row))
+    provider_ids={r['job_id']:r['provider_id'] for r in additions}
+    position_by_id={stable_id(r[C['job_id']].split(':',1)[1]):i+1 for i,r in enumerate(rows) if r[C['job_id']] in sampled}
+    package=[]
+    for jid,variants in sorted(grouped.items()):
+        variants.sort(key=lambda x:x[0])
+        display=variants[0][1]
+        core=lambda r:{k:v for k,v in r.items() if k not in ('region','category')}
+        assert all(core(row)==core(display) for _,row in variants)
+        assert all({**display,**scope_info[scope]}==row for scope,row in variants)
+        package.append(dict(providerId=provider_ids[jid],publicId=jid,position=position_by_id[jid],
+            scopes=[scope for scope,_ in variants],display=display))
+    t=args.output_dir
+    (t/'second-package.json').write_text(json.dumps(dict(date=now.date().isoformat(),
+        records=package,duplicateDecisions=audit,sourceHealthy=True,receivedCount=len(rows),limit=args.limit,
+        rulesRevision=args.rules_revision)))
+    (t/'primary-replay.json').write_text(json.dumps(incumbent))
+    (t/'scope-manifest.json').write_text(json.dumps(dict(paths=paths,scope_info=scope_info)))
+    (t/'expected-whatjobs.json').write_text(json.dumps(expected))
+    print('Ephemeral selection package prepared for local PostgreSQL; no artifact uploaded.',flush=True)
+try: main()
+except Exception as exc:
+    import traceback
+    frame=traceback.extract_tb(exc.__traceback__)[-1]
+    sys.exit('Real integration diagnostic failed: '+type(exc).__name__+' at '+Path(frame.filename).name+':'+str(frame.lineno))

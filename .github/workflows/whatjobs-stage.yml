@@ -1,0 +1,76 @@
+name: Stage WhatJobs trial from current JobG8 master
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        type: choice
+        options: [NO, STAGE_WHATJOBS]
+        default: NO
+  workflow_run:
+    workflows: ["Run full JobG8 daily process"]
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: whatjobs-stage
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      vars.ONTAP_WHATJOBS_TRIAL_ENABLED == 'true' &&
+      vars.ONTAP_WHATJOBS_COMMERCIAL_APPROVED == 'true' &&
+      ((github.event_name == 'workflow_dispatch' && inputs.confirm == 'STAGE_WHATJOBS') ||
+       (github.event_name == 'workflow_run' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.conclusion == 'success'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: neon-prod-daily-shadow
+    env:
+      WHATJOBS_PRODUCTION: 'true'
+      WHATJOBS_CONFIRM: STAGE_WHATJOBS
+      ONTAP_WHATJOBS_TRIAL_ENABLED: ${{ vars.ONTAP_WHATJOBS_TRIAL_ENABLED }}
+      ONTAP_WHATJOBS_MAX_LIVE: ${{ vars.ONTAP_WHATJOBS_MAX_LIVE }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Enforce separately approved trial ceiling
+        run: |
+          set -euo pipefail
+          case "$ONTAP_WHATJOBS_MAX_LIVE" in 250|500|750) ;; *) exit 1 ;; esac
+          [[ "$(TZ=Europe/London date +%H%M)" > "0729" ]]
+      - name: Install isolated selector dependencies
+        run: |
+          python -m pip install pandas openpyxl
+          npm ci --prefix database/shadow/harness --ignore-scripts --no-audit --no-fund
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx --no-install tsx scripts/generate-search-index.ts
+      - name: Read the exact current JobG8 master
+        env:
+          ONTAP_NEON_PROD_DAILY_WRITE_URL: ${{ secrets.ONTAP_NEON_PROD_DAILY_WRITE_URL }}
+        run: node database/shadow/harness/whatjobs-stage.mjs read "$RUNNER_TEMP/primary.json"
+      - name: Select and deduplicate WhatJobs without writing
+        working-directory: pipeline
+        env:
+          WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
+        run: |
+          PYTHONPATH=. python whatjobs/select_trial.py --primary "$RUNNER_TEMP/primary.json" --website-root .. --output-dir "$RUNNER_TEMP/whatjobs" --limit "$ONTAP_WHATJOBS_MAX_LIVE" --rules-revision "$(git rev-parse HEAD)"
+      - name: Write and verify independent supplier receipt
+        env:
+          ONTAP_NEON_PROD_DAILY_WRITE_URL: ${{ secrets.ONTAP_NEON_PROD_DAILY_WRITE_URL }}
+        run: node database/shadow/harness/whatjobs-stage.mjs write "$RUNNER_TEMP/primary.json" "$RUNNER_TEMP/whatjobs/second-package.json" "$RUNNER_TEMP/whatjobs-ready.json"
+      - name: Transfer only verified selected display rows to the publisher
+        uses: actions/upload-artifact@v4
+        with:
+          name: whatjobs-ready
+          path: ${{ runner.temp }}/whatjobs-ready.json
+          if-no-files-found: error
+          retention-days: 1

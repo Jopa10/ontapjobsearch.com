@@ -151,7 +151,7 @@ function sourceGroup(source: string): IndexingSource {
 function inferSourceFromUrl(url: string): IndexingSource {
   const id = decodeURIComponent(url.split('/').pop() || '').toLowerCase();
   if (id.startsWith('nhs-')) return 'nhs';
-  if (id.startsWith('teaching-vacancies-') || id.startsWith('nejobs-') || id.startsWith('vonne-'))
+  if (id.startsWith('whatjobs-') || id.startsWith('teaching-vacancies-') || id.startsWith('nejobs-') || id.startsWith('vonne-'))
     return 'other';
   return 'jobg8';
 }
@@ -540,6 +540,7 @@ async function main() {
     newNonJobg8Reserve: NEW_NON_JOBG8_RESERVE,
     deletionReserve: DELETION_RESERVE,
     partTimeJobG8DailyLimit: PART_TIME_JOBG8_DAILY_LIMIT,
+    whatJobsDailyLimit: 10,
   });
   // Manual smoke tests use the same eligibility, priority and daily ledger,
   // but send at most five updates rather than spending the deletion allowance.

@@ -341,3 +341,15 @@ test('owner-approved finance A priorities and narrow graduate exception', () => 
   assert.equal(quotaEligible({ title: 'Graduate Finance Assistant', category, salary_min: '45000', salary_period: 'Annual' }), false);
   assert.equal(quotaEligible({ title: 'Graduate Finance Assistant', category: 'Support Worker' }), false);
 });
+
+test('WhatJobs uses at most ten of the shared non-JobG8 slots across attempts',()=>{
+  const w=candidates('new_non_jobg8',30).map((j,i)=>({...j,source:'other' as const,url:'https://www.ontapjobsearch.com/jobs/whatjobs-'+i.toString(16).padStart(64,'0')}));
+  const other=candidates('new_non_jobg8',30);
+  const previous=w.slice(0,4).map(j=>({url:j.url,type:j.type,lane:j.lane,source:j.source}));
+  const selected=selectIndexingCandidates([...w,...other],previous,config);
+  assert.equal(selected.filter(j=>j.url.includes('/whatjobs-')).length,6);
+  assert.equal(selected.length,16);
+  const protectedSelection=selectIndexingCandidates([...w,...other,...candidates('new_jobg8',250),...candidates('deletion',20)],[],config);
+  assert.equal(protectedSelection.filter(j=>j.source==='jobg8'&&j.type==='URL_UPDATED').length,180);
+  assert.equal(protectedSelection.filter(j=>j.url.includes('/whatjobs-')).length,0);
+});
