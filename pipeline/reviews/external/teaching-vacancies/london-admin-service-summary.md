@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-16
-review_fingerprint: 815bf3a4413839dc616927ea12b5863a2c6631c3009fcb43e503ed166d1db7b9
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: a100ad67c130bf2ffc38338c0aa4ea6327f89f33a7873bd69575d281b562fd8e
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 79
+- Records: 78
 - Selected: 17
 - POSS awaiting decision: 16
 - Excluded: 0
-- Hard pass: 46
+- Hard pass: 45
 
 ## SELECTED
 
@@ -53,21 +53,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action: 
-SELECTED | London | Borehamwood, East of England, WD6 4EP | £25,989.00 - £27,254.00 Annually (FTE) | Attendance and Administrator Officer
-employer: Parkside Community Primary School
-closing_date: 2026-12-18T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 57779186b45beeab6f266420cbb6505a98be29ee19bea50ae8f40b3612230def
-source: Teaching Vacancies
-source_job_id: attendance-and-administrator-officer-parkside-community-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-and-administrator-officer-parkside-community-primary-school
----
-
----
-action: 
 SELECTED | London | London, London, NW7 2EP | SCP 15 £29,291 to SCP 18 £30,612 | Attendance Officer
 employer: Copthall School
 closing_date: 2027-01-04T12:00:00+00:00
@@ -79,6 +64,21 @@ factual_fingerprint: 3a72d046fb92af21cf9bb355ff80c9c2545c0c5aeaf75c169df1a5a105c
 source: Teaching Vacancies
 source_job_id: attendance-officer-copthall-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-copthall-school
+---
+
+---
+action: 
+SELECTED | London | Bromley, London, BR2 7DB | £27,145.00 - £28,330.00 Annually (Actual) | Attendance Officer
+employer: Hayes School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a18498f06730aaa73222c5ef6dc2a8bc5af7058aaf8c425654f391780e5a3e01
+source: Teaching Vacancies
+source_job_id: attendance-officer-hayes-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-hayes-school
 ---
 
 ---
@@ -220,15 +220,15 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 action: 
 SELECTED | London | London, London, SE3 7QR | £31,361.00 Annually (Actual) | Receptionist/Admin Assistant
 employer: The John Roan School
-closing_date: 2027-01-13T12:00:00+00:00
+closing_date: 2027-01-13T23:59:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: f17810304cee4a59a51f02a7c9a2f9a954f0af1cf030d0541ca0567ad42d0ef8
+factual_fingerprint: ddd8d8f5746d22ae8ba429572d5daa1338ec1d757f6098c71fb3bfd0e87ec43b
 source: Teaching Vacancies
-source_job_id: receptionist-admin-assistant-the-john-roan-school-london
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-the-john-roan-school-london
+source_job_id: receptionist-admin-assistant-707e3877-f0b4-452b-99d1-c0837334aae7
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-707e3877-f0b4-452b-99d1-c0837334aae7
 ---
 
 ---
@@ -340,21 +340,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-office
 
 ---
 action: 
-POSS | London | Enfield, London, EN1 4RQ | £27,799 - £28,454 Inclusive of London Weighting | Administrator
-employer: Capel Manor College
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 435db40ec3ef349a6ab93a90775e72f738db32512a49a72f4a6b42ed51e866ed
-source: Teaching Vacancies
-source_job_id: administrator-capel-manor-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-capel-manor-college
----
-
----
-action: 
 POSS | London | London, London, SE1 6AG | £29,801 - £31,083 per year | Business Support Administrator
 employer: Ark Globe Academy
 closing_date: 2026-12-18T00:00:00+00:00
@@ -441,6 +426,21 @@ factual_fingerprint: b98b77e3091387713f7e7ed42b6d331a3942daf0e4c6ad16621142849aa
 source: Teaching Vacancies
 source_job_id: receptionist-ark-bolingbroke-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-ark-bolingbroke-academy
+---
+
+---
+action: 
+POSS | London | London, London, N17 6AR | £28,441.00 - £29,683.00 Annually (Actual) | Receptionist / Administrative Assistant
+employer: The Grove
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6ef452ce228dd3dfccf1e2c691ab910b1ac1afeed7e5d9450e0c2a7e19c379c1
+source: Teaching Vacancies
+source_job_id: receptionist-administrative-assistant-776847d0-4392-4d2b-8b91-2350d7bc2a55
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrative-assistant-776847d0-4392-4d2b-8b91-2350d7bc2a55
 ---
 
 ---
@@ -551,14 +551,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-phoenix-school) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-47b4823a-ae2b-4fb6-99cb-ce8bc98b2b1a) — Excluded senior/management title.
 - [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
-- [Part-time HR Officer](https://teaching-vacancies.service.gov.uk/jobs/part-time-hr-officer-hampstead-school) — Insufficient admin/service evidence.
 - [People Manager](https://teaching-vacancies.service.gov.uk/jobs/people-manager-oasis-community-learning) — Excluded senior/management title.
-- [Project Manager](https://teaching-vacancies.service.gov.uk/jobs/project-manager-capel-manor-college) — Excluded senior/management title.
 - [Receptionist](https://teaching-vacancies.service.gov.uk/jobs/receptionist-harris-federation) — Confirmed JobG8 duplicate.
-- [Safer Recruitment Compliance Manager](https://teaching-vacancies.service.gov.uk/jobs/safer-recruitment-compliance-manager) — Confirmed JobG8 duplicate.
+- [Safer Recruitment Compliance Manager](https://teaching-vacancies.service.gov.uk/jobs/safer-recruitment-compliance-manager) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-arts-and-media-school-islington) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-regina-coeli-catholic-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-sherwood-school) — Excluded senior/management title.

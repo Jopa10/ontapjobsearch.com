@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-16
-review_fingerprint: 2fb2a6efc1257b89c1412f913a800a2e969a27372245095badd6ca4d30d6c5b7
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: 0f1aadc22d67930cb6676feb240ead0c1d4759630623e1bbeae9a4ff0454ab1c
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 3
+- Records: 12
+- Selected: 4
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 6
 
 ## SELECTED
 
@@ -49,6 +49,21 @@ factual_fingerprint: 34a3d96653bbd7bcba3fc2942843c40c0a76b3b104507e2f6dddce1bc3e
 source: Teaching Vacancies
 source_job_id: administrative-assistant-maternity-cover-fallings-park-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-maternity-cover-fallings-park-primary-school
+---
+
+---
+action: 
+SELECTED | West Midlands - Black Country | West Bromwich, West Midlands, B70 6AW | Between £26,215 and £29,268 | Exams Administrator
+employer: Sandwell College
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 08f4162fca64f001574f3e7c11bbcc12c8a231b2a5502ceb7c7fab1c5a3e5f67
+source: Teaching Vacancies
+source_job_id: exams-administrator-sandwell-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-administrator-sandwell-college
 ---
 
 ---
@@ -108,6 +123,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-cheslyn-
 - [Occupational Health Nurse – 0.6](https://teaching-vacancies.service.gov.uk/jobs/occupational-health-nurse-0-6) — Out-of-scope occupation: nurse.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-tameside-primary-academy) — Excluded senior/management title.
 - [Resources Manager](https://teaching-vacancies.service.gov.uk/jobs/resources-manager-queen-mary-s-grammar-school) — Excluded senior/management title.
+- [Trust Estates and Capital Projects Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-estates-and-capital-projects-manager) — Excluded senior/management title.
+- [Trust Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-operations-manager-endeavour-multi-academy-trust) — Excluded senior/management title.
 
 ## Safety boundary
 

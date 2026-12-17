@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-12-16
-review_fingerprint: 73ea123c8d476fa9914094623086d5dd2336c250d778f316bd091ab5107989f9
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: 11f65e88370f990b4e3043863b9aeb03e4427eabc9a70a6e65672e1fc810d5a7
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 2
+- Records: 13
+- Selected: 1
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 13
+- Hard pass: 11
 
 ## SELECTED
-
----
-action: 
-SELECTED | North East | Durham, North East, DH1 5ES | Support Grade B01; £28,265 per annum | Administrator
-employer: New College Durham
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 59ee4835d30a348ff50a74b271920224098fafba8ed103a4fe17e80c73b52bbd
-source: Teaching Vacancies
-source_job_id: administrator-new-college-durham
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-new-college-durham
----
 
 ---
 action: 
@@ -79,9 +64,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/organisational-develo
 - [Data & Information Governance Technician](https://teaching-vacancies.service.gov.uk/jobs/data-information-governance-technician-neat-academy-trust) — Out-of-scope occupation: technician.
 - [Dual School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/dual-school-business-manager-bishop-wilkinson-catholic-education-trust) — Excluded senior/management title.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-hurworth-school-darlington-county-durham) — No usable numeric salary.
-- [Exams Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-officer-haughton-academy-darlington-county-durham) — No usable numeric salary.
 - [Finance Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-partner-d9c9c62d-b125-44ce-8586-554053fd222c) — Insufficient admin/service evidence.
-- [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-centurion-multi-academy-trust-wallsend-not-recorded) — Insufficient admin/service evidence.
 - [Organisational Development and Staff Engagement Officer](https://teaching-vacancies.service.gov.uk/jobs/organisational-development-and-staff-engagement-officer) — Insufficient admin/service evidence.
 - [Payroll Partner](https://teaching-vacancies.service.gov.uk/jobs/payroll-partner-the-education-village-academy-trust) — Insufficient admin/service evidence.
 - [Personal Welfare Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-welfare-assistant) — Insufficient admin/service evidence.

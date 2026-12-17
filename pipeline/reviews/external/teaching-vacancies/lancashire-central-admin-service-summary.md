@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - Central
 
-review_date: 2026-12-16
+review_date: 2026-12-17
 review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Lancashire - Central
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
+- Records: 3
 - Selected: 0
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 3
 
 ## SELECTED
 
@@ -33,6 +33,7 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## HARD_PASS
 
+- [Data & Exams Officer - Garstang Community Academy](https://teaching-vacancies.service.gov.uk/jobs/data-exams-officer-garstang-community-academy-garstang-community-academy) — No usable numeric salary.
 - [Trust Human Resources Business Partner](https://teaching-vacancies.service.gov.uk/jobs/trust-human-resources-business-partner) — Salary over £50k.
 - [Trust School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-school-business-manager-mater-ecclesiae-catholic-multi-academy-trust) — Excluded senior/management title.
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Worcestershire
 
-review_date: 2026-12-16
-review_fingerprint: aa06f2ed75c161bc1652e1d0dbf25a42528c010e7385783b6535d7ce1f06b245
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: a3eb395d4438c8afeb347d5d8aaf7ecd8917ae7b49dd88fa9df0c1abd4f95a0e
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Worcestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -23,14 +23,14 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ---
 action: 
-SELECTED | Worcestershire | Bromsgrove, West Midlands, B60 3NL | £8,122.68 Annually (Actual) Scale 2 (SCP 3-4) | Part-Time Student Receptionist/Main Receptionist
+SELECTED | Worcestershire | Bromsgrove, West Midlands, B60 3NL | £12,184.00 Annually (Actual) Scale 2 (SCP 3-4) | Part-Time Student Receptionist/Main Receptionist
 employer: South Bromsgrove High
 closing_date: 2027-01-04T09:00:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 6cebc716af4bad675a0b8cbe718462eb57c0c447d4509b12bd77a6542515020a
+factual_fingerprint: 80fe17dff39e9a237eed5352c46eed9704eddbd3a5e3197d91f18af47c90591d
 source: Teaching Vacancies
 source_job_id: part-time-student-receptionist-main-receptionist-south-bromsgrove-high
 source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-student-receptionist-main-receptionist-south-bromsgrove-high

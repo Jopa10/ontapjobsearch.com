@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-16
-review_fingerprint: 659af77e7cba92940ec46c39ff1be33654e0a10883e4b26d3d51ffdc5c0a299f
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: 9963956270bf90ca22fdde6d3e4e92665fcc945791611b05301e41120f2656c2
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 48
+- Records: 52
 - Selected: 21
-- POSS awaiting decision: 8
+- POSS awaiting decision: 9
 - Excluded: 0
-- Hard pass: 19
+- Hard pass: 22
 
 ## SELECTED
 
@@ -68,17 +68,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
-SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS27 0LZ | C1 (SCP 12-17) £29,541 - £32,046, Actual Salary: £25,408 - £27,562 | Administration Assistant – Finance and HR
-employer: Bruntcliffe Academy
-closing_date: 2027-12-07T09:00:00+00:00
-reason: Clear admin/service title: administration assistant
+SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS3 1AA | £15,742 per annum to £24,520 per annum (dependant on age) | Apprentice - Finance Assistant (Level 2)
+employer: Luminate Education Group
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: NEW_REVIEW
-factual_fingerprint: 987eac5c7acb39a6cf431cee490cb1f2edcd7d4cab9fcb79a39d3e94309d4dc2
+factual_fingerprint: 4eb7d4256631db2adda20fb68a82075115e19ecda08713830dc8c7f6646b6cdc
 source: Teaching Vacancies
-source_job_id: administration-assistant-finance-and-hr
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-finance-and-hr
+source_job_id: apprentice-finance-assistant-level-2-luminate-education-group
+source_url: https://teaching-vacancies.service.gov.uk/jobs/apprentice-finance-assistant-level-2-luminate-education-group
 ---
 
 ---
@@ -188,21 +188,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-8111
 
 ---
 action: 
-SELECTED | Yorkshire - West | Brighouse, Yorkshire and the Humber, HD6 3JT | £27,274.00 - £29,071.00 Annually (FTE) NJC Scale Points 7 – 11: £27,274- £29,071 per annum (FTE). The actual salary will be £18,853 - £20,095 per annum based on working 35 hours, term time only. | Finance Assistant
-employer: Field Lane Primary School
-closing_date: 2027-01-10T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 11a6390e672d66f6b903dcd09a7bf0bce2caebd1a7b0f4f7629db0d59a28327d
-source: Teaching Vacancies
-source_job_id: finance-assistant-field-lane-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-field-lane-primary-school
----
-
----
-action: 
 SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD9 6RB | £25,001.00 - £27,515.00 Annually (Actual) Band 7 SCP 11-17 | Office Administrator (with responsibility for Attendance and First Aid)
 employer: Lady Royd Primary School
 closing_date: 2027-01-07T09:00:00+00:00
@@ -289,6 +274,21 @@ factual_fingerprint: 68370d0b58c94a043221137b48a49ab4fa7e56974624ae4d802d6cb4be7
 source: Teaching Vacancies
 source_job_id: personal-assistant-to-slt-eden-boys-leadership-academy-bradford
 source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-slt-eden-boys-leadership-academy-bradford
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS1 5AS | Salary: A1-A3 (SCP 1-4) £25,291 - £26,016 Actual Salary: £22,868 - £23,523 | Receptionist & Administration Support
+employer: Leeds Mathematics School
+closing_date: 2027-12-17T15:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 06db35bcb531d3742b2cbd89324652eb870526fd0561ad6944fcc5db745a54ed
+source: Teaching Vacancies
+source_job_id: receptionist-administration-support-8a1bf19a-ee8d-46c1-ae2e-b312bc2b557f
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administration-support-8a1bf19a-ee8d-46c1-ae2e-b312bc2b557f
 ---
 
 ---
@@ -403,14 +403,29 @@ action:
 POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS9 0JY | £13,475.00 - £14,618.00 Annually (Actual) Band C1. SCP 12 - 17 FTE: £29,542 - £32,046 per annum | Finance Administrator
 employer: Meadowfield Primary School
 closing_date: 2027-01-06T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
+reason: Part-time finance requires actual earnings/hours and qualification checks
+jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: NEW_REVIEW
 factual_fingerprint: 2c3c4500c496129ee05488e0b29f55f994e9aae6e6af3fca5375190cc32b49ad
 source: Teaching Vacancies
 source_job_id: finance-administrator-meadowfield-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administrator-meadowfield-primary-school
+---
+
+---
+action: 
+POSS | Yorkshire - West | Brighouse, Yorkshire and the Humber, HD6 3JT | £27,274.00 - £29,071.00 Annually (FTE) NJC Scale Points 7 – 11: £27,274- £29,071 per annum (FTE). The actual salary will be £18,853 - £20,095 per annum based on working 35 hours, term time only. | Finance Assistant
+employer: Field Lane Primary School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 11a6390e672d66f6b903dcd09a7bf0bce2caebd1a7b0f4f7629db0d59a28327d
+source: Teaching Vacancies
+source_job_id: finance-assistant-field-lane-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-field-lane-primary-school
 ---
 
 ---
@@ -464,10 +479,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 
 ## HARD_PASS
 
+- [Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-bruntcliffe-academy) — Insufficient admin/service evidence.
 - [Data and Exams Assistant (7698)](https://teaching-vacancies.service.gov.uk/jobs/data-and-exams-assistant-7698-the-elland-academy) — Insufficient admin/service evidence.
 - [Data Compliance Officer (8043)](https://teaching-vacancies.service.gov.uk/jobs/data-compliance-officer-8043) — Insufficient admin/service evidence.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-leeds-city-academy-leeds-west-yorkshire) — No usable numeric salary.
 - [Exam Invigilators](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilators-ossett-academy-and-sixth-form-college) — No usable numeric salary.
+- [FE Admissions Manager](https://teaching-vacancies.service.gov.uk/jobs/fe-admissions-manager) — Excluded senior/management title.
 - [HR Administration Support](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-support) — Insufficient admin/service evidence.
 - [Human Resources Assistant](https://teaching-vacancies.service.gov.uk/jobs/human-resources-assistant-white-rose-academies-trust) — Insufficient admin/service evidence.
 - [Human Resources Business Partner (Central HR Team)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-central-hr-team-b55206d0-76f0-4888-a689-a37af52e0913) — Salary over £50k.
@@ -480,6 +497,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-augustine-s-cofe-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-tong-leadership-academy-bradford-west-yorkshire) — Excluded senior/management title.
 - [SEN Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/sen-administration-assistant-878d1d4a-8e79-470f-bab7-838c1aaf3fe9) — Insufficient admin/service evidence.
+- [Senior Business Support Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-business-support-officer-scissett-church-of-england-academy) — Excluded senior/management title.
 - [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-leodis-academies-trust-wakefield-not-recorded) — Excluded senior/management title.
 - [Trust Payroll and Pensions Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-payroll-and-pensions-manager) — Excluded senior/management title.
 - [Work Placement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordinator-34d63b26-f730-44ad-a1b3-58a9db34be76) — Insufficient admin/service evidence.

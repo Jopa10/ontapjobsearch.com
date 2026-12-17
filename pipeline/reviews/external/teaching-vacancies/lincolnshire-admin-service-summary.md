@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-16
-review_fingerprint: 9b33d2b4773edcc5526fa2a94c0777b9b48de6bff33703edd58b822a5e098072
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: 2916d1a61ae63e3722228f0190b26b924937866391c972b3381775f92ac2c1ab
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 20
-- Selected: 7
+- Records: 19
+- Selected: 6
 - POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 10
@@ -79,21 +79,6 @@ factual_fingerprint: ba318fc6ba5ea322d74d2174e439d8a3542f212dcf69155ee8db3de7188
 source: Teaching Vacancies
 source_job_id: hr-finance-administrator-chapel-st-leonards-primary-school-skegness-lincolnshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-finance-administrator-chapel-st-leonards-primary-school-skegness-lincolnshire
----
-
----
-action: 
-SELECTED | Lincolnshire | Lincoln, East Midlands, LN6 7SX | £23,155.00 - £24,281.00 Annually (Actual) | Inclusion Administrator
-employer: St Peter and St Paul, Catholic Voluntary Academy
-closing_date: 2026-12-17T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6d67b4636a8a607875aedd14836043036eb313f703edb054ee68b02ed35d331d
-source: Teaching Vacancies
-source_job_id: inclusion-administrator-st-peter-and-st-paul-catholic-voluntary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-st-peter-and-st-paul-catholic-voluntary-academy
 ---
 
 ---
@@ -181,12 +166,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 
 - [Business Service Partner](https://teaching-vacancies.service.gov.uk/jobs/business-service-partner) — Insufficient admin/service evidence.
 - [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-franklin-sixth-form-college-grimsby-lincolnshire) — Excluded senior/management title.
-- [Clerical Assistant & Opal Playleader MSA – linked role](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-opal-playleader-msa-linked-role-welton-st-mary-s-church-of-england-primary-academy) — Insufficient admin/service evidence.
 - [Clerical Assistant - Morton Church of England Primary](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-morton-church-of-england-primary) — Insufficient admin/service evidence.
 - [Exams & Data Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-data-manager-stamford-welland-academy) — Excluded senior/management title.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-e6664367-3eb0-42c0-9724-283bf6ac70a0) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-lincolnshire-gateway-academies-trust) — Insufficient admin/service evidence.
 - [Purchase Ledger Clerk](https://teaching-vacancies.service.gov.uk/jobs/purchase-ledger-clerk-the-priory-federation-of-academies-lincoln-not-recorded) — Insufficient admin/service evidence.
+- [School Business Manager & Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-chief-financial-officer-kesteven-and-grantham-girls-school-grantham-lincolnshire) — Excluded senior/management title.
 - [SEND Admin](https://teaching-vacancies.service.gov.uk/jobs/send-admin-sir-robert-pattinson-academy-lincoln-lincolnshire) — No usable numeric salary.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-94639f43-afdf-4d30-814e-ee88e46739ac) — Excluded senior/management title.
 

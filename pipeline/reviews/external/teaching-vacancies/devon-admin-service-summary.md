@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-16
+review_date: 2026-12-17
 review_fingerprint: 91350c67d195dacb29bdaae547fd30f3b921614a4d5984046021f58286cf8993
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
+- Records: 19
 - Selected: 5
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 13
+- Hard pass: 14
 
 ## SELECTED
 
@@ -116,6 +116,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 - [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-ivy-education-trust) — Insufficient admin/service evidence.
 - [Marketing and Fundraising Officer](https://teaching-vacancies.service.gov.uk/jobs/marketing-and-fundraising-officer) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-morley-meadow-primary-school-plymouth) — Excluded senior/management title.
+- [Office Manager - Administration Support Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-administration-support-manager) — Excluded senior/management title.
 - [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-d63ca99f-c067-4a02-b400-60c7083c9ba3) — No usable numeric salary.
 - [Senior HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-advisor-the-ted-wragg-multi-academy-trust) — Excluded senior/management title.
 - [Trainee Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/trainee-management-accountant) — Insufficient admin/service evidence.

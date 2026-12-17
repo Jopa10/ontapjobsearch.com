@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands
 
-review_date: 2026-12-16
+review_date: 2026-12-17
 review_fingerprint: 4748b9f60f414a78b91719600c0bf71dc617ec385b7b8495a1e6bf02aed67667
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: West Midlands
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
+- Records: 3
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 2
 
 ## SELECTED
 
@@ -46,6 +46,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 ## HARD_PASS
 
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-890adf4b-9068-48c3-9b54-2dd8f6ab2f91) — Excluded senior/management title.
 - [People Team Assistant](https://teaching-vacancies.service.gov.uk/jobs/people-team-assistant) — Insufficient admin/service evidence.
 
 ## Safety boundary

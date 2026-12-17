@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - East
 
-review_date: 2026-12-16
+review_date: 2026-12-17
 review_fingerprint: 134f57103d81de68eb4fe685955273f619a5b2794c52e4d04bd6e2d653878798
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Lancashire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
+- Records: 8
 - Selected: 6
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 2
 
 ## SELECTED
 
@@ -122,6 +122,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-74f3abcd
 ## HARD_PASS
 
 - [Administrator](https://teaching-vacancies.service.gov.uk/jobs/administrator-db06d33e-01f8-43f9-9dea-c3683325f228) — No usable numeric salary.
+- [Business Development Manager](https://teaching-vacancies.service.gov.uk/jobs/business-development-manager-east-lancashire-learning-group) — Excluded senior/management title.
 
 ## Safety boundary
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-16
+review_date: 2026-12-17
 review_fingerprint: 5b5650adb8085a301f4ccc4ae675f48011dd56a50fe1a82be341d9f9c6da74ed
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 13
 - Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 8
 
 ## SELECTED
 
@@ -109,6 +109,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordo
 - [Director of Human Resources (HR)](https://teaching-vacancies.service.gov.uk/jobs/director-of-human-resources-hr) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-city-of-portsmouth-college) — Insufficient admin/service evidence.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-city-of-portsmouth-college-portsmouth-hampshire) — Insufficient admin/service evidence.
+- [Inclusion Unit Case Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/inclusion-unit-case-co-ordinator) — Insufficient admin/service evidence.
 - [People Partner](https://teaching-vacancies.service.gov.uk/jobs/people-partner-hisp-multi-academy-trust-ltd) — Insufficient admin/service evidence.
 - [Social Media and Website Lead](https://teaching-vacancies.service.gov.uk/jobs/social-media-and-website-lead) — Excluded senior/management title.
 

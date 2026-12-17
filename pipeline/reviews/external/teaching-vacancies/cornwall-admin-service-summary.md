@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-12-16
-review_fingerprint: 659e7f564bea66b3441bd9e8eb781be91e440cd483f3d44d632357682d0a3118
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: ccf788693b7127af54910a96ef2c7cc24c03797bd4c2fd0c1b1cb681f31a9183
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -100,14 +100,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-governance-admi
 
 ---
 action: 
-POSS | Cornwall | Liskeard, PL14 3EA | £26,016.00 - £26,016.00 Annually (FTE) | Assistant Governance Professional
+POSS | Cornwall | Liskeard, PL14 3EA | £26,016.00 Annually (FTE) Actual salary approx. £9,400 pa | Assistant Governance Professional
 employer: South East Cornwall Multi Academy Regional Trust
-closing_date: 2027-01-04T12:00:00+00:00
+closing_date: 2027-01-04T23:59:00+00:00
 reason: Borderline school administration title: governance professional
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 6dc7d0ba3fe04611217cca101741851364d4dade834cb5cab30c9a4da89d01e4
+factual_fingerprint: 8bb9894165d54372068312a1d2379d8dc391e97d5489d08495de4a8ab90ec289
 source: Teaching Vacancies
 source_job_id: assistant-governance-professional-south-east-cornwall-multi-academy-regional-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/assistant-governance-professional-south-east-cornwall-multi-academy-regional-trust
@@ -123,9 +123,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/assistant-governance-
 - [Cover lead](https://teaching-vacancies.service.gov.uk/jobs/cover-lead-88be7642-b453-41ab-8314-63e75f41b432) — Excluded senior/management title.
 - [Finance and Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-assistant-richard-lander-school) — No usable numeric salary.
 - [Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/minibus-driver-104babdb-863b-4900-8121-25129beb540f) — No usable numeric salary.
-- [People Lead](https://teaching-vacancies.service.gov.uk/jobs/people-lead-009c253c-4233-40ec-9be3-f0aee0de2eee) — Excluded senior/management title.
-- [Specialist Administrator](https://teaching-vacancies.service.gov.uk/jobs/specialist-administrator-mounts-bay-academy-penzance-cornwall) — No usable numeric salary.
-- [Trust Specialist for HR (Advisor)](https://teaching-vacancies.service.gov.uk/jobs/trust-specialist-for-hr-advisor) — Insufficient admin/service evidence.
+- [People Lead](https://teaching-vacancies.service.gov.uk/jobs/people-lead-8d36343c-6dc8-401f-95c9-f83ea6db4ae2) — Excluded senior/management title.
+- [Receptionist Administrator](https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-mounts-bay-academy) — No usable numeric salary.
+- [Specialist Administrator - Attendance](https://teaching-vacancies.service.gov.uk/jobs/specialist-administrator-mounts-bay-academy-penzance-cornwall) — No usable numeric salary.
 
 ## Safety boundary
 

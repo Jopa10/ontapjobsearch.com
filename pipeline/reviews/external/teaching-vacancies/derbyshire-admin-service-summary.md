@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-12-16
+review_date: 2026-12-17
 review_fingerprint: 3ce58a3774cd150370933da9b6d45bc56e2668ea5e764e253645dd46dc8302df
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
+- Records: 12
 - Selected: 4
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 6
 
 ## SELECTED
 
@@ -120,6 +120,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-r
 ## HARD_PASS
 
 - [Admin and Finance Assistant](https://teaching-vacancies.service.gov.uk/jobs/admin-and-finance-assistant-whitecross-nursery-school) — No usable numeric salary.
+- [Examinations Manager](https://teaching-vacancies.service.gov.uk/jobs/examinations-manager-derby-college) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-e0e16cb6-ba92-4e37-b6de-864782e45712) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-ashwood-spencer-academy-derby-derbyshire) — Excluded senior/management title.
 - [School Business Assistant (Finance)](https://teaching-vacancies.service.gov.uk/jobs/school-business-assistant-finance-lady-manners-school-bakewell-derbyshire) — Insufficient admin/service evidence.

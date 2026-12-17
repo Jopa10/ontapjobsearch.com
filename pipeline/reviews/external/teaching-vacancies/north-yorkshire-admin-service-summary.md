@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - North
 
-review_date: 2026-12-16
-review_fingerprint: d2d8fe85f67a6f12015428a3dcf71ef26fa270b0b6a02bb5288fde2106755219
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: 6d83c65a822d4092681b836bf4e0eabce3015a05a9f35bfac4e7a92ec72ab055
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Yorkshire - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 5
+- Records: 10
+- Selected: 6
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 4
@@ -94,6 +94,21 @@ factual_fingerprint: f286719fa6d7c3604fb0b7c509f8e79f19e3f6d544809221859909f492c
 source: Teaching Vacancies
 source_job_id: safeguarding-vulnerable-learner-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-vulnerable-learner-administrator
+---
+
+---
+action: 
+SELECTED | Yorkshire - North | Harrogate, Yorkshire and the Humber, HG2 0DZ | £20,230.00 - £21,568.00 Annually (Actual) Band 7 SCP 8-12. FTE: £27,709 - £29,542 | School Services Administrator
+employer: Harrogate Grammar School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 422f8ffde697c004bda2bed989c9b1aba29117c6e8ebdef7b207554494263d16
+source: Teaching Vacancies
+source_job_id: school-services-administrator-harrogate-grammar-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-services-administrator-harrogate-grammar-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE

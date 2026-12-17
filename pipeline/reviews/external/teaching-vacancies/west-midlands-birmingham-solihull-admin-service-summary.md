@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-16
+review_date: 2026-12-17
 review_fingerprint: 06a02915ffc92ce05ea06bd9c4754c56f8305f5f5cf101d4c1645b8e0afab5d6
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 28
+- Records: 29
 - Selected: 11
 - POSS awaiting decision: 7
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 11
 
 ## SELECTED
 
@@ -302,6 +302,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-s
 - [Administrative Support - SEND and Safeguarding](https://teaching-vacancies.service.gov.uk/jobs/administrative-support-send-and-safeguarding) — Insufficient admin/service evidence.
 - [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-703d0004-3cb7-49e8-a231-89384557a629) — No usable numeric salary.
 - [Finance & Admin Team Leader](https://teaching-vacancies.service.gov.uk/jobs/finance-admin-team-leader) — Excluded senior/management title.
+- [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-alderbrook-school) — Excluded senior/management title.
 - [Investigations & Resolution Manager](https://teaching-vacancies.service.gov.uk/jobs/investigations-resolution-manager) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-bloomsbury-nursery-school-birmingham-west-midlands) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-our-lady-of-the-wayside-catholic-primary-school) — Excluded senior/management title.

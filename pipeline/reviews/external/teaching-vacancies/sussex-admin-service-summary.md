@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
-review_date: 2026-12-16
-review_fingerprint: 619f1a431d2420991377aec5b87263b741b58cbba8483f5cbecef618bbb7ca75
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: 8eb90cdd62cadd5580d678bc212a286df20d23a037814cf7a64a32b37ca8b5cb
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 4
+- Records: 5
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 2
@@ -49,21 +49,6 @@ factual_fingerprint: fbaa6b767aeb79fddd5dd1acb5dd8419cdd2b445bf9ee152a334f5fb8c6
 source: Teaching Vacancies
 source_job_id: people-administrator-southgate-primary
 source_url: https://teaching-vacancies.service.gov.uk/jobs/people-administrator-southgate-primary
----
-
----
-action: 
-SELECTED | Sussex | Brighton, South East, BN1 6WQ | £29,636 per annum | Safeguarding Support Administrator
-employer: Varndean College
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c41a016ee98d1d3799dc679b7cd326a21c039747d6d6cb5f67d37b192ccf3060
-source: Teaching Vacancies
-source_job_id: safeguarding-support-administrator-varndean-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-support-administrator-varndean-college
 ---
 
 ---

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Merseyside - Liverpool
 
-review_date: 2026-12-16
+review_date: 2026-12-17
 review_fingerprint: 59c82eba7ca5ec7e31bbb42b3022d6b462a086a72fd50be65e75339566ebef43
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Merseyside - Liverpool
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
+- Records: 8
 - Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
 
@@ -89,9 +89,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-services-assi
 
 ## HARD_PASS
 
+- [Data Analyst](https://teaching-vacancies.service.gov.uk/jobs/data-analyst-lord-derby-academy-liverpool-merseyside) — No usable numeric salary.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-bishop-martin-church-of-england-primary-school-woolton-liverpool-merseyside) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-the-beacon-church-of-england-primary-school) — Excluded senior/management title.
-- [Trust Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-business-manager-7809c428-2183-4ae8-9666-cf1be6444307) — Excluded senior/management title.
+- [Trust Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-business-manager-b252f3d0-84fe-40fa-922d-82b68490c45b) — Excluded senior/management title.
 
 ## Safety boundary
 

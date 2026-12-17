@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-16
-review_fingerprint: fe03fdeab79762201d22370a19b68e4fe379b510f43e38cdb9d64a987d6f65b3
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: 2b2f288ec8be1f3402053933ee209e5cd8c2f9c3fdbc3aef257c997b6ffdb51e
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 9
 - Selected: 4
-- POSS awaiting decision: 2
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 4
 
@@ -96,21 +96,6 @@ factual_fingerprint: 76212cacad108c926be9c6d6ee1df6e27c310e9148d06bc027f194f32bd
 source: Teaching Vacancies
 source_job_id: 261207-finance-assistant
 source_url: https://teaching-vacancies.service.gov.uk/jobs/261207-finance-assistant
----
-
----
-action: 
-POSS | Wiltshire | Swindon, SN4 7HG | £26,847.00 - £29,542.00 Annually (FTE) Salary depending on experience | Payroll Administrator
-employer: Ascend Learning Trust
-closing_date: 2026-12-18T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 014ea7fa943d6ba08aebfe751fbe22e3b467b10eae74b6afbcc12f624e63c2f1
-source: Teaching Vacancies
-source_job_id: payroll-administrator-ascend-learning-trust-swindon-not-recorded
-source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-administrator-ascend-learning-trust-swindon-not-recorded
 ---
 
 ## EXCLUDED BY REVIEW

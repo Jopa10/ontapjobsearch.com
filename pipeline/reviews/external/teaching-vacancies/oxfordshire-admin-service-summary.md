@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-16
-review_fingerprint: 16bb7ede54d330479e54d1f5aa67f0706378bf2c8ebaa64101f0eab99fe0ca74
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: a7460972c20fa1f4cf762687227d355f7bbd3f1a359460aab83bb27d06f950b6
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
+- Records: 18
 - Selected: 5
-- POSS awaiting decision: 3
+- POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -143,6 +143,21 @@ source_job_id: receptionist-st-johns-cofe-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-johns-cofe-academy
 ---
 
+---
+action: 
+POSS | Oxfordshire | Banbury, South East, OX16 0ET | £26,017.00 - £26,017.00 Annually (FTE) | School Office Assitant
+employer: St Joseph's Catholic Primary School, Banbury
+closing_date: 2027-01-08T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 620908a3b639ac190caf3e140d3bab537336a4a4f868c9f6fb9ba7f1db67e3cc
+source: Teaching Vacancies
+source_job_id: school-office-assitant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-assitant
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -152,6 +167,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-johns
 - [Cover Administrator](https://teaching-vacancies.service.gov.uk/jobs/cover-administrator-carterton-community-college) — No usable numeric salary.
 - [Exams and Exams Access Arrangement Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-and-exams-access-arrangement-manager) — Excluded senior/management title.
 - [Exams Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-manager-faringdon-community-college-faringdon-oxfordshire) — Excluded senior/management title.
+- [Finance and HR Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-and-hr-manager-fir-tree-primary-school) — Excluded senior/management title.
 - [Governance Clerk](https://teaching-vacancies.service.gov.uk/jobs/governance-clerk-lord-williams-s-school-thame-oxfordshire) — Insufficient admin/service evidence.
 - [HR Business Partner](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-cambrian-learning-trust-faringdon-not-recorded) — Insufficient admin/service evidence.
 - [School Services Manager](https://teaching-vacancies.service.gov.uk/jobs/school-services-manager-8fb08698-fe15-4599-b5cd-848adfb3636b) — Excluded senior/management title.

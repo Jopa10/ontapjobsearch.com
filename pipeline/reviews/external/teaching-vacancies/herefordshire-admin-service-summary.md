@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Herefordshire
 
-review_date: 2026-12-16
-review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: 718c1160934a8f84232e87787ec1a7f0f1631d86cb116c5ef4ddd965668ba4a9
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Herefordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,15 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 1
-- Selected: 0
+- Records: 3
+- Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 1
+- Hard pass: 2
 
 ## SELECTED
 
-- None.
+---
+action: 
+SELECTED | Herefordshire | Hereford, West Midlands, HR1 1LS | £26,571 | Learner Records Administrator
+employer: Herefordshire, Ludlow and North Shropshire College
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 8d12e4c0f037bccf234a00fa38c791c83ba40d6aba9054bb2340e958d89784e2
+source: Teaching Vacancies
+source_job_id: learner-records-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/learner-records-administrator
+---
 
 ## POSS — choose SELECT or EXCLUDE
 
@@ -33,6 +46,7 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## HARD_PASS
 
+- [Data Development and Report Writer](https://teaching-vacancies.service.gov.uk/jobs/data-development-and-report-writer) — Insufficient admin/service evidence.
 - [Head of MIS, Exams and Reporting](https://teaching-vacancies.service.gov.uk/jobs/head-of-mis-exams-and-reporting-herefordshire-ludlow-and-north-shropshire-college) — Excluded senior/management title.
 
 ## Safety boundary

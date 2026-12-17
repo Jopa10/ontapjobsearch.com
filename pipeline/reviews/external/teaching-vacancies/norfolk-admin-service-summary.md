@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-16
-review_fingerprint: 039da9d635519e80be7dd7a5ec62a295386c76441e78ba3523e3acfbbf002abf
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: ede558b981c7d8c610b7a0f06bb8c2dbc02c57f1828ccd89af69920aafdebc21
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 3
+- Records: 10
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 5
@@ -49,6 +49,21 @@ factual_fingerprint: 32a939b7ca53c216ea23c5d922bcdddbfba524823a8b42409121b92c515
 source: Teaching Vacancies
 source_job_id: exams-officer-litcham-school-king-s-lynn-norfolk
 source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-litcham-school-king-s-lynn-norfolk
+---
+
+---
+action: 
+SELECTED | Norfolk | King's Lynn, East of England, PE31 7DQ | Scale E, Point 8, £14.36/hour, approx £11,222 (£27,709/year FTE based on a 37 hour week. Please note this salary will be pro rata) | Pastoral Support & Attendance Officer (Part-Time)
+employer: Heacham Infant and Nursery School
+closing_date: 2027-01-11T00:00:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 94d2c32f399f0ec300936f0fd526d735d13f2c8c68332b5e7c1d6c19e1d24d65
+source: Teaching Vacancies
+source_job_id: pastoral-support-attendance-officer-part-time
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-support-attendance-officer-part-time
 ---
 
 ---

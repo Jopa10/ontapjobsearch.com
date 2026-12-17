@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Gloucestershire
 
-review_date: 2026-12-16
+review_date: 2026-12-17
 review_fingerprint: 8943fba3a47477bbefc72cf061b33431f8aea60b1f19663681084d08e9d650bb
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Gloucestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -63,9 +63,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/mis-data-administrato
 
 - [B000b People (HR) Advisor](https://teaching-vacancies.service.gov.uk/jobs/b000b-people-hr-advisor) — Insufficient admin/service evidence.
 - [Customer Experience Officer (Reception)](https://teaching-vacancies.service.gov.uk/jobs/customer-experience-officer-reception) — Insufficient admin/service evidence.
-- [Finance Officer - Accounting Technician](https://teaching-vacancies.service.gov.uk/jobs/finance-officer-accounting-technician-corinium-education-trust) — Out-of-scope occupation: technician.
 - [HR Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-apprentice-the-athelstan-trust) — Insufficient admin/service evidence.
 - [Power BI and Report Writer](https://teaching-vacancies.service.gov.uk/jobs/power-bi-and-report-writer) — Insufficient admin/service evidence.
+- [Sports Centre Receptionist](https://teaching-vacancies.service.gov.uk/jobs/sports-centre-receptionist-cheltenham-bournside-school-and-sixth-form-centre) — No usable numeric salary.
 - [Systems Developer](https://teaching-vacancies.service.gov.uk/jobs/systems-developer-south-gloucestershire-and-stroud-college) — Insufficient admin/service evidence.
 
 ## Safety boundary

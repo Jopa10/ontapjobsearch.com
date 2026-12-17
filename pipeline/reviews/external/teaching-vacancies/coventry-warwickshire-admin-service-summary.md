@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-16
-review_fingerprint: d550004f5a8305122ef45dc40fb8f83727a57d0c9511cfe6393e1b3316b2d907
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: 09247da5ddaa812120b1771caf449c53580cd70bb22c820ba1a0a9754a13790e
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 4
+- Records: 10
+- Selected: 5
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 3
@@ -79,6 +79,21 @@ factual_fingerprint: d6cf17951be2590ca720879882ebfbb415e1d7b6af3ebbc2d1b79c495a5
 source: Teaching Vacancies
 source_job_id: receptionist-administrator-seva-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-seva-school
+---
+
+---
+action: 
+SELECTED | West Midlands - Coventry & Warwickshire | Coventry, West Midlands, CV3 6EA | £26,847.00 - £30,515.00 Annually (FTE) Grade 4, £23894-£27159 (Actual Salary) | Technical Services Team Administrator (Exams and Data)
+employer: Finham Park School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: d93e25fb62dea6e6603d3a97cb61dff3b32e808b03d29e603417e41c47ab276a
+source: Teaching Vacancies
+source_job_id: technical-services-team-administrator-exams-and-data
+source_url: https://teaching-vacancies.service.gov.uk/jobs/technical-services-team-administrator-exams-and-data
 ---
 
 ## POSS — choose SELECT or EXCLUDE

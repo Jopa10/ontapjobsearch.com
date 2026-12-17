@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Leicestershire
 
-review_date: 2026-12-16
-review_fingerprint: 9cefa3595674e1ff6edbf34d03d39d3d84bb491ee28379572ac43b2c2e89c021
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: eeb3605444ffc9319686bdbb3718bb54aea853b975ffbe6e70e090b3184c2a59
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Leicestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 4
-- POSS awaiting decision: 1
+- Records: 12
+- Selected: 6
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 4
 
@@ -68,6 +68,36 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/careers-co-ordinator-
 
 ---
 action: 
+SELECTED | Leicestershire | Leicester, East Midlands, LE1 7RJ | The salary will be on the Sixth Form Colleges’ Support Staff pay scale 7 – 10 which ranges from £26,859 to £28,704 with the starting salary for this post being £26,859 per annum. | Finance Assistant
+employer: WQE and Regent College Group
+closing_date: 2027-01-10T15:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 57fa06a06e35afaf1f3665a24b32be44e6bed4ceaaf34ac143bb38cbee5f37b1
+source: Teaching Vacancies
+source_job_id: finance-assistant-wqe-and-regent-college-group
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-wqe-and-regent-college-group
+---
+
+---
+action: 
+SELECTED | Leicestershire | Loughborough, East Midlands, LE11 3BT | £26,988 Per Annum | Recruitment Administrator
+employer: Loughborough College
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: cb9964c7e7f15d78d2d74a8a55f7901a91799fd5140c6d27e1a972db10a96433
+source: Teaching Vacancies
+source_job_id: recruitment-administrator-loughborough-college-loughborough-leicestershire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-administrator-loughborough-college-loughborough-leicestershire
+---
+
+---
+action: 
 SELECTED | Leicestershire | Market Harborough, East Midlands, LE16 9QH | £15,042.00 Annually (Actual) Grade 5 | SEN Learning Support Assistant and SEN Admin Assistant
 employer: Market Harborough Church of England Academy
 closing_date: 2027-01-11T09:00:00+00:00
@@ -96,6 +126,21 @@ factual_fingerprint: 00fa91fa97de984eafd55524105d6c88ab0f263bad2c9742e20b96dfac9
 source: Teaching Vacancies
 source_job_id: exams-and-data-officer-charnwood-college
 source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-and-data-officer-charnwood-college
+---
+
+---
+action: 
+POSS | Leicestershire | Leicester, LE9 9JL | £27,715 - £29,075 FTE | HR Administrator
+employer: Life Multi Academy Trust
+closing_date: 2027-01-06T09:00:59+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 715ce2b3fe8bc8befd41faecddc940ddf99094e6017c61e8f45aab74a6e0cfe5
+source: Teaching Vacancies
+source_job_id: hr-administrator-life-multi-academy-trust-leicester-not-recorded
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-life-multi-academy-trust-leicester-not-recorded
 ---
 
 ## EXCLUDED BY REVIEW

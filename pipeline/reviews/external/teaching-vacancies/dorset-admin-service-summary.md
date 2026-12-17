@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-16
-review_fingerprint: 56741dedb247c29fa8accb5cbbb31d27f09d38c62c9a42644e2af96908679383
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: 0a90719b6a56bf9d224b17a904caa1895c1cc6f4dfd545a971dbe76ce84eb669
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 3
-- POSS awaiting decision: 0
+- Records: 11
+- Selected: 4
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 6
 
@@ -53,6 +53,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-castlem
 
 ---
 action: 
+SELECTED | Dorset | Poole, South West, BH15 2BW | Grade 6: Support staff salary points 6-9 £26,847 - £28,153 | Finance Officer
+employer: Poole High School
+closing_date: 2027-01-07T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 66792cd8bef6c2c3443cb9ba59da8474e0ebdced826bd336615e669d7593dfda
+source: Teaching Vacancies
+source_job_id: finance-officer-poole-high-school-poole-dorset
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-poole-high-school-poole-dorset
+---
+
+---
+action: 
 SELECTED | Dorset | Poole, South West, BH17 8PJ | £28,938.00 Annually (FTE) | Office Administrator
 employer: Longspee Academy
 closing_date: 2026-12-31T23:59:00+00:00
@@ -68,7 +83,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Dorset | Bournemouth, South West, BH11 9JJ | £14,896.00 Annually (Actual) | Receptionist
+employer: Oak Academy
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7f08762dce9cbed7ea293ef1b3825340be69e3a4cbfe8de02da231379819c3a2
+source: Teaching Vacancies
+source_job_id: receptionist-oak-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-oak-academy
+---
 
 ## EXCLUDED BY REVIEW
 

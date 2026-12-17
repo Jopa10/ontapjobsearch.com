@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bristol & Bath
 
-review_date: 2026-12-16
-review_fingerprint: 12e8be6e118a879713f9175c5b228c2cbdb1311105cf53a84fe8acaee53b0763
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: befb7979439dcbd3f3f52d5553d4b66352021b4f095f5fc9499886130bd5e839
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Bristol & Bath
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 6
-- POSS awaiting decision: 1
+- Records: 13
+- Selected: 7
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 4
 
@@ -68,6 +68,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-pastoral-t
 
 ---
 action: 
+SELECTED | Bristol & Bath | Bristol, South West, BS7 0XZ | £24,232.00 - £29,071.00 Annually (FTE) | Attendance Administrator
+employer: Orchard School Bristol
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 4589710b11eb5449a06eb5a53a1094caf04bdde6096e8efe064d7bae3478670f
+source: Teaching Vacancies
+source_job_id: attendance-administrator-orchard-school-bristol-bristol-bristol
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-orchard-school-bristol-bristol-bristol
+---
+
+---
+action: 
 SELECTED | Bristol & Bath | Bristol, BS13 0RF | N8 – N11 £27,709 - £29,071 (1.0FTE) | Education Administrator
 employer: Amplify Education
 closing_date: 2027-01-17T23:59:00+00:00
@@ -79,6 +94,21 @@ factual_fingerprint: b78261743aff828e0d4264181515b7a119abacc286c805b420586048e46
 source: Teaching Vacancies
 source_job_id: education-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/education-administrator
+---
+
+---
+action: 
+SELECTED | Bristol & Bath | Bristol, BS13 0RF | Salary: N8 – N11 £27,709 - £29,071 | HR & Recruitment Administrator
+employer: Amplify Education
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 66a791200de3ff293810fbc6441c894b8454a31e2e0106838dfcc3a5ebefb5a8
+source: Teaching Vacancies
+source_job_id: hr-recruitment-administrator-amplify-education
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-recruitment-administrator-amplify-education
 ---
 
 ---
@@ -96,21 +126,6 @@ source_job_id: school-administrator-school-office-level-2-st-bonaventure-s-catho
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-school-office-level-2-st-bonaventure-s-catholic-primary-school
 ---
 
----
-action: 
-SELECTED | Bristol & Bath | Bristol, South West, BS37 6EW | £12,482.00 - £12,681.00 Annually (Actual) NJC SCP 6 to SCP 7 | SEND Administrator
-employer: Chipping Sodbury School
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 3c2e87d6f8fd3e23ea5239e9bbbf17769e4785cd10fda328d10ee5f97c6ea725
-source: Teaching Vacancies
-source_job_id: send-administrator-250c2370-257c-44e4-a46b-416a6da254a6
-source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-250c2370-257c-44e4-a46b-416a6da254a6
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -126,6 +141,21 @@ factual_fingerprint: a87ed85ddc1a5327d99c581452211e5761dd6abce3ec1164ab825073fbc
 source: Teaching Vacancies
 source_job_id: school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
+---
+
+---
+action: 
+POSS | Bristol & Bath | Bristol, South West, BS37 6EW | £12,482.00 - £12,681.00 Annually (Actual) NJC SCP 6 to SCP 7 | SEND Administrator
+employer: Chipping Sodbury School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 3c2e87d6f8fd3e23ea5239e9bbbf17769e4785cd10fda328d10ee5f97c6ea725
+source: Teaching Vacancies
+source_job_id: send-administrator-250c2370-257c-44e4-a46b-416a6da254a6
+source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-250c2370-257c-44e4-a46b-416a6da254a6
 ---
 
 ## EXCLUDED BY REVIEW

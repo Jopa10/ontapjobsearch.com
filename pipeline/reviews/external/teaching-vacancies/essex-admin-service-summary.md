@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-16
-review_fingerprint: 434a14444bbf243de412da3294e7f465b292439d98b180ec4dfd179b15991b54
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: 94159325e5effe3dbac7c6f6669785643792596ea2ad99972f8f53e162d66024
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 2
+- Records: 12
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 8580ff32e63be4f56315b7856a8c932f0316a9607bd84432de5bababa12
 source: Teaching Vacancies
 source_job_id: administrative-assistant-paxman-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-paxman-academy
+---
+
+---
+action: 
+SELECTED | Essex | Grays, East of England, RM17 5UX | £22,371.00 - £23,653.00 Annually (Actual) Band 3 | Inclusion Administrator
+employer: Grays Convent High School
+closing_date: 2027-01-22T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: cf019fe9cb875438654e0311f7c11a231ccf1e6039d6419cb1513fd06279e2c2
+source: Teaching Vacancies
+source_job_id: inclusion-administrator-grays-convent-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-grays-convent-high-school
 ---
 
 ---
@@ -61,6 +76,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to
 
 ## HARD_PASS
 
+- [Attendance and Inclusion Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/attendance-and-inclusion-administration-assistant) — Insufficient admin/service evidence.
 - [Business Manager](https://teaching-vacancies.service.gov.uk/jobs/business-manager-bournemouth-park-academy) — Excluded senior/management title.
 - [Exams Assistant](https://teaching-vacancies.service.gov.uk/jobs/exams-assistant-belfairs-academy) — Insufficient admin/service evidence.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-bmat-education-harlow-not-recorded) — Salary over £50k.

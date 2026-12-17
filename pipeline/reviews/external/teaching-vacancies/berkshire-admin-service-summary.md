@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-12-16
-review_fingerprint: 99e4ced7f14446b2536093d6481c0da832a5425f7bcff91ef58754a1cbf41032
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: c0da7db70706b15a969eb26b1dc654cd5803860674e75c70abb95233f1446d24
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 19
-- Selected: 7
-- POSS awaiting decision: 5
+- Records: 14
+- Selected: 6
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 7
 
@@ -34,21 +34,6 @@ factual_fingerprint: aaa5f81c65d1a7f6416ade753533c27f3798c246ba0d27d9a646273ce31
 source: Teaching Vacancies
 source_job_id: administration-assistant-king-s-academy-binfield
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-king-s-academy-binfield
----
-
----
-action: 
-SELECTED | Berkshire | Reading, South East, RG4 8LR | Associate 3 actual £14,983 - £17,174 | Administrative Assistant
-employer: Highdown School and Sixth Form Centre
-closing_date: 2026-12-21T09:30:59+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 53d31f63eeeb4b41d9e1493053503d9696427b5064c416c40853f9ec84d2b19f
-source: Teaching Vacancies
-source_job_id: administrative-assistant-highdown-school-and-sixth-form-centre
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-highdown-school-and-sixth-form-centre
 ---
 
 ---
@@ -75,10 +60,10 @@ reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 8ef8c29a1ca426dc2fbfadb820ae7e0dbea0d408d9a58a61a8989236ab1ae34f
+factual_fingerprint: 9b5c045d22efe272b7ced96b02f6013cf2167ae9a080fb845df600741bb14d08
 source: Teaching Vacancies
-source_job_id: receptionist-administrator-6acae9c8-db0c-481d-9ed1-974b4b74f0b6
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-6acae9c8-db0c-481d-9ed1-974b4b74f0b6
+source_job_id: receptionist-administrator-a6f57206-551a-40f5-987a-dcb9f6b95c4f
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-a6f57206-551a-40f5-987a-dcb9f6b95c4f
 ---
 
 ---
@@ -141,66 +126,6 @@ factual_fingerprint: 7604ca3e06148a8070d6fb483accc0447e3a4f430cd49a17f12f6d43e01
 source: Teaching Vacancies
 source_job_id: receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
----
-
----
-action: 
-POSS | Berkshire | Bracknell, South East, RG12 0PE | £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum | SENDCO Administration Assistant
-employer: Crown Wood Primary School
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: d14aa5919c6134d2b3ec27c8c51c0d4292e6cb1b72c1b8e3ffa1438280557576
-source: Teaching Vacancies
-source_job_id: sendco-administration-assistant-crown-wood-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration-assistant-crown-wood-primary-school
----
-
----
-action: 
-POSS | Berkshire | Bracknell, South East, RG12 2JG | £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum | SENDCO Administration Assistant
-employer: Sandy Lane Primary School
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 8bdf3f20dcaf098d1f98119ef852edf1d4c1bf216efc6d69d4cd8b9a1e460b27
-source: Teaching Vacancies
-source_job_id: sendco-administration-assistant-sandy-lane-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration-assistant-sandy-lane-primary-school
----
-
----
-action: 
-POSS | Berkshire | Bracknell, South East, RG45 7HD | £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum | SENDCO Administration Assistant
-employer: Wildmoor Heath School
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 75a74766f087cf0af4608ec8a5bddb598a66017ad9d90e3dfb93dae379dbac15
-source: Teaching Vacancies
-source_job_id: sendco-administration-assistant-wildmoor-heath-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration-assistant-wildmoor-heath-school
----
-
----
-action: 
-POSS | Berkshire | Bracknell, South East, RG12 8DB | £32,278.00 - £34,425.00 Annually (FTE) Actual salary £27,197- £29,007 per annum | SENDCO Administration Assistant
-employer: Wooden Hill Primary and Nursery School
-closing_date: 2026-12-16T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e63808462f09aabcb64c324da213d79fe0a5c094aed5dd3054bccebbfb0bcd7e
-source: Teaching Vacancies
-source_job_id: sendco-administration-assistant-wooden-hill-primary-and-nursery-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sendco-administration-assistant-wooden-hill-primary-and-nursery-school
 ---
 
 ## EXCLUDED BY REVIEW

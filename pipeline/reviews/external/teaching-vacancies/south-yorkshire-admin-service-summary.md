@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-16
-review_fingerprint: 980dc854ed96206b5c030126300f43b9533221ed06e40f59728d1486483e6469
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: c977527ee607d94f617537ae07b62463120b3668b8eaba5fdead36f0989d109d
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 26
-- Selected: 5
-- POSS awaiting decision: 4
+- Records: 31
+- Selected: 6
+- POSS awaiting decision: 6
 - Excluded: 0
-- Hard pass: 17
+- Hard pass: 19
 
 ## SELECTED
 
@@ -64,6 +64,21 @@ factual_fingerprint: 3c65134d42ec27a7e8512de47d5d0e762c537b11d1ea0a3e8bb413afc27
 source: Teaching Vacancies
 source_job_id: administrative-assistant-stocksbridge-junior-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-stocksbridge-junior-school
+---
+
+---
+action: 
+SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S20 1HQ | £26,427.00 - £26,847.00 Annually (FTE) Grade 3 SCP 5 to 6 (Actual salary £22,729 - £23,091) | Receptionist
+employer: Westfield School
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 71c272ea3b9142fea9983041a449f99663dbc7288abfcc113e5220eb84657c8a
+source: Teaching Vacancies
+source_job_id: receptionist-westfield-school-sheffield
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-westfield-school-sheffield
 ---
 
 ---
@@ -130,6 +145,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-7673
 
 ---
 action: 
+POSS | Yorkshire - South | Sheffield, Yorkshire and the Humber, S12 3AB | £12,998.02 | Office Administrator
+employer: Birley Primary Academy
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e561e6aeca3a942e938aba34bff95c541e5278f35424bfd5df97351d5e1d437d
+source: Teaching Vacancies
+source_job_id: office-administrator-birley-primary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-birley-primary-academy
+---
+
+---
+action: 
 POSS | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN12 3LZ | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £22,215.66. | SEN Support Officer (SENSO) (7956)
 employer: Morley Place Academy
 closing_date: 2027-01-08T23:59:00+00:00
@@ -158,6 +188,21 @@ source_job_id: send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
 source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
 ---
 
+---
+action: 
+POSS | Yorkshire - South | Barnsley, Yorkshire and the Humber, S70 2YW | Salary: £21,622per annum (£26,667 full time equivalent) Pay Award Pending | Work Placement Coordinator
+employer: Barnsley College
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1f9ff056f0143ca9731f846452a9736b5a1d714e6bd30fb70aeeb6c1ae35e7ea
+source: Teaching Vacancies
+source_job_id: work-placement-coordinator-barnsley-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordinator-barnsley-college
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -166,8 +211,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa
 
 - [029 - Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/029-administration-manager) — Excluded senior/management title.
 - [Attendance & Admissions Manager](https://teaching-vacancies.service.gov.uk/jobs/attendance-admissions-manager-westfield-school-sheffield) — Excluded senior/management title.
+- [Business Support Manager](https://teaching-vacancies.service.gov.uk/jobs/business-support-manager-hucklow-primary-school) — Excluded senior/management title.
 - [Business Support Services Manager](https://teaching-vacancies.service.gov.uk/jobs/business-support-services-manager-eckington-school) — Excluded senior/management title.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-astrea-academy-dearne) — Excluded senior/management title.
+- [Data Officer](https://teaching-vacancies.service.gov.uk/jobs/data-officer-king-edward-vii-school) — No usable numeric salary.
 - [Exams Team Leader](https://teaching-vacancies.service.gov.uk/jobs/exams-team-leader-d0de6644-ca57-4dbf-a5fb-bb70df913bc0) — Excluded senior/management title.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-place-partnership-a-multi-academy-trust-rotherham-not-recorded) — Insufficient admin/service evidence.
 - [Finance Manager (Fixed Term Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-fixed-term-maternity-cover-astrea-academy-trust-sheffield-not-recorded) — Excluded senior/management title.

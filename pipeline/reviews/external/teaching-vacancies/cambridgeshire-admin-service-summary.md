@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-16
-review_fingerprint: cb15b3eed47dc77f9e014df704096b3cf27b289ec89a813f6eba5fa3ef931d01
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: c3a3caa19f80cc1f2be0d99b278853d9c00793eca8b975c3ef982b74c7cb0853
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 2
+- Records: 14
+- Selected: 3
 - POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 8
@@ -49,6 +49,21 @@ factual_fingerprint: 762196367270814a6b202d5570a219cd5cf1e2896f7d1f274dbd99d0ebd
 source: Teaching Vacancies
 source_job_id: administrative-assistant-80921842-5121-4957-9517-26934c10442d
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-80921842-5121-4957-9517-26934c10442d
+---
+
+---
+action: 
+SELECTED | Cambridgeshire | Cambridge, East of England, CB1 1EH | £22,355.00 - £23,440.00 Annually (Actual) Term Time Only | Receptionist/Administrator
+employer: Parkside Community College
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9bc5e6ffdf03395541f442d362402b95440ef90ea14f050ce8894d134dc8a8d0
+source: Teaching Vacancies
+source_job_id: receptionist-administrator-parkside-community-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-parkside-community-college
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -107,7 +122,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administration-as
 - [Exams and Analytics Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-and-analytics-officer) — Insufficient admin/service evidence.
 - [Finance & Operations Manager (School Business Lead)](https://teaching-vacancies.service.gov.uk/jobs/finance-operations-manager-school-business-lead) — Excluded senior/management title.
 - [Internal Compliance Officer](https://teaching-vacancies.service.gov.uk/jobs/internal-compliance-officer) — Insufficient admin/service evidence.
-- [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-7f471f70-6f4d-44e8-955b-d8a74afc83ef) — Insufficient admin/service evidence.
+- [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-632dee9d-d25c-4d27-abd4-eaa5fa45660d) — Insufficient admin/service evidence.
 - [Resolutions and Complaints Manager](https://teaching-vacancies.service.gov.uk/jobs/resolutions-and-complaints-manager) — Excluded senior/management title.
 - [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-walpole-highway-primary-school-wisbech-cambridgeshire) — No usable numeric salary.
 - [Senior Data Assistant](https://teaching-vacancies.service.gov.uk/jobs/senior-data-assistant) — Excluded senior/management title.

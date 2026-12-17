@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - South
 
-review_date: 2026-12-16
-review_fingerprint: 4f8e4afe5f344eb47b398bb5f3ec35d9eb946de4b400e63d2d7dec570ecdf1d7
-routing_manifest_sha256: bd646b51dd4648213e2a5eb6c60a8cc7333b00668f7d098246b5a10a1a7e0d76
+review_date: 2026-12-17
+review_fingerprint: 029daa52239bf4d62119e8ba2ad48c37d2347c0cb14ee2e96c3ecf4ac9cda6b8
+routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
 ontap_region: Greater Manchester - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,27 +13,42 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 1
+- Records: 8
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 6
 
 ## SELECTED
 
 ---
 action: 
-SELECTED | Greater Manchester - South | Stockport, North West, SK2 5LB | £27,274.00 - £29,071.00 Annually (Actual) Grade 4 scp. 7-11 pro rata to 35 hours per week over 39 weeks a year . Actual Salary: £23,465 - £25,569 | Admin Data & Finance Officer
+SELECTED | Greater Manchester - South | Stockport, North West, SK2 5LB | £27,274.00 - £29,071.00 Annually (FTE) Grade 4 scp. 7-11 pro rata to 35 hours per week over 39 weeks a year . Actual Salary: £23,465 - £25,569 | Admin Data & Finance Officer
 employer: St Philip's Catholic Primary School, a Voluntary Academy
 closing_date: 2026-12-31T12:00:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: d05e3a968907f44514ea94e2fe8766df66063187d04755674cc51535220c57b0
+factual_fingerprint: a8e190ed4b22708f31fa6e32e71edb7bc1be75b0e0044360ea454fc4b4f06535
 source: Teaching Vacancies
 source_job_id: admin-data-finance-officer
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-data-finance-officer
+---
+
+---
+action: 
+SELECTED | Greater Manchester - South | Cheadle, SK8 7JY | £22,806 - £23,920 (Actual salary) | Trust Finance Administrator
+employer: The Laurus Trust
+closing_date: 2027-01-28T09:00:59+00:00
+reason: Clear admin/service title: administrator, finance administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: dd4b0ee2b7185cb57635e7066d362d48e327aba748ef0fa787ae9c928a55a31b
+source: Teaching Vacancies
+source_job_id: trust-finance-administrator-the-laurus-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-administrator-the-laurus-trust
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -47,6 +62,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-data-finance-of
 ## HARD_PASS
 
 - [Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ashton-on-mersey-school) — No usable numeric salary.
+- [Casual Committee Clerk](https://teaching-vacancies.service.gov.uk/jobs/casual-committee-clerk-2c0e344b-9431-4a5e-a1e6-417d843c8bbf) — No usable numeric salary.
+- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-ashton-on-mersey-school) — No usable numeric salary.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-ashton-on-mersey-school) — No usable numeric salary.
 - [HR Business Partner (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-maternity-cover-ashton-on-mersey-school) — No usable numeric salary.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-sale-high-school) — Excluded senior/management title.
