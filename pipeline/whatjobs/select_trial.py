@@ -226,6 +226,7 @@ def main():
                         raw_lo,raw_hi=lo,hi
                         raw_pay_by_id[jid]=(raw_lo,raw_hi)
                         lo,hi,field_period=explicit_salary_fields(lo,hi)
+                        salary_is_ceiling=bool(field_period and not lo and hi)
                         lo,hi=normalize_salary_field(lo),normalize_salary_field(hi)
                         if (lo,hi)!=(raw_lo,raw_hi): stats['salary_fields_normalized']+=1
                         lo_v,hi_v=amount(lo),amount(hi)
@@ -241,7 +242,7 @@ def main():
                         company=direct.get('company')
                         employer=next(iter(leaves('name',company)),'') if company is not None else ''
                         if not employer and company is not None and not len(company): employer=txt(company)
-                        rows.append({C['job_id']:jid,C['title']:g('title'),C['advertiser_name']:employer,C['advertiser_type']:'',C['employment_type']:g('jobtype'),C['area']:area,C['location']:city,C['apply_url']:g('urldeeplink'),C['description']:description,C['salary_min']:str(lo_v) if lo_v and pay_period else '',C['salary_max']:str(hi_v) if hi_v and pay_period else '',C['salary_period']:pay_period,C['salary_additional']:'','/Job/PostalCode':next(iter(postal)) if len(postal)==1 else '', '/Job/PostedDate':posted.isoformat() if posted else '', '/Job/ClosingDate':closing.date().isoformat() if closing else ''})
+                        rows.append({C['job_id']:jid,C['title']:g('title'),C['advertiser_name']:employer,C['advertiser_type']:'',C['employment_type']:g('jobtype'),C['area']:area,C['location']:city,C['apply_url']:g('urldeeplink'),C['description']:description,C['salary_min']:str(lo_v) if lo_v and pay_period else '',C['salary_max']:str(hi_v) if hi_v and pay_period else '',C['salary_period']:pay_period,C['salary_additional']:'','/Job/SalaryIsCeiling':'true' if salary_is_ceiling else '', '/Job/PostalCode':next(iter(postal)) if len(postal)==1 else '', '/Job/PostedDate':posted.isoformat() if posted else '', '/Job/ClosingDate':closing.date().isoformat() if closing else ''})
                     if len(stack)>1: stack[-2].remove(node)
                     node.clear()
                 stack.pop()
