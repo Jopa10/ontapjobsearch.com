@@ -114,7 +114,7 @@ def main():
     lookup=admin.build_lookup(admin.read_xlsx_sheet(geo))
     fallback=admin.build_location_fallback_lookup(admin.read_xlsx_sheet(geo,sheet_name='LocationFallback'))
     area_lookup,fallback_lookup=disc.load_geo_lookups(geo)
-    rows=[]; seen=set(); repeated=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}
+    rows=[]; seen=set(); repeated=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}; raw_pay_by_id={}; repeated_raw_rows=[]
     now=dt.datetime.now(ZoneInfo('Europe/London'))
     print('FULL_AUDIT_DOWNLOAD_START',flush=True)
     with tempfile.TemporaryFile() as raw:
@@ -138,6 +138,7 @@ def main():
                     if not ident or ident in seen:
                         stats['missing_or_repeated_id']+=1
                         if ident: repeated.add('whatjobs:'+ident)
+                        repeated_raw_rows.append(dict(identity=hashlib.sha256(ident.encode()).hexdigest() if ident else '', title=g('title'), reason='repeated_provider_id' if ident else 'missing_provider_id'))
                     else:
                         seen.add(ident); jid='whatjobs:'+ident
                         locs=direct.get('locations')
@@ -150,6 +151,7 @@ def main():
                         description=g('description')
                         lo=next(iter(leaves('salaryfrom')),''); hi=next(iter(leaves('salaryto')),'')
                         raw_lo,raw_hi=lo,hi
+                        raw_pay_by_id[jid]=(raw_lo,raw_hi)
                         lo,hi=normalize_salary_field(lo),normalize_salary_field(hi)
                         if (lo,hi)!=(raw_lo,raw_hi): stats['salary_fields_normalized']+=1
                         lo_v,hi_v=amount(lo),amount(hi)
@@ -234,6 +236,7 @@ def main():
     quality_holds=collections.Counter()
     screened=collections.Counter()
     sampled={}
+    prescreen={}; region_by_id={}; family_outcomes=collections.defaultdict(dict)
     active_regions={r for r,c in files}
     advertiser_key=lambda e: re.sub(r'[^\w]+','',e.casefold()) or e.casefold()
     def panel_hold(title,description,company):
@@ -254,26 +257,31 @@ def main():
     for row in rows:
         jid=row[C['job_id']]
         if jid not in fresh:
-            screened['not_fresh']+=1; continue
+            screened['not_fresh']+=1; prescreen[jid]='not_fresh'; continue
         if jid in holds:
-            screened['unresolved_salary']+=1; continue
+            screened['unresolved_salary']+=1; prescreen[jid]='unresolved_salary'; continue
         if jid in repeated:
-            screened['repeated_provider_id']+=1; continue
+            screened['repeated_provider_id']+=1; prescreen[jid]='repeated_provider_id'; continue
         if not row[C['advertiser_name']] or not row[C['location']] or not row[C['description']]:
-            screened['missing_required_data']+=1; continue
+            screened['missing_required_data']+=1; prescreen[jid]='missing_required_data'; continue
         reason=panel_hold(row[C['title']],row[C['description']],row[C['advertiser_name']]) or title_hold(row[C['title']],row[C['description']])
         if reason:
             quality_holds[reason]+=1
+            prescreen[jid]=reason
             continue
         try:
             url=urlsplit(row[C['apply_url']])
-            if url.scheme not in ('https','http') or not url.hostname or url.username or url.password: continue
-        except ValueError: continue
+            if url.scheme not in ('https','http') or not url.hostname or url.username or url.password:
+                prescreen[jid]='invalid_apply_url'; continue
+        except ValueError:
+            prescreen[jid]='invalid_apply_url'; continue
         region=disc.ontap_region(row[C['area']],row[C['location']],area_lookup,fallback_lookup)
         region=rollups.get(region,region)
+        region_by_id[jid]=region
         if region not in active_regions:
-            screened['outside_active_region']+=1; continue
+            screened['outside_active_region']+=1; prescreen[jid]='outside_active_region'; continue
         sampled[jid]=row
+        prescreen[jid]='evaluated'
     assert sampled
     print('FULL_ELIGIBILITY_INPUT',len(sampled),'all fresh valid active-region candidates; no sampling or title-band cap',flush=True)
     df=pd.DataFrame(list(sampled.values())); admin.validate_job_columns(df)
@@ -288,17 +296,23 @@ def main():
     salary_holds={r['job_id'] for r in reports if r.get('salary_review_status')=='review' and (r.get('selector_outcome')=='DAILY_REVIEW' or r.get('selection_status')=='POSSIBLE_SELECTION')}
     errors={r['job_id'] for r in reports if r.get('decision')=='REVIEW_ERROR'}
     candidates=[]
+    admin_report={r['job_id']:r for r in reports if r.get('job_id')}
     def append(row,region,cat):
-        if (region,cat) not in files: return
         jid=row[C['job_id']]
-        if jid in errors or jid in salary_holds or jid in holds: return
+        if (region,cat) not in files:
+            family_outcomes[jid][cat]='inactive_scope'; return
+        if jid in errors or jid in salary_holds or jid in holds:
+            family_outcomes[jid][cat]='selector_error' if jid in errors else 'salary_review_hold'; return
         desc=admin.clean_description(row[C['description']])
-        if not desc: return
+        if not desc:
+            family_outcomes[jid][cat]='empty_clean_description'; return
         salary_text,_=admin.build_salary_details(pd.Series(row))
         reason=eligibility_hold(row,region,cat,desc,salary_text,quality_geo)
         if reason:
             quality_holds[reason]+=1
+            family_outcomes[jid][cat]='quality:'+reason
             return
+        family_outcomes[jid][cat]='qualified_before_dedupe'
         posted=dateval(row['/Job/PostedDate'])
         candidates.append(dict(provider_id=jid.split(':',1)[1],source='WhatJobs',
             title=row[C['title']],company=row[C['advertiser_name']],advertiser_name=row[C['advertiser_name']],
@@ -319,14 +333,19 @@ def main():
             title=module.norm(row[C['title']]); desc=module.norm(row[C['description']])
             region=module.ontap_region(row[C['area']],row[C['location']],area_lookup,fallback_lookup)
             region=rollups.get(region,region)
-            if (region,cat) not in files: continue
-            ok,_=classify(title,desc,row[C['salary_period']],row[C['salary_min']],row[C['salary_max']],cfg)
-            if not ok: continue
-            if ll and (module.location_conflict(title,desc,region,ll) or module._based_in_conflict(desc,region,ll)): continue
+            jid=row[C['job_id']]
+            if (region,cat) not in files:
+                family_outcomes[jid][cat]='inactive_scope'; continue
+            ok,why=classify(title,desc,row[C['salary_period']],row[C['salary_min']],row[C['salary_max']],cfg)
+            if not ok:
+                family_outcomes[jid][cat]='classifier:'+str(why)[:160]; continue
+            if ll and (module.location_conflict(title,desc,region,ll) or module._based_in_conflict(desc,region,ll)):
+                family_outcomes[jid][cat]='location_conflict'; continue
             append(row,region,cat)
         print('FULL_FAMILY_SELECTION_COMPLETE',cat,flush=True)
     print('REAL_SELECTED_SAMPLE',len({r['provider_id'] for r in candidates}),'placements',len(candidates),'selector errors',len(errors),flush=True)
     print('FINAL_QUALITY_HOLDS',dict(quality_holds),flush=True)
+    alias_held_ids={stable_id(r['provider_id']) for r in candidates if stable_id(r['provider_id']) in baseline_aliases}
     candidates=[r for r in candidates if stable_id(r['provider_id']) not in baseline_aliases]
     by_candidate=collections.defaultdict(set)
     names={}
@@ -363,6 +382,79 @@ def main():
     assert dict(collections.Counter(f for a in advertisers for f,n in a['family_counts'].items() for _ in range(n)))==dict(families)
     dedupe_sources=collections.Counter((x['matchedSource'],x['reason']) for x in audit)
     summary=dict(date=now.date().isoformat(),rules_revision=args.rules_revision,raw_feed_count=stats['raw_rows'],distinct_feed_count=len(rows),fresh_count=len(fresh),evaluated_count=len(sampled),qualified_before_dedupe=len(by_candidate),qualified_unique=len(unique),family_counts=dict(families),dedupe=dict(receipt),dedupe_by_source_reason=[dict(source=s,reason=r,count=n) for (s,r),n in sorted(dedupe_sources.items())],screened=dict(screened),quality_holds=dict(quality_holds),selector_errors=len(errors),jobg8_master_count=len(jobg8_baseline),active_scopes=len(scopes),advertiser_count=len(advertisers),placements24=next((a for a in advertisers if a['advertiser_key']=='placements24'),None),audit_only=True)
+    # Full distinct-feed decision ledger: one stable row per provider identity.
+    # No source descriptions, application links or commercial rates leave the runner.
+    import csv
+    broad=re.compile(r'\b(?:administrat\w*|office|business support|receptionist|executive assistant|personal assistant|secretar\w*|finance|accounts?|accounting|credit control|bookkeep\w*|payroll|paralegal|legal|conveyanc\w*|marketing|communications|social media|content|ecommerce|seo|ppc|hr assistant|human resources)\b',re.I)
+    held_by_id={x['candidateId']:x for x in audit}
+    assert len(held_by_id)==len(audit)
+    detail_rows=[]
+    for row in rows:
+        jid=row[C['job_id']]
+        pid=stable_id(jid.split(':',1)[1])
+        gate=prescreen[jid]
+        company=row[C['advertiser_name']]
+        key=advertiser_key(company)
+        outcomes=family_outcomes.get(jid,{})
+        admin_r=admin_report.get(jid,{})
+        region=region_by_id.get(jid)
+        if region is None and row[C['location']]:
+            region=disc.ontap_region(row[C['area']],row[C['location']],area_lookup,fallback_lookup)
+            region=rollups.get(region,region)
+        if gate!='evaluated':
+            final=gate
+        elif pid in unique:
+            final='accepted_unique'
+        elif pid in held_by_id:
+            final='dedupe:'+held_by_id[pid]['matchedSource']+':'+held_by_id[pid]['reason']
+        elif pid in alias_held_ids:
+            final='incumbent_canonical_alias'
+        elif pid in by_candidate:
+            final='other_compose_hold'
+        else:
+            final='not_qualified_in_any_active_family'
+        if gate=='evaluated' and admin_key not in outcomes:
+            if (region,admin_key) not in files:
+                adm='inactive_scope'
+            elif admin_r:
+                adm='not_selected:'+str(admin_r.get('decision',''))[:100]+'|'+str(admin_r.get('selector_outcome',''))[:100]+'|'+str(admin_r.get('selection_status',''))[:100]
+            else:
+                adm='not_selected_no_report'
+        else:
+            adm=outcomes.get(admin_key,'not_evaluated')
+        raw_lo,raw_hi=raw_pay_by_id[jid]
+        h=held_by_id.get(pid,{})
+        detail_rows.append(dict(stable_id=pid,advertiser=company,advertiser_key=key,title=row[C['title']],location=row[C['location']],
+            region=region or '',posted_date=row['/Job/PostedDate'][:10],employment_type=row[C['employment_type']],
+            salary_from_raw=raw_lo,salary_to_raw=raw_hi,salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],
+            salary_period=row[C['salary_period']],salary_basis=basis_by_id[jid],
+            broad_office_title=bool(broad.search(row[C['title']])),fresh=jid in fresh,active_region=region in active_regions,
+            prescreen_gate=gate,admin_outcome=adm,finance_outcome=outcomes.get('finance_accounts','not_evaluated'),
+            legal_outcome=outcomes.get('legal_assistant_paralegal','not_evaluated'),marketing_outcome=outcomes.get('marketing','not_evaluated'),
+            qualified_families='; '.join(sorted(by_candidate.get(pid,set()))),accepted_families='; '.join(sorted(fams.get(pid,set()))),
+            final_outcome=final,matched_source=h.get('matchedSource',''),matched_id=h.get('matchedId',''),
+            match_reason=h.get('reason',''),similarity_score=h.get('similarityScore','')))
+    assert len(detail_rows)==len(rows) and len({x['stable_id'] for x in detail_rows})==len(rows)
+    assert sum(x['prescreen_gate']=='evaluated' for x in detail_rows)==len(sampled)
+    assert sum(x['final_outcome']=='accepted_unique' for x in detail_rows)==len(unique)
+    assert sum(x['final_outcome'].startswith('dedupe:') for x in detail_rows)==len(audit)
+    assert sum(bool(x['qualified_families']) for x in detail_rows)==len(by_candidate)
+    assert len(detail_rows)+len(repeated_raw_rows)==stats['raw_rows']
+    detail_rows.sort(key=lambda x:(x['advertiser_key'],x['title'].casefold(),x['location'].casefold(),x['stable_id']))
+    accepted_other=[x for x in detail_rows if x['final_outcome']=='accepted_unique' and x['advertiser_key']!='placements24']
+    def csv_export(name,records,fields):
+        path=t/name
+        with path.open('w',encoding='utf-8-sig',newline='') as f:
+            writer=csv.DictWriter(f,fieldnames=fields)
+            writer.writeheader()
+            writer.writerows(records)
+        return dict(file=name,rows=len(records),bytes=path.stat().st_size,sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+    exports=[csv_export('all-distinct-feed-decisions.csv',detail_rows,list(detail_rows[0])),
+        csv_export('qualifying-other-advertisers.csv',accepted_other,list(detail_rows[0])),
+        csv_export('repeated-or-missing-provider-id-rows.csv',repeated_raw_rows,['identity','title','reason'])]
+    print('FULL_FEED_DETAIL_MANIFEST '+json.dumps(dict(exports=exports,raw_count=stats['raw_rows'],distinct_count=len(detail_rows),
+        accepted_other=len(accepted_other),cohort_stage_counts=[dict(cohort=c,stage=k,count=n) for (c,k),n in sorted(collections.Counter(('Placements24' if x['advertiser_key']=='placements24' else 'Other',x['final_outcome']) for x in detail_rows).items())])),flush=True)
+
     # Internal-duplicate detail export for the isolated operator audit only.
     # Do not include descriptions, application URLs, rates, or provider credentials.
     import base64

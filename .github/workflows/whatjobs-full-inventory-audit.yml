@@ -102,12 +102,15 @@ jobs:
           WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
         run: |
           PYTHONPATH=. python -u whatjobs/audit_inventory.py --primary "$RUNNER_TEMP/primary.json" --website-root .. --output-dir "$RUNNER_TEMP/audit" --rules-revision "$(git rev-parse HEAD)"
-      - name: Transfer aggregate audit report and operator duplicate-pair detail
+      - name: Transfer isolated inventory and full-feed decision ledger
         uses: actions/upload-artifact@v4
         with:
           name: whatjobs-full-inventory-audit
           path: |
             ${{ runner.temp }}/audit/inventory-audit.json
             ${{ runner.temp }}/audit/internal-duplicates.json
+            ${{ runner.temp }}/audit/all-distinct-feed-decisions.csv
+            ${{ runner.temp }}/audit/qualifying-other-advertisers.csv
+            ${{ runner.temp }}/audit/repeated-or-missing-provider-id-rows.csv
           if-no-files-found: error
           retention-days: 30
