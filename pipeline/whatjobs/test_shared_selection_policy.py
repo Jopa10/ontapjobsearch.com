@@ -82,3 +82,10 @@ def test_jobg8_adapter_keeps_one_same_reference_and_quarantines_conflicts(tmp_pa
     rows=list(wb.active.values); header=rows[0]; ids=[r[header.index("/Job/DisplayReference")] for r in rows[1:]]
     assert ids.count("0")==1 and "1" not in ids and len(ids)==99
     wb.close()
+
+
+def test_pay_ceiling_remains_a_ceiling_in_display():
+    import pandas as pd
+    from scripts import service_admin_pipeline_core as core
+    row=pd.Series({core.COL['salary_min']:'',core.COL['salary_max']:'13.99',core.COL['salary_period']:'hourly', '/Job/SalaryIsCeiling':'true'})
+    assert core.build_salary_details(row)[0]=='Up to £13.99 per hour'
