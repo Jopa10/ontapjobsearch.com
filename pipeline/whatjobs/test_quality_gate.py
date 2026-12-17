@@ -30,7 +30,10 @@ def test_quality_holds_mismatch_and_feed_junk():
     r=row('Fee-Earning Employment Paralegal',desc,pay='')
     assert eligibility_hold(r,'Hampshire','legal_assistant_paralegal',desc,'Competitive',GEO) in ('declared_location_conflict','explicit_workplace_conflict')
     assert description_hold(DESCRIPTION+' xdjnayx')=='observed_feed_junk_marker'
-    assert description_hold(DESCRIPTION+' Proactivel...')=='truncated_description'
+    assert not description_hold(DESCRIPTION+' Proactivel...')
+    assert not description_hold('Maintain office records and answer calls.')
+    assert description_hold('')=='empty_description'
+    assert description_hold(DESCRIPTION+' Please click on the apply button to read the full job description')=='truncated_description'
     assert not description_hold(DESCRIPTION)
 
 def supplier(pid,place,desc,company='Placements24'):
