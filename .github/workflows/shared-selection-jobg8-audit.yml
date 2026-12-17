@@ -7,7 +7,6 @@ on:
 permissions:
   contents: read
   actions: read
-  id-token: write
 jobs:
   replay:
     if: github.ref == 'refs/heads/audit/shared-selection-policy-20261217'
@@ -33,14 +32,28 @@ jobs:
           run-id: 50001327650
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/report-source
-      - name: Obtain existing private archive access for read only
-        uses: aws-actions/configure-aws-credentials@v6
-        with:
-          role-to-assume: arn:aws:iam::179402568934:role/OntapJobG8ArchiveGitHubRole
-          aws-region: eu-west-2
-      - name: Restore exact archived raw JobG8 snapshot with existing SHA verification
+      - name: Read supplier's current JobG8 feed (no archive access or write permissions)
+        env:
+          JOBG8_FEED_URL: ${{ secrets.JOBG8_FEED_URL }}
         run: |
-          python pipeline/scripts/jobg8_parallel_reports.py restore --receipt "$RUNNER_TEMP/report-source/receipt.json" --archive "$RUNNER_TEMP/jobg8.zip"
+          set -euo pipefail
+          : "${JOBG8_FEED_URL:?JOBG8_FEED_URL unavailable on isolated branch}"
+          curl --fail --silent --show-error --location --retry 3 --retry-delay 5 --connect-timeout 30 --max-time 180 "$JOBG8_FEED_URL" --output "$RUNNER_TEMP/jobg8.zip"
+          python - <<'PY'
+          import json,hashlib,zipfile,os,datetime
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP'])
+          actual=root/'jobg8.zip'
+          with actual.open('rb') as f: sha=hashlib.file_digest(f,'sha256').hexdigest()
+          receipt=json.loads((root/'report-source/receipt.json').read_text())
+          with zipfile.ZipFile(actual) as z:
+              info=next(i for i in z.infolist() if Path(i.filename).name.lower()=='jobs.xml')
+              date=datetime.date(*info.date_time[:3]).isoformat()
+          info={'same_thursday_archive':sha==receipt['archive_sha'],'source_date':date,'thursday_source_date':receipt['date']}
+          print(json.dumps(info))
+          (root/'jobg8-input-identity.json').write_text(json.dumps(info))
+          with open(os.environ['GITHUB_ENV'],'a') as f:f.write('ONTAP_FEED_DATE='+date+'\n')
+          PY
       - name: Convert and quarantine both snapshots independently using the existing rules
         run: |
           for base in . baseline-replay; do
@@ -50,8 +63,6 @@ jobs:
           done
           rm -f "$RUNNER_TEMP/jobg8.zip"
       - name: Run actual live-configured selectors locally, with no publisher or external sources
-        env:
-          ONTAP_FEED_DATE: '2026-12-17'
         run: |
           for base in . baseline-replay; do
             (cd "$base/pipeline" && python -m scripts.service_admin_pipeline_live_config)
@@ -108,6 +119,7 @@ jobs:
           path: |
             ${{ runner.temp }}/baseline-jobg8-selected.csv
             ${{ runner.temp }}/revised-jobg8-selected.csv
+            ${{ runner.temp }}/jobg8-input-identity.json
             ${{ runner.temp }}/jobg8-selection-comparison.json
             ${{ runner.temp }}/jobg8-changed-decisions.csv
           if-no-files-found: warn
