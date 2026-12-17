@@ -2,15 +2,27 @@
 
 review_date: 2026-12-17
 
-- Open Administrative & Clerical rows reviewed: 2003
+- Open Administrative & Clerical rows reviewed: 2002
 - Auto/remembered selected: 319
 - Selected HC Tier A: 172
 - Selected HC Tier B: 147
-- POSS awaiting decision: 1557
+- POSS awaiting decision: 1556
 - Excluded: 0
 - HARD_PASS: 127
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | London | Bromley, BR1 4PX, London, SE9 4JS | £13.21 | Prescribing Clerk
+source_job_id: 5795216
+title: Prescribing Clerk
+employer: The Links Medical Practice
+region: London
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2728-26-00003
+factual_fingerprint: 12cbef1b5eece4f532cf97c393cf5f29635c1590bdb7603b95bb76ac83426cdd
+---
 
 ---
 action:
@@ -310,18 +322,6 @@ region: Suffolk
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9179-26-00059
 factual_fingerprint: 71b1c668cd1916329693a5ec666d2ae7b01d9d696a9197a83046f32b4d5a78ef
----
-
----
-action:
-POSS | NHS Jobs | London | London, SW15 5PN | £31554.00 to £33270.00 | Ward Clerk - Laurel Ward
-source_job_id: 5794312
-title: Ward Clerk - Laurel Ward
-employer: South West London and St Georges Mental Health NHS Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9294-26-00064
-factual_fingerprint: 9b0efe88cddd226618353c692826376e2f124aab69f7a1f9bbb1f8b1227db417
 ---
 
 ---
@@ -6766,18 +6766,6 @@ region: West Midlands - Coventry & Warwickshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9230-26-00030
 factual_fingerprint: 129996d2885dd75a884661fb94f830dec595e5abb31a80eb0c4610496c7418a7
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - Manchester & Salford | Manchester, M20 4BX | £25760.00 to £27476.00 | Education Administrator
-source_job_id: 5785690
-title: Education Administrator
-employer: The Christie NHS FT
-region: Greater Manchester - Manchester & Salford
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9413-26-00047
-factual_fingerprint: 35bf44044ee37a62dcff990d16cd6a22024988b9a561aab8bf4d05accc00eb19
 ---
 
 ---
