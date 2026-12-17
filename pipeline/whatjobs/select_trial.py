@@ -154,10 +154,15 @@ def main():
     mode.add_argument('--limit',type=int,choices=(250,500,750))
     mode.add_argument('--audit-only',action='store_true')
     parser.add_argument('--shadow-limit',type=int,choices=(250,500,750))
+    parser.add_argument('--audit-feed-file',type=Path)
+    parser.add_argument('--audit-as-of')
+    parser.add_argument('--allow-prior-day-baseline',action='store_true')
     args=parser.parse_args()
     if args.shadow_limit and not args.audit_only: parser.error('--shadow-limit is audit-only')
+    if (args.audit_feed_file or args.audit_as_of or args.allow_prior_day_baseline) and (not args.audit_only or args.shadow_limit):
+        parser.error('frozen feed/date/baseline options are audit-only and cannot create a staging package')
     url=os.environ.get('WHATJOBS_FEED_URL','').strip()
-    if not url.startswith('https://feeds.whatjobs.com/'): raise RuntimeError('feed configuration')
+    if not args.audit_feed_file and not url.startswith('https://feeds.whatjobs.com/'): raise RuntimeError('feed configuration')
     regions,rollups=cov._load_region_config()
     cov._prepare_family_module(admin,regions)
     geo=Path('geo/geo_lookup.xlsx')
@@ -175,10 +180,10 @@ def main():
         result=geo_resolver.resolve_job_geography(row,area_column=C['area'],location_column=C['location'],description_column=C['description'],area_lookup=area_lookup,location_lookup=fallback_lookup,postcode_overrides=postcode_overrides,area_is_unusable=geo_admin.area_is_unusable,description_place_rules=description_rules)
         return rollups.get(result.region,result.region) or 'Other / Unknown',result.town
     rows=[]; seen={}; repeated=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}; raw_pay_by_id={}; repeated_raw_rows=[]
-    now=dt.datetime.now(ZoneInfo('Europe/London'))
+    now=dt.datetime.fromisoformat(args.audit_as_of) if args.audit_as_of else dt.datetime.now(ZoneInfo('Europe/London'))
     print('FULL_AUDIT_DOWNLOAD_START',flush=True)
     with tempfile.TemporaryFile() as raw:
-        with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Ontap-Feed-Probe/1.0','Accept-Encoding':'identity'}),timeout=60) as resp:
+        with (args.audit_feed_file.open('rb') if args.audit_feed_file else urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Ontap-Feed-Probe/1.0','Accept-Encoding':'identity'}),timeout=60)) as resp:
             size=0
             while chunk:=resp.read(1024*1024):
                 size+=len(chunk)
@@ -248,7 +253,10 @@ def main():
     from compose_trial import compose_preview, stable_id
     from urllib.parse import urlsplit
     primary=json.loads(args.primary.read_text())
-    assert primary['feedDate']==now.date().isoformat()
+    if args.allow_prior_day_baseline:
+        assert 0 <= (now.date()-dt.date.fromisoformat(primary['feedDate'])).days <= 1
+    else:
+        assert primary['feedDate']==now.date().isoformat()
     baseline=[]
     for record in primary['records']:
         raw=record['raw_payload']
