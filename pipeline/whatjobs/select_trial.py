@@ -4,6 +4,9 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 from scripts import assess_daily_family_coverage as cov
 from scripts import jobg8_family_discovery as disc
+from scripts import service_admin_pipeline as geo_admin
+from scripts import jobg8_geo_resolver as geo_resolver
+from selection_scope import live_scope_entries, region_aliases, publication_prefix
 from scripts import report_jobg8_potential_duplicates as dup
 admin=cov.admin
 C=admin.COL
@@ -13,6 +16,15 @@ def period(s):
     s=s.strip().casefold()
     groups={'annual':{'annual','annually','annum','year','yearly','per year','per annum','pa','p.a.'},'hourly':{'hourly','hour','hr','per hour','per hr','ph','p/h','an hour'},'daily':{'daily','day','per day','pd','p/d'},'weekly':{'weekly','week','per week'},'monthly':{'monthly','month','per month'}}
     return next((k for k,v in groups.items() if s in v),'')
+def normalize_salary_field(raw):
+    # Canonicalize only unambiguous GBP formatting and explicit missing-value sentinels.
+    # Do not convert foreign currencies, OTE, ranges, or unknown pay text.
+    v=raw.strip()
+    if re.fullmatch(r'(?:£|GBP)\s*\d+(?:,\d{3})*(?:\.\d+)?',v,re.I):
+        v=re.sub(r'^(?:£|GBP)\s*','',v,flags=re.I)
+    if v.casefold() in {'n/a','na','not applicable'} or re.fullmatch(r'0+(?:\.0+)?',v):
+        return ''
+    return v
 def amount(s):
     if not re.fullmatch(r'\d+(?:,\d{3})*(?:\.\d+)?',s.strip()): return None
     v=float(s.replace(',',''))
@@ -26,6 +38,7 @@ def canonical_period(s):
     s=re.sub(r'^(?:per|an?|each)\s+','',s)
     return {'p.a.':'annual','p.a':'annual','pa':'annual','ph':'hourly','p/h':'hourly','pd':'daily','p/d':'daily','pw':'weekly','p/w':'weekly','pm':'monthly','p/m':'monthly'}.get(s) or period(s)
 def salary_basis(lo,hi,explicit,description):
+    lo,hi=normalize_salary_field(lo),normalize_salary_field(hi)
     lv,hv=amount(lo),amount(hi)
     numbers={v for v in (lv,hv) if v is not None}
     if (lo and lv is None) or (hi and hv is None) or (lv and hv and lv>hv):
@@ -65,7 +78,17 @@ assert salary_basis('25000','30000',set(),'£25,000 per year and £15 per hour')
 assert salary_basis('12','25000',set(),'')[0]==''
 assert salary_basis('25000','30000',set(),'£40,000 per annum')[0]==''
 assert salary_basis('','',set(),'')[1]=='no_structured_amount'
-print('SALARY_BASIS_SYNTHETIC_CHECKS 9 passed',flush=True)
+assert salary_basis('£27,999','£27,999',set(),'')==('annual','inferred_annual')
+assert salary_basis('GBP 12.50','£15.00',set(),'')==('hourly','inferred_hourly')
+assert salary_basis('N/A','N/A',set(),'')[1]=='no_structured_amount'
+assert salary_basis('0.00','0',set(),'')[1]=='no_structured_amount'
+assert salary_basis('0','£27,999',set(),'')==('annual','inferred_annual')
+assert salary_basis('USD 25000','USD 30000',set(),'')[1]=='malformed'
+assert salary_basis('Up to £60,000 OTE','',set(),'')[1]=='malformed'
+assert salary_basis('£250','£250',set(),'')[1]=='ambiguous_amount'
+assert salary_basis('£25,000','£30,000',set(),'£40,000 per annum')[1]=='description_amount_mismatch'
+assert salary_basis('£30,000','£25,000',set(),'')[1]=='malformed'
+print('SALARY_BASIS_SYNTHETIC_CHECKS 19 passed',flush=True)
 def dateval(s):
     try:
         if re.fullmatch(r'\d{10}|\d{13}',s):
@@ -84,9 +107,13 @@ def main():
     parser.add_argument('--primary',required=True,type=Path)
     parser.add_argument('--website-root',required=True,type=Path)
     parser.add_argument('--output-dir',required=True,type=Path)
-    parser.add_argument('--limit',type=int,choices=(250,500,750),required=True)
     parser.add_argument('--rules-revision',required=True)
+    mode=parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument('--limit',type=int,choices=(250,500,750))
+    mode.add_argument('--audit-only',action='store_true')
+    parser.add_argument('--shadow-limit',type=int,choices=(250,500,750))
     args=parser.parse_args()
+    if args.shadow_limit and not args.audit_only: parser.error('--shadow-limit is audit-only')
     url=os.environ.get('WHATJOBS_FEED_URL','').strip()
     if not url.startswith('https://feeds.whatjobs.com/'): raise RuntimeError('feed configuration')
     regions,rollups=cov._load_region_config()
@@ -94,9 +121,20 @@ def main():
     geo=Path('geo/geo_lookup.xlsx')
     lookup=admin.build_lookup(admin.read_xlsx_sheet(geo))
     fallback=admin.build_location_fallback_lookup(admin.read_xlsx_sheet(geo,sheet_name='LocationFallback'))
-    area_lookup,fallback_lookup=disc.load_geo_lookups(geo)
-    rows=[]; seen=set(); repeated=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}
+    area_lookup,fallback_lookup=geo_admin.build_complete_geo_lookups(geo)
+    for key,value in region_aliases(regions).items():
+        # Do not override a curated mapping.
+        area_lookup.setdefault(key,value)
+        fallback_lookup.setdefault(key,value)
+    postcode_overrides=geo_resolver.load_postcode_overrides()
+    description_rules=geo_resolver.description_place_rules_for_lookup(area_lookup)
+    resolved={}
+    def resolve_row(row):
+        result=geo_resolver.resolve_job_geography(row,area_column=C['area'],location_column=C['location'],description_column=C['description'],area_lookup=area_lookup,location_lookup=fallback_lookup,postcode_overrides=postcode_overrides,area_is_unusable=geo_admin.area_is_unusable,description_place_rules=description_rules)
+        return rollups.get(result.region,result.region) or 'Other / Unknown',result.town
+    rows=[]; seen=set(); repeated=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}; raw_pay_by_id={}; repeated_raw_rows=[]
     now=dt.datetime.now(ZoneInfo('Europe/London'))
+    print('FULL_AUDIT_DOWNLOAD_START',flush=True)
     with tempfile.TemporaryFile() as raw:
         with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Ontap-Feed-Probe/1.0','Accept-Encoding':'identity'}),timeout=60) as resp:
             size=0
@@ -118,6 +156,7 @@ def main():
                     if not ident or ident in seen:
                         stats['missing_or_repeated_id']+=1
                         if ident: repeated.add('whatjobs:'+ident)
+                        repeated_raw_rows.append(dict(identity=hashlib.sha256(ident.encode()).hexdigest() if ident else '', title=g('title'), reason='repeated_provider_id' if ident else 'missing_provider_id'))
                     else:
                         seen.add(ident); jid='whatjobs:'+ident
                         locs=direct.get('locations')
@@ -125,10 +164,17 @@ def main():
                         city=next(iter(cities)) if len(cities)==1 else ''
                         if len(cities)>1: stats['multiple_distinct_cities']+=1
                         if not city: stats['no_single_city']+=1
-                        area=city if admin.norm_key(city) in lookup else ''
+                        counties=set(leaves('county',locs)) if locs is not None else set()
+                        postal=set(leaves('postcode',locs)+leaves('postalcode',locs)+leaves('zip',locs)) if locs is not None else set()
+                        if len(cities)>1: postal=set(); counties=set()
+                        area=next(iter(counties)) if len(counties)==1 else (city if admin.norm_key(city) in area_lookup else '')
                         if city and (area or admin.norm_key(city) in fallback): stats['admin_geo_resolved']+=1
                         description=g('description')
                         lo=next(iter(leaves('salaryfrom')),''); hi=next(iter(leaves('salaryto')),'')
+                        raw_lo,raw_hi=lo,hi
+                        raw_pay_by_id[jid]=(raw_lo,raw_hi)
+                        lo,hi=normalize_salary_field(lo),normalize_salary_field(hi)
+                        if (lo,hi)!=(raw_lo,raw_hi): stats['salary_fields_normalized']+=1
                         lo_v,hi_v=amount(lo),amount(hi)
                         explicit={canonical_period(v) for v in leaves('salaryperiod')+leaves('salarytype')}-{''}
                         pay_period,basis=salary_basis(lo,hi,explicit,description)
@@ -140,7 +186,7 @@ def main():
                         company=direct.get('company')
                         employer=next(iter(leaves('name',company)),'') if company is not None else ''
                         if not employer and company is not None and not len(company): employer=txt(company)
-                        rows.append({C['job_id']:jid,C['title']:g('title'),C['advertiser_name']:employer,C['advertiser_type']:'',C['employment_type']:g('jobtype'),C['area']:area,C['location']:city,C['apply_url']:g('urldeeplink'),C['description']:description,C['salary_min']:str(lo_v) if lo_v and pay_period else '',C['salary_max']:str(hi_v) if hi_v and pay_period else '',C['salary_period']:pay_period,C['salary_additional']:'','/Job/PostedDate':posted.isoformat() if posted else ''})
+                        rows.append({C['job_id']:jid,C['title']:g('title'),C['advertiser_name']:employer,C['advertiser_type']:'',C['employment_type']:g('jobtype'),C['area']:area,C['location']:city,C['apply_url']:g('urldeeplink'),C['description']:description,C['salary_min']:str(lo_v) if lo_v and pay_period else '',C['salary_max']:str(hi_v) if hi_v and pay_period else '',C['salary_period']:pay_period,C['salary_additional']:'','/Job/PostalCode':next(iter(postal)) if len(postal)==1 else '', '/Job/PostedDate':posted.isoformat() if posted else ''})
                     if len(stack)>1: stack[-2].remove(node)
                     node.clear()
                 stack.pop()
@@ -182,9 +228,8 @@ def main():
         family_keys=('service_admin',*family_keys[1:])
     admin_key=family_keys[0]
     files={}; scopes=set()
-    for entry in primary['scopes']:
+    for entry in live_scope_entries(primary['scopes'],registered,family_keys):
         cat,region=entry['scope'].split(':',1)
-        if not entry['jobg8_ids'] or cat not in family_keys or registered.get((region,cat))!='LIVE': continue
         label=category_meta(cat)['category_label']
         slug=region_slug(region); cat_slug=route_slug(cat)
         static=root/'app'/slug/(cat_slug+'.json')
@@ -192,69 +237,111 @@ def main():
         path=static if (root/'app'/slug/cat_slug/'page.tsx').is_file() and static.is_file() else dynamic
         if not path.is_file(): continue
         existing=json.loads(path.read_text())
-        if not isinstance(existing,list) or not existing: continue
+        if not isinstance(existing,list): continue
         files[(region,cat)]=(path,label)
         scopes.add((region,label))
     assert files and all(any(c==f for r,c in files) for f in family_keys)
-    # Bounded deterministic sample, independently stratified by broad title band.
-    patterns={
-        admin_key:r'\b(?:administrator|administrative assistant|office assistant|business support|receptionist|executive assistant|personal assistant)\b',
-        'finance_accounts':r'\b(?:accounts assistant|finance assistant|credit controller|bookkeeper|payroll|accounts administrator)\b',
-        'legal_assistant_paralegal':r'\b(?:paralegal|legal assistant|legal secretary|conveyancing assistant)\b',
-        'marketing':r'\b(?:marketing|communications|social media|content|ecommerce|seo|ppc)\b',
-    }
-    from quality_gate import title_hold, eligibility_hold
+    from quality_gate import title_hold, eligibility_hold, SNIPPET
     from scripts.customer_sales_production_refine import load_location_lookup
     quality_geo=load_location_lookup(geo)
     # Explicit alias for the verified Northwest Wales location mismatch.
     quality_geo.extend([('anglesey','North Wales - West')])
     quality_holds=collections.Counter()
-    pools=collections.defaultdict(list)
+    screened=collections.Counter()
+    sampled={}
+    prescreen={}; region_by_id={}; family_outcomes=collections.defaultdict(dict); description_diagnostics={}
+    active_regions={r for r,c in files}
+    advertiser_key=lambda e: re.sub(r'[^\w]+','',e.casefold()) or e.casefold()
+    def panel_hold(title,description,company):
+        title=html.unescape(title).casefold()
+        desc=html.unescape(description).casefold()
+        key=advertiser_key(company)
+        if key in {'afginc','apexfocusgroup','apexfocusgroupinc'}:
+            return 'research_participation_advertiser'
+        if re.search(r'\b(?:panell?ist|survey taker|paid survey participant|focus group participant|market research participant)\b',title):
+            return 'paid_research_participation'
+        if re.search(r'\b(?:market research panel|focus group|paid survey|consumer insights panel)\b',title) and (re.search(r'\b(?:welcome|ideal for|work at home|work from home|participan\w*|paid panel)\b', title) or (re.search(r'\b(?:participat\w*|take part|share your opinions)\b',desc) and re.search(r'\b(?:studies|research sessions|product testing|focus groups|compensation)\b',desc))):
+            return 'paid_research_participation'
+        return ''
+    assert panel_hold('Hiring: Market Research Panel - Part Time Administrator Assistant Welcome','Participants can take part in studies','AFG Inc')
+    assert panel_hold('Online Consumer Insights Panelist','Research participants','Different source')
+    assert not panel_hold('Market Research Analyst','Analyse focus groups and customer surveys','Example Ltd')
+    assert not panel_hold('Marketing Assistant','Support research and paid campaigns','Placements24')
     for row in rows:
         jid=row[C['job_id']]
-        if jid not in fresh or jid in holds or jid in repeated: continue
-        if not row[C['advertiser_name']] or not row[C['location']] or not row[C['description']]: continue
-        reason=title_hold(row[C['title']],row[C['description']])
+        if jid not in fresh:
+            screened['not_fresh']+=1; prescreen[jid]='not_fresh'; continue
+        if jid in holds:
+            screened['unresolved_salary']+=1; prescreen[jid]='unresolved_salary'; continue
+        if jid in repeated:
+            screened['repeated_provider_id']+=1; prescreen[jid]='repeated_provider_id'; continue
+        if not row[C['advertiser_name']] or not row[C['location']] or not row[C['description']]:
+            screened['missing_required_data']+=1; prescreen[jid]='missing_required_data'; continue
+        reason=panel_hold(row[C['title']],row[C['description']],row[C['advertiser_name']]) or title_hold(row[C['title']],row[C['description']])
         if reason:
             quality_holds[reason]+=1
+            prescreen[jid]=reason
             continue
         try:
             url=urlsplit(row[C['apply_url']])
-            if url.scheme not in ('https','http') or not url.hostname or url.username or url.password: continue
-        except ValueError: continue
-        region=disc.ontap_region(row[C['area']],row[C['location']],area_lookup,fallback_lookup)
-        region=rollups.get(region,region)
-        for cat,pattern in patterns.items():
-            if (region,cat) in files and re.search(pattern,row[C['title']],re.I):
-                pools[cat].append(row)
-    def order(row): return hashlib.sha256(row[C['job_id']].encode()).digest()
-    sampled={row[C['job_id']]:row for cat,pool in pools.items() for row in sorted(pool,key=order)[:240*(args.limit//250)]}
-    for pool in pools.values():
-        for row in pool:
-            if stable_id(row[C['job_id']].split(':',1)[1]) in retained_ids: sampled[row[C['job_id']]]=row
-    assert sampled and all(pools.get(k) for k in family_keys)
-    print('BOUNDED_SAMPLE',len(sampled),'pool counts',dict((k,len(v)) for k,v in pools.items()),flush=True)
+            if url.scheme not in ('https','http') or not url.hostname or url.username or url.password:
+                prescreen[jid]='invalid_apply_url'; continue
+        except ValueError:
+            prescreen[jid]='invalid_apply_url'; continue
+        region,town=resolve_row(row)
+        region_by_id[jid]=region
+        resolved[jid]=(region,town)
+        if region not in active_regions:
+            screened['outside_active_region']+=1; prescreen[jid]='outside_active_region'; continue
+        # Preserve supplier location for publication/dedupe; give the core
+        # selector a mapped area and curated town lookup for routing.
+        sampled[jid]=row
+        prescreen[jid]='evaluated'
+    assert sampled
+    print('FULL_ELIGIBILITY_INPUT',len(sampled),'all fresh valid active-region candidates; no sampling or title-band cap',flush=True)
     df=pd.DataFrame(list(sampled.values())); admin.validate_job_columns(df)
+    for region,town in resolved.values():
+        if region!='Other / Unknown': lookup.setdefault(admin.norm_key(region),region)
+    # Route via the shared resolver once; the established admin selector
+    # still applies its own conflict guard and normal selection rules.
+    for idx,row in df.iterrows():
+        region,town=resolved[row[C['job_id']]]
+        area=town or region
+        # A conflicting lookup is not overwritten; the shared-vs-admin
+        # region agreement check below will withhold conflicting decisions.
+        lookup.setdefault(admin.norm_key(area),region)
+        df.at[idx,C['area']]=area
+    print('FULL_ADMIN_SELECTION_START',flush=True)
     admin.CURRENT_FEED_DATE=now.date().isoformat()
     with open(os.devnull,'w') as sink,contextlib.redirect_stdout(sink),contextlib.redirect_stderr(sink):
         title_register=admin.load_title_register()
         if not title_register: raise RuntimeError('title register missing')
         outputs,reports=admin.process(df,lookup,fallback,{},set(),title_register)
         selected,_=admin.anchor_sort_and_select(outputs,reports,manual_rerun_mode=False,previously_selected_ids=set())
+    print('FULL_ADMIN_SELECTION_COMPLETE',sum(map(len,selected.values())),flush=True)
     salary_holds={r['job_id'] for r in reports if r.get('salary_review_status')=='review' and (r.get('selector_outcome')=='DAILY_REVIEW' or r.get('selection_status')=='POSSIBLE_SELECTION')}
     errors={r['job_id'] for r in reports if r.get('decision')=='REVIEW_ERROR'}
     candidates=[]
+    admin_report={r['job_id']:r for r in reports if r.get('job_id')}
     def append(row,region,cat):
-        if (region,cat) not in files: return
         jid=row[C['job_id']]
-        if jid in errors or jid in salary_holds or jid in holds: return
+        if (region,cat) not in files:
+            family_outcomes[jid][cat]='inactive_scope'; return
+        if jid in errors or jid in salary_holds or jid in holds:
+            family_outcomes[jid][cat]='selector_error' if jid in errors else 'salary_review_hold'; return
         desc=admin.clean_description(row[C['description']])
-        if not desc: return
+        if not desc:
+            family_outcomes[jid][cat]='empty_clean_description'; return
         salary_text,_=admin.build_salary_details(pd.Series(row))
         reason=eligibility_hold(row,region,cat,desc,salary_text,quality_geo)
         if reason:
             quality_holds[reason]+=1
+            family_outcomes[jid][cat]='quality:'+reason
+            if reason=='truncated_description':
+                plain=re.sub(r'\s+',' ',desc).strip()
+                description_diagnostics[jid]=(len(plain),bool(SNIPPET.search(plain)),bool(re.search(r'\.\.\.|…\s*$',plain[-55:])))
             return
+        family_outcomes[jid][cat]='qualified_before_dedupe'
         posted=dateval(row['/Job/PostedDate'])
         candidates.append(dict(provider_id=jid.split(':',1)[1],source='WhatJobs',
             title=row[C['title']],company=row[C['advertiser_name']],advertiser_name=row[C['advertiser_name']],
@@ -265,32 +352,189 @@ def main():
             selection_approved=True,salary_hold=False))
     for region,jobs in selected.items():
         for item in jobs:
-            if item['job_id'] in sampled: append(sampled[item['job_id']],region,admin_key)
+            if item['job_id'] in sampled:
+                shared_region,_=resolved[item['job_id']]
+                if region==shared_region: append(sampled[item['job_id']],region,admin_key)
+                else: family_outcomes[item['job_id']][admin_key]='quality:shared_geography_disagreement'
     for module in (cov.finance,cov.legal,cov.marketing):
         cat=module.CATEGORY; cfg=module._load_config()
+        print('FULL_FAMILY_SELECTION_START',cat,flush=True)
         ll=module.load_location_lookup(geo) if module in (cov.finance,cov.marketing) else []
         classify=module._include if module is cov.legal else module.classify
         for row in sampled.values():
             title=module.norm(row[C['title']]); desc=module.norm(row[C['description']])
-            region=module.ontap_region(row[C['area']],row[C['location']],area_lookup,fallback_lookup)
-            region=rollups.get(region,region)
-            if (region,cat) not in files: continue
-            ok,_=classify(title,desc,row[C['salary_period']],row[C['salary_min']],row[C['salary_max']],cfg)
-            if not ok: continue
-            if ll and (module.location_conflict(title,desc,region,ll) or module._based_in_conflict(desc,region,ll)): continue
+            region,_=resolved[row[C['job_id']]]
+            jid=row[C['job_id']]
+            if (region,cat) not in files:
+                family_outcomes[jid][cat]='inactive_scope'; continue
+            ok,why=classify(title,desc,row[C['salary_period']],row[C['salary_min']],row[C['salary_max']],cfg)
+            if not ok:
+                family_outcomes[jid][cat]='classifier:'+str(why)[:160]; continue
+            if ll and (module.location_conflict(title,desc,region,ll) or module._based_in_conflict(desc,region,ll)):
+                family_outcomes[jid][cat]='location_conflict'; continue
             append(row,region,cat)
+        print('FULL_FAMILY_SELECTION_COMPLETE',cat,flush=True)
     print('REAL_SELECTED_SAMPLE',len({r['provider_id'] for r in candidates}),'placements',len(candidates),'selector errors',len(errors),flush=True)
     print('FINAL_QUALITY_HOLDS',dict(quality_holds),flush=True)
-    # Test-only cap, not a commercial decision. All original rows must be unchanged.
-    # Exclude raw published alias collisions too, rather than relying on canonical IDs alone.
+    alias_held_ids={stable_id(r['provider_id']) for r in candidates if stable_id(r['provider_id']) in baseline_aliases}
     candidates=[r for r in candidates if stable_id(r['provider_id']) not in baseline_aliases]
+    by_candidate=collections.defaultdict(set)
+    names={}
+    for row in candidates:
+        pid=stable_id(row['provider_id'])
+        by_candidate[pid].add(row['category'])
+        names[pid]=row['company']
     audit=[]
-    combined,receipt=compose_preview(baseline,candidates,active_scopes=scopes,as_of=now.date(),limit=args.limit,source_healthy=True,audit=audit,retained_ids=retained_ids)
-    print('COMPOSITION_DIAGNOSTIC',dict(receipt),'audit_count',len(audit),flush=True)
+    print('FULL_DEDUP_START',len(by_candidate),flush=True)
+    combined,receipt=compose_preview(baseline,candidates,active_scopes=scopes,as_of=now.date(),limit=len(by_candidate),source_healthy=True,audit=audit,retained_ids=retained_ids)
     assert combined[:len(baseline)]==baseline, 'incumbent changed'
-    assert 0<receipt.get('accepted_unique',0)<=args.limit, 'no eligible additions; inspect aggregate receipt'
-    assert compose_preview(baseline,None,active_scopes=scopes,as_of=now.date(),limit=args.limit,source_healthy=False)[0]==baseline
-    additions=combined[len(baseline):]
+    assert not receipt.get('source_isolated') and not receipt.get('over_trial_cap'), 'audit not fully evaluated'
+    unique={}
+    fams=collections.defaultdict(set)
+    for row in combined[len(baseline):]:
+        jid=row['job_id']
+        unique[jid]=row
+        fams[jid].add(row['category'])
+    assert len(unique)==receipt['accepted_unique'] and set(unique)<=set(by_candidate)
+    assert not any(x['candidateId'] in unique for x in audit), 'held duplicates included'
+    assert not any(panel_hold(r['title'],r['description'],r['company']) for r in unique.values())
+    if not args.audit_only or args.shadow_limit:
+        if args.audit_only: args.limit=args.shadow_limit
+        # Full eligibility and duplicate evaluation is identical to diagnostic
+        # mode. Only the final publication prefix is capped.
+        additions=publication_prefix(combined[len(baseline):],args.limit)
+        assert 0<len({r['job_id'] for r in additions})<=args.limit
+        assert compose_preview(baseline,None,active_scopes=scopes,as_of=now.date(),limit=args.limit,source_healthy=False)[0]==baseline
+        print('FULL_SELECTION_BEFORE_CAP',len(unique),'SELECTED_FOR_TRIAL',len({r['job_id'] for r in additions}),flush=True)
+        write_stage_package(args, now, rows, sampled, candidates, additions, list(audit), baseline, jobg8_baseline, files, primary, root, stable_id)
+        if not args.audit_only: return
+    counts=collections.defaultdict(lambda: {'qualified_before_dedupe':0,'qualified_unique':0,'family_counts':collections.Counter(),'name_variants':set()})
+    for jid,name in names.items():
+        e=counts[advertiser_key(name)];e['qualified_before_dedupe']+=1;e['name_variants'].add(name)
+    for jid,row in unique.items():
+        e=counts[advertiser_key(row['company'])];e['qualified_unique']+=1;e['family_counts'].update(fams[jid])
+    families=collections.Counter(f for fs in fams.values() for f in fs)
+    advertisers=[]
+    for key,e in counts.items():
+        advertisers.append(dict(advertiser_key=key, name_variants=sorted(e['name_variants']),qualified_before_dedupe=e['qualified_before_dedupe'],qualified_unique=e['qualified_unique'],family_counts=dict(e['family_counts'])))
+    advertisers.sort(key=lambda x:(-x['qualified_unique'],x['advertiser_key']))
+    assert sum(a['qualified_unique'] for a in advertisers)==len(unique)
+    assert sum(a['qualified_before_dedupe'] for a in advertisers)==len(by_candidate)
+    assert dict(collections.Counter(f for a in advertisers for f,n in a['family_counts'].items() for _ in range(n)))==dict(families)
+    dedupe_sources=collections.Counter((x['matchedSource'],x['reason']) for x in audit)
+    summary=dict(date=now.date().isoformat(),rules_revision=args.rules_revision,raw_feed_count=stats['raw_rows'],distinct_feed_count=len(rows),fresh_count=len(fresh),evaluated_count=len(sampled),qualified_before_dedupe=len(by_candidate),qualified_unique=len(unique),family_counts=dict(families),dedupe=dict(receipt),dedupe_by_source_reason=[dict(source=s,reason=r,count=n) for (s,r),n in sorted(dedupe_sources.items())],screened=dict(screened),quality_holds=dict(quality_holds),selector_errors=len(errors),jobg8_master_count=len(jobg8_baseline),active_scopes=len(scopes),advertiser_count=len(advertisers),placements24=next((a for a in advertisers if a['advertiser_key']=='placements24'),None),audit_only=True)
+    # Full distinct-feed decision ledger: one stable row per provider identity.
+    # No source descriptions, application links or commercial rates leave the runner.
+    import csv
+    broad=re.compile(r'\b(?:administrat\w*|office|business support|receptionist|executive assistant|personal assistant|secretar\w*|finance|accounts?|accounting|credit control|bookkeep\w*|payroll|paralegal|legal|conveyanc\w*|marketing|communications|social media|content|ecommerce|seo|ppc|hr assistant|human resources)\b',re.I)
+    held_by_id={x['candidateId']:x for x in audit}
+    assert len(held_by_id)==len(audit)
+    detail_rows=[]
+    for row in rows:
+        jid=row[C['job_id']]
+        pid=stable_id(jid.split(':',1)[1])
+        gate=prescreen[jid]
+        company=row[C['advertiser_name']]
+        key=advertiser_key(company)
+        outcomes=family_outcomes.get(jid,{})
+        admin_r=admin_report.get(jid,{})
+        region=region_by_id.get(jid)
+        if region is None and row[C['location']]:
+            region,_=resolve_row(row)
+        if gate!='evaluated':
+            final=gate
+        elif pid in unique:
+            final='accepted_unique'
+        elif pid in held_by_id:
+            final='dedupe:'+held_by_id[pid]['matchedSource']+':'+held_by_id[pid]['reason']
+        elif pid in alias_held_ids:
+            final='incumbent_canonical_alias'
+        elif pid in by_candidate:
+            final='other_compose_hold'
+        else:
+            final='not_qualified_in_any_active_family'
+        if gate=='evaluated' and admin_key not in outcomes:
+            if (region,admin_key) not in files:
+                adm='inactive_scope'
+            elif admin_r:
+                adm='not_selected:'+str(admin_r.get('decision',''))[:100]+'|'+str(admin_r.get('selector_outcome',''))[:100]+'|'+str(admin_r.get('selection_status',''))[:100]
+            else:
+                adm='not_selected_no_report'
+        else:
+            adm=outcomes.get(admin_key,'not_evaluated')
+        raw_lo,raw_hi=raw_pay_by_id[jid]
+        h=held_by_id.get(pid,{})
+        quality_detail=description_diagnostics.get(jid,('','',''))
+        detail_rows.append(dict(stable_id=pid,advertiser=company,advertiser_key=key,title=row[C['title']],location=row[C['location']],
+            region=region or '',posted_date=row['/Job/PostedDate'][:10],employment_type=row[C['employment_type']],
+            salary_from_raw=raw_lo,salary_to_raw=raw_hi,salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],
+            salary_period=row[C['salary_period']],salary_basis=basis_by_id[jid],
+            broad_office_title=bool(broad.search(row[C['title']])),fresh=jid in fresh,active_region=region in active_regions,
+            prescreen_gate=gate,admin_outcome=adm,finance_outcome=outcomes.get('finance_accounts','not_evaluated'),
+            legal_outcome=outcomes.get('legal_assistant_paralegal','not_evaluated'),marketing_outcome=outcomes.get('marketing','not_evaluated'),
+            qualified_families='; '.join(sorted(by_candidate.get(pid,set()))),accepted_families='; '.join(sorted(fams.get(pid,set()))),
+            final_outcome=final,matched_source=h.get('matchedSource',''),matched_id=h.get('matchedId',''),
+            match_reason=h.get('reason',''),similarity_score=h.get('similarityScore',''),description_chars=quality_detail[0],description_boilerplate_flag=quality_detail[1],description_trailing_ellipsis_flag=quality_detail[2]))
+    assert len(detail_rows)==len(rows) and len({x['stable_id'] for x in detail_rows})==len(rows)
+    assert sum(x['prescreen_gate']=='evaluated' for x in detail_rows)==len(sampled)
+    assert sum(x['final_outcome']=='accepted_unique' for x in detail_rows)==len(unique)
+    assert sum(x['final_outcome'].startswith('dedupe:') for x in detail_rows)==len(audit)
+    assert sum(bool(x['qualified_families']) for x in detail_rows)==len(by_candidate)
+    assert len(detail_rows)+len(repeated_raw_rows)==stats['raw_rows']
+    detail_rows.sort(key=lambda x:(x['advertiser_key'],x['title'].casefold(),x['location'].casefold(),x['stable_id']))
+    accepted_other=[x for x in detail_rows if x['final_outcome']=='accepted_unique' and x['advertiser_key']!='placements24']
+    def csv_export(name,records,fields):
+        path=t/name
+        with path.open('w',encoding='utf-8-sig',newline='') as f:
+            writer=csv.DictWriter(f,fieldnames=fields)
+            writer.writeheader()
+            writer.writerows(records)
+        return dict(file=name,rows=len(records),bytes=path.stat().st_size,sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+    exports=[csv_export('all-distinct-feed-decisions.csv',detail_rows,list(detail_rows[0])),
+        csv_export('qualifying-other-advertisers.csv',accepted_other,list(detail_rows[0])),
+        csv_export('repeated-or-missing-provider-id-rows.csv',repeated_raw_rows,['identity','title','reason'])]
+    print('FULL_FEED_DETAIL_MANIFEST '+json.dumps(dict(exports=exports,raw_count=stats['raw_rows'],distinct_count=len(detail_rows),
+        accepted_other=len(accepted_other),cohort_stage_counts=[dict(cohort=c,stage=k,count=n) for (c,k),n in sorted(collections.Counter(('Placements24' if x['advertiser_key']=='placements24' else 'Other',x['final_outcome']) for x in detail_rows).items())])),flush=True)
+
+    # Internal-duplicate detail export for the isolated operator audit only.
+    # Do not include descriptions, application URLs, rates, or provider credentials.
+    import base64
+    candidate_rows={}
+    for row in candidates:
+        candidate_rows.setdefault(stable_id(row['provider_id']),row)
+    matched_rows={row['job_id']:row for row in combined}
+    duplicate_rows=[]
+    for held in audit:
+        if held['matchedSource']!='WhatJobs': continue
+        candidate=candidate_rows[held['candidateId']]
+        matched=matched_rows[held['matchedId']]
+        duplicate_rows.append(dict(candidate_id=held['candidateId'],candidate_title=candidate['title'],
+            candidate_advertiser=candidate['company'],candidate_location=candidate['location'],
+            candidate_region=candidate['region'],candidate_salary=candidate['salary_text'],
+            candidate_posted_date=candidate['posted_date'],candidate_families=sorted(by_candidate[held['candidateId']]),
+            matched_id=held['matchedId'],matched_title=matched['title'],matched_advertiser=matched['company'],
+            matched_location=matched['location'],matched_salary=matched.get('salary_text',''),
+            matched_posted_date=matched.get('posted_date',''),matched_families=sorted(fams[held['matchedId']]),
+            reason=held['reason'],match_type=held['matchType'],decision=held['decision'],
+            similarity_score=held['similarityScore']))
+    assert len(duplicate_rows)==sum(x['count'] for x in summary['dedupe_by_source_reason'] if x['source']=='WhatJobs')
+    assert len({row['candidate_id'] for row in duplicate_rows})==len(duplicate_rows)
+    duplicate_rows.sort(key=lambda r:(r['candidate_advertiser'].casefold(),r['candidate_title'].casefold(),r['candidate_location'].casefold(),r['candidate_id']))
+    export_bytes=json.dumps(duplicate_rows,ensure_ascii=False,separators=(',',':'),sort_keys=True).encode('utf-8')
+    (t/'internal-duplicates.json').write_bytes(export_bytes)
+    blob=base64.b64encode(gzip.compress(export_bytes,mtime=0)).decode('ascii')
+    chunks=[blob[i:i+8000] for i in range(0,len(blob),8000)]
+    print('DUPLICATE_DETAIL_MANIFEST '+json.dumps(dict(rows=len(duplicate_rows),chunks=len(chunks),sha256=hashlib.sha256(export_bytes).hexdigest(),bytes=len(export_bytes))),flush=True)
+    for i,chunk in enumerate(chunks):
+        print('DUPLICATE_DETAIL_CHUNK '+json.dumps(dict(index=i,payload=chunk)),flush=True)
+    report=dict(summary=summary,advertisers=advertisers)
+    (t/'inventory-audit.json').write_text(json.dumps(report,ensure_ascii=False,sort_keys=True))
+    print('INVENTORY_AUDIT_SUMMARY '+json.dumps(summary,ensure_ascii=False,sort_keys=True),flush=True)
+    for a in advertisers:
+        print('INVENTORY_AUDIT_ADVERTISER '+json.dumps(a,ensure_ascii=False,sort_keys=True),flush=True)
+    print('INVENTORY_AUDIT_COMPLETE',len(unique),'unique; no publication, staging receipt or production writes',flush=True)
+
+def write_stage_package(args, now, rows, sampled, candidates, additions, audit, baseline, jobg8_baseline, files, primary, root, stable_id):
     from sample_audit import sample_audit
     print('MISSED_DUPLICATE_SAMPLE',sample_audit(jobg8_baseline,additions,audit),flush=True)
     additions_by_scope=collections.defaultdict(list)
@@ -337,8 +581,10 @@ def main():
     (t/'scope-manifest.json').write_text(json.dumps(dict(paths=paths,scope_info=scope_info)))
     (t/'expected-whatjobs.json').write_text(json.dumps(expected))
     print('Ephemeral selection package prepared for local PostgreSQL; no artifact uploaded.',flush=True)
-try: main()
-except Exception as exc:
-    import traceback
-    frame=traceback.extract_tb(exc.__traceback__)[-1]
-    sys.exit('Real integration diagnostic failed: '+type(exc).__name__+' at '+Path(frame.filename).name+':'+str(frame.lineno))
+
+if __name__=='__main__':
+    try: main()
+    except Exception as exc:
+        import traceback
+        frame=traceback.extract_tb(exc.__traceback__)[-1]
+        sys.exit('Selection failed: '+type(exc).__name__+' at '+Path(frame.filename).name+':'+str(frame.lineno))
