@@ -6,9 +6,9 @@ review_date: 2026-12-17
 - Auto/remembered selected: 319
 - Selected HC Tier A: 172
 - Selected HC Tier B: 147
-- POSS awaiting decision: 1558
+- POSS awaiting decision: 1557
 - Excluded: 0
-- HARD_PASS: 126
+- HARD_PASS: 127
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
 
@@ -1186,18 +1186,6 @@ region: Norfolk
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00076
 factual_fingerprint: aa1044b13a23e4b168c955954ffa2d5f99c1866369279b231385cf9a7619c767
----
-
----
-action:
-POSS | NHS Jobs | London | Bromley, BR1 4PX, London, SE9 4JS | £13.21 | Prescribing Clerk
-source_job_id: 5793997
-title: Prescribing Clerk
-employer: The Links Medical Practice
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2728-26-00002
-factual_fingerprint: d94c82e4607b70ca1430b1d8ddf077917790bbacc70f81ea0cf09b43313b5689
 ---
 
 ---
