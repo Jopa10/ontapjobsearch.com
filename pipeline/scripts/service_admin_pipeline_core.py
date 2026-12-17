@@ -1350,7 +1350,7 @@ def build_salary_details(row: pd.Series) -> tuple[str, str]:
     if mn and mx and mn != mx:
         base = f"£{mn} - £{mx}{period_text}"
     else:
-        base = f"{'Up to ' if explicit_period and not mn else ''}£{mn or mx}{period_text}"
+        base = f"{'Up to ' if not mn and (explicit_period or row.get('/Job/SalaryIsCeiling')=='true') else ''}£{mn or mx}{period_text}"
 
     if additional:
         return fix_encoding(f"{base} ({additional})"), "structured"
