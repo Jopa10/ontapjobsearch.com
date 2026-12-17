@@ -9,6 +9,7 @@ import {
   indexingPublishedFamilies,
   indexingTitlePriority,
   quotaEligible,
+  eligibleNewListingAge,
   quotaPartTime,
   quotaTitleFit,
   type IndexingCandidate,
@@ -352,4 +353,11 @@ test('WhatJobs uses at most ten of the shared non-JobG8 slots across attempts',(
   const protectedSelection=selectIndexingCandidates([...w,...other,...candidates('new_jobg8',250),...candidates('deletion',20)],[],config);
   assert.equal(protectedSelection.filter(j=>j.source==='jobg8'&&j.type==='URL_UPDATED').length,180);
   assert.equal(protectedSelection.filter(j=>j.url.includes('/whatjobs-')).length,0);
+});
+
+test('new listing quota only for 0–5 days, without inventing legacy source dates',()=>{
+  assert.equal(eligibleNewListingAge('2026-12-12','2026-12-17'),true);
+  assert.equal(eligibleNewListingAge('2026-12-11','2026-12-17'),false);
+  assert.equal(eligibleNewListingAge('2026-12-18','2026-12-17'),false);
+  assert.equal(eligibleNewListingAge('','2026-12-17'),true);
 });
