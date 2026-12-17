@@ -43,15 +43,3 @@ jobs:
         if: always()
         run: npx --no-install tsx --test tests/google-indexing-policy.test.ts
 
-      - name: Check whether the optional-qualification expectation already failed before changes
-        if: always()
-        uses: actions/checkout@v4
-        with:
-          ref: ee65d991801bce16e0abd37d00004523b1ed21b3
-          path: unchanged-baseline
-          persist-credentials: false
-      - name: Compare historical qualification test on unchanged code
-        if: always()
-        working-directory: unchanged-baseline
-        run: |
-          PYTHONPATH=.:pipeline python -m pytest -q pipeline/tests/test_service_admin_audit_changes.py -k specialist_or_ambiguous_finance_needs_review
