@@ -68,6 +68,11 @@ from typing import Any
 import pandas as pd
 
 try:
+    from .shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed
+except ImportError:
+    from shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed
+
+try:
     from .pipeline_refinement import (
         missing_owner_salary_should_exclude,
         assess_context_policy,
@@ -2226,6 +2231,9 @@ def _process_batch(
         def drop(reason: str, region: str = "") -> None:
             add_report("DROPPED", reason, region)
 
+        if not listing_date_allowed(get_posted_date(row,df_columns),CURRENT_FEED_DATE):
+            drop('not fresh: source posted date outside listing window')
+            continue
         if not job_id:
             drop("missing job_id")
             continue
@@ -2383,6 +2391,13 @@ def _process_batch(
             )
             continue
 
+        if (operational_title_family(title) == "admin_service"
+                and salary_backed_title(title, salary_assessment.annual_lower_gbp,
+                    salary_assessment.annual_upper_gbp, salary_assessment.review_threshold_gbp)
+                and not absolute_hard_fail_hits(normalise_title_for_register(title))):
+            title_classification = "HIGH_CONFIDENCE"
+            title_priority = CLASSIFICATION_PRIORITY[title_classification]
+            title_classification_reason = "salary-backed operational business support title"
         if title_classification in {"HARD_PASS", "OUT_OF_SCOPE"}:
             drop("title classification: " + title_classification + " - " + title_classification_reason, region)
             continue
