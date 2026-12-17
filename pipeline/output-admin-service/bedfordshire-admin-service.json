@@ -131,31 +131,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225851075",
-    "title": "Database Office Administrator",
-    "company": "Hello Recruitment Associates - Agency - Permanent",
-    "location": "Bedfordshire",
-    "region": "Bedfordshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "17333",
-    "salary_max": "17333",
-    "salary_text": "£17333 per year",
-    "posted_date": "",
-    "description": "Database Office Administrator - Maternity Cover - Silsoe, Bedfordshire £17333 for 25 hours per week FTE £25,650. - 12 months fixed term contract.\n\nHello Recruitment is delighted to be recruiting a Database Office Administrator for a health and wellbeing business based in Silsoe.\n\nThe clienbt is seeking an experienced Database Office Administrator on a 12 month fixed term contract to accurately record data and feedback generated on their in-house system, oversee the day to day running of the office, take minutes at board meetings , manage phone enquiries and support the planning and delivery of events as required.\n\nThis is a role for 25 hours per week where the successful candidate will have a high quality of admin experience coupled with good organisational skills and IT literacy and ultimately be a team player.\n\nThe salary on offer for this part time opportunity is £17,333 for the 25 hours with a view to start in January 2027.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?8QJ4AeKfiXcyLCN13Clb4xnxH9j8vaPAx",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Hello Recruitment Associates",
-    "advertiser_type": "Agency",
-    "work_pattern": "Part Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225857121",
     "title": "Receptionist / Administration Assistant",
     "company": "Allstaff - Agency - Permanent",
@@ -656,6 +631,31 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "23643_225851075",
+    "title": "Database Office Administrator",
+    "company": "Hello Recruitment Associates - Agency - Permanent",
+    "location": "Bedfordshire",
+    "region": "Bedfordshire",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "17333",
+    "salary_max": "17333",
+    "salary_text": "£17333 per year",
+    "posted_date": "",
+    "description": "Database Office Administrator - Maternity Cover - Silsoe, Bedfordshire £17333 for 25 hours per week FTE £25,650. - 12 months fixed term contract.\n\nHello Recruitment is delighted to be recruiting a Database Office Administrator for a health and wellbeing business based in Silsoe.\n\nThe clienbt is seeking an experienced Database Office Administrator on a 12 month fixed term contract to accurately record data and feedback generated on their in-house system, oversee the day to day running of the office, take minutes at board meetings , manage phone enquiries and support the planning and delivery of events as required.\n\nThis is a role for 25 hours per week where the successful candidate will have a high quality of admin experience coupled with good organisational skills and IT literacy and ultimately be a team player.\n\nThe salary on offer for this part time opportunity is £17,333 for the 25 hours with a view to start in January 2027.",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?1AqGbzZAab%2f%2bLpPu%2bbV6uHp03DcS4irMl",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Hello Recruitment Associates",
+    "advertiser_type": "Agency",
+    "work_pattern": "Part Time",
+    "salary_period": "Annual",
+    "posted_date_basis": ""
+  },
+  {
     "job_id": "23643_225854968",
     "title": "Document Controller",
     "company": "MPL Site Service (Heathrow) Limited - Agency - Permanent",
@@ -871,7 +871,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0472-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0472-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5769986",
@@ -889,6 +893,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9448-26-00027",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9448-26-00027",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
