@@ -1,5 +1,5 @@
 import unittest
-from selection_scope import live_scope_entries, publication_prefix, region_aliases
+from whatjobs.selection_scope import live_scope_entries, publication_prefix, region_aliases
 
 class SelectionParityTests(unittest.TestCase):
     def test_empty_live_scope_is_assessed(self):
