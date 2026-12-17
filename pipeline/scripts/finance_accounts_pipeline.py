@@ -46,6 +46,11 @@ from .service_admin_pipeline_core import (
     get_posted_date,
     norm_key,
 )
+from .shared_selection_policy import operational_title_family, salary_backed_title
+from .service_admin_pipeline_core import MANDATORY_PROFESSIONAL_QUALIFICATION_RE, LANGUAGE_REQUIRED_DESCRIPTION_RE, SALARY_THRESHOLDS
+from .pipeline_refinement import assess_salary
+from .shared_selection_policy import listing_date_allowed
+from .pipeline_refinement import resolve_feed_date
 from .slice_catalog import category_meta, output_filename
 from .slice_registry import live_slices
 
@@ -85,8 +90,16 @@ def classify(
     salary_min: object,
     salary_max: object,
     cfg: dict[str, Any] | None = None,
+    *, region: str = '',
 ) -> tuple[bool, str]:
     cfg = cfg or _load_config()
+    if MANDATORY_PROFESSIONAL_QUALIFICATION_RE.search(description) or LANGUAGE_REQUIRED_DESCRIPTION_RE.search(description):
+        return False, 'mandatory professional qualification or language'
+    if operational_title_family(title) == 'finance_accounts':
+        pay = assess_salary(salary_min=salary_min,salary_max=salary_max,salary_period=period,salary_text='',region=region,thresholds=SALARY_THRESHOLDS,family='admin_service')
+        if (not pay.corrupt and salary_backed_title(title,pay.annual_lower_gbp,pay.annual_upper_gbp,max(40000,pay.review_threshold_gbp))
+                and (description_annualised_max(description) or 0) <= 50000):
+            return True, 'salary-backed operational finance title'
     if re.search(
         r"\baccountants?\b|\baccounts?\s+(?:senior|semi[-\s]?senior)\b",
         title,
@@ -144,19 +157,26 @@ def main(*, salary_holds: frozenset[str] = frozenset()) -> int:
     outputs: dict[str, list[dict[str, Any]]] = defaultdict(list)
     seen_content: set[str] = set()
     df_columns = list(feed.columns)
+    feed_date = resolve_feed_date(INPUT_PATH)
 
     for _, row in feed.iterrows():
+        if not listing_date_allowed(get_posted_date(row,df_columns),feed_date):
+            continue
         title = norm(row.get(TITLE_COL, ""))
         raw_description = norm(row.get(DESCRIPTION_COL, ""))
         if not title or not raw_description:
             continue
+        area = norm(row.get(AREA_COL, ''))
+        location = norm(row.get(LOCATION_COL, ''))
+        raw_region = ontap_region(area, location, area_lookup, fallback_lookup)
+        region = rollups.get(raw_region, raw_region)
         keep, reason = classify(
             title,
             raw_description,
             norm(row.get(SALARY_PERIOD_COL, "")),
             row.get(SALARY_MIN_COL, ""),
             row.get(SALARY_MAX_COL, ""),
-            cfg,
+            cfg, region=region,
         )
         if not keep:
             continue
