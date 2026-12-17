@@ -325,3 +325,11 @@ export function quotaEligible(job:QuotaJob):boolean {
   }
   return true;
 }
+
+/** Older live vacancies remain visible; don't spend new-addition quota on them. */
+export function eligibleNewListingAge(postedDate: string, asOf: string): boolean {
+  const date = postedDate.slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return true; // legacy feed without a source date
+  const age = (Date.parse(asOf.slice(0, 10)) - Date.parse(date)) / 86400000;
+  return Number.isFinite(age) && age >= 0 && age <= 5;
+}
