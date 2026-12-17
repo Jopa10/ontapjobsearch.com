@@ -102,7 +102,47 @@ check_now=dt.datetime(2026,12,16,8,30,tzinfo=dt.timezone.utc)
 assert is_fresh(dt.datetime(2026,12,11,23,59,tzinfo=dt.timezone.utc),check_now)
 assert not is_fresh(dt.datetime(2026,12,10,23,59,tzinfo=dt.timezone.utc),check_now)
 assert not is_fresh(dt.datetime(2026,12,16,9,0,tzinfo=dt.timezone.utc),check_now)
+def location_lookup_subset(title, description, lookup):
+    """Only discard places that cannot match any existing geographic regex.
+
+    Keep original order and all possible matches, including overlaps. The
+    existing functions still decide exact boundaries, target and conflicts.
+    Their searches use lower/strip/collapsed title and 240-char opening, or
+    casefolded/collapsed 700-char opening (with and without leading strip).
+    """
+    normalized_title=re.sub(r'\s+',' ',title.strip().lower())
+    lower_opening=re.sub(r'\s+',' ',description.strip().lower())[:240]
+    folded_opening=re.sub(r'\s+',' ',description.casefold())[:700]
+    return [(place,region) for place,region in lookup
+            if place in normalized_title or place in lower_opening or place in folded_opening]
+
+def verify_location_lookup_subset():
+    from quality_gate import geographic_hold
+    from scripts.customer_sales_production_refine import location_conflict
+    lookup=[('newcastle upon tyne','North East'),('newcastle','North East'),
+            ('north wales','North Wales - West'),('anglesey','North Wales - West'),
+            ('york','Yorkshire - North'),('yorkshire','Yorkshire - West'),
+            ('derby','Derbyshire'),('brighton','Sussex'),('st albans','Hertfordshire'),
+            ('strasse','London'),('a-b','London'),('ab','London')]
+    titles=['Administrator','Newcastle upon Tyne Administrator','Yorkshire Office',
+            'Newcastleton','DERBY / Brighton','St\tAlbans assistant','Straße','a-b']
+    descriptions=['Based in the Newcastle upon Tyne office','  \n Based in YORK.',
+                  'Looking for support in Brighton','Recruiting colleagues. '+('x'*240)+' Based in Derby.',
+                  'x'*700+' based in York','Work in Anglesey','Straße',
+                  'x'*238+' York','x'*680+' based in St Albans',
+                  'Newcastleton and Yorkshire','  '+('x'*238)+' York']
+    for title in titles:
+        for desc in descriptions:
+            reduced=location_lookup_subset(title,desc,lookup)
+            for region in ('North East','Yorkshire - West','London','Hampshire','North Wales - West'):
+                assert geographic_hold(title,desc,region,lookup)==geographic_hold(title,desc,region,reduced)
+                assert location_conflict(title,desc,region,lookup)==location_conflict(title,desc,region,reduced)
+                for module in (cov.finance,cov.marketing):
+                    assert module._based_in_conflict(desc,region,lookup)==module._based_in_conflict(desc,region,reduced)
+    print('LOCATION_PREFILTER_PARITY_PASS',len(titles)*len(descriptions)*5,'cases',flush=True)
+
 def main():
+    verify_location_lookup_subset()
     parser=argparse.ArgumentParser()
     parser.add_argument('--primary',required=True,type=Path)
     parser.add_argument('--website-root',required=True,type=Path)
@@ -333,7 +373,7 @@ def main():
         if not desc:
             family_outcomes[jid][cat]='empty_clean_description'; return
         salary_text,_=admin.build_salary_details(pd.Series(row))
-        reason=eligibility_hold(row,region,cat,desc,salary_text,quality_geo)
+        reason=eligibility_hold(row,region,cat,desc,salary_text,location_lookup_subset(row[C['title']],desc,quality_geo))
         if reason:
             quality_holds[reason]+=1
             family_outcomes[jid][cat]='quality:'+reason
@@ -350,12 +390,14 @@ def main():
             salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],salary_period=row[C['salary_period']],
             salary_text=salary_text,employment_type=row[C['employment_type']],country='UK',
             selection_approved=True,salary_hold=False))
+    print('FULL_ADMIN_QUALITY_START',flush=True)
     for region,jobs in selected.items():
         for item in jobs:
             if item['job_id'] in sampled:
                 shared_region,_=resolved[item['job_id']]
                 if region==shared_region: append(sampled[item['job_id']],region,admin_key)
                 else: family_outcomes[item['job_id']][admin_key]='quality:shared_geography_disagreement'
+    print('FULL_ADMIN_QUALITY_COMPLETE',len(candidates),flush=True)
     for module in (cov.finance,cov.legal,cov.marketing):
         cat=module.CATEGORY; cfg=module._load_config()
         print('FULL_FAMILY_SELECTION_START',cat,flush=True)
@@ -370,7 +412,8 @@ def main():
             ok,why=classify(title,desc,row[C['salary_period']],row[C['salary_min']],row[C['salary_max']],cfg)
             if not ok:
                 family_outcomes[jid][cat]='classifier:'+str(why)[:160]; continue
-            if ll and (module.location_conflict(title,desc,region,ll) or module._based_in_conflict(desc,region,ll)):
+            nearby=location_lookup_subset(title,desc,ll) if ll else []
+            if nearby and (module.location_conflict(title,desc,region,nearby) or module._based_in_conflict(desc,region,nearby)):
                 family_outcomes[jid][cat]='location_conflict'; continue
             append(row,region,cat)
         print('FULL_FAMILY_SELECTION_COMPLETE',cat,flush=True)
@@ -398,7 +441,8 @@ def main():
     assert len(unique)==receipt['accepted_unique'] and set(unique)<=set(by_candidate)
     assert not any(x['candidateId'] in unique for x in audit), 'held duplicates included'
     assert not any(panel_hold(r['title'],r['description'],r['company']) for r in unique.values())
-    if not args.audit_only or args.shadow_limit:
+    print('FULL_ACCEPTED_COHORTS',dict(collections.Counter('Placements24' if advertiser_key(r['company'])=='placements24' else 'Other' for r in unique.values())),flush=True)
+    def prepare_capped_stage():
         if args.audit_only: args.limit=args.shadow_limit
         # Full eligibility and duplicate evaluation is identical to diagnostic
         # mode. Only the final publication prefix is capped.
@@ -406,8 +450,10 @@ def main():
         assert 0<len({r['job_id'] for r in additions})<=args.limit
         assert compose_preview(baseline,None,active_scopes=scopes,as_of=now.date(),limit=args.limit,source_healthy=False)[0]==baseline
         print('FULL_SELECTION_BEFORE_CAP',len(unique),'SELECTED_FOR_TRIAL',len({r['job_id'] for r in additions}),flush=True)
-        write_stage_package(args, now, rows, sampled, candidates, additions, list(audit), baseline, jobg8_baseline, files, primary, root, stable_id)
-        if not args.audit_only: return
+        write_stage_package(args, now, rows, sampled, candidates, additions, list(audit), baseline, jobg8_baseline, files, primary, root, stable_id, receipt)
+    if not args.audit_only:
+        prepare_capped_stage()
+        return
     counts=collections.defaultdict(lambda: {'qualified_before_dedupe':0,'qualified_unique':0,'family_counts':collections.Counter(),'name_variants':set()})
     for jid,name in names.items():
         e=counts[advertiser_key(name)];e['qualified_before_dedupe']+=1;e['name_variants'].add(name)
@@ -423,6 +469,11 @@ def main():
     assert dict(collections.Counter(f for a in advertisers for f,n in a['family_counts'].items() for _ in range(n)))==dict(families)
     dedupe_sources=collections.Counter((x['matchedSource'],x['reason']) for x in audit)
     summary=dict(date=now.date().isoformat(),rules_revision=args.rules_revision,raw_feed_count=stats['raw_rows'],distinct_feed_count=len(rows),fresh_count=len(fresh),evaluated_count=len(sampled),qualified_before_dedupe=len(by_candidate),qualified_unique=len(unique),family_counts=dict(families),dedupe=dict(receipt),dedupe_by_source_reason=[dict(source=s,reason=r,count=n) for (s,r),n in sorted(dedupe_sources.items())],screened=dict(screened),quality_holds=dict(quality_holds),selector_errors=len(errors),jobg8_master_count=len(jobg8_baseline),active_scopes=len(scopes),advertiser_count=len(advertisers),placements24=next((a for a in advertisers if a['advertiser_key']=='placements24'),None),audit_only=True)
+    # Preserve the summary immediately, independently of detail exports and staging.
+    report=dict(summary=summary,advertisers=advertisers)
+    (t/'inventory-audit.json').write_text(json.dumps(report,ensure_ascii=False,sort_keys=True))
+    print('INVENTORY_AUDIT_SUMMARY '+json.dumps(summary,ensure_ascii=False,sort_keys=True),flush=True)
+    print('FULL_FEED_DETAIL_START',flush=True)
     # Full distinct-feed decision ledger: one stable row per provider identity.
     # No source descriptions, application links or commercial rates leave the runner.
     import csv
@@ -527,14 +578,13 @@ def main():
     print('DUPLICATE_DETAIL_MANIFEST '+json.dumps(dict(rows=len(duplicate_rows),chunks=len(chunks),sha256=hashlib.sha256(export_bytes).hexdigest(),bytes=len(export_bytes))),flush=True)
     for i,chunk in enumerate(chunks):
         print('DUPLICATE_DETAIL_CHUNK '+json.dumps(dict(index=i,payload=chunk)),flush=True)
-    report=dict(summary=summary,advertisers=advertisers)
-    (t/'inventory-audit.json').write_text(json.dumps(report,ensure_ascii=False,sort_keys=True))
-    print('INVENTORY_AUDIT_SUMMARY '+json.dumps(summary,ensure_ascii=False,sort_keys=True),flush=True)
     for a in advertisers:
         print('INVENTORY_AUDIT_ADVERTISER '+json.dumps(a,ensure_ascii=False,sort_keys=True),flush=True)
-    print('INVENTORY_AUDIT_COMPLETE',len(unique),'unique; no publication, staging receipt or production writes',flush=True)
+    print('INVENTORY_AUDIT_COMPLETE',len(unique),'unique; audit exports saved; no production writes',flush=True)
+    if args.shadow_limit:
+        prepare_capped_stage()
 
-def write_stage_package(args, now, rows, sampled, candidates, additions, audit, baseline, jobg8_baseline, files, primary, root, stable_id):
+def write_stage_package(args, now, rows, sampled, candidates, additions, audit, baseline, jobg8_baseline, files, primary, root, stable_id, receipt):
     from sample_audit import sample_audit
     print('MISSED_DUPLICATE_SAMPLE',sample_audit(jobg8_baseline,additions,audit),flush=True)
     additions_by_scope=collections.defaultdict(list)
@@ -549,7 +599,7 @@ def write_stage_package(args, now, rows, sampled, candidates, additions, audit, 
     expected={r['job_id']:r['apply_url'] for r in additions}
     unique_additions={r['job_id']:r for r in additions}
     print('FINAL_ADVERTISER_COUNTS',dict(collections.Counter(r['company'] for r in unique_additions.values()).most_common(15)),flush=True)
-    print('REAL_COMPOSITION',dict(receipt),'families',dict(collections.Counter(r['category'] for r in additions)),flush=True)
+    print('FULL_PRECAP_COMPOSITION',dict(receipt),'families',dict(collections.Counter(r['category'] for r in additions)),flush=True)
     # Pass only ephemeral runner-local data to the database step.
     # Compose only from the exact governed database readback, keeping all scoped JobG8 IDs in order.
     paths={}; scope_info={}; by_id={r['job_id']:r for r in jobg8_baseline}
