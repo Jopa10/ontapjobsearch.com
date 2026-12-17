@@ -14,6 +14,8 @@ from external_sources.compose_northeast_admin import factual_fingerprint, normal
 from scripts.jobg8_family_discovery import content_dedupe_key
 from scripts.report_jobg8_potential_duplicates import _normalise_words, _normalise_advertiser
 
+from scripts.shared_selection_policy import LISTING_MAX_AGE_DAYS
+
 SOURCE = "WhatJobs"
 MAX_BAD_ROWS = 15
 
@@ -38,7 +40,7 @@ def validate(row, active_scopes, as_of):
     if (row["region"], row["category"]) not in active_scopes:
         raise ValueError("unapproved scope")
     posted = date.fromisoformat(row["posted_date"])
-    if not 0 <= (as_of - posted).days <= 5:
+    if not 0 <= (as_of - posted).days <= LISTING_MAX_AGE_DAYS:
         raise ValueError("outside fresh window")
     if row.get("closing_date") and date.fromisoformat(row["closing_date"]) < as_of:
         raise ValueError("expired")
