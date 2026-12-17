@@ -329,9 +329,13 @@ def resolve_job_geography(
 
     area_key = norm_key(area)
     location_key = norm_key(location)
-    area_region = _valid_region(area_lookup.get(area_key, ""))
+    try:
+        from .shared_selection_policy import mapped_place
+    except ImportError:
+        from shared_selection_policy import mapped_place
+    area_region = _valid_region(mapped_place(area_lookup, area_key))
     location_region = _valid_region(
-        location_lookup.get(location_key, "") or area_lookup.get(location_key, "")
+        mapped_place(location_lookup, location_key) or mapped_place(area_lookup, location_key)
     )
 
     district = normalize_postcode_district(structured_postcode)
