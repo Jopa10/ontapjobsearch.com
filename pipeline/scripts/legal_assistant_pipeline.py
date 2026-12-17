@@ -45,6 +45,8 @@ from .service_admin_pipeline_core import (
     get_posted_date,
     norm_key,
 )
+from .shared_selection_policy import listing_date_allowed
+from .pipeline_refinement import resolve_feed_date
 from .slice_catalog import category_meta, output_filename
 from .slice_registry import live_slices
 
@@ -132,8 +134,11 @@ def main(*, salary_holds: frozenset[str] = frozenset()) -> int:
     outputs: dict[str, list[dict[str, Any]]] = defaultdict(list)
     seen_content: set[str] = set()
     df_columns = list(feed.columns)
+    feed_date = resolve_feed_date(INPUT_PATH)
 
     for _, row in feed.iterrows():
+        if not listing_date_allowed(get_posted_date(row,df_columns),feed_date):
+            continue
         title = norm(row.get(TITLE_COL, ""))
         raw_description = norm(row.get(DESCRIPTION_COL, ""))
         if not title or not raw_description:
