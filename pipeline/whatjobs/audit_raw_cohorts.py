@@ -90,7 +90,7 @@ def main():
     lookup=admin.build_lookup(admin.read_xlsx_sheet(geo))
     fallback=admin.build_location_fallback_lookup(admin.read_xlsx_sheet(geo,sheet_name='LocationFallback'))
     area_lookup,fallback_lookup=disc.load_geo_lookups(geo)
-    rows=[]; seen=set(); repeated=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}
+    rows=[]; seen=set(); repeated=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}; raw_pay_by_id={}
     now=dt.datetime.now(ZoneInfo('Europe/London'))
     print('FULL_AUDIT_DOWNLOAD_START',flush=True)
     with tempfile.TemporaryFile() as raw:
@@ -129,6 +129,7 @@ def main():
                         explicit={canonical_period(v) for v in leaves('salaryperiod')+leaves('salarytype')}-{''}
                         pay_period,basis=salary_basis(lo,hi,explicit,description)
                         basis_by_id[jid]=basis
+                        if not pay_period and (lo or hi): raw_pay_by_id[jid]=(lo,hi,sorted(explicit),basis)
                         stats['salary_basis_'+basis]+=1
                         if not pay_period and (lo or hi): holds.add(jid)
                         posted=dateval(g('timeposted'))
@@ -172,6 +173,9 @@ def main():
     other_office_titles=collections.Counter()
     other_office_reasons=collections.Counter()
     other_office_names=collections.Counter()
+    salary_diagnostic=collections.defaultdict(collections.Counter)
+    salary_examples=collections.defaultdict(list)
+    def zero_or_blank(s): return not s.strip() or bool(re.fullmatch(r'0+(?:\.0+)?',s.strip().replace(',','')))
     for row in rows:
         jid=row[C['job_id']]
         name=row[C['advertiser_name']]
@@ -194,7 +198,13 @@ def main():
                 count['office_'+reason]+=1
                 if group=='Other': other_office_reasons[reason]+=1
         if jid not in fresh: reject('not_fresh'); continue
-        if jid in holds: reject('unresolved_salary'); continue
+        if jid in holds:
+            lo,hi,explicit,basis=raw_pay_by_id[jid]
+            kind='both_zero_or_blank' if zero_or_blank(lo) and zero_or_blank(hi) else 'one_zero_with_positive' if ((zero_or_blank(lo) and amount(hi)) or (zero_or_blank(hi) and amount(lo))) else 'other'
+            label=group+(' office' if office else ' nonoffice')
+            salary_diagnostic[label][basis+' / '+kind]+=1
+            if len(salary_examples[label])<24: salary_examples[label].append(dict(title=title,company=name,lower=lo,upper=hi,explicit=explicit,basis=basis,kind=kind))
+            reject('unresolved_salary'); continue
         if jid in repeated: reject('repeated_provider_id'); continue
         if not name or not row[C['location']] or not row[C['description']]: reject('missing_required_data'); continue
         reason=panel_hold(title,row[C['description']],name) or title_hold(title,row[C['description']])
@@ -211,7 +221,7 @@ def main():
     assert sum(c['raw_distinct'] for c in cohorts.values())==len(rows)
     for name,c in cohorts.items():
         assert sum(v for k,v in c.items() if not k.startswith('office_') and k not in ('raw_distinct','broad_office_title'))==c['raw_distinct'], name
-    result=dict(raw_rows=stats['raw_rows'],distinct=len(rows),cohorts={name:dict(c) for name,c in cohorts.items()},top_raw_advertisers=advertisers.most_common(20),advertisers=len(advertisers),top_other_titles=other_titles.most_common(25),top_other_office_titles=other_office_titles.most_common(25),top_other_office_advertisers=other_office_names.most_common(20),other_office_rejections=dict(other_office_reasons),scope_note='Registered LIVE region pre-screen only; broad office title is diagnostic, not qualification; no production changes')
+    result=dict(raw_rows=stats['raw_rows'],distinct=len(rows),cohorts={name:dict(c) for name,c in cohorts.items()},top_raw_advertisers=advertisers.most_common(20),advertisers=len(advertisers),top_other_titles=other_titles.most_common(25),top_other_office_titles=other_office_titles.most_common(25),top_other_office_advertisers=other_office_names.most_common(20),other_office_rejections=dict(other_office_reasons),salary_diagnostic={group:dict(count) for group,count in salary_diagnostic.items()},salary_examples=dict(salary_examples),scope_note='Registered LIVE region pre-screen only; broad office title is diagnostic, not qualification; no production changes')
     print('RAW_COHORT_DIAGNOSTIC '+json.dumps(result,ensure_ascii=False,sort_keys=True),flush=True)
 try: main()
 except Exception as exc:
