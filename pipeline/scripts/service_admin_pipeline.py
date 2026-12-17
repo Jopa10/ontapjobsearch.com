@@ -139,7 +139,11 @@ def build_complete_geo_lookups(
         if location and region:
             location_lookup[location] = region
 
-    return area_lookup, location_lookup
+    try:
+        from .shared_selection_policy import add_unambiguous_geo_aliases
+    except ImportError:
+        from shared_selection_policy import add_unambiguous_geo_aliases
+    return add_unambiguous_geo_aliases(area_lookup, location_lookup)
 
 
 def resolve_job_geography(
