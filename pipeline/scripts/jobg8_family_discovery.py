@@ -133,18 +133,20 @@ def load_geo_lookups(path: Path) -> tuple[dict[str, str], dict[str, str]]:
         and norm(row.get("Location", ""))
         and norm(row.get("Cluster", ""))
     }
-    return area_lookup, fallback
+    from .shared_selection_policy import add_unambiguous_geo_aliases
+    return add_unambiguous_geo_aliases(area_lookup, fallback)
 
 
 def ontap_region(area: object, location: object, area_lookup: dict[str, str], fallback: dict[str, str]) -> str:
+    from .shared_selection_policy import mapped_place
     a = norm(area).casefold()
     loc = norm(location).casefold()
     if a in AREA_UNUSABLE_VALUES:
-        return fallback.get(loc, "Other / Unknown")
-    area_region = area_lookup.get(a)
+        return mapped_place(fallback, loc) or "Other / Unknown"
+    area_region = mapped_place(area_lookup, a)
     if area_region:
         return area_region
-    return fallback.get(loc, "Other / Unknown")
+    return mapped_place(fallback, loc) or "Other / Unknown"
 
 
 def load_assessable_markets(path: Path) -> tuple[set[str], dict[str, str]]:
