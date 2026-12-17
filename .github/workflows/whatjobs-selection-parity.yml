@@ -1,0 +1,126 @@
+name: WhatJobs selection parity replay (isolated, no publication)
+on:
+  push:
+    branches: ['audit/whatjobs-selection-parity-20261217']
+    paths:
+      - '.github/workflows/whatjobs-selection-parity.yml'
+      - 'pipeline/whatjobs/**'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/audit/whatjobs-selection-parity-20261217'
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: preview
+          POSTGRES_PASSWORD: local-fixture-only
+          POSTGRES_DB: preview
+        ports:
+          - 5432:5432
+        options: --health-cmd "pg_isready -U preview -d preview" --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install existing selectors and regenerate published-reference inventory locally
+        run: |
+          python -m pip install pandas openpyxl pytest
+          python -m py_compile pipeline/whatjobs/*.py
+          PYTHONPATH=.:pipeline python -m pytest -q pipeline/whatjobs/test_quality_gate.py pipeline/whatjobs/test_sample_audit.py pipeline/whatjobs/test_selection_scope.py
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx --no-install tsx scripts/generate-search-index.ts
+      - name: Download verified selected-master input from Thursday JobG8 run
+        uses: actions/download-artifact@v4
+        with:
+          name: ontap-prod-daily-input-50001327650
+          run-id: 50001327650
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/verified-master
+      - name: Replay selected master into disposable PostgreSQL and independently verify production Neon fingerprints
+        env:
+          PGPASSWORD: local-fixture-only
+        run: |
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 -f database/shadow/001_initial.sql
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 -f database/shadow/007_whatjobs_duplicate_decisions.sql
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 <<'SQL'
+          CREATE TABLE ontap_shadow.daily_publication_scopes(feed_date date NOT NULL,scope text NOT NULL,jobg8_ids jsonb NOT NULL,PRIMARY KEY(feed_date,scope));
+          CREATE TABLE ontap_shadow.daily_refresh_receipts(feed_date date PRIMARY KEY);
+          SQL
+          cd database/shadow/harness
+          npm ci --omit=dev --ignore-scripts --no-audit --no-fund
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import fs from 'node:fs/promises';
+          import path from 'node:path';
+          import {createHash} from 'node:crypto';
+          import pg from 'pg';
+          import {upsertSelectedMaster} from './daily-master-snapshot.mjs';
+          import {readCurrentPublication} from './current-publication.mjs';
+          const dir=path.join(process.env.RUNNER_TEMP,'verified-master');
+          const digest=x=>createHash('sha256').update(x).digest('hex');
+          const buf=await fs.readFile(path.join(dir,'selected-review-payloads.json'));
+          const snapshot=JSON.parse(buf),source=JSON.parse(await fs.readFile(path.join(dir,'daily-source.json'),'utf8'));
+          const scopes=JSON.parse(await fs.readFile(path.join(dir,'daily-scopes.json'),'utf8'));
+          assert.equal(digest(buf),source.payloadPackageSha256);
+          assert.equal(snapshot.feedDate,'2026-12-17');
+          assert.equal(snapshot.productionWorkflowRunId,50001327650);
+          assert.equal(snapshot.records.length,3285);
+          assert.ok(snapshot.records.every(r=>r.decision==='SELECTED'));
+          const c=new pg.Client({host:'127.0.0.1',port:5432,user:'preview',password:'local-fixture-only',database:'preview'});
+          await c.connect();
+          try{
+            await c.query('BEGIN');
+            await upsertSelectedMaster(c,{snapshot,scopes,source});
+            for(const s of scopes)await c.query('INSERT INTO ontap_shadow.daily_publication_scopes VALUES($1,$2,$3)',[snapshot.feedDate,s.scope,JSON.stringify(s.jobg8Ids)]);
+            await c.query('INSERT INTO ontap_shadow.daily_refresh_receipts VALUES($1)',[snapshot.feedDate]);
+            await c.query('COMMIT');
+            const primary=await readCurrentPublication(c);
+            const byKey=(a,b)=>Buffer.compare(Buffer.from(a),Buffer.from(b));
+            const ids=primary.records.map(r=>r.public_id+':'+r.payload_sha256).sort(byKey);
+            const parts=primary.scopes.map(s=>s.scope+':'+s.jobg8_ids.join(',')).sort(byKey);
+            assert.equal(primary.feedDate,'2026-12-17');assert.equal(primary.records.length,3285);assert.equal(primary.scopes.length,272);
+            assert.equal(digest(ids.join('\n')),'c4b44d960b8ad53d8e749dea5b3a7fa53dd307cafe797449c29b8bd2b18c70d9');
+            assert.equal(digest(parts.join('\n')),'23a2ca110ec3db83f9022918faf1c8ac2f423b841ec972714f1787f5b9e89010');
+            await fs.writeFile(path.join(process.env.RUNNER_TEMP,'primary.json'),JSON.stringify(primary),{mode:0o600});
+            console.log('CURRENT_NEON_PARITY PASS: 3285 exact selected payload identities and 272 ordered scopes. No production database credentials used.');
+          }finally{await c.end();}
+          JS
+      - name: Assess complete current WhatJobs feed with no sample or publication ceiling
+        working-directory: pipeline
+        env:
+          WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
+        run: |
+          PYTHONPATH=. python -u whatjobs/select_trial.py --audit-only --shadow-limit 250 --primary "$RUNNER_TEMP/primary.json" --website-root .. --output-dir "$RUNNER_TEMP/audit" --rules-revision "$(git rev-parse HEAD)"
+      - name: Verify capped package in disposable PostgreSQL (never production)
+        working-directory: database/shadow/harness
+        env:
+          WHATJOBS_PRODUCTION: 'false'
+        run: |
+          node whatjobs-stage.mjs write "$RUNNER_TEMP/primary.json" "$RUNNER_TEMP/audit/second-package.json" "$RUNNER_TEMP/whatjobs-ready.json"
+      - name: Verify canonical publication and incumbent parity in runner checkout only
+        run: |
+          PYTHONPATH=pipeline python pipeline/whatjobs/apply_trial.py --receipt "$RUNNER_TEMP/whatjobs-ready.json" --limit 250
+      - name: Transfer isolated inventory and full-feed decision ledger
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: whatjobs-selection-parity-audit
+          path: |
+            ${{ runner.temp }}/audit/inventory-audit.json
+            ${{ runner.temp }}/audit/internal-duplicates.json
+            ${{ runner.temp }}/audit/all-distinct-feed-decisions.csv
+            ${{ runner.temp }}/audit/qualifying-other-advertisers.csv
+            ${{ runner.temp }}/audit/repeated-or-missing-provider-id-rows.csv
+          if-no-files-found: warn
+          retention-days: 30
