@@ -192,6 +192,8 @@ def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_h
         if flagged:
             matched, score, reason = flagged
             note(first, matched, "similarity", "review", reason, score)
+            counts['similarity_review_held'] += 1
+            continue
         if len(accepted_ids) >= limit:
             counts["over_trial_cap"] += 1
             continue
