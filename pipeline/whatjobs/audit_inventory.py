@@ -13,6 +13,15 @@ def period(s):
     s=s.strip().casefold()
     groups={'annual':{'annual','annually','annum','year','yearly','per year','per annum','pa','p.a.'},'hourly':{'hourly','hour','hr','per hour','per hr','ph','p/h','an hour'},'daily':{'daily','day','per day','pd','p/d'},'weekly':{'weekly','week','per week'},'monthly':{'monthly','month','per month'}}
     return next((k for k,v in groups.items() if s in v),'')
+def normalize_salary_field(raw):
+    # Canonicalize only unambiguous GBP formatting and explicit missing-value sentinels.
+    # Do not convert foreign currencies, OTE, ranges, or unknown pay text.
+    v=raw.strip()
+    if re.fullmatch(r'(?:£|GBP)\s*\d+(?:,\d{3})*(?:\.\d+)?',v,re.I):
+        v=re.sub(r'^(?:£|GBP)\s*','',v,flags=re.I)
+    if v.casefold() in {'n/a','na','not applicable'} or re.fullmatch(r'0+(?:\.0+)?',v):
+        return ''
+    return v
 def amount(s):
     if not re.fullmatch(r'\d+(?:,\d{3})*(?:\.\d+)?',s.strip()): return None
     v=float(s.replace(',',''))
@@ -26,6 +35,7 @@ def canonical_period(s):
     s=re.sub(r'^(?:per|an?|each)\s+','',s)
     return {'p.a.':'annual','p.a':'annual','pa':'annual','ph':'hourly','p/h':'hourly','pd':'daily','p/d':'daily','pw':'weekly','p/w':'weekly','pm':'monthly','p/m':'monthly'}.get(s) or period(s)
 def salary_basis(lo,hi,explicit,description):
+    lo,hi=normalize_salary_field(lo),normalize_salary_field(hi)
     lv,hv=amount(lo),amount(hi)
     numbers={v for v in (lv,hv) if v is not None}
     if (lo and lv is None) or (hi and hv is None) or (lv and hv and lv>hv):
@@ -65,7 +75,17 @@ assert salary_basis('25000','30000',set(),'£25,000 per year and £15 per hour')
 assert salary_basis('12','25000',set(),'')[0]==''
 assert salary_basis('25000','30000',set(),'£40,000 per annum')[0]==''
 assert salary_basis('','',set(),'')[1]=='no_structured_amount'
-print('SALARY_BASIS_SYNTHETIC_CHECKS 9 passed',flush=True)
+assert salary_basis('£27,999','£27,999',set(),'')==('annual','inferred_annual')
+assert salary_basis('GBP 12.50','£15.00',set(),'')==('hourly','inferred_hourly')
+assert salary_basis('N/A','N/A',set(),'')[1]=='no_structured_amount'
+assert salary_basis('0.00','0',set(),'')[1]=='no_structured_amount'
+assert salary_basis('0','£27,999',set(),'')==('annual','inferred_annual')
+assert salary_basis('USD 25000','USD 30000',set(),'')[1]=='malformed'
+assert salary_basis('Up to £60,000 OTE','',set(),'')[1]=='malformed'
+assert salary_basis('£250','£250',set(),'')[1]=='ambiguous_amount'
+assert salary_basis('£25,000','£30,000',set(),'£40,000 per annum')[1]=='description_amount_mismatch'
+assert salary_basis('£30,000','£25,000',set(),'')[1]=='malformed'
+print('SALARY_BASIS_SYNTHETIC_CHECKS 19 passed',flush=True)
 def dateval(s):
     try:
         if re.fullmatch(r'\d{10}|\d{13}',s):
@@ -129,6 +149,9 @@ def main():
                         if city and (area or admin.norm_key(city) in fallback): stats['admin_geo_resolved']+=1
                         description=g('description')
                         lo=next(iter(leaves('salaryfrom')),''); hi=next(iter(leaves('salaryto')),'')
+                        raw_lo,raw_hi=lo,hi
+                        lo,hi=normalize_salary_field(lo),normalize_salary_field(hi)
+                        if (lo,hi)!=(raw_lo,raw_hi): stats['salary_fields_normalized']+=1
                         lo_v,hi_v=amount(lo),amount(hi)
                         explicit={canonical_period(v) for v in leaves('salaryperiod')+leaves('salarytype')}-{''}
                         pay_period,basis=salary_basis(lo,hi,explicit,description)
