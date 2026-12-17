@@ -48,3 +48,37 @@ def test_composer_retains_14_day_listing_only_if_open():
     validate(r,{("Yorkshire - West","Finance")},date(2026,12,17))
     with pytest.raises(ValueError,match="outside fresh"): validate({**r,"posted_date":"2026-12-02"},{("Yorkshire - West","Finance")},date(2026,12,17))
     with pytest.raises(ValueError,match="expired"): validate({**r,"closing_date":"2026-12-16"},{("Yorkshire - West","Finance")},date(2026,12,17))
+
+def test_explicit_salary_fields_both_suppliers():
+    from scripts.shared_selection_policy import explicit_salary_fields
+    from scripts.pipeline_refinement import assess_salary,load_salary_thresholds
+    phrase="£13 - £14 per hour"
+    assert explicit_salary_fields(phrase,phrase)==("13","14","hourly")
+    assert explicit_salary_fields("Up to £13.99 per hour","Up to £13.99 per hour")==("","13.99","hourly")
+    assert explicit_salary_fields("£30,000 OTE","£30,000 OTE")[2]==""
+    assert explicit_salary_fields(phrase,"£20 per hour")[2]==""
+    p=assess_salary(salary_min=phrase,salary_max=phrase,salary_period="",salary_text="",region="London",thresholds=load_salary_thresholds())
+    assert p.annual_lower_gbp==25350 and p.annual_upper_gbp==27300
+    assert assess_salary(salary_min=phrase,salary_max=phrase,salary_period="annual",salary_text="",region="London",thresholds=load_salary_thresholds()).corrupt
+
+def test_jobg8_adapter_keeps_one_same_reference_and_quarantines_conflicts(tmp_path):
+    from scripts.jobg8_xml_adapter import convert,REQUIRED
+    from openpyxl import load_workbook
+    from xml.etree import ElementTree as ET
+    import zipfile
+    root=ET.Element("Jobs")
+    def append(i,title="Administrator"):
+        row=ET.SubElement(root,"Job")
+        for key in REQUIRED:
+            k=key.split("/")[-1]
+            ET.SubElement(row,k).text=i if k=="DisplayReference" else title if k=="Position" else "fixture"
+    for n in range(100): append(str(n))
+    append("0")
+    append("1","Conflicting title")
+    source=tmp_path/"feed.zip"; result=tmp_path/"feed.xlsx"
+    with zipfile.ZipFile(source,"w") as z:z.writestr("Jobs.xml",ET.tostring(root))
+    assert convert(source,result,100,200)==99
+    wb=load_workbook(result,read_only=True)
+    rows=list(wb.active.values); header=rows[0]; ids=[r[header.index("/Job/DisplayReference")] for r in rows[1:]]
+    assert ids.count("0")==1 and "1" not in ids and len(ids)==99
+    wb.close()
