@@ -6,6 +6,7 @@ from scripts import assess_daily_family_coverage as cov
 from scripts import jobg8_family_discovery as disc
 from scripts import service_admin_pipeline as geo_admin
 from scripts import jobg8_geo_resolver as geo_resolver
+from scripts.shared_selection_policy import LISTING_MAX_AGE_DAYS, duplicate_provider_decision
 from selection_scope import live_scope_entries, region_aliases, publication_prefix
 from scripts import report_jobg8_potential_duplicates as dup
 admin=cov.admin
@@ -22,7 +23,7 @@ def normalize_salary_field(raw):
     v=raw.strip()
     if re.fullmatch(r'(?:£|GBP)\s*\d+(?:,\d{3})*(?:\.\d+)?',v,re.I):
         v=re.sub(r'^(?:£|GBP)\s*','',v,flags=re.I)
-    if v.casefold() in {'n/a','na','not applicable'} or re.fullmatch(r'0+(?:\.0+)?',v):
+    if v.casefold() in {'n/a','na','not applicable','not provided','not disclosed','not specified','unspecified','competitive'} or re.fullmatch(r'0+(?:\.0+)?',v):
         return ''
     return v
 def amount(s):
@@ -97,10 +98,11 @@ def dateval(s):
         return v.replace(tzinfo=dt.timezone.utc) if v.tzinfo is None else v.astimezone(dt.timezone.utc)
     except (ValueError,OverflowError,OSError): return None
 def is_fresh(posted, now):
-    return posted is not None and posted <= now and 0 <= (now.date()-posted.date()).days <= 5
+    return posted is not None and posted <= now and 0 <= (now.date()-posted.date()).days <= LISTING_MAX_AGE_DAYS
 check_now=dt.datetime(2026,12,16,8,30,tzinfo=dt.timezone.utc)
 assert is_fresh(dt.datetime(2026,12,11,23,59,tzinfo=dt.timezone.utc),check_now)
-assert not is_fresh(dt.datetime(2026,12,10,23,59,tzinfo=dt.timezone.utc),check_now)
+assert is_fresh(dt.datetime(2026,12,2,23,59,tzinfo=dt.timezone.utc),check_now)
+assert not is_fresh(dt.datetime(2026,12,1,23,59,tzinfo=dt.timezone.utc),check_now)
 assert not is_fresh(dt.datetime(2026,12,16,9,0,tzinfo=dt.timezone.utc),check_now)
 def location_lookup_subset(title, description, lookup):
     """Only discard places that cannot match any existing geographic regex.
@@ -172,7 +174,7 @@ def main():
     def resolve_row(row):
         result=geo_resolver.resolve_job_geography(row,area_column=C['area'],location_column=C['location'],description_column=C['description'],area_lookup=area_lookup,location_lookup=fallback_lookup,postcode_overrides=postcode_overrides,area_is_unusable=geo_admin.area_is_unusable,description_place_rules=description_rules)
         return rollups.get(result.region,result.region) or 'Other / Unknown',result.town
-    rows=[]; seen=set(); repeated=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}; raw_pay_by_id={}; repeated_raw_rows=[]
+    rows=[]; seen={}; repeated=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}; raw_pay_by_id={}; repeated_raw_rows=[]
     now=dt.datetime.now(ZoneInfo('Europe/London'))
     print('FULL_AUDIT_DOWNLOAD_START',flush=True)
     with tempfile.TemporaryFile() as raw:
@@ -193,12 +195,17 @@ def main():
                     def g(k): return txt(direct[k]) if k in direct else ''
                     def leaves(k,scope=node): return [txt(e) for e in scope.iter() if tag(e.tag)==k and txt(e)]
                     ident=g('id')
+                    def logical_record(e):
+                        return (tag(e.tag),tuple(sorted(e.attrib.items())),(e.text or '').strip(),tuple(logical_record(c) for c in e))
+                    fingerprint=hashlib.sha256(repr(logical_record(node)).encode()).hexdigest()
                     if not ident or ident in seen:
                         stats['missing_or_repeated_id']+=1
-                        if ident: repeated.add('whatjobs:'+ident)
-                        repeated_raw_rows.append(dict(identity=hashlib.sha256(ident.encode()).hexdigest() if ident else '', title=g('title'), reason='repeated_provider_id' if ident else 'missing_provider_id'))
+                        decision=duplicate_provider_decision(seen[ident],fingerprint) if ident else 'missing'
+                        if decision=='conflicting': repeated.add('whatjobs:'+ident)
+                        stats['provider_id_'+decision]+=1
+                        repeated_raw_rows.append(dict(identity=hashlib.sha256(ident.encode()).hexdigest() if ident else '', title=g('title'), reason='repeated_provider_id_'+decision))
                     else:
-                        seen.add(ident); jid='whatjobs:'+ident
+                        seen[ident]=fingerprint; jid='whatjobs:'+ident
                         locs=direct.get('locations')
                         cities=set(leaves('city',locs)) if locs is not None else set()
                         city=next(iter(cities)) if len(cities)==1 else ''
@@ -231,7 +238,7 @@ def main():
                     node.clear()
                 stack.pop()
     if not rows: raise RuntimeError('no records')
-    stats['unique_rows']=len(rows); stats['unresolved_structured_salary']=len(holds); stats['fresh_0_to_5_days']=len(fresh)
+    stats['unique_rows']=len(rows); stats['unresolved_structured_salary']=len(holds); stats['fresh_0_to_14_days']=len(fresh)
     print('ADAPTER',dict(stats),flush=True)
     from scripts.slice_catalog import category_meta, dynamic_data_path, region_slug, route_slug
     from scripts.live_job_source_counter import _iter_job_rows, canonical_source
@@ -296,7 +303,7 @@ def main():
         title=html.unescape(title).casefold()
         desc=html.unescape(description).casefold()
         key=advertiser_key(company)
-        if key in {'afginc','apexfocusgroup','apexfocusgroupinc'}:
+        if key in {'afginc','apexfocusgroup','apexfocusgroupinc','glinc'}:
             return 'research_participation_advertiser'
         if re.search(r'\b(?:panell?ist|survey taker|paid survey participant|focus group participant|market research participant)\b',title):
             return 'paid_research_participation'
@@ -317,7 +324,7 @@ def main():
             screened['repeated_provider_id']+=1; prescreen[jid]='repeated_provider_id'; continue
         if not row[C['advertiser_name']] or not row[C['location']] or not row[C['description']]:
             screened['missing_required_data']+=1; prescreen[jid]='missing_required_data'; continue
-        reason=panel_hold(row[C['title']],row[C['description']],row[C['advertiser_name']]) or title_hold(row[C['title']],row[C['description']])
+        reason=panel_hold(row[C['title']],row[C['description']],row[C['advertiser_name']])
         if reason:
             quality_holds[reason]+=1
             prescreen[jid]=reason
@@ -331,6 +338,9 @@ def main():
         region,town=resolve_row(row)
         region_by_id[jid]=region
         resolved[jid]=(region,town)
+        reason=title_hold(row[C['title']],row[C['description']],row,region)
+        if reason:
+            quality_holds[reason]+=1; prescreen[jid]=reason; continue
         if region not in active_regions:
             screened['outside_active_region']+=1; prescreen[jid]='outside_active_region'; continue
         # Preserve supplier location for publication/dedupe; give the core
@@ -409,7 +419,8 @@ def main():
             jid=row[C['job_id']]
             if (region,cat) not in files:
                 family_outcomes[jid][cat]='inactive_scope'; continue
-            ok,why=classify(title,desc,row[C['salary_period']],row[C['salary_min']],row[C['salary_max']],cfg)
+            kw={'region':region} if module is cov.finance else {}
+            ok,why=classify(title,desc,row[C['salary_period']],row[C['salary_min']],row[C['salary_max']],cfg,**kw)
             if not ok:
                 family_outcomes[jid][cat]='classifier:'+str(why)[:160]; continue
             nearby=location_lookup_subset(title,desc,ll) if ll else []
