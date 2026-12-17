@@ -68,9 +68,9 @@ from typing import Any
 import pandas as pd
 
 try:
-    from .shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed
+    from .shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields
 except ImportError:
-    from shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed
+    from shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields
 
 try:
     from .pipeline_refinement import (
@@ -1314,9 +1314,10 @@ def extract_advertised_pay_wording(raw_description: Any) -> str:
 
 def build_salary_details(row: pd.Series) -> tuple[str, str]:
     """Return deterministic salary_text plus source marker for decision-report QA."""
-    mn = format_number(row.get(COL["salary_min"]))
-    mx = format_number(row.get(COL["salary_max"]))
-    period = normalise_salary_period(row)
+    low,high,explicit_period=explicit_salary_fields(row.get(COL["salary_min"]),row.get(COL["salary_max"]))
+    mn = format_number(low)
+    mx = format_number(high)
+    period = explicit_period or normalise_salary_period(row)
     additional = clean_salary_additional(row.get(COL["salary_additional"]))
 
     if not mn and not mx:
@@ -1349,7 +1350,7 @@ def build_salary_details(row: pd.Series) -> tuple[str, str]:
     if mn and mx and mn != mx:
         base = f"£{mn} - £{mx}{period_text}"
     else:
-        base = f"£{mn or mx}{period_text}"
+        base = f"{'Up to ' if explicit_period and not mn else ''}£{mn or mx}{period_text}"
 
     if additional:
         return fix_encoding(f"{base} ({additional})"), "structured"
