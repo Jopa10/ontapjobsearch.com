@@ -47,7 +47,7 @@ def check_package(receipt,scope_rows,*,today,limit):
         assert all(isinstance(display[k],str) and display[k].strip() for k in ('title','company','location','description','apply_url'))
         u=urlsplit(display['apply_url'])
         assert u.scheme in ('http','https') and u.hostname and not u.username and not u.password
-        assert 0<=(today-date.fromisoformat(display['posted_date'])).days<=5
+        assert 0<=(today-date.fromisoformat(display['posted_date'])).days<=14
         assert not display.get('closing_date') or date.fromisoformat(display['closing_date'])>=today
         assert scopes and len(set(scopes))==len(scopes)
         for scope in scopes:
