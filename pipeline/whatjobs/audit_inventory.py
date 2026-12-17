@@ -363,6 +363,37 @@ def main():
     assert dict(collections.Counter(f for a in advertisers for f,n in a['family_counts'].items() for _ in range(n)))==dict(families)
     dedupe_sources=collections.Counter((x['matchedSource'],x['reason']) for x in audit)
     summary=dict(date=now.date().isoformat(),rules_revision=args.rules_revision,raw_feed_count=stats['raw_rows'],distinct_feed_count=len(rows),fresh_count=len(fresh),evaluated_count=len(sampled),qualified_before_dedupe=len(by_candidate),qualified_unique=len(unique),family_counts=dict(families),dedupe=dict(receipt),dedupe_by_source_reason=[dict(source=s,reason=r,count=n) for (s,r),n in sorted(dedupe_sources.items())],screened=dict(screened),quality_holds=dict(quality_holds),selector_errors=len(errors),jobg8_master_count=len(jobg8_baseline),active_scopes=len(scopes),advertiser_count=len(advertisers),placements24=next((a for a in advertisers if a['advertiser_key']=='placements24'),None),audit_only=True)
+    # Internal-duplicate detail export for the isolated operator audit only.
+    # Do not include descriptions, application URLs, rates, or provider credentials.
+    import base64
+    candidate_rows={}
+    for row in candidates:
+        candidate_rows.setdefault(stable_id(row['provider_id']),row)
+    matched_rows={row['job_id']:row for row in combined}
+    duplicate_rows=[]
+    for held in audit:
+        if held['matchedSource']!='WhatJobs': continue
+        candidate=candidate_rows[held['candidateId']]
+        matched=matched_rows[held['matchedId']]
+        duplicate_rows.append(dict(candidate_id=held['candidateId'],candidate_title=candidate['title'],
+            candidate_advertiser=candidate['company'],candidate_location=candidate['location'],
+            candidate_region=candidate['region'],candidate_salary=candidate['salary_text'],
+            candidate_posted_date=candidate['posted_date'],candidate_families=sorted(by_candidate[held['candidateId']]),
+            matched_id=held['matchedId'],matched_title=matched['title'],matched_advertiser=matched['company'],
+            matched_location=matched['location'],matched_salary=matched.get('salary_text',''),
+            matched_posted_date=matched.get('posted_date',''),matched_families=sorted(fams[held['matchedId']]),
+            reason=held['reason'],match_type=held['matchType'],decision=held['decision'],
+            similarity_score=held['similarityScore']))
+    assert len(duplicate_rows)==sum(x['count'] for x in summary['dedupe_by_source_reason'] if x['source']=='WhatJobs')
+    assert len({row['candidate_id'] for row in duplicate_rows})==len(duplicate_rows)
+    duplicate_rows.sort(key=lambda r:(r['candidate_advertiser'].casefold(),r['candidate_title'].casefold(),r['candidate_location'].casefold(),r['candidate_id']))
+    export_bytes=json.dumps(duplicate_rows,ensure_ascii=False,separators=(',',':'),sort_keys=True).encode('utf-8')
+    (t/'internal-duplicates.json').write_bytes(export_bytes)
+    blob=base64.b64encode(gzip.compress(export_bytes,mtime=0)).decode('ascii')
+    chunks=[blob[i:i+8000] for i in range(0,len(blob),8000)]
+    print('DUPLICATE_DETAIL_MANIFEST '+json.dumps(dict(rows=len(duplicate_rows),chunks=len(chunks),sha256=hashlib.sha256(export_bytes).hexdigest(),bytes=len(export_bytes))),flush=True)
+    for i,chunk in enumerate(chunks):
+        print('DUPLICATE_DETAIL_CHUNK '+json.dumps(dict(index=i,payload=chunk)),flush=True)
     report=dict(summary=summary,advertisers=advertisers)
     (t/'inventory-audit.json').write_text(json.dumps(report,ensure_ascii=False,sort_keys=True))
     print('INVENTORY_AUDIT_SUMMARY '+json.dumps(summary,ensure_ascii=False,sort_keys=True),flush=True)
