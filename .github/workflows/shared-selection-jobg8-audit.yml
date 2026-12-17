@@ -1,0 +1,114 @@
+name: JobG8 Thursday same-feed selection comparison (isolated)
+on:
+  push:
+    branches: ['audit/shared-selection-policy-20261217']
+    paths:
+      - '.github/workflows/shared-selection-jobg8-audit.yml'
+permissions:
+  contents: read
+  actions: read
+  id-token: write
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/audit/shared-selection-policy-20261217'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ee65d991801bce16e0abd37d00004523b1ed21b3
+          path: baseline-replay
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pandas openpyxl pytest
+      - name: Download Thursday archive identity, not raw feed artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: jobg8-report-source-1
+          run-id: 50001327650
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/report-source
+      - name: Obtain existing private archive access for read only
+        uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: arn:aws:iam::179402568934:role/OntapJobG8ArchiveGitHubRole
+          aws-region: eu-west-2
+      - name: Restore exact archived raw JobG8 snapshot with existing SHA verification
+        run: |
+          python pipeline/scripts/jobg8_parallel_reports.py restore --receipt "$RUNNER_TEMP/report-source/receipt.json" --archive "$RUNNER_TEMP/jobg8.zip"
+      - name: Convert and quarantine both snapshots independently using the existing rules
+        run: |
+          for base in . baseline-replay; do
+            rm -f "$base"/pipeline/input/*.xlsx "$base"/pipeline/input/*.xls "$base"/pipeline/input/*.xlsm "$base"/pipeline/input/*.csv
+            python "$base"/pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/jobg8.zip" --output "$base"/pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
+            PYTHONPATH="$base/pipeline" python -m scripts.jobg8_encoding_quarantine --workbook "$base/pipeline/input/jobg8.xlsx" --original "$RUNNER_TEMP/$(basename "$(realpath "$base")")-unfiltered.xlsx" --audit "$base/pipeline/reports-daily/jobg8-encoding-quarantine.csv"
+          done
+          rm -f "$RUNNER_TEMP/jobg8.zip"
+      - name: Run actual live-configured selectors locally, with no publisher or external sources
+        env:
+          ONTAP_FEED_DATE: '2026-12-17'
+        run: |
+          for base in . baseline-replay; do
+            (cd "$base/pipeline" && python -m scripts.service_admin_pipeline_live_config)
+          done
+      - name: Export redacted selected identities from each actual family scope
+        run: |
+          for variant in revised baseline; do
+            if [ "$variant" = revised ]; then base=.; else base=baseline-replay; fi
+            (cd "$base" && VARIANT="$variant" PYTHONPATH=pipeline python - <<'PY'
+          import csv,json,os
+          from pathlib import Path
+          from scripts.slice_catalog import output_source_path
+          from scripts.slice_registry import live_slices
+          from scripts.jobg8_title_policy import is_jobg8_accountant_title
+          core={'admin_service','finance_accounts','legal_assistant_paralegal','marketing'}
+          rows=[]
+          for region,category in sorted(live_slices()):
+              if category not in core:continue
+              path=output_source_path(region,category)
+              if not path.exists():continue
+              for job in json.loads(path.read_text()):
+                  if job.get('source','JobG8')!='JobG8' or is_jobg8_accountant_title(job):continue
+                  rows.append(dict(job_id=job['job_id'],family=category,region=region,title=job.get('title',''),company=job.get('company',''),salary_text=job.get('salary_text',''),location=job.get('location','')))
+          assert rows
+          out=Path(os.environ['RUNNER_TEMP'])/(os.environ['VARIANT']+'-jobg8-selected.csv')
+          with out.open('w',newline='',encoding='utf-8-sig') as f:
+              w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+          print(os.environ['VARIANT'],len(rows),'placements',len({r['job_id'] for r in rows}),'unique identities')
+          PY
+            )
+          done
+      - name: Compare changes in selected inventory
+        run: |
+          python - <<'PY'
+          import csv,json,os,collections
+          from pathlib import Path
+          root=Path(os.environ['RUNNER_TEMP'])
+          def read(name):
+              with (root/(name+'-jobg8-selected.csv')).open(encoding='utf-8-sig') as f:return list(csv.DictReader(f))
+          before,after=read('baseline'),read('revised')
+          prev={x['job_id'] for x in before};new={x['job_id'] for x in after}
+          summary={'baseline':len(prev),'revised':len(new),'gained':len(new-prev),'lost':len(prev-new)}
+          print(json.dumps(summary))
+          (root/'jobg8-selection-comparison.json').write_text(json.dumps(summary))
+          changed=[{**x,'change':'added'} for x in after if x['job_id'] not in prev]+[{**x,'change':'lost'} for x in before if x['job_id'] not in new]
+          if changed:
+              with (root/'jobg8-changed-decisions.csv').open('w',newline='',encoding='utf-8-sig') as f:
+                  w=csv.DictWriter(f,fieldnames=list(changed[0]));w.writeheader();w.writerows(changed)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: jobg8-same-feed-selection-comparison
+          path: |
+            ${{ runner.temp }}/baseline-jobg8-selected.csv
+            ${{ runner.temp }}/revised-jobg8-selected.csv
+            ${{ runner.temp }}/jobg8-selection-comparison.json
+            ${{ runner.temp }}/jobg8-changed-decisions.csv
+          if-no-files-found: warn
+          retention-days: 30
