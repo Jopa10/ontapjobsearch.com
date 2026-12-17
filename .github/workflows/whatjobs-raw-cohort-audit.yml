@@ -1,0 +1,28 @@
+name: WhatJobs raw advertiser composition audit (isolated)
+on:
+  push:
+    branches: ['audit/whatjobs-full-inventory-20261217']
+    paths:
+      - '.github/workflows/whatjobs-raw-cohort-audit.yml'
+      - 'pipeline/whatjobs/audit_raw_cohorts.py'
+permissions:
+  contents: read
+jobs:
+  raw-audit:
+    if: github.ref == 'refs/heads/audit/whatjobs-full-inventory-20261217'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies and perform raw composition and preselector funnel audit
+        working-directory: pipeline
+        env:
+          WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
+        run: |
+          python -m pip install pandas openpyxl
+          PYTHONPATH=. python -u whatjobs/audit_raw_cohorts.py
