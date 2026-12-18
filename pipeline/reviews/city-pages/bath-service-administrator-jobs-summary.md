@@ -4,8 +4,8 @@
 - Live route: `/bath/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
-- Threshold currently met: no
+- Effective included jobs: 4
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
-- automatic review: 54
+- automatic include: 4
+- automatic review: 59
 - automatic exclude: 0
-- effective include: 3
-- effective review: 54
+- effective include: 4
+- effective review: 59
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (4)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Thrive Group - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-23643_225856830
+reason: Exact approved Bath workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Part Time Site Administrator
+company: Bucks & Berks Recruitment PLC
+location: bath
+source: WhatJobs
+job_id: whatjobs-8436a43d6cb25d4e3e4fd5713ff472b4b4ed546f79e9d1367652395b666c580d
 reason: Exact approved Bath workplace.
 ---
 
@@ -60,7 +72,7 @@ job_id: jobg8-23643_225909310
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (54)
+## REVIEW (59)
 
 ---
 action: 
@@ -83,6 +95,42 @@ company: SF Partners - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225928655
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Specialist
+company: Gleeson Recruitment Group
+location: bristol
+source: WhatJobs
+job_id: whatjobs-11d92cec6a1334c334005f342e6284b14046c055e74abf5dbf03592bf370b87f
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Receivable Clerk
+company: Hays
+location: bristol
+source: WhatJobs
+job_id: whatjobs-2eb317663d75700082eac21cf14176af00a5b53862be7084ff6fbf93305d01d4
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Receivable Executive
+company: Ayvens
+location: bristol
+source: WhatJobs
+job_id: whatjobs-1734e25a4321fb54fa962dbb42a887f611f9d4d5d08c33a495424f075a4eb0d3
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -414,6 +462,18 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
+title: Non-Motor Personal Injury Paralegal
+company: TSR Legal - Wales
+location: bristol
+source: WhatJobs
+job_id: whatjobs-1fb923e66568fa49b678622bca036ed7c2be80fa876367eae425a5cda3b0f931
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Outbound Sales Representative - Remote
 company: Pertemps SSDC DDT - Agency - Permanent
 location: Bristol
@@ -467,6 +527,18 @@ company: NMS Recruit Ltd t/a Russell Taylor Group - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225918092
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Personal Injury Paralegal
+company: Yolk Recruitment
+location: box makers yard
+source: WhatJobs
+job_id: whatjobs-7990ca3aa9048aae46840c02c16a1c4969c84dd5f8e2626405dc90ffcc175fba
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

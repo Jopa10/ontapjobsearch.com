@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 4
 - automatic review: 58
-- automatic exclude: 26
+- automatic exclude: 28
 - effective include: 4
 - effective review: 58
-- effective exclude: 26
+- effective exclude: 28
 
 ## INCLUDE (4)
 
@@ -770,7 +770,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
-## EXCLUDE (26)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -872,6 +872,18 @@ reason: The stated workplace belongs outside the approved Eastbourne employment 
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Conveyancing Assistant (Progression to Paralegal)
+company: Ernest Gordon Recruitment
+location: bognor regis
+source: WhatJobs
+job_id: whatjobs-2afc50a4328dc68bdfcade8ccafdcb9ad8707fec9dfadca5eda40489fa909b9d
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Credit Controller
 company: Alexander Lloyd - Agency - Temporary
 location: Brighton
@@ -961,6 +973,18 @@ company: TELECOM ACQUISITIONS LTD - Agency - Permanent
 location: Horsham
 source: JobG8
 job_id: jobg8-2557656
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Mortgage Administrator
+company: Placr Recruitment Ltd
+location: brighton
+source: WhatJobs
+job_id: whatjobs-0d47a95d380225c6073f0d86154f5d9a6786b705fbdf42a1a2ee020aa8ae4e2e
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 

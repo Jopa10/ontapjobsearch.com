@@ -4,7 +4,7 @@
 - Live route: `/leeds/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 55
+- Effective included jobs: 59
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 55
-- automatic review: 30
-- automatic exclude: 42
-- effective include: 55
-- effective review: 30
-- effective exclude: 42
+- automatic include: 59
+- automatic review: 36
+- automatic exclude: 45
+- effective include: 59
+- effective review: 36
+- effective exclude: 45
 
-## INCLUDE (55)
+## INCLUDE (59)
 
 ---
 action: 
@@ -220,6 +220,18 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Conveyancing Assistant
+company: CLD Recruitment
+location: leeds
+source: WhatJobs
+job_id: whatjobs-09d0bab9bd37739e78229ec853c98754c6515d0a845012ca0f7f99f0a8b3dc64
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Credit Control
 company: Search Consultancy Ltd - Agency - Permanent
 location: Leeds
@@ -237,6 +249,18 @@ company: Lucy Walker Recruitment - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225916830
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: SOPRA STERIA LIMITED
+location: leeds
+source: WhatJobs
+job_id: whatjobs-36b9196b354ce1670064ac7ff6486a64ad519746e1dd48ab03c8bc92a1446b44
 reason: Approved Leeds catchment.
 ---
 
@@ -393,6 +417,18 @@ company: Harris Hill Charity Recruitment Specialists - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2665447
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Assistant
+company: Marks Sattin (UK) Ltd
+location: leeds
+source: WhatJobs
+job_id: whatjobs-0db30202a996f73c0d7ef04e8048bc061ae90b0183c43811abf8068260cdc0c4
 reason: Approved Leeds catchment.
 ---
 
@@ -664,6 +700,18 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Trade Sales Support Co-ordinator
+company: Hackajob Ltd
+location: leeds
+source: WhatJobs
+job_id: whatjobs-37963d29106c0367e615743fe2c0222dddae71fbd7f6a42aff294cedad33d5f4
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Ward Clerk
 company: Leeds Teaching Hospitals
 location: Leeds, LS1 3EX
@@ -684,7 +732,7 @@ job_id: nhs-5797033
 reason: Approved Leeds catchment.
 ---
 
-## REVIEW (30)
+## REVIEW (36)
 
 ---
 action: 
@@ -762,11 +810,59 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Billing Administrator
+company: Ramsay Health Care
+location: bingley
+source: WhatJobs
+job_id: whatjobs-4ea072d595cfe319baa54c7171bac61d2e91ba0330b21dda85f7b35ad9409749
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Billing Administrator
+company: Ramsay Health Care
+location: west yorkshire
+source: WhatJobs
+job_id: whatjobs-74499df8d579ad5d97cbe21a1b6added114c2075f4bf4ae4e9317d43c586ca1a
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: SI RECRUITMENT LIMITED
+location: yeadon
+source: WhatJobs
+job_id: whatjobs-52ac02e772c78573530adbb7104b62523bebac2833a4dea3f13757fa0212f3fe
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Bookkeeper / Administrator
 company: Rotherwood - Agency - Permanent
 location: Silsden
 source: JobG8
 job_id: jobg8-23643_225938472
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Support Administrator - Castleford
+company: TOYOTA MATERIAL HANDLING UK
+location: castleford
+source: WhatJobs
+job_id: whatjobs-7195e720030d24da393764f47cd360d42c3171e50e6d16058ede264c287b13e4
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -815,6 +911,18 @@ company: Grandma Wild's - Agency - Permanent
 location: Keighley
 source: JobG8
 job_id: jobg8-23643_225886978
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: JLA Limited
+location: sowerby bridge
+source: WhatJobs
+job_id: whatjobs-02267998d4d86583b1da75f5d5b7bc90bd6729726b38e90897021080790bd8a2
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1002,6 +1110,18 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Project Administrator
+company: Sigma Retail Solutions Limited
+location: castleford
+source: WhatJobs
+job_id: whatjobs-738833c03ff3aae508699086123fb3277bff897a9d74ef32eba0ea84924850b9
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist/Administration Officer
 company: Batley Grammar School
 location: Batley
@@ -1046,7 +1166,7 @@ job_id: jobg8-23643_225925039
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
-## EXCLUDE (42)
+## EXCLUDE (45)
 
 ---
 action: 
@@ -1172,6 +1292,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Business Support Officer
+company: Dovetail And Slate Limited
+location: huddersfield
+source: WhatJobs
+job_id: whatjobs-181ce6ccd56db3ee0c29ea5e9d6608decfc73569c5be2aa6d2baad91fc5cfe4e
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Credit Controller
 company: Search Consultancy Ltd - Agency - Contract
 location: Halifax
@@ -1261,6 +1393,18 @@ company: FARROW MEDICAL CENTRE
 location: Bradford, BD3 0HX
 source: NHS Jobs
 job_id: nhs-5759642
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Graduate HR Administrator
+company: Another Recruitment
+location: bradford
+source: WhatJobs
+job_id: whatjobs-2b00a88d5dc35b1d1abcf9273d4704095e703804f333541d8c21d04127f38a4f
 reason: Separate employment market.
 ---
 
@@ -1441,6 +1585,18 @@ company: Eden Boys' Leadership Academy, Bradford
 location: Bradford
 source: Teaching Vacancies
 job_id: teaching-vacancies-personal-assistant-to-slt-eden-boys-leadership-academy-bradford
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger and Expenses Clerk
+company: University of Huddersfield
+location: huddersfield
+source: WhatJobs
+job_id: whatjobs-45e6d63e496059cc58b6de266dc73e8f96813c051e31ad8e426429a1bc40e3bb
 reason: Separate employment market.
 ---
 

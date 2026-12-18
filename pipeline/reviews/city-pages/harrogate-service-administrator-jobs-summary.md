@@ -4,7 +4,7 @@
 - Live route: `/harrogate/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 12
-- automatic exclude: 17
-- effective include: 4
-- effective review: 12
-- effective exclude: 17
+- automatic include: 5
+- automatic review: 15
+- automatic exclude: 23
+- effective include: 5
+- effective review: 15
+- effective exclude: 23
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Travail Employment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225941763
+reason: Exact approved Harrogate workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bookkeeper
+company: TSA Surveying Ltd
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-086c7c072ad85cc8be6e0a52bd4ff02b316af3628fc91a44cafb2fbed8c8bca1
 reason: Exact approved Harrogate workplace.
 ---
 
@@ -72,7 +84,7 @@ job_id: jobg8-2471566
 reason: Exact approved Harrogate workplace.
 ---
 
-## REVIEW (12)
+## REVIEW (15)
 
 ---
 action: 
@@ -126,6 +138,30 @@ reason: No approved Harrogate employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
+title: Facilities Coordinator
+company: Dechra Pharmaceuticals Limited
+location: skipton
+source: WhatJobs
+job_id: whatjobs-0e40f71e7fc924ecd2d1c90e5cd788feccafa48993025bec113799f8c4dda593
+reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Secretary
+company: KD Recruitment Limited
+location: malton
+source: WhatJobs
+job_id: whatjobs-2d51f387b36cad7d55ab4a986a1f02f301d6cd67eed7bded8bb99d8243e4d262
+reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Complii - Agency - Permanent
 location: Knaresborough
@@ -155,6 +191,18 @@ company: SI RECRUITMENT LIMITED - Agency - Permanent
 location: Ripon
 source: JobG8
 job_id: jobg8-108378783
+reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: SI RECRUITMENT LIMITED
+location: ripon
+source: WhatJobs
+job_id: whatjobs-2ae7abe56629af50d07929458ddc7ec38e46437d116edfa18737aad9384ce4cb
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -218,7 +266,7 @@ job_id: jobg8-108473362
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (17)
+## EXCLUDE (23)
 
 ---
 action: 
@@ -248,6 +296,18 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Accounts Assistant
+company: SI RECRUITMENT LIMITED
+location: northallerton
+source: WhatJobs
+job_id: whatjobs-02efa0f314b5316255e16d7e944c1c47d48bdba5d4fc73d0805259af0a73ddcc
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Administrator
 company: Morson Vital - Agency - Contract
 location: York
@@ -265,6 +325,18 @@ company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: York, YO10 3JB
 source: NHS Jobs
 job_id: nhs-5770143
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: B2B Marketing Executive
+company: Get Recruited (UK) Ltd
+location: northallerton
+source: WhatJobs
+job_id: whatjobs-4fbc53ecda09be43164b0053bcf56c79e11589941e28ad6a4d7968a003948971
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -332,6 +404,18 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Legal Secretary
+company: KD Recruitment Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-4644c7cdc347a74c28b2d9d60c1a4d897d39b7a4d6ffb7c5f6d555f93c647d17
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Office Administrator
 company: Unity Resourcing Ltd - Agency - Permanent
 location: York
@@ -368,6 +452,30 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Purchase Ledger Administrator
+company: Optimum Recruitment Group Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-08dea5b88726300765696e564654a38a130ac9f0be5baff1cd60e359b7e15cc4
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Administrator
+company: SI RECRUITMENT LIMITED
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-08f27e34a26050d0141079f396204e93843990a09615b07ac712ca01c80f6290
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist Administrator
 company: Braeburn Primary and Nursery Academy
 location: Scarborough
@@ -385,6 +493,18 @@ company: Haxby Road Primary Academy
 location: York
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-1da4461d-18d1-455d-a44a-b4ef88539c08
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Secretary
+company: Capital Outsourcing Group Limited
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-3ac92eda7fb518b913d5e65f3f7b69a1f4934547ede197caa60b7faf126a58a0
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

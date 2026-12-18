@@ -7,6 +7,7 @@ include,jobg8-23643_225934313,Customer Service Advisor,CBSbutler Holdings Limite
 include,jobg8-23643_225904130,Customer Service Advisor,Focus Resourcing - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-23643_225932125,Customer Service Representative,Randstad Technologies Recruitment - Agency - Contract,Newcastle Upon Tyne,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-23643_225892365,Finance & Operations Assistant,Halcion Express Ltd - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
+include,whatjobs-05ed209edc6cc7e19ac560cafd050915b6b199ce484ebfc60f6ed351f95b3495,Finance Coordinator,Hays,newcastle upon tyne,WhatJobs,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-23643_225932892,Helpdesk Administrator,Branta Consulting Limited - Agency - Permanent,Newcastle Upon Tyne,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-23643_225944250,Outbound Sales Representative - Remote,Pertemps SSDC DDT - Agency - Permanent,Newcastle Upon Tyne,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-23643_225872300,Part-Time Operations Administrator,Office Angels - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
@@ -15,6 +16,7 @@ include,teaching-vacancies-safeguarding-support-administrator,Safeguarding Suppo
 include,jobg8-23643_225907115,Sales Coordinator,Jackson Hogg Ltd - Agency - Permanent,Newcastle Upon Tyne,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-23643_225879777,Strategic Planner,BMC Recruitment Group Ltd - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-23643_225921327,Temporary Receptionist - Newcastle- 30 Hours Per Week,Office Angels - Agency - Temporary,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
+include,whatjobs-0b8d188863814bfee42279ae6b03f546ecf443931560d39f469e9545e25afb4e,Workplace Operations Coordinator,Premier Jobs UK Limited,newcastle upon tyne,WhatJobs,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 review,jobg8-23643_225857141,Accounts Assistant,APC Accountancy - Agency - Permanent,Yorkshire,JobG8,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
 review,jobg8-23643_225908468,Accounts Assistant,Paul Card Recruitment - Agency - Permanent,Yorkshire,JobG8,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
 review,jobg8-23643_225801188,Activities Coordinator - Care Home,Barchester Healthcare - Company - Permanent,Washington,JobG8,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
@@ -59,6 +61,7 @@ exclude,jobg8-23643_225887652,Administration Assistant,Hawkes Fire - Agency - Pe
 exclude,jobg8-23643_225864117,Administrator,Interaction Recruitment - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,nhs-5760306,Administrator,Moorlands Surgery,"Darlington, DL3 9JP",NHS Jobs,exclude,exclude,Separate employment market.,darlington,newcastle-service-administrator
 exclude,nhs-5770248,Administrator/Receptionist,Tees Esk and Wear Valleys NHS Foundation Trust,"Darlington, DL3 6HX",NHS Jobs,exclude,exclude,Separate employment market.,darlington,newcastle-service-administrator
+exclude,whatjobs-2288ed185a13450a7375ae2ce30a2688b7903865f86d599efd141c390a80eaf8,Bookkeeper,SI RECRUITMENT LIMITED,darlington,WhatJobs,exclude,exclude,Separate employment market.,darlington,newcastle-service-administrator
 exclude,jobg8-108440246,Bookkeeper,SI RECRUITMENT LIMITED - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-23643_225932749,Care Coordinator,Gillespie Recruitment Ltd - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-23643_225867693,Conveyancing Assistant,Adkins & Cheurfi Recruitment - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator

@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 11
 - automatic review: 4
-- automatic exclude: 0
+- automatic exclude: 1
 - effective include: 11
 - effective review: 4
-- effective exclude: 0
+- effective exclude: 1
 
 ## INCLUDE (11)
 
@@ -206,4 +206,16 @@ job_id: jobg8-23643_225917470
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (0)
+## EXCLUDE (1)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Assistant
+company: Talent Finder
+location: runcorn
+source: WhatJobs
+job_id: whatjobs-1dc0ba54a64114d60144fcfe594b171a0051410f89364a6853206b6c1439651e
+reason: Separate employment market.
+---

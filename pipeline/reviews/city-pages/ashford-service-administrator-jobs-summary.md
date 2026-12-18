@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 107
+- automatic review: 111
 - automatic exclude: 0
 - effective include: 3
-- effective review: 107
+- effective review: 111
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225852348
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (107)
+## REVIEW (111)
 
 ---
 action: 
@@ -95,6 +95,18 @@ company: Premier Work Support - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225902551
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Farrer Barnes
+location: canterbury
+source: WhatJobs
+job_id: whatjobs-67e3467809ef80690a885932bd4d96915dfe5c4077236d40e6ff56e6030fe788
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -606,6 +618,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Finance Administrator
+company: William Fish Ltd
+location: sittingbourne
+source: WhatJobs
+job_id: whatjobs-153b0971e88629758d877cdfe9c4b80af7b85a26bf45a67380311f7c26bd53a1
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Coyles - Agency - Contract
 location: Kent
@@ -695,6 +719,18 @@ company: Huntress - Maidstone - Agency - Permanent
 location: Dartford
 source: JobG8
 job_id: jobg8-23643_225860238
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Learning & Development Coordinator (9 month contract)
+company: Superior Healthcare
+location: whitstable
+source: WhatJobs
+job_id: whatjobs-4aef8cdcec152f2e6e0d5a0fc8955292f41735402088b600af58fd36b90bb517
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1295,6 +1331,18 @@ company: Office Angels - Agency - Temporary
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225867658
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Term Time School Finance Officer
+company: Farrer Barnes
+location: tonbridge
+source: WhatJobs
+job_id: whatjobs-120fee8f7616cb2e069896b5ed1cb6970b2ef95995195291ab20e66a449b9f12
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 

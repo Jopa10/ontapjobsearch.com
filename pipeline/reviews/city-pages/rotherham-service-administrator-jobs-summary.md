@@ -4,7 +4,7 @@
 - Live route: `/rotherham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 2
+- Effective included jobs: 3
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
-- automatic review: 54
+- automatic include: 3
+- automatic review: 59
 - automatic exclude: 0
-- effective include: 2
-- effective review: 54
+- effective include: 3
+- effective review: 59
 - effective exclude: 0
 
-## INCLUDE (2)
+## INCLUDE (3)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable Clerk
+company: Beyond Talent Solutions Limited
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-754cea0e9473cb02c44c9967913ce74041871413dd5af10cda501fa0901942ca
+reason: Exact approved Rotherham workplace.
+---
 
 ---
 action: 
@@ -48,7 +60,7 @@ job_id: teaching-vacancies-receptionist-admin-assistant-31009fe4-5772-4936-8c25-
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (54)
+## REVIEW (59)
 
 ---
 action: 
@@ -59,6 +71,18 @@ company: V-Recruit - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225867621
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Beyond Talent Solutions Limited
+location: barnsley
+source: WhatJobs
+job_id: whatjobs-61a3878ab300cd49ce50aad7d440c274a642007742739a601f8f51beeef21f78
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -270,6 +294,18 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: CRM / Email Marketing Executive
+company: Oscar Associates (UK) Limited
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-7824689ba120c865a6359405978b80639e0b269afefafd9651c6da7d71197bb4
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service & Account Executive
 company: Travail Employment Group - Agency - Permanent
 location: Doncaster
@@ -371,6 +407,18 @@ company: Sloan Medical Centre
 location: Sheffield, S8 0YH, Sheffield, S141AB
 source: NHS Jobs
 job_id: nhs-5762062
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: Chorus Education Trust
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-648dbf8ff6e9346cf8c1d7e24263e52724b86b4ee92b4d9572a4c27754d47986
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -559,6 +607,18 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
+company: Saria
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-24d4451b52bd2d5d083a93e694593b71100894e6161d440a9eaf411f8c4664fb
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
 company: SARIA - Agency - Permanent
 location: Bentley
 source: JobG8
@@ -671,6 +731,18 @@ company: Travail Employment Group - Agency - Temporary
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225903274
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Student Health Enablement Coordinator - Maternity Cover
+company: The Sheffield College
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-42be522f38ef6a75032050e7137a6f728760e5532582f378af4d19e447fcc26b
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

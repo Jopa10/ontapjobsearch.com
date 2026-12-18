@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 9
+- automatic review: 11
 - automatic exclude: 0
 - effective include: 5
-- effective review: 9
+- effective review: 11
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: teaching-vacancies-vi-support-administrator
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (9)
+## REVIEW (11)
 
 ---
 action: 
@@ -95,6 +95,18 @@ company: Adelaide School
 location: Crewe
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-assistant-adelaide-school
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Accountable Recruitment
+location: knutsford
+source: WhatJobs
+job_id: whatjobs-2f4d82eeaa4d43863ca7fa14977c5c959b4011d5bd7eea312396afee6b429638
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -143,6 +155,18 @@ company: Pfeifer Drako LTD - Agency - Permanent
 location: Crewe
 source: JobG8
 job_id: jobg8-2659824
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior Administrator
+company: ECS Recruitment Consultants Ltd
+location: wilmslow
+source: WhatJobs
+job_id: whatjobs-185ece24d9bc6dc44860ed301b7851bd237d3e395ea2507e781f9c5e011f8f0b
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

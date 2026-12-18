@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 74
+- automatic review: 77
 - automatic exclude: 0
 - effective include: 3
-- effective review: 74
+- effective review: 77
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: nhs-5797190
 reason: Exact approved Sunderland workplace.
 ---
 
-## REVIEW (74)
+## REVIEW (77)
 
 ---
 action: 
@@ -215,6 +215,18 @@ company: Independent Utility Advice - Agency - Permanent
 location: Newcastle Upon Tyne
 source: JobG8
 job_id: jobg8-23643_225708082
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: SI RECRUITMENT LIMITED
+location: darlington
+source: WhatJobs
+job_id: whatjobs-2288ed185a13450a7375ae2ce30a2688b7903865f86d599efd141c390a80eaf8
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -479,6 +491,18 @@ company: Penn Gregory Recruitment Ltd - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225932513
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Coordinator
+company: Hays
+location: newcastle upon tyne
+source: WhatJobs
+job_id: whatjobs-05ed209edc6cc7e19ac560cafd050915b6b199ce484ebfc60f6ed351f95b3495
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -947,6 +971,18 @@ company: Office Angels - Agency - Temporary
 location: Newcastle
 source: JobG8
 job_id: jobg8-23643_225921327
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Workplace Operations Coordinator
+company: Premier Jobs UK Limited
+location: newcastle upon tyne
+source: WhatJobs
+job_id: whatjobs-0b8d188863814bfee42279ae6b03f546ecf443931560d39f469e9545e25afb4e
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/belfast/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 9
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
+- automatic include: 11
 - automatic review: 2
 - automatic exclude: 0
-- effective include: 9
+- effective include: 11
 - effective review: 2
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (11)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Hays Accounts and Finance - Agency - Permanent
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225901459
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: CBSbutler Holdings Limited
+location: belfast
+source: WhatJobs
+job_id: whatjobs-0af36df8043efbfe227adf6d2bdfe3eea90378e7baa71c6dd5e106d93a93f08a
 reason: Approved conservative Belfast launch catchment.
 ---
 
@@ -93,6 +105,18 @@ company: Pontoon - Agency - Temporary
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225947221
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Junior Finance Assistant
+company: Ernest Gordon Recruitment
+location: belfast
+source: WhatJobs
+job_id: whatjobs-4483d7fd4ec66b831f6fed3b4b30dce084d341c2406ae613b216cf356a966b48
 reason: Approved conservative Belfast launch catchment.
 ---
 

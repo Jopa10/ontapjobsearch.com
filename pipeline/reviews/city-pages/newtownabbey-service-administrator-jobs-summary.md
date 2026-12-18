@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 11
+- automatic review: 13
 - automatic exclude: 0
 - effective include: 0
-- effective review: 11
+- effective review: 13
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (11)
+## REVIEW (13)
 
 ---
 action: 
@@ -35,6 +35,18 @@ company: Hays Accounts and Finance - Agency - Permanent
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225901459
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: CBSbutler Holdings Limited
+location: belfast
+source: WhatJobs
+job_id: whatjobs-0af36df8043efbfe227adf6d2bdfe3eea90378e7baa71c6dd5e106d93a93f08a
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -119,6 +131,18 @@ company: Pontoon - Agency - Temporary
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225947221
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior Finance Assistant
+company: Ernest Gordon Recruitment
+location: belfast
+source: WhatJobs
+job_id: whatjobs-4483d7fd4ec66b831f6fed3b4b30dce084d341c2406ae613b216cf356a966b48
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

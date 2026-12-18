@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 26
+- automatic include: 12
+- automatic review: 29
 - automatic exclude: 0
-- effective include: 11
-- effective review: 26
+- effective include: 12
+- effective review: 29
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (12)
 
 ---
 action: 
@@ -136,6 +136,18 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Part Time Customer Service Administrator
+company: 911 Staffing Ltd
+location: swindon
+source: WhatJobs
+job_id: whatjobs-815be016acfe2eaa7a160ba8585bcbac7361f6d5caa3939efc28c0c3c88792b7
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Public Health Nursing Business Support Administrator
 company: Connect2Swindon - Agency - Temporary
 location: Swindon
@@ -156,7 +168,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (26)
+## REVIEW (29)
 
 ---
 action: 
@@ -222,6 +234,30 @@ reason: No approved Swindon employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Administrator
+company: Irecruit4
+location: devizes
+source: WhatJobs
+job_id: whatjobs-087957453973ef3a467e360f3a8dec5848c6330f70260eb29f1b8ea41c78b11d
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator (6 week internship)
+company: M Group
+location: melksham
+source: WhatJobs
+job_id: whatjobs-479ac322bf9b39bedf9204c85450bfde7c161bcb1a0e3ffcb8cfeb8f73356d06
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Aftersales Customer Support Advisor
 company: The Solution Auto - Agency - Permanent
 location: Salisbury
@@ -276,6 +312,18 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225908520
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Irecruit4
+location: devizes
+source: WhatJobs
+job_id: whatjobs-2970464e8ab971ca5b9f6526bf713faf1d486172090aff469eee9cffc6eb69b7
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 31
+- automatic review: 33
 - automatic exclude: 0
 - effective include: 7
-- effective review: 31
+- effective review: 33
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: nhs-5793731
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (31)
+## REVIEW (33)
 
 ---
 action: 
@@ -323,6 +323,30 @@ company: Longspee Academy
 location: Poole
 source: Teaching Vacancies
 job_id: teaching-vacancies-office-administrator-longspee-academy
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Coordinator
+company: Adler & Allan Ltd
+location: blandford forum
+source: WhatJobs
+job_id: whatjobs-044b730a0feea3539c4cbcbf86104b12fcc07fd87d09f7afa84ee74ddfad0138
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Coordinator
+company: Adler & Allan Ltd
+location: shaftesbury
+source: WhatJobs
+job_id: whatjobs-70c3c134c2e6f77e7302aab531e287dda2708dc95ae2d8422a32a1f877eb8b03
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

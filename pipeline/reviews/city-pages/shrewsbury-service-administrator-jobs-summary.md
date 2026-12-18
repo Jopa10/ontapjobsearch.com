@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 22
+- automatic include: 9
+- automatic review: 26
 - automatic exclude: 0
-- effective include: 8
-- effective review: 22
+- effective include: 9
+- effective review: 26
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (9)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Shrewsbury
 source: JobG8
 job_id: jobg8-23643_225903849
+reason: Exact approved Shrewsbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Prince Personnel Limited
+location: shrewsbury
+source: WhatJobs
+job_id: whatjobs-129b56f87e93b549639edc7214ce262e3aa7f774eb96e53e001798d29feeb221
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -120,7 +132,7 @@ job_id: jobg8-23643_225937027
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (22)
+## REVIEW (26)
 
 ---
 action: 
@@ -174,6 +186,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Clerk
+company: Prince Personnel Limited
+location: telford
+source: WhatJobs
+job_id: whatjobs-3d95123d54727ad6659a7c1d81e83a30f0057e9cb2943ab123630ab703f0861f
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Payable Assistant
 company: Morson Edge - Agency - Contract
 location: Shropshire
@@ -203,6 +227,18 @@ company: Muller Dairy - Company - Permanent
 location: Telford
 source: JobG8
 job_id: jobg8-108401110
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Prince Personnel Limited
+location: telford
+source: WhatJobs
+job_id: whatjobs-5eea00249d53deb520446b123283a26bf0b5d5b05ece51e77527a044dcefa0d4
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -275,6 +311,18 @@ company: Executive Network Group - Agency - Permanent
 location: Telford
 source: JobG8
 job_id: jobg8-23643_225919751
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR and Payroll Coordinator
+company: Instaloft Ltd
+location: telford
+source: WhatJobs
+job_id: whatjobs-15b297d7a3fecf370aa05a808cb743882b3ad4779edc4bf26fe13f122baa93cf
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -359,6 +407,18 @@ company: Cambrian Medical Centre
 location: Oswestry, SY11 1GA
 source: NHS Jobs
 job_id: nhs-5772010
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Project Administrator
+company: Prince Personnel Limited
+location: telford
+source: WhatJobs
+job_id: whatjobs-31c66ef3ab2866a2765262c293f2f76af3f2fa91036e80144845bbaf0b2d8aec
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

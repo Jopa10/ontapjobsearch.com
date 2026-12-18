@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 61
+- automatic review: 74
 - automatic exclude: 0
 - effective include: 5
-- effective review: 61
+- effective review: 74
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,19 @@ job_id: jobg8-23643_225934541
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (61)
+## REVIEW (74)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Daniel Robinson & Sons
+location: bishop's stortford
+source: WhatJobs
+job_id: whatjobs-71ec9817311e0d1b1ccffbd4f8202be9bd4c078f47fe36efe9e8b263d8b2aa53
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -222,11 +234,47 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
+title: BIM Coordinator
+company: Ernest Gordon Recruitment
+location: st albans
+source: WhatJobs
+job_id: whatjobs-5ca28935f5eb6f3e2aec876ed7646f2275b8d8ac9c33a36907a327ee6a101011
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Brand Marketing Executive
+company: Stapletons Tyre Service
+location: hertfordshire
+source: WhatJobs
+job_id: whatjobs-85818f025d32d1219b5b61062aed0c12b4b93c664fd9cd64b8dff0e5880aaf6f
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Support Coordinator
 company: Irwin & Colton - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225898682
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Support Officer
+company: Morson Edge Aerospace & Defense
+location: stevenage
+source: WhatJobs
+job_id: whatjobs-02ea6ddb8a8040fa5d18859648853e8f272410fabd0e7a242b92d271f3c68377
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -427,6 +475,18 @@ action:
 decision: review
 automatic_decision: review
 title: Document Controller
+company: Barhale
+location: st albans
+source: WhatJobs
+job_id: whatjobs-070cdb577b92ff980f285f3339c64af4ce7f7930ca5a62ab9fb4c78d3401d8a0
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Document Controller
 company: Fawkes & Reece London - Agency - Permanent
 location: Hertfordshire
 source: JobG8
@@ -455,6 +515,18 @@ company: Carmichael UK - Agency - Permanent
 location: Rickmansworth
 source: JobG8
 job_id: jobg8-23643_225943473
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Document Controller-Administrator
+company: VISION RECRUITMENT GROUP LIMITED
+location: watford
+source: WhatJobs
+job_id: whatjobs-85de7748bd7b0dc746a7b7a41682323463998d87a8a908b6acb398159e71b887
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -515,6 +587,18 @@ company: Path Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225873549
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Service Coordinator
+company: VolkerWessels Uk
+location: hoddesdon
+source: WhatJobs
+job_id: whatjobs-293a6a43e2f9af3c69a92d5dee39a9752d32aeb89394543f31c8bc5f38f1458e
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -691,6 +775,18 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
+company: European Tyre Enterprise Limited
+location: letchworth garden city
+source: WhatJobs
+job_id: whatjobs-88cc56a72f4dec57b8ddbb67affa08c42f36d42033a33cc872fe6ae260423f83
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
 company: European Tyre Enterprise Limited - Agency - Permanent
 location: Hertfordshire
 source: JobG8
@@ -714,11 +810,59 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
+title: Project Coordinator - Insured Building Repairs
+company: Garrard Building and Construction Limited
+location: stevenage
+source: WhatJobs
+job_id: whatjobs-6d0167babd45dea5034bf92cefa3419c79a3aa6c540356922d95f92a8121b6c6
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Proposals Coordinator
+company: VolkerWessels Uk
+location: hoddesdon
+source: WhatJobs
+job_id: whatjobs-6282bab3a21d373373fd93ef4d6bd7aec60cfd224dae074a13e97aba5eb2f2ef
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist
 company: Aria Care
 location: Ware, SG12 7FB
 source: NHS Jobs
 job_id: nhs-5794948
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Bramley Health
+location: rickmansworth
+source: WhatJobs
+job_id: whatjobs-1a645fc3ac997b1bbd6c4b168d5f0dd3501a2d70ba3b81d844ee1eac2d4aa076
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Daniel Robinson & Sons
+location: bishop's stortford
+source: WhatJobs
+job_id: whatjobs-6fa5992dfe469e4269a4a70af2d32da4eae3729920f38e95330b5e9da90f88bf
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -803,6 +947,18 @@ company: Renault Retail Group UK Ltd - Company - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225866433
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Technical Administrator
+company: Certain Advantage
+location: stevenage
+source: WhatJobs
+job_id: whatjobs-0208bb85d88873997f85e1cf9a0f09eb286f009112cffdd92efe5a2c8694f4e7
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

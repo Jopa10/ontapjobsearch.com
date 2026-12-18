@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 17
+- automatic include: 14
+- automatic review: 20
 - automatic exclude: 28
-- effective include: 12
-- effective review: 17
+- effective include: 14
+- effective review: 20
 - effective exclude: 28
 
-## INCLUDE (12)
+## INCLUDE (14)
 
 ---
 action: 
@@ -124,6 +124,18 @@ reason: Approved conservative Oxford launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: People Operations Coordinator
+company: VoCoVo
+location: oxford
+source: WhatJobs
+job_id: whatjobs-6add6b144826555118c300ee29e44c9189d98f89d5ddc6cb7968d8eb71c5d3f0
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist
 company: 4Recruitment Services - Agency - Temporary
 location: Oxford
@@ -168,7 +180,19 @@ job_id: nhs-5796563
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (17)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Delivery Campaign Coordinator
+company: RABI
+location: oxford
+source: WhatJobs
+job_id: whatjobs-58f9016d225503eb9c97e712adfe0f6af4f52802c56dfd0f1121d9b3e42eb570
+reason: Approved conservative Oxford launch catchment.
+---
+
+## REVIEW (20)
 
 ---
 action: 
@@ -222,6 +246,18 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Executive Assistant / HR Administrator
+company: Sagoss
+location: henley on thames
+source: WhatJobs
+job_id: whatjobs-6fc1e28e6983b32bf76c59d7c41de37c51d3518920c3edacc585da18d67241ea
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant R
 company: Morson Edge - Agency - Contract
 location: Harwell
@@ -239,6 +275,18 @@ company: Faringdon Community College
 location: Faringdon
 source: Teaching Vacancies
 job_id: teaching-vacancies-inclusion-administrator-819c3c60-8927-40f6-9f71-2ca0025c149c
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Learning and Development Coordinator
+company: Cameo Consultancy (Recruitment) Limited
+location: banbury
+source: WhatJobs
+job_id: whatjobs-859d00c0a52fe5d24da2b23390f4f064e0d5e4f10886a97355e4c4e315704ba9
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -287,6 +335,18 @@ company: Bartholomew School
 location: Witney
 source: Teaching Vacancies
 job_id: teaching-vacancies-part-time-receptionist-bartholomew-school
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: QHSF Administrator
+company: Pertemps Reading
+location: wallingford
+source: WhatJobs
+job_id: whatjobs-4bf9b1fc96cdb9b921c7c6fe40714b36249275d011c44cb0465ca73bf5de7727
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 

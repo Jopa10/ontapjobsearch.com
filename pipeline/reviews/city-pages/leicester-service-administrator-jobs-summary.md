@@ -4,7 +4,7 @@
 - Live route: `/leicester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 13
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
-- automatic review: 66
+- automatic include: 16
+- automatic review: 73
 - automatic exclude: 0
-- effective include: 13
-- effective review: 66
+- effective include: 16
+- effective review: 73
 - effective exclude: 0
 
-## INCLUDE (13)
+## INCLUDE (16)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Activities Coordinator
+company: Royal Masonic Benevolent Institution
+location: leicester
+source: WhatJobs
+job_id: whatjobs-56b2dd4abd6279498258361e1bcc221d701085e3719b85046c440d7396de2588
+reason: Exact approved Leicester workplace.
+---
 
 ---
 action: 
@@ -57,6 +69,18 @@ company: Glenfield Primary School
 location: Leicester
 source: Teaching Vacancies
 job_id: teaching-vacancies-administrative-assistant-glenfield-primary-school
+reason: Exact approved Leicester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Document Controller
+company: Saxton Recruitment LTD
+location: leicester
+source: WhatJobs
+job_id: whatjobs-6936db1a4fd2c1579d6c454858677c4f5d29f04b6db16dfa9d7c03be8b936532
 reason: Exact approved Leicester workplace.
 ---
 
@@ -105,6 +129,18 @@ company: Blusource Professional Services Ltd - Agency - Permanent
 location: Leicester
 source: JobG8
 job_id: jobg8-23643_225884003
+reason: Exact approved Leicester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Key Accounts Administrator (Fixed Term Contract)
+company: Otis
+location: leicester
+source: WhatJobs
+job_id: whatjobs-045f724023d1be743fefb537db03411967a7214819f1136cae05cf5d592c8174
 reason: Exact approved Leicester workplace.
 ---
 
@@ -180,7 +216,7 @@ job_id: jobg8-23643_225888658
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (66)
+## REVIEW (73)
 
 ---
 action: 
@@ -203,6 +239,18 @@ company: SF Partners - Agency - Permanent
 location: Coalville
 source: JobG8
 job_id: jobg8-23643_225904971
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: RECfinancial
+location: market harborough
+source: WhatJobs
+job_id: whatjobs-255576bab681aa88b6425d92d15cec93bb03511666ac44e4c7369c297d1b3344
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -390,6 +438,18 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Care Rota Coordinator / Scheduler
+company: New Horizons Care
+location: market harborough
+source: WhatJobs
+job_id: whatjobs-022f868b117aa5a863cb697372ae461ef7f2f822fbc6acff5618a0ca75678b09
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Cash Allocation/Accounts Receivable
 company: Gleeson Recruitment Group - Agency - Temporary
 location: Leicestershire
@@ -455,6 +515,18 @@ company: Gleeson Recruitment Group - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225893234
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Nationwide Platforms
+location: lutterworth
+source: WhatJobs
+job_id: whatjobs-7ebb2029cf5650d2f5bb3a1c7b3981225877725ec7a49365f48267b43ca75d6b
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -570,6 +642,18 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Ecommerce Executive
+company: Stirling Warrington
+location: loughborough
+source: WhatJobs
+job_id: whatjobs-5eb4c4973e6b838f2fa359c7db6e6d332a204d2b4d439b4d620c1f7dc7373354
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Administrator
 company: Pertemps North Midlands - Agency - Temporary
 location: Leicestershire
@@ -623,6 +707,18 @@ company: Sellick Partnership - Agency - Contract
 location: Loughborough
 source: JobG8
 job_id: jobg8-23643_225929843
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: SF Partners Admin
+location: coalville
+source: WhatJobs
+job_id: whatjobs-0b4088522fb7f375df54af9be0fc4180ee2af9cedcb3da2dcb7806981d047f31
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -774,6 +870,18 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Payout Administrator
+company: Ultimate Finance
+location: lutterworth
+source: WhatJobs
+job_id: whatjobs-3e2838c8c38e7bf3bb0f7e8fb8b2b0a313b8db891ade2f0e68d1802b2c9f2fd4
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Administrator
 company: RECfinancial - Agency - Contract
 location: Leicestershire
@@ -791,6 +899,18 @@ company: This is Alexander Faraday Limited - Agency - Contract
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225859093
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Personal Brand Content Executive
+company: Quorn Country Tiles Limited
+location: loughborough
+source: WhatJobs
+job_id: whatjobs-19d811b9ff38fdf244bc60f7dcc74bd5e693fe888311f29f383564e13d499451
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

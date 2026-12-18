@@ -4,8 +4,8 @@
 - Live route: `/chelmsford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
-- Threshold currently met: no
+- Effective included jobs: 4
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
-- automatic review: 73
+- automatic include: 4
+- automatic review: 76
 - automatic exclude: 0
-- effective include: 3
-- effective review: 73
+- effective include: 4
+- effective review: 76
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (4)
 
 ---
 action: 
@@ -60,7 +60,19 @@ job_id: nhs-5772715
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (73)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Resourcing Coordinator
+company: Newrest-All  Limited
+location: chelmsford
+source: WhatJobs
+job_id: whatjobs-6e2fcd865b1d21b8558b105ad49624c3aa9f49aebcdf0eb43d17eb30ccc534b1
+reason: Exact approved Chelmsford workplace.
+---
+
+## REVIEW (76)
 
 ---
 action: 
@@ -271,6 +283,18 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
+company: Frontier Agriculture Limited
+location: boultham
+source: WhatJobs
+job_id: whatjobs-4c0a1e5b8b61b7faf82ba70e556b2596be99bc5b23da49e9c8c9acc4d0b4a56c
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
 company: Spider - Agency - Permanent
 location: Essex
 source: JobG8
@@ -455,6 +479,18 @@ company: Time Appointments - Agency - Permanent
 location: Rayleigh
 source: JobG8
 job_id: jobg8-23643_225925763
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Lettings Administrator
+company: Priory Estates
+location: harwich
+source: WhatJobs
+job_id: whatjobs-73b1f6c8244def489581870ba5c5e0a5f83c299fd65354889525d768d43ebb23
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -935,6 +971,18 @@ company: Office Angels - Agency - Temporary
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225885930
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Works Coordinator (TWC)
+company: Ruth Wagstaff Recruitment
+location: stanford le hope
+source: WhatJobs
+job_id: whatjobs-58ca9219c1eca17e3760781dd853fca74576898de4c65e6268f5d0d908b4ad1e
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

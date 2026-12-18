@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 49
+- Effective included jobs: 53
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 49
-- automatic review: 5
-- automatic exclude: 3
-- effective include: 49
-- effective review: 5
-- effective exclude: 3
+- automatic include: 53
+- automatic review: 6
+- automatic exclude: 4
+- effective include: 53
+- effective review: 6
+- effective exclude: 4
 
-## INCLUDE (49)
+## INCLUDE (53)
 
 ---
 action: 
@@ -45,6 +45,42 @@ company: SF Partners - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225928655
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable Specialist
+company: Gleeson Recruitment Group
+location: bristol
+source: WhatJobs
+job_id: whatjobs-11d92cec6a1334c334005f342e6284b14046c055e74abf5dbf03592bf370b87f
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Receivable Clerk
+company: Hays
+location: bristol
+source: WhatJobs
+job_id: whatjobs-2eb317663d75700082eac21cf14176af00a5b53862be7084ff6fbf93305d01d4
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Receivable Executive
+company: Ayvens
+location: bristol
+source: WhatJobs
+job_id: whatjobs-1734e25a4321fb54fa962dbb42a887f611f9d4d5d08c33a495424f075a4eb0d3
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -321,6 +357,18 @@ company: The Old School Surgery
 location: Bristol, BS16 1QY
 source: NHS Jobs
 job_id: nhs-5784491
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Non-Motor Personal Injury Paralegal
+company: TSR Legal - Wales
+location: bristol
+source: WhatJobs
+job_id: whatjobs-1fb923e66568fa49b678622bca036ed7c2be80fa876367eae425a5cda3b0f931
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -612,7 +660,7 @@ job_id: jobg8-23643_225945970
 reason: Approved conservative Bristol launch catchment.
 ---
 
-## REVIEW (5)
+## REVIEW (6)
 
 ---
 action: 
@@ -674,7 +722,19 @@ job_id: jobg8-23643_225868407
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
-## EXCLUDE (3)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Personal Injury Paralegal
+company: Yolk Recruitment
+location: box makers yard
+source: WhatJobs
+job_id: whatjobs-7990ca3aa9048aae46840c02c16a1c4969c84dd5f8e2626405dc90ffcc175fba
+reason: No approved Bristol catchment rule matched; local review required.
+---
+
+## EXCLUDE (4)
 
 ---
 action: 
@@ -685,6 +745,18 @@ company: Thrive Group - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-23643_225856830
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Part Time Site Administrator
+company: Bucks & Berks Recruitment PLC
+location: bath
+source: WhatJobs
+job_id: whatjobs-8436a43d6cb25d4e3e4fd5713ff472b4b4ed546f79e9d1367652395b666c580d
 reason: Separate employment market.
 ---
 

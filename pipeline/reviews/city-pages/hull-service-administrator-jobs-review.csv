@@ -1,5 +1,6 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-23643_225908344,Account Coordinator,Stafforce Recruitment - Agency - Permanent,Hull,JobG8,include,include,Approved conservative Hull launch catchment.,hull,hull-service-administrator-jobs
+include,whatjobs-6923f7301fd1ca76346b5fd0635d04d06781eeeca073a0a1b862d6e82e88f12b,Activities Coordinator,Exemplar Health Care,kingston upon hull,WhatJobs,include,include,Approved conservative Hull launch catchment.,hull,hull-service-administrator-jobs
 include,nhs-5782542,Administrator,Hull University Teaching Hospitals NHS Trust,"Hull, HU3 2JZ",NHS Jobs,include,include,Approved conservative Hull launch catchment.,hull,hull-service-administrator-jobs
 include,nhs-5797449,Administrator,Hull University Teaching Hospitals NHS Trust,"Hull, HU3 2JZ",NHS Jobs,include,include,Approved conservative Hull launch catchment.,hull,hull-service-administrator-jobs
 include,nhs-5797470,Administrator,Hull University Teaching Hospitals NHS Trust,"Hull, HU3 2JZ",NHS Jobs,include,include,Approved conservative Hull launch catchment.,hull,hull-service-administrator-jobs
@@ -15,4 +16,5 @@ include,teaching-vacancies-school-administrator-st-james-church-of-england-acade
 include,jobg8-23643_225918281,Shipping Planner,Hays Business Support - Agency - Permanent,Hull,JobG8,include,include,Approved conservative Hull launch catchment.,hull,hull-service-administrator-jobs
 review,jobg8-2648501,BOM Administrator,Consortium Professional Recruitment - Agency - Permanent,Hessle,JobG8,review,review,No approved Hull catchment rule matched; local review required.,fallback,hull-service-administrator-jobs
 review,jobg8-23643_225731702,Business Support Administrator,SaB Consulting Yorkshire Limited - Agency - Permanent,Beverley,JobG8,review,review,No approved Hull catchment rule matched; local review required.,fallback,hull-service-administrator-jobs
+review,whatjobs-1d7003dc0a03de39b6a183704866bf57555a50ac3fe2b0efe65ce524a149f125,Credit Controller,Pratap Partnership Ltd,beverley,WhatJobs,review,review,No approved Hull catchment rule matched; local review required.,fallback,hull-service-administrator-jobs
 review,jobg8-23643_225906245,Finance & Payroll Assistant,Castle Employment - Agency - Permanent,Bridlington,JobG8,review,review,No approved Hull catchment rule matched; local review required.,fallback,hull-service-administrator-jobs

@@ -4,7 +4,7 @@
 - Live route: `/brighton-hove/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
+- automatic include: 13
 - automatic review: 59
-- automatic exclude: 17
-- effective include: 12
+- automatic exclude: 18
+- effective include: 13
 - effective review: 59
-- effective exclude: 17
+- effective exclude: 18
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -117,6 +117,18 @@ company: Office Angels - Agency - Temporary
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225858715
+reason: Approved Brighton & Hove catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Mortgage Administrator
+company: Placr Recruitment Ltd
+location: brighton
+source: WhatJobs
+job_id: whatjobs-0d47a95d380225c6073f0d86154f5d9a6786b705fbdf42a1a2ee020aa8ae4e2e
 reason: Approved Brighton & Hove catchment.
 ---
 
@@ -878,7 +890,7 @@ job_id: jobg8-23643_225931154
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (17)
+## EXCLUDE (18)
 
 ---
 action: 
@@ -937,6 +949,18 @@ company: The Best Connection - Agency - Permanent
 location: Worthing
 source: JobG8
 job_id: jobg8-23643_225916214
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Conveyancing Assistant (Progression to Paralegal)
+company: Ernest Gordon Recruitment
+location: bognor regis
+source: WhatJobs
+job_id: whatjobs-2afc50a4328dc68bdfcade8ccafdcb9ad8707fec9dfadca5eda40489fa909b9d
 reason: Separate employment market.
 ---
 

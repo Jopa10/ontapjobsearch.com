@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 70
-- automatic exclude: 26
+- automatic review: 73
+- automatic exclude: 27
 - effective include: 14
-- effective review: 70
-- effective exclude: 26
+- effective review: 73
+- effective exclude: 27
 
 ## INCLUDE (14)
 
@@ -192,7 +192,7 @@ job_id: nhs-5744526
 reason: Exact approved Dartford workplace.
 ---
 
-## REVIEW (70)
+## REVIEW (73)
 
 ---
 action: 
@@ -546,6 +546,18 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
+title: Finance Administrator
+company: William Fish Ltd
+location: sittingbourne
+source: WhatJobs
+job_id: whatjobs-153b0971e88629758d877cdfe9c4b80af7b85a26bf45a67380311f7c26bd53a1
+reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Coyles - Agency - Contract
 location: Kent
@@ -600,6 +612,18 @@ location: Kent
 source: JobG8
 job_id: jobg8-23643_225914907
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Learning & Development Coordinator (9 month contract)
+company: Superior Healthcare
+location: whitstable
+source: WhatJobs
+job_id: whatjobs-4aef8cdcec152f2e6e0d5a0fc8955292f41735402088b600af58fd36b90bb517
+reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -1002,6 +1026,18 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
+title: Term Time School Finance Officer
+company: Farrer Barnes
+location: tonbridge
+source: WhatJobs
+job_id: whatjobs-120fee8f7616cb2e069896b5ed1cb6970b2ef95995195291ab20e66a449b9f12
+reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Urgent - 2X Planner/ Scheduler
 company: RG Setsquare - Agency - Temporary
 location: Kent
@@ -1034,7 +1070,19 @@ job_id: jobg8-23643_225934942
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
-## EXCLUDE (26)
+## EXCLUDE (27)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Farrer Barnes
+location: canterbury
+source: WhatJobs
+job_id: whatjobs-67e3467809ef80690a885932bd4d96915dfe5c4077236d40e6ff56e6030fe788
+reason: The stated workplace belongs outside the approved Dartford employment market.
+---
 
 ---
 action: 

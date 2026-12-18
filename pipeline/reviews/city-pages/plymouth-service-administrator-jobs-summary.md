@@ -4,7 +4,7 @@
 - Live route: `/plymouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 39
+- automatic include: 13
+- automatic review: 43
 - automatic exclude: 0
-- effective include: 12
-- effective review: 39
+- effective include: 13
+- effective review: 43
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -136,6 +136,18 @@ reason: Exact approved Plymouth workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Investigations Administrator
+company: TQR
+location: plymouth
+source: WhatJobs
+job_id: whatjobs-7824fc843bbafed9b51b6da32a5004e7f34a1697d657c4326e97a6f101c3b5e7
+reason: Exact approved Plymouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Learning Support Administrator
 company: City College Plymouth
 location: Plymouth
@@ -168,7 +180,7 @@ job_id: jobg8-23643_225855447
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (39)
+## REVIEW (43)
 
 ---
 action: 
@@ -486,11 +498,35 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Legal Secretary Private Client
+company: HARBRON RECRUIT Ltd
+location: cullompton
+source: WhatJobs
+job_id: whatjobs-2d476856628d505c151cffd9366cf14f0907e4645cc67cf667561b50b6a10904
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Rock Solid Processing Ltd - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225899087
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Administrator
+company: ATA Recruitment
+location: newton abbot
+source: WhatJobs
+job_id: whatjobs-8409faeafd2047831febc5d5751f715c51949fd341c191e32e168a1f9f805306
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -563,6 +599,30 @@ company: Isca Medical Practice
 location: Exeter, EX1 2DW
 source: NHS Jobs
 job_id: nhs-5483004
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Recruitment Administrator
+company: Acorn by Synergie
+location: exeter
+source: WhatJobs
+job_id: whatjobs-8562b3885f5253ec0749ab455b5f6b281bc8e29ef3785397bf13cae1e124c29e
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Residential Property Paralegal
+company: TSR Legal
+location: exeter
+source: WhatJobs
+job_id: whatjobs-80c4a425552db69ee7ea567b69c84e57b9d0ab8b7a845ccfa0d30671278a9266
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

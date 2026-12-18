@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 28
+- automatic review: 30
 - automatic exclude: 0
 - effective include: 10
-- effective review: 28
+- effective review: 30
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: nhs-5775399
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (28)
+## REVIEW (30)
 
 ---
 action: 
@@ -335,6 +335,30 @@ company: Two Six Recruitment Limited - Agency - Permanent
 location: Bournemouth
 source: JobG8
 job_id: jobg8-2562545
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Coordinator
+company: Adler & Allan Ltd
+location: blandford forum
+source: WhatJobs
+job_id: whatjobs-044b730a0feea3539c4cbcbf86104b12fcc07fd87d09f7afa84ee74ddfad0138
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Coordinator
+company: Adler & Allan Ltd
+location: shaftesbury
+source: WhatJobs
+job_id: whatjobs-70c3c134c2e6f77e7302aab531e287dda2708dc95ae2d8422a32a1f877eb8b03
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

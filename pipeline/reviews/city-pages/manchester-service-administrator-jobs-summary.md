@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 107
+- Effective included jobs: 110
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 107
+- automatic include: 110
 - automatic review: 3
-- automatic exclude: 6
-- effective include: 107
+- automatic exclude: 7
+- effective include: 110
 - effective review: 3
-- effective exclude: 6
+- effective exclude: 7
 
-## INCLUDE (107)
+## INCLUDE (110)
 
 ---
 action: 
@@ -377,6 +377,18 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
+company: Robert Walters
+location: manchester
+source: WhatJobs
+job_id: whatjobs-4d63df48dd9a60e0bfcb0c6c7da687b999277f129ba9a0f642738a401f8e8bff
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
 company: Search Consultancy Ltd - Agency - Contract
 location: Manchester
 source: JobG8
@@ -393,6 +405,18 @@ company: Hays Accounts and Finance - Agency - Contract
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225935114
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller- 12 Month FTC
+company: Hologic
+location: manchester
+source: WhatJobs
+job_id: whatjobs-13efad377c4204a6d41a86b775f7c117d34353424f345726379fd5ef2ab27616
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -801,6 +825,18 @@ company: MorePeople - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225902343
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Marketing Operations Specialist - 12 Month Fixed Term Contract
+company: Hologic
+location: manchester
+source: WhatJobs
+job_id: whatjobs-1fae9537c19eeeb84b4334dec35e6f80469cdcfa887f3ea340e5b93d1d4d0587
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1346,7 +1382,7 @@ job_id: nhs-5795252
 reason: Broad regional location; review before Manchester inclusion.
 ---
 
-## EXCLUDE (6)
+## EXCLUDE (7)
 
 ---
 action: 
@@ -1357,6 +1393,18 @@ company: Belinda Roberts Ltd - Agency - Permanent
 location: Salford
 source: JobG8
 job_id: jobg8-23643_225772826
+reason: Separate exact-city market at launch.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Forge Talent Limited
+location: salford
+source: WhatJobs
+job_id: whatjobs-6240c8aa412f63947bb744a8864d424d2c07999136378fc8a4cccef2a6298e82
 reason: Separate exact-city market at launch.
 ---
 

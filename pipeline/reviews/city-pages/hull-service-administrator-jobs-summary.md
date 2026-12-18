@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 3
+- automatic include: 15
+- automatic review: 4
 - automatic exclude: 0
-- effective include: 14
-- effective review: 3
+- effective include: 15
+- effective review: 4
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (15)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Stafforce Recruitment - Agency - Permanent
 location: Hull
 source: JobG8
 job_id: jobg8-23643_225908344
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Activities Coordinator
+company: Exemplar Health Care
+location: kingston upon hull
+source: WhatJobs
+job_id: whatjobs-6923f7301fd1ca76346b5fd0635d04d06781eeeca073a0a1b862d6e82e88f12b
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -192,7 +204,7 @@ job_id: jobg8-23643_225918281
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (3)
+## REVIEW (4)
 
 ---
 action: 
@@ -215,6 +227,18 @@ company: SaB Consulting Yorkshire Limited - Agency - Permanent
 location: Beverley
 source: JobG8
 job_id: jobg8-23643_225731702
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Pratap Partnership Ltd
+location: beverley
+source: WhatJobs
+job_id: whatjobs-1d7003dc0a03de39b6a183704866bf57555a50ac3fe2b0efe65ce524a149f125
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

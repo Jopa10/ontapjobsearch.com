@@ -1,4 +1,5 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
+include,whatjobs-61a3878ab300cd49ce50aad7d440c274a642007742739a601f8f51beeef21f78,Accounts Assistant,Beyond Talent Solutions Limited,barnsley,WhatJobs,include,include,Approved Barnsley catchment.,barnsley,barnsley-service-administrator-jobs
 include,jobg8-23643_225911741,Administrator,Rullion Managed Services - Agency - Contract,Barnsley,JobG8,include,include,Approved Barnsley catchment.,barnsley,barnsley-service-administrator-jobs
 include,nhs-5778212,Medical Receptionist,Dove Valley Practice,"Barnsley, S70 5NZ, Barnsley, S705NZ, Barnsley, S701TT",NHS Jobs,include,include,Approved Barnsley catchment.,barnsley,barnsley-service-administrator-jobs
 include,nhs-5778475,Medical Receptionist,Dove Valley Practice,"Barnsley, S70 5NZ, Barnsley, S705NZ, Barnsley, S701TT",NHS Jobs,include,include,Approved Barnsley catchment.,barnsley,barnsley-service-administrator-jobs
@@ -15,6 +16,7 @@ review,jobg8-23643_225893428,Payroll Administrator,SARIA - Agency - Permanent,Be
 review,jobg8-23643_225907693,Sales Executive (Office Based),Ernest Gordon Recruitment Limited - Agency - Permanent,Brinsworth,JobG8,review,review,No approved Barnsley catchment rule matched; local review required.,fallback,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225867621,1x Temporary School Administrator,V-Recruit - Agency - Temporary,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225906911,Accounts Assistant,Sue Ross Recruitment Ltd - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
+exclude,whatjobs-754cea0e9473cb02c44c9967913ce74041871413dd5af10cda501fa0901942ca,Accounts Payable Clerk,Beyond Talent Solutions Limited,rotherham,WhatJobs,exclude,exclude,Separate employment market.,rotherham,barnsley-service-administrator-jobs
 exclude,teaching-vacancies-administration-assistant-6f6163cf-9767-477a-86df-bba876aba53a,Administration Assistant,Kingfisher Primary Academy,Doncaster,Teaching Vacancies,exclude,exclude,Separate employment market.,doncaster,barnsley-service-administrator-jobs
 exclude,teaching-vacancies-administrative-assistant-stocksbridge-junior-school,Administrative Assistant,Stocksbridge Junior School,Sheffield,Teaching Vacancies,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225909932,Administrator,Fraser Edwards Recruitment - Agency - Contract,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
@@ -28,6 +30,7 @@ exclude,nhs-5792760,Clerical Officer,Sheffield Teaching Hospitals NHS Foundation
 exclude,jobg8-23643_225907655,Commercial Administrator,PSR Solutions - Agency - Contract,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
 exclude,jobg8-20279_63174-d24d3d6916a209e15b1680693740da2f,Contact Centre Agent,EE - Company - Permanent,Doncaster,JobG8,exclude,exclude,Separate employment market.,doncaster,barnsley-service-administrator-jobs
 exclude,jobg8-23643_224831378,Conveyancing Paralegal/ Legal Assistant,Sue Ross Recruitment Ltd - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
+exclude,whatjobs-7824689ba120c865a6359405978b80639e0b269afefafd9651c6da7d71197bb4,CRM / Email Marketing Executive,Oscar Associates (UK) Limited,sheffield,WhatJobs,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225800042,Customer Service & Account Executive,Travail Employment Group - Agency - Permanent,Doncaster,JobG8,exclude,exclude,Separate employment market.,doncaster,barnsley-service-administrator-jobs
 exclude,jobg8-20279_63174-153faf593eb64b88272f45adeaa28d87,Customer Service Advisor,EE - Company - Permanent,Doncaster,JobG8,exclude,exclude,Separate employment market.,doncaster,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225944912,E-Commerce Marketing Assistant,Back TO Work - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
@@ -36,6 +39,7 @@ exclude,jobg8-23643_225334218,Executive Assistant,The Talent Division - Agency -
 exclude,jobg8-23643_225868127,Facilities and Utilities Coordinator,DB Cargo UK Limited - Agency - Permanent,Doncaster,JobG8,exclude,exclude,Separate employment market.,doncaster,barnsley-service-administrator-jobs
 exclude,nhs-5752538,GP Practice Receptionist,York Road Surgery,"Rotherham, S65 1PW",NHS Jobs,exclude,exclude,Separate employment market.,rotherham,barnsley-service-administrator-jobs
 exclude,nhs-5762062,GP Receptionist,Sloan Medical Centre,"Sheffield, S8 0YH, Sheffield, S141AB",NHS Jobs,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
+exclude,whatjobs-648dbf8ff6e9346cf8c1d7e24263e52724b86b4ee92b4d9572a4c27754d47986,HR Administrator,Chorus Education Trust,sheffield,WhatJobs,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225869402,Internal Sales Executive,Stafforce Recruitment - Agency - Permanent,Doncaster,JobG8,exclude,exclude,Separate employment market.,doncaster,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225813718,Logistics Coordinator,Questech Recruitment Ltd - Agency - Contract,Doncaster,JobG8,exclude,exclude,Separate employment market.,doncaster,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225731215,Marketing Co-ordinator,Sue Ross Recruitment Ltd - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
@@ -44,6 +48,7 @@ exclude,jobg8-23643_225928079,Operations and Project Coordinator,Niyaa People Lt
 exclude,jobg8-23643_225917048,Part time Legal Secretary,Sue Ross Recruitment Ltd - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225927825,Payroll Administrator,Edwards & Pearce - Agency - Permanent,Doncaster,JobG8,exclude,exclude,Separate employment market.,doncaster,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225859246,Payroll Administrator,Portfolio Payroll Limited - Agency - Permanent,Doncaster,JobG8,exclude,exclude,Separate employment market.,doncaster,barnsley-service-administrator-jobs
+exclude,whatjobs-24d4451b52bd2d5d083a93e694593b71100894e6161d440a9eaf411f8c4664fb,Payroll Administrator,Saria,doncaster,WhatJobs,exclude,exclude,Separate employment market.,doncaster,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225920298,Polish speaking E-Commerce Executive,French Selection - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225918812,Purchase Ledger Clerk,Sewell Wallis Ltd - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
 exclude,teaching-vacancies-receptionist-admin-assistant-31009fe4-5772-4936-8c25-09cdbe707c09,Receptionist & Admin Assistant,Willow Tree Academy,Rotherham,Teaching Vacancies,exclude,exclude,Separate employment market.,rotherham,barnsley-service-administrator-jobs
@@ -53,5 +58,6 @@ exclude,jobg8-23643_225886524,Sales Executive,Austin Banks - Agency - Permanent,
 exclude,jobg8-23643_225897306,Sales Office Co-ordinator,Sue Ross Recruitment Ltd - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225878499,School Administrator,Provide Education- South Yorkshire - Agency - Temporary,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225903274,Shipping & Logistics Coordinator,Travail Employment Group - Agency - Temporary,Doncaster,JobG8,exclude,exclude,Separate employment market.,doncaster,barnsley-service-administrator-jobs
+exclude,whatjobs-42be522f38ef6a75032050e7137a6f728760e5532582f378af4d19e447fcc26b,Student Health Enablement Coordinator - Maternity Cover,The Sheffield College,sheffield,WhatJobs,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225923336,Supply Chain & Logistics Coordinator,Michael Page - Agency - Permanent,Doncaster,JobG8,exclude,exclude,Separate employment market.,doncaster,barnsley-service-administrator-jobs
 exclude,jobg8-23643_225923394,Temporary Business Support Administrator,Office Angels - Agency - Temporary,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,barnsley-service-administrator-jobs

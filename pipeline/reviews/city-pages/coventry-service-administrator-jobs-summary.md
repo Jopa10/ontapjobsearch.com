@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 19
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 7
-- automatic exclude: 69
-- effective include: 17
-- effective review: 7
-- effective exclude: 69
+- automatic include: 19
+- automatic review: 8
+- automatic exclude: 71
+- effective include: 19
+- effective review: 8
+- effective exclude: 71
 
-## INCLUDE (17)
+## INCLUDE (19)
 
 ---
 action: 
@@ -149,10 +149,34 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll Coordinator
+company: Macfarlane Packaging
+location: coventry
+source: WhatJobs
+job_id: whatjobs-4785725661367f321b00b4b31272d924a7a9516a9b9d39b13f232d76018bda70
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Coordinator
 company: Macfarlane Packaging - Company - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225920725
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Specialist
+company: Rose & Young Recruitment Ltd
+location: coventry
+source: WhatJobs
+job_id: whatjobs-7127b79788ff1adf118ffd7e7e8c6cc0b65c557bd101226af9a173422d57aad0
 reason: Approved Coventry catchment.
 ---
 
@@ -228,7 +252,7 @@ job_id: jobg8-23643_225876808
 reason: Approved Coventry catchment.
 ---
 
-## REVIEW (7)
+## REVIEW (8)
 
 ---
 action: 
@@ -251,6 +275,18 @@ company: Shipston High School
 location: Shipston-on-Stour
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-shipston-high-school-shipston-on-stour-warwickshire
+reason: No approved Coventry catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Assurance Administrator
+company: NFU
+location: kenilworth
+source: WhatJobs
+job_id: whatjobs-616dd75f5a993287e22f13294a7db198efd27010edb690b777249cd3dc7a7db9
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
@@ -314,7 +350,7 @@ job_id: jobg8-23643_225872949
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (69)
+## EXCLUDE (71)
 
 ---
 action: 
@@ -493,6 +529,18 @@ company: VIQU IT Recruitment - Agency - Permanent
 location: Leamington Spa
 source: JobG8
 job_id: jobg8-108455150
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Business Support Officer
+company: Creative Support
+location: rugby
+source: WhatJobs
+job_id: whatjobs-8214e4800635874288476d2de733083d695933b962f753c8e2265ceb4004a2eb
 reason: Separate employment market.
 ---
 
@@ -817,6 +865,18 @@ company: Auctoro Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225798165
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Operations Administrator
+company: Culina
+location: rugby
+source: WhatJobs
+job_id: whatjobs-4e6d2adbef9c99a2be8e29bf8eae1ace524b9c3fb40ce0923189bfab8e851b8f
 reason: Separate employment market.
 ---
 

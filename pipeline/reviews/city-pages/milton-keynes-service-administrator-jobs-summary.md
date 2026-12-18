@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 18
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 41
+- automatic include: 20
+- automatic review: 43
 - automatic exclude: 0
-- effective include: 18
-- effective review: 41
+- effective include: 20
+- effective review: 43
 - effective exclude: 0
 
-## INCLUDE (18)
+## INCLUDE (20)
 
 ---
 action: 
@@ -124,6 +124,18 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Marketing Executive
+company: Euro Projects Recruitment
+location: milton keynes
+source: WhatJobs
+job_id: whatjobs-029728f09e23578627b26b259501355042df3397691c76e8ed7115c8bb6f6bb9
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Paralegal - Employment
 company: Allstaff - Agency - Permanent
 location: Milton Keynes
@@ -153,6 +165,18 @@ company: Allstaff - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225830471
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Administrator
+company: CV Technical
+location: milton keynes
+source: WhatJobs
+job_id: whatjobs-1fb778f083d9c49fa34c51bfaf6eb2bc13336d95198b275e75795df2bebe57c5
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -240,7 +264,7 @@ job_id: jobg8-23643_225923448
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (43)
 
 ---
 action: 
@@ -263,6 +287,18 @@ company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225880906
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Agincare Group
+location: amersham
+source: WhatJobs
+job_id: whatjobs-4dac60b0cf5b597fdd1f40724989813667e6b6398afe3c3ca438af6c293644f5
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -371,6 +407,18 @@ company: Gleeson Recruitment Group - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225886128
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Marc Daniels
+location: high wycombe
+source: WhatJobs
+job_id: whatjobs-190d4cc81b680d7604fe22715396ce1e27614a406307aaf280d24bebe02512fa
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

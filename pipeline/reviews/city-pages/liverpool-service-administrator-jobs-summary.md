@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 29
+- Effective included jobs: 33
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 29
-- automatic review: 0
+- automatic include: 33
+- automatic review: 1
 - automatic exclude: 0
-- effective include: 29
-- effective review: 0
+- effective include: 33
+- effective review: 1
 - effective exclude: 0
 
-## INCLUDE (29)
+## INCLUDE (33)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Management Accountant
+company: Accountable Recruitment
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-1dd4ef69f2d86ea8781ff2766be9748f6ead60ad3cfb83f979798511987375e5
+reason: Approved conservative Liverpool launch catchment.
+---
 
 ---
 action: 
@@ -112,6 +124,18 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Credit Controller
+company: ADAPTABLE RECRUITMENT LTD
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-3aa666b5dab9a483e3c6d06559ebce91b46aab48ae4d335be96fcdf8c950afa6
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Advisor
 company: CCA Recruitment Group - Agency - Contract
 location: Liverpool
@@ -177,6 +201,18 @@ company: Hays Business Support - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225873957
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: HR Administrator
+company: S. Norton & Co Ltd
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-2fb0386ba50894c4fd994062b81017d2b972a3671c1bae6b9da636829496ba74
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -280,6 +316,18 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Purchase Ledger Liverpool Full-Time - Temporary
+company: ADAPTABLE RECRUITMENT LTD
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-4ebffedd49e4d52437f7871d94df217b96a8b94bec871288ec9f782213835d4b
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist / Admin
 company: WESTMINSTER MEDICAL CENTRE
 location: Liverpool, L4 3TT
@@ -372,6 +420,18 @@ job_id: jobg8-23643_225905807
 reason: Approved conservative Liverpool launch catchment.
 ---
 
-## REVIEW (0)
+## REVIEW (1)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Paid Media Specialist
+company: Zachary Daniels Ltd
+location: merseyside
+source: WhatJobs
+job_id: whatjobs-221bc56d0f61cdfed1c179c1f79ba4b1b876f08a22d9b3df31c166df508c12ac
+reason: Broad county location; review before Liverpool inclusion.
+---
 
 ## EXCLUDE (0)

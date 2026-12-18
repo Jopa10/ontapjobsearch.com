@@ -4,7 +4,7 @@
 - Live route: `/fareham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 6
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 94
-- automatic exclude: 46
-- effective include: 6
-- effective review: 94
-- effective exclude: 46
+- automatic include: 7
+- automatic review: 95
+- automatic exclude: 53
+- effective include: 7
+- effective review: 95
+- effective exclude: 53
 
-## INCLUDE (6)
+## INCLUDE (7)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable Assistant
+company: Cluett Reeve
+location: fareham
+source: WhatJobs
+job_id: whatjobs-1c5059b0ab3b5dff9fc6322be8e04e5f65e9e3a822f7ef66cb410a0e6a77e217
+reason: Exact approved Fareham workplace.
+---
 
 ---
 action: 
@@ -96,7 +108,7 @@ job_id: jobg8-23643_225892521
 reason: Exact approved Fareham workplace.
 ---
 
-## REVIEW (94)
+## REVIEW (95)
 
 ---
 action: 
@@ -750,6 +762,18 @@ reason: No approved Fareham employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Mortgage Administrator
+company: LJ Recruitment Limited
+location: gosport
+source: WhatJobs
+job_id: whatjobs-7b19fed16133f1e5c07766453885bb709412f8e7b8b38180fe763e3ef8698d75
+reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Network Scheduler
 company: Eaton - Agency - Permanent
 location: Hampshire
@@ -1226,7 +1250,7 @@ job_id: jobg8-23643_225900062
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
-## EXCLUDE (46)
+## EXCLUDE (53)
 
 ---
 action: 
@@ -1341,6 +1365,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Administrator
+company: M Group
+location: winchester
+source: WhatJobs
+job_id: whatjobs-130b6fe6de6a1f7441200c729d233a963f39e22dd04c6ddc87e8308d61c79c46
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
 company: Mulberry Recruitment - Agency - Permanent
 location: Farnborough
 source: JobG8
@@ -1357,6 +1393,18 @@ company: Weston Park Primary School
 location: Southampton
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-weston-park-primary-school
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Billing Administrator
+company: KMK Recruitment Limited
+location: winchester
+source: WhatJobs
+job_id: whatjobs-511896d258726b821b5bdbd96ec07bdd0d1821f3ba4603b58808b1c02e44942b
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -1388,11 +1436,35 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Business Administrator
+company: Bison Solicitors Limited
+location: aldershot
+source: WhatJobs
+job_id: whatjobs-0a54c1a13484ec2f2e6715977ce7e023da22cdbadcbbf31eece64660105b0839
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Business Development Executive
 company: SLR Recruitment - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225915222
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Careers Coordinator
+company: AWD Online
+location: southampton
+source: WhatJobs
+job_id: whatjobs-3d422a7ea7f082fb92d0f1c87a5294ff38105dce9bba6a8a8027726927ef2312
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -1453,6 +1525,18 @@ company: Aspire Jobs - Agency - Permanent
 location: Andover
 source: JobG8
 job_id: jobg8-23643_225894466
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Distribution  Administration Assistant
+company: Rullion Limited
+location: portsmouth
+source: WhatJobs
+job_id: whatjobs-76ef4de6090686b3b1f8f80478780351311504cc67724230229fd7882ccd0b5d
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -1568,6 +1652,18 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: HR Coordinator
+company: Liberty Recruitment Group
+location: portsmouth
+source: WhatJobs
+job_id: whatjobs-0088b3a7742a9218d7789d9cfea21af207e2ea357c12bf14a3ed5529b4849ca3
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Internal Sales Executive
 company: Faith Recruitment - Agency - Permanent
 location: Aldershot
@@ -1609,6 +1705,18 @@ company: Reality HR - Agency - Permanent
 location: Basingstoke
 source: JobG8
 job_id: jobg8-23643_225898953
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Executive - Vendor & Demand Generation
+company: 100% IT Recruitment Ltd
+location: basingstoke
+source: WhatJobs
+job_id: whatjobs-36806b88e1ecd00d50b515077cf1636eae7499308c76e14198f57913b9352040
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 

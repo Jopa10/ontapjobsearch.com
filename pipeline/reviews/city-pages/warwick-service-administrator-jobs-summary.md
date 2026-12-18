@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 89
+- automatic review: 94
 - automatic exclude: 0
 - effective include: 4
-- effective review: 89
+- effective review: 94
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225673829
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (89)
+## REVIEW (94)
 
 ---
 action: 
@@ -270,6 +270,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Business Assurance Administrator
+company: NFU
+location: kenilworth
+source: WhatJobs
+job_id: whatjobs-616dd75f5a993287e22f13294a7db198efd27010edb690b777249cd3dc7a7db9
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Development Executive
 company: TalentTech Recruitment Ltd - Agency - Permanent
 location: Coventry
@@ -287,6 +299,18 @@ company: VIQU IT Recruitment - Agency - Permanent
 location: Leamington Spa
 source: JobG8
 job_id: jobg8-108455150
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Support Officer
+company: Creative Support
+location: rugby
+source: WhatJobs
+job_id: whatjobs-8214e4800635874288476d2de733083d695933b962f753c8e2265ceb4004a2eb
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -714,6 +738,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Operations Administrator
+company: Culina
+location: rugby
+source: WhatJobs
+job_id: whatjobs-4e6d2adbef9c99a2be8e29bf8eae1ace524b9c3fb40ce0923189bfab8e851b8f
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part time Accounts Assistant
 company: Four Squared Recruitment Ltd - Agency - Permanent
 location: Warwickshire
@@ -731,6 +767,18 @@ company: Arden Personnel - Agency - Permanent
 location: Alcester
 source: JobG8
 job_id: jobg8-23643_225880093
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Coordinator
+company: Macfarlane Packaging
+location: coventry
+source: WhatJobs
+job_id: whatjobs-4785725661367f321b00b4b31272d924a7a9516a9b9d39b13f232d76018bda70
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -767,6 +815,18 @@ company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225931078
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Specialist
+company: Rose & Young Recruitment Ltd
+location: coventry
+source: WhatJobs
+job_id: whatjobs-7127b79788ff1adf118ffd7e7e8c6cc0b65c557bd101226af9a173422d57aad0
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

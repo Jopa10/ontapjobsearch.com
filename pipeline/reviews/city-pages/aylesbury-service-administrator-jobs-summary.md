@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 56
+- automatic review: 60
 - automatic exclude: 0
 - effective include: 3
-- effective review: 56
+- effective review: 60
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: nhs-5717360
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (56)
+## REVIEW (60)
 
 ---
 action: 
@@ -95,6 +95,18 @@ company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225880906
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Agincare Group
+location: amersham
+source: WhatJobs
+job_id: whatjobs-4dac60b0cf5b597fdd1f40724989813667e6b6398afe3c3ca438af6c293644f5
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -247,6 +259,18 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
+company: Marc Daniels
+location: high wycombe
+source: WhatJobs
+job_id: whatjobs-190d4cc81b680d7604fe22715396ce1e27614a406307aaf280d24bebe02512fa
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
 company: Marc Daniels - Agency - Permanent
 location: High Wycombe
 source: JobG8
@@ -378,6 +402,18 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Marketing Executive
+company: Euro Projects Recruitment
+location: milton keynes
+source: WhatJobs
+job_id: whatjobs-029728f09e23578627b26b259501355042df3397691c76e8ed7115c8bb6f6bb9
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Medical Receptionist
 company: Primary Care Management Solutions Ltd
 location: High Wycombe, HP135DN
@@ -455,6 +491,18 @@ company: Addington Ball - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225901144
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: CV Technical
+location: milton keynes
+source: WhatJobs
+job_id: whatjobs-1fb778f083d9c49fa34c51bfaf6eb2bc13336d95198b275e75795df2bebe57c5
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

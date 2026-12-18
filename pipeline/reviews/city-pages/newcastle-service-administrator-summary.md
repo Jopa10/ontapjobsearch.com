@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
+- automatic include: 18
 - automatic review: 39
-- automatic exclude: 22
-- effective include: 16
+- automatic exclude: 23
+- effective include: 18
 - effective review: 39
-- effective exclude: 22
+- effective exclude: 23
 
-## INCLUDE (16)
+## INCLUDE (18)
 
 ---
 action: 
@@ -124,6 +124,18 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Finance Coordinator
+company: Hays
+location: newcastle upon tyne
+source: WhatJobs
+job_id: whatjobs-05ed209edc6cc7e19ac560cafd050915b6b199ce484ebfc60f6ed351f95b3495
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Helpdesk Administrator
 company: Branta Consulting Limited - Agency - Permanent
 location: Newcastle Upon Tyne
@@ -213,6 +225,18 @@ company: Office Angels - Agency - Temporary
 location: Newcastle
 source: JobG8
 job_id: jobg8-23643_225921327
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Workplace Operations Coordinator
+company: Premier Jobs UK Limited
+location: newcastle upon tyne
+source: WhatJobs
+job_id: whatjobs-0b8d188863814bfee42279ae6b03f546ecf443931560d39f469e9545e25afb4e
 reason: Approved Newcastle catchment.
 ---
 
@@ -686,7 +710,7 @@ job_id: jobg8-23643_225876812
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (22)
+## EXCLUDE (23)
 
 ---
 action: 
@@ -745,6 +769,18 @@ company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: Darlington, DL3 6HX
 source: NHS Jobs
 job_id: nhs-5770248
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bookkeeper
+company: SI RECRUITMENT LIMITED
+location: darlington
+source: WhatJobs
+job_id: whatjobs-2288ed185a13450a7375ae2ce30a2688b7903865f86d599efd141c390a80eaf8
 reason: Separate employment market.
 ---
 

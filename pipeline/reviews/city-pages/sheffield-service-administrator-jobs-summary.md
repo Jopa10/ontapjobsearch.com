@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 24
+- Effective included jobs: 27
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 24
+- automatic include: 27
 - automatic review: 11
-- automatic exclude: 21
-- effective include: 24
+- automatic exclude: 24
+- effective include: 27
 - effective review: 11
-- effective exclude: 21
+- effective exclude: 24
 
-## INCLUDE (24)
+## INCLUDE (27)
 
 ---
 action: 
@@ -148,6 +148,18 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
+title: CRM / Email Marketing Executive
+company: Oscar Associates (UK) Limited
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-7824689ba120c865a6359405978b80639e0b269afefafd9651c6da7d71197bb4
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: E-Commerce Marketing Assistant
 company: Back TO Work - Agency - Permanent
 location: Sheffield
@@ -189,6 +201,18 @@ company: Sloan Medical Centre
 location: Sheffield, S8 0YH, Sheffield, S141AB
 source: NHS Jobs
 job_id: nhs-5762062
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: HR Administrator
+company: Chorus Education Trust
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-648dbf8ff6e9346cf8c1d7e24263e52724b86b4ee92b4d9572a4c27754d47986
 reason: Approved Sheffield catchment.
 ---
 
@@ -297,6 +321,18 @@ company: Provide Education- South Yorkshire - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225878499
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Student Health Enablement Coordinator - Maternity Cover
+company: The Sheffield College
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-42be522f38ef6a75032050e7137a6f728760e5532582f378af4d19e447fcc26b
 reason: Approved Sheffield catchment.
 ---
 
@@ -446,7 +482,31 @@ job_id: jobg8-23643_225907693
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (21)
+## EXCLUDE (24)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Beyond Talent Solutions Limited
+location: barnsley
+source: WhatJobs
+job_id: whatjobs-61a3878ab300cd49ce50aad7d440c274a642007742739a601f8f51beeef21f78
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Clerk
+company: Beyond Talent Solutions Limited
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-754cea0e9473cb02c44c9967913ce74041871413dd5af10cda501fa0901942ca
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -649,6 +709,18 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225859246
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator
+company: Saria
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-24d4451b52bd2d5d083a93e694593b71100894e6161d440a9eaf411f8c4664fb
 reason: Separate employment market.
 ---
 

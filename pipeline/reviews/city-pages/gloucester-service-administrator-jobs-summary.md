@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 46
+- automatic include: 10
+- automatic review: 51
 - automatic exclude: 0
-- effective include: 9
-- effective review: 46
+- effective include: 10
+- effective review: 51
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (10)
 
 ---
 action: 
@@ -124,6 +124,18 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Residential Conveyancing Paralegal
+company: TSR Legal - South West
+location: gloucester
+source: WhatJobs
+job_id: whatjobs-7ab200a2a85299ac793a72abe67271df8f8d829de79e75517c772fa34f34de8a
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales Support Coordinator
 company: i2i Recruitment - Agency - Permanent
 location: Gloucester
@@ -132,7 +144,7 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (46)
+## REVIEW (51)
 
 ---
 action: 
@@ -239,6 +251,18 @@ company: Core Group - Agency - Temporary
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225872411
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Usay Compare
+location: cirencester
+source: WhatJobs
+job_id: whatjobs-896ea542201c3e4091258b790771ef3a78ba4543cd82c2be8cdff32278992c6f
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -378,6 +402,18 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Customer Order Administrator
+company: Anderson Recruitment
+location: lydney
+source: WhatJobs
+job_id: whatjobs-597d3a0d6dfcda409c98bfce258c250004bf2618ba23fe51655fecc143fdf6a9
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Sales Administrator
 company: SAFRAN UK - Agency - Permanent
 location: Gloucestershire
@@ -486,6 +522,30 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Legal Administrator/PA
+company: Anderson Recruitment
+location: cheltenham
+source: WhatJobs
+job_id: whatjobs-17bd987c7a4efab194f8ed2ca20b18b3a32b728655ff76fde2455542f15df74d
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Support Assistant
+company: TSR Legal - South West
+location: cheltenham
+source: WhatJobs
+job_id: whatjobs-3c3c4efbfce73bd3d462da9181b8591866fa80e31129343e746797ac782bc2a1
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Logistics Administrator
 company: Autograph Specialist Recruitment - Agency - Permanent
 location: Coleford
@@ -563,6 +623,18 @@ company: Ashley Rees Associates - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225913482
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Compass UK & Ireland
+location: moreton in marsh
+source: WhatJobs
+job_id: whatjobs-7296b0180c650c24c96fe8cdf2ff1adbbd1c7a36dcb953dc4f2df1c44f897f83
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

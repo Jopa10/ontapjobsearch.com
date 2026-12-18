@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 39
+- automatic include: 10
+- automatic review: 42
 - automatic exclude: 0
-- effective include: 8
-- effective review: 39
+- effective include: 10
+- effective review: 42
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (10)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Edgar Stammers Primary Academy
 location: Walsall
 source: Teaching Vacancies
 job_id: teaching-vacancies-academy-administrator-edgar-stammers-primary-academy
+reason: Exact approved Walsall workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable Clerk
+company: Barhale
+location: walsall
+source: WhatJobs
+job_id: whatjobs-7ba56b96ad9b13e246550e9a706632e6b311d6754905ff58ba4da63b6038a904
 reason: Exact approved Walsall workplace.
 ---
 
@@ -57,6 +69,18 @@ company: Interaction Recruitment - Agency - Temporary
 location: Walsall
 source: JobG8
 job_id: jobg8-23643_225881012
+reason: Exact approved Walsall workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: HR and Payroll Administrator
+company: Walsall Housing Group
+location: walsall
+source: WhatJobs
+job_id: whatjobs-4d1f4801c1f99478a0e0b3a6d4daa6a543995383058474aa4f1d3d3b29dfe59f
 reason: Exact approved Walsall workplace.
 ---
 
@@ -120,7 +144,7 @@ job_id: jobg8-23643_225919221
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (39)
+## REVIEW (42)
 
 ---
 action: 
@@ -192,6 +216,18 @@ location: Kingswinford
 source: JobG8
 job_id: jobg8-23643_225876173
 reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper / Payroll Assistant
+company: NADN Group Ltd
+location: dudley
+source: WhatJobs
+job_id: whatjobs-5478529731c9c0396d3f8363fd43408f4501af4b92e5a57787de3831e8934c41
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -312,6 +348,18 @@ location: Wolverhampton, WV1 1SH, Birmingham, B1 1TT
 source: NHS Jobs
 job_id: nhs-5784425
 reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: office Administrator / Bookkeeper
+company: J N DAIRIES LTD
+location: wolverhampton
+source: WhatJobs
+job_id: whatjobs-02aa9b92af9e1aebc204d89a2d1097bec66380556a2dac36e89607eb5269fcba
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -551,6 +599,18 @@ company: Black Cat Recruitment Ltd - Agency - Permanent
 location: Wednesbury
 source: JobG8
 job_id: jobg8-23643_225936003
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Site Coordination Administrator
+company: Aviva
+location: wolverhampton
+source: WhatJobs
+job_id: whatjobs-001b85235109046e149d214e1142a100c50bb15123ee3f5ec62a9f82357ba332
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

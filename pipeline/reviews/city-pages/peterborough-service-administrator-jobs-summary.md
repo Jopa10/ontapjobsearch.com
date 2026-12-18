@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
-- automatic review: 2
-- automatic exclude: 23
-- effective include: 13
-- effective review: 2
-- effective exclude: 23
+- automatic include: 15
+- automatic review: 3
+- automatic exclude: 26
+- effective include: 15
+- effective review: 3
+- effective exclude: 26
 
-## INCLUDE (13)
+## INCLUDE (15)
 
 ---
 action: 
@@ -100,6 +100,18 @@ reason: Approved conservative Peterborough launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Credit Controller / Accounts Receivable Specialist
+company: Randstad Digital
+location: peterborough
+source: WhatJobs
+job_id: whatjobs-6f8fe09b43a1ecdc173f6c9d326e64ba996915ce496962011838e1a28e55b572
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Document Controller
 company: Carmichael UK - Agency - Contract
 location: Peterborough
@@ -148,6 +160,18 @@ reason: Approved conservative Peterborough launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Marketing Executive
+company: Inspire Education Group
+location: peterborough
+source: WhatJobs
+job_id: whatjobs-41e49048f2492a765af05a96ef2ae8ea618bf5d5783841717b235d6abf3f5726
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Medical Receptionist/ Administrator
 company: Dr Laliwala and Partners
 location: Peterborough, PE5 7AF
@@ -180,7 +204,7 @@ job_id: jobg8-23643_221302954
 reason: Approved conservative Peterborough launch catchment.
 ---
 
-## REVIEW (2)
+## REVIEW (3)
 
 ---
 action: 
@@ -206,7 +230,19 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (23)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: Eclectic Recruitment
+location: eng
+source: WhatJobs
+job_id: whatjobs-5d2907237c929814d029e9bfbb36d3aa5d91c5ea9ac179cbbcff453018694dcc
+reason: No approved Peterborough catchment rule matched; local review required.
+---
+
+## EXCLUDE (26)
 
 ---
 action: 
@@ -332,6 +368,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Legal Secretary
+company: Interaction - Huntingdon
+location: huntingdon
+source: WhatJobs
+job_id: whatjobs-3a49a67c78b3dcde72ad6161f7e3fa553663a4caafcacff43e116e05b5800ee5
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Maintenance Administrator
 company: Coyle Personnel - Agency - Permanent
 location: Cambridge
@@ -405,10 +453,34 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Receptionist
+company: Peasgood & Skeates
+location: cambridge
+source: WhatJobs
+job_id: whatjobs-6c7b0de0aabbe894f12230b83aa0d1c99e422ef30bfaa7928c48e78ca451bab5
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
 company: Total Facilities Recruitment Limited - Agency - Temporary
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225913007
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist - Bank
+company: Hamberley Care Management Limited
+location: cambridge
+source: WhatJobs
+job_id: whatjobs-6a881ffbb6728cb111df6d4c2750945dc0e2482125c4e7ed896d40674daa3724
 reason: Separate employment market.
 ---
 

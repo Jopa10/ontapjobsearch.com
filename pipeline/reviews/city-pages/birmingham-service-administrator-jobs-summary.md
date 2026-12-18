@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 66
+- Effective included jobs: 68
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 66
-- automatic review: 11
-- automatic exclude: 5
-- effective include: 66
-- effective review: 11
-- effective exclude: 5
+- automatic include: 68
+- automatic review: 12
+- automatic exclude: 6
+- effective include: 68
+- effective review: 12
+- effective exclude: 6
 
-## INCLUDE (66)
+## INCLUDE (68)
 
 ---
 action: 
@@ -316,6 +316,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Credit Controller - FTC
+company: Tarmac Trading Limited
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-61ba02e28fe8183448e95d789fad8199720d8ca0dcb3a41d059fb86552153ae3
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Advisor
 company: AM2PM Group - Agency - Permanent
 location: Birmingham
@@ -381,6 +393,18 @@ company: Surecall Recruitment - Agency - Temporary
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225866077
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Expo & Events Coordinator
+company: Kuehne+Nagel
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-841082536ce1dfd115f2c6031bc6bcaaf7378529c4de7c8ec60ac8b2ca1063bc
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -816,7 +840,7 @@ job_id: jobg8-23643_225911386
 reason: Approved conservative Birmingham launch catchment.
 ---
 
-## REVIEW (11)
+## REVIEW (12)
 
 ---
 action: 
@@ -950,7 +974,19 @@ job_id: jobg8-23643_225868059
 reason: Broad regional location; review before Birmingham inclusion.
 ---
 
-## EXCLUDE (5)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trade & Consumer Marketing Coordinator
+company: Hozelock Ltd
+location: sutton coldfield
+source: WhatJobs
+job_id: whatjobs-54eac84f42c6f240df9e241c4ac0b10b43700986b0175422c3f058a825782290
+reason: No approved Birmingham catchment rule matched; local review required.
+---
+
+## EXCLUDE (6)
 
 ---
 action: 
@@ -961,6 +997,18 @@ company: Solihull Sixth Form College
 location: Solihull
 source: Teaching Vacancies
 job_id: teaching-vacancies-bursary-admission-administrator
+reason: Separate exact-city market at launch.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Conveyancing Legal Assistant
+company: Alexander Mae (Bristol) Ltd
+location: solihull
+source: WhatJobs
+job_id: whatjobs-77797a064c22f9aee22f70a2f93627a4940fb224d8dbc9efa0b3cae1268171a8
 reason: Separate exact-city market at launch.
 ---
 

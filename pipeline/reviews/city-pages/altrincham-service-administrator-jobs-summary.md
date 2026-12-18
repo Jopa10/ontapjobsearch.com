@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 11
+- automatic review: 15
 - automatic exclude: 0
 - effective include: 3
-- effective review: 11
+- effective review: 15
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,19 @@ job_id: jobg8-23643_225946138
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (11)
+## REVIEW (15)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Bennett and Game Recruitment LTD
+location: cheadle, cheshire
+source: WhatJobs
+job_id: whatjobs-56b216ab84345bd535b5a5ab750b0628f3f451c13fde77356687efe4ed7f4843
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -127,6 +139,18 @@ action:
 decision: review
 automatic_decision: review
 title: HR Coordinator
+company: Aspire Recruitment
+location: stockport
+source: WhatJobs
+job_id: whatjobs-594b86f09ebdb4a47444b70dfadef8e5083791786097583f75dfebed3011c134
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Coordinator
 company: Aspire Recruitment - Agency - Permanent
 location: Stockport
 source: JobG8
@@ -167,6 +191,30 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225910946
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Recruitment Administrator
+company: Key Care & Support
+location: sale
+source: WhatJobs
+job_id: whatjobs-37e1fa374d3aae7df70ede34a3f5e1d4af62398f9208511b9e32dc6626970153
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Ledger Administrator
+company: Forge Talent Limited
+location: manchester
+source: WhatJobs
+job_id: whatjobs-80accfdeaa7199710f8917a359dde500b25725063bd87884f01ffae27861e5a7
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

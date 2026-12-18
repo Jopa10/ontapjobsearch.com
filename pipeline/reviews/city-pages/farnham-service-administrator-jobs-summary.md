@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 142
+- automatic review: 147
 - automatic exclude: 0
 - effective include: 1
-- effective review: 142
+- effective review: 147
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: teaching-vacancies-attendance-officer-weydon-school
 reason: Exact approved Farnham workplace.
 ---
 
-## REVIEW (142)
+## REVIEW (147)
 
 ---
 action: 
@@ -83,6 +83,18 @@ company: 2i Recruit Ltd - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225854655
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Accountant
+company: JADE RECRUITMENT LIMITED
+location: dorking
+source: WhatJobs
+job_id: whatjobs-82e894e420691d26e22ff59e79dd29273263772fe98607526d42a1b8c36f8396
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -431,6 +443,18 @@ company: Invictus Group - Agency - Temporary
 location: Redhill
 source: JobG8
 job_id: jobg8-23643_225888290
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Control (Full or part time)
+company: Hays
+location: guildford
+source: WhatJobs
+job_id: whatjobs-2cae267b6a5459bbfb5f6ace972a9735157238fe648e2b8efd2ec548acfe5c88
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1243,6 +1267,18 @@ action:
 decision: review
 automatic_decision: review
 title: Receptionist
+company: Empower Digital Limited
+location: windlesham
+source: WhatJobs
+job_id: whatjobs-678331f97b80e0b4b88d54efdb22c8d2beb03975294237448c40e8cc72c20ef9
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
 company: Goldsworth Medical Practice
 location: Woking, GU22 7XL, Woking, GU21 3LQ
 source: NHS Jobs
@@ -1674,6 +1710,18 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Technical Administrator
+company: Burgh Recruitment Limited
+location: epsom
+source: WhatJobs
+job_id: whatjobs-8401e86e8aaeff55d5b007374494d305c23a399b987f1c4ad2ceb9db831fbcf8
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Temp - Perm Customer Service Advisor in Guildford Hybrid
 company: Office Angels - Agency - Temporary
 location: Guildford
@@ -1739,6 +1787,18 @@ company: Travel Trade Recruitment Limited - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225915576
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Wholesale Administrator
+company: Compass UK & Ireland
+location: guildford
+source: WhatJobs
+job_id: whatjobs-5afbb680b6504845b74a7cc672820fa16d02b93a9aca30cbd9743475c9221e92
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

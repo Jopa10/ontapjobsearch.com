@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 42
+- automatic include: 14
+- automatic review: 45
 - automatic exclude: 0
-- effective include: 12
-- effective review: 42
+- effective include: 14
+- effective review: 45
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (14)
 
 ---
 action: 
@@ -52,11 +52,35 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Administration Clerk / POD Clerk
+company: Quest Employment Limited
+location: northampton
+source: WhatJobs
+job_id: whatjobs-168cc18af012bb3fafb24240cd07ec77deb900938816e31c9c950ee552918c05
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: IT Project Coordinator
 company: P3M Recruitment - Agency - Contract
 location: Northampton
 source: JobG8
 job_id: jobg8-23643_225912142
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Junior Data Support Coordinator
+company: Back 2 Work
+location: northampton
+source: WhatJobs
+job_id: whatjobs-1ab0a67eed697e3609bfc4500545cf136e073bfdf470eadb1b7b8ef60280dfae
 reason: Exact approved Northampton workplace.
 ---
 
@@ -168,7 +192,7 @@ job_id: jobg8-23643_225883306
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (42)
+## REVIEW (45)
 
 ---
 action: 
@@ -438,6 +462,30 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Part-time Quality Administrator
+company: SATRA Technology
+location: kettering
+source: WhatJobs
+job_id: whatjobs-38b6db12a6cddab9f17609767e258a8682a3053bc4aebfacf46efa8482906310
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part-time Quality Administrator (22 hours)
+company: Commercial
+location: kettering
+source: WhatJobs
+job_id: whatjobs-694c62e5ea002e9941518757f5dd35211b9424700b6fbda072442dc27d676108
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part-time Quality Administrator (22 hours)
 company: Impact Recruitment Services - Agency - Permanent
 location: Northamptonshire
@@ -467,6 +515,18 @@ company: SF Partners - Agency - Permanent
 location: Corby
 source: JobG8
 job_id: jobg8-23643_225863239
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Interaction - Kettering
+location: kettering
+source: WhatJobs
+job_id: whatjobs-2d6ec4c04c2a1f5fda015023a6dd5f958f6d4a4875ca380ff890f1ad073574c8
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

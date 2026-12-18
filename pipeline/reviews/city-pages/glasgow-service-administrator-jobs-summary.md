@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 38
+- Effective included jobs: 42
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 38
+- automatic include: 42
 - automatic review: 4
 - automatic exclude: 0
-- effective include: 38
+- effective include: 42
 - effective review: 4
 - effective exclude: 0
 
-## INCLUDE (38)
+## INCLUDE (42)
 
 ---
 action: 
@@ -280,6 +280,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Document Controller
+company: Blue Arrow - Glasgow
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-824710a536f50768c5e1ed60388f0b1e571b28d76d34064d158d963e8eb9c0e0
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Financial Services Administrator
 company: Michael Page - Agency - Contract
 location: Glasgow
@@ -400,6 +412,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Receptionist / Administrative Assistant
+company: Brown + Wallace
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-26a7ec23f98a7880ad7cfb8cedcfa07773b8bbea438382172bebc95cfb809089
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Recruitment Administrator
 company: Apex Resources Ltd - Agency - Contract
 location: Glasgow
@@ -424,11 +448,35 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Sales & Marketing Executive
+company: Vendora Inc
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-175804da7d5ff704fd707777da72ffd2cc26372c4ef2a82d727fbb3d1d23fe1a
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales Development Representative
 company: Search Consultancy Ltd - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225904011
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Streetworks Coordinator
+company: IQA Elecnor Group
+location: glasgow city
+source: WhatJobs
+job_id: whatjobs-1cd86d2076a2b4203a918a876f6c251df922ca8f7cb59b1dd954f362e2e542d6
 reason: Approved conservative Glasgow launch catchment.
 ---
 
