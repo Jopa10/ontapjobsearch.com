@@ -167,6 +167,16 @@ def assess_salary(
     the review point, the salary range passes the salary check. A reviewed title
     may also carry a ceiling that remains reusable for future adverts.
     """
+    try:
+        from .shared_selection_policy import explicit_salary_fields
+    except ImportError:
+        from shared_selection_policy import explicit_salary_fields
+    parsed_min,parsed_max,explicit_period=explicit_salary_fields(salary_min,salary_max)
+    declared=_normalise_period(salary_period)
+    if explicit_period and declared and ANNUAL_SALARY_FACTORS[declared]!=ANNUAL_SALARY_FACTORS[explicit_period]:
+        return SalaryAssessment("corrupt",None,salary_threshold_for_region(region,thresholds,family),"conflicting structured salary periods")
+    if explicit_period:
+        salary_min,salary_max,salary_period=parsed_min,parsed_max,explicit_period
     amounts = [
         amount
         for amount in (_parse_amount(salary_min), _parse_amount(salary_max))

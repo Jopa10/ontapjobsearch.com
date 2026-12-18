@@ -68,6 +68,11 @@ from typing import Any
 import pandas as pd
 
 try:
+    from .shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields
+except ImportError:
+    from shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields
+
+try:
     from .pipeline_refinement import (
         missing_owner_salary_should_exclude,
         assess_context_policy,
@@ -1309,9 +1314,10 @@ def extract_advertised_pay_wording(raw_description: Any) -> str:
 
 def build_salary_details(row: pd.Series) -> tuple[str, str]:
     """Return deterministic salary_text plus source marker for decision-report QA."""
-    mn = format_number(row.get(COL["salary_min"]))
-    mx = format_number(row.get(COL["salary_max"]))
-    period = normalise_salary_period(row)
+    low,high,explicit_period=explicit_salary_fields(row.get(COL["salary_min"]),row.get(COL["salary_max"]))
+    mn = format_number(low)
+    mx = format_number(high)
+    period = explicit_period or normalise_salary_period(row)
     additional = clean_salary_additional(row.get(COL["salary_additional"]))
 
     if not mn and not mx:
@@ -1344,7 +1350,7 @@ def build_salary_details(row: pd.Series) -> tuple[str, str]:
     if mn and mx and mn != mx:
         base = f"£{mn} - £{mx}{period_text}"
     else:
-        base = f"£{mn or mx}{period_text}"
+        base = f"{'Up to ' if not mn and (explicit_period or row.get('/Job/SalaryIsCeiling')=='true') else ''}£{mn or mx}{period_text}"
 
     if additional:
         return fix_encoding(f"{base} ({additional})"), "structured"
@@ -2226,6 +2232,9 @@ def _process_batch(
         def drop(reason: str, region: str = "") -> None:
             add_report("DROPPED", reason, region)
 
+        if not listing_date_allowed(get_posted_date(row,df_columns),CURRENT_FEED_DATE):
+            drop('not fresh: source posted date outside listing window')
+            continue
         if not job_id:
             drop("missing job_id")
             continue
@@ -2383,6 +2392,13 @@ def _process_batch(
             )
             continue
 
+        if (operational_title_family(title) == "admin_service"
+                and salary_backed_title(title, salary_assessment.annual_lower_gbp,
+                    salary_assessment.annual_upper_gbp, salary_assessment.review_threshold_gbp)
+                and not absolute_hard_fail_hits(normalise_title_for_register(title))):
+            title_classification = "HIGH_CONFIDENCE"
+            title_priority = CLASSIFICATION_PRIORITY[title_classification]
+            title_classification_reason = "salary-backed operational business support title"
         if title_classification in {"HARD_PASS", "OUT_OF_SCOPE"}:
             drop("title classification: " + title_classification + " - " + title_classification_reason, region)
             continue

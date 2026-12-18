@@ -13,6 +13,7 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 from scripts import publish_verified_pages_live_config as configured
 from scripts.slice_catalog import category_meta
+from whatjobs.trial_policy import trial_advertiser_excluded
 
 ROOT=Path(__file__).resolve().parents[2]
 FAMILIES={'admin_service','service_admin','finance_accounts','legal_assistant_paralegal','marketing'}
@@ -45,9 +46,10 @@ def check_package(receipt,scope_rows,*,today,limit):
         seen.add(jid)
         assert display['job_id']==jid and display['source']=='WhatJobs'
         assert all(isinstance(display[k],str) and display[k].strip() for k in ('title','company','location','description','apply_url'))
+        assert not trial_advertiser_excluded(display['company']), 'Commercially excluded advertiser'
         u=urlsplit(display['apply_url'])
         assert u.scheme in ('http','https') and u.hostname and not u.username and not u.password
-        assert 0<=(today-date.fromisoformat(display['posted_date'])).days<=5
+        assert 0<=(today-date.fromisoformat(display['posted_date'])).days<=14
         assert not display.get('closing_date') or date.fromisoformat(display['closing_date'])>=today
         assert scopes and len(set(scopes))==len(scopes)
         for scope in scopes:
