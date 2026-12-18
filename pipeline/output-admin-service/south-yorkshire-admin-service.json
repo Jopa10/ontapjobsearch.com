@@ -334,6 +334,31 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "23643_225945429",
+    "title": "Aftermarket Administrator",
+    "company": "Connected Search Group - Agency - Permanent",
+    "location": "Sheffield",
+    "region": "Yorkshire - South",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "28000",
+    "salary_max": "32000",
+    "salary_text": "£28000 - £32000 per year",
+    "posted_date": "",
+    "description": "Our client is an established industrial equipment and services business in Sheffield. They're looking for a detail-focused Aftermarket Support Administrator to join their busy service team, reporting directly to the Service Director.\n\nThis role keeps the aftermarket operation moving. You'll make sure the work the engineers complete is quoted, documented and invoiced accurately and on time.\n\nIf you're looking for a position which you can apply strong administration skills, but have a greater impact on operations of the business, this may be for you.\n\nThe role\n- Raising and processing invoices for aftermarket and training work\n- Assist the scheduling team on the organisation of engineers\n- Preparing non-contract quotes for parts and labour\n- Chasing customer purchase orders so jobs can be invoiced promptly\n- Processing and chasing LEV, ultrasound and pressure testing paperwork\n- Keeping internal databases and systems up to date, including BigChange and P21\n- Handling calls and emails with customers and suppliers, plus general office admin\n\nAbout you\n- Background in a similar admin role, ideally with invoicing and order processing\n- Accurate with figures and paperwork\n- Well organised and able to prioritise when things get busy\n- A confident communicator who builds good relationships\n- Comfortable with MS Office and CRM systems. Experience with BigChange or P21 is a real advantage",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?5k%2b%2bCJQtvIVagz6Tbf7eA5X1dmnsWAS6n",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Connected Search Group",
+    "advertiser_type": "Agency",
+    "work_pattern": "Full Time",
+    "salary_period": "Annual",
+    "posted_date_basis": ""
+  },
+  {
     "job_id": "23643_225897306",
     "title": "Sales Office Co-ordinator",
     "company": "Sue Ross Recruitment Ltd - Agency - Permanent",
@@ -924,7 +949,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00103",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00103",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5786968",
@@ -942,7 +971,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00091",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00091",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5780167",
@@ -960,7 +993,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00078",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00078",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5752538",
@@ -978,7 +1015,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3672-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3672-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5778475",
@@ -996,7 +1037,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1179-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1179-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5778212",
@@ -1014,7 +1059,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1179-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1179-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5762062",
@@ -1032,6 +1081,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3391-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3391-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
