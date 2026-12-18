@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-12-17
-review_fingerprint: 35c92a17da8338215d7b47eb20fa81759e8cc1b7b9a5a3868a7caed03a288d1f
+review_date: 2026-12-18
+review_fingerprint: 127b8f0305b9c33b6b04984e97ebbf6baa5b70551d25b13a89df350f94bbd82e
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,36 +10,47 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-17T13:39:34+00:00
+Run generated: 2026-12-18T13:13:27+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 753
+JobG8 comparison rows: 784
 Approved NEJobs comparison rows: 0
 
 ## Funnel
 - VONNE listings read: 15
-- Detail-page candidates: 3
-- Detail pages fetched successfully: 3
+- Detail-page candidates: 4
+- Detail pages fetched successfully: 4
 - Detail failures/listing fallbacks: 0
-- Obvious hard passes not detail-fetched: 12
+- Obvious hard passes not detail-fetched: 11
 - Tees Valley explicitly excluded: 0
 - Outside or unmapped geography excluded: 2
 - Generic/derived geography rows requiring review: 1
 - Retained target candidates: 13
 
 ## Outcomes
-- HC: 0
-- POSS: 5
+- HC: 1
+- POSS: 4
 - HARD_PASS: 8
-- Final selected after remembered/manual actions: 0
-- Final POSS awaiting decision: 5
+- Final selected after remembered/manual actions: 1
+- Final POSS awaiting decision: 4
 - Manually excluded: 0
 ## Detail diagnostics
 - No unresolved detail-page failures.
 
 ## SELECTED
 
-- None.
-
+---
+action:
+SELECTED | North East - Tyneside, Wearside & Northumberland | Tyne and Wear | £27,476 Per Annum | Administrative Assistant
+employer: Sunderland Counselling Service
+closing_date: Sunday, January 10, 2027 - 11:59
+geography: CONFIRMED — location: approved location fallback
+reason: clear transferable title: administrative assistant
+source: VONNE
+tracking_key: vonne-173869
+vacancy_fingerprint: 2a04681082a1a2f7b6ba47cd861dc2c8135debeef092ea2302746e5db3c79195
+source_job_id: 173869
+source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173869
+---
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -54,19 +65,6 @@ tracking_key: vonne-173857
 vacancy_fingerprint: 15954a7505bc78144a84e78d3f2212f3818b37ced3c6e4ae0ec79ffc3c418ec8
 source_job_id: 173857
 source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173857
----
----
-action:
-POSS | North East - Tyneside, Wearside & Northumberland | Gateshead | £33,323 | Energy Team Leader
-employer: Citizens Advice Gateshead
-closing_date: 18 December 2026
-geography: CONFIRMED — location: exact area
-reason: annualised upper salary £33,323 exceeds North East review point £30,000
-source: VONNE
-tracking_key: vonne-173839
-vacancy_fingerprint: cc820d9942fa6eb3356f50165f5cc79523d9a26d10be0f46cdfecb8bc11c49df
-source_job_id: 173839
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173839
 ---
 ---
 action:
