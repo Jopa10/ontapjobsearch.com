@@ -3,10 +3,10 @@
 > **NOT READY TO REVIEW — waiting for: NEJobs, VONNE, Teaching Vacancies**
 > Do not start reviewing yet. Rebuild this review after those source refreshes complete.
 
-review_date: 2026-12-17
-generated_at: 2026-12-17T07:57:31+00:00
+review_date: 2026-12-18
+generated_at: 2026-12-18T07:52:54+00:00
 
-**209 job(s) await a human decision; 0 already answered (209 review rows).**
+**217 job(s) await a human decision; 0 already answered (217 review rows).**
 
 Edit only each `action:` line:
 - `action: sel` (or `action: select`) = include the vacancy.
@@ -21,15 +21,15 @@ Edit only each `action:` line:
 
 | Source | Status | Review date | Needs review | Note |
 |---|---|---|---:|---|
-| JobG8 | OK | 2026-12-17 | 209 | — |
+| JobG8 | OK | 2026-12-18 | 217 | — |
 | NEJobs | STALE | 2026-09-18 | 0 | — |
-| VONNE | STALE | 2026-12-16 | 0 | — |
-| Teaching Vacancies | STALE | 2026-12-16 | 0 | — |
-| NHS Jobs | OK | 2026-12-17 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
+| VONNE | STALE | 2026-12-17 | 0 | — |
+| Teaching Vacancies | STALE | 2026-12-17 | 0 | — |
+| NHS Jobs | OK | 2026-12-18 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
 
 > **Attention:** one or more active source reviews are stale or missing. Those sources contribute no jobs to this file and must not be treated as zero inventory.
 
-## JobG8 — 209 to review
+## JobG8 — 217 to review
 
 ---
 action:
@@ -137,6 +137,24 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 6b6e62db9e143e7e08e636c8b837f074c624eaf5173b24e65c75b217e86a2147
+---
+
+---
+action:
+POSS | JobG8 | Berkshire | Maidenhead | £22225 - £23795 per year | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225945684
+title: Learning Support Assistant
+employer: 
+location: Maidenhead
+region: Berkshire
+salary: £22225 - £23795 per year
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 8ef17bc4bf0edb31890d33c62080e76710683dd27efc5cd9d66d7f59449a5bdf
 ---
 
 ---
@@ -303,6 +321,24 @@ hub_fingerprint: 89d2c360e6261a16170399fcc1451bd8ca6b08985f6e6790418be99d63ff9af
 
 ---
 action:
+POSS | JobG8 | Buckinghamshire | Buckinghamshire | £45000 per year | Service Advisor
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2567098
+title: Service Advisor
+employer: 
+location: Buckinghamshire
+region: Buckinghamshire
+salary: £45000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - owner-approved ordinary office role; manual review required: Office/finance role salary over £40k
+source_url: 
+hub_fingerprint: edb616aeb4adba114f8f9c87ba9492920d7fcf531f477dea6cabc844a47ca50d
+---
+
+---
+action:
 POSS | JobG8 | Cambridgeshire | Cambridge | £40000 - £50000 per year (Benefits) | Demand and Inventory Planner (Hybrid, UK and Europe)
 source_key: jobg8
 source: JobG8
@@ -317,6 +353,24 @@ closing_date:
 reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: planner; manual review required: annualised upper salary £50,000 exceeds regional review point £37,000
 source_url: 
 hub_fingerprint: 8b67b1c1377296886f3280515ce44a421f56b0779a9b8f23937551b5a39f24eb
+---
+
+---
+action:
+POSS | JobG8 | Cambridgeshire | Cambridge | £38000 - £42000 per year | HR & Payroll Coordinator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 23643_225943496
+title: HR & Payroll Coordinator
+employer: 
+location: Cambridge
+region: Cambridgeshire
+salary: £38000 - £42000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: payroll coordinator; manual review required: annualised upper salary £42,000 exceeds regional review point £37,000
+source_url: 
+hub_fingerprint: fd5b802ef16974da2004566ecf2283641c2baa9d8dc226671ded8a21b175b2a7
 ---
 
 ---
@@ -699,6 +753,24 @@ hub_fingerprint: 434a730269474b5d1ad20b19294b3f383104028f8facdf6d3dd7a187d443477
 
 ---
 action:
+POSS | JobG8 | Essex | Essex | £95 - £105 per daily | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225944360
+title: Learning Support Assistant
+employer: 
+location: Essex
+region: Essex
+salary: £95 - £105 per daily
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 3c2f1e0b0d0e899d53cbc1f757d643262b65bfe7fabc8605864c928fdd646a66
+---
+
+---
+action:
 POSS | JobG8 | Essex | Essex | £24000 - £27000 per year | Part Time HR Manager
 source_key: jobg8
 source: JobG8
@@ -1059,6 +1131,24 @@ hub_fingerprint: 5e7981347b5ab9bbf38c2edb45d86f1e22b558bacea55751a9cb54fd6790bd4
 
 ---
 action:
+POSS | JobG8 | Hertfordshire | Hertfordshire | £24.19 per hour | Technical Administrator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2567064
+title: Technical Administrator
+employer: 
+location: Hertfordshire
+region: Hertfordshire
+salary: £24.19 per hour
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - title register: high-confidence title pattern: administrator; manual review required: Office/finance role salary over £40k
+source_url: 
+hub_fingerprint: 9378a68736a76d291a72364eeaaa98fcb0e94dc8110188bf067a77145a80be3b
+---
+
+---
+action:
 POSS | JobG8 | Kent | Dartford | £30000 - £42000 per year | Finance & Accounts Manager
 source_key: jobg8
 source: JobG8
@@ -1163,6 +1253,24 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 83ca1ccd115bcce62673bb6a05f2d1451136fc8f0249a11e6432911b7828021b
+---
+
+---
+action:
+POSS | JobG8 | Kent | Kent | £41000 - £44485 per year | Service Advisor
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2566869
+title: Service Advisor
+employer: 
+location: Kent
+region: Kent
+salary: £41000 - £44485 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - owner-approved ordinary office role; manual review required: Office/finance role salary over £40k
+source_url: 
+hub_fingerprint: aaa4fe993ccdda0673b3347347c4a5f9fa228d4444021cfa0ba8d8a8eb95f256
 ---
 
 ---
@@ -1311,42 +1419,6 @@ hub_fingerprint: e5c7136d5be8379f5cc95f4543376ed9384335e90ed4366051409bd1e92e9a7
 
 ---
 action:
-POSS | JobG8 | Lincolnshire | Lincolnshire | £26183 per year (3 bedroom house, o/t, vehicle) | Logistics Administrator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 23643_225933128
-title: Logistics Administrator
-employer: 
-location: Lincolnshire
-region: Lincolnshire
-salary: £26183 per year (3 bedroom house, o/t, vehicle)
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - Logistics administration is eligible unless specialist logistics expertise is mandatory; manual review required: description appears to make specialist qualifications or substantial prior experience mandatory
-source_url: 
-hub_fingerprint: cbd8b31e07715d4aae9bc66de812f5d98b30bbf4f6027bfb535760adc1d05f0b
----
-
----
-action:
-POSS | JobG8 | Lincolnshire | Lincolnshire | £40000 per year | Scheduler / Dispatcher - Field Service
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 108454440
-title: Scheduler / Dispatcher - Field Service
-employer: 
-location: Lincolnshire
-region: Lincolnshire
-salary: £40000 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: scheduler; manual review required: annualised upper salary £40,000 exceeds regional review point £37,000
-source_url: 
-hub_fingerprint: 72c1446b083d55056cdaa7a96158ed16d8fcb6d54ca12d889b3ef0b76b3a4eaf
----
-
----
-action:
 POSS | JobG8 | London | Bexley | £110 - £125 per daily | Behaviour Support Worker
 source_key: jobg8
 source: JobG8
@@ -1491,24 +1563,6 @@ hub_fingerprint: bafb406322a2a448c4df5ec2b1fde2e3c9a9d0b5d09de11d21d8166e8f8c811
 
 ---
 action:
-POSS | JobG8 | London | City | £20.45 per hour | Missing From Home Support Worker
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 23643_225850640
-title: Missing From Home Support Worker
-employer: 
-location: City
-region: London
-salary: £20.45 per hour
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: b839b4f356e6f72849544b25b7004d5531c04ae06aa681e7109fb630b6715621
----
-
----
-action:
 POSS | JobG8 | London | City | £21 - £23 per hour | Recovery Worker
 source_key: jobg8
 source: JobG8
@@ -1599,20 +1653,20 @@ hub_fingerprint: 8c47992e927bcf47e4b77d353438a10da6b1fa53cec6eda4a3a12d82e3ee533
 
 ---
 action:
-POSS | JobG8 | London | Edgware | £20 per hour | Learning Support Assistant
+POSS | JobG8 | London | Enfield | £50000 per year | Service Advisor
 source_key: jobg8
 source: JobG8
-category: support_worker
-source_job_id: 23643_225911102
-title: Learning Support Assistant
+category: admin_service
+source_job_id: 2643167
+title: Service Advisor
 employer: 
-location: Edgware
+location: Enfield
 region: London
-salary: £20 per hour
+salary: £50000 per year
 closing_date: 
-reason: JobG8 selector marked this vacancy POSS
+reason: manual review required: title classification: HIGH_CONFIDENCE - owner-approved ordinary office role; manual review required: Office/finance role salary over £40k
 source_url: 
-hub_fingerprint: 34f0f450c712c52a87859ab0a19e6fe17f36498c2527d11d72bd12d75996f03e
+hub_fingerprint: 9c33df1ade5fe83f9750f025db72c3bae1195f3c44b7f742b8c963400af63fc5
 ---
 
 ---
@@ -1761,6 +1815,24 @@ hub_fingerprint: 4437511e4582ef427067a27fbb2fa4c377ad4093efd171fbaa3f8dec04351f1
 
 ---
 action:
+POSS | JobG8 | London | London | £19 per hour | Adults Support Worker
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225947721
+title: Adults Support Worker
+employer: 
+location: London
+region: London
+salary: £19 per hour
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 60e0ad322e7f81ef04a41e32831fc337f550a2324e2773294b609dcabc7bf854
+---
+
+---
+action:
 POSS | JobG8 | London | London | £18 - £19.5 per hour | Buddy / Support Worker KT2
 source_key: jobg8
 source: JobG8
@@ -1815,6 +1887,24 @@ hub_fingerprint: 2a67bdf86df1e558cef9d438642dba1fd3a53ea88b95604f113cca60d85f135
 
 ---
 action:
+POSS | JobG8 | London | London | £22.24 per hour (PAYE) | Careline Business Support Officer
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 23643_225945360
+title: Careline Business Support Officer
+employer: 
+location: London
+region: London
+salary: £22.24 per hour (PAYE)
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: business support officer; manual review required: annualised upper salary £43,368 exceeds regional review point £42,000
+source_url: 
+hub_fingerprint: 2f977470884be5f80ffd8289536b8a4244e1c369357be65e15e871b77cad6c6c
+---
+
+---
+action:
 POSS | JobG8 | London | London | £23.65 per hour | Change & Training Support Administrator
 source_key: jobg8
 source: JobG8
@@ -1829,24 +1919,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: administrator; manual review required: Office/finance role salary over £40k
 source_url: 
 hub_fingerprint: 1d92b33e8f6232278be1524a59dc458b06c143429fd9952c1ef76a69004951bb
----
-
----
-action:
-POSS | JobG8 | London | London | £45000 per year | Commercial Property Secretary
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 23643_225847323
-title: Commercial Property Secretary
-employer: 
-location: London
-region: London
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: secretary; manual review required: annualised upper salary £45,000 exceeds regional review point £42,000
-source_url: 
-hub_fingerprint: f722c09070021256d79d69ce99ac44606fd439ea7f454e5445314338aa444989
 ---
 
 ---
@@ -1973,24 +2045,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 1153de7582bb06589c391f3a03aab09b21475863ad8e8fae818207cc1e5cc970
----
-
----
-action:
-POSS | JobG8 | London | London | £42500 per year | HR Systems and Operations Administrator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 23643_225848751
-title: HR Systems and Operations Administrator
-employer: 
-location: London
-region: London
-salary: £42500 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: administrator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 304d508c84bff1c638eebeca274a6a8577310a044e7ff5cb6beb6468e53a7515
 ---
 
 ---
@@ -2265,24 +2319,6 @@ hub_fingerprint: e3efa039de734fe5a82ba1f3a29b1a6c7f6764e65407ba3476caf82dfbd4d20
 
 ---
 action:
-POSS | JobG8 | London | London | £18835 per year | Service Manager
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 108442219
-title: Service Manager
-employer: 
-location: London
-region: London
-salary: £18835 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
-source_url: 
-hub_fingerprint: 2e61aa232153e92c5b32411702e24b95eecc0dd929541f281ee9bb8dd261f768
----
-
----
-action:
 POSS | JobG8 | London | London | £18834 per year (Leave, benefits, discount) | Service Manager
 source_key: jobg8
 source: JobG8
@@ -2333,6 +2369,24 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 66f80953dbd401c7dc29305011855870b4e797693da8b463749b2fea0116f2f4
+---
+
+---
+action:
+POSS | JobG8 | London | London | £23.26 per hour | Travel & Logistics Coordinator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 23643_225946549
+title: Travel & Logistics Coordinator
+employer: 
+location: London
+region: London
+salary: £23.26 per hour
+closing_date: 
+reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £45,357 exceeds regional review point £42,000
+source_url: 
+hub_fingerprint: 8aec2e245051bff63d85c50bc65dc24c39dae51aa81d8820efbabad146c16ca2
 ---
 
 ---
@@ -2603,6 +2657,24 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: f9da20af05aba3644d669a6206630395e481eeed1c298b76fa8492e0138f3c48
+---
+
+---
+action:
+POSS | JobG8 | North East - Tyneside, Wearside & Northumberland | South Shields | £92.5 - £120 per hour | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225944355
+title: Learning Support Assistant
+employer: 
+location: South Shields
+region: North East - Tyneside, Wearside & Northumberland
+salary: £92.5 - £120 per hour
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 153140a88a18a39c9b5e7b9d2f97921639b57e1663344f7d06a40930f4aa8042
 ---
 
 ---
@@ -3021,6 +3093,24 @@ hub_fingerprint: 70436a6adf9239a67710f3cf8218f3377615823d6d249ffac4e38a8a0d8e404
 
 ---
 action:
+POSS | JobG8 | Shropshire | Wellington | £35000 per year | Part Time Finance & Office Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 23643_225945986
+title: Part Time Finance & Office Manager
+employer: 
+location: Wellington
+region: Shropshire
+salary: £35000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+source_url: 
+hub_fingerprint: 22dd946007c39463b982fb3f54c59774cd5e63fb0e36e0724380103fb5020668
+---
+
+---
+action:
 POSS | JobG8 | Shropshire | Wellington | £35000 per year | Part Time Finance Manager
 source_key: jobg8
 source: JobG8
@@ -3107,6 +3197,24 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - Owner-reviewed adverts confirm corporate executive office support; manual review required: description appears to make specialist qualifications or substantial prior experience mandatory
 source_url: 
 hub_fingerprint: 70649bc915c6dac0612416902066bc292d93b9f079a5ecd5a7588cb74a16c74a
+---
+
+---
+action:
+POSS | JobG8 | Suffolk | Suffolk | £41000 per year (Many company perks) | Learning and Development Coordinator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 23643_225947542
+title: Learning and Development Coordinator
+employer: 
+location: Suffolk
+region: Suffolk
+salary: £41000 per year (Many company perks)
+closing_date: 
+reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £41,000 exceeds regional review point £37,000
+source_url: 
+hub_fingerprint: 7a8a9a78e487760bd40d31bc7f0a8611047626bc9368086ea6fd67a959a75622
 ---
 
 ---
@@ -3215,24 +3323,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 965b903c1fcc6cce4e7b6f2966788e363385ec16a73c4c48c8c63adf4b334f03
----
-
----
-action:
-POSS | JobG8 | Surrey | Knaphill | £95 - £100 per daily | Learning Support Assistant
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 23643_225847765
-title: Learning Support Assistant
-employer: 
-location: Knaphill
-region: Surrey
-salary: £95 - £100 per daily
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: ef9fc15efe4400b68da87c98a1551dd01cd639fc0713bd42c7043e641fe8ac4a
 ---
 
 ---
@@ -3471,6 +3561,24 @@ hub_fingerprint: 54c1010cd92494833b8e11465d680a0e776a27f5aa33c174a922d83863f9f75
 
 ---
 action:
+POSS | JobG8 | West Midlands - Coventry & Warwickshire | Warwickshire | £42000 per year | Job description Service Advisor - Mercedes-Benz Stratford Upon Avon
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2670819
+title: Job description Service Advisor - Mercedes-Benz Stratford Upon Avon
+employer: 
+location: Warwickshire
+region: West Midlands - Coventry & Warwickshire
+salary: £42000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: service advisor; manual review required: Office/finance role salary over £40k
+source_url: 
+hub_fingerprint: af68286ae34a2cc95e3dea521e05f46a9e20e1639eefe576080f70a4bcb8e083
+---
+
+---
+action:
 POSS | JobG8 | West Midlands - Coventry & Warwickshire | Warwickshire | £45000 per year | Junior Project Coordinator
 source_key: jobg8
 source: JobG8
@@ -3597,6 +3705,24 @@ hub_fingerprint: 0526dc446cb47f6b0f1b22c669976e6b1644468be091e751fb56dbb382fbb47
 
 ---
 action:
+POSS | JobG8 | Yorkshire - South | Doncaster | £13.6 - £17.55 per hour | Housing Support Worker
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 23643_225946628
+title: Housing Support Worker
+employer: 
+location: Doncaster
+region: Yorkshire - South
+salary: £13.6 - £17.55 per hour
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 45cf388e540149a3a9d69678b5132b56bc97f512bce9d7bc642884de89865975
+---
+
+---
+action:
 POSS | JobG8 | Yorkshire - South | Doncaster | £45000 per year | Junior Project Coordinator
 source_key: jobg8
 source: JobG8
@@ -3629,6 +3755,24 @@ closing_date:
 reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
 source_url: 
 hub_fingerprint: 0070179a76fa221960160682da48fb9c228a2e27d6e50d0138a0e65a2d16746c
+---
+
+---
+action:
+POSS | JobG8 | Yorkshire - South | Sheffield | £45000 per year | Service Controller
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 108376413
+title: Service Controller
+employer: 
+location: Sheffield
+region: Yorkshire - South
+salary: £45000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - Engineer scheduling, customer service and maintenance coordination are administrative.; manual review required: annualised upper salary £45,000 exceeds regional review point £37,000
+source_url: 
+hub_fingerprint: eaaec064395fdf0e4136feee59b7ad13470a661d7146fb44b1ee6b6eee2c64ca
 ---
 
 ---
