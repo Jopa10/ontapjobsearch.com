@@ -8,7 +8,51 @@ Use `action: approve` to launch that city page, or leave `action:` blank to hold
 Do not edit the technical city-page register; it is generated from this approval.
 A city appears here only after the opportunity process marks it READY FOR APPROVAL.
 
-## READY FOR APPROVAL (4)
+## READY FOR APPROVAL (5)
+
+---
+action: 
+status: READY FOR APPROVAL
+city: Medway
+region: kent
+slice: service-administrator-jobs
+current_jobs: 10
+qualifying_runs: 7/3
+last_pipeline_runs: 7, 7, 10, 11, 11, 10, 10
+---
+
+---
+action: 
+status: READY FOR APPROVAL
+city: Guildford
+region: surrey
+slice: service-administrator-jobs
+current_jobs: 13
+qualifying_runs: 7/3
+last_pipeline_runs: 10, 10, 9, 10, 10, 11, 11
+---
+
+---
+action: 
+status: READY FOR APPROVAL
+city: Woking
+region: surrey
+slice: service-administrator-jobs
+current_jobs: 7
+qualifying_runs: 7/3
+last_pipeline_runs: 8, 8, 9, 8, 8, 7, 7
+---
+
+---
+action: 
+status: READY FOR APPROVAL
+city: Brighton & Hove
+region: sussex
+slice: support-worker
+current_jobs: 6
+qualifying_runs: 7/3
+last_pipeline_runs: 6, 6, 6, 6, 6, 6, 6
+---
 
 ---
 action: 
@@ -16,40 +60,7 @@ status: READY FOR APPROVAL
 city: Wakefield
 region: west-yorkshire
 slice: service-administrator-jobs
-current_jobs: 7
+current_jobs: 9
 qualifying_runs: 7/3
-last_pipeline_runs: 11, 12, 12, 13, 13, 15, 7
----
-
----
-action: approve
-status: READY FOR APPROVAL
-city: Eastbourne
-region: sussex
-slice: service-administrator-jobs
-current_jobs: 7
-qualifying_runs: 7/3
-last_pipeline_runs: 6, 7, 7, 7, 7, 7, 7
----
-
----
-action: approve
-status: READY FOR APPROVAL
-city: Fareham
-region: hampshire
-slice: service-administrator-jobs
-current_jobs: 7
-qualifying_runs: 7/3
-last_pipeline_runs: 7, 7, 7, 6, 6, 7, 7
----
-
----
-action: approve
-status: READY FOR APPROVAL
-city: Halifax
-region: west-yorkshire
-slice: service-administrator-jobs
-current_jobs: 7
-qualifying_runs: 7/3
-last_pipeline_runs: 6, 6, 7, 7, 7, 7, 7
+last_pipeline_runs: 12, 12, 9, 9, 9, 9, 9
 ---
