@@ -10,7 +10,7 @@
       "region": "west-yorkshire",
       "slice": "service-administrator-jobs",
       "locality": "Leeds",
-      "jobs": 54,
+      "jobs": 55,
       "threshold": 6,
       "status": "LIVE",
       "basis": "configured-catchment",
@@ -23,7 +23,7 @@
       "region": "south-yorkshire",
       "slice": "service-administrator-jobs",
       "locality": "Sheffield",
-      "jobs": 23,
+      "jobs": 24,
       "threshold": 6,
       "status": "LIVE",
       "basis": "configured-catchment",
@@ -36,12 +36,25 @@
       "region": "coventry-warwickshire",
       "slice": "service-administrator-jobs",
       "locality": "Coventry",
-      "jobs": 16,
+      "jobs": 17,
       "threshold": 6,
       "status": "LIVE",
       "basis": "configured-catchment",
       "parent_json": "app/coventry-warwickshire/service-administrator-jobs.json",
       "existing_route": "/coventry/service-administrator-jobs",
+      "active": true,
+      "registered_market": true
+    },
+    {
+      "region": "north-east",
+      "slice": "service-administrator-jobs",
+      "locality": "Newcastle",
+      "jobs": 16,
+      "threshold": 6,
+      "status": "LIVE",
+      "basis": "configured-catchment",
+      "parent_json": "app/north-east/service-administrator-jobs.json",
+      "existing_route": "/newcastle/service-administrator-jobs",
       "active": true,
       "registered_market": true
     },
@@ -59,15 +72,15 @@
       "registered_market": true
     },
     {
-      "region": "north-east",
+      "region": "hampshire",
       "slice": "service-administrator-jobs",
-      "locality": "Newcastle",
+      "locality": "Portsmouth",
       "jobs": 15,
       "threshold": 6,
       "status": "LIVE",
       "basis": "configured-catchment",
-      "parent_json": "app/north-east/service-administrator-jobs.json",
-      "existing_route": "/newcastle/service-administrator-jobs",
+      "parent_json": "app/hampshire/service-administrator-jobs.json",
+      "existing_route": "/portsmouth/service-administrator-jobs",
       "active": true,
       "registered_market": true
     },
@@ -85,19 +98,6 @@
       "registered_market": true
     },
     {
-      "region": "hampshire",
-      "slice": "service-administrator-jobs",
-      "locality": "Portsmouth",
-      "jobs": 14,
-      "threshold": 6,
-      "status": "LIVE",
-      "basis": "configured-catchment",
-      "parent_json": "app/hampshire/service-administrator-jobs.json",
-      "existing_route": "/portsmouth/service-administrator-jobs",
-      "active": true,
-      "registered_market": true
-    },
-    {
       "region": "kent",
       "slice": "service-administrator-jobs",
       "locality": "Dartford",
@@ -107,19 +107,6 @@
       "basis": "configured-catchment",
       "parent_json": "app/kent/service-administrator-jobs.json",
       "existing_route": "/dartford/service-administrator-jobs",
-      "active": true,
-      "registered_market": true
-    },
-    {
-      "region": "north-yorkshire",
-      "slice": "service-administrator-jobs",
-      "locality": "York",
-      "jobs": 13,
-      "threshold": 6,
-      "status": "LIVE",
-      "basis": "configured-catchment",
-      "parent_json": "app/north-yorkshire/service-administrator-jobs.json",
-      "existing_route": "/york/service-administrator-jobs",
       "active": true,
       "registered_market": true
     },
@@ -137,19 +124,6 @@
       "registered_market": true
     },
     {
-      "region": "west-yorkshire",
-      "slice": "service-administrator-jobs",
-      "locality": "Huddersfield",
-      "jobs": 12,
-      "threshold": 6,
-      "status": "LIVE",
-      "basis": "configured-catchment",
-      "parent_json": "app/west-yorkshire/service-administrator-jobs.json",
-      "existing_route": "/huddersfield/service-administrator-jobs",
-      "active": true,
-      "registered_market": true
-    },
-    {
       "region": "hampshire",
       "slice": "support-worker",
       "locality": "Southampton",
@@ -163,10 +137,36 @@
       "registered_market": true
     },
     {
+      "region": "north-yorkshire",
+      "slice": "service-administrator-jobs",
+      "locality": "York",
+      "jobs": 11,
+      "threshold": 6,
+      "status": "LIVE",
+      "basis": "configured-catchment",
+      "parent_json": "app/north-yorkshire/service-administrator-jobs.json",
+      "existing_route": "/york/service-administrator-jobs",
+      "active": true,
+      "registered_market": true
+    },
+    {
+      "region": "west-yorkshire",
+      "slice": "service-administrator-jobs",
+      "locality": "Huddersfield",
+      "jobs": 11,
+      "threshold": 6,
+      "status": "LIVE",
+      "basis": "configured-catchment",
+      "parent_json": "app/west-yorkshire/service-administrator-jobs.json",
+      "existing_route": "/huddersfield/service-administrator-jobs",
+      "active": true,
+      "registered_market": true
+    },
+    {
       "region": "hampshire",
       "slice": "service-administrator-jobs",
       "locality": "Southampton",
-      "jobs": 9,
+      "jobs": 7,
       "threshold": 6,
       "status": "LIVE",
       "basis": "configured-catchment",
@@ -176,15 +176,15 @@
       "registered_market": true
     },
     {
-      "region": "sussex",
+      "region": "kent",
       "slice": "service-administrator-jobs",
-      "locality": "Crawley",
+      "locality": "Maidstone",
       "jobs": 7,
       "threshold": 6,
       "status": "LIVE",
       "basis": "configured-catchment",
-      "parent_json": "app/sussex/service-administrator-jobs.json",
-      "existing_route": "/crawley/service-administrator-jobs",
+      "parent_json": "app/kent/service-administrator-jobs.json",
+      "existing_route": "/maidstone/service-administrator-jobs",
       "active": true,
       "registered_market": true
     },
@@ -215,41 +215,15 @@
       "registered_market": true
     },
     {
-      "region": "kent",
+      "region": "sussex",
       "slice": "service-administrator-jobs",
-      "locality": "Maidstone",
+      "locality": "Crawley",
       "jobs": 6,
       "threshold": 6,
       "status": "LIVE",
       "basis": "configured-catchment",
-      "parent_json": "app/kent/service-administrator-jobs.json",
-      "existing_route": "/maidstone/service-administrator-jobs",
-      "active": true,
-      "registered_market": true
-    },
-    {
-      "region": "north-yorkshire",
-      "slice": "service-administrator-jobs",
-      "locality": "Harrogate",
-      "jobs": 5,
-      "threshold": 6,
-      "status": "LIVE",
-      "basis": "configured-catchment",
-      "parent_json": "app/north-yorkshire/service-administrator-jobs.json",
-      "existing_route": "/harrogate/service-administrator-jobs",
-      "active": true,
-      "registered_market": true
-    },
-    {
-      "region": "west-yorkshire",
-      "slice": "service-administrator-jobs",
-      "locality": "Halifax",
-      "jobs": 5,
-      "threshold": 6,
-      "status": "LIVE",
-      "basis": "configured-catchment",
-      "parent_json": "app/west-yorkshire/service-administrator-jobs.json",
-      "existing_route": "/halifax/service-administrator-jobs",
+      "parent_json": "app/sussex/service-administrator-jobs.json",
+      "existing_route": "/crawley/service-administrator-jobs",
       "active": true,
       "registered_market": true
     },
@@ -267,6 +241,19 @@
       "registered_market": true
     },
     {
+      "region": "north-yorkshire",
+      "slice": "service-administrator-jobs",
+      "locality": "Harrogate",
+      "jobs": 4,
+      "threshold": 6,
+      "status": "LIVE",
+      "basis": "configured-catchment",
+      "parent_json": "app/north-yorkshire/service-administrator-jobs.json",
+      "existing_route": "/harrogate/service-administrator-jobs",
+      "active": true,
+      "registered_market": true
+    },
+    {
       "region": "sussex",
       "slice": "service-administrator-jobs",
       "locality": "Eastbourne",
@@ -276,6 +263,19 @@
       "basis": "configured-catchment",
       "parent_json": "app/sussex/service-administrator-jobs.json",
       "existing_route": "/eastbourne/service-administrator-jobs",
+      "active": true,
+      "registered_market": true
+    },
+    {
+      "region": "west-yorkshire",
+      "slice": "service-administrator-jobs",
+      "locality": "Halifax",
+      "jobs": 4,
+      "threshold": 6,
+      "status": "LIVE",
+      "basis": "configured-catchment",
+      "parent_json": "app/west-yorkshire/service-administrator-jobs.json",
+      "existing_route": "/halifax/service-administrator-jobs",
       "active": true,
       "registered_market": true
     },
@@ -302,6 +302,19 @@
       "basis": "configured-catchment",
       "parent_json": "app/kent/service-administrator-jobs.json",
       "existing_route": "/ashford/service-administrator-jobs",
+      "active": true,
+      "registered_market": true
+    },
+    {
+      "region": "north-east",
+      "slice": "service-administrator-jobs",
+      "locality": "Sunderland",
+      "jobs": 3,
+      "threshold": 6,
+      "status": "LIVE",
+      "basis": "configured-catchment",
+      "parent_json": "app/north-east/service-administrator-jobs.json",
+      "existing_route": "/sunderland/service-administrator-jobs",
       "active": true,
       "registered_market": true
     },
@@ -358,19 +371,6 @@
       "registered_market": true
     },
     {
-      "region": "surrey",
-      "slice": "service-administrator-jobs",
-      "locality": "Farnham",
-      "jobs": 2,
-      "threshold": 6,
-      "status": "LIVE",
-      "basis": "configured-catchment",
-      "parent_json": "app/surrey/service-administrator-jobs.json",
-      "existing_route": "/farnham/service-administrator-jobs",
-      "active": true,
-      "registered_market": true
-    },
-    {
       "region": "north-east",
       "slice": "service-administrator-jobs",
       "locality": "Chester Le Street",
@@ -384,15 +384,15 @@
       "registered_market": true
     },
     {
-      "region": "north-east",
+      "region": "surrey",
       "slice": "service-administrator-jobs",
-      "locality": "Sunderland",
+      "locality": "Farnham",
       "jobs": 1,
       "threshold": 6,
       "status": "LIVE",
       "basis": "configured-catchment",
-      "parent_json": "app/north-east/service-administrator-jobs.json",
-      "existing_route": "/sunderland/service-administrator-jobs",
+      "parent_json": "app/surrey/service-administrator-jobs.json",
+      "existing_route": "/farnham/service-administrator-jobs",
       "active": true,
       "registered_market": true
     },
