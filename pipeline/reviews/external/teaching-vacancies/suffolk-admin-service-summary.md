@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-17
-review_fingerprint: 26e2d377d3d2d58e45b9c61047c0b2aed9278e964e747e8c2d8c7297ec42be8b
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 551c336613e6962b623e37c88dfb9bcacd291988e20c89afd961958aeb59e1bc
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
+- Records: 8
 - Selected: 3
-- POSS awaiting decision: 0
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 3
 
@@ -68,7 +68,35 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Suffolk | Ipswich, East of England, IP5 2PB | £26,016.00 - £29,071.00 Annually (FTE) The pro rata salary (15 hours, 39 weeks) is £8995.76 - £10,052 | Curriculum Support Assistant
+employer: Kesgrave High School
+closing_date: 2027-01-13T09:00:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ba04590f9be92ed6c57fc3777ec11e8c60bf9a8334bd97317e5aa70b373f9e95
+source: Teaching Vacancies
+source_job_id: curriculum-support-assistant-kesgrave-high-school-ipswich-suffolk
+source_url: https://teaching-vacancies.service.gov.uk/jobs/curriculum-support-assistant-kesgrave-high-school-ipswich-suffolk
+---
+
+---
+action: 
+POSS | Suffolk | Woodbridge, IP13 0RP | £41,177.00 - £45,166.00 Annually (FTE) | Trust Finance Officer
+employer: East Anglian Schools Trust Ltd
+closing_date: 2027-01-31T23:59:00+00:00
+reason: Office/finance salary over £40k
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a2b48d4946fbe669bb225a95b5df2e1b1ce92032a83d2088d62c91fdb63b0d67
+source: Teaching Vacancies
+source_job_id: trust-finance-officer-east-anglian-schools-trust-ltd-woodbridge-not-recorded
+source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer-east-anglian-schools-trust-ltd-woodbridge-not-recorded
+---
 
 ## EXCLUDED BY REVIEW
 
@@ -76,8 +104,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## HARD_PASS
 
+- [Administration Assistant - Trips and Visits](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-trips-and-visits) — No usable numeric salary.
 - [Curriculum and Capacity Planning Lead](https://teaching-vacancies.service.gov.uk/jobs/curriculum-and-capacity-planning-lead) — Excluded senior/management title.
-- [Head of Estates](https://teaching-vacancies.service.gov.uk/jobs/head-of-estates-east-anglian-schools-trust-ltd) — Excluded senior/management title.
 - [HR Assistant Apprentice](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-apprentice-955a6ae7-fad2-43ce-b390-b65349b1cbe1) — Insufficient admin/service evidence.
 
 ## Safety boundary

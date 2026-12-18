@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-12-17
+review_date: 2026-12-18
 review_fingerprint: 1b46638199abf0abec33e72f43946ec1befa48bdc3c86673fdeb8ff83bb53950
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
+- Records: 15
 - Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 9
 
 ## SELECTED
 
@@ -120,10 +120,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-reprog
 ## HARD_PASS
 
 - [Attendance Administrator](https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-barnwell-school-stevenage-hertfordshire) — No usable numeric salary.
+- [Attendance Manager](https://teaching-vacancies.service.gov.uk/jobs/attendance-manager-katherine-warington-school) — Excluded senior/management title.
 - [Finance and Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-and-operations-manager-saint-joan-of-arc-catholic-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-b7fde43d-c4a1-46ad-9550-4d309b038219) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-lodge-farm-primary-school-stevenage-hertfordshire) — Excluded senior/management title.
+- [SEN Support Worker](https://teaching-vacancies.service.gov.uk/jobs/sen-support-worker-nicholas-breakspear-catholic-school-st-albans-hertfordshire) — Insufficient admin/service evidence.
 - [Sixth Form Manager](https://teaching-vacancies.service.gov.uk/jobs/sixth-form-manager-roundwood-park-school) — Excluded senior/management title.
+- [Trust Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-finance-manager-brighter-futures-educational-trust) — Excluded senior/management title.
+- [Trust Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/trust-management-accountant-spiral-partnership-trust) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

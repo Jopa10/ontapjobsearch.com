@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Somerset
 
-review_date: 2026-12-17
-review_fingerprint: d1e18175edc387deee1c9e38c745fe659661bcdcbfb4ddd08a92e93991877639
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: c5cfde458f1defde22fe2ce20c2ca1bacf32aea3b29be3bed0436965cf021298
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 7
-- Selected: 2
-- POSS awaiting decision: 1
+- Records: 9
+- Selected: 3
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 4
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Somerset | Clevedon, South West, BS21 6AH | Grade 3 Actual Salary: £22709 - £23074 | Receptionist
+employer: Clevedon School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1a30f25f953bdd5b7f348824b82a0bf172a0c15802408910730849a7aad0b45d
+source: Teaching Vacancies
+source_job_id: receptionist-clevedon-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-clevedon-school
+---
 
 ---
 action: 
@@ -52,6 +67,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-admin-assistant-
 ---
 
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Somerset | Weston Super Mare, South West, BS24 6RT | PATH 5 £27,275 FTE. £22,858 prorated | Administrator
+employer: St Anne's Church Primary School
+closing_date: 2027-01-05T21:00:59+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e219531078dfc4071909f0403d915ea8025a633ffa0dcb3a8606f2ae38e2556e
+source: Teaching Vacancies
+source_job_id: administrator-st-anne-s-church-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-st-anne-s-church-primary-school
+---
 
 ---
 action: 

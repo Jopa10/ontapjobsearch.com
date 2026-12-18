@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-12-17
-review_fingerprint: 2dcd74bfae827744a93f0341f6b7d16ce27deefc8f773450d17ee2a645a3cb5d
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: ca3db145ca8b33d9b60857a6f367fb4a53bb81ad7f3c7d4492d679d48f70a980
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -15,9 +15,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 - Records: 19
 - Selected: 7
-- POSS awaiting decision: 3
+- POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 8
 
 ## SELECTED
 
@@ -145,6 +145,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administrator
 
 ---
 action: 
+POSS | Nottinghamshire | Mansfield, East Midlands, NG19 8QA | £9,634.00 - £10,100.00 Annually (Actual) Grade 2: £9,634 - £10,100 per annum (£26,016 - £27,274 FTE) | Receptionist
+employer: The Manor Academy
+closing_date: 2027-01-03T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1c291d95ddeefe43d2d6e597019729cd4e6eaabace3999a281779e29824e4b18
+source: Teaching Vacancies
+source_job_id: receptionist-2bc00f76-59ea-4621-907f-23618be7d88d
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-2bc00f76-59ea-4621-907f-23618be7d88d
+---
+
+---
+action: 
 POSS | Nottinghamshire | Nottingham, East Midlands, NG10 4WT | £21,567.00 - £22,610.00 Annually (Actual) Grade 2: £21,567 - £22,610 actual salary per annum pro rata (£25,185 - £26,403 FTE) | Receptionist
 employer: Wilsthorpe School
 closing_date: 2027-01-04T09:00:00+00:00
@@ -167,7 +182,7 @@ reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 8c9093d77a97483b5d463454ff2b7c990989c5cdf3ce5424a99d6f27f0107e81
+factual_fingerprint: bcb9b0de93af7ad74a98d10c01275cda4ab5c45eb3eb211d59861687505c39bb
 source: Teaching Vacancies
 source_job_id: receptionist-all-saints-catholic-voluntary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-all-saints-catholic-voluntary-academy
@@ -186,7 +201,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-all-sain
 - [Healthcare Assistant / Administrator](https://teaching-vacancies.service.gov.uk/jobs/healthcare-assistant-administrator-23e41970-931b-4372-ab51-f339433fe0f4) — No usable numeric salary.
 - [Inclusion Administrator](https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-outwood-academy-portland-worksop-nottinghamshire) — No usable numeric salary.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-margaret-clitherow-catholic-primary-school) — Excluded senior/management title.
-- [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-alderman-pounder-infant-and-nursery-school) — Insufficient admin/service evidence.
 - [Trust SEND Administration and Funding Officer](https://teaching-vacancies.service.gov.uk/jobs/trust-send-administration-and-funding-officer) — Insufficient admin/service evidence.
 
 ## Safety boundary

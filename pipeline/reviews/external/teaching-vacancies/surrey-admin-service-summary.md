@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-17
-review_fingerprint: d3aa163a3e4f946edafff5e0f55b9b9cede92b76191f7ed55becc53794a72909
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: f72e1b0d069434e63c8856412cc694cebfd4244ba9579285c7e29c3923c49e73
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 21
-- Selected: 10
+- Records: 24
+- Selected: 12
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -83,6 +83,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-we
 
 ---
 action: 
+SELECTED | Surrey | Shepperton, South East, TW17 9EE | £31,947.00 - £34,080.00 Annually (Actual) | Examinations Officer
+employer: Thamesmead School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: examinations officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6bfa5cebbed1e821dbc7da9bd90c59388b63287a750a23dfcc87cdf8730aa992
+source: Teaching Vacancies
+source_job_id: examinations-officer-thamesmead-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-thamesmead-school
+---
+
+---
+action: 
 SELECTED | Surrey | Sunbury-on-Thames, South East, TW16 6LY | GLF Associate 2.1 (£13,603.95 - Actual) | Office Assistant
 employer: Springfield Primary School
 closing_date: 2027-01-06T09:30:59+00:00
@@ -139,6 +154,21 @@ factual_fingerprint: 5ccd324aac2a4a1a10b98156894fd9d0ca907f86425e5025b3f03ae8e20
 source: Teaching Vacancies
 source_job_id: receptionist-office-administrator-bramley-cofe-infant-school-and-nursery-guildford-surrey
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-office-administrator-bramley-cofe-infant-school-and-nursery-guildford-surrey
+---
+
+---
+action: 
+SELECTED | Surrey | Shepperton, South East, TW17 9EE | £21,510.00 - £23,043.00 Annually (Actual) | Safeguarding and Inclusion Administrator
+employer: Thamesmead School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5bcc9568a8f61ef1d7af562f6868784421260d2aea912abd99f3055e379aa1ea
+source: Teaching Vacancies
+source_job_id: safeguarding-and-inclusion-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-inclusion-administrator
 ---
 
 ---
@@ -229,6 +259,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-adminstrator-sun
 - [Head of People (Human Resources)](https://teaching-vacancies.service.gov.uk/jobs/head-of-people-human-resources) — Excluded senior/management title.
 - [HR Project Lead](https://teaching-vacancies.service.gov.uk/jobs/hr-project-lead-inclusive-education-trust) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-thamesmead-school) — Excluded senior/management title.
+- [Regional Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/regional-finance-manager-005d0b25-737f-4cc0-be15-230deb3dcdf4) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-connaught-junior-school-bagshot-surrey) — Excluded senior/management title.
 - [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-south-farnham-educational-trust) — Excluded senior/management title.
 - [Sports Facilities and Lettings Assistant (Weekends)](https://teaching-vacancies.service.gov.uk/jobs/sports-facilities-and-lettings-assistant-weekends) — Insufficient admin/service evidence.

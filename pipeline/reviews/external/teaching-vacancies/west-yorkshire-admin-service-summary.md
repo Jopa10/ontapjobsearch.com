@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-17
-review_fingerprint: 9963956270bf90ca22fdde6d3e4e92665fcc945791611b05301e41120f2656c2
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 9a2acc92db8e2d2515fc4794a560633a67c8e46c6da7da6a3b8f44f92fbc5145
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 52
-- Selected: 21
-- POSS awaiting decision: 9
+- Records: 58
+- Selected: 20
+- POSS awaiting decision: 11
 - Excluded: 0
-- Hard pass: 22
+- Hard pass: 27
 
 ## SELECTED
 
@@ -173,21 +173,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-benton-
 
 ---
 action: 
-SELECTED | Yorkshire - West | Knottingley, Yorkshire and the Humber, WF11 0BZ | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent). The minimum actual pro rata salary per annum for this job starts at £26,362.80 | Exams Officer (8111)
-employer: De Lacy Academy
-closing_date: 2026-12-29T23:59:00+00:00
-reason: Clear admin/service title: exams officer
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 683b805bf9212e0576c32346b94e212b328c8f4f8a6e6d17c0ed72026ec2c9e5
-source: Teaching Vacancies
-source_job_id: exams-officer-8111
-source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-8111
----
-
----
-action: 
 SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD9 6RB | £25,001.00 - £27,515.00 Annually (Actual) Band 7 SCP 11-17 | Office Administrator (with responsibility for Attendance and First Aid)
 employer: Lady Royd Primary School
 closing_date: 2027-01-07T09:00:00+00:00
@@ -293,17 +278,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ---
 action: 
-SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS9 8LA | Salary Scale – A3/B1 - £25,614 to £26,847 per annum, pro rata (actual starting salary £22,030) | Receptionist/Admin Assistant
-employer: Mount St Mary's Catholic High School
+SELECTED | Yorkshire - West | Pudsey, Yorkshire and the Humber, LS28 6HL | £19,900.00 - £21,200.00 Annually (Actual) | Receptionist and Vocational Learning Support Assistant
+employer: West Specialist Inclusive Learning Centre
 closing_date: 2027-01-11T09:00:00+00:00
 reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: NEW_REVIEW
-factual_fingerprint: f2d0aa96a534f758447066a9fe71bd0423ccb573f45e862621ee85532b0fceac
+factual_fingerprint: 4830adad8ea50d44af08b85d7d5b16bea2108aadaab9b2b5b96919692db57a07
 source: Teaching Vacancies
-source_job_id: receptionist-admin-assistant-mount-st-mary-s-catholic-high-school-leeds-west-yorkshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-admin-assistant-mount-st-mary-s-catholic-high-school-leeds-west-yorkshire
+source_job_id: receptionist-and-vocational-learning-support-assistant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-vocational-learning-support-assistant
 ---
 
 ---
@@ -445,6 +430,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-profession
 
 ---
 action: 
+POSS | Yorkshire - West | Elland, HX5 0RY | £27,269.00 Annually (Actual) Scale 5, Point 12 (£29,542 FTE) | Operations Administrator
+employer: Great Heights Academy Trust
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: dc0c95b466ed04a33e7a8a7aa781371b6353c30e3bf7c7d73b4f83f91b514e0b
+source: Teaching Vacancies
+source_job_id: operations-administrator-great-heights-academy-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-administrator-great-heights-academy-trust
+---
+
+---
+action: 
 POSS | Yorkshire - West | Wakefield, Yorkshire and the Humber, WF1 2DH | £28,316 to £29,754 | Receptionist
 employer: Heart of Yorkshire Education Group
 closing_date: 2027-01-08T23:59:00+00:00
@@ -456,6 +456,21 @@ factual_fingerprint: 38b6191b82a2cfe967511bb43fe22f16a1995c46100bf7026fa62afe15e
 source: Teaching Vacancies
 source_job_id: receptionist-heart-of-yorkshire-education-group
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-heart-of-yorkshire-education-group
+---
+
+---
+action: 
+POSS | Yorkshire - West | Halifax, Yorkshire and the Humber, HX2 0BA | £23,479.00 - £23,852.00 Annually (FTE) | Receptionist
+employer: The Halifax Academy
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 03a1985ea3314a1e36325d1b78cabfb04932d5ef623a79020a63a9c5ee03511a
+source: Teaching Vacancies
+source_job_id: receptionist-the-halifax-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-halifax-academy
 ---
 
 ---
@@ -479,13 +494,15 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 
 ## HARD_PASS
 
-- [Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-bruntcliffe-academy) — Insufficient admin/service evidence.
+- [Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-thornhill-community-academy-a-share-academy) — Insufficient admin/service evidence.
 - [Data and Exams Assistant (7698)](https://teaching-vacancies.service.gov.uk/jobs/data-and-exams-assistant-7698-the-elland-academy) — Insufficient admin/service evidence.
 - [Data Compliance Officer (8043)](https://teaching-vacancies.service.gov.uk/jobs/data-compliance-officer-8043) — Insufficient admin/service evidence.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-leeds-city-academy-leeds-west-yorkshire) — No usable numeric salary.
 - [Exam Invigilators](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilators-ossett-academy-and-sixth-form-college) — No usable numeric salary.
 - [FE Admissions Manager](https://teaching-vacancies.service.gov.uk/jobs/fe-admissions-manager) — Excluded senior/management title.
+- [Finance Manager - Central Trust and External Partners](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-central-trust-and-external-partners) — Excluded senior/management title.
 - [HR Administration Support](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-support) — Insufficient admin/service evidence.
+- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-35069324-09e1-4340-965b-200143cf5c70) — Insufficient admin/service evidence.
 - [Human Resources Assistant](https://teaching-vacancies.service.gov.uk/jobs/human-resources-assistant-white-rose-academies-trust) — Insufficient admin/service evidence.
 - [Human Resources Business Partner (Central HR Team)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-central-hr-team-b55206d0-76f0-4888-a689-a37af52e0913) — Salary over £50k.
 - [Information Governance Coordinator](https://teaching-vacancies.service.gov.uk/jobs/information-governance-coordinator-dixons-academies-trust) — Insufficient admin/service evidence.
@@ -493,12 +510,15 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-beckfoot-priestthorpe-primary-school-nursery) — Excluded senior/management title.
 - [PA and Office Manager (8028)](https://teaching-vacancies.service.gov.uk/jobs/pa-and-office-manager-8028) — Excluded senior/management title.
 - [PA to Principal & Office Manager](https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-office-manager-outwood-academy-freeston-normanton) — Excluded senior/management title.
+- [Purchase to Pay Assistant](https://teaching-vacancies.service.gov.uk/jobs/purchase-to-pay-assistant-dixons-academies-trust) — Insufficient admin/service evidence.
 - [Receptionist / Administrator](https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-lawnswood-school-leeds-west-yorkshire) — No usable numeric salary.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-augustine-s-cofe-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-tong-leadership-academy-bradford-west-yorkshire) — Excluded senior/management title.
 - [SEN Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/sen-administration-assistant-878d1d4a-8e79-470f-bab7-838c1aaf3fe9) — Insufficient admin/service evidence.
 - [Senior Business Support Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-business-support-officer-scissett-church-of-england-academy) — Excluded senior/management title.
+- [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-castleford-academy-trust) — Excluded senior/management title.
 - [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-leodis-academies-trust-wakefield-not-recorded) — Excluded senior/management title.
+- [Teaching Assistant – Welfare and Personal](https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-welfare-and-personal) — Out-of-scope occupation: teaching assistant.
 - [Trust Payroll and Pensions Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-payroll-and-pensions-manager) — Excluded senior/management title.
 - [Work Placement Coordinator](https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordinator-34d63b26-f730-44ad-a1b3-58a9db34be76) — Insufficient admin/service evidence.
 

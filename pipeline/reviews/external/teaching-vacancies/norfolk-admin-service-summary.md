@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-17
+review_date: 2026-12-18
 review_fingerprint: ede558b981c7d8c610b7a0f06bb8c2dbc02c57f1828ccd89af69920aafdebc21
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 12
 - Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 7
 
 ## SELECTED
 
@@ -104,7 +104,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/apprenticeship-data-o
 
 ## HARD_PASS
 
+- [Behaviour & Careers Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/behaviour-careers-administration-assistant-ormiston-victory-academy) — Insufficient admin/service evidence.
 - [Dog Grooming Technician](https://teaching-vacancies.service.gov.uk/jobs/dog-grooming-technician) — Out-of-scope occupation: technician.
+- [Personal Development Coach](https://teaching-vacancies.service.gov.uk/jobs/personal-development-coach) — Out-of-scope occupation: coach.
 - [Project Coordinator (CETEC)](https://teaching-vacancies.service.gov.uk/jobs/project-coordinator-cetec) — No usable numeric salary.
 - [SEND Administrator](https://teaching-vacancies.service.gov.uk/jobs/send-administrator-king-s-lynn-academy) — No usable numeric salary.
 - [Shell Project Coordinator](https://teaching-vacancies.service.gov.uk/jobs/shell-project-coordinator) — No usable numeric salary.

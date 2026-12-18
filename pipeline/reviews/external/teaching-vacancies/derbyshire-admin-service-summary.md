@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-12-17
-review_fingerprint: 3ce58a3774cd150370933da9b6d45bc56e2668ea5e764e253645dd46dc8302df
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 12a11aba87ed5acefd2f3859532aa861fde0b129587bdc3f0f431ce589fc46b1
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 4
+- Records: 14
+- Selected: 5
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
 
@@ -64,6 +64,21 @@ factual_fingerprint: 376644d3c35a54d030668efbb321cf97c12cbe7653a0fafd39c6d5e0cbe
 source: Teaching Vacancies
 source_job_id: pa-to-the-headteacher-city-of-derby-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-the-headteacher-city-of-derby-academy
+---
+
+---
+action: 
+SELECTED | Derbyshire | Heanor, East Midlands, DE75 7RA | £22,559.00 - £26,846.00 Annually (Actual) NJC3 - NJC6 | Receptionist and Administrative Assistant
+employer: Heanor Gate Spencer Academy
+closing_date: 2027-01-15T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 038c63eb0e106451ad2636d066c7a590126e9b972d72bb6eb3fa551daac3144c
+source: Teaching Vacancies
+source_job_id: receptionist-and-administrative-assistant-heanor-gate-spencer-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrative-assistant-heanor-gate-spencer-academy
 ---
 
 ---
@@ -120,6 +135,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-r
 ## HARD_PASS
 
 - [Admin and Finance Assistant](https://teaching-vacancies.service.gov.uk/jobs/admin-and-finance-assistant-whitecross-nursery-school) — No usable numeric salary.
+- [Director of Human Resources](https://teaching-vacancies.service.gov.uk/jobs/director-of-human-resources-derby-college) — Excluded senior/management title.
 - [Examinations Manager](https://teaching-vacancies.service.gov.uk/jobs/examinations-manager-derby-college) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-e0e16cb6-ba92-4e37-b6de-864782e45712) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-ashwood-spencer-academy-derby-derbyshire) — Excluded senior/management title.

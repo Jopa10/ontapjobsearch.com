@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-17
-review_fingerprint: e0a6d87ead52a643ebf2b7c8c52970cc88a37f1cebee0d6e235d6371e0905085
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 0a00772a36f46db8654c8e1212b2af0c9c1ff9d9cc64bfbbdeca0a3b2345aace
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 4
+- Records: 13
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 7
 
 ## SELECTED
 
@@ -81,6 +81,21 @@ source_job_id: send-administrator-william-hulme-s-grammar-school-manchester
 source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-william-hulme-s-grammar-school-manchester
 ---
 
+---
+action: 
+SELECTED | Greater Manchester - Manchester & Salford | Manchester, North West, M43 6QD | £27,274 per annum | Trust HR Administrator
+employer: Droylsden Academy
+closing_date: 2027-01-04T08:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5aa35bf970fd82b4b78b57a14d3b516fc5bb026882075525a13c3c5be7904b26
+source: Teaching Vacancies
+source_job_id: trust-hr-administrator-droylsden-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-hr-administrator-droylsden-academy
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -105,6 +120,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-adminis
 ## HARD_PASS
 
 - [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-ec43ac77-5fc0-4e7d-9857-e2c5e9f42533) — Excluded senior/management title.
+- [Data and Examinations Assistant](https://teaching-vacancies.service.gov.uk/jobs/data-and-examinations-assistant-william-hulme-s-grammar-school) — Insufficient admin/service evidence.
+- [Head of Human Resources](https://teaching-vacancies.service.gov.uk/jobs/head-of-human-resources-loreto-college) — Excluded senior/management title.
 - [Headteacher's PA](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-saint-paul-s-catholic-high-school) — Out-of-scope occupation: teacher, headteacher.
 - [Level 2 Academy Admin](https://teaching-vacancies.service.gov.uk/jobs/level-2-academy-admin) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-the-orchards) — Excluded senior/management title.

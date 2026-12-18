@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East - Tees Valley
 
-review_date: 2026-12-17
-review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: eacd986a3b90edd001159106d936c13fd83e70aeb819d7e70d3dbb206ffa1935
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: North East - Tees Valley
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,19 +13,45 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 0
-- POSS awaiting decision: 0
+- Records: 5
+- Selected: 1
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 3
 
 ## SELECTED
 
-- None.
+---
+action: 
+SELECTED | North East - Tees Valley | Redcar, North East, TS11 6AR | FTE £25,583 - £25,989 | Inclusion Administrator
+employer: Outwood Academy Bydales
+closing_date: 2027-01-05T08:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: UNREGISTERED
+migration_status: 
+factual_fingerprint: fb8d2ada1474ac86a8ffefe80ec9c005e98a8d706d92cd1d4811d9a44d180763
+source: Teaching Vacancies
+source_job_id: inclusion-administrator-outwood-academy-bydales
+source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-outwood-academy-bydales
+---
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | North East - Tees Valley | Stockton-on-Tees, North East, TS19 8TF | £21,982 - £22,826 | Admin & Reprographics Assistant
+employer: Outwood Academy Bishopsgarth
+closing_date: 2027-01-04T08:00:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: UNREGISTERED
+migration_status: 
+factual_fingerprint: 355ef33f534ef8e98b2dd14aa96d92a5aa3fe62728152c2e5c7f8a54d7149147
+source: Teaching Vacancies
+source_job_id: admin-reprographics-assistant-954ce252-4d1e-4a88-8e23-d774b705cf60
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-reprographics-assistant-954ce252-4d1e-4a88-8e23-d774b705cf60
+---
 
 ## EXCLUDED BY REVIEW
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-17
-review_fingerprint: 06a02915ffc92ce05ea06bd9c4754c56f8305f5f5cf101d4c1645b8e0afab5d6
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: d182debe44cb8bcd7adcf7c6b424780e5d83c066b12bbea9cda12406137398f5
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 29
-- Selected: 11
-- POSS awaiting decision: 7
+- Records: 33
+- Selected: 15
+- POSS awaiting decision: 5
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 13
 
 ## SELECTED
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B91 3WR | £25,626.00 - £26,453.00 Annually (FTE) actual salary £22,362 – £23,084 | Additional Learning Support and Exams Administrator
+employer: Solihull Sixth Form College
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: dfe8a9255dbe8882a24d37a8cd4a3f3d9dcd262d5dcb954aab1408526c9d0ed0
+source: Teaching Vacancies
+source_job_id: additional-learning-support-and-exams-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/additional-learning-support-and-exams-administrator
+---
 
 ---
 action: 
@@ -158,6 +173,36 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-administra
 
 ---
 action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, B30 1LZ | £25,664.00 - £27,763.00 Annually (FTE) | Receptionist
+employer: Fioretti Trust
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 04c0add5322ffe97f90bcc9b88b220dd3a93f50eeefee8775447d51130d51650
+source: Teaching Vacancies
+source_job_id: receptionist-fioretti-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-fioretti-trust
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B30 1LZ | £25,664.00 - £27,763.00 Annually (FTE) | Receptionist
+employer: St Francis Church of England Aided Primary School and Nursery
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f4857d6675339901818647ae1d7c8ed0a0a4c4dccf1cef1b7e3e7aab7ffb63c9
+source: Teaching Vacancies
+source_job_id: receptionist-st-francis-church-of-england-aided-primary-school-and-nursery
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-francis-church-of-england-aided-primary-school-and-nursery
+---
+
+---
+action: 
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B30 1HW | £22,493.00 - £24,332.00 Annually (Actual) Grade 2: SCP 3 to 8 Annual Salary (FTE): £25,614 - £27,709 Actual Salary (TTO): £22,493-£24,332 | School Administrative Assistant
 employer: Kings Norton Girls' School
 closing_date: 2027-01-04T08:00:00+00:00
@@ -184,6 +229,21 @@ factual_fingerprint: 7839d5b90115b8846251003ebf7dbe2f6b271e13bf2640434e7daaccc0c
 source: Teaching Vacancies
 source_job_id: school-administrator-romanian-speaking
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-romanian-speaking
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B21 0HN | £31,015.00 - £33,119.00 Annually (FTE) Term time only, NJC 15 - 19 (ACTUAL SALARY - £26,677.08 - £28,486.80) | SEND Administrator
+employer: Holyhead School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 2a9f0d32c3cfe4926e14cdef3bdf74570f47962a9b2052f8ed0060b89aaf503b
+source: Teaching Vacancies
+source_job_id: send-administrator-holyhead-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-holyhead-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -216,36 +276,6 @@ factual_fingerprint: ad842329ec8848b7053b3f447fbae8476cda6fdbf678343cdc6a42de9a7
 source: Teaching Vacancies
 source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
----
-
----
-action: 
-POSS | West Midlands - Birmingham & Solihull | Birmingham, B30 1LZ | £25,664.00 - £27,763.00 Annually (FTE) | Receptionist
-employer: Fioretti Trust
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 04c0add5322ffe97f90bcc9b88b220dd3a93f50eeefee8775447d51130d51650
-source: Teaching Vacancies
-source_job_id: receptionist-fioretti-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-fioretti-trust
----
-
----
-action: 
-POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B30 1LZ | £25,664.00 - £27,763.00 Annually (FTE) | Receptionist
-employer: St Francis Church of England Aided Primary School and Nursery
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f4857d6675339901818647ae1d7c8ed0a0a4c4dccf1cef1b7e3e7aab7ffb63c9
-source: Teaching Vacancies
-source_job_id: receptionist-st-francis-church-of-england-aided-primary-school-and-nursery
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-francis-church-of-england-aided-primary-school-and-nursery
 ---
 
 ---
@@ -300,15 +330,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-s
 ## HARD_PASS
 
 - [Administrative Support - SEND and Safeguarding](https://teaching-vacancies.service.gov.uk/jobs/administrative-support-send-and-safeguarding) — Insufficient admin/service evidence.
+- [Behaviour, Attendance and Safeguarding Support](https://teaching-vacancies.service.gov.uk/jobs/behaviour-attendance-and-safeguarding-support-solihull-sixth-form-college-solihull-west-midlands) — Insufficient admin/service evidence.
 - [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-703d0004-3cb7-49e8-a231-89384557a629) — No usable numeric salary.
+- [Family Liaison and Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/family-liaison-and-administration-officer) — Insufficient admin/service evidence.
 - [Finance & Admin Team Leader](https://teaching-vacancies.service.gov.uk/jobs/finance-admin-team-leader) — Excluded senior/management title.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-alderbrook-school) — Excluded senior/management title.
 - [Investigations & Resolution Manager](https://teaching-vacancies.service.gov.uk/jobs/investigations-resolution-manager) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-bloomsbury-nursery-school-birmingham-west-midlands) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-new-oscott-primary-school) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-our-lady-of-the-wayside-catholic-primary-school) — Excluded senior/management title.
 - [Regional Commercial Procurement Manager](https://teaching-vacancies.service.gov.uk/jobs/regional-commercial-procurement-manager-510f98c5-b4e9-40fb-8169-32302cef9d1e) — Excluded senior/management title.
 - [School Office Manager](https://teaching-vacancies.service.gov.uk/jobs/school-office-manager-lakey-lane-primary-school-birmingham-west-midlands) — Excluded senior/management title.
-- [SENIOR ACADEMY ADMINISTRATOR](https://teaching-vacancies.service.gov.uk/jobs/senior-academy-administrator-heathlands-primary-academy-birmingham-west-midlands) — Excluded senior/management title.
 - [Senior School Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-school-administrator-st-anne-s-catholic-primary-school) — Excluded senior/management title.
 
 ## Safety boundary

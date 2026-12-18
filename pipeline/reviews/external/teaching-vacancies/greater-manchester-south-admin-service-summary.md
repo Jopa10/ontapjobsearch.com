@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - South
 
-review_date: 2026-12-17
-review_fingerprint: 029daa52239bf4d62119e8ba2ad48c37d2347c0cb14ee2e96c3ecf4ac9cda6b8
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 22c0c7d7dfc05cbf96322dce117f277ff3a315a76646dfa8a886515f4b9cb099
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Greater Manchester - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
+- Records: 10
 - Selected: 2
-- POSS awaiting decision: 0
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
 
@@ -53,7 +53,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-adminis
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Greater Manchester - South | Cheadle, SK8 7JY | £27,275 - £28,608 (Actual salary) | HR Administrator
+employer: The Laurus Trust
+closing_date: 2027-01-07T09:00:59+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 65d6323ec34ddc4985fac6b02283f301fa0c3c6ab57853a1e054a1357d5ef48b
+source: Teaching Vacancies
+source_job_id: hr-administrator-the-laurus-trust-cheadle-not-recorded
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-the-laurus-trust-cheadle-not-recorded
+---
 
 ## EXCLUDED BY REVIEW
 
@@ -64,6 +77,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-adminis
 - [Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ashton-on-mersey-school) — No usable numeric salary.
 - [Casual Committee Clerk](https://teaching-vacancies.service.gov.uk/jobs/casual-committee-clerk-2c0e344b-9431-4a5e-a1e6-417d843c8bbf) — No usable numeric salary.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-ashton-on-mersey-school) — No usable numeric salary.
+- [Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-officer-ashton-on-mersey-school) — No usable numeric salary.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-ashton-on-mersey-school) — No usable numeric salary.
 - [HR Business Partner (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-maternity-cover-ashton-on-mersey-school) — No usable numeric salary.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-sale-high-school) — Excluded senior/management title.

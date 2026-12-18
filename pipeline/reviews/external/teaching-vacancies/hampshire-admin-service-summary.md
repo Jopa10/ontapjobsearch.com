@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-17
-review_fingerprint: 5b5650adb8085a301f4ccc4ae675f48011dd56a50fe1a82be341d9f9c6da74ed
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: d17542073f0862544a14eb1efe42ca4e8ed40696074d50b962647b3be2d20adc
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 4
-- POSS awaiting decision: 1
+- Records: 16
+- Selected: 6
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 8
 
@@ -53,6 +53,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-we
 
 ---
 action: 
+SELECTED | Hampshire | Basingstoke, South East, RG22 4HS | £33,036.00 - £36,941.00 Annually (FTE) | Examinations Officer
+employer: Brighton Hill Community School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: examinations officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: d89040aadb10d0afdff690d7fd47d8c63759d77a447d1ce11c9e1c84e2660017
+source: Teaching Vacancies
+source_job_id: examinations-officer-brighton-hill-community-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-brighton-hill-community-school
+---
+
+---
+action: 
 SELECTED | Hampshire | Hook, South East, RG29 1NA | £22,471.00 - £22,771.00 Annually (Actual) Grade B - £25,614 - £25,956 FTE (£22,471 - £22,771 actual salary) | Receptionist
 employer: Robert May's School
 closing_date: 2027-01-05T12:00:00+00:00
@@ -81,6 +96,21 @@ source_job_id: send-administrator-brockenhurst-college
 source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-brockenhurst-college
 ---
 
+---
+action: 
+SELECTED | Hampshire | Gosport, South East, PO12 2QP | £24,821.00 - £26,477.00 Annually (Actual) Band 5, Point 6 - 9 (£27,346 - £29,170 full time equivalent) | Sixth Form Study Supervisor, Administrator and Mentor
+employer: King's Academy Bay House
+closing_date: 2027-01-22T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 440be7ee8f4322875f0088824e34ab45d9d79343ec57ece9b78ce5c675eaaa8f
+source: Teaching Vacancies
+source_job_id: sixth-form-study-supervisor-administrator-and-mentor
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-study-supervisor-administrator-and-mentor
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -96,6 +126,21 @@ factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9af
 source: Teaching Vacancies
 source_job_id: admin-assistant-bordon-infant-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
+---
+
+---
+action: 
+POSS | Hampshire | Alton, South East, GU34 2BZ | £26,018.00 - £27,111.00 Annually (FTE) | Finance Assistant
+employer: Amery Hill School
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 707519cdb2f2617e79652492053f56ae8f223343635d9385446529cf4aa17a00
+source: Teaching Vacancies
+source_job_id: finance-assistant-amery-hill-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-amery-hill-school
 ---
 
 ## EXCLUDED BY REVIEW

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-17
+review_date: 2026-12-18
 review_fingerprint: 91350c67d195dacb29bdaae547fd30f3b921614a4d5984046021f58286cf8993
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 19
+- Records: 18
 - Selected: 5
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 14
+- Hard pass: 13
 
 ## SELECTED
 
@@ -110,11 +110,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 - [Administrator for Support Teams](https://teaching-vacancies.service.gov.uk/jobs/administrator-for-support-teams-the-ilfracombe-church-of-england-academy) — No usable numeric salary.
 - [Attendance Support Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-support-officer-holsworthy-community-college-holsworthy-devon) — Insufficient admin/service evidence.
 - [Business Manager](https://teaching-vacancies.service.gov.uk/jobs/business-manager-the-ted-wragg-multi-academy-trust) — Excluded senior/management title.
-- [Cover Supervisor](https://teaching-vacancies.service.gov.uk/jobs/cover-supervisor-67779956-2535-4646-92e2-ef6bf563a877) — No usable numeric salary.
 - [Events & Lettings Officer (weekends)](https://teaching-vacancies.service.gov.uk/jobs/events-lettings-officer-weekends) — No usable numeric salary.
+- [Executive Assistant & Programme Management Coordinator](https://teaching-vacancies.service.gov.uk/jobs/executive-assistant-programme-management-coordinator) — Insufficient admin/service evidence.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-ivy-education-trust-teignmouth-not-recorded) — Insufficient admin/service evidence.
 - [Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/management-accountant-ivy-education-trust) — Insufficient admin/service evidence.
-- [Marketing and Fundraising Officer](https://teaching-vacancies.service.gov.uk/jobs/marketing-and-fundraising-officer) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-morley-meadow-primary-school-plymouth) — Excluded senior/management title.
 - [Office Manager - Administration Support Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-administration-support-manager) — Excluded senior/management title.
 - [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-d63ca99f-c067-4a02-b400-60c7083c9ba3) — No usable numeric salary.

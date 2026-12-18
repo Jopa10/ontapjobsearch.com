@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-17
-review_fingerprint: a7460972c20fa1f4cf762687227d355f7bbd3f1a359460aab83bb27d06f950b6
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 6ca7bc0a66933bfc9d794b79e673fb4690ff617a6608c3ea4cddd70c1aaae01f
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
-- Selected: 5
+- Records: 20
+- Selected: 6
 - POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 10
 
 ## SELECTED
 
@@ -96,6 +96,21 @@ source_job_id: safeguarding-administrator-maternity-cover
 source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-administrator-maternity-cover
 ---
 
+---
+action: 
+SELECTED | Oxfordshire | Carterton, South East, OX18 3AD | £27,710.00 Annually (FTE) Actual Salaries: 31.25hrs per week - £20,091 per annum / 15hrs per week - £9,644 per annum | School Administrator
+employer: Carterton Primary School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1053164439f5a50aa864a4bf6a847ede43993430863f65eff59ac710195602c1
+source: Teaching Vacancies
+source_job_id: school-administrator-ae8cc77d-56cb-4b1e-8865-81df96edc9af
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-ae8cc77d-56cb-4b1e-8865-81df96edc9af
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -169,6 +184,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-assitan
 - [Exams Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-manager-faringdon-community-college-faringdon-oxfordshire) — Excluded senior/management title.
 - [Finance and HR Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-and-hr-manager-fir-tree-primary-school) — Excluded senior/management title.
 - [Governance Clerk](https://teaching-vacancies.service.gov.uk/jobs/governance-clerk-lord-williams-s-school-thame-oxfordshire) — Insufficient admin/service evidence.
+- [HR Advisor (Projects)](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-projects-river-learning-trust) — Insufficient admin/service evidence.
 - [HR Business Partner](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-cambrian-learning-trust-faringdon-not-recorded) — Insufficient admin/service evidence.
 - [School Services Manager](https://teaching-vacancies.service.gov.uk/jobs/school-services-manager-8fb08698-fe15-4599-b5cd-848adfb3636b) — Excluded senior/management title.
 - [School Transport – Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/school-transport-minibus-driver-orion-academy) — Insufficient admin/service evidence.

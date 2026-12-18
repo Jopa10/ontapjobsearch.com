@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — East Midlands
 
-review_date: 2026-12-17
+review_date: 2026-12-18
 review_fingerprint: bb457d2fccfc281668d367c49e406f951e1af5f339790a88cd4ed8d6ce85244e
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: East Midlands
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
+- Records: 5
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
 
@@ -47,6 +47,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 ## HARD_PASS
 
 - [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-the-staffordshire-schools-multi-academy-trust) — Excluded senior/management title.
+- [Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-governors-woodcote-primary-school) — No usable numeric salary.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-60a4994f-056b-4122-b6f7-e735bd180e61) — Excluded senior/management title.
 - [Strategic Business Partner](https://teaching-vacancies.service.gov.uk/jobs/strategic-business-partner) — Salary over £50k.
 

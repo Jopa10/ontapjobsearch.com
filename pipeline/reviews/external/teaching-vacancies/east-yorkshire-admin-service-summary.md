@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - East
 
-review_date: 2026-12-17
-review_fingerprint: cf498f091fa22c38c6cc8a3d3ea8440cf17d150097a1d8ee7729891fe73d7f1a
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 70196769142d7b7b41adfb21e6f6e96b36dfa0b3878971438d117eb3bc0e50ab
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Yorkshire - East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
-- Selected: 2
+- Records: 4
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 1
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Yorkshire - East | Cottingham, Yorkshire and the Humber, HU16 5PX | £20,611.00 Annually (Actual) Term time plus five days - 30hrs per week across five days (maternity cover) | Attendance Officer
+employer: Cottingham High School
+closing_date: 2027-01-21T09:00:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 361af537687748baae4e4fbb8654d57ea76e5e8ed0844a2d84a138e92c499141
+source: Teaching Vacancies
+source_job_id: attendance-officer-cottingham-high-school-cottingham-east-yorkshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-cottingham-high-school-cottingham-east-yorkshire
+---
 
 ---
 action: 

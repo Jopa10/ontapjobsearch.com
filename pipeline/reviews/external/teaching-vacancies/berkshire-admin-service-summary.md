@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-12-17
-review_fingerprint: c0da7db70706b15a969eb26b1dc654cd5803860674e75c70abb95233f1446d24
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 91953a1287f8cbfd48298e8efdb903b5ac576e50feea655bc064e6a0a56a829a
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 6
+- Records: 16
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 10
 
 ## SELECTED
-
----
-action: 
-SELECTED | Berkshire | Bracknell, South East, RG42 4FS | £25,331.00 Annually (FTE) FTE £25,331pa, pro rata plus Outer London Fringe Allowance of £753pa, pro rata. Actual gross salary (inc OLF) £22,171.40pa. | Administration Assistant
-employer: King's Academy Binfield
-closing_date: 2026-12-18T09:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: aaa5f81c65d1a7f6416ade753533c27f3798c246ba0d27d9a646273ce315da15
-source: Teaching Vacancies
-source_job_id: administration-assistant-king-s-academy-binfield
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-king-s-academy-binfield
----
 
 ---
 action: 
@@ -134,13 +119,16 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-f929da05
 
 ## HARD_PASS
 
+- [Executive Assistant to the Headteacher](https://teaching-vacancies.service.gov.uk/jobs/executive-assistant-to-the-headteacher-the-castle-school) — Out-of-scope occupation: teacher, headteacher.
 - [Federation Business Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-business-officer-alwyn-infant-school) — Insufficient admin/service evidence.
 - [Federation Business Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-business-officer-courthouse-junior-school) — Insufficient admin/service evidence.
 - [Finance Director](https://teaching-vacancies.service.gov.uk/jobs/finance-director-the-westgate-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-earley-st-peter-s-church-of-england-primary-school) — Excluded senior/management title.
 - [People Business Partner](https://teaching-vacancies.service.gov.uk/jobs/people-business-partner-4dc0e516-67d9-40a9-a93a-9398e2c3efdc) — Insufficient admin/service evidence.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-chieveley-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-inkpen-primary-school) — Excluded senior/management title.
 - [School Development Officer](https://teaching-vacancies.service.gov.uk/jobs/school-development-officer) — Salary over £50k.
+- [Senior Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-officer-the-thames-learning-trust-reading-not-recorded) — Excluded senior/management title.
 
 ## Safety boundary
 

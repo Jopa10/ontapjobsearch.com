@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-17
-review_fingerprint: c977527ee607d94f617537ae07b62463120b3668b8eaba5fdead36f0989d109d
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 15e7bdcb047da01ecfe888cf41796669d7e4ef9b07a0c78fcc12390765c83021
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 31
+- Records: 33
 - Selected: 6
-- POSS awaiting decision: 6
+- POSS awaiting decision: 7
 - Excluded: 0
-- Hard pass: 19
+- Hard pass: 20
 
 ## SELECTED
 
@@ -160,6 +160,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 ---
 action: 
+POSS | Yorkshire - South | Rotherham, Yorkshire and the Humber, S60 4AG | SCP 5 - 6 £26,427 - £26,847 | School Administrator
+employer: Whiston Worrygoose Junior and Infant School
+closing_date: 2027-01-08T23:59:59+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6dbd7080aef37ad460efbf327a42ac570f992c515924137170ed45f3ab7d6457
+source: Teaching Vacancies
+source_job_id: school-administrator-whiston-worrygoose-junior-and-infant-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-whiston-worrygoose-junior-and-infant-school
+---
+
+---
+action: 
 POSS | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN12 3LZ | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £22,215.66. | SEN Support Officer (SENSO) (7956)
 employer: Morley Place Academy
 closing_date: 2027-01-08T23:59:00+00:00
@@ -223,6 +238,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordi
 - [Multi-Site Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/multi-site-operations-manager) — Excluded senior/management title.
 - [Personal Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-bradfield-secondary-school-sheffield-south-yorkshire) — No usable numeric salary.
 - [Pupil Premium Extracurricular Visits Coordinator](https://teaching-vacancies.service.gov.uk/jobs/pupil-premium-extracurricular-visits-coordinator-10875bd0-8b05-4810-8076-69124cf16f42) — No usable numeric salary.
+- [Safeguarding and Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-welfare-officer-537e56f3-c515-411f-83c9-869f99e6e728) — Insufficient admin/service evidence.
 - [School Business Manager at Wath Central Primary School](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-at-wath-central-primary-school) — Excluded senior/management title.
 - [School Office Manager](https://teaching-vacancies.service.gov.uk/jobs/school-office-manager-walkley-primary-school) — Excluded senior/management title.
 - [Senior Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-payroll-officer-mercia-learning-trust) — Excluded senior/management title.

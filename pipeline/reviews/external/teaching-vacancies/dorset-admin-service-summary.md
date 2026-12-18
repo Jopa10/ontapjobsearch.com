@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-17
-review_fingerprint: 0a90719b6a56bf9d224b17a904caa1895c1cc6f4dfd545a971dbe76ce84eb669
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: b23c99e1d1df6d17a4be2e8eb01ab3d7531bf6c6f38551ea84ca6bfcb013f822
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -70,15 +70,15 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-poole
 action: 
 SELECTED | Dorset | Poole, South West, BH17 8PJ | £28,938.00 Annually (FTE) | Office Administrator
 employer: Longspee Academy
-closing_date: 2026-12-31T23:59:00+00:00
+closing_date: 2027-01-04T23:59:00+00:00
 reason: Clear admin/service title: administrator, office administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: b028533baf0189d673fb631f65921c9255e85afd4bf7624dd5cb978f107f55ad
+factual_fingerprint: 6c7cd8df9d98939c6c0724ab2d3c0157fa351d96871b247394f6972663377ded
 source: Teaching Vacancies
-source_job_id: office-administrator-longspee-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-longspee-academy
+source_job_id: office-administrator-longspee-academy-poole-dorset
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-longspee-academy-poole-dorset
 ---
 
 ## POSS — choose SELECT or EXCLUDE

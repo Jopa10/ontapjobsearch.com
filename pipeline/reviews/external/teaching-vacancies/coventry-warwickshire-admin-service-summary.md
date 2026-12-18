@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-17
-review_fingerprint: 09247da5ddaa812120b1771caf449c53580cd70bb22c820ba1a0a9754a13790e
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 2ae855d6107604fd7247d4c41c0c960be06fc20be8e8b126d30a23852f249812
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 5
-- POSS awaiting decision: 2
+- Records: 13
+- Selected: 6
+- POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 4
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 74dc4ab189589d9c82fe21061e16818908080a9c4cdd89346f93d4c033d
 source: Teaching Vacancies
 source_job_id: admin-assistant-woodside-cofe-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-woodside-cofe-primary-school
+---
+
+---
+action: 
+SELECTED | West Midlands - Coventry & Warwickshire | Nuneaton, West Midlands, CV10 0BJ | £22,277 – £23,136 | Administration Assistant
+employer: Higham Lane School
+closing_date: 2027-01-07T15:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a435bb7b83b251ebb8e68e1049cbc371b81c19d95116d81794aeeb79834f6512
+source: Teaching Vacancies
+source_job_id: administration-assistant-higham-lane-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-higham-lane-school
 ---
 
 ---
@@ -100,6 +115,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/technical-services-te
 
 ---
 action: 
+POSS | West Midlands - Coventry & Warwickshire | Leamington Spa, West Midlands, CV31 1NJ | £4,734.00 - £5,045.00 Annually (Actual) Band F - SCP 7 - 10 | Office Administrator
+employer: St Anthony's Catholic Primary Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7e2bd889af7f6a9cbdc9bddca1acceed5b482bddead7bf25ee8baa9b8d990e87
+source: Teaching Vacancies
+source_job_id: office-administrator-st-anthony-s-catholic-primary-academy-leamington-spa-warwickshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-anthony-s-catholic-primary-academy-leamington-spa-warwickshire
+---
+
+---
+action: 
 POSS | West Midlands - Coventry & Warwickshire | Leamington Spa, West Midlands, CV31 2LJ | £22,278.00 - £22,630.00 Annually (Actual) Band D - SCP 4 -5 | Office Administrator
 employer: St Joseph's Catholic Primary Academy
 closing_date: 2027-01-15T16:00:00+00:00
@@ -137,6 +167,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 - [Academy Business Partner](https://teaching-vacancies.service.gov.uk/jobs/academy-business-partner-studley-st-mary-s-cofe-academy-studley-warwickshire) — Insufficient admin/service evidence.
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-castle-phoenix-trust) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-etone-college-nuneaton-warwickshire) — Insufficient admin/service evidence.
+- [Trust People Business Partner (HR)](https://teaching-vacancies.service.gov.uk/jobs/trust-people-business-partner-hr) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

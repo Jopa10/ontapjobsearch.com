@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wales South -gwent
 
-review_date: 2026-12-17
+review_date: 2026-12-18
 review_fingerprint: 9be6dc3e393b0e757165dc67d47a67dc5d8248dd94c1bd2e364d67cc2659b0ba
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Wales South -gwent
 slice_category: admin_service
 slice_status: UNREGISTERED

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - Blackpool & Fylde
 
-review_date: 2026-12-17
+review_date: 2026-12-18
 review_fingerprint: 2bdcfa0948d97807f5be4cf261c0a117a418fceeacae7de16574e0e1814b1a8a
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Lancashire - Blackpool & Fylde
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 1
+- Records: 3
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 0
+- Hard pass: 2
 
 ## SELECTED
 
@@ -46,7 +46,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-3411a195
 
 ## HARD_PASS
 
-- None.
+- [Administrative & Operations Lead - Hambleton Primary Academy](https://teaching-vacancies.service.gov.uk/jobs/administrative-operations-lead-hambleton-primary-academy) — Excluded senior/management title.
+- [Senior Administrator and Receptionist - Hambleton Primary Academy](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-and-receptionist-hambleton-primary-academy) — Excluded senior/management title.
 
 ## Safety boundary
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
-review_date: 2026-12-17
-review_fingerprint: 8eb90cdd62cadd5580d678bc212a286df20d23a037814cf7a64a32b37ca8b5cb
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: d19e2492e438ec58370a529208dfe32b5f538fce41b885f9812319922cfbfeb2
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 3
-- POSS awaiting decision: 0
+- Records: 8
+- Selected: 5
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 2
 
@@ -53,6 +53,36 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/people-administrator-
 
 ---
 action: 
+SELECTED | Sussex | Eastbourne, South East, BN22 0SS | FTE: £26,017.00 to £26,429.00 (actual salary £12,095.74 to £12,287.29) | Receptionist and Administrative Assistant
+employer: Oakwood Primary Academy
+closing_date: 2027-01-06T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: c87888c79e1194d0a7a3347ae4859e862012e50f4788a96d005ffda691226ac4
+source: Teaching Vacancies
+source_job_id: receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
+---
+
+---
+action: 
+SELECTED | Sussex | Brighton, South East, BN1 6WQ | £29,636 per annum | Safeguarding Support Administrator
+employer: Varndean College
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: c41a016ee98d1d3799dc679b7cd326a21c039747d6d6cb5f67d37b192ccf3060
+source: Teaching Vacancies
+source_job_id: safeguarding-support-administrator-varndean-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-support-administrator-varndean-college
+---
+
+---
+action: 
 SELECTED | Sussex | Eastbourne, BN22 0BQ | £19,848.00 - £19,848.00 Annually (Actual) | Trust Receptionist / Admin Assistant
 employer: The Southfield Trust
 closing_date: 2027-01-08T12:00:00+00:00
@@ -68,7 +98,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-receptionist-ad
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Sussex | Crawley, South East, RH11 0DB | £35,934.72 - £39,317.98 Annually (Actual) Working 40 weeks per year (term time, plus two additional weeks), with salary paid in 12 equal monthly instalments, calculated over 46.2 weeks inclusive of annual leave. | Data and Admissions Officer
+employer: Ifield Community College
+closing_date: 2027-01-11T12:00:00+00:00
+reason: Salary period needs verification
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 13f2521960988eb7a9188b4f62e76bd0bc87564b737b8b6673b57325e25b87ba
+source: Teaching Vacancies
+source_job_id: data-and-admissions-officer-ifield-community-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/data-and-admissions-officer-ifield-community-college
+---
 
 ## EXCLUDED BY REVIEW
 

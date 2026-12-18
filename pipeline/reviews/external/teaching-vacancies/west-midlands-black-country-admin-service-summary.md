@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-17
-review_fingerprint: 0f1aadc22d67930cb6676feb240ead0c1d4759630623e1bbeae9a4ff0454ab1c
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 34d7eea1fc52b7481c4f07b5af54ea92d44fb43e8dde90704df213ac69ed2ef8
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 4
+- Records: 15
+- Selected: 6
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
 
@@ -64,6 +64,36 @@ factual_fingerprint: 08f4162fca64f001574f3e7c11bbcc12c8a231b2a5502ceb7c7fab1c5a3
 source: Teaching Vacancies
 source_job_id: exams-administrator-sandwell-college
 source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-administrator-sandwell-college
+---
+
+---
+action: 
+SELECTED | West Midlands - Black Country | Dudley, West Midlands, DY1 4AS | £26,159 - £28,561 per annum | Finance Assistant
+employer: Dudley College of Technology
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: edb1125b36d2be225fb0806ccfbd478478dfbb522e003ab1de537056fa66973d
+source: Teaching Vacancies
+source_job_id: finance-assistant-dudley-college-of-technology
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-dudley-college-of-technology
+---
+
+---
+action: 
+SELECTED | West Midlands - Black Country | Wolverhampton, West Midlands, WV6 0BY | £18,144.00 - £18,723.00 Annually (Actual) | Pastoral Admin Assistant
+employer: Wolverhampton Girls' High School
+closing_date: 2027-01-06T09:00:00+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 78b8f4ac31d522fa9e41726e7f2cdc3a9435fbe0f5b2402a2745b95e40091480
+source: Teaching Vacancies
+source_job_id: pastoral-admin-assistant-wolverhampton-girls-high-school-wolverhampton-west-midlands
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-admin-assistant-wolverhampton-girls-high-school-wolverhampton-west-midlands
 ---
 
 ---
@@ -120,6 +150,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-cheslyn-
 ## HARD_PASS
 
 - [2 day Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/2-day-personal-care-assistant) — Insufficient admin/service evidence.
+- [Data and Examinations Manager (including Timetabling)](https://teaching-vacancies.service.gov.uk/jobs/data-and-examinations-manager-including-timetabling) — Excluded senior/management title.
 - [Occupational Health Nurse – 0.6](https://teaching-vacancies.service.gov.uk/jobs/occupational-health-nurse-0-6) — Out-of-scope occupation: nurse.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-tameside-primary-academy) — Excluded senior/management title.
 - [Resources Manager](https://teaching-vacancies.service.gov.uk/jobs/resources-manager-queen-mary-s-grammar-school) — Excluded senior/management title.

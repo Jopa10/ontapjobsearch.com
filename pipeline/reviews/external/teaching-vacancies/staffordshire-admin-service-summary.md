@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Staffordshire
 
-review_date: 2026-12-17
+review_date: 2026-12-18
 review_fingerprint: 097f2f2b41ba6b2604cc6249e49fd253f2f710c8eda738f915b89d1632f72249
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Staffordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
+- Records: 8
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 7
 
 ## SELECTED
 
@@ -51,6 +51,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 - [Clerical Assistant](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-the-howard-primary-school) — Insufficient admin/service evidence.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-kingsmead-school-cannock-staffordshire) — Excluded senior/management title.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-4f413e8d-7e1c-49e1-aaf0-63e95366db3e) — Insufficient admin/service evidence.
+- [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-community-academies-trust) — Excluded senior/management title.
+- [Personal Welfare Support Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-welfare-support-assistant-the-king-s-cofe-academy-stoke-on-trent-staffordshire) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

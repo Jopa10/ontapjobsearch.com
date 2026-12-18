@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands
 
-review_date: 2026-12-17
+review_date: 2026-12-18
 review_fingerprint: 4748b9f60f414a78b91719600c0bf71dc617ec385b7b8495a1e6bf02aed67667
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: West Midlands
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 3
+- Records: 6
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 2
+- Hard pass: 5
 
 ## SELECTED
 
@@ -46,6 +46,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 ## HARD_PASS
 
+- [Apprenticeship Programme Officer](https://teaching-vacancies.service.gov.uk/jobs/apprenticeship-programme-officer) — Insufficient admin/service evidence.
+- [King's Trust Team Leader (Birmingham)](https://teaching-vacancies.service.gov.uk/jobs/king-s-trust-team-leader-birmingham) — Excluded senior/management title.
+- [King's Trust Team leader (Bromsgrove / Redditch) - CS12366](https://teaching-vacancies.service.gov.uk/jobs/king-s-trust-team-leader-bromsgrove-redditch-cs12366) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-890adf4b-9068-48c3-9b54-2dd8f6ab2f91) — Excluded senior/management title.
 - [People Team Assistant](https://teaching-vacancies.service.gov.uk/jobs/people-team-assistant) — Insufficient admin/service evidence.
 

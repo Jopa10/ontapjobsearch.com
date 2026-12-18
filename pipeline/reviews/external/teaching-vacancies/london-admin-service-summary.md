@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-17
-review_fingerprint: a100ad67c130bf2ffc38338c0aa4ea6327f89f33a7873bd69575d281b562fd8e
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: ca14c55ce6f87ba53244270c1fe64e7b1340733435183ae9d4cd46d66fe32876
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 78
-- Selected: 17
-- POSS awaiting decision: 16
+- Records: 81
+- Selected: 21
+- POSS awaiting decision: 17
 - Excluded: 0
-- Hard pass: 45
+- Hard pass: 43
 
 ## SELECTED
 
@@ -53,17 +53,32 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action: 
-SELECTED | London | London, London, NW7 2EP | SCP 15 £29,291 to SCP 18 £30,612 | Attendance Officer
-employer: Copthall School
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Clear admin/service title: attendance officer
+SELECTED | London | London, London, N12 9HB | £27,666.00 - £28,063.00 Annually (Actual) NJC salary scale 6-9 | Administrative Assistant - Attendance Officer
+employer: Wren Academy Finchley
+closing_date: 2027-01-08T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant, attendance officer
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 3a72d046fb92af21cf9bb355ff80c9c2545c0c5aeaf75c169df1a5a105c1f90c
+factual_fingerprint: 0f36cb7d592a8d13b6e1a15186e7a7af6d6bbf5a06a73d7f56432fbdd1b6c18d
 source: Teaching Vacancies
-source_job_id: attendance-officer-copthall-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-copthall-school
+source_job_id: administrative-assistant-attendance-officer-ff7d65e5-49cb-4f0e-acf4-82edd74913e4
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-attendance-officer-ff7d65e5-49cb-4f0e-acf4-82edd74913e4
+---
+
+---
+action: 
+SELECTED | London | Pinner, London, HA5 2LX | £33,609.00 - £35,106.00 Annually (Actual) Salary - Scale 5, P12 to P15 (£33,609 - £35,106) 37 hours/52 weeks per year - Full time & full year position | Administrator and Educational Visits Coordinator
+employer: Haydon School
+closing_date: 2027-01-08T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 550c393f6b143602d421b8837e453f2c7d4eff339d19126a0c2494e519bb7894
+source: Teaching Vacancies
+source_job_id: administrator-and-educational-visits-coordinator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-and-educational-visits-coordinator
 ---
 
 ---
@@ -203,6 +218,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-administrati
 
 ---
 action: 
+SELECTED | London | London, London, N9 9TN | SO1, Point 23 - 25 (£36,055 - £37,018) Outer London | Personal Assistant to Headteacher
+employer: The Latymer School
+closing_date: 2027-01-06T10:00:00+00:00
+reason: Clear admin/service title: personal assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: bf7fa61aabb39163a318290210d8b88758945c08c349657c964017b22b21d549
+source: Teaching Vacancies
+source_job_id: personal-assistant-to-headteacher-the-latymer-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-headteacher-the-latymer-school
+---
+
+---
+action: 
 SELECTED | London | Hayes, London, UB3 1JA | £23,878.00 - £24,220.00 Annually (Actual) | Receptionist & Administration Assistant
 employer: Lake Farm Park Academy
 closing_date: 2027-01-31T12:00:00+00:00
@@ -248,6 +278,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 
 ---
 action: 
+SELECTED | London | London, London, E14 0AF | £33,700-£35,500 dependent upon experience | Recruitment and HR Administrator
+employer: New City College
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0460c0690f605e552d2c49d25cd592018f139886420b97edf0565cb67110a3d5
+source: Teaching Vacancies
+source_job_id: recruitment-and-hr-administrator-new-city-college-london
+source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-and-hr-administrator-new-city-college-london
+---
+
+---
+action: 
 SELECTED | London | Sutton, London, SM1 3DY | £27,642.11 - £28,847.97 Annually (Actual) NJC Outer London pay scale 3/4, points 7-10 | Research School & School Communications Administrator
 employer: Greenshaw High School
 closing_date: 2027-01-10T23:59:00+00:00
@@ -274,6 +319,21 @@ factual_fingerprint: 753e49c04b124b108281a7b0f42de3be5d3080c85ff9c5bb92a873ad88f
 source: Teaching Vacancies
 source_job_id: sixth-form-administrator-wren-academy-enfield-enfield
 source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administrator-wren-academy-enfield-enfield
+---
+
+---
+action: 
+SELECTED | London | Bushey, East of England, WD23 2TY | £23,994.00 Annually (Actual) | Sixth Form Attendance and Administrator
+employer: Queens' School
+closing_date: 2027-01-08T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0d03d4c9fd24e9c7b27d7f34b0bd2d9496372c3172569c07b1a2cf3ede6f5c3a
+source: Teaching Vacancies
+source_job_id: sixth-form-attendance-and-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-attendance-and-administrator
 ---
 
 ## POSS — choose SELECT or EXCLUDE
@@ -340,17 +400,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-office
 
 ---
 action: 
-POSS | London | London, London, SE1 6AG | £29,801 - £31,083 per year | Business Support Administrator
-employer: Ark Globe Academy
-closing_date: 2026-12-18T00:00:00+00:00
+POSS | London | London, London, NW7 2EP | SCP 15 £29,291 to SCP 18 £30,612 | Attendance Officer
+employer: Copthall School
+closing_date: 2027-01-04T12:00:00+00:00
 reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: b66d301116e000de3be84e2950f871b98be947edac8c782ef639217f5c307eba
+factual_fingerprint: 3a72d046fb92af21cf9bb355ff80c9c2545c0c5aeaf75c169df1a5a105c1f90c
 source: Teaching Vacancies
-source_job_id: business-support-administrator-ark-globe-academy-london
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-administrator-ark-globe-academy-london
+source_job_id: attendance-officer-copthall-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-copthall-school
 ---
 
 ---
@@ -396,6 +456,21 @@ factual_fingerprint: 343c30b66a2a86bd2608955949cc35d3f1d453109f5c251780d0b7d0137
 source: Teaching Vacancies
 source_job_id: finance-assistant-greenford-high-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-greenford-high-school
+---
+
+---
+action: 
+POSS | London | London, London, NW2 1TR | £34,116.00 - £36,627.00 Annually (Actual) | Finance Officer
+employer: Clarion
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 61bfa6cf03569dff696f297079abd4942453bbf38c7025e694b1394336f75992
+source: Teaching Vacancies
+source_job_id: finance-officer-clarion
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-clarion
 ---
 
 ---
@@ -537,7 +612,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [EA to the CEO & Senior Directors](https://teaching-vacancies.service.gov.uk/jobs/ea-to-the-ceo-senior-directors) — Excluded senior/management title.
 - [Employee Relations Specialist (x2)](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-specialist-x2) — Salary over £50k.
 - [Employer Engagement Advisor](https://teaching-vacancies.service.gov.uk/jobs/employer-engagement-advisor-capel-manor-college) — Insufficient admin/service evidence.
-- [Examinations and Student Support Officer](https://teaching-vacancies.service.gov.uk/jobs/examinations-and-student-support-officer) — Insufficient admin/service evidence.
 - [Exams and Data Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-and-data-officer-oasis-academy-silvertown) — No usable numeric salary.
 - [Exams Assistant](https://teaching-vacancies.service.gov.uk/jobs/exams-assistant-carshalton-high-school-for-girls) — Insufficient admin/service evidence.
 - [Finance & HR Support Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-support-officer) — No usable numeric salary.
@@ -550,8 +624,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-ernest-bevin-academy-london) — Excluded senior/management title.
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-phoenix-school) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
+- [Human Resources Business Partner](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-1d4d8f5a-3a5d-43df-b956-d4423a726932) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-47b4823a-ae2b-4fb6-99cb-ce8bc98b2b1a) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-4f78cb6f-5497-49fa-9bf4-d2704628323a) — Excluded senior/management title.
 - [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
@@ -561,11 +636,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-arts-and-media-school-islington) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-regina-coeli-catholic-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-sherwood-school) — Excluded senior/management title.
-- [School Operations & Office Manager](https://teaching-vacancies.service.gov.uk/jobs/school-operations-office-manager) — Excluded senior/management title.
 - [School Services Assistant](https://teaching-vacancies.service.gov.uk/jobs/school-services-assistant-gladstone-park-primary-school) — Insufficient admin/service evidence.
 - [Senior Human Resources Business Partner (Part-Time)](https://teaching-vacancies.service.gov.uk/jobs/senior-human-resources-business-partner-part-time) — Excluded senior/management title.
 - [Site Assistant](https://teaching-vacancies.service.gov.uk/jobs/site-assistant-marian-vian-primary-school) — Insufficient admin/service evidence.
-- [Student Referral Centre Officer](https://teaching-vacancies.service.gov.uk/jobs/student-referral-centre-officer) — Insufficient admin/service evidence.
 - [Trainee School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trainee-school-business-manager-parkside-community-primary-school) — Excluded senior/management title.
 - [Website Content and Communications Manager](https://teaching-vacancies.service.gov.uk/jobs/website-content-and-communications-manager) — Excluded senior/management title.
 - [Whole School Administrator](https://teaching-vacancies.service.gov.uk/jobs/whole-school-administrator) — No usable numeric salary.

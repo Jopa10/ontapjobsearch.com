@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - North
 
-review_date: 2026-12-17
-review_fingerprint: e8b4f246cfe4d079a8cd034ad683fdb55b55c8f3d830b03485908404eba3c4c5
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 1528a4de96140c281e90f76e99b701ead6135460899078f4aa266b7cb4be2754
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Greater Manchester - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 4
+- Records: 11
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 8
 
 ## SELECTED
 
@@ -34,21 +34,6 @@ factual_fingerprint: 2a1e9874cbee0e2053420f8cde053a2cb0291d22a51f093b7447093d23f
 source: Teaching Vacancies
 source_job_id: administration-assistant-fir-bank-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-fir-bank-primary-school
----
-
----
-action: 
-SELECTED | Greater Manchester - North | Rochdale, North West, OL16 4XA | £22,419.00 - £23,196.00 Annually (Actual) | Administrator
-employer: Kingsway Park High School
-closing_date: 2026-12-18T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 82d8f7295f74e8d671143e2bce926588d8d1e2a0fa11aa9348a28c09cce7c6c1
-source: Teaching Vacancies
-source_job_id: administrator-kingsway-park-high-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-kingsway-park-high-school
 ---
 
 ---
@@ -93,8 +78,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-administrator
 
 - [Business Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/business-operations-manager-holcombe-brook-primary-school) — Excluded senior/management title.
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-altus-education-partnership) — Excluded senior/management title.
+- [Head of Site Administrator](https://teaching-vacancies.service.gov.uk/jobs/head-of-site-administrator-hollinwood-academy) — Excluded senior/management title.
 - [Lead Governance Professional](https://teaching-vacancies.service.gov.uk/jobs/lead-governance-professional-the-pinnacle-learning-trust) — Excluded senior/management title.
 - [Reception / Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/reception-administration-assistant-lyndhurst-primary-and-nursery-school) — Insufficient admin/service evidence.
+- [Regional Data Manager](https://teaching-vacancies.service.gov.uk/jobs/regional-data-manager) — Excluded senior/management title.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-new-bridge-school) — Excluded senior/management title.
 - [Teacher Training and Development Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/teacher-training-and-development-administration-officer) — Out-of-scope occupation: teacher.
 
 ## Safety boundary

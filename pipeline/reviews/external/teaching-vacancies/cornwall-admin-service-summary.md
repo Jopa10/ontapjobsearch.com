@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-12-17
-review_fingerprint: ccf788693b7127af54910a96ef2c7cc24c03797bd4c2fd0c1b1cb681f31a9183
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: dc391894475dce583bb2367f98083564ffddcacc8e35481bfde831617985841b
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 5
+- Records: 14
+- Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 7
@@ -49,6 +49,21 @@ factual_fingerprint: a11268fa8264cb32e5aaf291c0324aeb4c76cd99411ee0dbe1ae5464b66
 source: Teaching Vacancies
 source_job_id: business-administrator-apprentice-newquay-tretherras
 source_url: https://teaching-vacancies.service.gov.uk/jobs/business-administrator-apprentice-newquay-tretherras
+---
+
+---
+action: 
+SELECTED | Cornwall | St Austell, South West, PL26 7RN | £29,279.00 - £34,143.00 Annually (Actual) | Exams Officer
+employer: Brannel School
+closing_date: 2027-01-06T23:59:00+00:00
+reason: Clear admin/service title: exams officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 898303e3709d82a9a3ac1b283cad273034492af8c4635f3206a72b608b49bc87
+source: Teaching Vacancies
+source_job_id: exams-officer-brannel-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-brannel-school
 ---
 
 ---
@@ -102,12 +117,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-governance-admi
 action: 
 POSS | Cornwall | Liskeard, PL14 3EA | £26,016.00 Annually (FTE) Actual salary approx. £9,400 pa | Assistant Governance Professional
 employer: South East Cornwall Multi Academy Regional Trust
-closing_date: 2027-01-04T23:59:00+00:00
+closing_date: 2027-01-05T23:59:00+00:00
 reason: Borderline school administration title: governance professional
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 8bb9894165d54372068312a1d2379d8dc391e97d5489d08495de4a8ab90ec289
+factual_fingerprint: 4037531fe01491bc9d9c80a0839cd9b5da7fc62445ec0698ac16ec4938a0fc6e
 source: Teaching Vacancies
 source_job_id: assistant-governance-professional-south-east-cornwall-multi-academy-regional-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/assistant-governance-professional-south-east-cornwall-multi-academy-regional-trust

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Merseyside - St Helens & Knowsley
 
-review_date: 2026-12-17
-review_fingerprint: 474e03242de32cca282ff6889c2d59c20861391f170aeee2cbf49b3fbc9cff23
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 9233dbaaece8a9389d1b5d312ad13a7a24ba5bc31909e2756317d4cdbaf65ccc
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Merseyside - St Helens & Knowsley
 slice_category: admin_service
 slice_status: LIVE
@@ -13,15 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 2
-- Selected: 0
+- Records: 3
+- Selected: 1
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 1
 
 ## SELECTED
 
-- None.
+---
+action: 
+SELECTED | Merseyside - St Helens & Knowsley | St Helens, North West, WA11 8NY | £12,728.00 Annually (Actual) 37 hours, term time only plus 5 days | Apprentice Business Administrator
+employer: Rainford High School
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ff0e4d2ebc0478c5eb35ea716ae950f4d1f9b24ea8efe942b4186d25e9a2415c
+source: Teaching Vacancies
+source_job_id: apprentice-business-administrator-rainford-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/apprentice-business-administrator-rainford-high-school
+---
 
 ## POSS — choose SELECT or EXCLUDE
 

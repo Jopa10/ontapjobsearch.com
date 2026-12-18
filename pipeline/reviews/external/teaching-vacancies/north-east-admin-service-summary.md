@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-12-17
-review_fingerprint: 11f65e88370f990b4e3043863b9aeb03e4427eabc9a70a6e65672e1fc810d5a7
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: a26be21f5fc72c1d3a3c54f58abc2779ffecb7f0858368828559f9b502414ea4
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 1
+- Records: 16
+- Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 13
 
 ## SELECTED
+
+---
+action: 
+SELECTED | North East | Hartlepool, North East, TS25 3BG | £20,060.00 - £20,841.00 Annually (Actual) | Administrative Assistant
+employer: St Teresa's Catholic Primary School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b175a1029bfd29abd1e6bb608a960fbc18ae7dd32802d38230cf63b894e37ffb
+source: Teaching Vacancies
+source_job_id: administrative-assistant-947f8da8-4a29-497d-8ed2-d54b62187345
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-947f8da8-4a29-497d-8ed2-d54b62187345
+---
 
 ---
 action: 
@@ -59,12 +74,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/organisational-develo
 
 ## HARD_PASS
 
+- [Administrative Support](https://teaching-vacancies.service.gov.uk/jobs/administrative-support-river-tyne-academy-gateshead) — Insufficient admin/service evidence.
 - [Cluster Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/cluster-finance-manager-st-thomas-more-catholic-school-blaydon) — Excluded senior/management title.
 - [Compliance & Asset Manager](https://teaching-vacancies.service.gov.uk/jobs/compliance-asset-manager) — Excluded senior/management title.
 - [Data & Information Governance Technician](https://teaching-vacancies.service.gov.uk/jobs/data-information-governance-technician-neat-academy-trust) — Out-of-scope occupation: technician.
 - [Dual School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/dual-school-business-manager-bishop-wilkinson-catholic-education-trust) — Excluded senior/management title.
-- [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-hurworth-school-darlington-county-durham) — No usable numeric salary.
+- [Family Support Worker](https://teaching-vacancies.service.gov.uk/jobs/family-support-worker-dunn-street-primary-school) — Insufficient admin/service evidence.
 - [Finance Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-partner-d9c9c62d-b125-44ce-8586-554053fd222c) — Insufficient admin/service evidence.
+- [HR Adviser](https://teaching-vacancies.service.gov.uk/jobs/hr-adviser-prosper-learning-trust-newcastle-upon-tyne-not-recorded) — Insufficient admin/service evidence.
 - [Organisational Development and Staff Engagement Officer](https://teaching-vacancies.service.gov.uk/jobs/organisational-development-and-staff-engagement-officer) — Insufficient admin/service evidence.
 - [Payroll Partner](https://teaching-vacancies.service.gov.uk/jobs/payroll-partner-the-education-village-academy-trust) — Insufficient admin/service evidence.
 - [Personal Welfare Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-welfare-assistant) — Insufficient admin/service evidence.

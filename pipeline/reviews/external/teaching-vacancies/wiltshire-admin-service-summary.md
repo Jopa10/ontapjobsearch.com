@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-17
-review_fingerprint: 2b2f288ec8be1f3402053933ee209e5cd8c2f9c3fdbc3aef257c997b6ffdb51e
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 32481a3cab7244ff9ad39ca7845e3d9fa892f008d5ae111f516114b0abf2376a
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 4
+- Records: 12
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 6
 
 ## SELECTED
 
@@ -49,6 +49,21 @@ factual_fingerprint: a8e0a0a49f9c23b7c92b99e8abe532409a75d6a40e865f353941ef406ef
 source: Teaching Vacancies
 source_job_id: admin-attendance-officer
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-attendance-officer
+---
+
+---
+action: 
+SELECTED | Wiltshire | Calne, South West, SN11 9BX | £26,016.00 - £26,847.00 Annually (FTE) | Administrative Assistant
+employer: Saint Edmund's Roman Catholic Primary School
+closing_date: 2027-01-08T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b412a4e741db8ae2e510694924efa0abb57c822e1616c82f34e3accd9d51a0db
+source: Teaching Vacancies
+source_job_id: administrative-assistant-saint-edmund-s-roman-catholic-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-saint-edmund-s-roman-catholic-primary-school
 ---
 
 ---
@@ -106,7 +121,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/261207-finance-assist
 
 - [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-2c92a9ed-8748-4391-a9dd-3c01c3134615) — Insufficient admin/service evidence.
 - [Head of Financial Planning & Analysis](https://teaching-vacancies.service.gov.uk/jobs/head-of-financial-planning-analysis) — Excluded senior/management title.
+- [Operations Assistant / Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/operations-assistant-administration-officer) — Insufficient admin/service evidence.
 - [Primary Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/primary-operations-manager-excalibur-academies-trust-marlborough-not-recorded) — Excluded senior/management title.
+- [Senior Finance & Operations Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-operations-officer) — Excluded senior/management title.
 - [Senior Operations Lead](https://teaching-vacancies.service.gov.uk/jobs/senior-operations-lead-melksham-oak-community-school) — Excluded senior/management title.
 
 ## Safety boundary

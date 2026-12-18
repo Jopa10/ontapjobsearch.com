@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-12-17
+review_date: 2026-12-18
 review_fingerprint: 93d35f12d47dd0a8b73dc2a8660f620af87d3f8d0d337fa6ba76f80105ffa207
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
+- Records: 16
 - Selected: 3
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 11
 
 ## SELECTED
 
@@ -104,12 +104,16 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-ket
 
 ## HARD_PASS
 
+- [Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-barton-seagrave-primary-school) — No usable numeric salary.
 - [Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-hall-meadow-primary-school-kettering-northamptonshire) — No usable numeric salary.
+- [Attendance Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-barton-seagrave-primary-school) — No usable numeric salary.
 - [Attendance Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-kettering-park-infant-academy) — No usable numeric salary.
 - [Casual Mini Bus Driver](https://teaching-vacancies.service.gov.uk/jobs/casual-mini-bus-driver-kingswood-secondary-academy-corby-northamptonshire) — No usable numeric salary.
 - [Chief Finance and Operating Officer (CFOO)](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-and-operating-officer-cfoo) — Excluded senior/management title.
+- [Executive PA to the Chief Executive Officer](https://teaching-vacancies.service.gov.uk/jobs/executive-pa-to-the-chief-executive-officer) — Excluded senior/management title.
 - [Governance Professional/Clerk to Governors](https://teaching-vacancies.service.gov.uk/jobs/governance-professional-clerk-to-governors-bishop-stopford-school) — No usable numeric salary.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-rowan-gate-primary-school-four-sites-wellingborough-northamptonshire) — Insufficient admin/service evidence.
+- [Procurement & Contracts Manager](https://teaching-vacancies.service.gov.uk/jobs/procurement-contracts-manager-tove-learning-trust) — Excluded senior/management title.
 - [Student Support Officer](https://teaching-vacancies.service.gov.uk/jobs/student-support-officer-169e0ff0-c729-482c-ae85-4058a250676e) — Insufficient admin/service evidence.
 
 ## Safety boundary

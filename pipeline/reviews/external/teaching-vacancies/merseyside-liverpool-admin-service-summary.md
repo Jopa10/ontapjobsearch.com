@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Merseyside - Liverpool
 
-review_date: 2026-12-17
-review_fingerprint: 59c82eba7ca5ec7e31bbb42b3022d6b462a086a72fd50be65e75339566ebef43
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: a23647416bfa84213e080d9b00224a330194b8849ee85fe0e859c4bb81877c41
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Merseyside - Liverpool
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
-- Selected: 3
+- Records: 7
+- Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 4
 
 ## SELECTED
-
----
-action: 
-SELECTED | Merseyside - Liverpool | Liverpool, North West, L25 5JF | £25,583.00 Annually (FTE) | Admin Assistant
-employer: Bishop Martin Church of England Primary School, Woolton
-closing_date: 2026-12-18T12:00:00+00:00
-reason: Clear admin/service title: admin assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 35e63bcc3a80a4b821a461dcabba946bf01c7cd4b592b859713906b00659bed7
-source: Teaching Vacancies
-source_job_id: admin-assistant-bishop-martin-church-of-england-primary-school-woolton
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bishop-martin-church-of-england-primary-school-woolton
----
 
 ---
 action: 

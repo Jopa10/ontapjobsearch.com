@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-17
-review_fingerprint: 193f94d515635afac5744f58b421cc326bac176d91e73ccf6d3ea47247d65198
-routing_manifest_sha256: 4b76b59f6b83cb6705e57664ccfe63a1e156a7da7ac7fa3ed8f13537cf18f086
+review_date: 2026-12-18
+review_fingerprint: 2133a18b23f8ab04ff4196e6349c232422273954a16012abfe32b263d47c2d99
+routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 4
+- Records: 16
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 10
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Bedfordshire | Bedford, East of England, MK42 6BH | £22,919.02 - £24,140.76 Annually (Actual) | Admissions and Attendance Officer
+employer: Lakeview School
+closing_date: 2027-01-01T23:59:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: de125977defcb741e8032ef2f07e3e63bbe20a800ae1f7dc8e39724f65f95d31
+source: Teaching Vacancies
+source_job_id: admissions-and-attendance-officer-lakeview-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admissions-and-attendance-officer-lakeview-school
+---
 
 ---
 action: 
@@ -45,10 +60,10 @@ reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: c3f0d46502c1dc0ee04471c98e9ce79f51149ea653d183d7040ea0ea6f300e87
+factual_fingerprint: 41a694f4fa3ae049db1190bc127d9581edbb112d52a5724f845e58db4cd2c4f6
 source: Teaching Vacancies
-source_job_id: hr-administrator-46cbca95-93ab-420f-8d77-b57820e617da
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-46cbca95-93ab-420f-8d77-b57820e617da
+source_job_id: hr-administrator-6ae8e310-15f8-40d3-90e9-c3a15231c4df
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-6ae8e310-15f8-40d3-90e9-c3a15231c4df
 ---
 
 ---
