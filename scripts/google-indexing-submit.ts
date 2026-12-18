@@ -14,6 +14,7 @@ import {
   indexingPublishedFamilies,
   indexingTitlePriority,
   quotaEligible,
+  eligibleNewListingAge,
   quotaPartTime,
   quotaTitleFit,
   type AttemptSummary,
@@ -373,8 +374,10 @@ function buildCandidates(
     state.observed[url] = deletion.observed;
     candidates.push(deletion.candidate);
   }
+  const canQueue = (item: CurrentJob) => quotaEligible(item.job) && (
+    Boolean(state.submitted[item.url]) || !['jobg8','whatjobs'].includes((item.job.source || 'JobG8').toLowerCase()) || eligibleNewListingAge(item.postedDate, date));
   for (const [url, item] of current) {
-    if (!quotaEligible(item.job)) {
+    if (!canQueue(item)) {
       audit(url, state.skipped[url] ? 'queue_removed_ineligible' : 'ineligible', item, state.skipped[url]);
       delete state.skipped[url];
       continue;
@@ -432,13 +435,13 @@ function buildCandidates(
     );
     if (
       !item ||
-      !quotaEligible(item.job) ||
+      !canQueue(item) ||
       item.fingerprint !== skipped.fingerprint ||
       (!queuedPartTimeJobG8 && skipped.firstSkippedDate < oldestAllowed) ||
       state.submitted[url]
     ) {
       audit(url, !item ? 'queue_removed_not_published' :
-        !quotaEligible(item.job) ? 'queue_removed_ineligible' :
+        !canQueue(item) ? 'queue_removed_ineligible' :
         item.fingerprint !== skipped.fingerprint ? 'queue_removed_fingerprint_changed' :
         (!queuedPartTimeJobG8 && skipped.firstSkippedDate < oldestAllowed) ? 'queue_removed_expired' :
         'queue_removed_already_submitted', item, skipped);

@@ -30,7 +30,10 @@ def test_quality_holds_mismatch_and_feed_junk():
     r=row('Fee-Earning Employment Paralegal',desc,pay='')
     assert eligibility_hold(r,'Hampshire','legal_assistant_paralegal',desc,'Competitive',GEO) in ('declared_location_conflict','explicit_workplace_conflict')
     assert description_hold(DESCRIPTION+' xdjnayx')=='observed_feed_junk_marker'
-    assert description_hold(DESCRIPTION+' Proactivel...')=='truncated_description'
+    assert not description_hold(DESCRIPTION+' Proactivel...')
+    assert not description_hold('Maintain office records and answer calls.')
+    assert description_hold('')=='empty_description'
+    assert description_hold(DESCRIPTION+' Please click on the apply button to read the full job description')=='truncated_description'
     assert not description_hold(DESCRIPTION)
 
 def supplier(pid,place,desc,company='Placements24'):
@@ -76,3 +79,11 @@ def test_candidate_funded_training_is_not_a_vacancy():
         ('Content Writer','Write marketing materials and SEO website copy. '+DESCRIPTION),
     ]:
         assert not title_hold(title,desc),title
+
+
+def test_trial_commercial_exclusions():
+    from whatjobs.trial_policy import trial_advertiser_excluded
+    for name in ('Placements24','Placements 24','PLACEMENTS-24','GL Inc','GL, Inc.'):
+        assert trial_advertiser_excluded(name),name
+    for name in ('GL Recruitment','Other advertiser','Example Ltd'):
+        assert not trial_advertiser_excluded(name),name

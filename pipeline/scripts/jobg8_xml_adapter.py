@@ -107,6 +107,33 @@ def convert(zip_path: Path, output_path: Path, minimum: int, maximum: int) -> in
     if missing:
         raise RuntimeError("Missing required JobG8 fields: " + ", ".join(missing))
 
+    # Provider identity, not advertiser identity. Retain one identical record;
+    # if any fields conflict, omit the entire identity for this feed.
+    try:
+        from .shared_selection_policy import duplicate_provider_decision
+    except ImportError:
+        from shared_selection_policy import duplicate_provider_decision
+    unique={}
+    conflicts=set()
+    repeated_identical=0
+    missing_ids=0
+    for row in rows:
+        ident=row.get("/Job/DisplayReference","").strip()
+        if not ident:
+            missing_ids+=1
+            continue
+        if ident not in unique:
+            unique[ident]=row
+        elif duplicate_provider_decision(unique[ident],row)=="identical":
+            repeated_identical+=1
+        else:
+            conflicts.add(ident)
+    rows=[row for ident,row in unique.items() if ident not in conflicts]
+    raw_count=count
+    count=len(rows)
+    if not count or count < raw_count*0.95:
+        raise RuntimeError("Excessive provider identity ambiguity; refusing partial feed")
+    print(f"JobG8 identity audit: raw={raw_count} retained={count} identical_repeat={repeated_identical} conflicting_ids={len(conflicts)} missing_ids={missing_ids}")
     output_path.parent.mkdir(parents=True, exist_ok=True)
     workbook = Workbook(write_only=True)
     workbook.properties.created = source_timestamp

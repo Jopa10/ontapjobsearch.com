@@ -24,4 +24,20 @@ def is_jobg8_accountant_title(job: dict[str, Any]) -> bool:
         return False
     title = job.get("title", "")
     title = " ".join(title.casefold().split()) if isinstance(title, str) else ""
-    return bool(ACCOUNTANT_ROLE_TITLE_RE.search(title))
+    if not ACCOUNTANT_ROLE_TITLE_RE.search(title):
+        return False
+    try:
+        from .shared_selection_policy import operational_title_family, salary_backed_title
+        from .pipeline_refinement import assess_salary, load_salary_thresholds
+    except ImportError:
+        from shared_selection_policy import operational_title_family, salary_backed_title
+        from pipeline_refinement import assess_salary, load_salary_thresholds
+    if operational_title_family(title) == "finance_accounts":
+        # Published records retain the advertised salary wording. Never use an
+        # unverified selector annotation as permission to bypass this guard.
+        pay = assess_salary(salary_min="", salary_max="", salary_period="",
+            salary_text=job.get("salary_text",""), region=job.get("region",""),
+            thresholds=load_salary_thresholds(), family="admin_service")
+        if not pay.corrupt and salary_backed_title(title,pay.annual_lower_gbp,pay.annual_upper_gbp,max(40000,pay.review_threshold_gbp)):
+            return False
+    return True

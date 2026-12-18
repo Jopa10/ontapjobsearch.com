@@ -100,7 +100,6 @@ def test_observed_ineligible_adverts_cannot_publish_automatically(title, descrip
 @pytest.mark.parametrize('title,description', [
     ('Financial Controller', 'Part-time 20 hours per week. Maintain finance records.'),
     ('Payroll Analyst', 'Part-time £30.18ph increasing to £39.55ph. Degree or equivalent. Support payroll transformation.'),
-    ('Finance Assistant', 'ACCA preferred. Maintain invoices and reconciliations.'),
 ])
 def test_specialist_or_ambiguous_finance_needs_review(title, description):
     jobs, reports = run_rows([make_job('review', title, '', description)])
@@ -112,6 +111,8 @@ def test_specialist_or_ambiguous_finance_needs_review(title, description):
     ('Engineering Administrator', 'Maintain engineering audit documentation and schedule maintenance records.'),
     ('Database Records Administrator', 'Maintain office customer records using spreadsheets.'),
     ('Finance Assistant', 'AAT required. Maintain invoices and bank reconciliations.'),
+    # Optional professional qualifications do not exclude an otherwise practical job.
+    ('Finance Assistant', 'ACCA preferred. Maintain invoices and reconciliations.'),
     ('Payroll Administrator', 'Maintain employee payroll records and respond to enquiries.'),
     ('Credit Controller Part Time', '20 hours per week. Maintain debtor records and chase invoices.'),
 ])

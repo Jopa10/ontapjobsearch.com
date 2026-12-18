@@ -26,9 +26,10 @@ function validate(pkg, allowedScopes){
   assert.ok(r.scopes.length>0&&new Set(r.scopes).size===r.scopes.length&&r.scopes.every(s=>allowedScopes.has(s)));
   assert.equal(r.display.source,source);assert.equal(r.display.job_id,r.publicId);
   for(const k of ['title','company','location','description','apply_url'])assert.ok(typeof r.display[k]==='string'&&r.display[k].trim());
+  assert.ok(!['placements24','glinc'].includes(r.display.company.toLowerCase().replace(/[^a-z0-9]+/g,'')), 'Commercially excluded advertiser');
   const u=new URL(r.display.apply_url);assert.ok(['https:','http:'].includes(u.protocol)&&!u.username&&!u.password);
   assert.ok(day(r.display.posted_date));
-  const age=(Date.parse(pkg.date)-Date.parse(r.display.posted_date))/86400000;assert.ok(age>=0&&age<=5);
+  const age=(Date.parse(pkg.date)-Date.parse(r.display.posted_date))/86400000;assert.ok(age>=0&&age<=14);
   if(r.display.closing_date){assert.ok(day(r.display.closing_date)&&r.display.closing_date>=pkg.date);}
  }
 }
