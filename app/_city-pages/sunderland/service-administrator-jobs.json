@@ -23,5 +23,43 @@
     "work_pattern": "Not Specified",
     "salary_period": "Hourly",
     "posted_date_basis": "ontap_first_published"
+  },
+  {
+    "job_id": "nhs-5797116",
+    "source": "NHS Jobs",
+    "title": "Personal Assistant",
+    "company": "North East & North Cumbria ICB",
+    "advertiser_name": "North East & North Cumbria ICB",
+    "location": "Sunderland, SR5 3XB",
+    "region": "North East",
+    "salary": "£28392.00 to £31157.00",
+    "employment_type": "Secondment",
+    "posted_date": "2026-12-17T14:21:56.745983",
+    "closing_date": "2027-01-10",
+    "description": "NHS North East North Cumbria ICB is a key part of the NHS in our region, working to improve the health and wellbeing of our local population, and ensure that all patients can easily access the care they need quickly and easily when they need it. An exciting opportunity has arisen within the ICB's Corporate Group. We are currently seeking a personal assistant to join our corporate business support aligned to the Commissioning team. This role plays a key part in supporting the delivering of our key objectives by providing high quality, efficient and effective business support to Directors and Snr members of the nursing team. Please note this post is only accepting applications from current staff of North East and North Cumbria Integrated Care Board and staff members of North of England Commissioning Support (NECS) The successful candidate will have an excellent level of personal assistant, administrative and secretarial experience with strong examples at NVQ Level 3. Having good knowledge of standard secretarial/office business processes and procedures to support with the high demands of a busy corporate office. Please review the job description for the full details. NENC ICB offers a competitive salary prorated for part time vacancies, access to the NHS pension scheme, annual leave of between 27 and 33 days annual leave plus bank holidays dependant on proven continuous NHS employment, access to a wide range of discounts as an NHS employee, flexible and agile working options. Please see Person Specification for more details.",
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/D9134-26-00008",
+    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/D9134-26-00008",
+    "switchability": "OPEN_SWITCH",
+    "hc_tier": "B",
+    "posted_date_basis": "source"
+  },
+  {
+    "job_id": "nhs-5797190",
+    "source": "NHS Jobs",
+    "title": "Personal Assistant",
+    "company": "North East & North Cumbria ICB",
+    "advertiser_name": "North East & North Cumbria ICB",
+    "location": "Sunderland, SR5 3XB",
+    "region": "North East",
+    "salary": "£28392.00 to £31157.00",
+    "employment_type": "Permanent",
+    "posted_date": "2026-12-17T14:35:25.993376",
+    "closing_date": "2027-01-10",
+    "description": "NHS North East North Cumbria ICB is a key part of the NHS in our region, working to improve the health and wellbeing of our local population, and ensure that all patients can easily access the care they need quickly and easily when they need it. An exciting opportunity has arisen within the ICB's Corporate Group. We are currently seeking a personal assistant to join our corporate business support aligned to the Commissioning team. This role plays a key part in supporting the delivering of our key objectives by providing high quality, efficient and effective business support to Directors and Snr members of the nursing team. The successful candidate will have an excellent level of personal assistant, administrative and secretarial experience with strong examples at NVQ Level 3. Having good knowledge of standard secretarial/office business processes and procedures to support with the high demands of a busy corporate office. Please review the job description for the full details. NENC ICB offers a competitive salary prorated for part time vacancies, access to the NHS pension scheme, annual leave of between 27 and 33 days annual leave plus bank holidays dependant on proven continuous NHS employment, access to a wide range of discounts as an NHS employee, flexible and agile working options. Please see attached Person Specification for more details.",
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/D9134-26-00009",
+    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/D9134-26-00009",
+    "switchability": "OPEN_SWITCH",
+    "hc_tier": "B",
+    "posted_date_basis": "source"
   }
 ]

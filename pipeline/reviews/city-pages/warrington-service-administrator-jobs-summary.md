@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 10
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
+- automatic include: 11
 - automatic review: 4
-- automatic exclude: 1
-- effective include: 10
+- automatic exclude: 0
+- effective include: 11
 - effective review: 4
-- effective exclude: 1
+- effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (11)
 
 ---
 action: 
@@ -52,6 +52,18 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Estimating Technical Administrator
+company: PHS Group Limited - Company - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2648085
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Medical Receptionist
 company: The Surgery
 location: Warrington, WA1 3RB
@@ -69,18 +81,6 @@ company: Daniel Owen Ltd - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225895960
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Part Time Administrator
-company: Pertemps North West and North Wales - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225848053
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -117,6 +117,18 @@ company: Meridian Business Support - Agency - Temporary
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225907747
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Recruitment Administrator
+company: Flannery Plant - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-23643_225947549
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -194,16 +206,4 @@ job_id: jobg8-23643_225917470
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (1)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Medical Receptionist / Care Navigator
-company: Castlefields Health Centre
-location: Runcorn, WA7 2ST
-source: NHS Jobs
-job_id: nhs-5783573
-reason: Separate employment market.
----
+## EXCLUDE (0)

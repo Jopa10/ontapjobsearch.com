@@ -4,7 +4,7 @@
 - Live route: `/leeds/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 54
+- Effective included jobs: 55
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 54
-- automatic review: 29
-- automatic exclude: 44
-- effective include: 54
-- effective review: 29
-- effective exclude: 44
+- automatic include: 55
+- automatic review: 30
+- automatic exclude: 42
+- effective include: 55
+- effective review: 30
+- effective exclude: 42
 
-## INCLUDE (54)
+## INCLUDE (55)
 
 ---
 action: 
@@ -189,6 +189,18 @@ company: Prospero Group Internal - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225918124
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Claims Administration Assistant
+company: Avencia Consulting - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2672318
 reason: Approved Leeds catchment.
 ---
 
@@ -364,6 +376,18 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Finance and Operations Assistant
+company: Lucy Walker Recruitment - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225945120
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Finance Assistant
 company: Harris Hill Charity Recruitment Specialists - Agency - Permanent
 location: Leeds
@@ -393,18 +417,6 @@ company: Modern Water - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225866781
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Front of House Property Admin
-company: Integro People Limited - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225847592
 reason: Approved Leeds catchment.
 ---
 
@@ -460,11 +472,11 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Administrator
-company: Huntress - Leeds - Agency - Permanent
+title: Operations Administrator (Flexible Hours)
+company: Rise Technical Recruitment Limited - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-23643_225933853
+job_id: jobg8-2644702
 reason: Approved Leeds catchment.
 ---
 
@@ -472,11 +484,11 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: People & Culture Coordinator
-company: Only FE - Agency - Permanent
+title: Part Time Administrator
+company: Huntress - Leeds - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-23643_225847794
+job_id: jobg8-23643_225933853
 reason: Approved Leeds catchment.
 ---
 
@@ -652,11 +664,11 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Temporary Administrator
-company: Morson Edge - Agency - Contract
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225911529
+title: Ward Clerk
+company: Leeds Teaching Hospitals
+location: Leeds, LS1 3EX
+source: NHS Jobs
+job_id: nhs-5771638
 reason: Approved Leeds catchment.
 ---
 
@@ -668,11 +680,11 @@ title: Ward Clerk
 company: Leeds Teaching Hospitals
 location: Leeds, LS1 3EX
 source: NHS Jobs
-job_id: nhs-5771638
+job_id: nhs-5797033
 reason: Approved Leeds catchment.
 ---
 
-## REVIEW (29)
+## REVIEW (30)
 
 ---
 action: 
@@ -978,11 +990,11 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Clerk
-company: IPS Finance - Agency - Permanent
-location: Yorkshire
+title: Procurement Coordinator
+company: Checkmate Fire Solutions Ltd - Agency - Permanent
+location: Elland
 source: JobG8
-job_id: jobg8-23643_225849329
+job_id: jobg8-23643_225611616
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -995,6 +1007,18 @@ company: Batley Grammar School
 location: Batley
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administration-officer-batley-grammar-school-batley-west-yorkshire
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Account Manager
+company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
+location: Normanton
+source: JobG8
+job_id: jobg8-23643_225947663
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1022,7 +1046,7 @@ job_id: jobg8-23643_225925039
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
-## EXCLUDE (44)
+## EXCLUDE (42)
 
 ---
 action: 
@@ -1093,18 +1117,6 @@ company: The Clever Fish Recruitment - Agency - Permanent
 location: Huddersfield
 source: JobG8
 job_id: jobg8-23643_225927606
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Admin Assistant
-company: Wilsden Medical Practice
-location: Bradford, BD15 0NJ
-source: NHS Jobs
-job_id: nhs-5769325
 reason: Separate employment market.
 ---
 
@@ -1328,18 +1340,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Load Planner
-company: Arc Recruitment - Agency - Permanent
-location: Halifax
-source: JobG8
-job_id: jobg8-23643_225772737
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Logistics Coordinator
 company: Cubed Resourcing - Agency - Temporary
 location: Dewsbury
@@ -1460,6 +1460,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Purchasing Coordinator
+company: Lucy Walker Recruitment - Agency - Permanent
+location: Bradford
+source: JobG8
+job_id: jobg8-23643_225945619
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist/ Telephonist
 company: Elmwood Family Doctors
 location: Huddersfield, HD9 3TR, Holmfirth, HD9 4EN
@@ -1489,18 +1501,6 @@ company: Concept Recruitment Group Ltd - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-23643_225868674
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Administrator
-company: E3 Recruitment - Agency - Contract
-location: Huddersfield
-source: JobG8
-job_id: jobg8-23643_225851079
 reason: Separate employment market.
 ---
 

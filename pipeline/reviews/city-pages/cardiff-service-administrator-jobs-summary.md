@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
+- automatic include: 20
 - automatic review: 0
 - automatic exclude: 0
-- effective include: 18
+- effective include: 20
 - effective review: 0
 - effective exclude: 0
 
-## INCLUDE (18)
+## INCLUDE (20)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Yolk Recruitment - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225906290
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator (CAD)
-company: Rubicon Recruitment - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225943384
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -93,6 +81,18 @@ company: BRC - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225925655
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: CAD Administrator
+company: Rubicon Recruitment - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-23643_225943384
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -201,6 +201,30 @@ company: BRC - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225925653
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Office Administrator
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-23643_225947467
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Office Administrator
+company: Identify Solutions - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-23643_225947331
 reason: Approved conservative Cardiff launch catchment.
 ---
 

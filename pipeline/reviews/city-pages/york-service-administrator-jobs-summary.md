@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
-- automatic review: 10
-- automatic exclude: 11
-- effective include: 13
-- effective review: 10
-- effective exclude: 11
+- automatic include: 11
+- automatic review: 12
+- automatic exclude: 10
+- effective include: 11
+- effective review: 12
+- effective exclude: 10
 
-## INCLUDE (13)
+## INCLUDE (11)
 
 ---
 action: 
@@ -136,18 +136,6 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: School Administrator - part time
-company: Empowering Learning - Agency - Contract
-location: York
-source: JobG8
-job_id: jobg8-23643_225942457
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Secretary
 company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: York
@@ -168,19 +156,7 @@ job_id: jobg8-23643_225940821
 reason: Approved York catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Ward Clerk
-company: York and Scarborough Teaching Hospitals NHS Foundation Trust
-location: York, YO31 8HE
-source: NHS Jobs
-job_id: nhs-5769215
-reason: Approved York catchment.
----
-
-## REVIEW (10)
+## REVIEW (12)
 
 ---
 action: 
@@ -222,11 +198,11 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Pastoral Administrator
-company: Malton School
-location: Malton
-source: Teaching Vacancies
-job_id: teaching-vacancies-pastoral-administrator-malton-school
+title: Document Controller - Contract Administrator
+company: Layka Connect - Agency - Permanent
+location: Richmond
+source: JobG8
+job_id: jobg8-2563571
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -234,11 +210,23 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Private Client Legal Assistant
-company: Search Consultancy Ltd - Agency - Permanent
-location: Malton
+title: Office Administrator
+company: Complii - Agency - Permanent
+location: Knaresborough
 source: JobG8
-job_id: jobg8-23643_225851297
+job_id: jobg8-23643_225947347
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Pastoral Administrator
+company: Malton School
+location: Malton
+source: Teaching Vacancies
+job_id: teaching-vacancies-pastoral-administrator-malton-school
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -302,7 +290,19 @@ job_id: jobg8-23643_225940985
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (11)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Part Time Bookkeeper
+company: Pratap Partnership Ltd - Agency - Temporary
+location: Malton
+source: JobG8
+job_id: jobg8-108473362
+reason: No approved York catchment rule matched; local review required.
+---
+
+## EXCLUDE (10)
 
 ---
 action: 
@@ -313,18 +313,6 @@ company: Travail Employment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225941763
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Admin Purchasing Assistant
-company: Michael Page - Agency - Temporary
-location: Northallerton
-source: JobG8
-job_id: jobg8-23643_225848550
 reason: Separate employment market.
 ---
 
@@ -392,18 +380,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-23643_225847720
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: People Operations Coordinator
 company: KD Recruitment - Agency - Permanent
 location: Scarborough
@@ -433,5 +409,17 @@ company: Braeburn Primary and Nursery Academy
 location: Scarborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Service Advisor
+company: Perfect Placement Uk Ltd - Agency - Permanent
+location: Selby
+source: JobG8
+job_id: jobg8-2639244
 reason: Separate employment market.
 ---

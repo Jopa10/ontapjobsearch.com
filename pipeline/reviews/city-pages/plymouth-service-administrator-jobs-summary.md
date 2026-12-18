@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 38
+- automatic review: 39
 - automatic exclude: 0
 - effective include: 12
-- effective review: 38
+- effective review: 39
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225855447
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (38)
+## REVIEW (39)
 
 ---
 action: 
@@ -215,6 +215,18 @@ company: Royal Devon University Healthcare NHS Foundation Trust
 location: Exeter, EX1 3RB
 source: NHS Jobs
 job_id: nhs-5782134
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator - 30 hours a week
+company: Hays Business Support - Agency - Temporary
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225947016
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -402,6 +414,18 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Customer Support
+company: Seetec - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225946424
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Estates Administrator
 company: Dartmoor Multi Academy Trust
 location: Okehampton
@@ -455,18 +479,6 @@ company: Office Angels - Agency - Permanent
 location: Exeter
 source: JobG8
 job_id: jobg8-23643_225869835
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Logistics Administrator
-company: DX Group - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225848422
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

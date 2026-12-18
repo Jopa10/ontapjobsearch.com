@@ -4,7 +4,7 @@
 - Live route: `/maidstone/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 98
+- automatic include: 7
+- automatic review: 103
 - automatic exclude: 0
-- effective include: 6
-- effective review: 98
+- effective include: 7
+- effective review: 103
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (7)
 
 ---
 action: 
@@ -96,7 +96,19 @@ job_id: jobg8-23643_224608378
 reason: Exact approved Maidstone workplace.
 ---
 
-## REVIEW (98)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Warranty Administrator
+company: Prima Hatfield Associates - Agency - Permanent
+location: Maidstone
+source: JobG8
+job_id: jobg8-2633148
+reason: Exact approved Maidstone workplace.
+---
+
+## REVIEW (103)
 
 ---
 action: 
@@ -390,6 +402,18 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Credit Control
+company: Pure Resourcing Solutions Limited - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225946348
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Controller
 company: Michael Page - Agency - Permanent
 location: Kent
@@ -455,6 +479,18 @@ company: Attega Group Ltd - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225914566
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Coordinator
+company: Insight Select - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225945138
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -570,11 +606,23 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator Dover £28k
-company: Office Angels - Agency - Permanent
+title: Facilities Administrator
+company: MidKent College - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-23643_225851074
+job_id: jobg8-23643_225945258
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance & Operations Administrator
+company: Consortium Professional Recruitment Ltd - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225947537
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -702,11 +750,11 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Logistics Coordinator
-company: PSM recruitment Ltd - Agency - Permanent
-location: Dover
+title: Management Accounts Assistant
+company: MidKent College - Agency - Permanent
+location: Kent
 source: JobG8
-job_id: jobg8-23643_223847101
+job_id: jobg8-23643_225945349
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -918,11 +966,11 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Project Coordinator
-company: Huntress - Maidstone - Agency - Permanent
-location: Gillingham
+title: Porsche Receptionist / Host
+company: Sytner - Company - Permanent
+location: Kent
 source: JobG8
-job_id: jobg8-23643_225848293
+job_id: jobg8-23643_225946203
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -959,18 +1007,6 @@ company: DarcyBrook - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225863205
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Reception/Administrator
-company: Opus Care Limited - Agency - Contract
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225851259
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1158,11 +1194,47 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Service Administrator Temp Start ASAP Strood
-company: Office Angels - Agency - Temporary
+title: Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-23643_225850944
+job_id: jobg8-2433341
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2600375
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2624401
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2664163
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1175,6 +1247,18 @@ company: Veolia - Agency - Permanent
 location: Rochester
 source: JobG8
 job_id: jobg8-23643_225897313
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Site Co-Ordinator
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2624386
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1259,18 +1343,6 @@ company: The Big Cat Sanctuary - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225934942
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Works Planner/ Scheduler
-company: RG Setsquare - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225850698
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 

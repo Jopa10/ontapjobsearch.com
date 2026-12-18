@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
+- automatic include: 13
 - automatic review: 2
-- automatic exclude: 25
-- effective include: 14
+- automatic exclude: 23
+- effective include: 13
 - effective review: 2
-- effective exclude: 25
+- effective exclude: 23
 
-## INCLUDE (14)
+## INCLUDE (13)
 
 ---
 action: 
@@ -112,11 +112,11 @@ reason: Approved conservative Peterborough launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance & Accounts Coordinator
-company: Huntress - Agency - Permanent
+title: Financial Planning Administrator
+company: Vero Hr - Agency - Permanent
 location: Peterborough
 source: JobG8
-job_id: jobg8-23643_225852564
+job_id: jobg8-23643_225946836
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -153,18 +153,6 @@ company: Dr Laliwala and Partners
 location: Peterborough, PE5 7AF
 source: NHS Jobs
 job_id: nhs-5793113
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Project Administrator
-company: Interaction Recruitment - Agency - Temporary
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225850025
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -218,31 +206,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (25)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Payable
-company: Michael Page - Agency - Temporary
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-23643_225898575
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: Cambridgeshire and Peterborough NHS Foundation Trust
-location: Huntingdon, PE29 6FN
-source: NHS Jobs
-job_id: nhs-5767880
-reason: Separate employment market.
----
+## EXCLUDE (23)
 
 ---
 action: 
@@ -265,6 +229,18 @@ company: Cambridgeshire and Peterborough NHS Foundation Trust
 location: Cambridge, CB2 0QQ
 source: NHS Jobs
 job_id: nhs-5788382
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Business Sales Executive
+company: Interaction - Peterborough - Agency - Permanent
+location: Huntingdon
+source: JobG8
+job_id: jobg8-108468131
 reason: Separate employment market.
 ---
 
@@ -361,18 +337,6 @@ company: Coyle Personnel - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225939197
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Maintenance Administrator
-company: Curve Recruitment - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-23643_225847939
 reason: Separate employment market.
 ---
 

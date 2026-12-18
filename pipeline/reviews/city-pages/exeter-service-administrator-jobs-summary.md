@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 39
+- automatic review: 40
 - automatic exclude: 0
 - effective include: 11
-- effective review: 39
+- effective review: 40
 - effective exclude: 0
 
 ## INCLUDE (11)
@@ -156,7 +156,7 @@ job_id: jobg8-23643_225925937
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (39)
+## REVIEW (40)
 
 ---
 action: 
@@ -203,6 +203,18 @@ company: Lockhart Recruitment - Agency - Contract
 location: Exmouth
 source: JobG8
 job_id: jobg8-23643_225904187
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator - 30 hours a week
+company: Hays Business Support - Agency - Temporary
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225947016
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -378,6 +390,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Customer Support
+company: Seetec - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225946424
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Dental Receptionist
 company: Livewell Southwest
 location: PLYMOUTH, PL4 8NF
@@ -479,18 +503,6 @@ company: City College Plymouth
 location: Plymouth
 source: Teaching Vacancies
 job_id: teaching-vacancies-learning-support-administrator-city-college-plymouth
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Logistics Administrator
-company: DX Group - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225848422
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

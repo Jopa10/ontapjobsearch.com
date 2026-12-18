@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 25
+- automatic include: 10
+- automatic review: 28
 - automatic exclude: 0
-- effective include: 7
-- effective review: 25
+- effective include: 10
+- effective review: 28
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (10)
 
 ---
 action: 
@@ -64,6 +64,30 @@ reason: Exact approved Poole workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Accounts Assistant - 12 month FTC
+company: CMA Recruitment Group - Agency - Contract
+location: Poole
+source: JobG8
+job_id: jobg8-23643_225946517
+reason: Exact approved Poole workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Services Support
+company: Rubicon Recruitment - Agency - Permanent
+location: Poole
+source: JobG8
+job_id: jobg8-23643_225947148
+reason: Exact approved Poole workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Maintenance Administrator
 company: Vent Group - Agency - Permanent
 location: Poole
@@ -81,6 +105,18 @@ company: Longspee Academy
 location: Poole
 source: Teaching Vacancies
 job_id: teaching-vacancies-office-administrator-longspee-academy
+reason: Exact approved Poole workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales Account Manager
+company: ACS Performance - Agency - Permanent
+location: Poole
+source: JobG8
+job_id: jobg8-108470100
 reason: Exact approved Poole workplace.
 ---
 
@@ -108,7 +144,7 @@ job_id: nhs-5775399
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (25)
+## REVIEW (28)
 
 ---
 action: 
@@ -131,6 +167,18 @@ company: Build Recruitment - Agency - Permanent
 location: Shaftesbury
 source: JobG8
 job_id: jobg8-23643_225935682
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: NHS Dorset
+location: Dorchester, DT1 1XJ, Yeovil, BA22 8HR, Chippenham, SN15 1GG
+source: NHS Jobs
+job_id: nhs-5795670
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -167,6 +215,18 @@ company: Team Jobs - Commercial - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225929113
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: CAMHS Team Administrator
+company: Dorset HealthCare University NHS Foundation Trust
+location: Bournemouth, BH1 4LB
+source: NHS Jobs
+job_id: nhs-5793544
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -407,6 +467,18 @@ company: Dorset HealthCare University NHS Foundation Trust
 location: Wareham, BH20 4QQ
 source: NHS Jobs
 job_id: nhs-5782026
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Team Administrator
+company: Dorset HealthCare University NHS Foundation Trust
+location: Bournemouth, BH1 4LB
+source: NHS Jobs
+job_id: nhs-5793731
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

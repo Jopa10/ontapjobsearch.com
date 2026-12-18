@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 22
+- automatic review: 26
 - automatic exclude: 0
 - effective include: 11
-- effective review: 22
+- effective review: 26
 - effective exclude: 0
 
 ## INCLUDE (11)
@@ -156,7 +156,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (22)
+## REVIEW (26)
 
 ---
 action: 
@@ -227,6 +227,18 @@ company: The Solution Auto - Agency - Permanent
 location: Salisbury
 source: JobG8
 job_id: jobg8-23643_225937456
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Aftersales Customer Support Advisor
+company: The Solution Auto - Agency - Permanent
+location: Salisbury
+source: JobG8
+job_id: jobg8-2651660
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -366,6 +378,18 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
+title: Private Client Paralegal
+company: Thrive Group - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-23643_225945571
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Progress Coach and Interventions Administrator
 company: St Laurence School
 location: Bradford-on-Avon
@@ -378,11 +402,11 @@ reason: No approved Swindon employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Sales Administrator
-company: Consult2Recruit - Agency - Permanent
-location: Devizes
+title: Receptionist - Part time
+company: Thrive Group - Agency - Permanent
+location: Chippenham
 source: JobG8
-job_id: jobg8-23643_225672054
+job_id: jobg8-23643_225945568
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -414,12 +438,36 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
+title: Service Advisor
+company: Thrive Group - Agency - Permanent
+location: Corsham
+source: JobG8
+job_id: jobg8-23643_225945440
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Technical Administrator
 company: Manucomm Recruitment Ltd - Agency - Permanent
 location: Wiltshire
 source: JobG8
 job_id: jobg8-23643_225867930
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Warranty Administrator
+company: Thrive Group - Agency - Permanent
+location: Trowbridge
+source: JobG8
+job_id: jobg8-23643_225945439
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ## EXCLUDE (0)

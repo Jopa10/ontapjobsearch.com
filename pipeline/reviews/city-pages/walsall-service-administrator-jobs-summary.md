@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 44
+- automatic include: 8
+- automatic review: 39
 - automatic exclude: 0
-- effective include: 9
-- effective review: 44
+- effective include: 8
+- effective review: 39
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (8)
 
 ---
 action: 
@@ -112,18 +112,6 @@ reason: Exact approved Walsall workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Sales Administrator
-company: Oliver Rae - Agency - Permanent
-location: Walsall
-source: JobG8
-job_id: jobg8-23643_225863811
-reason: Exact approved Walsall workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: School Administrator
 company: Smile Education Recruitment - Agency - Temporary
 location: Walsall
@@ -132,7 +120,7 @@ job_id: jobg8-23643_225919221
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (44)
+## REVIEW (39)
 
 ---
 action: 
@@ -155,18 +143,6 @@ company: Alliance Personnel - Agency - Permanent
 location: Dudley
 source: JobG8
 job_id: jobg8-23643_225912627
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant Part Time
-company: Extra Recruitment - Agency - Contract
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-23643_225848402
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -282,18 +258,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Administrator
-company: Mayfair Compliance Group Ltd - Agency - Permanent
-location: Oldbury
-source: JobG8
-job_id: jobg8-23643_225847535
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Domestic Abuse Practitioner Coordinator
 company: Supporting Futures Consulting Ltd - Agency - Permanent
 location: Dudley
@@ -311,6 +275,18 @@ company: Office Angels - Agency - Permanent
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225860188
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: GP Practice Receptionist
+company: Dr Andreou & Partners
+location: Oldbury, B69 4DE
+source: NHS Jobs
+job_id: nhs-5795943
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -426,35 +402,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Reactive Repairs Planner
-company: Connect2Dudley - Agency - Temporary
-location: Dudley
-source: JobG8
-job_id: jobg8-23643_225849209
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Receptionist
 company: Alma Personnel - Agency - Temporary
 location: Oldbury
 source: JobG8
 job_id: jobg8-23643_225895127
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Avery Healthcare Group Ltd.
-location: Wolverhampton, WV11 1RH
-source: NHS Jobs
-job_id: nhs-5789290
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -558,18 +510,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Sales and Business Support Administrator
-company: Glen Callum Associates Ltd - Agency - Permanent
-location: Stourbridge
-source: JobG8
-job_id: jobg8-23643_225847802
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Office Administrator
 company: Tennants Distribution Ltd - Agency - Permanent
 location: Oldbury
@@ -612,18 +552,6 @@ location: Wednesbury
 source: JobG8
 job_id: jobg8-23643_225936003
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Team Administrator
-company: Black Country Healthcare NHS Foundation Trust
-location: Halesowen, B63 4SG
-source: NHS Jobs
-job_id: nhs-5775288
-reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
 ---
 
 ---

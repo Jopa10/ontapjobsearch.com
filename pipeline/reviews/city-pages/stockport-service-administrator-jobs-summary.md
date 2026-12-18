@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 7
+- automatic include: 6
+- automatic review: 8
 - automatic exclude: 0
-- effective include: 4
-- effective review: 7
+- effective include: 6
+- effective review: 8
 - effective exclude: 0
 
-## INCLUDE (4)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Baseline Recruit Ltd - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225766980
-reason: Exact approved Stockport workplace.
----
+## INCLUDE (6)
 
 ---
 action: 
@@ -64,6 +52,30 @@ reason: Exact approved Stockport workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Data Entry/Admin
+company: Alliance Personnel - Agency - Temporary
+location: Stockport
+source: JobG8
+job_id: jobg8-23643_225944220
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: HR Coordinator
+company: Aspire Recruitment - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-23643_225946286
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Part-time Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Stockport
@@ -72,7 +84,19 @@ job_id: jobg8-23643_225910946
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (7)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Advisor - Volkswagen Stockport
+company: Group 1 Automotive - Company - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-2668577
+reason: Exact approved Stockport workplace.
+---
+
+## REVIEW (8)
 
 ---
 action: 
@@ -131,6 +155,18 @@ company: Greys Specialist Recruitment - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225878776
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part Time Accounts/Purchase Ledger Assistant
+company: Hays Accounts and Finance - Agency - Permanent
+location: Altrincham
+source: JobG8
+job_id: jobg8-23643_225946138
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

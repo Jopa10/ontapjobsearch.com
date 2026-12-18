@@ -4,7 +4,7 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
+- automatic include: 7
 - automatic review: 28
 - automatic exclude: 0
-- effective include: 6
+- effective include: 7
 - effective review: 28
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (7)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Herefordshire and Worcestershire Health and Care NHS Trust
+location: Worcester, WR1 1AE
+source: NHS Jobs
+job_id: nhs-5795896
+reason: Exact approved Worcester workplace.
+---
 
 ---
 action: 
@@ -126,18 +138,6 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Administrative Assistant
-company: Opus People Solutions Ltd - Agency - Permanent
-location: Redditch
-source: JobG8
-job_id: jobg8-23643_225850495
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator
 company: Build Recruitment - Agency - Permanent
 location: Evesham
@@ -174,6 +174,18 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: B2b Sales Executive
+company: SourceCo Recruitment - Agency - Permanent
+location: Bromsgrove
+source: JobG8
+job_id: jobg8-23643_225945445
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: BMW Sales Administrator
 company: Sytner - Company - Permanent
 location: Worcestershire
@@ -191,6 +203,18 @@ company: Sytner - Company - Permanent
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225901202
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BMW Service Advisor
+company: Sytner Group - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-2648751
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 
@@ -239,18 +263,6 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Evesham
 source: JobG8
 job_id: jobg8-23643_225906576
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support Co-ordinator
-company: VolkerWessels UK Ltd - Company - Permanent
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225847837
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 53
+- automatic review: 54
 - automatic exclude: 0
 - effective include: 3
-- effective review: 53
+- effective review: 54
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225909310
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (53)
+## REVIEW (54)
 
 ---
 action: 
@@ -203,6 +203,18 @@ company: Artis Recruitment - Agency - Contract
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225893274
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: The Recruitment Solution (London) Ltd - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-2653880
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -354,18 +366,6 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Legal Secretary Employment Law
-company: Harwood Recruitment Solutions Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225848420
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Executive
 company: Yolk Recruitment - Agency - Permanent
 location: Gloucestershire
@@ -414,11 +414,11 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Operations Coordinator
-company: Project Start Recruitment Solutions - Agency - Permanent
-location: Yate
+title: Outbound Sales Representative - Remote
+company: Pertemps SSDC DDT - Agency - Permanent
+location: Bristol
 source: JobG8
-job_id: jobg8-23643_225850129
+job_id: jobg8-23643_225944150
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -479,6 +479,18 @@ company: Yolk Recruitment - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225926988
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Practice Administrator
+company: Armada Family Practice
+location: Bristol, BS14 0SU
+source: NHS Jobs
+job_id: nhs-5797269
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -630,18 +642,6 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Service Advisor
-company: Perfect Placement - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225850248
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Service Coordinator
 company: Jones Lang LaSalle Limited - Agency - Permanent
 location: Bristol
@@ -695,6 +695,18 @@ company: Vero Hr - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225915723
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Warranty Administrator - Premium Brand Car Dealership
+company: Performance Resourcing - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225945970
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

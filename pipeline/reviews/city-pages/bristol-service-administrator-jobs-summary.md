@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 47
+- Effective included jobs: 49
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 47
-- automatic review: 6
+- automatic include: 49
+- automatic review: 5
 - automatic exclude: 3
-- effective include: 47
-- effective review: 6
+- effective include: 49
+- effective review: 5
 - effective exclude: 3
 
-## INCLUDE (47)
+## INCLUDE (49)
 
 ---
 action: 
@@ -173,6 +173,18 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
+company: The Recruitment Solution (London) Ltd - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-2653880
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
 company: The Recruitment Solution - Agency - Permanent
 location: Bristol
 source: JobG8
@@ -304,11 +316,11 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Legal Secretary Employment Law
-company: Harwood Recruitment Solutions Ltd - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225848420
+title: Medical Administrator
+company: The Old School Surgery
+location: Bristol, BS16 1QY
+source: NHS Jobs
+job_id: nhs-5784491
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -316,11 +328,11 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Medical Administrator
-company: The Old School Surgery
-location: Bristol, BS16 1QY
-source: NHS Jobs
-job_id: nhs-5784491
+title: Outbound Sales Representative - Remote
+company: Pertemps SSDC DDT - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225944150
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -369,6 +381,18 @@ company: Yolk Recruitment - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225926988
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Practice Administrator
+company: Armada Family Practice
+location: Bristol, BS14 0SU
+source: NHS Jobs
+job_id: nhs-5797269
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -520,18 +544,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Service Advisor
-company: Perfect Placement - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225850248
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Coordinator
 company: Jones Lang LaSalle Limited - Agency - Permanent
 location: Bristol
@@ -588,7 +600,19 @@ job_id: jobg8-23643_225915723
 reason: Approved conservative Bristol launch catchment.
 ---
 
-## REVIEW (6)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Warranty Administrator - Premium Brand Car Dealership
+company: Performance Resourcing - Agency - Permanent
+location: Bristol
+source: JobG8
+job_id: jobg8-23643_225945970
+reason: Approved conservative Bristol launch catchment.
+---
+
+## REVIEW (5)
 
 ---
 action: 
@@ -635,18 +659,6 @@ company: Forestry England - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-2665463
-reason: No approved Bristol catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Coordinator
-company: Project Start Recruitment Solutions - Agency - Permanent
-location: Yate
-source: JobG8
-job_id: jobg8-23643_225850129
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 

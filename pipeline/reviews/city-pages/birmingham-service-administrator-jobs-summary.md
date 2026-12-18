@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 69
+- Effective included jobs: 66
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 69
+- automatic include: 66
 - automatic review: 11
-- automatic exclude: 6
-- effective include: 69
+- automatic exclude: 5
+- effective include: 66
 - effective review: 11
-- effective exclude: 6
+- effective exclude: 5
 
-## INCLUDE (69)
+## INCLUDE (66)
 
 ---
 action: 
@@ -76,6 +76,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Accounts Payable Clerk
+company: Linear Recruitment Ltd - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225947517
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Accounts Payable/Accounts Receivable- Interim
 company: Gleeson Recruitment Group - Agency - Temporary
 location: Birmingham
@@ -105,6 +117,18 @@ company: Search Consultancy Ltd - Agency - Temporary
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225885701
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Ad Hoc Workplace Assistant
+company: Search Consultancy Ltd - Agency - Contract
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225946066
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -424,18 +448,6 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Legal Administrator
-company: Bell Cornwall Recruitment - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225912967
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Marketing Executive/Manager
 company: Alma Personnel - Agency - Permanent
 location: Birmingham
@@ -532,18 +544,6 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Finance Officer
-company: RM Recruit - Agency - Contract
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225924995
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Patient Coordinator / Hybrid / Cosmetic Clinic Group
 company: Frontier Consulting - Agency - Permanent
 location: Birmingham
@@ -617,18 +617,6 @@ action:
 decision: include
 automatic_decision: include
 title: Receptionist
-company: Bell Cornwall Recruitment - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225912760
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist
 company: Dove Medical Practice
 location: Birmingham, B23 5DD
 source: NHS Jobs
@@ -657,18 +645,6 @@ company: Operose Health
 location: Birmingham, B64 6JN
 source: NHS Jobs
 job_id: nhs-5745873
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Administrator / Customer Service Administrator
-company: Corus Consultancy - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225849718
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -789,18 +765,6 @@ company: ADA Recruitment & Talent - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225924361
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: SEO Manager
-company: Kairos Recruitment - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225901120
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -986,7 +950,7 @@ job_id: jobg8-23643_225868059
 reason: Broad regional location; review before Birmingham inclusion.
 ---
 
-## EXCLUDE (6)
+## EXCLUDE (5)
 
 ---
 action: 
@@ -1021,18 +985,6 @@ company: The Recruitment Duo - Agency - Permanent
 location: Solihull
 source: JobG8
 job_id: jobg8-23643_225931361
-reason: Separate exact-city market at launch.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Operations Administrator
-company: Futura Design - Company - Contract
-location: Solihull
-source: JobG8
-job_id: jobg8-23643_225876645
 reason: Separate exact-city market at launch.
 ---
 

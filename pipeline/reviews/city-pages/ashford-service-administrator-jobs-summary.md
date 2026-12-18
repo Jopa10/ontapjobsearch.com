@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 101
+- automatic review: 107
 - automatic exclude: 0
 - effective include: 3
-- effective review: 101
+- effective review: 107
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225852348
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (101)
+## REVIEW (107)
 
 ---
 action: 
@@ -366,6 +366,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Credit Control
+company: Pure Resourcing Solutions Limited - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225946348
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Controller
 company: Michael Page - Agency - Permanent
 location: Kent
@@ -431,6 +443,18 @@ company: Attega Group Ltd - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225914566
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Coordinator
+company: Insight Select - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225945138
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -534,6 +558,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Facilities Administrator
+company: MidKent College - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225945258
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Family Legal Secretary
 company: Gerrard White - Agency - Permanent
 location: Maidstone
@@ -558,11 +594,11 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator Dover £28k
-company: Office Angels - Agency - Permanent
+title: Finance & Operations Administrator
+company: Consortium Professional Recruitment Ltd - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-23643_225851074
+job_id: jobg8-23643_225947537
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -678,11 +714,11 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Logistics Coordinator
-company: PSM recruitment Ltd - Agency - Permanent
-location: Dover
+title: Management Accounts Assistant
+company: MidKent College - Agency - Permanent
+location: Kent
 source: JobG8
-job_id: jobg8-23643_223847101
+job_id: jobg8-23643_225945349
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -906,11 +942,11 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Project Coordinator
-company: Huntress - Maidstone - Agency - Permanent
-location: Gillingham
+title: Porsche Receptionist / Host
+company: Sytner - Company - Permanent
+location: Kent
 source: JobG8
-job_id: jobg8-23643_225848293
+job_id: jobg8-23643_225946203
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -947,18 +983,6 @@ company: DarcyBrook - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225863205
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Reception/Administrator
-company: Opus Care Limited - Agency - Contract
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225851259
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1158,11 +1182,47 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Service Administrator Temp Start ASAP Strood
-company: Office Angels - Agency - Temporary
+title: Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-23643_225850944
+job_id: jobg8-2433341
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2600375
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2624401
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2664163
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1175,6 +1235,18 @@ company: Veolia - Agency - Permanent
 location: Rochester
 source: JobG8
 job_id: jobg8-23643_225897313
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Site Co-Ordinator
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2624386
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1266,11 +1338,11 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Works Planner/ Scheduler
-company: RG Setsquare - Agency - Permanent
-location: Kent
+title: Warranty Administrator
+company: Prima Hatfield Associates - Agency - Permanent
+location: Maidstone
 source: JobG8
-job_id: jobg8-23643_225850698
+job_id: jobg8-2633148
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 

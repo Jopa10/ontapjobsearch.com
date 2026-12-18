@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 15
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 41
+- automatic include: 16
+- automatic review: 39
 - automatic exclude: 22
-- effective include: 15
-- effective review: 41
+- effective include: 16
+- effective review: 39
 - effective exclude: 22
 
-## INCLUDE (15)
+## INCLUDE (16)
 
 ---
 action: 
@@ -136,6 +136,18 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Outbound Sales Representative - Remote
+company: Pertemps SSDC DDT - Agency - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-23643_225944250
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Part-Time Operations Administrator
 company: Office Angels - Agency - Permanent
 location: Newcastle
@@ -204,7 +216,7 @@ job_id: jobg8-23643_225921327
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (41)
+## REVIEW (39)
 
 ---
 action: 
@@ -239,18 +251,6 @@ company: Barchester Healthcare - Company - Permanent
 location: Washington
 source: JobG8
 job_id: jobg8-23643_225801188
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Northumberland
-source: JobG8
-job_id: jobg8-23643_225920455
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -294,18 +294,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Sellick Partnership - Agency - Contract
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225851048
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Business Development Executives
 company: CKB Recruitment Ltd - Agency - Permanent
 location: Not Specified
@@ -335,18 +323,6 @@ company: Gillespie Recruitment Ltd - Agency - Permanent
 location: Washington
 source: JobG8
 job_id: jobg8-23643_225878684
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Clerical Officer
-company: Northumbria Healthcare NHS Foundation Trust
-location: North Shields, NE29 8NH
-source: NHS Jobs
-job_id: nhs-5767545
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -438,6 +414,18 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Family Legal Secretary
+company: Adkins & Cheurfi Recruitment - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225945870
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Bernicia - Agency - Permanent
 location: Ashington
@@ -475,18 +463,6 @@ action:
 decision: review
 automatic_decision: review
 title: Medical Receptionist
-company: Grangewood Surgery
-location: Houghton le Spring, DH4 4RB
-source: NHS Jobs
-job_id: nhs-5789921
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Receptionist
 company: Staff Partners Business - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
@@ -504,6 +480,18 @@ location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225916886
 reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Outbound Sales Representative - Remote
+company: Pertemps SSDC DDT - Agency - Permanent
+location: Thornaby
+source: JobG8
+job_id: jobg8-23643_225944215
+reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
 ---
@@ -764,18 +752,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Aftercare Recovery Coordinator
-company: Waythrough - Agency - Permanent
-location: Durham
-source: JobG8
-job_id: jobg8-108453813
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Bookkeeper
 company: SI RECRUITMENT LIMITED - Agency - Permanent
 location: County Durham
@@ -794,18 +770,6 @@ location: County Durham
 source: JobG8
 job_id: jobg8-23643_225932749
 reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Clinical Administrator
-company: North Tees & Hartlepool NHS Foundation Trust
-location: Hartlepool, TS24 9AH
-source: NHS Jobs
-job_id: nhs-5794677
-reason: Outside Newcastle catchment.
 ---
 
 ---
@@ -896,11 +860,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Receptionist
-company: County Durham & Darlington NHS Foundation Trust
-location: DURHAM, DH1 5TW
+title: Personal Assistant
+company: North East & North Cumbria ICB
+location: Sunderland, SR5 3XB
 source: NHS Jobs
-job_id: nhs-5791495
+job_id: nhs-5797116
 reason: Separate employment market.
 ---
 
@@ -908,11 +872,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Receptionist
-company: County Durham & Darlington NHS Foundation Trust
-location: DURHAM, DH1 5TW
+title: Personal Assistant
+company: North East & North Cumbria ICB
+location: Sunderland, SR5 3XB
 source: NHS Jobs
-job_id: nhs-5791543
+job_id: nhs-5797190
 reason: Separate employment market.
 ---
 
@@ -924,7 +888,7 @@ title: Receptionist
 company: County Durham & Darlington NHS Foundation Trust
 location: CHESTER LE STREET, DH3 3AT
 source: NHS Jobs
-job_id: nhs-5791602
+job_id: nhs-5795354
 reason: Separate employment market.
 ---
 
@@ -936,7 +900,31 @@ title: Receptionist
 company: County Durham & Darlington NHS Foundation Trust
 location: BISHOP AUCKLAND, DL14 6AD
 source: NHS Jobs
-job_id: nhs-5791692
+job_id: nhs-5795381
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: DURHAM, DH1 5TW
+source: NHS Jobs
+job_id: nhs-5795392
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: DURHAM, DH1 5TW
+source: NHS Jobs
+job_id: nhs-5795423
 reason: Separate employment market.
 ---
 

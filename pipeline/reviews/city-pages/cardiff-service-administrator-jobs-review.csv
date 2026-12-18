@@ -1,10 +1,10 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-23643_225932789,Accounts Assistant,Fawkes & Reece London - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-23643_225906290,Accounts Assistant (Hybrid),Yolk Recruitment - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
-include,jobg8-23643_225943384,Administrator (CAD),Rubicon Recruitment - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-23643_225870095,Bank Imaging Administrator,Spire Healthcare - Company - Contract,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-23643_225905506,Bank Outpatients Administrator,Spire Healthcare - Company - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-23643_225925655,Business Support Officer,BRC - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
+include,jobg8-23643_225943384,CAD Administrator,Rubicon Recruitment - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-20279_65757-d7c6b8836d8aad88b024254f869d65a8,Call Centre Agent,EE - Company - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-20279_65757-85269a08ed0b6ec178c60afb43d9fa54,Call Centre Operator,EE - Company - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-20279_65757-15fe4c84181266b2a56e090b8736c75e,Contact Centre Agent,EE - Company - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
@@ -14,6 +14,8 @@ include,jobg8-23643_225932953,Document Controller,Fawkes & Reece London - Agency
 include,jobg8-23643_225910592,Finance Assistant,JT Search - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-23643_225864828,Finance Assistant,Yolk Recruitment - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-23643_225925653,Finance Officer,BRC - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
+include,jobg8-23643_225947467,Office Administrator,Ernest Gordon Recruitment Limited - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
+include,jobg8-23643_225947331,Office Administrator,Identify Solutions - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-23643_225880362,School Administrator / Office Assistant - Primary Schools,Aspire People - Agency - Temporary,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-23643_225908421,Security Receptionist,Momentum Security Recruitment - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs
 include,jobg8-23643_225929171,Service Coordinator,Veolia - Agency - Permanent,Cardiff,JobG8,include,include,Approved conservative Cardiff launch catchment.,cardiff,cardiff-service-administrator-jobs

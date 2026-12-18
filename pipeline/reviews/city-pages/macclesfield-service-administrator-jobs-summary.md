@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 7
+- automatic review: 9
 - automatic exclude: 0
 - effective include: 5
-- effective review: 7
+- effective review: 9
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: teaching-vacancies-vi-support-administrator
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (7)
+## REVIEW (9)
 
 ---
 action: 
@@ -102,11 +102,11 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Advisor
-company: Solus Accident Repair Centres - Company - Permanent
-location: Middlewich
+title: Finance Assistant
+company: Forrest Recruitment - Agency - Permanent
+location: Knutsford
 source: JobG8
-job_id: jobg8-23643_225861113
+job_id: jobg8-23643_225871932
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -114,11 +114,35 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: Forrest Recruitment - Agency - Permanent
-location: Knutsford
+title: HR & Training Administrator
+company: Forrest Recruitment - Agency - Contract
+location: Crewe
 source: JobG8
-job_id: jobg8-23643_225871932
+job_id: jobg8-23643_225946335
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Hr Administrator
+company: 365 Recruit - Agency - Permanent
+location: Wilmslow
+source: JobG8
+job_id: jobg8-23643_225945135
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR-Training Administrator
+company: Pfeifer Drako LTD - Agency - Permanent
+location: Crewe
+source: JobG8
+job_id: jobg8-2659824
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -150,11 +174,11 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Operations Administrator - Part Time
-company: Hawk 3 Talent Solutions - Agency - Permanent
-location: Crewe
+title: Production Administrator
+company: Boughey - Agency - Permanent
+location: Nantwich
 source: JobG8
-job_id: jobg8-23643_225850437
+job_id: jobg8-108465069
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

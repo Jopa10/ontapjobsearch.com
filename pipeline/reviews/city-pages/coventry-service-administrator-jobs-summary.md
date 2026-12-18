@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
+- automatic include: 17
 - automatic review: 7
-- automatic exclude: 67
-- effective include: 16
+- automatic exclude: 69
+- effective include: 17
 - effective review: 7
-- effective exclude: 67
+- effective exclude: 69
 
-## INCLUDE (16)
+## INCLUDE (17)
 
 ---
 action: 
@@ -129,6 +129,18 @@ company: Opus People Solutions Ltd - Agency - Temporary
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225923982
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Hire Desk Co-Ordinator
+company: Clements - Agency - Permanent
+location: Coventry
+source: JobG8
+job_id: jobg8-23643_225945823
 reason: Approved Coventry catchment.
 ---
 
@@ -302,7 +314,7 @@ job_id: jobg8-23643_225872949
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (67)
+## EXCLUDE (69)
 
 ---
 action: 
@@ -445,6 +457,18 @@ company: Sytner - Company - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225874432
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: BMW Trainee Service Advisor
+company: Sytner Group - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2581198
 reason: Separate employment market.
 ---
 
@@ -673,6 +697,18 @@ company: Sytner - Company - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225937450
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Jaguar Land Rover Service Advisor
+company: Sytner Group - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2651656
 reason: Separate employment market.
 ---
 
@@ -1028,6 +1064,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Service Advisor - Mercedes-Benz Stratford Upon-Avon
+company: Group 1 Automotive - Company - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2661687
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Service Coordinator
 company: YG Engineering Ltd - Agency - Permanent
 location: Warwickshire
@@ -1081,18 +1129,6 @@ company: Gleeson Recruitment Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225942864
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Volunteer Co-ordinator
-company: Barnardos - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2613735
 reason: Separate employment market.
 ---
 

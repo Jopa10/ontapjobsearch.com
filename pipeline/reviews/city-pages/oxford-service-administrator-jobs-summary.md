@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
-- automatic review: 16
-- automatic exclude: 32
-- effective include: 13
-- effective review: 16
-- effective exclude: 32
+- automatic include: 12
+- automatic review: 17
+- automatic exclude: 28
+- effective include: 12
+- effective review: 17
+- effective exclude: 28
 
-## INCLUDE (13)
+## INCLUDE (12)
 
 ---
 action: 
@@ -76,18 +76,6 @@ reason: Approved conservative Oxford launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Administrator
-company: Planet Recruitment - Agency - Temporary
-location: Oxford
-source: JobG8
-job_id: jobg8-23643_225851295
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Customer Service Assistant
 company: Ritz Recruitment - Agency - Temporary
 location: Oxford
@@ -112,11 +100,11 @@ reason: Approved conservative Oxford launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Graduate Finance Assistant
-company: Morgan McKinley (Milton Keynes) - Agency - Permanent
+title: Finance Assistant
+company: Tuthill - Agency - Permanent
 location: Oxford
 source: JobG8
-job_id: jobg8-23643_225851331
+job_id: jobg8-2648151
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -129,30 +117,6 @@ company: Blue Legal - Agency - Permanent
 location: Oxford
 source: JobG8
 job_id: jobg8-23643_225870928
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Office Administrator
-company: Office Angels - Agency - Permanent
-location: Oxford
-source: JobG8
-job_id: jobg8-23643_225851640
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Project Coordinator
-company: Quay Recruitment Group Ltd - Agency - Permanent
-location: Oxford
-source: JobG8
-job_id: jobg8-23643_225849433
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -180,7 +144,31 @@ job_id: teaching-vacancies-receptionist-administrator-the-oxford-academy
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (16)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Administrator
+company: Oxford Health NHS Trust
+location: Oxford, OX3 7JH
+source: NHS Jobs
+job_id: nhs-5795654
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Administrator
+company: Oxford Health NHS Trust
+location: Oxford, OX2 8TA
+source: NHS Jobs
+job_id: nhs-5796563
+reason: Approved conservative Oxford launch catchment.
+---
+
+## REVIEW (17)
 
 ---
 action: 
@@ -354,6 +342,18 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Service Advisor
+company: Pembrook Resourcing - Agency - Permanent
+location: Abingdon
+source: JobG8
+job_id: jobg8-2569418
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Store Sales Administrator
 company: Planet Recruitment - Agency - Permanent
 location: Abingdon
@@ -374,7 +374,7 @@ job_id: jobg8-23643_225943486
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (32)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -469,30 +469,6 @@ company: Sagoss - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225869880
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Administrator
-company: Care Outlook Ltd - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225903959
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Administrator
-company: Tech Professionals - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_222392350
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -620,18 +596,6 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Office Coordinator
-company: Plus One Recruitment - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225937527
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Payroll & HR Administrator
 company: Morson Edge - Agency - Contract
 location: Oxfordshire
@@ -673,18 +637,6 @@ company: Vibe Recruit - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225912588
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchasing Administrator
-company: Vibe Recruit Limited - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-108456085
 reason: Broad county location; not Oxford-city evidence.
 ---
 

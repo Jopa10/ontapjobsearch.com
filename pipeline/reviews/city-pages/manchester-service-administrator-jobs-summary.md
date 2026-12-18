@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 111
+- Effective included jobs: 107
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 111
+- automatic include: 107
 - automatic review: 3
 - automatic exclude: 6
-- effective include: 111
+- effective include: 107
 - effective review: 3
 - effective exclude: 6
 
-## INCLUDE (111)
+## INCLUDE (107)
 
 ---
 action: 
@@ -173,6 +173,18 @@ action:
 decision: include
 automatic_decision: include
 title: Administrator
+company: Jobwise Ltd - Agency - Temporary
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225945958
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
 company: Manchester University NHS Foundation Trust
 location: Manchester, M22 4NY
 source: NHS Jobs
@@ -201,18 +213,6 @@ company: NHS Professionals - Company - Temporary
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225831996
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Search Consultancy Ltd - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225851272
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -309,6 +309,18 @@ company: Gibson Hollyhomes - Agency - Temporary
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225918036
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Call Centre Operator
+company: Stellantis &You - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-2635516
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -473,18 +485,6 @@ action:
 decision: include
 automatic_decision: include
 title: Document Controller
-company: Gapp Search Limited - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225855934
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Document Controller
 company: NMS Recruit Ltd t/a Russell Taylor Group - Agency - Permanent
 location: Manchester
 source: JobG8
@@ -549,6 +549,18 @@ company: UK Staffing Group Limited - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225898583
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Executive Assistant
+company: Bell Cornwall Recruitment - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225945811
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -645,18 +657,6 @@ company: Michael Page - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225908300
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Higher Education Administrator
-company: Aspire Recruitment - Agency - Temporary
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225851402
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -837,6 +837,18 @@ company: Walkden Medical Centre
 location: Manchester, M28 3AT
 source: NHS Jobs
 job_id: nhs-5788310
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Motor Claims Handler - FNOL
+company: IPS Group - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-2593876
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1036,6 +1048,18 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Recruitment Administration Support Assistant
+company: ALDI - Company - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225946530
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Recruitment Assistant
 company: Building Design Partnership - Agency - Contract
 location: Manchester
@@ -1132,18 +1156,6 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Scheduler Planner / Planning Co-ordinator
-company: Sodexo - Company - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225941599
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: School Administrator
 company: Aspire People - Agency - Temporary
 location: Manchester
@@ -1173,30 +1185,6 @@ company: Aspire People - Agency - Contract
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225861753
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: School Receptionist
-company: Aspire People - Agency - Temporary
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225849533
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: School Receptionist
-company: Aspire People - Agency - Temporary
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225849873
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1240,18 +1228,6 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Service Administrator
-company: Flexible People - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225849133
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Advisor
 company: The Solution Auto - Agency - Permanent
 location: Manchester
@@ -1269,18 +1245,6 @@ company: Sodexo - Company - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225940570
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Social Media Executive
-company: Tagged Resources Ltd - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225849963
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1344,18 +1308,6 @@ job_id: jobg8-23643_225936798
 reason: Approved conservative Manchester launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Temporary Motor Claims Handler- FNOL
-company: Tate - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225848321
-reason: Approved conservative Manchester launch catchment.
----
-
 ## REVIEW (3)
 
 ---
@@ -1386,11 +1338,11 @@ reason: No approved Manchester catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Team Administrator
+title: Ward Administrator
 company: Greater Manchester Mental Health NHS Foundation Trust
 location: Prestwich, M25 3BL
 source: NHS Jobs
-job_id: nhs-5781896
+job_id: nhs-5795252
 reason: Broad regional location; review before Manchester inclusion.
 ---
 

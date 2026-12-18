@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 45
+- automatic include: 9
+- automatic review: 46
 - automatic exclude: 0
-- effective include: 10
-- effective review: 45
+- effective include: 9
+- effective review: 46
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (9)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Autograph Specialist Recruitment - Agency - Permanent
 location: Gloucester
 source: JobG8
 job_id: jobg8-23643_225866700
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Morgan McKinley (South West) - Agency - Contract
-location: Gloucester
-source: JobG8
-job_id: jobg8-23643_225851000
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -144,7 +132,7 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (45)
+## REVIEW (46)
 
 ---
 action: 
@@ -462,11 +450,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Governance Support Co-ordinator
-company: i2i Recruitment - Agency - Permanent
+title: Governance And Board Coordinator
+company: i2i Recruitment Consultancy - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-23643_225883637
+job_id: jobg8-2603138
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -474,11 +462,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Italian or French Speaking Accounts Receivable Credit Controller
-company: French Selection - Agency - Permanent
-location: Cirencester
+title: Governance Support Co-ordinator
+company: i2i Recruitment - Agency - Permanent
+location: Gloucestershire
 source: JobG8
-job_id: jobg8-23643_225848322
+job_id: jobg8-23643_225883637
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -623,6 +611,18 @@ company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225940245
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
+company: Richard Abson Group - Agency - Permanent
+location: Cheltenham
+source: JobG8
+job_id: jobg8-2601230
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/crawley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
+- automatic include: 6
 - automatic review: 59
-- automatic exclude: 22
-- effective include: 7
+- automatic exclude: 23
+- effective include: 6
 - effective review: 59
-- effective exclude: 22
+- effective exclude: 23
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: Academics - Agency - Permanent
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225934432
-reason: Exact approved Crawley workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Global Shipping Coordinator
-company: Lloyd Recruitment - East Grinstead - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-23643_225885278
 reason: Exact approved Crawley workplace.
 ---
 
@@ -150,18 +138,6 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Assistant - Maternity Cover
-company: Alexander Lloyd - Agency - Contract
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225847624
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Coordinator
 company: Grafters Recruitment Consultants Ltd - Agency - Permanent
 location: Sussex
@@ -222,18 +198,6 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Business Support Administrator
-company: Streamline Search - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225847576
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Buyer / Purchasing Assistant
 company: Rise Technical Recruitment - Agency - Permanent
 location: Sussex
@@ -287,18 +251,6 @@ company: Michael Page - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225894010
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Assistant
-company: Gerrard White - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225847990
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -498,6 +450,18 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
+title: Marketing Manager
+company: St Michael's Hospice - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2673226
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Medical Reception
 company: Hamilton Mayday - Agency - Temporary
 location: Sussex
@@ -571,34 +535,10 @@ action:
 decision: review
 automatic_decision: review
 title: Photography Admin Assistant
-company: Grafters Recruitment Consultants Ltd - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225923333
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Photography Admin Assistant
 company: Recruitment South East - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225928229
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Photography Admin Assistant
-company: Terry Parris Associates - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225928232
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -774,6 +714,30 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
+title: Service Advisor
+company: Reed - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2580453
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor - BMW Watford
+company: Group 1 Automotive - Company - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2654529
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Stores and Purchasing Assistant
 company: Terry Parris Associates - Agency - Permanent
 location: Sussex
@@ -786,11 +750,35 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
+title: Stores and Purchasing Assistant
+company: Terry Parris Associates Ltd - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2611313
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Streetworks Planner (12 month FTC)
 company: Browne Construction - Agency - Temporary
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225917221
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary HR Administrator
+company: Michael Page - Agency - Temporary
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225945084
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -818,7 +806,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
-## EXCLUDE (22)
+## EXCLUDE (23)
 
 ---
 action: 
@@ -1021,6 +1009,18 @@ company: Harris Lord Recruitment - Agency - Permanent
 location: Horsham
 source: JobG8
 job_id: jobg8-23643_225868146
+reason: The stated workplace belongs outside the approved Crawley employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: Hastings & Rother Healthcare
+location: St. Leonards-on-sea, TN37 6BG, Hastings, TN34 3DW, St. Leonards-on-sea, TN38 9PA
+source: NHS Jobs
+job_id: nhs-5796646
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

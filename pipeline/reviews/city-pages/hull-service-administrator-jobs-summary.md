@@ -16,25 +16,13 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 14
-- automatic review: 2
+- automatic review: 3
 - automatic exclude: 0
 - effective include: 14
-- effective review: 2
+- effective review: 3
 - effective exclude: 0
 
 ## INCLUDE (14)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Account Coordinator
-company: Prestige Recruitment Specialists - Agency - Permanent
-location: Hull
-source: JobG8
-job_id: jobg8-23643_225892216
-reason: Approved conservative Hull launch catchment.
----
 
 ---
 action: 
@@ -56,7 +44,7 @@ title: Administrator
 company: Hull University Teaching Hospitals NHS Trust
 location: Hull, HU3 2JZ
 source: NHS Jobs
-job_id: nhs-5780875
+job_id: nhs-5782542
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -68,7 +56,19 @@ title: Administrator
 company: Hull University Teaching Hospitals NHS Trust
 location: Hull, HU3 2JZ
 source: NHS Jobs
-job_id: nhs-5782542
+job_id: nhs-5797449
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Hull University Teaching Hospitals NHS Trust
+location: Hull, HU3 2JZ
+source: NHS Jobs
+job_id: nhs-5797470
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -81,6 +81,18 @@ company: KFM Recuitment - Agency - Permanent
 location: Hull
 source: JobG8
 job_id: jobg8-23643_225896730
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Care Coordinator
+company: Springfield Healthcare - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-108473411
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -172,18 +184,6 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Senior Administration Assistant
-company: Humber Teaching NHS Foundation Trust
-location: Hull, HU6 8QG
-source: NHS Jobs
-job_id: nhs-5785206
-reason: Approved conservative Hull launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Shipping Planner
 company: Hays Business Support - Agency - Permanent
 location: Hull
@@ -192,7 +192,19 @@ job_id: jobg8-23643_225918281
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (2)
+## REVIEW (3)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BOM Administrator
+company: Consortium Professional Recruitment - Agency - Permanent
+location: Hessle
+source: JobG8
+job_id: jobg8-2648501
+reason: No approved Hull catchment rule matched; local review required.
+---
 
 ---
 action: 

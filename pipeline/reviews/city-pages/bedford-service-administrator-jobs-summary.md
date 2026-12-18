@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 39
+- automatic review: 38
 - automatic exclude: 0
 - effective include: 6
-- effective review: 39
+- effective review: 38
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: jobg8-23643_225851894
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (39)
+## REVIEW (38)
 
 ---
 action: 
@@ -318,18 +318,6 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Database Office Administrator
-company: Hello Recruitment Associates - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225851075
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Document Controller
 company: Caval Limited - Agency - Temporary
 location: Bedfordshire
@@ -395,18 +383,6 @@ company: Chiltern Learning Trust
 location: Luton
 source: Teaching Vacancies
 job_id: teaching-vacancies-hr-administrator-46cbca95-93ab-420f-8d77-b57820e617da
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Secretary
-company: Hello Recruitment Associates - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_212942802
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -539,6 +515,18 @@ company: Hales Group - Agency - Permanent
 location: Luton
 source: JobG8
 job_id: jobg8-23643_225904949
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Receptionist
+company: Supply Desk - Agency - Contract
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-23643_225945857
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

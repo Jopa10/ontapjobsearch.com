@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 86
+- automatic review: 89
 - automatic exclude: 0
 - effective include: 4
-- effective review: 86
+- effective review: 89
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225673829
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (86)
+## REVIEW (89)
 
 ---
 action: 
@@ -251,6 +251,18 @@ company: Sytner - Company - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225874432
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BMW Trainee Service Advisor
+company: Sytner Group - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2581198
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -534,6 +546,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Hire Desk Co-Ordinator
+company: Clements - Agency - Permanent
+location: Coventry
+source: JobG8
+job_id: jobg8-23643_225945823
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Inside Sales Representative
 company: Innovo Global Talent - Agency - Permanent
 location: Nuneaton
@@ -563,6 +587,18 @@ company: Sytner - Company - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225937450
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Jaguar Land Rover Service Advisor
+company: Sytner Group - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2651656
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -978,6 +1014,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Service Advisor - Mercedes-Benz Stratford Upon-Avon
+company: Group 1 Automotive - Company - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2661687
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Coordinator
 company: YG Engineering Ltd - Agency - Permanent
 location: Warwickshire
@@ -1067,18 +1115,6 @@ company: SF Partners - Agency - Permanent
 location: Bidford-On-Avon
 source: JobG8
 job_id: jobg8-23643_225872949
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Volunteer Co-ordinator
-company: Barnardos - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2613735
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

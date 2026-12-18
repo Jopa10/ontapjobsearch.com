@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
+- automatic include: 8
 - automatic review: 22
 - automatic exclude: 0
-- effective include: 6
+- effective include: 8
 - effective review: 22
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (8)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Hays Accounts and Finance - Agency - Temporary
 location: Shrewsbury
 source: JobG8
 job_id: jobg8-23643_225903849
+reason: Exact approved Shrewsbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Client Payroll Specialist (Part time)
+company: Carter Jonas - Agency - Permanent
+location: Shrewsbury
+source: JobG8
+job_id: jobg8-108474436
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -69,6 +81,18 @@ company: Thomas Lee Recruitment - Agency - Permanent
 location: Shrewsbury
 source: JobG8
 job_id: jobg8-23643_225844395
+reason: Exact approved Shrewsbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: International Sales Executive - USA & Canada
+company: Thomas Lee Recruitment Limited - Agency - Permanent
+location: Shrewsbury
+source: JobG8
+job_id: jobg8-2658603
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -294,11 +318,11 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Office Administrator
-company: coforge - Company - Permanent
-location: Telford
-source: JobG8
-job_id: jobg8-23643_225848494
+title: Neighbourhood Administrator
+company: Shropshire Community Health NHS Trust
+location: Ludlow, SY8 1QX
+source: NHS Jobs
+job_id: nhs-5794751
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

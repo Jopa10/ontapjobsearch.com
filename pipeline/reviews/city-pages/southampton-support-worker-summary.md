@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 15
+- automatic review: 14
 - automatic exclude: 11
 - effective include: 11
-- effective review: 15
+- effective review: 14
 - effective exclude: 11
 
 ## INCLUDE (11)
@@ -156,7 +156,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (15)
+## REVIEW (14)
 
 ---
 action: 
@@ -191,18 +191,6 @@ company: Barchester Healthcare - Company - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225904319
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Children's Residential Support Worker
-company: Get Staffed - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225850050
 reason: Broad location; review before city inclusion.
 ---
 
@@ -306,11 +294,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Part Time Care Assistant
-company: Barchester Healthcare - Company - Permanent
-location: Hedge End
+title: Specialist Care Support Worker
+company: SCA Care - Agency - Permanent
+location: Totton
 source: JobG8
-job_id: jobg8-23643_225913983
+job_id: jobg8-108467809
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 

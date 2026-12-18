@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 9
+- automatic review: 11
 - automatic exclude: 0
 - effective include: 0
-- effective review: 9
+- effective review: 11
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (9)
+## REVIEW (11)
 
 ---
 action: 
@@ -90,11 +90,35 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
+title: Contracts Administrator
+company: Jobsworth Recruitment Solutions LTD - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225945144
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Administrator
 company: OBR Executive Search - Agency - Permanent
 location: Lisburn
 source: JobG8
 job_id: jobg8-23643_225865938
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: Pontoon - Agency - Temporary
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225947221
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

@@ -210,18 +210,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Assistant - Maternity Cover
-company: Alexander Lloyd - Agency - Contract
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225847624
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Coordinator
 company: Grafters Recruitment Consultants Ltd - Agency - Permanent
 location: Sussex
@@ -282,18 +270,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Business Support Administrator
-company: Streamline Search - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225847576
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Buyer / Purchasing Assistant
 company: Rise Technical Recruitment - Agency - Permanent
 location: Sussex
@@ -347,18 +323,6 @@ company: Michael Page - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225894010
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Conveyancing Assistant
-company: Gerrard White - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225847990
 reason: Broad location; review before city inclusion.
 ---
 
@@ -570,6 +534,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Marketing Manager
+company: St Michael's Hospice - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2673226
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Medical Reception
 company: Hamilton Mayday - Agency - Temporary
 location: Sussex
@@ -643,34 +619,10 @@ action:
 decision: review
 automatic_decision: review
 title: Photography Admin Assistant
-company: Grafters Recruitment Consultants Ltd - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225923333
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Photography Admin Assistant
 company: Recruitment South East - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225928229
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Photography Admin Assistant
-company: Terry Parris Associates - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225928232
 reason: Broad location; review before city inclusion.
 ---
 
@@ -834,6 +786,30 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Service Advisor
+company: Reed - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2580453
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor - BMW Watford
+company: Group 1 Automotive - Company - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2654529
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Stores and Purchasing Assistant
 company: Terry Parris Associates - Agency - Permanent
 location: Sussex
@@ -846,11 +822,35 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Stores and Purchasing Assistant
+company: Terry Parris Associates Ltd - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-2611313
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Streetworks Planner (12 month FTC)
 company: Browne Construction - Agency - Temporary
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225917221
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary HR Administrator
+company: Michael Page - Agency - Temporary
+location: Sussex
+source: JobG8
+job_id: jobg8-23643_225945084
 reason: Broad location; review before city inclusion.
 ---
 
@@ -968,18 +968,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Global Shipping Coordinator
-company: Lloyd Recruitment - East Grinstead - Agency - Permanent
-location: Crawley
-source: JobG8
-job_id: jobg8-23643_225885278
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: HR Coordinator
 company: Liberty HR Recruitment - Agency - Permanent
 location: Chichester
@@ -1021,6 +1009,18 @@ company: Harris Lord Recruitment - Agency - Permanent
 location: Horsham
 source: JobG8
 job_id: jobg8-23643_225868146
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: Hastings & Rother Healthcare
+location: St. Leonards-on-sea, TN37 6BG, Hastings, TN34 3DW, St. Leonards-on-sea, TN38 9PA
+source: NHS Jobs
+job_id: nhs-5796646
 reason: Separate employment market.
 ---
 

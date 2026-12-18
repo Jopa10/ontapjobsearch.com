@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 57
+- automatic review: 52
 - automatic exclude: 0
 - effective include: 5
-- effective review: 57
+- effective review: 52
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5791169
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (57)
+## REVIEW (52)
 
 ---
 action: 
@@ -234,30 +234,6 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: BMW Service Advisor
-company: Sytner - Company - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-23643_225853840
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support Administrator
-company: Berry Recruitment - Agency - Permanent
-location: Stafford
-source: JobG8
-job_id: jobg8-23643_225861923
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Business Support Officer
 company: Penkridge Medical Practice
 location: Stafford, ST19 5AP
@@ -294,18 +270,6 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Contact Centre Agent
-company: Safer Hand Solutions - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-23643_225855322
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Control
 company: Pertemps Wolverhampton and Walsall - Agency - Temporary
 location: Staffordshire
@@ -323,18 +287,6 @@ company: Morson Edge - Agency - Contract
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225911117
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Relationship Coordinator
-company: Davies Turner - Agency - Permanent
-location: Stone
-source: JobG8
-job_id: jobg8-23643_225848955
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -587,18 +539,6 @@ company: Daniel Owen Ltd - Agency - Temporary
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225898768
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: NHS Shropshire, Telford and Wrekin Integrated Care Board
-location: Staffordshire, ST5 5AA
-source: NHS Jobs
-job_id: nhs-5767331
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

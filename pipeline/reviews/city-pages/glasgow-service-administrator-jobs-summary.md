@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 40
+- Effective included jobs: 38
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 40
+- automatic include: 38
 - automatic review: 4
 - automatic exclude: 0
-- effective include: 40
+- effective include: 38
 - effective review: 4
 - effective exclude: 0
 
-## INCLUDE (40)
+## INCLUDE (38)
 
 ---
 action: 
@@ -153,6 +153,18 @@ company: EE - Company - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-20279_65372-73862c8b83139033e4e4a8b6efca9a33
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Commercial Administrator - Immediate Start
+company: Search Consultancy Ltd - Agency - Contract
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225946269
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -304,11 +316,11 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: HR Assistant
-company: Pertemps Glasgow Perms - Agency - Permanent
+title: HR Coordinator - Immediate Start
+company: Search Consultancy Ltd - Agency - Contract
 location: Glasgow
 source: JobG8
-job_id: jobg8-23643_225848098
+job_id: jobg8-23643_225944598
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -388,11 +400,11 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Recruitment Administrator - Immediate Start
-company: Search Consultancy Ltd - Agency - Contract
+title: Recruitment Administrator
+company: Apex Resources Ltd - Agency - Contract
 location: Glasgow
 source: JobG8
-job_id: jobg8-23643_225848101
+job_id: jobg8-23643_209884493
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -405,42 +417,6 @@ company: Gillespie People Solutions - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225869619
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Recruitment Resourcer - Healthcare Division
-company: Search Consultancy Ltd - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225851249
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Recruitment Resourcer - M&E
-company: Search Consultancy Ltd - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225847057
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Administrator
-company: Office Angels - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225849864
 reason: Approved conservative Glasgow launch catchment.
 ---
 

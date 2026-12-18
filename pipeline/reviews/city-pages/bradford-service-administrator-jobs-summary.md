@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 15
-- automatic review: 29
-- automatic exclude: 83
+- automatic review: 30
+- automatic exclude: 82
 - effective include: 15
-- effective review: 29
-- effective exclude: 83
+- effective review: 30
+- effective exclude: 82
 
 ## INCLUDE (15)
 
@@ -45,18 +45,6 @@ company: Concept Recruitment Group Ltd - Agency - Permanent
 location: Bradford
 source: JobG8
 job_id: jobg8-23643_225859007
-reason: Approved Bradford catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Admin Assistant
-company: Wilsden Medical Practice
-location: Bradford, BD15 0NJ
-source: NHS Jobs
-job_id: nhs-5769325
 reason: Approved Bradford catchment.
 ---
 
@@ -184,6 +172,18 @@ reason: Approved Bradford catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Purchasing Coordinator
+company: Lucy Walker Recruitment - Agency - Permanent
+location: Bradford
+source: JobG8
+job_id: jobg8-23643_225945619
+reason: Approved Bradford catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales Administrator
 company: Concept Recruitment Group Ltd - Agency - Permanent
 location: Bradford
@@ -204,7 +204,7 @@ job_id: jobg8-23643_225903019
 reason: Approved Bradford catchment.
 ---
 
-## REVIEW (29)
+## REVIEW (30)
 
 ---
 action: 
@@ -510,11 +510,11 @@ reason: No approved Bradford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Clerk
-company: IPS Finance - Agency - Permanent
-location: Yorkshire
+title: Procurement Coordinator
+company: Checkmate Fire Solutions Ltd - Agency - Permanent
+location: Elland
 source: JobG8
-job_id: jobg8-23643_225849329
+job_id: jobg8-23643_225611616
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -527,6 +527,18 @@ company: Batley Grammar School
 location: Batley
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administration-officer-batley-grammar-school-batley-west-yorkshire
+reason: No approved Bradford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Account Manager
+company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
+location: Normanton
+source: JobG8
+job_id: jobg8-23643_225947663
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
@@ -554,7 +566,7 @@ job_id: jobg8-23643_225925039
 reason: No approved Bradford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (83)
+## EXCLUDE (82)
 
 ---
 action: 
@@ -824,6 +836,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Claims Administration Assistant
+company: Avencia Consulting - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2672318
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Community Health Administrator
 company: Heart Research UK - Agency - Permanent
 location: Leeds
@@ -1040,6 +1064,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Finance and Operations Assistant
+company: Lucy Walker Recruitment - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225945120
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Finance Assistant
 company: Harris Hill Charity Recruitment Specialists - Agency - Permanent
 location: Leeds
@@ -1088,18 +1124,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Front of House Property Admin
-company: Integro People Limited - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225847592
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: HR Coordinator
 company: Ashley Kate HR & Finance - Agency - Permanent
 location: Wakefield
@@ -1141,18 +1165,6 @@ company: Sayjo Recruitment Ltd - Agency - Permanent
 location: Huddersfield
 source: JobG8
 job_id: jobg8-23643_225809880
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Load Planner
-company: Arc Recruitment - Agency - Permanent
-location: Halifax
-source: JobG8
-job_id: jobg8-23643_225772737
 reason: Separate employment market.
 ---
 
@@ -1220,6 +1232,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Operations Administrator (Flexible Hours)
+company: Rise Technical Recruitment Limited - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-2644702
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: PA to the Executive Team
 company: Heart of Yorkshire Education Group
 location: Wakefield
@@ -1249,18 +1273,6 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Wakefield
 source: JobG8
 job_id: jobg8-23643_225893658
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: People & Culture Coordinator
-company: Only FE - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225847794
 reason: Separate employment market.
 ---
 
@@ -1437,18 +1449,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Sales Administrator
-company: E3 Recruitment - Agency - Contract
-location: Huddersfield
-source: JobG8
-job_id: jobg8-23643_225851079
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Administrator
 company: Stafforce Recruitment - Agency - Contract
 location: Leeds
 source: JobG8
@@ -1532,11 +1532,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Temporary Administrator
-company: Morson Edge - Agency - Contract
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225911529
+title: Ward Clerk
+company: Leeds Teaching Hospitals
+location: Leeds, LS1 3EX
+source: NHS Jobs
+job_id: nhs-5771638
 reason: Separate employment market.
 ---
 
@@ -1548,6 +1548,6 @@ title: Ward Clerk
 company: Leeds Teaching Hospitals
 location: Leeds, LS1 3EX
 source: NHS Jobs
-job_id: nhs-5771638
+job_id: nhs-5797033
 reason: Separate employment market.
 ---

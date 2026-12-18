@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 16
 - automatic review: 11
-- automatic exclude: 28
+- automatic exclude: 29
 - effective include: 16
 - effective review: 11
-- effective exclude: 28
+- effective exclude: 29
 
 ## INCLUDE (16)
 
@@ -246,6 +246,18 @@ reason: No approved Doncaster catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: E-Commerce Marketing Assistant
+company: Back TO Work - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-23643_225944913
+reason: No approved Doncaster catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Employee Engagement Officer
 company: Belmont Recruitment - Agency - Contract
 location: Yorkshire
@@ -275,18 +287,6 @@ company: Slice Solutions - Agency - Permanent
 location: Brinsworth
 source: JobG8
 job_id: jobg8-23643_225941384
-reason: No approved Doncaster catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Junior AEO Marketing Executive
-company: Back TO Work - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-23643_225923590
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
@@ -350,7 +350,7 @@ job_id: jobg8-23643_225907693
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
-## EXCLUDE (28)
+## EXCLUDE (29)
 
 ---
 action: 
@@ -409,6 +409,18 @@ company: Rullion Managed Services - Agency - Contract
 location: Barnsley
 source: JobG8
 job_id: jobg8-23643_225911741
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Aftermarket Administrator
+company: Connected Search Group - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225945429
 reason: Separate employment market.
 ---
 
@@ -476,6 +488,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: E-Commerce Marketing Assistant
+company: Back TO Work - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225944912
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Education, Communications & Outreach Officer
 company: Veolia - Agency - Contract
 location: Sheffield
@@ -517,18 +541,6 @@ company: Sloan Medical Centre
 location: Sheffield, S8 0YH, Sheffield, S141AB
 source: NHS Jobs
 job_id: nhs-5762062
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Junior AEO Marketing Executive
-company: Back TO Work - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225923591
 reason: Separate employment market.
 ---
 

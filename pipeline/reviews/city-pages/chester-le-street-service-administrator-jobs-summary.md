@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 77
+- automatic review: 76
 - automatic exclude: 0
 - effective include: 1
-- effective review: 77
+- effective review: 76
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -32,11 +32,11 @@ title: Receptionist
 company: County Durham & Darlington NHS Foundation Trust
 location: CHESTER LE STREET, DH3 3AT
 source: NHS Jobs
-job_id: nhs-5791602
+job_id: nhs-5795354
 reason: Exact approved Chester Le Street workplace.
 ---
 
-## REVIEW (77)
+## REVIEW (76)
 
 ---
 action: 
@@ -71,18 +71,6 @@ company: Barchester Healthcare - Company - Permanent
 location: Washington
 source: JobG8
 job_id: jobg8-23643_225801188
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Northumberland
-source: JobG8
-job_id: jobg8-23643_225920455
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -186,18 +174,6 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Sellick Partnership - Agency - Contract
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225851048
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator - 4on4off
 company: Personnel Solutions (Midlands) Ltd - Agency - Permanent
 location: Gateshead
@@ -215,18 +191,6 @@ company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: Darlington, DL3 6HX
 source: NHS Jobs
 job_id: nhs-5770248
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Aftercare Recovery Coordinator
-company: Waythrough - Agency - Permanent
-location: Durham
-source: JobG8
-job_id: jobg8-108453813
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -311,30 +275,6 @@ company: Gillespie Recruitment Ltd - Agency - Permanent
 location: Washington
 source: JobG8
 job_id: jobg8-23643_225878684
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Clerical Officer
-company: Northumbria Healthcare NHS Foundation Trust
-location: North Shields, NE29 8NH
-source: NHS Jobs
-job_id: nhs-5767545
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Clinical Administrator
-company: North Tees & Hartlepool NHS Foundation Trust
-location: Hartlepool, TS24 9AH
-source: NHS Jobs
-job_id: nhs-5794677
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -486,6 +426,18 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
+title: Family Legal Secretary
+company: Adkins & Cheurfi Recruitment - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225945870
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance & Operations Assistant
 company: Halcion Express Ltd - Agency - Permanent
 location: Newcastle
@@ -595,18 +547,6 @@ action:
 decision: review
 automatic_decision: review
 title: Medical Receptionist
-company: Grangewood Surgery
-location: Houghton le Spring, DH4 4RB
-source: NHS Jobs
-job_id: nhs-5789921
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Receptionist
 company: Staff Partners Business - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
@@ -623,6 +563,30 @@ company: Sytner - Company - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225916886
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Outbound Sales Representative - Remote
+company: Pertemps SSDC DDT - Agency - Permanent
+location: Thornaby
+source: JobG8
+job_id: jobg8-23643_225944215
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Outbound Sales Representative - Remote
+company: Pertemps SSDC DDT - Agency - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-23643_225944250
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -702,6 +666,30 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
+title: Personal Assistant
+company: North East & North Cumbria ICB
+location: Sunderland, SR5 3XB
+source: NHS Jobs
+job_id: nhs-5797116
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Personal Assistant
+company: North East & North Cumbria ICB
+location: Sunderland, SR5 3XB
+source: NHS Jobs
+job_id: nhs-5797190
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: PPC Manager
 company: Jackson Hogg Ltd - Agency - Permanent
 location: Tyne And Wear
@@ -740,33 +728,33 @@ decision: review
 automatic_decision: review
 title: Receptionist
 company: County Durham & Darlington NHS Foundation Trust
-location: DURHAM, DH1 5TW
-source: NHS Jobs
-job_id: nhs-5791495
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: County Durham & Darlington NHS Foundation Trust
-location: DURHAM, DH1 5TW
-source: NHS Jobs
-job_id: nhs-5791543
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: County Durham & Darlington NHS Foundation Trust
 location: BISHOP AUCKLAND, DL14 6AD
 source: NHS Jobs
-job_id: nhs-5791692
+job_id: nhs-5795381
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: DURHAM, DH1 5TW
+source: NHS Jobs
+job_id: nhs-5795392
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: DURHAM, DH1 5TW
+source: NHS Jobs
+job_id: nhs-5795423
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
