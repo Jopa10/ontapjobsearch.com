@@ -77,9 +77,10 @@ class StructuredJobG8GeographyTests(unittest.TestCase):
             "newtownabbey": "Northern Ireland - East",
             "warrington": "Cheshire - Warrington & Halton",
         })
-        self.location_lookup.update({"wiltshire": "Wiltshire", "surrey": "Surrey"})
+        self.location_lookup.update({"wiltshire": "Wiltshire", "surrey": "Surrey", "thirsk": "Yorkshire - North"})
         cases = {
             "Kingston upon Hull": "Yorkshire - East",
+            "Thirsk": "Yorkshire - North",
             "Cardiff / Caerdydd": "Wales South - Cardiff & Vale",
             "Caerdydd": "Wales South - Cardiff & Vale",
             "Swansea / Abertawe": "Wales South - Swansea Bay",
@@ -114,6 +115,40 @@ class StructuredJobG8GeographyTests(unittest.TestCase):
         result = self.resolve({self.location_col: "Kingston upon Hull", self.postcode_col: "SK3 0XX"})
         self.assertEqual("Greater Manchester - South", result.region)
         self.assertEqual("structured_postcode", result.source)
+
+    def test_verified_december_location_register_both_suppliers(self):
+        import csv
+        if str(ROOT / "pipeline") not in sys.path:
+            sys.path.insert(0, str(ROOT / "pipeline"))
+        from scripts import service_admin_pipeline as shared
+        from external_sources.regional_contracts import load_geo_lookup, normalise
+        lookup_path = ROOT / "pipeline" / "geo" / "geo_lookup.xlsx"
+        area, location = shared.build_complete_geo_lookups(lookup_path)
+        external = load_geo_lookup(lookup_path)
+        rules = geo.description_place_rules_for_lookup(area)
+        evidence = lookup_path.with_name("location_fallbacks_evidence_2026-12-19.csv")
+        with evidence.open(encoding="utf-8", newline="") as handle:
+            rows = [row for row in csv.DictReader(handle)
+                    if row["decision"].startswith("verified")]
+        self.assertEqual(229, len(rows))
+        for row in rows:
+            label, expected = row["location"], row["ontap_region"]
+            with self.subTest(label=label):
+                self.assertEqual(expected, external[normalise(label)])
+                for field in (self.area_col, self.location_col):
+                    result = geo.resolve_job_geography(
+                        {field: label}, area_column=self.area_col,
+                        location_column=self.location_col,
+                        description_column=self.description_col,
+                        area_lookup=area, location_lookup=location,
+                        postcode_overrides={}, area_is_unusable=shared.area_is_unusable,
+                        description_place_rules=rules,
+                    )
+                    self.assertEqual(expected, result.region)
+        # Known cross-region homonyms stay unassigned without precise evidence.
+        for label in ("Willenhall", "Claygate", "Dinnington", "Whitechapel", "Dromore"):
+            with self.subTest(ambiguous=label):
+                self.assertFalse(location.get(label.lower()))
 
     def test_structured_postcode_beats_broad_manchester_fields(self):
         result = self.resolve(

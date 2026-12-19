@@ -339,6 +339,10 @@ def resolve_job_geography(
     )
 
     if not area_region:
+        # The approved exact locality fallback register is shared across
+        # suppliers. A feed can put a town in Area with no Location field.
+        area_region = _valid_region(mapped_place(location_lookup, area_key))
+    if not area_region:
         area_region = _valid_region(structured_place_fallback(area_lookup, location_lookup, area_key))
     if not location_region:
         location_region = _valid_region(structured_place_fallback(area_lookup, location_lookup, location_key))
