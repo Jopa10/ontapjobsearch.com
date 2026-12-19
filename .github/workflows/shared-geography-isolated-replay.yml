@@ -1,0 +1,147 @@
+name: Shared geography isolated before-after replay
+on:
+  push:
+    branches: [preview/shared-geography-replay-20261219]
+    paths: [.github/workflows/shared-geography-isolated-replay.yml]
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/preview/shared-geography-replay-20261219'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 3603a005a085aed431f77d9a5907acc9be904d7c
+          path: before
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 8fd1ae8f24ab50be12e1ed0993accbe0d4317f55
+          path: after
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: pip install pandas openpyxl pytest
+      - name: Compare known failing regressions against unchanged baseline
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/results"
+          for variant in before after; do
+            (cd "$variant/pipeline" && python -m unittest tests.test_service_admin_structured_geo tests.test_finance_accounts_pipeline -v) > "$RUNNER_TEMP/results/$variant-tests.log" 2>&1 || true
+          done
+          python - <<'PY'
+          import os,re
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP'])/'results'
+          def failures(v):
+              s=(t/f'{v}-tests.log').read_text()
+              print(v,s[-2500:])
+              assert re.search(r'Ran \d+ tests?',s)
+              return set(re.findall(r'^(?:FAIL|ERROR): (.+)$',s,re.M))
+          a,b=failures('before'),failures('after')
+          assert a==b,(a,b)
+          assert not any('test_verified_december' in f or 'test_shared_supplier' in f for f in b)
+          print('No new geography or finance test failures')
+          PY
+      - name: Freeze the same supplier inputs for both selectors
+        env:
+          JOBG8_FEED_URL: ${{ secrets.JOBG8_FEED_URL }}
+          WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
+        run: |
+          set -euo pipefail
+          curl --fail --silent --location --max-time 240 "$JOBG8_FEED_URL" -o "$RUNNER_TEMP/jobg8.zip"
+          curl --fail --silent --location --max-time 240 "$WHATJOBS_FEED_URL" -o "$RUNNER_TEMP/whatjobs.gz"
+          sha256sum "$RUNNER_TEMP/jobg8.zip" "$RUNNER_TEMP/whatjobs.gz" | tee "$RUNNER_TEMP/results/feed-checksums.txt"
+          TZ=Europe/London date +%FT%T%:z > "$RUNNER_TEMP/as-of"
+      - name: Prepare identical production website baseline for supplier deduplication
+        working-directory: before
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx --no-install tsx scripts/generate-search-index.ts
+      - name: Compare JobG8 selections on identical feed (no writes outside the runner)
+        run: |
+          set -euo pipefail
+          for variant in before after; do
+            (
+              cd "$variant"
+              rm -f pipeline/input/*.xlsx pipeline/input/*.xls pipeline/input/*.xlsm pipeline/input/*.csv
+              python pipeline/scripts/jobg8_xml_adapter.py --zip "$RUNNER_TEMP/jobg8.zip" --output pipeline/input/jobg8.xlsx --expected-min 5000 --expected-max 60000
+              python pipeline/scripts/validate_jobg8_feed_health.py --input pipeline/input/jobg8.xlsx
+              PYTHONPATH=pipeline python -m scripts.jobg8_encoding_quarantine --workbook pipeline/input/jobg8.xlsx --original "$RUNNER_TEMP/$variant-unfiltered.xlsx" --audit pipeline/reports-daily/jobg8-encoding-quarantine.csv
+              cd pipeline
+              python -m scripts.service_admin_pipeline_north_yorkshire
+              python -m scripts.enrich_job_metadata --category admin-service
+              python -m scripts.support_worker_pipeline_live_config
+              python -m scripts.enrich_job_metadata --category support-worker
+              cd ..
+              mkdir -p "$RUNNER_TEMP/$variant-output"
+              cp -a pipeline/output-admin-service/. "$RUNNER_TEMP/$variant-output/"
+              cp -a pipeline/output-support-worker/. "$RUNNER_TEMP/$variant-output/"
+              day="$(cut -c1-10 "$RUNNER_TEMP/as-of")"
+              sha="$(git rev-parse HEAD)"
+              python database/shadow/prepare_selected_review_payloads.py --archive "$RUNNER_TEMP/jobg8.zip" --outputs "$RUNNER_TEMP/$variant-output" --reviews pipeline/reviews/jobg8 --date "$day" --production-run-id "$GITHUB_RUN_ID" --production-run-commit "$sha" --app-commit "$sha" --output "$RUNNER_TEMP/$variant-primary.json"
+              VARIANT="$variant" PYTHONPATH=pipeline python - <<'PY'
+          import json,os
+          from pathlib import Path
+          from scripts import publish_verified_pages_live_config as p
+          t=Path(os.environ['RUNNER_TEMP'])
+          v=os.environ['VARIANT']
+          f=t/f'{v}-primary.json'
+          primary=json.loads(f.read_text())
+          primary['scopes']=[{'scope':m.category+':'+m.region,'jobg8_ids':[str(r['job_id']) for r in json.loads(Path(m.source).read_text(encoding='utf-8-sig')) if r.get('source')=='JobG8']} for m in p.core.MAPPINGS]
+          f.write_text(json.dumps(primary))
+          print('JOBG8_RESULT',v,len(primary['records']),len(primary['scopes']))
+          PY
+            )
+          done
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP'])
+          def ids(v): return {r['public_id'] for r in json.loads((t/f'{v}-primary.json').read_text())['records']}
+          before,after=ids('before'),ids('after')
+          d=dict(before=len(before),after=len(after),added=len(after-before),removed=len(before-after),net=len(after)-len(before))
+          (t/'results/jobg8.json').write_text(json.dumps(d))
+          print('JOBG8_COMPARISON',d)
+          PY
+      - name: Compare uncapped WhatJobs trial eligibility with each replayed JobG8 master
+        run: |
+          set -euo pipefail
+          for variant in before after; do
+            (
+              cd "$variant/pipeline"
+              # Audit-only frozen-input mode; apply existing production advertiser exclusion
+              # before dedupe in BOTH temporary copies. No staging or writer invoked.
+              python - <<'PY'
+          from pathlib import Path
+          p=Path('whatjobs/select_trial.py')
+          s=p.read_text()
+          old='if (not args.audit_only or args.shadow_limit) and trial_advertiser_excluded(row[C[\'advertiser_name\']]):'
+          assert s.count(old)==1
+          p.write_text(s.replace(old,"if trial_advertiser_excluded(row[C['advertiser_name']]):"))
+          PY
+              PYTHONPATH=. python whatjobs/select_trial.py --primary "$RUNNER_TEMP/$variant-primary.json" --website-root "$GITHUB_WORKSPACE/before" --output-dir "$RUNNER_TEMP/$variant-whatjobs" --rules-revision "$(git rev-parse HEAD)" --audit-only --audit-feed-file "$RUNNER_TEMP/whatjobs.gz" --audit-as-of "$(cat "$RUNNER_TEMP/as-of")"
+            )
+          done
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP'])
+          a,b=[json.loads((t/f'{v}-whatjobs/inventory-audit.json').read_text())['summary'] for v in ('before','after')]
+          assert a['raw_feed_count']==b['raw_feed_count']
+          result=dict(before=a['qualified_unique'],after=b['qualified_unique'],net=b['qualified_unique']-a['qualified_unique'],before_dedupe=a['qualified_before_dedupe'],after_dedupe=b['qualified_before_dedupe'],before_family_counts=a['family_counts'],after_family_counts=b['family_counts'],raw_feed_count=a['raw_feed_count'],before_errors=a['selector_errors'],after_errors=b['selector_errors'])
+          (t/'results/whatjobs.json').write_text(json.dumps(result))
+          print('WHATJOBS_COMPARISON',result)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: geography-replay-aggregate-only
+          path: ${{ runner.temp }}/results/
+          retention-days: 2
