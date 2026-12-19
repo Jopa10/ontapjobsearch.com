@@ -68,9 +68,9 @@ from typing import Any
 import pandas as pd
 
 try:
-    from .shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields, salary_allows_seniority_evaluation, RANK_ONLY_ADMIN_HITS
+    from .shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields, salary_allows_seniority_evaluation, RANK_ONLY_ADMIN_HITS, CORE_HARD_SALARY_MAX_GBP
 except ImportError:
-    from shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields, salary_allows_seniority_evaluation, RANK_ONLY_ADMIN_HITS
+    from shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields, salary_allows_seniority_evaluation, RANK_ONLY_ADMIN_HITS, CORE_HARD_SALARY_MAX_GBP
 
 try:
     from .pipeline_refinement import (
@@ -250,7 +250,7 @@ OUTPUT_FILES = {
 # Loaded from the Anchor_towns sheet in geo_lookup.xlsx during main().
 # No hard-coded fallback: missing or invalid configuration stops the pipeline.
 ANCHOR_TOWNS: dict[str, str] = {}
-SERVICE_ADMIN_HARD_SALARY_MAX_GBP = 50_000
+SERVICE_ADMIN_HARD_SALARY_MAX_GBP = CORE_HARD_SALARY_MAX_GBP
 
 # Owner-agreed title-specific salary review points. Values use the upper end of
 # the annualised salary range and override regional Service Admin review points.

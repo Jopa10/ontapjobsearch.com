@@ -9,7 +9,7 @@ import re
 import pandas as pd
 from scripts import service_admin_pipeline_core as admin
 from scripts.pipeline_refinement import assess_salary
-from scripts.shared_selection_policy import salary_backed_title, operational_title_family, salary_allows_seniority_evaluation
+from scripts.shared_selection_policy import salary_backed_title, operational_title_family, salary_allows_seniority_evaluation, family_salary_hold
 from scripts.customer_sales_production_refine import location_conflict, canonical_region
 
 THRESHOLDS=admin.SALARY_THRESHOLDS
@@ -79,24 +79,7 @@ def geographic_hold(title,description,region,lookup):
     return ''
 
 def salary_hold(row,region,category,salary_text):
-    title=row[C['title']]
-    period=admin.normalise_salary_period(pd.Series(row))
-    salary=assess_salary(salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],
-        salary_period=period,salary_text=salary_text,region=region,thresholds=THRESHOLDS,family='admin_service')
-    if salary.corrupt or salary.status=='unassessed': return 'unreliable_salary'
-    if salary.annual_upper_gbp is not None and salary.annual_upper_gbp>50000: return 'hard_salary_max'
-    # The owner permits genuine salary ranges whose lower bound is within
-    # policy. Preserve existing part-time finance actual-earnings handling.
-    part,stat,_,_=admin.assess_part_time_finance(title=title,employment_type=row[C['employment_type']],
-        description=row[C['description']],salary_period=period,salary_text=salary_text,salary_assessment=salary)
-    if part: return '' if stat=='ok' else 'part_time_salary_review'
-    if salary.status=='missing': return ''
-    if operational_title_family(title)=='finance_accounts' and salary_backed_title(title,salary.annual_lower_gbp,salary.annual_upper_gbp,max(40000,salary.review_threshold_gbp)): return ''
-    status,_,hard=admin.owner_title_salary_rule(title,salary.annual_upper_gbp,salary.annual_lower_gbp)
-    if hard or status in ('exclude','review'): return 'owner_title_salary_review'
-    if status=='ok': return ''
-    if salary.review_required: return 'regional_salary_review'
-    return ''
+    return family_salary_hold(row,region,category,salary_text)
 
 def eligibility_hold(row,region,category,description,salary_text,lookup):
     title=row[C['title']]
