@@ -23,18 +23,21 @@ class FinanceAccountsPipelineTests(unittest.TestCase):
 
     def test_senior_and_professional_titles_are_out(self):
         for title in (
-            "Accounts Senior",
-            "Assistant Accountant",
             "Finance Manager",
-            "Accounts Payable Specialist",
             "Financial Services Administrator",
         ):
             keep, _reason = classify(title, "Finance work.", "Annual", "30000", "40000")
             self.assertFalse(keep, title)
 
+    def test_existing_salary_backed_title_exceptions(self):
+        for title in ("Accounts Senior", "Assistant Accountant", "Accounts Payable Specialist"):
+            self.assertTrue(classify(title, "Finance work.", "Annual", 30000, 40000, region="London")[0])
+            self.assertFalse(classify(title, "ACCA is essential.", "Annual", 30000, 40000, region="London")[0])
+            self.assertFalse(classify(title, "Finance work.", "Annual", 30000, 50001, region="London")[0])
+
     def test_salary_above_ceiling_is_out(self):
         keep, reason = classify(
-            "Finance Assistant", "Finance support.", "Annual", "42000", "46000"
+            "Finance Assistant", "Finance support.", "Annual", "42000", "50001"
         )
         self.assertFalse(keep)
         self.assertIn("salary", reason)

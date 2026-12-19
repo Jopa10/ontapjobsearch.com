@@ -73,7 +73,9 @@ class SalarySeniorityTests(unittest.TestCase):
             ("Payroll Manager", FINANCE, 30000, 35000, True),
             ("Senior Bookkeeper", FINANCE, "", "", False),
             ("Senior Bookkeeper", FINANCE, 38000, 40000, False),
-            ("Senior Bookkeeper", FINANCE, 29000, 46000, False),
+            ("Senior Bookkeeper", FINANCE, 29000, 46000, True),
+            ("Senior Bookkeeper", FINANCE, 29000, 50000, True),
+            ("Senior Bookkeeper", FINANCE, 29000, 50001, False),
             ("Senior Bookkeeper", FINANCE+" ACCA is essential.", 30000, 35000, False),
             ("Senior Tax Manager", FINANCE, 30000, 35000, False),
             ("Finance Manager", "Develop a corporate financial strategy.", 30000, 35000, False),
@@ -98,6 +100,43 @@ class SalarySeniorityTests(unittest.TestCase):
         self.assertFalse(marketing.classify("Marketing Technology Manager", MARKETING,"annual",30000,35000,region="North East")[0])
         self.assertFalse(marketing.classify("Senior Brand Marketing Manager", MARKETING+" Training course fees apply.","annual",30000,35000,region="North East")[0])
         self.assertFalse(title_hold("Senior Brand Marketing Manager",MARKETING,row("Senior Brand Marketing Manager",MARKETING),"North East"))
+
+    def test_core_salary_ceiling_and_shared_final_gate(self):
+        from scripts.shared_selection_policy import family_salary_hold, CORE_HARD_SALARY_MAX_GBP
+        from whatjobs.quality_gate import salary_hold
+        self.assertEqual(CORE_HARD_SALARY_MAX_GBP, 50000)
+        self.assertEqual(admin.SERVICE_ADMIN_HARD_SALARY_MAX_GBP, 50000)
+        cases = [
+            ("Accounts Assistant", FINANCE, finance.CATEGORY, finance.classify),
+            ("Marketing Assistant", MARKETING, marketing.CATEGORY, marketing.classify),
+            ("Paralegal", LEGAL, legal.CATEGORY, lambda t,d,p,lo,hi,**kw: legal._include(t,d,p,lo,hi,json.loads((Path(__file__).resolve().parents[1]/"config/family_discovery/legal_assistant_paralegal.json").read_text()),**kw)),
+        ]
+        for title, desc, category, classifier in cases:
+            for lo,hi,expected in [(37000,47000,True),(37000,50000,True),(37000,50001,False)]:
+                with self.subTest(title=title, lo=lo, hi=hi):
+                    self.assertEqual(classifier(title,desc,"annual",lo,hi,region="North East")[0],expected)
+                    r=row(title,desc,str(lo),str(hi))
+                    text=f"£{lo} - £{hi} per year"
+                    self.assertEqual(not salary_hold(r,"North East",category,text),expected)
+                    self.assertEqual(salary_hold(r,"North East",category,text),family_salary_hold(r,"North East",category,text))
+            r=row(title,desc,"43000","48000")
+            self.assertTrue(family_salary_hold(r,"North East",category,"£43,000 - £48,000 per year"))
+        # Description-only salary must obey the common hard ceiling.
+        self.assertFalse(finance.classify("Payroll Administrator",FINANCE+" Salary £51,000 per annum.","","","",region="North East")[0])
+
+    def test_salary_backed_operational_payroll_bookkeeping_variants(self):
+        duties = "Process payroll, maintain payroll records and reconcile PAYE, RTI and bank reconciliations."
+        for title,lo,hi in [
+            ("Payroll Advisor",32000,33000),
+            ("Payroll HR Officer",37000,47000),
+            ("Payroll & Bookkeeping Specialist",32000,35000),
+            ("Bookkeeping Team Leader",36000,38000),
+        ]:
+            with self.subTest(title=title):
+                self.assertTrue(finance.classify(title,duties,"annual",lo,hi,region="North East")[0])
+                self.assertFalse(finance.classify(title,"Lead strategy and manage projects.","annual",lo,hi,region="North East")[0])
+                self.assertFalse(finance.classify(title,duties+" ACCA is essential.","annual",lo,hi,region="North East")[0])
+                self.assertFalse(finance.classify(title,duties,"annual",lo,51000,region="North East")[0])
 
     def test_supplier_quality_not_relaxed(self):
         title="Senior Administrator"

@@ -1,7 +1,7 @@
 """Generate owner-approved LIVE Accounts & Finance Operations slices.
 
 The frozen boundary covers practical transactional office-finance work below
-£45,000: accounts/finance support, AP/AR, ledgers, credit control,
+£50,000: accounts/finance support, AP/AR, ledgers, credit control,
 bookkeeping, billing/invoicing and payroll operations. Qualified accountancy,
 senior/managerial work, advisers, analysts, specialists and financial-services
 or wealth work remain outside. Only register rows explicitly marked LIVE are
@@ -27,11 +27,9 @@ from .jobg8_family_discovery import (
     SALARY_MIN_COL,
     SALARY_PERIOD_COL,
     TITLE_COL,
-    annualise,
     any_match,
     compile_many,
     content_dedupe_key,
-    description_annualised_max,
     load_geo_lookups,
     norm,
     ontap_region,
@@ -49,7 +47,8 @@ from .service_admin_pipeline_core import (
 from .shared_selection_policy import operational_title_family, salary_backed_title, explicit_salary_fields
 from .service_admin_pipeline_core import MANDATORY_PROFESSIONAL_QUALIFICATION_RE, LANGUAGE_REQUIRED_DESCRIPTION_RE, SALARY_THRESHOLDS
 from .pipeline_refinement import assess_salary
-from .shared_selection_policy import listing_date_allowed, family_seniority_evaluation, seniority_suitability_hold
+from .shared_selection_policy import (listing_date_allowed, family_seniority_evaluation, seniority_suitability_hold,
+    CORE_HARD_SALARY_MAX_GBP, family_salary_ceiling_exceeded, family_salary_hold, family_salary_assessment)
 from .pipeline_refinement import resolve_feed_date
 from .slice_catalog import category_meta, output_filename
 from .slice_registry import live_slices
@@ -93,12 +92,13 @@ def classify(
     *, region: str = '',
 ) -> tuple[bool, str]:
     cfg = cfg or _load_config()
+    if family_salary_ceiling_exceeded(description, period, salary_min, salary_max):
+        return False, "salary maximum over £50k"
     if MANDATORY_PROFESSIONAL_QUALIFICATION_RE.search(description) or LANGUAGE_REQUIRED_DESCRIPTION_RE.search(description):
         return False, 'mandatory professional qualification or language'
     if operational_title_family(title) == 'finance_accounts':
-        pay = assess_salary(salary_min=salary_min,salary_max=salary_max,salary_period=period,salary_text='',region=region,thresholds=SALARY_THRESHOLDS,family='admin_service')
-        if (not pay.corrupt and salary_backed_title(title,pay.annual_lower_gbp,pay.annual_upper_gbp,max(40000,pay.review_threshold_gbp))
-                and (description_annualised_max(description) or 0) <= 50000):
+        pay = family_salary_assessment(description, period, salary_min, salary_max, region)
+        if (not pay.corrupt and salary_backed_title(title,pay.annual_lower_gbp,pay.annual_upper_gbp,max(40000,pay.review_threshold_gbp))):
             return True, 'salary-backed operational finance title'
     if re.search(
         r"\baccountants?\b|\baccounts?\s+(?:senior|semi[-\s]?senior)\b",
@@ -111,19 +111,31 @@ def classify(
         pay=assess_salary(salary_min=salary_min,salary_max=salary_max,salary_period=period,salary_text='',region=region,thresholds=SALARY_THRESHOLDS,family='admin_service')
         if pay.corrupt: return False, 'conflicting structured salary periods'
         salary_min,salary_max,period=parsed_lo,parsed_hi,explicit_period
-    hard_max = float(cfg.get("hard_salary_max", 45000))
-    values = (
-        annualise(salary_min, period),
-        annualise(salary_max, period),
-        description_annualised_max(description),
-    )
-    if any(value is not None and value > hard_max for value in values):
-        return False, "salary maximum over £45k"
+    hard_max = CORE_HARD_SALARY_MAX_GBP
 
     approved_exact = {norm_key(value) for value in cfg.get("owner_approved_exact_titles", [])}
     if norm_key(title) in approved_exact:
         return True, "owner-approved exact Accounts & Finance Operations title"
 
+    # Narrow title exceptions: salary is evidence of level, not occupational fit.
+    # Only practical payroll/bookkeeping adverts with explicit operational duties enter.
+    if norm_key(title) in {"payroll advisor", "payroll adviser", "payroll hr officer",
+                          "payroll & bookkeeping specialist", "payroll and bookkeeping specialist",
+                          "bookkeeping team leader"}:
+        pay = family_salary_assessment(description, period, salary_min, salary_max, region)
+        if (region and not pay.corrupt and pay.annual_lower_gbp is not None
+                and pay.annual_upper_gbp is not None
+                and 0 < pay.annual_lower_gbp <= pay.review_threshold_gbp
+                and pay.annual_upper_gbp <= hard_max
+                and not seniority_suitability_hold(title, description)):
+            text = description.casefold()
+            signals = set(cfg.get("description_signals", [])) | {
+                "paye", "rti", "statutory payments", "pension contributions", "timesheets",
+                "payroll records", "vat returns", "bookkeeping", "payroll queries"}
+            hits = sum(signal.casefold() in text for signal in signals)
+            actions = re.search(r"\b(?:process(?:ing)?|reconcil(?:e|ing|iation)|prepare|maintain|post|posting|run|running|calculat(?:e|ing)|rais(?:e|ing))\b", text)
+            if hits >= 2 and actions:
+                return True, "salary-backed practical payroll/bookkeeping duties"
     salary_seniority = family_seniority_evaluation(title, description, period, salary_min, salary_max, region, ceiling=hard_max)
     rank_only = set(cfg.get("rank_only_title_patterns", [])) if salary_seniority else set()
     if rank_only and any_match(compile_many(list(rank_only)), title) and (hold := seniority_suitability_hold(title, description)):
@@ -217,6 +229,9 @@ def main(*, salary_holds: frozenset[str] = frozenset()) -> int:
         # Review holds apply before dedupe and any slice minimum-count rule.
         if norm(row.get(COL["job_id"])) in salary_holds:
             continue
+        salary_text, _salary_source = build_salary_details(row)
+        if family_salary_hold(row, region, CATEGORY, salary_text):
+            continue
         fingerprint = content_dedupe_key(title, location, raw_description)
         if fingerprint in seen_content:
             continue
@@ -228,7 +243,6 @@ def main(*, salary_holds: frozenset[str] = frozenset()) -> int:
         if not job_id or not apply_url.lower().startswith("http") or not description:
             continue
 
-        salary_text, _salary_source = build_salary_details(row)
         outputs[region].append(clean_record_strings({
             "job_id": job_id,
             "display_reference": norm(row.get(DISPLAY_REF_COL, "")),

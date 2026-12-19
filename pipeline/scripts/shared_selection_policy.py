@@ -8,6 +8,7 @@ from html import unescape
 
 LISTING_MAX_AGE_DAYS = 14
 INDEXING_MAX_AGE_DAYS = 5
+CORE_HARD_SALARY_MAX_GBP = 50_000
 FINANCE_OPERATIONAL = re.compile(
     r"^(?:accounts? (?:payable|receivable)(?: (?:specialist|supervisor|team leader|accountant|analyst|clerk|assistant|administrator))?"
     r"|accounts? (?:semi[- ]?senior(?: / senior)?|senior|technician)"
@@ -25,7 +26,7 @@ def operational_title_family(title):
         return "admin_service"
     return ""
 
-def salary_backed_title(title, lower, upper, threshold=40000, ceiling=50000):
+def salary_backed_title(title, lower, upper, threshold=40000, ceiling=CORE_HARD_SALARY_MAX_GBP):
     return bool(operational_title_family(title) and lower is not None and upper is not None
                 and 0 < lower <= threshold and lower <= upper <= ceiling)
 
@@ -34,7 +35,7 @@ def salary_backed_title(title, lower, upper, threshold=40000, ceiling=50000):
 SENIORITY_WORD = re.compile(r"\b(?:senior|semi[- ]?senior|manager|lead|leader|supervisor|head|director|chief|deputy|principal|strategic)\b", re.I)
 RANK_ONLY_ADMIN_HITS = frozenset({"senior", "senior manager", "manager", "lead", "leader", "chief", "director", "head"})
 
-def salary_allows_seniority_evaluation(title, pay, *, ceiling=50000):
+def salary_allows_seniority_evaluation(title, pay, *, ceiling=CORE_HARD_SALARY_MAX_GBP):
     """A pay-backed rank exception is eligibility for evaluation, never inclusion."""
     return bool(SENIORITY_WORD.search(title) and pay.status not in {"missing", "corrupt", "unassessed"}
                 and not pay.corrupt and pay.annual_lower_gbp is not None
@@ -42,16 +43,70 @@ def salary_allows_seniority_evaluation(title, pay, *, ceiling=50000):
                 and 0 < pay.annual_lower_gbp <= pay.review_threshold_gbp
                 and pay.annual_lower_gbp <= pay.annual_upper_gbp <= ceiling)
 
-def family_seniority_evaluation(title, description, period, lower, upper, region, *, ceiling=50000):
+def family_salary_assessment(description, period, lower, upper, region):
+    """Use the existing regional policy and explicit advert salary fallback."""
+    from .service_admin_pipeline_core import SALARY_THRESHOLDS, extract_salary_from_description
+    from .pipeline_refinement import assess_salary
+    return assess_salary(salary_min=lower, salary_max=upper, salary_period=period,
+                         salary_text=extract_salary_from_description(description),
+                         region=region, thresholds=SALARY_THRESHOLDS, family="admin_service")
+
+
+def family_seniority_evaluation(title, description, period, lower, upper, region, *, ceiling=CORE_HARD_SALARY_MAX_GBP):
     """Use the same existing salary assessment and description fallback for both suppliers."""
     if not region or not SENIORITY_WORD.search(title):
         return False
-    from .service_admin_pipeline_core import SALARY_THRESHOLDS, extract_salary_from_description
-    from .pipeline_refinement import assess_salary
-    pay = assess_salary(salary_min=lower, salary_max=upper, salary_period=period,
-                        salary_text=extract_salary_from_description(description),
-                        region=region, thresholds=SALARY_THRESHOLDS, family="admin_service")
+    pay = family_salary_assessment(description, period, lower, upper, region)
     return salary_allows_seniority_evaluation(title, pay, ceiling=ceiling)
+
+
+def family_salary_ceiling_exceeded(description, period, lower, upper):
+    """Single hard ceiling; retain explicit high-pay evidence from legacy classifiers."""
+    from .jobg8_family_discovery import annualise, description_annualised_max
+    lo, hi, explicit_period = explicit_salary_fields(lower, upper)
+    if explicit_period:
+        lower, upper, period = lo, hi, explicit_period
+    values = (annualise(lower, period), annualise(upper, period),
+              description_annualised_max(description))
+    return any(value is not None and value > CORE_HARD_SALARY_MAX_GBP for value in values)
+
+
+def family_salary_hold(row, region, category, salary_text):
+    """Final automatic selection salary gate shared by JobG8 and WhatJobs.
+    
+    Preserve existing WhatJobs rules, including actual part-time finance
+    earnings and title-specific owner rules. Missing salary remains eligible.
+    """
+    import pandas as pd
+    from . import service_admin_pipeline_core as admin
+    from .pipeline_refinement import assess_salary
+    c = admin.COL
+    title = row[c['title']]
+    period = admin.normalise_salary_period(pd.Series(row))
+    pay = assess_salary(salary_min=row[c['salary_min']], salary_max=row[c['salary_max']],
+                        salary_period=period, salary_text=salary_text, region=region,
+                        thresholds=admin.SALARY_THRESHOLDS, family='admin_service')
+    if pay.corrupt or pay.status == 'unassessed':
+        return 'unreliable_salary'
+    if pay.annual_upper_gbp is not None and pay.annual_upper_gbp > CORE_HARD_SALARY_MAX_GBP:
+        return 'hard_salary_max'
+    part, status, _, _ = admin.assess_part_time_finance(
+        title=title, employment_type=row[c['employment_type']], description=row[c['description']],
+        salary_period=period, salary_text=salary_text, salary_assessment=pay)
+    if part:
+        return '' if status == 'ok' else 'part_time_salary_review'
+    if pay.status == 'missing':
+        return ''
+    if operational_title_family(title) == 'finance_accounts' and salary_backed_title(
+        title, pay.annual_lower_gbp, pay.annual_upper_gbp, max(40000, pay.review_threshold_gbp)):
+        return ''
+    status, _, hard = admin.owner_title_salary_rule(title, pay.annual_upper_gbp, pay.annual_lower_gbp)
+    if hard or status in ('exclude', 'review'):
+        return 'owner_title_salary_review'
+    if status == 'ok':
+        return ''
+    return 'regional_salary_review' if pay.review_required else ''
+
 
 def seniority_suitability_hold(title, description):
     from .service_admin_pipeline_core import (
