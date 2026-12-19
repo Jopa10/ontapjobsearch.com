@@ -1,11 +1,13 @@
 # Ontap System Overview
 
-**Last updated:** 14 December 2026
+**Last updated:** 19 December 2026
 **Status:** Production/site baseline reconciled on 31 October 2026; activation register updated through 14 December 2026; Neon Preview verification updated through 21 November 2026. Production publishing uses a verified Neon snapshot, with the GitHub files available as a fallback. External service settings and current live deployment require separate verification. The 25/day JobG8 part-time Indexing API priority is active on main. Daily Job Listing URL performance is collected automatically for the weekly Google report.
 
 This is the short owner view of how Ontap is organised. It mirrors the five canonical system buckets in `SYSTEM_MAP.md`.
 
 ## Recent canonical changes
+
+- 19 December 2026 — **Daily selection audit:** JobG8's decision CSVs are in `pipeline/reports-daily/`. WhatJobs will provide an equivalent alphabetically sorted full-feed CSV through the daily Stage WhatJobs workflow's `whatjobs-decision-report` artifact, kept for seven days, with explicit PL24, GL and duplicate exclusions and a separate cap status. Applies after approved merge; no selection or publication change.
 
 - 14 December 2026 — **Owner-approved location expansion for the next normal verified publication:** seven permanent broad office-job routes (Mansfield, Aberdeen, Camberley, Rochdale, Oldbury, Penwortham and Telford) are added using existing exact-location and approved-nearby rules. Five region/family pairs are registered LIVE: Admin & Business Support (internal `admin_service`) in Northern Ireland - West; Sales Advisor in Lincolnshire and Yorkshire - South; HR / Recruitment in Northamptonshire and Scotland West - Glasgow. Northern Ireland - West uses the existing assessed `northern-ireland-west` slug and Derry anchor. Based on the 14 December daily overview; registers now contain 55 broad city routes and 272 LIVE regional/family pairs. Activation is configuration only; actual published inventory depends on the next successful normal feed, verified publisher and deployment. No change to selection, core-family positioning, workflow timing, Neon, indexing or email safeguards.
 

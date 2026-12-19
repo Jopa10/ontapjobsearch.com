@@ -63,6 +63,16 @@ jobs:
           WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
         run: |
           PYTHONPATH=. python whatjobs/select_trial.py --primary "$RUNNER_TEMP/primary.json" --website-root .. --output-dir "$RUNNER_TEMP/whatjobs" --limit "$ONTAP_WHATJOBS_MAX_LIVE" --rules-revision "$(git rev-parse HEAD)"
+      - name: Preserve daily full-feed decision report
+        uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: whatjobs-decision-report
+          path: |
+            ${{ runner.temp }}/whatjobs/decision-report-whatjobs.csv
+            ${{ runner.temp }}/whatjobs/decision-report-whatjobs-summary.json
+          if-no-files-found: warn
+          retention-days: 7
       - name: Write and verify independent supplier receipt
         env:
           ONTAP_NEON_PROD_DAILY_WRITE_URL: ${{ secrets.ONTAP_NEON_PROD_DAILY_WRITE_URL }}
