@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 26
+- Effective included jobs: 30
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 26
-- automatic review: 11
-- automatic exclude: 22
-- effective include: 26
-- effective review: 11
-- effective exclude: 22
+- automatic include: 30
+- automatic review: 12
+- automatic exclude: 21
+- effective include: 30
+- effective review: 12
+- effective exclude: 21
 
-## INCLUDE (26)
+## INCLUDE (30)
 
 ---
 action: 
@@ -148,11 +148,11 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: CRM / Email Marketing Executive
-company: Oscar Associates (UK) Limited
+title: E-Commerce Marketing Assistant
+company: Back 2 Work
 location: sheffield
 source: WhatJobs
-job_id: whatjobs-7824689ba120c865a6359405978b80639e0b269afefafd9651c6da7d71197bb4
+job_id: whatjobs-694e800ab8ef56accfa9ae12169075803fb60ca4ed7c96ac16870c92aa64d415
 reason: Approved Sheffield catchment.
 ---
 
@@ -184,6 +184,18 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Exams Administrator
+company: The Sheffield College
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-99274042b5bcc3c5d694e22ba38bcec8c93a24a38dbe9124204640ea519ecdba
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Executive Assistant
 company: The Talent Division - Agency - Permanent
 location: Sheffield
@@ -201,18 +213,6 @@ company: Sloan Medical Centre
 location: Sheffield, S8 0YH, Sheffield, S141AB
 source: NHS Jobs
 job_id: nhs-5762062
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: HR Administrator
-company: Chorus Education Trust
-location: sheffield
-source: WhatJobs
-job_id: whatjobs-648dbf8ff6e9346cf8c1d7e24263e52724b86b4ee92b4d9572a4c27754d47986
 reason: Approved Sheffield catchment.
 ---
 
@@ -280,6 +280,30 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Receptionist
+company: Westfield School
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-westfield-school-sheffield
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist & Administrator
+company: Sheffield Park Academy
+location: Sheffield
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Repairs Administrator
 company: Hamilton Woods - Agency - Temporary
 location: Sheffield
@@ -297,6 +321,18 @@ company: Nicholas Associates - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225890020
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales and Marketing Coordinator
+company: Fairfield School of Business Ltd
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-09f0f34cab6cff41dac567f048aa9db3147af50944e3aa696b5fc04e20b18395
 reason: Approved Sheffield catchment.
 ---
 
@@ -328,6 +364,18 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Senior Business Support Officer
+company: 4Recruitment Services - Agency - Contract
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225877202
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Temporary Business Support Administrator
 company: Office Angels - Agency - Temporary
 location: Sheffield
@@ -336,7 +384,7 @@ job_id: jobg8-23643_225923394
 reason: Approved Sheffield catchment.
 ---
 
-## REVIEW (11)
+## REVIEW (12)
 
 ---
 action: 
@@ -359,6 +407,18 @@ company: Build Recruitment - Agency - Permanent
 location: Brinsworth
 source: JobG8
 job_id: jobg8-23643_225864541
+reason: No approved Sheffield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor
+company: IMH Recruitment - Agency - Permanent
+location: Wath-upon-dearne
+source: JobG8
+job_id: jobg8-23643_225950250
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -470,29 +530,17 @@ job_id: jobg8-23643_225907693
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (22)
+## EXCLUDE (21)
 
 ---
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Accounts Assistant
-company: Beyond Talent Solutions Limited
-location: barnsley
-source: WhatJobs
-job_id: whatjobs-61a3878ab300cd49ce50aad7d440c274a642007742739a601f8f51beeef21f78
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Payable Clerk
-company: Beyond Talent Solutions Limited
-location: rotherham
-source: WhatJobs
-job_id: whatjobs-754cea0e9473cb02c44c9967913ce74041871413dd5af10cda501fa0901942ca
+title: Admin Assistant
+company: The McAuley Catholic High School
+location: Doncaster
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-assistant-the-mcauley-catholic-high-school-doncaster-south-yorkshire
 reason: Separate employment market.
 ---
 
@@ -681,22 +729,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225859246
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Administrator
 company: Saria
 location: doncaster
 source: WhatJobs
-job_id: whatjobs-24d4451b52bd2d5d083a93e694593b71100894e6161d440a9eaf411f8c4664fb
+job_id: whatjobs-533e38cec1cea0e349b68acc9eca9af65d6c062e81d1cc99b3a4c492d7e35baa
 reason: Separate employment market.
 ---
 
@@ -709,6 +745,18 @@ company: Willow Tree Academy
 location: Rotherham
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-admin-assistant-31009fe4-5772-4936-8c25-09cdbe707c09
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Recruitment Account Coordinator - FTC
+company: Staffline Operations
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-7235f7e329e0e19dc0be2f21283cac508a771936c63987ca55100da938953a21
 reason: Separate employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/exeter/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 18
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 43
+- automatic include: 17
+- automatic review: 42
 - automatic exclude: 0
-- effective include: 18
-- effective review: 43
+- effective include: 17
+- effective review: 42
 - effective exclude: 0
 
-## INCLUDE (18)
+## INCLUDE (17)
 
 ---
 action: 
@@ -160,18 +160,6 @@ reason: Exact approved Exeter workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Recruitment Administrator
-company: Acorn by Synergie
-location: exeter
-source: WhatJobs
-job_id: whatjobs-8562b3885f5253ec0749ab455b5f6b281bc8e29ef3785397bf13cae1e124c29e
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Residential Property Paralegal
 company: TSR Legal
 location: exeter
@@ -240,7 +228,7 @@ job_id: jobg8-23643_225925937
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (43)
+## REVIEW (42)
 
 ---
 action: 
@@ -311,6 +299,18 @@ company: Hays Business Support - Agency - Temporary
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225947016
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Attendance Administrator
+company: Learning Academies Trust
+location: Plymouth
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-administrator-learning-academies-trust
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -438,18 +438,6 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller - Part Time
-company: Mego Employment - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225857690
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Controller Part-time
 company: Yolk Recruitment - Agency - Permanent
 location: Plymouth
@@ -558,35 +546,11 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: HR Coordinator
-company: Randstad Delivery - Agency - Contract
-location: Plymouth
-source: JobG8
-job_id: jobg8-23643_225860380
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Interim Accounts Payable Opportunity - Could go Perm
 company: Hays Accounts and Finance - Agency - Temporary
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225883123
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Investigations Administrator
-company: TQR
-location: plymouth
-source: WhatJobs
-job_id: whatjobs-7824fc843bbafed9b51b6da32a5004e7f34a1697d657c4326e97a6f101c3b5e7
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -618,6 +582,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Legal Secretary Private Client
+company: HARBRON RECRUIT Ltd
+location: devon
+source: WhatJobs
+job_id: whatjobs-550d3b6cc055df7a91cfc0a1c97e3f80a7c355f18d5a0928a6251f41b59d16ec
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Randstad Delivery - Agency - Contract
 location: Plymouth
@@ -642,11 +618,11 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Operations Administrator
-company: ATA Recruitment
-location: newton abbot
-source: WhatJobs
-job_id: whatjobs-8409faeafd2047831febc5d5751f715c51949fd341c191e32e168a1f9f805306
+title: Office Manager
+company: Elite Staffing Solutions - Agency - Permanent
+location: Tiverton
+source: JobG8
+job_id: jobg8-23643_225893289
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

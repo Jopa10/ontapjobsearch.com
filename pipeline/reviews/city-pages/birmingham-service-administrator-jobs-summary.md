@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 69
+- Effective included jobs: 82
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 69
+- automatic include: 82
 - automatic review: 14
-- automatic exclude: 7
-- effective include: 69
+- automatic exclude: 8
+- effective include: 82
 - effective review: 14
-- effective exclude: 7
+- effective exclude: 8
 
-## INCLUDE (69)
+## INCLUDE (82)
 
 ---
 action: 
@@ -316,11 +316,11 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller
+title: Credit Control Manager
 company: SF Partners - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_225934058
+job_id: jobg8-23643_225876059
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -328,11 +328,11 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller - FTC
-company: Tarmac Trading Limited
-location: birmingham
-source: WhatJobs
-job_id: whatjobs-61ba02e28fe8183448e95d789fad8199720d8ca0dcb3a41d059fb86552153ae3
+title: Credit Controller
+company: SF Partners - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225934058
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -460,6 +460,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: HR and Finance Admin Assistant.
+company: The Waverley Education Foundation Ltd
+location: Birmingham
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-and-finance-admin-assistant
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: HR Assistant
 company: The Supply Register - Agency - Temporary
 location: Birmingham
@@ -508,6 +520,30 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Office Administrator
+company: Abbey Catholic Primary School
+location: Birmingham
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-abbey-catholic-primary-school
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Office Manager & PA to Directors
+company: Four Squared Recruitment Ltd - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225908909
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Onsite Coordinator
 company: Proman - Agency - Permanent
 location: Birmingham
@@ -537,6 +573,18 @@ company: Charto Recruitment Ltd - Agency - Temporary
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225939417
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Operations Coordinator (Office Manager)
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225915463
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -665,10 +713,34 @@ action:
 decision: include
 automatic_decision: include
 title: Receptionist
+company: Fioretti Trust
+location: Birmingham
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-fioretti-trust
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
 company: Midlands Medical Partnership
 location: Birmingham, B30 3QT
 source: NHS Jobs
 job_id: nhs-5789993
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Receptionist
+company: St Francis Church of England Aided Primary School and Nursery
+location: Birmingham
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-st-francis-church-of-england-aided-primary-school-and-nursery
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -681,6 +753,18 @@ company: Operose Health
 location: Birmingham, B64 6JN
 source: NHS Jobs
 job_id: nhs-5745873
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales and Marketing Coordinator
+company: Fairfield School of Business Ltd
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-44f35f958b639f5dfd4f7d5fa30b294b9cb83e1a6a7ac33fb843ccf608a9183d
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -748,6 +832,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: School Administrator (Romanian Speaking)
+company: Highfield Junior and Infant School
+location: Birmingham
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-romanian-speaking
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: School Administrator - Birmingham
 company: Equitas Group - Agency - Permanent
 location: Birmingham
@@ -772,6 +868,30 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: SCHOOL OFFICE MANAGER
+company: The Education Network Birmingham - Agency - Temporary
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225918078
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: School Office Manager - North Birmingham
+company: Aspire People - Agency - Temporary
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225876063
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: School Receptionist
 company: Aspire People - Agency - Temporary
 location: Birmingham
@@ -784,11 +904,47 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: SEND Administrator
+company: Holyhead School
+location: Birmingham
+source: Teaching Vacancies
+job_id: teaching-vacancies-send-administrator-holyhead-school
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Finance Assistant
+company: University College Birmingham - Company - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225943398
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Senior Marketing Officer
 company: University College Birmingham - Company - Contract
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225913006
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Partnerships Coordinator
+company: Sellick Partnership - Agency - Contract
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225948443
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -906,6 +1062,18 @@ reason: No approved Birmingham catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Central Services Administrator
+company: Bishop Vesey's Grammar School
+location: Sutton Coldfield
+source: Teaching Vacancies
+job_id: teaching-vacancies-central-services-administrator-bishop-vesey-s-grammar-school-sutton-coldfield-west-midlands
+reason: No approved Birmingham catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Clinical Administrator
 company: My Key Recruitment - Agency - Permanent
 location: Shirley
@@ -1010,19 +1178,7 @@ job_id: jobg8-23643_225868059
 reason: Broad regional location; review before Birmingham inclusion.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Trade & Consumer Marketing Coordinator
-company: Hozelock Ltd
-location: sutton coldfield
-source: WhatJobs
-job_id: whatjobs-54eac84f42c6f240df9e241c4ac0b10b43700986b0175422c3f058a825782290
-reason: No approved Birmingham catchment rule matched; local review required.
----
-
-## EXCLUDE (7)
+## EXCLUDE (8)
 
 ---
 action: 
@@ -1033,6 +1189,18 @@ company: Transaction Recruitment - Agency - Permanent
 location: Solihull
 source: JobG8
 job_id: jobg8-23643_225930338
+reason: Separate exact-city market at launch.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Additional Learning Support and Exams Administrator
+company: Solihull Sixth Form College
+location: Solihull
+source: Teaching Vacancies
+job_id: teaching-vacancies-additional-learning-support-and-exams-administrator
 reason: Separate exact-city market at launch.
 ---
 
@@ -1052,11 +1220,11 @@ reason: Separate exact-city market at launch.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Conveyancing Legal Assistant
-company: Alexander Mae (Bristol) Ltd
-location: solihull
-source: WhatJobs
-job_id: whatjobs-77797a064c22f9aee22f70a2f93627a4940fb224d8dbc9efa0b3cae1268171a8
+title: Income Billing Officer
+company: Opus People Solutions Ltd - Agency - Temporary
+location: Solihull
+source: JobG8
+job_id: jobg8-23643_225931827
 reason: Separate exact-city market at launch.
 ---
 
@@ -1064,11 +1232,11 @@ reason: Separate exact-city market at launch.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Income Billing Officer
-company: Opus People Solutions Ltd - Agency - Temporary
+title: Office Administrator
+company: St Augustine's Catholic Primary School
 location: Solihull
-source: JobG8
-job_id: jobg8-23643_225931827
+source: Teaching Vacancies
+job_id: teaching-vacancies-office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
 reason: Separate exact-city market at launch.
 ---
 

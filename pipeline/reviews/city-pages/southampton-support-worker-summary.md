@@ -4,7 +4,7 @@
 - Live route: `/southampton/support-worker`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 14
+- automatic include: 10
+- automatic review: 13
 - automatic exclude: 11
-- effective include: 11
-- effective review: 14
+- effective include: 10
+- effective review: 13
 - effective exclude: 11
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -88,18 +88,6 @@ reason: Approved Southampton catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Community Care Worker - Southampton
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225858191
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Emergency Bed Support Worker
 company: The Society of St James - Agency - Permanent
 location: Southampton
@@ -156,7 +144,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (14)
+## REVIEW (13)
 
 ---
 action: 
@@ -239,18 +227,6 @@ company: Excelsis Healthcare Recruitment - Agency - Permanent
 location: Lyndhurst
 source: JobG8
 job_id: jobg8-23643_223548398
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Healthcare Assistant
-company: MCS Healthcare - Agency - Temporary
-location: Colden Common
-source: JobG8
-job_id: jobg8-23643_225856524
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 

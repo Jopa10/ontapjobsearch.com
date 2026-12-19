@@ -4,8 +4,8 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
-- Threshold currently met: no
+- Effective included jobs: 4
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
-- automatic review: 16
+- automatic include: 4
+- automatic review: 15
 - automatic exclude: 0
-- effective include: 3
-- effective review: 16
+- effective include: 4
+- effective review: 15
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (4)
 
 ---
 action: 
@@ -60,7 +60,19 @@ job_id: jobg8-23643_225946138
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (16)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Accounts Assistant
+company: RK Accountancy - Agency - Permanent
+location: Altrincham
+source: JobG8
+job_id: jobg8-23643_225865652
+reason: Exact approved Altrincham workplace.
+---
+
+## REVIEW (15)
 
 ---
 action: 
@@ -127,18 +139,6 @@ action:
 decision: review
 automatic_decision: review
 title: HR Coordinator
-company: Aspire Recruitment
-location: stockport
-source: WhatJobs
-job_id: whatjobs-594b86f09ebdb4a47444b70dfadef8e5083791786097583f75dfebed3011c134
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Coordinator
 company: Aspire Recruitment - Agency - Permanent
 location: Stockport
 source: JobG8
@@ -186,23 +186,11 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Quality Administrator
-company: The Trafford College Group
-location: stockport
-source: WhatJobs
-job_id: whatjobs-946ddc596583dfc8e2b3a23f9b3c844b3a5b33769e03be242729fe4fb36181a8
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recruitment Administrator
-company: Key Care & Support
-location: sale
-source: WhatJobs
-job_id: whatjobs-37e1fa374d3aae7df70ede34a3f5e1d4af62398f9208511b9e32dc6626970153
+title: Planner
+company: Liberty Gas Group - Company - Permanent
+location: Trafford Park
+source: JobG8
+job_id: jobg8-23643_225943747
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -251,6 +239,18 @@ company: Group 1 Automotive - Company - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-2668577
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trust Finance Administrator
+company: The Laurus Trust
+location: Cheadle
+source: Teaching Vacancies
+job_id: teaching-vacancies-trust-finance-administrator-the-laurus-trust
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

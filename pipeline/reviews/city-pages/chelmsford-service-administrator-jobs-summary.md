@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 79
+- automatic review: 78
 - automatic exclude: 0
 - effective include: 4
-- effective review: 79
+- effective review: 78
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: whatjobs-6e2fcd865b1d21b8558b105ad49624c3aa9f49aebcdf0eb43d17eb30ccc534b
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (79)
+## REVIEW (78)
 
 ---
 action: 
@@ -131,18 +131,6 @@ company: Paxman Academy
 location: Colchester
 source: Teaching Vacancies
 job_id: teaching-vacancies-administrative-assistant-paxman-academy
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Casanovas Recruitment Solutions - Agency - Contract
-location: Colchester
-source: JobG8
-job_id: jobg8-23643_225857392
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -270,6 +258,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Commercial Assistant
+company: Just Recruitment Group Ltd
+location: witham
+source: WhatJobs
+job_id: whatjobs-8df938f2a50b48dfc1f722907af3db5dfc05eaa5c33d86c0ea1e166347305544
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Commercial Property Legal Secretary
 company: The Recruiter Specialists Ltd - Agency - Permanent
 location: Essex
@@ -299,18 +299,6 @@ company: Reed Specialist Recruitment - Agency - Temporary
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225867673
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Frontier Agriculture Limited
-location: boultham
-source: WhatJobs
-job_id: whatjobs-4c0a1e5b8b61b7faf82ba70e556b2596be99bc5b23da49e9c8c9acc4d0b4a56c
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -462,6 +450,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Inclusion Administrator
+company: Grays Convent High School
+location: Grays
+source: Teaching Vacancies
+job_id: teaching-vacancies-inclusion-administrator-grays-convent-high-school
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Insurance Administrator/Associate
 company: PMR - Agency - Permanent
 location: Essex
@@ -503,18 +503,6 @@ company: Time Appointments - Agency - Permanent
 location: Rayleigh
 source: JobG8
 job_id: jobg8-23643_225925763
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Lettings Administrator
-company: Priory Estates
-location: harwich
-source: WhatJobs
-job_id: whatjobs-73b1f6c8244def489581870ba5c5e0a5f83c299fd65354889525d768d43ebb23
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -810,6 +798,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Recovery Coordinator
+company: Forward Trust - Agency - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-23643_225912133
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales / Logistics Administrator
 company: Latcom plc - Agency - Permanent
 location: Essex
@@ -920,7 +920,7 @@ decision: review
 automatic_decision: review
 title: Senior Customer Service Advisor
 company: HR GO Recruitment - Agency - Temporary
-location: Halstead
+location: Essex
 source: JobG8
 job_id: jobg8-23643_225896945
 reason: No exact Chelmsford workplace matched; local geographic review is required.
@@ -995,18 +995,6 @@ company: Office Angels - Agency - Temporary
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225885930
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Works Coordinator (TWC)
-company: Ruth Wagstaff Recruitment
-location: stanford le hope
-source: WhatJobs
-job_id: whatjobs-58ca9219c1eca17e3760781dd853fca74576898de4c65e6268f5d0d908b4ad1e
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

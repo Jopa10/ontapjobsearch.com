@@ -4,7 +4,7 @@
 - Live route: `/newtownabbey/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 0
+- Effective included jobs: 1
 - Threshold currently met: no
 
 ## How to review
@@ -15,16 +15,28 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 0
-- automatic review: 14
+- automatic include: 1
+- automatic review: 13
 - automatic exclude: 0
-- effective include: 0
-- effective review: 14
+- effective include: 1
+- effective review: 13
 - effective exclude: 0
 
-## INCLUDE (0)
+## INCLUDE (1)
 
-## REVIEW (14)
+---
+action: 
+decision: include
+automatic_decision: include
+title: HR Administrator
+company: Ecruit
+location: newtownabbey
+source: WhatJobs
+job_id: whatjobs-58e8d78a959a25ba8e0eaf537f67d2de9e472cac794272fae2778f31ea69c5c6
+reason: Exact approved Newtownabbey workplace.
+---
+
+## REVIEW (13)
 
 ---
 action: 
@@ -35,18 +47,6 @@ company: Hays Accounts and Finance - Agency - Permanent
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225901459
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: CBSbutler Holdings Limited
-location: belfast
-source: WhatJobs
-job_id: whatjobs-0af36df8043efbfe227adf6d2bdfe3eea90378e7baa71c6dd5e106d93a93f08a
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -138,11 +138,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Junior Finance Assistant
-company: Ernest Gordon Recruitment
-location: belfast
-source: WhatJobs
-job_id: whatjobs-4483d7fd4ec66b831f6fed3b4b30dce084d341c2406ae613b216cf356a966b48
+title: Office Assistant - Part time
+company: Affinity People - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225948587
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -150,11 +150,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Office Assistant - Part time
-company: Affinity People - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225948587
+title: Payroll & Time Administrator
+company: Guidant Global
+location: belfast harbour estate
+source: WhatJobs
+job_id: whatjobs-be06c3e344c3633fb45d466c022fdb86f45dce57491946f843cc39a14a87e67f
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

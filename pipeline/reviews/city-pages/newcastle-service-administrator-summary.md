@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 40
-- automatic exclude: 22
-- effective include: 18
-- effective review: 40
-- effective exclude: 22
+- automatic include: 17
+- automatic review: 37
+- automatic exclude: 23
+- effective include: 17
+- effective review: 37
+- effective exclude: 23
 
-## INCLUDE (18)
+## INCLUDE (17)
 
 ---
 action: 
@@ -124,18 +124,6 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Coordinator
-company: Hays
-location: newcastle upon tyne
-source: WhatJobs
-job_id: whatjobs-05ed209edc6cc7e19ac560cafd050915b6b199ce484ebfc60f6ed351f95b3495
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Helpdesk Administrator
 company: Branta Consulting Limited - Agency - Permanent
 location: Newcastle Upon Tyne
@@ -208,6 +196,18 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Senior Payroll Administrator
+company: Portfolio Payroll Limited - Agency - Permanent
+location: Newcastle
+source: JobG8
+job_id: jobg8-23643_225911075
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Strategic Planner
 company: BMC Recruitment Group Ltd - Agency - Permanent
 location: Newcastle
@@ -228,31 +228,7 @@ job_id: jobg8-23643_225921327
 reason: Approved Newcastle catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Workplace Operations Coordinator
-company: Premier Jobs UK Limited
-location: newcastle upon tyne
-source: WhatJobs
-job_id: whatjobs-0b8d188863814bfee42279ae6b03f546ecf443931560d39f469e9545e25afb4e
-reason: Approved Newcastle catchment.
----
-
-## REVIEW (40)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: APC Accountancy - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-23643_225857141
-reason: No approved Newcastle catchment rule matched; local review required.
----
+## REVIEW (37)
 
 ---
 action: 
@@ -270,11 +246,11 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Assistant
+title: Accounts Assistant
 company: SI RECRUITMENT LIMITED
-location: stockton on tees
+location: seaton delaval
 source: WhatJobs
-job_id: whatjobs-a8bb75df3530b92083b5e9c217c1554d68ec3819a4229aa7da86d872c3e1f24d
+job_id: whatjobs-d0117692c24a893de55f5fc0c4e549167b7bf4beeb9612e0957015de89fcfc66
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -462,18 +438,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: Bernicia - Agency - Permanent
-location: Ashington
-source: JobG8
-job_id: jobg8-23643_225859244
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Coordinator
 company: Hays Accounts and Finance - Agency - Contract
 location: Tyne And Wear
@@ -588,18 +552,6 @@ location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225885790
 reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Project Administrator
-company: Daniel Owen Ltd - Agency - Contract
-location: Blyth
-source: JobG8
-job_id: jobg8-23643_225860288
-reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
 ---
@@ -722,7 +674,7 @@ job_id: jobg8-23643_225876812
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (22)
+## EXCLUDE (23)
 
 ---
 action: 
@@ -746,6 +698,18 @@ location: County Durham
 source: JobG8
 job_id: jobg8-23643_225887652
 reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrative Assistant
+company: St Teresa's Catholic Primary School
+location: Hartlepool
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-947f8da8-4a29-497d-8ed2-d54b62187345
+reason: Outside Newcastle catchment.
 ---
 
 ---

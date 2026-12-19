@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 45
+- automatic include: 12
+- automatic review: 46
 - automatic exclude: 0
-- effective include: 14
-- effective review: 45
+- effective include: 12
+- effective review: 46
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (12)
 
 ---
 action: 
@@ -52,35 +52,11 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Administration Clerk / POD Clerk
-company: Quest Employment Limited
-location: northampton
-source: WhatJobs
-job_id: whatjobs-168cc18af012bb3fafb24240cd07ec77deb900938816e31c9c950ee552918c05
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: IT Project Coordinator
 company: P3M Recruitment - Agency - Contract
 location: Northampton
 source: JobG8
 job_id: jobg8-23643_225912142
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Junior Data Support Coordinator
-company: Back 2 Work
-location: northampton
-source: WhatJobs
-job_id: whatjobs-1ab0a67eed697e3609bfc4500545cf136e073bfdf470eadb1b7b8ef60280dfae
 reason: Exact approved Northampton workplace.
 ---
 
@@ -192,7 +168,7 @@ job_id: jobg8-23643_225883306
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (45)
+## REVIEW (46)
 
 ---
 action: 
@@ -318,18 +294,6 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator - Payroll
-company: Interaction Recruitment - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-23643_225857338
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Assistant
 company: Impact Recruitment Services - Agency - Contract
 location: Northamptonshire
@@ -415,6 +379,30 @@ action:
 decision: review
 automatic_decision: review
 title: Marketing Account Executive
+company: Commercial
+location: daventry
+source: WhatJobs
+job_id: whatjobs-af39d0f8d2ddedbb403ebc1067a2c423078e07518b909ddb0a582b5bad8d5425
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Account Executive
+company: Commercial - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-108475878
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Account Executive
 company: Impact Recruitment Services - Agency - Permanent
 location: Northamptonshire
 source: JobG8
@@ -467,18 +455,6 @@ company: Interaction Recruitment - Agency - Contract
 location: Kettering
 source: JobG8
 job_id: jobg8-23643_225916000
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part time Quality Administrator
-company: Interaction - Kettering
-location: kettering
-source: WhatJobs
-job_id: whatjobs-53dfecebbb527cf5b2c31e1202d47b105d299c25087fd49ad3b949d95e0c9abc
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -695,6 +671,18 @@ company: Travail Employment Group - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225885402
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Support Manager
+company: ACS Staffing Solutions - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225893528
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

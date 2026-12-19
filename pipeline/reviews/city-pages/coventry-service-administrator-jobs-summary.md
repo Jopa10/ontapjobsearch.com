@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 19
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
-- automatic review: 8
-- automatic exclude: 69
-- effective include: 20
-- effective review: 8
-- effective exclude: 69
+- automatic include: 19
+- automatic review: 7
+- automatic exclude: 64
+- effective include: 19
+- effective review: 7
+- effective exclude: 64
 
-## INCLUDE (20)
+## INCLUDE (19)
 
 ---
 action: 
@@ -112,6 +112,18 @@ reason: Approved Coventry catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Credit Controller (B2B)
+company: SolviT Recruitment Ltd
+location: coventry
+source: WhatJobs
+job_id: whatjobs-688ec37b4e74387af4e416da6efe193d9cbad4a74e5898de2eaa4485c49c2aac
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Account Executive
 company: DCV Technologies - Agency - Contract
 location: Coventry
@@ -160,30 +172,6 @@ reason: Approved Coventry catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Coordinator
-company: Macfarlane Packaging
-location: coventry
-source: WhatJobs
-job_id: whatjobs-4785725661367f321b00b4b31272d924a7a9516a9b9d39b13f232d76018bda70
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Officer
-company: Rose & Young Recruitment Ltd
-location: coventry
-source: WhatJobs
-job_id: whatjobs-9ac90f6a0bf4b1d9f2a6463fab6d88bddaf2fb1333289a1dbc4eb873204e2b94
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Purchasing & Accounts Administrator
 company: Pertemps Coventry - Agency - Permanent
 location: Coventry
@@ -201,18 +189,6 @@ company: Seva School
 location: Coventry
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-seva-school
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales and Retention Administrator
-company: Independent Garage Association
-location: coventry
-source: WhatJobs
-job_id: whatjobs-a1532b7a437065cf3665cfe5e754f74c9ca9af984216fc795635770cb53e393c
 reason: Approved Coventry catchment.
 ---
 
@@ -244,6 +220,18 @@ reason: Approved Coventry catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Technical Services Team Administrator (Exams and Data)
+company: Finham Park School
+location: Coventry
+source: Teaching Vacancies
+job_id: teaching-vacancies-technical-services-team-administrator-exams-and-data
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Temporary Inventory Co-ordinator
 company: Office Angels - Agency - Temporary
 location: Coventry
@@ -264,7 +252,7 @@ job_id: jobg8-23643_225876808
 reason: Approved Coventry catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (7)
 
 ---
 action: 
@@ -287,18 +275,6 @@ company: Shipston High School
 location: Shipston-on-Stour
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-shipston-high-school-shipston-on-stour-warwickshire
-reason: No approved Coventry catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Assurance Administrator
-company: NFU
-location: kenilworth
-source: WhatJobs
-job_id: whatjobs-616dd75f5a993287e22f13294a7db198efd27010edb690b777249cd3dc7a7db9
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
@@ -362,7 +338,19 @@ job_id: jobg8-23643_225872949
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (69)
+## EXCLUDE (64)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts & Finance Manager
+company: Four Squared Recruitment Ltd - Agency - Permanent
+location: Warwick
+source: JobG8
+job_id: jobg8-23643_225930394
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -373,18 +361,6 @@ company: SF Partners - Agency - Temporary
 location: Nuneaton
 source: JobG8
 job_id: jobg8-23643_225897875
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Clerk
-company: Inform Recruitment Ltd - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225860548
 reason: Separate employment market.
 ---
 
@@ -409,6 +385,18 @@ company: Barchester Healthcare - Company - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225885999
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administration Assistant
+company: Higham Lane School
+location: Nuneaton
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-higham-lane-school
 reason: Separate employment market.
 ---
 
@@ -529,18 +517,6 @@ company: Bell Cornwall Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225862103
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Commercial Property Paralegal
-company: Talentwise Solutions Legal Recruitment Ltd - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225857910
 reason: Separate employment market.
 ---
 
@@ -692,18 +668,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: HR Administrator
-company: Warwick Schools Foundation
-location: warwick
-source: WhatJobs
-job_id: whatjobs-88f1a15ce5ec61a740f29414b1644611d1d2fc19ddd8218d54ecde3b7e6f2208
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Inside Sales Representative
 company: Innovo Global Talent - Agency - Permanent
 location: Nuneaton
@@ -745,18 +709,6 @@ company: Sytner Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2651656
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Legal Secretary - Commercial Property
-company: Talentwise Solutions Legal Recruitment Ltd - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225857893
 reason: Separate employment market.
 ---
 
@@ -836,18 +788,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Operations Administrator
-company: Culina
-location: rugby
-source: WhatJobs
-job_id: whatjobs-4e6d2adbef9c99a2be8e29bf8eae1ace524b9c3fb40ce0923189bfab8e851b8f
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Part time Accounts Assistant
 company: Four Squared Recruitment Ltd - Agency - Permanent
 location: Warwickshire
@@ -865,18 +805,6 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225917545
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Officer
-company: RECfinancial
-location: warwick
-source: WhatJobs
-job_id: whatjobs-830e4d2d2b29bfddc9593890d270bedeb5a96120c5d6df644c1e41b5e9e2dd47
 reason: Separate employment market.
 ---
 
@@ -913,18 +841,6 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225886503
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Reception and Office Coordinator
-company: Brellis Recruitment - Agency - Permanent
-location: Warwick
-source: JobG8
-job_id: jobg8-23643_225858091
 reason: Separate employment market.
 ---
 
@@ -1064,6 +980,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Senior Administrator
+company: Provit Recruitment - Agency - Temporary
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225946856
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Senior Business Development Executive
 company: VIQU Energy Limited - Agency - Permanent
 location: Leamington Spa
@@ -1081,18 +1009,6 @@ company: Vectis Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225935250
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Service Advisor
-company: GROUP 1 AUTOMOTIVE - Company - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-108472530
 reason: Separate employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 35
+- automatic include: 5
+- automatic review: 39
 - automatic exclude: 0
-- effective include: 4
-- effective review: 35
+- effective include: 5
+- effective review: 39
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -52,6 +52,18 @@ reason: Exact approved Bedford workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Admissions and Attendance Officer
+company: Lakeview School
+location: Bedford
+source: Teaching Vacancies
+job_id: teaching-vacancies-admissions-and-attendance-officer-lakeview-school
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Internal Sales & Account Coordinator
 company: Redline Group Ltd - Agency - Permanent
 location: Bedford
@@ -72,7 +84,7 @@ job_id: teaching-vacancies-school-administrator-thurleigh-primary-school
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (35)
+## REVIEW (39)
 
 ---
 action: 
@@ -107,6 +119,18 @@ company: Leighton Forest - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_225872600
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activity Leader / Lifeguard Coordinator
+company: Active Luton - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-108469895
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -203,6 +227,18 @@ company: Advancing People - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_225866732
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Support Assistant
+company: Queensbury Academy
+location: Dunstable
+source: Teaching Vacancies
+job_id: teaching-vacancies-business-support-assistant-fe4c1a13-3244-4d95-94e7-394d54fc72a8
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -318,11 +354,23 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Group Company Secretary
+company: Gedu Global
+location: luton
+source: WhatJobs
+job_id: whatjobs-45eba3a73ddb9a1eaff28a82a16908cd51cfaf23202d9407cb20f77235de8099
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: HR Administrator
 company: Chiltern Learning Trust
 location: Luton
 source: Teaching Vacancies
-job_id: teaching-vacancies-hr-administrator-46cbca95-93ab-420f-8d77-b57820e617da
+job_id: teaching-vacancies-hr-administrator-6ae8e310-15f8-40d3-90e9-c3a15231c4df
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -414,18 +462,6 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Purchasing/Procurement Assistant
-company: Proactive Global - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225856539
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Receptionist
 company: Dr Imran Ismail and Partners T/A Marston Forest Healthcare
 location: Marston Moretaine, MK43 0LA, Bedford, MK43 0HZ
@@ -443,6 +479,30 @@ company: FS1 Recruitment - Agency - Temporary
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_225905835
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist / Care Navigator
+company: Primary Care Careers
+location: Ampthill, MK45 2TG
+source: NHS Jobs
+job_id: nhs-5784333
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist and Admin Assistant
+company: Dallow Primary School
+location: Luton
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-and-admin-assistant-702c717a-c78d-4af7-9169-cb9d2fb4265b
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

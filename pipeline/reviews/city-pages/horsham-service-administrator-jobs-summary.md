@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 55
-- automatic exclude: 30
+- automatic review: 56
+- automatic exclude: 28
 - effective include: 3
-- effective review: 55
-- effective exclude: 30
+- effective review: 56
+- effective exclude: 28
 
 ## INCLUDE (3)
 
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225868146
 reason: Exact approved Horsham workplace.
 ---
 
-## REVIEW (55)
+## REVIEW (56)
 
 ---
 action: 
@@ -107,6 +107,18 @@ company: Grafters Recruitment Consultants Ltd - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225914338
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Co-ordinator
+company: Anavo Care Ltd - Agency - Permanent
+location: Sussex
+source: JobG8
+job_id: jobg8-108475458
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -402,18 +414,6 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Executive - Part Time
-company: Office Angels - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225860106
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager
 company: St Michael's Hospice - Agency - Permanent
 location: Sussex
@@ -528,6 +528,18 @@ location: Sussex
 source: JobG8
 job_id: jobg8-23643_225918826
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Product Quality Assurance Coordinator
+company: MorePeople
+location: bosham
+source: WhatJobs
+job_id: whatjobs-0c93f4b35b322a1d92c7e17c32674cfcfb332840fa279d2b18909d41504f0af0
+reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -722,7 +734,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
-## EXCLUDE (30)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -781,18 +793,6 @@ company: Hatched Recruitment Group - Agency - Temporary
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225939333
-reason: The stated workplace belongs outside the approved Horsham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator (Secretarial and Admin)
-company: Guidant Global
-location: hove
-source: WhatJobs
-job_id: whatjobs-026aa707e1ee88f8e38c1c0497ae87873e5622a15249688231352598d149c47a
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 
@@ -860,18 +860,6 @@ reason: The stated workplace belongs outside the approved Horsham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Conveyancing Assistant (Progression to Paralegal)
-company: Ernest Gordon Recruitment
-location: bognor regis
-source: WhatJobs
-job_id: whatjobs-2afc50a4328dc68bdfcade8ccafdcb9ad8707fec9dfadca5eda40489fa909b9d
-reason: The stated workplace belongs outside the approved Horsham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Credit Controller
 company: Alexander Lloyd - Agency - Temporary
 location: Brighton
@@ -932,35 +920,11 @@ reason: The stated workplace belongs outside the approved Horsham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Higher Education Temp Administrator
-company: Office Angels - Agency - Temporary
-location: Brighton
-source: JobG8
-job_id: jobg8-23643_225858715
-reason: The stated workplace belongs outside the approved Horsham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: HR Coordinator
 company: Liberty HR Recruitment - Agency - Permanent
 location: Chichester
 source: JobG8
 job_id: jobg8-23643_225916453
-reason: The stated workplace belongs outside the approved Horsham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Mortgage Administrator
-company: Placr Recruitment Ltd
-location: brighton
-source: WhatJobs
-job_id: whatjobs-0d47a95d380225c6073f0d86154f5d9a6786b705fbdf42a1a2ee020aa8ae4e2e
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 
@@ -980,11 +944,35 @@ reason: The stated workplace belongs outside the approved Horsham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: People Administrator
+company: Southgate Primary
+location: Crawley
+source: Teaching Vacancies
+job_id: teaching-vacancies-people-administrator-southgate-primary
+reason: The stated workplace belongs outside the approved Horsham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist
 company: Hastings & Rother Healthcare
 location: St. Leonards-on-sea, TN37 6BG, Hastings, TN34 3DW, St. Leonards-on-sea, TN38 9PA
 source: NHS Jobs
 job_id: nhs-5796646
+reason: The stated workplace belongs outside the approved Horsham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist and Administrative Assistant
+company: Oakwood Primary Academy
+location: Eastbourne
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 

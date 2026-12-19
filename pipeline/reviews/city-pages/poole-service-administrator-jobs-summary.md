@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 33
+- automatic include: 12
+- automatic review: 43
 - automatic exclude: 0
-- effective include: 10
-- effective review: 33
+- effective include: 12
+- effective review: 43
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (12)
 
 ---
 action: 
@@ -88,6 +88,18 @@ reason: Exact approved Poole workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Finance Officer
+company: Poole High School
+location: Poole
+source: Teaching Vacancies
+job_id: teaching-vacancies-finance-officer-poole-high-school-poole-dorset
+reason: Exact approved Poole workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Maintenance Administrator
 company: Vent Group - Agency - Permanent
 location: Poole
@@ -104,7 +116,19 @@ title: Office Administrator
 company: Longspee Academy
 location: Poole
 source: Teaching Vacancies
-job_id: teaching-vacancies-office-administrator-longspee-academy
+job_id: teaching-vacancies-office-administrator-longspee-academy-poole-dorset
+reason: Exact approved Poole workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Office Manager
+company: RGB Recruitment - Agency - Permanent
+location: Poole
+source: JobG8
+job_id: jobg8-23643_225933411
 reason: Exact approved Poole workplace.
 ---
 
@@ -144,7 +168,7 @@ job_id: nhs-5775399
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (33)
+## REVIEW (43)
 
 ---
 action: 
@@ -330,6 +354,30 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Ecommerce Manager
+company: CV SCREEN LTD.
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-20f6e577248ea2ead4a4e1b360a0349292a8768aeed3440a39d07782044e4147
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Facilities Administrator
+company: Mainstay Facilities
+location: wimborne
+source: WhatJobs
+job_id: whatjobs-2e718953137b75e15bee3cf644a153b389106dcc2ccd80b0a036c8f0fa257b68
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Rubicon Recruitment - Agency - Permanent
 location: Dorset
@@ -354,6 +402,66 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: IT Administrator - Poole - Up to £27,000
+company: Bond Williams Limited
+location: branksome
+source: WhatJobs
+job_id: whatjobs-f5bdb680433225973e74ef1c75a91ada13f4cebe9d060ac9283d7be6544acc13
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Executive
+company: Pure Human Resources Ltd
+location: broadstone
+source: WhatJobs
+job_id: whatjobs-b0fcd9ef4ac257763b9c3a6410e5ebc146a495ad0083c146642673912af046f4
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Lead and Office Administrator
+company: Aspire Jobs - Agency - Permanent
+location: Broadstone
+source: JobG8
+job_id: jobg8-23643_225915097
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Lead and Office Administrator
+company: ASPIRE JOBS LIMITED
+location: broadstone
+source: WhatJobs
+job_id: whatjobs-5c201458d90b8e42bdaf1ce4d3880b7210a2ee751a3ffe980d1a8b275e8b2f76
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Lead and Office Administrator
+company: ASPIRE JOBS LIMITED
+location: moor crichel
+source: WhatJobs
+job_id: whatjobs-6c6a93da53a042b2b9d87a3ac98748987d05dfdb936b29caac2b6f74f683195e
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Operations Administrator - Building and Maintenance
 company: Two Six Recruitment Limited - Agency - Permanent
 location: Bournemouth
@@ -371,6 +479,18 @@ company: Adler & Allan Ltd
 location: shaftesbury
 source: WhatJobs
 job_id: whatjobs-70c3c134c2e6f77e7302aab531e287dda2708dc95ae2d8422a32a1f877eb8b03
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Coordinator
+company: Adler & Allan Ltd
+location: blandford forum
+source: WhatJobs
+job_id: whatjobs-a86d7508f20cfb51f1511d8cf403e750668b5b08bec2ad87a82ae33ec06718e7
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -438,6 +558,30 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: School Administrator
+company: Shaftesbury School
+location: Shaftesbury
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-shaftesbury-school-shaftesbury-dorset
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Administrator
+company: Colten Care Limited - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-108425883
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Senior Administrator - Blood Sciences
 company: Dorset County Hospital NHS Foundation Trust
 location: Dorchester, DT1 2JY
@@ -450,11 +594,11 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Service Administrator
-company: Airedale Group - Agency - Permanent
+title: Senior Business Support Officer
+company: Hatched Recruitment Group - Agency - Temporary
 location: Dorset
 source: JobG8
-job_id: jobg8-23643_225940172
+job_id: jobg8-23643_225934825
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -462,11 +606,11 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Service Advisor (Automotive)
-company: Rise Technical Recruitment - Agency - Permanent
+title: Service Administrator
+company: Airedale Group - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-23643_225859639
+job_id: jobg8-23643_225940172
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

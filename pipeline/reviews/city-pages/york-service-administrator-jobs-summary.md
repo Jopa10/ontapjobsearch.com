@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 15
-- automatic exclude: 16
-- effective include: 14
-- effective review: 15
-- effective exclude: 16
+- automatic include: 16
+- automatic review: 20
+- automatic exclude: 18
+- effective include: 16
+- effective review: 20
+- effective exclude: 18
 
-## INCLUDE (14)
+## INCLUDE (16)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: FS Recruitment Services - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-23643_225925608
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Persimmon Homes - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-108457593
 reason: Approved York catchment.
 ---
 
@@ -76,6 +88,30 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Business Sales and Support Lead Coordinator
+company: Advance HE - Agency - Contract
+location: York
+source: JobG8
+job_id: jobg8-23643_225863199
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Business Support Officer
+company: Our Lady Queen of Martyrs Catholic Primary School - a Catholic Voluntary Academy
+location: York
+source: Teaching Vacancies
+job_id: teaching-vacancies-business-support-officer-our-lady-queen-of-martyrs-catholic-primary-school-a-catholic-voluntary-academy
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Care Home Administrator
 company: Barchester Healthcare
 location: York, YO19 4QT
@@ -88,11 +124,11 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Education Delivery Coordinator, Alternative Provision North Yorkshire (new Yorkshire office opening early 2027)
-company: AP Education - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-23643_225938829
+title: Care Home Administrator
+company: Barchester Healthcare
+location: york
+source: WhatJobs
+job_id: whatjobs-21b7c8bae2b4d96d256a4210cdacc046e569a17ca5d1fe7f819c4e71791d4d1d
 reason: Approved York catchment.
 ---
 
@@ -100,11 +136,11 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Financial Services Administrator
-company: Capital Outsourcing Group Limited
-location: york
-source: WhatJobs
-job_id: whatjobs-ac903e6ad6bcc78c250954cb93a3251316f553ec9577096daa72e5eb6fefd614
+title: Education Delivery Coordinator, Alternative Provision North Yorkshire (new Yorkshire office opening early 2027)
+company: AP Education - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-23643_225938829
 reason: Approved York catchment.
 ---
 
@@ -180,19 +216,7 @@ job_id: jobg8-23643_225940821
 reason: Approved York catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Administrator
-company: Ripon Farm Services
-location: york
-source: WhatJobs
-job_id: whatjobs-2069e685b96c31f916d3571cd4d156986c86c3493b95ad6dc2f4699a373c44f0
-reason: Approved York catchment.
----
-
-## REVIEW (15)
+## REVIEW (20)
 
 ---
 action: 
@@ -258,11 +282,23 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Facilities Coordinator
-company: Dechra Pharmaceuticals Limited
-location: skipton
+title: HR Administrator
+company: SI RECRUITMENT LIMITED
+location: thirsk
 source: WhatJobs
-job_id: whatjobs-0e40f71e7fc924ecd2d1c90e5cd788feccafa48993025bec113799f8c4dda593
+job_id: whatjobs-4f0132852ea5ed31e31629bc5763ccde2b7ed1e4c5eb92dd2df9a9517bae45de
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Secretary
+company: KD Recruitment Limited
+location: malton
+source: WhatJobs
+job_id: whatjobs-85e2bf2fc3d9ca9b63950fe92fc548aa509dfd0187eb8b72f6e5a542390faa30
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -294,6 +330,30 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Provisioning Coordinator
+company: Redcentric
+location: pannal
+source: WhatJobs
+job_id: whatjobs-eaf443a19dcf1a90b4b6725e59fea7ecac7f62a64ddef937655dddb135afd849
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Administrator
+company: Si Recruitment Limited
+location: ripon
+source: WhatJobs
+job_id: whatjobs-d267add156504bc1baf6724509ce6ad5a903adab6c40fb7cc9f963f8147e147c
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Administrator
 company: SI RECRUITMENT LIMITED - Agency - Permanent
 location: Ripon
@@ -307,10 +367,34 @@ action:
 decision: review
 automatic_decision: review
 title: Purchase Ledger Clerk
+company: Hireful
+location: cononley
+source: WhatJobs
+job_id: whatjobs-3b7435c62eb79e6294df99b4c9350b37b97f4bc8b84922aa51b2e0d795bbeb82
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
 company: SI RECRUITMENT LIMITED
 location: ripon
 source: WhatJobs
 job_id: whatjobs-2ae7abe56629af50d07929458ddc7ec38e46437d116edfa18737aad9384ce4cb
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Safeguarding/Vulnerable Learner Administrator.
+company: Tadcaster Grammar School
+location: Tadcaster
+source: Teaching Vacancies
+job_id: teaching-vacancies-safeguarding-vulnerable-learner-administrator
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -374,19 +458,7 @@ job_id: jobg8-108473362
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (16)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: SI RECRUITMENT LIMITED
-location: northallerton
-source: WhatJobs
-job_id: whatjobs-02efa0f314b5316255e16d7e944c1c47d48bdba5d4fc73d0805259af0a73ddcc
-reason: Separate employment market.
----
+## EXCLUDE (18)
 
 ---
 action: 
@@ -408,7 +480,7 @@ title: B2B Marketing Executive
 company: Get Recruited (UK) Ltd
 location: northallerton
 source: WhatJobs
-job_id: whatjobs-4fbc53ecda09be43164b0053bcf56c79e11589941e28ad6a4d7968a003948971
+job_id: whatjobs-fd04d2a73b5ebdf376e673cd80b1a636b08511907f453df5b3f8d413d4120b45
 reason: Separate employment market.
 ---
 
@@ -429,18 +501,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Bookkeeper
-company: TSA Surveying Ltd
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-086c7c072ad85cc8be6e0a52bd4ff02b316af3628fc91a44cafb2fbed8c8bca1
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Bookkeeper
 company: TSA Surveying Ltd - Agency - Permanent
 location: Harrogate
 source: JobG8
@@ -452,23 +512,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Credit Controller
-company: Inicio Funding Solutions Ltd_2026-10-19-08:21:16.112
-location: harrogate
+title: Internal Communication Business Partner
+company: McCain Foods (GB) Ltd
+location: scarborough
 source: WhatJobs
-job_id: whatjobs-a4c7f3b7f35c38f4680720611794a18561a8092d273735ebfbe44105d90914b5
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Accounts Assistant
-company: SI RECRUITMENT LIMITED
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-8fad78c25d4b294fe51bb89bffbca0797fb48d57ce19ecb7f503ba04f8644dfa
+job_id: whatjobs-41fc76fa6cf0d388a2b213f0ea2267fff8857b5071dda30a83cc5726f4ab1029
 reason: Separate employment market.
 ---
 
@@ -482,6 +530,18 @@ location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225907346
 reason: Broad regional label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Legal Secretary
+company: KD Recruitment Limited
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-855b336797e22102fafd62403db2975f8d50b8d46a95a3df45438d446fb7e763
+reason: Broad county/region label; not York-city evidence.
 ---
 
 ---
@@ -505,6 +565,18 @@ company: Hays Business Support - Agency - Permanent
 location: Northallerton
 source: JobG8
 job_id: jobg8-23643_225923020
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator
+company: Adler & Allan Ltd
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-f9edb59d1c65b6f4c4079f1c658dcc26aac073dca0306ac3b1b1b5d76f0eedef
 reason: Separate employment market.
 ---
 
@@ -536,11 +608,47 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Provisioning Coordinator
+company: Redcentric
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-b99489de8e2876ff21c66858d96d745e8c871d2c68731215aaf3fce6e0294a20
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist Administrator
 company: Braeburn Primary and Nursery Academy
 location: Scarborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Sales Ledger Assistant
+company: SI RECRUITMENT LIMITED
+location: northallerton
+source: WhatJobs
+job_id: whatjobs-8e3df60e3b96386e6194ef44fb9d81685ebae44be86c2423fa9b2b9a33a57660
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: School Services Administrator
+company: Harrogate Grammar School
+location: Harrogate
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-services-administrator-harrogate-grammar-school
 reason: Separate employment market.
 ---
 

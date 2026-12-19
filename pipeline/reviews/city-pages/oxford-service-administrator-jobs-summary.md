@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 18
+- automatic include: 13
+- automatic review: 24
 - automatic exclude: 29
-- effective include: 12
-- effective review: 18
+- effective include: 13
+- effective review: 24
 - effective exclude: 29
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -168,7 +168,19 @@ job_id: nhs-5796563
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (18)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Support Coordinator
+company: Creative Support
+location: oxford
+source: WhatJobs
+job_id: whatjobs-13e917483e6977bb5c186a3086f038e7417489bf35ca71b651fa26215035bdfc
+reason: Approved conservative Oxford launch catchment.
+---
+
+## REVIEW (24)
 
 ---
 action: 
@@ -198,6 +210,30 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Alternate Weekend Receptionist Rush Court
+company: ELIZABETH FINN HOMES LIMITED
+location: wallingford
+source: WhatJobs
+job_id: whatjobs-b8333d47045b7eaaeb57442621bf3a82df373730e57b5b3f6219fd596df8e460
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Alternate Weekend Receptionist Rush Court
+company: Elizabeth Finn Homes Limited
+location: witney
+source: WhatJobs
+job_id: whatjobs-fa873c92adf6afb6c424bb2556656616985df6a19c97ea8b249e9842c43d0589
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Cover and General Administrator
 company: Bartholomew School
 location: Witney
@@ -215,6 +251,30 @@ company: Morson Edge - Agency - Contract
 location: Harwell
 source: JobG8
 job_id: jobg8-23643_225927999
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: H&S Administrator (ISO 9001)
+company: Ernest Gordon Recruitment
+location: abingdon
+source: WhatJobs
+job_id: whatjobs-67ed7935f08d5540c9e4126e874d6fb37e32f32a71d4b49d869207230ef52eaf
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: Sagoss Group
+location: henley on thames
+source: WhatJobs
+job_id: whatjobs-3ae54b9009bba3b992873a0b36190c32e11b971800771d3b1109e8b86ae5a9d4
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -263,6 +323,18 @@ company: Reed Specialist Recruitment - Agency - Permanent
 location: Kidlington
 source: JobG8
 job_id: jobg8-23643_225915717
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Motorsport Planning Coordinator
+company: Pirelli Motorsport
+location: didcot
+source: WhatJobs
+job_id: whatjobs-222d62d6739b354be21335686cfb8d7c37719bd21da94d06927fe3fa4bd52ffc
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -347,6 +419,18 @@ company: Berry Recruitment - Agency - Permanent
 location: Didcot
 source: JobG8
 job_id: jobg8-23643_225874169
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Administrator
+company: Carterton Primary School
+location: Carterton
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-administrator-ae8cc77d-56cb-4b1e-8865-81df96edc9af
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 

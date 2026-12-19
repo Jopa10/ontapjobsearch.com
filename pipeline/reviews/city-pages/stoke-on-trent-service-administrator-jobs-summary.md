@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 56
+- automatic review: 58
 - automatic exclude: 0
 - effective include: 5
-- effective review: 56
+- effective review: 58
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5791169
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (56)
+## REVIEW (58)
 
 ---
 action: 
@@ -726,6 +726,18 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Training & Quality Coordinator
+company: RECRUIT123 LIMITED
+location: lichfield
+source: WhatJobs
+job_id: whatjobs-bf4d7c69d6aa66f41b45f68526acef24546a353aa2b588c13277205b56965bb7
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Warehouse Admin
 company: Supreme Recruitment Services Limited - Agency - Temporary
 location: Staffordshire
@@ -755,6 +767,18 @@ company: Aldergate Medical Practice
 location: Tamworth, B79 8BH
 source: NHS Jobs
 job_id: nhs-5725342
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Workshop Coordinator
+company: United Plant
+location: cannock
+source: WhatJobs
+job_id: whatjobs-2a1cf7d2859fc8aa17f4eb9d4e74421cd62c223ed7e064421acc340105025c35
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 26
+- automatic include: 8
+- automatic review: 32
 - automatic exclude: 0
-- effective include: 9
-- effective review: 26
+- effective include: 8
+- effective review: 32
 - effective exclude: 0
 
-## INCLUDE (9)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Hays
-location: shrewsbury
-source: WhatJobs
-job_id: whatjobs-13c7f37d8dcd49b1df64aa4368861b022521ff854917b68764d5fb0da89277ad
-reason: Exact approved Shrewsbury workplace.
----
+## INCLUDE (8)
 
 ---
 action: 
@@ -132,7 +120,7 @@ job_id: jobg8-23643_225937027
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (26)
+## REVIEW (32)
 
 ---
 action: 
@@ -234,11 +222,59 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Attendance Officer
+company: William Brookes School
+location: Much Wenlock
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-d0713985-2f13-47be-936c-2a3e313c655b
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Care Home Administrator
 company: Barchester Healthcare
 location: Church Stretton, SY6 7AA
 source: NHS Jobs
 job_id: nhs-5765913
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Communications and Engagement Assistant
+company: Muller Dairy
+location: market drayton
+source: WhatJobs
+job_id: whatjobs-8a7f1bae81132d01ca2f00316f9152220d56df833c4b1e5311f488478420b46e
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Muller Dairy
+location: donnington
+source: WhatJobs
+job_id: whatjobs-2dbeb338fb53d157a3545097bc3d4c661aa41f085ea37e02535495d25ca067ed
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Muller Dairy
+location: trench
+source: WhatJobs
+job_id: whatjobs-679c4f8db825fb5409ddd39052615026871208f6cfd3149a374a41f46c5594cd
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -318,18 +354,6 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: Office Angels - Agency - Permanent
-location: Wellington
-source: JobG8
-job_id: jobg8-23643_225858530
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: HR & Payroll Coordinator
 company: Executive Network Group - Agency - Permanent
 location: Telford
@@ -347,6 +371,18 @@ company: Instaloft Ltd
 location: telford
 source: WhatJobs
 job_id: whatjobs-15b297d7a3fecf370aa05a808cb743882b3ad4779edc4bf26fe13f122baa93cf
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR and Payroll Coordinator
+company: Instaloft Ltd
+location: arleston
+source: WhatJobs
+job_id: whatjobs-273c172ffd0a8e9007756748d801cda4dba052f2432786edb55259add8cccfa3
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -414,11 +450,35 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Part-time Administrative Assistant
+company: Allscott Meads Primary Academy
+location: Telford
+source: Teaching Vacancies
+job_id: teaching-vacancies-part-time-administrative-assistant-allscott-meads-primary-academy
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Patient Administrator
 company: Cambrian Medical Centre
 location: Oswestry, SY11 1GA
 source: NHS Jobs
 job_id: nhs-5772010
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Reception Administrator
+company: The Marches School
+location: Oswestry
+source: Teaching Vacancies
+job_id: teaching-vacancies-reception-administrator-the-marches-school
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

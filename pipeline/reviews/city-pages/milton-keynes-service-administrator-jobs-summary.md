@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 18
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 44
+- automatic include: 16
+- automatic review: 46
 - automatic exclude: 0
-- effective include: 18
-- effective review: 44
+- effective include: 16
+- effective review: 46
 - effective exclude: 0
 
-## INCLUDE (18)
+## INCLUDE (16)
 
 ---
 action: 
@@ -100,18 +100,6 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Marketing Executive
-company: Euro Projects Recruitment
-location: milton keynes
-source: WhatJobs
-job_id: whatjobs-029728f09e23578627b26b259501355042df3397691c76e8ed7115c8bb6f6bb9
-reason: Exact approved Milton Keynes workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Paralegal - Employment
 company: Allstaff - Agency - Permanent
 location: Milton Keynes
@@ -141,18 +129,6 @@ company: Allstaff - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225830471
-reason: Exact approved Milton Keynes workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Planning Administrator
-company: SECURITAS SECURITY SERVICES LTD
-location: milton keynes
-source: WhatJobs
-job_id: whatjobs-8f85d05734cccbdf5024e3ca777d22ef64a97eb223dd26ffc0d25c8c89988094
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -240,7 +216,7 @@ job_id: jobg8-23643_225923448
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (44)
+## REVIEW (46)
 
 ---
 action: 
@@ -263,6 +239,18 @@ company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225880906
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Agincare Group
+location: amersham
+source: WhatJobs
+job_id: whatjobs-63a6cd0d853b6f4b40b2ad1ab757991ed7a2ed1202778558e10659c6de0e7187
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -391,6 +379,18 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
+company: Marc Daniels
+location: wooburn
+source: WhatJobs
+job_id: whatjobs-e53e0ffb5eacee24f22c23441470702cbb232ad0de30a35b0037ec891005f9ce
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
 company: Marc Daniels - Agency - Permanent
 location: High Wycombe
 source: JobG8
@@ -407,18 +407,6 @@ company: Pertemps Milton Keynes - Agency - Permanent
 location: High Wycombe
 source: JobG8
 job_id: jobg8-23643_225927796
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Coordinator
-company: Opal Recruitment Consultants ltd - Agency - Permanent
-location: Aylesbury
-source: JobG8
-job_id: jobg8-108434047
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -618,18 +606,6 @@ reason: No exact Milton Keynes workplace matched; local geographic review is req
 action: 
 decision: review
 automatic_decision: review
-title: Recruitment & HR Administrator
-company: Bucks & Berks Recruitment PLC
-location: high wycombe
-source: WhatJobs
-job_id: whatjobs-15321a51f496f7269e7d637cfb778bb095a8211092d801076a3a941de31061d6
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Recruitment Administrator
 company: Osborne Appointments - Agency - Temporary
 location: Buckinghamshire
@@ -695,6 +671,30 @@ company: Supply Desk - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225919042
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Bookkeeper
+company: Bennett and Game Recruitment LTD - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225849202
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Credit Controller
+company: Morgan McKinley (Milton Keynes) - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225916444
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

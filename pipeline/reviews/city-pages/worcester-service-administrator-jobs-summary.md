@@ -4,7 +4,7 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 28
+- automatic include: 7
+- automatic review: 31
 - automatic exclude: 0
-- effective include: 8
-- effective review: 28
+- effective include: 7
+- effective review: 31
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (7)
 
 ---
 action: 
@@ -108,19 +108,7 @@ job_id: jobg8-23643_225888173
 reason: Exact approved Worcester workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Timetabling Administrator
-company: University of Worcester
-location: worcester
-source: WhatJobs
-job_id: whatjobs-5da0acd99a82cbd80aea8230d64b014fa3b7d14fe5c21947db14fa98499ef37a
-reason: Exact approved Worcester workplace.
----
-
-## REVIEW (28)
+## REVIEW (31)
 
 ---
 action: 
@@ -282,6 +270,18 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Contact Centre Team Leader
+company: Workforce Staffing Ltd - Agency - Permanent
+location: Worcestershire
+source: JobG8
+job_id: jobg8-23643_225949817
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Controller
 company: SF Partners - Agency - Temporary
 location: Worcestershire
@@ -366,6 +366,18 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Part-Time Student Receptionist/Main Receptionist
+company: South Bromsgrove High
+location: Bromsgrove
+source: Teaching Vacancies
+job_id: teaching-vacancies-part-time-student-receptionist-main-receptionist-south-bromsgrove-high
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Officer
 company: Plum Personnel - Agency - Contract
 location: Worcestershire
@@ -443,6 +455,18 @@ company: Smile Education Recruitment - Agency - Temporary
 location: Worcestershire
 source: JobG8
 job_id: jobg8-23643_225939988
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Receptionist
+company: Baxter College
+location: Kidderminster
+source: Teaching Vacancies
+job_id: teaching-vacancies-school-receptionist-baxter-college
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 77
+- automatic review: 74
 - automatic exclude: 0
 - effective include: 3
-- effective review: 77
+- effective review: 74
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,19 +60,7 @@ job_id: nhs-5797190
 reason: Exact approved Sunderland workplace.
 ---
 
-## REVIEW (77)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: APC Accountancy - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-23643_225857141
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
+## REVIEW (74)
 
 ---
 action: 
@@ -90,11 +78,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Assistant
+title: Accounts Assistant
 company: SI RECRUITMENT LIMITED
-location: stockton on tees
+location: seaton delaval
 source: WhatJobs
-job_id: whatjobs-a8bb75df3530b92083b5e9c217c1554d68ec3819a4229aa7da86d872c3e1f24d
+job_id: whatjobs-d0117692c24a893de55f5fc0c4e549167b7bf4beeb9612e0957015de89fcfc66
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -155,6 +143,18 @@ company: Hawkes Fire - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225887652
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrative Assistant
+company: St Teresa's Catholic Primary School
+location: Hartlepool
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-947f8da8-4a29-497d-8ed2-d54b62187345
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -475,34 +475,10 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
-company: Bernicia - Agency - Permanent
-location: Ashington
-source: JobG8
-job_id: jobg8-23643_225859244
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
 company: Penn Gregory Recruitment Ltd - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225932513
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Coordinator
-company: Hays
-location: newcastle upon tyne
-source: WhatJobs
-job_id: whatjobs-05ed209edc6cc7e19ac560cafd050915b6b199ce484ebfc60f6ed351f95b3495
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -726,18 +702,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Project Administrator
-company: Daniel Owen Ltd - Agency - Contract
-location: Blyth
-source: JobG8
-job_id: jobg8-23643_225860288
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Receptionist
 company: County Durham & Darlington NHS Foundation Trust
 location: CHESTER LE STREET, DH3 3AT
@@ -894,6 +858,18 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Senior Payroll Administrator
+company: Portfolio Payroll Limited - Agency - Permanent
+location: Newcastle
+source: JobG8
+job_id: jobg8-23643_225911075
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Site Administrator
 company: We Are Footprint - Agency - Contract
 location: Northumberland
@@ -971,18 +947,6 @@ company: Office Angels - Agency - Temporary
 location: Newcastle
 source: JobG8
 job_id: jobg8-23643_225921327
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Workplace Operations Coordinator
-company: Premier Jobs UK Limited
-location: newcastle upon tyne
-source: WhatJobs
-job_id: whatjobs-0b8d188863814bfee42279ae6b03f546ecf443931560d39f469e9545e25afb4e
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

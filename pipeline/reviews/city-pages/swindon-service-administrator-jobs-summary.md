@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 29
+- automatic include: 12
+- automatic review: 32
 - automatic exclude: 0
-- effective include: 11
-- effective review: 29
+- effective include: 12
+- effective review: 32
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (12)
 
 ---
 action: 
@@ -124,11 +124,11 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Customer Service Administrator
-company: 911 Staffing Ltd
+title: Operations Coordinator
+company: phs Group
 location: swindon
 source: WhatJobs
-job_id: whatjobs-815be016acfe2eaa7a160ba8585bcbac7361f6d5caa3939efc28c0c3c88792b7
+job_id: whatjobs-ca10e4926b61f36b3a6e4af6faa67bbb913336f5a3226645c2caebf1df684a05
 reason: Exact approved Swindon workplace.
 ---
 
@@ -148,6 +148,18 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Receptionist and Administrator
+company: Royal Wootton Bassett Academy
+location: Swindon
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-and-administrator-royal-wootton-bassett-academy
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Train Planner
 company: Ford & Stanley Select - Agency - Permanent
 location: Swindon
@@ -156,7 +168,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (29)
+## REVIEW (32)
 
 ---
 action: 
@@ -222,11 +234,23 @@ reason: No approved Swindon employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Administrative Assistant
+company: Saint Edmund's Roman Catholic Primary School
+location: Calne
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-saint-edmund-s-roman-catholic-primary-school
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator
-company: Irecruit4
-location: devizes
-source: WhatJobs
-job_id: whatjobs-087957453973ef3a467e360f3a8dec5848c6330f70260eb29f1b8ea41c78b11d
+company: Preshute Church of England Primary School
+location: Marlborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrator-preshute-church-of-england-primary-school
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -366,6 +390,18 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
+title: HSSU Coordinator
+company: Ramsay Health Care
+location: salisbury
+source: WhatJobs
+job_id: whatjobs-1b1233d7346c8318c96da5b52bc032e02e82b9ec7f0a7c945a6ca721f130b627
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Assistant (Commercial Property)
 company: Thrive Group - Agency - Permanent
 location: Chippenham
@@ -479,6 +515,18 @@ company: Thrive Group - Agency - Permanent
 location: Corsham
 source: JobG8
 job_id: jobg8-23643_225945440
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Technical Administrator
+company: M Group
+location: melksham
+source: WhatJobs
+job_id: whatjobs-e10310cf209b4c9111418ff2cb617bf95e215ed81b0f22b706a67d0335ecd1ce
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 

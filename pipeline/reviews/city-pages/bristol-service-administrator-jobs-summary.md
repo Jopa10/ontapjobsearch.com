@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 58
+- Effective included jobs: 57
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 58
-- automatic review: 5
-- automatic exclude: 5
-- effective include: 58
-- effective review: 5
-- effective exclude: 5
+- automatic include: 57
+- automatic review: 6
+- automatic exclude: 4
+- effective include: 57
+- effective review: 6
+- effective exclude: 4
 
-## INCLUDE (58)
+## INCLUDE (57)
 
 ---
 action: 
@@ -57,30 +57,6 @@ company: Gleeson Recruitment Group - Agency - Temporary
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225936842
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Receivable Clerk
-company: Hays
-location: bristol
-source: WhatJobs
-job_id: whatjobs-2eb317663d75700082eac21cf14176af00a5b53862be7084ff6fbf93305d01d4
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Receivable Executive
-company: Ayvens
-location: bristol
-source: WhatJobs
-job_id: whatjobs-1734e25a4321fb54fa962dbb42a887f611f9d4d5d08c33a495424f075a4eb0d3
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -148,11 +124,35 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Administrator / Administration Assistant
+company: AWD online
+location: bristol
+source: WhatJobs
+job_id: whatjobs-fd5490878f47ec7580fd238575b6aa11c1707a26bc2d23a2be9cb311b018e93b
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Attendance & Pastoral Team Administrator
 company: Oasis Academy John Williams
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-pastoral-team-administrator
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Attendance Administrator
+company: Orchard School Bristol
+location: Bristol
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-administrator-orchard-school-bristol-bristol-bristol
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -340,6 +340,18 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: HR & Recruitment Administrator
+company: Amplify Education
+location: Bristol
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-recruitment-administrator-amplify-education
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Interim Administrator
 company: Hays Accounts and Finance - Agency - Temporary
 location: Bristol
@@ -388,35 +400,11 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Legal Secretary
-company: LJ Recruitment Limited
-location: bristol
-source: WhatJobs
-job_id: whatjobs-45e140f62bbe96f9682e510ec3807d392aea2a28a8410217ff3558c4c2911e2e
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Medical Administrator
 company: The Old School Surgery
 location: Bristol, BS16 1QY
 source: NHS Jobs
 job_id: nhs-5784491
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Non-Motor Personal Injury Paralegal
-company: TSR Legal - Wales
-location: bristol
-source: WhatJobs
-job_id: whatjobs-1fb923e66568fa49b678622bca036ed7c2be80fa876367eae425a5cda3b0f931
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -593,18 +581,6 @@ action:
 decision: include
 automatic_decision: include
 title: School Administrator
-company: St Nicholas of Tolentine Catholic Primary School
-location: Bristol
-source: Teaching Vacancies
-job_id: teaching-vacancies-school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: School Administrator
 company: TeacherActive - Agency - Temporary
 location: Bristol
 source: JobG8
@@ -628,11 +604,35 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: SEND Administrator
-company: Chipping Sodbury School
+title: Senior Paralegal | Catastrophic Injury
+company: TSR Legal - South West
+location: bristol
+source: WhatJobs
+job_id: whatjobs-ef94cc143f2def3b1a9943172be1c8ca026f404204e89f5f44f5ef2fb99b310c
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Service Coordinator
+company: Veolia - Agency - Permanent
 location: Bristol
-source: Teaching Vacancies
-job_id: teaching-vacancies-send-administrator-250c2370-257c-44e4-a46b-416a6da254a6
+source: JobG8
+job_id: jobg8-23643_225875906
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Coordinator
+company: Jones Lang LaSalle Limited
+location: bristol city
+source: WhatJobs
+job_id: whatjobs-126ad3d6b86015de5269d17ae16505421c987a459faae1012fa564f14130c594
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -688,18 +688,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Technical Administrator
-company: Omega Resource Group
-location: bristol
-source: WhatJobs
-job_id: whatjobs-9387ec5912e46b7d34f8681a3ccc9e6a1c6d8723fdceb98fdc48a52286880e45
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Telesales Advisor
 company: Vero Hr - Agency - Permanent
 location: Bristol
@@ -720,7 +708,7 @@ job_id: jobg8-23643_225945970
 reason: Approved conservative Bristol launch catchment.
 ---
 
-## REVIEW (5)
+## REVIEW (6)
 
 ---
 action: 
@@ -782,7 +770,19 @@ job_id: jobg8-23643_225868407
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
-## EXCLUDE (5)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Production Administrator
+company: Boughey
+location: south gloucestershire
+source: WhatJobs
+job_id: whatjobs-3e94d8fb50f184cf81d921566a34d068b98f5c800981f1ed4f6d12db81ecf73a
+reason: No approved Bristol catchment rule matched; local review required.
+---
+
+## EXCLUDE (4)
 
 ---
 action: 
@@ -793,18 +793,6 @@ company: Bath Cats & Dogs Home - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-2683012
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Legal Assistant (Family)
-company: Thrive Group - Agency - Permanent
-location: Bath
-source: JobG8
-job_id: jobg8-23643_225856830
 reason: Separate employment market.
 ---
 

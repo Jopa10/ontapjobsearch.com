@@ -4,7 +4,7 @@
 - Live route: `/macclesfield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
+- automatic include: 5
 - automatic review: 11
 - automatic exclude: 0
-- effective include: 6
+- effective include: 5
 - effective review: 11
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (5)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: Belcan - Agency - Permanent
 location: Macclesfield
 source: JobG8
 job_id: jobg8-23643_225894787
-reason: Exact approved Macclesfield workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Support Administrator
-company: Peaks & Plains Housing Trust
-location: macclesfield
-source: WhatJobs
-job_id: whatjobs-aed9cec331e8695c1283894909ea99297ee05ad35a2cb041c55790f88c8b0ad9
 reason: Exact approved Macclesfield workplace.
 ---
 
@@ -150,35 +138,11 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: HR Administrator
-company: HR Recruit
-location: knutsford
-source: WhatJobs
-job_id: whatjobs-a798f67128bca4a9b7d068265478fa0a5b41a43c465cfd10ad0e478afc9529b9
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: HR-Training Administrator
 company: Pfeifer Drako LTD - Agency - Permanent
 location: Crewe
 source: JobG8
 job_id: jobg8-2659824
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Junior Administrator
-company: ECS Recruitment Consultants Ltd
-location: wilmslow
-source: WhatJobs
-job_id: whatjobs-185ece24d9bc6dc44860ed301b7851bd237d3e395ea2507e781f9c5e011f8f0b
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -210,6 +174,18 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
+title: Pastoral Administrator and Bridge Supervisor
+company: Eaton Bank Academy
+location: Congleton
+source: Teaching Vacancies
+job_id: teaching-vacancies-pastoral-administrator-and-bridge-supervisor
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Production Administrator
 company: Boughey - Agency - Permanent
 location: Nantwich
@@ -227,6 +203,18 @@ company: Hays Business Support - Agency - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-23643_225918140
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Planner
+company: MURVILLE CONSULTANCY LIMITED
+location: knutsford
+source: WhatJobs
+job_id: whatjobs-ba2058aea08b81dd9cd99ae63761c0a0acb526190fd8471c389f8525413e23a5
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

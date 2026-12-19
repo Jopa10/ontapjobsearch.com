@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 23
+- Effective included jobs: 22
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 23
-- automatic review: 2
-- automatic exclude: 20
-- effective include: 23
-- effective review: 2
-- effective exclude: 20
+- automatic include: 22
+- automatic review: 3
+- automatic exclude: 23
+- effective include: 22
+- effective review: 3
+- effective exclude: 23
 
-## INCLUDE (23)
+## INCLUDE (22)
 
 ---
 action: 
@@ -209,18 +209,6 @@ action:
 decision: include
 automatic_decision: include
 title: Receptionist
-company: Peasgood & Skeates
-location: cambridge
-source: WhatJobs
-job_id: whatjobs-6c7b0de0aabbe894f12230b83aa0d1c99e422ef30bfaa7928c48e78ca451bab5
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist
 company: Total Facilities Recruitment Limited - Agency - Temporary
 location: Cambridge
 source: JobG8
@@ -244,11 +232,11 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: School Administrator
-company: Tradewind Recruitment - Agency - Permanent
+title: Receptionist/Administrator
+company: Parkside Community College
 location: Cambridge
-source: JobG8
-job_id: jobg8-23643_225915650
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-administrator-parkside-community-college
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -256,11 +244,11 @@ reason: Approved conservative Cambridge launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: School HR Administrator - Cambridge
-company: Randstad Education - Agency - Temporary
+title: School Administrator
+company: Tradewind Recruitment - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-23643_225860463
+job_id: jobg8-23643_225915650
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -300,7 +288,19 @@ job_id: jobg8-2656439
 reason: Approved conservative Cambridge launch catchment.
 ---
 
-## REVIEW (2)
+## REVIEW (3)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrative Assistant
+company: Lantern Community Primary School
+location: Ely
+source: Teaching Vacancies
+job_id: teaching-vacancies-administrative-assistant-80921842-5121-4957-9517-26934c10442d
+reason: No approved Cambridge catchment rule matched; local review required.
+---
 
 ---
 action: 
@@ -326,7 +326,31 @@ job_id: jobg8-23643_225847106
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (20)
+## EXCLUDE (23)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Administrator
+company: DCV Technologies Limited
+location: huntingdon
+source: WhatJobs
+job_id: whatjobs-8ec6cd7e214f430d342b8a9b0dc42a5a15a27696a3fc86ea282ed07d9da866d6
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Admin Assistant
+company: Richard Barnes Academy
+location: Peterborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-admin-assistant-richard-barnes-academy-peterborough-cambridgeshire
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -337,6 +361,18 @@ company: Hampton Gardens Secondary School
 location: Peterborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-assistant-trips-visits-hampton-gardens-secondary-school
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administration Assistant - Behaviour & Rewards
+company: Jack Hunt Academy
+location: Peterborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-behaviour-rewards
 reason: Separate employment market.
 ---
 
@@ -368,6 +404,42 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Attendance Officer
+company: Jack Hunt Academy
+location: Peterborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-cf77b83b-d999-46d0-82af-6513804235ce
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Attendance Officer
+company: Ormiston Bushfield Academy
+location: Peterborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-ormiston-bushfield-academy
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Attendance Officer and Office Administrator
+company: Hartford Junior School
+location: Huntingdon
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-and-office-administrator
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Business Sales Executive
 company: Interaction - Peterborough - Agency - Permanent
 location: Huntingdon
@@ -392,18 +464,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Connect To Work Triage Co-ordinator
-company: CPSL Mind - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225856766
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Credit Controller
 company: Anne Corder Recruitment - Agency - Temporary
 location: Peterborough
@@ -421,18 +481,6 @@ company: Infinity Recruitment Consultancy Limited - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225893690
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Credit Controller / Accounts Receivable Specialist
-company: Randstad Digital
-location: peterborough
-source: WhatJobs
-job_id: whatjobs-6f8fe09b43a1ecdc173f6c9d326e64ba996915ce496962011838e1a28e55b572
 reason: Separate employment market.
 ---
 
@@ -493,18 +541,6 @@ company: Commercial Recruitment - Agency - Permanent
 location: Huntingdon
 source: JobG8
 job_id: jobg8-23643_225110618
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Legal Secretary
-company: Interaction - Huntingdon
-location: huntingdon
-source: WhatJobs
-job_id: whatjobs-3a49a67c78b3dcde72ad6161f7e3fa553663a4caafcacff43e116e05b5800ee5
 reason: Separate employment market.
 ---
 

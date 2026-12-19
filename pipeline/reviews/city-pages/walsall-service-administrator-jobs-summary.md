@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 48
+- automatic include: 7
+- automatic review: 49
 - automatic exclude: 0
-- effective include: 9
-- effective review: 48
+- effective include: 7
+- effective review: 49
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (7)
 
 ---
 action: 
@@ -76,30 +76,6 @@ reason: Exact approved Walsall workplace.
 action: 
 decision: include
 automatic_decision: include
-title: HR and Payroll Administrator
-company: Walsall Housing Group
-location: walsall
-source: WhatJobs
-job_id: whatjobs-4d1f4801c1f99478a0e0b3a6d4daa6a543995383058474aa4f1d3d3b29dfe59f
-reason: Exact approved Walsall workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Income Collection Administrator
-company: Lynx Employment Services Ltd - Agency - Temporary
-location: Walsall
-source: JobG8
-job_id: jobg8-23643_225858950
-reason: Exact approved Walsall workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Medical Receptionist / admin
 company: High Street Surgery
 location: Walsall, WS6 7AB
@@ -132,7 +108,7 @@ job_id: jobg8-23643_225919221
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (48)
+## REVIEW (49)
 
 ---
 action: 
@@ -294,18 +270,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper / Payroll Assistant
-company: NADN Group Ltd
-location: dudley
-source: WhatJobs
-job_id: whatjobs-5478529731c9c0396d3f8363fd43408f4501af4b92e5a57787de3831e8934c41
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Business Support Administrator
 company: Citizens Advice Dudley and Wolverhampton - Agency - Permanent
 location: Dudley
@@ -378,11 +342,23 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: Office Angels - Agency - Permanent
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-23643_225860188
+title: Exams Administrator
+company: Sandwell College
+location: West Bromwich
+source: Teaching Vacancies
+job_id: teaching-vacancies-exams-administrator-sandwell-college
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Dudley College of Technology
+location: Dudley
+source: Teaching Vacancies
+job_id: teaching-vacancies-finance-assistant-dudley-college-of-technology
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -438,11 +414,11 @@ reason: The stated location is broader or less specific than the approved Walsal
 action: 
 decision: review
 automatic_decision: review
-title: office Administrator / Bookkeeper
-company: J N DAIRIES LTD
-location: wolverhampton
-source: WhatJobs
-job_id: whatjobs-02aa9b92af9e1aebc204d89a2d1097bec66380556a2dac36e89607eb5269fcba
+title: Pastoral Admin Assistant
+company: Wolverhampton Girls' High School
+location: Wolverhampton
+source: Teaching Vacancies
+job_id: teaching-vacancies-pastoral-admin-assistant-wolverhampton-girls-high-school-wolverhampton-west-midlands
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -455,18 +431,6 @@ company: Think Recruitment - Agency - Temporary
 location: Brierley Hill
 source: JobG8
 job_id: jobg8-23643_225888390
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Planning Administrator
-company: Advanced Resourcing Ltd - Agency - Permanent
-location: Dudley
-source: JobG8
-job_id: jobg8-23643_225856906
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -654,6 +618,18 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: School Attendance Officer
+company: Aspire People - Agency - Temporary
+location: Sandwell
+source: JobG8
+job_id: jobg8-23643_225916637
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Senior Administrator
 company: The Dudley Group NHS Foundation Trust
 location: Brierley Hill, DY5 1RU
@@ -695,6 +671,18 @@ company: SF Partners - Agency - Permanent
 location: Wolverhampton
 source: JobG8
 job_id: jobg8-23643_225867777
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Vehicle Logistics & Repair Coordinator
+company: Aspion - Agency - Permanent
+location: Sandwell
+source: JobG8
+job_id: jobg8-23643_225895310
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

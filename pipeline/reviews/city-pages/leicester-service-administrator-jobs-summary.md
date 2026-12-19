@@ -4,7 +4,7 @@
 - Live route: `/leicester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 19
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,38 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
-- automatic review: 74
+- automatic include: 16
+- automatic review: 73
 - automatic exclude: 0
-- effective include: 19
-- effective review: 74
+- effective include: 16
+- effective review: 73
 - effective exclude: 0
 
-## INCLUDE (19)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Activities Coordinator
-company: Exemplar Health Care
-location: leicester
-source: WhatJobs
-job_id: whatjobs-a78933acc8c5ece6b3c58b47af9e79b353fc5e7999320e7eae27edab531438b2
-reason: Exact approved Leicester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Activities Coordinator
-company: Royal Masonic Benevolent Institution
-location: leicester
-source: WhatJobs
-job_id: whatjobs-3001cac318b0f2ddf7d042b1ec46010c761de61d513725ff6410455455eccaf7
-reason: Exact approved Leicester workplace.
----
+## INCLUDE (16)
 
 ---
 action: 
@@ -88,23 +64,11 @@ reason: Exact approved Leicester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Assistant Management Accountant
-company: Hamilton Woods - Agency - Permanent
+title: Careers Co-ordinator & Administrator
+company: Thomas Estley Community College
 location: Leicester
-source: JobG8
-job_id: jobg8-23643_225858529
-reason: Exact approved Leicester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Document Controller
-company: Saxton Recruitment LTD
-location: leicester
-source: WhatJobs
-job_id: whatjobs-6936db1a4fd2c1579d6c454858677c4f5d29f04b6db16dfa9d7c03be8b936532
+source: Teaching Vacancies
+job_id: teaching-vacancies-careers-co-ordinator-administrator
 reason: Exact approved Leicester workplace.
 ---
 
@@ -129,6 +93,18 @@ company: Blue Legal - Agency - Permanent
 location: Leicester
 source: JobG8
 job_id: jobg8-23643_225799914
+reason: Exact approved Leicester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Assistant
+company: WQE and Regent College Group
+location: Leicester
+source: Teaching Vacancies
+job_id: teaching-vacancies-finance-assistant-wqe-and-regent-college-group
 reason: Exact approved Leicester workplace.
 ---
 
@@ -165,18 +141,6 @@ company: Blusource Professional Services Ltd - Agency - Permanent
 location: Leicester
 source: JobG8
 job_id: jobg8-23643_225884003
-reason: Exact approved Leicester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Key Accounts Administrator (Fixed Term Contract)
-company: Otis
-location: leicester
-source: WhatJobs
-job_id: whatjobs-045f724023d1be743fefb537db03411967a7214819f1136cae05cf5d592c8174
 reason: Exact approved Leicester workplace.
 ---
 
@@ -232,11 +196,11 @@ reason: Exact approved Leicester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Sales Agent (Utility Consultant)
-company: Regional Recruitment - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-23643_225856784
+title: Sales and Marketing Coordinator
+company: Fairfield School of Business Ltd
+location: leicester
+source: WhatJobs
+job_id: whatjobs-d6f32dc782e189200c7a61a2216f9b6755134ef68c98548c7587564cf83d390b
 reason: Exact approved Leicester workplace.
 ---
 
@@ -252,7 +216,7 @@ job_id: jobg8-23643_225888658
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (74)
+## REVIEW (73)
 
 ---
 action: 
@@ -318,6 +282,18 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Payable or Senior Accounts Payable- Interim
+company: Gleeson Recruitment Group - Agency - Temporary
+location: Coalville
+source: JobG8
+job_id: jobg8-23643_225925648
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Receivable Clerk
 company: RECfinancial - Agency - Permanent
 location: Leicestershire
@@ -342,11 +318,11 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Activities Coordinator
-company: Exemplar Health Care
-location: coalville
-source: WhatJobs
-job_id: whatjobs-914a64ec25d7fefd81e85b0ba9e25688b1cc6ea4f293fb18af968cfa27637bab
+title: Administration Assistant (part-time)
+company: Iveshead School
+location: Loughborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-part-time-iveshead-school-loughborough-leicestershire
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -486,6 +462,18 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Care Rota Coordinator / Scheduler
+company: New Horizons Care
+location: market harborough
+source: WhatJobs
+job_id: whatjobs-0ef401a065439ee8b4bd8ad4eeaa85d6a3157cf750379412a035f6ed1450bbc7
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Cash Allocation/Accounts Receivable
 company: Gleeson Recruitment Group - Agency - Temporary
 location: Leicestershire
@@ -551,18 +539,6 @@ company: Gleeson Recruitment Group - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225893234
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Nationwide Platforms
-location: lutterworth
-source: WhatJobs
-job_id: whatjobs-7ebb2029cf5650d2f5bb3a1c7b3981225877725ec7a49365f48267b43ca75d6b
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -678,18 +654,6 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Ecommerce Executive
-company: Stirling Warrington
-location: loughborough
-source: WhatJobs
-job_id: whatjobs-5eb4c4973e6b838f2fa359c7db6e6d332a204d2b4d439b4d620c1f7dc7373354
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Administrator
 company: Pertemps North Midlands - Agency - Temporary
 location: Leicestershire
@@ -762,11 +726,11 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: HR Administrator
-company: SF Partners Admin
-location: coalville
-source: WhatJobs
-job_id: whatjobs-0b4088522fb7f375df54af9be0fc4180ee2af9cedcb3da2dcb7806981d047f31
+title: HR Assistant
+company: The Portfolio Group - Agency - Permanent
+location: Leicestershire
+source: JobG8
+job_id: jobg8-23643_225936834
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -774,11 +738,11 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: HR Assistant
-company: The Portfolio Group - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225936834
+title: Inclusion Administrator (SEND)
+company: Iveshead School
+location: Loughborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-inclusion-administrator-send-iveshead-school
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -918,42 +882,6 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Part-Time Digital Marketer
-company: Rose & Young Recruitment Ltd
-location: lutterworth
-source: WhatJobs
-job_id: whatjobs-49fcfbf0586c093d8d744ddc4dfef60583e5e71465820e91ac1e7e5323c85ea8
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payout Administrator
-company: Ultimate Finance
-location: lutterworth
-source: WhatJobs
-job_id: whatjobs-3e2838c8c38e7bf3bb0f7e8fb8b2b0a313b8db891ade2f0e68d1802b2c9f2fd4
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: This is Alexander Faraday Limited - Agency - Contract
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225859093
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: PR and Social Media Executive
 company: The Portfolio Group - Agency - Permanent
 location: Leicestershire
@@ -1007,6 +935,18 @@ company: DHU Healthcare
 location: Market Harborough, LE16 7BN
 source: NHS Jobs
 job_id: nhs-5800285
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Recruitment Administrator
+company: Loughborough College
+location: Loughborough
+source: Teaching Vacancies
+job_id: teaching-vacancies-recruitment-administrator-loughborough-college-loughborough-leicestershire
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -1103,6 +1043,18 @@ company: Market Harborough Church of England Academy
 location: Market Harborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-sen-learning-support-assistant-and-sen-admin-assistant
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Project Coordinator - Logistics & Operations
+company: 365 People - Agency - Permanent
+location: Wigston
+source: JobG8
+job_id: jobg8-23643_225892281
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

@@ -4,8 +4,8 @@
 - Live route: `/aylesbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
-- Threshold currently met: yes
+- Effective included jobs: 3
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 58
+- automatic include: 3
+- automatic review: 59
 - automatic exclude: 0
-- effective include: 4
-- effective review: 58
+- effective include: 3
+- effective review: 59
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (3)
 
 ---
 action: 
@@ -52,18 +52,6 @@ reason: Exact approved Aylesbury workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Coordinator
-company: Opal Recruitment Consultants ltd - Agency - Permanent
-location: Aylesbury
-source: JobG8
-job_id: jobg8-108434047
-reason: Exact approved Aylesbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Medical Receptionist
 company: Primary Care Management Solutions Ltd
 location: Aylesbury, HP21 8TR
@@ -72,7 +60,7 @@ job_id: nhs-5717360
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (59)
 
 ---
 action: 
@@ -107,6 +95,18 @@ company: Morgan McKinley (Milton Keynes) - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225880906
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Agincare Group
+location: amersham
+source: WhatJobs
+job_id: whatjobs-63a6cd0d853b6f4b40b2ad1ab757991ed7a2ed1202778558e10659c6de0e7187
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -227,6 +227,18 @@ company: Marc Daniels
 location: high wycombe
 source: WhatJobs
 job_id: whatjobs-190d4cc81b680d7604fe22715396ce1e27614a406307aaf280d24bebe02512fa
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Marc Daniels
+location: wooburn
+source: WhatJobs
+job_id: whatjobs-e53e0ffb5eacee24f22c23441470702cbb232ad0de30a35b0037ec891005f9ce
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -390,18 +402,6 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Executive
-company: Euro Projects Recruitment
-location: milton keynes
-source: WhatJobs
-job_id: whatjobs-029728f09e23578627b26b259501355042df3397691c76e8ed7115c8bb6f6bb9
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medical Receptionist
 company: Primary Care Management Solutions Ltd
 location: High Wycombe, HP135DN
@@ -498,18 +498,6 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Planning Administrator
-company: SECURITAS SECURITY SERVICES LTD
-location: milton keynes
-source: WhatJobs
-job_id: whatjobs-8f85d05734cccbdf5024e3ca777d22ef64a97eb223dd26ffc0d25c8c89988094
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Procurement Assistant
 company: Trinity Resource Solutions - Agency - Permanent
 location: Buckinghamshire
@@ -539,18 +527,6 @@ company: Think Specialist Recruitment - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225870668
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recruitment & HR Administrator
-company: Bucks & Berks Recruitment PLC
-location: high wycombe
-source: WhatJobs
-job_id: whatjobs-15321a51f496f7269e7d637cfb778bb095a8211092d801076a3a941de31061d6
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -647,6 +623,30 @@ company: Supply Desk - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225919042
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Bookkeeper
+company: Bennett and Game Recruitment LTD - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225849202
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Credit Controller
+company: Morgan McKinley (Milton Keynes) - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225916444
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

@@ -16,13 +16,25 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 24
-- automatic review: 21
+- automatic review: 22
 - automatic exclude: 0
 - effective include: 24
-- effective review: 21
+- effective review: 22
 - effective exclude: 0
 
 ## INCLUDE (24)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Senior
+company: Accomplish Today Limited
+location: lincoln
+source: WhatJobs
+job_id: whatjobs-f3c4a11e7675f0ee8f48a408986ac3b6731bc23b43842ecd77774c9249d54e83
+reason: Exact approved Lincoln workplace.
+---
 
 ---
 action: 
@@ -70,6 +82,18 @@ location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225906447
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Apprenticeships Administrator
+company: The Priory Federation Of Academies
+location: Lincoln
+source: Teaching Vacancies
+job_id: teaching-vacancies-apprenticeships-administrator
+reason: Exact approved Lincoln workplace.
 ---
 
 ---
@@ -148,18 +172,6 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
-title: Operations Scheduler
-company: Branston Potatoes
-location: lincoln
-source: WhatJobs
-job_id: whatjobs-11baedd13d4a3218189871dd1ed90014f7bb7652459bdb8fd3575bf9b294dbf6
-reason: Exact approved Lincoln workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Order Processing Coordinator
 company: Red Recruitment 247 - Agency - Permanent
 location: Lincolnshire
@@ -178,18 +190,6 @@ location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225871599
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Product Development Coordinator
-company: Branston Potatoes
-location: lincoln
-source: WhatJobs
-job_id: whatjobs-32d517605afb0c4ced53623fd2a26de792631168f4df654ffe8427fa98547bf1
-reason: Exact approved Lincoln workplace.
 ---
 
 ---
@@ -312,19 +312,7 @@ job_id: jobg8-23643_225935661
 reason: Exact approved Lincoln workplace.
 ---
 
-## REVIEW (21)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Academy Administrator
-company: Thomas Middlecott Academy
-location: Boston
-source: Teaching Vacancies
-job_id: teaching-vacancies-academy-administrator-626e151c-54bb-4c21-b73f-2575dcabbe05
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
+## REVIEW (22)
 
 ---
 action: 
@@ -335,6 +323,18 @@ company: Benjamin Edwards - Agency - Permanent
 location: Grimsby
 source: JobG8
 job_id: jobg8-23643_225897135
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant
+company: Springwell Alternative Academy Spalding
+location: Spalding
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-d4511382-bb55-43ca-bdf6-23c4ca5f1f62
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -426,6 +426,18 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: HR & Finance Administrator
+company: Chapel St Leonards Primary School
+location: Skegness
+source: Teaching Vacancies
+job_id: teaching-vacancies-hr-finance-administrator-chapel-st-leonards-primary-school-skegness-lincolnshire
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Internal Sales Executive
 company: SFR Recruitment Solutions - Agency - Permanent
 location: Scunthorpe
@@ -498,11 +510,11 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Service Coordinator
-company: Ernest Gordon Recruitment
-location: spalding
+title: Service Coordinator (Forklift/Plant Hire)
+company: Interaction - Northampton
+location: grantham
 source: WhatJobs
-job_id: whatjobs-7c5e941d726b299b2d441b3ce3258f3d5f8accb357d306a48dc01988c873800a
+job_id: whatjobs-27bbd2024a8c239e3fb19e55d1f111dd04f2b71e0cd352184985c3b825195842
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -526,7 +538,7 @@ title: Service Scheduler / Service Planner / Service Coordinator
 company: MDE Consultants Ltd
 location: grantham
 source: WhatJobs
-job_id: whatjobs-0a9d5bfa726e2a92fe4e617c63836c2436ac9eef28cbce669c8b911ba650dbf9
+job_id: whatjobs-18371074bae493a0f5cee5a4d0be3aab20fe43373a767b6bff208a8e2b3c8fc9
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -562,7 +574,7 @@ title: Timesheet Administrator
 company: Sureserve Compliance Central
 location: boston
 source: WhatJobs
-job_id: whatjobs-1b764540d20b88d20092cd402c44ea45064b5ae881b3de813108a651018627f3
+job_id: whatjobs-181419e31799d5b1abd8b833ba836532023edded80fd5a493ed99e2d42eb6ff6
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

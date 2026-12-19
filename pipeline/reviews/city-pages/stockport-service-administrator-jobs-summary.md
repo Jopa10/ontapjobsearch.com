@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 9
+- automatic include: 8
+- automatic review: 11
 - automatic exclude: 0
-- effective include: 10
-- effective review: 9
+- effective include: 8
+- effective review: 11
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (8)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: Alliance Personnel - Agency - Temporary
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225944220
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: HR Coordinator
-company: Aspire Recruitment
-location: stockport
-source: WhatJobs
-job_id: whatjobs-594b86f09ebdb4a47444b70dfadef8e5083791786097583f75dfebed3011c134
 reason: Exact approved Stockport workplace.
 ---
 
@@ -112,18 +100,6 @@ reason: Exact approved Stockport workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Quality Administrator
-company: The Trafford College Group
-location: stockport
-source: WhatJobs
-job_id: whatjobs-946ddc596583dfc8e2b3a23f9b3c844b3a5b33769e03be242729fe4fb36181a8
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales Administrator
 company: Baseline Recruit Ltd - Agency - Permanent
 location: Stockport
@@ -144,7 +120,7 @@ job_id: jobg8-2668577
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (9)
+## REVIEW (11)
 
 ---
 action: 
@@ -222,11 +198,11 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Recruitment Administrator
-company: Key Care & Support
-location: sale
-source: WhatJobs
-job_id: whatjobs-37e1fa374d3aae7df70ede34a3f5e1d4af62398f9208511b9e32dc6626970153
+title: Planner
+company: Liberty Gas Group - Company - Permanent
+location: Trafford Park
+source: JobG8
+job_id: jobg8-23643_225943747
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -251,6 +227,30 @@ company: Tradewind Recruitment - Agency - Temporary
 location: Tameside
 source: JobG8
 job_id: jobg8-23643_225890040
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Accounts Assistant
+company: RK Accountancy - Agency - Permanent
+location: Altrincham
+source: JobG8
+job_id: jobg8-23643_225865652
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trust Finance Administrator
+company: The Laurus Trust
+location: Cheadle
+source: Teaching Vacancies
+job_id: teaching-vacancies-trust-finance-administrator-the-laurus-trust
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

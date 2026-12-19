@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
+- automatic include: 15
 - automatic review: 2
 - automatic exclude: 0
-- effective include: 17
+- effective include: 15
 - effective review: 2
 - effective exclude: 0
 
-## INCLUDE (17)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Clark Contracts Limited
-location: edinburgh
-source: WhatJobs
-job_id: whatjobs-12de00cdccd22152a194b450d6c9faea2a73bdf9f210d705d4c81bf2a643e65d
-reason: Approved conservative Edinburgh launch catchment.
----
+## INCLUDE (15)
 
 ---
 action: 
@@ -117,18 +105,6 @@ company: Hi Vis Hire Ltd - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225875025
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: HR Administrator (Part Time)
-company: Michael Page - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225857917
 reason: Approved conservative Edinburgh launch catchment.
 ---
 

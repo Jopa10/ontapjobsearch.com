@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
+- automatic include: 16
 - automatic review: 4
-- automatic exclude: 1
-- effective include: 11
+- automatic exclude: 0
+- effective include: 16
 - effective review: 4
-- effective exclude: 1
+- effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (16)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Activities Coordinator
+company: Exemplar Health Care
+location: warrington
+source: WhatJobs
+job_id: whatjobs-16aeba79e42011cf2466f010338459095da81c2c1aa14529ac2120e3d5f47008
+reason: Approved conservative Warrington launch catchment.
+---
 
 ---
 action: 
@@ -40,11 +52,35 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Design Coordinator
+company: United Infrastructure Ltd
+location: warrington
+source: WhatJobs
+job_id: whatjobs-0070308b1a12176d7afeedcc60463174aca05b149ebc39dfc6cd2af6f4f14b1f
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Document Controller
 company: Building Careers UK - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225906962
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Ecommerce Content Executive
+company: Zachary Daniels Ltd
+location: warrington
+source: WhatJobs
+job_id: whatjobs-ed985d601d89427c0bad2c9796edd5088753c61250676e1dbe9c7773017aeefc
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -69,6 +105,18 @@ company: The Surgery
 location: Warrington, WA1 3RB
 source: NHS Jobs
 job_id: nhs-5761058
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Office Manager
+company: Caval Limited - Agency - Temporary
+location: Warrington
+source: JobG8
+job_id: jobg8-23643_225938002
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -112,6 +160,18 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Receptionist
+company: Penketh High School
+location: Warrington
+source: Teaching Vacancies
+job_id: teaching-vacancies-receptionist-penketh-high-school
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Records Administrator
 company: Meridian Business Support - Agency - Temporary
 location: Warrington
@@ -148,11 +208,11 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Security Receptionist
-company: Momentum Security Recruitment - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225856922
+title: SHEQ Coordinator
+company: Building Careers UK Ltd
+location: warrington
+source: WhatJobs
+job_id: whatjobs-49654eb7ce1af7c312b151d96b489bd262ed923b588c8269c40f6462e70e4801
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -186,11 +246,11 @@ reason: No approved Warrington catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: School Administrator - First Aid Trained
-company: Tradewind Recruitment - Agency - Temporary
+title: School Office Manager
+company: Thrive Group - Agency - Contract
 location: Widnes
 source: JobG8
-job_id: jobg8-23643_225859173
+job_id: jobg8-23643_225066718
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
@@ -206,16 +266,4 @@ job_id: jobg8-23643_225917470
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (1)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Assistant
-company: Talent Finder
-location: runcorn
-source: WhatJobs
-job_id: whatjobs-1dc0ba54a64114d60144fcfe594b171a0051410f89364a6853206b6c1439651e
-reason: Separate employment market.
----
+## EXCLUDE (0)

@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 41
+- Effective included jobs: 42
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 41
-- automatic review: 4
+- automatic include: 42
+- automatic review: 5
 - automatic exclude: 0
-- effective include: 41
-- effective review: 4
+- effective include: 42
+- effective review: 5
 - effective exclude: 0
 
-## INCLUDE (41)
+## INCLUDE (42)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Contek Recruitment Solutions Ltd - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_224760876
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Activities Coordinator
+company: Lowry Recruitment Ltd
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-b782137e1ad99b1038522f1bdb957639bb8a750385ba0f539c38f735f61dbebb
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -292,18 +304,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Document Controller
-company: Blue Arrow - Glasgow
-location: glasgow
-source: WhatJobs
-job_id: whatjobs-824710a536f50768c5e1ed60388f0b1e571b28d76d34064d158d963e8eb9c0e0
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Financial Services Administrator
 company: Michael Page - Agency - Contract
 location: Glasgow
@@ -424,30 +424,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist / Administrative Assistant
-company: Brown + Wallace
-location: glasgow
-source: WhatJobs
-job_id: whatjobs-26a7ec23f98a7880ad7cfb8cedcfa07773b8bbea438382172bebc95cfb809089
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist/Site Assistant
-company: Brightwork Ltd
-location: glasgow
-source: WhatJobs
-job_id: whatjobs-3164f3cfc81abd388179f376be5c4277f07207ea7f2523a6a9d317e2a709a920
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Recruitment Administrator
 company: Apex Resources Ltd - Agency - Contract
 location: Glasgow
@@ -472,11 +448,11 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Temporary Receptionist
-company: Office Angels - Agency - Temporary
+title: Senior Administrator
+company: Creideas - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-23643_225892124
+job_id: jobg8-23643_225740556
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -484,11 +460,47 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Temporary Receptionist / Showroom Host
+title: Senior Bookkeeper
+company: Adaptive Careers - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225908587
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Payroll Assistant
+company: Search Consultancy Ltd - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225929484
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Streetworks Coordinator
+company: IQA Elecnor Group
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-5eef87f2ffc19122857e3800b1198004c7fa61ef8441f06f3bfc9d45dec06125
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Temporary Receptionist
 company: Office Angels - Agency - Temporary
 location: Glasgow
 source: JobG8
-job_id: jobg8-23643_225860464
+job_id: jobg8-23643_225892124
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -516,7 +528,19 @@ job_id: jobg8-23643_225915598
 reason: Approved conservative Glasgow launch catchment.
 ---
 
-## REVIEW (4)
+## REVIEW (5)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Lowry Recruitment Ltd
+location: partick
+source: WhatJobs
+job_id: whatjobs-9d23ed7c27b44e686087db78623350c760fa1528c9667ae844a969b16085363c
+reason: No approved Glasgow catchment rule matched; local review required.
+---
 
 ---
 action: 

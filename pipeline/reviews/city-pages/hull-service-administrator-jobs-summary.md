@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 6
+- automatic include: 16
+- automatic review: 8
 - automatic exclude: 0
-- effective include: 17
-- effective review: 6
+- effective include: 16
+- effective review: 8
 - effective exclude: 0
 
-## INCLUDE (17)
+## INCLUDE (16)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Stafforce Recruitment - Agency - Permanent
 location: Hull
 source: JobG8
 job_id: jobg8-23643_225908344
-reason: Approved conservative Hull launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Activities Coordinator
-company: Exemplar Health Care
-location: kingston upon hull
-source: WhatJobs
-job_id: whatjobs-6923f7301fd1ca76346b5fd0635d04d06781eeeca073a0a1b862d6e82e88f12b
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -228,7 +216,19 @@ job_id: jobg8-23643_225918281
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (6)
+## REVIEW (8)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Attendance Officer
+company: Cottingham High School
+location: Cottingham
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-cottingham-high-school-cottingham-east-yorkshire
+reason: No approved Hull catchment rule matched; local review required.
+---
 
 ---
 action: 
@@ -282,11 +282,11 @@ reason: Broad regional location; review before Hull inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Pratap Partnership Ltd
-location: beverley
-source: WhatJobs
-job_id: whatjobs-1d7003dc0a03de39b6a183704866bf57555a50ac3fe2b0efe65ce524a149f125
+title: Finance & Payroll Assistant
+company: Castle Employment - Agency - Permanent
+location: Bridlington
+source: JobG8
+job_id: jobg8-23643_225906245
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -294,11 +294,23 @@ reason: No approved Hull catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance & Payroll Assistant
-company: Castle Employment - Agency - Permanent
-location: Bridlington
+title: Office Manager
+company: Philosophy Education - Agency - Contract
+location: Brough
 source: JobG8
-job_id: jobg8-23643_225906245
+job_id: jobg8-23643_225925765
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Planning Administrator
+company: Staffline Operations
+location: north dalton
+source: WhatJobs
+job_id: whatjobs-87c6e19317e8c8b0d6fb5cb6a6d127c18e8d43579bd280fde39292fdcfa9599b
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

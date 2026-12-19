@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 32
+- Effective included jobs: 31
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 32
+- automatic include: 31
 - automatic review: 0
 - automatic exclude: 0
-- effective include: 32
+- effective include: 31
 - effective review: 0
 - effective exclude: 0
 
-## INCLUDE (32)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant Management Accountant
-company: Accountable Recruitment
-location: liverpool
-source: WhatJobs
-job_id: whatjobs-1dd4ef69f2d86ea8781ff2766be9748f6ead60ad3cfb83f979798511987375e5
-reason: Approved conservative Liverpool launch catchment.
----
+## INCLUDE (31)
 
 ---
 action: 
@@ -105,18 +93,6 @@ company: Premier Recruitment Solutions Ltd - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225901296
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: ADAPTABLE RECRUITMENT LTD
-location: liverpool
-source: WhatJobs
-job_id: whatjobs-3aa666b5dab9a483e3c6d06559ebce91b46aab48ae4d335be96fcdf8c950afa6
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -196,18 +172,6 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: HR Administrator
-company: S. Norton & Co Ltd
-location: liverpool
-source: WhatJobs
-job_id: whatjobs-2fb0386ba50894c4fd994062b81017d2b972a3671c1bae6b9da636829496ba74
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Legal Secretary / Administrator
 company: Hays Business Support - Agency - Permanent
 location: Liverpool
@@ -244,11 +208,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Paid Media Specialist
-company: Zachary Daniels Recruitment - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225864652
+title: Nutrition Marketing Student
+company: Vitaflo International Ltd
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-cf4677936f89e3b56433623544a3b0e4a8e1b21cab3127a0b76a9e46d69573af
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -256,11 +220,23 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Paralegal (Family Law)
-company: Aspire Recruitment
+title: Paid Media Specialist
+company: Zachary Daniels Ltd
 location: liverpool
 source: WhatJobs
-job_id: whatjobs-930405a3f76e8bc6ba2f40e09371bd2897a86917f73a6de768c1fb16247eb43e
+job_id: whatjobs-da2396ff57b14ca5900d3597449719e88a661ede620e69a4111d1c4e8b566909
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paid Media Specialist
+company: Zachary Daniels Recruitment - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-23643_225864652
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -304,18 +280,6 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Purchase Ledger Liverpool Full-Time - Temporary
-company: ADAPTABLE RECRUITMENT LTD
-location: liverpool
-source: WhatJobs
-job_id: whatjobs-4ebffedd49e4d52437f7871d94df217b96a8b94bec871288ec9f782213835d4b
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Receptionist / Administrator
 company: Albion Surgery
 location: Liverpool, L6 2EH
@@ -352,11 +316,35 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Senior Coordinator
+company: IRIS Recruitment - Agency - Permanent
+location: Liverpool
+source: JobG8
+job_id: jobg8-2683081
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Senior CRM Executive
 company: Zachary Daniels Recruitment - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225918982
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior PPC Executive
+company: Aspire Recruitment
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-151476adeaab7e2dfae9037b93d08caf85a5116c98cb6fc630ea0d1ec76b1f53
 reason: Approved conservative Liverpool launch catchment.
 ---
 

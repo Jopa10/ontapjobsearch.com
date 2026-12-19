@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 53
+- automatic include: 9
+- automatic review: 52
 - automatic exclude: 0
-- effective include: 8
-- effective review: 53
+- effective include: 9
+- effective review: 52
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (9)
 
 ---
 action: 
@@ -112,6 +112,18 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Residential Conveyancing Paralegal
+company: TSR Legal - South West
+location: gloucester
+source: WhatJobs
+job_id: whatjobs-bedd0390000b185bbc8a242b877bf0320db575c4edacefe08b4837bc1cab499d
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales Support Coordinator
 company: i2i Recruitment - Agency - Permanent
 location: Gloucester
@@ -120,7 +132,31 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (53)
+## REVIEW (52)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Access Arrangement Coordinator (PT, 13hrs)
+company: Lift Schools
+location: stroud
+source: WhatJobs
+job_id: whatjobs-05431a9948aad1de2f29f96d010e441968d563e33bc7398051a86490bceebd76
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Access Arrangement Coordinator (PT, 13hrs)
+company: Lift Schools
+location: tetbury
+source: WhatJobs
+job_id: whatjobs-6a561e1b7627bf9271ed0a6d246665dd84b1026c16ca60fb3cf07770a23b6a50
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -251,18 +287,6 @@ company: Gloucestershire Health and Care NHS Foundation Trust
 location: Cheltenham, GL50 4DP
 source: NHS Jobs
 job_id: nhs-5800524
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Usay Compare
-location: cirencester
-source: WhatJobs
-job_id: whatjobs-896ea542201c3e4091258b790771ef3a78ba4543cd82c2be8cdff32278992c6f
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -402,18 +426,6 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Customer Order Administrator
-company: Anderson Recruitment
-location: lydney
-source: WhatJobs
-job_id: whatjobs-597d3a0d6dfcda409c98bfce258c250004bf2618ba23fe51655fecc143fdf6a9
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Service Administrator
 company: Ashley Rees Associates - Agency - Permanent
 location: Gloucestershire
@@ -510,30 +522,6 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Legal Administrator/PA
-company: Anderson Recruitment
-location: cheltenham
-source: WhatJobs
-job_id: whatjobs-17bd987c7a4efab194f8ed2ca20b18b3a32b728655ff76fde2455542f15df74d
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Support Assistant
-company: TSR Legal - South West
-location: cheltenham
-source: WhatJobs
-job_id: whatjobs-3c3c4efbfce73bd3d462da9181b8591866fa80e31129343e746797ac782bc2a1
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Logistics Administrator
 company: Autograph Specialist Recruitment - Agency - Permanent
 location: Coleford
@@ -551,6 +539,18 @@ company: Enmase Group - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225862860
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: MIS Data Administrator
+company: South Gloucestershire and Stroud College
+location: Stroud
+source: Teaching Vacancies
+job_id: teaching-vacancies-mis-data-administrator
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -587,18 +587,6 @@ company: CKB Recruitment Ltd - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225897818
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Administrator
-company: Travail Employment Group - Agency - Permanent
-location: Tewkesbury
-source: JobG8
-job_id: jobg8-23643_225857786
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -678,6 +666,18 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Senior Finance Officer
+company: Ashley Rees Associates - Agency - Permanent
+location: Cheltenham
+source: JobG8
+job_id: jobg8-23643_225890284
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor
 company: Richard Abson Group - Agency - Permanent
 location: Cheltenham
@@ -691,10 +691,10 @@ action:
 decision: review
 automatic_decision: review
 title: Service Co-Ordinator
-company: Siamo Group Ltd
-location: cirencester
-source: WhatJobs
-job_id: whatjobs-adba587b01c152dbf8f11c4e7079b6ca77bdd1d786ad10ba39937e057f00792c
+company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-23643_225868954
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -702,11 +702,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Service Co-Ordinator
-company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225868954
+title: Social Media & Content Executive - Moreton-in-marsh
+company: Hiddenwell
+location: moreton in marsh
+source: WhatJobs
+job_id: whatjobs-69fe2a81341486fdce2e6f8a0d58255316f6e7f03945906eefceeab338a3385c
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

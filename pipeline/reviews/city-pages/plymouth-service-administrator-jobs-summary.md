@@ -4,7 +4,7 @@
 - Live route: `/plymouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 49
+- automatic include: 11
+- automatic review: 48
 - automatic exclude: 0
-- effective include: 12
-- effective review: 49
+- effective include: 11
+- effective review: 48
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (11)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Build Recruitment - Agency - Temporary
 location: Plymouth
 source: JobG8
 job_id: jobg8-23643_225872817
+reason: Exact approved Plymouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Attendance Administrator
+company: Learning Academies Trust
+location: Plymouth
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-administrator-learning-academies-trust
 reason: Exact approved Plymouth workplace.
 ---
 
@@ -124,30 +136,6 @@ reason: Exact approved Plymouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: HR Coordinator
-company: Randstad Delivery - Agency - Contract
-location: Plymouth
-source: JobG8
-job_id: jobg8-23643_225860380
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Investigations Administrator
-company: TQR
-location: plymouth
-source: WhatJobs
-job_id: whatjobs-7824fc843bbafed9b51b6da32a5004e7f34a1697d657c4326e97a6f101c3b5e7
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Learning Support Administrator
 company: City College Plymouth
 location: Plymouth
@@ -168,7 +156,7 @@ job_id: jobg8-23643_225865789
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (49)
+## REVIEW (48)
 
 ---
 action: 
@@ -366,18 +354,6 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller - Part Time
-company: Mego Employment - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225857690
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Service & Account Support Administrator
 company: Pivotal Partnerships - Agency - Permanent
 location: Exeter
@@ -522,6 +498,18 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Legal Secretary Private Client
+company: HARBRON RECRUIT Ltd
+location: devon
+source: WhatJobs
+job_id: whatjobs-550d3b6cc055df7a91cfc0a1c97e3f80a7c355f18d5a0928a6251f41b59d16ec
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Rock Solid Processing Ltd - Agency - Permanent
 location: Devon
@@ -534,11 +522,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Operations Administrator
-company: ATA Recruitment
-location: newton abbot
-source: WhatJobs
-job_id: whatjobs-8409faeafd2047831febc5d5751f715c51949fd341c191e32e168a1f9f805306
+title: Office Manager
+company: Elite Staffing Solutions - Agency - Permanent
+location: Tiverton
+source: JobG8
+job_id: jobg8-23643_225893289
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -623,18 +611,6 @@ company: Isca Medical Practice
 location: Exeter, EX1 2DW
 source: NHS Jobs
 job_id: nhs-5483004
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recruitment Administrator
-company: Acorn by Synergie
-location: exeter
-source: WhatJobs
-job_id: whatjobs-8562b3885f5253ec0749ab455b5f6b281bc8e29ef3785397bf13cae1e124c29e
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

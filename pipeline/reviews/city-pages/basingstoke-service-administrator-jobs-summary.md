@@ -4,7 +4,7 @@
 - Live route: `/basingstoke/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 145
+- automatic include: 6
+- automatic review: 150
 - automatic exclude: 0
-- effective include: 5
-- effective review: 145
+- effective include: 6
+- effective review: 150
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (6)
 
 ---
 action: 
@@ -33,6 +33,30 @@ company: Build Recruitment - Agency - Temporary
 location: Basingstoke
 source: JobG8
 job_id: jobg8-23643_225865673
+reason: Exact approved Basingstoke workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Digital Acquisition Specialist - B2B Growth & Performance Marketing
+company: Recruitment Revolution
+location: basingstoke
+source: WhatJobs
+job_id: whatjobs-845d765a48872f02ba8670a545ccae6f7fa4b88f7ede4d844d7ef6533ac40808
+reason: Exact approved Basingstoke workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Examinations Officer
+company: Brighton Hill Community School
+location: Basingstoke
+source: Teaching Vacancies
+job_id: teaching-vacancies-examinations-officer-brighton-hill-community-school
 reason: Exact approved Basingstoke workplace.
 ---
 
@@ -72,19 +96,7 @@ job_id: jobg8-108452533
 reason: Exact approved Basingstoke workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Executive x 2
-company: Office Angels - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-23643_225859852
-reason: Exact approved Basingstoke workplace.
----
-
-## REVIEW (145)
+## REVIEW (150)
 
 ---
 action: 
@@ -126,11 +138,11 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Assistant
-company: Cluett Reeve
-location: fareham
-source: WhatJobs
-job_id: whatjobs-1c5059b0ab3b5dff9fc6322be8e04e5f65e9e3a822f7ef66cb410a0e6a77e217
+title: Accounts Manager
+company: Artisan Recruitment Group Ltd - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225869563
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -167,6 +179,30 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Fareham
 source: JobG8
 job_id: jobg8-23643_225878507
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Agincare Group
+location: hayling island
+source: WhatJobs
+job_id: whatjobs-5b3d6ac0d50e08d65c0a7f6aecd67dbdad8506969356ddeeec91d9a2c764c50a
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Agincare Group
+location: north hayling
+source: WhatJobs
+job_id: whatjobs-993cee9e81b3be94f2b663b03ea2ff9f20f192dbfb9018ad9b0ae7152c34490f
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -319,18 +355,6 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: M Group
-location: winchester
-source: WhatJobs
-job_id: whatjobs-130b6fe6de6a1f7441200c729d233a963f39e22dd04c6ddc87e8308d61c79c46
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
 company: Mulberry Recruitment - Agency - Permanent
 location: Farnborough
 source: JobG8
@@ -414,18 +438,6 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Billing Administrator
-company: KMK Recruitment Limited
-location: winchester
-source: WhatJobs
-job_id: whatjobs-511896d258726b821b5bdbd96ec07bdd0d1821f3ba4603b58808b1c02e44942b
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Bookkeeper
 company: CMA Recruitment Group - Agency - Temporary
 location: Hampshire
@@ -474,18 +486,6 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Business Administrator
-company: Bison Solicitors Limited
-location: aldershot
-source: WhatJobs
-job_id: whatjobs-0a54c1a13484ec2f2e6715977ce7e023da22cdbadcbbf31eece64660105b0839
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: BUSINESS ADMINISTRATOR
 company: ProtoCool Limited - Agency - Permanent
 location: Hampshire
@@ -527,6 +527,18 @@ company: ACS Automotive Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225949873
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Careers Coordinator
+company: AWD online
+location: southampton
+source: WhatJobs
+job_id: whatjobs-1e6b72490e7af833fa5918748e35d53024e685679768c513cd645acc78f34820
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -774,35 +786,11 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Distribution  Administration Assistant
-company: Rullion Limited
-location: portsmouth
-source: WhatJobs
-job_id: whatjobs-76ef4de6090686b3b1f8f80478780351311504cc67724230229fd7882ccd0b5d
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Distribution Administration Assistant
 company: Rullion Managed Services - Agency - Contract
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225898958
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Document Controller
-company: BMSL Group Ltd - Agency - Contract
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225856800
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -839,6 +827,18 @@ company: Wild Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225934637
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Ecommerce Specialist
+company: GARMIN (EUROPE) LIMITED
+location: eastleigh
+source: WhatJobs
+job_id: whatjobs-1aa936941773d335fa68ec7229a1f1402da21492933beaa531b0cb5d67431170
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -918,6 +918,18 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Finance Manager
+company: CMD Recruitment - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225932369
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Freight Coordinator
 company: WR Logistics - Agency - Permanent
 location: Eastleigh
@@ -959,6 +971,18 @@ company: Reality HR - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225924787
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: Trusted Technology Partnership
+location: ringwood, hampshire
+source: WhatJobs
+job_id: whatjobs-b9d6e946fb580861e49e8cbaaf03db30a5298042e35f38f2c6394ecbdbe06379
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1030,7 +1054,7 @@ title: HR Coordinator
 company: Liberty Recruitment Group
 location: portsmouth
 source: WhatJobs
-job_id: whatjobs-0088b3a7742a9218d7789d9cfea21af207e2ea357c12bf14a3ed5529b4849ca3
+job_id: whatjobs-cd82bac5fc17572727fc05d6e34a1f39fb974383f55d6a04ff1a99993df1cd5f
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1350,6 +1374,18 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: PPC Professional
+company: Cluett Reeve
+location: hampshire
+source: WhatJobs
+job_id: whatjobs-b66602bed897d678bac8ae3db5ec9ddeba2d8845b7be3dab817557ae3873cd8b
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Practice Bookkeeper
 company: Curtis Recruitment Limited - Agency - Permanent
 location: Hampshire
@@ -1506,18 +1542,6 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Sales Executive
-company: Collide Joinery Recruitment - Agency - Permanent
-location: Colden Common
-source: JobG8
-job_id: jobg8-23643_225857887
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Ledger
 company: Active Staff - Agency - Permanent
 location: Hampshire
@@ -1535,18 +1559,6 @@ company: Conquip Engineering Group - Agency - Permanent
 location: Alton
 source: JobG8
 job_id: jobg8-23643_225863895
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Support Administrator
-company: Office Angels - Agency - Temporary
-location: Andover
-source: JobG8
-job_id: jobg8-23643_225860370
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1578,11 +1590,47 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Senior Administrator
+company: Colten Care Limited
+location: winchester
+source: WhatJobs
+job_id: whatjobs-a81112064ee8de1474e45988e08edcafda357dff7408604d659823b2d3ccccc4
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Administrator (30 hour per week)
+company: Melior Associates - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_215412018
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Senior HR Assistant
 company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225933754
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Payroll Administrator
+company: Portfolio Payroll Limited - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225863840
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1655,6 +1703,18 @@ company: Workshop Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225892616
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sixth Form Study Supervisor, Administrator and Mentor
+company: King's Academy Bay House
+location: Gosport
+source: Teaching Vacancies
+job_id: teaching-vacancies-sixth-form-study-supervisor-administrator-and-mentor
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1787,6 +1847,18 @@ company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
 location: Southampton, SO16 4XE
 source: NHS Jobs
 job_id: nhs-5774199
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Weekend Receptionist
+company: Barchester Healthcare
+location: hayling island
+source: WhatJobs
+job_id: whatjobs-5592111217fb6054369ef36f60101887ad5cc5f4bc8636596eb0f075e6feb0d5
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 

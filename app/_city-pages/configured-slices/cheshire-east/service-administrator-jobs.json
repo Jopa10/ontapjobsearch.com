@@ -367,5 +367,26 @@
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
     "posted_date_basis": "source"
+  },
+  {
+    "title": "Service Planner",
+    "job_id": "whatjobs-ba2058aea08b81dd9cd99ae63761c0a0acb526190fd8471c389f8525413e23a5",
+    "region": "Cheshire - East",
+    "source": "WhatJobs",
+    "company": "MURVILLE CONSULTANCY LIMITED",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "knutsford",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1194621__4280?utm_source=4280&utm_medium=feed&keyword=Service-Planner&location=knutsford&geoID=343",
+    "salary_max": "",
+    "salary_min": "",
+    "description": "Job description:\n\nMy client is a multi-discipline engineering group. Due to their continued growth they are seeking a highly motivated and detail-oriented Service Planner to join their FM team.\n\nJob Description\n\nThe Coordinator is responsible for managing and coordinating reactive maintenance requests to ensure repairs are completed efficiently, safely, and within agreed service level agreements (SLAs)....\n\nCRWG1_UKTJ",
+    "posted_date": "2026-12-19",
+    "salary_text": "",
+    "closing_date": "",
+    "salary_period": "",
+    "advertiser_name": "MURVILLE CONSULTANCY LIMITED",
+    "employment_type": "",
+    "posted_date_basis": "source"
   }
 ]

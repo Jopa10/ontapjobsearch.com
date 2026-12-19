@@ -197,9 +197,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Holderness Academy",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -250,9 +247,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "St James' Church of England Academy",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -379,27 +373,6 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9338-26-00060",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Activities Coordinator",
-    "job_id": "whatjobs-6923f7301fd1ca76346b5fd0635d04d06781eeeca073a0a1b862d6e82e88f12b",
-    "region": "Yorkshire - East",
-    "source": "WhatJobs",
-    "company": "Exemplar Health Care",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "kingston upon hull",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1610264__4280?utm_source=4280&utm_medium=feed&keyword=Activities-Coordinator&location=kingston-upon-hull&geoID=16397",
-    "salary_max": "",
-    "salary_min": "12.71",
-    "description": "Position : Activities Coordinator\nCare home: Marmaduke\nLocation : 50 Marmaduke Street, Hull, HU3 3 BH\nContract type : Full-Time 32 Hours Per Week (Days)\nRate : £12.71 Per Hour\nCare home CQC rating : Rated ‘Good' by CQC\n\nAre you an enthusiastic people person who loves to bring the fun? As an Activities Coordinator, you'll organise and lead meaningful and entertaining activities for the people we support. You...\n\nCRWG1_UKTJ",
-    "posted_date": "2026-12-19",
-    "salary_text": "£12.71 per hour",
-    "closing_date": "",
-    "salary_period": "hourly",
-    "advertiser_name": "Exemplar Health Care",
-    "employment_type": "Full Time",
     "posted_date_basis": "source"
   }
 ]

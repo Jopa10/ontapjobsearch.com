@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 117
+- automatic review: 118
 - automatic exclude: 0
 - effective include: 3
-- effective review: 117
+- effective review: 118
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: teaching-vacancies-finance-officer-the-norton-knatchbull-school-ashford-
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (117)
+## REVIEW (118)
 
 ---
 action: 
@@ -103,18 +103,6 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: Farrer Barnes
-location: canterbury
-source: WhatJobs
-job_id: whatjobs-67e3467809ef80690a885932bd4d96915dfe5c4077236d40e6ff56e6030fe788
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
 company: Rainsford Contracts - Agency - Permanent
 location: Kent
 source: JobG8
@@ -131,6 +119,18 @@ company: Right Match Recruitment Group Limited - Agency - Contract
 location: Dartford
 source: JobG8
 job_id: jobg8-23643_225873952
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Lead
+company: Attega Group Ltd - Agency - Permanent
+location: Dartford
+source: JobG8
+job_id: jobg8-23643_225914248
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -186,18 +186,6 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Administrator - Sittingbourne, UK
-company: Guidant Global
-location: sittingbourne
-source: WhatJobs
-job_id: whatjobs-2f7005be931f26106c24fb446496ae8dc27e6f5192a635457bd0a306ff2b3ca0
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator Strood Temp to Perm
 company: Office Angels - Agency - Temporary
 location: Kent
@@ -227,18 +215,6 @@ company: WR Logistics - Agency - Permanent
 location: Dartford
 source: JobG8
 job_id: jobg8-23643_225938930
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Air Freight Coordinator
-company: Gemini Freight Management - Agency - Permanent
-location: Greenhithe
-source: JobG8
-job_id: jobg8-23643_225860337
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -287,6 +263,18 @@ company: The Robert Napier School
 location: Gillingham
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-vulnerable-groups
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Attendance Officer and Cover Officer
+company: Barton Manor School
+location: Canterbury
+source: Teaching Vacancies
+job_id: teaching-vacancies-attendance-officer-and-cover-officer-barton-manor-school
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -347,18 +335,6 @@ company: Fresh People Ltd
 location: canterbury
 source: WhatJobs
 job_id: whatjobs-940640cd42955ca5564bc90f2ba461a8bb0c3c18f862e10ad55649df9a11f599
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Claims Coordinator - Temp to Perm Opportunity
-company: Office Angels - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225860551
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -606,7 +582,7 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Finance & Administration Assistant
+title: Finance & Administration Coordinator
 company: Hiringpeople.co.uk - Agency - Permanent
 location: Maidstone
 source: JobG8
@@ -634,7 +610,7 @@ title: Finance Administrator
 company: William Fish Ltd
 location: sittingbourne
 source: WhatJobs
-job_id: whatjobs-153b0971e88629758d877cdfe9c4b80af7b85a26bf45a67380311f7c26bd53a1
+job_id: whatjobs-c018c2273bdd95168061146160a1184f3fd3c67d381965becafae43326fe10bb
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -726,18 +702,6 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: HR Coordinator
-company: Huntress - Maidstone - Agency - Permanent
-location: Dartford
-source: JobG8
-job_id: jobg8-23643_225860238
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Learning & Development Coordinator (9 month contract)
 company: Superior Healthcare
 location: whitstable
@@ -767,18 +731,6 @@ company: MidKent College - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225945349
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing & Campaigns Coordinator
-company: Fresh People Ltd
-location: canterbury
-source: WhatJobs
-job_id: whatjobs-a64f16ee9c3cd277dc250562621701f5cc2f3cf947d7ced80a0e4c8d2078a16e
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -858,6 +810,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Nursery Admissions & Admin Assistant
+company: Hilltop Primary School
+location: Rochester
+source: Teaching Vacancies
+job_id: teaching-vacancies-nursery-admissions-admin-assistant
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Ocean Freight Coordinator
 company: WR Logistics - Agency - Permanent
 location: Dartford
@@ -887,6 +851,42 @@ company: New Step Recruitment - Agency - Permanent
 location: Sevenoaks
 source: JobG8
 job_id: jobg8-23643_224511684
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Manager
+company: Academics - Agency - Permanent
+location: Gravesend
+source: JobG8
+job_id: jobg8-23643_225870565
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Manager
+company: Academics - Agency - Permanent
+location: Maidstone
+source: JobG8
+job_id: jobg8-23643_225874595
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Manager
+company: Get Staffed Online Recruitment
+location: swanley, kent
+source: WhatJobs
+job_id: whatjobs-1ccc6541b18324ba66438127b79d8626da3ec20db79bdf60238919d23aecacb8
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1206,6 +1206,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Sales Ledger Clerk
+company: Divalentinecalver Recruitment Ltd
+location: marden
+source: WhatJobs
+job_id: whatjobs-cf6f613be1c6fb872bb7682390688e5593fa5d16b2a0036afe3ae889aa8d40d2
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Representative
 company: Insight Select - Agency - Permanent
 location: Swanley
@@ -1242,6 +1254,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: School Office Manager
+company: TeacherActive - Agency - Temporary
+location: Gravesend
+source: JobG8
+job_id: jobg8-23643_225869763
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Security Administrator
 company: Morson Edge - Agency - Contract
 location: Rochester
@@ -1254,11 +1278,35 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Senior Administrator - Margate
+company: Office Angels - Agency - Temporary
+location: Margate
+source: JobG8
+job_id: jobg8-23643_225903980
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Senior Finance Officer
 company: Commercial Services - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225881254
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Service Advisor
+company: Prima Hatfield Associates - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2600374
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1350,18 +1398,6 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Site Services / IT Coordinator
-company: The Big Cat Sanctuary - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-23643_225857625
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Team Administrator
 company: Kent Community Health NHS Foundation Trust
 location: Dover, CT3 3BB
@@ -1398,35 +1434,11 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Term Time School Finance Officer
-company: Farrer Barnes
-location: tonbridge
-source: WhatJobs
-job_id: whatjobs-120fee8f7616cb2e069896b5ed1cb6970b2ef95995195291ab20e66a449b9f12
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Urgent - 2X Planner/ Scheduler
 company: RG Setsquare - Agency - Temporary
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225890424
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Volunteer Coordinator
-company: The Big Cat Sanctuary - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-108465614
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
