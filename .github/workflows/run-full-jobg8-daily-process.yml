@@ -824,6 +824,7 @@ jobs:
         env:
           ONTAP_NEON_PROD_DAILY_WRITE_URL: ${{ secrets.ONTAP_NEON_PROD_DAILY_WRITE_URL }}
           ONTAP_PROD_SOURCE_DIR: ${{ runner.temp }}/ontap-prod-daily
+          ONTAP_RECOVERY_RUN_ID: ${{ github.event_name == 'workflow_dispatch' && needs.resolve-jobg8-daily-cycle.outputs.cycle == 'recovery' && github.run_id || '' }}
           ONTAP_PROD_REPORT_PATH: ${{ runner.temp }}/ontap-prod-daily-report.json
         run: node database/shadow/harness/write-production-daily-shadow.mjs
 

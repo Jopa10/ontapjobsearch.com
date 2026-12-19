@@ -4,6 +4,7 @@ import {createHash} from 'node:crypto';
 import {gzipSync,gunzipSync} from 'node:zlib';
 import {stableId,contentHash} from './importer.mjs';
 import {readCurrentPublication} from './current-publication.mjs';
+import {requireCurrentRecovery} from './daily-recovery-policy.mjs';
 
 const source='WhatJobs', code='whatjobs';
 const publicId=ref=>'whatjobs-'+createHash('sha256').update(ref).digest('hex');
@@ -87,9 +88,9 @@ export async function readWhatJobs(c,date){
  assert.equal(contentHash(duplicateDecisions),run.diagnostics.duplicateHash);
  return {date,runId:run.id,records,duplicateDecisions};
 }
-// Deliberately independent supplier transaction. Same-day changed packages require
-// an explicit supersession design; selected-only absence is NOT proof of expiry.
-export async function writeWhatJobs(c,pkg,allowedScopes,{production=false,expectedPrimaryHash=null}={}){
+// Same-day replacement requires the exact authorised current JobG8 recovery.
+// Superseded receipt and duplicate decisions remain historical; absence is not expiry.
+export async function writeWhatJobs(c,pkg,allowedScopes,{production=false,expectedPrimaryHash=null,recoveryRunId=null}={}){
  await guard(c,production);validate(pkg,allowedScopes);
  if(production){assert.ok(expectedPrimaryHash);assert.ok([250,500,750].includes(pkg.limit));}
  const records=[...pkg.records].sort((a,b)=>a.position-b.position);
@@ -105,22 +106,32 @@ export async function writeWhatJobs(c,pkg,allowedScopes,{production=false,expect
    assert.equal(primary.feedDate,pkg.date,'Stale JobG8 master');
    assert.equal(contentHash(primary),expectedPrimaryHash,'JobG8 master changed after selection');
   }
+  const recovery=await requireCurrentRecovery(c,pkg.date,recoveryRunId);
   const supplier=(await c.query("INSERT INTO ontap_shadow.suppliers(code,name) VALUES($1,$2) ON CONFLICT(code) DO UPDATE SET name=excluded.name RETURNING id",[code,source])).rows[0].id;
   const latest=(await c.query("SELECT max(feed_date)::text AS date FROM ontap_shadow.feed_runs WHERE supplier_id=$1 AND status='accepted'",[supplier])).rows[0].date;
   assert.ok(!latest||pkg.date>=latest,'out-of-order snapshot');
   if(production){
    assert.ok(pkg.receivedCount>=5000,'Unexpectedly small WhatJobs feed');
-   const recent=(await c.query("SELECT received_count FROM ontap_shadow.feed_runs WHERE supplier_id=$1 AND status='accepted' AND feed_date<$2 ORDER BY feed_date DESC LIMIT 1",[supplier,pkg.date])).rows[0];
+   const recent=(await c.query("SELECT received_count FROM ontap_shadow.feed_runs WHERE supplier_id=$1 AND status='accepted' AND feed_date<$2 AND feed_key LIKE 'whatjobs-selected:%' ORDER BY feed_date DESC LIMIT 1",[supplier,pkg.date])).rows[0];
    if(recent)assert.ok(pkg.receivedCount>=recent.received_count/2,'WhatJobs feed has shrunk more than 50%; isolate this supplier');
   }
-  const key='whatjobs-selected:'+pkg.date,runId=stableId('run:whatjobs:'+key);
-  const prior=(await c.query('SELECT source_checksum,status FROM ontap_shadow.feed_runs WHERE supplier_id=$1 AND feed_key=$2',[supplier,key])).rows[0];
+  const key='whatjobs-selected:'+pkg.date;
+  let runId=stableId('run:whatjobs:'+key);
+  const prior=(await c.query('SELECT id,source_checksum,status,diagnostics FROM ontap_shadow.feed_runs WHERE supplier_id=$1 AND feed_key=$2',[supplier,key])).rows[0];
   if(prior){
-   assert.equal(prior.status,'accepted');assert.equal(prior.source_checksum,checksum,'changed same-day package');
-   const result=await readWhatJobs(c,pkg.date);equal(result.records,records);equal(result.duplicateDecisions,duplicateDecisions);
-   await c.query('COMMIT');return {replayed:true,...result};
+   assert.equal(prior.status,'accepted');
+   if(prior.source_checksum===checksum){
+    const result=await readWhatJobs(c,pkg.date);equal(result.records,records);equal(result.duplicateDecisions,duplicateDecisions);
+    await c.query('COMMIT');return {replayed:true,...result};
+   }
+   assert.ok(recovery,'changed same-day package requires manual recovery');
+   if(prior.diagnostics.recoveryRunId)assert.ok(BigInt(recovery)>BigInt(prior.diagnostics.recoveryRunId),'Recovery already used or stale');
+   runId=stableId('run:whatjobs:'+key+':recovery:'+recovery);
+   // Keep the historical receipt and permanent decisions, using a new run ID.
+   // A transaction rollback restores the previous canonical key in full.
+   await c.query("UPDATE ontap_shadow.feed_runs SET feed_key=$1,diagnostics=diagnostics||jsonb_build_object('supersededBy',$2::text) WHERE id=$3",['whatjobs-superseded:'+pkg.date+':'+prior.id,runId,prior.id]);
   }
-  await c.query("INSERT INTO ontap_shadow.feed_runs(id,supplier_id,feed_key,feed_date,source_checksum,status,received_count,published_count,rules_revision,diagnostics) VALUES($1,$2,$3,$4,$5,'staged',$6,0,$7,$8)",[runId,supplier,key,pkg.date,checksum,pkg.receivedCount,pkg.rulesRevision,JSON.stringify({selectedCount:records.length,recordsHash:contentHash(records),duplicateCount:duplicateDecisions.length,duplicateHash:contentHash(duplicateDecisions),previewOnly:!production})]);
+  await c.query("INSERT INTO ontap_shadow.feed_runs(id,supplier_id,feed_key,feed_date,source_checksum,status,received_count,published_count,rules_revision,diagnostics) VALUES($1,$2,$3,$4,$5,'staged',$6,0,$7,$8)",[runId,supplier,key,pkg.date,checksum,pkg.receivedCount,pkg.rulesRevision,JSON.stringify({selectedCount:records.length,recordsHash:contentHash(records),duplicateCount:duplicateDecisions.length,duplicateHash:contentHash(duplicateDecisions),previewOnly:!production,...(recovery?{recoveryRunId:recovery,supersedesRunId:prior?.id??null}:{})})]);
   for(const r of records){
    const d=r.display,jid=stableId('job:whatjobs:'+r.providerId),aid=stableId('advert:whatjobs:'+r.providerId),hash=contentHash(d);
    const existing=(await c.query('SELECT a.id,a.job_id,j.public_id FROM ontap_shadow.supplier_adverts a JOIN ontap_shadow.jobs j ON j.id=a.job_id WHERE a.supplier_id=$1 AND a.supplier_job_id=$2',[supplier,r.providerId])).rows[0];
@@ -128,7 +139,7 @@ export async function writeWhatJobs(c,pkg,allowedScopes,{production=false,expect
    await c.query("INSERT INTO ontap_shadow.jobs(id,public_id,title,employer,location,region,role_family,first_seen,last_seen,publication_status) VALUES($1,$2,$3,$4,$5,$6,$7,$8,$8,'withheld') ON CONFLICT(id) DO UPDATE SET title=excluded.title,employer=excluded.employer,location=excluded.location,region=excluded.region,role_family=excluded.role_family,last_seen=excluded.last_seen WHERE jobs.public_id=excluded.public_id",[jid,r.publicId,d.title,d.company,d.location,d.region??null,d.category??null,pkg.date]);
    await c.query("INSERT INTO ontap_shadow.supplier_adverts(id,supplier_id,supplier_job_id,job_id,title,advertiser_name,location,apply_url,raw_payload,content_hash,first_seen,last_seen,availability) VALUES($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$11,'seen') ON CONFLICT(supplier_id,supplier_job_id) DO UPDATE SET title=excluded.title,advertiser_name=excluded.advertiser_name,location=excluded.location,apply_url=excluded.apply_url,raw_payload=excluded.raw_payload,content_hash=excluded.content_hash,last_seen=excluded.last_seen,inactive_since=NULL,availability='seen' WHERE supplier_adverts.job_id=excluded.job_id",[aid,supplier,r.providerId,jid,d.title,d.company,d.location,d.apply_url,JSON.stringify(d),hash,pkg.date]);
    await c.query('UPDATE ontap_shadow.jobs SET preferred_advert_id=$1 WHERE id=$2 AND (preferred_advert_id IS NULL OR preferred_advert_id=$1)',[aid,jid]);
-   await c.query('INSERT INTO ontap_shadow.advert_appearances(advert_id,seen_on,supplier_id,feed_run_id,source_row_position,payload_sha256) VALUES($1,$2,$3,$4,$5,$6)',[aid,pkg.date,supplier,runId,r.position,hash]);
+   await c.query('INSERT INTO ontap_shadow.advert_appearances(advert_id,seen_on,supplier_id,feed_run_id,source_row_position,payload_sha256) VALUES($1,$2,$3,$4,$5,$6) ON CONFLICT(advert_id,seen_on) DO UPDATE SET feed_run_id=EXCLUDED.feed_run_id,source_row_position=EXCLUDED.source_row_position,payload_sha256=EXCLUDED.payload_sha256',[aid,pkg.date,supplier,runId,r.position,hash]);
    await c.query("INSERT INTO ontap_shadow.selection_decisions(id,advert_id,feed_run_id,scope,decision,reason,rules_revision,evidence) VALUES($1,$2,$3,'whatjobs_selected','include','Selected by governed WhatJobs trial policy',$4,$5)",[stableId('whatjobs-selection:'+runId+':'+aid),aid,runId,pkg.rulesRevision,JSON.stringify({scopes:r.scopes})]);
   }
   for(const d of duplicateDecisions){

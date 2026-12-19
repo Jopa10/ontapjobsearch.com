@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import pg from 'pg';
 import {readMasterAppearance,upsertSelectedMaster} from './daily-master-snapshot.mjs';
 import {readCurrentPublication} from './current-publication.mjs';
+import {guardDailyReceipt,checkRecoveryRunId} from './daily-recovery-policy.mjs';
 
 const EXPECTED={host:'ep-green-sunset-zaycl73a-pooler.c-2.eu-west-2.aws.neon.tech',database:'neondb',role:'ontap_prod_daily_writer'};
 const sourceDir=process.env.ONTAP_PROD_SOURCE_DIR;
@@ -21,6 +22,8 @@ const source=await readJson('daily-source.json');
 const scopes=await readJson('daily-scopes.json');
 const raw=await fs.readFile(path.join(sourceDir,'selected-review-payloads.json'));
 const snapshot=JSON.parse(raw.toString('utf8'));
+const recoveryRunId=checkRecoveryRunId(process.env.ONTAP_RECOVERY_RUN_ID,snapshot.productionWorkflowRunId);
+if(recoveryRunId){assert.equal(process.env.GITHUB_REF,'refs/heads/main');assert.equal(process.env.GITHUB_EVENT_NAME,'workflow_dispatch');assert.equal(recoveryRunId,process.env.GITHUB_RUN_ID);}
 assert.equal(hash(raw),source.payloadPackageSha256,'Payload package checksum mismatch');
 assert.equal(source.mode,'daily_latest');
 assert.equal(source.dateProvidedByRequest,false);
@@ -77,14 +80,16 @@ try{
  await c.query('BEGIN');transaction=true;
  await c.query("SELECT pg_advisory_xact_lock(hashtext('ontap_shadow:jobg8'))");
  await c.query("SELECT pg_advisory_xact_lock(hashtext('ontap_shadow:selected-review-full-payload'))");
- const masterWrite=await upsertSelectedMaster(c,{snapshot,scopes,source,ensureSchema:false});
- const replay=await upsertSelectedMaster(c,{snapshot,scopes,source,ensureSchema:false});
+ const stateSha=fingerprint({records:snapshot.records.map(({public_id,decision,payload_sha256,source_row_position})=>({public_id,decision,payload_sha256,source_row_position})),scopes});
+ const supersedesRunId=await guardDailyReceipt(c,{snapshot,stateSha,recoveryRunId});
+ const masterWrite=await upsertSelectedMaster(c,{snapshot,scopes,source,ensureSchema:false,recoveryRunId,supersedesRunId});
+ const replay=await upsertSelectedMaster(c,{snapshot,scopes,source,ensureSchema:false,recoveryRunId,supersedesRunId});
  assert.equal(replay.insertedMasterRows,0,'Identical retry inserted rows');
  assert.equal(replay.updatedPayloadRows,0,'Identical retry rewrote unchanged rows');
  for(const s of scopes)await c.query('INSERT INTO ontap_shadow.daily_publication_scopes AS t(feed_date,scope,jobg8_ids) VALUES($1::date,$2,$3::jsonb) ON CONFLICT(feed_date,scope) DO UPDATE SET jobg8_ids=excluded.jobg8_ids WHERE t.jobg8_ids IS DISTINCT FROM excluded.jobg8_ids',[snapshot.feedDate,s.scope,JSON.stringify(s.jobg8Ids)]);
- const stateSha=fingerprint({records:snapshot.records.map(({public_id,decision,payload_sha256,source_row_position})=>({public_id,decision,payload_sha256,source_row_position})),scopes});
- await c.query('INSERT INTO ontap_shadow.daily_refresh_receipts AS t(feed_date,production_commit,feed_run_id,record_count,state_sha256) VALUES($1::date,$2,$3,$4,$5) ON CONFLICT(feed_date) DO UPDATE SET production_commit=excluded.production_commit,feed_run_id=excluded.feed_run_id,record_count=excluded.record_count,state_sha256=excluded.state_sha256,completed_at=now() WHERE t.state_sha256 IS DISTINCT FROM excluded.state_sha256',[snapshot.feedDate,snapshot.productionAppCommit,snapshot.productionWorkflowRunId,ids.size,stateSha]);
- const rows=await readMasterAppearance(c,snapshot.feedDate);
+
+ await c.query('INSERT INTO ontap_shadow.daily_refresh_receipts AS t(feed_date,production_commit,feed_run_id,record_count,state_sha256) VALUES($1::date,$2,$3,$4,$5) ON CONFLICT(feed_date) DO UPDATE SET production_commit=excluded.production_commit,feed_run_id=excluded.feed_run_id,record_count=excluded.record_count,state_sha256=excluded.state_sha256,completed_at=now() WHERE t.state_sha256 IS DISTINCT FROM excluded.state_sha256 OR t.feed_run_id IS DISTINCT FROM excluded.feed_run_id',[snapshot.feedDate,snapshot.productionAppCommit,snapshot.productionWorkflowRunId,ids.size,stateSha]);
+ const rows=await readMasterAppearance(c,snapshot.feedDate,masterWrite.feedRunId);
  assert.equal(rows.length,ids.size,'Production row count differs from source');
  const byId=new Map(rows.map(r=>[r.public_id,r]));assert.equal(byId.size,rows.length,'Duplicate Production rows');
  for(const expected of snapshot.records){const actual=byId.get(expected.public_id);assert.ok(actual,'Missing Production row '+expected.public_id);assert.equal(actual.payload_sha256,expected.payload_sha256);assert.deepEqual(canon(actual.raw_payload),canon(expected.raw_payload));assert.equal(actual.source_row_position,expected.source_row_position);}
@@ -102,7 +107,7 @@ try{
  assert.ok(after+reserveBytes<=maxBytes,'Production storage reserve breached');
  await c.query('COMMIT');transaction=false;committed=true;
  const final=await readCurrentPublication(c);assert.equal(final.feedDate,snapshot.feedDate);assert.deepEqual(final.records.map(r=>r.public_id).sort(),[...ids].sort());
- const report={status:'passed',mode:'daily_production_shadow_write',feedDate:snapshot.feedDate,sourceRunId:snapshot.productionWorkflowRunId,selectedIds:ids.size,scopeCount:scopes.length,exactIdsPayloadHashesPositionsDecisionsAndScopeArraysMatch:true,duplicateIds:0,insertedMasterRows:masterWrite.insertedMasterRows,updatedPayloadRows:masterWrite.updatedPayloadRows,unchangedMasterRows:masterWrite.unchangedMasterRows,cleanupPerformed:false,liveSiteSwitched:false,productionChanged:true,databaseBytesBefore:before,databaseBytesAfter:after,storageCeilingBytes:maxBytes,storageReserveBytes:reserveBytes,stateSha256:stateSha,writesCommitted:committed};
+ const report={status:'passed',mode:'daily_production_shadow_write',feedDate:snapshot.feedDate,sourceRunId:snapshot.productionWorkflowRunId,selectedIds:ids.size,scopeCount:scopes.length,exactIdsPayloadHashesPositionsDecisionsAndScopeArraysMatch:true,duplicateIds:0,insertedMasterRows:masterWrite.insertedMasterRows,updatedPayloadRows:masterWrite.updatedPayloadRows,unchangedMasterRows:masterWrite.unchangedMasterRows,cleanupPerformed:false,liveSiteSwitched:false,productionChanged:true,databaseBytesBefore:before,databaseBytesAfter:after,storageCeilingBytes:maxBytes,storageReserveBytes:reserveBytes,stateSha256:stateSha,recoveryRunId,supersedesRunId,writesCommitted:committed};
  console.log('ONTAP_PROD_NEON_DAILY_SHADOW_WRITE '+JSON.stringify(report));
  await fs.writeFile(process.env.ONTAP_PROD_REPORT_PATH,JSON.stringify(report,null,2)+'\n');
 }catch(e){

@@ -156,3 +156,15 @@ class JobG8DailyCycleTests(unittest.TestCase):
             cycle.write_state(path, state)
             result = subprocess.run(args, capture_output=True, text=True, check=True)
             self.assertIn("should_run=false", result.stdout)
+
+    def test_only_latest_valid_recovery_can_gate_publication(self):
+        day = "2026-12-19"
+        now = cycle.london_now(day + "T14:00:00+00:00")
+        state = {"schema_version": 1, "completed_cycles": {}, "recovery_runs": {}}
+        cycle.mark_completed(state, day, "morning", "100", cycle.london_now(day + "T08:00:00+00:00"))
+        self.assertEqual(cycle.latest_recovery_run(state, now), "")
+        state["recovery_runs"]["101"] = {"date": day, "run_id": "101", "actor": "owner", "reason": "Correct selection", "completed_at": day + "T12:00:00+00:00"}
+        self.assertEqual(cycle.latest_recovery_run(state, now), "101")
+        cycle.mark_completed(state, day, "evening", "102", cycle.london_now(day + "T13:00:00+00:00"))
+        self.assertEqual(cycle.latest_recovery_run(state, now), "")
+        self.assertEqual(cycle.latest_recovery_run(state, cycle.london_now("2026-12-20T08:00:00+00:00")), "")
