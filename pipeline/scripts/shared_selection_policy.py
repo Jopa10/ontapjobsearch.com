@@ -69,6 +69,115 @@ def add_unambiguous_geo_aliases(area, fallback):
 def mapped_place(mapping, key):
     return mapping.get(key) or mapping.get(geography_alias_key(key), "")
 
+# Structured feed labels only. Each equivalent resolves through the existing
+# authoritative lookup; these are not new region assignments or description rules.
+STRUCTURED_PLACE_ALIASES = {
+    "kingston upon hull": "hull",
+    "cardiff / caerdydd": "cardiff", "caerdydd": "cardiff",
+    "swansea / abertawe": "swansea", "flint / y fflint": "flint",
+    "wrexham / wrecsam": "wrexham", "oswestry / croesoswallt": "oswestry",
+    "croesoswallt": "oswestry", "merthyr tydfil / merthyr tudful": "merthyr tydfil",
+    "letchworth": "letchworth garden city",
+    "bristol city": "bristol", "glasgow city": "glasgow",
+    "brighton and hove": "brighton", "royal leamington spa": "leamington spa",
+    "royal tunbridge wells": "tunbridge wells", "staines upon thames": "staines",
+    "city of winchester": "winchester",
+    "basingstoke and deane district": "basingstoke",
+    "borough of burnley": "burnley", "borough of kettering": "kettering",
+    "borough of wellingborough": "wellingborough", "boston district": "boston",
+    "corby district": "corby", "eastleigh district": "eastleigh",
+    "rugby district": "rugby", "scarborough district": "scarborough",
+    "ashford district": "ashford", "basildon district": "basildon",
+    "braintree district": "braintree", "bromsgrove district": "bromsgrove",
+    "horsham district": "horsham", "central bedfordshire": "bedfordshire",
+    "cheshire east": "cheshire - east", "cheshire west and chester": "cheshire - west",
+    "north northamptonshire": "northamptonshire", "west berkshire": "berkshire",
+    "east riding": "east yorkshire", "east riding of yorkshire": "east yorkshire",
+    "south lanarkshire": "scotland west - lanarkshire",
+    "central london": "london", "east london": "london",
+    "london (city of westminster)": "london", "london (greenwich)": "london",
+    "city of london, greater london": "london",
+    # Explicit town/county equivalents where the county spans Ontap clusters.
+    "hamilton, lanarkshire": "hamilton", "chorley, lancashire": "chorley",
+    "clitheroe, lancashire": "clitheroe", "warrington, cheshire": "warrington",
+    "driffield, north humberside": "driffield", "ashington, northumberland": "ashington",
+    "carrickfergus, co antrim": "carrickfergus", "craigavon, co armagh": "craigavon",
+    "holywood, co down": "holywood", "lisburn, co antrim": "lisburn",
+    "newry, mourne and down": "newry", "newtownabbey, co antrim": "newtownabbey",
+    "newtownabbey, county antrim": "newtownabbey", "antrim, co antrim": "antrim",
+}
+
+# Only counties that are themselves single Ontap clusters are eligible as
+# corroborating qualifiers. No county-to-subregion guessing.
+_SINGLE_REGION_COUNTIES = frozenset({
+    "bedfordshire", "berkshire", "buckinghamshire", "cambridgeshire",
+    "cornwall", "derbyshire", "devon", "dorset", "essex", "gloucestershire",
+    "hampshire", "herefordshire", "hertfordshire", "kent", "leicestershire",
+    "lincolnshire", "norfolk", "northamptonshire", "nottinghamshire",
+    "oxfordshire", "shropshire", "somerset", "staffordshire", "suffolk",
+    "surrey", "sussex", "wiltshire", "worcestershire",
+    "east sussex", "west sussex", "east yorkshire", "north yorkshire",
+    "south yorkshire", "west yorkshire",
+})
+_UK_QUALIFIERS = frozenset({"uk", "gb", "united kingdom",
+    "united kingdom of great britain and northern ireland", "great britain"})
+_AMBIGUOUS_STRUCTURED_PLACES = frozenset({
+    "bangor", "gillingham", "st ives", "newport", "ash", "acton", "neston",
+    "kingston", "thornbury", "woodley", "brompton", "easton", "branston",
+    "brightwell", "newburgh", "stowe", "thornton", "wyton", "blackheath",
+    "aston", "crumlin", "shankill", "city", "unknown", "not specified",
+    "manchester", "greater manchester", "west midlands", "yorkshire",
+    "lancashire", "cumbria", "cheshire", "merseyside", "lanarkshire",
+    "northern ireland", "scotland", "wales", "england", "remote",
+    "nationwide", "work from home", "united kingdom",
+})
+
+def structured_place_fallback(area, location, value):
+    """Recover only corroborated structured variants after the exact lookup fails.
+
+    Preserve original exact lookup and postcode/description precedence. A
+    conflicting or unrecognised qualifier is never silently discarded.
+    """
+    key = geography_alias_key(value)
+    def regions(name):
+        name = STRUCTURED_PLACE_ALIASES.get(name, name)
+        values = {mapped_place(m, name) for m in (area, location)} - {
+            "", None, "unknown", "Unknown", "Other / Unknown"}
+        return values
+    def consensus(name):
+        values = regions(name)
+        return next(iter(values)) if len(values)==1 else ""
+    if key in STRUCTURED_PLACE_ALIASES:
+        return consensus(key)
+    if "," not in key:
+        return ""
+    parts = [p.strip() for p in key.split(",")]
+    if any(not p for p in parts):
+        return ""
+    while len(parts)>1 and parts[-1] in _UK_QUALIFIERS:
+        parts.pop()
+    stripped = ", ".join(parts)
+    if stripped in STRUCTURED_PLACE_ALIASES:
+        return consensus(stripped)
+    town = parts[0]
+    if town in _AMBIGUOUS_STRUCTURED_PLACES or town in _UK_QUALIFIERS:
+        return ""
+    town_regions = regions(town)
+    if len(town_regions)>1:
+        return ""
+    town_region = next(iter(town_regions), "")
+    if len(parts)==1:
+        return town_region
+    # A single unambiguous county is sufficient only when no curated town
+    # mapping contradicts it. Multiple/foreign/unknown qualifiers fail closed.
+    if len(parts)!=2 or parts[1] not in _SINGLE_REGION_COUNTIES:
+        return ""
+    county_region = consensus(parts[1])
+    if not county_region or (town_region and town_region!=county_region):
+        return ""
+    return county_region
+
+
 def duplicate_provider_decision(previous, current):
     """Only byte-equivalent logical records may share a provider ID."""
     return "identical" if previous == current else "conflicting"
@@ -106,3 +215,4 @@ def explicit_salary_fields(lo,hi):
     p=re.sub(r"^per\s+","",p.casefold())
     period={"hour":"hourly","hr":"hourly","year":"annual","annum":"annual","annually":"annual","day":"daily","week":"weekly","month":"monthly"}.get(p,p)
     return lower,upper,period
+

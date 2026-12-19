@@ -330,13 +330,22 @@ def resolve_job_geography(
     area_key = norm_key(area)
     location_key = norm_key(location)
     try:
-        from .shared_selection_policy import mapped_place
+        from .shared_selection_policy import mapped_place, structured_place_fallback
     except ImportError:
-        from shared_selection_policy import mapped_place
+        from shared_selection_policy import mapped_place, structured_place_fallback
     area_region = _valid_region(mapped_place(area_lookup, area_key))
     location_region = _valid_region(
         mapped_place(location_lookup, location_key) or mapped_place(area_lookup, location_key)
     )
+
+    if not area_region:
+        # The approved exact locality fallback register is shared across
+        # suppliers. A feed can put a town in Area with no Location field.
+        area_region = _valid_region(mapped_place(location_lookup, area_key))
+    if not area_region:
+        area_region = _valid_region(structured_place_fallback(area_lookup, location_lookup, area_key))
+    if not location_region:
+        location_region = _valid_region(structured_place_fallback(area_lookup, location_lookup, location_key))
 
     district = normalize_postcode_district(structured_postcode)
     postcode_match = postcode_overrides.get(district) if district else None
@@ -487,3 +496,4 @@ def refine_published_location(
     ):
         return GeoResolution(region, town, "description_place", evidence)
     return None
+
