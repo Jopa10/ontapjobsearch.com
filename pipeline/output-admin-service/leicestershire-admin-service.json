@@ -131,31 +131,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225859093",
-    "title": "Payroll Administrator",
-    "company": "This is Alexander Faraday Limited - Agency - Contract",
-    "location": "Leicestershire",
-    "region": "Leicestershire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Contract",
-    "salary_min": "26500",
-    "salary_max": "27000",
-    "salary_text": "£26500 - £27000 per year",
-    "posted_date": "",
-    "description": "Payroll Administrator 13-Month Fixed-Term Contract\n\nWorking Pattern: Monday to Friday, 37.5 hours per week. 3 days from home and 2 days from their offices in Leicester\n\nWe are recruiting for an experienced Payroll Administrator to join a busy and supportive team on a 13-month maternity cover contract.\n\nThis is a great opportunity for someone with previous payroll administration experience who enjoys working in a fast-paced, high-volume environment and takes pride in ensuring employees are paid accurately and on time.\n\nThe Role\n\nWorking as part of the payroll team, you will support the processing of monthly payroll for 1900 members of staff, ensuring employee information is accurate and all changes are completed within the required deadlines.\n\nYour responsibilities will include:\n- Processing monthly payroll and ensuring deadlines are met accurately\n- Managing payroll changes, including starters, leavers, contractual amendments, maternity, overtime and deductions\n- Checking imported hours and payroll data, investigating and resolving discrepancies\n- Completing payroll checks and reconciliations to ensure accuracy\n- Responding to employee and site payroll queries\n- Maintaining accurate payroll records and following procedures and financial controls\n\nAbout You\n\nWe are looking for someone who has:\n- Previous hands-on experience processing monthly payroll, ideally within a high-volume environment\n- Good understanding of UK payroll procedures, including PAYE, National Insurance, tax codes and statutory deductions\n- Experience using payroll software (iTrent experience would be advantageous, but is not essential)\n- Confident using Excel for payroll checks, reconciliations and balancing figures\n- Excellent attention to detail and a methodical approach to work\n- Strong communication and organisational skills\n- The ability to work independently while contributing positively to a team\n\nWhat's on Offer?\n- 13-month fixed-term contract\n- Hybrid working 3 days from home and 2 days in the office\n- 37.5 hours per week, Monday to Friday\n- Supportive team environment\n- Opportunities for personal and professional development\n- Company benefits package\n\nInterested?\n\nIf you have previous payroll experience and are looking for your next opportunity, we'd love to hear from you. Apply today!",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?NBiVg7Zq%2b0mnu1yRoxFXJPivU2jZQGZ1e",
-    "source": "JobG8",
-    "working_arrangement": "hybrid",
-    "working_arrangement_text": "3 days from home / 2 days in office",
-    "working_arrangement_evidence": "3 days from home and 2 days from their offices in Leicester We are recruiting for an experienced Payroll Administrator to join a busy and supportive team on a 13-month maternity cover contract.",
-    "advertiser_name": "This is Alexander Faraday Limited",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225868585",
     "title": "Quality and Governance Administrator",
     "company": "Spire Healthcare - Company - Permanent",
@@ -1321,7 +1296,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0051-26-00028",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0051-26-00028",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5793784",
@@ -1339,7 +1318,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9313-26-00061",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9313-26-00061",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5794293",
@@ -1357,6 +1340,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1826-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1826-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

@@ -778,31 +778,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225857786",
-    "title": "Operations Administrator",
-    "company": "Travail Employment Group - Agency - Permanent",
-    "location": "Tewkesbury",
-    "region": "Gloucestershire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "25000",
-    "salary_max": "30000",
-    "salary_text": "£25000 - £30000 per year",
-    "posted_date": "",
-    "description": "Operations Administrator required to join a Distribution company in Tewkesbury paying 25,000 to 30,000 pro rata. You will be working for a very successful company in the area who distribute their product range across the UK and Europe. Working Monday to Friday - 25/30 hours per week.\n\nOur client are a family based company who have been operating since the early 90's and have gone from strength to strength. They have a wide client base and distribute top quality products all over the UK and Europe, priding themselves on their exceptional customer experience. As well as ensuring their customers are looked after its also central to their ethos to ensure that their staff are also looked after.\n\nThe successful Operations Administrator will play a vital role with supporting administration functions, and ensuring smooth communication across all departments within the 2 sites.\n- Update and maintain confidential employee personal files using HR software\n- Preparing offer letters and new starter paperwork\n- Supporting Line Managers with one to ones across 2 sites: Worcester and Tewkesbury\n- Minuting meetings and typing up reports\n- General admin support to the Operations Manager\n- Supporting the Transport and Warehouse Teams\n- Any other duties as requested by your line manager\n\nIn order to be considered for this role you must:\n- Strong administration skills, use of: Microsoft Office\n- Excellent communication skills both written and verbal: able to handle confidential information and interact with employees at all levels\n- High attention to detail and strong organisational skills with the ability to multi task and work to deadlines\n\nThe role is an amazing opportunity for someone with previous Operations Administration experience to take on this exciting role!\n\nTravail Employment Group Ltd is acting as an Employment Agency in relation to this vacancy.\nThanks for your application. Due to the high level of responses we are currently receiving, whilst we endeavour to contact everyone, sometimes we are unable to. If you have not heard from us within 10 working days of making your application, please assume that you have been unsuccessful on this occasion.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?GtUSkRX75DzO769sCsHQ7jOAoH%2bi6XuUb",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Travail Employment Group",
-    "advertiser_type": "Agency",
-    "work_pattern": "Part Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225882672",
     "title": "Governance and Board Coordinator",
     "company": "i2i Recruitment - Agency - Permanent",
@@ -1043,7 +1018,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9327-26-00094",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9327-26-00094",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5778388",
@@ -1061,7 +1040,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0014-26-00149",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0014-26-00149",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5764216",
@@ -1079,7 +1062,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00140",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00140",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5772338",
@@ -1097,6 +1084,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9327-26-00054",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9327-26-00054",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

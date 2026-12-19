@@ -2024,31 +2024,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225858650",
-    "title": "Temp - Perm Customer Service Advisor in Guildford Hybrid",
-    "company": "Office Angels - Agency - Temporary",
-    "location": "Surrey",
-    "region": "Surrey",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Temporary",
-    "salary_min": "14",
-    "salary_max": "14",
-    "salary_text": "£14 per hour (+ accrued holiday pay + Boost Benefits)",
-    "posted_date": "",
-    "description": "Job Advertisement: Temp - Perm Customer Service Advisor\n\nLocation: Guildford Free parking on-site\nContract Type: Temporary (with potential for permanent placement)\nHourly Rate: 14.00\nStart Date: November 30, 2026\nWorking Pattern: Full Time - 9 AM - 5:30 PM - Hybrid\n\nAre you a Customer Service Champion with a knack for communication? Do you thrive on delivering exceptional service and solving customer queries? If so, an exciting opportunity awaits with our client, a fast-growing organisation in Guildford. They are on the lookout for three enthusiastic Customer Service Advisors to join their dynamic and customer-focused team!\n\nWhat's in it for you?\n- A fantastic workplace with a fun and supportive atmosphere\n- Hybrid role with free parking\n- Full-time working hours from 9 am to 5:30 pm\n- An opportunity to make a positive impact and represent the organisation as a Brand Ambassador\n- Competitive temporary hourly pay of 14, with a potential permanent salary of 27,999.16\n\nKey Responsibilities:\n- Manage incoming customer contacts with empathy, patience, and precision\n- Identify and assess customer needs to ensure complete satisfaction\n- Provide accurate and comprehensive information using the appropriate tools\n- Maintain detailed records of customer interactions and process accounts efficiently\n- Serve as a Brand Ambassador, embodying the organisation's values and commitment to outstanding service\n\nRequired Skills and Experience:\n- Excellent written communication skills with a keen attention to detail\n- A customer-focused mindset, always ready to go the extra mile\n- Prior experience in a customer service environment is preferred\n- An affinity for technical product support is a plus\n\nThis temporary role presents a rewarding opportunity to showcase your customer service skills and make a meaningful difference. If you are enthusiastic, dedicated, and ready to embrace a new challenge, this could be the perfect fit!\n\nDon't miss out on the chance to join our client's team and become a key player in their customer service journey. Apply today to seize this exciting opportunity!\n\nOffice Angels is an employment agency. We are an equal opportunities employer who put expertise, energy, and enthusiasm into improving everyone's chance of being part of the workplace. We respect and appreciate people of all ethnicities, generations, religious beliefs, sexual orientations, gender identities, abilities and more. We do this by showcasing their talents, skills and unique experience in an inclusive environment that helps them thrive. If you require reasonable adjustments at any stage, please let us know and we will be happy to support you.\n\nOffice Angels is an employment agency and business. We are an equal-opportunities employer who puts expertise, energy and enthusiasm into improving everyone's chance of being part of the workplace. We respect and appreciate people of all ethnicities, generations, religious beliefs, sexual orientations, gender identities, abilities and more. By showcasing talents, skills and unique experiences in an inclusive environment, we help individuals thrive. If you require reasonable adjustments at any stage, please let us know and we will be happy to support you.\n\nOffice Angels acts as an employment agency for permanent recruitment and an employment business for the supply of temporary workers. Office Angels UK is an Equal Opportunities Employer.\n\nBy applying for this role your details will be submitted to Office Angels. Our Candidate Privacy Information Statement explaining how we will use your information is available on our website.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?eW9k8KgTdhME3Pvh9ruPVqTJDlOgbaUej",
-    "source": "JobG8",
-    "working_arrangement": "hybrid",
-    "working_arrangement_text": "Hybrid working",
-    "working_arrangement_evidence": "Temp - Perm Customer Service Advisor in Guildford Hybrid Job Advertisement: Temp - Perm Customer Service Advisor Location: Guildford Free parking on-site Contract Type: Temporary (with potential for permanent placement) Hourly Rate: 14.00 Start Date: November 30, 2026 Working Pattern: Full Time - 9 AM - 5:30 PM - Hybrid Are you a Customer Service Champion with a knack for communication?",
-    "advertiser_name": "Office Angels",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Hourly",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225951162",
     "title": "Contract Support Administrator",
     "company": "4way Recruitment - Agency - Permanent",
@@ -2689,7 +2664,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3024-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3024-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5789505",
@@ -2707,7 +2686,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4411-26-00002",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4411-26-00002",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5775031",
@@ -2725,7 +2708,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B9074-26-00005",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B9074-26-00005",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5781983",
@@ -2743,7 +2730,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3047-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3047-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5774757",
@@ -2761,7 +2752,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00319",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00319",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5771507",
@@ -2779,7 +2774,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4455-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4455-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5771679",
@@ -2797,7 +2796,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00302",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00302",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5546948",
@@ -2815,7 +2818,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5706-26-0006",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5706-26-0006",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5730660",
@@ -2833,7 +2840,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5037-26-0000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5037-26-0000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5792185",
@@ -2851,7 +2862,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0050-26-00003",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0050-26-00003",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5775214",
@@ -2869,7 +2884,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4478-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4478-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5773501",
@@ -2887,7 +2906,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9325-26-00081",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9325-26-00081",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5755320",
@@ -2905,6 +2928,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00401",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00401",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

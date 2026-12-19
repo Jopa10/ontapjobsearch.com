@@ -809,56 +809,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225858294",
-    "title": "Accounts Assistant",
-    "company": "Jacob Grey Recruitment - Agency - Permanent",
-    "location": "Hertfordshire",
-    "region": "Hertfordshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "30000",
-    "salary_max": "35000",
-    "salary_text": "£30000 - £35000 per year",
-    "posted_date": "",
-    "description": "Reporting to an experienced and very personable FC, in a thriving manufacturing and distribution company, this role will entail:\n- Taking full ownership of all purchase ledger including processing invoices, dealing with queries and making payments by BACS\n- Responsibility for sales ledger including posting cash and issuing invoices\n- Credit Control including chasing debt by phone email and providing monthly cashflow updates\n- Supplier statement and bank reconciliations\n- Assisting the Financial Controller with month end financial tasks\n- Ad hoc tasks when required\n\nThis role will suit someone with experience in day to day finance, or with a transactional finance background looking to broaden your skills. There may be progression in this role, so it would equally suit someone looking for new challenges, or someone who ultimately wishes to progress their career.\n\nOn offer is a competitive salary, 25 days holiday (plus bank hols).",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?BLJDB6rXdtNid6mcCL4%2fCb0Iz%2fF%2fjZofk",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Jacob Grey Recruitment",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
-    "job_id": "23643_225859813",
-    "title": "Executive Assistant",
-    "company": "Morson Edge - Agency - Contract",
-    "location": "Hertfordshire",
-    "region": "Hertfordshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Contract",
-    "salary_min": "20",
-    "salary_max": "20",
-    "salary_text": "£20 per hour",
-    "posted_date": "",
-    "description": "An exciting opportunity has arisen to work for a global aerospace client on a long-term contract in Stevenage. This is a great opportunity to work in a high level EA role.\n\nContract: 18 months\nPay Rate: £20.00 per hour or £26.75 Umbrella\nHours: 37 per week (working 4.5 days between the hours of 7am - 7pm, hours to be agreed at business discretion)\n\nThe role will involve providing secretarial support and ensure information flow within local and transnational teams as well as supporting the VP with diary management. Confidentiality and discretion is key.\n\nResponsibilities:\n- Provide administrative and secretarial support: agenda management, set-up and organisation of meetings (internal and external), business travels and expenses monitoring, interface with suppliers, postage and prioritisation\n- Provide organisation support to local teams: Workshop and events organisation\n- Create and follow-up purchase orders\n- Access requests for all visitors\n- Meeting rooms management (exchanges with team/assistants) shared calendars & catering\n- Define and anticipate needs when possible\n- Logistics for the building & office furniture\n- Administrative tasks and welcome of newcomers\n- Annual administrative tasks for subcontractors (click n buy for ordering, security badges, Stars, etc)\n- Interface with other assistants locally, transnationally and x-division (assistants network)\n- Supporting a large transnational team\n\nSkills required;\nEssential\n- Well-structured and able to work in an autonomous and self-organised manner\n- High reliability to deliver on time, paired with the ability to involve and engage people\n- Excellent secretarial skills and good understanding of relevant processes & excellent usage of google workspace information systems\n- Ability to anticipate the needs and requests of managers\n- Team player with excellent interpersonal skills\n- Excellent usage of English both speaking and writing additional knowledge of French, German or Spanish would be a plus\n- Strong professional mind-set and attitude high degree of flexibility, reliability and loyalty\n- Ability to travel transnationally when required\n- Flexibility to adapt to last minute changes in agenda and requests due to the nature of the role\n\nIf you are looking for your next opportunity we would love to hear from you, please get in touch.\n\nMorson is acting as an employment business in relation to this vacancy.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?7Qtr4nk8kAzIjbEL2mKx%2f%2b6xwfO4paQmw",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Morson Edge",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Hourly",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225873536",
     "title": "Hire Coordinator",
     "company": "Path Recruitment - Agency - Permanent",
@@ -1274,7 +1224,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0121-26-00056",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0121-26-00056",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5785425",
@@ -1292,7 +1246,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0644-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0644-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5785146",
@@ -1310,7 +1268,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0644-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0644-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5777074",
@@ -1328,7 +1290,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0300-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0300-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5763680",
@@ -1346,7 +1312,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0525-26-00003",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0525-26-00003",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5740447",
@@ -1364,7 +1334,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00023",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00023",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5747905",
@@ -1382,6 +1356,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5191-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5191-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

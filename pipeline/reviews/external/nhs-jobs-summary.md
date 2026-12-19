@@ -14,6 +14,42 @@ Edit only each `action:` line for POSS rows. Unchanged decisions are restored by
 
 ---
 action:
+POSS | NHS Jobs | Gloucestershire | Gloucester, GL2 9QJ | £31049.00 to £37796.00 | County Business Manager - Gloucestershire
+source_job_id: 5801153
+title: County Business Manager - Gloucestershire
+employer: South Western Ambulance Service NHS Foundation Trust
+region: Gloucestershire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9202-26-00028
+factual_fingerprint: e2ede07caa72b59043d9edcca422c0f71752f7b73613c0ecaed20a8125c12e40
+---
+
+---
+action:
+POSS | NHS Jobs | Merseyside - Wirral | Wallasey, CH44 5UF | Negotiable | GP Practice Manager
+source_job_id: 5801142
+title: GP Practice Manager
+employer: Central Park Medical Centre
+region: Merseyside - Wirral
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2774-26-00001
+factual_fingerprint: 2727e6dd3625ae91b4171d143e870aa20c809968cf3e100daf4237fba725c1b0
+---
+
+---
+action:
+POSS | NHS Jobs | Bristol & Bath | Bristol, BS4 2QJ | £12.71 | GP Receptionist/Patient Navigator
+source_job_id: 5801134
+title: GP Receptionist/Patient Navigator
+employer: Priory Surgery
+region: Bristol & Bath
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A0490-26-00000
+factual_fingerprint: 73323fd0fff0b7497792e9cf5b4447bb9ff08111917f97d76550a43ffe3adda2
+---
+
+---
+action:
 POSS | NHS Jobs | Surrey | Tadworth, KT20 5RU | £29861.00 | Placement Officer - maternity cover to January 2028
 source_job_id: 5801049
 title: Placement Officer - maternity cover to January 2028
@@ -633,7 +669,7 @@ employer: Manchester University NHS Foundation Trust
 region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00421
-factual_fingerprint: 439a3c930745ac95671566825f997744227c48476595d44ade311e61fa669e81
+factual_fingerprint: dc3ecca3b54e3cf8785fead66859562753c6379622d9df0e6bb3e81574ba5a86
 ---
 
 ---
@@ -3398,18 +3434,6 @@ factual_fingerprint: a207532abfce55e6ea11a5fa87a93a37c1751484984a92cd5751a84f0a9
 
 ---
 action:
-POSS | NHS Jobs | Berkshire | Slough, SL2 4HL | £27106.00 to £28850.00 | Clinical Admin Officer
-source_job_id: 5795555
-title: Clinical Admin Officer
-employer: Frimley Health NHS Foundation Trust
-region: Berkshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9151-26-00160
-factual_fingerprint: 5eff5777d979e6d51a4a97b1791624b0e17520c82cb6a089b3e6cdf95af25213
----
-
----
-action:
 POSS | NHS Jobs | Norfolk | Norwich, NR6 5BE | £25760.00 to £27476.00 | Telephonist & Out of Hours Receptionist
 source_job_id: 5796342
 title: Telephonist & Out of Hours Receptionist
@@ -5078,18 +5102,6 @@ factual_fingerprint: 58be88d4af21224b72d156aff1dd6d1880615551944608ae72b9ee788fc
 
 ---
 action:
-POSS | NHS Jobs | — | Aintree, L9 7AL | £39959.00 to £48117.00 | Senior Learning Development and Skills Facilitator
-source_job_id: 5794175
-title: Senior Learning Development and Skills Facilitator
-employer: Liverpool University Hospitals NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9287-26-00200
-factual_fingerprint: 575f10b09fa1e4a3cd92c114fdf0e6dc7bb6543e2f3c6bb0e159f05550197d0d
----
-
----
-action:
 POSS | NHS Jobs | Merseyside - Liverpool | Liverpool, L7 8XP | £28392.00 to £31157.00 | Admin Coordinator
 source_job_id: 5793940
 title: Admin Coordinator
@@ -5882,14 +5894,14 @@ factual_fingerprint: 4df0a428879dd46604ab23af64865775910069b04f1d8e0ad5c1a1df915
 
 ---
 action:
-POSS | NHS Jobs | — | Towcester, NN12 7ND, TOWCESTER, NN12 6HH | Negotiable | Dispensary Manager
+POSS | NHS Jobs | Northamptonshire | Towcester, NN12 7ND, TOWCESTER, NN12 6HH | Negotiable | Dispensary Manager
 source_job_id: 5792973
 title: Dispensary Manager
 employer: Towcester Medical Centre
-region: 
+region: Northamptonshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A1068-26-00002
-factual_fingerprint: 79c6b6535165d7354856a5f88178df133ff7ea79cde41da70dd554af81092b79
+factual_fingerprint: 1792fadb11a4b4ac2e628d884da96c2bb3034c54fffc793b7f59e13b58131342
 ---
 
 ---
@@ -7654,18 +7666,6 @@ region: Oxfordshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9267-26-00133
 factual_fingerprint: dc3f98e931c56c3e30baeac288dca8905d1beda0aacc3c488ad68cd62b1cccf3
----
-
----
-action:
-POSS | NHS Jobs | Gloucestershire | Gloucester, GL2 9QJ | £31049.00 to £37796.00 | County Business Manager - Gloucestershire
-source_job_id: 5789969
-title: County Business Manager - Gloucestershire
-employer: South Western Ambulance Service NHS Foundation Trust
-region: Gloucestershire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9202-26-00024
-factual_fingerprint: cd3436e973da65608c3edf2559c85018bed5ef035d3f7a840e2d37bc169643fa
 ---
 
 ---
@@ -11426,14 +11426,14 @@ factual_fingerprint: aecbb694fbf68baa6a502e4da01822e9f1719a7901124345f3e9e032829
 
 ---
 action:
-POSS | NHS Jobs | — | Long Eaton, NG10 1RY | Negotiable | Practice Operations Administrator
+POSS | NHS Jobs | Derbyshire | Long Eaton, NG10 1RY | Negotiable | Practice Operations Administrator
 source_job_id: 5783549
 title: Practice Operations Administrator
 employer: Aitune Medical Practice
-region: 
+region: Derbyshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A4111-26-00000
-factual_fingerprint: 420dd6d7c60b8b4764056849088dc74bc31ae5849b8620c83e8a241c9e47c30c
+factual_fingerprint: 62f845fed43034c049838502055704319ce502924fc13f371038e4ae40486915
 ---
 
 ---
@@ -11570,14 +11570,14 @@ factual_fingerprint: 67f58604a6f30a7e63143150bb8d689e8967adb836be52365595e83b8b1
 
 ---
 action:
-POSS | NHS Jobs | — | Seaton Delaval, NE25 0QJ | £25760.00 to £27476.00 | Single Point of Access Call Handler Team Administrator
+POSS | NHS Jobs | North East | Seaton Delaval, NE25 0QJ | £25760.00 to £27476.00 | Single Point of Access Call Handler Team Administrator
 source_job_id: 5783422
 title: Single Point of Access Call Handler Team Administrator
 employer: Northumbria Healthcare NHS Foundation Trust
-region: 
+region: North East
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9319-26-00080
-factual_fingerprint: a9ef73c16064d778f10d80f0d59e6a253f762f31b1ae56d434bb3d0d0104ccfa
+factual_fingerprint: 232f2bb7b60564454c9f83dfcae4ace6fd4051b1ee8cb2b145e578e3e293fe8a
 ---
 
 ---
@@ -15050,14 +15050,14 @@ factual_fingerprint: 6610108bb212891318fac61f88a454d064449eb9427bac372a7c841eb3b
 
 ---
 action:
-POSS | NHS Jobs | — | South Cave, HU15 2HG | £54143.00 | System Lead Analyst
+POSS | NHS Jobs | Yorkshire - East | South Cave, HU15 2HG | £54143.00 | System Lead Analyst
 source_job_id: 5776473
 title: System Lead Analyst
 employer: Yorkshire Health Partners Ltd
-region: 
+region: Yorkshire - East
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0464-26-00002
-factual_fingerprint: 096da845c9614b00ba4e57a142ba9651b5822df2b72c0c48e4e898138b77ab7e
+factual_fingerprint: b41c413b677b66e32a8394f1a3f4f0e3d1a194c220df5dfe858bec2e26387805
 ---
 
 ---
@@ -15110,14 +15110,14 @@ factual_fingerprint: 4377217d5e56116469d7bf9e07f2ae196ae4cd53534ca0fe1813cf3d6cc
 
 ---
 action:
-POSS | NHS Jobs | — | South Cave, HU15 2HG | £37563.00 | System Analyst
+POSS | NHS Jobs | Yorkshire - East | South Cave, HU15 2HG | £37563.00 | System Analyst
 source_job_id: 5769342
 title: System Analyst
 employer: Yorkshire Health Partners Ltd
-region: 
+region: Yorkshire - East
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0464-26-00001
-factual_fingerprint: 2a2fc83d1df640f85a59463040134a25ea55ba77da3efdb442aa11e5c37aacd2
+factual_fingerprint: 22598615166b0bfccb25dc3544faa834a2ba6ff73e815d776339bdc597fe53db
 ---
 
 ---
@@ -16910,14 +16910,14 @@ factual_fingerprint: 133360fb6ce91302e4ab4d1c7518561bbfe2ae713e6bd069078a4dfad88
 
 ---
 action:
-POSS | NHS Jobs | — | Lewisham, SE13 6LH | £57528.00 to £64750.00 | Deputy Head of Legal Services
+POSS | NHS Jobs | London | Lewisham, SE13 6LH | £57528.00 to £64750.00 | Deputy Head of Legal Services
 source_job_id: 5771381
 title: Deputy Head of Legal Services
 employer: Lewisham and Greenwich NHS Trust
-region: 
+region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9197-26-00048
-factual_fingerprint: 029af6d6cd84a723fd7c6bdf3a44d191f8712b120dda7a7a5b79632933c89cc6
+factual_fingerprint: cf59055703cea92152481cbd127e0597ef51749bc7e48dfb9ccb690ec521d79b
 ---
 
 ---
@@ -18206,14 +18206,14 @@ factual_fingerprint: b9854d25d0146466d4c6eda44e12e9dbf03836533c3faac7ea7924429dd
 
 ---
 action:
-POSS | NHS Jobs | — | Callington, PL17 7AW, GUNNISLAKE, PL18 9JZ | £14.50 to £16.00 | Pharmacy Technician
+POSS | NHS Jobs | Cornwall | Callington, PL17 7AW, GUNNISLAKE, PL18 9JZ | £14.50 to £16.00 | Pharmacy Technician
 source_job_id: 5763720
 title: Pharmacy Technician
 employer: Tamar Valley Health
-region: 
+region: Cornwall
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A2776-26-00000
-factual_fingerprint: 70fa02f3aa585405c2960c08e07f748d4bec71eca9d45ec332c9a65fd75aad57
+factual_fingerprint: 89fda5f50f05915e59edfc2849f989c4d9cd999369b04bd9ceda0ff2aeb1b7f9
 ---
 
 ---

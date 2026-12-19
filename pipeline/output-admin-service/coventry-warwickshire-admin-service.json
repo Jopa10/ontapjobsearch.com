@@ -1087,31 +1087,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "108472530",
-    "title": "Service Advisor",
-    "company": "GROUP 1 AUTOMOTIVE - Company - Permanent",
-    "location": "Warwickshire",
-    "region": "West Midlands - Coventry & Warwickshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£31,307 per annum",
-    "posted_date": "",
-    "description": "Service Advisor - Mercedes-Benz Stratford Upon-Avon\n\nBasic Salary: £31,307 per annum, with realistic OTE of £40,000 - £42,000.\n\nGood, honest, rewarding work. It's how we're built.\n\nIn the heart of our aftersales department our Service Advisors are committed to delivering outstanding and trusted experiences for our customers click apply for full job details",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?7PhVxzLSGdE8K0TDhQanN6vCgo%2bFDNwtv",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "GROUP 1 AUTOMOTIVE",
-    "advertiser_type": "Company",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225948610",
     "title": "Credit Controller (B2B)",
     "company": "SolviT Recruitment Ltd - Agency - Temporary",
@@ -1587,31 +1562,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225858091",
-    "title": "Reception and Office Coordinator",
-    "company": "Brellis Recruitment - Agency - Permanent",
-    "location": "Warwickshire",
-    "region": "West Midlands - Coventry & Warwickshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "",
-    "posted_date": "",
-    "description": "Reception and Office Coordinator\n\nWarwick Permanent Full Time, 37.5 hours per week\n\nAre you a Receptionist, Front of House Coordinator or Office Administrator looking for more variety, with an employer rated 'outstanding' by Best Companies?\n\nOur client, a market leading international business in Warwick, is looking for a Reception and Office Coordinator to run their front of house and keep the office running smoothly. This is far more than a traditional receptionist job. You will be the first face people see at reception, and you will also support events, facilities, travel, fleet and office administration across the whole business.\n\nWhat's in it for you\n- Flexible working hours, with start times between 7am and 10am\n- Bonus scheme\n- Pension scheme\n- Company share scheme\n- The option to buy and sell holiday\n- Generous staff discount on company products\n- Rewards discount portal\n- Yearly wellbeing calendar and dedicated mental health support advisers\n- Long service awards\n- Permanent role with an employer rated 'outstanding' by Best Companies\n\nHours\n\nThis is a 37.5 hour week. You can start any time between 7am and 10am, and core hours of 10am to 3pm must always be covered. As this is a front of house role, your hours will be guided by what is happening in the office. You will need to be in to welcome visitors, and on some days you will need to be around at the end of the day to reset the meeting rooms.\n\nThe role\n\nAs Reception and Office Coordinator you will manage all front of house activity and work as part of the facilities and compliance team.\n\nReception and front of house\n- Welcome visitors and employees at reception, sign them in and out and issue badges\n- Keep reception, meeting rooms and kitchens well presented\n- Manage the post, phone lists and new starter details\n- Order refreshments, stationery and office supplies\n- Test the fire alarm, keep first aid kits stocked and monitor the security book\n\nMeetings, visitors and events\n- Book meeting rooms and arrange lunches\n- Manage visitor parking, taxis and dinner reservations\n- Provide administrative support for customer events held at the Warwick office\n\nOffice administration\n- Manage purchase orders and invoices\n- Enter customer details into the CRM system\n- Send spares orders and flag low stock to Customer Support\n- Provide office support to IT, quality, travel and fleet when needed\n\nWhat you will need\n- Experience as a Receptionist, Front of House Coordinator, Office Coordinator or Office Administrator\n- A friendly, professional manner and a real willingness to help people\n- Flexibility with your hours to fit around visitors, meetings and events\n- Good organisation and attention to detail, with the discretion to handle confidential information\n- Confidence with Microsoft Office, including Outlook, Word and Excel\n- 5 GCSEs or equivalent at grade C or above, including Maths and English\n\nIf you are a Receptionist, Office Coordinator or Administrator looking for a varied, permanent role in Warwick, apply today. Applications are being reviewed straight away.\n\nINDL",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?cX4FfrpDXg2wo0rBNlBG4zQMHPPR51xaa",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Brellis Recruitment",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "nhs-5787999",
     "source": "NHS Jobs",
     "title": "Receptionist",
@@ -1627,7 +1577,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1017-26-00002",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1017-26-00002",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5774252",
@@ -1645,7 +1599,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0505-26-00156",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0505-26-00156",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5750442",
@@ -1663,7 +1621,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1311-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1311-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5793885",
@@ -1681,7 +1643,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9230-26-00035",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9230-26-00035",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5789490",
@@ -1699,6 +1665,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1546-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1546-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

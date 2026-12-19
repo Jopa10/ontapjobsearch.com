@@ -1096,31 +1096,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225856830",
-    "title": "Legal Assistant (Family)",
-    "company": "Thrive Group - Agency - Permanent",
-    "location": "Bath",
-    "region": "Bristol & Bath",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "Competitive",
-    "posted_date": "",
-    "description": "Thrive Trowbridge is delighted to be working with our client in Bath who are actively seeking to engage a Legal Assistant to support their Family Department.\nWhat you will be doing:\nSupporting the fee earners within the department, you will be tasked with a wide range of secretarial and administrative duties to include;\n- Drafting legal documentation and correspondence\n- Digital dictation and copy typing\n- Sorting and prioritising mail, emails and messages\n- Liaising with clients and internal departments via phone, email and occasionally face to face\n- Managing Fee Earner's diaries\n- Opening and closing files and preparing files for billing\n- Adhoc duties when required\n\nWhat you will need to succeed:\n- Proven experience in a legal secretarial role ideally within family law\n- First rate secretarial and typing skills\n- The ability to work under pressure with ever changing deadlines\n- Excellent IT skills including MS Office (word/outlook and excel)\n- Fast and accurate typing skills\n- High level communication skills at all levels\n\nWhat you will receive in return :\n- Competitive salary\n- The chance to work locally and join a supportive, established yet progressive firm\n- Excellent benefits package including generous holiday allowance and health\n\nIf this role of Legal Assistant sounds of interest and you would like to be considered, please contact Sarah at Thrive Group : (url removed)\nThrive Group are acting as an employment agency in relationship to this vacancy.\nIf you have not heard from a consultant within 7 days, please assume you have been unsuccessful on this occasion.\n\nINDTRO",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?1AqGbzZAab8HWNHXeBOPk4b3DLIuohE6l",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Thrive Group",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "2683012",
     "title": "Finance Officer",
     "company": "Bath Cats & Dogs Home - Agency - Permanent",
@@ -1161,7 +1136,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B9083-26-00043",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B9083-26-00043",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5789497",
@@ -1179,7 +1158,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B9083-26-00039",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B9083-26-00039",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5797269",
@@ -1197,7 +1180,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0648-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0648-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5785868",
@@ -1215,7 +1202,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0254-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0254-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5784491",
@@ -1233,6 +1224,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0380-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0380-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

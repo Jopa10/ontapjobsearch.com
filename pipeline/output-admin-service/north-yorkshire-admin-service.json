@@ -259,6 +259,31 @@
     "posted_date_basis": ""
   },
   {
+    "job_id": "108457593",
+    "title": "Accounts Assistant",
+    "company": "Persimmon Homes - Agency - Permanent",
+    "location": "York",
+    "region": "Yorkshire - North",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "",
+    "posted_date": "",
+    "description": "Job Title: Accounts Assistant\n\nLocation: York, YO19\n\nLooking for a career where your ambition meets real opportunity? Join Persimmon Homes as an Accounts Assistant and step into a role where your success is celebrated, your growth supported, and your work truly matters click apply for full job details",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?eW9k8KgTdhMzFbiRGTOZD%2bfrltqgCDz%2bj",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Persimmon Homes",
+    "advertiser_type": "Agency",
+    "work_pattern": "Not Specified",
+    "salary_period": "Annual",
+    "posted_date_basis": ""
+  },
+  {
     "job_id": "23643_225938829",
     "title": "Education Delivery Coordinator, Alternative Provision North Yorkshire (new Yorkshire office opening early 2027)",
     "company": "AP Education - Agency - Permanent",
@@ -749,7 +774,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-00087",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9346-26-00087",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5780253",
@@ -767,6 +796,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00975",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00975",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

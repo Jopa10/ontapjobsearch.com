@@ -659,31 +659,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225859246",
-    "title": "Payroll Administrator",
-    "company": "Portfolio Payroll Limited - Agency - Permanent",
-    "location": "Doncaster",
-    "region": "Yorkshire - South",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "26000",
-    "salary_max": "30000",
-    "salary_text": "£26000 - £30000 per year",
-    "posted_date": "",
-    "description": "Portfolio Payroll are recruiting on behalf of our client, a well-established and growing manufacturing business, who are looking to appoint an experienced Part-Time Payroll Administrator to join their friendly finance team.\n\nThis is a fantastic opportunity for a payroll professional seeking flexibility whilst working within a supportive and stable environment.\n\nThe Role\n\nReporting into the Finance Manager, you will take ownership of the payroll function, ensuring employees are paid accurately and on time. You will be responsible for managing the end-to-end payroll process using Sage Payroll and acting as a key point of contact for payroll-related queries.\n\nKey Responsibilities\n- Processing end-to-end payroll on a weekly and monthly basis\n- Maintaining employee payroll records and ensuring data accuracy\n- Processing starters, leavers, salary changes and statutory payments\n- Managing SSP, SMP, SPP and other payroll-related calculations\n- Submitting RTI reports to HMRC\n- Processing pension contributions and handling auto-enrolment requirements\n- Reconciling payroll reports and resolving payroll discrepancies\n- Responding to employee payroll and pension queries\n- Ensuring compliance with payroll legislation and company policies\n\nAbout You\n- Previous payroll experience within a standalone or payroll administration role\n- Confident processing end-to-end payroll\n- Experience using Sage Payroll is essential\n- Strong understanding of HMRC legislation, RTI and statutory payments\n- Excellent attention to detail and organisational skills\n- Ability to work effectively both independently and as part of a team\n\nWhat's On Offer?\n- Salary up to 30,000 FTE\n- Flexible part-time hours\n- Supportive and friendly working environment\n- Stable and successful manufacturing business\n- Opportunity to take ownership of the payroll function\n\n51966 LA1 R2\n\nINDPAYN\n\nThe Portfolio Group are acting on behalf of our client in recruiting for this position.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?EI3oDmW0F6nfCsisv32lucundU1d%2bCG0p",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Portfolio Payroll Limited",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225893428",
     "title": "Payroll Administrator",
     "company": "SARIA - Agency - Permanent",
@@ -731,6 +706,31 @@
     "advertiser_type": "Agency",
     "work_pattern": "Not Specified",
     "salary_period": "Hourly",
+    "posted_date_basis": ""
+  },
+  {
+    "job_id": "23643_225950250",
+    "title": "Customer Service Advisor",
+    "company": "IMH Recruitment - Agency - Permanent",
+    "location": "Wath-upon-dearne",
+    "region": "Yorkshire - South",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "28080",
+    "salary_max": "28080",
+    "salary_text": "£28080 per year",
+    "posted_date": "",
+    "description": "IMH Recruitment is seeking an experienced Customer Service Advisor to join our well-established client, a leading manufacturing and distribution retailer with a nationwide presence.\n\nKey Responsibilities:\n- Deliver exceptional customer service as the first point of contact.\n- Handle customer inquiries and provide accurate product/service information.\n- Complaints handling & resolution, handling initial complaints, investigation, collection of returns or order replacements\n- Coordinate deliveries by liaising with couriers and customers.\n- Manage and update customer accounts using various systems and databases.\n- Process orders and manage related administration tasks.\n- Handle complaints effectively with professionalism and care.\n- Respond to inbound calls and inquiries via email or live chat.\n\nEssential Skills:\n- Strong problem-solving abilities.\n- Excellent verbal and written communication skills.\n- Proficient in using computers and multiple systems.\n- Previous experience in call handling, email handling, or live chat.\n\nHours and Pay\n\nSalary : 28,080.00 per annum (plus OTE 1,000 + per annum)\n\nContract : Temp to Perm\n\nShift Pattern : 40 hours per week - Tuesday to Saturday 09.00am to 17.30pm\n\nHow to Apply:\n\nPlease apply with an up to date CV. For more information, please call the office on (phone number removed)!\n\nIMH Recruitment operates as an Employment Business. Once you apply for this vacancy, your application will be received by IMH Recruitment. If your application is successful, a member of our recruitment team will contact you to discuss the next steps.\n\nIf you do not hear from us within 5 working days, unfortunately, you have not been successful on this occasion. Unless otherwise advised, we may retain your details to contact you regarding future suitable employment opportunities.",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?GtUSkRX75DwLmzcpYusKtQiwY0eCkukBb",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "IMH Recruitment",
+    "advertiser_type": "Agency",
+    "work_pattern": "Full Time",
+    "salary_period": "Annual",
     "posted_date_basis": ""
   },
   {
@@ -874,7 +874,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00103",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00103",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5786968",
@@ -892,7 +896,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00091",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00091",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5780167",
@@ -910,7 +918,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00078",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00078",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5752538",
@@ -928,7 +940,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3672-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3672-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5778475",
@@ -946,7 +962,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1179-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1179-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5778212",
@@ -964,7 +984,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1179-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1179-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5762062",
@@ -982,6 +1006,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3391-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3391-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

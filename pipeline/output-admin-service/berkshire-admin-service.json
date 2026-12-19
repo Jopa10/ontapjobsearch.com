@@ -1118,31 +1118,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225856801",
-    "title": "Document Controller",
-    "company": "BMSL Group Ltd - Agency - Contract",
-    "location": "Berkshire",
-    "region": "Berkshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Contract",
-    "salary_min": "15",
-    "salary_max": "15",
-    "salary_text": "£15 per hour",
-    "posted_date": "",
-    "description": "BMSL are looking for a Construction Admin to join our team on a construction site in Burghfield Common Reading (RG7).\n\nExcellent Opportunities - Long duration of work\n\nPay rate: £15 per hour\n\n47.5 hour working week 07:00 to 17:00 Monday to Friday\n\nYou will be required to undertake at no cost to you a pre-placement Drugs and Alcohol Test together with Standard Disclosure Criminal record.If you feel you would be a good fit for this role, please apply by emailing Your CV.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?nU7c8AUWcStLEGaAZhxBtdk1OAVed0m7t",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "BMSL Group Ltd",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Hourly",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "nhs-5746547",
     "source": "NHS Jobs",
     "title": "Medical Receptionist",
@@ -1158,6 +1133,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1476-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1476-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

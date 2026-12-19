@@ -731,31 +731,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225856539",
-    "title": "Purchasing/Procurement Assistant",
-    "company": "Proactive Global - Agency - Permanent",
-    "location": "Bedfordshire",
-    "region": "Bedfordshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "27000",
-    "salary_max": "28000",
-    "salary_text": "£27000 - £28000 per year",
-    "posted_date": "",
-    "description": "Procurement Assistant Required Bedford\n\nWe are seeking an organised and detail-oriented Procurement Assistant to join a busy team, supporting purchasing activities and ensuring the timely procurement of materials, equipment, services and subcontracted work.\n\nWorking closely with internal departments, suppliers and external contractors, you will play an important role in maintaining accurate purchasing records, coordinating orders and deliveries, and ensuring procurement activities are completed efficiently and in line with business requirements.\n\nThis is an excellent opportunity for someone with purchasing or administrative experience looking to develop their career within a supportive and fast-paced environment.\n\nKey Responsibilities\n- Process purchase orders for materials, equipment, subcontracted services, travel and other business requirements.\n- Ensure purchasing documentation is accurate, including order references, cost allocations, delivery information and supporting paperwork.\n- Obtain supplier quotations, compare pricing and place orders in accordance with internal procedures.\n- Liaise with internal teams to understand purchasing requirements and ensure goods and services are ordered correctly and on time.\n- Assist with the onboarding of new suppliers and contractors, including gathering compliance documentation and completing registration paperwork.\n- Ensure orders for subcontracted work are raised and authorised before work commences, with costs clearly recorded.\n- Track outstanding orders, deliveries and equipment hire, coordinating returns and off-hire arrangements where required.\n- Communicate with suppliers regarding pricing, product availability, delivery timescales and order queries.\n- Review supplier and hire invoices, obtain necessary approvals and assist with resolving discrepancies.\n- Maintain accurate purchasing, supplier and invoice records to support internal reporting and auditing.\n- Develop positive working relationships with suppliers, colleagues and other stakeholders.\n- Provide general administrative support to the purchasing function as required.\n\nAbout You\n\nYou will be a proactive and well-organised individual with a methodical approach to your work and the ability to manage competing priorities. You will have strong attention to detail, good communication skills and the confidence to liaise with suppliers and colleagues at all levels.\n\nIdeally, you will have:\n- Previous experience in purchasing, procurement or a similar administrative role.\n- Experience processing purchase orders and dealing with suppliers.\n- Strong organisational skills and excellent attention to detail.\n- Good numerical skills and the ability to work accurately with financial information.\n- Clear and professional communication skills.\n- Good working knowledge of Microsoft Office 365.\n- Experience using purchasing or ERP systems would be advantageous.\n\nBenefits\n- Private healthcare following successful completion of probation.\n- Group life assurance, providing cover equivalent to three times annual salary, following probation.\n- Company pension following successful completion of probation.\n- Opportunities for training, development and career progression.\n\nProactive Global is committed to equality in the workplace and is an equal opportunity employer.\nProactive Global is acting as an Employment Business in relation to this vacancy.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?r8ZOrXHhud%2bvnoZibWRuTKEbrTnz59m4r",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Proactive Global",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225854968",
     "title": "Document Controller",
     "company": "MPL Site Service (Heathrow) Limited - Agency - Permanent",
@@ -796,7 +771,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0472-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0472-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5769986",
@@ -814,6 +793,32 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9448-26-00027",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9448-26-00027",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
+  },
+  {
+    "job_id": "nhs-5784333",
+    "source": "NHS Jobs",
+    "title": "Receptionist / Care Navigator",
+    "company": "Primary Care Careers",
+    "advertiser_name": "Primary Care Careers",
+    "location": "Ampthill, MK45 2TG",
+    "region": "Bedfordshire",
+    "salary": "Negotiable",
+    "employment_type": "Permanent",
+    "posted_date": "2026-12-17T11:38:54.003479033",
+    "closing_date": "2027-01-31",
+    "description": "Houghton Close Surgery has an opportunity for an enthusiastic and proactive receptionist/care navigator to join our team on a part - time basis for approximately 21 hours per week on a Monday, Wednesday, Thursday between the hours of 07.45 - 18.30. Unfortunately we will not be able to consider applications from candidates unless they can cover these hours. The receptionist plays a pivotal role in the experience of patients at our practice, helping them to access the right services and dealing with their queries face-to-face, online and by telephone. Greeting and directing all patients. Making appointments. Answering queries and complaints from patients and outside agencies, signposting to the appropriate staff member as appropriate. Accepting, issuing and handing out prescriptions, letters, completed forms, specimen bottles, etc. Advising patients of practice procedures. Registering new patients. Accurately maintaining patient database and records, photocopying, filing and scanning. If you would like to find out more information about this role, please see the attached job specification.",
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00065",
+    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00065",
+    "switchability": "OPEN_SWITCH",
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

@@ -681,31 +681,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "108434047",
-    "title": "Customer Service Coordinator",
-    "company": "Opal Recruitment Consultants ltd - Agency - Permanent",
-    "location": "Buckinghamshire",
-    "region": "Buckinghamshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "28000",
-    "salary_max": "28000",
-    "salary_text": "£28000 per year",
-    "posted_date": "",
-    "description": "My client in Aylesbury is looking for an experiened office-based customer service coordinator to join their expanding team in the repairs department. This is an excellent opportunity to work for a forward-thinking business that really values its staff. To apply for this role you must have customer service experience within an office-based role and have excellent organisational and communication sk click apply for full job details",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?iEjrsl8n5i6Y08O2BBVwxGkzTNj5gRmEo",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Opal Recruitment Consultants ltd",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225945001",
     "title": "Customer Service Coordinator - Hybrid",
     "company": "Dekra Automotive Ltd - Agency - Permanent",
@@ -1121,7 +1096,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9267-26-00162",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9267-26-00162",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5717373",
@@ -1139,7 +1118,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0054-26-0152CHMC",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0054-26-0152CHMC",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5717360",
@@ -1157,6 +1140,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0054-26-0149TMP",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0054-26-0149TMP",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
