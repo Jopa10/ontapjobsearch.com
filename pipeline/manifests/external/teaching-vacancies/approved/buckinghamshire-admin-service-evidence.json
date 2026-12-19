@@ -1,19 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:57+00:00",
+  "generated_at": "2026-12-19T15:49:42+00:00",
   "source": "Teaching Vacancies",
   "region": "Buckinghamshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "5bc2ed8b91ddbc300a75e6ad1cac116125844a249bdd2045eb7279addcaf114f",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "312f29dd749ecf050a7dc57c6e4fa0e0e8c71b40033a898bdbef65b83d3b031b",
-  "summary_md_sha256": "53cce48bce03ee3255fdba5b458a5dcc9bc49a26266df706210ccafb520af177",
-  "approved_snapshot_sha256": "83078f5377a0f2428281361edc7a9a56a0abe4388818cc1ed8704b937c8ccb24",
-  "approved_rows": 3,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "e9918f27f035cda975ae16904ff10e4dc6c66777e3c86922d37b55bca4ee8111",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "4bc59522048f97a39071b44422cea298e0893fd5418b6a937d843853bb2c4b88",
+  "summary_md_sha256": "17314f747c21c5f4b97920a7b8f013f686875ca8af5ac91204601613a7c34e0a",
+  "approved_snapshot_sha256": "3abe12d754a1e17a2246db353f73fd48ef9a35f838ee18a76e645f7c9810eb7c",
+  "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-governance-compliance-administrator",
     "teaching-vacancies-attendance-officer-st-michael-s-catholic-school-high-wycombe-buckinghamshire",
     "teaching-vacancies-exams-officer-kents-hill-park-all-through-school"
   ]

@@ -1,22 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:59+00:00",
+  "generated_at": "2026-12-19T15:49:44+00:00",
   "source": "Teaching Vacancies",
   "region": "Hampshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "d01208e762250045d1524ae01a76c84acdd5da7a88fc118cfc31c8df4034b98f",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "15c621a6f1e81a3ff27ab885fb0ac643f35df4b676ac758689d43bfdbf40a250",
-  "summary_md_sha256": "a36eeab9f47f91337b91c48905659af7ce262c959be5b82571fa7094504c0225",
-  "approved_snapshot_sha256": "362fa6831b88dcbcc553756c475cc089ada266e43e44c4ec8a64af026943b233",
-  "approved_rows": 5,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "d17542073f0862544a14eb1efe42ca4e8ed40696074d50b962647b3be2d20adc",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "4474f7619a14b0f40abdf250a01f7a794cf5f5cd3332999bb25bf7648c1bd2e1",
+  "summary_md_sha256": "c65ed9e79bef7ed474620a62544f3506c81def1d43d4da9b673b0cb95d651553",
+  "approved_snapshot_sha256": "ff32ab45cfd318c7ea07ddee1686ffb2635a33222905f00486c72a2c4b9ac658",
+  "approved_rows": 6,
   "approved_job_ids": [
-    "teaching-vacancies-administrative-assistant-farnborough-grange-nursery-infant-community-school",
     "teaching-vacancies-administrative-assistant-the-flying-bull-academy",
     "teaching-vacancies-send-administrator-brockenhurst-college",
     "teaching-vacancies-attendance-officer-weston-park-primary-school",
-    "teaching-vacancies-receptionist-robert-may-s-school"
+    "teaching-vacancies-receptionist-robert-may-s-school",
+    "teaching-vacancies-examinations-officer-brighton-hill-community-school",
+    "teaching-vacancies-sixth-form-study-supervisor-administrator-and-mentor"
   ]
 }

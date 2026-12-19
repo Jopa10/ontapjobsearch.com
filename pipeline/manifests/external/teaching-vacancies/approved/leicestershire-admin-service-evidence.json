@@ -1,20 +1,25 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:59+00:00",
+  "generated_at": "2026-12-19T15:49:45+00:00",
   "source": "Teaching Vacancies",
   "region": "Leicestershire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "c9580159420399c21e1c2a3d458bb5b49a625cae5bb3f7f04e3690dc97dce437",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "b067eab8d077b8c973760c1b2c945ae1296e32edc40948dd39a5c350cf161dd3",
-  "summary_md_sha256": "2344eef270492f8403fd80a5122e5106ab332d8bb4fccb0b1749848a9091b85a",
-  "approved_snapshot_sha256": "c1b30243c67f066cbae7d61f141e04990e6120684c09c22296ccc0cbb5b9d330",
-  "approved_rows": 3,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "4b13f08138e1d746c5232a94837b580d39514e0ce23c5845e844e275dd603bd6",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "e270229f2eb3c9dd71d04563c81a8615f1d6a18460514c4ff719f138d1933a7f",
+  "summary_md_sha256": "c1828a904986edb817f131cbf50026ac7b57f80865b39de983e272e030d5a3b5",
+  "approved_snapshot_sha256": "5865f9f04c7f4f1bad980775d9769987597e9c63129e802d97d9fbab0ddc39db",
+  "approved_rows": 8,
   "approved_job_ids": [
     "teaching-vacancies-administrative-assistant-glenfield-primary-school",
     "teaching-vacancies-administrative-assistant-glenfield-primary-school-leicester-leicestershire",
-    "teaching-vacancies-sen-learning-support-assistant-and-sen-admin-assistant"
+    "teaching-vacancies-recruitment-administrator-loughborough-college-loughborough-leicestershire",
+    "teaching-vacancies-finance-assistant-wqe-and-regent-college-group",
+    "teaching-vacancies-sen-learning-support-assistant-and-sen-admin-assistant",
+    "teaching-vacancies-careers-co-ordinator-administrator",
+    "teaching-vacancies-administration-assistant-part-time-iveshead-school-loughborough-leicestershire",
+    "teaching-vacancies-inclusion-administrator-send-iveshead-school"
   ]
 }

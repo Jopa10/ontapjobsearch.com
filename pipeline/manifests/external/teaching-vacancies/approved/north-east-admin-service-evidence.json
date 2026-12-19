@@ -1,19 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:24:00+00:00",
+  "generated_at": "2026-12-19T15:49:46+00:00",
   "source": "Teaching Vacancies",
   "region": "North East",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "73ea123c8d476fa9914094623086d5dd2336c250d778f316bd091ab5107989f9",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "cc6e51a98f7e26773d3715b5eda8f215d6a8ff375044dd2f56fce38562759932",
-  "summary_md_sha256": "2560ea31c30036286d0ad01425ccd6b73b4b4ad548675311737b50de6493e9b3",
-  "approved_snapshot_sha256": "c92991d494217de585d385d2636b07f562f8b27133a86e390eb106b42f27e912",
+  "review_date": "2026-12-19",
+  "review_fingerprint": "a26be21f5fc72c1d3a3c54f58abc2779ffecb7f0858368828559f9b502414ea4",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "1e32d4d876361747d7f9780205fe9444e0cc44bd32dba5004941dc7d0fe26678",
+  "summary_md_sha256": "6ad5b963c46ad1f773713af2389977f667a3939a288922a9c949052ae0b17df2",
+  "approved_snapshot_sha256": "b312cba7b91e7ea29eee3e2f3b30c6cb94633a35cd7faf2bff04e5c2d1bbf8bb",
   "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-administrator-new-college-durham",
+    "teaching-vacancies-administrative-assistant-947f8da8-4a29-497d-8ed2-d54b62187345",
     "teaching-vacancies-safeguarding-support-administrator"
   ]
 }

@@ -1,20 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:24:01+00:00",
+  "generated_at": "2026-12-19T15:49:49+00:00",
   "source": "Teaching Vacancies",
   "region": "Yorkshire - North",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "52049dbfef8fa9fa2285260dd50e1e3a530747d4a7de3bee4965a69d1f815038",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "c9e375db030acca13bb21f784ad9d5105ddc0126429fb74c5df38d9f0313ee3f",
-  "summary_md_sha256": "385f07a9df721fa2902aa0e2d7815887f759f0f038a43b9d2757435e5580b78e",
-  "approved_snapshot_sha256": "1b7879274a4e8e43ba156f372154c57a0d4abdadae0bf4e4807ac0e270fc949f",
-  "approved_rows": 3,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "6d83c65a822d4092681b836bf4e0eabce3015a05a9f35bfac4e7a92ec72ab055",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "4b53fe1755b1e2fae8c5fdd30b5646118ae0b266f7402fcdce66db3c3619a0c2",
+  "summary_md_sha256": "494563a6761f713099691dee6f116ddd3da1816aa0ee3aee0563dfefebb9b54b",
+  "approved_snapshot_sha256": "6b4f520e60cb78d7fb9b414c312393f8a6647e0ff9c7d0bb77497c425efa700d",
+  "approved_rows": 6,
   "approved_job_ids": [
     "teaching-vacancies-receptionist-administrator-1da4461d-18d1-455d-a44a-b4ef88539c08",
+    "teaching-vacancies-school-services-administrator-harrogate-grammar-school",
     "teaching-vacancies-pastoral-administrator-malton-school",
-    "teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3"
+    "teaching-vacancies-safeguarding-vulnerable-learner-administrator",
+    "teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3",
+    "teaching-vacancies-business-support-officer-our-lady-queen-of-martyrs-catholic-primary-school-a-catholic-voluntary-academy"
   ]
 }

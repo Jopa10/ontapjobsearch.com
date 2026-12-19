@@ -1,18 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:24:01+00:00",
+  "generated_at": "2026-12-19T15:49:49+00:00",
   "source": "Teaching Vacancies",
   "region": "Worcestershire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "f4e6e0464b6eb8585b743695232474f5e39f4049e25c7bafbe2415a62e402ac3",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "5cebc60292b46395c6a60c7a6d2f438195ce3996bb34a686ab461d335c2a2afc",
-  "summary_md_sha256": "efb90dd30bc975719bcbfa693740cc5d54b5598464adc634f048935edc4a1298",
-  "approved_snapshot_sha256": "a7164c54d9665fe137b1d940df7c1978ddf202c1bfc75226f3f2976a6640dd9f",
-  "approved_rows": 1,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "54d9033891fa85c12e8853f721b6d7230937fb766a642c143f95a63388b687d8",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "55720c5687dc437a2889d2b096737cd67a1f2ffee98a471a9ff3d2e886aa42d6",
+  "summary_md_sha256": "be1ee7a742474b5eb445a0e1913076a437ca24d596d230acd24e3afa1352ff69",
+  "approved_snapshot_sha256": "be39ff90231e1470cb9bbbf098e0dd6c5fb32dc31a7448e8e77872f1840c06a9",
+  "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-academy-administrator-tenbury-high-ormiston-academy"
+    "teaching-vacancies-part-time-student-receptionist-main-receptionist-south-bromsgrove-high",
+    "teaching-vacancies-school-receptionist-baxter-college"
   ]
 }

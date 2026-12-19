@@ -1,20 +1,22 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:59+00:00",
+  "generated_at": "2026-12-19T15:49:44+00:00",
   "source": "Teaching Vacancies",
   "region": "Hertfordshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "a731273045071478872b8c82c834e32cdddd8d4ce6bfa3963fdcb5b2a6a7d9f5",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "a3038e37bffa868285e56099b9cdcea65c265b9ff95642c5250121c6508c8e7a",
-  "summary_md_sha256": "63c5ee46dbdf1dd82e95884a54533847e94f0a099326f19565791ef41647ae6b",
-  "approved_snapshot_sha256": "1bea3e9d54bc8ec2ccd3c0072a04fbc14d0827573a9dc83271506d751f0f3ff7",
-  "approved_rows": 3,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "1b46638199abf0abec33e72f43946ec1befa48bdc3c86673fdeb8ff83bb53950",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "67940e0b369bb68265d4bbfbcd78d7dd1b860b362a6985a31c4b089ff9ef5aeb",
+  "summary_md_sha256": "2045a3e38162c170502acaa39e8899cb1fd10971a86e031beac5cb7981b1d8fd",
+  "approved_snapshot_sha256": "dc1f746f49bbb96e3a6cdc2583291abb900110c2b754dea3abd1be454c94f3cf",
+  "approved_rows": 5,
   "approved_job_ids": [
     "teaching-vacancies-academy-administrator-0edfde2b-7ea8-4c97-9259-5c24e711a39b",
     "teaching-vacancies-admin-assistant-nicholas-breakspear-catholic-school-st-albans-hertfordshire",
-    "teaching-vacancies-careers-administrator-sir-john-lawes-school"
+    "teaching-vacancies-administration-assistant-broadfield-academy-hemel-hempstead-hertfordshire",
+    "teaching-vacancies-careers-administrator-sir-john-lawes-school",
+    "teaching-vacancies-administration-assistant-office-administrator"
   ]
 }

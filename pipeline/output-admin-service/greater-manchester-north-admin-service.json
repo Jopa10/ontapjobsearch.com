@@ -21,11 +21,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Hollinwood Academy",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-receptionist-north-chadderton-school",
@@ -49,11 +45,31 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "North Chadderton School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
+  },
+  {
+    "job_id": "teaching-vacancies-administration-assistant-fir-bank-primary-school",
+    "title": "Administration Assistant",
+    "company": "Fir Bank Primary School",
+    "location": "Oldham",
+    "region": "Greater Manchester - North",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['part time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£15,016",
+    "work_pattern": "",
+    "posted_date": "2026-12-15",
+    "closing_date": "2027-01-22",
+    "closing_datetime": "2027-01-22T12:00:00+00:00",
+    "summary": "Administration Assistant with Fir Bank Primary School in Oldham. ['part time']; £15,016.",
+    "description": "Fir Bank Primary School is recruiting for this vacancy in Oldham.\n\nThe advertised position is Administration Assistant.\n\nThe source lists the employment type as ['part time'].\n\nThe advertised salary or pay scale is £15,016.\n\nThe stated application deadline is 2027-01-22T12:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-fir-bank-primary-school?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "23643_225871063",

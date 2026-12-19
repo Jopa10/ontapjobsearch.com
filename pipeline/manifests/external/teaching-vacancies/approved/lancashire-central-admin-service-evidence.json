@@ -1,16 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:59+00:00",
+  "generated_at": "2026-12-19T15:49:45+00:00",
   "source": "Teaching Vacancies",
   "region": "Lancashire - Central",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "9f63c7fbdd63bbfed39fc1b2dec35a5058211ca79f8b22d2b7992d3227281e35",
-  "summary_md_sha256": "b673fdeb43e6937c7cd0edee9bb7e9b5df2979becb84728594f28404cc796905",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-19",
+  "review_fingerprint": "c8d8accf14c90cd1968a87271c09e35db08207b95014ddde19f982bbe56c6471",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "5a99b637ef090684a2db7ddcb7350e266ee17dae3ac8f7623209b0e2b83b276d",
+  "summary_md_sha256": "5079f8d9acbdf9a62432c8cd13b0e6147880df04341f145cea82127e03e0288f",
+  "approved_snapshot_sha256": "bfdbcc0bcf2893f441d96d062fbfefcae5506bade9320f4401c41063073c3ee9",
+  "approved_rows": 3,
+  "approved_job_ids": [
+    "teaching-vacancies-receptionist-administrative-assistant-southlands-high-school",
+    "teaching-vacancies-attendance-admissions-officer-8185b924-0030-4675-80a5-788b06a8ea3c",
+    "teaching-vacancies-data-exams-officer-bb08c162-f6ce-4ebf-856d-397a4fef3e70"
+  ]
 }

@@ -1,16 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:57+00:00",
+  "generated_at": "2026-12-19T15:49:42+00:00",
   "source": "Teaching Vacancies",
   "region": "Cheshire - Warrington & Halton",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "97a5059523aa0a60407dc42c8e2a7c44e00666130a5eaebc42b03e8a802e4000",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "4e5c39e5670c0f9c4b1ee1d3bc38003c2d6d7e9b362601ab510c728ccb7cab31",
-  "summary_md_sha256": "74ff865f4644c39faa23838db5fbfb6ddb3455d6238beb1f0e3846c4a513232c",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-19",
+  "review_fingerprint": "7eea18188973b93b36f7b7b25265e7601661e47da057b23f6b8469d69b5d82c5",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "65d3bbc4640aa00d3fc60eb7209d5970518f76fac31697b7ec01a1d0a205c5d2",
+  "summary_md_sha256": "595fc4881503b044fb3f76f196c647d79fcda6976e0126b140d4d1b1e9fae7bd",
+  "approved_snapshot_sha256": "e186a3187174245327bb4033dcef1183991863eff98285b1557081a26429896d",
+  "approved_rows": 1,
+  "approved_job_ids": [
+    "teaching-vacancies-receptionist-penketh-high-school"
+  ]
 }

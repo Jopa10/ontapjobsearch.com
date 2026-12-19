@@ -1,19 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:58+00:00",
+  "generated_at": "2026-12-19T15:49:43+00:00",
   "source": "Teaching Vacancies",
   "region": "Essex",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "434a14444bbf243de412da3294e7f465b292439d98b180ec4dfd179b15991b54",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "8d87ec0d2195b8c4130b6656aaa7a46a5d43df0460dae035e6d4a5c8499a4113",
-  "summary_md_sha256": "e05f4bdceb73ec661f5240527b4a54c455a54b7138386af1b4716e81232b1d5a",
-  "approved_snapshot_sha256": "f2f0614d9992d1732ce659166e649e0a51fd18694e88d5cc2dc47ac8667b9815",
-  "approved_rows": 2,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "cef1cc9ba3df394738a7a41e7374214be4acdb56fcd2ae685b7e7860ea70d7cc",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "ee98cb0c4384d30edb6ff5ce439977dc1e7f957b9ff0c40905e5b9ab8bb827bc",
+  "summary_md_sha256": "35dd3a5678b5980e9b2bb2944b7f2d110636c254711551ed8d86ff87d6e9b130",
+  "approved_snapshot_sha256": "cd39a706250ef3a97b50b7a66cfee67790b24d56e29a03a81c7fca1d2c9cd1ef",
+  "approved_rows": 3,
   "approved_job_ids": [
     "teaching-vacancies-administrative-assistant-paxman-academy",
-    "teaching-vacancies-personal-assistant-to-headteacher-harwich-and-dovercourt-high-school"
+    "teaching-vacancies-personal-assistant-to-headteacher-harwich-and-dovercourt-high-school",
+    "teaching-vacancies-inclusion-administrator-grays-convent-high-school"
   ]
 }

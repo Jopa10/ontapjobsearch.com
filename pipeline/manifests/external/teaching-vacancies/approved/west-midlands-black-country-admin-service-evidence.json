@@ -1,20 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:24:01+00:00",
+  "generated_at": "2026-12-19T15:49:48+00:00",
   "source": "Teaching Vacancies",
   "region": "West Midlands - Black Country",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "0142f4dac207289ed595f16a39ec582bee74e6629349d992a8dd2d222244379c",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "6bb06347994ce93d11d98ce16fef7b14a6ab8a8bc22321b0cda0bbc9bf2e3ad5",
-  "summary_md_sha256": "91be1051616828f9e7d1ff44196fa780bb67a7b67a4624e8697a983ec2e9679f",
-  "approved_snapshot_sha256": "803d2470fa5db7d123e30c81786c52a06d47cc4648c3d2a89ed29a4a8a4089f2",
-  "approved_rows": 3,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "34d7eea1fc52b7481c4f07b5af54ea92d44fb43e8dde90704df213ac69ed2ef8",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "ccc7e9103435eb6f8505101181565b9d1d581636c9679762462db3a252d5bf10",
+  "summary_md_sha256": "d8dde33ee12c6cdf776770938836627765dec6be166d8b2c8833f22e27881ea8",
+  "approved_snapshot_sha256": "f985022fb80535ac7642ab74a0a12e50ec896e77a1427f8f829240d9ab992635",
+  "approved_rows": 6,
   "approved_job_ids": [
-    "teaching-vacancies-academy-administrator-edgar-stammers-primary-academy",
     "teaching-vacancies-administrative-assistant-maternity-cover-fallings-park-primary-school",
-    "teaching-vacancies-safeguarding-and-wellbeing-administrator"
+    "teaching-vacancies-finance-assistant-dudley-college-of-technology",
+    "teaching-vacancies-exams-administrator-sandwell-college",
+    "teaching-vacancies-safeguarding-and-wellbeing-administrator",
+    "teaching-vacancies-pastoral-admin-assistant-wolverhampton-girls-high-school-wolverhampton-west-midlands",
+    "teaching-vacancies-academy-administrator-edgar-stammers-primary-academy"
   ]
 }

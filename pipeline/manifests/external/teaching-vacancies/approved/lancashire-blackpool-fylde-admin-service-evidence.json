@@ -1,16 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-03T09:27:12+00:00",
+  "generated_at": "2026-12-19T15:49:45+00:00",
   "source": "Teaching Vacancies",
   "region": "Lancashire - Blackpool & Fylde",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-03",
-  "review_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "routing_manifest_sha256": "e04283402800268da2ae7c1496728f5004f6f5d306ff55e2eb9b9c80f93421a8",
-  "review_csv_sha256": "e2ee0118f9cd07deea7572da89b1f8f410d40e80fea28892b6622d89705c2213",
-  "summary_md_sha256": "558e8e023ab4f511676d23283027163f0957672c850ec7c5621a02e0dccb16c0",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-19",
+  "review_fingerprint": "2bdcfa0948d97807f5be4cf261c0a117a418fceeacae7de16574e0e1814b1a8a",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "3582b04f55366773d3bbf65ca99acfeffd322d867fdd9ff5c862e0c751fae5a2",
+  "summary_md_sha256": "b105001df985ef0c9e6fc82778b315b2520536834fb54d5b31f3528b4f43e7fd",
+  "approved_snapshot_sha256": "b3e6f4c5ff7b363ff02c774c08949682448351f1c31e307109667a0a525be7cf",
+  "approved_rows": 1,
+  "approved_job_ids": [
+    "teaching-vacancies-receptionist-3411a195-f909-4e58-b69c-b815099ef30d"
+  ]
 }

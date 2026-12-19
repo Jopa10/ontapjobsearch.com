@@ -1,18 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:58+00:00",
+  "generated_at": "2026-12-19T15:49:44+00:00",
   "source": "Teaching Vacancies",
   "region": "Greater Manchester - South",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "4f8e4afe5f344eb47b398bb5f3ec35d9eb946de4b400e63d2d7dec570ecdf1d7",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "e187c5e36a26f40bb36d67b496946ae19bcc350901b7fc3e2427b28942b00b57",
-  "summary_md_sha256": "90c28693b53d9c5dd42cee7aadd0e2c6ac1662849a4c749305d6afb0cfd54450",
-  "approved_snapshot_sha256": "c180fc994794dbfc65d8c44df72fe82eb5e251b948b280a1173b1baae2461489",
-  "approved_rows": 1,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "22c0c7d7dfc05cbf96322dce117f277ff3a315a76646dfa8a886515f4b9cb099",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "38097cd491935cabb4cfb0cf47b4acf41c6ee806bc84933700dbcb3037c7d2a6",
+  "summary_md_sha256": "d4bda91d48174a39f3bf2a66712b555872d442d85390064f23c37c4eb8787ac1",
+  "approved_snapshot_sha256": "f4c51690f1ecfa789beb0e37984c928af84a37a98655072ff73a774f6a2f71c5",
+  "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-admin-data-finance-officer"
+    "teaching-vacancies-admin-data-finance-officer",
+    "teaching-vacancies-trust-finance-administrator-the-laurus-trust"
   ]
 }

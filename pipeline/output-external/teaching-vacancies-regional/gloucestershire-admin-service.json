@@ -22,5 +22,29 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": ""
+  },
+  {
+    "job_id": "teaching-vacancies-mis-data-administrator",
+    "title": "MIS Data Administrator",
+    "company": "South Gloucestershire and Stroud College",
+    "location": "Stroud",
+    "region": "Gloucestershire",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['part time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "FTE Salary: Up to £25,572.00",
+    "work_pattern": "",
+    "posted_date": "2026-12-15",
+    "closing_date": "2027-01-11",
+    "closing_datetime": "2027-01-11T23:59:00+00:00",
+    "summary": "MIS Data Administrator with South Gloucestershire and Stroud College in Stroud. ['part time']; FTE Salary: Up to £25,572.00.",
+    "description": "South Gloucestershire and Stroud College is recruiting for this vacancy in Stroud.\n\nThe advertised position is MIS Data Administrator.\n\nThe source lists the employment type as ['part time'].\n\nThe advertised salary or pay scale is FTE Salary: Up to £25,572.00.\n\nThe stated application deadline is 2027-01-11T23:59:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/mis-data-administrator?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": ""
   }
 ]

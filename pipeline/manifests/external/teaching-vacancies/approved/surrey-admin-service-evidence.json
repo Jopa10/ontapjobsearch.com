@@ -1,25 +1,29 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:24:01+00:00",
+  "generated_at": "2026-12-19T15:49:48+00:00",
   "source": "Teaching Vacancies",
   "region": "Surrey",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "1d663ae3c6abecc65df31549031629150423f7f7849551adb19f35058e3ded9b",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "534b9cee13dda0662789a1a38893392b486ae7f773f5e5b0e08c99e890c66266",
-  "summary_md_sha256": "c282b2d617c6d85a934390032f459c6db65ddb04d4843d30ad1b53d054580011",
-  "approved_snapshot_sha256": "e1bcd01ddbaf8da9b328560cb254fd87fd0bd160ecb12b7db1801d4c59436017",
-  "approved_rows": 8,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "d45d7463b83abd3db863e75e5389ff4d983f305ffcea62966e27f0e97516a94c",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "bab97cdf6e477975c36be84762dd4c38f33b1cda497db1fbfb3d0a8d1ead18fb",
+  "summary_md_sha256": "813fbbb292b06277e71db6ff074d1f675627b3f8ac7dcce295826d8df493304a",
+  "approved_snapshot_sha256": "b2944543e3d5d94864bb82669f4f20fdcc4c7395473b64e46f3efa2be44d40e1",
+  "approved_rows": 12,
   "approved_job_ids": [
     "teaching-vacancies-receptionist-office-administrator-bramley-cofe-infant-school-and-nursery-guildford-surrey",
+    "teaching-vacancies-quality-administrator",
     "teaching-vacancies-admin-assistant-fernhurst-primary-school",
     "teaching-vacancies-people-administrator-46cc97d5-2dfc-4cf8-80d0-e1acebfe7304",
     "teaching-vacancies-sen-administrator-0871bbd1-3a74-4a0f-9351-7608ada7c634",
     "teaching-vacancies-admin-assistant-barnsbury-primary-school-and-nursery-woking-surrey",
     "teaching-vacancies-administration-assistant-ravenscote-junior-school",
     "teaching-vacancies-attendance-officer-weydon-school",
-    "teaching-vacancies-office-assistant-c0875b19-d88a-4546-8e57-9d5f0f8f5214"
+    "teaching-vacancies-office-assistant-c0875b19-d88a-4546-8e57-9d5f0f8f5214",
+    "teaching-vacancies-examinations-officer-thamesmead-school",
+    "teaching-vacancies-safeguarding-and-inclusion-administrator",
+    "teaching-vacancies-school-administrator-maternity-cover-hythe-primary-school"
   ]
 }

@@ -1,20 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:24:01+00:00",
+  "generated_at": "2026-12-19T15:49:49+00:00",
   "source": "Teaching Vacancies",
   "region": "Wiltshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "48d086a0b99356929454ddc9ca9800a316319b31e6933f86ea5bfe76d7d31ef3",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "68bad84ff30de32677b5a6c890760676db7685577c279287a1cff12eb7c8e7c2",
-  "summary_md_sha256": "ee90039dc0609658e1e3e8073d611522f8f0ebde5088586bf703291350992091",
-  "approved_snapshot_sha256": "e97e65316ffcd05e6597398080e042df87c88437fbecbe5f1f68f3af82fae164",
-  "approved_rows": 3,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "a399d263ad88b69f89b974d18c06e1f36f4988b590fdb0fa8f750b51a454c28e",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "4d9676067360ca8fe687db910cb1b1f28f148245e205289ae8bdafa242185e80",
+  "summary_md_sha256": "89d44e1cf998fdafe00e397c688f63bf98cfbc479326a5542699c90a695eb985",
+  "approved_snapshot_sha256": "012b6d4c75826d5c0b477356b57229da8f4c5753b7bdfed2921fe4061b5b5068",
+  "approved_rows": 6,
   "approved_job_ids": [
     "teaching-vacancies-261210-administrator",
+    "teaching-vacancies-receptionist-and-administrator-royal-wootton-bassett-academy",
     "teaching-vacancies-admin-attendance-officer",
-    "teaching-vacancies-progress-coach-and-interventions-administrator"
+    "teaching-vacancies-administrator-preshute-church-of-england-primary-school",
+    "teaching-vacancies-progress-coach-and-interventions-administrator",
+    "teaching-vacancies-administrative-assistant-saint-edmund-s-roman-catholic-primary-school"
   ]
 }

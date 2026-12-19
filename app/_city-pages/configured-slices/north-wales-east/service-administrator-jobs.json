@@ -166,27 +166,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00234",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Business Support Assistant",
-    "job_id": "whatjobs-3b42fb61877b3a0812d027cd9be286e67a1369209f94f182d76a65bf03e8292a",
-    "region": "North Wales - East",
-    "source": "WhatJobs",
-    "company": "Essential Employment",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "flint",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1615328__4280?utm_source=4280&utm_medium=feed&keyword=Business-Support-Assistant&location=flint&geoID=33371",
-    "salary_max": "",
-    "salary_min": "13.7",
-    "description": "Business Support Assistant needed in Flintshire £13.70ph PAYE - Reference: OR\n\nThe successful candidate will work from Flint office 4 days a week and from Ewloe 1 day a week (Wednesday) however flexibility will be required.\n\nAs a business support assistant they will provide support to the Multisystemic Therapy Team with administration tasks in order to meet statutory compliance.\n\nMinute Taking\n\n1. ...\n\nCRWG1_UKTJ",
-    "posted_date": "2026-12-19",
-    "salary_text": "£13.7 per hour",
-    "closing_date": "",
-    "salary_period": "hourly",
-    "advertiser_name": "Essential Employment",
-    "employment_type": "",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

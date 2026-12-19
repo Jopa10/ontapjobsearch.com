@@ -1,19 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:58+00:00",
+  "generated_at": "2026-12-19T15:49:44+00:00",
   "source": "Teaching Vacancies",
   "region": "Greater Manchester - North",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "b1dbff68f9054938a3c632b0001f503d7e9f121976607b35f385cf96cedf08c0",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "aedd55ad0afd2cae7a89704ea5fa1fe09fbf8939625c19eb4b35e1411f68493f",
-  "summary_md_sha256": "d95017a77705024208e103453f8ee005c4839bb55b705c9a3a22cffbf42b72e7",
-  "approved_snapshot_sha256": "e39ab5fde0480360179ceb6514038232db88dfd8257f63f5cfe387c3321608bd",
-  "approved_rows": 2,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "1528a4de96140c281e90f76e99b701ead6135460899078f4aa266b7cb4be2754",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "98bc02f8a8be055c4e48458e3f7650febcb07cadb7775d4dec37c176ab3078c5",
+  "summary_md_sha256": "42fb13d20dd3ebbab8ede36ac3fd904666f6cb000c78c6a2de9180ad95e22f0a",
+  "approved_snapshot_sha256": "9f596172525539c1ec764f9ecfdbc82a4b755f9fd41f20f8d11ac0fdcd270a4a",
+  "approved_rows": 3,
   "approved_job_ids": [
     "teaching-vacancies-student-administrator-hollinwood-academy",
-    "teaching-vacancies-receptionist-north-chadderton-school"
+    "teaching-vacancies-receptionist-north-chadderton-school",
+    "teaching-vacancies-administration-assistant-fir-bank-primary-school"
   ]
 }

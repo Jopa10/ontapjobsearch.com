@@ -1,18 +1,25 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:57+00:00",
+  "generated_at": "2026-12-19T15:49:42+00:00",
   "source": "Teaching Vacancies",
   "region": "Cambridgeshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "fd257e5ea115d2fba49431ff83dfddfebe1bd2b30fe7f2a2c6e65c2810b65d35",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "74ed7c80716de71b93d010ddf9dbf4eeb3e8e227ea71e0321e43c2b011013bbf",
-  "summary_md_sha256": "a275ea17ea0219f73b902920f1f9f10c461a4d934d0d3e6858c706e81aa92cf2",
-  "approved_snapshot_sha256": "850d73b592d5b35b74ad13ae90833963efb814de330f70c85f888d2080d5f444",
-  "approved_rows": 1,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "3c70d7852d9fcb1ab76795f099a6761e856aacb0ee5b5181bb5844d372c60721",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "ee9d0c3812499a0fa618cd3f94b3461022f7845b31af4d43a4a9151f66b2b0b7",
+  "summary_md_sha256": "29f51dcce86d9c177d78bec9f86abf2cf0a0bd0c89103e6b66028930c9517c5c",
+  "approved_snapshot_sha256": "aad2e8e98b73567af308fbee8a85196713a7674ad3053e17c666f794bbf598bd",
+  "approved_rows": 8,
   "approved_job_ids": [
-    "teaching-vacancies-admin-assistant-trips-visits-hampton-gardens-secondary-school"
+    "teaching-vacancies-attendance-officer-ormiston-bushfield-academy",
+    "teaching-vacancies-admin-assistant-trips-visits-hampton-gardens-secondary-school",
+    "teaching-vacancies-attendance-officer-and-office-administrator",
+    "teaching-vacancies-admin-assistant-richard-barnes-academy-peterborough-cambridgeshire",
+    "teaching-vacancies-administrative-assistant-80921842-5121-4957-9517-26934c10442d",
+    "teaching-vacancies-administration-assistant-behaviour-rewards",
+    "teaching-vacancies-attendance-officer-cf77b83b-d999-46d0-82af-6513804235ce",
+    "teaching-vacancies-receptionist-administrator-parkside-community-college"
   ]
 }

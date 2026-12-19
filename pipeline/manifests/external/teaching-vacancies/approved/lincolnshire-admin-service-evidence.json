@@ -1,22 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:59+00:00",
+  "generated_at": "2026-12-19T15:49:45+00:00",
   "source": "Teaching Vacancies",
   "region": "Lincolnshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "42cbaf0d626d865faaca6e2f00d74e562cca7520bb0610f47143d0e87131759e",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "17767956f1f3c4da3ffc26ad3f085410b13183612a949aa725f599f9d05ba1e9",
-  "summary_md_sha256": "8bfac5a36df7526d9e2e69270089796c34427c15237fefe294b94023df9ecbff",
-  "approved_snapshot_sha256": "dfc9c14c7328a8677ae5bb8c27d94dc1c2d074bd5fae03ec3f162ead8d86fc7c",
-  "approved_rows": 5,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "ee734d81d706046f0d44c655a1f971484d0c88fc1871d18de9b2aa7c5e74ce48",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "99a811f5dab91e99e2cf50060a3a4c6276a78ea3c6ffb1ed5e008bf67668059a",
+  "summary_md_sha256": "911db338156f6633c30b28a97da1e950bf25ef00f77c3453571b6a64de23d1d7",
+  "approved_snapshot_sha256": "e69db2ee778b16fa8994468e577c4aa1468901ea75373083eaec0fe848f34575",
+  "approved_rows": 6,
   "approved_job_ids": [
-    "teaching-vacancies-inclusion-administrator-st-peter-and-st-paul-catholic-voluntary-academy",
-    "teaching-vacancies-academy-administrator-626e151c-54bb-4c21-b73f-2575dcabbe05",
+    "teaching-vacancies-administration-assistant-d4511382-bb55-43ca-bdf6-23c4ca5f1f62",
+    "teaching-vacancies-apprenticeships-administrator",
     "teaching-vacancies-administrative-assistant-st-bede-s-catholic-voluntary-academy",
     "teaching-vacancies-student-receptionist-8044",
-    "teaching-vacancies-recruitment-hr-administrator"
+    "teaching-vacancies-recruitment-hr-administrator",
+    "teaching-vacancies-hr-finance-administrator-chapel-st-leonards-primary-school-skegness-lincolnshire"
   ]
 }

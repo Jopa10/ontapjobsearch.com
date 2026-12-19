@@ -1,24 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:57+00:00",
+  "generated_at": "2026-12-19T15:49:41+00:00",
   "source": "Teaching Vacancies",
   "region": "Berkshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "bc790368afbbec7c7e3370fca37967b71acd741810edceac5727014d8c18b5f0",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "e52733f5669e96384bbe925a7231c9c88072fff19a2db3c9a6f9dadca907b8a1",
-  "summary_md_sha256": "9a5e862371d98426f5d19c17ff17392886032aec6f0c42d0513d5d8c675d5d16",
-  "approved_snapshot_sha256": "0285b4bcf3a5729fdf503d23d6f28413cfbcbeb202a6bdd00f63602d5a00d8cf",
-  "approved_rows": 7,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "88118e1d7104987719020e8c02dcb0c291efdb2185abb3a0e01ef9f8a4889129",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "4a0a79eee5fb06ba2c064b1e4baf52fa33179fbf024522af109308fb61bb95d3",
+  "summary_md_sha256": "76502484aed0dd6949be48920a4b4e765f02d234ac62e11049ceb5a5f0bd3a65",
+  "approved_snapshot_sha256": "89bc87c30024aa98488018ee90e920b16703dab8081e0880ce4bf13bdfe798db",
+  "approved_rows": 6,
   "approved_job_ids": [
-    "teaching-vacancies-administration-assistant-king-s-academy-binfield",
-    "teaching-vacancies-administrative-assistant-highdown-school-and-sixth-form-centre",
-    "teaching-vacancies-office-assistant-58f43151-6888-48e5-89d0-750f1b95b2ca",
-    "teaching-vacancies-welfare-assistant-administrator-james-elliman-academy-slough-berkshire",
-    "teaching-vacancies-receptionist-administrator-6acae9c8-db0c-481d-9ed1-974b4b74f0b6",
+    "teaching-vacancies-receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203",
+    "teaching-vacancies-receptionist-administrator-a6f57206-551a-40f5-987a-dcb9f6b95c4f",
     "teaching-vacancies-school-receptionist-145fee50-e12f-48ae-a314-9b848ab902fd",
-    "teaching-vacancies-school-administrator-9d556d93-bf00-4d4f-969d-baf8de1be7c5"
+    "teaching-vacancies-school-administrator-9d556d93-bf00-4d4f-969d-baf8de1be7c5",
+    "teaching-vacancies-inclusion-and-finance-administrator",
+    "teaching-vacancies-welfare-assistant-administrator-james-elliman-academy-slough-berkshire"
   ]
 }

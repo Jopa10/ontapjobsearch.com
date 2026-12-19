@@ -1,21 +1,25 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:57+00:00",
+  "generated_at": "2026-12-19T15:49:42+00:00",
   "source": "Teaching Vacancies",
   "region": "Cornwall",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "df63f65612666a158a980c0fd8f62dc01c4a542a0d5689f9d776cea48e7a713e",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "829a550aa7846420c78bbfe5418a399173eba54717cb9d3503a575dcb7f94667",
-  "summary_md_sha256": "bb3b002eaeb890d9f32777a694402603287400c0ca5de6fce634a4d02b58e1f2",
-  "approved_snapshot_sha256": "32060133d564aa62b17505535342114b6c3487a1deba5680ed4fafda6f441c89",
-  "approved_rows": 4,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "49e2022eec03318fac8e657838fa0b4b47a1b933592fd1aa499567d003b671d6",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "e1a4d418e72454b21fc7570895f683297884d7c37c000566682c20437599c0e0",
+  "summary_md_sha256": "e97b6ce6932939a72920ed80455ff1316fb2e809c0e40abf57f3da943554cfb8",
+  "approved_snapshot_sha256": "3ab47fc1b13c34fbcd9ba0cea8be2dd625be552d9b90d6e1a433a0b77abc4194",
+  "approved_rows": 8,
   "approved_job_ids": [
     "teaching-vacancies-business-administrator-apprentice-newquay-tretherras",
     "teaching-vacancies-administration-assistant-north-cornwall-alternative-provision-academy",
+    "teaching-vacancies-school-administrator-trenode-cofe-va-primary-academy",
     "teaching-vacancies-trust-administrator-special-partnership-trust",
-    "teaching-vacancies-trust-governance-administrator-special-partnership-trust-truro-not-recorded"
+    "teaching-vacancies-trust-governance-administrator-special-partnership-trust-truro-not-recorded",
+    "teaching-vacancies-general-administrator-camborne-science-and-international-academy",
+    "teaching-vacancies-exams-officer-brannel-school",
+    "teaching-vacancies-receptionist-trevithick-learning-academy"
   ]
 }

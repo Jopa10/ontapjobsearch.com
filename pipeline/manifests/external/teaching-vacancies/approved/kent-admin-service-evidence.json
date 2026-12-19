@@ -1,21 +1,23 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:59+00:00",
+  "generated_at": "2026-12-19T15:49:45+00:00",
   "source": "Teaching Vacancies",
   "region": "Kent",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "1fc4a0a87ab3f00de68d6dc85a9199ae67e863bad70142c0f0b7f28053494440",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "0f565bacaac9f958f6b28b1326ab4dc9afe85c01b84ccc5c27a5d350be8743d4",
-  "summary_md_sha256": "2c36e7f3a7a697a801bbd7bb02a756dd48d4a7414cbe0c08e64e15f0a0e46b93",
-  "approved_snapshot_sha256": "3a129925da6217637d57c9e734eb38a0f1441b057fff81c822a3a3fad0ccfb97",
-  "approved_rows": 4,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "c06258d5a2080c8f7d4354fb917267b4137b6de2b6bd3e41d2f77384d108c892",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "268edb81a7ddeba87456b86f14e63bd1f9e2842fcc0ea06e2c1f297d33039f1a",
+  "summary_md_sha256": "ec4d76094bc3ef122359a27aff92b63a649f728b4d25f630083987b2b254f230",
+  "approved_snapshot_sha256": "7d074d7e75104a717d29a0ed33f284500bd8be397c839cdc87570f145914b2b0",
+  "approved_rows": 6,
   "approved_job_ids": [
+    "teaching-vacancies-nursery-admissions-admin-assistant",
     "teaching-vacancies-finance-officer-the-norton-knatchbull-school-ashford-kent",
     "teaching-vacancies-receptionist-and-administrative-assistant-new-horizons-children-s-academy",
     "teaching-vacancies-attendance-officer-vulnerable-groups",
+    "teaching-vacancies-attendance-officer-and-cover-officer-barton-manor-school",
     "teaching-vacancies-receptionist-maritime-academy-rochester-kent"
   ]
 }

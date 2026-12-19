@@ -1,5 +1,29 @@
 [
   {
+    "job_id": "teaching-vacancies-nursery-admissions-admin-assistant",
+    "title": "Nursery Admissions & Admin Assistant",
+    "company": "Hilltop Primary School",
+    "location": "Rochester",
+    "region": "Kent",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['part time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "£26,016.00 - £29,071.00 Annually (FTE) Actual Salary Between £11,464 - £12,811",
+    "work_pattern": "",
+    "posted_date": "2026-12-15",
+    "closing_date": "2027-01-01",
+    "closing_datetime": "2027-01-01T09:00:00+00:00",
+    "summary": "Nursery Admissions & Admin Assistant with Hilltop Primary School in Rochester. ['part time']; £26,016.00 - £29,071.00 Annually (FTE) Actual Salary Between £11,464 - £12,811.",
+    "description": "Hilltop Primary School is recruiting for this vacancy in Rochester.\n\nThe advertised position is Nursery Admissions & Admin Assistant.\n\nThe source lists the employment type as ['part time'].\n\nThe advertised salary or pay scale is £26,016.00 - £29,071.00 Annually (FTE) Actual Salary Between £11,464 - £12,811.\n\nThe stated application deadline is 2027-01-01T09:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/nursery-admissions-admin-assistant?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": ""
+  },
+  {
     "job_id": "teaching-vacancies-finance-officer-the-norton-knatchbull-school-ashford-kent",
     "title": "Finance Officer",
     "company": "The Norton Knatchbull School",
@@ -21,11 +45,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "The Norton Knatchbull School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-receptionist-and-administrative-assistant-new-horizons-children-s-academy",
@@ -49,11 +69,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "New Horizons Children's Academy",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-attendance-officer-vulnerable-groups",
@@ -77,11 +93,31 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "The Robert Napier School",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
+  },
+  {
+    "job_id": "teaching-vacancies-attendance-officer-and-cover-officer-barton-manor-school",
+    "title": "Attendance Officer and Cover Officer",
+    "company": "Barton Manor School",
+    "location": "Canterbury",
+    "region": "Kent",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "['full time', 'part time']",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "BCAT 6 £26,082 - £27,125 (FTE £27,904 - £29,020)",
+    "work_pattern": "",
+    "posted_date": "2026-12-15",
+    "closing_date": "2027-01-07",
+    "closing_datetime": "2027-01-07T09:00:00+00:00",
+    "summary": "Attendance Officer and Cover Officer with Barton Manor School in Canterbury. ['full time', 'part time']; BCAT 6 £26,082 - £27,125 (FTE £27,904 - £29,020).",
+    "description": "Barton Manor School is recruiting for this vacancy in Canterbury.\n\nThe advertised position is Attendance Officer and Cover Officer.\n\nThe source lists the employment type as ['full time', 'part time'].\n\nThe advertised salary or pay scale is BCAT 6 £26,082 - £27,125 (FTE £27,904 - £29,020).\n\nThe stated application deadline is 2027-01-07T09:00:00+00:00.\n\nUse the original Teaching Vacancies advert to check the complete duties, person specification and application requirements.",
+    "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-and-cover-officer-barton-manor-school?utm_source=ontap&utm_medium=referral&utm_campaign=teaching_vacancies_external",
+    "source": "Teaching Vacancies",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "teaching-vacancies-receptionist-maritime-academy-rochester-kent",
@@ -105,11 +141,7 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Maritime Academy",
-    "advertiser_type": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "working_arrangement_evidence": ""
   },
   {
     "job_id": "2433341",

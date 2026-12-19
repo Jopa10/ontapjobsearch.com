@@ -22,9 +22,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "DSLV E-ACT Academy",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -50,9 +47,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "St Thomas Becket Catholic School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -78,9 +72,6 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
-    "advertiser_name": "Moulton Primary School",
-    "advertiser_type": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -759,6 +750,31 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
+    "job_id": "23643_225893528",
+    "title": "Sales Support Manager",
+    "company": "ACS Staffing Solutions - Agency - Permanent",
+    "location": "Northamptonshire",
+    "region": "Northamptonshire",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "27000",
+    "salary_max": "30000",
+    "salary_text": "£27000 - £30000 per year",
+    "posted_date": "2026-12-19",
+    "description": "Sales Support Manager\nFull time/Permanent\nNorthampton\n27,000 - 30,000\nOur client is a growing business seeking a highly organised and commercially focused Sales Support Manager to play a key role in supporting sales, purchasing and operational activities. This is a varied position offering the opportunity to work closely with senior stakeholders and make a real impact across the business.\nKey Responsibilities:\n- Take ownership of the full sales administration and procurement process, ensuring customer orders are processed accurately and delivered on time.\n- Manage supplier relationships, obtaining competitive pricing and maintaining strong commercial partnerships.\n- Support the sales function by preparing quotations, processing orders, coordinating software and service provisioning, and ensuring accurate invoicing.\n- Monitor product availability, stock levels, lead times and order progress, proactively resolving any supply chain issues.\n- Handle product returns, supplier queries and order discrepancies to maintain a high level of customer satisfaction.\n- Act as a central point of contact for commercial queries across the business.\n- Oversee funding and finance-related administration, liaising with external finance providers and ensuring accurate processing of invoices and associated documentation.\n- Maintain accurate financial and operational records, supporting credit control activities and resolving account discrepancies.\n- Produce regular reports on sales performance, margins, purchasing activity, order pipelines and business performance for senior leadership.\n- Ensure CRM, ERP and finance systems remain accurate and up to date, while identifying opportunities to improve processes, reporting and operational efficiency.\n\nAbout You:\n- Previous experience in a sales support, commercial operations, procurement or order management role within a technology, IT or business services environment.\n- Strong understanding of purchasing, supplier management, pricing structures and margin control.\n- Comfortable working with business systems, CRM platforms and Excel to analyse and manage data.\n- Confident producing reports and presenting commercial information in a clear and concise manner.\n- Highly organised with excellent attention to detail and the ability to manage multiple priorities simultaneously.\n- A proactive problem-solver who takes ownership of tasks and works independently to drive outcomes.\n- Resilient and adaptable, with the ability to thrive in a fast-paced and changing environment.\n- Strong communication skills and the confidence to build effective relationships with internal stakeholders, customers, suppliers and external partners.\n- Experience within an IT reseller, managed services or technology business would be advantageous, as would exposure to finance, credit control or funding facilities.\n\nWhat's In It For You?\n- Join a growing and ambitious technology business where you can make a visible impact.\n- Work closely with senior leadership and play a key role in the commercial success of the organisation.\n- Gain exposure across sales, procurement, operations and finance, providing excellent career development opportunities.\n- Competitive salary package dependent on experience.\n- Generous annual leave entitlement with additional holiday awarded for length of service.\n- Pension scheme and additional employee benefits.\n- Supportive and collaborative working environment with opportunities to influence processes and drive improvements.\n- Long-term stability and the chance to grow alongside a successful and expanding business.",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?iEjrsl8n5i4tknpRLtEVsJuBKH8COKhlo",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "ACS Staffing Solutions",
+    "advertiser_type": "Agency",
+    "work_pattern": "Full Time",
+    "salary_period": "Annual",
+    "posted_date_basis": "ontap_first_published"
+  },
+  {
     "job_id": "23643_225892902",
     "title": "Project Co-Ordinator",
     "company": "ACS Staffing Solutions - Agency - Permanent",
@@ -975,6 +991,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00091",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -994,6 +1013,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00087",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1013,6 +1035,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00086",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1032,6 +1057,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00085",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1051,6 +1079,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00090",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1070,6 +1101,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3093-26-00001",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1089,6 +1123,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00238",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1108,90 +1145,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3007-26-00014",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Part time Quality Administrator",
-    "job_id": "whatjobs-53dfecebbb527cf5b2c31e1202d47b105d299c25087fd49ad3b949d95e0c9abc",
-    "region": "Northamptonshire",
-    "source": "WhatJobs",
-    "company": "Interaction - Kettering",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "kettering",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1666210__4280?utm_source=4280&utm_medium=feed&keyword=Part-time-Quality&location=kettering&geoID=288",
-    "salary_max": "",
-    "salary_min": "15253.0",
-    "description": "WE'RE RECRUITING!\n\nPart-Time Quality Administrator\n\nLocation: Kettering, Northamptonshire\nSalary: £15,253 per annum (£26,000 FTE)\nHours: 22 hours per week\nReference: 52/26\n\nAre you organised, detail-oriented and passionate about quality and compliance? We are looking for a motivated Part-Time Quality Administrator to join our team in Kettering.\n\nThis is an excellent opportunity for someone with previous qu...\n\nCRWG1_UKTJ",
-    "posted_date": "2026-12-19",
-    "salary_text": "£15253 per year",
-    "closing_date": "",
-    "salary_period": "annual",
-    "advertiser_name": "Interaction - Kettering",
-    "employment_type": "Part Time",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Administration Clerk / POD Clerk",
-    "job_id": "whatjobs-168cc18af012bb3fafb24240cd07ec77deb900938816e31c9c950ee552918c05",
-    "region": "Northamptonshire",
-    "source": "WhatJobs",
-    "company": "Quest Employment Limited",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "northampton",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1613106__4280?utm_source=4280&utm_medium=feed&keyword=Administration-Clerk&location=northampton&geoID=289",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "Quest Employment is currently recruiting an Administration Clerk / POD Clerk to join a busy warehouse operation based in Northampton.\n- Processing and checking employee timesheets and payroll information.\n- Completing accurate data entry and maintaining administrative records.\n- Scanning, filing and managing delivery and POD documentation.\n- Issuing uniforms and maintaining uniform records.\n- Preparing reports a...\n\nCRWG1_UKTJ",
-    "posted_date": "2026-12-19",
-    "salary_text": "",
-    "closing_date": "",
+    "advertiser_type": "",
+    "work_pattern": "",
     "salary_period": "",
-    "advertiser_name": "Quest Employment Limited",
-    "employment_type": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Junior Data Support Coordinator",
-    "job_id": "whatjobs-1ab0a67eed697e3609bfc4500545cf136e073bfdf470eadb1b7b8ef60280dfae",
-    "region": "Northamptonshire",
-    "source": "WhatJobs",
-    "company": "Back 2 Work",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "northampton",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1610024__4280?utm_source=4280&utm_medium=feed&keyword=Junior-Data-Support&location=northampton&geoID=289",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "Technology is at the heart of modern logistics. From warehouse scanners and transport management systems to laptops, mobile devices, and cloud-based applications, reliable IT keeps operations running smoothly.\n\nA growing logistics business in West Northamptonshire is seeking a IT Technology Support Coordinator to join its internal support team. This role is designed for someone looking to break into...\n\nCRWG1_UKTJ",
-    "posted_date": "2026-12-19",
-    "salary_text": "",
-    "closing_date": "",
-    "salary_period": "",
-    "advertiser_name": "Back 2 Work",
-    "employment_type": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Part-time Quality Administrator",
-    "job_id": "whatjobs-38b6db12a6cddab9f17609767e258a8682a3053bc4aebfacf46efa8482906310",
-    "region": "Northamptonshire",
-    "source": "WhatJobs",
-    "company": "SATRA Technology",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "kettering",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1593903__4280?utm_source=4280&utm_medium=feed&keyword=Part-time-Quality-Administrator&location=kettering&geoID=288",
-    "salary_max": "",
-    "salary_min": "15253.0",
-    "description": "VACANCY\n\nRole:PART-TIME QUALITY ADMINISTRATOR\n\nLocation: Kettering, UK Salary: £15,253 per annum (£26,000 FTE)\n\nHours: 22 hrs per week Ref:52/26\n\nWe are seeking a part-time quality administrator to ensure an excellent service for the customer and team in terms of Quality and Compliance through appropriate and effective systems and processes.\n\nAbout The Role\n\nAs a quality administrator your key responsibiliti...\n\nCRWG1_UKTJ",
-    "posted_date": "2026-12-19",
-    "salary_text": "£15253 per year",
-    "closing_date": "",
-    "salary_period": "annual",
-    "advertiser_name": "SATRA Technology",
-    "employment_type": "Part Time",
     "posted_date_basis": "source"
   }
 ]

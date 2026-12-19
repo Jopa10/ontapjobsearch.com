@@ -1,22 +1,21 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:58+00:00",
+  "generated_at": "2026-12-19T15:49:43+00:00",
   "source": "Teaching Vacancies",
   "region": "Greater Manchester - Manchester & Salford",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "6cfaed6bb807202b8f4640b37a59d7b5666551d74055c73e5701d9e040b7ae98",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "79e3afb39b283dd795b4ffb1277df58f17734f2845c25f288e9f5840e7c028aa",
-  "summary_md_sha256": "59d78bd3836159663b56023aa176b12a34a2756c52ff8b3cfdbabc2f96cbdfa8",
-  "approved_snapshot_sha256": "ad935fe95ebdcf417342e143879c47a08e743a36c5cd1a8d0ae6cc8bf1051a8f",
-  "approved_rows": 5,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "574812853f5fa7ad102334580473630760b30397c8b1d3384168cf752923c809",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "fbadc000a2d37f6ecb2b7a6cf551c3f8a3cea553251d0fd3b40e578345fa20ce",
+  "summary_md_sha256": "6f4b17baf7419110f6a98738603bf601ff4225d0ba0ec916efcdfc1e77655a16",
+  "approved_snapshot_sha256": "81535e2a4550a971d0087b17fca8079e89dc5a4cc418d0417a39a1e6eb130a9e",
+  "approved_rows": 4,
   "approved_job_ids": [
-    "teaching-vacancies-trust-finance-assistant-kings-academy-trust",
-    "teaching-vacancies-admin-and-finance-officer-chs-south",
     "teaching-vacancies-academy-administrator-l3-dixons-brooklands-academy-manchester-greater-manchester",
     "teaching-vacancies-admin-and-finance-officer-pioneer-house-high-school",
+    "teaching-vacancies-trust-hr-administrator-droylsden-academy",
     "teaching-vacancies-send-administrator-william-hulme-s-grammar-school-manchester"
   ]
 }

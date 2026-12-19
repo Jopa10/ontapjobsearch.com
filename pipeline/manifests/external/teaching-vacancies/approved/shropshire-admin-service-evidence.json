@@ -1,18 +1,20 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:24:00+00:00",
+  "generated_at": "2026-12-19T15:49:47+00:00",
   "source": "Teaching Vacancies",
   "region": "Shropshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "369d309222259aa3d87e263188814dfcc554bd3f59982b9c57e01bc308d7dd49",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "1c710339cb10d5c69d8fa0ddcfd50f0f03f9e76c2398911abc913195db38ec99",
-  "summary_md_sha256": "2e18debedc4d1129ede111752461442c477e3192629fdcbaf46c8cd021088a75",
-  "approved_snapshot_sha256": "cbd29a6fd2723c9e0c9f3cb027dce34a8be66abfad208a50539fa74be0e40ada",
-  "approved_rows": 1,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "006d62075e6d758f73b8c6307cb46fc9277283a32f8deb9b91b3f7f13a8b4c1b",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "b3ad419f5d618d38f4606187e8d74e7f3da61256c74ba440394b10ae1d9f86f3",
+  "summary_md_sha256": "8cd207fe3aa0e1d3176e4aeef87288860acbd0b18b68f7f646b652f21a74f4dd",
+  "approved_snapshot_sha256": "8121ca0c611fd34a045abeaf87a38f74fcaf9386b3bc11b2e08a63f29c9f169a",
+  "approved_rows": 3,
   "approved_job_ids": [
-    "teaching-vacancies-administrative-assistant-greenfields-primary-school"
+    "teaching-vacancies-reception-administrator-the-marches-school",
+    "teaching-vacancies-attendance-officer-d0713985-2f13-47be-936c-2a3e313c655b",
+    "teaching-vacancies-part-time-administrative-assistant-allscott-meads-primary-academy"
   ]
 }

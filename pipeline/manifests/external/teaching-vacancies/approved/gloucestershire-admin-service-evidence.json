@@ -1,18 +1,19 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:58+00:00",
+  "generated_at": "2026-12-19T15:49:43+00:00",
   "source": "Teaching Vacancies",
   "region": "Gloucestershire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "6656dfe3c08fc47ea3a6c9c23518bcadc6ab5d4342e236e69bdf72407dfd2cfe",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "dd9ed26cb8deff004fb1e0b3b8b1584c0956679482ee6fc8daadc0b6cf57e90f",
-  "summary_md_sha256": "1894a1228a8389fc05183c4844338206a412262e27ca8419df61135228e458cf",
-  "approved_snapshot_sha256": "aa21840fcd2ebfec222da9fb54c29e62dcc45afbe1ab2131f4e7949feb7ac5f6",
-  "approved_rows": 1,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "b78308bb333366421ee24f64ed202c2914d9eb3c78de9f19c406fcd6cc6bfba0",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "74c8a780a34b259010e0d494bf37cd00ddb30e28fb563ebb7b1ff9c96a6db2b1",
+  "summary_md_sha256": "2a23e62bc9c13bdd2e943363485c65840ce557a0f36a7ab395cd928de94e784a",
+  "approved_snapshot_sha256": "d715530b10791563af8d03f5e9f96f99183bccfa918e79b2712c38e7159e0026",
+  "approved_rows": 2,
   "approved_job_ids": [
-    "teaching-vacancies-data-exams-officer-sgs-forest-high-school"
+    "teaching-vacancies-data-exams-officer-sgs-forest-high-school",
+    "teaching-vacancies-mis-data-administrator"
   ]
 }

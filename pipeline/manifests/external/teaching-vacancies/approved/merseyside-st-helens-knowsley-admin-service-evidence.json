@@ -1,16 +1,18 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:24:00+00:00",
+  "generated_at": "2026-12-19T15:49:46+00:00",
   "source": "Teaching Vacancies",
   "region": "Merseyside - St Helens & Knowsley",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "474e03242de32cca282ff6889c2d59c20861391f170aeee2cbf49b3fbc9cff23",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "46569d72b808f160005c428dbb41bc308d8b68b17a6214aa7622e7a35e91a322",
-  "summary_md_sha256": "85fde2ea3eb54c82ce9c4e8b7a170f50998c1580c5486c36a02e6085d0c7b3eb",
-  "approved_snapshot_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "approved_rows": 0,
-  "approved_job_ids": []
+  "review_date": "2026-12-19",
+  "review_fingerprint": "9233dbaaece8a9389d1b5d312ad13a7a24ba5bc31909e2756317d4cdbaf65ccc",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "71835084e5a5e02433f4e49cf12b74fb2bf7a9c0c7e48fc37b36751655fad3e5",
+  "summary_md_sha256": "0c82e0b57ed154cd570986eff1410a1f412f3482d8f07746bb1275b099f41c5f",
+  "approved_snapshot_sha256": "a2b291582343d911ece520c702ad1da65f0f1afbfa62947c11107b452d238010",
+  "approved_rows": 1,
+  "approved_job_ids": [
+    "teaching-vacancies-apprentice-business-administrator-rainford-high-school"
+  ]
 }

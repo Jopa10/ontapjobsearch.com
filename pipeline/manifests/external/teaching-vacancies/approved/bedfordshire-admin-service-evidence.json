@@ -1,19 +1,22 @@
 {
   "contract_version": "teaching-vacancies-regional-approved-v1",
-  "generated_at": "2026-12-15T10:23:57+00:00",
+  "generated_at": "2026-12-19T15:49:41+00:00",
   "source": "Teaching Vacancies",
   "region": "Bedfordshire",
   "category": "admin_service",
   "slice_status": "LIVE",
-  "review_date": "2026-12-15",
-  "review_fingerprint": "4048c068ec810b54f3438e80fe982f222124a04af44b4910bf4384c56f8d3d32",
-  "routing_manifest_sha256": "e0b6f6e9d2e9b9c7a08c5f7b4c9fa4e24169a0048eb07c4a922ee8fa08482cd8",
-  "review_csv_sha256": "a48ad1096a425b90a838a5006bb1e77e31fdf34bcc6da83fa4c773172dd9d449",
-  "summary_md_sha256": "7e65f4074412b3632a19b631a496e9342c97c651183adc408580a96cbf248556",
-  "approved_snapshot_sha256": "5e8345bb132461f260608e06c8ceced7be43c984128ddb0d5619354be60ec3d2",
-  "approved_rows": 2,
+  "review_date": "2026-12-19",
+  "review_fingerprint": "2133a18b23f8ab04ff4196e6349c232422273954a16012abfe32b263d47c2d99",
+  "routing_manifest_sha256": "b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5",
+  "review_csv_sha256": "89685b31ddcc7e1340f3c9afd3ad12bd8d5d395a57527ebe2244ca5e72deda2f",
+  "summary_md_sha256": "9271a12a2a023329a4f37ce5e6eba5e2c34d2154c89f7b7f0eb5b7f0693e4042",
+  "approved_snapshot_sha256": "f3a507d573a473b6220a9531067840c55d4dc066864e5cfa96c669a254847e23",
+  "approved_rows": 5,
   "approved_job_ids": [
     "teaching-vacancies-school-administrator-thurleigh-primary-school",
-    "teaching-vacancies-hr-administrator-46cbca95-93ab-420f-8d77-b57820e617da"
+    "teaching-vacancies-admissions-and-attendance-officer-lakeview-school",
+    "teaching-vacancies-business-support-assistant-fe4c1a13-3244-4d95-94e7-394d54fc72a8",
+    "teaching-vacancies-receptionist-and-admin-assistant-702c717a-c78d-4af7-9169-cb9d2fb4265b",
+    "teaching-vacancies-hr-administrator-6ae8e310-15f8-40d3-90e9-c3a15231c4df"
   ]
 }
