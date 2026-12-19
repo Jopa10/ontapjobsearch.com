@@ -529,6 +529,13 @@ jobs:
               echo "::warning::Private alert window could not be dispatched; published jobs remain live."
               echo "- Private alert window dispatch failed after deployment $deployment_run_id." >> "$GITHUB_STEP_SUMMARY"
             fi
+            if [ "${{ vars.CPC_JOB_ALERTS_LEEDS_PILOT_ENABLED == 'true' && vars.CPC_JOB_ALERTS_LEEDS_SENDER_READY == 'true' && vars.CPC_JOB_ALERTS_LIVE_ENABLED != 'true' }}" = "true" ]; then
+              if gh workflow run send-leeds-pilot-alerts.yml --ref main -f "deployment_run_id=$deployment_run_id" -f "report_date=$(TZ=Europe/London date +%Y-%m-%d)" -f mode=deliver; then
+                echo "Dispatched Leeds pilot after verified Production deployment; independent of publication."
+              else
+                echo "::warning::Leeds pilot dispatch failed; published jobs remain live."
+              fi
+            fi
             cpc_alert_started_epoch="$(date -u +%s)"
             if gh workflow run send-cpc-job-alerts.yml --ref main -f "report_date=$(TZ=Europe/London date +%Y-%m-%d)" -f "deployment_run_id=$deployment_run_id"; then
               if wait_for_dispatched_run "send-cpc-job-alerts.yml" "$cpc_alert_started_epoch"; then

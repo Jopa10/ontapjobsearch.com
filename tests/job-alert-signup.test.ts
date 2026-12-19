@@ -277,8 +277,8 @@ test("compact signup lookup exactly matches the canonical published inventory", 
   const full = getPublishedJobs();
   assert.equal(Object.keys(compact).length, full.length);
   assert.ok(full.length > 0);
-  for (const { job_id, source, region, apply_url } of full) {
-    const expected = { job_id, source, region, apply_url };
+  for (const { job_id, source, region, location, apply_url } of full) {
+    const expected = { job_id, source, region, location, apply_url };
     const actual = getPublishedSignupJob(encodeURIComponent(job_id));
     assert.deepEqual(actual, expected);
     const original = getPublishedJob(encodeURIComponent(job_id))!;
@@ -295,4 +295,43 @@ test("compact signup lookup exactly matches the canonical published inventory", 
   const route = await readFile("app/api/job-alerts/route.ts", "utf8");
   assert.match(route, /getPublishedSignupJob\(jobId\)/);
   assert.doesNotMatch(route, /@\/lib\/published-jobs["']/);
+});
+
+test("public Leeds pilot policy is geographically restricted and disabled by default", async () => {
+  const { leedsPilotJob, leedsPilotLocation, publicLeedsPilotEnabled } = await import("../lib/leeds-alert-pilot");
+  const job = { location: "Leeds", source: "JobG8", apply_url: "https://www.jobg8.com/Traffic.aspx?test=1" };
+  assert.equal(leedsPilotJob(job), true);
+  assert.equal(leedsPilotJob({ ...job, location: " leeds " }), true);
+  for (const location of ["Bradford", "Manchester", "West Yorkshire", "Leeds, Kent", ""]) {
+    assert.equal(leedsPilotLocation(location), false);
+    assert.equal(leedsPilotJob({ ...job, location }), false);
+  }
+  assert.equal(leedsPilotJob({ ...job, source: "NHS" }), false);
+  assert.equal(leedsPilotJob({ ...job, apply_url: "https://example.com/apply" }), false);
+  const env = { VERCEL_ENV: "production", BREVO_JOB_ALERTS_LIST_ID: "3" };
+  assert.equal(publicLeedsPilotEnabled(env), false);
+  const enabled = { ...env, CPC_JOB_ALERTS_LEEDS_PILOT_ENABLED: "true", CPC_JOB_ALERTS_LEEDS_SENDER_READY: "true" };
+  assert.equal(publicLeedsPilotEnabled({ ...enabled, CPC_JOB_ALERTS_LEEDS_SENDER_READY: "false" }), false);
+  assert.equal(publicLeedsPilotEnabled(enabled), true);
+  assert.equal(publicLeedsPilotEnabled({ ...enabled, CPC_JOB_ALERTS_LIVE_ENABLED: "true" }), false);
+  assert.equal(publicLeedsPilotEnabled({ ...enabled, VERCEL_ENV: "preview" }), false);
+  assert.equal(publicLeedsPilotEnabled({ ...enabled, BREVO_JOB_ALERTS_LIST_ID: "2" }), false);
+});
+
+test("public Leeds verification keeps consent and provider activation behind the one-time confirmation", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const signup = await readFile("app/api/job-alerts/route.ts","utf8");
+  const verify = await readFile("app/api/job-alerts/leeds-confirm/route.ts","utf8");
+  const pending = await readFile("lib/leeds-pilot-signup.ts","utf8");
+  assert.ok(signup.indexOf("await requestLeedsSignup(") < signup.indexOf("await saveJobAlertSignupToNeon("));
+  assert.match(signup,/verificationRequired:true/);
+  assert.match(verify,/export async function GET/);
+  assert.doesNotMatch(verify.split("export async function POST")[0],/await claimLeedsSignup/);
+  assert.ok(verify.indexOf("await claimLeedsSignup") < verify.indexOf("await saveJobAlertSignupToNeon"));
+  assert.match(pending,/claimed_at IS NULL AND expires_at>now\(\)/);
+  assert.match(pending,/FOR UPDATE/);
+  assert.match(pending,/pg_advisory_xact_lock/);
+  assert.match(pending,/address_count\) >= 3/);
+  assert.match(pending,/client_count\) >= 15/);
+  assert.match(pending,/total\) >= 100/);
 });

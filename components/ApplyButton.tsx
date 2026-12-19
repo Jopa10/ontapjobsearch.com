@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent, type MouseEvent } from "react";
 import { sessionReferralForApplyClick } from "@/lib/session-referral";
 import { buildApplyClickParameters, type ApplyClickDetails } from "@/lib/apply-click-tracking";
+import { leedsPilotJob } from "@/lib/leeds-alert-pilot";
 import { isCpcJobAlertEligible } from "@/lib/cpc-job-alerts";
 import { JOB_ALERT_CONSENT_TEXT } from "@/lib/job-alert-consent";
 
@@ -31,7 +32,8 @@ export default function ApplyButton({
   const [email, setEmail] = useState("");
   const [role, setRole] = useState(title);
   const [alertLocation, setAlertLocation] = useState(location);
-  const [includeRegion, setIncludeRegion] = useState(Boolean(region && region !== location));
+  const pilot = process.env.NEXT_PUBLIC_CPC_JOB_ALERTS_LEEDS_PILOT_ENABLED === "true";
+  const [includeRegion, setIncludeRegion] = useState(!pilot && Boolean(region && region !== location));
   const [salary, setSalary] = useState(minimumPayFromAdvert(salary_text));
   const [errorMessage, setErrorMessage] = useState("");
   const [website, setWebsite] = useState("");
@@ -56,7 +58,7 @@ export default function ApplyButton({
     fetch("/api/job-alerts/private-browser", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(r => { if (active && r?.enabled === true) setPrivateBrowser(true); }).catch(() => {});
     return () => { active = false; };
   }, []);
-  const eligible = (process.env.NEXT_PUBLIC_CPC_JOB_ALERTS_ENABLED === "true" || privateBrowser) && isCpcJobAlertEligible(source, apply_url);
+  const eligible = (pilot ? leedsPilotJob({ location, source, apply_url }) : privateBrowser && isCpcJobAlertEligible(source, apply_url));
 
   useEffect(() => { if (open && window.matchMedia("(min-width: 701px)").matches) emailRef.current?.focus(); }, [open]);
 
@@ -95,7 +97,7 @@ export default function ApplyButton({
     trackClick();
     setRole(title);
     setAlertLocation(location);
-    setIncludeRegion(Boolean(region && region !== location));
+    setIncludeRegion(!pilot && Boolean(region && region !== location));
     setSalary(minimumPayFromAdvert(salary_text));
     setConsent(false);
     setSignupAttemptId(window.crypto.randomUUID());
@@ -129,7 +131,7 @@ export default function ApplyButton({
         const result = (await response.json().catch(() => null)) as { error?: string } | null;
         throw new Error(result?.error || "We couldn’t save your alert right now.");
       }
-      trackClick("alert_signup_saved");
+      trackClick(pilot ? "alert_verification_requested" : "alert_signup_saved");
       setState("saved");
     } catch (error) {
       setErrorMessage(error instanceof Error ? error.message : "We couldn’t save your alert right now.");
@@ -152,10 +154,10 @@ export default function ApplyButton({
             {state === "saved" || state === "failed" ? (
               <div style={{ paddingTop: 22 }}>
                 <h2 id="job-alert-result" style={{ margin: "0 42px 8px 0", fontSize: 25, lineHeight: 1.25 }}>
-                  {state === "saved" ? "Your alert is saved" : "Your alert wasn’t saved"}
+                  {state === "saved" ? (pilot ? "Check your email" : "Your alert is saved") : "Your alert wasn’t saved"}
                 </h2>
                 <p role="status" style={{ color: "#475569", lineHeight: 1.5 }}>
-                  {state === "saved" ? "Your alert is saved alongside your existing alerts. Matches are combined into one daily email, with duplicate jobs removed. Unsubscribe stops all alerts." : errorMessage + " You can still continue to the employer without an alert."}
+                  {state === "saved" ? (pilot ? "We have requested a confirmation email. Confirm your address to activate your Leeds alert. You can continue to the employer now." : "Your alert is saved alongside your existing alerts. Matches are combined into one daily email, with duplicate jobs removed. Unsubscribe stops all alerts.") : errorMessage + " You can still continue to the employer without an alert."}
                 </p>
                 {state === "failed" ? <button type="button" onClick={() => setState("editing")} style={{ marginRight: 14, padding: "11px 15px", border: "1px solid #cbd5e1", borderRadius: 7, background: "#fff", color: "#1d4ed8", font: "inherit", cursor: "pointer" }}>Try again</button> : null}
                 <button type="button" onClick={continueToEmployer} style={{ marginTop: 10, border: 0, borderRadius: 7, padding: "12px 15px", background: "#1d4ed8", color: "#fff", font: "inherit", fontWeight: 700, cursor: "pointer" }}>Continue to the employer</button>
@@ -175,14 +177,14 @@ export default function ApplyButton({
                     {([["Job clicked on + similar roles", role, setRole], ["Location", alertLocation, setAlertLocation], ["Minimum pay (optional)", salary, setSalary]] as const).map(([label, value, setValue]) => (
                       <label key={label} style={{ display: "block", margin: "4px 0", color: "#475569", fontSize: 14 }}>
                         {label}
-                        <input type="text" required={label === "Job clicked on + similar roles" || label === "Location"} disabled={state === "saving"} maxLength={120} value={value} onChange={event => { setValue(event.target.value); setConsent(false); setSignupAttemptId(window.crypto.randomUUID()); }} placeholder={label === "Minimum pay (optional)" ? "e.g. £13 per hour or £32,000 per year" : undefined}
+                        <input type="text" required={label === "Job clicked on + similar roles" || label === "Location"} disabled={state === "saving" || (pilot && label === "Location")} maxLength={120} value={value} onChange={event => { setValue(event.target.value); setConsent(false); setSignupAttemptId(window.crypto.randomUUID()); }} placeholder={label === "Minimum pay (optional)" ? "e.g. £13 per hour or £32,000 per year" : undefined}
                           style={{ display: "block", width: "100%", height: 38, marginTop: 3, padding: "8px 10px", border: "1px solid #cbd5e1", borderRadius: 6, background: "#fff", color: "#171717", font: "inherit" }} />
                         {label === "Minimum pay (optional)" ? <span style={{ display: "block", marginTop: 3, color: "#64748b", fontSize: 11, lineHeight: 1.3 }}>Leave blank for any pay, or enter the minimum pay you’d consider.</span> : null}
                       </label>
                     ))}
                   </div>
                 </div>
-                {region && region !== location ? <label style={{ display: "flex", gap: 9, alignItems: "flex-start", margin: "8px 0 2px", color: "#334155", fontSize: 14, lineHeight: 1.4 }}><input type="checkbox" checked={includeRegion} disabled={state === "saving"} onChange={event => { setIncludeRegion(event.target.checked); setConsent(false); setSignupAttemptId(window.crypto.randomUUID()); }} style={{ width: 26, height: 26, flex: "0 0 26px", marginTop: 0, accentColor: "#2563eb" }} /><span>Also include the wider region: <strong>{region === "Yorkshire - West" ? "West Yorkshire" : region}</strong></span></label> : null}
+                {!pilot && region && region !== location ? <label style={{ display: "flex", gap: 9, alignItems: "flex-start", margin: "8px 0 2px", color: "#334155", fontSize: 14, lineHeight: 1.4 }}><input type="checkbox" checked={includeRegion} disabled={state === "saving"} onChange={event => { setIncludeRegion(event.target.checked); setConsent(false); setSignupAttemptId(window.crypto.randomUUID()); }} style={{ width: 26, height: 26, flex: "0 0 26px", marginTop: 0, accentColor: "#2563eb" }} /><span>Also include the wider region: <strong>{region === "Yorkshire - West" ? "West Yorkshire" : region}</strong></span></label> : null}
                 </div>
                 <div className="cpc-job-alert-actions">
                 <label style={{ display: "flex", gap: 9, alignItems: "flex-start", margin: "10px 0 8px", color: "#334155", fontSize: 13, lineHeight: 1.45 }}>

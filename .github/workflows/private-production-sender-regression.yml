@@ -6,6 +6,10 @@ on:
       - '.github/workflows/apply-publish-ontap-daily-review.yml'
       - '.github/workflows/private-production-sender-regression.yml'
       - 'pipeline/scripts/send_cpc_job_alerts.py'
+      - 'pipeline/scripts/send_leeds_pilot_alerts.py'
+      - 'pipeline/scripts/leeds_pilot_neon.mjs'
+      - 'pipeline/tests/test_leeds_pilot_alerts.py'
+      - '.github/workflows/send-leeds-pilot-alerts.yml'
       - 'pipeline/scripts/notify_private_alert_window.py'
       - 'pipeline/scripts/read_neon_alert_preferences.mjs'
       - 'pipeline/scripts/record_neon_alert_sample.mjs'
@@ -35,11 +39,13 @@ jobs:
         working-directory: pipeline
         run: |
           python -m unittest discover -s tests -p 'test_send_cpc_job_alerts.py' -v
+          python -m unittest discover -s tests -p 'test_leeds_pilot_alerts.py' -v
           python -m unittest tests.test_jobg8_daily_cycle -v
       - name: Check Neon helper syntax
         run: |
           node --check pipeline/scripts/record_neon_alert_sample.mjs
           node --check pipeline/scripts/read_neon_alert_preferences.mjs
+          node --check pipeline/scripts/leeds_pilot_neon.mjs
       - name: Validate workflow and embedded Python
         run: |
           python -m pip install PyYAML==6.0.2

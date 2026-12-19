@@ -1,5 +1,6 @@
 import { createHash, createHmac } from "node:crypto";
 import { privateTestEnabled, privateNeonAlertEnabled, privateNeonRecipientAllowed } from "./private-job-alert-test";
+import { leedsPilotPreferences, publicLeedsPilotEnabled } from "./leeds-alert-pilot";
 import { JOB_ALERT_CONSENT_VERSION } from "./job-alert-consent";
 
 export const PRIVATE_SIGNUP_TEST_EMAILS: readonly string[] = ["jpbt801@gmail.com", "jnabon1108@gmail.com", "elbt801@gmail.com"];
@@ -192,8 +193,9 @@ export async function activateBrevoJobAlertDelivery(
   { env, alertCount, unchanged, fetcher = fetch, now = () => new Date() }:
   { env: Env; alertCount: number; unchanged: boolean; fetcher?: typeof fetch; now?: () => Date },
 ): Promise<{ ok: true; confirmationSent: boolean; subscriptionActive: boolean; unchanged: boolean; alertCount: number }> {
-  if (!privateNeonAlertEnabled(env) || !privateNeonRecipientAllowed(env, signup.email) ||
-      !PRIVATE_SIGNUP_TEST_EMAILS.includes(signup.email.trim().toLowerCase())) {
+  const pilot = publicLeedsPilotEnabled(env) && leedsPilotPreferences(signup);
+  if (!pilot && (!privateNeonAlertEnabled(env) || !privateNeonRecipientAllowed(env, signup.email) ||
+      !PRIVATE_SIGNUP_TEST_EMAILS.includes(signup.email.trim().toLowerCase()))) {
     throw new Error("Brevo alert delivery is restricted to the private Preview signup.");
   }
   const key = env.BREVO_API_KEY;

@@ -1,6 +1,6 @@
 import signupJobsData from "@/generated/job-alert-published-jobs.json";
 
-type SignupJob = { job_id: string; source: string; region: string; apply_url: string };
+type SignupJob = { job_id: string; source: string; region: string; location: string; apply_url: string };
 
 // Generated from the same deduplicated published inventory as the job pages.
 // No full descriptions, search metadata, canonical-ID map, or runtime DB read.

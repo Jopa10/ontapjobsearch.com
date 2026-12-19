@@ -1,5 +1,6 @@
 import { createHash, randomUUID } from "node:crypto";
 import { Pool } from "pg";
+import { leedsPilotPreferences, publicLeedsPilotEnabled, productionAlertUnsubscribeEnabled } from "./leeds-alert-pilot";
 import { ALERT_SIGNUP_TEST_BRANCH, productionPrivateAlertEnabled, privateNeonRecipientAllowed } from "./private-job-alert-test";
 
 type Env = Record<string, string | undefined>;
@@ -24,9 +25,12 @@ type Signup = {
 
 const globalPool = globalThis as typeof globalThis & { __ontapAlertSignupPool?: Pool };
 
-function requireAlertDatabase(env: Env, email: string): string {
+function requireAlertDatabase(env: Env, email: string, operation: "private" | "signup" | "unsubscribe" | "tracking" = "private"): string {
   if (env.VERCEL_ENV === "production") {
-    if (!productionPrivateAlertEnabled(env) || !privateNeonRecipientAllowed(env, email) ||
+    const allowed = (productionPrivateAlertEnabled(env) && privateNeonRecipientAllowed(env, email)) ||
+      (operation === "signup" && publicLeedsPilotEnabled(env)) ||
+      ((operation === "unsubscribe" || operation === "tracking") && productionAlertUnsubscribeEnabled(env));
+    if (!allowed ||
         env.ONTAP_NEON_PROD_NEON_PROJECT_ID !== "curly-frog-14746520") {
       throw new Error("Production Neon alert access requires the approved private test.");
     }
@@ -77,7 +81,8 @@ export async function saveJobAlertSignupToNeon(
   signup: Signup,
   { env, pool, now = () => new Date() }: { env: Env; pool?: AlertDbPool; now?: () => Date },
 ): Promise<{ userId: string; userEmailId: string; subscriberId: string; preferenceId: string; consentId: string; alertCount: number; unchanged: boolean }> {
-  const url = requireAlertDatabase(env, signup.email);
+  if (publicLeedsPilotEnabled(env) && !leedsPilotPreferences(signup)) throw new Error("Pilot preferences must be Leeds only.");
+  const url = requireAlertDatabase(env, signup.email, "signup");
   const db = pool || poolFor(url);
   const connectStarted = performance.now();
   const client = await db.connect();
@@ -237,7 +242,7 @@ export async function unsubscribeJobAlertInNeon(
   email: string,
   { env, pool, now = () => new Date() }: { env: Env; pool?: AlertDbPool; now?: () => Date },
 ): Promise<void> {
-  const url = requireAlertDatabase(env, email);
+  const url = requireAlertDatabase(env, email, "unsubscribe");
   const connectStarted = performance.now();
   const client = await (pool || poolFor(url)).connect();
   const connectedAt = performance.now();
@@ -295,7 +300,7 @@ export async function activateJobAlertSignupInNeon(
   email: string,
   { env, pool }: { env: Env; pool?: AlertDbPool },
 ): Promise<void> {
-  const url = requireAlertDatabase(env, email);
+  const url = requireAlertDatabase(env, email, "signup");
   const connectStarted = performance.now();
   const client = await (pool || poolFor(url)).connect();
   const connectedAt = performance.now();
@@ -324,7 +329,7 @@ export async function activateJobAlertSignupInNeon(
 export async function recordRecommendationActivity(
   send: string, job: string, event: "email_job_click" | "apply_click", env: Env,
 ): Promise<boolean> {
-  const client = await poolFor(requireAlertDatabase(env, "jpbt801@gmail.com")).connect();
+  const client = await poolFor(requireAlertDatabase(env, "jpbt801@gmail.com", "tracking")).connect();
   try {
     const result = await client.query(
       `INSERT INTO ontap_shadow.activity_events
@@ -332,7 +337,7 @@ export async function recordRecommendationActivity(
        SELECT $1,$2,now(),r.subscriber_id,r.id,r.recommended_job_id,r.user_id,r.user_email_id,'email',$3 || ':' || r.id::text
        FROM ontap_shadow.job_recommendations r
        JOIN ontap_shadow.emails_sent e ON e.id=r.email_id AND e.user_email_id=r.user_email_id
-       JOIN ontap_shadow.user_emails ue ON ue.id=r.user_email_id AND ue.email_key='jpbt801@gmail.com'
+       JOIN ontap_shadow.user_emails ue ON ue.id=r.user_email_id AND (ue.email_key='jpbt801@gmail.com' OR r.reason IN ('leeds_public_alert_match','leeds_public_manual_addition'))
        JOIN ontap_shadow.jobs j ON j.id=r.recommended_job_id
        WHERE e.idempotency_key=$4 AND e.status='sent' AND j.public_id=$5
        ON CONFLICT (provider_event_id) DO NOTHING`,
@@ -349,4 +354,10 @@ export async function privateAlertDashboard(email: string, sha: string, ids: str
     const result = await client.query("SELECT ontap_shadow.private_alert_dashboard($1::text,$2::text[]) AS dashboard", [sha, ids]);
     return result.rows[0]?.dashboard;
   } finally { client.release(); }
+}
+
+/** Use the same approved Production host and limited web role; no public database access outside the pilot. */
+export async function leedsPilotDbClient(env: Env): Promise<DbClient> {
+  if (!publicLeedsPilotEnabled(env)) throw new Error("Leeds pilot disabled.");
+  return poolFor(requireAlertDatabase(env, "", "signup")).connect();
 }
