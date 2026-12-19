@@ -180,7 +180,7 @@ def main():
     def resolve_row(row):
         result=geo_resolver.resolve_job_geography(row,area_column=C['area'],location_column=C['location'],description_column=C['description'],area_lookup=area_lookup,location_lookup=fallback_lookup,postcode_overrides=postcode_overrides,area_is_unusable=geo_admin.area_is_unusable,description_place_rules=description_rules)
         return rollups.get(result.region,result.region) or 'Other / Unknown',result.town
-    rows=[]; seen={}; repeated=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}; raw_pay_by_id={}; repeated_raw_rows=[]
+    rows=[]; seen={}; repeated=set(); holds=set(); fresh=set(); stats=collections.Counter(); basis_by_id={}; raw_pay_by_id={}; repeated_raw_rows=[]; repeated_detail_rows=[]; source_row_by_id={}
     now=dt.datetime.fromisoformat(args.audit_as_of) if args.audit_as_of else dt.datetime.now(ZoneInfo('Europe/London'))
     print('FULL_AUDIT_DOWNLOAD_START',flush=True)
     with tempfile.TemporaryFile() as raw:
@@ -210,8 +210,15 @@ def main():
                         if decision=='conflicting': repeated.add('whatjobs:'+ident)
                         stats['provider_id_'+decision]+=1
                         repeated_raw_rows.append(dict(identity=hashlib.sha256(ident.encode()).hexdigest() if ident else '', title=g('title'), reason='repeated_provider_id_'+decision))
+                        company=direct.get('company')
+                        employer=next(iter(leaves('name',company)),'') if company is not None else ''
+                        if not employer and company is not None and not len(company): employer=txt(company)
+                        locs=direct.get('locations')
+                        cities=sorted(set(leaves('city',locs))) if locs is not None else []
+                        posted=dateval(g('timeposted'))
+                        repeated_detail_rows.append(dict(source_row=stats['raw_rows'],provider_id=ident,title=g('title'),advertiser=employer,location='; '.join(cities),posted_date=posted.date().isoformat() if posted else '',employment_type=g('jobtype'),salary_from_raw=next(iter(leaves('salaryfrom')),''),salary_to_raw=next(iter(leaves('salaryto')),''),prescreen_gate='repeated_provider_id_'+decision,final_outcome='repeated_provider_id_'+decision))
                     else:
-                        seen[ident]=fingerprint; jid='whatjobs:'+ident
+                        seen[ident]=fingerprint; jid='whatjobs:'+ident; source_row_by_id[jid]=stats['raw_rows']
                         locs=direct.get('locations')
                         cities=set(leaves('city',locs)) if locs is not None else set()
                         city=next(iter(cities)) if len(cities)==1 else ''
@@ -470,6 +477,118 @@ def main():
     assert not any(x['candidateId'] in unique for x in audit), 'held duplicates included'
     assert not any(panel_hold(r['title'],r['description'],r['company']) for r in unique.values())
     print('FULL_ACCEPTED_COHORTS',dict(collections.Counter('Placements24' if advertiser_key(r['company'])=='placements24' else 'Other' for r in unique.values())),flush=True)
+    def build_detail_rows():
+        # Full distinct-feed decision ledger: one stable row per provider identity.
+        # No source descriptions, application links or commercial rates leave the runner.
+        broad=re.compile(r'\b(?:administrat\w*|office|business support|receptionist|executive assistant|personal assistant|secretar\w*|finance|accounts?|accounting|credit control|bookkeep\w*|payroll|paralegal|legal|conveyanc\w*|marketing|communications|social media|content|ecommerce|seo|ppc|hr assistant|human resources)\b',re.I)
+        held_by_id={x['candidateId']:x for x in audit}
+        assert len(held_by_id)==len(audit)
+        detail_rows=[]
+        for row in rows:
+            jid=row[C['job_id']]
+            pid=stable_id(jid.split(':',1)[1])
+            gate=prescreen[jid]
+            company=row[C['advertiser_name']]
+            key=advertiser_key(company)
+            outcomes=family_outcomes.get(jid,{})
+            admin_r=admin_report.get(jid,{})
+            region=region_by_id.get(jid)
+            if region is None and row[C['location']]:
+                region,_=resolve_row(row)
+            if gate!='evaluated':
+                final=gate
+            elif pid in unique:
+                final='accepted_unique'
+            elif pid in held_by_id:
+                final='dedupe:'+held_by_id[pid]['matchedSource']+':'+held_by_id[pid]['reason']
+            elif pid in alias_held_ids:
+                final='incumbent_canonical_alias'
+            elif pid in by_candidate:
+                final='other_compose_hold'
+            else:
+                final='not_qualified_in_any_active_family'
+            if gate=='evaluated' and admin_key not in outcomes:
+                if (region,admin_key) not in files:
+                    adm='inactive_scope'
+                elif admin_r:
+                    adm='not_selected:'+str(admin_r.get('decision',''))[:100]+'|'+str(admin_r.get('selector_outcome',''))[:100]+'|'+str(admin_r.get('selection_status',''))[:100]
+                else:
+                    adm='not_selected_no_report'
+            else:
+                adm=outcomes.get(admin_key,'not_evaluated')
+            raw_lo,raw_hi=raw_pay_by_id[jid]
+            h=held_by_id.get(pid,{})
+            quality_detail=description_diagnostics.get(jid,('','',''))
+            detail_rows.append(dict(source_row=source_row_by_id[jid],stable_id=pid,advertiser=company,advertiser_key=key,title=row[C['title']],location=row[C['location']],
+                region=region or '',posted_date=row['/Job/PostedDate'][:10],employment_type=row[C['employment_type']],
+                salary_from_raw=raw_lo,salary_to_raw=raw_hi,salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],
+                salary_period=row[C['salary_period']],salary_basis=basis_by_id[jid],
+                broad_office_title=bool(broad.search(row[C['title']])),fresh=jid in fresh,active_region=region in active_regions,
+                prescreen_gate=gate,admin_outcome=adm,finance_outcome=outcomes.get('finance_accounts','not_evaluated'),
+                legal_outcome=outcomes.get('legal_assistant_paralegal','not_evaluated'),marketing_outcome=outcomes.get('marketing','not_evaluated'),
+                qualified_families='; '.join(sorted(by_candidate.get(pid,set()))),accepted_families='; '.join(sorted(fams.get(pid,set()))),
+                final_outcome=final,matched_source=h.get('matchedSource',''),matched_id=h.get('matchedId',''),
+                match_reason=h.get('reason',''),similarity_score=h.get('similarityScore',''),description_chars=quality_detail[0],description_boilerplate_flag=quality_detail[1],description_trailing_ellipsis_flag=quality_detail[2]))
+        assert len(detail_rows)==len(rows) and len({x['stable_id'] for x in detail_rows})==len(rows)
+        assert sum(x['prescreen_gate']=='evaluated' for x in detail_rows)==len(sampled)
+        assert sum(x['final_outcome']=='accepted_unique' for x in detail_rows)==len(unique)
+        assert sum(x['final_outcome'].startswith('dedupe:') for x in detail_rows)==len(audit)
+        assert sum(bool(x['qualified_families']) for x in detail_rows)==len(by_candidate)
+        assert len(detail_rows)+len(repeated_raw_rows)==stats['raw_rows']
+        return detail_rows
+
+    def export_daily_decision_report(capped_ids):
+        import csv
+        detail_rows=build_detail_rows()
+        for row in detail_rows:
+            row['trial_status']='Within cap' if row['stable_id'] in capped_ids else ('Qualified – beyond cap' if row['final_outcome']=='accepted_unique' else 'Not qualified')
+        for row in repeated_detail_rows:
+            raw=dict.fromkeys(detail_rows[0],'')
+            raw.update({k:v for k,v in row.items() if k in raw})
+            raw['stable_id']=stable_id(row['provider_id']) if row['provider_id'] else ''
+            raw['advertiser_key']=advertiser_key(row['advertiser'])
+            raw['trial_status']='Not qualified'
+            for k in ('admin_outcome','finance_outcome','legal_outcome','marketing_outcome'): raw[k]='not_evaluated'
+            detail_rows.append(raw)
+        for row in detail_rows:
+            final=row['final_outcome']
+            if final=='accepted_unique':
+                label='Selected'
+                reason='Qualified in '+row['accepted_families']+'; passed duplicate checks'
+            elif re.sub(r'[^a-z0-9]+','',html.unescape(row['advertiser']).casefold())=='placements24':
+                label='PL24 – not selected'; reason='Commercial advertiser exclusion; first gate: '+final
+            elif re.sub(r'[^a-z0-9]+','',html.unescape(row['advertiser']).casefold())=='glinc':
+                label='GL – not selected'; reason='Commercial advertiser exclusion; first gate: '+final
+            elif final=='repeated_provider_id_missing':
+                label='Not selected – missing provider ID'; reason=final
+            elif final.startswith(('dedupe:','repeated_provider_id_')) or final in ('incumbent_canonical_alias','repeated_provider_id'):
+                label='Duplicate – not selected'; reason=final
+            else:
+                label='Not selected – '+final.replace('_',' ')
+                reason=final
+                if final=='not_qualified_in_any_active_family':
+                    reason='; '.join(f"{k}: {row[k]}" for k in ('admin_outcome','finance_outcome','legal_outcome','marketing_outcome'))
+            row['selection_outcome']=label
+            row['selection_reason']=reason
+        assert len(detail_rows)==stats['raw_rows']
+        assert len({r['source_row'] for r in detail_rows})==stats['raw_rows']
+        assert sum(r['selection_outcome']=='Selected' for r in detail_rows)==len(unique)
+        assert sum(r['trial_status']=='Within cap' for r in detail_rows)==len(capped_ids)
+        def safe_cell(v):
+            return "'"+v if isinstance(v,str) and v.lstrip().startswith(('=','+','-','@')) else v
+        detail_rows.sort(key=lambda x:(safe_cell(x['title']).casefold(),x['advertiser'].casefold(),x['location'].casefold(),x['source_row']))
+        fields=['title','advertiser','location','region','posted_date','salary_min','salary_max','salary_period','selection_outcome','selection_reason','trial_status']
+        fields+= [k for k in detail_rows[0] if k not in fields]
+        path=t/'decision-report-whatjobs.csv'
+        with path.open('w',encoding='utf-8-sig',newline='') as f:
+            writer=csv.DictWriter(f,fieldnames=fields)
+            writer.writeheader()
+            for row in detail_rows:
+                writer.writerow({k:safe_cell(v) for k,v in row.items()})
+        manifest=dict(date=now.date().isoformat(),rules_revision=args.rules_revision,raw_count=stats['raw_rows'],distinct_count=len(rows),qualified_count=len(unique),within_cap_count=len(capped_ids),outcome_counts=dict(collections.Counter(r['selection_outcome'] for r in detail_rows)),sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+        (t/'decision-report-whatjobs-summary.json').write_text(json.dumps(manifest,ensure_ascii=False,sort_keys=True))
+        print('WHATJOBS_DECISION_REPORT '+json.dumps(manifest,ensure_ascii=False,sort_keys=True),flush=True)
+
     def prepare_capped_stage():
         if args.audit_only: args.limit=args.shadow_limit
         # Full eligibility and duplicate evaluation is identical to diagnostic
@@ -479,8 +598,16 @@ def main():
         assert compose_preview(baseline,None,active_scopes=scopes,as_of=now.date(),limit=args.limit,source_healthy=False)[0]==baseline
         print('FULL_SELECTION_BEFORE_CAP',len(unique),'SELECTED_FOR_TRIAL',len({r['job_id'] for r in additions}),flush=True)
         write_stage_package(args, now, rows, sampled, candidates, additions, list(audit), baseline, jobg8_baseline, files, primary, root, stable_id, receipt)
+        return {r['job_id'] for r in additions}
     if not args.audit_only:
-        prepare_capped_stage()
+        capped_ids=prepare_capped_stage()
+        # Reporting must not prevent the already prepared publication package.
+        try:
+            export_daily_decision_report(capped_ids)
+        except Exception as exc:
+            print('::warning::WhatJobs decision report failed: '+type(exc).__name__,flush=True)
+            for name in ('decision-report-whatjobs.csv','decision-report-whatjobs-summary.json'):
+                (t/name).unlink(missing_ok=True)
         return
     counts=collections.defaultdict(lambda: {'qualified_before_dedupe':0,'qualified_unique':0,'family_counts':collections.Counter(),'name_variants':set()})
     for jid,name in names.items():
@@ -502,64 +629,8 @@ def main():
     (t/'inventory-audit.json').write_text(json.dumps(report,ensure_ascii=False,sort_keys=True))
     print('INVENTORY_AUDIT_SUMMARY '+json.dumps(summary,ensure_ascii=False,sort_keys=True),flush=True)
     print('FULL_FEED_DETAIL_START',flush=True)
-    # Full distinct-feed decision ledger: one stable row per provider identity.
-    # No source descriptions, application links or commercial rates leave the runner.
     import csv
-    broad=re.compile(r'\b(?:administrat\w*|office|business support|receptionist|executive assistant|personal assistant|secretar\w*|finance|accounts?|accounting|credit control|bookkeep\w*|payroll|paralegal|legal|conveyanc\w*|marketing|communications|social media|content|ecommerce|seo|ppc|hr assistant|human resources)\b',re.I)
-    held_by_id={x['candidateId']:x for x in audit}
-    assert len(held_by_id)==len(audit)
-    detail_rows=[]
-    for row in rows:
-        jid=row[C['job_id']]
-        pid=stable_id(jid.split(':',1)[1])
-        gate=prescreen[jid]
-        company=row[C['advertiser_name']]
-        key=advertiser_key(company)
-        outcomes=family_outcomes.get(jid,{})
-        admin_r=admin_report.get(jid,{})
-        region=region_by_id.get(jid)
-        if region is None and row[C['location']]:
-            region,_=resolve_row(row)
-        if gate!='evaluated':
-            final=gate
-        elif pid in unique:
-            final='accepted_unique'
-        elif pid in held_by_id:
-            final='dedupe:'+held_by_id[pid]['matchedSource']+':'+held_by_id[pid]['reason']
-        elif pid in alias_held_ids:
-            final='incumbent_canonical_alias'
-        elif pid in by_candidate:
-            final='other_compose_hold'
-        else:
-            final='not_qualified_in_any_active_family'
-        if gate=='evaluated' and admin_key not in outcomes:
-            if (region,admin_key) not in files:
-                adm='inactive_scope'
-            elif admin_r:
-                adm='not_selected:'+str(admin_r.get('decision',''))[:100]+'|'+str(admin_r.get('selector_outcome',''))[:100]+'|'+str(admin_r.get('selection_status',''))[:100]
-            else:
-                adm='not_selected_no_report'
-        else:
-            adm=outcomes.get(admin_key,'not_evaluated')
-        raw_lo,raw_hi=raw_pay_by_id[jid]
-        h=held_by_id.get(pid,{})
-        quality_detail=description_diagnostics.get(jid,('','',''))
-        detail_rows.append(dict(stable_id=pid,advertiser=company,advertiser_key=key,title=row[C['title']],location=row[C['location']],
-            region=region or '',posted_date=row['/Job/PostedDate'][:10],employment_type=row[C['employment_type']],
-            salary_from_raw=raw_lo,salary_to_raw=raw_hi,salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],
-            salary_period=row[C['salary_period']],salary_basis=basis_by_id[jid],
-            broad_office_title=bool(broad.search(row[C['title']])),fresh=jid in fresh,active_region=region in active_regions,
-            prescreen_gate=gate,admin_outcome=adm,finance_outcome=outcomes.get('finance_accounts','not_evaluated'),
-            legal_outcome=outcomes.get('legal_assistant_paralegal','not_evaluated'),marketing_outcome=outcomes.get('marketing','not_evaluated'),
-            qualified_families='; '.join(sorted(by_candidate.get(pid,set()))),accepted_families='; '.join(sorted(fams.get(pid,set()))),
-            final_outcome=final,matched_source=h.get('matchedSource',''),matched_id=h.get('matchedId',''),
-            match_reason=h.get('reason',''),similarity_score=h.get('similarityScore',''),description_chars=quality_detail[0],description_boilerplate_flag=quality_detail[1],description_trailing_ellipsis_flag=quality_detail[2]))
-    assert len(detail_rows)==len(rows) and len({x['stable_id'] for x in detail_rows})==len(rows)
-    assert sum(x['prescreen_gate']=='evaluated' for x in detail_rows)==len(sampled)
-    assert sum(x['final_outcome']=='accepted_unique' for x in detail_rows)==len(unique)
-    assert sum(x['final_outcome'].startswith('dedupe:') for x in detail_rows)==len(audit)
-    assert sum(bool(x['qualified_families']) for x in detail_rows)==len(by_candidate)
-    assert len(detail_rows)+len(repeated_raw_rows)==stats['raw_rows']
+    detail_rows=build_detail_rows()
     detail_rows.sort(key=lambda x:(x['advertiser_key'],x['title'].casefold(),x['location'].casefold(),x['stable_id']))
     accepted_other=[x for x in detail_rows if x['final_outcome']=='accepted_unique' and x['advertiser_key']!='placements24']
     def csv_export(name,records,fields):
@@ -667,3 +738,4 @@ if __name__=='__main__':
         import traceback
         frame=traceback.extract_tb(exc.__traceback__)[-1]
         sys.exit('Selection failed: '+type(exc).__name__+' at '+Path(frame.filename).name+':'+str(frame.lineno))
+

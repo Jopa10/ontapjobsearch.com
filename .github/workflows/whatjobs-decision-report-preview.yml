@@ -1,0 +1,94 @@
+name: WhatJobs decision report (Saturday republication replay)
+on:
+  push:
+    branches: ['audit/whatjobs-saturday-republication-20261219']
+    paths: ['pipeline/whatjobs/select_trial.py', '.github/workflows/whatjobs-decision-report-preview.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: whatjobs-decision-report-preview
+  cancel-in-progress: false
+jobs:
+  report:
+    if: github.ref == 'refs/heads/audit/whatjobs-saturday-republication-20261219'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          python -m pip install pandas openpyxl pytest
+          python -m py_compile pipeline/whatjobs/select_trial.py
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx --no-install tsx scripts/generate-search-index.ts
+          PYTHONPATH=.:pipeline python -m pytest -q pipeline/whatjobs/test_quality_gate.py pipeline/whatjobs/test_shared_selection_policy.py pipeline/whatjobs/test_selection_scope.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: ontap-prod-daily-input-50499064072
+          run-id: 50499064072
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/verified-master
+      - name: Reconstruct Saturday selected master without database access
+        run: |
+          python - <<'PY'
+          import json, os, hashlib
+          from pathlib import Path
+          t=Path(os.environ['RUNNER_TEMP'])
+          base=t/'verified-master'
+          buf=(base/'selected-review-payloads.json').read_bytes()
+          p=json.loads(buf); source=json.loads((base/'daily-source.json').read_text())
+          assert hashlib.sha256(buf).hexdigest()==source['payloadPackageSha256']
+          assert p['feedDate']=='2026-12-19' and p['productionWorkflowRunId']==50499064072
+          assert len(p['records'])>0 and all(r['decision']=='SELECTED' for r in p['records'])
+          scopes=[{'scope':r['scope'],'jobg8_ids':r['jobg8Ids']} for r in json.loads((base/'daily-scopes.json').read_text())]
+          assert {r['public_id'] for r in p['records']}=={i for x in scopes for i in x['jobg8_ids']}
+          (t/'primary.json').write_text(json.dumps(dict(feedDate=p['feedDate'],records=p['records'],scopes=scopes)))
+          PY
+      - name: Select fresh WhatJobs snapshot using current production rules, without writes
+        working-directory: pipeline
+        env:
+          WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
+        run: |
+          PYTHONPATH=. python whatjobs/select_trial.py --primary "$RUNNER_TEMP/primary.json" --website-root .. --output-dir "$RUNNER_TEMP/whatjobs" --limit 500 --rules-revision "$(git rev-parse HEAD)"
+      - name: Verify report reconciliation and export first ten
+        run: |
+          python - <<'PY'
+          import csv,json,os,hashlib
+          from pathlib import Path
+          from collections import Counter
+          t=Path(os.environ['RUNNER_TEMP'])/'whatjobs'
+          p=t/'decision-report-whatjobs.csv'
+          r=list(csv.DictReader(p.open(encoding='utf-8-sig',newline='')))
+          s=json.loads((t/'decision-report-whatjobs-summary.json').read_text())
+          stage=json.loads((t/'second-package.json').read_text())
+          assert hashlib.sha256(p.read_bytes()).hexdigest()==s['sha256']
+          assert len(r)==s['raw_count']
+          assert len({x['source_row'] for x in r})==len(r)
+          assert Counter(x['selection_outcome'] for x in r)==s['outcome_counts']
+          assert [x['title'].casefold() for x in r]==sorted(x['title'].casefold() for x in r)
+          assert {x['stable_id'] for x in r if x['trial_status']=='Within cap'}=={x['publicId'] for x in stage['records']}
+          assert sum(x['selection_outcome']=='Selected' for x in r)==s['qualified_count']
+          assert all(x['selection_reason'] for x in r)
+          assert not any(x['selection_outcome']=='Selected' and x['advertiser_key'] in {'placements24','glinc'} for x in r)
+          with (t/'first-ten.csv').open('w',encoding='utf-8-sig',newline='') as f:
+              w=csv.DictWriter(f,fieldnames=list(r[0]));w.writeheader();w.writerows(r[:10])
+          print('REPORT_RECONCILED',s)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: whatjobs-decision-report-preview
+          path: |
+            ${{ runner.temp }}/whatjobs/decision-report-whatjobs.csv
+            ${{ runner.temp }}/whatjobs/decision-report-whatjobs-summary.json
+            ${{ runner.temp }}/whatjobs/first-ten.csv
+          if-no-files-found: error
+          retention-days: 7
+
