@@ -5,8 +5,8 @@ total rows dropped,31700
 title classification count - HIGH_CONFIDENCE,898
 title classification count - ELASTIC_FIT,280
 title classification count - REVIEW_CONTEXT_DEPENDENT,153
-title classification count - HARD_PASS,18022
-title classification count - OUT_OF_SCOPE,12812
+title classification count - HARD_PASS,18023
+title classification count - OUT_OF_SCOPE,12811
 selection scenario - Yorkshire - West,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
 selection message - Yorkshire - West,"Yorkshire - West selection complete: 10 selected after HIGH_CONFIDENCE, Leeds ELASTIC_FIT, and other ELASTIC_FIT roles."
 credible total - Yorkshire - West,10

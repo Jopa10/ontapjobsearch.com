@@ -27,6 +27,13 @@
       "date": "2026-12-19",
       "reason": "Apply verified shared geography corrections (PR #416) using authorised same-day Neon recovery (PR #417).",
       "run_id": "50494510947"
+    },
+    "50499064072": {
+      "actor": "Jopa10",
+      "completed_at": "2026-12-19T15:02:45.542060+00:00",
+      "date": "2026-12-19",
+      "reason": "Owner-authorised same-day republication after tested salary/seniority rule PR #419; reselect both suppliers, keeping existing geography corrections.",
+      "run_id": "50499064072"
     }
   },
   "schema_version": 1

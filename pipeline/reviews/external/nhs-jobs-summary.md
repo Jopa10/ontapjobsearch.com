@@ -2,11 +2,11 @@
 
 review_date: 2026-12-19
 
-- Open Administrative & Clerical rows reviewed: 2138
+- Open Administrative & Clerical rows reviewed: 2137
 - Auto/remembered selected: 343
 - Selected HC Tier A: 179
 - Selected HC Tier B: 164
-- POSS awaiting decision: 1666
+- POSS awaiting decision: 1665
 - Excluded: 0
 - HARD_PASS: 129
 
@@ -3286,18 +3286,6 @@ region: Yorkshire - West
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9378-CK2531C
 factual_fingerprint: 7c505ec589cfaedde748437e16b35ef6a1d45fe424af426a143e0d39ba603c60
----
-
----
-action:
-POSS | NHS Jobs | Essex | BASILDON, SS16 5NL | £28392.00 | (**) Waiting List Coordinator/ PPC- CTC
-source_job_id: 5796261
-title: (**) Waiting List Coordinator/ PPC- CTC
-employer: Mid and South Essex NHS Foundation Trust
-region: Essex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00345
-factual_fingerprint: 70dddf03f2798843a2e8938c66e241346e526616beadefd59ac29cb428cf0137
 ---
 
 ---
