@@ -84,3 +84,28 @@ jobs:
           path: ${{ runner.temp }}/whatjobs-ready.json
           if-no-files-found: error
           retention-days: 1
+  commit-decision-report:
+    name: Save WhatJobs report beside JobG8 daily reports
+    needs: stage
+    if: ${{ needs.stage.result == 'success' && github.ref == 'refs/heads/main' }}
+    continue-on-error: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            pipeline/reports-daily/decision-report-whatjobs.csv
+            pipeline/reports-daily/decision-report-whatjobs-summary.json
+            pipeline/scripts/commit_whatjobs_decision_report.sh
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: whatjobs-decision-report
+          path: ${{ runner.temp }}/whatjobs-decision-report
+      - name: Commit only the verified decision report and summary
+        run: bash pipeline/scripts/commit_whatjobs_decision_report.sh "$RUNNER_TEMP/whatjobs-decision-report"
