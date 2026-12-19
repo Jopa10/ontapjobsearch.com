@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getCoreRegionalFamilyLinks } from "@/lib/configured-job-slices";
 import AiTipsCard from "@/components/AiTipsCard";
 import { getAiTipsSourceForJsonPath } from "@/lib/ai-tips-sources";
 import DetailedJobList from "@/components/DetailedJobList";
@@ -13,6 +14,7 @@ import { classifyJobSector } from "@/lib/job-sector";
 import { getJobSliceJobs, type JobRow } from "@/lib/job-slice-jobs";
 import {
   getActiveCityLinksForParentJsonPath,
+  cityPageDefinitions,
   getCityPageBreadcrumb,
   type CityPageBreadcrumb,
 } from "@/lib/city-page-data";
@@ -320,6 +322,16 @@ export default function JobSlicePage({
   const aiTipsSource = getAiTipsSourceForJsonPath(jsonPath);
   const cityBreadcrumb = getCityPageBreadcrumb(jsonPath);
   const childCityLinks = getActiveCityLinksForParentJsonPath(jsonPath);
+  const currentFamily = (jsonPath[jsonPath.length - 1] ?? "").replace(/\.json$/, "");
+  const parentParts = cityBreadcrumb?.parentRoute.split("/").filter(Boolean);
+  const regionalSlug = parentParts
+    ? parentParts[parentParts.length - 2]
+    : jsonPath[jsonPath.length - 2];
+  const familyLinks = regionalSlug ? getCoreRegionalFamilyLinks(regionalSlug, currentFamily).map((peer) => {
+    const cityPeer = cityBreadcrumb && cityPageDefinitions.find((candidate) =>
+      candidate.active && candidate.displayName === cityBreadcrumb.cityLabel && candidate.parentRoute === peer.href);
+    return { href: cityPeer ? cityPeer.route : peer.href, label: `${peer.label} jobs in ${cityPeer ? cityPeer.displayName : peer.region}` };
+  }) : [];
   const isAdminServicePage = jsonPath.some((part) =>
     /(?:^|-)service-administrator-jobs\.json$/.test(part)
   );
@@ -445,7 +457,7 @@ export default function JobSlicePage({
 
           {relatedPages ? (
             <div style={{ marginBottom: 12 }}>
-              <RelatedPagesPanel relatedPages={relatedPages} />
+              <RelatedPagesPanel relatedPages={{ ...relatedPages, links: [...relatedPages.links, ...familyLinks.filter((link) => !relatedPages.links.some((existing) => existing.href === link.href))] }} />
             </div>
           ) : null}
 
@@ -472,6 +484,12 @@ export default function JobSlicePage({
           ) : (
             <EmptyJobs />
           )}
+
+          {!relatedPages && familyLinks.length ? (
+            <div style={{ marginTop: 14 }}>
+              <BrowseLinksPanel browseLinks={{ heading: "Other job types in this area", compact: true, links: familyLinks }} />
+            </div>
+          ) : null}
 
           {relatedPage ? (
             <div style={{ marginTop: 14 }}>

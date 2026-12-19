@@ -11,6 +11,12 @@ import {
 
 const siteUrl = "https://www.ontapjobsearch.com";
 
+const familyCopy: Record<string, { title: string; intro: string }> = {
+  "finance-accounts-jobs": { title: "Finance and Accounts Jobs", intro: "Browse current finance and accounts vacancies, including accounts assistant, credit control, bookkeeping, payroll and purchase ledger roles when available." },
+  "paralegal-jobs": { title: "Legal Assistant and Paralegal Jobs", intro: "Browse current legal assistant, paralegal, conveyancing support and legal administration vacancies when available." },
+  "marketing-jobs": { title: "Marketing Jobs", intro: "Browse current marketing vacancies, including digital marketing, content, communications, campaign and social media roles when available." },
+};
+
 const londonOfficeTraining = [
   {
     title: "Microsoft 365 training",
@@ -40,11 +46,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!slice) return {};
   const seoRegion = slice.region === "North East" ? "the North East" : slice.region;
   const canonical = `${siteUrl}${slice.route}`;
+  const copy = familyCopy[slice.categorySlug];
   return {
     title: slice.categorySlug === "service-administrator-jobs"
       ? `Admin and Office Jobs in ${seoRegion} | Ontap`
-      : `${slice.title} | Ontap Job Search`,
-    description: `Browse current ${slice.displayLabel.toLowerCase()} jobs across ${slice.region}. Apply on employer sites.`,
+      : copy ? `${copy.title} in ${seoRegion} | Ontap` : `${slice.title} | Ontap Job Search`,
+    description: copy ? `${copy.title} in ${seoRegion}. ${copy.intro} Updated daily.` : `Browse current ${slice.displayLabel.toLowerCase()} jobs across ${slice.region}. Apply on employer sites.`,
     alternates: { canonical },
   };
 }
@@ -58,6 +65,7 @@ export default async function Page({ params }: PageProps) {
   const latestUpdate = getJobPageStatus(routeKey);
   const seoRegion = slice.region === "North East" ? "the North East" : slice.region;
   const isSupport = slice.category === "support_worker";
+  const copy = familyCopy[slice.categorySlug];
   const aiTipsSource = getAiTipsSourceForJsonPath([
     "app",
     "_city-pages",
@@ -78,12 +86,12 @@ export default async function Page({ params }: PageProps) {
       region={slice.region}
       title={slice.categorySlug === "service-administrator-jobs"
         ? `Admin, Office, Reception and Customer Service Jobs in ${seoRegion}`
-        : slice.title}
+        : copy ? `${copy.title} in ${seoRegion}` : slice.title}
       latestUpdate={latestUpdate}
       anchorTown={slice.anchorTown}
       introText={slice.categorySlug === "service-administrator-jobs"
         ? `Browse current administration, office support, reception and customer service jobs across ${seoRegion}, plus accounts and finance support roles with a substantial administrative element. Jobs are checked and updated daily. Latest update: ${latestUpdate} • Apply on employer sites`
-        : `Updated daily • Latest update: ${latestUpdate} • Roles across ${slice.region} • Apply on employer sites`}
+        : copy ? `${copy.intro} Covers ${seoRegion}.` : `Updated daily • Latest update: ${latestUpdate} • Roles across ${slice.region} • Apply on employer sites`}
       pageIntro={
         slice.regionSlug === "london" && slice.categorySlug === "paralegal-jobs"
           ? "Browse London paralegal and legal assistant jobs. Listings can include roles in property, litigation, immigration, employment and family law. Use the search controls to narrow the results, then apply on the employer’s site."

@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { getCoreRegionalFamilyLinks } from "../lib/configured-job-slices";
 import {
   cityPageContainsJob,
   getActiveCityLinksForParentJsonPath,
@@ -83,4 +84,23 @@ test("configured regional slices resolve to their public job-search parent route
     ]),
     [{ href: "/birmingham/service-administrator-jobs", label: "Birmingham" }]
   );
+});
+
+test("Finance and Marketing city routes have their own family breadcrumbs and regional links", () => {
+  const finance = getCityPageBreadcrumb(["app", "_city-pages", "manchester", "finance-accounts-jobs.json"]);
+  assert.equal(finance?.roleRoute, "/browse-jobs#finance_accounts");
+  assert.equal(finance?.parentRoute, "/job-search/manchester-salford/finance-accounts-jobs");
+  const marketing = getCityPageBreadcrumb(["app", "_city-pages", "liverpool", "marketing-jobs.json"]);
+  assert.equal(marketing?.roleRoute, "/browse-jobs#marketing");
+  assert.equal(marketing?.parentRoute, "/job-search/merseyside-liverpool/marketing-jobs");
+  assert.deepEqual(getActiveCityLinksForParentJsonPath(["app", "_city-pages", "configured-slices", "birmingham-solihull", "marketing-jobs.json"]), [{ href: "/birmingham/marketing-jobs", label: "Birmingham" }]);
+});
+
+test("populated London and Birmingham family listings expose peers, never themselves", () => {
+  const london = getCoreRegionalFamilyLinks("london", "service-administrator-jobs");
+  assert.ok(london.some((link) => link.href === "/job-search/london/finance-accounts-jobs"));
+  assert.ok(!london.some((link) => link.category === "service-administrator-jobs"));
+  const birmingham = getCoreRegionalFamilyLinks("birmingham-solihull", "finance-accounts-jobs");
+  assert.ok(birmingham.some((link) => link.href === "/job-search/birmingham-solihull/service-administrator-jobs"));
+  assert.ok(birmingham.some((link) => link.href === "/job-search/birmingham-solihull/marketing-jobs"));
 });

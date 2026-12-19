@@ -154,3 +154,35 @@ export function getConfiguredSliceBySlugs(
     (slice) => slice.regionSlug === regionSlug && slice.categorySlug === categorySlug
   );
 }
+
+const coreFamilyLabels: Record<string, string> = {
+  "service-administrator-jobs": "Admin & Business Support",
+  "finance-accounts-jobs": "Finance & Accounts",
+  "paralegal-jobs": "Legal Assistant & Paralegal",
+  "marketing-jobs": "Marketing",
+};
+
+let coreRegionalLinks: Map<string, { href: string; label: string; category: string; region: string }[]> | undefined;
+
+/** Link only to populated, currently published core-family regional routes. */
+export function getCoreRegionalFamilyLinks(regionSlug: string, currentCategory: string) {
+  if (!coreRegionalLinks) {
+    coreRegionalLinks = new Map();
+    for (const slice of getLiveConfiguredSlices()) {
+      const label = coreFamilyLabels[slice.categorySlug];
+      if (!label) continue;
+      const staticPage = hasStaticPage(slice.regionSlug, slice.categorySlug);
+      const file = staticPage
+        ? path.join(ROOT, "app", slice.regionSlug, `${slice.categorySlug}.json`)
+        : slice.dataFilePath;
+      if (!dataFileHasJobs(file)) continue;
+      const href = staticPage ? `/${slice.regionSlug}/${slice.categorySlug}` : slice.route;
+      const entry = { href, label, category: slice.categorySlug, region: slice.region };
+      const entries = coreRegionalLinks.get(slice.regionSlug) ?? [];
+      entries.push(entry);
+      coreRegionalLinks.set(slice.regionSlug, entries);
+    }
+  }
+  if (!coreFamilyLabels[currentCategory]) return [];
+  return (coreRegionalLinks.get(regionSlug) ?? []).filter((entry) => entry.category !== currentCategory);
+}
