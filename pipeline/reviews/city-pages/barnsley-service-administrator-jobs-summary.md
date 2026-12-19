@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 4
 - automatic review: 11
-- automatic exclude: 47
+- automatic exclude: 44
 - effective include: 4
 - effective review: 11
-- effective exclude: 47
+- effective exclude: 44
 
 ## INCLUDE (4)
 
@@ -206,7 +206,7 @@ job_id: jobg8-23643_225907693
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (47)
+## EXCLUDE (44)
 
 ---
 action: 
@@ -217,18 +217,6 @@ company: V-Recruit - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225867621
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Sue Ross Recruitment Ltd - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225906911
 reason: Separate employment market.
 ---
 
@@ -284,11 +272,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Administrator
-company: NHS Professionals - Company - Temporary
-location: Doncaster
+title: Aftermarket Administrator
+company: Connected Search Group - Agency - Permanent
+location: Sheffield
 source: JobG8
-job_id: jobg8-23643_225903312
+job_id: jobg8-23643_225945429
 reason: Separate employment market.
 ---
 
@@ -296,11 +284,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Aftermarket Administrator
-company: Connected Search Group - Agency - Permanent
+title: BMW Purchase Ledger Clerk
+company: Sytner - Company - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-23643_225945429
+job_id: jobg8-23643_225950241
 reason: Separate employment market.
 ---
 
@@ -721,30 +709,6 @@ company: Provide Education- South Yorkshire - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225878499
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Shipping & Logistics Coordinator
-company: Travail Employment Group - Agency - Temporary
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225903274
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Student Health Enablement Coordinator - Maternity Cover
-company: The Sheffield College
-location: sheffield
-source: WhatJobs
-job_id: whatjobs-42be522f38ef6a75032050e7137a6f728760e5532582f378af4d19e447fcc26b
 reason: Separate employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/plymouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 13
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
-- automatic review: 43
+- automatic include: 12
+- automatic review: 49
 - automatic exclude: 0
-- effective include: 13
-- effective review: 43
+- effective include: 12
+- effective review: 49
 - effective exclude: 0
 
-## INCLUDE (13)
+## INCLUDE (12)
 
 ---
 action: 
@@ -168,19 +168,19 @@ job_id: jobg8-23643_225865789
 reason: Exact approved Plymouth workplace.
 ---
 
+## REVIEW (49)
+
 ---
 action: 
-decision: include
-automatic_decision: include
-title: Procurement Coordinator
-company: DK Recruitment - Agency - Permanent
-location: Plymouth
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Ashley Rees Associates - Agency - Permanent
+location: Exeter
 source: JobG8
-job_id: jobg8-23643_225855447
-reason: Exact approved Plymouth workplace.
+job_id: jobg8-23643_225948412
+reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
-
-## REVIEW (43)
 
 ---
 action: 
@@ -191,6 +191,18 @@ company: Office Angels - Agency - Permanent
 location: Cullompton
 source: JobG8
 job_id: jobg8-23643_225894794
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Lockhart Recruitment - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225925502
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -260,9 +272,9 @@ decision: review
 automatic_decision: review
 title: Business Support Administrator
 company: Devon Partnership NHS Trust
-location: Exeter, EX2 5AF
+location: Exeter, EX1 3PQ
 source: NHS Jobs
-job_id: nhs-5769193
+job_id: nhs-5771975
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -282,18 +294,6 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Call Handler - Customer Service
-company: Hays Construction and Property - Agency - Temporary
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225939997
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Care Coordinator
 company: Nurseplus UK Ltd - Agency - Permanent
 location: Devon
@@ -306,23 +306,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Clinical Administrator
-company: Hospiscare
-location: Tiverton, EX16 6BL
-source: NHS Jobs
-job_id: nhs-5767844
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Clinical Administrator
-company: Northam Surgery
-location: Devon, EX39 1AZ
-source: NHS Jobs
-job_id: nhs-5785312
+title: Care Home Administrator
+company: Nurse Seekers - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225949498
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -359,6 +347,18 @@ company: Pivotal Partnerships - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225931400
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller (Engineering/Plant)
+company: Rise Technical Recruitment - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225949212
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -419,6 +419,18 @@ company: Cavanna Homes - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225925152
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Receptionist
+company: Amour Recruitment - Agency - Permanent
+location: Exeter
+source: JobG8
+job_id: jobg8-23643_225949712
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -582,6 +594,18 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Reception administrator
+company: Exeter Paediatric Integrated Care Solutions Ltd
+location: EXETER, EX2 8NL
+source: NHS Jobs
+job_id: nhs-5798787
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist/Administrative Assistant
 company: Uffculme School
 location: Cullompton
@@ -647,6 +671,42 @@ company: Universal Fire & Security - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225767515
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Administrator
+company: Royal Devon University Healthcare NHS Foundation Trust
+location: Exeter, EX2 5DW
+source: NHS Jobs
+job_id: nhs-5798679
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Administrator
+company: Royal Devon University Healthcare NHS Foundation Trust
+location: Exeter, EX1 2ED
+source: NHS Jobs
+job_id: nhs-5800756
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Administrator (Engineering/Plant)
+company: Rise Technical Recruitment - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225949140
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

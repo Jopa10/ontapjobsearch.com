@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 13
+- automatic review: 14
 - automatic exclude: 0
 - effective include: 0
-- effective review: 13
+- effective review: 14
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (13)
+## REVIEW (14)
 
 ---
 action: 
@@ -143,6 +143,18 @@ company: Ernest Gordon Recruitment
 location: belfast
 source: WhatJobs
 job_id: whatjobs-4483d7fd4ec66b831f6fed3b4b30dce084d341c2406ae613b216cf356a966b48
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Assistant - Part time
+company: Affinity People - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225948587
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
+- automatic include: 21
 - automatic review: 0
 - automatic exclude: 0
-- effective include: 20
+- effective include: 21
 - effective review: 0
 - effective exclude: 0
 
-## INCLUDE (20)
+## INCLUDE (21)
 
 ---
 action: 
@@ -129,6 +129,18 @@ company: EE - Company - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-20279_65757-15fe4c84181266b2a56e090b8736c75e
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: Môrwell Talent Solutions Ltd - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-23643_225950520
 reason: Approved conservative Cardiff launch catchment.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 15
+- automatic review: 16
 - automatic exclude: 0
 - effective include: 3
-- effective review: 15
+- effective review: 16
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,19 +60,7 @@ job_id: jobg8-23643_225946138
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (15)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Senior
-company: Bennett and Game Recruitment LTD
-location: cheadle, cheshire
-source: WhatJobs
-job_id: whatjobs-56b216ab84345bd535b5a5ab750b0628f3f451c13fde77356687efe4ed7f4843
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
+## REVIEW (16)
 
 ---
 action: 
@@ -174,11 +162,11 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Part-Time Bookkeeper
-company: Hiringpeople.co.uk - Agency - Permanent
-location: Urmston
-source: JobG8
-job_id: jobg8-23643_225855896
+title: Occupational Health Administrator
+company: Stockport NHS Foundation Trust
+location: Stockport, SK2 7JE
+source: NHS Jobs
+job_id: nhs-5799766
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 
@@ -198,6 +186,18 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Quality Administrator
+company: The Trafford College Group
+location: stockport
+source: WhatJobs
+job_id: whatjobs-946ddc596583dfc8e2b3a23f9b3c844b3a5b33769e03be242729fe4fb36181a8
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Recruitment Administrator
 company: Key Care & Support
 location: sale
@@ -210,11 +210,23 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Sales Ledger Administrator
-company: Forge Talent Limited
-location: manchester
-source: WhatJobs
-job_id: whatjobs-80accfdeaa7199710f8917a359dde500b25725063bd87884f01ffae27861e5a7
+title: Sales Administrator
+company: Baseline Recruit Ltd - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-23643_225950027
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Administrator
+company: Forrest Recruitment - Agency - Permanent
+location: Urmston
+source: JobG8
+job_id: jobg8-23643_225928989
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

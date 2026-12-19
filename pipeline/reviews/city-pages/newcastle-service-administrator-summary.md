@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 18
-- automatic review: 39
-- automatic exclude: 23
+- automatic review: 40
+- automatic exclude: 22
 - effective include: 18
-- effective review: 39
-- effective exclude: 23
+- effective review: 40
+- effective exclude: 22
 
 ## INCLUDE (18)
 
@@ -240,7 +240,7 @@ job_id: whatjobs-0b8d188863814bfee42279ae6b03f546ecf443931560d39f469e9545e25afb4
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (39)
+## REVIEW (40)
 
 ---
 action: 
@@ -263,6 +263,18 @@ company: Paul Card Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225908468
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Assistant
+company: SI RECRUITMENT LIMITED
+location: stockton on tees
+source: WhatJobs
+job_id: whatjobs-a8bb75df3530b92083b5e9c217c1554d68ec3819a4229aa7da86d872c3e1f24d
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -607,6 +619,18 @@ action:
 decision: review
 automatic_decision: review
 title: Recruitment Resourcer
+company: CDM Recruitment - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-23643_225396751
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Recruitment Resourcer
 company: Daniel Owen Ltd - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
@@ -636,18 +660,6 @@ location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225875939
 reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Coordinator
-company: Macfarlane Packaging - Company - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225879908
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -710,7 +722,7 @@ job_id: jobg8-23643_225876812
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (23)
+## EXCLUDE (22)
 
 ---
 action: 
@@ -781,18 +793,6 @@ company: SI RECRUITMENT LIMITED
 location: darlington
 source: WhatJobs
 job_id: whatjobs-2288ed185a13450a7375ae2ce30a2688b7903865f86d599efd141c390a80eaf8
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Bookkeeper
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-108440246
 reason: Separate employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 15
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 3
-- automatic exclude: 26
-- effective include: 15
-- effective review: 3
-- effective exclude: 26
+- automatic include: 14
+- automatic review: 2
+- automatic exclude: 29
+- effective include: 14
+- effective review: 2
+- effective exclude: 29
 
-## INCLUDE (15)
+## INCLUDE (14)
 
 ---
 action: 
@@ -192,19 +192,7 @@ job_id: jobg8-23643_225907702
 reason: Approved conservative Peterborough launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Advisor
-company: Scout Recruiting LTD - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_221302954
-reason: Approved conservative Peterborough launch catchment.
----
-
-## REVIEW (3)
+## REVIEW (2)
 
 ---
 action: 
@@ -230,19 +218,19 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
+## EXCLUDE (29)
+
 ---
 action: 
-decision: review
-automatic_decision: review
-title: Office Administrator
-company: Eclectic Recruitment
-location: eng
-source: WhatJobs
-job_id: whatjobs-5d2907237c929814d029e9bfbb36d3aa5d91c5ea9ac179cbbcff453018694dcc
-reason: No approved Peterborough catchment rule matched; local review required.
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable
+company: Michael Page - Agency - Temporary
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-23643_225898575
+reason: Separate employment market.
 ---
-
-## EXCLUDE (26)
 
 ---
 action: 
@@ -265,6 +253,30 @@ company: Cambridgeshire and Peterborough NHS Foundation Trust
 location: Cambridge, CB2 0QQ
 source: NHS Jobs
 job_id: nhs-5788382
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator
+company: NHS Central East ICB
+location: Ely, Cambridge, CB7 4EA
+source: NHS Jobs
+job_id: nhs-5800902
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Accountant
+company: Blusource Professional Services Ltd - Agency - Permanent
+location: Huntingdon
+source: JobG8
+job_id: jobg8-23643_225920958
 reason: Separate employment market.
 ---
 
@@ -392,6 +404,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Marketing Officer-Retention
+company: CBM UK - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2683043
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Medical Receptionist
 company: Hicks Group practice
 location: Huntingdon, PE29 3EZ, HUNTINGDON, PE29 2JH
@@ -469,18 +493,6 @@ company: Total Facilities Recruitment Limited - Agency - Temporary
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225913007
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist - Bank
-company: Hamberley Care Management Limited
-location: cambridge
-source: WhatJobs
-job_id: whatjobs-6a881ffbb6728cb111df6d4c2750945dc0e2482125c4e7ed896d40674daa3724
 reason: Separate employment market.
 ---
 

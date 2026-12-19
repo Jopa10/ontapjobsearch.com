@@ -4,7 +4,7 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
+- automatic include: 15
 - automatic review: 11
-- automatic exclude: 34
-- effective include: 17
+- automatic exclude: 33
+- effective include: 15
 - effective review: 11
-- effective exclude: 34
+- effective exclude: 33
 
-## INCLUDE (17)
+## INCLUDE (15)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Kingfisher Primary Academy
 location: Doncaster
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-6f6163cf-9767-477a-86df-bba876aba53a
-reason: Approved Doncaster catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: NHS Professionals - Company - Temporary
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225903312
 reason: Approved Doncaster catchment.
 ---
 
@@ -208,18 +196,6 @@ reason: Approved Doncaster catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Shipping & Logistics Coordinator
-company: Travail Employment Group - Agency - Temporary
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225903274
-reason: Approved Doncaster catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Supply Chain & Logistics Coordinator
 company: Michael Page - Agency - Permanent
 location: Doncaster
@@ -362,7 +338,7 @@ job_id: jobg8-23643_225907693
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
-## EXCLUDE (34)
+## EXCLUDE (33)
 
 ---
 action: 
@@ -385,18 +361,6 @@ company: Beyond Talent Solutions Limited
 location: barnsley
 source: WhatJobs
 job_id: whatjobs-61a3878ab300cd49ce50aad7d440c274a642007742739a601f8f51beeef21f78
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Sue Ross Recruitment Ltd - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225906911
 reason: Separate employment market.
 ---
 
@@ -457,6 +421,18 @@ company: Connected Search Group - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225945429
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: BMW Purchase Ledger Clerk
+company: Sytner - Company - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225950241
 reason: Separate employment market.
 ---
 
@@ -745,18 +721,6 @@ company: Provide Education- South Yorkshire - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225878499
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Student Health Enablement Coordinator - Maternity Cover
-company: The Sheffield College
-location: sheffield
-source: WhatJobs
-job_id: whatjobs-42be522f38ef6a75032050e7137a6f728760e5532582f378af4d19e447fcc26b
 reason: Separate employment market.
 ---
 

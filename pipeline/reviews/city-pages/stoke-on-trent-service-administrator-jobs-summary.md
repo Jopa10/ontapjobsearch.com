@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 52
+- automatic review: 56
 - automatic exclude: 0
 - effective include: 5
-- effective review: 52
+- effective review: 56
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5791169
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (52)
+## REVIEW (56)
 
 ---
 action: 
@@ -138,6 +138,18 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Payable Specialist - temp
+company: Gleeson Recruitment Group - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225918131
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administration Assistant
 company: Chase Taylor Recruitment Ltd - Agency - Permanent
 location: Staffordshire
@@ -155,6 +167,66 @@ company: Shorterm Group - Agency - Contract
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225918120
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225949821
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225949831
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225950013
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People - Agency - Temporary
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225950125
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People Limited - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2679288
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -546,35 +618,11 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Repairs Scheduler
-company: Sellick Partnership - Agency - Contract
-location: Cannock
-source: JobG8
-job_id: jobg8-23643_225852489
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales & Order Administrator
 company: Direct Recruitment (Midlands) Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225911023
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Brampton Recruitment Ltd - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-23643_225858704
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

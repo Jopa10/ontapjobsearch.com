@@ -1397,5 +1397,26 @@
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
     "posted_date_basis": "source"
+  },
+  {
+    "title": "Payroll Administrator",
+    "job_id": "whatjobs-622eb823e0163677ed96b8b9698147c72febc30aa61b2c9d2f8adcf5e226d4ad",
+    "region": "Nottinghamshire",
+    "source": "WhatJobs",
+    "company": "Blusource Professional Services Ltd",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "nottingham",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1611704__4280?utm_source=4280&utm_medium=feed&keyword=Payroll-Administrator&location=nottingham&geoID=294",
+    "salary_max": "",
+    "salary_min": "28000.0",
+    "description": "Part-Time Payroll Administrator (12-Month Fixed-Term Contract)\n20 hours per week\nSalary: £28,000 FTE\nAre you an organised payroll professional looking for a part-time role where you can take ownership of a weekly payroll and help improve processes? Do you have strong Excel skills and enjoy working with payroll data?\nWe're supporting a growing organisation that are in the search for a Part-Time ...\n\nCRWG1_UKTJ",
+    "posted_date": "2026-12-19",
+    "salary_text": "£28000 per year",
+    "closing_date": "",
+    "salary_period": "annual",
+    "advertiser_name": "Blusource Professional Services Ltd",
+    "employment_type": "Part Time",
+    "posted_date_basis": "source"
   }
 ]

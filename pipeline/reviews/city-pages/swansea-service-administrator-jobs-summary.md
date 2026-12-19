@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 9
+- automatic review: 10
 - automatic exclude: 0
 - effective include: 13
-- effective review: 9
+- effective review: 10
 - effective exclude: 0
 
 ## INCLUDE (13)
@@ -180,7 +180,7 @@ job_id: jobg8-2597678
 reason: Exact approved Swansea workplace.
 ---
 
-## REVIEW (9)
+## REVIEW (10)
 
 ---
 action: 
@@ -251,6 +251,18 @@ company: EE - Company - Permanent
 location: Neath
 source: JobG8
 job_id: jobg8-20279_65757-379bc928ca4f579bb6a7963d308e55bb
+reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
+company: Fawkes & Reece London - Agency - Permanent
+location: Bridgend
+source: JobG8
+job_id: jobg8-23643_225948527
 reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 42
+- Effective included jobs: 41
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 42
+- automatic include: 41
 - automatic review: 4
 - automatic exclude: 0
-- effective include: 42
+- effective include: 41
 - effective review: 4
 - effective exclude: 0
 
-## INCLUDE (42)
+## INCLUDE (41)
 
 ---
 action: 
@@ -69,6 +69,18 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225876768
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Accountant
+company: Anderson Knight - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225914344
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -424,6 +436,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Receptionist/Site Assistant
+company: Brightwork Ltd
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-3164f3cfc81abd388179f376be5c4277f07207ea7f2523a6a9d317e2a709a920
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Recruitment Administrator
 company: Apex Resources Ltd - Agency - Contract
 location: Glasgow
@@ -436,47 +460,11 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Recruitment Research Specialist
-company: Gillespie People Solutions - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225869619
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales & Marketing Executive
-company: Vendora Inc
-location: glasgow
-source: WhatJobs
-job_id: whatjobs-175804da7d5ff704fd707777da72ffd2cc26372c4ef2a82d727fbb3d1d23fe1a
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales Development Representative
 company: Search Consultancy Ltd - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225904011
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Streetworks Coordinator
-company: IQA Elecnor Group
-location: glasgow city
-source: WhatJobs
-job_id: whatjobs-1cd86d2076a2b4203a918a876f6c251df922ca8f7cb59b1dd954f362e2e542d6
 reason: Approved conservative Glasgow launch catchment.
 ---
 

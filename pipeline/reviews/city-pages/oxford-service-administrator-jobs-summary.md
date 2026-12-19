@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 20
-- automatic exclude: 28
-- effective include: 14
-- effective review: 20
-- effective exclude: 28
+- automatic include: 12
+- automatic review: 18
+- automatic exclude: 29
+- effective include: 12
+- effective review: 18
+- effective exclude: 29
 
-## INCLUDE (14)
+## INCLUDE (12)
 
 ---
 action: 
@@ -104,7 +104,7 @@ title: Finance Assistant
 company: Tuthill - Agency - Permanent
 location: Oxford
 source: JobG8
-job_id: jobg8-2648151
+job_id: jobg8-2675464
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -117,18 +117,6 @@ company: Blue Legal - Agency - Permanent
 location: Oxford
 source: JobG8
 job_id: jobg8-23643_225870928
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: People Operations Coordinator
-company: VoCoVo
-location: oxford
-source: WhatJobs
-job_id: whatjobs-6add6b144826555118c300ee29e44c9189d98f89d5ddc6cb7968d8eb71c5d3f0
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -180,19 +168,7 @@ job_id: nhs-5796563
 reason: Approved conservative Oxford launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Delivery Campaign Coordinator
-company: RABI
-location: oxford
-source: WhatJobs
-job_id: whatjobs-58f9016d225503eb9c97e712adfe0f6af4f52802c56dfd0f1121d9b3e42eb570
-reason: Approved conservative Oxford launch catchment.
----
-
-## REVIEW (20)
+## REVIEW (18)
 
 ---
 action: 
@@ -203,18 +179,6 @@ company: Berry Recruitment - Agency - Permanent
 location: Didcot
 source: JobG8
 job_id: jobg8-23643_225901854
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Gi Group - Agency - Contract
-location: Banbury
-source: JobG8
-job_id: jobg8-23643_225928054
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -239,18 +203,6 @@ company: Bartholomew School
 location: Witney
 source: Teaching Vacancies
 job_id: teaching-vacancies-cover-and-general-administrator-bartholomew-school
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Executive Assistant / HR Administrator
-company: Sagoss
-location: henley on thames
-source: WhatJobs
-job_id: whatjobs-6fc1e28e6983b32bf76c59d7c41de37c51d3518920c3edacc585da18d67241ea
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -434,7 +386,7 @@ job_id: jobg8-23643_225943486
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (28)
+## EXCLUDE (29)
 
 ---
 action: 
@@ -452,11 +404,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Bid Coordinator
-company: Ridge & Partners LLP - Agency - Permanent
+title: Alternate Weekend Receptionist Rush Court
+company: ELIZABETH FINN HOMES LIMITED - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-108393361
+job_id: jobg8-108477923
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -728,6 +680,18 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Sales Co-ordinator
+company: iO Associates - Agency - Contract
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-108472948
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Service Advisor (Premium Brand)
 company: Performance Resourcing - Agency - Permanent
 location: Oxfordshire
@@ -740,11 +704,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Service Delivery Campaign Coordinator
-company: RABI - Agency - Permanent
+title: Temporary Customer Administrator
+company: Berry Recruitment - Agency - Temporary
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-108356675
+job_id: jobg8-23643_225948263
 reason: Broad county location; not Oxford-city evidence.
 ---
 

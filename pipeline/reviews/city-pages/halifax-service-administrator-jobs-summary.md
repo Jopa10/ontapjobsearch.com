@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 33
-- automatic exclude: 103
+- automatic review: 31
+- automatic exclude: 102
 - effective include: 4
-- effective review: 33
-- effective exclude: 103
+- effective review: 31
+- effective exclude: 102
 
 ## INCLUDE (4)
 
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225927280
 reason: Exact approved Halifax workplace.
 ---
 
-## REVIEW (33)
+## REVIEW (31)
 
 ---
 action: 
@@ -90,23 +90,23 @@ reason: No approved Halifax employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Administration Assistant (Community Spaces)
-company: Batley Multi Academy Trust
-location: Batley
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-community-spaces
-reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
+title: Admin Assistant
+company: NHS Professionals - Company - Temporary
+location: West Yorkshire
+source: JobG8
+job_id: jobg8-23643_225914443
+reason: The stated location is broader or less specific than the approved Halifax employment market and needs review.
 ---
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: E3 Recruitment - Agency - Permanent
-location: Liversedge
-source: JobG8
-job_id: jobg8-23643_225854890
+title: Administration Assistant (Community Spaces)
+company: Batley Multi Academy Trust
+location: Batley
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-community-spaces
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -144,30 +144,6 @@ location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225877114
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Billing Administrator
-company: Ramsay Health Care
-location: bingley
-source: WhatJobs
-job_id: whatjobs-4ea072d595cfe319baa54c7171bac61d2e91ba0330b21dda85f7b35ad9409749
-reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Billing Administrator
-company: Ramsay Health Care
-location: west yorkshire
-source: WhatJobs
-job_id: whatjobs-74499df8d579ad5d97cbe21a1b6added114c2075f4bf4ae4e9317d43c586ca1a
-reason: The stated location is broader or less specific than the approved Halifax employment market and needs review.
 ---
 
 ---
@@ -470,31 +446,7 @@ job_id: jobg8-23643_225925039
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (103)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Academy Administrator L2
-company: Dixons Trinity Academy
-location: Bradford
-source: Teaching Vacancies
-job_id: teaching-vacancies-academy-administrator-l2-dixons-trinity-academy
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Administrator
-company: Cameron James Professional Recruitment - Agency - Permanent
-location: Wakefield
-source: JobG8
-job_id: jobg8-23643_225401635
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
+## EXCLUDE (102)
 
 ---
 action: 
@@ -553,6 +505,30 @@ company: The Clever Fish Recruitment - Agency - Permanent
 location: Huddersfield
 source: JobG8
 job_id: jobg8-23643_225927606
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Activities Coordinator
+company: Exemplar Health Care
+location: castleford
+source: WhatJobs
+job_id: whatjobs-a84062f3e9d120f712dc21e34fbf0860566e1c519f0e4bf9cbc8e382015a1ba1
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Activities Coordinator
+company: Exemplar Health Care - Company - Permanent
+location: Castleford
+source: JobG8
+job_id: jobg8-108472316
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -673,6 +649,18 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225913367
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Accountant
+company: Fin Search - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225912452
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -932,6 +920,18 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Digital Media Specialist
+company: Arla Foods Plc
+location: leeds
+source: WhatJobs
+job_id: whatjobs-a2c182ed7645e8a56af1d0e5bc8e392bbc9c7b5f86117b40109bb580bba1498a
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Distribution Coordinator
 company: Breedon Holdings LTD - Agency - Permanent
 location: Leeds
@@ -1148,6 +1148,18 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: HR Administrator
+company: Apleona
+location: leeds
+source: WhatJobs
+job_id: whatjobs-4d6d3817109022511404ac2caf5216c64ff1098be16f5e4e2695cfab720718c2
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: HR Coordinator
 company: Ashley Kate HR & Finance - Agency - Permanent
 location: Wakefield
@@ -1220,18 +1232,6 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Logistics Coordinator
-company: Cubed Resourcing - Agency - Temporary
-location: Dewsbury
-source: JobG8
-job_id: jobg8-23643_225907035
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Marketing Assistant
 company: Lucy Walker Recruitment - Agency - Permanent
 location: Leeds
@@ -1249,6 +1249,18 @@ company: Kensington Partnership
 location: Bradford, BD8 9LB
 source: NHS Jobs
 job_id: nhs-5795089
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: MRP Scheduler
+company: E3 Recruitment
+location: bradford
+source: WhatJobs
+job_id: whatjobs-907023d618beee0a7746daa0af89d5f97e1222e4e525372782cef89b968b87dd
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -1296,7 +1308,7 @@ title: Operations Administrator (Flexible Hours)
 company: Rise Technical Recruitment Limited - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2644702
+job_id: jobg8-2681185
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -1369,18 +1381,6 @@ company: Leeds West Academy
 location: Leeds
 source: Teaching Vacancies
 job_id: teaching-vacancies-personal-assistant-pa-to-the-principal-leeds-west-academy
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Personal Assistant to SLT
-company: Eden Boys' Leadership Academy, Bradford
-location: Bradford
-source: Teaching Vacancies
-job_id: teaching-vacancies-personal-assistant-to-slt-eden-boys-leadership-academy-bradford
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -1640,30 +1640,6 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Site Coordinator
-company: Surecall Recruitment - Agency - Temporary
-location: Wakefield
-source: JobG8
-job_id: jobg8-23643_225856080
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Stock Administrator
-company: AKA The Recruitment Specialists - Agency - Permanent
-location: Huddersfield
-source: JobG8
-job_id: jobg8-23643_225919168
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Team Administrator
 company: Lucy Walker Recruitment - Agency - Permanent
 location: Leeds
@@ -1676,34 +1652,22 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Trade Sales Support Co-ordinator
-company: Hackajob Ltd
-location: leeds
-source: WhatJobs
-job_id: whatjobs-37963d29106c0367e615743fe2c0222dddae71fbd7f6a42aff294cedad33d5f4
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Ward Clerk
-company: Leeds Teaching Hospitals
-location: Leeds, LS1 3EX
-source: NHS Jobs
-job_id: nhs-5771638
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Ward Clerk
 company: Leeds Teaching Hospitals
 location: Leeds, LS1 3EX
 source: NHS Jobs
 job_id: nhs-5797033
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Ward Clerk
+company: The Mid Yorkshire Teaching NHS Trust
+location: Wakefield, WF1 4DG
+source: NHS Jobs
+job_id: nhs-5800338
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---

@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 19
+- Effective included jobs: 24
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
-- automatic review: 23
+- automatic include: 24
+- automatic review: 21
 - automatic exclude: 0
-- effective include: 19
-- effective review: 23
+- effective include: 24
+- effective review: 21
 - effective exclude: 0
 
-## INCLUDE (19)
+## INCLUDE (24)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Barchester Healthcare - Company - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225875693
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administration Supervisor
+company: Noodle Talent Partners - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-23643_225529297
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -172,12 +184,36 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Product Development Coordinator
+company: Branston Potatoes
+location: lincoln
+source: WhatJobs
+job_id: whatjobs-32d517605afb0c4ced53623fd2a26de792631168f4df654ffe8427fa98547bf1
+reason: Exact approved Lincoln workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Production Planning Administrator
 company: Round Peg Solutions
 location: lincoln
 source: WhatJobs
 job_id: whatjobs-0ab4390f888be6e62f9b20af664727b658e038559460ca9fd3246b294e88bc23
 reason: Exact approved Lincoln workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Production Planning Administrator
+company: Round Peg Solutions - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-108435350
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
 ---
@@ -210,10 +246,10 @@ decision: include
 automatic_decision: include
 title: Sales Ledger Controller
 company: Pratap Partnership Ltd
-location: lincolnshire
+location: lincoln
 source: WhatJobs
-job_id: whatjobs-636e3d699a004fe4c7252d4c4b055d67a166de7b30af02ea958ffe4906843983
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+job_id: whatjobs-aecc5964377daa51d507c475d2d6aa3d0cc9bbe069a776f3e9fbeed9cd62a1c8
+reason: Exact approved Lincoln workplace.
 ---
 
 ---
@@ -236,7 +272,31 @@ title: Supply Chain Administrator
 company: Round Peg Solutions - Agency - Permanent
 location: Lincolnshire
 source: JobG8
+job_id: jobg8-108455321
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Supply Chain Administrator
+company: Round Peg Solutions - Agency - Permanent
+location: Lincolnshire
+source: JobG8
 job_id: jobg8-23643_225045899
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Supply Chain Coordinator
+company: MorePeople - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-23643_225951272
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -252,7 +312,7 @@ job_id: jobg8-23643_225935661
 reason: Exact approved Lincoln workplace.
 ---
 
-## REVIEW (23)
+## REVIEW (21)
 
 ---
 action: 
@@ -354,18 +414,6 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: General Administrator (Recalls & Clinical Administration)
-company: Sleaford Medical Group
-location: Sleaford, NG34 7HD
-source: NHS Jobs
-job_id: nhs-5772582
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: GP Receptionist
 company: West Common Lane Teaching Practice
 location: Scunthorpe, DN17 1YH, Scunthorpe, DN16 2SZ
@@ -455,18 +503,6 @@ company: Ernest Gordon Recruitment
 location: spalding
 source: WhatJobs
 job_id: whatjobs-7c5e941d726b299b2d441b3ce3258f3d5f8accb357d306a48dc01988c873800a
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Coordinator (Forklift/Plant Hire)
-company: Interaction - Northampton
-location: grantham
-source: WhatJobs
-job_id: whatjobs-0cb348550c58ebe6bfa0eab048f8bf7b3d42343528370b44a971b0e0755b6c79
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

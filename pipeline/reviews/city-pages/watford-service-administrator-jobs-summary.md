@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 75
+- automatic review: 74
 - automatic exclude: 0
 - effective include: 4
-- effective review: 75
+- effective review: 74
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225874408
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (75)
+## REVIEW (74)
 
 ---
 action: 
@@ -120,6 +120,18 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225924465
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Tate - Agency - Permanent
+location: Tring
+source: JobG8
+job_id: jobg8-23643_225949022
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -198,11 +210,11 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Tate - Agency - Temporary
-location: Stevenage
+title: Administrator- Data Centre - Potters Bar
+company: Falcon Green Personnel - Agency - Permanent
+location: Potters Bar
 source: JobG8
-job_id: jobg8-23643_225903066
+job_id: jobg8-23643_225922717
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -210,11 +222,11 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Administrator- Data Centre - Potters Bar
-company: Falcon Green Personnel - Agency - Permanent
-location: Potters Bar
+title: Assistant Accountant
+company: Michael Page - Agency - Permanent
+location: Hertford
 source: JobG8
-job_id: jobg8-23643_225922717
+job_id: jobg8-23643_225869325
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -239,6 +251,18 @@ company: Ernest Gordon Recruitment
 location: st albans
 source: WhatJobs
 job_id: whatjobs-5ca28935f5eb6f3e2aec876ed7646f2275b8d8ac9c33a36907a327ee6a101011
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Tate - Agency - Permanent
+location: Stevenage
+source: JobG8
+job_id: jobg8-23643_225949199
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -391,10 +415,10 @@ action:
 decision: review
 automatic_decision: review
 title: Customer Service Administrator
-company: Think Specialist Recruitment - Agency - Permanent
+company: Tate - Agency - Temporary
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-23643_225885267
+job_id: jobg8-23643_225949852
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -402,11 +426,11 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Assistant
-company: Pickfords - Agency - Permanent
+title: Customer Service Administrator
+company: Think Specialist Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-23643_225854907
+job_id: jobg8-23643_225885267
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -475,18 +499,6 @@ action:
 decision: review
 automatic_decision: review
 title: Document Controller
-company: Barhale
-location: st albans
-source: WhatJobs
-job_id: whatjobs-070cdb577b92ff980f285f3339c64af4ce7f7930ca5a62ab9fb4c78d3401d8a0
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Document Controller
 company: Fawkes & Reece London - Agency - Permanent
 location: Hertfordshire
 source: JobG8
@@ -515,6 +527,18 @@ company: Carmichael UK - Agency - Permanent
 location: Rickmansworth
 source: JobG8
 job_id: jobg8-23643_225943473
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Executive Assistant
+company: Guidant Global
+location: stevenage
+source: WhatJobs
+job_id: whatjobs-a978368d89faef160b206e1dae59c27b9065784e8f7bf954f77f6c32b2f56f76
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -606,12 +630,12 @@ reason: The stated location is broader or less specific than the approved Watfor
 action: 
 decision: review
 automatic_decision: review
-title: International Freight Co-ordinator
-company: Pickfords - Agency - Temporary
-location: Hertfordshire
+title: Internal Sales Coordinator
+company: Hales Group - Agency - Permanent
+location: Hitchin
 source: JobG8
-job_id: jobg8-23643_225854962
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+job_id: jobg8-23643_225950759
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -751,18 +775,6 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
-company: European Tyre Enterprise Limited
-location: letchworth garden city
-source: WhatJobs
-job_id: whatjobs-88cc56a72f4dec57b8ddbb67affa08c42f36d42033a33cc872fe6ae260423f83
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
 company: European Tyre Enterprise Limited - Agency - Permanent
 location: Hertfordshire
 source: JobG8
@@ -834,18 +846,6 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist
-company: Daniel Robinson & Sons
-location: bishop's stortford
-source: WhatJobs
-job_id: whatjobs-6fa5992dfe469e4269a4a70af2d32da4eae3729920f38e95330b5e9da90f88bf
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Receptionist Bank
 company: Elysium Healthcare
 location: Potters Bar, EN6 2SE
@@ -863,18 +863,6 @@ company: Grange Street Surgery
 location: St. Albans, AL3 5NF
 source: NHS Jobs
 job_id: nhs-5777074
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Repairs Planner
-company: Fortus Recruitment Group - Agency - Permanent
-location: Hemel Hempstead
-source: JobG8
-job_id: jobg8-23643_225856063
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 

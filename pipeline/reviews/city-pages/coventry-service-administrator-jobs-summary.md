@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 19
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
+- automatic include: 20
 - automatic review: 8
-- automatic exclude: 71
-- effective include: 19
+- automatic exclude: 69
+- effective include: 20
 - effective review: 8
-- effective exclude: 71
+- effective exclude: 69
 
-## INCLUDE (19)
+## INCLUDE (20)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: St John Fisher Catholic Primary School
 location: Coventry
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-st-john-fisher-catholic-primary-school
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: BMW Corporate Administrator
+company: Sytner - Company - Permanent
+location: Coventry
+source: JobG8
+job_id: jobg8-23643_225950611
 reason: Approved Coventry catchment.
 ---
 
@@ -160,23 +172,11 @@ reason: Approved Coventry catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Coordinator
-company: Macfarlane Packaging - Company - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225920725
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Specialist
+title: Payroll Officer
 company: Rose & Young Recruitment Ltd
 location: coventry
 source: WhatJobs
-job_id: whatjobs-7127b79788ff1adf118ffd7e7e8c6cc0b65c557bd101226af9a173422d57aad0
+job_id: whatjobs-9ac90f6a0bf4b1d9f2a6463fab6d88bddaf2fb1333289a1dbc4eb873204e2b94
 reason: Approved Coventry catchment.
 ---
 
@@ -201,6 +201,18 @@ company: Seva School
 location: Coventry
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-seva-school
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales and Retention Administrator
+company: Independent Garage Association
+location: coventry
+source: WhatJobs
+job_id: whatjobs-a1532b7a437065cf3665cfe5e754f74c9ca9af984216fc795635770cb53e393c
 reason: Approved Coventry catchment.
 ---
 
@@ -350,19 +362,7 @@ job_id: jobg8-23643_225872949
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (71)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Brellis Recruitment - Agency - Permanent
-location: Warwick
-source: JobG8
-job_id: jobg8-23643_225854433
-reason: Separate employment market.
----
+## EXCLUDE (69)
 
 ---
 action: 
@@ -453,18 +453,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Administrator
-company: SVB Solutions - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225854207
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
 company: The Supply Register - Agency - Temporary
 location: Stratford-Upon-Avon
 source: JobG8
@@ -536,18 +524,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Business Support Officer
-company: Creative Support
-location: rugby
-source: WhatJobs
-job_id: whatjobs-8214e4800635874288476d2de733083d695933b962f753c8e2265ceb4004a2eb
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Commercial Property Paralegal
 company: Bell Cornwall Recruitment - Agency - Permanent
 location: Warwickshire
@@ -572,6 +548,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Credit Controller
+company: Transaction Recruitment - Agency - Temporary
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225949634
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller (B2B)
+company: SolviT Recruitment Ltd - Agency - Temporary
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225948610
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Customer Experience Coordinator
 company: Brellis Recruitment - Agency - Permanent
 location: Warwickshire
@@ -589,18 +589,6 @@ company: Davies Turner - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225924658
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Service Administrator
-company: Gi Group - Agency - Temporary
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225923635
 reason: Separate employment market.
 ---
 
@@ -656,18 +644,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Executive Assistant
-company: The Caraires Consultancy - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225855698
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Finance administrator
 company: Michael Page - Agency - Temporary
 location: Warwickshire
@@ -709,6 +685,18 @@ company: SolviT Recruitment Ltd - Agency - Temporary
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225863815
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: HR Administrator
+company: Warwick Schools Foundation
+location: warwick
+source: WhatJobs
+job_id: whatjobs-88f1a15ce5ec61a740f29414b1644611d1d2fc19ddd8218d54ecde3b7e6f2208
 reason: Separate employment market.
 ---
 
@@ -824,35 +812,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Office & Facilities Coordinator
-company: Edwards Employment Solutions Ltd - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225856094
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Office Administrator
 company: Arden Personnel - Agency - Permanent
 location: Stratford-Upon-Avon
 source: JobG8
 job_id: jobg8-23643_225909954
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Office Administrator
-company: Edwards Employment Solutions Ltd - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225856045
 reason: Separate employment market.
 ---
 
@@ -901,6 +865,30 @@ company: Portfolio Payroll Limited - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225917545
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Officer
+company: RECfinancial
+location: warwick
+source: WhatJobs
+job_id: whatjobs-830e4d2d2b29bfddc9593890d270bedeb5a96120c5d6df644c1e41b5e9e2dd47
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Officer
+company: RECfinancial - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225948428
 reason: Separate employment market.
 ---
 
@@ -1088,11 +1076,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Senior Marketing Executive (12-Month Fixed-Term Contract)
-company: Universal Business Team - Agency - Contract
-location: Leamington Spa
+title: Senior Recruitment Partner
+company: Vectis Recruitment - Agency - Permanent
+location: Warwickshire
 source: JobG8
-job_id: jobg8-23643_225854979
+job_id: jobg8-23643_225935250
 reason: Separate employment market.
 ---
 
@@ -1100,11 +1088,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Senior Recruitment Partner
-company: Vectis Recruitment - Agency - Permanent
+title: Service Advisor
+company: GROUP 1 AUTOMOTIVE - Company - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-23643_225935250
+job_id: jobg8-108472530
 reason: Separate employment market.
 ---
 

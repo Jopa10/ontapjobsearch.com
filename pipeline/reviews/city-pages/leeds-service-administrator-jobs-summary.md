@@ -4,7 +4,7 @@
 - Live route: `/leeds/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 59
+- Effective included jobs: 60
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 59
+- automatic include: 60
 - automatic review: 36
-- automatic exclude: 45
-- effective include: 59
+- automatic exclude: 41
+- effective include: 60
 - effective review: 36
-- effective exclude: 45
+- effective exclude: 41
 
-## INCLUDE (59)
+## INCLUDE (60)
 
 ---
 action: 
@@ -141,6 +141,18 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225913367
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Accountant
+company: Fin Search - Agency - Permanent
+location: Leeds
+source: JobG8
+job_id: jobg8-23643_225912452
 reason: Approved Leeds catchment.
 ---
 
@@ -352,6 +364,18 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Digital Media Specialist
+company: Arla Foods Plc
+location: leeds
+source: WhatJobs
+job_id: whatjobs-a2c182ed7645e8a56af1d0e5bc8e392bbc9c7b5f86117b40109bb580bba1498a
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Distribution Coordinator
 company: Breedon Holdings LTD - Agency - Permanent
 location: Leeds
@@ -460,6 +484,18 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
+title: HR Administrator
+company: Apleona
+location: leeds
+source: WhatJobs
+job_id: whatjobs-4d6d3817109022511404ac2caf5216c64ff1098be16f5e4e2695cfab720718c2
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Interim Finance Administrator
 company: Michael Page - Agency - Temporary
 location: Leeds
@@ -512,7 +548,7 @@ title: Operations Administrator (Flexible Hours)
 company: Rise Technical Recruitment Limited - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2644702
+job_id: jobg8-2681185
 reason: Approved Leeds catchment.
 ---
 
@@ -700,30 +736,6 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Trade Sales Support Co-ordinator
-company: Hackajob Ltd
-location: leeds
-source: WhatJobs
-job_id: whatjobs-37963d29106c0367e615743fe2c0222dddae71fbd7f6a42aff294cedad33d5f4
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Ward Clerk
-company: Leeds Teaching Hospitals
-location: Leeds, LS1 3EX
-source: NHS Jobs
-job_id: nhs-5771638
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Ward Clerk
 company: Leeds Teaching Hospitals
 location: Leeds, LS1 3EX
@@ -750,11 +762,11 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Administration Assistant (Community Spaces)
-company: Batley Multi Academy Trust
-location: Batley
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-community-spaces
+title: Activities Coordinator
+company: Exemplar Health Care
+location: castleford
+source: WhatJobs
+job_id: whatjobs-a84062f3e9d120f712dc21e34fbf0860566e1c519f0e4bf9cbc8e382015a1ba1
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -762,11 +774,35 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: E3 Recruitment - Agency - Permanent
-location: Liversedge
+title: Activities Coordinator
+company: Exemplar Health Care - Company - Permanent
+location: Castleford
 source: JobG8
-job_id: jobg8-23643_225854890
+job_id: jobg8-108472316
+reason: No approved Leeds catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin Assistant
+company: NHS Professionals - Company - Temporary
+location: West Yorkshire
+source: JobG8
+job_id: jobg8-23643_225914443
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant (Community Spaces)
+company: Batley Multi Academy Trust
+location: Batley
+source: Teaching Vacancies
+job_id: teaching-vacancies-administration-assistant-community-spaces
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -804,30 +840,6 @@ location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225877114
 reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Billing Administrator
-company: Ramsay Health Care
-location: bingley
-source: WhatJobs
-job_id: whatjobs-4ea072d595cfe319baa54c7171bac61d2e91ba0330b21dda85f7b35ad9409749
-reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Billing Administrator
-company: Ramsay Health Care
-location: west yorkshire
-source: WhatJobs
-job_id: whatjobs-74499df8d579ad5d97cbe21a1b6added114c2075f4bf4ae4e9317d43c586ca1a
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -1166,31 +1178,7 @@ job_id: jobg8-23643_225925039
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
-## EXCLUDE (45)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Academy Administrator L2
-company: Dixons Trinity Academy
-location: Bradford
-source: Teaching Vacancies
-job_id: teaching-vacancies-academy-administrator-l2-dixons-trinity-academy
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Administrator
-company: Cameron James Professional Recruitment - Agency - Permanent
-location: Wakefield
-source: JobG8
-job_id: jobg8-23643_225401635
-reason: Separate employment market.
----
+## EXCLUDE (41)
 
 ---
 action: 
@@ -1484,18 +1472,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Logistics Coordinator
-company: Cubed Resourcing - Agency - Temporary
-location: Dewsbury
-source: JobG8
-job_id: jobg8-23643_225907035
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Marketing and Sales Administrator
 company: Get-Recruited (UK) Ltd - Agency - Permanent
 location: Halifax
@@ -1513,6 +1489,18 @@ company: Kensington Partnership
 location: Bradford, BD8 9LB
 source: NHS Jobs
 job_id: nhs-5795089
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: MRP Scheduler
+company: E3 Recruitment
+location: bradford
+source: WhatJobs
+job_id: whatjobs-907023d618beee0a7746daa0af89d5f97e1222e4e525372782cef89b968b87dd
 reason: Separate employment market.
 ---
 
@@ -1573,18 +1561,6 @@ company: Heart of Yorkshire Education Group
 location: Wakefield
 source: Teaching Vacancies
 job_id: teaching-vacancies-people-services-administrator-heart-of-yorkshire-education-group
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Personal Assistant to SLT
-company: Eden Boys' Leadership Academy, Bradford
-location: Bradford
-source: Teaching Vacancies
-job_id: teaching-vacancies-personal-assistant-to-slt-eden-boys-leadership-academy-bradford
 reason: Separate employment market.
 ---
 
@@ -1688,22 +1664,10 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Site Coordinator
-company: Surecall Recruitment - Agency - Temporary
-location: Wakefield
-source: JobG8
-job_id: jobg8-23643_225856080
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Stock Administrator
-company: AKA The Recruitment Specialists - Agency - Permanent
-location: Huddersfield
-source: JobG8
-job_id: jobg8-23643_225919168
+title: Ward Clerk
+company: The Mid Yorkshire Teaching NHS Trust
+location: Wakefield, WF1 4DG
+source: NHS Jobs
+job_id: nhs-5800338
 reason: Separate employment market.
 ---

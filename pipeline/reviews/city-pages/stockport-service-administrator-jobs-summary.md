@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 11
+- automatic include: 10
+- automatic review: 9
 - automatic exclude: 0
-- effective include: 7
-- effective review: 11
+- effective include: 10
+- effective review: 9
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (10)
 
 ---
 action: 
@@ -88,11 +88,47 @@ reason: Exact approved Stockport workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Occupational Health Administrator
+company: Stockport NHS Foundation Trust
+location: Stockport, SK2 7JE
+source: NHS Jobs
+job_id: nhs-5799766
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Part-time Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Stockport
 source: JobG8
 job_id: jobg8-23643_225910946
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Quality Administrator
+company: The Trafford College Group
+location: stockport
+source: WhatJobs
+job_id: whatjobs-946ddc596583dfc8e2b3a23f9b3c844b3a5b33769e03be242729fe4fb36181a8
+reason: Exact approved Stockport workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales Administrator
+company: Baseline Recruit Ltd - Agency - Permanent
+location: Stockport
+source: JobG8
+job_id: jobg8-23643_225950027
 reason: Exact approved Stockport workplace.
 ---
 
@@ -108,19 +144,7 @@ job_id: jobg8-2668577
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (11)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Senior
-company: Bennett and Game Recruitment LTD
-location: cheadle, cheshire
-source: WhatJobs
-job_id: whatjobs-56b216ab84345bd535b5a5ab750b0628f3f451c13fde77356687efe4ed7f4843
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
+## REVIEW (9)
 
 ---
 action: 
@@ -198,18 +222,6 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Part-Time Bookkeeper
-company: Hiringpeople.co.uk - Agency - Permanent
-location: Urmston
-source: JobG8
-job_id: jobg8-23643_225855896
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Recruitment Administrator
 company: Key Care & Support
 location: sale
@@ -222,11 +234,11 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Sales Ledger Administrator
-company: Forge Talent Limited
-location: manchester
-source: WhatJobs
-job_id: whatjobs-80accfdeaa7199710f8917a359dde500b25725063bd87884f01ffae27861e5a7
+title: Sales Administrator
+company: Forrest Recruitment - Agency - Permanent
+location: Urmston
+source: JobG8
+job_id: jobg8-23643_225928989
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

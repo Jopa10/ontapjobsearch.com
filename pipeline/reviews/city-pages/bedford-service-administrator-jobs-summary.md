@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 4
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 38
+- automatic include: 4
+- automatic review: 35
 - automatic exclude: 0
-- effective include: 6
-- effective review: 38
+- effective include: 4
+- effective review: 35
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (4)
 
 ---
 action: 
@@ -64,18 +64,6 @@ reason: Exact approved Bedford workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist / Administration Assistant
-company: Allstaff - Agency - Permanent
-location: Bedford
-source: JobG8
-job_id: jobg8-23643_225857121
-reason: Exact approved Bedford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: School Administrator
 company: Thurleigh Primary School
 location: Bedford
@@ -84,31 +72,7 @@ job_id: teaching-vacancies-school-administrator-thurleigh-primary-school
 reason: Exact approved Bedford workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Telesales Executive
-company: Universal Business Team - Agency - Permanent
-location: Bedford
-source: JobG8
-job_id: jobg8-23643_225851894
-reason: Exact approved Bedford workplace.
----
-
-## REVIEW (38)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Account Manager
-company: Macfarlane Packaging - Company - Permanent
-location: Leighton Buzzard
-source: JobG8
-job_id: jobg8-23643_225904593
-reason: No exact Bedford workplace matched; local geographic review is required.
----
+## REVIEW (35)
 
 ---
 action: 
@@ -167,18 +131,6 @@ company: East of England Community Health and Care NHS Trust (Cambridge)
 location: Dunstable, LU5 4JD
 source: NHS Jobs
 job_id: nhs-5769986
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator / Permitting Co-Ordinator
-company: Carrington West - Agency - Contract
-location: Luton
-source: JobG8
-job_id: jobg8-23643_225851941
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -299,18 +251,6 @@ company: Quest Technical Ltd - Agency - Permanent
 location: Leighton Buzzard
 source: JobG8
 job_id: jobg8-23643_225912558
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Coordinator
-company: Macfarlane Packaging - Company - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-23643_225912813
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

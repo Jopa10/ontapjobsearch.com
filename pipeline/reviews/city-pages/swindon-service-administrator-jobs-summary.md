@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
+- automatic include: 11
 - automatic review: 29
 - automatic exclude: 0
-- effective include: 12
+- effective include: 11
 - effective review: 29
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (11)
 
 ---
 action: 
@@ -93,18 +93,6 @@ company: Catch 22 - Agency - Temporary
 location: Swindon
 source: JobG8
 job_id: jobg8-23643_225870809
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Data Administrator Swindon
-company: Office Angels - Agency - Temporary
-location: Swindon
-source: JobG8
-job_id: jobg8-23643_225855014
 reason: Exact approved Swindon workplace.
 ---
 
@@ -342,6 +330,18 @@ reason: No approved Swindon employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Customer Support Advisor
+company: Aster Group - Agency - Permanent
+location: Devizes
+source: JobG8
+job_id: jobg8-23643_225949656
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Financial Services Administrator
 company: Thrive Group - Agency - Permanent
 location: Wiltshire
@@ -384,18 +384,6 @@ location: Chippenham
 source: JobG8
 job_id: jobg8-23643_225935982
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part Time Customer Service Administrator
-company: 911 Staffing Ltd - Agency - Temporary
-location: Wiltshire
-source: JobG8
-job_id: jobg8-23643_225854891
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
 ---

@@ -4,7 +4,7 @@
 - Live route: `/walsall/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 42
+- automatic include: 9
+- automatic review: 48
 - automatic exclude: 0
-- effective include: 10
-- effective review: 42
+- effective include: 9
+- effective review: 48
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (9)
 
 ---
 action: 
@@ -40,11 +40,11 @@ reason: Exact approved Walsall workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Payable Clerk
-company: Barhale
-location: walsall
-source: WhatJobs
-job_id: whatjobs-7ba56b96ad9b13e246550e9a706632e6b311d6754905ff58ba4da63b6038a904
+title: Administrator
+company: Alma Personnel - Agency - Permanent
+location: Walsall
+source: JobG8
+job_id: jobg8-23643_225917799
 reason: Exact approved Walsall workplace.
 ---
 
@@ -53,10 +53,10 @@ action:
 decision: include
 automatic_decision: include
 title: Administrator
-company: Alma Personnel - Agency - Permanent
+company: Aspire People - Agency - Temporary
 location: Walsall
 source: JobG8
-job_id: jobg8-23643_225917799
+job_id: jobg8-23643_225949872
 reason: Exact approved Walsall workplace.
 ---
 
@@ -81,18 +81,6 @@ company: Walsall Housing Group
 location: walsall
 source: WhatJobs
 job_id: whatjobs-4d1f4801c1f99478a0e0b3a6d4daa6a543995383058474aa4f1d3d3b29dfe59f
-reason: Exact approved Walsall workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Income Billing Officer
-company: Belmont Recruitment - Agency - Contract
-location: Walsall
-source: JobG8
-job_id: jobg8-23643_225936366
 reason: Exact approved Walsall workplace.
 ---
 
@@ -144,7 +132,7 @@ job_id: jobg8-23643_225919221
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (42)
+## REVIEW (48)
 
 ---
 action: 
@@ -167,6 +155,18 @@ company: Alliance Personnel - Agency - Permanent
 location: Dudley
 source: JobG8
 job_id: jobg8-23643_225912627
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk
+company: Arnett UK - Agency - Contract
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225947920
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -211,11 +211,83 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: Aspire People - Agency - Temporary
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-23643_225949964
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: Pertemps Black Country Perms - Agency - Temporary
 location: Kingswinford
 source: JobG8
 job_id: jobg8-23643_225876173
 reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Hays Accounts and Finance - Agency - Permanent
+location: Wednesbury
+source: JobG8
+job_id: jobg8-23643_225893430
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Management Accountant
+company: SF Partners - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-23643_225938463
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BMW Service Advisor
+company: Sytner - Company - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-23643_225949521
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BMW Service Advisor
+company: Sytner Group - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-2677712
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Transaction Recruitment - Agency - Permanent
+location: Dudley
+source: JobG8
+job_id: jobg8-23643_225950147
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -270,11 +342,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Credit Control - Hyrbid
-company: Gleeson Recruitment Group - Agency - Permanent
-location: West Midlands
+title: Credit Controller
+company: Transaction Recruitment - Agency - Permanent
+location: Dudley
 source: JobG8
-job_id: jobg8-23643_225854505
+job_id: jobg8-23643_225900106
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -282,11 +354,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Transaction Recruitment - Agency - Permanent
-location: Dudley
+title: Customer Service Advisor
+company: Acorn Insurance Ltd - Agency - Permanent
+location: Halesowen
 source: JobG8
-job_id: jobg8-23643_225900106
+job_id: jobg8-23643_225950164
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -323,6 +395,18 @@ company: Dr Andreou & Partners
 location: Oldbury, B69 4DE
 source: NHS Jobs
 job_id: nhs-5795943
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: GP Receptionist
+company: Cannock Road Medical Practice
+location: Wolverhampton, WV11 2RF
+source: NHS Jobs
+job_id: nhs-5800424
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -462,35 +546,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Regional Business Administrator
-company: Edge Careers - Agency - Permanent
-location: Halesowen
-source: JobG8
-job_id: jobg8-23643_225853241
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Repairs Planner - Planning & Operations Coordinator
 company: Think Recruitment - Agency - Temporary
 location: Dudley
 source: JobG8
 job_id: jobg8-23643_225894878
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Resourcing Consultant
-company: Randstad Internal Resourcer - Agency - Temporary
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-23643_225854602
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -594,11 +654,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Service Co-Ordinator
-company: Black Cat Recruitment Ltd - Agency - Permanent
-location: Wednesbury
-source: JobG8
-job_id: jobg8-23643_225936003
+title: Senior Administrator
+company: The Dudley Group NHS Foundation Trust
+location: Brierley Hill, DY5 1RU
+source: NHS Jobs
+job_id: nhs-5796773
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -606,11 +666,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Site Coordination Administrator
-company: Aviva
-location: wolverhampton
-source: WhatJobs
-job_id: whatjobs-001b85235109046e149d214e1142a100c50bb15123ee3f5ec62a9f82357ba332
+title: Service Co-Ordinator
+company: Black Cat Recruitment Ltd - Agency - Permanent
+location: Wednesbury
+source: JobG8
+job_id: jobg8-23643_225936003
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

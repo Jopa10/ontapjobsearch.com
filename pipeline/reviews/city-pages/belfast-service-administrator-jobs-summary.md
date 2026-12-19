@@ -4,7 +4,7 @@
 - Live route: `/belfast/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
+- automatic include: 12
 - automatic review: 2
 - automatic exclude: 0
-- effective include: 11
+- effective include: 12
 - effective review: 2
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (12)
 
 ---
 action: 
@@ -117,6 +117,18 @@ company: Ernest Gordon Recruitment
 location: belfast
 source: WhatJobs
 job_id: whatjobs-4483d7fd4ec66b831f6fed3b4b30dce084d341c2406ae613b216cf356a966b48
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Office Assistant - Part time
+company: Affinity People - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225948587
 reason: Approved conservative Belfast launch catchment.
 ---
 

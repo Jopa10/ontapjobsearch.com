@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 59
+- automatic review: 56
 - automatic exclude: 0
 - effective include: 3
-- effective review: 59
+- effective review: 56
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: teaching-vacancies-receptionist-admin-assistant-31009fe4-5772-4936-8c25-
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (59)
+## REVIEW (56)
 
 ---
 action: 
@@ -83,18 +83,6 @@ company: Beyond Talent Solutions Limited
 location: barnsley
 source: WhatJobs
 job_id: whatjobs-61a3878ab300cd49ce50aad7d440c274a642007742739a601f8f51beeef21f78
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Sue Ross Recruitment Ltd - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225906911
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -139,18 +127,6 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: NHS Professionals - Company - Temporary
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225903312
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
 company: Rullion Managed Services - Agency - Contract
 location: Barnsley
 source: JobG8
@@ -167,6 +143,18 @@ company: Connected Search Group - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225945429
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BMW Purchase Ledger Clerk
+company: Sytner - Company - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225950241
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -719,30 +707,6 @@ company: Provide Education- South Yorkshire - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225878499
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Shipping & Logistics Coordinator
-company: Travail Employment Group - Agency - Temporary
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225903274
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Student Health Enablement Coordinator - Maternity Cover
-company: The Sheffield College
-location: sheffield
-source: WhatJobs
-job_id: whatjobs-42be522f38ef6a75032050e7137a6f728760e5532582f378af4d19e447fcc26b
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

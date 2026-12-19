@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 33
+- Effective included jobs: 32
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 33
-- automatic review: 1
+- automatic include: 32
+- automatic review: 0
 - automatic exclude: 0
-- effective include: 33
-- effective review: 1
+- effective include: 32
+- effective review: 0
 - effective exclude: 0
 
-## INCLUDE (33)
+## INCLUDE (32)
 
 ---
 action: 
@@ -105,18 +105,6 @@ company: Premier Recruitment Solutions Ltd - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225901296
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Corporate Paralegal
-company: LJ Recruitment - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225852020
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -268,6 +256,18 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Paralegal (Family Law)
+company: Aspire Recruitment
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-930405a3f76e8bc6ba2f40e09371bd2897a86917f73a6de768c1fb16247eb43e
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll & Pensions Administrator
 company: Search Consultancy Ltd - Agency - Permanent
 location: Liverpool
@@ -285,18 +285,6 @@ company: JGA Recruitment - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225896332
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Assistant
-company: Construction Resources - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225853253
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -328,11 +316,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Receptionist / Admin
-company: WESTMINSTER MEDICAL CENTRE
-location: Liverpool, L4 3TT
+title: Receptionist / Administrator
+company: Albion Surgery
+location: Liverpool, L6 2EH
 source: NHS Jobs
-job_id: nhs-5777851
+job_id: nhs-5796576
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -420,18 +408,6 @@ job_id: jobg8-23643_225905807
 reason: Approved conservative Liverpool launch catchment.
 ---
 
-## REVIEW (1)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Paid Media Specialist
-company: Zachary Daniels Ltd
-location: merseyside
-source: WhatJobs
-job_id: whatjobs-221bc56d0f61cdfed1c179c1f79ba4b1b876f08a22d9b3df31c166df508c12ac
-reason: Broad county location; review before Liverpool inclusion.
----
+## REVIEW (0)
 
 ## EXCLUDE (0)

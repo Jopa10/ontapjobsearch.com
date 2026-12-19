@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 58
-- automatic exclude: 29
+- automatic review: 55
+- automatic exclude: 30
 - effective include: 3
-- effective review: 58
-- effective exclude: 29
+- effective review: 55
+- effective exclude: 30
 
 ## INCLUDE (3)
 
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225868146
 reason: Exact approved Horsham workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (55)
 
 ---
 action: 
@@ -108,6 +108,18 @@ location: Sussex
 source: JobG8
 job_id: jobg8-23643_225914338
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Care UK
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-a36b1047cf1c29cc22519469cc818aa527cda94ef8a3a9f63e15ff0fc027dc75
+reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -246,23 +258,11 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller - Accounts Assistant
-company: Morgan Mckinley (Crawley) - Agency - Permanent
+title: Customer Service Administrator
+company: Lloyd Recruitment - East Grinstead - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225855415
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Coordinator
-company: Macfarlane Packaging - Company - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225896689
+job_id: jobg8-23643_225950902
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -306,11 +306,11 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: Alexander Lloyd - Agency - Permanent
+title: FieldView Administrator
+company: Carmichael UK - Agency - Contract
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225852481
+job_id: jobg8-23643_225949651
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -522,18 +522,6 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Premises Co-ordinator
-company: Office Angels - Agency - Contract
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225856124
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Private Client Secretary Mat Cover
 company: JS Legal Recruitment Ltd - Agency - Permanent
 location: Sussex
@@ -564,30 +552,6 @@ location: Battle
 source: JobG8
 job_id: jobg8-23643_225867737
 reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchasing Administrator
-company: Macfarlane Packaging - Company - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225930383
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchasing Coordinator
-company: Clearwater People Solutions - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225855623
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
 ---
@@ -758,7 +722,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
-## EXCLUDE (29)
+## EXCLUDE (30)
 
 ---
 action: 
@@ -824,6 +788,18 @@ reason: The stated workplace belongs outside the approved Horsham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Administrator (Secretarial and Admin)
+company: Guidant Global
+location: hove
+source: WhatJobs
+job_id: whatjobs-026aa707e1ee88f8e38c1c0497ae87873e5622a15249688231352598d149c47a
+reason: The stated workplace belongs outside the approved Horsham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Administrator / Receptionist
 company: South Downs Health and Care Ltd (SDHC)
 location: Eastbourne, BN20 7SS
@@ -865,6 +841,18 @@ company: STANFORD MEDICAL CENTRE
 location: Brighton, BN1 6AG
 source: NHS Jobs
 job_id: nhs-5766036
+reason: The stated workplace belongs outside the approved Horsham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Clinical Administrator
+company: Hastings & Rother Healthcare
+location: St. Leonards-on-sea, TN37 6BG, Hastings, TN34 3DW, St Leonard's on Sea, TN38 9QU
+source: NHS Jobs
+job_id: nhs-5798885
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 
@@ -1057,18 +1045,6 @@ company: Office Angels - Agency - Temporary
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225862878
-reason: The stated workplace belongs outside the approved Horsham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: School Receptionist/Administrator - Immediate Start
-company: Office Angels - Agency - Temporary
-location: Brighton
-source: JobG8
-job_id: jobg8-23643_225852881
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 

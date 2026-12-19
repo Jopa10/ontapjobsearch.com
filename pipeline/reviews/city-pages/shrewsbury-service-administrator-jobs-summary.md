@@ -29,10 +29,10 @@ action:
 decision: include
 automatic_decision: include
 title: Accounts Assistant
-company: Hays Accounts and Finance - Agency - Temporary
-location: Shrewsbury
-source: JobG8
-job_id: jobg8-23643_225903849
+company: Hays
+location: shrewsbury
+source: WhatJobs
+job_id: whatjobs-13c7f37d8dcd49b1df64aa4368861b022521ff854917b68764d5fb0da89277ad
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -41,10 +41,10 @@ action:
 decision: include
 automatic_decision: include
 title: Accounts Assistant
-company: Prince Personnel Limited
-location: shrewsbury
-source: WhatJobs
-job_id: whatjobs-129b56f87e93b549639edc7214ce262e3aa7f774eb96e53e001798d29feeb221
+company: Hays Accounts and Finance - Agency - Temporary
+location: Shrewsbury
+source: JobG8
+job_id: jobg8-23643_225903849
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -138,30 +138,6 @@ reason: Exact approved Shrewsbury workplace.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Assistant (Accounts Payable)
-company: Office Angels - Agency - Permanent
-location: Wellington
-source: JobG8
-job_id: jobg8-23643_225854239
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant (Sales Ledger)
-company: Office Angels - Agency - Permanent
-location: Wellington
-source: JobG8
-job_id: jobg8-23643_225853473
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Accounts Assistant - Fixed Term Contract
 company: Seymour John Ltd - Agency - Contract
 location: Oswestry
@@ -186,11 +162,11 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Clerk
-company: Prince Personnel Limited
-location: telford
-source: WhatJobs
-job_id: whatjobs-3d95123d54727ad6659a7c1d81e83a30f0057e9cb2943ab123630ab703f0861f
+title: Accounts Payable Assistant
+company: Morson Edge - Agency - Contract
+location: Shropshire
+source: JobG8
+job_id: jobg8-23643_225926242
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -198,11 +174,59 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Assistant
-company: Morson Edge - Agency - Contract
+title: Accounts Senior
+company: Addington Ball - Agency - Permanent
 location: Shropshire
 source: JobG8
-job_id: jobg8-23643_225926242
+job_id: jobg8-23643_225864747
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Addington Ball Recruitment Ltd - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-108372538
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator - Part Time
+company: Proactive Personnel Ltd - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-23643_225947991
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-23643_225893515
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Seymour John Ltd - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-23643_225873167
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -330,18 +354,6 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Internal Sales Executive
-company: The Sales Recruitment Network - Agency - Permanent
-location: Not Specified
-source: JobG8
-job_id: jobg8-23643_225144112
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Assistant
 company: Pertemps London - Agency - Permanent
 location: Shropshire
@@ -407,18 +419,6 @@ company: Cambrian Medical Centre
 location: Oswestry, SY11 1GA
 source: NHS Jobs
 job_id: nhs-5772010
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Project Administrator
-company: Prince Personnel Limited
-location: telford
-source: WhatJobs
-job_id: whatjobs-31c66ef3ab2866a2765262c293f2f76af3f2fa91036e80144845bbaf0b2d8aec
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

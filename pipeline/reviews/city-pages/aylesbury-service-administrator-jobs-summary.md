@@ -4,8 +4,8 @@
 - Live route: `/aylesbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
-- Threshold currently met: no
+- Effective included jobs: 4
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
-- automatic review: 60
+- automatic include: 4
+- automatic review: 58
 - automatic exclude: 0
-- effective include: 3
-- effective review: 60
+- effective include: 4
+- effective review: 58
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (4)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Oxford Health NHS Trust
+location: Aylesbury, HP20 1EG
+source: NHS Jobs
+job_id: nhs-5798270
+reason: Exact approved Aylesbury workplace.
+---
 
 ---
 action: 
@@ -60,7 +72,7 @@ job_id: nhs-5717360
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (60)
+## REVIEW (58)
 
 ---
 action: 
@@ -102,47 +114,11 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Activities Coordinator
-company: Agincare Group
-location: amersham
-source: WhatJobs
-job_id: whatjobs-4dac60b0cf5b597fdd1f40724989813667e6b6398afe3c3ca438af6c293644f5
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator
 company: Equation Recruitment - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225506226
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator / Customer Services Professional
-company: Colbern Limited - Agency - Contract
-location: Milton Keynes
-source: JobG8
-job_id: jobg8-23643_225857828
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Afternoon Receptionist
-company: Osborne Appointments - Agency - Temporary
-location: Milton Keynes
-source: JobG8
-job_id: jobg8-23643_225913289
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -167,18 +143,6 @@ company: JR Recruitment - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225919736
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Brand & Marketing Executive
-company: Agria Pet Insurance - Agency - Contract
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-23643_225882926
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -294,18 +258,6 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Advisor
-company: Major Recruitment Midlands Perms - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-23643_225855751
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Service Coordinator
 company: Orion Electrotech - Engineering & Technical - Agency - Permanent
 location: Marlow
@@ -342,6 +294,18 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Customer Services Executive
+company: Bucks and Berks Recruitment - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-2671868
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Document Controller
 company: Skyward Select Recruitment Solutions Ltd - Agency - Permanent
 location: Buckinghamshire
@@ -371,6 +335,30 @@ company: Kents Hill Park all-through school
 location: Milton Keynes
 source: Teaching Vacancies
 job_id: teaching-vacancies-exams-officer-kents-hill-park-all-through-school
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: The Resourcing Team - Agency - Permanent
+location: Buckingham
+source: JobG8
+job_id: jobg8-23643_225950846
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior Content Marketing Executive
+company: Cameo Consultancy - Agency - Permanent
+location: Buckingham
+source: JobG8
+job_id: jobg8-23643_225948622
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -499,18 +487,6 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
-company: CV Technical
-location: milton keynes
-source: WhatJobs
-job_id: whatjobs-1fb778f083d9c49fa34c51bfaf6eb2bc13336d95198b275e75795df2bebe57c5
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
 company: CV Technical - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
@@ -522,23 +498,11 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-23643_225855606
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: People Team Assistant
-company: Hearing Dogs for Deaf People - Agency - Permanent
-location: Buckinghamshire
-source: JobG8
-job_id: jobg8-2673288
+title: Planning Administrator
+company: SECURITAS SECURITY SERVICES LTD
+location: milton keynes
+source: WhatJobs
+job_id: whatjobs-8f85d05734cccbdf5024e3ca777d22ef64a97eb223dd26ffc0d25c8c89988094
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -575,6 +539,18 @@ company: Think Specialist Recruitment - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225870668
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Recruitment & HR Administrator
+company: Bucks & Berks Recruitment PLC
+location: high wycombe
+source: WhatJobs
+job_id: whatjobs-15321a51f496f7269e7d637cfb778bb095a8211092d801076a3a941de31061d6
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -743,6 +719,18 @@ company: Osborne Appointments - Agency - Temporary
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225923448
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Project Administrator
+company: Dovetail HRS - Agency - Permanent
+location: Buckinghamshire
+source: JobG8
+job_id: jobg8-23643_225949736
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

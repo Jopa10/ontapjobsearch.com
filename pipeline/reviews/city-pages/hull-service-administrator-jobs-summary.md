@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 15
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 4
+- automatic include: 17
+- automatic review: 6
 - automatic exclude: 0
-- effective include: 15
-- effective review: 4
+- effective include: 17
+- effective review: 6
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (17)
 
 ---
 action: 
@@ -56,7 +56,7 @@ title: Administrator
 company: Hull University Teaching Hospitals NHS Trust
 location: Hull, HU3 2JZ
 source: NHS Jobs
-job_id: nhs-5782542
+job_id: nhs-5780875
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -196,6 +196,30 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Senior Administration Assistant
+company: Humber Teaching NHS Foundation Trust
+location: Hull, HU6 8QG
+source: NHS Jobs
+job_id: nhs-5785206
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Co-Ordinator
+company: Black Cat Recruitment Ltd - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-23643_225949699
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Shipping Planner
 company: Hays Business Support - Agency - Permanent
 location: Hull
@@ -204,7 +228,7 @@ job_id: jobg8-23643_225918281
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (4)
+## REVIEW (6)
 
 ---
 action: 
@@ -228,6 +252,30 @@ location: Beverley
 source: JobG8
 job_id: jobg8-23643_225731702
 reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Administrator
+company: Consortium Professional Recruitment Ltd - Agency - Permanent
+location: East Yorkshire
+source: JobG8
+job_id: jobg8-23643_225944981
+reason: Broad regional location; review before Hull inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Administrator
+company: Winsearch - Agency - Permanent
+location: East Yorkshire
+source: JobG8
+job_id: jobg8-23643_225939394
+reason: Broad regional location; review before Hull inclusion.
 ---
 
 ---

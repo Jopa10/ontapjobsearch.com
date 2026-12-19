@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 68
+- Effective included jobs: 69
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 68
-- automatic review: 12
-- automatic exclude: 6
-- effective include: 68
-- effective review: 12
-- effective exclude: 6
+- automatic include: 69
+- automatic review: 14
+- automatic exclude: 7
+- effective include: 69
+- effective review: 14
+- effective exclude: 7
 
-## INCLUDE (68)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts / Admin Support Assistant
-company: RGB Recruitment - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225853004
-reason: Approved conservative Birmingham launch catchment.
----
+## INCLUDE (69)
 
 ---
 action: 
@@ -100,18 +88,6 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Receivable Clerk (6-month FTC)
-company: Fisher German - Agency - Contract
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225867536
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Ad Hoc Corporate Receptionist
 company: Search Consultancy Ltd - Agency - Temporary
 location: Birmingham
@@ -137,6 +113,18 @@ action:
 decision: include
 automatic_decision: include
 title: Administrator
+company: Aspire People - Agency - Temporary
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225949764
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
 company: University College Birmingham - Company - Permanent
 location: Birmingham
 source: JobG8
@@ -153,6 +141,30 @@ company: Carbon 60 - Agency - Contract
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225912365
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Management Accountant
+company: Michael Page - Agency - Temporary
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225933846
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Management Accountant
+company: SF Partners - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225882184
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -208,11 +220,11 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Branch Administrator
-company: Blue Moon Recruitment - Agency - Permanent
+title: Bookkeeper & Accounts Preparation Accountant
+company: WORKFORCE STAFFING LTD - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_224965814
+job_id: jobg8-108378788
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -388,11 +400,11 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Executive Assistant
-company: Surecall Recruitment - Agency - Temporary
+title: Document Coordinator / Team Assistant
+company: Office Angels - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_225866077
+job_id: jobg8-23643_225949835
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -400,11 +412,11 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Expo & Events Coordinator
-company: Kuehne+Nagel
-location: birmingham
-source: WhatJobs
-job_id: whatjobs-841082536ce1dfd115f2c6031bc6bcaaf7378529c4de7c8ec60ac8b2ca1063bc
+title: Executive Assistant
+company: Surecall Recruitment - Agency - Temporary
+location: Birmingham
+source: JobG8
+job_id: jobg8-23643_225866077
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -496,18 +508,6 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Office Administrator
-company: OCC Group Limited - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225925345
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Onsite Coordinator
 company: Proman - Agency - Permanent
 location: Birmingham
@@ -561,6 +561,18 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225925697
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Part Time Evening Receptionist
+company: Garretts Green Lane Surgery
+location: Birmingham, B26 2SB
+source: NHS Jobs
+job_id: nhs-5799825
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -840,7 +852,31 @@ job_id: jobg8-23643_225911386
 reason: Approved conservative Birmingham launch catchment.
 ---
 
-## REVIEW (12)
+## REVIEW (14)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People - Agency - Temporary
+location: Sutton Coldfield
+source: JobG8
+job_id: jobg8-23643_225950166
+reason: No approved Birmingham catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People Limited - Agency - Permanent
+location: Sutton Coldfield
+source: JobG8
+job_id: jobg8-2679322
+reason: No approved Birmingham catchment rule matched; local review required.
+---
 
 ---
 action: 
@@ -986,7 +1022,19 @@ job_id: whatjobs-54eac84f42c6f240df9e241c4ac0b10b43700986b0175422c3f058a82578229
 reason: No approved Birmingham catchment rule matched; local review required.
 ---
 
-## EXCLUDE (6)
+## EXCLUDE (7)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Supervisor
+company: Transaction Recruitment - Agency - Permanent
+location: Solihull
+source: JobG8
+job_id: jobg8-23643_225930338
+reason: Separate exact-city market at launch.
+---
 
 ---
 action: 

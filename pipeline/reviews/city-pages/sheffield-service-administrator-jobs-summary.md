@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 27
+- Effective included jobs: 26
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 27
+- automatic include: 26
 - automatic review: 11
-- automatic exclude: 24
-- effective include: 27
+- automatic exclude: 22
+- effective include: 26
 - effective review: 11
-- effective exclude: 24
+- effective exclude: 22
 
-## INCLUDE (27)
+## INCLUDE (26)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: V-Recruit - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225867621
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Sue Ross Recruitment Ltd - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225906911
 reason: Approved Sheffield catchment.
 ---
 
@@ -81,6 +69,18 @@ company: Connected Search Group - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225945429
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: BMW Purchase Ledger Clerk
+company: Sytner - Company - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225950241
 reason: Approved Sheffield catchment.
 ---
 
@@ -328,18 +328,6 @@ reason: Approved Sheffield catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Student Health Enablement Coordinator - Maternity Cover
-company: The Sheffield College
-location: sheffield
-source: WhatJobs
-job_id: whatjobs-42be522f38ef6a75032050e7137a6f728760e5532582f378af4d19e447fcc26b
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Temporary Business Support Administrator
 company: Office Angels - Agency - Temporary
 location: Sheffield
@@ -482,7 +470,7 @@ job_id: jobg8-23643_225907693
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (24)
+## EXCLUDE (22)
 
 ---
 action: 
@@ -517,18 +505,6 @@ company: Kingfisher Primary Academy
 location: Doncaster
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-6f6163cf-9767-477a-86df-bba876aba53a
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: NHS Professionals - Company - Temporary
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225903312
 reason: Separate employment market.
 ---
 
@@ -745,18 +721,6 @@ company: Austin Banks - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225886524
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Shipping & Logistics Coordinator
-company: Travail Employment Group - Agency - Temporary
-location: Doncaster
-source: JobG8
-job_id: jobg8-23643_225903274
 reason: Separate employment market.
 ---
 

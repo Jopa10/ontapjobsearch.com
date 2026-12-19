@@ -4,7 +4,7 @@
 - Live route: `/macclesfield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
+- automatic include: 6
 - automatic review: 11
 - automatic exclude: 0
-- effective include: 5
+- effective include: 6
 - effective review: 11
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (6)
 
 ---
 action: 
@@ -57,6 +57,18 @@ company: Belcan - Agency - Permanent
 location: Macclesfield
 source: JobG8
 job_id: jobg8-23643_225894787
+reason: Exact approved Macclesfield workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Support Administrator
+company: Peaks & Plains Housing Trust
+location: macclesfield
+source: WhatJobs
+job_id: whatjobs-aed9cec331e8695c1283894909ea99297ee05ad35a2cb041c55790f88c8b0ad9
 reason: Exact approved Macclesfield workplace.
 ---
 
@@ -102,18 +114,6 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Accountable Recruitment
-location: knutsford
-source: WhatJobs
-job_id: whatjobs-2f4d82eeaa4d43863ca7fa14977c5c959b4011d5bd7eea312396afee6b429638
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Assistant
 company: Forrest Recruitment - Agency - Permanent
 location: Knutsford
@@ -143,6 +143,18 @@ company: 365 Recruit - Agency - Permanent
 location: Wilmslow
 source: JobG8
 job_id: jobg8-23643_225945135
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Administrator
+company: HR Recruit
+location: knutsford
+source: WhatJobs
+job_id: whatjobs-a798f67128bca4a9b7d068265478fa0a5b41a43c465cfd10ad0e478afc9529b9
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

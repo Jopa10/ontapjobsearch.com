@@ -4,7 +4,7 @@
 - Live route: `/warwick/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 94
+- automatic include: 5
+- automatic review: 92
 - automatic exclude: 0
-- effective include: 4
-- effective review: 94
+- effective include: 5
+- effective review: 92
 - effective exclude: 0
 
-## INCLUDE (4)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Brellis Recruitment - Agency - Permanent
-location: Warwick
-source: JobG8
-job_id: jobg8-23643_225854433
-reason: Exact approved Warwick workplace.
----
+## INCLUDE (5)
 
 ---
 action: 
@@ -45,6 +33,30 @@ company: Workforce Staffing Ltd - Agency - Permanent
 location: Warwick
 source: JobG8
 job_id: jobg8-23643_225943787
+reason: Exact approved Warwick workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: HR Administrator
+company: Warwick Schools Foundation
+location: warwick
+source: WhatJobs
+job_id: whatjobs-88f1a15ce5ec61a740f29414b1644611d1d2fc19ddd8218d54ecde3b7e6f2208
+reason: Exact approved Warwick workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Officer
+company: RECfinancial
+location: warwick
+source: WhatJobs
+job_id: whatjobs-830e4d2d2b29bfddc9593890d270bedeb5a96120c5d6df644c1e41b5e9e2dd47
 reason: Exact approved Warwick workplace.
 ---
 
@@ -72,7 +84,7 @@ job_id: jobg8-23643_225673829
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (94)
+## REVIEW (92)
 
 ---
 action: 
@@ -199,18 +211,6 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: SVB Solutions - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225854207
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
 company: The Supply Register - Agency - Temporary
 location: Stratford-Upon-Avon
 source: JobG8
@@ -239,6 +239,18 @@ company: Shipston High School
 location: Shipston-on-Stour
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-shipston-high-school-shipston-on-stour-warwickshire
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BMW Corporate Administrator
+company: Sytner - Company - Permanent
+location: Coventry
+source: JobG8
+job_id: jobg8-23643_225950611
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -306,18 +318,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Business Support Officer
-company: Creative Support
-location: rugby
-source: WhatJobs
-job_id: whatjobs-8214e4800635874288476d2de733083d695933b962f753c8e2265ceb4004a2eb
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Commercial Property Paralegal
 company: Bell Cornwall Recruitment - Agency - Permanent
 location: Warwickshire
@@ -366,11 +366,35 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: Transaction Recruitment - Agency - Temporary
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225949634
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Controller ( immediate start )
 company: SolviT Recruitment Ltd - Agency - Temporary
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225939879
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller (B2B)
+company: SolviT Recruitment Ltd - Agency - Temporary
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225948610
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -407,18 +431,6 @@ company: Davies Turner - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225924658
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Administrator
-company: Gi Group - Agency - Temporary
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225923635
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -491,18 +503,6 @@ company: Historic Coventry Trust - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2665540
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Executive Assistant
-company: The Caraires Consultancy - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225855698
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -690,35 +690,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Office & Facilities Coordinator
-company: Edwards Employment Solutions Ltd - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225856094
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Office Administrator
 company: Arden Personnel - Agency - Permanent
 location: Stratford-Upon-Avon
 source: JobG8
 job_id: jobg8-23643_225909954
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Office Administrator
-company: Edwards Employment Solutions Ltd - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-23643_225856045
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -786,18 +762,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Coordinator
-company: Macfarlane Packaging - Company - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225920725
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll Officer
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Warwickshire
@@ -811,10 +775,10 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Officer
-company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
+company: RECfinancial - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-23643_225931078
+job_id: jobg8-23643_225948428
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -822,11 +786,23 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Specialist
+title: Payroll Officer
 company: Rose & Young Recruitment Ltd
 location: coventry
 source: WhatJobs
-job_id: whatjobs-7127b79788ff1adf118ffd7e7e8c6cc0b65c557bd101226af9a173422d57aad0
+job_id: whatjobs-9ac90f6a0bf4b1d9f2a6463fab6d88bddaf2fb1333289a1dbc4eb873204e2b94
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Officer
+company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-23643_225931078
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -954,6 +930,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Sales and Retention Administrator
+company: Independent Garage Association
+location: coventry
+source: WhatJobs
+job_id: whatjobs-a1532b7a437065cf3665cfe5e754f74c9ca9af984216fc795635770cb53e393c
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Coordinator
 company: Reed Specialist Recruitment - Agency - Permanent
 location: Warwickshire
@@ -1038,11 +1026,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Senior Marketing Executive (12-Month Fixed-Term Contract)
-company: Universal Business Team - Agency - Contract
-location: Leamington Spa
+title: Senior Recruitment Partner
+company: Vectis Recruitment - Agency - Permanent
+location: Warwickshire
 source: JobG8
-job_id: jobg8-23643_225854979
+job_id: jobg8-23643_225935250
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -1050,11 +1038,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Senior Recruitment Partner
-company: Vectis Recruitment - Agency - Permanent
+title: Service Advisor
+company: GROUP 1 AUTOMOTIVE - Company - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-23643_225935250
+job_id: jobg8-108472530
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

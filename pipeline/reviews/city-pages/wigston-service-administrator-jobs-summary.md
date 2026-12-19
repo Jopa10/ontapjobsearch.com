@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 89
+- automatic review: 93
 - automatic exclude: 0
 - effective include: 0
-- effective review: 89
+- effective review: 93
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (89)
+## REVIEW (93)
 
 ---
 action: 
@@ -47,30 +47,6 @@ company: SF Partners - Agency - Permanent
 location: Coalville
 source: JobG8
 job_id: jobg8-23643_225904971
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: RECfinancial
-location: market harborough
-source: WhatJobs
-job_id: whatjobs-255576bab681aa88b6425d92d15cec93bb03511666ac44e4c7369c297d1b3344
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: RECfinancial - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225852598
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -126,11 +102,47 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Semi Senior
+company: Michael Page - Agency - Permanent
+location: Leicestershire
+source: JobG8
+job_id: jobg8-23643_225865597
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Exemplar Health Care
+location: coalville
+source: WhatJobs
+job_id: whatjobs-914a64ec25d7fefd81e85b0ba9e25688b1cc6ea4f293fb18af968cfa27637bab
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Exemplar Health Care
+location: leicester
+source: WhatJobs
+job_id: whatjobs-a78933acc8c5ece6b3c58b47af9e79b353fc5e7999320e7eae27edab531438b2
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Activities Coordinator
 company: Royal Masonic Benevolent Institution
 location: leicester
 source: WhatJobs
-job_id: whatjobs-56b2dd4abd6279498258361e1bcc221d701085e3719b85046c440d7396de2588
+job_id: whatjobs-3001cac318b0f2ddf7d042b1ec46010c761de61d513725ff6410455455eccaf7
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -282,11 +294,11 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper/Administrator (P/T)
-company: Evergreen Water Solutions Ltd - Agency - Permanent
-location: Leicestershire
+title: Assistant Accountant
+company: SF Partners - Agency - Permanent
+location: Market Harborough
 source: JobG8
-job_id: jobg8-23643_225900188
+job_id: jobg8-23643_225920646
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -294,11 +306,23 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Care Rota Coordinator / Scheduler
-company: New Horizons Care
-location: market harborough
-source: WhatJobs
-job_id: whatjobs-022f868b117aa5a863cb697372ae461ef7f2f822fbc6acff5618a0ca75678b09
+title: Assistant Management Accountant
+company: Hamilton Woods - Agency - Permanent
+location: Leicester
+source: JobG8
+job_id: jobg8-23643_225858529
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper/Administrator (P/T)
+company: Evergreen Water Solutions Ltd - Agency - Permanent
+location: Leicestershire
+source: JobG8
+job_id: jobg8-23643_225900188
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -522,6 +546,18 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Estimator / Sales Coordinator
+company: Simtec Materials Testing
+location: leicester
+source: WhatJobs
+job_id: whatjobs-a10287838332fafb270b172923945f5911c971f71ba56f57dfb00f8d012a7810
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Executive Assistant
 company: Blue Legal - Agency - Permanent
 location: Leicester
@@ -551,6 +587,18 @@ company: Pontoon - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225945107
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Business Partner
+company: emh group
+location: coalville
+source: WhatJobs
+job_id: whatjobs-997d42019e034f8dfa50f8072860a4ae3a20f045c8b8978b36d82ae409244750
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -678,18 +726,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Junior Business Administrator
-company: CRC Recruitment Ltd - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225853800
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Key Accounts Administrator (Fixed Term Contract)
 company: Otis
 location: leicester
@@ -751,6 +787,18 @@ action:
 decision: review
 automatic_decision: review
 title: Office Administrator
+company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
+location: Leicestershire
+source: JobG8
+job_id: jobg8-23643_225950517
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Office Administrator
 company: Technical Surfaces Limited - Agency - Permanent
 location: Leicestershire
 source: JobG8
@@ -798,6 +846,18 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Part-Time Digital Marketer
+company: Rose & Young Recruitment Ltd
+location: lutterworth
+source: WhatJobs
+job_id: whatjobs-49fcfbf0586c093d8d744ddc4dfef60583e5e71465820e91ac1e7e5323c85ea8
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payout Administrator
 company: Ultimate Finance
 location: lutterworth
@@ -811,34 +871,10 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
-company: RECfinancial - Agency - Contract
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225852669
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
 company: This is Alexander Faraday Limited - Agency - Contract
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225859093
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Personal Brand Content Executive
-company: Quorn Country Tiles Limited
-location: loughborough
-source: WhatJobs
-job_id: whatjobs-19d811b9ff38fdf244bc60f7dcc74bd5e693fe888311f29f383564e13d499451
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -899,6 +935,18 @@ company: Spire Healthcare - Company - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225868585
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: DHU Healthcare
+location: Market Harborough, LE16 7BN
+source: NHS Jobs
+job_id: nhs-5800285
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

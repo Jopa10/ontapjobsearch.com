@@ -186,18 +186,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Care Assistant - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225904319
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Domiciliary Homecare Worker
 company: Nurseplus UK Ltd - Agency - Temporary
 location: Hampshire
@@ -228,6 +216,18 @@ location: Waterlooville
 source: JobG8
 job_id: jobg8-23643_225933738
 reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Healthcare Assistant
+company: Connect2Hampshire - Agency - Temporary
+location: Alton
+source: JobG8
+job_id: jobg8-23643_225948161
+reason: Broad location; review before city inclusion.
 ---
 
 ---

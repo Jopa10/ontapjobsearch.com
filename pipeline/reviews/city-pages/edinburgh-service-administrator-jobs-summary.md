@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
+- automatic include: 17
 - automatic review: 2
 - automatic exclude: 0
-- effective include: 16
+- effective include: 17
 - effective review: 2
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (17)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Clark Contracts Limited
+location: edinburgh
+source: WhatJobs
+job_id: whatjobs-12de00cdccd22152a194b450d6c9faea2a73bdf9f210d705d4c81bf2a643e65d
+reason: Approved conservative Edinburgh launch catchment.
+---
 
 ---
 action: 
@@ -64,6 +76,18 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service Advisor
+company: Pontoon - Agency - Temporary
+location: Edinburgh
+source: JobG8
+job_id: jobg8-23643_225949139
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Advisor - Business Contact Centre
 company: Business Stream - Agency - Permanent
 location: Edinburgh
@@ -93,18 +117,6 @@ company: Hi Vis Hire Ltd - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225875025
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: HR & Recruitment Administrator
-company: Search Consultancy Ltd - Agency - Contract
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225853724
 reason: Approved conservative Edinburgh launch catchment.
 ---
 

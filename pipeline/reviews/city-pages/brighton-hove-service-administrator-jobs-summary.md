@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 59
-- automatic exclude: 18
+- automatic review: 56
+- automatic exclude: 19
 - effective include: 13
-- effective review: 59
-- effective exclude: 18
+- effective review: 56
+- effective exclude: 19
 
 ## INCLUDE (13)
 
@@ -57,6 +57,18 @@ company: Hatched Recruitment Group - Agency - Temporary
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225939333
+reason: Approved Brighton & Hove catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator (Secretarial and Admin)
+company: Guidant Global
+location: hove
+source: WhatJobs
+job_id: whatjobs-026aa707e1ee88f8e38c1c0497ae87873e5622a15249688231352598d149c47a
 reason: Approved Brighton & Hove catchment.
 ---
 
@@ -160,18 +172,6 @@ reason: Approved Brighton & Hove catchment.
 action: 
 decision: include
 automatic_decision: include
-title: School Receptionist/Administrator - Immediate Start
-company: Office Angels - Agency - Temporary
-location: Brighton
-source: JobG8
-job_id: jobg8-23643_225852881
-reason: Approved Brighton & Hove catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Telesales Executive
 company: Michael Page - Agency - Permanent
 location: Hove
@@ -180,7 +180,7 @@ job_id: jobg8-23643_225931220
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (59)
+## REVIEW (56)
 
 ---
 action: 
@@ -228,6 +228,18 @@ location: Sussex
 source: JobG8
 job_id: jobg8-23643_225914338
 reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Care UK
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-a36b1047cf1c29cc22519469cc818aa527cda94ef8a3a9f63e15ff0fc027dc75
+reason: No approved Brighton & Hove catchment rule matched; local review required.
 ---
 
 ---
@@ -366,23 +378,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller - Accounts Assistant
-company: Morgan Mckinley (Crawley) - Agency - Permanent
+title: Customer Service Administrator
+company: Lloyd Recruitment - East Grinstead - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225855415
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Coordinator
-company: Macfarlane Packaging - Company - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225896689
+job_id: jobg8-23643_225950902
 reason: Broad location; review before city inclusion.
 ---
 
@@ -438,11 +438,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator
-company: Alexander Lloyd - Agency - Permanent
+title: FieldView Administrator
+company: Carmichael UK - Agency - Contract
 location: Sussex
 source: JobG8
-job_id: jobg8-23643_225852481
+job_id: jobg8-23643_225949651
 reason: Broad location; review before city inclusion.
 ---
 
@@ -654,18 +654,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Premises Co-ordinator
-company: Office Angels - Agency - Contract
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225856124
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Private Client Secretary Mat Cover
 company: JS Legal Recruitment Ltd - Agency - Permanent
 location: Sussex
@@ -696,30 +684,6 @@ location: Battle
 source: JobG8
 job_id: jobg8-23643_225867737
 reason: No approved Brighton & Hove catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchasing Administrator
-company: Macfarlane Packaging - Company - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225930383
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchasing Coordinator
-company: Clearwater People Solutions - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225855623
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -890,7 +854,7 @@ job_id: jobg8-23643_225931154
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (18)
+## EXCLUDE (19)
 
 ---
 action: 
@@ -949,6 +913,18 @@ company: The Best Connection - Agency - Permanent
 location: Worthing
 source: JobG8
 job_id: jobg8-23643_225916214
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Clinical Administrator
+company: Hastings & Rother Healthcare
+location: St. Leonards-on-sea, TN37 6BG, Hastings, TN34 3DW, St Leonard's on Sea, TN38 9QU
+source: NHS Jobs
+job_id: nhs-5798885
 reason: Separate employment market.
 ---
 

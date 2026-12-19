@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 51
+- automatic include: 8
+- automatic review: 53
 - automatic exclude: 0
-- effective include: 10
-- effective review: 51
+- effective include: 8
+- effective review: 53
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (8)
 
 ---
 action: 
@@ -100,35 +100,11 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: PMO Coordinator
-company: IMT Resourcing Solutions - Agency - Permanent
-location: Gloucester
-source: JobG8
-job_id: jobg8-23643_225857784
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Receptionist
 company: Travail Employment Group - Agency - Temporary
 location: Gloucester
 source: JobG8
 job_id: jobg8-23643_225940277
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Residential Conveyancing Paralegal
-company: TSR Legal - South West
-location: gloucester
-source: WhatJobs
-job_id: whatjobs-7ab200a2a85299ac793a72abe67271df8f8d829de79e75517c772fa34f34de8a
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -144,7 +120,19 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (51)
+## REVIEW (53)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Access Arrangement Coordinator (PT, 13hrs)
+company: Lift Schools - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-108468821
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -259,6 +247,18 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
+company: Gloucestershire Health and Care NHS Foundation Trust
+location: Cheltenham, GL50 4DP
+source: NHS Jobs
+job_id: nhs-5800524
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
 company: Usay Compare
 location: cirencester
 source: WhatJobs
@@ -287,6 +287,30 @@ company: Matchtech - Agency - Contract
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225326656
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Ashley Rees Associates - Agency - Permanent
+location: Stroud
+source: JobG8
+job_id: jobg8-23643_225943403
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Morgan McKinley (South West) - Agency - Contract
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-23643_225925150
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -330,35 +354,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Client Service Admin
-company: i2i Recruitment - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225851918
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Client Services Account Manager
 company: Rise Technical Recruitment - Agency - Permanent
 location: Cheltenham
 source: JobG8
 job_id: jobg8-23643_225935447
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Client Services Administrator
-company: i2i Recruitment - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225851905
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -414,11 +414,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Customer Sales Administrator
-company: SAFRAN UK - Agency - Permanent
+title: Customer Service Administrator
+company: Ashley Rees Associates - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-23643_225856138
+job_id: jobg8-23643_225948368
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -431,18 +431,6 @@ company: Coburg Banks Limited - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225869324
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Support Administrator
-company: Gi Group - Agency - Temporary
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225888931
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -582,6 +570,18 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Office Administrator - Part Time
+company: Thrive SW - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-23643_225949691
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Operations Administrator
 company: CKB Recruitment Ltd - Agency - Permanent
 location: Gloucestershire
@@ -623,18 +623,6 @@ company: Ashley Rees Associates - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225913482
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: Compass UK & Ireland
-location: moreton in marsh
-source: WhatJobs
-job_id: whatjobs-7296b0180c650c24c96fe8cdf2ff1adbbd1c7a36dcb953dc4f2df1c44f897f83
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -695,6 +683,18 @@ company: Richard Abson Group - Agency - Permanent
 location: Cheltenham
 source: JobG8
 job_id: jobg8-2601230
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Co-Ordinator
+company: Siamo Group Ltd
+location: cirencester
+source: WhatJobs
+job_id: whatjobs-adba587b01c152dbf8f11c4e7079b6ca77bdd1d786ad10ba39937e057f00792c
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
