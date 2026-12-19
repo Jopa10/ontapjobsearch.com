@@ -1,7 +1,7 @@
 """Shared auditable rules for operational office vacancies.
 
-Only salary-backed, recognisable operational titles override title seniority.
-Other eligibility checks, qualifications, role relevance and scope remain binding.
+Credible salary within the applicable regional threshold removes rank-only barriers.
+The original title and all occupational and advert-level safeguards remain binding.
 """
 import re
 from html import unescape
@@ -28,6 +28,43 @@ def operational_title_family(title):
 def salary_backed_title(title, lower, upper, threshold=40000, ceiling=50000):
     return bool(operational_title_family(title) and lower is not None and upper is not None
                 and 0 < lower <= threshold and lower <= upper <= ceiling)
+
+# Rank terms are not themselves occupations. Do not remove them from the
+# advertised title or suppress specialist/qualification exclusions.
+SENIORITY_WORD = re.compile(r"\b(?:senior|semi[- ]?senior|manager|lead|leader|supervisor|head|director|chief|deputy|principal|strategic)\b", re.I)
+RANK_ONLY_ADMIN_HITS = frozenset({"senior", "senior manager", "manager", "lead", "leader", "chief", "director", "head"})
+
+def salary_allows_seniority_evaluation(title, pay, *, ceiling=50000):
+    """A pay-backed rank exception is eligibility for evaluation, never inclusion."""
+    return bool(SENIORITY_WORD.search(title) and pay.status not in {"missing", "corrupt", "unassessed"}
+                and not pay.corrupt and pay.annual_lower_gbp is not None
+                and pay.annual_upper_gbp is not None
+                and 0 < pay.annual_lower_gbp <= pay.review_threshold_gbp
+                and pay.annual_lower_gbp <= pay.annual_upper_gbp <= ceiling)
+
+def family_seniority_evaluation(title, description, period, lower, upper, region, *, ceiling=50000):
+    """Use the same existing salary assessment and description fallback for both suppliers."""
+    if not region or not SENIORITY_WORD.search(title):
+        return False
+    from .service_admin_pipeline_core import SALARY_THRESHOLDS, extract_salary_from_description
+    from .pipeline_refinement import assess_salary
+    pay = assess_salary(salary_min=lower, salary_max=upper, salary_period=period,
+                        salary_text=extract_salary_from_description(description),
+                        region=region, thresholds=SALARY_THRESHOLDS, family="admin_service")
+    return salary_allows_seniority_evaluation(title, pay, ceiling=ceiling)
+
+def seniority_suitability_hold(title, description):
+    from .service_admin_pipeline_core import (
+        absolute_hard_fail_hits, normalise_title_for_register,
+        LANGUAGE_REQUIRED_DESCRIPTION_RE, MANDATORY_PROFESSIONAL_QUALIFICATION_RE,
+    )
+    if absolute_hard_fail_hits(normalise_title_for_register(title)):
+        return "owner absolute title exclusion"
+    if LANGUAGE_REQUIRED_DESCRIPTION_RE.search(description):
+        return "mandatory language"
+    if MANDATORY_PROFESSIONAL_QUALIFICATION_RE.search(description):
+        return "mandatory professional qualification"
+    return ""
 
 def geography_alias_key(value):
     value = unescape(str(value or "")).casefold()
@@ -215,4 +252,3 @@ def explicit_salary_fields(lo,hi):
     p=re.sub(r"^per\s+","",p.casefold())
     period={"hour":"hourly","hr":"hourly","year":"annual","annum":"annual","annually":"annual","day":"daily","week":"weekly","month":"monthly"}.get(p,p)
     return lower,upper,period
-

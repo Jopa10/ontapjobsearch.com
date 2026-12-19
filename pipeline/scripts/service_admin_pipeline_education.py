@@ -80,6 +80,7 @@ def _matching_labels(title: str, patterns: tuple[tuple[str, re.Pattern[str]], ..
 def classify_title(
     title: str,
     title_register: dict[str, dict[str, str]] | None = None,
+    *, salary_seniority: bool = False,
 ) -> tuple[str, str, int, str]:
     """Classify education-sector office roles before the legacy school hard-pass.
 
@@ -100,8 +101,11 @@ def classify_title(
             "STABLE",
         )
 
+    if salary_seniority and core.absolute_hard_fail_hits(core.normalise_title_for_register(title)):
+        return _ORIGINAL_CLASSIFY_TITLE(title, title_register, salary_seniority=True)
+
     if _EDUCATION_SECTOR_RE.search(clean_title):
-        if _EDUCATION_SENIORITY_RE.search(clean_title):
+        if _EDUCATION_SENIORITY_RE.search(clean_title) and not salary_seniority:
             classification = "HARD_PASS"
             return (
                 classification,
@@ -119,7 +123,7 @@ def classify_title(
                 "STABLE",
             )
 
-    return _ORIGINAL_CLASSIFY_TITLE(title, title_register)
+    return _ORIGINAL_CLASSIFY_TITLE(title, title_register, salary_seniority=salary_seniority)
 
 
 def process(*args: Any, **kwargs: Any):

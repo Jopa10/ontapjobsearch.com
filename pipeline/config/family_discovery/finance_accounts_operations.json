@@ -81,5 +81,9 @@
     "\\baccount\\s+(manager|executive|handler|co-?ordinator)\\b",
     "\\baccounts?\\s+executive\\b",
     "\\b(finance|accounts?|accounting)\\b.*\\b(qualified|acca|cima|aca|cpa)\\b"
+  ],
+  "rank_only_title_patterns": [
+    "\\b(senior|semi[- ]?senior|lead|leader|supervisor|manager|head|director|chief|trustee|partner|principal|strategic)\\b.*\\b(finance|financial|accounts?|accounting|accountants?|bookkeep(?:er|ing)|payroll|ledger|credit\\s+control(?:ler)?)\\b",
+    "\\b(finance|financial|accounts?|accounting|bookkeep(?:er|ing)|payroll|ledger|credit\\s+control(?:ler)?)\\b.*\\b(senior|semi[- ]?senior|lead|leader|supervisor|manager|head|director|chief|trustee|partner|principal|strategic)\\b"
   ]
 }
