@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands
 
-review_date: 2026-12-18
+review_date: 2026-12-19
 review_fingerprint: 4748b9f60f414a78b91719600c0bf71dc617ec385b7b8495a1e6bf02aed67667
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: West Midlands
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
+- Records: 7
 - Selected: 1
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 6
 
 ## SELECTED
 
@@ -47,6 +47,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 ## HARD_PASS
 
 - [Apprenticeship Programme Officer](https://teaching-vacancies.service.gov.uk/jobs/apprenticeship-programme-officer) — Insufficient admin/service evidence.
+- [Curriculum Administrator - CS12450](https://teaching-vacancies.service.gov.uk/jobs/curriculum-administrator-cs12450-warwickshire-college-group) — No usable numeric salary.
 - [King's Trust Team Leader (Birmingham)](https://teaching-vacancies.service.gov.uk/jobs/king-s-trust-team-leader-birmingham) — Excluded senior/management title.
 - [King's Trust Team leader (Bromsgrove / Redditch) - CS12366](https://teaching-vacancies.service.gov.uk/jobs/king-s-trust-team-leader-bromsgrove-redditch-cs12366) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-890adf4b-9068-48c3-9b54-2dd8f6ab2f91) — Excluded senior/management title.

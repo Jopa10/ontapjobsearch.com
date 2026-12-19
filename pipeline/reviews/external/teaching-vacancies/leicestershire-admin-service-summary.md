@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Leicestershire
 
-review_date: 2026-12-18
-review_fingerprint: eeb3605444ffc9319686bdbb3718bb54aea853b975ffbe6e70e090b3184c2a59
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: 4b13f08138e1d746c5232a94837b580d39514e0ce23c5845e844e275dd603bd6
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Leicestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 6
+- Records: 14
+- Selected: 8
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 4
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Leicestershire | Loughborough, East Midlands, LE12 9DB | £13,011.00 - £13,218.00 Annually (Actual) | Administration Assistant (part-time)
+employer: Iveshead School
+closing_date: 2027-01-18T09:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 326771ef0609ece29d666fd6524b2f0568ec363f7ff509c2a66fe43ec5b5779d
+source: Teaching Vacancies
+source_job_id: administration-assistant-part-time-iveshead-school-loughborough-leicestershire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-part-time-iveshead-school-loughborough-leicestershire
+---
 
 ---
 action: 
@@ -79,6 +94,21 @@ factual_fingerprint: 57fa06a06e35afaf1f3665a24b32be44e6bed4ceaaf34ac143bb38cbee5
 source: Teaching Vacancies
 source_job_id: finance-assistant-wqe-and-regent-college-group
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-wqe-and-regent-college-group
+---
+
+---
+action: 
+SELECTED | Leicestershire | Loughborough, East Midlands, LE12 9DB | £18,847.00 - £19,771.00 Annually (Actual) | Inclusion Administrator (SEND)
+employer: Iveshead School
+closing_date: 2027-01-18T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b095bac03d9799d634fe4a6c48c2bc9d78673b4e5ef8e2bec9ba933bf1d66889
+source: Teaching Vacancies
+source_job_id: inclusion-administrator-send-iveshead-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-send-iveshead-school
 ---
 
 ---

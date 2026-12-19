@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-18
+review_date: 2026-12-19
 review_fingerprint: 91350c67d195dacb29bdaae547fd30f3b921614a4d5984046021f58286cf8993
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
+- Records: 19
 - Selected: 5
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 13
+- Hard pass: 14
 
 ## SELECTED
 
@@ -110,6 +110,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 - [Administrator for Support Teams](https://teaching-vacancies.service.gov.uk/jobs/administrator-for-support-teams-the-ilfracombe-church-of-england-academy) — No usable numeric salary.
 - [Attendance Support Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-support-officer-holsworthy-community-college-holsworthy-devon) — Insufficient admin/service evidence.
 - [Business Manager](https://teaching-vacancies.service.gov.uk/jobs/business-manager-the-ted-wragg-multi-academy-trust) — Excluded senior/management title.
+- [DTEC Regional Business Development Officer](https://teaching-vacancies.service.gov.uk/jobs/dtec-regional-business-development-officer) — Insufficient admin/service evidence.
 - [Events & Lettings Officer (weekends)](https://teaching-vacancies.service.gov.uk/jobs/events-lettings-officer-weekends) — No usable numeric salary.
 - [Executive Assistant & Programme Management Coordinator](https://teaching-vacancies.service.gov.uk/jobs/executive-assistant-programme-management-coordinator) — Insufficient admin/service evidence.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-ivy-education-trust-teignmouth-not-recorded) — Insufficient admin/service evidence.

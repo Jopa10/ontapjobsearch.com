@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-18
-review_fingerprint: f72e1b0d069434e63c8856412cc694cebfd4244ba9579285c7e29c3923c49e73
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: d45d7463b83abd3db863e75e5389ff4d983f305ffcea62966e27f0e97516a94c
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 24
+- Records: 25
 - Selected: 12
-- POSS awaiting decision: 3
+- POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 9
 
@@ -202,6 +202,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administrator-087
 ---
 
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Surrey | Epsom, South East, KT18 7AD | £15,406.00 - £16,803.00 Annually (Actual) PS5 FTE range £28,769 - £30,819 | Attendance & Communications Officer
+employer: St Martin's Church of England Junior School
+closing_date: 2027-01-12T09:00:00+00:00
+reason: Borderline school administration title: communications officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e38c5bc666b1b804cbd2d8bc8dcabb1e3da94d1405863145cd25ec713e1eda3b
+source: Teaching Vacancies
+source_job_id: attendance-communications-officer-st-martin-s-church-of-england-junior-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-communications-officer-st-martin-s-church-of-england-junior-school
+---
 
 ---
 action: 

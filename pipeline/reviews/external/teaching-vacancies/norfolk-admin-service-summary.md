@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-18
-review_fingerprint: ede558b981c7d8c610b7a0f06bb8c2dbc02c57f1828ccd89af69920aafdebc21
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: 53623b6114901e53fec044203d2cceb7db2a5835b9863057513f0dc69102c986
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 4
+- Records: 14
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 8
 
 ## SELECTED
 
@@ -68,6 +68,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-support-atte
 
 ---
 action: 
+SELECTED | Norfolk | Norwich, East of England, NR2 4EH | £4,361.24 Annually (Actual) £13.91 per hour | School & Nursery Administrator
+employer: Nelson Infant School
+closing_date: 2027-01-11T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9a516abf7a3965bb7ccf72fb588135b2a58d71b7ee872613431a1780a26b3f7d
+source: Teaching Vacancies
+source_job_id: school-nursery-administrator-nelson-infant-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-nursery-administrator-nelson-infant-school
+---
+
+---
+action: 
 SELECTED | Norfolk | King's Lynn, East of England, PE34 4DT | Scale C point 5 £13.69/hour Approx. £22,600 (Please note salary will be pro rata £26,427/ year FTE based on a 37-hour week) | School Receptionist
 employer: Clenchwarton Primary School
 closing_date: 2026-12-23T00:00:00+00:00
@@ -108,6 +123,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/apprenticeship-data-o
 - [Dog Grooming Technician](https://teaching-vacancies.service.gov.uk/jobs/dog-grooming-technician) — Out-of-scope occupation: technician.
 - [Personal Development Coach](https://teaching-vacancies.service.gov.uk/jobs/personal-development-coach) — Out-of-scope occupation: coach.
 - [Project Coordinator (CETEC)](https://teaching-vacancies.service.gov.uk/jobs/project-coordinator-cetec) — No usable numeric salary.
+- [SEND Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/send-administration-assistant-wymondham-college-wymondham-norfolk) — Insufficient admin/service evidence.
 - [SEND Administrator](https://teaching-vacancies.service.gov.uk/jobs/send-administrator-king-s-lynn-academy) — No usable numeric salary.
 - [Shell Project Coordinator](https://teaching-vacancies.service.gov.uk/jobs/shell-project-coordinator) — No usable numeric salary.
 - [Strategic Talent Development Partner](https://teaching-vacancies.service.gov.uk/jobs/strategic-talent-development-partner) — No usable numeric salary.

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-18
-review_fingerprint: 2916d1a61ae63e3722228f0190b26b924937866391c972b3381775f92ac2c1ab
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: ee734d81d706046f0d44c655a1f971484d0c88fc1871d18de9b2aa7c5e74ce48
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 20
+- Records: 23
 - Selected: 6
-- POSS awaiting decision: 3
+- POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 13
 
 ## SELECTED
 
@@ -145,6 +145,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-administra
 
 ---
 action: 
+POSS | Lincolnshire | Spalding, East Midlands, PE12 7PU | £23,547.00 - £24,692.00 Annually (Actual) | Safeguarding Team Assistant
+employer: University Academy Holbeach
+closing_date: 2027-01-25T09:00:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: bdd98170a2d421062db77d5297490c7b87fcc935dc73d85edbba1880efe51c76
+source: Teaching Vacancies
+source_job_id: safeguarding-team-assistant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-team-assistant
+---
+
+---
+action: 
 POSS | Lincolnshire | Grimsby, Yorkshire and the Humber, DN31 2ES | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £23,156.51. | SEN Support Officer (SENSO) (8121)
 employer: Macaulay Primary Academy
 closing_date: 2027-01-01T23:59:00+00:00
@@ -164,6 +179,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 
 ## HARD_PASS
 
+- [Academy Manager](https://teaching-vacancies.service.gov.uk/jobs/academy-manager-university-academy-holbeach) — Excluded senior/management title.
 - [Business Service Partner](https://teaching-vacancies.service.gov.uk/jobs/business-service-partner) — Insufficient admin/service evidence.
 - [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-franklin-sixth-form-college-grimsby-lincolnshire) — Excluded senior/management title.
 - [Clerical Assistant - Morton Church of England Primary](https://teaching-vacancies.service.gov.uk/jobs/clerical-assistant-morton-church-of-england-primary) — Insufficient admin/service evidence.
@@ -175,6 +191,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [SEND Admin](https://teaching-vacancies.service.gov.uk/jobs/send-admin-sir-robert-pattinson-academy-lincoln-lincolnshire) — No usable numeric salary.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-94639f43-afdf-4d30-814e-ee88e46739ac) — Excluded senior/management title.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-edward-heneage-primary-academy) — Excluded senior/management title.
+- [Trust HR Business Partner](https://teaching-vacancies.service.gov.uk/jobs/trust-hr-business-partner-harbour-learning-trust-grimsby-not-recorded) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

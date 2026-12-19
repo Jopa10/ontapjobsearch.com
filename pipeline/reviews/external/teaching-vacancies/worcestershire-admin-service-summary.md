@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Worcestershire
 
-review_date: 2026-12-18
-review_fingerprint: a3eb395d4438c8afeb347d5d8aaf7ecd8917ae7b49dd88fa9df0c1abd4f95a0e
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: 54d9033891fa85c12e8853f721b6d7230937fb766a642c143f95a63388b687d8
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Worcestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 4
-- Selected: 1
+- Records: 5
+- Selected: 2
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
@@ -34,6 +34,21 @@ factual_fingerprint: 80fe17dff39e9a237eed5352c46eed9704eddbd3a5e3197d91f18af47c9
 source: Teaching Vacancies
 source_job_id: part-time-student-receptionist-main-receptionist-south-bromsgrove-high
 source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-student-receptionist-main-receptionist-south-bromsgrove-high
+---
+
+---
+action: 
+SELECTED | Worcestershire | Kidderminster, West Midlands, DY11 5PQ | NJC Scale 3, Point 5 (£26,427 FTE) | School Receptionist
+employer: Baxter College
+closing_date: 2027-01-11T08:00:59+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 8fb7bd80ac22f17fbe668c61a36703a2dd6fe77387f117c4d38a7db4a57cdc50
+source: Teaching Vacancies
+source_job_id: school-receptionist-baxter-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-baxter-college
 ---
 
 ## POSS — choose SELECT or EXCLUDE

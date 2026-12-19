@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-12-18
-review_fingerprint: 12a11aba87ed5acefd2f3859532aa861fde0b129587bdc3f0f431ce589fc46b1
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: f9582a68e49c9be44233393f265ab58946a7cc9f4bad3af70567de55c32df9ed
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 5
+- Records: 15
+- Selected: 6
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 7
@@ -79,6 +79,21 @@ factual_fingerprint: 038c63eb0e106451ad2636d066c7a590126e9b972d72bb6eb3fa551daac
 source: Teaching Vacancies
 source_job_id: receptionist-and-administrative-assistant-heanor-gate-spencer-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrative-assistant-heanor-gate-spencer-academy
+---
+
+---
+action: 
+SELECTED | Derbyshire | High Peak, East Midlands, SK23 6ES | £12,479.00 - £12,704.00 Annually (Actual) Support Pay Scale - Grade 6 (Points 6-7), FTE Salary £26,847 to £27,331 per annum | School Receptionist/Office Administrator
+employer: Peak School
+closing_date: 2027-01-17T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: d773ddba3e44157f56b8a44b0df4ba2182fef8f26614fa149e23a19975aa2c35
+source: Teaching Vacancies
+source_job_id: school-receptionist-office-administrator-peak-school-high-peak-derbyshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-office-administrator-peak-school-high-peak-derbyshire
 ---
 
 ---

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-12-18
-review_fingerprint: dc391894475dce583bb2367f98083564ffddcacc8e35481bfde831617985841b
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: 49e2022eec03318fac8e657838fa0b4b47a1b933592fd1aa499567d003b671d6
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 6
+- Records: 17
+- Selected: 8
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 8
 
 ## SELECTED
 
@@ -83,6 +83,36 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/general-administrator
 
 ---
 action: 
+SELECTED | Cornwall | Camborne, South West, TR14 7RH | £25,388.06 Annually (FTE) | Receptionist
+employer: Trevithick Learning Academy
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7f17875a0a90aa283944fbb28d21af5502ba7712411c951bf8f9772a9a5d36c4
+source: Teaching Vacancies
+source_job_id: receptionist-trevithick-learning-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-trevithick-learning-academy
+---
+
+---
+action: 
+SELECTED | Cornwall | Looe, South West, PL13 1QA | £25,948.96 Annually (FTE) Actual Salary £8816.27 | School Administrator
+employer: Trenode CofE VA Primary Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 89a18622a246a5cc32d0f324e359bc9809c23ee5b21abd2f0191fdf7a361ecfd
+source: Teaching Vacancies
+source_job_id: school-administrator-trenode-cofe-va-primary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-trenode-cofe-va-primary-academy
+---
+
+---
+action: 
 SELECTED | Cornwall | Truro, TR1 1TE | £26,830.00 Annually (FTE) £14,222 Actual Salary | Trust Administrator
 employer: Special Partnership Trust
 closing_date: 2027-01-03T23:59:00+00:00
@@ -135,6 +165,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/assistant-governance-
 ## HARD_PASS
 
 - [Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/administration-manager-king-charles-church-of-england-primary-school) — Excluded senior/management title.
+- [Admissions and Student Information Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/admissions-and-student-information-co-ordinator-a067a25b-285e-4f70-8ad4-c1097d0b138b) — Insufficient admin/service evidence.
 - [Cover lead](https://teaching-vacancies.service.gov.uk/jobs/cover-lead-88be7642-b453-41ab-8314-63e75f41b432) — Excluded senior/management title.
 - [Finance and Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-assistant-richard-lander-school) — No usable numeric salary.
 - [Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/minibus-driver-104babdb-863b-4900-8121-25129beb540f) — No usable numeric salary.

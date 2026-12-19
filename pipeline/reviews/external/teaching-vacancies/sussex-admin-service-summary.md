@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
-review_date: 2026-12-18
+review_date: 2026-12-19
 review_fingerprint: d19e2492e438ec58370a529208dfe32b5f538fce41b885f9812319922cfbfeb2
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE

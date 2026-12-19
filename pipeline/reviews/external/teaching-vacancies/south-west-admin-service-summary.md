@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — South West
 
-review_date: 2026-12-18
-review_fingerprint: 56beac0a87e174ae05929bef249730e7550b82d33139197b6fee51eea054a9e9
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: 4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: South West
 slice_category: admin_service
 slice_status: UNREGISTERED
@@ -13,28 +13,15 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 1
+- Records: 3
+- Selected: 0
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 3
 
 ## SELECTED
 
----
-action: 
-SELECTED | South West | Looe, South West, PL13 1QA | £25,948.96 Annually (FTE) Actual Salary £8816.27 | School Administrator
-employer: Trenode CofE VA Primary Academy
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: UNREGISTERED
-migration_status: 
-factual_fingerprint: 89a18622a246a5cc32d0f324e359bc9809c23ee5b21abd2f0191fdf7a361ecfd
-source: Teaching Vacancies
-source_job_id: school-administrator-trenode-cofe-va-primary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-trenode-cofe-va-primary-academy
----
+- None.
 
 ## POSS — choose SELECT or EXCLUDE
 
@@ -46,7 +33,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ## HARD_PASS
 
-- [Assistant Exams and Data Coordinator](https://teaching-vacancies.service.gov.uk/jobs/assistant-exams-and-data-coordinator) — Insufficient admin/service evidence.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-two-bridges-academy-alveston-south-gloucestershire) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-1f76b409-a5b1-457d-91ba-26a513d715e0) — Excluded senior/management title.
 - [School Office Manager](https://teaching-vacancies.service.gov.uk/jobs/school-office-manager-the-wellington-academy) — Excluded senior/management title.

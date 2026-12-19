@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-18
-review_fingerprint: 6ca7bc0a66933bfc9d794b79e673fb4690ff617a6608c3ea4cddd70c1aaae01f
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: 1a918066cfa4f1c7ded79e3aac1f0d049a5d9e44f4cf5c69e8a5b43849777cc6
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 20
+- Records: 19
 - Selected: 6
-- POSS awaiting decision: 4
+- POSS awaiting decision: 6
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 7
 
 ## SELECTED
 
@@ -145,6 +145,36 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/clerk-to-local-govern
 
 ---
 action: 
+POSS | Oxfordshire | Carterton, South East, OX18 1BU | G5.7 FTE £27,275 Temp fixed term contract - maternity cover to end of March 28. | Finance assistant
+employer: Carterton Community College
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f3e4ac1e735615e0fdb1d99108c61d24f949c816fb3888f36dfca86f53029280
+source: Teaching Vacancies
+source_job_id: finance-assistant-carterton-community-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-carterton-community-college
+---
+
+---
+action: 
+POSS | Oxfordshire | Witney, South East, OX28 5JZ | £26,847.00 - £29,542.00 Annually (FTE) Actual salary £24,435 - £26,888 | Office Administrator
+employer: Our Lady of Lourdes Catholic Primary School, Witney
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0e11d49314e5bca1f5a78a4cdccfc2f738797d6e792cf1e33623cb276f93119a
+source: Teaching Vacancies
+source_job_id: office-administrator-fbbfa4a9-0038-4a4a-a262-6457e0e04bc6
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-fbbfa4a9-0038-4a4a-a262-6457e0e04bc6
+---
+
+---
+action: 
 POSS | Oxfordshire | Wantage, South East, OX12 0GR | £26,016.00 - £26,427.00 Annually (FTE) £15076- £15,315 | Receptionist
 employer: St Johns CofE Academy
 closing_date: 2027-01-08T23:59:00+00:00
@@ -179,9 +209,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-assitan
 
 ## HARD_PASS
 
-- [Cover Administrator](https://teaching-vacancies.service.gov.uk/jobs/cover-administrator-carterton-community-college) — No usable numeric salary.
-- [Exams and Exams Access Arrangement Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-and-exams-access-arrangement-manager) — Excluded senior/management title.
-- [Exams Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-manager-faringdon-community-college-faringdon-oxfordshire) — Excluded senior/management title.
 - [Finance and HR Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-and-hr-manager-fir-tree-primary-school) — Excluded senior/management title.
 - [Governance Clerk](https://teaching-vacancies.service.gov.uk/jobs/governance-clerk-lord-williams-s-school-thame-oxfordshire) — Insufficient admin/service evidence.
 - [HR Advisor (Projects)](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-projects-river-learning-trust) — Insufficient admin/service evidence.

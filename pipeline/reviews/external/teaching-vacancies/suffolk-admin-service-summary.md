@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-18
-review_fingerprint: 551c336613e6962b623e37c88dfb9bcacd291988e20c89afd961958aeb59e1bc
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: 75e52d9fcb28a47ea59f4056322fc0ae63272d9ff9b8dad31768b54d0b9f2a28
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
-- Selected: 3
+- Records: 10
+- Selected: 5
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 3
@@ -34,6 +34,36 @@ factual_fingerprint: 153d42624eedc8f0e4ef6e25195ba77266efad9c18fd2b9848d8be7b20a
 source: Teaching Vacancies
 source_job_id: administrative-assistant-rushmere-hall-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-rushmere-hall-primary-school
+---
+
+---
+action: 
+SELECTED | Suffolk | Lowestoft, East of England, NR32 2NX | £22,279.00 - £22,991.00 Annually (Actual) Grade 3, Scale point 4-6 (FTE£26,016-£26,847) | Business Support Officer
+employer: Roman Hill Primary School
+closing_date: 2027-01-03T12:00:00+00:00
+reason: Clear admin/service title: business support officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f31250d722af26d6aa3a7844fdaf4263e3ac7d3e21538d66260f6fbd59d7722a
+source: Teaching Vacancies
+source_job_id: business-support-officer-9b5101ff-7d6a-4540-bc9e-f0024ea20864
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-9b5101ff-7d6a-4540-bc9e-f0024ea20864
+---
+
+---
+action: 
+SELECTED | Suffolk | Stowmarket, East of England, IP14 1QR | £9,032.00 - £9,320.00 Annually (Actual) Salary: Grade 3, Scale Point 4-6 (FTE £26,016 - £26,847) | Business Support Officer
+employer: Stowmarket High School
+closing_date: 2027-01-12T12:00:00+00:00
+reason: Clear admin/service title: business support officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6de4bca961654037fd8569f1aafaf09563ed9f90e0badfa1ef4205f860aaa43e
+source: Teaching Vacancies
+source_job_id: business-support-officer-cd729897-a3b3-46dd-b58b-444c303c0908
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-cd729897-a3b3-46dd-b58b-444c303c0908
 ---
 
 ---

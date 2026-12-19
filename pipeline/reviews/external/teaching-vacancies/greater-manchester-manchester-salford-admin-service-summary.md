@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-18
-review_fingerprint: 0a00772a36f46db8654c8e1212b2af0c9c1ff9d9cc64bfbbdeca0a3b2345aace
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: 574812853f5fa7ad102334580473630760b30397c8b1d3384168cf752923c809
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 5
+- Records: 15
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 10
 
 ## SELECTED
 
@@ -34,21 +34,6 @@ factual_fingerprint: 7cb5ede8c6b961220d78a8fea3ab174ead17b9652d932aafdf19a9a07bd
 source: Teaching Vacancies
 source_job_id: academy-administrator-l3-dixons-brooklands-academy-manchester-greater-manchester
 source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-l3-dixons-brooklands-academy-manchester-greater-manchester
----
-
----
-action: 
-SELECTED | Greater Manchester - Manchester & Salford | Manchester, North West, M21 7SX | £27,274 - £29,071 | Admin and Finance Officer
-employer: CHS South
-closing_date: 2026-12-18T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 99968cd12298684c2f4b73fb2202c0c4443f0ac3d48b81eb7e519590575f6a09
-source: Teaching Vacancies
-source_job_id: admin-and-finance-officer-chs-south
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-and-finance-officer-chs-south
 ---
 
 ---
@@ -120,7 +105,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-adminis
 ## HARD_PASS
 
 - [Chief Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-finance-officer-ec43ac77-5fc0-4e7d-9857-e2c5e9f42533) — Excluded senior/management title.
+- [Cover Coordinator](https://teaching-vacancies.service.gov.uk/jobs/cover-coordinator-the-orchards) — Insufficient admin/service evidence.
 - [Data and Examinations Assistant](https://teaching-vacancies.service.gov.uk/jobs/data-and-examinations-assistant-william-hulme-s-grammar-school) — Insufficient admin/service evidence.
+- [Data and Examinations Manager](https://teaching-vacancies.service.gov.uk/jobs/data-and-examinations-manager-cedar-mount-academy) — Excluded senior/management title.
+- [Enrichment Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/enrichment-co-ordinator-cedar-mount-academy) — Insufficient admin/service evidence.
 - [Head of Human Resources](https://teaching-vacancies.service.gov.uk/jobs/head-of-human-resources-loreto-college) — Excluded senior/management title.
 - [Headteacher's PA](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-saint-paul-s-catholic-high-school) — Out-of-scope occupation: teacher, headteacher.
 - [Level 2 Academy Admin](https://teaching-vacancies.service.gov.uk/jobs/level-2-academy-admin) — Insufficient admin/service evidence.

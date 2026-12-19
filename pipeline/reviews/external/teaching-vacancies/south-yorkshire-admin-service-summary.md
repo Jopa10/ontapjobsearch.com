@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-18
+review_date: 2026-12-19
 review_fingerprint: 15e7bdcb047da01ecfe888cf41796669d7e4ef9b07a0c78fcc12390765c83021
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 33
+- Records: 35
 - Selected: 6
 - POSS awaiting decision: 7
 - Excluded: 0
-- Hard pass: 20
+- Hard pass: 22
 
 ## SELECTED
 
@@ -227,6 +227,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordi
 - [029 - Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/029-administration-manager) — Excluded senior/management title.
 - [Attendance & Admissions Manager](https://teaching-vacancies.service.gov.uk/jobs/attendance-admissions-manager-westfield-school-sheffield) — Excluded senior/management title.
 - [Business Support Manager](https://teaching-vacancies.service.gov.uk/jobs/business-support-manager-hucklow-primary-school) — Excluded senior/management title.
+- [Business Support Manager](https://teaching-vacancies.service.gov.uk/jobs/business-support-manager-minerva-learning-trust) — Excluded senior/management title.
 - [Business Support Services Manager](https://teaching-vacancies.service.gov.uk/jobs/business-support-services-manager-eckington-school) — Excluded senior/management title.
 - [Data Manager](https://teaching-vacancies.service.gov.uk/jobs/data-manager-astrea-academy-dearne) — Excluded senior/management title.
 - [Data Officer](https://teaching-vacancies.service.gov.uk/jobs/data-officer-king-edward-vii-school) — No usable numeric salary.
@@ -243,6 +244,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordi
 - [School Office Manager](https://teaching-vacancies.service.gov.uk/jobs/school-office-manager-walkley-primary-school) — Excluded senior/management title.
 - [Senior Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-payroll-officer-mercia-learning-trust) — Excluded senior/management title.
 - [Sports Centre and Lettings Supervisor](https://teaching-vacancies.service.gov.uk/jobs/sports-centre-and-lettings-supervisor-forge-valley-school-sixth-form-sheffield-south-yorkshire) — No usable numeric salary.
+- [Strategic Attendance and Family Engagement Lead](https://teaching-vacancies.service.gov.uk/jobs/strategic-attendance-and-family-engagement-lead-holy-trinity-catholic-and-church-of-england-school-barnsley-south-yorkshire) — Excluded senior/management title.
 - [Trust Data Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-data-manager-brighter-futures-learning-partnership-trust) — Excluded senior/management title.
 
 ## Safety boundary

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-18
-review_fingerprint: 9a2acc92db8e2d2515fc4794a560633a67c8e46c6da7da6a3b8f44f92fbc5145
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: d7aae323c06084c15da3610eeb8b15e47971d81c80d8ebee2492011dcdd8e284
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 58
-- Selected: 20
-- POSS awaiting decision: 11
+- Records: 60
+- Selected: 18
+- POSS awaiting decision: 13
 - Excluded: 0
-- Hard pass: 27
+- Hard pass: 29
 
 ## SELECTED
-
----
-action: 
-SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD5 0BE | DAT Level 2, SCP 14 - 17 (Actual salary £23,664 - £24,039) | Academy Administrator L2
-employer: Dixons Trinity Academy
-closing_date: 2026-12-18T23:59:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: b94c7814e40ddf52a65168f14f7592e68121bbd5f6d1f7b25702f499387c87a9
-source: Teaching Vacancies
-source_job_id: academy-administrator-l2-dixons-trinity-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-l2-dixons-trinity-academy
----
 
 ---
 action: 
@@ -248,21 +233,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-pa
 
 ---
 action: 
-SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD8 9AR | £36,581 to £40,444 per annum (pro rata £33,884 to £37,463 per annum) | Personal Assistant to SLT
-employer: Eden Boys' Leadership Academy, Bradford
-closing_date: 2026-12-18T23:59:00+00:00
-reason: Clear admin/service title: personal assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 68370d0b58c94a043221137b48a49ab4fa7e56974624ae4d802d6cb4be7ca194
-source: Teaching Vacancies
-source_job_id: personal-assistant-to-slt-eden-boys-leadership-academy-bradford
-source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-slt-eden-boys-leadership-academy-bradford
----
-
----
-action: 
 SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS1 5AS | Salary: A1-A3 (SCP 1-4) £25,291 - £26,016 Actual Salary: £22,868 - £23,523 | Receptionist & Administration Support
 employer: Leeds Mathematics School
 closing_date: 2027-12-17T15:00:00+00:00
@@ -336,6 +306,21 @@ factual_fingerprint: 28e69e200a684245ec78c48ea9772088c873ed735373ae2635ee63cf5a1
 source: Teaching Vacancies
 source_job_id: admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
+---
+
+---
+action: 
+POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS27 0LZ | B1 (SCP4-6) £26,016 - £26,846 Actual Salary: £22,376 - £23,090 | Administrative Assistant
+employer: Bruntcliffe Academy
+closing_date: 2027-12-18T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 820305a4b398093795d1bf0b538cfe4b709b8e1c0581142b073574b9b8b747ad
+source: Teaching Vacancies
+source_job_id: administrative-assistant-bruntcliffe-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-bruntcliffe-academy
 ---
 
 ---
@@ -460,6 +445,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-heart-of
 
 ---
 action: 
+POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS6 2LG | £22,951.00 - £23,684.00 Annually (Actual) 37 hours per week, term time only plus 10 days | Receptionist
+employer: Leeds City Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 82d58efd63eb103be10fb8252b67765922e45f747bc361bab14b27f15c85ea85
+source: Teaching Vacancies
+source_job_id: receptionist-leeds-city-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-leeds-city-academy
+---
+
+---
+action: 
 POSS | Yorkshire - West | Halifax, Yorkshire and the Humber, HX2 0BA | £23,479.00 - £23,852.00 Annually (FTE) | Receptionist
 employer: The Halifax Academy
 closing_date: 2027-01-05T12:00:00+00:00
@@ -501,6 +501,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [Exam Invigilators](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilators-ossett-academy-and-sixth-form-college) — No usable numeric salary.
 - [FE Admissions Manager](https://teaching-vacancies.service.gov.uk/jobs/fe-admissions-manager) — Excluded senior/management title.
 - [Finance Manager - Central Trust and External Partners](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-central-trust-and-external-partners) — Excluded senior/management title.
+- [Head of HR](https://teaching-vacancies.service.gov.uk/jobs/head-of-hr-south-pennine-academies-elland-not-recorded) — Excluded senior/management title.
 - [HR Administration Support](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-support) — Insufficient admin/service evidence.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-35069324-09e1-4340-965b-200143cf5c70) — Insufficient admin/service evidence.
 - [Human Resources Assistant](https://teaching-vacancies.service.gov.uk/jobs/human-resources-assistant-white-rose-academies-trust) — Insufficient admin/service evidence.
@@ -508,6 +509,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [Information Governance Coordinator](https://teaching-vacancies.service.gov.uk/jobs/information-governance-coordinator-dixons-academies-trust) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-397c2f2d-ad90-4166-84b6-608e3f6de121) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-beckfoot-priestthorpe-primary-school-nursery) — Excluded senior/management title.
+- [Operations Lead](https://teaching-vacancies.service.gov.uk/jobs/operations-lead-burley-oaks-primary-school) — Excluded senior/management title.
 - [PA and Office Manager (8028)](https://teaching-vacancies.service.gov.uk/jobs/pa-and-office-manager-8028) — Excluded senior/management title.
 - [PA to Principal & Office Manager](https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-office-manager-outwood-academy-freeston-normanton) — Excluded senior/management title.
 - [Purchase to Pay Assistant](https://teaching-vacancies.service.gov.uk/jobs/purchase-to-pay-assistant-dixons-academies-trust) — Insufficient admin/service evidence.

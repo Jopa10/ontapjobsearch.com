@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-12-18
-review_fingerprint: 91953a1287f8cbfd48298e8efdb903b5ac576e50feea655bc064e6a0a56a829a
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: 88118e1d7104987719020e8c02dcb0c291efdb2185abb3a0e01ef9f8a4889129
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 5
-- POSS awaiting decision: 1
+- Records: 17
+- Selected: 6
+- POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 11
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: d2cd3f027b363ba829e4d490d9359c8b9a8eb8e18585d37f73806e67266
 source: Teaching Vacancies
 source_job_id: inclusion-and-finance-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-and-finance-administrator
+---
+
+---
+action: 
+SELECTED | Berkshire | Slough, South East, SL3 7EF | £26,744.00 - £28,404.00 Annually (FTE) Actual Salary: £24,785 – £26,323 per annum Timings: Monday-Thursday 7.00am-16.30pm and Fridays 7.20am-13.40pm | Receptionist
+employer: The Langley Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7604ca3e06148a8070d6fb483accc0447e3a4f430cd49a17f12f6d43e01fa5a6
+source: Teaching Vacancies
+source_job_id: receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
 ---
 
 ---
@@ -98,20 +113,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/welfare-assistant-adm
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Berkshire | Slough, South East, SL3 7EF | £26,744.00 - £28,404.00 Annually (FTE) Actual Salary: £24,785 – £26,323 per annum Timings: Monday-Thursday 7.00am-16.30pm and Fridays 7.20am-13.40pm | Receptionist
-employer: The Langley Academy
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 7604ca3e06148a8070d6fb483accc0447e3a4f430cd49a17f12f6d43e01fa5a6
-source: Teaching Vacancies
-source_job_id: receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
----
+- None.
 
 ## EXCLUDED BY REVIEW
 
@@ -124,6 +126,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-f929da05
 - [Federation Business Officer](https://teaching-vacancies.service.gov.uk/jobs/federation-business-officer-courthouse-junior-school) — Insufficient admin/service evidence.
 - [Finance Director](https://teaching-vacancies.service.gov.uk/jobs/finance-director-the-westgate-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-earley-st-peter-s-church-of-england-primary-school) — Excluded senior/management title.
+- [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-wildridings-primary-school) — Excluded senior/management title.
 - [People Business Partner](https://teaching-vacancies.service.gov.uk/jobs/people-business-partner-4dc0e516-67d9-40a9-a93a-9398e2c3efdc) — Insufficient admin/service evidence.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-chieveley-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-inkpen-primary-school) — Excluded senior/management title.

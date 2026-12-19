@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Somerset
 
-review_date: 2026-12-18
-review_fingerprint: c5cfde458f1defde22fe2ce20c2ca1bacf32aea3b29be3bed0436965cf021298
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: 50a94524b01b8e3d72b4dba72cf19d1094f17c39c3542daa8e7409b73f391996
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,43 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 3
-- POSS awaiting decision: 2
+- Records: 10
+- Selected: 5
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 4
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Somerset | Weston Super Mare, South West, BS24 6RT | PATH 5 £27,275 FTE. £22,858 prorated | Administrator
+employer: St Anne's Church Primary School
+closing_date: 2027-01-05T21:00:59+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e219531078dfc4071909f0403d915ea8025a633ffa0dcb3a8606f2ae38e2556e
+source: Teaching Vacancies
+source_job_id: administrator-st-anne-s-church-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-st-anne-s-church-primary-school
+---
+
+---
+action: 
+SELECTED | Somerset | Radstock, South West, BA3 3NQ | £20,017 - £20,996 | Catering Administrator
+employer: Writhlington School
+closing_date: 2027-01-29T23:59:59+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 659d354de7c71eafb8bde467945dfa49954e748a55f6102b119f76360c84767e
+source: Teaching Vacancies
+source_job_id: catering-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/catering-administrator
+---
 
 ---
 action: 
@@ -67,21 +97,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-admin-assistant-
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Somerset | Weston Super Mare, South West, BS24 6RT | PATH 5 £27,275 FTE. £22,858 prorated | Administrator
-employer: St Anne's Church Primary School
-closing_date: 2027-01-05T21:00:59+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e219531078dfc4071909f0403d915ea8025a633ffa0dcb3a8606f2ae38e2556e
-source: Teaching Vacancies
-source_job_id: administrator-st-anne-s-church-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-st-anne-s-church-primary-school
----
 
 ---
 action: 

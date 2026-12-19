@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Gloucestershire
 
-review_date: 2026-12-18
+review_date: 2026-12-19
 review_fingerprint: b78308bb333366421ee24f64ed202c2914d9eb3c78de9f19c406fcd6cc6bfba0
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Gloucestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
+- Records: 10
 - Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
 
@@ -74,6 +74,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-and-payroll-m
 
 ## HARD_PASS
 
+- [Assistant Exams and Data Coordinator](https://teaching-vacancies.service.gov.uk/jobs/assistant-exams-and-data-coordinator) — Insufficient admin/service evidence.
 - [B000b People (HR) Advisor](https://teaching-vacancies.service.gov.uk/jobs/b000b-people-hr-advisor) — Insufficient admin/service evidence.
 - [Customer Experience Officer (Reception)](https://teaching-vacancies.service.gov.uk/jobs/customer-experience-officer-reception) — Insufficient admin/service evidence.
 - [HR Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-apprentice-the-athelstan-trust) — Insufficient admin/service evidence.

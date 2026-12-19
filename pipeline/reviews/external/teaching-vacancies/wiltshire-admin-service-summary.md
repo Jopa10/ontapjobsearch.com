@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-18
-review_fingerprint: 32481a3cab7244ff9ad39ca7845e3d9fa892f008d5ae111f516114b0abf2376a
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: a399d263ad88b69f89b974d18c06e1f36f4988b590fdb0fa8f750b51a454c28e
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 12
-- Selected: 5
+- Records: 14
+- Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
 
@@ -64,6 +64,21 @@ factual_fingerprint: b412a4e741db8ae2e510694924efa0abb57c822e1616c82f34e3accd9d5
 source: Teaching Vacancies
 source_job_id: administrative-assistant-saint-edmund-s-roman-catholic-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-saint-edmund-s-roman-catholic-primary-school
+---
+
+---
+action: 
+SELECTED | Wiltshire | Marlborough, South West, SN8 4HH | £26,016 - £26,847 | Administrator
+employer: Preshute Church of England Primary School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: c53808123d8cec2bfadaa800926d9cd7ab43d5fbe6c033fff5a498e60ef3b433
+source: Teaching Vacancies
+source_job_id: administrator-preshute-church-of-england-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-preshute-church-of-england-primary-school
 ---
 
 ---
@@ -121,6 +136,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/261207-finance-assist
 
 - [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-2c92a9ed-8748-4391-a9dd-3c01c3134615) — Insufficient admin/service evidence.
 - [Head of Financial Planning & Analysis](https://teaching-vacancies.service.gov.uk/jobs/head-of-financial-planning-analysis) — Excluded senior/management title.
+- [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-963ea3f8-dc48-4b46-9860-85dac1e38c39) — Insufficient admin/service evidence.
 - [Operations Assistant / Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/operations-assistant-administration-officer) — Insufficient admin/service evidence.
 - [Primary Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/primary-operations-manager-excalibur-academies-trust-marlborough-not-recorded) — Excluded senior/management title.
 - [Senior Finance & Operations Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-finance-operations-officer) — Excluded senior/management title.

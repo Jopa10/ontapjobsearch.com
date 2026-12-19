@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - Central
 
-review_date: 2026-12-18
-review_fingerprint: 485fc89a583ec413569404d6d1d65a1235437aa354c3eaf31540476033b48ab4
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: c8d8accf14c90cd1968a87271c09e35db08207b95014ddde19f982bbe56c6471
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Lancashire - Central
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 2
+- Records: 6
+- Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
@@ -49,6 +49,21 @@ factual_fingerprint: 369b17c5ab284ed36b9a17e48e36b124ac26b15c3914e251547620a2317
 source: Teaching Vacancies
 source_job_id: data-exams-officer-bb08c162-f6ce-4ebf-856d-397a4fef3e70
 source_url: https://teaching-vacancies.service.gov.uk/jobs/data-exams-officer-bb08c162-f6ce-4ebf-856d-397a4fef3e70
+---
+
+---
+action: 
+SELECTED | Lancashire - Central | Chorley, North West, PR7 2NJ | £22,417.00 - £22,830.00 Annually (Actual) Grade 3, SCP 3 (£25,949) - SCP 5 (£26,427) per annum, pro rata. Actual salary £22,417 - £22,830 or dependent on current point and continuous service | Receptionist / Administrative Assistant
+employer: Southlands High School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: c3e0877e64c524060580ad0500147487c9c57fb57c482c3a9d80c4f06a191594
+source: Teaching Vacancies
+source_job_id: receptionist-administrative-assistant-southlands-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrative-assistant-southlands-high-school
 ---
 
 ## POSS — choose SELECT or EXCLUDE

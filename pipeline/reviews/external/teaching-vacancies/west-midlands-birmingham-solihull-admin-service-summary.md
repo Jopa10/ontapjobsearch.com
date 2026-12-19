@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-18
-review_fingerprint: d182debe44cb8bcd7adcf7c6b424780e5d83c066b12bbea9cda12406137398f5
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: 4c7ac67ecaeb9613c9bdfd1cf7d48ca3a669faa84b487437f09168640f549398
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 33
-- Selected: 15
-- POSS awaiting decision: 5
+- Records: 34
+- Selected: 18
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 13
 
@@ -128,6 +128,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-offi
 
 ---
 action: 
+SELECTED | West Midlands - Birmingham & Solihull | Sutton Coldfield, West Midlands, B74 2NH | £23,030.00 - £23,396.00 Annually (Actual) | Central Services Administrator
+employer: Bishop Vesey's Grammar School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 28e7666808b93eb6ed649576ecb2a791efe7088b7fc0974ea5c1534a9531958a
+source: Teaching Vacancies
+source_job_id: central-services-administrator-bishop-vesey-s-grammar-school-sutton-coldfield-west-midlands
+source_url: https://teaching-vacancies.service.gov.uk/jobs/central-services-administrator-bishop-vesey-s-grammar-school-sutton-coldfield-west-midlands
+---
+
+---
+action: 
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B13 8QB | £28,153.00 - £29,542.00 Annually (FTE) Actual salary £25,344.29 (SCP9) - £26,594.71 (SCP12) | Finance Officer
 employer: Queensbridge School
 closing_date: 2027-01-11T09:00:00+00:00
@@ -154,6 +169,36 @@ factual_fingerprint: fdcf8539a84235beedb6dee0e9b694377b4a51bc7e19a84acfaa6029823
 source: Teaching Vacancies
 source_job_id: hr-and-finance-admin-assistant
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-and-finance-admin-assistant
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B23 6QL | £25,614.00 - £27,709.00 Annually (FTE) | Office Administrator
+employer: Abbey Catholic Primary School
+closing_date: 2027-01-06T12:00:00+00:00
+reason: Clear admin/service title: administrator, office administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: acb7b24a03527b6a17026da42276306448432fc6996c9ef5ff73c25139ab2522
+source: Teaching Vacancies
+source_job_id: office-administrator-abbey-catholic-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-abbey-catholic-primary-school
+---
+
+---
+action: 
+SELECTED | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B91 3NZ | £25,614.00 - £26,427.00 Annually (FTE) | Office Administrator
+employer: St Augustine's Catholic Primary School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Clear admin/service title: administrator, office administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ad842329ec8848b7053b3f447fbae8476cda6fdbf678343cdc6a42de9a70018a
+source: Teaching Vacancies
+source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
 ---
 
 ---
@@ -247,36 +292,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-ho
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B23 6QL | £25,614.00 - £27,709.00 Annually (FTE) | Office Administrator
-employer: Abbey Catholic Primary School
-closing_date: 2027-01-06T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: acb7b24a03527b6a17026da42276306448432fc6996c9ef5ff73c25139ab2522
-source: Teaching Vacancies
-source_job_id: office-administrator-abbey-catholic-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-abbey-catholic-primary-school
----
-
----
-action: 
-POSS | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B91 3NZ | £25,614.00 - £26,427.00 Annually (FTE) | Office Administrator
-employer: St Augustine's Catholic Primary School
-closing_date: 2027-01-05T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ad842329ec8848b7053b3f447fbae8476cda6fdbf678343cdc6a42de9a70018a
-source: Teaching Vacancies
-source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
----
 
 ---
 action: 

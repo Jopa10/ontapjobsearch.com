@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-18
+review_date: 2026-12-19
 review_fingerprint: 34d7eea1fc52b7481c4f07b5af54ea92d44fb43e8dde90704df213ac69ed2ef8
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -150,7 +150,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-cheslyn-
 ## HARD_PASS
 
 - [2 day Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/2-day-personal-care-assistant) — Insufficient admin/service evidence.
-- [Data and Examinations Manager (including Timetabling)](https://teaching-vacancies.service.gov.uk/jobs/data-and-examinations-manager-including-timetabling) — Excluded senior/management title.
+- [Data Manager (including Timetabling)](https://teaching-vacancies.service.gov.uk/jobs/data-manager-including-timetabling) — Excluded senior/management title.
 - [Occupational Health Nurse – 0.6](https://teaching-vacancies.service.gov.uk/jobs/occupational-health-nurse-0-6) — Out-of-scope occupation: nurse.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-tameside-primary-academy) — Excluded senior/management title.
 - [Resources Manager](https://teaching-vacancies.service.gov.uk/jobs/resources-manager-queen-mary-s-grammar-school) — Excluded senior/management title.

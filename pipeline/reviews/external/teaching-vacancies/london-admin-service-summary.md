@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-18
-review_fingerprint: ca14c55ce6f87ba53244270c1fe64e7b1340733435183ae9d4cd46d66fe32876
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: b3c0cef388498afbed93be3056cf6259666f996eeccc17fe5c10693273e6301f
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 81
-- Selected: 21
+- Records: 86
+- Selected: 22
 - POSS awaiting decision: 17
 - Excluded: 0
-- Hard pass: 43
+- Hard pass: 47
 
 ## SELECTED
 
@@ -184,6 +184,21 @@ factual_fingerprint: 8daa04718bbed223058cededc8e63fc22b183a861271b59ad0701c518cd
 source: Teaching Vacancies
 source_job_id: language-school-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/language-school-administrator
+---
+
+---
+action: 
+SELECTED | London | Bromley, London, BR2 8HZ | Grade: Aquinas 5 (£28,799.00 - £34,205.00 p.a.) | Management Information System (MIS) Administrator
+employer: Bishop Justus CofE School
+closing_date: 2027-01-08T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1d5c0b1fdb43693410869bb9c3cbaa297f9d33b834b461c2c433eeb40def2600
+source: Teaching Vacancies
+source_job_id: management-information-system-mis-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/management-information-system-mis-administrator
 ---
 
 ---
@@ -490,6 +505,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 
 ---
 action: 
+POSS | London | London, London, E17 5DP | Between £32,000-£36,000 | Pastoral Administrator
+employer: Walthamstow Academy
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 353f6ae5089f3245fde80f0a6a8e7adca80ad1b110bdbdf8e71ca2587e86766a
+source: Teaching Vacancies
+source_job_id: pastoral-administrator-walthamstow-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-administrator-walthamstow-academy
+---
+
+---
+action: 
 POSS | London | London, London, SW11 6BF | £30,222 - £31,976 per year | Receptionist
 employer: Ark Bolingbroke Academy
 closing_date: 2027-01-04T00:00:00+00:00
@@ -531,21 +561,6 @@ factual_fingerprint: 2473a92812d179fdf8a729a4e7d660d44c0827309c45da936abfae32211
 source: Teaching Vacancies
 source_job_id: recruitment-administrator-astrum-multi-academy-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-administrator-astrum-multi-academy-trust
----
-
----
-action: 
-POSS | London | Bromley, London, BR1 4QX | £23,416.00 - £27,239.00 Annually (Actual) Full Time Equivalent £25,703 - £29,900 | School Administrator
-employer: Burnt Ash Primary School
-closing_date: 2026-12-18T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 9d8ce7a991b4fbd239a608d87dac538522eb68f43d577e477540d0609f4a1162
-source: Teaching Vacancies
-source_job_id: school-administrator-burnt-ash-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-burnt-ash-primary-school
 ---
 
 ---
@@ -605,10 +620,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Building and Facilities Manager](https://teaching-vacancies.service.gov.uk/jobs/building-and-facilities-manager-galleywall-primary-city-of-london-academy) — Excluded senior/management title.
 - [Clerk to the Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-governors-chessington-school) — Insufficient admin/service evidence.
 - [Clerk to the Local Advisory Boards/Governing Bodies](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-local-advisory-boards-governing-bodies-chessington-school) — Insufficient admin/service evidence.
+- [Communications and Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/communications-and-administration-officer) — Insufficient admin/service evidence.
 - [Communications and Events Assistant](https://teaching-vacancies.service.gov.uk/jobs/communications-and-events-assistant) — Insufficient admin/service evidence.
 - [Communications Development Officer](https://teaching-vacancies.service.gov.uk/jobs/communications-development-officer-saint-john-southworth-catholic-academy-trust) — Insufficient admin/service evidence.
 - [Data and Compliance Coordinator](https://teaching-vacancies.service.gov.uk/jobs/data-and-compliance-coordinator-dysart-school-surbiton-surrey) — Insufficient admin/service evidence.
 - [Deputy Data Manager](https://teaching-vacancies.service.gov.uk/jobs/deputy-data-manager) — Excluded senior/management title.
+- [Deputy Financial Controller](https://teaching-vacancies.service.gov.uk/jobs/deputy-financial-controller-lion-academy-trust) — Insufficient admin/service evidence.
 - [EA to the CEO & Senior Directors](https://teaching-vacancies.service.gov.uk/jobs/ea-to-the-ceo-senior-directors) — Excluded senior/management title.
 - [Employee Relations Specialist (x2)](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-specialist-x2) — Salary over £50k.
 - [Employer Engagement Advisor](https://teaching-vacancies.service.gov.uk/jobs/employer-engagement-advisor-capel-manor-college) — Insufficient admin/service evidence.
@@ -621,12 +638,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Group Financial Controller](https://teaching-vacancies.service.gov.uk/jobs/group-financial-controller) — Salary over £50k.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-8fc0a6b4-5e0b-4d7f-b5d4-016bc3b41dab) — Excluded senior/management title.
 - [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-westminster-city-school-london) — Excluded senior/management title.
+- [Head of Operations & Compliance](https://teaching-vacancies.service.gov.uk/jobs/head-of-operations-compliance) — Excluded senior/management title.
+- [Home Attendance and Liaison Officer](https://teaching-vacancies.service.gov.uk/jobs/home-attendance-and-liaison-officer) — Insufficient admin/service evidence.
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-ernest-bevin-academy-london) — Excluded senior/management title.
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-phoenix-school) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [Human Resources Business Partner](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-1d4d8f5a-3a5d-43df-b956-d4423a726932) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-4f78cb6f-5497-49fa-9bf4-d2704628323a) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-ad78643c-5ea9-4bb8-a2a2-e607a06d9cf2) — Excluded senior/management title.
 - [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
@@ -634,12 +653,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Receptionist](https://teaching-vacancies.service.gov.uk/jobs/receptionist-harris-federation) — Confirmed JobG8 duplicate.
 - [Safer Recruitment Compliance Manager](https://teaching-vacancies.service.gov.uk/jobs/safer-recruitment-compliance-manager) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-arts-and-media-school-islington) — Excluded senior/management title.
+- [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-nightingale-community-academy) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-regina-coeli-catholic-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-sherwood-school) — Excluded senior/management title.
 - [School Services Assistant](https://teaching-vacancies.service.gov.uk/jobs/school-services-assistant-gladstone-park-primary-school) — Insufficient admin/service evidence.
 - [Senior Human Resources Business Partner (Part-Time)](https://teaching-vacancies.service.gov.uk/jobs/senior-human-resources-business-partner-part-time) — Excluded senior/management title.
 - [Site Assistant](https://teaching-vacancies.service.gov.uk/jobs/site-assistant-marian-vian-primary-school) — Insufficient admin/service evidence.
-- [Trainee School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trainee-school-business-manager-parkside-community-primary-school) — Excluded senior/management title.
 - [Website Content and Communications Manager](https://teaching-vacancies.service.gov.uk/jobs/website-content-and-communications-manager) — Excluded senior/management title.
 - [Whole School Administrator](https://teaching-vacancies.service.gov.uk/jobs/whole-school-administrator) — No usable numeric salary.
 

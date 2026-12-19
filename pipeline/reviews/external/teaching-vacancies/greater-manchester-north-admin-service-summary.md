@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - North
 
-review_date: 2026-12-18
+review_date: 2026-12-19
 review_fingerprint: 1528a4de96140c281e90f76e99b701ead6135460899078f4aa266b7cb4be2754
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Greater Manchester - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
+- Records: 12
 - Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -78,6 +78,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/student-administrator
 
 - [Business Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/business-operations-manager-holcombe-brook-primary-school) — Excluded senior/management title.
 - [Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/chief-financial-officer-altus-education-partnership) — Excluded senior/management title.
+- [Enrichment Co Ordinator](https://teaching-vacancies.service.gov.uk/jobs/enrichment-co-ordinator-altus-education-partnership) — Insufficient admin/service evidence.
 - [Head of Site Administrator](https://teaching-vacancies.service.gov.uk/jobs/head-of-site-administrator-hollinwood-academy) — Excluded senior/management title.
 - [Lead Governance Professional](https://teaching-vacancies.service.gov.uk/jobs/lead-governance-professional-the-pinnacle-learning-trust) — Excluded senior/management title.
 - [Reception / Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/reception-administration-assistant-lyndhurst-primary-and-nursery-school) — Insufficient admin/service evidence.

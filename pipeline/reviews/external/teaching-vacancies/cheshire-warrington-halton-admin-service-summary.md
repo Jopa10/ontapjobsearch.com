@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cheshire - Warrington & Halton
 
-review_date: 2026-12-18
-review_fingerprint: 97a5059523aa0a60407dc42c8e2a7c44e00666130a5eaebc42b03e8a802e4000
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: 7eea18188973b93b36f7b7b25265e7601661e47da057b23f6b8469d69b5d82c5
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Cheshire - Warrington & Halton
 slice_category: admin_service
 slice_status: LIVE
@@ -13,15 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 5
-- Selected: 0
+- Records: 6
+- Selected: 1
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 3
 
 ## SELECTED
 
-- None.
+---
+action: 
+SELECTED | Cheshire - Warrington & Halton | Warrington, North West, WA5 2BY | £21,803.00 - £22,650.00 Annually (Actual) TCAT Grade 3 - NJC SCP 4 to 5 (£26,016 to £26,427 FTE values) | Receptionist
+employer: Penketh High School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 3c95ffc5dc2340b2dd1ee24ffb8734d5be633be5c45a0b79e0cc00816451eeb1
+source: Teaching Vacancies
+source_job_id: receptionist-penketh-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-penketh-high-school
+---
 
 ## POSS — choose SELECT or EXCLUDE
 

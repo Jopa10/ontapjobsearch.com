@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-18
-review_fingerprint: b23c99e1d1df6d17a4be2e8eb01ab3d7531bf6c6f38551ea84ca6bfcb013f822
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: d6ae5eb6539a19184100894f8a0a1d31dc93bbf837284142309ed60a420eb430
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 4
+- Records: 10
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 4
 
 ## SELECTED
 
@@ -81,6 +81,21 @@ source_job_id: office-administrator-longspee-academy-poole-dorset
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-longspee-academy-poole-dorset
 ---
 
+---
+action: 
+SELECTED | Dorset | Shaftesbury, South West, SP7 8ER | £20,894.00 - £21,910.00 Annually (Actual) Grade 6, Point 6 - 9 (subject to experience) | School Administrator
+employer: Shaftesbury School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a74ab904e02532b30dd2c9950a9c6848d2b698e2e914e7cc76161253e450934c
+source: Teaching Vacancies
+source_job_id: school-administrator-shaftesbury-school-shaftesbury-dorset
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-shaftesbury-school-shaftesbury-dorset
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -105,8 +120,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-oak-acad
 ## HARD_PASS
 
 - [Administration Officer with responsibility for Finance](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-with-responsibility-for-finance) — Insufficient admin/service evidence.
-- [Attendance Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/attendance-co-ordinator-e15452f0-055d-45c9-8357-189e4260452d) — Insufficient admin/service evidence.
-- [Business Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-the-bishop-of-winchester-academy) — No usable numeric salary.
 - [Executive Business Manager](https://teaching-vacancies.service.gov.uk/jobs/executive-business-manager-manorside-academy) — Excluded senior/management title.
 - [Finance and HR Administrator](https://teaching-vacancies.service.gov.uk/jobs/finance-and-hr-administrator-archbishop-wake-church-of-england-primary-school) — No usable numeric salary.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-sturminster-newton-high-school) — Excluded senior/management title.

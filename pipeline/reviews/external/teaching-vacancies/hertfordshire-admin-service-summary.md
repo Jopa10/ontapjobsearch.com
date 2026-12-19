@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-12-18
+review_date: 2026-12-19
 review_fingerprint: 1b46638199abf0abec33e72f43946ec1befa48bdc3c86673fdeb8ff83bb53950
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
+- Records: 16
 - Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 10
 
 ## SELECTED
 
@@ -119,6 +119,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-reprog
 
 ## HARD_PASS
 
+- [Administrative and Data Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-and-data-assistant-melbourn-village-college) — Insufficient admin/service evidence.
 - [Attendance Administrator](https://teaching-vacancies.service.gov.uk/jobs/attendance-administrator-barnwell-school-stevenage-hertfordshire) — No usable numeric salary.
 - [Attendance Manager](https://teaching-vacancies.service.gov.uk/jobs/attendance-manager-katherine-warington-school) — Excluded senior/management title.
 - [Finance and Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-and-operations-manager-saint-joan-of-arc-catholic-school) — Excluded senior/management title.

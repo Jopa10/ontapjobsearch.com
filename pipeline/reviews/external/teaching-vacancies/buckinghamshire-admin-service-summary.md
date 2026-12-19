@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-18
-review_fingerprint: 0282027849ffdd990e11c9c0b4e4561f93b226e198f0cbd011dee2ef4cdb1019
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+review_date: 2026-12-19
+review_fingerprint: e9918f27f035cda975ae16904ff10e4dc6c66777e3c86922d37b55bca4ee8111
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
+- Records: 16
 - Selected: 2
-- POSS awaiting decision: 2
+- POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 10
 
 ## SELECTED
 
@@ -55,6 +55,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-kents-h
 
 ---
 action: 
+POSS | Buckinghamshire | Newport Pagnell, South East, MK16 0BJ | £22,462.23 - £23,948.23 Annually (Actual) NJC 8-12 | Administrator
+employer: E-Act Ousedale School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: aa9278a07535f73ff5a19c7fae3d72f84d6f5f943a4b4835f854a80a669b5614
+source: Teaching Vacancies
+source_job_id: administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
+---
+
+---
+action: 
 POSS | Buckinghamshire | Milton Keynes, South East, MK10 9JQ | £16,600.00 Annually (Actual) Term time only, Mandatory training days to be paid in addition | Administrator
 employer: Oakgrove School
 closing_date: 2027-01-11T08:00:00+00:00
@@ -83,6 +98,21 @@ source_job_id: human-resources-officer-employee-relations-insignis-academy-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-officer-employee-relations-insignis-academy-trust
 ---
 
+---
+action: 
+POSS | Buckinghamshire | High Wycombe, South East, HP15 7UB | £21,628.00 - £23,200.00 Annually (Actual) Salary – Bucks Pay Range 3 £21,628 - £23,200 (full time equivalent £29,114 - £31,230) | Office Administrator
+employer: Sir William Ramsay School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: d43114ed1675f3b657bb344673bbfe6670a964e6f6cd7c34eb34a6bb89c140f3
+source: Teaching Vacancies
+source_job_id: office-administrator-019d0e2c-babe-4ef9-ae0c-8ce11a0932c9
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-019d0e2c-babe-4ef9-ae0c-8ce11a0932c9
+---
+
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -99,7 +129,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-offic
 - [Personal Assistant to the Executive Headteacher](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-the-executive-headteacher) — No usable numeric salary.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-elizabeth-woodville-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-hanslope-primary-school) — Excluded senior/management title.
-- [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-stocklake-park-community-school) — Excluded senior/management title.
 
 ## Safety boundary
 

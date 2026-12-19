@@ -12,14 +12,14 @@ Edit only the `action:` line in each unresolved block:
 
 ## TOTALS
 
-- All routed roles: **750**
-- REVIEW NOW (LIVE regions): **725**
-- EDITABLE NOW (no remembered action): **725**
+- All routed roles: **794**
+- REVIEW NOW (LIVE regions): **770**
+- EDITABLE NOW (no remembered action): **770**
 - REMEMBERED / RESOLVED: **0**
-- DEFERRED - REGION NOT LIVE: **25**
-- SELECTED: **244**
-- POSS: **97**
-- HARD PASS / EXCLUDED: **384**
+- DEFERRED - REGION NOT LIVE: **24**
+- SELECTED: **261**
+- POSS: **103**
+- HARD PASS / EXCLUDED: **406**
 
 ## BEDFORDSHIRE — SELECTED
 
@@ -106,6 +106,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-and-finance
 
 ---
 action:
+SELECTED | Berkshire | Slough, South East, SL3 7EF | £26,744.00 - £28,404.00 Annually (FTE) Actual Salary: £24,785 – £26,323 per annum Timings: Monday-Thursday 7.00am-16.30pm and Fridays 7.20am-13.40pm | Receptionist
+employer: The Langley Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+factual_fingerprint: 7604ca3e06148a8070d6fb483accc0447e3a4f430cd49a17f12f6d43e01fa5a6
+source_job_id: receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
+---
+
+---
+action:
 SELECTED | Berkshire | Bracknell, South East, RG45 7HD | £26,367.00 - £27,600.00 Annually (FTE) Actual annual salary £19,583.33- £20499.10 | Receptionist/ Administrator
 employer: Wildmoor Heath School
 closing_date: 2027-01-04T23:59:00+00:00
@@ -150,16 +161,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/welfare-assistant-adm
 
 ## BERKSHIRE — POSSIBLES
 
----
-action:
-POSS | Berkshire | Slough, South East, SL3 7EF | £26,744.00 - £28,404.00 Annually (FTE) Actual Salary: £24,785 – £26,323 per annum Timings: Monday-Thursday 7.00am-16.30pm and Fridays 7.20am-13.40pm | Receptionist
-employer: The Langley Academy
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: 7604ca3e06148a8070d6fb483accc0447e3a4f430cd49a17f12f6d43e01fa5a6
-source_job_id: receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-f929da05-9d16-443b-91e0-9dc3bcc49203
----
+_No jobs in this group._
 
 ## BRISTOL & BATH — SELECTED
 
@@ -292,6 +294,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-kents-h
 
 ---
 action:
+POSS | Buckinghamshire | Newport Pagnell, South East, MK16 0BJ | £22,462.23 - £23,948.23 Annually (Actual) NJC 8-12 | Administrator
+employer: E-Act Ousedale School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+factual_fingerprint: aa9278a07535f73ff5a19c7fae3d72f84d6f5f943a4b4835f854a80a669b5614
+source_job_id: administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
+---
+
+---
+action:
 POSS | Buckinghamshire | Milton Keynes, South East, MK10 9JQ | £16,600.00 Annually (Actual) Term time only, Mandatory training days to be paid in addition | Administrator
 employer: Oakgrove School
 closing_date: 2027-01-11T08:00:00+00:00
@@ -310,6 +323,17 @@ reason: Administrative duties evidenced in description
 factual_fingerprint: fd6ca627bcb712d44b761ae74fbb767bf3f0703ef0e39a3927e16f98a08c6467
 source_job_id: human-resources-officer-employee-relations-insignis-academy-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-officer-employee-relations-insignis-academy-trust
+---
+
+---
+action:
+POSS | Buckinghamshire | High Wycombe, South East, HP15 7UB | £21,628.00 - £23,200.00 Annually (Actual) Salary – Bucks Pay Range 3 £21,628 - £23,200 (full time equivalent £29,114 - £31,230) | Office Administrator
+employer: Sir William Ramsay School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+factual_fingerprint: d43114ed1675f3b657bb344673bbfe6670a964e6f6cd7c34eb34a6bb89c140f3
+source_job_id: office-administrator-019d0e2c-babe-4ef9-ae0c-8ce11a0932c9
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-019d0e2c-babe-4ef9-ae0c-8ce11a0932c9
 ---
 
 ## CAMBRIDGESHIRE — SELECTED
@@ -489,7 +513,16 @@ _No jobs in this group._
 
 ## CHESHIRE - WARRINGTON & HALTON — SELECTED
 
-_No jobs in this group._
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Warrington, North West, WA5 2BY | £21,803.00 - £22,650.00 Annually (Actual) TCAT Grade 3 - NJC SCP 4 to 5 (£26,016 to £26,427 FTE values) | Receptionist
+employer: Penketh High School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+factual_fingerprint: 3c95ffc5dc2340b2dd1ee24ffb8734d5be633be5c45a0b79e0cc00816451eeb1
+source_job_id: receptionist-penketh-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-penketh-high-school
+---
 
 ## CHESHIRE - WARRINGTON & HALTON — POSSIBLES
 
@@ -571,6 +604,28 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/general-administrator
 
 ---
 action:
+SELECTED | Cornwall | Camborne, South West, TR14 7RH | £25,388.06 Annually (FTE) | Receptionist
+employer: Trevithick Learning Academy
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+factual_fingerprint: 7f17875a0a90aa283944fbb28d21af5502ba7712411c951bf8f9772a9a5d36c4
+source_job_id: receptionist-trevithick-learning-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-trevithick-learning-academy
+---
+
+---
+action:
+SELECTED | Cornwall | Looe, South West, PL13 1QA | £25,948.96 Annually (FTE) Actual Salary £8816.27 | School Administrator
+employer: Trenode CofE VA Primary Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: 89a18622a246a5cc32d0f324e359bc9809c23ee5b21abd2f0191fdf7a361ecfd
+source_job_id: school-administrator-trenode-cofe-va-primary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-trenode-cofe-va-primary-academy
+---
+
+---
+action:
 SELECTED | Cornwall | Truro, TR1 1TE | £26,830.00 Annually (FTE) £14,222 Actual Salary | Trust Administrator
 employer: Special Partnership Trust
 closing_date: 2027-01-03T23:59:00+00:00
@@ -648,6 +703,17 @@ reason: Owner-approved reception/finance role within salary limit
 factual_fingerprint: 038c63eb0e106451ad2636d066c7a590126e9b972d72bb6eb3fa551daac3144c
 source_job_id: receptionist-and-administrative-assistant-heanor-gate-spencer-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrative-assistant-heanor-gate-spencer-academy
+---
+
+---
+action:
+SELECTED | Derbyshire | High Peak, East Midlands, SK23 6ES | £12,479.00 - £12,704.00 Annually (Actual) Support Pay Scale - Grade 6 (Points 6-7), FTE Salary £26,847 to £27,331 per annum | School Receptionist/Office Administrator
+employer: Peak School
+closing_date: 2027-01-17T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+factual_fingerprint: d773ddba3e44157f56b8a44b0df4ba2182fef8f26614fa149e23a19975aa2c35
+source_job_id: school-receptionist-office-administrator-peak-school-high-peak-derbyshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-office-administrator-peak-school-high-peak-derbyshire
 ---
 
 ---
@@ -792,6 +858,17 @@ source_job_id: office-administrator-longspee-academy-poole-dorset
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-longspee-academy-poole-dorset
 ---
 
+---
+action:
+SELECTED | Dorset | Shaftesbury, South West, SP7 8ER | £20,894.00 - £21,910.00 Annually (Actual) Grade 6, Point 6 - 9 (subject to experience) | School Administrator
+employer: Shaftesbury School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: a74ab904e02532b30dd2c9950a9c6848d2b698e2e914e7cc76161253e450934c
+source_job_id: school-administrator-shaftesbury-school-shaftesbury-dorset
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-shaftesbury-school-shaftesbury-dorset
+---
+
 ## DORSET — POSSIBLES
 
 ---
@@ -901,17 +978,6 @@ reason: Clear admin/service title: administrator
 factual_fingerprint: 7cb5ede8c6b961220d78a8fea3ab174ead17b9652d932aafdf19a9a07bdc4695
 source_job_id: academy-administrator-l3-dixons-brooklands-academy-manchester-greater-manchester
 source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-l3-dixons-brooklands-academy-manchester-greater-manchester
----
-
----
-action:
-SELECTED | Greater Manchester - Manchester & Salford | Manchester, North West, M21 7SX | £27,274 - £29,071 | Admin and Finance Officer
-employer: CHS South
-closing_date: 2026-12-18T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-factual_fingerprint: 99968cd12298684c2f4b73fb2202c0c4443f0ac3d48b81eb7e519590575f6a09
-source_job_id: admin-and-finance-officer-chs-south
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-and-finance-officer-chs-south
 ---
 
 ---
@@ -1345,6 +1411,17 @@ source_job_id: data-exams-officer-bb08c162-f6ce-4ebf-856d-397a4fef3e70
 source_url: https://teaching-vacancies.service.gov.uk/jobs/data-exams-officer-bb08c162-f6ce-4ebf-856d-397a4fef3e70
 ---
 
+---
+action:
+SELECTED | Lancashire - Central | Chorley, North West, PR7 2NJ | £22,417.00 - £22,830.00 Annually (Actual) Grade 3, SCP 3 (£25,949) - SCP 5 (£26,427) per annum, pro rata. Actual salary £22,417 - £22,830 or dependent on current point and continuous service | Receptionist / Administrative Assistant
+employer: Southlands High School
+closing_date: 2027-01-11T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+factual_fingerprint: c3e0877e64c524060580ad0500147487c9c57fb57c482c3a9d80c4f06a191594
+source_job_id: receptionist-administrative-assistant-southlands-high-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrative-assistant-southlands-high-school
+---
+
 ## LANCASHIRE - CENTRAL — POSSIBLES
 
 _No jobs in this group._
@@ -1425,6 +1502,17 @@ _No jobs in this group._
 
 ---
 action:
+SELECTED | Leicestershire | Loughborough, East Midlands, LE12 9DB | £13,011.00 - £13,218.00 Annually (Actual) | Administration Assistant (part-time)
+employer: Iveshead School
+closing_date: 2027-01-18T09:00:00+00:00
+reason: Clear admin/service title: administration assistant
+factual_fingerprint: 326771ef0609ece29d666fd6524b2f0568ec363f7ff509c2a66fe43ec5b5779d
+source_job_id: administration-assistant-part-time-iveshead-school-loughborough-leicestershire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-part-time-iveshead-school-loughborough-leicestershire
+---
+
+---
+action:
 SELECTED | Leicestershire | Leicester, East Midlands, LE3 8DL | £21,935.00 - £22,279.00 Annually (Actual) Grade 2, point 3-4 | Administrative Assistant
 employer: Glenfield Primary School
 closing_date: 2027-01-01T09:00:00+00:00
@@ -1465,6 +1553,17 @@ reason: Owner-approved reception/finance role within salary limit
 factual_fingerprint: 57fa06a06e35afaf1f3665a24b32be44e6bed4ceaaf34ac143bb38cbee5f37b1
 source_job_id: finance-assistant-wqe-and-regent-college-group
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-wqe-and-regent-college-group
+---
+
+---
+action:
+SELECTED | Leicestershire | Loughborough, East Midlands, LE12 9DB | £18,847.00 - £19,771.00 Annually (Actual) | Inclusion Administrator (SEND)
+employer: Iveshead School
+closing_date: 2027-01-18T23:59:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: b095bac03d9799d634fe4a6c48c2bc9d78673b4e5ef8e2bec9ba933bf1d66889
+source_job_id: inclusion-administrator-send-iveshead-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-send-iveshead-school
 ---
 
 ---
@@ -1607,6 +1706,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-payroll-administra
 
 ---
 action:
+POSS | Lincolnshire | Spalding, East Midlands, PE12 7PU | £23,547.00 - £24,692.00 Annually (Actual) | Safeguarding Team Assistant
+employer: University Academy Holbeach
+closing_date: 2027-01-25T09:00:00+00:00
+reason: Administrative duties evidenced in description
+factual_fingerprint: bdd98170a2d421062db77d5297490c7b87fcc935dc73d85edbba1880efe51c76
+source_job_id: safeguarding-team-assistant
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-team-assistant
+---
+
+---
+action:
 POSS | Lincolnshire | Grimsby, Yorkshire and the Humber, DN31 2ES | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £23,156.51. | SEN Support Officer (SENSO) (8121)
 employer: Macaulay Primary Academy
 closing_date: 2027-01-01T23:59:00+00:00
@@ -1737,6 +1847,17 @@ reason: Clear admin/service title: administrator
 factual_fingerprint: 8daa04718bbed223058cededc8e63fc22b183a861271b59ad0701c518cd3d018
 source_job_id: language-school-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/language-school-administrator
+---
+
+---
+action:
+SELECTED | London | Bromley, London, BR2 8HZ | Grade: Aquinas 5 (£28,799.00 - £34,205.00 p.a.) | Management Information System (MIS) Administrator
+employer: Bishop Justus CofE School
+closing_date: 2027-01-08T12:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: 1d5c0b1fdb43693410869bb9c3cbaa297f9d33b834b461c2c433eeb40def2600
+source_job_id: management-information-system-mis-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/management-information-system-mis-administrator
 ---
 
 ---
@@ -1963,6 +2084,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 
 ---
 action:
+POSS | London | London, London, E17 5DP | Between £32,000-£36,000 | Pastoral Administrator
+employer: Walthamstow Academy
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+factual_fingerprint: 353f6ae5089f3245fde80f0a6a8e7adca80ad1b110bdbdf8e71ca2587e86766a
+source_job_id: pastoral-administrator-walthamstow-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-administrator-walthamstow-academy
+---
+
+---
+action:
 POSS | London | London, London, SW11 6BF | £30,222 - £31,976 per year | Receptionist
 employer: Ark Bolingbroke Academy
 closing_date: 2027-01-04T00:00:00+00:00
@@ -1992,17 +2124,6 @@ reason: Possible JobG8 duplicate requires review
 factual_fingerprint: 2473a92812d179fdf8a729a4e7d660d44c0827309c45da936abfae32211eb398
 source_job_id: recruitment-administrator-astrum-multi-academy-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-administrator-astrum-multi-academy-trust
----
-
----
-action:
-POSS | London | Bromley, London, BR1 4QX | £23,416.00 - £27,239.00 Annually (Actual) Full Time Equivalent £25,703 - £29,900 | School Administrator
-employer: Burnt Ash Primary School
-closing_date: 2026-12-18T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: 9d8ce7a991b4fbd239a608d87dac538522eb68f43d577e477540d0609f4a1162
-source_job_id: school-administrator-burnt-ash-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-burnt-ash-primary-school
 ---
 
 ---
@@ -2142,6 +2263,17 @@ reason: Clear admin/service title: attendance officer
 factual_fingerprint: 94d2c32f399f0ec300936f0fd526d735d13f2c8c68332b5e7c1d6c19e1d24d65
 source_job_id: pastoral-support-attendance-officer-part-time
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-support-attendance-officer-part-time
+---
+
+---
+action:
+SELECTED | Norfolk | Norwich, East of England, NR2 4EH | £4,361.24 Annually (Actual) £13.91 per hour | School & Nursery Administrator
+employer: Nelson Infant School
+closing_date: 2027-01-11T12:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: 9a516abf7a3965bb7ccf72fb588135b2a58d71b7ee872613431a1780a26b3f7d
+source_job_id: school-nursery-administrator-nelson-infant-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-nursery-administrator-nelson-infant-school
 ---
 
 ---
@@ -2290,28 +2422,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action:
-SELECTED | Nottinghamshire | Nottingham, East Midlands, NG17 8HP | £22,279.00 - £23,356.00 Annually (Actual) Grade 2: £22,279 - £23,356 pro rata per annum (£26,016 - £27,274 FTE) | Administrator
-employer: Ashfield Comprehensive School
-closing_date: 2027-01-03T16:00:00+00:00
-reason: Clear admin/service title: administrator
-factual_fingerprint: 7fd8b55ee50ef2537681a24b25038d05af5491a43ecd575a5b5ac501c4050f56
-source_job_id: administrator-ashfield-comprehensive-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-ashfield-comprehensive-school
----
-
----
-action:
-SELECTED | Nottinghamshire | Mansfield, East Midlands, NG19 8DF | £25,614.00 - £26,016.00 Annually (FTE) GAT 3, 37 hours per week, Monday - Friday, Term Time only (salary pro-rata) | Administrator
-employer: The Bramble Academy
-closing_date: 2027-01-10T23:59:00+00:00
-reason: Clear admin/service title: administrator
-factual_fingerprint: 7c2c6495e1c244e0fb32fa84e7ff740b2ecca0cd098dd2a8d6db224e9afebec2
-source_job_id: administrator-the-bramble-academy-mansfield-nottinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-the-bramble-academy-mansfield-nottinghamshire
----
-
----
-action:
 SELECTED | Nottinghamshire | Nottingham, East Midlands, NG3 7EB | £22,934.00 - £25,229.00 Annually (Actual) GAT 4/5, 37 hours per week, 39 weeks per year | Administrator - Secondary Site
 employer: Nottingham Academy
 closing_date: 2027-01-04T08:00:00+00:00
@@ -2344,6 +2454,28 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-as
 ---
 
 ## NOTTINGHAMSHIRE — POSSIBLES
+
+---
+action:
+POSS | Nottinghamshire | Nottingham, East Midlands, NG17 8HP | £22,279.00 - £23,356.00 Annually (Actual) Grade 2: £22,279 - £23,356 pro rata per annum (£26,016 - £27,274 FTE) | Administrator
+employer: Ashfield Comprehensive School
+closing_date: 2027-01-03T16:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+factual_fingerprint: 7fd8b55ee50ef2537681a24b25038d05af5491a43ecd575a5b5ac501c4050f56
+source_job_id: administrator-ashfield-comprehensive-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-ashfield-comprehensive-school
+---
+
+---
+action:
+POSS | Nottinghamshire | Mansfield, East Midlands, NG19 8DF | £25,614.00 - £26,016.00 Annually (FTE) GAT 3, 37 hours per week, Monday - Friday, Term Time only (salary pro-rata) | Administrator
+employer: The Bramble Academy
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+factual_fingerprint: 7c2c6495e1c244e0fb32fa84e7ff740b2ecca0cd098dd2a8d6db224e9afebec2
+source_job_id: administrator-the-bramble-academy-mansfield-nottinghamshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-the-bramble-academy-mansfield-nottinghamshire
+---
 
 ---
 action:
@@ -2483,6 +2615,28 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/clerk-to-local-govern
 
 ---
 action:
+POSS | Oxfordshire | Carterton, South East, OX18 1BU | G5.7 FTE £27,275 Temp fixed term contract - maternity cover to end of March 28. | Finance assistant
+employer: Carterton Community College
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+factual_fingerprint: f3e4ac1e735615e0fdb1d99108c61d24f949c816fb3888f36dfca86f53029280
+source_job_id: finance-assistant-carterton-community-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-carterton-community-college
+---
+
+---
+action:
+POSS | Oxfordshire | Witney, South East, OX28 5JZ | £26,847.00 - £29,542.00 Annually (FTE) Actual salary £24,435 - £26,888 | Office Administrator
+employer: Our Lady of Lourdes Catholic Primary School, Witney
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+factual_fingerprint: 0e11d49314e5bca1f5a78a4cdccfc2f738797d6e792cf1e33623cb276f93119a
+source_job_id: office-administrator-fbbfa4a9-0038-4a4a-a262-6457e0e04bc6
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-fbbfa4a9-0038-4a4a-a262-6457e0e04bc6
+---
+
+---
+action:
 POSS | Oxfordshire | Wantage, South East, OX12 0GR | £26,016.00 - £26,427.00 Annually (FTE) £15076- £15,315 | Receptionist
 employer: St Johns CofE Academy
 closing_date: 2027-01-08T23:59:00+00:00
@@ -2507,6 +2661,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-assitan
 
 ---
 action:
+SELECTED | Shropshire | Much Wenlock, West Midlands, TF13 6NB | £29,541.00 - £32,046.00 Annually (FTE) | Attendance Officer
+employer: William Brookes School
+closing_date: 2027-01-08T23:59:00+00:00
+reason: Clear admin/service title: attendance officer
+factual_fingerprint: af839373390c6ab8768eb58fcdc5b24945ff567cfaf145de9c05260caf3d8865
+source_job_id: attendance-officer-d0713985-2f13-47be-936c-2a3e313c655b
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-d0713985-2f13-47be-936c-2a3e313c655b
+---
+
+---
+action:
 SELECTED | Shropshire | Telford, West Midlands, TF6 5FA | £11,703.96 - £11,735.16 Annually (Actual) Part-time, Term-time only. | Part-time Administrative Assistant
 employer: Allscott Meads Primary Academy
 closing_date: 2027-01-18T23:59:00+00:00
@@ -2514,6 +2679,17 @@ reason: Clear admin/service title: administrative assistant
 factual_fingerprint: a501aaf5c0cbb22b57212f29b0a12029604a47b872b4189f9e046872755befd8
 source_job_id: part-time-administrative-assistant-allscott-meads-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-administrative-assistant-allscott-meads-primary-academy
+---
+
+---
+action:
+SELECTED | Shropshire | Oswestry, West Midlands, SY11 2AR | Grade 5 Scale Point 5 to 6 (£13.70hr - £13.92hr) Actual Salary p.a. based on Point 5 - £22,382 | Reception Administrator
+employer: The Marches School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: 67be31d12127895c04bd747d23e5817551b275d32c397f0df9602e6676f553d3
+source_job_id: reception-administrator-the-marches-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-administrator-the-marches-school
 ---
 
 ## SHROPSHIRE — POSSIBLES
@@ -2530,6 +2706,28 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-co-ordinator-learn
 ---
 
 ## SOMERSET — SELECTED
+
+---
+action:
+SELECTED | Somerset | Weston Super Mare, South West, BS24 6RT | PATH 5 £27,275 FTE. £22,858 prorated | Administrator
+employer: St Anne's Church Primary School
+closing_date: 2027-01-05T21:00:59+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: e219531078dfc4071909f0403d915ea8025a633ffa0dcb3a8606f2ae38e2556e
+source_job_id: administrator-st-anne-s-church-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-st-anne-s-church-primary-school
+---
+
+---
+action:
+SELECTED | Somerset | Radstock, South West, BA3 3NQ | £20,017 - £20,996 | Catering Administrator
+employer: Writhlington School
+closing_date: 2027-01-29T23:59:59+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: 659d354de7c71eafb8bde467945dfa49954e748a55f6102b119f76360c84767e
+source_job_id: catering-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/catering-administrator
+---
 
 ---
 action:
@@ -2565,17 +2763,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-admin-assistant-
 ---
 
 ## SOMERSET — POSSIBLES
-
----
-action:
-POSS | Somerset | Weston Super Mare, South West, BS24 6RT | PATH 5 £27,275 FTE. £22,858 prorated | Administrator
-employer: St Anne's Church Primary School
-closing_date: 2027-01-05T21:00:59+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: e219531078dfc4071909f0403d915ea8025a633ffa0dcb3a8606f2ae38e2556e
-source_job_id: administrator-st-anne-s-church-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-st-anne-s-church-primary-school
----
 
 ---
 action:
@@ -2616,6 +2803,28 @@ reason: Clear admin/service title: administrative assistant
 factual_fingerprint: 153d42624eedc8f0e4ef6e25195ba77266efad9c18fd2b9848d8be7b20a4d2c5
 source_job_id: administrative-assistant-rushmere-hall-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-rushmere-hall-primary-school
+---
+
+---
+action:
+SELECTED | Suffolk | Lowestoft, East of England, NR32 2NX | £22,279.00 - £22,991.00 Annually (Actual) Grade 3, Scale point 4-6 (FTE£26,016-£26,847) | Business Support Officer
+employer: Roman Hill Primary School
+closing_date: 2027-01-03T12:00:00+00:00
+reason: Clear admin/service title: business support officer
+factual_fingerprint: f31250d722af26d6aa3a7844fdaf4263e3ac7d3e21538d66260f6fbd59d7722a
+source_job_id: business-support-officer-9b5101ff-7d6a-4540-bc9e-f0024ea20864
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-9b5101ff-7d6a-4540-bc9e-f0024ea20864
+---
+
+---
+action:
+SELECTED | Suffolk | Stowmarket, East of England, IP14 1QR | £9,032.00 - £9,320.00 Annually (Actual) Salary: Grade 3, Scale Point 4-6 (FTE £26,016 - £26,847) | Business Support Officer
+employer: Stowmarket High School
+closing_date: 2027-01-12T12:00:00+00:00
+reason: Clear admin/service title: business support officer
+factual_fingerprint: 6de4bca961654037fd8569f1aafaf09563ed9f90e0badfa1ef4205f860aaa43e
+source_job_id: business-support-officer-cd729897-a3b3-46dd-b58b-444c303c0908
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-cd729897-a3b3-46dd-b58b-444c303c0908
 ---
 
 ---
@@ -2802,6 +3011,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-administrator-087
 
 ---
 action:
+POSS | Surrey | Epsom, South East, KT18 7AD | £15,406.00 - £16,803.00 Annually (Actual) PS5 FTE range £28,769 - £30,819 | Attendance & Communications Officer
+employer: St Martin's Church of England Junior School
+closing_date: 2027-01-12T09:00:00+00:00
+reason: Borderline school administration title: communications officer
+factual_fingerprint: e38c5bc666b1b804cbd2d8bc8dcabb1e3da94d1405863145cd25ec713e1eda3b
+source_job_id: attendance-communications-officer-st-martin-s-church-of-england-junior-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-communications-officer-st-martin-s-church-of-england-junior-school
+---
+
+---
+action:
 POSS | Surrey | Weybridge, South East, KT13 8UZ | £34,659.00 - £36,943.00 Annually (FTE) Actual Salary: £9,786 - £10,430 per annum | Clerk to the Local Advisory Board
 employer: Heathside School
 closing_date: 2027-01-11T23:59:00+00:00
@@ -2984,6 +3204,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-offi
 
 ---
 action:
+SELECTED | West Midlands - Birmingham & Solihull | Sutton Coldfield, West Midlands, B74 2NH | £23,030.00 - £23,396.00 Annually (Actual) | Central Services Administrator
+employer: Bishop Vesey's Grammar School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: 28e7666808b93eb6ed649576ecb2a791efe7088b7fc0974ea5c1534a9531958a
+source_job_id: central-services-administrator-bishop-vesey-s-grammar-school-sutton-coldfield-west-midlands
+source_url: https://teaching-vacancies.service.gov.uk/jobs/central-services-administrator-bishop-vesey-s-grammar-school-sutton-coldfield-west-midlands
+---
+
+---
+action:
 SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B13 8QB | £28,153.00 - £29,542.00 Annually (FTE) Actual salary £25,344.29 (SCP9) - £26,594.71 (SCP12) | Finance Officer
 employer: Queensbridge School
 closing_date: 2027-01-11T09:00:00+00:00
@@ -3002,6 +3233,28 @@ reason: Clear admin/service title: admin assistant
 factual_fingerprint: fdcf8539a84235beedb6dee0e9b694377b4a51bc7e19a84acfaa6029823d4cf4
 source_job_id: hr-and-finance-admin-assistant
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-and-finance-admin-assistant
+---
+
+---
+action:
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B23 6QL | £25,614.00 - £27,709.00 Annually (FTE) | Office Administrator
+employer: Abbey Catholic Primary School
+closing_date: 2027-01-06T12:00:00+00:00
+reason: Clear admin/service title: administrator, office administrator
+factual_fingerprint: acb7b24a03527b6a17026da42276306448432fc6996c9ef5ff73c25139ab2522
+source_job_id: office-administrator-abbey-catholic-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-abbey-catholic-primary-school
+---
+
+---
+action:
+SELECTED | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B91 3NZ | £25,614.00 - £26,427.00 Annually (FTE) | Office Administrator
+employer: St Augustine's Catholic Primary School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Clear admin/service title: administrator, office administrator
+factual_fingerprint: ad842329ec8848b7053b3f447fbae8476cda6fdbf678343cdc6a42de9a70018a
+source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
 ---
 
 ---
@@ -3071,28 +3324,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-ho
 ---
 
 ## WEST MIDLANDS - BIRMINGHAM & SOLIHULL — POSSIBLES
-
----
-action:
-POSS | West Midlands - Birmingham & Solihull | Birmingham, West Midlands, B23 6QL | £25,614.00 - £27,709.00 Annually (FTE) | Office Administrator
-employer: Abbey Catholic Primary School
-closing_date: 2027-01-06T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: acb7b24a03527b6a17026da42276306448432fc6996c9ef5ff73c25139ab2522
-source_job_id: office-administrator-abbey-catholic-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-abbey-catholic-primary-school
----
-
----
-action:
-POSS | West Midlands - Birmingham & Solihull | Solihull, West Midlands, B91 3NZ | £25,614.00 - £26,427.00 Annually (FTE) | Office Administrator
-employer: St Augustine's Catholic Primary School
-closing_date: 2027-01-05T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: ad842329ec8848b7053b3f447fbae8476cda6fdbf678343cdc6a42de9a70018a
-source_job_id: office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-st-augustine-s-catholic-primary-school-solihull-west-midlands
----
 
 ---
 action:
@@ -3359,6 +3590,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assist
 
 ---
 action:
+SELECTED | Wiltshire | Marlborough, South West, SN8 4HH | £26,016 - £26,847 | Administrator
+employer: Preshute Church of England Primary School
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: c53808123d8cec2bfadaa800926d9cd7ab43d5fbe6c033fff5a498e60ef3b433
+source_job_id: administrator-preshute-church-of-england-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-preshute-church-of-england-primary-school
+---
+
+---
+action:
 SELECTED | Wiltshire | Bradford-on-Avon, South West, BA15 1DZ | Between £26,847 and £27,709 depending on experience | Progress Coach and Interventions Administrator
 employer: St Laurence School
 closing_date: 2027-01-07T09:00:00+00:00
@@ -3403,6 +3645,17 @@ reason: Owner-approved reception/finance role within salary limit
 factual_fingerprint: 80fe17dff39e9a237eed5352c46eed9704eddbd3a5e3197d91f18af47c90591d
 source_job_id: part-time-student-receptionist-main-receptionist-south-bromsgrove-high
 source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-student-receptionist-main-receptionist-south-bromsgrove-high
+---
+
+---
+action:
+SELECTED | Worcestershire | Kidderminster, West Midlands, DY11 5PQ | NJC Scale 3, Point 5 (£26,427 FTE) | School Receptionist
+employer: Baxter College
+closing_date: 2027-01-11T08:00:59+00:00
+reason: Owner-approved reception/finance role within salary limit
+factual_fingerprint: 8fb7bd80ac22f17fbe668c61a36703a2dd6fe77387f117c4d38a7db4a57cdc50
+source_job_id: school-receptionist-baxter-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-baxter-college
 ---
 
 ## WORCESTERSHIRE — POSSIBLES
@@ -3671,17 +3924,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordi
 
 ---
 action:
-SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD5 0BE | DAT Level 2, SCP 14 - 17 (Actual salary £23,664 - £24,039) | Academy Administrator L2
-employer: Dixons Trinity Academy
-closing_date: 2026-12-18T23:59:00+00:00
-reason: Clear admin/service title: administrator
-factual_fingerprint: b94c7814e40ddf52a65168f14f7592e68121bbd5f6d1f7b25702f499387c87a9
-source_job_id: academy-administrator-l2-dixons-trinity-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/academy-administrator-l2-dixons-trinity-academy
----
-
----
-action:
 SELECTED | Yorkshire - West | Wakefield, Yorkshire and the Humber, WF4 5HE | Band D, £22,401 to £22,757 per annum | Administration Assistant
 employer: Horbury Academy
 closing_date: 2027-01-04T09:00:00+00:00
@@ -3836,17 +4078,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-pa
 
 ---
 action:
-SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD8 9AR | £36,581 to £40,444 per annum (pro rata £33,884 to £37,463 per annum) | Personal Assistant to SLT
-employer: Eden Boys' Leadership Academy, Bradford
-closing_date: 2026-12-18T23:59:00+00:00
-reason: Clear admin/service title: personal assistant
-factual_fingerprint: 68370d0b58c94a043221137b48a49ab4fa7e56974624ae4d802d6cb4be7ca194
-source_job_id: personal-assistant-to-slt-eden-boys-leadership-academy-bradford
-source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-slt-eden-boys-leadership-academy-bradford
----
-
----
-action:
 SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS1 5AS | Salary: A1-A3 (SCP 1-4) £25,291 - £26,016 Actual Salary: £22,868 - £23,523 | Receptionist & Administration Support
 employer: Leeds Mathematics School
 closing_date: 2027-12-17T15:00:00+00:00
@@ -3900,6 +4131,17 @@ reason: Possible JobG8 duplicate requires review
 factual_fingerprint: 28e69e200a684245ec78c48ea9772088c873ed735373ae2635ee63cf5a14d1fb
 source_job_id: admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
+---
+
+---
+action:
+POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS27 0LZ | B1 (SCP4-6) £26,016 - £26,846 Actual Salary: £22,376 - £23,090 | Administrative Assistant
+employer: Bruntcliffe Academy
+closing_date: 2027-12-18T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+factual_fingerprint: 820305a4b398093795d1bf0b538cfe4b709b8e1c0581142b073574b9b8b747ad
+source_job_id: administrative-assistant-bruntcliffe-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-bruntcliffe-academy
 ---
 
 ---
@@ -3992,6 +4234,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-heart-of
 
 ---
 action:
+POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS6 2LG | £22,951.00 - £23,684.00 Annually (Actual) 37 hours per week, term time only plus 10 days | Receptionist
+employer: Leeds City Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+factual_fingerprint: 82d58efd63eb103be10fb8252b67765922e45f747bc361bab14b27f15c85ea85
+source_job_id: receptionist-leeds-city-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-leeds-city-academy
+---
+
+---
+action:
 POSS | Yorkshire - West | Halifax, Yorkshire and the Humber, HX2 0BA | £23,479.00 - £23,852.00 Annually (FTE) | Receptionist
 employer: The Halifax Academy
 closing_date: 2027-01-05T12:00:00+00:00
@@ -4022,6 +4275,6 @@ These roles remain visible in the CSV but are not individually marked until the 
 | Lancashire - North / admin_service | 1 | 1 | 0 | 0 |
 | Merseyside - Sefton / admin_service | 1 | 0 | 0 | 1 |
 | North East - Tees Valley / admin_service | 5 | 1 | 1 | 3 |
-| South West / admin_service | 5 | 1 | 0 | 4 |
+| South West / admin_service | 3 | 0 | 0 | 3 |
 | Wales South -gwent / admin_service | 2 | 1 | 0 | 1 |
-| West Midlands / admin_service | 6 | 1 | 0 | 5 |
+| West Midlands / admin_service | 7 | 1 | 0 | 6 |

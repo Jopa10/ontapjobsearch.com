@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-18
+review_date: 2026-12-19
 review_fingerprint: cef1cc9ba3df394738a7a41e7374214be4acdb56fcd2ae685b7e7860ea70d7cc
-routing_manifest_sha256: 4549f7089e99ab8d1a5c8cffbda37ff9f851d6a504a619a12195411050200c22
+routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
+- Records: 15
 - Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 11
 
 ## SELECTED
 
@@ -93,11 +93,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 - [Business Manager](https://teaching-vacancies.service.gov.uk/jobs/business-manager-bournemouth-park-academy) — Excluded senior/management title.
 - [Exams Assistant](https://teaching-vacancies.service.gov.uk/jobs/exams-assistant-belfairs-academy) — Insufficient admin/service evidence.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-bmat-education-harlow-not-recorded) — Salary over £50k.
+- [Head of People and HR](https://teaching-vacancies.service.gov.uk/jobs/head-of-people-and-hr-tenacitas-trust) — Excluded senior/management title.
 - [HR Manager (fixed term contract from 01.04.27)](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-fixed-term-contract-from-01-04-27-southend-high-school-for-boys) — Excluded senior/management title.
 - [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-plume-school-maldon-essex) — Excluded senior/management title.
 - [Senior PA to Leadership Team and Inclusion Coordinator](https://teaching-vacancies.service.gov.uk/jobs/senior-pa-to-leadership-team-and-inclusion-coordinator-anglo-european-school-ingatestone-essex) — Excluded senior/management title.
 - [Support Manager](https://teaching-vacancies.service.gov.uk/jobs/support-manager-2bfc52ed-2a5d-4c93-8854-73ea3f951c6f) — Excluded senior/management title.
 - [Trust Data and Performance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-data-and-performance-manager-south-east-essex-academy-trust-benfleet-not-recorded) — Excluded senior/management title.
+- [Trust HR Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-hr-manager-legra-academy-trust) — Excluded senior/management title.
 
 ## Safety boundary
 
