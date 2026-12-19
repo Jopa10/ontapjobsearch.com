@@ -24,14 +24,14 @@ export async function ensureDailyMasterSchema(c){
  await c.query("ALTER TABLE ontap_shadow.advert_appearances ADD COLUMN IF NOT EXISTS changed_fields jsonb NOT NULL DEFAULT '[]'::jsonb");
  await c.query('ALTER TABLE ontap_shadow.advert_appearances ADD COLUMN IF NOT EXISTS change_note text');
 }
-export async function readMasterAppearance(c,feedDate){
+export async function readMasterAppearance(c,feedDate,feedRunId=null){
  return (await c.query(
   "SELECT j.public_id,'SELECTED'::text AS decision,a.raw_payload,aa.payload_sha256,aa.source_row_position,aa.changed_fields,aa.change_note "+
   "FROM ontap_shadow.advert_appearances aa JOIN ontap_shadow.supplier_adverts a ON a.id=aa.advert_id "+
   "JOIN ontap_shadow.jobs j ON j.id=a.job_id JOIN ontap_shadow.suppliers s ON s.id=aa.supplier_id "+
-  "WHERE aa.seen_on=$1::date AND s.code='jobg8' ORDER BY j.public_id",[feedDate])).rows;
+  "WHERE aa.seen_on=$1::date AND s.code='jobg8'"+(feedRunId?" AND aa.feed_run_id=$2::uuid":"")+" ORDER BY j.public_id",feedRunId?[feedDate,feedRunId]:[feedDate])).rows;
 }
-export async function upsertSelectedMaster(c,{snapshot,scopes,source,ensureSchema=true}){
+export async function upsertSelectedMaster(c,{snapshot,scopes,source,ensureSchema=true,recoveryRunId=null,supersedesRunId=null}){
  if(ensureSchema)await ensureDailyMasterSchema(c);
  const ids=snapshot.records.map(r=>r.public_id);
  const supplier=Number((await c.query("INSERT INTO ontap_shadow.suppliers(code,name) VALUES('jobg8','JobG8') ON CONFLICT(code) DO UPDATE SET name=EXCLUDED.name RETURNING id")).rows[0].id);
@@ -47,7 +47,7 @@ export async function upsertSelectedMaster(c,{snapshot,scopes,source,ensureSchem
   "INSERT INTO ontap_shadow.feed_runs(id,supplier_id,feed_key,feed_date,source_checksum,status,started_at,completed_at,received_count,published_count,rules_revision,diagnostics) "+
   "VALUES($1,$2,$3,$4::date,$5,'accepted',now(),now(),$6,$7,$8,$9::jsonb)",
   [runId,supplier,runKey,snapshot.feedDate,sourceChecksum,snapshot.rawFeedJobNodes,snapshot.selectedIds,snapshot.productionRunCommit,
-   JSON.stringify({selection_representation:'selected_only_master',production_run_id:snapshot.productionWorkflowRunId,production_app_commit:snapshot.productionAppCommit,archive_sha256:snapshot.archiveSha256,review_payloads_stored:false,excluded_payloads_stored:false})]);
+   JSON.stringify({selection_representation:'selected_only_master',production_run_id:snapshot.productionWorkflowRunId,production_app_commit:snapshot.productionAppCommit,archive_sha256:snapshot.archiveSha256,review_payloads_stored:false,excluded_payloads_stored:false,...(recoveryRunId?{recovery_run_id:String(recoveryRunId),supersedes_production_run_id:supersedesRunId}: {})})]);
  const scopeForId=new Map();
  for(const scope of scopes)for(const id of scope.jobg8Ids){if(!scopeForId.has(id))scopeForId.set(id,[]);scopeForId.get(id).push(scope.scope);}
  const rows=snapshot.records.map(r=>{
@@ -98,7 +98,7 @@ export async function upsertSelectedMaster(c,{snapshot,scopes,source,ensureSchem
    [JSON.stringify(batch.map(r=>({id:stableId('daily-selected:'+runId+':'+r.advert_id),public_id:r.public_id,content_hash:r.content_hash,source_row_position:r.source_row_position,scopes:r.scopes}))),runId,snapshot.productionRunCommit,supplier]);
  }
  await c.query('UPDATE ontap_shadow.jobs j SET preferred_advert_id=a.id FROM ontap_shadow.supplier_adverts a WHERE a.job_id=j.id AND j.preferred_advert_id IS NULL AND a.supplier_id=$1',[supplier]);
- const storedRows=await readMasterAppearance(c,snapshot.feedDate);
+ const storedRows=await readMasterAppearance(c,snapshot.feedDate,runId);
  assert.equal(storedRows.length,snapshot.records.length,'Master daily appearance count mismatch');
  const byId=new Map(storedRows.map(r=>[r.public_id,r]));
  for(const expected of snapshot.records){const actual=byId.get(expected.public_id);assert.ok(actual,'Missing master row '+expected.public_id);assert.equal(actual.payload_sha256,expected.payload_sha256,'Master payload hash differs '+expected.public_id);assert.deepEqual(actual.raw_payload,expected.raw_payload,'Master raw payload differs '+expected.public_id);assert.equal(actual.source_row_position,expected.source_row_position);}

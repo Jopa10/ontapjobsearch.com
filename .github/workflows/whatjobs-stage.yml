@@ -53,9 +53,31 @@ jobs:
           npm ci --prefix database/shadow/harness --ignore-scripts --no-audit --no-fund
           npm ci --ignore-scripts --no-audit --no-fund
           npx --no-install tsx scripts/generate-search-index.ts
+      - name: Identify authorised completed manual recovery
+        id: recovery
+        env:
+          SOURCE_RUN_ID: ${{ github.event.workflow_run.id || '' }}
+          SOURCE_EVENT: ${{ github.event.workflow_run.event || '' }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from datetime import datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          run_id = os.environ['SOURCE_RUN_ID']
+          state = json.loads(Path('pipeline/reports-daily/jobg8-daily-cycle-state.json').read_text())
+          marker = state.get('recovery_runs', {}).get(run_id, {})
+          day = datetime.now(ZoneInfo('Europe/London')).date().isoformat()
+          authorised = (os.environ['SOURCE_EVENT']=='workflow_dispatch' and run_id.isdigit()
+                        and str(marker.get('run_id'))==run_id and marker.get('date')==day
+                        and bool(marker.get('reason')) and bool(marker.get('actor')))
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('run_id='+ (run_id if authorised else '') +'\n')
+          PY
       - name: Read the exact current JobG8 master
         env:
           ONTAP_NEON_PROD_DAILY_WRITE_URL: ${{ secrets.ONTAP_NEON_PROD_DAILY_WRITE_URL }}
+          WHATJOBS_RECOVERY_RUN_ID: ${{ steps.recovery.outputs.run_id }}
         run: node database/shadow/harness/whatjobs-stage.mjs read "$RUNNER_TEMP/primary.json"
       - name: Select and deduplicate WhatJobs without writing
         working-directory: pipeline
@@ -66,6 +88,7 @@ jobs:
       - name: Write and verify independent supplier receipt
         env:
           ONTAP_NEON_PROD_DAILY_WRITE_URL: ${{ secrets.ONTAP_NEON_PROD_DAILY_WRITE_URL }}
+          WHATJOBS_RECOVERY_RUN_ID: ${{ steps.recovery.outputs.run_id }}
         run: node database/shadow/harness/whatjobs-stage.mjs write "$RUNNER_TEMP/primary.json" "$RUNNER_TEMP/whatjobs/second-package.json" "$RUNNER_TEMP/whatjobs-ready.json"
       - name: Transfer only verified selected display rows to the publisher
         uses: actions/upload-artifact@v4

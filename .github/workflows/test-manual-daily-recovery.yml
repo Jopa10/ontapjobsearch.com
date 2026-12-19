@@ -1,0 +1,62 @@
+name: Test authorised same-day supplier recovery
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'database/shadow/harness/daily-recovery*'
+      - 'database/shadow/harness/daily-master-snapshot.mjs'
+      - 'database/shadow/harness/current-publication.mjs'
+      - 'database/shadow/harness/write-production-daily-shadow.mjs'
+      - 'database/shadow/harness/whatjobs-*.mjs'
+      - '.github/workflows/run-full-jobg8-daily-process.yml'
+      - '.github/workflows/whatjobs-stage.yml'
+      - '.github/workflows/test-manual-daily-recovery.yml'
+  push:
+    branches: [fix/authorised-same-day-recovery]
+    paths: ['database/shadow/harness/**', '.github/workflows/**']
+permissions:
+  contents: read
+jobs:
+  recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: preview
+          POSTGRES_PASSWORD: local-fixture-only
+          POSTGRES_DB: preview
+        ports: ['5432:5432']
+        options: --health-cmd "pg_isready -U preview -d preview" --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare isolated PostgreSQL schema (no production credentials)
+        env:
+          PGPASSWORD: local-fixture-only
+        run: |
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 -f database/shadow/001_initial.sql
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 -f database/shadow/007_whatjobs_duplicate_decisions.sql
+          psql -X -h 127.0.0.1 -U preview -d preview -v ON_ERROR_STOP=1 <<'SQL'
+          CREATE TABLE ontap_shadow.daily_publication_scopes(feed_date date NOT NULL,scope text NOT NULL,jobg8_ids jsonb NOT NULL,PRIMARY KEY(feed_date,scope));
+          CREATE TABLE ontap_shadow.daily_refresh_receipts(feed_date date PRIMARY KEY,production_commit text NOT NULL,feed_run_id bigint NOT NULL,record_count integer NOT NULL,state_sha256 text NOT NULL,completed_at timestamptz NOT NULL DEFAULT now());
+          SQL
+          npm ci --prefix database/shadow/harness --ignore-scripts --no-audit --no-fund
+      - name: Test real database transaction and exact readback for both suppliers
+        run: |
+          node database/shadow/harness/daily-recovery.test.mjs
+          node --test database/shadow/harness/reconcile-publication-status.test.mjs database/shadow/harness/publisher-safeguards.test.mjs
+          for f in daily-recovery-policy daily-master-snapshot current-publication write-production-daily-shadow whatjobs-trial-writer whatjobs-stage; do node --check "database/shadow/harness/$f.mjs"; done
+      - name: Test existing manual recovery gate and downstream indexing / alert eligibility
+        run: |
+          (cd pipeline && python -m unittest tests.test_jobg8_daily_cycle -v)
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx --no-install tsx --test tests/google-indexing-policy.test.ts tests/cpc-job-alerts.test.ts tests/apply-click-tracking.test.ts

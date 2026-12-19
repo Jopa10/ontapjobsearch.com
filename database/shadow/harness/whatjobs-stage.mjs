@@ -4,9 +4,12 @@ import pg from 'pg';
 import {contentHash} from './importer.mjs';
 import {readCurrentPublication} from './current-publication.mjs';
 import {writeWhatJobs} from './whatjobs-trial-writer.mjs';
+import {requireCurrentRecovery} from './daily-recovery-policy.mjs';
 const [stage,primaryPath,packagePath,outputPath]=process.argv.slice(2);
 assert.ok(['read','write'].includes(stage)&&primaryPath);
 const production=process.env.WHATJOBS_PRODUCTION==='true';
+const recoveryRunId=process.env.WHATJOBS_RECOVERY_RUN_ID||null;
+if(production&&recoveryRunId)assert.equal(process.env.GITHUB_EVENT_NAME,'workflow_run');
 const londonDay=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 let c;
 if(production){
@@ -33,6 +36,7 @@ try{
   await c.query('BEGIN READ ONLY');
   const primary=await readCurrentPublication(c);
   assert.equal(primary.feedDate,londonDay(),'JobG8 master is not from today');
+  await requireCurrentRecovery(c,primary.feedDate,recoveryRunId);
   await c.query('COMMIT');
   await fs.writeFile(primaryPath,JSON.stringify(primary),{mode:0o600});
   console.log('WHATJOBS_MASTER_READY',primary.records.length,primary.scopes.length);
@@ -43,7 +47,7 @@ try{
   assert.equal(pkg.date,londonDay());assert.equal(primary.feedDate,pkg.date);
   if(production)assert.equal(pkg.limit,Number(process.env.ONTAP_WHATJOBS_MAX_LIVE));
   const allowed=new Set(primary.scopes.map(s=>s.scope));
-  const saved=await writeWhatJobs(c,pkg,allowed,{production,expectedPrimaryHash:contentHash(primary)});
+  const saved=await writeWhatJobs(c,pkg,allowed,{production,expectedPrimaryHash:contentHash(primary),recoveryRunId});
   const ready={date:pkg.date,limit:pkg.limit,runId:saved.runId,records:saved.records.map(({publicId,scopes,display})=>({publicId,scopes,display})),primaryScopes:primary.scopes};
   await fs.writeFile(outputPath,JSON.stringify(ready),{mode:0o600});
   console.log('WHATJOBS_STAGE_READY',saved.records.length,'duplicate decisions',saved.duplicateDecisions.length);
