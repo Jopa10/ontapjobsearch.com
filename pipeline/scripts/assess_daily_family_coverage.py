@@ -329,6 +329,10 @@ def _assess_new_family(
         if not title or not description:
             continue
 
+        area = module.norm(row.get(module.AREA_COL, ""))
+        location = module.norm(row.get(module.LOCATION_COL, ""))
+        raw_region = module.ontap_region(area, location, area_lookup, fallback_lookup)
+        region = rollups.get(raw_region, raw_region)
         period = module.norm(row.get(module.SALARY_PERIOD_COL, ""))
         if family_key in {"marketing", "finance_accounts"}:
             keep, _reason = module.classify(
@@ -337,7 +341,7 @@ def _assess_new_family(
                 period,
                 row.get(module.SALARY_MIN_COL, ""),
                 row.get(module.SALARY_MAX_COL, ""),
-                cfg,
+                cfg, region=region,
             )
         else:
             keep, _reason = legal._include(
@@ -346,15 +350,11 @@ def _assess_new_family(
                 period,
                 row.get(module.SALARY_MIN_COL, ""),
                 row.get(module.SALARY_MAX_COL, ""),
-                cfg,
+                cfg, region=region,
             )
         if not keep:
             continue
 
-        area = module.norm(row.get(module.AREA_COL, ""))
-        location = module.norm(row.get(module.LOCATION_COL, ""))
-        region = module.ontap_region(area, location, area_lookup, fallback_lookup)
-        region = rollups.get(region, region)
         if region not in target_regions:
             continue
 
