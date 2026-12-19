@@ -232,10 +232,24 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9156-8478961",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9156-8478961",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
+  },
+  {
+    "job_id": "nhs-5771851",
+    "source": "NHS Jobs",
+    "title": "Administrative Assistant",
+    "company": "Cornwall Partnership NHS Foundation Trust",
+    "advertiser_name": "Cornwall Partnership NHS Foundation Trust",
+    "location": "Bodmin, PL31 2QT",
+    "region": "Cornwall",
+    "salary": "£25272.00",
+    "employment_type": "Permanent",
+    "posted_date": "2026-12-04T14:58:24.621360",
+    "closing_date": "2026-12-20",
+    "description": "An exciting opportunity has arisen for a part-time administration assistant working within the Tissue Viability Team. You will work alongside the Senior Administrator to provide administration to a team of Tissue Viability Nurses who work across the County. You should possess excellent communication, IT and time management skills to ensure the smooth running of the service. The role will be challenging and varied but ultimately a rewarding role that will provide an opportunity, for the right person, to become a key member of the team. Each team member is required to be flexible in contributing to the overall Trust agenda and in responding to changes in both management agenda and priorities. Proposed interview date: 6th January 2027 The post holder will be a key foundation member in providing full clerical support to various key functions within the Tissue Viability Team to provide an efficient and effective administrative service. Be the first point of contact for all patients, their relatives, carers, health and social care professionals, referrers and visitors and ensure they are fully assisted, as required. For full information of the roles and responsibilities of this role, please see the attached job description and person specification.",
+    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9201-26-00094",
+    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9201-26-00094",
+    "switchability": "OPEN_SWITCH",
+    "hc_tier": "A"
   }
 ]
