@@ -111,7 +111,11 @@ export function getKnownRegionLabel(regionSlug: string): string | undefined {
 function roleBreadcrumb(
   categoryLabel: string
 ): Pick<CityPageBreadcrumb, "roleLabel" | "roleRoute"> {
-  if (categoryLabel.toLowerCase().includes("support worker")) {
+  const category = categoryLabel.toLowerCase();
+  if (category.includes("finance")) return { roleLabel: "Finance & Accounts jobs", roleRoute: "/browse-jobs#finance_accounts" };
+  if (category.includes("marketing")) return { roleLabel: "Marketing jobs", roleRoute: "/browse-jobs#marketing" };
+  if (category.includes("paralegal") || category.includes("legal")) return { roleLabel: "Legal Assistant & Paralegal jobs", roleRoute: "/browse-jobs#legal_assistant_paralegal" };
+  if (category.includes("support worker")) {
     return {
       roleLabel: "Support Worker jobs",
       roleRoute: "/browse-jobs#support-worker-jobs",

@@ -203,8 +203,24 @@ const jobSections: BrowseSection[] = [
   ...coreFamilies.slice(1).map((family) => ({
     id: family.id,
     heading: `${family.label} Jobs`,
-    intro: `Browse current regional ${family.label.toLowerCase()} jobs.`,
-    cards: cardsForFamily(family),
+    intro: `Browse current ${family.label.toLowerCase()} jobs by region and city.`,
+    cards: [
+      ...cityPageDefinitions
+        .filter((definition) => isCityPageActive(definition) && definition.parentRoute.endsWith(
+          family.id === "finance_accounts" ? "/finance-accounts-jobs" :
+          family.id === "legal_assistant_paralegal" ? "/paralegal-jobs" : "/marketing-jobs"))
+        .map((definition) => {
+          const count = getCityPageJobs(definition).length;
+          return {
+            title: `${definition.displayName} ${family.label} Jobs`,
+            href: definition.route,
+            description: `Current ${family.label.toLowerCase()} vacancies in ${definition.displayName}.`,
+            status: `${count} current job${count === 1 ? "" : "s"}`,
+            statusClassName: count > 0 ? activeStatusClassName : pausedStatusClassName,
+          };
+        }),
+      ...cardsForFamily(family),
+    ],
   })),
 ];
 

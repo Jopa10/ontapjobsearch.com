@@ -73,6 +73,10 @@ As of 19 August 2026 the newly approved Service Admin city pages are Bradford, H
 
 On 22 August 2026 the owner approved a named one-off exception for Bristol, Manchester, Cambridge, Birmingham, Peterborough, Warrington, Liverpool, Hull and Oxford Service Admin. The 55-region audit found current exact-city counts of 38, 35, 27, 24, 14, 14, 12, 11 and 10 respectively, but their dynamic configured-slice parents had not accumulated city-opportunity history. Each page therefore uses the active/permanent city mechanism and a conservative exact-city catchment. The later 6 September office-intent policy supersedes the former six-job/3-of-7 Service Admin launch rule.
 
+## December 19 owner-approved core-family city expansion
+
+The six Finance and Marketing routes approved on 19 December use the existing permanent city register and derivation, with exact locality only and no sibling-family supplements. The decision used the unique published family counts from the four daily regional overviews, 16–19 December, with at least six on two days. This is an explicitly approved named expansion, not an automatic change to the existing city opportunity scanner or approval workflow. No Legal city met this test. The next verified publication generates and maintains current city JSON.
+
 ## Permanent-page and homepage-visibility rules
 
 Once a city page is explicitly active, the route is permanent unless it is deliberately retired. Falling below its launch count does not remove the page, delist the URL from the site architecture/sitemap, or return 404.

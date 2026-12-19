@@ -61,6 +61,30 @@ class ActiveCityPagePersistenceTests(unittest.TestCase):
             self.assertEqual(result["jobs"], 2)
             self.assertEqual([item["job_id"] for item in published], ["1", "2"])
 
+    def test_approved_core_family_city_pages_use_exact_parent_inventory(self) -> None:
+        register = json.loads((PIPELINE_ROOT / "city_pages" / "city-page-register.json").read_text())
+        routes = {"/manchester/finance-accounts-jobs", "/birmingham/finance-accounts-jobs",
+                  "/nottingham/finance-accounts-jobs", "/manchester/marketing-jobs",
+                  "/birmingham/marketing-jobs", "/liverpool/marketing-jobs"}
+        entries = [row for row in register if row["route"] in routes]
+        self.assertEqual({row["route"] for row in entries}, routes)
+        for raw in entries:
+            with self.subTest(route=raw["route"]), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                parent = root / raw["parent_page"]
+                parent.parent.mkdir(parents=True)
+                parent.write_text(json.dumps([job("1", raw["display_name"]),
+                    job("2", raw["display_name"] + ", UK"),
+                    job("3", "Greater " + raw["display_name"]),
+                    job("4", "Unrelated City")]))
+                self.assertFalse(raw["include_office_family_supplements"])
+                sibling = parent.with_name("service-administrator-jobs.json")
+                sibling.write_text(json.dumps([job("5", raw["display_name"])]))
+                result = maintain_active_config(raw, root)
+                selected = json.loads((root / raw["output_json"]).read_text())
+                self.assertEqual(result["jobs"], 2)
+                self.assertEqual([row["job_id"] for row in selected], ["1", "2"])
+
     def test_active_page_writes_empty_array_at_zero_instead_of_disappearing(self) -> None:
         raw = config_raw()
         with tempfile.TemporaryDirectory() as directory:
