@@ -14,7 +14,7 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/vercel-cli" --no-audit --no-fund vercel@69.4.0
           "$RUNNER_TEMP/vercel-cli/node_modules/.bin/vercel" --version
-      - name: Read Singapore aggregate network and verified bot traffic only
+      - name: Read aggregate countries, networks and verified bots
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         shell: bash
@@ -27,9 +27,9 @@ jobs:
               print("Diagnostic blocked: existing VERCEL_TOKEN unavailable.")
               sys.exit(1)
           cli=os.path.join(os.environ["RUNNER_TEMP"],"vercel-cli","node_modules",".bin","vercel")
-          for index,path in enumerate(["/jobs/20279_65372-73862c8b83139033e4e4a8b6efca9a33","/jobs/20279_65757-85269a08ed0b6ec178c60afb43d9fa54","/jobs/23643_222544519"],1):
-              print("GA4 Singapore sample",index)
-              args=[cli,"firewall","traffic","list","--scope","ontap1","--project","prj_sLI0SohbF03NrRFj6yZyuN8mOOZB","--token",token,"--country","SG","--dimension","asn","--dimension","bot","--limit","15","--since","2026-12-19T00:00:00Z","--json","--path",path]
+          for country in ["ALL","SG","US","GB"]:
+              print("Traffic scope:",country)
+              args=[cli,"firewall","traffic","list","--scope","ontap1","--project","prj_sLI0SohbF03NrRFj6yZyuN8mOOZB","--token",token,"--dimension","asn","--dimension","bot","--dimension","country","--limit","15","--since","2026-12-19T00:00:00Z","--json" ] + (["--country",country] if country!="ALL" else [])
               result=subprocess.run(args,capture_output=True,text=True,timeout=90)
               if result.returncode:
                   message=(result.stdout+result.stderr).lower()
@@ -48,8 +48,8 @@ jobs:
               if data is None:
                   print("CLI returned no parseable JSON; stdout bytes:",len(result.stdout),"stderr bytes:",len(result.stderr))
                   continue
-              print("JSON top-level keys:", list(data) if isinstance(data,dict) else "list")
-              approved={"asn","bot","asname","asnumber","verifiedbots","autonomoussystems","verifiedbot"}
+              print("Action totals:",json.dumps({k:v for k,v in data.get("stats",{}).items() if k in {"allow","deny","challenge","log"} and isinstance(v,int)}))
+              approved={"country","asn","bot","asname","asnumber","verifiedbots","autonomoussystems","verifiedbot"}
               def norm(x):
                   return re.sub(r'[^a-z0-9]','',str(x).lower())
               def safe(x):
