@@ -104,6 +104,32 @@ def mark_completed(state: dict, date: str, cycle: str, run_id: str, at: datetime
     return state
 
 
+def latest_recovery_run(state: dict, now: datetime) -> str:
+    """Only the latest completed cycle on this UK date can authorise recovery publication."""
+    now = now.astimezone(LONDON)
+    day = now.date().isoformat()
+    candidates = []
+    for marker in state["completed_cycles"].get(day, {}).values():
+        at = london_now(marker["completed_at"])
+        if at.date().isoformat() == day and morning_time_allowed(at):
+            candidates.append((at, False, marker))
+    for marker in state.get("recovery_runs", {}).values():
+        if marker["date"] != day:
+            continue
+        at = london_now(marker["completed_at"])
+        if at.date().isoformat() == day and morning_time_allowed(at):
+            candidates.append((at, True, marker))
+    if not candidates:
+        return ""
+    _, recovery, marker = max(candidates, key=lambda row: (row[0], row[1], str(row[2]["run_id"])))
+    if not recovery:
+        return ""
+    run_id = str(marker["run_id"])
+    if not run_id.isdigit() or not marker.get("reason") or not marker.get("actor"):
+        raise ValueError("Invalid completed recovery marker")
+    return run_id
+
+
 def write_state(path: Path, state: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(state, indent=2, sort_keys=True) + "\n", encoding="utf-8")

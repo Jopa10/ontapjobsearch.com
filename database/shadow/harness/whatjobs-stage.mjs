@@ -48,7 +48,7 @@ try{
   if(production)assert.equal(pkg.limit,Number(process.env.ONTAP_WHATJOBS_MAX_LIVE));
   const allowed=new Set(primary.scopes.map(s=>s.scope));
   const saved=await writeWhatJobs(c,pkg,allowed,{production,expectedPrimaryHash:contentHash(primary),recoveryRunId});
-  const ready={date:pkg.date,limit:pkg.limit,runId:saved.runId,records:saved.records.map(({publicId,scopes,display})=>({publicId,scopes,display})),primaryScopes:primary.scopes};
+  const ready={date:pkg.date,limit:pkg.limit,runId:saved.runId,recoveryRunId,records:saved.records.map(({publicId,scopes,display})=>({publicId,scopes,display})),primaryScopes:primary.scopes};
   await fs.writeFile(outputPath,JSON.stringify(ready),{mode:0o600});
   console.log('WHATJOBS_STAGE_READY',saved.records.length,'duplicate decisions',saved.duplicateDecisions.length);
  }

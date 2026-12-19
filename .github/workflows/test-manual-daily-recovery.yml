@@ -4,6 +4,10 @@ on:
     branches: [main]
     paths:
       - 'database/shadow/harness/daily-recovery*'
+      - 'database/shadow/harness/verify-authorised-daily-recovery.mjs'
+      - '.github/workflows/publish-verified-pages.yml'
+      - 'pipeline/scripts/jobg8_daily_cycle.py'
+      - 'pipeline/tests/test_jobg8_daily_cycle.py'
       - 'database/shadow/harness/daily-master-snapshot.mjs'
       - 'database/shadow/harness/current-publication.mjs'
       - 'database/shadow/harness/write-production-daily-shadow.mjs'
@@ -52,7 +56,7 @@ jobs:
           npm ci --prefix database/shadow/harness --ignore-scripts --no-audit --no-fund
       - name: Test real database transaction and exact readback for both suppliers
         run: |
-          node database/shadow/harness/daily-recovery.test.mjs
+          node database/shadow/harness/verify-authorised-daily-recovery.mjs
           node --test database/shadow/harness/reconcile-publication-status.test.mjs database/shadow/harness/publisher-safeguards.test.mjs
           for f in daily-recovery-policy daily-master-snapshot current-publication write-production-daily-shadow whatjobs-trial-writer whatjobs-stage; do node --check "database/shadow/harness/$f.mjs"; done
       - name: Test existing manual recovery gate and downstream indexing / alert eligibility

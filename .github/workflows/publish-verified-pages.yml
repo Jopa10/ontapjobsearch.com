@@ -23,6 +23,52 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Require exact accepted supplier receipts for a recovery publication
+        id: recovery
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WHATJOBS_ENABLED: ${{ vars.ONTAP_WHATJOBS_TRIAL_ENABLED == 'true' && vars.ONTAP_WHATJOBS_COMMERCIAL_APPROVED == 'true' }}
+        run: |
+          set -euo pipefail
+          recovery="$(python - <<'PY'
+          from pipeline.scripts.jobg8_daily_cycle import latest_recovery_run, load_state, london_now, DEFAULT_STATE_PATH
+          print(latest_recovery_run(load_state(DEFAULT_STATE_PATH), london_now()))
+          PY
+          )"
+          echo "run_id=$recovery" >> "$GITHUB_OUTPUT"
+          if [ -z "$recovery" ]; then exit 0; fi
+          receipt="$RUNNER_TEMP/recovery-jobg8"
+          mkdir -p "$receipt"
+          gh run download "$recovery" --name "production-neon-daily-shadow-$recovery" --dir "$receipt"
+          python - "$receipt/ontap-prod-daily-report.json" "$recovery" <<'PY'
+          import json, sys
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          r=json.load(open(sys.argv[1]))
+          assert r['status']=='passed' and r['writesCommitted'] and r['exactIdsPayloadHashesPositionsDecisionsAndScopeArraysMatch']
+          assert str(r['sourceRunId'])==sys.argv[2] and r['recoveryRunId']==sys.argv[2]
+          assert r['feedDate']==datetime.now(ZoneInfo('Europe/London')).date().isoformat()
+          PY
+          if [ "$WHATJOBS_ENABLED" != true ]; then exit 0; fi
+          # Only a stage receipt explicitly tied to this recovery is eligible.
+          for id in $(gh run list --workflow whatjobs-stage.yml --branch main --status success --limit 20 --json databaseId --jq '.[].databaseId'); do
+            tmp="$(mktemp -d)"
+            if gh run download "$id" --name whatjobs-ready --dir "$tmp" >/dev/null 2>&1 && python - "$tmp/whatjobs-ready.json" "$recovery" <<'PY'
+          import json, sys
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          r=json.load(open(sys.argv[1]))
+          assert r.get('recoveryRunId')==sys.argv[2] and r['date']==datetime.now(ZoneInfo('Europe/London')).date().isoformat()
+          PY
+            then
+              cp "$tmp/whatjobs-ready.json" "$RUNNER_TEMP/recovery-whatjobs-ready.json"
+              echo "Both recovery receipts are verified."
+              exit 0
+            fi
+          done
+          echo "::error::WhatJobs recovery receipt unavailable; do not publish a partial recovery."
+          exit 1
+
       - name: Install Python packages
         run: python -m pip install --upgrade pip openpyxl
 
@@ -224,13 +270,20 @@ jobs:
       - name: Optionally stage verified WhatJobs rows before canonical reporting
         id: whatjobs
         if: github.ref == 'refs/heads/main' && vars.ONTAP_WHATJOBS_TRIAL_ENABLED == 'true' && vars.ONTAP_WHATJOBS_COMMERCIAL_APPROVED == 'true'
-        continue-on-error: true
+        continue-on-error: ${{ steps.recovery.outputs.run_id == '' }}
         env:
           GH_TOKEN: ${{ github.token }}
+          RECOVERY_RUN_ID: ${{ steps.recovery.outputs.run_id }}
           WHATJOBS_LIMIT: ${{ vars.ONTAP_WHATJOBS_MAX_LIVE }}
         run: |
           set -euo pipefail
           case "$WHATJOBS_LIMIT" in 250|500|750) ;; *) exit 1 ;; esac
+          if [ -n "$RECOVERY_RUN_ID" ]; then
+            PYTHONPATH=pipeline python pipeline/whatjobs/apply_trial.py --receipt "$RUNNER_TEMP/recovery-whatjobs-ready.json" --limit "$WHATJOBS_LIMIT"
+            echo "applied=true" >> "$GITHUB_OUTPUT"
+            echo "Recovery WhatJobs canonical staging and city derivation verified." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           # Never wait for the supplier; if no ready run exists the normal publication continues.
           run_id="$(gh run list --workflow whatjobs-stage.yml --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId // empty')"
           if [ -z "$run_id" ]; then
