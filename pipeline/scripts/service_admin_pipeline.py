@@ -20,6 +20,7 @@ silently absorbed by a neighbouring live slice.
 """
 from __future__ import annotations
 
+import csv
 import re
 import sys
 import types
@@ -138,6 +139,20 @@ def build_complete_geo_lookups(
         region = _clean_cluster(row.get("Cluster"))
         if location and region:
             location_lookup[location] = region
+
+    # Reuse the existing approved location fallback register for both suppliers.
+    # Never replace or contradict a curated workbook mapping; postcode rows
+    # retain their separate, higher-priority resolver.
+    fallback_path = lookup_path.parent / "location_fallbacks.csv"
+    if fallback_path.exists():
+        with fallback_path.open(encoding="utf-8-sig", newline="") as handle:
+            for row in csv.DictReader(handle):
+                key = _core.norm_key(row.get("lookup_value"))
+                region = _clean_cluster(row.get("region"))
+                if (key and region and _core.norm_key(row.get("status")) == "auto"
+                        and not _geo.normalize_postcode_district(key)
+                        and key not in area_lookup and key not in location_lookup):
+                    location_lookup[key] = region
 
     try:
         from .shared_selection_policy import add_unambiguous_geo_aliases
@@ -403,3 +418,4 @@ if _module is not None and not isinstance(_module, _PipelineModule):
 
 if __name__ == "__main__":
     _core.main()
+
