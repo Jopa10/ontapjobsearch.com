@@ -21,13 +21,13 @@ jobs:
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import os, subprocess, re, sys
+          import os, subprocess, re, sys, json
           token=os.environ.get("VERCEL_TOKEN","")
           if not token:
               print("Diagnostic blocked: existing VERCEL_TOKEN unavailable.")
               sys.exit(1)
           cli=os.path.join(os.environ["RUNNER_TEMP"],"vercel-cli","node_modules",".bin","vercel")
-          args=[cli,"firewall","traffic","list","--scope","ontap1","--project","prj_sLI0SohbF03NrRFj6yZyuN8mOOZB","--token",token,"--country","SG","--dimension","asn","--dimension","bot","--limit","15","--since","2026-12-19T00:00:00Z"]
+          args=[cli,"firewall","traffic","list","--scope","ontap1","--project","prj_sLI0SohbF03NrRFj6yZyuN8mOOZB","--token",token,"--country","SG","--dimension","asn","--dimension","bot","--limit","15","--since","2026-12-19T00:00:00Z","--json"]
           result=subprocess.run(args,capture_output=True,text=True,timeout=90)
           if result.returncode:
               message=(result.stdout+result.stderr).lower()
@@ -36,16 +36,47 @@ jobs:
                       print("Diagnostic error category:",marker)
               print("Firewall query exit code:",result.returncode)
               sys.exit(result.returncode)
-          # Only the two explicitly requested aggregate dimensions, plus action totals.
-          # Never publish endpoint/client IPs or raw JSON.
-          for line in result.stdout.splitlines():
-              line=re.sub(r'\x1b\[[0-9;]*[A-Za-z]','',line).replace(token,"[redacted]")
-              line=re.sub(r'(?<![\w.])(?:\d{1,3}\.){3}\d{1,3}(?![\w.])','[IP redacted]',line)
-              line=re.sub(r'(?i)(?<![\w:])(?:[0-9a-f]{0,4}:){2,}[0-9a-f]{0,4}(?![\w:])','[IP redacted]',line)
-              # Never publish an unexpected section (e.g. default IP, UA or path list).
-              if re.search(r'(?i)top ips|client ip|user agents|request paths|ja4|hostnames',line):
-                  print("Unexpected dimension encountered; remaining output withheld.")
-                  break
-              print(line)
+          # Parse structured output; only release approved aggregate dimensions.
+          def parse(stream):
+              try:
+                  return json.loads(stream)
+              except ValueError:
+                  return None
+          data=parse(result.stdout) or parse(result.stderr)
+          if data is None:
+              print("CLI returned no parseable JSON; stdout bytes:",len(result.stdout),"stderr bytes:",len(result.stderr))
+              sys.exit(2)
+          print("JSON top-level keys:", list(data) if isinstance(data,dict) else "list")
+          approved={"asn","bot","asname","asnumber","verifiedbots","autonomoussystems","verifiedbot"}
+          def norm(x):
+              return re.sub(r'[^a-z0-9]','',str(x).lower())
+          def safe(x):
+              x=str(x).replace(token,"[redacted]")
+              if len(x)>160 or re.search(r'(?<![\w.])(?:\d{1,3}\.){3}\d{1,3}(?![\w.])|(?i:[0-9a-f]{0,4}:){2,}',x):
+                  return "[redacted]"
+              return x
+          def walk(obj, dim=None, depth=0):
+              if isinstance(obj,dict):
+                  if norm(obj.get("dimension","")) in approved:
+                      dim=norm(obj["dimension"])
+                  if dim:
+                      row={}
+                      for k,v in obj.items():
+                          if norm(k) in {"value","name","label","key","asn","bot","asname","asnumber","botname","count","total","requests","requestcount","sum","status","available","unavailable"} and isinstance(v,(str,int,float,bool)):
+                              row[k]=safe(v)
+                      if row: print(dim, json.dumps(row))
+                  for k,v in obj.items():
+                      if isinstance(v,(list,dict)):
+                          walk(v, norm(k) if norm(k) in approved else dim,depth+1)
+              elif isinstance(obj,list):
+                  for v in obj: walk(v,dim,depth+1)
+          walk(data)
+          # Report structure only, no unapproved data.
+          def shape(obj,depth=0):
+              if depth>4: return type(obj).__name__
+              if isinstance(obj,dict): return {k:shape(v,depth+1) for k,v in obj.items()}
+              if isinstance(obj,list): return [shape(obj[0],depth+1)] if obj else []
+              return type(obj).__name__
+          print("JSON structure:",json.dumps(shape(data)))
           print("Read-only firewall query succeeded.")
           PY
