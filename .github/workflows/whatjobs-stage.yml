@@ -85,6 +85,16 @@ jobs:
           WHATJOBS_FEED_URL: ${{ secrets.WHATJOBS_FEED_URL }}
         run: |
           PYTHONPATH=. python whatjobs/select_trial.py --primary "$RUNNER_TEMP/primary.json" --website-root .. --output-dir "$RUNNER_TEMP/whatjobs" --limit "$ONTAP_WHATJOBS_MAX_LIVE" --rules-revision "$(git rev-parse HEAD)"
+      - name: Preserve daily full-feed decision report
+        uses: actions/upload-artifact@v4
+        continue-on-error: true
+        with:
+          name: whatjobs-decision-report
+          path: |
+            ${{ runner.temp }}/whatjobs/decision-report-whatjobs.csv
+            ${{ runner.temp }}/whatjobs/decision-report-whatjobs-summary.json
+          if-no-files-found: warn
+          retention-days: 7
       - name: Write and verify independent supplier receipt
         env:
           ONTAP_NEON_PROD_DAILY_WRITE_URL: ${{ secrets.ONTAP_NEON_PROD_DAILY_WRITE_URL }}
@@ -97,3 +107,28 @@ jobs:
           path: ${{ runner.temp }}/whatjobs-ready.json
           if-no-files-found: error
           retention-days: 1
+  commit-decision-report:
+    name: Save WhatJobs report beside JobG8 daily reports
+    needs: stage
+    if: ${{ needs.stage.result == 'success' && github.ref == 'refs/heads/main' }}
+    continue-on-error: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            pipeline/reports-daily/decision-report-whatjobs.csv
+            pipeline/reports-daily/decision-report-whatjobs-summary.json
+            pipeline/scripts/commit_whatjobs_decision_report.sh
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: whatjobs-decision-report
+          path: ${{ runner.temp }}/whatjobs-decision-report
+      - name: Commit only the verified decision report and summary
+        run: bash pipeline/scripts/commit_whatjobs_decision_report.sh "$RUNNER_TEMP/whatjobs-decision-report"
