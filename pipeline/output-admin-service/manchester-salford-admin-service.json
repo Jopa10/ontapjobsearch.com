@@ -1899,11 +1899,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4456-27-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4456-27-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5790154",
@@ -1921,11 +1917,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00300",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00300",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5795252",
@@ -1943,11 +1935,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9437-26-00128",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9437-26-00128",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   },
   {
     "job_id": "nhs-5788310",
@@ -1965,11 +1953,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0630-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0630-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   },
   {
     "job_id": "nhs-5789312",
@@ -1987,11 +1971,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9236-26-00124",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9236-26-00124",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   },
   {
     "job_id": "nhs-5783247",
@@ -2009,11 +1989,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3351-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3351-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   },
   {
     "job_id": "nhs-5778100",
@@ -2031,10 +2007,6 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4025-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4025-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   }
 ]

@@ -2,11 +2,11 @@
 
 review_date: 2026-12-19
 
-- Open Administrative & Clerical rows reviewed: 2140
-- Auto/remembered selected: 344
-- Selected HC Tier A: 180
+- Open Administrative & Clerical rows reviewed: 2138
+- Auto/remembered selected: 343
+- Selected HC Tier A: 179
 - Selected HC Tier B: 164
-- POSS awaiting decision: 1667
+- POSS awaiting decision: 1666
 - Excluded: 0
 - HARD_PASS: 129
 
@@ -501,7 +501,7 @@ employer: Royal Free London NHS Foundation Trust
 region: 
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9391-26-00260
-factual_fingerprint: 3d5252cc228a0a48a16819cbb7b633db9a14d98606bef017a437237e0396e872
+factual_fingerprint: 17475dcf56e06f078b5e110acaf7d39df3de19236c6013c80b9f089ef969a333
 ---
 
 ---
@@ -6490,18 +6490,6 @@ region: Sussex
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-00102
 factual_fingerprint: f41973b99fcb679b28605984435bdf614070a54175010eb1fd603bd80334107f
----
-
----
-action:
-POSS | NHS Jobs | Sussex | Brighton, BN2 3EW | £39959.00 to £48117.00 | Admin Manager
-source_job_id: 5792008
-title: Admin Manager
-employer: Sussex Partnership NHS Foundation Trust
-region: Sussex
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9354-26-00100
-factual_fingerprint: 3b66ad11147e85e04a5428ae66cdcd95cc7177257b79abc3a851fce64950ba90
 ---
 
 ---
