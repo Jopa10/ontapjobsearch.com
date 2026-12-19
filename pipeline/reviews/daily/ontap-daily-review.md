@@ -4,7 +4,7 @@
 > Do not start reviewing yet. Rebuild this review after those source refreshes complete.
 
 review_date: 2026-12-19
-generated_at: 2026-12-19T14:10:13+00:00
+generated_at: 2026-12-19T15:05:49+00:00
 
 **320 job(s) await a human decision; 0 already answered (320 review rows).**
 
@@ -98,9 +98,9 @@ location: Berkshire
 region: Berkshire
 salary: £30000 - £35000 per year (Plus Benefits)
 closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+reason: manual review required: title classification: HIGH_CONFIDENCE - salary-backed office management function; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: f7593fe980e18b420c52e3be1228abcbb84a00ffa17d1d64520bb69589883595
+hub_fingerprint: 3c51d3f5a4fb744d3c62c1ce6a4686cf1053b0190e2bbec51245ae34399d5414
 ---
 
 ---
@@ -1088,9 +1088,9 @@ location: Hertfordshire
 region: Hertfordshire
 salary: £26847 - £29071 per year
 closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+reason: manual review required: title classification: HIGH_CONFIDENCE - salary-backed office management function; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: 5e7981347b5ab9bbf38c2edb45d86f1e22b558bacea55751a9cb54fd6790bd48
+hub_fingerprint: d59175bae2ebc65aa7cd0fe382fcd6fcbb6f4a18f1cfffed0f030f4d40bf03d4
 ---
 
 ---
@@ -1304,9 +1304,9 @@ location: Leicestershire
 region: Leicestershire
 salary: £32000 per year
 closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+reason: manual review required: title classification: HIGH_CONFIDENCE - salary-backed office management function; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: 3cfe380bf410783492089926909b3779b03fa455a48f2770a4b96637b38bd222
+hub_fingerprint: 84a59ece9296a227fcf9ce7d2465f4899ba326a9e18d808d16b6bd2ba6326d1b
 ---
 
 ---
@@ -2672,9 +2672,9 @@ location: Northamptonshire
 region: Northamptonshire
 salary: £23400 - £26520 per year
 closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: administrator, payroll administrator; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: ecb147897e8dff1bcfb239cc6073849b8baf1319c31e0c72d4a32da9082304fa
+hub_fingerprint: 5691a19e72607267d6c30299cb7f23b3a9e2f2d03381a826ed9369b30e12f025
 ---
 
 ---
@@ -3014,9 +3014,9 @@ location: Wellington
 region: Shropshire
 salary: £35000 per year
 closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+reason: manual review required: title classification: HIGH_CONFIDENCE - salary-backed office management function; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: 70436a6adf9239a67710f3cf8218f3377615823d6d249ffac4e38a8a0d8e404c
+hub_fingerprint: 02de82e017e60d6d16243bc83f6fcb7077cd1a4eeef930b5d495796071bc0aa9
 ---
 
 ---
@@ -3032,9 +3032,9 @@ location: Wellington
 region: Shropshire
 salary: £35000 per year
 closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+reason: manual review required: title classification: HIGH_CONFIDENCE - salary-backed office management function; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: 22dd946007c39463b982fb3f54c59774cd5e63fb0e36e0724380103fb5020668
+hub_fingerprint: a8d7d94385dea3d2aaea64b319fa6f528d2bf89554565b8eedbc108e57421bd6
 ---
 
 ---
