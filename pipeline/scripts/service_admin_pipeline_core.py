@@ -68,9 +68,9 @@ from typing import Any
 import pandas as pd
 
 try:
-    from .shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields
+    from .shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields, salary_allows_seniority_evaluation, RANK_ONLY_ADMIN_HITS
 except ImportError:
-    from shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields
+    from shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields, salary_allows_seniority_evaluation, RANK_ONLY_ADMIN_HITS
 
 try:
     from .pipeline_refinement import (
@@ -2057,7 +2057,7 @@ def assess_part_time_manager(
     )
 
 
-def classify_title(title: str, title_register: dict[str, dict[str, str]] | None = None) -> tuple[str, str, int, str]:
+def classify_title(title: str, title_register: dict[str, dict[str, str]] | None = None, *, salary_seniority: bool = False) -> tuple[str, str, int, str]:
     """
     Classify admin/service-office slice title intent.
 
@@ -2105,10 +2105,20 @@ def classify_title(title: str, title_register: dict[str, dict[str, str]] | None 
         hard_hits = [hit for hit in hard_hits if hit not in {"legal", "payroll"}]
     if re.search(r"\b(?:administrator|administration assistant|admin assistant|admin clerk)\b", title_key):
         hard_hits = [hit for hit in hard_hits if hit not in {"warehouse", "engineer", "transport", "manufacturing"}]
+    if salary_seniority:
+        hard_hits = [hit for hit in hard_hits if hit not in RANK_ONLY_ADMIN_HITS]
     if hard_hits:
         classification = "HARD_PASS"
         return classification, "hard pass title pattern: " + ", ".join(hard_hits), CLASSIFICATION_PRIORITY[classification], "STABLE"
 
+    if salary_seniority and exact and exact.get("review_status") == "STABLE":
+        # Ignore only generated rank-only hard-pass records or old no-match
+        # records; explicit agreed decisions and context reviews stay binding.
+        reason = exact.get("reason", "")
+        if (reason == "no admin/service title classification match"
+                or (reason.startswith("hard pass title pattern: ")
+                    and set(reason.removeprefix("hard pass title pattern: ").split(", ")) <= RANK_ONLY_ADMIN_HITS)):
+            exact = None
     if exact:
         classification = exact.get("classification", "REVIEW_CONTEXT_DEPENDENT")
         review_status = exact.get("review_status", "STABLE")
@@ -2124,6 +2134,10 @@ def classify_title(title: str, title_register: dict[str, dict[str, str]] | None 
         classification = "REVIEW_CONTEXT_DEPENDENT"
         return classification, "context-dependent title from review queue", CLASSIFICATION_PRIORITY[classification], "REVIEW"
 
+    # Recognise ordinary office-management functions after salary has removed
+    # the rank barrier; do not infer occupational fit from "manager" alone.
+    if salary_seniority and re.search(r"\b(?:office|administration|admin|administrative|business support|reception)\s+(?:manager|supervisor|team leader|lead)\b", title_key):
+        return "HIGH_CONFIDENCE", "salary-backed office management function", CLASSIFICATION_PRIORITY["HIGH_CONFIDENCE"], "STABLE"
     hc_hits = [p for p in HIGH_CONFIDENCE_PATTERNS if contains_pattern(title_key, p)]
     if hc_hits:
         classification = "HIGH_CONFIDENCE"
@@ -2282,6 +2296,11 @@ def _process_batch(
             family="admin_service",
             reviewed_ceiling_gbp=reviewed_salary_ceiling,
         )
+        salary_seniority = salary_allows_seniority_evaluation(title, salary_assessment)
+        prior_title_classification = title_classification
+        if salary_seniority and prior_title_classification in {"HARD_PASS", "OUT_OF_SCOPE"}:
+            title_classification, title_classification_reason, title_priority, review_status = classify_title(
+                title, title_register, salary_seniority=True)
         missing_pay = salary_assessment.status == "missing"
         part_time_inputs = {
             "title": title,
@@ -2417,6 +2436,11 @@ def _process_batch(
                 else "software/SAP role is explicitly IT support in advert"
             )
             drop(reason, region)
+            continue
+
+        if (salary_seniority and prior_title_classification in {"HARD_PASS", "OUT_OF_SCOPE"}
+                and MANDATORY_PROFESSIONAL_QUALIFICATION_RE.search(raw_description)):
+            drop("explicit mandatory professional qualification", region)
             continue
 
         duties_status, duties_reason = assess_admin_duties(title, raw_description)

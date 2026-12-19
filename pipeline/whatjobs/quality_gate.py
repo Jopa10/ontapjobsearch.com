@@ -9,7 +9,7 @@ import re
 import pandas as pd
 from scripts import service_admin_pipeline_core as admin
 from scripts.pipeline_refinement import assess_salary
-from scripts.shared_selection_policy import salary_backed_title, operational_title_family
+from scripts.shared_selection_policy import salary_backed_title, operational_title_family, salary_allows_seniority_evaluation
 from scripts.customer_sales_production_refine import location_conflict, canonical_region
 
 THRESHOLDS=admin.SALARY_THRESHOLDS
@@ -31,10 +31,12 @@ def candidate_funded_training(title,description):
 
 def title_hold(title,description,row=None,region=''):
     override=False
+    salary_seniority=False
     if row is not None:
-        pay=assess_salary(salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],salary_period=admin.normalise_salary_period(pd.Series(row)),salary_text='',region=region,thresholds=THRESHOLDS,family='admin_service')
+        pay=assess_salary(salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],salary_period=admin.normalise_salary_period(pd.Series(row)),salary_text=admin.build_salary_details(pd.Series(row))[0],region=region,thresholds=THRESHOLDS,family='admin_service')
         threshold=max(40000,pay.review_threshold_gbp) if operational_title_family(title)=='finance_accounts' else pay.review_threshold_gbp
         override=not pay.corrupt and salary_backed_title(title,pay.annual_lower_gbp,pay.annual_upper_gbp,threshold)
+        salary_seniority=bool(region) and salary_allows_seniority_evaluation(title,pay)
     if candidate_funded_training(title,description):
         return 'candidate_funded_training_programme'
     hits=admin.absolute_hard_fail_hits(admin.normalise_title_for_register(title))
@@ -44,9 +46,9 @@ def title_hold(title,description,row=None,region=''):
         return 'owner_absolute_title_exclusion'
     if admin.LANGUAGE_REQUIRED_DESCRIPTION_RE.search(description):
         return 'mandatory_language'
-    # No senior or manager automatic release in this trial. Part-time managers
-    # remain review-only, never automatically promoted by a family classifier.
-    if SENIOR_MANAGER.search(title) and not override:
+    # Salary-backed titles may enter normal shared family evaluation. Other
+    # supplier quality and occupational checks remain unchanged.
+    if SENIOR_MANAGER.search(title) and not (override or salary_seniority):
         return 'seniority_or_management_review'
     if PAYMENTS_SPECIALIST.search(title):
         return 'specialist_payments_role'

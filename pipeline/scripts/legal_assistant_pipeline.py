@@ -45,7 +45,7 @@ from .service_admin_pipeline_core import (
     get_posted_date,
     norm_key,
 )
-from .shared_selection_policy import listing_date_allowed
+from .shared_selection_policy import listing_date_allowed, family_seniority_evaluation, seniority_suitability_hold
 from .pipeline_refinement import resolve_feed_date
 from .slice_catalog import category_meta, output_filename
 from .slice_registry import live_slices
@@ -79,14 +79,18 @@ def _load_rollups() -> dict[str, str]:
     return {str(k): str(v) for k, v in data.get("detail_rollups", {}).items()}
 
 
-def _include(title: str, description: str, period: str, salary_min: object, salary_max: object, cfg: dict[str, Any]) -> tuple[bool, str]:
+def _include(title: str, description: str, period: str, salary_min: object, salary_max: object, cfg: dict[str, Any], *, region: str = "") -> tuple[bool, str]:
     hard_max = float(cfg.get("hard_salary_max", 50000))
     annual_min = annualise(salary_min, period)
     annual_max = annualise(salary_max, period)
     if any(v is not None and v > hard_max for v in (annual_min, annual_max)):
         return False, "salary maximum over £50k"
 
-    specialist_out = compile_many(cfg.get("specialist_out_title_patterns", []))
+    salary_seniority = family_seniority_evaluation(title, description, period, salary_min, salary_max, region, ceiling=hard_max)
+    rank_only = set(cfg.get("rank_only_title_patterns", [])) if salary_seniority else set()
+    if rank_only and any_match(compile_many(list(rank_only)), title) and (hold := seniority_suitability_hold(title, description)):
+        return False, hold
+    specialist_out = compile_many([p for p in cfg.get("specialist_out_title_patterns", []) if p not in rank_only])
     if any_match(specialist_out, title):
         return False, "specialist/senior title boundary"
     if DESCRIPTION_OUT.search(description):
@@ -144,6 +148,10 @@ def main(*, salary_holds: frozenset[str] = frozenset()) -> int:
         if not title or not raw_description:
             continue
 
+        area = norm(row.get(AREA_COL, ""))
+        location = norm(row.get(LOCATION_COL, ""))
+        raw_region = ontap_region(area, location, area_lookup, fallback_lookup)
+        region = rollups.get(raw_region, raw_region)
         period = norm(row.get(SALARY_PERIOD_COL, ""))
         keep, reason = _include(
             title,
@@ -151,15 +159,11 @@ def main(*, salary_holds: frozenset[str] = frozenset()) -> int:
             period,
             row.get(SALARY_MIN_COL, ""),
             row.get(SALARY_MAX_COL, ""),
-            cfg,
+            cfg, region=region,
         )
         if not keep:
             continue
 
-        area = norm(row.get(AREA_COL, ""))
-        location = norm(row.get(LOCATION_COL, ""))
-        region = ontap_region(area, location, area_lookup, fallback_lookup)
-        region = rollups.get(region, region)
         if region not in active:
             continue
 
