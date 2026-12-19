@@ -14,60 +14,30 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/vercel-cli" --no-audit --no-fund vercel@69.4.0
           "$RUNNER_TEMP/vercel-cli/node_modules/.bin/vercel" --version
-      - name: Read aggregate crawler page type and job-family patterns
+      - name: Compare matched regional pages by crawler
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         shell: bash
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import os, subprocess, re, sys, json
-          from collections import Counter
-          from urllib.parse import urlsplit, unquote
+          import os, subprocess, sys, json
+          from concurrent.futures import ThreadPoolExecutor
           token=os.environ.get("VERCEL_TOKEN","")
           if not token: sys.exit("Existing VERCEL_TOKEN unavailable")
           cli=os.path.join(os.environ["RUNNER_TEMP"],"vercel-cli","node_modules",".bin","vercel")
-          def classify(raw):
-              p=unquote(urlsplit(raw).path).lower().rstrip("/") or "/"
-              if p=="/": return "Home",None,None
-              if p.startswith(("/_next/","/api/","/.well-known/")) or re.search(r'\.(js|css|png|jpg|jpeg|webp|ico|woff2?|svg|xml|json|txt|pdf|map|gif|avif)$',p): return "Assets/API/system",None,None
-              if p.startswith("/jobs/"): return "Individual vacancy",None,None
-              parts=p.strip("/").split("/")
-              if parts[0]=="job-search": parts=parts[1:]
-              if not parts: return "Search index",None,None
-              families=[("Admin",["service-administrator","admin-business","admin-and-business","administrator-jobs","office-admin"]),("Finance",["finance-accounts","accounts-finance"]),("Legal",["paralegal","legal-assistant"]),("Marketing",["marketing"]),("Part-time",["part-time"]),("Customer service (legacy)",["customer-service"]),("Support worker (legacy)",["support-worker"])]
-              fam=next((name for name,patterns in families if any(x in p for x in patterns)),None)
-              loc=parts[0] if len(parts)>1 else None
-              if fam: return "Family/location listing",fam,loc
-              if len(parts)>1 and parts[-1]=="jobs": return "General location listing",None,loc
-              if raw.startswith("/job-search/"): return "Other listing",None,loc
-              if len(parts)==1 and re.fullmatch(r'[a-z0-9-]{2,50}',parts[0]): return "Other top-level",None,None
-              return "Other",None,None
-          def safe_loc(k):
-              return k if k and re.fullmatch(r'[a-z0-9-]{2,50}',k) else "other"
-          for bot in ["oai-searchbot","chatgpt-user","meta-webindexer","googlebot","bingbot","perplexitybot","exasearchbot"]:
-              print("BOT",bot,flush=True)
-              for limit in [1000,500,100]:
-                  args=[cli,"firewall","traffic","list","--scope","ontap1","--project","prj_sLI0SohbF03NrRFj6yZyuN8mOOZB","--token",token,"--bot",bot,"--dimension","path","--limit",str(limit),"--since","2026-11-30T00:00:00Z","--json"]
-                  result=subprocess.run(args,capture_output=True,text=True,timeout=90)
-                  if result.returncode==0: break
-                  print("Query failed for limit",limit,"exit",result.returncode)
-              if result.returncode: continue
+          regions={"london":"/london/service-administrator-jobs","west-yorkshire":"/west-yorkshire/service-administrator-jobs","surrey":"/surrey/service-administrator-jobs","birmingham-solihull":"/job-search/birmingham-solihull/service-administrator-jobs"}
+          paths=[(region,family,admin if family=="Admin" else "/job-search/"+region+"/"+slug) for region,admin in regions.items() for family,slug in [("Admin","service-administrator-jobs"),("Finance","finance-accounts-jobs"),("Legal","paralegal-jobs"),("Marketing","marketing-jobs")]]
+          def check(task):
+              region,family,path=task
+              result=subprocess.run([cli,"firewall","traffic","list","--scope","ontap1","--project","prj_sLI0SohbF03NrRFj6yZyuN8mOOZB","--token",token,"--path",path,"--dimension","bot","--limit","100","--since","2026-11-30T00:00:00Z","--json"],capture_output=True,text=True,timeout=70)
+              if result.returncode: return {"region":region,"family":family,"error":result.returncode}
               try: data=json.loads(result.stdout or result.stderr)
-              except ValueError:
-                  print("No JSON output");continue
-              stats=data.get("stats",{})
-              total=sum(v for k,v in stats.items() if k in {"allow","deny","challenge","log"} and isinstance(v,int))
-              lists=data.get("topLists",[])
-              rows=next((x.get("rows",[]) for x in lists if x.get("dimension")=="path"),[])
-              types=Counter(); distinct=Counter(); fams=Counter(); locs=Counter(); families_locations=Counter()
-              for row in rows:
-                  value=row.get("value","");count=row.get("total",0)
-                  if not isinstance(value,str) or not isinstance(count,int): continue
-                  cat,fam,loc=classify(value)
-                  types[cat]+=count;distinct[cat]+=1
-                  if fam:fams[fam]+=count
-                  if loc:locs[safe_loc(loc)]+=count
-                  if fam and loc:families_locations[(fam,safe_loc(loc))]+=count
-              print("AGGREGATE",json.dumps({"bot":bot,"total_requests":total,"limit":limit,"path_rows":len(rows),"covered_requests":sum(types.values()),"by_type":dict(types),"distinct_paths_in_sample":dict(distinct),"families":dict(fams),"locations":locs.most_common(15),"family_locations":[[f,l,n] for (f,l),n in families_locations.most_common(15)]}))
+              except ValueError: return {"region":region,"family":family,"error":"json"}
+              rows=next((x.get("rows",[]) for x in data.get("topLists",[]) if x.get("dimension")=="bot"),[])
+              bots={x.get("value"):x.get("total",0) for x in rows}
+              return {"region":region,"family":family,"OpenAI":bots.get("oai-searchbot",0),"Meta":bots.get("meta-webindexer",0),"Google":bots.get("googlebot",0),"Bing":bots.get("bingbot",0),"bot_rows":len(rows)}
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              for row in pool.map(check,paths):
+                  print("MATCHED",json.dumps(row),flush=True)
           PY
