@@ -148,5 +148,15 @@
     "(?:^|[\\s(/-])(?:c\\#|c\\+\\+|\\.net|asp\\.net|java(?:script)?|typescript|python|php|ruby|golang|kotlin|swift|sql|react(?:\\.js)?|node(?:\\.js)?|angular|vue(?:\\.js)?)\\s+(?:(?:software|web|application|full[- ]stack)\\s+)?developer\\b",
     "\\b(?:senior\\s+manager\\s*[-:–—]?\\s*crm|senior\\s+crm\\s+manager)\\b",
     "\\bhead\\s+of\\s+(?:external\\s+affairs|tenant\\s*(?:&|and)\\s*community\\s+engagement|customer\\s*(?:&|and)\\s*community\\s+engagement)\\b"
+  ],
+  "rank_only_title_patterns": [
+    "\\b(head|director|vice\\s+president|vp|chief)\\s+of\\s+(marketing|communications?|brand|digital|content)\\b",
+    "\\b(marketing|communications?|brand|digital|content)\\s+director\\b",
+    "\\bpaid\\s+media\\s+director\\b",
+    "\\bgroup\\s+marketing\\s+director\\b",
+    "\\b(sr\\.?|senior)\\s+(product|performance|brand|seo)\\s+marketing\\s+(manager|mgr)\\b",
+    "\\bproduct\\s+marketing.*\\bsenior\\s+manager\\b",
+    "\\bhead\\s+of\\s+.*\\b(marketing|communications?|brand|digital|content)\\b",
+    "\\b(?:senior\\s+manager\\s*[-:–—]?\\s*crm|senior\\s+crm\\s+manager)\\b"
   ]
 }

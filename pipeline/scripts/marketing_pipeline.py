@@ -46,7 +46,7 @@ from .service_admin_pipeline_core import (
     get_posted_date,
     norm_key,
 )
-from .shared_selection_policy import listing_date_allowed
+from .shared_selection_policy import listing_date_allowed, family_seniority_evaluation, seniority_suitability_hold
 from .pipeline_refinement import resolve_feed_date
 from .slice_catalog import category_meta, output_filename
 from .slice_registry import live_slices
@@ -116,6 +116,7 @@ def classify(
     salary_min: object,
     salary_max: object,
     cfg: dict[str, Any] | None = None,
+    *, region: str = "",
 ) -> tuple[bool, str]:
     cfg = cfg or _load_config()
     hard_max = float(cfg.get("hard_salary_max", 50000))
@@ -127,7 +128,11 @@ def classify(
     if any(value is not None and value > hard_max for value in values):
         return False, "salary maximum over £50k"
 
-    if any_match(compile_many(cfg.get("specialist_out_title_patterns", [])), title):
+    salary_seniority = family_seniority_evaluation(title, description, period, salary_min, salary_max, region, ceiling=hard_max)
+    rank_only = set(cfg.get("rank_only_title_patterns", [])) if salary_seniority else set()
+    if rank_only and any_match(compile_many(list(rank_only)), title) and (hold := seniority_suitability_hold(title, description)):
+        return False, hold
+    if any_match(compile_many([p for p in cfg.get("specialist_out_title_patterns", []) if p not in rank_only]), title):
         return False, "specialist/senior title boundary"
     if TRAINING_ADVERT.search(f"{title} {description}"):
         return False, "training-course advert boundary"
@@ -198,22 +203,21 @@ def main(*, salary_holds: frozenset[str] = frozenset()) -> int:
         raw_description = norm(row.get(DESCRIPTION_COL, ""))
         if not title or not raw_description:
             continue
+        area = norm(row.get(AREA_COL, ""))
+        location = norm(row.get(LOCATION_COL, ""))
+        raw_region = ontap_region(area, location, area_lookup, fallback_lookup)
+        region = rollups.get(raw_region, "") or raw_region
         keep, reason = classify(
             title,
             raw_description,
             norm(row.get(SALARY_PERIOD_COL, "")),
             row.get(SALARY_MIN_COL, ""),
             row.get(SALARY_MAX_COL, ""),
-            cfg,
+            cfg, region=region,
         )
         if not keep:
             continue
 
-        area = norm(row.get(AREA_COL, ""))
-        location = norm(row.get(LOCATION_COL, ""))
-        region = rollups.get(ontap_region(area, location, area_lookup, fallback_lookup), "")
-        if not region:
-            region = ontap_region(area, location, area_lookup, fallback_lookup)
         if region not in active:
             continue
 

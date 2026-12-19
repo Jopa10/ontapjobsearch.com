@@ -86,5 +86,11 @@
     "\\blitigation\\s+officer\\b",
     "\\bprobate\\s+specialist\\b",
     "^(?!.*\\bparalegal\\b)(?=.*\\bconveyancing\\b)(?=.*\\bfee\\s+earner\\b).*$"
+  ],
+  "rank_only_title_patterns": [
+    "\\bhead\\s+of\\s+legal\\b",
+    "\\blegal\\s+director\\b",
+    "\\blegal\\s+manager\\b",
+    "\\bteam\\s+leader\\b"
   ]
 }

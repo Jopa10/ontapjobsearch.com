@@ -436,7 +436,7 @@ def main():
             jid=row[C['job_id']]
             if (region,cat) not in files:
                 family_outcomes[jid][cat]='inactive_scope'; continue
-            kw={'region':region} if module is cov.finance else {}
+            kw={'region':region}
             ok,why=classify(title,desc,row[C['salary_period']],row[C['salary_min']],row[C['salary_max']],cfg,**kw)
             if not ok:
                 family_outcomes[jid][cat]='classifier:'+str(why)[:160]; continue

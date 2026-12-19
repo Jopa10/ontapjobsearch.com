@@ -49,7 +49,7 @@ from .service_admin_pipeline_core import (
 from .shared_selection_policy import operational_title_family, salary_backed_title, explicit_salary_fields
 from .service_admin_pipeline_core import MANDATORY_PROFESSIONAL_QUALIFICATION_RE, LANGUAGE_REQUIRED_DESCRIPTION_RE, SALARY_THRESHOLDS
 from .pipeline_refinement import assess_salary
-from .shared_selection_policy import listing_date_allowed
+from .shared_selection_policy import listing_date_allowed, family_seniority_evaluation, seniority_suitability_hold
 from .pipeline_refinement import resolve_feed_date
 from .slice_catalog import category_meta, output_filename
 from .slice_registry import live_slices
@@ -124,10 +124,22 @@ def classify(
     if norm_key(title) in approved_exact:
         return True, "owner-approved exact Accounts & Finance Operations title"
 
-    if any_match(compile_many(cfg.get("specialist_out_title_patterns", [])), title):
+    salary_seniority = family_seniority_evaluation(title, description, period, salary_min, salary_max, region, ceiling=hard_max)
+    rank_only = set(cfg.get("rank_only_title_patterns", [])) if salary_seniority else set()
+    if rank_only and any_match(compile_many(list(rank_only)), title) and (hold := seniority_suitability_hold(title, description)):
+        return False, hold
+    if any_match(compile_many([p for p in cfg.get("specialist_out_title_patterns", []) if p not in rank_only]), title):
         return False, "specialist/senior title boundary"
     if any_match(compile_many(cfg.get("likely_in_title_patterns", [])), title):
         return True, "approved Accounts & Finance Operations title"
+    # Manager/supervisor variants not present in the junior-title list must
+    # demonstrate substantive transactional work, rather than title alone.
+    if salary_seniority and any_match(compile_many(cfg.get("broad_title_patterns", [])), title):
+        if hold := seniority_suitability_hold(title, description):
+            return False, hold
+        hits = sum(signal.casefold() in description.casefold() for signal in cfg.get("description_signals", []))
+        if hits >= int(cfg.get("description_min_hits", 2)) and re.search(r"\b(?:process(?:ing)?|reconcil(?:e|ing|iation)|prepare|maintain|post|posting|raise|raising)\b", description, re.I):
+            return True, "salary-backed title with operational finance duties"
     return False, "outside frozen Accounts & Finance Operations boundary"
 
 
