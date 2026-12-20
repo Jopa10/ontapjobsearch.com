@@ -2,11 +2,11 @@
 
 review_date: 2026-12-20
 
-- Open Administrative & Clerical rows reviewed: 2119
+- Open Administrative & Clerical rows reviewed: 2117
 - Auto/remembered selected: 339
 - Selected HC Tier A: 178
 - Selected HC Tier B: 161
-- POSS awaiting decision: 1651
+- POSS awaiting decision: 1649
 - Excluded: 0
 - HARD_PASS: 129
 
@@ -1318,18 +1318,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9175-26-00037
 factual_fingerprint: 04d4261ed901f26c020d5efb46f9e13c26eca42c8f70dc6b26f63b5e2b8966c0
----
-
----
-action:
-POSS | NHS Jobs | London | London, N19 5NF | £31554.00 to £33270.00 | Patient Contact Centre Operator & Administrator
-source_job_id: 5797782
-title: Patient Contact Centre Operator & Administrator
-employer: Whittington Hospital NHS Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9220-26-00077
-factual_fingerprint: e14d10fca654571e82d3135385576c2d31a06fc1d0232a0708347491e8b682dd
 ---
 
 ---
@@ -5410,18 +5398,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A0219-26-00009
 factual_fingerprint: 5c8a86d1490dcbcaa21c4073d138570fda5701a15bef5c41daa953248bfd2875
----
-
----
-action:
-POSS | NHS Jobs | London | Isleworth, TW7 6AF | £30142.00 | Assistant Patient Administrator - Outpatient Receptionist
-source_job_id: 5793598
-title: Assistant Patient Administrator - Outpatient Receptionist
-employer: Chelsea and Westminster Hospital NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9289-CS-544-A
-factual_fingerprint: cbe3084610e7533a7b972bb36b04ba8943b7c9e36d3f9cbba79f3ee2ecddd1c4
 ---
 
 ---
