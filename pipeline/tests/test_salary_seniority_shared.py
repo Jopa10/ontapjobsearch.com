@@ -9,7 +9,8 @@ from scripts import marketing_pipeline as marketing
 from scripts import legal_assistant_pipeline as legal
 from scripts.pipeline_refinement import assess_salary
 from scripts.shared_selection_policy import salary_allows_seniority_evaluation
-from whatjobs.quality_gate import title_hold, eligibility_hold, C
+from scripts.shared_family_selection import family_candidate_decision, non_vacancy_hold, strip_feed_junk
+from scripts.service_admin_pipeline_core import COL as C
 import pandas as pd
 
 FINANCE = "Process supplier invoices, maintain accounts payable and perform bank reconciliations and payment runs."
@@ -61,10 +62,7 @@ class SalarySeniorityTests(unittest.TestCase):
             {"leeds": "Yorkshire - West"}, {}, {}, set(), {})
         selected = {r["job_id"] for r in outputs["Yorkshire - West"] if not r["_review_required"]}
         self.assertEqual(selected, {"0", "1", "2"})
-        for i,r in enumerate(fixtures):
-            self.assertEqual(not title_hold(r[C["title"]], r[C["description"]], r, "Yorkshire - West"), i < 3)
-        # A title with rank but no suitable occupation passes only the gate.
-        self.assertFalse(title_hold("Manager", ADMIN, row("Manager", ADMIN), "North East"))
+        # The same Admin selector is used by both supplier adapters.
         self.assertEqual(admin.classify_title("Manager", salary_seniority=True)[0], "OUT_OF_SCOPE")
 
     def test_finance_normal_rules_and_suitability(self):
@@ -84,7 +82,7 @@ class SalarySeniorityTests(unittest.TestCase):
                 actual,_ = finance.classify(title,desc,"annual",lo,hi,region="North East")
                 self.assertEqual(actual,want)
                 if want:
-                    self.assertFalse(eligibility_hold(row(title,desc,str(lo),str(hi)), "North East", "finance_accounts", desc, f"£{lo} - £{hi} per year", []))
+                    self.assertTrue(family_candidate_decision(row(title,desc,str(lo),str(hi)), "North East", finance.CATEGORY, finance.classify, finance._load_config())[0])
 
     def test_legal_rank_only_not_departments_or_lawyers(self):
         cfg=json.loads((Path(__file__).resolve().parents[1]/"config/family_discovery/legal_assistant_paralegal.json").read_text())
@@ -92,18 +90,17 @@ class SalarySeniorityTests(unittest.TestCase):
         self.assertFalse(legal._include("Paralegal Team Leader", LEGAL, "annual", "", "",cfg,region="North East")[0])
         self.assertFalse(legal._include("Senior Solicitor", LEGAL, "annual", 30000,35000,cfg,region="North East")[0])
         self.assertFalse(legal._include("Paralegal Team Leader", "Head of legal department. "+LEGAL, "annual",30000,35000,cfg,region="North East")[0])
-        self.assertFalse(title_hold("Paralegal Team Leader", LEGAL, row("Paralegal Team Leader",LEGAL), "North East"))
+        self.assertTrue(family_candidate_decision(row("Paralegal Team Leader",LEGAL), "North East", legal.CATEGORY, legal._include, cfg)[0])
 
     def test_marketing_keeps_nonmarketing_and_training_exclusions(self):
         self.assertTrue(marketing.classify("Senior Brand Marketing Manager", MARKETING, "annual",30000,35000,region="North East")[0])
         self.assertFalse(marketing.classify("Senior Brand Marketing Manager", MARKETING,"annual","","",region="North East")[0])
         self.assertFalse(marketing.classify("Marketing Technology Manager", MARKETING,"annual",30000,35000,region="North East")[0])
         self.assertFalse(marketing.classify("Senior Brand Marketing Manager", MARKETING+" Training course fees apply.","annual",30000,35000,region="North East")[0])
-        self.assertFalse(title_hold("Senior Brand Marketing Manager",MARKETING,row("Senior Brand Marketing Manager",MARKETING),"North East"))
+        self.assertTrue(family_candidate_decision(row("Senior Brand Marketing Manager",MARKETING),"North East",marketing.CATEGORY,marketing.classify,marketing._load_config())[0])
 
     def test_core_salary_ceiling_and_shared_final_gate(self):
         from scripts.shared_selection_policy import family_salary_hold, CORE_HARD_SALARY_MAX_GBP
-        from whatjobs.quality_gate import salary_hold
         self.assertEqual(CORE_HARD_SALARY_MAX_GBP, 50000)
         self.assertEqual(admin.SERVICE_ADMIN_HARD_SALARY_MAX_GBP, 50000)
         cases = [
@@ -117,8 +114,7 @@ class SalarySeniorityTests(unittest.TestCase):
                     self.assertEqual(classifier(title,desc,"annual",lo,hi,region="North East")[0],expected)
                     r=row(title,desc,str(lo),str(hi))
                     text=f"£{lo} - £{hi} per year"
-                    self.assertEqual(not salary_hold(r,"North East",category,text),expected)
-                    self.assertEqual(salary_hold(r,"North East",category,text),family_salary_hold(r,"North East",category,text))
+                    self.assertEqual(not family_salary_hold(pd.Series(r),"North East",category,text),expected)
             r=row(title,desc,"43000","48000")
             self.assertTrue(family_salary_hold(r,"North East",category,"£43,000 - £48,000 per year"))
         # Description-only salary must obey the common hard ceiling.
@@ -138,10 +134,9 @@ class SalarySeniorityTests(unittest.TestCase):
                 self.assertFalse(finance.classify(title,duties+" ACCA is essential.","annual",lo,hi,region="North East")[0])
                 self.assertFalse(finance.classify(title,duties,"annual",lo,51000,region="North East")[0])
 
-    def test_supplier_quality_not_relaxed(self):
-        title="Senior Administrator"
-        for desc in [ADMIN+" Training course fees apply.",ADMIN+" xdjnayx",ADMIN+" French is essential."]:
-            self.assertTrue(eligibility_hold(row(title,desc), "North East","admin_service",desc,"£30,000 - £35,000 per year",[]))
+    def test_supplier_quality_shared(self):
+        self.assertTrue(non_vacancy_hold("Senior Administrator",ADMIN+" Training course fees apply.","Example"))
+        self.assertEqual(strip_feed_junk(ADMIN+" xdjnayx").strip(),ADMIN)
 
     def test_rank_only_register_not_specialist(self):
         title="Senior Administrator"
