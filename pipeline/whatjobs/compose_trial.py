@@ -30,7 +30,7 @@ def validate(row, active_scopes, as_of):
     if not isinstance(row, dict):
         raise ValueError("invalid row type")
     required = ("provider_id", "title", "company", "location", "region",
-                "category", "description", "apply_url", "posted_date")
+                "category", "description", "apply_url")
     if any(not isinstance(row.get(k), str) or not row[k].strip() for k in required):
         raise ValueError("missing required value")
     if row.get("source") != SOURCE:
@@ -39,9 +39,14 @@ def validate(row, active_scopes, as_of):
         raise ValueError("not selector approved")
     if (row["region"], row["category"]) not in active_scopes:
         raise ValueError("unapproved scope")
-    posted = date.fromisoformat(row["posted_date"])
-    if not 0 <= (as_of - posted).days <= LISTING_MAX_AGE_DAYS:
-        raise ValueError("outside fresh window")
+    if not isinstance(row.get("posted_date"), str):
+        raise ValueError("missing posted_date field")
+    if row.get("posted_date"):
+        posted = date.fromisoformat(row["posted_date"])
+        if not 0 <= (as_of - posted).days <= LISTING_MAX_AGE_DAYS:
+            raise ValueError("outside fresh window")
+    elif row.get("posted_date_basis"):
+        raise ValueError("missing date with asserted date basis")
     if row.get("closing_date") and date.fromisoformat(row["closing_date"]) < as_of:
         raise ValueError("expired")
     url = urlsplit(row["apply_url"])
@@ -168,7 +173,7 @@ def compose_preview(baseline, selected, *, active_scopes, as_of, limit, source_h
     additions = []
     accepted_ids = set()
     retained=set(retained_ids)
-    for job_id, group in sorted(eligible.items(), key=lambda item: (item[0] not in retained, -date.fromisoformat(item[1][0]["posted_date"]).toordinal(), item[0])):
+    for job_id, group in sorted(eligible.items(), key=lambda item: (item[0] not in retained, -(date.fromisoformat(item[1][0]["posted_date"]).toordinal() if item[1][0].get("posted_date") else 0), item[0])):
         first = group[0]
         if job_id in occupied_ids:
             counts["id_collision_held"] += 1

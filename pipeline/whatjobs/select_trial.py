@@ -120,7 +120,6 @@ def location_lookup_subset(title, description, lookup):
             if place in normalized_title or place in lower_opening or place in folded_opening]
 
 def verify_location_lookup_subset():
-    from quality_gate import geographic_hold
     from scripts.customer_sales_production_refine import location_conflict
     lookup=[('newcastle upon tyne','North East'),('newcastle','North East'),
             ('north wales','North Wales - West'),('anglesey','North Wales - West'),
@@ -138,7 +137,6 @@ def verify_location_lookup_subset():
         for desc in descriptions:
             reduced=location_lookup_subset(title,desc,lookup)
             for region in ('North East','Yorkshire - West','London','Hampshire','North Wales - West'):
-                assert geographic_hold(title,desc,region,lookup)==geographic_hold(title,desc,region,reduced)
                 assert location_conflict(title,desc,region,lookup)==location_conflict(title,desc,region,reduced)
                 for module in (cov.finance,cov.marketing):
                     assert module._based_in_conflict(desc,region,lookup)==module._based_in_conflict(desc,region,reduced)
@@ -246,7 +244,7 @@ def main():
                         if not pay_period and (lo or hi): holds.add(jid)
                         posted=dateval(g('timeposted'))
                         closing=next((v for key in ('closingdate','expirydate','expirationdate','dateexpires') if (v:=dateval(g(key)))),None)
-                        if is_fresh(posted,now) and (closing is None or closing.date()>=now.date()): fresh.add(jid)
+                        if (is_fresh(posted,now) or not g('timeposted').strip()) and (closing is None or closing.date()>=now.date()): fresh.add(jid)
                         company=direct.get('company')
                         employer=next(iter(leaves('name',company)),'') if company is not None else ''
                         if not employer and company is not None and not len(company): employer=txt(company)
@@ -308,32 +306,14 @@ def main():
         files[(region,cat)]=(path,label)
         scopes.add((region,label))
     assert files and all(any(c==f for r,c in files) for f in family_keys)
-    from quality_gate import title_hold, eligibility_hold, SNIPPET
-    from scripts.customer_sales_production_refine import load_location_lookup
-    quality_geo=load_location_lookup(geo)
-    # Explicit alias for the verified Northwest Wales location mismatch.
-    quality_geo.extend([('anglesey','North Wales - West')])
+    from scripts.shared_family_selection import non_vacancy_hold, family_candidate_decision
     quality_holds=collections.Counter()
     screened=collections.Counter()
     sampled={}
     prescreen={}; region_by_id={}; family_outcomes=collections.defaultdict(dict); description_diagnostics={}
-    active_regions={r for r,c in files}
+    selection_scopes={(r,c) for (r,c),status in registered.items() if status=='LIVE' and c in family_keys}
+    active_regions={r for r,c in selection_scopes}
     advertiser_key=lambda e: re.sub(r'[^\w]+','',e.casefold()) or e.casefold()
-    def panel_hold(title,description,company):
-        title=html.unescape(title).casefold()
-        desc=html.unescape(description).casefold()
-        key=advertiser_key(company)
-        if key in {'afginc','apexfocusgroup','apexfocusgroupinc','glinc'}:
-            return 'research_participation_advertiser'
-        if re.search(r'\b(?:panell?ist|survey taker|paid survey participant|focus group participant|market research participant)\b',title):
-            return 'paid_research_participation'
-        if re.search(r'\b(?:market research panel|focus group|paid survey|consumer insights panel)\b',title) and (re.search(r'\b(?:welcome|ideal for|work at home|work from home|participan\w*|paid panel)\b', title) or (re.search(r'\b(?:participat\w*|take part|share your opinions)\b',desc) and re.search(r'\b(?:studies|research sessions|product testing|focus groups|compensation)\b',desc))):
-            return 'paid_research_participation'
-        return ''
-    assert panel_hold('Hiring: Market Research Panel - Part Time Administrator Assistant Welcome','Participants can take part in studies','AFG Inc')
-    assert panel_hold('Online Consumer Insights Panelist','Research participants','Different source')
-    assert not panel_hold('Market Research Analyst','Analyse focus groups and customer surveys','Example Ltd')
-    assert not panel_hold('Marketing Assistant','Support research and paid campaigns','Placements24')
     for row in rows:
         jid=row[C['job_id']]
         if jid not in fresh:
@@ -348,7 +328,7 @@ def main():
         # Diagnostic-only audits can still measure Placements24 inventory.
         if (not args.audit_only or args.shadow_limit) and trial_advertiser_excluded(row[C['advertiser_name']]):
             quality_holds['trial_advertiser_excluded']+=1; prescreen[jid]='trial_advertiser_excluded'; continue
-        reason=panel_hold(row[C['title']],row[C['description']],row[C['advertiser_name']])
+        reason=non_vacancy_hold(row[C['title']],row[C['description']],row[C['advertiser_name']])
         if reason:
             quality_holds[reason]+=1
             prescreen[jid]=reason
@@ -362,9 +342,6 @@ def main():
         region,town=resolve_row(row)
         region_by_id[jid]=region
         resolved[jid]=(region,town)
-        reason=title_hold(row[C['title']],row[C['description']],row,region)
-        if reason:
-            quality_holds[reason]+=1; prescreen[jid]=reason; continue
         if region not in active_regions:
             screened['outside_active_region']+=1; prescreen[jid]='outside_active_region'; continue
         # Preserve supplier location for publication/dedupe; give the core
@@ -399,28 +376,22 @@ def main():
     admin_report={r['job_id']:r for r in reports if r.get('job_id')}
     def append(row,region,cat):
         jid=row[C['job_id']]
-        if (region,cat) not in files:
+        if (region,cat) not in selection_scopes:
             family_outcomes[jid][cat]='inactive_scope'; return
-        if jid in errors or jid in salary_holds or jid in holds:
-            family_outcomes[jid][cat]='selector_error' if jid in errors else 'salary_review_hold'; return
+        if (region,cat) not in files:
+            family_outcomes[jid][cat]='publication_scope_unavailable'; return
+        if jid in salary_holds or jid in holds:
+            family_outcomes[jid][cat]='salary_review_hold'; return
         desc=admin.clean_description(row[C['description']])
         if not desc:
             family_outcomes[jid][cat]='empty_clean_description'; return
         salary_text,_=admin.build_salary_details(pd.Series(row))
-        reason=eligibility_hold(row,region,cat,desc,salary_text,location_lookup_subset(row[C['title']],desc,quality_geo))
-        if reason:
-            quality_holds[reason]+=1
-            family_outcomes[jid][cat]='quality:'+reason
-            if reason=='truncated_description':
-                plain=re.sub(r'\s+',' ',desc).strip()
-                description_diagnostics[jid]=(len(plain),bool(SNIPPET.search(plain)),bool(re.search(r'\.\.\.|…\s*$',plain[-55:])))
-            return
         family_outcomes[jid][cat]='qualified_before_dedupe'
         posted=dateval(row['/Job/PostedDate'])
         candidates.append(dict(provider_id=jid.split(':',1)[1],source='WhatJobs',
             title=row[C['title']],company=row[C['advertiser_name']],advertiser_name=row[C['advertiser_name']],
             location=row[C['location']],region=region,category=files[(region,cat)][1],
-            description=desc,apply_url=row[C['apply_url']],posted_date=posted.date().isoformat(),posted_date_basis='source',closing_date=row.get('/Job/ClosingDate',''),
+            description=desc,apply_url=row[C['apply_url']],posted_date=posted.date().isoformat() if posted else '',posted_date_basis='source' if posted else '',closing_date=row.get('/Job/ClosingDate',''),
             salary_min=row[C['salary_min']],salary_max=row[C['salary_max']],salary_period=row[C['salary_period']],
             salary_text=salary_text,employment_type=row[C['employment_type']],country='UK',
             selection_approved=True,salary_hold=False))
@@ -441,15 +412,13 @@ def main():
             title=module.norm(row[C['title']]); desc=module.norm(row[C['description']])
             region,_=resolved[row[C['job_id']]]
             jid=row[C['job_id']]
-            if (region,cat) not in files:
+            if (region,cat) not in selection_scopes:
                 family_outcomes[jid][cat]='inactive_scope'; continue
-            kw={'region':region}
-            ok,why=classify(title,desc,row[C['salary_period']],row[C['salary_min']],row[C['salary_max']],cfg,**kw)
-            if not ok:
-                family_outcomes[jid][cat]='classifier:'+str(why)[:160]; continue
             nearby=location_lookup_subset(title,desc,ll) if ll else []
-            if nearby and (module.location_conflict(title,desc,region,nearby) or module._based_in_conflict(desc,region,nearby)):
-                family_outcomes[jid][cat]='location_conflict'; continue
+            conflict_check = (lambda t,d,r: module.location_conflict(t,d,r,nearby) or module._based_in_conflict(d,r,nearby)) if ll else None
+            ok,why=family_candidate_decision(row,region,cat,classify,cfg,conflict_check=conflict_check,salary_review_ids=salary_holds)
+            if not ok:
+                family_outcomes[jid][cat]=str(why)[:180]; continue
             append(row,region,cat)
         print('FULL_FAMILY_SELECTION_COMPLETE',cat,flush=True)
     print('REAL_SELECTED_SAMPLE',len({r['provider_id'] for r in candidates}),'placements',len(candidates),'selector errors',len(errors),flush=True)
@@ -475,7 +444,7 @@ def main():
         fams[jid].add(row['category'])
     assert len(unique)==receipt['accepted_unique'] and set(unique)<=set(by_candidate)
     assert not any(x['candidateId'] in unique for x in audit), 'held duplicates included'
-    assert not any(panel_hold(r['title'],r['description'],r['company']) for r in unique.values())
+    assert not any(non_vacancy_hold(r['title'],r['description'],r['company']) for r in unique.values())
     print('FULL_ACCEPTED_COHORTS',dict(collections.Counter('Placements24' if advertiser_key(r['company'])=='placements24' else 'Other' for r in unique.values())),flush=True)
     def build_detail_rows():
         # Full distinct-feed decision ledger: one stable row per provider identity.
@@ -505,10 +474,12 @@ def main():
                 final='incumbent_canonical_alias'
             elif pid in by_candidate:
                 final='other_compose_hold'
+            elif 'publication_scope_unavailable' in outcomes.values():
+                final='publication_scope_unavailable'
             else:
                 final='not_qualified_in_any_active_family'
             if gate=='evaluated' and admin_key not in outcomes:
-                if (region,admin_key) not in files:
+                if (region,admin_key) not in selection_scopes:
                     adm='inactive_scope'
                 elif admin_r:
                     adm='not_selected:'+str(admin_r.get('decision',''))[:100]+'|'+str(admin_r.get('selector_outcome',''))[:100]+'|'+str(admin_r.get('selection_status',''))[:100]

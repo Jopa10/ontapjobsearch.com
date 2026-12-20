@@ -1,5 +1,8 @@
 from datetime import date
-from whatjobs.quality_gate import title_hold, eligibility_hold, description_hold, C
+from scripts.shared_family_selection import non_vacancy_hold, strip_feed_junk
+from scripts.shared_selection_policy import family_salary_hold
+from scripts.service_admin_pipeline_core import COL as C, clean_description
+import pandas as pd
 from whatjobs.compose_trial import compose_preview
 
 DESCRIPTION='Our client seeks a practical office professional. You will support colleagues, maintain accurate records and help with routine administration. Responsible for accurate processing and supporting team operations.'
@@ -8,33 +11,21 @@ def row(title,desc=DESCRIPTION,pay='35000',period='annual',employment='full-time
     return {C['title']:title,C['description']:desc,C['salary_min']:pay,C['salary_max']:pay,C['salary_period']:period,
             C['salary_additional']:'',C['employment_type']:employment}
 
-def test_owner_exclusions_apply_across_families():
-    for title in ('Digital Marketing Manager','Ecommerce Payments Manager','Performance Marketing Manager','Senior Content Strategist','German Speaking Credit Controller'):
-        assert title_hold(title,DESCRIPTION),title
-    assert title_hold('Credit Controller','Fluency in German and English is essential for this position.')
-    assert not title_hold('Email Marketing Specialist',DESCRIPTION)
-
 def test_regional_salary_and_normal_jobs():
     for title,pay,region in [('Remote Social Media Strategist','48000','Oxfordshire'),('Social Media Specialist','45000','Hampshire')]:
         r=row(title,pay=pay)
-        assert eligibility_hold(r,region,'marketing',DESCRIPTION,'£'+pay+' per year',GEO)=='regional_salary_review'
+        assert family_salary_hold(pd.Series(r),region,'marketing','£'+pay+' per year')=='regional_salary_review'
     r=row('Social Media Specialist',pay='32000')
-    assert not eligibility_hold(r,'Yorkshire - West','marketing',DESCRIPTION,'£32,000 per year',GEO)
+    assert not family_salary_hold(pd.Series(r),'Yorkshire - West','marketing','£32,000 per year')
     r=row('Email Marketing Specialist')
-    assert not eligibility_hold(r,'Hampshire','marketing',DESCRIPTION,'£35,000 per year',GEO)
+    assert not family_salary_hold(pd.Series(r),'Hampshire','marketing','£35,000 per year')
     r=row('Office Administrator - Part-Time',pay='15',period='hourly',employment='part-time')
-    assert not eligibility_hold(r,'Sussex','admin_service',DESCRIPTION,'£15 per hour',GEO)
+    assert not family_salary_hold(pd.Series(r),'Sussex','admin_service','£15 per hour')
 
-def test_quality_holds_mismatch_and_feed_junk():
-    desc='Fee-Earning Employment Paralegal North Wales The Opportunity. TSR Legal is recruiting for a paralegal to join its team in Anglesey. '+DESCRIPTION
-    r=row('Fee-Earning Employment Paralegal',desc,pay='')
-    assert eligibility_hold(r,'Hampshire','legal_assistant_paralegal',desc,'Competitive',GEO) in ('declared_location_conflict','explicit_workplace_conflict')
-    assert description_hold(DESCRIPTION+' xdjnayx')=='observed_feed_junk_marker'
-    assert not description_hold(DESCRIPTION+' Proactivel...')
-    assert not description_hold('Maintain office records and answer calls.')
-    assert description_hold('')=='empty_description'
-    assert description_hold(DESCRIPTION+' Please click on the apply button to read the full job description')=='truncated_description'
-    assert not description_hold(DESCRIPTION)
+def test_feed_marker_cleanup_keeps_valid_job():
+    assert clean_description(DESCRIPTION+' xdjnayx')==clean_description(DESCRIPTION)
+    assert clean_description(DESCRIPTION+' xwwtmva')==clean_description(DESCRIPTION)
+    assert strip_feed_junk(DESCRIPTION+' Proactivel...')==DESCRIPTION+' Proactivel...'
 
 def supplier(pid,place,desc,company='Placements24'):
     return dict(provider_id=pid,source='WhatJobs',title='Payroll Administrator',company=company,location=place,
@@ -67,10 +58,10 @@ def test_same_supplier_factual_and_template_variants_held_not_different_employer
 def test_candidate_funded_training_is_not_a_vacancy():
     title='HR Administrator Placement Programme – No Experience Needed'
     desc='This is a self-funded programme that leads to employment, fees apply. Complete the programme and get a job, or get your course fees back.'
-    assert title_hold(title,desc)=='candidate_funded_training_programme'
-    assert title_hold('Trainee Accounts Assistant','Training course fees apply. Access recruitment support after training.')=='candidate_funded_training_programme'
-    assert title_hold('Junior Administrator','You must pay for your own training before joining the programme.')=='candidate_funded_training_programme'
-    assert title_hold(title,'This is a self-<b>funded</b> programme; fees apply.')=='candidate_funded_training_programme'
+    assert non_vacancy_hold(title,desc,'Example')=='candidate_funded_training_programme'
+    assert non_vacancy_hold('Trainee Accounts Assistant','Training course fees apply. Access recruitment support after training.','Example')=='candidate_funded_training_programme'
+    assert non_vacancy_hold('Junior Administrator','You must pay for your own training before joining the programme.','Example')=='candidate_funded_training_programme'
+    assert non_vacancy_hold(title,'This is a self-<b>funded</b> programme; fees apply.','Example')=='candidate_funded_training_programme'
     for title,desc in [
         ('Junior Content Creator Apprentice','Paid apprenticeship; employer-funded training and no fees apply. '+DESCRIPTION),
         ('Trainee Office Administrator','Employer pays all course fees. No training fees apply. We will pay for your training. '+DESCRIPTION),
@@ -78,7 +69,7 @@ def test_candidate_funded_training_is_not_a_vacancy():
         ('Creative Content Producer','Collaborate with marketing teams on campaigns and brand messaging. '+DESCRIPTION),
         ('Content Writer','Write marketing materials and SEO website copy. '+DESCRIPTION),
     ]:
-        assert not title_hold(title,desc),title
+        assert not non_vacancy_hold(title,desc,'Example'),title
 
 
 def test_trial_commercial_exclusions():

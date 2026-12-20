@@ -750,6 +750,10 @@ class DescriptionCleaner(HTMLParser):
         return text.strip()
 
 def clean_description(html: str) -> str:
+    try:
+        from .shared_family_selection import strip_feed_junk
+    except ImportError:
+        from shared_family_selection import strip_feed_junk
     parser = DescriptionCleaner()
     parser.feed(norm(html))
     parser.close()
@@ -769,7 +773,7 @@ def clean_description(html: str) -> str:
     text = re.sub(r"(?m)^- (.+)\n{2,}(?=- )", r"- \1\n", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
 
-    return text.strip()
+    return strip_feed_junk(text).strip()
 
 
 
@@ -2246,6 +2250,14 @@ def _process_batch(
         def drop(reason: str, region: str = "") -> None:
             add_report("DROPPED", reason, region)
 
+        try:
+            from .shared_family_selection import non_vacancy_hold
+        except ImportError:
+            from shared_family_selection import non_vacancy_hold
+        vacancy_hold = non_vacancy_hold(title, raw_description, norm(row.get(COL['advertiser_name'])))
+        if vacancy_hold:
+            drop(vacancy_hold)
+            continue
         if not listing_date_allowed(get_posted_date(row,df_columns),CURRENT_FEED_DATE):
             drop('not fresh: source posted date outside listing window')
             continue

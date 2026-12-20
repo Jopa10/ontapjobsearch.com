@@ -5,7 +5,8 @@ from scripts.shared_selection_policy import (
 )
 from scripts import finance_accounts_pipeline as finance
 from scripts.jobg8_title_policy import is_jobg8_accountant_title
-from whatjobs.quality_gate import title_hold, description_hold, C
+from scripts.shared_family_selection import strip_feed_junk
+from scripts.service_admin_pipeline_core import COL as C
 from whatjobs.compose_trial import validate
 from datetime import date
 
@@ -15,7 +16,6 @@ DESC = "Process invoices, reconcile ledgers and support the accounts department.
 def test_salary_backed_finance_both_suppliers(title):
     assert finance.classify(title,DESC,"annual",30000,35000,region="London")[0],title
     row={C["salary_min"]:"30000",C["salary_max"]:"35000",C["salary_period"]:"annual",C["salary_additional"]:""}
-    assert not title_hold(title,DESC,row,"London")
     assert not is_jobg8_accountant_title({"title":title,"source":"JobG8","salary_text":"£30,000 - £35,000 per year","region":"London"})
     assert not finance.classify(title,DESC,"annual",55000,60000,region="London")[0]
     assert not finance.classify(title,DESC+" ACCA qualification is essential.","annual",30000,35000,region="London")[0]
@@ -25,7 +25,6 @@ def test_not_wholesale_senior_release():
     assert not salary_backed_title("Accounts Senior",None,None)
     assert not salary_backed_title("Accounts Senior",30000,51000)
     assert not salary_backed_title("Accounts Senior",45000,49000)
-    assert title_hold("Senior Content Strategist",DESC)
     assert is_jobg8_accountant_title({"title":"Accounts Senior","source":"JobG8","salary_text":""})
     assert is_jobg8_accountant_title({"title":"Financial Accountant","source":"JobG8","salary_text":"£30,000 per year"})
 
@@ -40,8 +39,8 @@ def test_geo_and_age_and_repeated_ids():
     assert listing_date_allowed("","2026-12-17")
     assert duplicate_provider_decision("a","a")=="identical"
     assert duplicate_provider_decision("a","b")=="conflicting"
-    assert not description_hold(DESC[:45]+"...")
-    assert description_hold("xdjnayx")=="observed_feed_junk_marker"
+    assert strip_feed_junk(DESC[:45]+"...")==DESC[:45]+"..."
+    assert strip_feed_junk("xdjnayx")==""
 
 def test_composer_retains_14_day_listing_only_if_open():
     r=dict(provider_id="fixture",source="WhatJobs",title="Accounts Assistant",company="Example",location="Leeds",region="Yorkshire - West",category="Finance",description=DESC,apply_url="https://example.org/job",posted_date="2026-12-03",selection_approved=True,salary_hold=False)
