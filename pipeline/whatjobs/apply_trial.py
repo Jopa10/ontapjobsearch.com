@@ -49,7 +49,10 @@ def check_package(receipt,scope_rows,*,today,limit):
         assert not trial_advertiser_excluded(display['company']), 'Commercially excluded advertiser'
         u=urlsplit(display['apply_url'])
         assert u.scheme in ('http','https') and u.hostname and not u.username and not u.password
-        assert 0<=(today-date.fromisoformat(display['posted_date'])).days<=14
+        if display.get('posted_date'):
+            assert 0<=(today-date.fromisoformat(display['posted_date'])).days<=14
+        else:
+            assert display.get('posted_date')=='' and not display.get('posted_date_basis'), 'Missing date with asserted basis'
         assert not display.get('closing_date') or date.fromisoformat(display['closing_date'])>=today
         assert scopes and len(set(scopes))==len(scopes)
         for scope in scopes:
