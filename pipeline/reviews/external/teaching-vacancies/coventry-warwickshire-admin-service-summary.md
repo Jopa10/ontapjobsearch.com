@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Coventry & Warwickshire
 
-review_date: 2026-12-19
+review_date: 2026-12-20
 review_fingerprint: 2ae855d6107604fd7247d4c41c0c960be06fc20be8e8b126d30a23852f249812
-routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
+routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
 ontap_region: West Midlands - Coventry & Warwickshire
 slice_category: admin_service
 slice_status: LIVE

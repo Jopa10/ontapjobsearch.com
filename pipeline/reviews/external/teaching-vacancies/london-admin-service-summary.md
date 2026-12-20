@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-19
+review_date: 2026-12-20
 review_fingerprint: b3c0cef388498afbed93be3056cf6259666f996eeccc17fe5c10693273e6301f
-routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
+routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -645,7 +645,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [Human Resources Business Partner](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-1d4d8f5a-3a5d-43df-b956-d4423a726932) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-ad78643c-5ea9-4bb8-a2a2-e607a06d9cf2) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-c2353e7d-2246-4529-b52f-6076ca24581d) — Excluded senior/management title.
 - [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.

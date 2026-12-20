@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Somerset
 
-review_date: 2026-12-19
+review_date: 2026-12-20
 review_fingerprint: 50a94524b01b8e3d72b4dba72cf19d1094f17c39c3542daa8e7409b73f391996
-routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
+routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 11
 - Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -123,6 +123,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-estates-adminis
 - [Learner Support Team Administrator](https://teaching-vacancies.service.gov.uk/jobs/learner-support-team-administrator) — No usable numeric salary.
 - [Positive Behaviour Support Practitioner and Administrator](https://teaching-vacancies.service.gov.uk/jobs/positive-behaviour-support-practitioner-and-administrator-chilton-trinity-school-bridgwater-somerset) — No usable numeric salary.
 - [Receptionist & Pastoral Support](https://teaching-vacancies.service.gov.uk/jobs/receptionist-pastoral-support) — No usable numeric salary.
+- [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-buckland-st-mary-church-of-england-primary-school) — No usable numeric salary.
 
 ## Safety boundary
 

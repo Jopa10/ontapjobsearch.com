@@ -12,14 +12,14 @@ Edit only the `action:` line in each unresolved block:
 
 ## TOTALS
 
-- All routed roles: **794**
-- REVIEW NOW (LIVE regions): **770**
-- EDITABLE NOW (no remembered action): **770**
+- All routed roles: **795**
+- REVIEW NOW (LIVE regions): **771**
+- EDITABLE NOW (no remembered action): **771**
 - REMEMBERED / RESOLVED: **0**
 - DEFERRED - REGION NOT LIVE: **24**
 - SELECTED: **261**
 - POSS: **103**
-- HARD PASS / EXCLUDED: **406**
+- HARD PASS / EXCLUDED: **407**
 
 ## BEDFORDSHIRE — SELECTED
 
@@ -3642,7 +3642,7 @@ SELECTED | Worcestershire | Bromsgrove, West Midlands, B60 3NL | £12,184.00 Ann
 employer: South Bromsgrove High
 closing_date: 2027-01-04T09:00:00+00:00
 reason: Owner-approved reception/finance role within salary limit
-factual_fingerprint: 80fe17dff39e9a237eed5352c46eed9704eddbd3a5e3197d91f18af47c90591d
+factual_fingerprint: 3634c7397747f3ce679ebe7f028008979110816e1084af3fa5d41aa266a6d9f5
 source_job_id: part-time-student-receptionist-main-receptionist-south-bromsgrove-high
 source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-student-receptionist-main-receptionist-south-bromsgrove-high
 ---

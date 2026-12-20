@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Worcestershire
 
-review_date: 2026-12-19
-review_fingerprint: 54d9033891fa85c12e8853f721b6d7230937fb766a642c143f95a63388b687d8
-routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
+review_date: 2026-12-20
+review_fingerprint: aec420b8919a52160c558db97e9eedd5a5a228766369ece26d29a82d80ef4c8e
+routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
 ontap_region: Worcestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -30,7 +30,7 @@ reason: Owner-approved reception/finance role within salary limit
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 80fe17dff39e9a237eed5352c46eed9704eddbd3a5e3197d91f18af47c90591d
+factual_fingerprint: 3634c7397747f3ce679ebe7f028008979110816e1084af3fa5d41aa266a6d9f5
 source: Teaching Vacancies
 source_job_id: part-time-student-receptionist-main-receptionist-south-bromsgrove-high
 source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-student-receptionist-main-receptionist-south-bromsgrove-high

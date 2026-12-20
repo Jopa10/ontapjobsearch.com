@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-12-19
+review_date: 2026-12-20
 review_fingerprint: f9582a68e49c9be44233393f265ab58946a7cc9f4bad3af70567de55c32df9ed
-routing_manifest_sha256: b2874d8c409f4df76a5fbf7fed8637d3b5fdf79714a6de76b2c16444df99f0c5
+routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
