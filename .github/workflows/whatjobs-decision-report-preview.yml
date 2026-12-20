@@ -1,7 +1,7 @@
-name: WhatJobs decision report (isolated audit)
+name: Sunday WhatJobs parity re-selection (isolated audit)
 on:
   push:
-    branches: ['audit/whatjobs-daily-decision-report-20261219']
+    branches: ['audit/whatjobs-sunday-parity-20261220']
     paths: ['pipeline/whatjobs/select_trial.py', '.github/workflows/whatjobs-decision-report-preview.yml']
 permissions:
   contents: read
@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   report:
-    if: github.ref == 'refs/heads/audit/whatjobs-daily-decision-report-20261219'
+    if: github.ref == 'refs/heads/audit/whatjobs-sunday-parity-20261220'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -32,11 +32,11 @@ jobs:
           PYTHONPATH=.:pipeline python -m pytest -q pipeline/whatjobs/test_quality_gate.py pipeline/whatjobs/test_shared_selection_policy.py pipeline/whatjobs/test_selection_scope.py
       - uses: actions/download-artifact@v4
         with:
-          name: ontap-prod-daily-input-50460122453
-          run-id: 50460122453
+          name: ontap-prod-daily-input-50596729083
+          run-id: 50596729083
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/verified-master
-      - name: Reconstruct Saturday selected master without database access
+      - name: Reconstruct Sunday selected master without database access
         run: |
           python - <<'PY'
           import json, os, hashlib
@@ -46,8 +46,9 @@ jobs:
           buf=(base/'selected-review-payloads.json').read_bytes()
           p=json.loads(buf); source=json.loads((base/'daily-source.json').read_text())
           assert hashlib.sha256(buf).hexdigest()==source['payloadPackageSha256']
-          assert p['feedDate']=='2026-12-19' and p['productionWorkflowRunId']==50460122453
-          assert len(p['records'])==3358 and all(r['decision']=='SELECTED' for r in p['records'])
+          assert p['feedDate']=='2026-12-20' and p['productionWorkflowRunId']==50596729083
+          assert p['records'] and all(r['decision']=='SELECTED' for r in p['records'])
+          print('VERIFIED_SUNDAY_JOBG8_MASTER',len(p['records']))
           scopes=[{'scope':r['scope'],'jobg8_ids':r['jobg8Ids']} for r in json.loads((base/'daily-scopes.json').read_text())]
           assert {r['public_id'] for r in p['records']}=={i for x in scopes for i in x['jobg8_ids']}
           (t/'primary.json').write_text(json.dumps(dict(feedDate=p['feedDate'],records=p['records'],scopes=scopes)))
