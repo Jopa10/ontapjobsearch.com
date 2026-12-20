@@ -50,6 +50,8 @@ from .pipeline_refinement import resolve_feed_date
 from .slice_catalog import category_meta, output_filename
 from .slice_registry import live_slices
 
+from .shared_family_selection import family_candidate_decision
+
 CATEGORY = "legal_assistant_paralegal"
 INPUT_PATH = Path("input/jobg8.xlsx")
 GEO_PATH = Path("geo/geo_lookup.xlsx")
@@ -150,27 +152,13 @@ def main(*, salary_holds: frozenset[str] = frozenset()) -> int:
         location = norm(row.get(LOCATION_COL, ""))
         raw_region = ontap_region(area, location, area_lookup, fallback_lookup)
         region = rollups.get(raw_region, raw_region)
-        period = norm(row.get(SALARY_PERIOD_COL, ""))
-        keep, reason = _include(
-            title,
-            raw_description,
-            period,
-            row.get(SALARY_MIN_COL, ""),
-            row.get(SALARY_MAX_COL, ""),
-            cfg, region=region,
-        )
-        if not keep:
-            continue
-
         if region not in active:
             continue
-
-        # Review holds apply before dedupe and any slice minimum-count rule.
-        if norm(row.get(COL["job_id"])) in salary_holds:
+        keep, reason = family_candidate_decision(row, region, CATEGORY, _include, cfg,
+            conflict_check=None, salary_review_ids=salary_holds)
+        if not keep:
             continue
         salary_text, _salary_source = build_salary_details(row)
-        if family_salary_hold(row, region, CATEGORY, salary_text):
-            continue
         fingerprint = content_dedupe_key(title, location, raw_description)
         if fingerprint in seen_content:
             continue
