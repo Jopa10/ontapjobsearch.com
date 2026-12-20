@@ -22,6 +22,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Colne Lord Street School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -47,6 +50,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "East Lancashire Learning Group",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -72,6 +78,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "St Wilfrid's Church of England Academy",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -97,6 +106,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Accrington Academy",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -122,6 +134,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "All Saints' Roman Catholic High School, a Voluntary Academy",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -147,6 +162,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Burnley College",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -441,27 +459,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0839-26-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "BIM Coordinator",
-    "job_id": "whatjobs-9fcfe1f842ca53892e1ce99480e9e3a0261b55438fe7775a7e7af5efcf549973",
-    "region": "Lancashire - East",
-    "source": "WhatJobs",
-    "company": "Anord Mardix (UK) Ltd",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "blackburn",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1293002__4280?utm_source=4280&utm_medium=feed&keyword=BIM-Coordinator&location=blackburn&geoID=394",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "Anord Mardix, a Flex company, are a global group that manufactures switchgear and associated products for installation in mission-critical and live commercial buildings ranging from data centres to the international headquarters of some of the world's largest companies.\n\nTo support our extraordinary teams who build great products and contribute to our growth, we're looking to add a BIM Coordinator l...\n\nCRWG1_UKTJ",
-    "posted_date": "2026-12-19",
-    "salary_text": "",
-    "closing_date": "",
+    "advertiser_type": "",
+    "work_pattern": "",
     "salary_period": "",
-    "advertiser_name": "Anord Mardix (UK) Ltd",
-    "employment_type": "",
     "posted_date_basis": "source"
   }
 ]

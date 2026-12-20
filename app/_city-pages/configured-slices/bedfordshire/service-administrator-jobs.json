@@ -22,6 +22,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Thurleigh Primary School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -47,6 +50,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Lakeview School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -72,6 +78,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Queensbury Academy",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -97,6 +106,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Dallow Primary School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -122,6 +134,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Chiltern Learning Trust",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -866,6 +881,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0472-26-00001",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -885,6 +903,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9448-26-00027",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -904,27 +925,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00065",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Group Company Secretary",
-    "job_id": "whatjobs-45eba3a73ddb9a1eaff28a82a16908cd51cfaf23202d9407cb20f77235de8099",
-    "region": "Bedfordshire",
-    "source": "WhatJobs",
-    "company": "Gedu Global",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "luton",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___799_41461310__4280?utm_source=4280&utm_medium=feed&keyword=Group-Company-Secretary&location=luton&geoID=123",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "The Group Company Secretary will be responsible for ensuring that GEDU complies with standard financial and legal practices and maintains high standards of corporate governance. This role requires a detailed understanding of regulatory requirements and strong communication skills to liaise with board members and senior management.\n\nMain Responsibilities\n- Maintain and update statutory books, including register of members, directors, Persons with Significant control etc.\n- Prepare and submit statutory filings accurately.\n- Maintain and update the Group’s organizational structure.\n- Incorporation of new legal entities within the UK and internationally across the Group.\n- Management and overview of regulatory submissions within the UK and across the Group.\n- Liaising with statutory auditors regarding annual account filings.\n- Assisting with due diligence workflows in Mergers & Acquisitions.\n- Advising members of the senior leadership team on corporate governance matters.\n- Oversee share allotments, transfers, changes in share capital and dividend documentation within the Group.\n- Work with the Head of Governance on board decisions and implementation where necessary.\n\nRequirements\n- Relevant professional qualification (e.g. Law, Business administration).\n- Prior experience in corporate law\n- Qualified as a solicitor in England and Wales\n- Extensive experience in a similar role within a corporate environment, preferably at the group level.\n- In-depth knowledge of company law and corporate governance.\n- Excellent written and verbal communication skills.\n- Strong organizational and time management skills.\n- High attention to detail and accuracy.\n- Ability to work independently and handle confidential information with discretion.\n- Proficient in using relevant software and office tools.\n\nOther Information\n\nStandard benefits of employment at GEDU include:\n- 25 days annual leave, plus 8 public holidays\n- 1-day extra leave per year of service, up to a maximum of 5 days\n- Workplace pension scheme with Royal London\n- Tuition reimbursement for career development courses\n- Cycle to Work scheme.\n- Access to GBS “Life” - discounts platform, wellbeing centre and much more\n- Reward and recognition programme\n- £500 award employee referral scheme\n- Discretionary annual performance bonus\n- Specsavers eye care vouchers\n- Access to a TOTUM discount card and eligibility for a Costco membership\n\nThe successful candidate will also be expected to demonstrate their commitment:\n- to GEDU’s values and regulations, including equal opportunities policy.\n- the GEDU Social, Economic and Environmental responsibilities and minimise environmental impact in the performance of the role and actively contribute to the delivery of GEDU’s Environmental Policy.\n- to their Health and Safety responsibilities to ensure their contribution to a safe and secure working environment for staff, students, and other visitors to the campus.\n\nThis job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee. Other duties, responsibilities and activities may change or be assigned.",
-    "posted_date": "2026-12-19",
-    "salary_text": "",
-    "closing_date": "",
+    "advertiser_type": "",
+    "work_pattern": "",
     "salary_period": "",
-    "advertiser_name": "Gedu Global",
-    "employment_type": "",
     "posted_date_basis": "source"
   }
 ]

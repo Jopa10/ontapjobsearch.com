@@ -22,6 +22,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "The Langley Academy",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -47,6 +50,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Wildmoor Heath School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -72,6 +78,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Forest Bridge School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -97,6 +106,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Radstock Primary School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -122,6 +134,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Maiden Erlegh School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -147,6 +162,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "James Elliman Academy",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -825,31 +843,6 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
-    "job_id": "2654140",
-    "title": "Audi Trainee Service Advisor",
-    "company": "Sytner Group - Agency - Permanent",
-    "location": "Reading",
-    "region": "Berkshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "",
-    "posted_date": "2026-12-18",
-    "description": "We have an exciting opportunity for a Trainee Service Advisor to join our Aftersales team at Reading Audi.\n\nThis is an excellent opportunity for someone who is passionate about customer service and looking to develop a long-term career within the automotive industry. Previous automotive experience is not essential, as full training and support will be provided through our experienced team and Audi's training and accreditation programmes.\n\nAs a Trainee Service Advisor, you will play an important role in supporting the daily operations of our busy Aftersales departments, working alongside our experienced Service Advisors and Customer Contact team to deliver the high standards of service our customers expect.\n\nYour responsibilities will include welcoming customers into the dealership, assisting with service bookings, managing inbound and outbound customer enquiries, liaising with our workshop teams and keeping customers informed throughout their vehicle's service or repair journey. You will also develop your understanding of vehicle maintenance, service processes and the commercial aspects of the Aftersales department.\n\nWe are looking for someone who is enthusiastic, professional and motivated to learn. You will need excellent communication and organisational skills, a confident telephone manner and the ability to build positive relationships with customers and colleagues. You should be comfortable working in a fast-paced environment, managing multiple tasks and maintaining a strong focus on customer satisfaction.\n\nExperience in a customer-facing environment such as retail, hospitality or customer service would be advantageous, although we are equally interested in candidates who can demonstrate the right attitude, commitment and potential to succeed.\n\nIn return, we offer a supportive working environment, comprehensive training and ongoing development, with a clear progression pathway towards becoming a fully qualified, Audi-accredited Service Advisor. You will have the opportunity to work with two prestigious automotive brands, gain valuable industry experience and build a rewarding career within Sytner Group.\n\nWe are looking for someone who is keen to develop, takes pride in delivering excellent customer service and wants to become a valued member of our Aftersales team.\n\nWhy Sytner?\n\nSytner Group are delighted to provide an industry-leading benefits package.\n\nWe are passionate about continuous improvement and building an environment where everyone feels valued, appreciated and able to reach their full potential.\n- Enhanced Holiday Entitlement - 33 days inc. bank holidays\n- Industry-leading Maternity, Paternity and Adoption Pay\n- Career Development\n- Recognition of Long Service every 5 years\n- Discounted Car Schemes\n- High Street Discounts\n- Discounted Gym memberships\n- Cycle to work scheme\n- One day a year paid voluntary / community work\n\nAt Sytner, our values and the way we behave are important to us. We are committed to creating an equitable working environment where we value and respect every individual's unique contribution, supporting our colleagues to thrive and achieve their full potential.\n\nAs part of our commitment to Diversity and Inclusion, you have the right to ask for changes / adjustments to job interviews and the recruitment process. For more information around reasonable adjustments and the recruitment process please .\n\nUnsure? Read on\n\nWe represent over 23 of the world's most prestige vehicle brands, across our 140 UK dealerships.\n\nWe pride ourselves on 'Developing Talent and 'Building Careers' and our colleagues recently scored Sytner Group an outstanding 89% on our colleague engagement survey.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?43PI6mYDPX0dVxNGXZ89y5XDlmCujLf1q",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Sytner Group",
-    "advertiser_type": "Agency",
-    "work_pattern": "Not Specified",
-    "salary_period": "Annual",
-    "posted_date_basis": "ontap_first_published"
-  },
-  {
     "job_id": "23643_225938809",
     "title": "Business Administrator",
     "company": "AWE - Company - Permanent",
@@ -1000,6 +993,31 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
+    "job_id": "2688525",
+    "title": "Audi Trainee Service Advisor",
+    "company": "Sytner Group - Agency - Permanent",
+    "location": "Reading",
+    "region": "Berkshire",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "employment_type": "Permanent",
+    "salary_min": "",
+    "salary_max": "",
+    "salary_text": "",
+    "posted_date": "2026-12-20",
+    "description": "We have an exciting opportunity for a Trainee Service Advisor to join our Aftersales team at Reading Audi.\n\nThis is an excellent opportunity for someone who is passionate about customer service and looking to develop a long-term career within the automotive industry. Previous automotive experience is not essential, as full training and support will be provided through our experienced team and Audi's training and accreditation programmes.\n\nAs a Trainee Service Advisor, you will play an important role in supporting the daily operations of our busy Aftersales departments, working alongside our experienced Service Advisors and Customer Contact team to deliver the high standards of service our customers expect.\n\nYour responsibilities will include welcoming customers into the dealership, assisting with service bookings, managing inbound and outbound customer enquiries, liaising with our workshop teams and keeping customers informed throughout their vehicle's service or repair journey. You will also develop your understanding of vehicle maintenance, service processes and the commercial aspects of the Aftersales department.\n\nWe are looking for someone who is enthusiastic, professional and motivated to learn. You will need excellent communication and organisational skills, a confident telephone manner and the ability to build positive relationships with customers and colleagues. You should be comfortable working in a fast-paced environment, managing multiple tasks and maintaining a strong focus on customer satisfaction.\n\nExperience in a customer-facing environment such as retail, hospitality or customer service would be advantageous, although we are equally interested in candidates who can demonstrate the right attitude, commitment and potential to succeed.\n\nIn return, we offer a supportive working environment, comprehensive training and ongoing development, with a clear progression pathway towards becoming a fully qualified, Audi-accredited Service Advisor. You will have the opportunity to work with two prestigious automotive brands, gain valuable industry experience and build a rewarding career within Sytner Group.\n\nWe are looking for someone who is keen to develop, takes pride in delivering excellent customer service and wants to become a valued member of our Aftersales team.\n\nWhy Sytner?\n\nSytner Group are delighted to provide an industry-leading benefits package.\n\nWe are passionate about continuous improvement and building an environment where everyone feels valued, appreciated and able to reach their full potential.\n- Enhanced Holiday Entitlement - 33 days inc. bank holidays\n- Industry-leading Maternity, Paternity and Adoption Pay\n- Career Development\n- Recognition of Long Service every 5 years\n- Discounted Car Schemes\n- High Street Discounts\n- Discounted Gym memberships\n- Cycle to work scheme\n- One day a year paid voluntary / community work\n\nAt Sytner, our values and the way we behave are important to us. We are committed to creating an equitable working environment where we value and respect every individual's unique contribution, supporting our colleagues to thrive and achieve their full potential.\n\nAs part of our commitment to Diversity and Inclusion, you have the right to ask for changes / adjustments to job interviews and the recruitment process. For more information around reasonable adjustments and the recruitment process please .\n\nUnsure? Read on\n\nWe represent over 23 of the world's most prestige vehicle brands, across our 140 UK dealerships.\n\nWe pride ourselves on 'Developing Talent and 'Building Careers' and our colleagues recently scored Sytner Group an outstanding 89% on our colleague engagement survey.",
+    "apply_url": "https://www.jobg8.com/Traffic.aspx?EkTGaFxfSTV8TSS53QvlfGXhVM8GuQBbg",
+    "source": "JobG8",
+    "working_arrangement": "onsite_or_not_stated",
+    "working_arrangement_text": "",
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Sytner Group",
+    "advertiser_type": "Agency",
+    "work_pattern": "Not Specified",
+    "salary_period": "Annual",
+    "posted_date_basis": "ontap_first_published"
+  },
+  {
     "job_id": "23643_225869589",
     "title": "Progress Coordinator",
     "company": "Surelock McGill Ltd - Agency - Permanent",
@@ -1141,48 +1159,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1476-26-00001",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Events Coordinator (9-Month Fixed-Term Maternity Cover)",
-    "job_id": "whatjobs-9137ef49753229746e4f63683c0c5f06d587b08f79817d3d8a5e92d569731951",
-    "region": "Berkshire",
-    "source": "WhatJobs",
-    "company": "Apple Print Ltd",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "newbury",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5375_21033199__4280?utm_source=4280&utm_medium=feed&keyword=Events-Coordinator-9-Month&location=newbury&geoID=423",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "Events Coordinator (9-Month Fixed-Term Maternity Cover) We're looking for an organised and proactive Events Coordinator to join our growing Events team on a 9-month fixed-term contract to cover maternity leave. You'll play a key role in supporting the planning, coordination and delivery of a wide range of client events, working closely with our Event Managers and Director of Events to ensure every project runs smoothly from initial enquiry through to successful delivery. This is an ideal opportunity for someone who thrives on organisation, enjoys working with people, and loves seeing projects come together. If you're calm under pressure, highly organised and enjoy variety, we'd love to hear from you. What will you be doing? Supporting the planning and delivery of client events from initial enquiry through to completion Researching venues and suppliers, preparing proposals and coordinating travel, accommodation and event logistics Scheduling meetings, maintaining project timelines and keeping event calendars and project systems up to date Managing event documentation, purchase orders, supplier information, invoices and budget administration Providing operational support before, during and after events, working closely with internal teams to ensure everything is delivered on time and to a high standard Events Coordinator Requirements Previous experience in an events, administration, project coordination or agency support role Excellent organisational skills with the ability to juggle multiple projects Outstanding attention to detail Strong communication and relationship-building skills Confident using Microsoft Office (Word, Excel, Outlook and PowerPoint) A proactive approach with the ability to work independently and as part of a team A professional, customer-focused attitude Why Join AP&C? AP&C is a full-service marketing agency helping ambitious businesses engage, connect, and grow through impactful marketing. From digital campaigns and websites to events, print, and design, we deliver creative strategies that get results. We're a close-knit, fast-paced team that values creativity, collaboration, and measurable performance. If you enjoy working across varied campaigns, juggling multiple priorities, and seeing your work make a real impact, you'll feel right at home here. You'll be part of a collaborative and ambitious team where your ideas are valued and your work makes a visible difference. You'll have the opportunity to work on varied and creative campaigns, develop your skills, and grow your career within a supportive agency environment. Benefits and perks include: 25 days holiday plus bank holidays (pro-rata) A selection of complimentary snacks and soft drinks to keep you fuelled throughout the working day. Private healthcare Ongoing learning and development opportunities Free onsite parking Regular socials Location:\nNewbury, Berkshire, RG14 5 EY Job type:\nFull-time. Office Based. Salary:\nBasic £28,000 per annum If you're looking for a campaign management role where you can take real ownership, work with great clients, and be part of a friendly, driven team, we'd love to hear from you. AP&C is an equal opportunities employer. Strictly no agencies.\nTPBN1_UKTJ",
-    "posted_date": "2026-12-17",
-    "salary_text": "£28,000 per annum",
-    "closing_date": "",
+    "advertiser_type": "",
+    "work_pattern": "",
     "salary_period": "",
-    "advertiser_name": "Apple Print Ltd",
-    "employment_type": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Site Quality Administrator / Quality Coordinator",
-    "job_id": "whatjobs-9c13b0e29772a8b3b30c74831707eeb917ad2dff75604bb56eca4e7789370369",
-    "region": "Berkshire",
-    "source": "WhatJobs",
-    "company": "Flexistaff Solutions Limited",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "slough",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5375_21028685__4280?utm_source=4280&utm_medium=feed&keyword=Site-Quality-Administrator&location=slough&geoID=426",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "We are looking for a proactive individual to support our site management team in the collection, management and upload of quality records for project handover. Shift; - Monday to Friday - 08:00-17:00 (1 hour unpaid break) Salary depending on experience The candidate will be responsible for: Working closely with site managers, engineers and subcontractors to obtain quality evidence, including inspection records, test certificates, installation records and photographic evidence. Regularly walking the site to verify completed works and identify outstanding quality requirements. Uploading quality documentation to Autodesk Construction Cloud (ACC) and ensuring records are maintained in line with client requirements. Tracking quality documentation progress and ensuring evidence is uploaded on a daily basis. Raising NCRs (Non-Conformance Reports) where quality issues or documentation gaps are identified. Liaising with the project team, client representatives and subcontractors to close out quality and handover requirements. Essential Requirements Valid CSCS Card. Strong organisational and administrative skills. Comfortable working both in a site office environment and on a live construction site. Good IT skills and confidence managing digital quality records. Desirable Experience Previous experience using Autodesk Construction Cloud (ACC), Aconex or similar construction quality management platforms. Construction experience within steelwork, concrete, cladding or multiple trade packages. Airport construction experience would be highly advantageous. Experience supporting project handover, quality management, inspections or document control activities. We are looking for someone who can take ownership of the quality evidence process and help drive progressive handover throughout the project, rather than simply providing administrative support. If you are interested please apply with your CV\nTPBN1_UKTJ",
-    "posted_date": "2026-12-17",
-    "salary_text": "depending on experience",
-    "closing_date": "",
-    "salary_period": "",
-    "advertiser_name": "Flexistaff Solutions Limited",
-    "employment_type": "",
     "posted_date_basis": "source"
   }
 ]

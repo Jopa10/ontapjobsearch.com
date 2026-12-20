@@ -141,27 +141,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9040-26-00101",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Administrator",
-    "job_id": "whatjobs-aca72fb8fb76bfa60ec0d2562e77e94d5c30fb7b3d51b0a859be3cec577aeaa6",
-    "region": "Wales South - Gwent",
-    "source": "WhatJobs",
-    "company": "Blue Arrow- Newport",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "chepstow",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4321423__4280?utm_source=4280&utm_medium=feed&keyword=Administrator&location=chepstow&geoID=33120",
-    "salary_max": "13.99",
-    "salary_min": "",
-    "description": "Blue Arrow are recruiting on behalf of our client in Chepstow\n\nAre you an organised and detail-focused administrator looking for your next opportunity? We are currently recruiting for a Transport Administrator to join a busy transport operation in Chepstow . This is a temp-to-perm position offering excellent long-term career prospects.\n\nLocation\n\nChepstow\n\nHours\n\nMonday to Friday\n\nRotating shifts:\n- 06:00 - 15:00...\n\nWHJS1_UKTJ",
-    "posted_date": "2026-12-19",
-    "salary_text": "Up to £13.99 per hour",
-    "closing_date": "",
-    "salary_period": "hourly",
-    "advertiser_name": "Blue Arrow- Newport",
-    "employment_type": "Temporary Contract",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]
