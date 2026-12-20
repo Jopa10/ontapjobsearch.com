@@ -1,4 +1,5 @@
 import csv
+import ast
 from pathlib import Path
 import tempfile
 import unittest
@@ -34,7 +35,15 @@ class SalaryReviewTests(unittest.TestCase):
         wrapper=(root/"service_admin_pipeline_live_config.py").read_text()
         for n in ("registered_categories","finance_accounts","hr_recruitment","customer_sales","legal_assistant","marketing"):
             self.assertIn(f"run_live_{n}(salary_holds=holds)",wrapper)
-        for n in ("registered_category_pipeline","finance_accounts_pipeline","hr_recruitment_pipeline","customer_sales_pipeline","legal_assistant_pipeline","marketing_pipeline"):
+        for n in ("registered_category_pipeline","hr_recruitment_pipeline","customer_sales_pipeline"):
             self.assertIn("in salary_holds:",(root/f"{n}.py").read_text())
+        # Core families pass the same binding review set into the shared evaluator.
+        for n in ("finance_accounts_pipeline","legal_assistant_pipeline","marketing_pipeline"):
+            tree=ast.parse((root/f"{n}.py").read_text())
+            calls=[node for node in ast.walk(tree) if isinstance(node,ast.Call) and isinstance(node.func,ast.Name) and node.func.id=="family_candidate_decision"]
+            self.assertTrue(calls,n)
+            for call in calls:
+                self.assertTrue(any(k.arg=="salary_review_ids" and isinstance(k.value,ast.Name) and k.value.id=="salary_holds" for k in call.keywords),n)
+        self.assertIn("in salary_review_ids:",(root/"shared_family_selection.py").read_text())
 if __name__=="__main__":
     unittest.main()
