@@ -1,6 +1,6 @@
 # Support-worker manual review
 
-feed_date: 2026-12-19
+feed_date: 2026-12-20
 
 Edit only the `action:` line in each block:
 
@@ -545,8 +545,8 @@ job_id: 23643_222307132
 
 ---
 action:
-SELECTED | Sussex | Worthing | £12.91 - £13.21 per hour | Support Worker
-job_id: 108465053
+SELECTED | Sussex | Bognor Regis | £14 - £15 per hour (holiday pay) | Domiciliary Care Assistant
+job_id: 108463431
 ---
 
 ## SUSSEX — POSSIBLES
@@ -923,6 +923,12 @@ SELECTED | Berkshire | Maidenhead | £14.5 per hour | Residential Support Worker
 job_id: 23643_225945906
 ---
 
+---
+action:
+SELECTED | Berkshire | Maidenhead | £90 - £110 per daily | Emotional Support Worker
+job_id: 23643_225951394
+---
+
 ## BERKSHIRE — POSSIBLES
 
 ---
@@ -973,12 +979,6 @@ job_id: 23643_225907896
 action:
 SELECTED | Dorset | Verwood | £13.8 per hour | Care Assistant
 job_id: 23643_225861148
----
-
----
-action:
-SELECTED | Dorset | Bournemouth | £12.71 per hour (PAYE) | HEALTHCARE & SUPPORT WORKER
-job_id: 23643_225860993
 ---
 
 ---
@@ -1115,26 +1115,14 @@ job_id: 23643_225661054
 
 ---
 action:
-SELECTED | Dorset | Sturminster Newton | £13.09 - £15.41 per hour | Care Assistant
-job_id: 108463572
----
-
----
-action:
-SELECTED | Dorset | Sturminster Newton | £13.84 - £16.16 per hour | Night Care Assistant
-job_id: 108466778
----
-
----
-action:
-SELECTED | Dorset | Bournemouth | £12.79 - £14.5 per hour | Residential Childcare Support Worker
-job_id: 108473406
----
-
----
-action:
 SELECTED | Dorset | Poole | £13.84 - £16.16 per hour | Night Care Assistant
 job_id: 108476924
+---
+
+---
+action:
+SELECTED | Dorset | Bournemouth | £12.71 per hour (PAYE) | HEALTHCARE & SUPPORT WORKER
+job_id: 23643_225860993
 ---
 
 ## DORSET — POSSIBLES
@@ -1566,12 +1554,6 @@ job_id: 23643_225871413
 ---
 
 ## LONDON — SELECTED
-
----
-action:
-SELECTED | London | London | £16 - £19 per hour | Support worker
-job_id: 23643_225860937
----
 
 ---
 action:
@@ -2493,12 +2475,6 @@ job_id: 23643_223246718
 action:
 SELECTED | Nottinghamshire | Newark | £25371 per year | Support Worker- Young persons
 job_id: 108468693
----
-
----
-action:
-SELECTED | Nottinghamshire | Nottingham | £12.9 per hour | Support Workers
-job_id: 108383744
 ---
 
 ## NOTTINGHAMSHIRE — POSSIBLES

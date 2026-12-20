@@ -1,6 +1,6 @@
 # Service-admin manual review
 
-feed_date: 2026-12-19
+feed_date: 2026-12-20
 
 Edit only the `action:` line in each block:
 
@@ -955,6 +955,150 @@ SELECTED | North East - Tyneside, Wearside & Northumberland | Tyne And Wear | £
 job_id: 23643_225942763
 ---
 
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Call Centre Operator - Uncapped Commission
+job_id: 20279_65394-706dc810cc70ea9663f91068704d2658
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65394-456a98aa8726a74553c378e2954232f4
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Call Centre Agent - Uncapped Commission
+job_id: 20279_65394-84e02265a63cc57eba6b54ebce130b1a
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Call Centre Agent - Uncapped Commission
+job_id: 20279_65394-623586e78356e60d8ccf3dfe971f5bda
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65394-a63dba7cb1dc85d0650fad1cfbed3312
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65394-8ade62d654de35d8db4816c51337763f
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Call Centre Agent - Uncapped Commission
+job_id: 20279_65394-7f7134d1473949873aab75d8b4dcccca
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65394-e659797164f9e010c2418e4d2a5286d2
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65394-06e5bc04e629f1b585b955b86a5cb84f
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Call Centre Agent - Uncapped Commission
+job_id: 20279_65394-a47c7dbc1675ab42ce122010a0e0e0f1
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Call Centre Operator - Uncapped Commission
+job_id: 20279_65394-db489df9a0689c5e0d229f5565952bf8
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65394-428514a444ee560e2aea04f4e446e517
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Call Centre Operator - Uncapped Commission
+job_id: 20279_65394-625ef1e13f5a5e908a78db578106c05f
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Call Centre Operator - Uncapped Commission
+job_id: 20279_65394-73862c8b83139033e4e4a8b6efca9a33
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65394-d1aaff9507dd50d944c91a460d3ecd26
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65394-73e1378a7ba1bcc0696a2e883603f889
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65394-6aa038587db434ef6571f203fae26729
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65394-cab424fa5cc95f18db0b7504e6caae97
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Call Centre Agent - Uncapped Commission
+job_id: 20279_65394-89740a075c6163b74ea2c52702062e5d
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Call Centre Agent - Uncapped Commission
+job_id: 20279_65394-066f05823cf8bf40ed9253a1639c6d9e
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65394-153faf593eb64b88272f45adeaa28d87
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Call Centre Operator - Uncapped Commission
+job_id: 20279_65394-a0cf9fe6cc67c8f528f62886b8c9ec67
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65394-d24d3d6916a209e15b1680693740da2f
+---
+
+---
+action:
+SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £26,116 per year [extracted from description] | Call Centre Operator - Uncapped Commission
+job_id: 20279_65394-a7d54b18e5f7076d628bb5854b1b777e
+---
+
 ## NORTH EAST — POSSIBLES
 
 ---
@@ -1861,12 +2005,6 @@ job_id: 23643_225922375
 
 ---
 action:
-SELECTED | London | London | no salary in JobG8 salary fields; no supported salary amount found in description | Trainee HR Administrator
-job_id: 2607863
----
-
----
-action:
 SELECTED | London | London | no salary in JobG8 salary fields; no supported salary amount found in description | Sales / Sales Support
 job_id: 23643_214345953
 ---
@@ -2609,18 +2747,6 @@ SELECTED | London | London | £29,443 per year [extracted from description] | Tr
 job_id: 2683073
 ---
 
----
-action:
-SELECTED | London | London | £31,230 per annum [extracted from description] | Finance Assistant
-job_id: 2683046
----
-
----
-action:
-SELECTED | London | London | no salary in JobG8 salary fields; no supported salary amount found in description | Public Fundraising Co-ordinator
-job_id: 2683004
----
-
 ## LONDON — POSSIBLES
 
 ---
@@ -3245,12 +3371,6 @@ job_id: 23643_225936867
 
 ---
 action:
-SELECTED | Hampshire | Hampshire | no salary in JobG8 salary fields; no supported salary amount found in description | Service Advisor - Ford Basingstoke
-job_id: 2649257
----
-
----
-action:
 SELECTED | Hampshire | Hampshire | £30000 per year [JobG8 salary fields] | Stock Administrator (25 hours per week)
 job_id: 23643_225938883
 ---
@@ -3355,6 +3475,12 @@ job_id: 23643_225949796
 action:
 SELECTED | Hampshire | Hampshire | £27500 - £29500 per year [JobG8 salary fields] | Project Coordinator
 job_id: 23643_225950737
+---
+
+---
+action:
+SELECTED | Hampshire | Hampshire | no salary in JobG8 salary fields; no supported salary amount found in description | Service Advisor - Ford Basingstoke
+job_id: 2685279
 ---
 
 ## HAMPSHIRE — POSSIBLES
@@ -3837,12 +3963,6 @@ job_id: 23643_225936257
 
 ---
 action:
-SELECTED | Surrey | Surrey | no salary in JobG8 salary fields; no supported salary amount found in description | Service Advisor - JLR Guildford
-job_id: 2652547
----
-
----
-action:
 SELECTED | Surrey | Surrey | no salary in JobG8 salary fields; no supported salary amount found in description | Service Advisor - Jaguar Land Rover Guildford
 job_id: 2655484
 ---
@@ -3977,6 +4097,12 @@ job_id: 23643_225950200
 action:
 SELECTED | Surrey | Surrey | £29000 - £32000 per year (25 days holiday) [JobG8 salary fields] | Service Coordinator
 job_id: 23643_225951173
+---
+
+---
+action:
+SELECTED | Surrey | Surrey | no salary in JobG8 salary fields; no supported salary amount found in description | Service Advisor - JLR Guildford
+job_id: 2687548
 ---
 
 ## SURREY — POSSIBLES
@@ -4477,12 +4603,6 @@ job_id: 23643_225864082
 
 ---
 action:
-SELECTED | Sussex | Sussex |  | Field Care Coordinator
-job_id: 108352685
----
-
----
-action:
 SELECTED | Sussex | Sussex | £30000 - £32000 per year | Purchasing Assistant
 job_id: 23643_225868146
 ---
@@ -4753,12 +4873,6 @@ job_id: 23643_225840273
 
 ---
 action:
-SELECTED | Sussex | Sussex |  | Service Advisor - BMW Watford
-job_id: 2654529
----
-
----
-action:
 SELECTED | Sussex | Sussex | £14.86 per hour | Weekend Receptionist
 job_id: 23643_225931154
 ---
@@ -4803,6 +4917,12 @@ job_id: 23643_225950902
 action:
 SELECTED | Sussex | Sussex | £13.71 per hour | Activities Co-ordinator
 job_id: 108475458
+---
+
+---
+action:
+SELECTED | Sussex | Sussex |  | Service Advisor - BMW Watford
+job_id: 2688742
 ---
 
 ## SUSSEX — POSSIBLES
@@ -5092,12 +5212,6 @@ job_id: 23643_225933282
 
 ---
 action:
-SELECTED | West Midlands - Coventry & Warwickshire | Warwickshire |  | Jaguar Land Rover Service Advisor
-job_id: 2651656
----
-
----
-action:
 SELECTED | West Midlands - Coventry & Warwickshire | Warwickshire | £14.7 per hour | Activities Coordinator - Care Home
 job_id: 23643_225885999
 ---
@@ -5172,6 +5286,12 @@ job_id: 23643_225949634
 action:
 SELECTED | West Midlands - Coventry & Warwickshire | Warwickshire |  | BMW Corporate Administrator
 job_id: 23643_225950611
+---
+
+---
+action:
+SELECTED | West Midlands - Coventry & Warwickshire | Warwickshire |  | Jaguar Land Rover Service Advisor
+job_id: 2686811
 ---
 
 ## COVENTRY & WARWICKSHIRE — POSSIBLES
@@ -5555,12 +5675,6 @@ job_id: 23643_225937105
 
 ---
 action:
-SELECTED | Berkshire | Berkshire |  | Audi Trainee Service Advisor
-job_id: 2654140
----
-
----
-action:
 SELECTED | Berkshire | Berkshire |  | Governance and Reporting Coordinator
 job_id: 23643_225938267
 ---
@@ -5617,6 +5731,12 @@ job_id: 23643_225945594
 action:
 SELECTED | Berkshire | Berkshire | £17 - £19 per hour | Administrator
 job_id: 23643_225946428
+---
+
+---
+action:
+SELECTED | Berkshire | Berkshire |  | Audi Trainee Service Advisor
+job_id: 2688525
 ---
 
 ## BERKSHIRE — POSSIBLES
@@ -5793,12 +5913,6 @@ job_id: 108455992
 
 ---
 action:
-SELECTED | Bristol & Bath | Bristol | competitive | Credit Controller
-job_id: 2653880
----
-
----
-action:
 SELECTED | Bristol & Bath | Bath | £13.7 per hour | Weekend Receptionist
 job_id: 23643_225909310
 ---
@@ -5861,6 +5975,12 @@ job_id: 23643_225948959
 action:
 SELECTED | Bristol & Bath | Bath |  | Finance Officer
 job_id: 2683012
+---
+
+---
+action:
+SELECTED | Bristol & Bath | Bristol | competitive | Credit Controller
+job_id: 2688444
 ---
 
 ## BRISTOL & BATH — POSSIBLES
@@ -6379,6 +6499,30 @@ SELECTED | Cheshire - East | Nantwich | £27999 per year | Production Administra
 job_id: 108465069
 ---
 
+---
+action:
+SELECTED | Cheshire - East | Knutsford |  | Call Centre Operator - Uncapped Commission
+job_id: 20279_65265-d1c6bd5673f826e43797e1c92de24d69
+---
+
+---
+action:
+SELECTED | Cheshire - East | Knutsford |  | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65265-bce180f9075237062f9ba04857f8e0b6
+---
+
+---
+action:
+SELECTED | Cheshire - East | Knutsford |  | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65265-5f053ed6bc220092db88c81c1fa679dd
+---
+
+---
+action:
+SELECTED | Cheshire - East | Knutsford |  | Call Centre Agent - Uncapped Commission
+job_id: 20279_65265-ca303eac9d601a8b4b3e2629f842f6a8
+---
+
 ## CHESHIRE - EAST — POSSIBLES
 
 _No jobs in this group._
@@ -6435,12 +6579,6 @@ job_id: 23643_225824091
 
 ---
 action:
-SELECTED | Cheshire - Warrington & Halton | Warrington | £25,750 per year | Estimating Technical Administrator
-job_id: 2648085
----
-
----
-action:
 SELECTED | Cheshire - Warrington & Halton | Warrington | £14.5 - £15 per hour | Office Manager
 job_id: 23643_225938002
 ---
@@ -6461,6 +6599,132 @@ job_id: 23643_225942827
 action:
 SELECTED | Cheshire - Warrington & Halton | Warrington | Competitive | Recruitment Administrator
 job_id: 23643_225947549
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Warrington | £25,750 per year | Estimating Technical Administrator
+job_id: 2684717
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Warrington |  | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65265-d24d3d6916a209e15b1680693740da2f
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Widnes |  | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65265-e821632b595e066f84bc5bc2227491aa
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Lymm |  | Call Centre Agent - Uncapped Commission
+job_id: 20279_65265-acae1f6c5bc74101c4f7e20ffb81ad67
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Runcorn |  | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65265-fe97affcb7eb2cdceb67019e12eb7199
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Widnes |  | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65265-74576f7712f4d2665711d742594a5e6e
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Warrington |  | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65265-153faf593eb64b88272f45adeaa28d87
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Warrington |  | Call Centre Operator - Uncapped Commission
+job_id: 20279_65265-e22242ba84bf98abd1c8488521625d74
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Widnes |  | Call Centre Agent - Uncapped Commission
+job_id: 20279_65265-97868bcab5ea2ebd43f55cf59028e39c
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Warrington |  | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65265-637fc511e4eb560482b6812cdcd0d531
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Lymm |  | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65265-872ae37268a541755e97df9c9ced56fa
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Widnes |  | Call Centre Operator - Uncapped Commission
+job_id: 20279_65265-2848878a98147df0051e7d135d2d5210
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Warrington |  | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65265-ecde51dab00e54d27ce575427a4ba514
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Warrington |  | Call Centre Agent - Uncapped Commission
+job_id: 20279_65265-22e23270f8ebd14d8abcf367c9b0bdc1
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Runcorn |  | Call Centre Operator - Uncapped Commission
+job_id: 20279_65265-00a9a6350da241ecc876a19e242c605c
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Lymm |  | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65265-497d591f62e546863483312dd53dfef9
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Runcorn |  | Call Centre Agent - Uncapped Commission
+job_id: 20279_65265-f95fb0abe95ec1d699d270ffff941d6f
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Lymm |  | Call Centre Operator - Uncapped Commission
+job_id: 20279_65265-bebd6b72712070dd058ae6bc358e899c
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Warrington |  | Call Centre Operator - Uncapped Commission
+job_id: 20279_65265-73862c8b83139033e4e4a8b6efca9a33
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Warrington |  | Call Centre Agent - Uncapped Commission
+job_id: 20279_65265-89740a075c6163b74ea2c52702062e5d
+---
+
+---
+action:
+SELECTED | Cheshire - Warrington & Halton | Runcorn |  | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65265-3e92b47ad3dbb60c9078d91c7601c50b
 ---
 
 ## CHESHIRE - WARRINGTON & HALTON — POSSIBLES
@@ -6501,14 +6765,38 @@ job_id: 23643_225925309
 
 ---
 action:
-SELECTED | Cheshire - West | Ellesmere Port |  | Porsche Service Advisor
-job_id: 2653177
+SELECTED | Cheshire - West | Chester |  | Porsche Service Advisor
+job_id: 23643_225937983
 ---
 
 ---
 action:
-SELECTED | Cheshire - West | Chester |  | Porsche Service Advisor
-job_id: 23643_225937983
+SELECTED | Cheshire - West | Ellesmere Port |  | Porsche Service Advisor
+job_id: 2687950
+---
+
+---
+action:
+SELECTED | Cheshire - West | Frodsham |  | Call Centre Agent - Uncapped Commission
+job_id: 20279_65265-fb5fb9f58e831eea55d967facf062f17
+---
+
+---
+action:
+SELECTED | Cheshire - West | Frodsham |  | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65265-5faf5267f18c7c093af86f2f69e76ee3
+---
+
+---
+action:
+SELECTED | Cheshire - West | Frodsham |  | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65265-c52bb760dc41c0ee3f43349313e28f01
+---
+
+---
+action:
+SELECTED | Cheshire - West | Frodsham |  | Call Centre Operator - Uncapped Commission
+job_id: 20279_65265-df37f60d32f252fe49c310f2c35d688a
 ---
 
 ## CHESHIRE - WEST — POSSIBLES
@@ -6552,12 +6840,6 @@ job_id: 108311787
 _No jobs in this group._
 
 ## DERBYSHIRE — SELECTED
-
----
-action:
-SELECTED | Derbyshire | Derbyshire | £27000 per year | Purchasing Administrator
-job_id: 23643_225860813
----
 
 ---
 action:
@@ -6749,6 +7031,18 @@ job_id: 23643_225950794
 action:
 SELECTED | Derbyshire | Derby | £14.5 - £16 per hour | Administrator
 job_id: 23643_225950149
+---
+
+---
+action:
+SELECTED | Derbyshire | Derby | £26500 - £28000 per year | Supply Chain Administrator
+job_id: 23643_225951421
+---
+
+---
+action:
+SELECTED | Derbyshire | Derbyshire |  | HR Coordinator
+job_id: 108469989
 ---
 
 ## DERBYSHIRE — POSSIBLES
@@ -8195,12 +8489,6 @@ job_id: 23643_225950904
 
 ---
 action:
-POSS - GREATER MANCHESTER - MANCHESTER & SALFORD | Greater Manchester - Manchester & Salford | Manchester | £43149 per year (Excellent Benefits) | Charity Office Manager
-job_id: 23643_225860780
----
-
----
-action:
 POSS - GREATER MANCHESTER - MANCHESTER & SALFORD | Greater Manchester - Manchester & Salford | Manchester | £45000 per year | Junior Project Coordinator
 job_id: 2569249
 ---
@@ -8269,12 +8557,6 @@ job_id: 23643_225937270
 
 ---
 action:
-SELECTED | Greater Manchester - North | Rochdale | £32000 per year | Service Advisor
-job_id: 2649720
----
-
----
-action:
 SELECTED | Greater Manchester - North | Ramsbottom | £30000 - £32000 per year | Supply Chain & Operations Coordinator
 job_id: 23643_225938297
 ---
@@ -8289,6 +8571,12 @@ job_id: 23643_225944221
 action:
 SELECTED | Greater Manchester - North | Middleton | £36000 per year | Service Coordinator
 job_id: 23643_225945322
+---
+
+---
+action:
+SELECTED | Greater Manchester - North | Rochdale | £32000 per year | Service Advisor
+job_id: 2685582
 ---
 
 ## GREATER MANCHESTER - NORTH — POSSIBLES
@@ -8419,12 +8707,6 @@ job_id: 23643_225932007
 
 ---
 action:
-SELECTED | Greater Manchester - Wigan & Bolton | Bolton | £26,500 - £30,000 per year | Motor Claims Handler - FNOL, January Start
-job_id: 2652678
----
-
----
-action:
 SELECTED | Greater Manchester - Wigan & Bolton | Bolton | £32000 per year | Service Advisor
 job_id: 2655240
 ---
@@ -8463,6 +8745,36 @@ job_id: 23643_225854019
 action:
 SELECTED | Greater Manchester - Wigan & Bolton | Bolton | £35000 - £40000 per year | Document Controller
 job_id: 23643_225948420
+---
+
+---
+action:
+SELECTED | Greater Manchester - Wigan & Bolton | Bolton | £26,500 - £30,000 per year | Motor Claims Handler - FNOL, January Start
+job_id: 2687491
+---
+
+---
+action:
+SELECTED | Greater Manchester - Wigan & Bolton | Leigh |  | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65265-be0da432b3a040b9318b55b27aa49c2a
+---
+
+---
+action:
+SELECTED | Greater Manchester - Wigan & Bolton | Leigh |  | Call Centre Operator - Uncapped Commission
+job_id: 20279_65265-febc62af56f2024bba2b7d7e4822beac
+---
+
+---
+action:
+SELECTED | Greater Manchester - Wigan & Bolton | Leigh |  | Call Centre Agent - Uncapped Commission
+job_id: 20279_65265-0e98839ddf36da8e64c34fe5ef0cda20
+---
+
+---
+action:
+SELECTED | Greater Manchester - Wigan & Bolton | Leigh |  | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65265-ff99aaa433b07ac45aacb2d328e68571
 ---
 
 ## GREATER MANCHESTER - WIGAN & BOLTON — POSSIBLES
@@ -9247,12 +9559,6 @@ job_id: 23643_225911782
 
 ---
 action:
-SELECTED | Leicestershire | Leicestershire |  | Administrator/PA - Temp
-job_id: 23643_225913763
----
-
----
-action:
 SELECTED | Leicestershire | Leicestershire | £26436 per year | Office Administrator
 job_id: 23643_225920361
 ---
@@ -9681,6 +9987,30 @@ job_id: 23643_225939990
 action:
 SELECTED | Merseyside - St Helens & Knowsley | St. Helens | £27000 per year | Accounts Assistant
 job_id: 23643_225948380
+---
+
+---
+action:
+SELECTED | Merseyside - St Helens & Knowsley | Newton-le-willows |  | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65265-632c0b38fdb4aa919279081bc8ac7cc4
+---
+
+---
+action:
+SELECTED | Merseyside - St Helens & Knowsley | Newton-le-willows |  | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65265-23bff81acbafd243ffab240374625abd
+---
+
+---
+action:
+SELECTED | Merseyside - St Helens & Knowsley | Newton-le-willows |  | Call Centre Agent - Uncapped Commission
+job_id: 20279_65265-33b10852bd2db322dffeba8ddca6d9ba
+---
+
+---
+action:
+SELECTED | Merseyside - St Helens & Knowsley | Newton-le-willows |  | Call Centre Operator - Uncapped Commission
+job_id: 20279_65265-8ac0fcb0e5416920a68c27ada2d949b4
 ---
 
 ## MERSEYSIDE - ST HELENS & KNOWSLEY — POSSIBLES
@@ -10633,6 +10963,18 @@ job_id: 2679319
 action:
 SELECTED | Nottinghamshire | Nottinghamshire | £14.5 - £16 per hour | Administrator
 job_id: 23643_225950159
+---
+
+---
+action:
+SELECTED | Nottinghamshire | Nottinghamshire | £27,000 per year | Service Advisor
+job_id: 2687552
+---
+
+---
+action:
+SELECTED | Nottinghamshire | Nottinghamshire | £35000 per year | Sales Coordinator
+job_id: 108477774
 ---
 
 ## NOTTINGHAMSHIRE — POSSIBLES
@@ -13367,12 +13709,6 @@ job_id: 23643_225936078
 
 ---
 action:
-SELECTED | Wiltshire | Wiltshire | £30,784.5 per year | Aftersales Customer Support Advisor
-job_id: 2651660
----
-
----
-action:
 SELECTED | Wiltshire | Wiltshire | £30784 per year (£30784.50 Salary) | Aftersales Customer Support Advisor
 job_id: 23643_225937456
 ---
@@ -13405,6 +13741,12 @@ job_id: 23643_225945568
 action:
 SELECTED | Wiltshire | Wiltshire | £25993 per year | Customer Support Advisor
 job_id: 23643_225949656
+---
+
+---
+action:
+SELECTED | Wiltshire | Wiltshire | £30,784.5 per year | Aftersales Customer Support Advisor
+job_id: 2686814
 ---
 
 ## WILTSHIRE — POSSIBLES
@@ -13635,12 +13977,6 @@ job_id: 23643_225731702
 
 ---
 action:
-SELECTED | Yorkshire - East | Hessle | £27,000 - £30,000 per year | BOM Administrator
-job_id: 2648501
----
-
----
-action:
 SELECTED | Yorkshire - East | East Yorkshire | £26500 - £27500 per year | Commercial Administrator
 job_id: 23643_225939394
 ---
@@ -13667,6 +14003,12 @@ job_id: 23643_225944981
 action:
 SELECTED | Yorkshire - East | Hull | £27000 per year | Service Co-Ordinator
 job_id: 23643_225949699
+---
+
+---
+action:
+SELECTED | Yorkshire - East | Hessle | £27,000 - £30,000 per year | BOM Administrator
+job_id: 2684791
 ---
 
 ## YORKSHIRE - EAST — POSSIBLES
@@ -13845,6 +14187,54 @@ job_id: 108475804
 action:
 SELECTED | Yorkshire - North | York |  | Accounts Assistant
 job_id: 108457593
+---
+
+---
+action:
+SELECTED | Yorkshire - North | Northallerton | £26,116 per year | Call Centre Operator - Uncapped Commission
+job_id: 20279_65394-4b671bf10664efdb5a97f2ef82c0c158
+---
+
+---
+action:
+SELECTED | Yorkshire - North | Northallerton | £26,116 per year | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65394-4b1cce4fd7d9ccd1adb77d117448873e
+---
+
+---
+action:
+SELECTED | Yorkshire - North | Bedale | £26,116 per year | Call Centre Agent - Uncapped Commission
+job_id: 20279_65394-c5c5de9996184d61d0157c6d3be3f66c
+---
+
+---
+action:
+SELECTED | Yorkshire - North | Bedale | £26,116 per year | Call Centre Operator - Uncapped Commission
+job_id: 20279_65394-b51a4fb8c4d273f2d9b1afb7ae68c7d4
+---
+
+---
+action:
+SELECTED | Yorkshire - North | Northallerton | £26,116 per year | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65394-6bda6b980b47c11dbef1f922123775ba
+---
+
+---
+action:
+SELECTED | Yorkshire - North | Bedale | £26,116 per year | Customer Service Advisor - Uncapped Commission
+job_id: 20279_65394-4ec191b8744733af7a35f5ac8fed3525
+---
+
+---
+action:
+SELECTED | Yorkshire - North | Northallerton | £26,116 per year | Call Centre Agent - Uncapped Commission
+job_id: 20279_65394-9c8b9344f69da66805f176f7927a982d
+---
+
+---
+action:
+SELECTED | Yorkshire - North | Bedale | £26,116 per year | Contact Centre Agent - Uncapped Commission
+job_id: 20279_65394-8f9083ae222b7413b1f822de042e5d43
 ---
 
 ## YORKSHIRE - NORTH — POSSIBLES
