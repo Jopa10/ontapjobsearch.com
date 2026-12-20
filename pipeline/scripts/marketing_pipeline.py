@@ -50,6 +50,8 @@ from .pipeline_refinement import resolve_feed_date
 from .slice_catalog import category_meta, output_filename
 from .slice_registry import live_slices
 
+from .shared_family_selection import family_candidate_decision
+
 CATEGORY = "marketing"
 PIPELINE_ROOT = Path(__file__).resolve().parents[1]
 INPUT_PATH = PIPELINE_ROOT / "input/jobg8.xlsx"
@@ -201,32 +203,13 @@ def main(*, salary_holds: frozenset[str] = frozenset()) -> int:
         location = norm(row.get(LOCATION_COL, ""))
         raw_region = ontap_region(area, location, area_lookup, fallback_lookup)
         region = rollups.get(raw_region, "") or raw_region
-        keep, reason = classify(
-            title,
-            raw_description,
-            norm(row.get(SALARY_PERIOD_COL, "")),
-            row.get(SALARY_MIN_COL, ""),
-            row.get(SALARY_MAX_COL, ""),
-            cfg, region=region,
-        )
-        if not keep:
-            continue
-
         if region not in active:
             continue
-
-        conflict = location_conflict(title, raw_description, region, location_lookup)
-        conflict = conflict or _based_in_conflict(raw_description, region, location_lookup)
-        if conflict:
-            print(f"Marketing WITHHOLD {norm(row.get(DISPLAY_REF_COL, ''))} | {title} | {conflict}")
-            continue
-
-        # Review holds apply before dedupe and any slice minimum-count rule.
-        if norm(row.get(COL["job_id"])) in salary_holds:
+        keep, reason = family_candidate_decision(row, region, CATEGORY, classify, cfg,
+            conflict_check=lambda t, d, r: (location_conflict(t, d, r, location_lookup) or _based_in_conflict(d, r, location_lookup)), salary_review_ids=salary_holds)
+        if not keep:
             continue
         salary_text, _salary_source = build_salary_details(row)
-        if family_salary_hold(row, region, CATEGORY, salary_text):
-            continue
         fingerprint = content_dedupe_key(title, location, raw_description)
         if fingerprint in seen_content:
             continue
