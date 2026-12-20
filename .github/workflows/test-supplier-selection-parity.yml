@@ -1,0 +1,38 @@
+name: Test supplier-neutral selection parity
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'pipeline/scripts/shared_family_selection.py'
+      - 'pipeline/scripts/shared_selection_policy.py'
+      - 'pipeline/scripts/service_admin_pipeline_core.py'
+      - 'pipeline/scripts/*_pipeline.py'
+      - 'pipeline/config/family_discovery/**'
+      - 'pipeline/whatjobs/**'
+      - 'pipeline/tests/test_production_supplier_parity.py'
+      - 'pipeline/tests/test_salary_seniority_shared.py'
+      - 'database/shadow/harness/whatjobs-trial-writer.mjs'
+      - '.github/workflows/test-supplier-selection-parity.yml'
+permissions:
+  contents: read
+jobs:
+  parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python -m pip install pandas openpyxl pytest
+      - name: Local-only selection, salary, quality and identity regressions
+        working-directory: pipeline
+        run: |
+          PYTHONPATH=.:.. python -m pytest -q tests/test_production_supplier_parity.py tests/test_salary_seniority_shared.py whatjobs/test_quality_gate.py whatjobs/test_shared_selection_policy.py whatjobs/test_selection_scope.py
+          python -m compileall -q scripts whatjobs
+          node --check ../database/shadow/harness/whatjobs-trial-writer.mjs
