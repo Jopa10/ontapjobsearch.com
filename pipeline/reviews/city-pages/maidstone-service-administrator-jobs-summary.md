@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 113
+- automatic review: 110
 - automatic exclude: 0
 - effective include: 8
-- effective review: 113
+- effective review: 110
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-2633148
 reason: Exact approved Maidstone workplace.
 ---
 
-## REVIEW (113)
+## REVIEW (110)
 
 ---
 action: 
@@ -383,18 +383,6 @@ company: Connect2Kent - Agency - Temporary
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225902711
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Chartered Company Secretary / Corporate Governance Specialist
-company: Fresh People Ltd
-location: canterbury
-source: WhatJobs
-job_id: whatjobs-940640cd42955ca5564bc90f2ba461a8bb0c3c18f862e10ad55649df9a11f599
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -762,18 +750,6 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Learning & Development Coordinator (9 month contract)
-company: Superior Healthcare
-location: whitstable
-source: WhatJobs
-job_id: whatjobs-4aef8cdcec152f2e6e0d5a0fc8955292f41735402088b600af58fd36b90bb517
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Secretary
 company: Brachers - Agency - Permanent
 location: Kent
@@ -791,18 +767,6 @@ company: MidKent College - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225945349
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Manager (Maternity Cover)
-company: Michael Page - Agency - Contract
-location: Tunbridge Wells
-source: JobG8
-job_id: jobg8-23643_225927277
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1222,19 +1186,7 @@ title: Sales Ledger Clerk
 company: Divalentinecalver Recruitment Ltd
 location: tonbridge
 source: WhatJobs
-job_id: whatjobs-9a9a4342db51b3525db24ffbb9e5b9b4f186f52de6b8798d3771e1bc98397c4b
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Ledger Clerk
-company: Divalentinecalver Recruitment Ltd
-location: marden
-source: WhatJobs
-job_id: whatjobs-cf6f613be1c6fb872bb7682390688e5593fa5d16b2a0036afe3ae889aa8d40d2
+job_id: whatjobs-7f4ccbb97e7cbd409757747cb79777b8c52ffe44d70b3371e90f4de8d7a2821f
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1463,6 +1415,18 @@ company: The Big Cat Sanctuary - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225934942
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Weekend Administrator
+company: Stannah Management Services
+location: dartford
+source: WhatJobs
+job_id: whatjobs-cfdf396d3fd1d516931b4222a79358e606390ce9867308cbd5aa8cb70b1b032c
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 

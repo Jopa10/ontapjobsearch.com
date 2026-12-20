@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 32
+- automatic include: 9
+- automatic review: 29
 - automatic exclude: 0
-- effective include: 8
-- effective review: 32
+- effective include: 9
+- effective review: 29
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (9)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts and Administration Manager
+company: Prince Personnel Limited
+location: shrewsbury
+source: WhatJobs
+job_id: whatjobs-4c01ab1c21f22294600e986e3b7f3e4dbd3e42676cc9483bad314f3597fb6113
+reason: Exact approved Shrewsbury workplace.
+---
 
 ---
 action: 
@@ -120,7 +132,7 @@ job_id: jobg8-23643_225937027
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (32)
+## REVIEW (29)
 
 ---
 action: 
@@ -260,18 +272,6 @@ decision: review
 automatic_decision: review
 title: Credit Controller
 company: Muller Dairy
-location: donnington
-source: WhatJobs
-job_id: whatjobs-2dbeb338fb53d157a3545097bc3d4c661aa41f085ea37e02535495d25ca067ed
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Muller Dairy
 location: trench
 source: WhatJobs
 job_id: whatjobs-679c4f8db825fb5409ddd39052615026871208f6cfd3149a374a41f46c5594cd
@@ -298,7 +298,7 @@ title: Credit Controller
 company: Prince Personnel Limited
 location: telford
 source: WhatJobs
-job_id: whatjobs-5eea00249d53deb520446b123283a26bf0b5d5b05ece51e77527a044dcefa0d4
+job_id: whatjobs-4dc33c655d8e94c1350e2e21fc5e5c2038feac66acadddcf5c03d1ed51fe9a01
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -330,18 +330,6 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Digital Marketing & Growth Executive
-company: Marshall Harmony - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-23643_225865685
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Facilities Coordinator
 company: Ansaldo Nuclear Limited - Agency - Permanent
 location: Shropshire
@@ -359,30 +347,6 @@ company: Executive Network Group - Agency - Permanent
 location: Telford
 source: JobG8
 job_id: jobg8-23643_225919751
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR and Payroll Coordinator
-company: Instaloft Ltd
-location: telford
-source: WhatJobs
-job_id: whatjobs-15b297d7a3fecf370aa05a808cb743882b3ad4779edc4bf26fe13f122baa93cf
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR and Payroll Coordinator
-company: Instaloft Ltd
-location: arleston
-source: WhatJobs
-job_id: whatjobs-273c172ffd0a8e9007756748d801cda4dba052f2432786edb55259add8cccfa3
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -467,6 +431,18 @@ company: Cambrian Medical Centre
 location: Oswestry, SY11 1GA
 source: NHS Jobs
 job_id: nhs-5772010
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll & HR Officer
+company: Rise Technical Recruitment - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-23643_225917731
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

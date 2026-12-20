@@ -1,0 +1,14 @@
+decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
+include,jobg8-23643_225912447,Brand Marketing Manager,Michael Page - Agency - Permanent,Manchester,JobG8,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs
+include,jobg8-23643_225935927,Commercial Marketing Manager,Michael Page - Agency - Permanent,Manchester,JobG8,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs
+include,jobg8-23643_225894612,Content Manager,The Portfolio Group - Agency - Permanent,Manchester,JobG8,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs
+include,jobg8-23643_225899900,Digital Content Officer,Belmont Recruitment - Agency - Contract,Manchester,JobG8,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs
+include,jobg8-23643_225937795,E-Commerce Executive,Michael Page - Agency - Permanent,Manchester,JobG8,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs
+include,jobg8-23643_225908300,Head of E-Commerce,Michael Page - Agency - Permanent,Manchester,JobG8,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs
+include,jobg8-23643_225933307,Marketing Account Manager,Cottrell Moore Ltd - Agency - Permanent,Manchester,JobG8,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs
+include,jobg8-23643_225902343,Marketing Executive,MorePeople - Agency - Permanent,Manchester,JobG8,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs
+include,whatjobs-58280e43131c6db3f2c7b63154f3e5877eebbfbd35211944950562c06a12e6eb,Marketing Operations Specialist - 12 Month Fixed Term Contract,Hologic,manchester,WhatJobs,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs
+include,whatjobs-4044016244e9f5408c28b6c5c91f6b0182cb9f7b251f39936a94cc6a0902733f,Paid Media Lead,Zachary Daniels Ltd,manchester,WhatJobs,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs
+include,jobg8-23643_225939072,PPC Manager,The Portfolio Group - Agency - Permanent,Manchester,JobG8,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs
+include,jobg8-23643_225926176,Senior CRM & Content Executive,For Everyone Group - Agency - Permanent,Manchester,JobG8,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs
+include,jobg8-23643_225872896,Social Media Manager,The Portfolio Group - Agency - Permanent,Manchester,JobG8,include,include,Exact approved Manchester workplace.,exact:manchester,manchester-marketing-jobs

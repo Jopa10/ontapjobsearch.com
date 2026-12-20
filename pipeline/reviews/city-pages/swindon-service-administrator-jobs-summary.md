@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 32
+- automatic review: 33
 - automatic exclude: 0
 - effective include: 12
-- effective review: 32
+- effective review: 33
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (32)
+## REVIEW (33)
 
 ---
 action: 
@@ -262,7 +262,7 @@ title: Administrator (6 week internship)
 company: M Group
 location: melksham
 source: WhatJobs
-job_id: whatjobs-479ac322bf9b39bedf9204c85450bfde7c161bcb1a0e3ffcb8cfeb8f73356d06
+job_id: whatjobs-210a74e805f5669bef9f630dc74817b92c9c353a448f07d77dd288a79a48b1ec
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -286,7 +286,19 @@ title: Aftersales Customer Support Advisor
 company: The Solution Auto - Agency - Permanent
 location: Salisbury
 source: JobG8
-job_id: jobg8-2651660
+job_id: jobg8-2686814
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Hays
+location: trowbridge
+source: WhatJobs
+job_id: whatjobs-d0d2d946fd5ab65991c1b347da7be099bfd3ec0ea72b33b7c6ace4e45987a719
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -334,7 +346,7 @@ title: Credit Controller
 company: Irecruit4
 location: devizes
 source: WhatJobs
-job_id: whatjobs-2970464e8ab971ca5b9f6526bf713faf1d486172090aff469eee9cffc6eb69b7
+job_id: whatjobs-1365efb7acb0b15af8fe05a0c4c04d2e5d7da76d960b8a3fa958eee364e1fdf1
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -392,9 +404,9 @@ decision: review
 automatic_decision: review
 title: HSSU Coordinator
 company: Ramsay Health Care
-location: salisbury
+location: tidworth
 source: WhatJobs
-job_id: whatjobs-1b1233d7346c8318c96da5b52bc032e02e82b9ec7f0a7c945a6ca721f130b627
+job_id: whatjobs-cb8bee271c605ed870c576ce66fba4c1ff17177f9f902e6e3a5bb6d965d122c4
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -419,6 +431,18 @@ company: Thrive Group - Agency - Permanent
 location: Chippenham
 source: JobG8
 job_id: jobg8-23643_225935982
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Coordinator
+company: Turning Point
+location: trowbridge
+source: WhatJobs
+job_id: whatjobs-f88235838239748dcf51591eea4c8e73f61bf83f5cf57586e3645161d0572945
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -515,18 +539,6 @@ company: Thrive Group - Agency - Permanent
 location: Corsham
 source: JobG8
 job_id: jobg8-23643_225945440
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Technical Administrator
-company: M Group
-location: melksham
-source: WhatJobs
-job_id: whatjobs-e10310cf209b4c9111418ff2cb617bf95e215ed81b0f22b706a67d0335ecd1ce
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -4,8 +4,8 @@
 - Live route: `/chelmsford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
-- Threshold currently met: yes
+- Effective included jobs: 3
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
+- automatic include: 3
 - automatic review: 78
 - automatic exclude: 0
-- effective include: 4
+- effective include: 3
 - effective review: 78
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (3)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: Chelmer Medical Partnership
 location: Chelmsford, CM1 4HW, CHELMSFORD, CM1 7PE, CHELMSFORD, CM1 2DY
 source: NHS Jobs
 job_id: nhs-5772715
-reason: Exact approved Chelmsford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Resourcing Coordinator
-company: Newrest-All  Limited
-location: chelmsford
-source: WhatJobs
-job_id: whatjobs-6e2fcd865b1d21b8558b105ad49624c3aa9f49aebcdf0eb43d17eb30ccc534b1
 reason: Exact approved Chelmsford workplace.
 ---
 
@@ -198,6 +186,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: BTCC PR Executive (inc. Social Media Manager)
+company: SM Sports Media / Reload Agency
+location: southend on sea
+source: WhatJobs
+job_id: whatjobs-91d3fda04eab4b4237fc5b2c4e5b34de920e4d9bd2219fbcd18ba77c09698975
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Support Administrator
 company: CBW Staffing Solutions - Agency - Permanent
 location: Essex
@@ -251,18 +251,6 @@ company: Leaders in Care - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225923352
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Commercial Assistant
-company: Just Recruitment Group Ltd
-location: witham
-source: WhatJobs
-job_id: whatjobs-8df938f2a50b48dfc1f722907af3db5dfc05eaa5c33d86c0ea1e166347305544
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 43
+- automatic review: 39
 - automatic exclude: 0
 - effective include: 12
-- effective review: 43
+- effective review: 39
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: nhs-5775399
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (43)
+## REVIEW (39)
 
 ---
 action: 
@@ -358,7 +358,7 @@ title: Ecommerce Manager
 company: CV SCREEN LTD.
 location: bournemouth
 source: WhatJobs
-job_id: whatjobs-20f6e577248ea2ead4a4e1b360a0349292a8768aeed3440a39d07782044e4147
+job_id: whatjobs-a49357fbf3b14a0052affeedf89c17cf4d5254d71b3ed7d765ac667dafea0ae3
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -402,47 +402,11 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: IT Administrator - Poole - Up to £27,000
-company: Bond Williams Limited
-location: branksome
-source: WhatJobs
-job_id: whatjobs-f5bdb680433225973e74ef1c75a91ada13f4cebe9d060ac9283d7be6544acc13
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Executive
-company: Pure Human Resources Ltd
-location: broadstone
-source: WhatJobs
-job_id: whatjobs-b0fcd9ef4ac257763b9c3a6410e5ebc146a495ad0083c146642673912af046f4
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medical Lead and Office Administrator
 company: Aspire Jobs - Agency - Permanent
 location: Broadstone
 source: JobG8
 job_id: jobg8-23643_225915097
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Lead and Office Administrator
-company: ASPIRE JOBS LIMITED
-location: broadstone
-source: WhatJobs
-job_id: whatjobs-5c201458d90b8e42bdaf1ce4d3880b7210a2ee751a3ffe980d1a8b275e8b2f76
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -467,18 +431,6 @@ company: Two Six Recruitment Limited - Agency - Permanent
 location: Bournemouth
 source: JobG8
 job_id: jobg8-2562545
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Coordinator
-company: Adler & Allan Ltd
-location: shaftesbury
-source: WhatJobs
-job_id: whatjobs-70c3c134c2e6f77e7302aab531e287dda2708dc95ae2d8422a32a1f877eb8b03
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

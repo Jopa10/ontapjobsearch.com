@@ -100,11 +100,11 @@ reason: Approved conservative Belfast launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Office Assistant - Part time
-company: Affinity People - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225948587
+title: HR Administrator
+company: Hackajob Ltd
+location: belfast
+source: WhatJobs
+job_id: whatjobs-a41bbb048bfe8057d08ff55c72eec0b195ef2e7cc52be72824285803f2b5a69a
 reason: Approved conservative Belfast launch catchment.
 ---
 
@@ -112,11 +112,11 @@ reason: Approved conservative Belfast launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll & Time Administrator
-company: Guidant Global
-location: belfast harbour estate
-source: WhatJobs
-job_id: whatjobs-be06c3e344c3633fb45d466c022fdb86f45dce57491946f843cc39a14a87e67f
+title: Office Assistant - Part time
+company: Affinity People - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225948587
 reason: Approved conservative Belfast launch catchment.
 ---
 
@@ -162,6 +162,18 @@ reason: Approved conservative Belfast launch catchment.
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Payable Administrator
+company: Douglas & Grahame
+location: carrickfergus
+source: WhatJobs
+job_id: whatjobs-a74ad32ac924fa74a740f8e98a39914aa665e67d64306cec6934ef77698e5bcc
+reason: No approved Belfast catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator
 company: Rise Technical Recruitment - Agency - Permanent
 location: Antrim
@@ -179,18 +191,6 @@ company: OBR Executive Search - Agency - Permanent
 location: Lisburn
 source: JobG8
 job_id: jobg8-23643_225865938
-reason: No approved Belfast catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Administrator
-company: Ecruit
-location: newtownabbey
-source: WhatJobs
-job_id: whatjobs-58e8d78a959a25ba8e0eaf537f67d2de9e472cac794272fae2778f31ea69c5c6
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 

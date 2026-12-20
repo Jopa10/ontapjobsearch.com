@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 24
+- automatic review: 20
 - automatic exclude: 29
 - effective include: 13
-- effective review: 24
+- effective review: 20
 - effective exclude: 29
 
 ## INCLUDE (13)
@@ -180,7 +180,7 @@ job_id: whatjobs-13e917483e6977bb5c186a3086f038e7417489bf35ca71b651fa26215035bdf
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (24)
+## REVIEW (20)
 
 ---
 action: 
@@ -203,30 +203,6 @@ company: Practice Plus Group - Health in Justice
 location: Bicester, OX25 1PZ
 source: NHS Jobs
 job_id: nhs-5788942
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Alternate Weekend Receptionist Rush Court
-company: ELIZABETH FINN HOMES LIMITED
-location: wallingford
-source: WhatJobs
-job_id: whatjobs-b8333d47045b7eaaeb57442621bf3a82df373730e57b5b3f6219fd596df8e460
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Alternate Weekend Receptionist Rush Court
-company: Elizabeth Finn Homes Limited
-location: witney
-source: WhatJobs
-job_id: whatjobs-fa873c92adf6afb6c424bb2556656616985df6a19c97ea8b249e9842c43d0589
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -294,18 +270,6 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Learning and Development Coordinator
-company: Cameo Consultancy (Recruitment) Limited
-location: banbury
-source: WhatJobs
-job_id: whatjobs-859d00c0a52fe5d24da2b23390f4f064e0d5e4f10886a97355e4c4e315704ba9
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Logistics Administrator
 company: Planet Recruitment - Agency - Permanent
 location: Bicester
@@ -359,18 +323,6 @@ company: Bartholomew School
 location: Witney
 source: Teaching Vacancies
 job_id: teaching-vacancies-part-time-receptionist-bartholomew-school
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: QHSF Administrator
-company: Pertemps Reading
-location: wallingford
-source: WhatJobs
-job_id: whatjobs-4bf9b1fc96cdb9b921c7c6fe40714b36249275d011c44cb0465ca73bf5de7727
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -644,11 +596,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Mortgage Administrator
-company: Better People - Agency - Permanent
+title: Mission HR Officer (Maternity Cover)
+company: BMS World Mission - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225877148
+job_id: jobg8-2683996
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -656,11 +608,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Nature Opportunities Engagement Associate
-company: Global Canopy - Agency - Permanent
+title: Mortgage Administrator
+company: Better People - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2646192
+job_id: jobg8-23643_225877148
 reason: Broad county location; not Oxford-city evidence.
 ---
 

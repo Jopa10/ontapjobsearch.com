@@ -47,6 +47,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Stocksbridge Junior School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -243,23 +246,23 @@
   },
   {
     "title": "Exams Administrator",
-    "job_id": "whatjobs-99274042b5bcc3c5d694e22ba38bcec8c93a24a38dbe9124204640ea519ecdba",
+    "job_id": "whatjobs-ba44e197c3f0c9b31463e27a6408073915fee3384d410552971bef939c20e2ae",
     "region": "Yorkshire - South",
     "source": "WhatJobs",
     "company": "The Sheffield College",
     "country": "UK",
     "category": "Admin/Service – Office Support",
     "location": "sheffield",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___799_41443082__4280?utm_source=4280&utm_medium=feed&keyword=Exams-Administrator&location=sheffield&geoID=901",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "About us\n\nRead all the information about this opportunity carefully, then use the application button below to send your CV and application.\n\nThe Sheffield College is a thriving further and higher education community, empowering around 13,000 learners each year to achieve their goals. Driven by our mission to transform lives through learning, we foster an inclusive environment — recognised through our 2026 Investors in Diversity Gold award and 3rd-place xrnqpay ranking in the National Centre for Diversity's 2025 Top 100 Most Inclusive U...",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4321056__4280?utm_source=4280&utm_medium=feed&keyword=Exams-Administrator&location=sheffield&geoID=901",
+    "salary_max": "27101.0",
+    "salary_min": "27101.0",
+    "description": "About us\n\nThe Sheffield College is a thriving further and higher education community, empowering around 13,000 learners each year to achieve their goals. Driven by our mission to transform lives through learning, we foster an inclusive environment — recognised through our 2026 Investors in Diversity Gold award and 3rd - place ranking in the National Centre for Diversity's 2025 Top 100 Most Inclusive U...\n\nWHJS1_UKTJ",
     "posted_date": "2026-12-19",
-    "salary_text": "",
+    "salary_text": "£27101 per year",
     "closing_date": "",
-    "salary_period": "",
+    "salary_period": "annual",
     "advertiser_name": "The Sheffield College",
-    "employment_type": "",
+    "employment_type": "Temporary Contract",
     "posted_date_basis": "source"
   },
   {
@@ -361,6 +364,27 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
+    "title": "Payroll Controls Officer",
+    "job_id": "whatjobs-b55275f369497c0d72f24a50919dd5f1be6785854143bc27f87866ad9b1f3cd0",
+    "region": "Yorkshire - South",
+    "source": "WhatJobs",
+    "company": "Lynx Employment Services Ltd",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "sheffield",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4321958__4280?utm_source=4280&utm_medium=feed&keyword=Payroll-Controls-Officer&location=sheffield&geoID=901",
+    "salary_max": "17.75",
+    "salary_min": "17.75",
+    "description": "# Payroll Controls Officer – Sheffield City Council\n\nLocation: Sheffield Hours: Monday to Friday 9am to 5pm 37 hours per week Contract: Temporary Pay Rate: £17.75 per hour Reporting to: Assistant Payroll Manager\n\n### The Opportunity\n\nLYNX Employment Services are recruiting an experienced and detail-oriented Payroll Controls Officer on behalf of our client.\nThe successful candidate will support the del...\n\nWHJS1_UKTJ",
+    "posted_date": "2026-12-19",
+    "salary_text": "£17.75 per hour",
+    "closing_date": "",
+    "salary_period": "hourly",
+    "advertiser_name": "Lynx Employment Services Ltd",
+    "employment_type": "Temporary Contract",
+    "posted_date_basis": "source"
+  },
+  {
     "job_id": "23643_225920298",
     "display_reference": "23643_225920298",
     "title": "Polish speaking E-Commerce Executive",
@@ -432,6 +456,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Westfield School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -457,6 +484,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Sheffield Park Academy",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -647,6 +677,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00103",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -666,6 +699,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00078",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -685,6 +721,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9190-26-00091",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -704,6 +743,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3391-26-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

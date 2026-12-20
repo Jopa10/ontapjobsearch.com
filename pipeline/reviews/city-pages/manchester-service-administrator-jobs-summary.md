@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 103
+- Effective included jobs: 101
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 103
-- automatic review: 4
+- automatic include: 101
+- automatic review: 3
 - automatic exclude: 4
-- effective include: 103
-- effective review: 4
+- effective include: 101
+- effective review: 3
 - effective exclude: 4
 
-## INCLUDE (103)
+## INCLUDE (101)
 
 ---
 action: 
@@ -69,18 +69,6 @@ company: Hays Accounts and Finance - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225900933
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Clerk - Subcontract Ledger Team
-company: Network Plus
-location: manchester
-source: WhatJobs
-job_id: whatjobs-fbaa89f6c6ab0379668894295cf4974d01759ed450514cdfb3512b74602ccb6e
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -405,18 +393,6 @@ company: Hays Accounts and Finance - Agency - Contract
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225935114
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller- 12 Month FTC
-company: Hologic
-location: manchester
-source: WhatJobs
-job_id: whatjobs-13efad377c4204a6d41a86b775f7c117d34353424f345726379fd5ef2ab27616
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -892,6 +868,18 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Payroll Advisor
+company: Portfolio Payroll Limited - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225865660
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Coordinator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Manchester
@@ -1156,35 +1144,23 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Senior Insolvency Administrator
-company: DECIPHER CONSULTING RECRUITMENT LIMITED
-location: manchester
-source: WhatJobs
-job_id: whatjobs-f2f7f672ddbb389c18bb9905b7ec41993b3a499250449b92b0303d92986d40d7
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior PPC Specialist
-company: Forward Role
-location: manchester
-source: WhatJobs
-job_id: whatjobs-f203928da2fb7e66a671c1d0c680bcbe4fd1c49f178461e91079657998a06384
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Delivery Coordinator - HMRC Manchester
 company: Sodexo - Company - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225940570
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Planner
+company: MURVILLE CONSULTANCY LIMITED
+location: manchester
+source: WhatJobs
+job_id: whatjobs-69d5967d9a07c5f45b8e04a4f4727f272a26b5216699ef72ddace2dc586954fc
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1260,7 +1236,7 @@ job_id: teaching-vacancies-trust-hr-administrator-droylsden-academy
 reason: Approved conservative Manchester launch catchment.
 ---
 
-## REVIEW (4)
+## REVIEW (3)
 
 ---
 action: 
@@ -1296,18 +1272,6 @@ location: Worsley
 source: JobG8
 job_id: jobg8-23643_225931958
 reason: No approved Manchester catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Ward Administrator
-company: Greater Manchester Mental Health NHS Foundation Trust
-location: Prestwich, M25 3BL
-source: NHS Jobs
-job_id: nhs-5795252
-reason: Broad regional location; review before Manchester inclusion.
 ---
 
 ## EXCLUDE (4)

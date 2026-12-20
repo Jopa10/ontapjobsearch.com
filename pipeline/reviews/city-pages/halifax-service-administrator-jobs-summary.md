@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 34
-- automatic exclude: 100
+- automatic review: 32
+- automatic exclude: 97
 - effective include: 5
-- effective review: 34
-- effective exclude: 100
+- effective review: 32
+- effective exclude: 97
 
 ## INCLUDE (5)
 
@@ -84,7 +84,7 @@ job_id: whatjobs-02ecbf673de699c7998e7be7a1844cf8133e3ba351f68d7a903233bf5661876
 reason: Exact approved Halifax workplace.
 ---
 
-## REVIEW (34)
+## REVIEW (32)
 
 ---
 action: 
@@ -96,18 +96,6 @@ location: Featherstone
 source: JobG8
 job_id: jobg8-23643_225932714
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Exemplar Health Care
-location: west yorkshire
-source: WhatJobs
-job_id: whatjobs-463b021a8297605bde39d7ac4156fd497f320c7cba3acb74ff4717b65a3d6410
-reason: The stated location is broader or less specific than the approved Halifax employment market and needs review.
 ---
 
 ---
@@ -132,18 +120,6 @@ location: Batley
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-community-spaces
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Affiliate Marketing Lead
-company: Hackajob Ltd
-location: west yorkshire
-source: WhatJobs
-job_id: whatjobs-69ea73a8d55ea0611b24c66c98fd3d29c754363af1d20702ac3d16b39aa465d2
-reason: The stated location is broader or less specific than the approved Halifax employment market and needs review.
 ---
 
 ---
@@ -238,7 +214,7 @@ title: Credit Controller
 company: JLA Limited
 location: sowerby bridge
 source: WhatJobs
-job_id: whatjobs-02267998d4d86583b1da75f5d5b7bc90bd6729726b38e90897021080790bd8a2
+job_id: whatjobs-0828fbc1fe23a905ceb42c553956e9f735f5f5f9d068de164aeec03ea5142885
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -250,7 +226,7 @@ title: Credit Controller
 company: Ramsay Health Care
 location: bingley
 source: WhatJobs
-job_id: whatjobs-1f43810034a0ff0b244debc7366eb5996ea1401be33b8e950f3f4644e15422bd
+job_id: whatjobs-a4e4f2c21df8c80919f7e9fd96d87fa68f262b6c367f971201137c3f3758681a
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -494,7 +470,7 @@ job_id: whatjobs-1aaa2090eca7082c3eb28c762652a19c8589f3933069b63aac5964c9689f717
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (100)
+## EXCLUDE (97)
 
 ---
 action: 
@@ -552,7 +528,7 @@ title: Activities Coordinator
 company: Exemplar Health Care
 location: castleford
 source: WhatJobs
-job_id: whatjobs-24d61e0f4f9b14e0a5196c436ed6e46c7c04c667ecd2250f46d4c85344702603
+job_id: whatjobs-75097f26782004a989177bb79d4425234f89ed3faffc5e812c7a4067ff03db14
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -673,6 +649,18 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225913367
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Affiliate Marketing Lead
+company: Hackajob Ltd
+location: leeds
+source: WhatJobs
+job_id: whatjobs-9fa06a3cf5ad0d24592d1f5bdc387dc9ad3a9cb715359535cd92ac945dbd0a16
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -1160,18 +1148,6 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Interim HR Administrator, Leeds
-company: ASD
-location: leeds
-source: WhatJobs
-job_id: whatjobs-da86d9b68b701ce3cbfb1c8c6c5d74f6ab5e3a8799df122ddb68cd7c24602389
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Internal Sales
 company: Kingdom People - Agency - Permanent
 location: Bradford
@@ -1544,18 +1520,6 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Sales & Marketing Executive
-company: A-List Marketing
-location: leeds
-source: WhatJobs
-job_id: whatjobs-826e1ee57087415128694c84fd98ae11840f8ba89b0dabfbbf34cbbd566d4671
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Sales Administrator
 company: Concept Recruitment Group Ltd - Agency - Permanent
 location: Bradford
@@ -1616,18 +1580,6 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Senior Insolvency Administrator
-company: DECIPHER CONSULTING RECRUITMENT LIMITED
-location: leeds
-source: WhatJobs
-job_id: whatjobs-85fa82ada5d769f02c82f7886e621adf98344a0c0206947fc56df112f736cfc4
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: SEO Copywriter
 company: You Platforms - Agency - Permanent
 location: Leeds
@@ -1645,18 +1597,6 @@ company: Engineering Personnel Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225943097
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Social Media Account Manager
-company: Outsource
-location: leeds
-source: WhatJobs
-job_id: whatjobs-e7b6375c4688467019f17fcbfd8d202a1080a028953a809eb536a2308e594540
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 

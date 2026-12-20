@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 46
+- automatic review: 47
 - automatic exclude: 0
 - effective include: 16
-- effective review: 46
+- effective review: 47
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -216,7 +216,7 @@ job_id: jobg8-23643_225923448
 reason: Exact approved Milton Keynes workplace.
 ---
 
-## REVIEW (46)
+## REVIEW (47)
 
 ---
 action: 
@@ -368,18 +368,6 @@ decision: review
 automatic_decision: review
 title: Credit Controller
 company: Marc Daniels
-location: high wycombe
-source: WhatJobs
-job_id: whatjobs-190d4cc81b680d7604fe22715396ce1e27614a406307aaf280d24bebe02512fa
-reason: No exact Milton Keynes workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Marc Daniels
 location: wooburn
 source: WhatJobs
 job_id: whatjobs-e53e0ffb5eacee24f22c23441470702cbb232ad0de30a35b0037ec891005f9ce
@@ -499,6 +487,18 @@ action:
 decision: review
 automatic_decision: review
 title: Junior Content Marketing Executive
+company: Cameo Consultancy (Recruitment) Limited
+location: buckingham, buckinghamshire
+source: WhatJobs
+job_id: whatjobs-e862486746a38f7c47237ebbf840e0c04a113a165bf18712c58029a145ea4b82
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior Content Marketing Executive
 company: Cameo Consultancy - Agency - Permanent
 location: Buckingham
 source: JobG8
@@ -599,6 +599,18 @@ company: Osborne Appointments - Agency - Temporary
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-23643_225945472
+reason: No exact Milton Keynes workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Recruitment & HR Administrator
+company: Bucks & Berks Recruitment PLC
+location: high wycombe
+source: WhatJobs
+job_id: whatjobs-1496a21a96f94f61a759482d6ba702a84433686a98a28abf074a74891cde38f5
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

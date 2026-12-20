@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 16
 - automatic review: 3
-- automatic exclude: 29
+- automatic exclude: 27
 - effective include: 16
 - effective review: 3
-- effective exclude: 29
+- effective exclude: 27
 
 ## INCLUDE (16)
 
@@ -188,7 +188,7 @@ title: Marketing Executive
 company: Inspire Education Group
 location: peterborough
 source: WhatJobs
-job_id: whatjobs-41e49048f2492a765af05a96ef2ae8ea618bf5d5783841717b235d6abf3f5726
+job_id: whatjobs-a5980f4c3074677ca3a11963f1130e94b2c83d2aaa7e74931d45639e05b15924
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -254,7 +254,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (29)
+## EXCLUDE (27)
 
 ---
 action: 
@@ -349,18 +349,6 @@ company: Interaction - Peterborough - Agency - Permanent
 location: Huntingdon
 source: JobG8
 job_id: jobg8-108468131
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: CRM Lifecycle Specialist - FTC
-company: Alzheimer's Research UK - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2665465
 reason: Separate employment market.
 ---
 
@@ -589,17 +577,5 @@ company: S&B Herba Foods Ltd - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225895211
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Supporter Journey Content Manager - FTC
-company: Alzheimer's Research UK - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2656439
 reason: Separate employment market.
 ---

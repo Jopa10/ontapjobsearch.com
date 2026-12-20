@@ -174,27 +174,6 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
-    "title": "Residential Property Paralegal",
-    "job_id": "whatjobs-80c4a425552db69ee7ea567b69c84e57b9d0ab8b7a845ccfa0d30671278a9266",
-    "region": "Devon",
-    "source": "WhatJobs",
-    "company": "TSR Legal",
-    "country": "UK",
-    "category": "Legal Assistant / Paralegal",
-    "location": "exeter",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1159018__4280?utm_source=4280&utm_medium=feed&keyword=Residential-Property-Paralegal&location=exeter&geoID=670",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "Residential Property Paralegal\n\nTSR Legal is currently working with a highly regarded law firm seeking a skilled Residential Property Paralegal to join its established and growing team in Exeter.\n\nThis is an excellent opportunity for an ambitious and motivated individual to join a collaborative, forward-thinking team, supporting a varied portfolio of residential property transactions and delivering an...\n\nCRWG1_UKTJ",
-    "posted_date": "2026-12-19",
-    "salary_text": "",
-    "closing_date": "",
-    "salary_period": "",
-    "advertiser_name": "TSR Legal",
-    "employment_type": "",
-    "posted_date_basis": "source"
-  },
-  {
     "job_id": "23643_225885502",
     "title": "Service Advisor",
     "company": "Tru Talent - Agency - Permanent",
@@ -261,6 +240,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5905-26-0003",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -280,6 +262,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C0023-26-00158",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -299,6 +284,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9369-26-00069",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -318,6 +306,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C0023-26-00113",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -337,6 +328,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C0023-26-00153",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -356,6 +350,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C0023-26-00087",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -375,6 +372,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0517-26-00001",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

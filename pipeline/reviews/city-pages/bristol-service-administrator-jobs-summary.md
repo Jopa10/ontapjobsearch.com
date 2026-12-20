@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 57
+- Effective included jobs: 55
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 57
-- automatic review: 6
+- automatic include: 55
+- automatic review: 5
 - automatic exclude: 4
-- effective include: 57
-- effective review: 6
+- effective include: 55
+- effective review: 5
 - effective exclude: 4
 
-## INCLUDE (57)
+## INCLUDE (55)
 
 ---
 action: 
@@ -248,7 +248,7 @@ title: Credit Controller
 company: The Recruitment Solution (London) Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2653880
+job_id: jobg8-2688444
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -604,35 +604,11 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Senior Paralegal | Catastrophic Injury
-company: TSR Legal - South West
-location: bristol
-source: WhatJobs
-job_id: whatjobs-ef94cc143f2def3b1a9943172be1c8ca026f404204e89f5f44f5ef2fb99b310c
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Senior Service Coordinator
 company: Veolia - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225875906
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Coordinator
-company: Jones Lang LaSalle Limited
-location: bristol city
-source: WhatJobs
-job_id: whatjobs-126ad3d6b86015de5269d17ae16505421c987a459faae1012fa564f14130c594
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -708,7 +684,7 @@ job_id: jobg8-23643_225945970
 reason: Approved conservative Bristol launch catchment.
 ---
 
-## REVIEW (6)
+## REVIEW (5)
 
 ---
 action: 
@@ -770,18 +746,6 @@ job_id: jobg8-23643_225868407
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Production Administrator
-company: Boughey
-location: south gloucestershire
-source: WhatJobs
-job_id: whatjobs-3e94d8fb50f184cf81d921566a34d068b98f5c800981f1ed4f6d12db81ecf73a
-reason: No approved Bristol catchment rule matched; local review required.
----
-
 ## EXCLUDE (4)
 
 ---
@@ -804,7 +768,7 @@ title: Part Time Site Administrator
 company: Bucks & Berks Recruitment PLC
 location: bath
 source: WhatJobs
-job_id: whatjobs-8436a43d6cb25d4e3e4fd5713ff472b4b4ed546f79e9d1367652395b666c580d
+job_id: whatjobs-bdf78965457f2728c84f439fbe5a919a3dd40119c7340545629305012a623c17
 reason: Separate employment market.
 ---
 

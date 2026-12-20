@@ -4,7 +4,7 @@
 - Live route: `/dartford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 77
-- automatic exclude: 30
-- effective include: 14
-- effective review: 77
-- effective exclude: 30
+- automatic include: 15
+- automatic review: 75
+- automatic exclude: 28
+- effective include: 15
+- effective review: 75
+- effective exclude: 28
 
-## INCLUDE (14)
+## INCLUDE (15)
 
 ---
 action: 
@@ -192,7 +192,19 @@ job_id: nhs-5744526
 reason: Exact approved Dartford workplace.
 ---
 
-## REVIEW (77)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Weekend Administrator
+company: Stannah Management Services
+location: dartford
+source: WhatJobs
+job_id: whatjobs-cfdf396d3fd1d516931b4222a79358e606390ce9867308cbd5aa8cb70b1b032c
+reason: Exact approved Dartford workplace.
+---
+
+## REVIEW (75)
 
 ---
 action: 
@@ -606,18 +618,6 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
-title: Learning & Development Coordinator (9 month contract)
-company: Superior Healthcare
-location: whitstable
-source: WhatJobs
-job_id: whatjobs-4aef8cdcec152f2e6e0d5a0fc8955292f41735402088b600af58fd36b90bb517
-reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Secretary
 company: Brachers - Agency - Permanent
 location: Kent
@@ -886,19 +886,7 @@ title: Sales Ledger Clerk
 company: Divalentinecalver Recruitment Ltd
 location: tonbridge
 source: WhatJobs
-job_id: whatjobs-9a9a4342db51b3525db24ffbb9e5b9b4f186f52de6b8798d3771e1bc98397c4b
-reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Ledger Clerk
-company: Divalentinecalver Recruitment Ltd
-location: marden
-source: WhatJobs
-job_id: whatjobs-cf6f613be1c6fb872bb7682390688e5593fa5d16b2a0036afe3ae889aa8d40d2
+job_id: whatjobs-7f4ccbb97e7cbd409757747cb79777b8c52ffe44d70b3371e90f4de8d7a2821f
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -1118,7 +1106,7 @@ job_id: nhs-5799205
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (30)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -1196,18 +1184,6 @@ reason: The stated workplace belongs outside the approved Dartford employment ma
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Chartered Company Secretary / Corporate Governance Specialist
-company: Fresh People Ltd
-location: canterbury
-source: WhatJobs
-job_id: whatjobs-940640cd42955ca5564bc90f2ba461a8bb0c3c18f862e10ad55649df9a11f599
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Customer Service Advisor
 company: Guidant Global - Agency - Temporary
 location: Tunbridge Wells
@@ -1273,18 +1249,6 @@ company: The Norton Knatchbull School
 location: Ashford
 source: Teaching Vacancies
 job_id: teaching-vacancies-finance-officer-the-norton-knatchbull-school-ashford-kent
-reason: The stated workplace belongs outside the approved Dartford employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Manager (Maternity Cover)
-company: Michael Page - Agency - Contract
-location: Tunbridge Wells
-source: JobG8
-job_id: jobg8-23643_225927277
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 

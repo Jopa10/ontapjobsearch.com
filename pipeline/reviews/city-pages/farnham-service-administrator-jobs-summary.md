@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 154
+- automatic review: 156
 - automatic exclude: 0
 - effective include: 1
-- effective review: 154
+- effective review: 156
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: teaching-vacancies-attendance-officer-weydon-school
 reason: Exact approved Farnham workplace.
 ---
 
-## REVIEW (154)
+## REVIEW (156)
 
 ---
 action: 
@@ -443,6 +443,18 @@ company: Enterprise Mobility - Company - Permanent
 location: Egham
 source: JobG8
 job_id: jobg8-2662180
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Complaints Administrator - Guildford, UK
+company: Guidant Global
+location: guildford
+source: WhatJobs
+job_id: whatjobs-d8f9b014eb4e29b9c6b020be39746864c2bd4d2860e7cc19ee205520b478bde7
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1170,6 +1182,18 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Advisor
+company: Electus Recruitment Solutions - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-23643_225924769
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Controller
 company: Fletcher George - Agency - Permanent
 location: Surrey
@@ -1786,7 +1810,7 @@ title: Service Advisor - JLR Guildford
 company: Group 1 Automotive - Company - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2652547
+job_id: jobg8-2687548
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

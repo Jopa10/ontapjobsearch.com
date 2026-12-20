@@ -4,7 +4,7 @@
 - Live route: `/fareham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 6
+- Effective included jobs: 7
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 102
-- automatic exclude: 48
-- effective include: 6
-- effective review: 102
-- effective exclude: 48
+- automatic include: 7
+- automatic review: 95
+- automatic exclude: 46
+- effective include: 7
+- effective review: 95
+- effective exclude: 46
 
-## INCLUDE (6)
+## INCLUDE (7)
 
 ---
 action: 
@@ -76,6 +76,18 @@ reason: Exact approved Fareham workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Part Time Purchase Ledger
+company: Cluett Reeve
+location: fareham
+source: WhatJobs
+job_id: whatjobs-da1b0e7a0ba2eaaefbc6626ef432504d77a21e7e8ca7d98d1ea6140d731baef0
+reason: Exact approved Fareham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Purchase Ledger
 company: CMA Recruitment Group - Agency - Temporary
 location: Fareham
@@ -96,7 +108,7 @@ job_id: jobg8-23643_225892521
 reason: Exact approved Fareham workplace.
 ---
 
-## REVIEW (102)
+## REVIEW (95)
 
 ---
 action: 
@@ -155,18 +167,6 @@ company: Agincare Group
 location: hayling island
 source: WhatJobs
 job_id: whatjobs-5b3d6ac0d50e08d65c0a7f6aecd67dbdad8506969356ddeeec91d9a2c764c50a
-reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Agincare Group
-location: north hayling
-source: WhatJobs
-job_id: whatjobs-993cee9e81b3be94f2b663b03ea2ff9f20f192dbfb9018ad9b0ae7152c34490f
 reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -275,18 +275,6 @@ company: CMA Recruitment Group - Agency - Temporary
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225868338
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Brand Manager
-company: The Work Shop Resourcing Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225855164
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -510,18 +498,6 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: Digital Acquisition Specialist - B2B Growth & Performance Marketing
-company: RecruitmentRevolution.com - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225905107
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Document Controller
 company: FBR Construction Recruitment - Agency - Permanent
 location: Hampshire
@@ -635,18 +611,6 @@ company: Reality HR - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225924787
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Administrator
-company: Trusted Technology Partnership
-location: ringwood, hampshire
-source: WhatJobs
-job_id: whatjobs-b9d6e946fb580861e49e8cbaaf03db30a5298042e35f38f2c6394ecbdbe06379
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -918,18 +882,6 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: PPC Professional
-company: Cluett Reeve
-location: hampshire
-source: WhatJobs
-job_id: whatjobs-b66602bed897d678bac8ae3db5ec9ddeba2d8845b7be3dab817557ae3873cd8b
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Practice Bookkeeper
 company: Curtis Recruitment Limited - Agency - Permanent
 location: Hampshire
@@ -1122,18 +1074,6 @@ reason: The stated location is broader or less specific than the approved Fareha
 action: 
 decision: review
 automatic_decision: review
-title: SEO & PPC Manager
-company: Talent Search Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225924397
-reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Service administrator
 company: Berry Recruitment - Agency - Permanent
 location: Gosport
@@ -1174,7 +1114,7 @@ title: Service Advisor - Ford Basingstoke
 company: Group 1 Automotive - Company - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2649257
+job_id: jobg8-2685279
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
@@ -1291,18 +1231,6 @@ action:
 decision: review
 automatic_decision: review
 title: Weekend Receptionist
-company: Barchester Healthcare
-location: hayling island
-source: WhatJobs
-job_id: whatjobs-5592111217fb6054369ef36f60101887ad5cc5f4bc8636596eb0f075e6feb0d5
-reason: No approved Fareham employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Weekend Receptionist
 company: Barchester Healthcare - Company - Permanent
 location: Hampshire
 source: JobG8
@@ -1322,7 +1250,7 @@ job_id: jobg8-23643_225900062
 reason: The stated location is broader or less specific than the approved Fareham employment market and needs review.
 ---
 
-## EXCLUDE (48)
+## EXCLUDE (46)
 
 ---
 action: 
@@ -1496,18 +1424,6 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Careers Coordinator
-company: AWD online
-location: southampton
-source: WhatJobs
-job_id: whatjobs-1e6b72490e7af833fa5918748e35d53024e685679768c513cd645acc78f34820
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Complaints Administrator
 company: The Oyster Partnership - Agency - Contract
 location: Portsmouth
@@ -1556,35 +1472,11 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Digital Acquisition Specialist - B2B Growth & Performance Marketing
-company: Recruitment Revolution
-location: basingstoke
-source: WhatJobs
-job_id: whatjobs-845d765a48872f02ba8670a545ccae6f7fa4b88f7ede4d844d7ef6533ac40808
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Distribution Administration Assistant
 company: Rullion Managed Services - Agency - Contract
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225898958
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Ecommerce Specialist
-company: GARMIN (EUROPE) LIMITED
-location: eastleigh
-source: WhatJobs
-job_id: whatjobs-1aa936941773d335fa68ec7229a1f1402da21492933beaa531b0cb5d67431170
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -1645,6 +1537,18 @@ company: WR Logistics - Agency - Permanent
 location: Eastleigh
 source: JobG8
 job_id: jobg8-23643_225911839
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: HR Administrator
+company: Reality HR
+location: basingstoke
+source: WhatJobs
+job_id: whatjobs-e4ba4f75acf5b05467fe51fd4229f8a52d693d9b2e27e3537fe23772e0045ce8
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 
@@ -1748,18 +1652,6 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Marketing Executive - Vendor & Demand Generation
-company: 100% IT Recruitment Ltd
-location: basingstoke
-source: WhatJobs
-job_id: whatjobs-36806b88e1ecd00d50b515077cf1636eae7499308c76e14198f57913b9352040
-reason: The stated workplace belongs outside the approved Fareham employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Operations Co-ordinator
 company: Amour Recruitment - Agency - Permanent
 location: Portsmouth
@@ -1808,6 +1700,18 @@ reason: The stated workplace belongs outside the approved Fareham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: PPC Professional
+company: Cluett Reeve
+location: eastleigh
+source: WhatJobs
+job_id: whatjobs-8aa4f405184d8a61880a4706e98e32a472186f3d7a7935ceee119a67736e706c
+reason: The stated workplace belongs outside the approved Fareham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Programme Administrator
 company: Tate - Agency - Temporary
 location: Winchester
@@ -1848,7 +1752,7 @@ title: Senior Administrator
 company: Colten Care Limited
 location: winchester
 source: WhatJobs
-job_id: whatjobs-a81112064ee8de1474e45988e08edcafda357dff7408604d659823b2d3ccccc4
+job_id: whatjobs-25bfb8a6045fc83ff4af3b1571db29b1c8aef36d4953ee199fd111a360f264ff
 reason: The stated workplace belongs outside the approved Fareham employment market.
 ---
 

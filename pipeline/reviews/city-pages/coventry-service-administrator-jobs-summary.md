@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 19
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 19
+- automatic include: 18
 - automatic review: 7
 - automatic exclude: 64
-- effective include: 19
+- effective include: 18
 - effective review: 7
 - effective exclude: 64
 
-## INCLUDE (19)
+## INCLUDE (18)
 
 ---
 action: 
@@ -129,18 +129,6 @@ company: DCV Technologies - Agency - Contract
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225903474
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Email & CRM Specialist
-company: Gleeson Recruitment Group - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225883930
 reason: Approved Coventry catchment.
 ---
 
@@ -464,6 +452,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Assistant Finance Manager
+company: Blusource Professional Services Ltd - Agency - Permanent
+location: Nuneaton
+source: JobG8
+job_id: jobg8-23643_225926844
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: BMW Trainee Service Advisor
 company: Sytner - Company - Permanent
 location: Warwickshire
@@ -708,7 +708,7 @@ title: Jaguar Land Rover Service Advisor
 company: Sytner Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2651656
+job_id: jobg8-2686811
 reason: Separate employment market.
 ---
 
@@ -721,18 +721,6 @@ company: Hatched Recruitment Group - Agency - Temporary
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225916827
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Manager
-company: Harris Hill Charity Recruitment Specialists - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2656468
 reason: Separate employment market.
 ---
 

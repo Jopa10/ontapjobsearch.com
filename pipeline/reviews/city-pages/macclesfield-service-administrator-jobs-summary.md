@@ -4,7 +4,7 @@
 - Live route: `/macclesfield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 11
+- automatic include: 6
+- automatic review: 16
 - automatic exclude: 0
-- effective include: 5
-- effective review: 11
+- effective include: 6
+- effective review: 16
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (6)
 
 ---
 action: 
@@ -64,6 +64,18 @@ reason: Exact approved Macclesfield workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Support Administrator
+company: Peaks & Plains Housing Trust
+location: macclesfield
+source: WhatJobs
+job_id: whatjobs-968a0ec1b21070a55460976315ae20bcd6062b87b5cd35cd84379d5f2ed96150
+reason: Exact approved Macclesfield workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Temporary School Admin (Spring Term)
 company: Premier Education Ltd - Agency - Temporary
 location: Macclesfield
@@ -84,7 +96,7 @@ job_id: teaching-vacancies-vi-support-administrator
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (11)
+## REVIEW (16)
 
 ---
 action: 
@@ -95,6 +107,66 @@ company: Adelaide School
 location: Crewe
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-assistant-adelaide-school
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-20279_65265-ca303eac9d601a8b4b3e2629f842f6a8
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-20279_65265-d1c6bd5673f826e43797e1c92de24d69
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Chemical Operations Coordinator
+company: Li Ca Scientific Recruitment
+location: knutsford
+source: WhatJobs
+job_id: whatjobs-6988cacf8c8ef3c5d2ca8cd18cc4da64a8a8ac3c85773815e355f82c7c423670
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-20279_65265-bce180f9075237062f9ba04857f8e0b6
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-20279_65265-5f053ed6bc220092db88c81c1fa679dd
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -198,11 +270,11 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Sales Coordinator
-company: Hays Business Support - Agency - Permanent
+title: Sales Advisor - Uncapped Commission
+company: EE - Company - Permanent
 location: Knutsford
 source: JobG8
-job_id: jobg8-23643_225918140
+job_id: jobg8-20279_65265-a687a195cf015d3630943b2bd1c205d0
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -210,11 +282,11 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Service Planner
-company: MURVILLE CONSULTANCY LIMITED
-location: knutsford
-source: WhatJobs
-job_id: whatjobs-ba2058aea08b81dd9cd99ae63761c0a0acb526190fd8471c389f8525413e23a5
+title: Sales Coordinator
+company: Hays Business Support - Agency - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-23643_225918140
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

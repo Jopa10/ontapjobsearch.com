@@ -4,7 +4,7 @@
 - Live route: `/leeds/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 64
+- Effective included jobs: 61
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 64
-- automatic review: 37
+- automatic include: 61
+- automatic review: 35
 - automatic exclude: 38
-- effective include: 64
-- effective review: 37
+- effective include: 61
+- effective review: 35
 - effective exclude: 38
 
-## INCLUDE (64)
+## INCLUDE (61)
 
 ---
 action: 
@@ -129,6 +129,18 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225913367
+reason: Approved Leeds catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Affiliate Marketing Lead
+company: Hackajob Ltd
+location: leeds
+source: WhatJobs
+job_id: whatjobs-9fa06a3cf5ad0d24592d1f5bdc387dc9ad3a9cb715359535cd92ac945dbd0a16
 reason: Approved Leeds catchment.
 ---
 
@@ -472,18 +484,6 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Interim HR Administrator, Leeds
-company: ASD
-location: leeds
-source: WhatJobs
-job_id: whatjobs-da86d9b68b701ce3cbfb1c8c6c5d74f6ab5e3a8799df122ddb68cd7c24602389
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Marketing Assistant
 company: Lucy Walker Recruitment - Agency - Permanent
 location: Leeds
@@ -688,18 +688,6 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Sales & Marketing Executive
-company: A-List Marketing
-location: leeds
-source: WhatJobs
-job_id: whatjobs-826e1ee57087415128694c84fd98ae11840f8ba89b0dabfbbf34cbbd566d4671
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales Administrator
 company: Stafforce Recruitment - Agency - Contract
 location: Leeds
@@ -717,18 +705,6 @@ company: Bennett and Game Recruitment LTD - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225894272
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior Insolvency Administrator
-company: DECIPHER CONSULTING RECRUITMENT LIMITED
-location: leeds
-source: WhatJobs
-job_id: whatjobs-85fa82ada5d769f02c82f7886e621adf98344a0c0206947fc56df112f736cfc4
 reason: Approved Leeds catchment.
 ---
 
@@ -760,18 +736,6 @@ reason: Approved Leeds catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Social Media Account Manager
-company: Outsource
-location: leeds
-source: WhatJobs
-job_id: whatjobs-e7b6375c4688467019f17fcbfd8d202a1080a028953a809eb536a2308e594540
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Team Administrator
 company: Lucy Walker Recruitment - Agency - Permanent
 location: Leeds
@@ -792,7 +756,7 @@ job_id: nhs-5797033
 reason: Approved Leeds catchment.
 ---
 
-## REVIEW (37)
+## REVIEW (35)
 
 ---
 action: 
@@ -814,20 +778,8 @@ title: Activities Coordinator
 company: Exemplar Health Care
 location: castleford
 source: WhatJobs
-job_id: whatjobs-24d61e0f4f9b14e0a5196c436ed6e46c7c04c667ecd2250f46d4c85344702603
+job_id: whatjobs-75097f26782004a989177bb79d4425234f89ed3faffc5e812c7a4067ff03db14
 reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Exemplar Health Care
-location: west yorkshire
-source: WhatJobs
-job_id: whatjobs-463b021a8297605bde39d7ac4156fd497f320c7cba3acb74ff4717b65a3d6410
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -864,18 +816,6 @@ location: Batley
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-community-spaces
 reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Affiliate Marketing Lead
-company: Hackajob Ltd
-location: west yorkshire
-source: WhatJobs
-job_id: whatjobs-69ea73a8d55ea0611b24c66c98fd3d29c754363af1d20702ac3d16b39aa465d2
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -970,7 +910,7 @@ title: Credit Controller
 company: JLA Limited
 location: sowerby bridge
 source: WhatJobs
-job_id: whatjobs-02267998d4d86583b1da75f5d5b7bc90bd6729726b38e90897021080790bd8a2
+job_id: whatjobs-0828fbc1fe23a905ceb42c553956e9f735f5f5f9d068de164aeec03ea5142885
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -982,7 +922,7 @@ title: Credit Controller
 company: Ramsay Health Care
 location: bingley
 source: WhatJobs
-job_id: whatjobs-1f43810034a0ff0b244debc7366eb5996ea1401be33b8e950f3f4644e15422bd
+job_id: whatjobs-a4e4f2c21df8c80919f7e9fd96d87fa68f262b6c367f971201137c3f3758681a
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 

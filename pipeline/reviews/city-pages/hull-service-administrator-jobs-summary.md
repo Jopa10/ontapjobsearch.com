@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 8
+- automatic review: 9
 - automatic exclude: 0
 - effective include: 16
-- effective review: 8
+- effective review: 9
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -216,7 +216,19 @@ job_id: jobg8-23643_225918281
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (9)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: SAB CONSULTING YORKSHIRE LIMITED
+location: east yorkshire
+source: WhatJobs
+job_id: whatjobs-1a87f6836c1411b96f3ccd20ae53ad3165d6ada61cf0b40878682d13084622b9
+reason: Broad regional location; review before Hull inclusion.
+---
 
 ---
 action: 
@@ -238,7 +250,7 @@ title: BOM Administrator
 company: Consortium Professional Recruitment - Agency - Permanent
 location: Hessle
 source: JobG8
-job_id: jobg8-2648501
+job_id: jobg8-2684791
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -310,7 +322,7 @@ title: Planning Administrator
 company: Staffline Operations
 location: north dalton
 source: WhatJobs
-job_id: whatjobs-87c6e19317e8c8b0d6fb5cb6a6d127c18e8d43579bd280fde39292fdcfa9599b
+job_id: whatjobs-22483d4e777d54f54c7e747b16d585fc526be9e80ea5152b2d21f3d2804087db
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

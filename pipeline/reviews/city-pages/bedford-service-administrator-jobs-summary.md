@@ -358,7 +358,7 @@ title: Group Company Secretary
 company: Gedu Global
 location: luton
 source: WhatJobs
-job_id: whatjobs-45eba3a73ddb9a1eaff28a82a16908cd51cfaf23202d9407cb20f77235de8099
+job_id: whatjobs-10eb60faae0ebd22a9d79eb43b27146eb8ff7bbcbf370a1ec7c89089c6f6b3ef
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

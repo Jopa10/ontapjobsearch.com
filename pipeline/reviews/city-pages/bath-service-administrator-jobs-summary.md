@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 63
+- automatic review: 60
 - automatic exclude: 0
 - effective include: 4
-- effective review: 63
+- effective review: 60
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -44,7 +44,7 @@ title: Part Time Site Administrator
 company: Bucks & Berks Recruitment PLC
 location: bath
 source: WhatJobs
-job_id: whatjobs-8436a43d6cb25d4e3e4fd5713ff472b4b4ed546f79e9d1367652395b666c580d
+job_id: whatjobs-bdf78965457f2728c84f439fbe5a919a3dd40119c7340545629305012a623c17
 reason: Exact approved Bath workplace.
 ---
 
@@ -72,7 +72,7 @@ job_id: jobg8-23643_225909310
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (63)
+## REVIEW (60)
 
 ---
 action: 
@@ -310,7 +310,7 @@ title: Credit Controller
 company: The Recruitment Solution (London) Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2653880
+job_id: jobg8-2688444
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -594,18 +594,6 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Production Administrator
-company: Boughey
-location: south gloucestershire
-source: WhatJobs
-job_id: whatjobs-3e94d8fb50f184cf81d921566a34d068b98f5c800981f1ed4f6d12db81ecf73a
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Project Administrator
 company: Hays Business Support - Agency - Temporary
 location: Bristol
@@ -726,35 +714,11 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
-title: Senior Paralegal | Catastrophic Injury
-company: TSR Legal - South West
-location: bristol
-source: WhatJobs
-job_id: whatjobs-ef94cc143f2def3b1a9943172be1c8ca026f404204e89f5f44f5ef2fb99b310c
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Senior Service Coordinator
 company: Veolia - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225875906
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Coordinator
-company: Jones Lang LaSalle Limited
-location: bristol city
-source: WhatJobs
-job_id: whatjobs-126ad3d6b86015de5269d17ae16505421c987a459faae1012fa564f14130c594
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

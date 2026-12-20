@@ -4,7 +4,7 @@
 - Live route: `/newtownabbey/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 1
+- Effective included jobs: 0
 - Threshold currently met: no
 
 ## How to review
@@ -15,28 +15,28 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 1
-- automatic review: 13
+- automatic include: 0
+- automatic review: 14
 - automatic exclude: 0
-- effective include: 1
-- effective review: 13
+- effective include: 0
+- effective review: 14
 - effective exclude: 0
 
-## INCLUDE (1)
+## INCLUDE (0)
+
+## REVIEW (14)
 
 ---
 action: 
-decision: include
-automatic_decision: include
-title: HR Administrator
-company: Ecruit
-location: newtownabbey
+decision: review
+automatic_decision: review
+title: Accounts Payable Administrator
+company: Douglas & Grahame
+location: carrickfergus
 source: WhatJobs
-job_id: whatjobs-58e8d78a959a25ba8e0eaf537f67d2de9e472cac794272fae2778f31ea69c5c6
-reason: Exact approved Newtownabbey workplace.
+job_id: whatjobs-a74ad32ac924fa74a740f8e98a39914aa665e67d64306cec6934ef77698e5bcc
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
-
-## REVIEW (13)
 
 ---
 action: 
@@ -138,11 +138,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Office Assistant - Part time
-company: Affinity People - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225948587
+title: HR Administrator
+company: Hackajob Ltd
+location: belfast
+source: WhatJobs
+job_id: whatjobs-a41bbb048bfe8057d08ff55c72eec0b195ef2e7cc52be72824285803f2b5a69a
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -150,11 +150,11 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Payroll & Time Administrator
-company: Guidant Global
-location: belfast harbour estate
-source: WhatJobs
-job_id: whatjobs-be06c3e344c3633fb45d466c022fdb86f45dce57491946f843cc39a14a87e67f
+title: Office Assistant - Part time
+company: Affinity People - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-23643_225948587
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

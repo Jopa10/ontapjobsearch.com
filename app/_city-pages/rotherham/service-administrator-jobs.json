@@ -1,5 +1,26 @@
 [
   {
+    "title": "Accounts Payable Clerk",
+    "job_id": "whatjobs-45819ff0d25843d532a844a9d05a9fd484634ceb64f28bbfa266cc458345f808",
+    "region": "Yorkshire - South",
+    "source": "WhatJobs",
+    "company": "Beyond Talent Solutions Limited",
+    "country": "UK",
+    "category": "Finance / Accounts",
+    "location": "rotherham",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4321967__4280?utm_source=4280&utm_medium=feed&keyword=Accounts-Payable-Clerk&location=rotherham&geoID=900",
+    "salary_max": "28000.0",
+    "salary_min": "28000.0",
+    "description": "Beyond Talent Solutions is proud to be partnering with a well-established, family-run service business in Rotherham, who are looking to recruit a dedicated Accounts Payable Clerk on a 6-month fixed-term contract. This is a great opportunity to join a friendly and supportive finance team within a people-focused organisation that values its employees and takes pride in delivering excellent service t...\n\nWHJS1_UKTJ",
+    "posted_date": "2026-12-19",
+    "salary_text": "£28000 per year",
+    "closing_date": "",
+    "salary_period": "annual",
+    "advertiser_name": "Beyond Talent Solutions Limited",
+    "employment_type": "Temporary Contract",
+    "posted_date_basis": "source"
+  },
+  {
     "job_id": "teaching-vacancies-receptionist-admin-assistant-31009fe4-5772-4936-8c25-09cdbe707c09",
     "title": "Receptionist & Admin Assistant",
     "company": "Willow Tree Academy",
@@ -22,6 +43,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Willow Tree Academy",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -41,6 +65,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3672-26-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

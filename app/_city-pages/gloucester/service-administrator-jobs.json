@@ -149,27 +149,6 @@
     "posted_date_basis": "ontap_first_published"
   },
   {
-    "title": "Residential Conveyancing Paralegal",
-    "job_id": "whatjobs-bedd0390000b185bbc8a242b877bf0320db575c4edacefe08b4837bc1cab499d",
-    "region": "Gloucestershire",
-    "source": "WhatJobs",
-    "company": "TSR Legal - South West",
-    "country": "UK",
-    "category": "Legal Assistant / Paralegal",
-    "location": "gloucester",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5745_1626367__4280?utm_source=4280&utm_medium=feed&keyword=Residential-Conveyancing-Paralegal&location=gloucester&geoID=728",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "Residential Conveyancing Paralegal\n\nTSR Legal are delighted to be working with a well-established and highly regarded law firm in Gloucester who are looking to appoint a Residential Conveyancing Paralegal to join their busy and growing property team.\n\nThis is an excellent opportunity for an ambitious and organised Paralegal looking to develop their experience within residential conveyancing, working a...\n\nCRWG1_UKTJ",
-    "posted_date": "2026-12-19",
-    "salary_text": "",
-    "closing_date": "",
-    "salary_period": "",
-    "advertiser_name": "TSR Legal - South West",
-    "employment_type": "",
-    "posted_date_basis": "source"
-  },
-  {
     "job_id": "23643_225941230",
     "title": "Sales Support Coordinator",
     "company": "i2i Recruitment - Agency - Permanent",
@@ -211,6 +190,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00140",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

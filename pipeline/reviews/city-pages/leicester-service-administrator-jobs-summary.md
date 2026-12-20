@@ -4,7 +4,7 @@
 - Live route: `/leicester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 16
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 73
+- automatic include: 15
+- automatic review: 70
 - automatic exclude: 0
-- effective include: 16
-- effective review: 73
+- effective include: 15
+- effective review: 70
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (15)
 
 ---
 action: 
@@ -69,18 +69,6 @@ company: Thomas Estley Community College
 location: Leicester
 source: Teaching Vacancies
 job_id: teaching-vacancies-careers-co-ordinator-administrator
-reason: Exact approved Leicester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Estimator / Sales Coordinator
-company: Simtec Materials Testing
-location: leicester
-source: WhatJobs
-job_id: whatjobs-a10287838332fafb270b172923945f5911c971f71ba56f57dfb00f8d012a7810
 reason: Exact approved Leicester workplace.
 ---
 
@@ -216,7 +204,7 @@ job_id: jobg8-23643_225888658
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (73)
+## REVIEW (70)
 
 ---
 action: 
@@ -426,18 +414,6 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Administrator/PA - Temp
-company: Tangent House Day Nursery - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225913763
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Assistant Accountant
 company: SF Partners - Agency - Permanent
 location: Market Harborough
@@ -466,7 +442,7 @@ title: Care Rota Coordinator / Scheduler
 company: New Horizons Care
 location: market harborough
 source: WhatJobs
-job_id: whatjobs-0ef401a065439ee8b4bd8ad4eeaa85d6a3157cf750379412a035f6ed1450bbc7
+job_id: whatjobs-10a108d38b25c60eea4fb143615bd666f42018fd0e0a17b5c3a9ab259cca96f4
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -491,18 +467,6 @@ company: Refresco Drinks UK Limited - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-108467777
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Communications & Marketing Manager
-company: Michael Page - Agency - Contract
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225899714
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -671,18 +635,6 @@ company: Pontoon - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225945107
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Business Partner
-company: emh group
-location: coalville
-source: WhatJobs
-job_id: whatjobs-997d42019e034f8dfa50f8072860a4ae3a20f045c8b8978b36d82ae409244750
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

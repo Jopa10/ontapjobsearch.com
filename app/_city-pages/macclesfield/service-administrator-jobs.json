@@ -47,6 +47,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Whirley Primary School",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -73,6 +76,27 @@
     "work_pattern": "Full Time",
     "salary_period": "Annual",
     "posted_date_basis": "ontap_first_published"
+  },
+  {
+    "title": "Support Administrator",
+    "job_id": "whatjobs-968a0ec1b21070a55460976315ae20bcd6062b87b5cd35cd84379d5f2ed96150",
+    "region": "Cheshire - East",
+    "source": "WhatJobs",
+    "company": "Peaks & Plains Housing Trust",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "macclesfield",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4322162__4280?utm_source=4280&utm_medium=feed&keyword=Support-Administrator&location=macclesfield&geoID=345",
+    "salary_max": "26769.0",
+    "salary_min": "26769.0",
+    "description": "Support Administrator\n\nMacclesfield, Cheshire – office based\n\n£25,997.34 increasing to £26,769.84 following probationary period\n\nFull-time, 37 hours per week (permanent)\n\nPeaks & Plains Housing Trust is a local company with a portfolio of approximately 5000 homes in Macclesfield and the surrounding areas. We are passionate about what we do in providing high-quality homes and investing in our communities...\n\nWHJS1_UKTJ",
+    "posted_date": "2026-12-19",
+    "salary_text": "£26769 per year",
+    "closing_date": "",
+    "salary_period": "annual",
+    "advertiser_name": "Peaks & Plains Housing Trust",
+    "employment_type": "Permanent Contract",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "23643_225921152",
@@ -122,6 +146,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "The Fallibroome Academy",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

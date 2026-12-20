@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 30
+- Effective included jobs: 31
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 30
+- automatic include: 31
 - automatic review: 12
-- automatic exclude: 21
-- effective include: 30
+- automatic exclude: 22
+- effective include: 31
 - effective review: 12
-- effective exclude: 21
+- effective exclude: 22
 
-## INCLUDE (30)
+## INCLUDE (31)
 
 ---
 action: 
@@ -188,7 +188,7 @@ title: Exams Administrator
 company: The Sheffield College
 location: sheffield
 source: WhatJobs
-job_id: whatjobs-99274042b5bcc3c5d694e22ba38bcec8c93a24a38dbe9124204640ea519ecdba
+job_id: whatjobs-ba44e197c3f0c9b31463e27a6408073915fee3384d410552971bef939c20e2ae
 reason: Approved Sheffield catchment.
 ---
 
@@ -249,6 +249,18 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225917048
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Controls Officer
+company: Lynx Employment Services Ltd
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-b55275f369497c0d72f24a50919dd5f1be6785854143bc27f87866ad9b1f3cd0
 reason: Approved Sheffield catchment.
 ---
 
@@ -530,7 +542,31 @@ job_id: jobg8-23643_225907693
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (21)
+## EXCLUDE (22)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Beyond Talent Solutions Limited
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-ae98378aa9a1c7e303ca4329e00876c14a8cbf9b96def2a40a84b7d812acf718
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Clerk
+company: Beyond Talent Solutions Limited
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-45819ff0d25843d532a844a9d05a9fd484634ceb64f28bbfa266cc458345f808
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -745,18 +781,6 @@ company: Willow Tree Academy
 location: Rotherham
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-admin-assistant-31009fe4-5772-4936-8c25-09cdbe707c09
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Recruitment Account Coordinator - FTC
-company: Staffline Operations
-location: doncaster
-source: WhatJobs
-job_id: whatjobs-7235f7e329e0e19dc0be2f21283cac508a771936c63987ca55100da938953a21
 reason: Separate employment market.
 ---
 

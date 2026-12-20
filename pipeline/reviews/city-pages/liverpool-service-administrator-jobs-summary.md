@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 31
+- Effective included jobs: 27
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 31
+- automatic include: 27
 - automatic review: 0
 - automatic exclude: 0
-- effective include: 31
+- effective include: 27
 - effective review: 0
 - effective exclude: 0
 
-## INCLUDE (31)
+## INCLUDE (27)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: King's Leadership Academy, Liverpool
 location: Liverpool
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-king-s-leadership-academy-liverpool
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Brand & Marketing Manager
-company: Zachary Daniels Recruitment - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225905374
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -184,18 +172,6 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Marketing Communications & Liaison Officer
-company: Reed Specialist Recruitment - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225945373
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Marketing Manager
 company: Construction Resources - Agency - Permanent
 location: Liverpool
@@ -213,18 +189,6 @@ company: Vitaflo International Ltd
 location: liverpool
 source: WhatJobs
 job_id: whatjobs-cf4677936f89e3b56433623544a3b0e4a8e1b21cab3127a0b76a9e46d69573af
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paid Media Specialist
-company: Zachary Daniels Ltd
-location: liverpool
-source: WhatJobs
-job_id: whatjobs-da2396ff57b14ca5900d3597449719e88a661ede620e69a4111d1c4e8b566909
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -261,6 +225,18 @@ company: JGA Recruitment - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225896332
+reason: Approved conservative Liverpool launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Advisor
+company: ADAPTABLE RECRUITMENT LTD
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-d22aaf1152d940dbd3554731da1215852af229393d8fc5f180ecd0386db2d8e6
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -340,35 +316,11 @@ reason: Approved conservative Liverpool launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Senior PPC Executive
-company: Aspire Recruitment
-location: liverpool
-source: WhatJobs
-job_id: whatjobs-151476adeaab7e2dfae9037b93d08caf85a5116c98cb6fc630ea0d1ec76b1f53
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Delivery Coordinator - HMRC Liverpool
 company: Sodexo - Company - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-23643_225940568
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Social Media & Influencer Manager
-company: Reed Specialist Recruitment - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-23643_225943753
 reason: Approved conservative Liverpool launch catchment.
 ---
 

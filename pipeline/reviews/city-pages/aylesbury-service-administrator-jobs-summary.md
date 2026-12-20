@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 59
+- automatic review: 60
 - automatic exclude: 0
 - effective include: 3
-- effective review: 59
+- effective review: 60
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: nhs-5717360
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (59)
+## REVIEW (60)
 
 ---
 action: 
@@ -224,18 +224,6 @@ decision: review
 automatic_decision: review
 title: Credit Controller
 company: Marc Daniels
-location: high wycombe
-source: WhatJobs
-job_id: whatjobs-190d4cc81b680d7604fe22715396ce1e27614a406307aaf280d24bebe02512fa
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Marc Daniels
 location: wooburn
 source: WhatJobs
 job_id: whatjobs-e53e0ffb5eacee24f22c23441470702cbb232ad0de30a35b0037ec891005f9ce
@@ -359,6 +347,18 @@ company: The Resourcing Team - Agency - Permanent
 location: Buckingham
 source: JobG8
 job_id: jobg8-23643_225950846
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior Content Marketing Executive
+company: Cameo Consultancy (Recruitment) Limited
+location: buckingham, buckinghamshire
+source: WhatJobs
+job_id: whatjobs-e862486746a38f7c47237ebbf840e0c04a113a165bf18712c58029a145ea4b82
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -527,6 +527,18 @@ company: Think Specialist Recruitment - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-23643_225870668
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Recruitment & HR Administrator
+company: Bucks & Berks Recruitment PLC
+location: high wycombe
+source: WhatJobs
+job_id: whatjobs-1496a21a96f94f61a759482d6ba702a84433686a98a28abf074a74891cde38f5
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

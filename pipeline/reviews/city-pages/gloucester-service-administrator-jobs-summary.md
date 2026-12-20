@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 52
+- automatic include: 8
+- automatic review: 49
 - automatic exclude: 0
-- effective include: 9
-- effective review: 52
+- effective include: 8
+- effective review: 49
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (8)
 
 ---
 action: 
@@ -112,18 +112,6 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Residential Conveyancing Paralegal
-company: TSR Legal - South West
-location: gloucester
-source: WhatJobs
-job_id: whatjobs-bedd0390000b185bbc8a242b877bf0320db575c4edacefe08b4837bc1cab499d
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales Support Coordinator
 company: i2i Recruitment - Agency - Permanent
 location: Gloucester
@@ -132,7 +120,7 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (52)
+## REVIEW (49)
 
 ---
 action: 
@@ -143,18 +131,6 @@ company: Lift Schools
 location: stroud
 source: WhatJobs
 job_id: whatjobs-05431a9948aad1de2f29f96d010e441968d563e33bc7398051a86490bceebd76
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Access Arrangement Coordinator (PT, 13hrs)
-company: Lift Schools
-location: tetbury
-source: WhatJobs
-job_id: whatjobs-6a561e1b7627bf9271ed0a6d246665dd84b1026c16ca60fb3cf07770a23b6a50
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -695,30 +671,6 @@ company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225868954
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Social Media & Content Executive - Moreton-in-marsh
-company: Hiddenwell
-location: moreton in marsh
-source: WhatJobs
-job_id: whatjobs-69fe2a81341486fdce2e6f8a0d58255316f6e7f03945906eefceeab338a3385c
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Social Worker
-company: Sheldon Phillips Ltd - Agency - Permanent
-location: Cheltenham
-source: JobG8
-job_id: jobg8-23643_225940957
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

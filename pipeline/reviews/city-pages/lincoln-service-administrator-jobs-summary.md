@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 24
+- Effective included jobs: 23
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 24
-- automatic review: 22
+- automatic include: 23
+- automatic review: 19
 - automatic exclude: 0
-- effective include: 24
-- effective review: 22
+- effective include: 23
+- effective review: 19
 - effective exclude: 0
 
-## INCLUDE (24)
+## INCLUDE (23)
 
 ---
 action: 
@@ -32,7 +32,7 @@ title: Accounts Senior
 company: Accomplish Today Limited
 location: lincoln
 source: WhatJobs
-job_id: whatjobs-f3c4a11e7675f0ee8f48a408986ac3b6731bc23b43842ecd77774c9249d54e83
+job_id: whatjobs-ba3b75d8c81a9857447e81869e7332fd154dfe427d9d5d3fbf5284f207f5b92d
 reason: Exact approved Lincoln workplace.
 ---
 
@@ -200,7 +200,7 @@ title: Production Planning Administrator
 company: Round Peg Solutions
 location: lincoln
 source: WhatJobs
-job_id: whatjobs-0ab4390f888be6e62f9b20af664727b658e038559460ca9fd3246b294e88bc23
+job_id: whatjobs-9d304d1005e794860c96a6d3d5b1f7ee6a661690adcea223f955a12b742c7f09
 reason: Exact approved Lincoln workplace.
 ---
 
@@ -238,18 +238,6 @@ location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225932619
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Ledger Controller
-company: Pratap Partnership Ltd
-location: lincoln
-source: WhatJobs
-job_id: whatjobs-aecc5964377daa51d507c475d2d6aa3d0cc9bbe069a776f3e9fbeed9cd62a1c8
-reason: Exact approved Lincoln workplace.
 ---
 
 ---
@@ -312,7 +300,7 @@ job_id: jobg8-23643_225935661
 reason: Exact approved Lincoln workplace.
 ---
 
-## REVIEW (22)
+## REVIEW (19)
 
 ---
 action: 
@@ -395,18 +383,6 @@ company: Blusource Professional Services Ltd - Agency - Permanent
 location: Louth
 source: JobG8
 job_id: jobg8-23643_225906368
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contract Administrator
-company: Sureserve Compliance Central
-location: boston
-source: WhatJobs
-job_id: whatjobs-6a0d73ffa9c9fc196d99b4a865dbceca346e0c5ff0a18ff4c9a36b66d8d0164e
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -511,18 +487,6 @@ action:
 decision: review
 automatic_decision: review
 title: Service Coordinator (Forklift/Plant Hire)
-company: Interaction - Northampton
-location: grantham
-source: WhatJobs
-job_id: whatjobs-27bbd2024a8c239e3fb19e55d1f111dd04f2b71e0cd352184985c3b825195842
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Coordinator (Forklift/Plant Hire)
 company: Interaction - Northampton - Agency - Permanent
 location: Grantham
 source: JobG8
@@ -563,18 +527,6 @@ company: Benjamin Edwards - Agency - Temporary
 location: Grimsby
 source: JobG8
 job_id: jobg8-23643_225897105
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Timesheet Administrator
-company: Sureserve Compliance Central
-location: boston
-source: WhatJobs
-job_id: whatjobs-181419e31799d5b1abd8b833ba836532023edded80fd5a493ed99e2d42eb6ff6
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

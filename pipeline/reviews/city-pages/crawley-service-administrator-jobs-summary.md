@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 57
-- automatic exclude: 23
+- automatic review: 53
+- automatic exclude: 22
 - effective include: 7
-- effective review: 57
-- effective exclude: 23
+- effective review: 53
+- effective exclude: 22
 
 ## INCLUDE (7)
 
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225864082
 reason: Exact approved Crawley workplace.
 ---
 
-## REVIEW (57)
+## REVIEW (53)
 
 ---
 action: 
@@ -168,18 +168,6 @@ location: Sussex
 source: JobG8
 job_id: jobg8-108475458
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Care UK
-location: haywards heath
-source: WhatJobs
-job_id: whatjobs-a36b1047cf1c29cc22519469cc818aa527cda94ef8a3a9f63e15ff0fc027dc75
-reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -282,18 +270,6 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Communications and Marketing Lead
-company: Michael Page - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225894010
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Control
 company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: Sussex
@@ -347,18 +323,6 @@ company: Michael Page - Agency - Temporary
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225919470
-reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Field Care Coordinator
-company: Care Outlook Ltd - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108352685
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -582,18 +546,6 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
-title: Product Quality Assurance Coordinator
-company: MorePeople
-location: bosham
-source: WhatJobs
-job_id: whatjobs-0c93f4b35b322a1d92c7e17c32674cfcfb332840fa279d2b18909d41504f0af0
-reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Project Administrator & CDM Coordinator
 company: Browne Construction - Agency - Permanent
 location: Sussex
@@ -718,7 +670,7 @@ title: Service Advisor - BMW Watford
 company: Group 1 Automotive - Company - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2654529
+job_id: jobg8-2688742
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
@@ -794,7 +746,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
-## EXCLUDE (23)
+## EXCLUDE (22)
 
 ---
 action: 
@@ -973,18 +925,6 @@ company: TELECOM ACQUISITIONS LTD - Agency - Permanent
 location: Horsham
 source: JobG8
 job_id: jobg8-2557656
-reason: The stated workplace belongs outside the approved Crawley employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Patient Services Administrator
-company: Park Practice
-location: Eastbourne, BN22 9PQ
-source: NHS Jobs
-job_id: nhs-5740365
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

@@ -373,5 +373,26 @@
     "work_pattern": "Part Time",
     "salary_period": "Annual",
     "posted_date_basis": "ontap_first_published"
+  },
+  {
+    "title": "Admin Assistant",
+    "job_id": "whatjobs-80be67755d147310fa031d29730267036823c4269a205e511f3855a9c80bf8c7",
+    "region": "North Scotland",
+    "source": "WhatJobs",
+    "company": "Hays",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "elgin",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4321389__4280?utm_source=4280&utm_medium=feed&keyword=Admin-Assistant&location=elgin&geoID=1084",
+    "salary_max": "15.0",
+    "salary_min": "14.5",
+    "description": "Your new company\n\nHays is delighted to be working with a well-established organisation based in Moray to recruit a Temporary Administrator for an initial period of approximately 3 months. This is an excellent opportunity to join a busy, supportive team where you will provide essential administrative and customer service support, helping to ensure the smooth running of daily operations.\n\nYour new role...\n\nWHJS1_UKTJ",
+    "posted_date": "2026-12-19",
+    "salary_text": "£14.5 - £15 per hour",
+    "closing_date": "",
+    "salary_period": "hourly",
+    "advertiser_name": "Hays",
+    "employment_type": "Temporary Contract",
+    "posted_date_basis": "source"
   }
 ]

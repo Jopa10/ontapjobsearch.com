@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 88
+- automatic review: 84
 - automatic exclude: 0
 - effective include: 1
-- effective review: 88
+- effective review: 84
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: jobg8-23643_225892281
 reason: Exact approved Wigston workplace.
 ---
 
-## REVIEW (88)
+## REVIEW (84)
 
 ---
 action: 
@@ -282,18 +282,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Administrator/PA - Temp
-company: Tangent House Day Nursery - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225913763
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Assistant Accountant
 company: SF Partners - Agency - Permanent
 location: Market Harborough
@@ -322,7 +310,7 @@ title: Care Rota Coordinator / Scheduler
 company: New Horizons Care
 location: market harborough
 source: WhatJobs
-job_id: whatjobs-0ef401a065439ee8b4bd8ad4eeaa85d6a3157cf750379412a035f6ed1450bbc7
+job_id: whatjobs-10a108d38b25c60eea4fb143615bd666f42018fd0e0a17b5c3a9ab259cca96f4
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -359,18 +347,6 @@ company: Refresco Drinks UK Limited - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-108467777
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Communications & Marketing Manager
-company: Michael Page - Agency - Contract
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225899714
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -522,18 +498,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Estimator / Sales Coordinator
-company: Simtec Materials Testing
-location: leicester
-source: WhatJobs
-job_id: whatjobs-a10287838332fafb270b172923945f5911c971f71ba56f57dfb00f8d012a7810
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Executive Assistant
 company: Blue Legal - Agency - Permanent
 location: Leicester
@@ -575,18 +539,6 @@ company: Pontoon - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225945107
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Business Partner
-company: emh group
-location: coalville
-source: WhatJobs
-job_id: whatjobs-997d42019e034f8dfa50f8072860a4ae3a20f045c8b8978b36d82ae409244750
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

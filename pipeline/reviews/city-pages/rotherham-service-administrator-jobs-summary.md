@@ -4,7 +4,7 @@
 - Live route: `/rotherham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 2
+- Effective included jobs: 3
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
-- automatic review: 61
+- automatic include: 3
+- automatic review: 62
 - automatic exclude: 0
-- effective include: 2
-- effective review: 61
+- effective include: 3
+- effective review: 62
 - effective exclude: 0
 
-## INCLUDE (2)
+## INCLUDE (3)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable Clerk
+company: Beyond Talent Solutions Limited
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-45819ff0d25843d532a844a9d05a9fd484634ceb64f28bbfa266cc458345f808
+reason: Exact approved Rotherham workplace.
+---
 
 ---
 action: 
@@ -48,7 +60,7 @@ job_id: teaching-vacancies-receptionist-admin-assistant-31009fe4-5772-4936-8c25-
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (61)
+## REVIEW (62)
 
 ---
 action: 
@@ -59,6 +71,18 @@ company: V-Recruit - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225867621
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Beyond Talent Solutions Limited
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-ae98378aa9a1c7e303ca4329e00876c14a8cbf9b96def2a40a84b7d812acf718
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -370,7 +394,7 @@ title: Exams Administrator
 company: The Sheffield College
 location: sheffield
 source: WhatJobs
-job_id: whatjobs-99274042b5bcc3c5d694e22ba38bcec8c93a24a38dbe9124204640ea519ecdba
+job_id: whatjobs-ba44e197c3f0c9b31463e27a6408073915fee3384d410552971bef939c20e2ae
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -606,6 +630,18 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Controls Officer
+company: Lynx Employment Services Ltd
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-b55275f369497c0d72f24a50919dd5f1be6785854143bc27f87866ad9b1f3cd0
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Polish speaking E-Commerce Executive
 company: French Selection - Agency - Permanent
 location: Sheffield
@@ -647,18 +683,6 @@ company: Sheffield Park Academy
 location: Sheffield
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recruitment Account Coordinator - FTC
-company: Staffline Operations
-location: doncaster
-source: WhatJobs
-job_id: whatjobs-7235f7e329e0e19dc0be2f21283cac508a771936c63987ca55100da938953a21
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

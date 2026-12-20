@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 87
+- automatic review: 86
 - automatic exclude: 0
 - effective include: 3
-- effective review: 87
+- effective review: 86
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225673829
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (87)
+## REVIEW (86)
 
 ---
 action: 
@@ -203,6 +203,18 @@ company: Practice Plus Group - Health in Justice
 location: Rugby, CV23 8AP
 source: NHS Jobs
 job_id: nhs-5774252
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Finance Manager
+company: Blusource Professional Services Ltd - Agency - Permanent
+location: Nuneaton
+source: JobG8
+job_id: jobg8-23643_225926844
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -450,18 +462,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Email & CRM Specialist
-company: Gleeson Recruitment Group - Agency - Permanent
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225883930
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Events and Volunteer Coordinator
 company: Historic Coventry Trust - Agency - Permanent
 location: Warwickshire
@@ -586,7 +586,7 @@ title: Jaguar Land Rover Service Advisor
 company: Sytner Group - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2651656
+job_id: jobg8-2686811
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -599,18 +599,6 @@ company: Hatched Recruitment Group - Agency - Temporary
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225916827
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Manager
-company: Harris Hill Charity Recruitment Specialists - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2656468
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

@@ -47,6 +47,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "Oakwood Primary Academy",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -72,6 +75,9 @@
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
     "working_arrangement_evidence": "",
+    "advertiser_name": "The Southfield Trust",
+    "advertiser_type": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -91,25 +97,9 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/B0164-26-00005",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
-    "posted_date_basis": "source"
-  },
-  {
-    "job_id": "nhs-5740365",
-    "source": "NHS Jobs",
-    "title": "Patient Services Administrator",
-    "company": "Park Practice",
-    "advertiser_name": "Park Practice",
-    "location": "Eastbourne, BN22 9PQ",
-    "region": "Sussex",
-    "salary": "£12.71",
-    "employment_type": "Permanent",
-    "posted_date": "2026-11-19T17:20:53.166083070",
-    "closing_date": "2026-12-19",
-    "description": "Due to expansion of our team, Park Practice GP surgery is looking to recruit a part-time Patient Services Administrator to work as part of our excellent and well-established team at Park Practice. The right person will have the skills and ability to work in a busy and demanding environment, with excellent communication and interpersonal skills. The successful applicant will be employed for 33 hours across the week (days and working hours to be confirmed subject to business need). Hours to be covered are 8am to 6.30pm. We also open 6.00pm-8.00pm on a Wednesday evening. The successful applicant will be expected to work this evening on a rotational basis (approximately 1 in 8). Your role as a Patient Services Administrator will require you to be the face of the practice. You will work in a very fast-paced environment, and the role will include answering the telephones, manning the reception desk, processing prescriptions, dealing with queries or carrying out administrative tasks. Key responsibilities include: Answering/forwarding incoming calls Handling and answering enquiries accurately and completely without dispensing advice, breaching patient confidentiality or making medical judgements Assit patients in completing online triage forms Dealing with patient queries Checking patients in for appointments Dealing with payments from patients Processing prescriptions and dealing with prescription queries Be aware of and abide by practice protocols and policies Verify new patient registrations Book recalls as advised by clinical staff Keep reception area clean and tidy Skills required: Strong communicator Excellent team working Organised and diligent Punctual Confident and responsible Excellent customer service skills Ability to prioritise and organise a busy day Calm and pleasant manner Resilience Starting salary for this role will be in line with national minimum wage. Please note that interviews for this position will initially take place via video call / telephone. We respectfully request that recruitment agencies do not contact us regarding this vacancy. The Patient Services Administrator is the first-line contact for most patients and other professionals, medical and allied staff. The main purpose of the job is to ensure that patients enquiries of whatever nature are dealt with efficiently and promptly, and that sufficient information is given to doctors and other staff at all times. Administrators work in a rota system covering all aspects of the practice administration system (telephone, front desk, prescriptions, Docman, results). Some post holders may also hold designated lead or specialist responsibilities in specific administrative areas, in addition to these core duties.",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0722-26-00000",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0722-26-00000",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
     "posted_date_basis": "source"
   }
 ]

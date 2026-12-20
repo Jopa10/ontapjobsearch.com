@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 46
+- automatic review: 47
 - automatic exclude: 0
 - effective include: 12
-- effective review: 46
+- effective review: 47
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225883306
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (46)
+## REVIEW (47)
 
 ---
 action: 
@@ -227,6 +227,18 @@ company: Provit Recruitment - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225913129
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Branch Administrator
+company: Stannah Management Services
+location: brackley
+source: WhatJobs
+job_id: whatjobs-184def0f4360c0738d53622e91f6e3cf4aa1999c52b52fcec594995aaf8d703a
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -382,7 +394,7 @@ title: Marketing Account Executive
 company: Commercial
 location: daventry
 source: WhatJobs
-job_id: whatjobs-af39d0f8d2ddedbb403ebc1067a2c423078e07518b909ddb0a582b5bad8d5425
+job_id: whatjobs-8c1609d30713c08f0efe53da2ea5dfb82d5042b0312b344ced5649d2198b1cfb
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -478,7 +490,7 @@ title: Part-time Quality Administrator
 company: SATRA Technology
 location: kettering
 source: WhatJobs
-job_id: whatjobs-38b6db12a6cddab9f17609767e258a8682a3053bc4aebfacf46efa8482906310
+job_id: whatjobs-78af81a67b94ba936fc403bd3004990ddd1f22106b5affbb80283eb8f8fd9c78
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

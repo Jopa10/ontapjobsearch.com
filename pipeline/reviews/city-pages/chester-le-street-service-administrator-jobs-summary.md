@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 76
+- automatic review: 105
 - automatic exclude: 0
 - effective include: 1
-- effective review: 76
+- effective review: 105
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: nhs-5795354
 reason: Exact approved Chester Le Street workplace.
 ---
 
-## REVIEW (76)
+## REVIEW (105)
 
 ---
 action: 
@@ -58,7 +58,7 @@ title: Accounts Assistant
 company: SI RECRUITMENT LIMITED
 location: seaton delaval
 source: WhatJobs
-job_id: whatjobs-d0117692c24a893de55f5fc0c4e549167b7bf4beeb9612e0957015de89fcfc66
+job_id: whatjobs-0536f9e4852fe4033d4c59dac4536367926a69593dfb257b66ed443d22a64264
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -226,7 +226,7 @@ title: Bookkeeper
 company: SI RECRUITMENT LIMITED
 location: darlington
 source: WhatJobs
-job_id: whatjobs-2288ed185a13450a7375ae2ce30a2688b7903865f86d599efd141c390a80eaf8
+job_id: whatjobs-f35d8522cb8581a4ef755dd22df22e4477185a3edeac28bd6e74760e1bf6ac45
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -251,6 +251,150 @@ company: CKB Recruitment Ltd - Agency - Permanent
 location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225864391
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-066f05823cf8bf40ed9253a1639c6d9e
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-623586e78356e60d8ccf3dfe971f5bda
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-7f7134d1473949873aab75d8b4dcccca
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-84e02265a63cc57eba6b54ebce130b1a
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-89740a075c6163b74ea2c52702062e5d
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-a47c7dbc1675ab42ce122010a0e0e0f1
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-625ef1e13f5a5e908a78db578106c05f
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-706dc810cc70ea9663f91068704d2658
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-73862c8b83139033e4e4a8b6efca9a33
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-a0cf9fe6cc67c8f528f62886b8c9ec67
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-a7d54b18e5f7076d628bb5854b1b777e
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-db489df9a0689c5e0d229f5565952bf8
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -294,6 +438,90 @@ reason: No exact Chester Le Street workplace matched; local geographic review is
 action: 
 decision: review
 automatic_decision: review
+title: Clinical Administrator
+company: North Tees & Hartlepool NHS Foundation Trust
+location: Hartlepool, TS24 9AH
+source: NHS Jobs
+job_id: nhs-5794677
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-428514a444ee560e2aea04f4e446e517
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-6aa038587db434ef6571f203fae26729
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-a63dba7cb1dc85d0650fad1cfbed3312
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-d1aaff9507dd50d944c91a460d3ecd26
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-d24d3d6916a209e15b1680693740da2f
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-e659797164f9e010c2418e4d2a5286d2
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Conveyancing Assistant
 company: Adkins & Cheurfi Recruitment - Agency - Permanent
 location: County Durham
@@ -323,6 +551,78 @@ company: Focus Resourcing - Agency - Permanent
 location: Newcastle
 source: JobG8
 job_id: jobg8-23643_225904130
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-06e5bc04e629f1b585b955b86a5cb84f
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-153faf593eb64b88272f45adeaa28d87
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-456a98aa8726a74553c378e2954232f4
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-73e1378a7ba1bcc0696a2e883603f889
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-8ade62d654de35d8db4816c51337763f
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-cab424fa5cc95f18db0b7504e6caae97
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -547,10 +847,58 @@ action:
 decision: review
 automatic_decision: review
 title: Medical Receptionist
+company: Betts Avenue Medical Centre
+location: Newcastle Upon Tyne, NE15 6TQ
+source: NHS Jobs
+job_id: nhs-5769343
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Receptionist
+company: Grangewood Surgery
+location: Houghton le Spring, DH4 4RB
+source: NHS Jobs
+job_id: nhs-5789921
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Receptionist
 company: Staff Partners Business - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225938557
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Receptionist / Care Navigator
+company: Norton Medical Centre
+location: Durham, TS20 2UZ
+source: NHS Jobs
+job_id: nhs-5792091
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Receptionist/Administrator
+company: Whinfield Medical Practice
+location: Darlington, DL1 3RT
+source: NHS Jobs
+job_id: nhs-5791535
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -683,18 +1031,6 @@ company: North East & North Cumbria ICB
 location: Sunderland, SR5 3XB
 source: NHS Jobs
 job_id: nhs-5797190
-reason: No exact Chester Le Street workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: PPC Manager
-company: Jackson Hogg Ltd - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225907089
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 
@@ -851,6 +1187,18 @@ company: Empowering Learning - Agency - Contract
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225895765
+reason: No exact Chester Le Street workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Customer Care Administrator
+company: Northumbria Healthcare NHS Foundation Trust
+location: Newcastle upon Tyne, NE20 9SD
+source: NHS Jobs
+job_id: nhs-5781727
 reason: No exact Chester Le Street workplace matched; local geographic review is required.
 ---
 

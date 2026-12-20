@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 22
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 22
+- automatic include: 20
 - automatic review: 3
 - automatic exclude: 23
-- effective include: 22
+- effective include: 20
 - effective review: 3
 - effective exclude: 23
 
-## INCLUDE (22)
+## INCLUDE (20)
 
 ---
 action: 
@@ -69,18 +69,6 @@ company: NHS Central East ICB
 location: Ely, Cambridge, CB7 4EA
 source: NHS Jobs
 job_id: nhs-5800902
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: CRM Lifecycle Specialist - FTC
-company: Alzheimer's Research UK - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2665465
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -273,18 +261,6 @@ company: S&B Herba Foods Ltd - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225895211
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Supporter Journey Content Manager - FTC
-company: Alzheimer's Research UK - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2656439
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -552,7 +528,7 @@ title: Marketing Executive
 company: Inspire Education Group
 location: peterborough
 source: WhatJobs
-job_id: whatjobs-41e49048f2492a765af05a96ef2ae8ea618bf5d5783841717b235d6abf3f5726
+job_id: whatjobs-a5980f4c3074677ca3a11963f1130e94b2c83d2aaa7e74931d45639e05b15924
 reason: Separate employment market.
 ---
 

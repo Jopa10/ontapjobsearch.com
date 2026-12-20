@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 42
+- Effective included jobs: 41
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 42
-- automatic review: 5
+- automatic include: 41
+- automatic review: 4
 - automatic exclude: 0
-- effective include: 42
-- effective review: 5
+- effective include: 41
+- effective review: 4
 - effective exclude: 0
 
-## INCLUDE (42)
+## INCLUDE (41)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Contek Recruitment Solutions Ltd - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_224760876
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Activities Coordinator
-company: Lowry Recruitment Ltd
-location: glasgow
-source: WhatJobs
-job_id: whatjobs-b782137e1ad99b1038522f1bdb957639bb8a750385ba0f539c38f735f61dbebb
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -201,6 +189,18 @@ company: Travel Trade Recruitment Limited - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225906669
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Advisor - Maternity Cover
+company: EE
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-093f1840691aec71d5161d118b0cb73209b8dcabbd7fd7b1251284eddd04fcb5
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -484,18 +484,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Streetworks Coordinator
-company: IQA Elecnor Group
-location: glasgow
-source: WhatJobs
-job_id: whatjobs-5eef87f2ffc19122857e3800b1198004c7fa61ef8441f06f3bfc9d45dec06125
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Temporary Receptionist
 company: Office Angels - Agency - Temporary
 location: Glasgow
@@ -528,19 +516,7 @@ job_id: jobg8-23643_225915598
 reason: Approved conservative Glasgow launch catchment.
 ---
 
-## REVIEW (5)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Lowry Recruitment Ltd
-location: partick
-source: WhatJobs
-job_id: whatjobs-9d23ed7c27b44e686087db78623350c760fa1528c9667ae844a969b16085363c
-reason: No approved Glasgow catchment rule matched; local review required.
----
+## REVIEW (4)
 
 ---
 action: 

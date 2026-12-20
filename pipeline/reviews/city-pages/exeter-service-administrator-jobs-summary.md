@@ -4,7 +4,7 @@
 - Live route: `/exeter/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 17
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
+- automatic include: 16
 - automatic review: 42
 - automatic exclude: 0
-- effective include: 17
+- effective include: 16
 - effective review: 42
 - effective exclude: 0
 
-## INCLUDE (17)
+## INCLUDE (16)
 
 ---
 action: 
@@ -153,18 +153,6 @@ company: Isca Medical Practice
 location: Exeter, EX1 2DW
 source: NHS Jobs
 job_id: nhs-5483004
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Residential Property Paralegal
-company: TSR Legal
-location: exeter
-source: WhatJobs
-job_id: whatjobs-80c4a425552db69ee7ea567b69c84e57b9d0ab8b7a845ccfa0d30671278a9266
 reason: Exact approved Exeter workplace.
 ---
 
@@ -415,6 +403,18 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
+company: Mego Employment Limited
+location: newton abbot
+source: WhatJobs
+job_id: whatjobs-bb3d30a6eed1a56e0428721f8a211931d9988ed1e1d2a9418c7278ba2b23ebe6
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
 company: Pivotal Partnerships - Agency - Permanent
 location: Devon
 source: JobG8
@@ -574,19 +574,7 @@ title: Legal Secretary Private Client
 company: HARBRON RECRUIT Ltd
 location: cullompton
 source: WhatJobs
-job_id: whatjobs-2d476856628d505c151cffd9366cf14f0907e4645cc67cf667561b50b6a10904
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Secretary Private Client
-company: HARBRON RECRUIT Ltd
-location: devon
-source: WhatJobs
-job_id: whatjobs-550d3b6cc055df7a91cfc0a1c97e3f80a7c355f18d5a0928a6251f41b59d16ec
+job_id: whatjobs-faa9baaf24d8ec7584e163a55a68b7762629921618ac12d9863966854b20135c
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

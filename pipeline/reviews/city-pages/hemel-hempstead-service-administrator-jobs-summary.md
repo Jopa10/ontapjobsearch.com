@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 73
+- automatic review: 65
 - automatic exclude: 0
 - effective include: 8
-- effective review: 73
+- effective review: 65
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225941935
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (73)
+## REVIEW (65)
 
 ---
 action: 
@@ -250,7 +250,7 @@ title: BIM Coordinator
 company: Ernest Gordon Recruitment
 location: st albans
 source: WhatJobs
-job_id: whatjobs-5ca28935f5eb6f3e2aec876ed7646f2275b8d8ac9c33a36907a327ee6a101011
+job_id: whatjobs-8312fe75f6185e0b4877df2e9715b5887c98b5fac67c45d5d2ccd22783542fef
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -263,42 +263,6 @@ company: Tate - Agency - Permanent
 location: Stevenage
 source: JobG8
 job_id: jobg8-23643_225949199
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Brand Marketing Executive
-company: Stapletons Tyre Service
-location: letchworth garden city
-source: WhatJobs
-job_id: whatjobs-6ef0121e1b0c00a88b12a865eba912bd4685713ddefd25405f4b9793c74173d6
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Brand Marketing Executive
-company: Stapletons Tyre Service
-location: hertfordshire
-source: WhatJobs
-job_id: whatjobs-85818f025d32d1219b5b61062aed0c12b4b93c664fd9cd64b8dff0e5880aaf6f
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Brand Marketing Executive
-company: Stapletons Tyre Service
-location: letchworth
-source: WhatJobs
-job_id: whatjobs-b73fcc46933ae60c97a8f1097633bbc930a02e7de31e8314acd56d4eb1400100
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -594,18 +558,6 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
-title: HR Service Coordinator
-company: VolkerWessels Uk
-location: hoddesdon
-source: WhatJobs
-job_id: whatjobs-293a6a43e2f9af3c69a92d5dee39a9752d32aeb89394543f31c8bc5f38f1458e
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Insurance Administrator
 company: Asset Resourcing Limited - Agency - Permanent
 location: Hertfordshire
@@ -787,30 +739,6 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
-company: EUROPEAN TYRE ENTERPRISE LIMITED
-location: letchworth garden city
-source: WhatJobs
-job_id: whatjobs-53619e626a6eb45c1438b4b1936c215a48aadf870c7c8815b1252fa0e930b916
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: European Tyre Enterprise Limited
-location: letchworth
-source: WhatJobs
-job_id: whatjobs-70d740b4c99bf754135bf7a31fe2ad137ebcee63d1ba1acd239d69417ee9e02a
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
 company: European Tyre Enterprise Limited - Agency - Permanent
 location: Hertfordshire
 source: JobG8
@@ -827,18 +755,6 @@ company: Mission 4 Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225911384
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Proposals Coordinator
-company: VolkerWessels Uk
-location: hoddesdon
-source: WhatJobs
-job_id: whatjobs-6282bab3a21d373373fd93ef4d6bd7aec60cfd224dae074a13e97aba5eb2f2ef
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -863,18 +779,6 @@ company: Aria Care
 location: Ware, SG12 7FB
 source: NHS Jobs
 job_id: nhs-5794948
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist Bank
-company: Elysium Healthcare
-location: Potters Bar, EN6 2SE
-source: NHS Jobs
-job_id: nhs-5740447
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

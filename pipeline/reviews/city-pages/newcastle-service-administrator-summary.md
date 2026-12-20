@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 17
+- Effective included jobs: 19
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
+- automatic include: 19
 - automatic review: 37
-- automatic exclude: 23
-- effective include: 17
+- automatic exclude: 50
+- effective include: 19
 - effective review: 37
-- effective exclude: 23
+- effective exclude: 50
 
-## INCLUDE (17)
+## INCLUDE (19)
 
 ---
 action: 
@@ -136,6 +136,18 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Medical Receptionist
+company: Betts Avenue Medical Centre
+location: Newcastle Upon Tyne, NE15 6TQ
+source: NHS Jobs
+job_id: nhs-5769343
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Outbound Sales Representative - Remote
 company: Pertemps SSDC DDT - Agency - Permanent
 location: Newcastle Upon Tyne
@@ -189,6 +201,18 @@ company: Jackson Hogg Ltd - Agency - Permanent
 location: Newcastle Upon Tyne
 source: JobG8
 job_id: jobg8-23643_225907115
+reason: Approved Newcastle catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Customer Care Administrator
+company: Northumbria Healthcare NHS Foundation Trust
+location: Newcastle upon Tyne, NE20 9SD
+source: NHS Jobs
+job_id: nhs-5781727
 reason: Approved Newcastle catchment.
 ---
 
@@ -250,7 +274,7 @@ title: Accounts Assistant
 company: SI RECRUITMENT LIMITED
 location: seaton delaval
 source: WhatJobs
-job_id: whatjobs-d0117692c24a893de55f5fc0c4e549167b7bf4beeb9612e0957015de89fcfc66
+job_id: whatjobs-0536f9e4852fe4033d4c59dac4536367926a69593dfb257b66ed443d22a64264
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -463,6 +487,18 @@ action:
 decision: review
 automatic_decision: review
 title: Medical Receptionist
+company: Grangewood Surgery
+location: Houghton le Spring, DH4 4RB
+source: NHS Jobs
+job_id: nhs-5789921
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Receptionist
 company: Staff Partners Business - Agency - Temporary
 location: Tyne And Wear
 source: JobG8
@@ -528,18 +564,6 @@ location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225917785
 reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: PPC Manager
-company: Jackson Hogg Ltd - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225907089
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -674,7 +698,7 @@ job_id: jobg8-23643_225876812
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (23)
+## EXCLUDE (50)
 
 ---
 action: 
@@ -756,7 +780,151 @@ title: Bookkeeper
 company: SI RECRUITMENT LIMITED
 location: darlington
 source: WhatJobs
-job_id: whatjobs-2288ed185a13450a7375ae2ce30a2688b7903865f86d599efd141c390a80eaf8
+job_id: whatjobs-f35d8522cb8581a4ef755dd22df22e4477185a3edeac28bd6e74760e1bf6ac45
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-066f05823cf8bf40ed9253a1639c6d9e
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-623586e78356e60d8ccf3dfe971f5bda
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-7f7134d1473949873aab75d8b4dcccca
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-84e02265a63cc57eba6b54ebce130b1a
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-89740a075c6163b74ea2c52702062e5d
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-a47c7dbc1675ab42ce122010a0e0e0f1
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-625ef1e13f5a5e908a78db578106c05f
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-706dc810cc70ea9663f91068704d2658
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-73862c8b83139033e4e4a8b6efca9a33
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-a0cf9fe6cc67c8f528f62886b8c9ec67
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-a7d54b18e5f7076d628bb5854b1b777e
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Call Centre Operator - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-db489df9a0689c5e0d229f5565952bf8
 reason: Separate employment market.
 ---
 
@@ -776,11 +944,167 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Clinical Administrator
+company: North Tees & Hartlepool NHS Foundation Trust
+location: Hartlepool, TS24 9AH
+source: NHS Jobs
+job_id: nhs-5794677
+reason: Outside Newcastle catchment.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-428514a444ee560e2aea04f4e446e517
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-6aa038587db434ef6571f203fae26729
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-a63dba7cb1dc85d0650fad1cfbed3312
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-d1aaff9507dd50d944c91a460d3ecd26
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-d24d3d6916a209e15b1680693740da2f
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Contact Centre Agent - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-e659797164f9e010c2418e4d2a5286d2
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Conveyancing Assistant
 company: Adkins & Cheurfi Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225867693
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-06e5bc04e629f1b585b955b86a5cb84f
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-153faf593eb64b88272f45adeaa28d87
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-456a98aa8726a74553c378e2954232f4
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-73e1378a7ba1bcc0696a2e883603f889
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-8ade62d654de35d8db4816c51337763f
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Advisor - Uncapped Commission
+company: EE - Company - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-20279_65394-cab424fa5cc95f18db0b7504e6caae97
 reason: Separate employment market.
 ---
 
@@ -841,6 +1165,30 @@ company: Blue Moon Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-23643_225871090
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Medical Receptionist / Care Navigator
+company: Norton Medical Centre
+location: Durham, TS20 2UZ
+source: NHS Jobs
+job_id: nhs-5792091
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Medical Receptionist/Administrator
+company: Whinfield Medical Practice
+location: Darlington, DL1 3RT
+source: NHS Jobs
+job_id: nhs-5791535
 reason: Separate employment market.
 ---
 
