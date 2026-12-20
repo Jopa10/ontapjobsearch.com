@@ -21,7 +21,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "DSLV E-ACT Academy",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-school-office-administrator-cover-coordinator-a276e029-8b11-4d22-9f57-91fe7747f60b",
@@ -45,7 +49,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "St Thomas Becket Catholic School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-send-administrator-moulton-primary-school-northampton-northamptonshire",
@@ -69,7 +77,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Moulton Primary School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "23643_225863201",
@@ -987,7 +999,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00091",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00091",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5791040",
@@ -1005,7 +1021,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00087",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00087",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5790965",
@@ -1023,7 +1043,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00086",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00086",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5790885",
@@ -1041,7 +1065,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00085",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00085",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5793936",
@@ -1059,7 +1087,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00090",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9270-26-00090",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5792256",
@@ -1077,7 +1109,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3093-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3093-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5763897",
@@ -1095,7 +1131,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00238",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00238",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5772451",
@@ -1113,6 +1153,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3007-26-00014",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3007-26-00014",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]

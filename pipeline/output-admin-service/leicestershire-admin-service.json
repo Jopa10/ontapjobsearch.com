@@ -21,7 +21,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Glenfield Primary School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-recruitment-administrator-loughborough-college-loughborough-leicestershire",
@@ -45,7 +49,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Loughborough College",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-finance-assistant-wqe-and-regent-college-group",
@@ -69,7 +77,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "WQE and Regent College Group",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-sen-learning-support-assistant-and-sen-admin-assistant",
@@ -93,7 +105,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Market Harborough Church of England Academy",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-careers-co-ordinator-administrator",
@@ -117,7 +133,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Thomas Estley Community College",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-administration-assistant-part-time-iveshead-school-loughborough-leicestershire",
@@ -141,7 +161,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Iveshead School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "teaching-vacancies-inclusion-administrator-send-iveshead-school",
@@ -165,7 +189,11 @@
     "source": "Teaching Vacancies",
     "working_arrangement": "onsite_or_not_stated",
     "working_arrangement_text": "",
-    "working_arrangement_evidence": ""
+    "working_arrangement_evidence": "",
+    "advertiser_name": "Iveshead School",
+    "advertiser_type": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "23643_225861189",
@@ -868,31 +896,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "23643_225913763",
-    "title": "Administrator/PA - Temp",
-    "company": "Tangent House Day Nursery - Agency - Permanent",
-    "location": "Leicestershire",
-    "region": "Leicestershire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "",
-    "posted_date": "",
-    "description": "10 to 25 hours per week.\n\nGENERAL PURPOSE: Assist MD with facilities management + the organization, co-ordination and management of the office procedures in a Nursery School setting.\n\nMAIN TASKS AND RESPONSIBILITIES: receptionist order and allocate resources and supplies co-ordinate staff activities design and implement filing systems establish and monitor procedures for record keeping ensure security, integrity and confidentiality of data assist with policies and procedures co-ordinate schedules, appointments and bookings review and approve office supply acquisitions handle customer inquiries and complaints manage internal staff relations maintain a safe and secure working environment financial control: collection of fees and spend on supplies\n\nKEY COMPENTENCIES: communication skills planning and organizing work and time management attention to detail and high level of accuracy delegation of authority and responsibility information gathering and monitoring initiative and integrity.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?EI3oDmW0F6kk8oZvAZ5oEJNDGd%2fsS3Ucp",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Tangent House Day Nursery",
-    "advertiser_type": "Agency",
-    "work_pattern": "Part Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225920361",
     "title": "Office Administrator",
     "company": "Technical Surfaces Limited - Agency - Permanent",
@@ -1433,7 +1436,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0051-26-00028",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0051-26-00028",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5793784",
@@ -1451,7 +1458,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9313-26-00061",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9313-26-00061",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5794293",
@@ -1469,6 +1480,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1826-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1826-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
