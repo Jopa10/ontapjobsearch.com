@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-12-20
-review_fingerprint: e9a02424d19afe534fdbed55457cd6b13dde108024c675029d930f851842d1e5
+review_date: 2026-12-21
+review_fingerprint: 9acb1ba094e7d87d74bf808c8659901896ad5a7bb3baea06d35f24928ba71cdd
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,28 +10,28 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-20T12:45:48+00:00
+Run generated: 2026-12-21T15:58:30+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 816
+JobG8 comparison rows: 418
 Approved NEJobs comparison rows: 0
 
 ## Funnel
 - VONNE listings read: 15
-- Detail-page candidates: 4
-- Detail pages fetched successfully: 4
+- Detail-page candidates: 3
+- Detail pages fetched successfully: 3
 - Detail failures/listing fallbacks: 0
-- Obvious hard passes not detail-fetched: 11
+- Obvious hard passes not detail-fetched: 12
 - Tees Valley explicitly excluded: 0
-- Outside or unmapped geography excluded: 2
+- Outside or unmapped geography excluded: 1
 - Generic/derived geography rows requiring review: 2
-- Retained target candidates: 13
+- Retained target candidates: 14
 
 ## Outcomes
 - HC: 1
-- POSS: 5
-- HARD_PASS: 7
+- POSS: 4
+- HARD_PASS: 9
 - Final selected after remembered/manual actions: 1
-- Final POSS awaiting decision: 5
+- Final POSS awaiting decision: 4
 - Manually excluded: 0
 ## Detail diagnostics
 - No unresolved detail-page failures.
@@ -81,29 +81,16 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173870
 ---
 ---
 action:
-POSS | North East - Tyneside, Wearside & Northumberland | Tyne and Wear | £29,199 Per Annum | Project Coordinator
-employer: Citizens Advice Gateshead
-closing_date: Monday, January 11, 2027 - 09:00
+POSS | North East - Tyneside, Wearside & Northumberland | Tyne and Wear | £26,893 Per Annum | Student Activities Coordinator
+employer: Northumbria Students Union
+closing_date: Wednesday, January 13, 2027 - 17:00
 geography: CONFIRMED — location: approved location fallback
 reason: provisional transferable-office review
 source: VONNE
-tracking_key: vonne-173841
-vacancy_fingerprint: 09dda5001204e189a2287478e672c307e3bb1123bd90f3f402544a8af3db04d4
-source_job_id: 173841
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173841
----
----
-action:
-POSS | North East - Tyneside, Wearside & Northumberland | Tyne and Wear | £27,000 to 28,000 Per Annum | SEN & Disability Coordinator
-employer: Foundation of Light
-closing_date: Monday, January 4, 2027 - 00:00
-geography: CONFIRMED — location: approved location fallback
-reason: provisional transferable-office review
-source: VONNE
-tracking_key: vonne-173846
-vacancy_fingerprint: d7f4db96b9cc7e3dce2001e1dbecd8476a7f42d2e58b66eb8a8f7553d8def14a
-source_job_id: 173846
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173846
+tracking_key: vonne-173876
+vacancy_fingerprint: 24e1d2e2e85bcf89b373f75f8ea3b7e5a5614008b89cdfd96d4d0a798bac4057
+source_job_id: 173876
+source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173876
 ---
 ---
 action:
@@ -125,12 +112,14 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173853
 ## HARD_PASS
 
 - [Children & Young People’s Outreach Counsellor/Play Therapist (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173851) — insufficient service-admin evidence.
+- [Delivery / Collections Driver (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173874) — out-of-scope VONNE occupation.
+- [eBay Sales Assistant (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173872) — insufficient service-admin evidence.
 - [English Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173859) — insufficient service-admin evidence.
-- [Head of Advice Services (Legal and Regulated)](https://www.vonne.org.uk/vonne-jobs-details?cid=173844) — confirmed JobG8 duplicate.
 - [Inclusion Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173847) — out-of-scope VONNE occupation.
 - [Independent Advocate](https://www.vonne.org.uk/vonne-jobs-details?cid=173863) — insufficient service-admin evidence.
 - [Individual Giving Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173850) — out-of-scope VONNE occupation.
 - [Maths Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173858) — insufficient service-admin evidence.
+- [Supervisor (South Shields) (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173873) — insufficient service-admin evidence.
 
 ## Safety boundary
 - The script writes CSV and Markdown review outputs only.
