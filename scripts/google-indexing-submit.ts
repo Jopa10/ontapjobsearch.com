@@ -2,7 +2,8 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import Papa from 'papaparse';
-import { buildJobPostingSchema } from '../lib/job-posting-schema';
+import { cleanEmployerName, employerFactLabel } from '../lib/job-facts';
+import { buildJobPostingSchema, explicitBaseSalary } from '../lib/job-posting-schema';
 import { getPublishedJobs, type PublishedJob } from '../lib/published-jobs';
 import {
   attemptKey,
@@ -17,6 +18,10 @@ import {
   eligibleNewListingAge,
   quotaPartTime,
   quotaTitleFit,
+  commercialBucket,
+  isEarlyCareerTitle,
+  preferredSalaryBand,
+  type CommercialBucket,
   type AttemptSummary,
   type IndexingCandidate,
   type IndexingLane,
@@ -37,7 +42,7 @@ const RUN_REPORT_PATH = process.env.GOOGLE_INDEXING_RUN_REPORT?.trim();
 const DAILY_QUOTA = numberSetting('GOOGLE_INDEXING_DAILY_QUOTA', 200);
 const NEW_NON_JOBG8_RESERVE = numberSetting('GOOGLE_INDEXING_NEW_NON_JOBG8_RESERVE', 20);
 const DELETION_RESERVE = numberSetting('GOOGLE_INDEXING_DELETION_RESERVE', 20);
-const PART_TIME_JOBG8_DAILY_LIMIT = numberSetting('GOOGLE_INDEXING_PART_TIME_JOBG8_DAILY_LIMIT', 25);
+const PART_TIME_JOBG8_DAILY_LIMIT = 0;
 const SKIPPED_WINDOW_DAYS = numberSetting('GOOGLE_INDEXING_SKIPPED_WINDOW_DAYS', 7);
 
 type SubmittedRecord = {
@@ -60,6 +65,7 @@ type AttemptRecord = {
   attemptedAt: string;
   status: 'started' | 'success' | 'failure';
   partTimeJobG8Priority?: boolean;
+  commercialBucket?: CommercialBucket;
   httpStatus?: number;
 };
 type SkippedRecord = {
@@ -83,6 +89,7 @@ type CurrentJob = {
   job: PublishedJob;
   url: string;
   fingerprint: string;
+  legacyFingerprint: string;
   source: IndexingSource;
   postedDate: string;
   qualityScore: number;
@@ -93,6 +100,7 @@ type CurrentJob = {
 type RunStatus = 'noop' | 'dry-run' | 'success' | 'partial' | 'failure';
 type PriorityAuditEntry = { url: string; title: string | null; source: IndexingSource; reason: string; postedDate: string; firstSkippedDate?: string; priority: number | null };
 type RunReport = {
+  commercialBuckets: Record<string, number>;
   priorityAudit: { counts: Record<string, number>; entries: PriorityAuditEntry[] };
   status: RunStatus;
   mode: 'live' | 'dry-run';
@@ -157,7 +165,7 @@ function inferSourceFromUrl(url: string): IndexingSource {
   return 'jobg8';
 }
 
-function fingerprint(job: PublishedJob) {
+function fingerprint(job: PublishedJob, legacy = false) {
   const schemaRelevantFields = {
     job_id: job.job_id,
     title: job.title,
@@ -170,6 +178,8 @@ function fingerprint(job: PublishedJob) {
     posted_date_basis: job.posted_date_basis,
     closing_date: job.closing_date,
     closing_datetime: job.closing_datetime,
+    ...(!legacy ? { salary_min: job.salary_min, salary_max: job.salary_max, salary_period: job.salary_period,
+      salary_text: job.salary_text, employment_type: job.employment_type, work_pattern: job.work_pattern } : {}),
     ...(sourceGroup(job.source) === 'nhs' ? { nhsSchemaVersion: 'posted-date-v1' } : {}),
   };
   return crypto.createHash('sha256').update(JSON.stringify(schemaRelevantFields)).digest('hex');
@@ -187,10 +197,33 @@ function qualityScore(job: PublishedJob): number {
     )
   )
     score += 4;
+  if (explicitBaseSalary(job)) score += 5;
+  if (job.closing_date || job.closing_datetime) score += 3; // schema already validates expiry
   if (job.description.trim().length >= 500) score += 2;
   if (job.description.trim().length >= 1_000) score += 1;
   if (/^\d{4}-\d{2}-\d{2}/.test(job.posted_date)) score += 1;
   return score;
+}
+
+function employerPriority(job: PublishedJob): number {
+  const name = cleanEmployerName(job).trim();
+  if (employerFactLabel(job) === 'Recruiter') return 0;
+  if (!name || /^(unknown|confidential|not specified|n\/?a)$/i.test(name)) return 0;
+  // No headcount or canonical guesses. PLC is a conservative listed-company proxy,
+  // not proof of size or competition. Explicit direct-employer evidence is preferred.
+  if (/\bplc\.?$/i.test(name)) return 1;
+  const type = (job.advertiser_type || '').replace(/[_-]/g, ' ');
+  return /^(?:company|direct employer|employer)$/i.test(type) ? 3 : 2;
+}
+
+function commercialFields(job: PublishedJob) {
+  return {
+    commercialBucket: commercialBucket(job),
+    financeEarlyCareer: isEarlyCareerTitle(job.title) && primaryIndexingFamily(job) === 'Finance / Accounts',
+    employerPriority: employerPriority(job),
+    preferredSalary: preferredSalaryBand(job),
+    partTime: isPartTimeJob(job),
+  };
 }
 
 function isPartTimeJob(job: PublishedJob): boolean {
@@ -207,6 +240,7 @@ function isPopularPartTimeMarket(job: PublishedJob): boolean {
     /\b(bradford|leeds|west yorkshire|yorkshire[\s-]+west)\b/i,
     /\b(sheffield|south yorkshire|yorkshire[\s-]+south)\b/i,
     /\b(northampton|northamptonshire)\b/i,
+    /\b(hull|oxford|chelmsford)\b/i,
   ].some((pattern) => pattern.test(place));
 }
 
@@ -221,11 +255,12 @@ function currentJobs(): Map<string, CurrentJob> {
       job,
       url,
       fingerprint: fingerprint(job),
+      legacyFingerprint: fingerprint(job, true),
       source: sourceGroup(job.source),
       postedDate: job.posted_date || seenDates.get(url) || '',
       qualityScore: qualityScore(job),
       hasValidThrough: typeof schema.validThrough === 'string',
-      partTimeJobG8Priority: sourceGroup(job.source) === 'jobg8' && isPartTimeJob(job),
+      partTimeJobG8Priority: false,
       popularPartTimeMarket: isPopularPartTimeMarket(job),
     });
   }
@@ -350,6 +385,12 @@ function buildCandidates(
   let legacyDeletionsNeutralised = 0;
   const candidates: IndexingCandidate[] = [];
   const priorityAuditEntries: PriorityAuditEntry[] = [];
+  // Upgrade matching legacy hashes without replaying all existing URLs or losing pending jobs.
+  for (const [url, item] of current) {
+    for (const ledger of [state.observed, state.submitted, state.skipped]) {
+      if (ledger[url]?.fingerprint === item.legacyFingerprint) ledger[url].fingerprint = item.fingerprint;
+    }
+  }
   const audit = (url: string, reason: string, item?: CurrentJob, skipped?: SkippedRecord) => {
     const priority = item ? indexingTitlePriority(item.job.title, isPartTimeJob(item.job)) : null;
     // Retain missing/changed queue records even if their previous title is no longer available.
@@ -374,7 +415,8 @@ function buildCandidates(
     state.observed[url] = deletion.observed;
     candidates.push(deletion.candidate);
   }
-  const canQueue = (item: CurrentJob) => quotaEligible(item.job) && (
+  const canQueue = (item: CurrentJob) => quotaEligible(item.job) &&
+    !(item.job.source.toLowerCase() === 'whatjobs' && /\b(?:placements\s*24|gl\s+inc\.?)(?:\b|$)/i.test(cleanEmployerName(item.job))) && (
     Boolean(state.submitted[item.url]) || !['jobg8','whatjobs'].includes((item.job.source || 'JobG8').toLowerCase()) || eligibleNewListingAge(item.postedDate, date));
   for (const [url, item] of current) {
     if (!canQueue(item)) {
@@ -393,13 +435,14 @@ function buildCandidates(
         fingerprint: item.fingerprint,
         postedDate: item.postedDate,
         qualityScore: item.qualityScore,
+        ...commercialFields(item.job),
         deletionRisk: 0,
         partTimeJobG8Priority: item.partTimeJobG8Priority,
         titlePriority: indexingTitlePriority(item.job.title, isPartTimeJob(item.job)),
         titleFit: quotaTitleFit(item.job.title),
         popularPartTimeMarket: item.popularPartTimeMarket,
       });
-    } else if (observed && observed.fingerprint !== item.fingerprint) {
+    } else if (observed && (observed.fingerprint !== item.fingerprint || (state.submitted[url] && state.submitted[url].fingerprint !== item.fingerprint))) {
       candidates.push({
         url,
         type: 'URL_UPDATED',
@@ -408,6 +451,7 @@ function buildCandidates(
         fingerprint: item.fingerprint,
         postedDate: item.postedDate,
         qualityScore: item.qualityScore,
+        ...commercialFields(item.job),
         deletionRisk: 0,
         partTimeJobG8Priority: !state.submitted[url] && item.partTimeJobG8Priority,
         titlePriority: indexingTitlePriority(item.job.title, isPartTimeJob(item.job)),
@@ -456,7 +500,8 @@ function buildCandidates(
       lane: skipped.firstSkippedDate === date ? skipped.originalLane : 'recent_skipped',
       fingerprint: skipped.fingerprint,
       postedDate: item.postedDate,
-      qualityScore: skipped.qualityScore,
+      qualityScore: item.qualityScore,
+      ...commercialFields(item.job),
       deletionRisk: 0,
       partTimeJobG8Priority: queuedPartTimeJobG8,
       titlePriority: indexingTitlePriority(item.job.title, isPartTimeJob(item.job)),
@@ -504,9 +549,8 @@ function reportAndLog(report: RunReport) {
   console.log(`Live by source: ${JSON.stringify(report.liveBySource)}`);
   console.log(`Candidates by source: ${JSON.stringify(report.candidateSources)}`);
   console.log(`Selected by source: ${JSON.stringify(report.selectedSources)}`);
-  console.log('Part-time JobG8 candidates: ' + report.partTimeJobG8Candidates);
-  console.log('Part-time JobG8 selected this run: ' + report.selectedPartTimeJobG8 + ' (daily priority: ' + report.partTimeJobG8DailyLimit + '; overflow allowed)');
-  console.log('Popular-market part-time selected: ' + report.selectedPopularPartTimeJobG8);
+  console.log(`Selected by commercial allocation: ${JSON.stringify(report.commercialBuckets)}`);
+  console.log('Dedicated part-time priority removed; part-time jobs compete in ordinary occupational allocations.');
   console.log(report.message);
 }
 
@@ -530,6 +574,7 @@ async function main() {
   );
   const policyAttempts: AttemptSummary[] = state.day.attempts.map((attempt) => ({
     ...attempt,
+    commercialBucket: attempt.commercialBucket ?? (current.get(attempt.url)?.job ? commercialBucket(current.get(attempt.url)!.job) : undefined),
     partTimeJobG8Priority: attempt.partTimeJobG8Priority ?? Boolean(
       attempt.source === 'jobg8' &&
       attempt.type === 'URL_UPDATED' &&
@@ -543,7 +588,7 @@ async function main() {
     newNonJobg8Reserve: NEW_NON_JOBG8_RESERVE,
     deletionReserve: DELETION_RESERVE,
     partTimeJobG8DailyLimit: PART_TIME_JOBG8_DAILY_LIMIT,
-    whatJobsDailyLimit: 10,
+    whatJobsDailyLimit: 5,
   });
   // Manual smoke tests use the same eligibility, priority and daily ledger,
   // but send at most five updates rather than spending the deletion allowance.
@@ -561,7 +606,7 @@ async function main() {
     (candidate) =>
       candidate.lane === 'new_jobg8' ||
       candidate.lane === 'new_non_jobg8' ||
-      (candidate.partTimeJobG8Priority === true && !state.submitted[candidate.url])
+      (candidate.lane === 'material_update' && !state.submitted[candidate.url])
   );
   const selectedKeys = new Set(selected.map((item) => attemptKey(item.type, item.url)));
   for (const candidate of queueCandidates) {
@@ -593,6 +638,11 @@ async function main() {
   }, {}), entries: priorityEntries };
   const base = {
     priorityAudit,
+    commercialBuckets: selected.reduce<Record<string,number>>((counts,c) => {
+      const key = c.type === 'URL_DELETED' ? 'deletion' : c.source === 'jobg8' ? (c.commercialBucket ?? 'unclassified') : c.url.includes('/whatjobs-') ? 'whatjobs' : c.source;
+      counts[key] = (counts[key] ?? 0) + 1;
+      return counts;
+    }, {}),
     mode: dryRun ? ('dry-run' as const) : ('live' as const),
     pacificDate: date,
     dailyQuota: DAILY_QUOTA,
@@ -658,7 +708,8 @@ async function main() {
       type: candidate.type,
       source: candidate.source,
       lane: candidate.lane,
-      partTimeJobG8Priority: candidate.partTimeJobG8Priority === true,
+      partTimeJobG8Priority: false,
+      commercialBucket: candidate.commercialBucket,
       attemptedAt: new Date().toISOString(),
       status: 'started',
     };

@@ -1,4 +1,4 @@
-import { cleanEmployerName, employerFactLabel } from '@/lib/job-facts';
+import { cleanEmployerName, employerFactLabel, formatSalary } from '@/lib/job-facts';
 import type { PublishedJob } from '@/lib/published-jobs';
 
 const INCOMPLETE_DESCRIPTION = /click apply for full job details|click apply for more details/i;
@@ -127,6 +127,41 @@ function physicalLocation(job: PublishedJob) {
   };
 }
 
+// Only use an explicit, visible GBP salary supplied with the advert. Never
+// estimate, annualise or use a commission/OTE/pro-rata-only figure in markup.
+export function explicitBaseSalary(job: PublishedJob): Record<string, unknown> | undefined {
+  const salary = formatSalary(job.salary_text);
+  const match = salary.match(/^£\s*([\d,]+(?:\.\d+)?)\s*(?:[-–—]\s*£?\s*([\d,]+(?:\.\d+)?)\s*)?(?:per\s+(year|annum|hour|day|week|month)|\/\s*(year|hour|hr|day|week|month)|p\.?a\.?)$/i);
+  if (!match) return undefined;
+  const unit = (match[3] || match[4] || 'annum').toLowerCase();
+  const unitText = ({year:'YEAR',annum:'YEAR',hour:'HOUR',hr:'HOUR',day:'DAY',week:'WEEK',month:'MONTH'} as Record<string,string>)[unit];
+  const min = Number(match[1].replace(/,/g, ''));
+  const max = match[2] ? Number(match[2].replace(/,/g, '')) : min;
+  if (!unitText || !Number.isFinite(min) || !Number.isFinite(max) || min <= 0 || max < min) return undefined;
+  const source = (value: string) => Number(value.replace(/[,£]/g, ''));
+  if (job.salary_min && source(job.salary_min) !== min) return undefined;
+  if (job.salary_max && source(job.salary_max) !== max) return undefined;
+  const period = text(job.salary_period).toLowerCase();
+  const sourceUnit = ({annual:'YEAR',annually:'YEAR',year:'YEAR',yearly:'YEAR',annum:'YEAR',hour:'HOUR',hourly:'HOUR',hr:'HOUR',day:'DAY',daily:'DAY',week:'WEEK',weekly:'WEEK',month:'MONTH',monthly:'MONTH'} as Record<string,string>)[period];
+  if (period && sourceUnit !== unitText) return undefined;
+  return { '@type': 'MonetaryAmount', currency: 'GBP', value: {
+    '@type': 'QuantitativeValue', unitText, ...(min === max ? {value:min} : {minValue:min,maxValue:max}),
+  }};
+}
+
+export function explicitEmploymentType(job: PublishedJob): string[] {
+  const values = new Set<string>();
+  const hours = text(job.work_pattern).toLowerCase().replace(/[-_]/g, ' ');
+  const contract = text(job.employment_type).toLowerCase().replace(/[-_]/g, ' ');
+  const pattern = hours || contract;
+  if (/\bfull time\b/.test(pattern)) values.add('FULL_TIME');
+  if (/\bpart time\b/.test(pattern)) values.add('PART_TIME');
+  if (/^(?:temporary|fixed term(?: contract)?|fixed term temporary)$/.test(contract)) values.add('TEMPORARY');
+  if (/^(?:contractor|self employed|freelance)$/.test(contract)) values.add('CONTRACTOR');
+  if (/^(?:intern|internship)$/.test(contract)) values.add('INTERN');
+  return [...values];
+}
+
 export function buildJobPostingSchema(
   job: PublishedJob,
   canonicalUrl: string
@@ -145,12 +180,16 @@ export function buildJobPostingSchema(
   const location = remote ? null : physicalLocation(job);
   if (!remote && !location) return null;
 
+  const baseSalary = explicitBaseSalary(job);
+  const employmentType = explicitEmploymentType(job);
   return {
     '@context': 'https://schema.org',
     '@type': 'JobPosting',
     title: job.title,
     description: descriptionHtml(job.description),
     datePosted,
+    ...(baseSalary ? { baseSalary } : {}),
+    ...(employmentType.length ? { employmentType: employmentType.length === 1 ? employmentType[0] : employmentType } : {}),
     hiringOrganization: {
       '@type': 'Organization',
       name: hiringOrganizationName(job),

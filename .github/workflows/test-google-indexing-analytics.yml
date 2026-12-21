@@ -4,6 +4,8 @@ on:
     paths:
       - 'scripts/google-indexing-*.ts'
       - 'lib/google-indexing-policy.ts'
+      - 'lib/job-posting-schema.ts'
+      - 'tests/job-posting-schema.test.ts'
       - 'lib/published-jobs-source.ts'
       - 'tests/google-indexing-policy.test.ts'
       - 'database/shadow/006_google_indexing_published_families.sql'
@@ -37,9 +39,11 @@ jobs:
           node-version: '20'
           cache: npm
       - run: npm ci
-      - run: npx tsx --test tests/google-indexing-policy.test.ts tests/published-job-deduplication.test.ts
+      - run: npx tsx --test tests/google-indexing-policy.test.ts tests/job-posting-schema.test.ts tests/published-job-deduplication.test.ts
       - name: Verify generated inventory
         run: npx tsx scripts/generate-search-index.ts
+      - name: Verify commercial indexing plan without sending notifications
+        run: npx tsx scripts/google-indexing-submit.ts --dry-run
       - name: Create isolated schema and synthetic journal
         run: |
           node <<'JS'
