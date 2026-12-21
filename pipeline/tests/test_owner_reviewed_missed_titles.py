@@ -32,13 +32,13 @@ class OwnerReviewedMissedTitleTests(unittest.TestCase):
 
         keep, reason = finance_accounts_pipeline.classify(
             "Assistant Accountant (Hybrid)",
-            "Practical finance operations",
+            "Support financial reporting and bank reconciliations.",
             "Annual",
             26000,
             33000,
         )
-        self.assertFalse(keep)
-        self.assertIn("excluded regardless of working hours", reason)
+        self.assertTrue(keep)
+        self.assertIn("early-career", reason)
 
     def test_hr_payroll_administrator_is_in(self) -> None:
         keep, _reason = hr_recruitment_pipeline.classify(

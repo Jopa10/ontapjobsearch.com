@@ -48,6 +48,47 @@ class ProductionParity(unittest.TestCase):
                 r["source"]=supplier
                 got,why=family_candidate_decision(r,"North East",finance.CATEGORY,finance.classify,finance._load_config())
                 self.assertEqual(got,want,(supplier,title,why))
+
+    def test_early_career_finance_in_both_suppliers(self):
+        training = "Support financial reporting and bank reconciliations. Full study support provided."
+        cases = [
+            ("Trainee Accountant", training, "24500", "24500", True),
+            ("Graduate Accountant", training, "26000", "29000", True),
+            ("Junior Management Accountant", training, "", "", True),
+            ("Junior Commercial Management Accountant", training, "35000", "40000", True),
+            ("Junior Finance Analyst", "Support revenue reporting and forecasting.", "35000", "36000", True),
+            ("Dealer Finance Operations Graduate", "Produce payment reconciliations and financial reports.", "", "", True),
+            ("Chartered Accountancy Pathway Trainee Programme 2027", "Fully funded professional qualification.", "26412", "26412", True),
+            ("Assistant Financial Accountant", training, "30000", "40000", True),
+            ("BMW Assistant Accountant", training, "", "", True),
+            ("Junior Accounts Assistant (Progression to Chartered Accountant)", training, "25000", "26000", True),
+            ("Finance Apprentice", training, "20000", "22000", True),
+            ("Audit Trainee", training, "22000", "25000", True),
+            ("Tax Trainee", training, "22000", "25000", True),
+            ("Trainee Accountant", training + " Must be studying towards ACCA.", "24500", "24500", True),
+            ("Trainee Accountant", training + " CIMA is essential.", "24500", "24500", False),
+            ("Trainee Accountant", training + " Must be studying towards ACCA. ACA is essential.", "24500", "24500", False),
+            ("Trainee Accountant", training + " Training course fees apply.", "24500", "24500", False),
+            ("Junior Management Accountant", training, "29000", "50000", True),
+            ("Junior Management Accountant", training, "29000", "50001", False),
+            ("Junior Finance Analyst", training, "43000", "48000", False),
+            ("Junior Finance Analyst", "Sell software subscriptions.", "25000", "30000", False),
+            ("Graduate Finance Broker", training, "22000", "25000", False),
+            ("Junior Account Manager", training, "22000", "25000", False),
+            ("Graduate Financial Recruitment Consultant", training, "22000", "25000", False),
+            ("Senior Tax Manager", training, "22000", "25000", False),
+            ("Financial Analyst", training, "22000", "25000", False),
+            ("Qualified Accountant", training, "22000", "25000", False),
+        ]
+        for title, desc, lo, hi, expected in cases:
+            for supplier in ("JobG8", "WhatJobs"):
+                with self.subTest(title=title, supplier=supplier, lo=lo, hi=hi):
+                    r = row(title, desc, lo, hi)
+                    r["source"] = supplier
+                    got, why = family_candidate_decision(
+                        r, "North East", finance.CATEGORY, finance.classify, finance._load_config())
+                    self.assertEqual(got, expected, why)
+
     def test_qualification_geography_and_salary_review_stay_binding(self):
         r=row("Accounts Assistant",DUTIES+" ACCA is essential.")
         self.assertFalse(family_candidate_decision(r,"North East",finance.CATEGORY,finance.classify,finance._load_config())[0])
