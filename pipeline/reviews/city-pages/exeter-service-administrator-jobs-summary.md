@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 42
+- automatic review: 50
 - automatic exclude: 0
 - effective include: 16
-- effective review: 42
+- effective review: 50
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -216,7 +216,7 @@ job_id: jobg8-23643_225925937
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (42)
+## REVIEW (50)
 
 ---
 action: 
@@ -391,6 +391,18 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
+company: DK Recruitment Ltd
+location: plymouth
+source: WhatJobs
+job_id: whatjobs-4d29862eb2a78094cfd440a4843a1508da1d4f04cccb6379480bd207ee1aa253
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
 company: DK Recruitment Ltd - Agency - Permanent
 location: Devon
 source: JobG8
@@ -431,6 +443,18 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225949212
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller - Part Time
+company: Mego Employment Limited
+location: devon
+source: WhatJobs
+job_id: whatjobs-7b751a4edb12015be231b8f99137322978d7f8212c1ad4a3e708d57b2aa12b65
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -535,6 +559,30 @@ action:
 decision: review
 automatic_decision: review
 title: Graduate Buying Admin Assistant
+company: Zachary Daniels Ltd
+location: plymouth
+source: WhatJobs
+job_id: whatjobs-82286d494898991e1f766a1d3e766c3b9dc942b0110e40a9e1a826f0676a9ee0
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Graduate Buying Admin Assistant
+company: Zachary Daniels Ltd
+location: devonport
+source: WhatJobs
+job_id: whatjobs-85f7640d8438056e7c1bc734b54330dc790f33bf33ab155c7dbd1cc97aa16e07
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Graduate Buying Admin Assistant
 company: Zachary Daniels Recruitment - Agency - Permanent
 location: Plymouth
 source: JobG8
@@ -574,7 +622,19 @@ title: Legal Secretary Private Client
 company: HARBRON RECRUIT Ltd
 location: cullompton
 source: WhatJobs
-job_id: whatjobs-faa9baaf24d8ec7584e163a55a68b7762629921618ac12d9863966854b20135c
+job_id: whatjobs-b9a457be58f1705b6a15ea420eee06186a7d22e37d766ddd6726dd75e2200773
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Secretary Private Client
+company: HARBRON RECRUIT Ltd
+location: united kingdom of great britain and northern ireland, uk
+source: WhatJobs
+job_id: whatjobs-c1d8468d0fc2510b88ec1a87e4b4383774e7f48cce9e98e355cd53521a9dd050
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -654,6 +714,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Part Time Credit Controller – 20 hours per week
+company: TQR
+location: plymouth
+source: WhatJobs
+job_id: whatjobs-5c261fe79fce807b275c0af681309566ed46ac8ae2fdee1cceb975a749cd074f
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Project Coordinator
 company: Cooper Golding - Agency - Permanent
 location: Devon
@@ -671,6 +743,18 @@ company: Uffculme School
 location: Cullompton
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrative-assistant-uffculme-school-cullompton-devon
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Residential Property Paralegal
+company: TSR Legal
+location: united kingdom of great britain and northern ireland, uk
+source: WhatJobs
+job_id: whatjobs-60d8f4e13805c6df94f398422eaf7d1cc4038908e0043a87ad1302fae4c9d572
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -719,6 +803,18 @@ company: Auto Skills UK - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225893609
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Works Coordinator
+company: NORTH DEVON HOMES LTD
+location: barnstaple
+source: WhatJobs
+job_id: whatjobs-778218fbe0dea6c0b1b42ebb2e83e5d4faa7dfe15ac9c6d7ed2c8116fb25122d
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 11
+- automatic review: 14
 - automatic exclude: 0
 - effective include: 8
-- effective review: 11
+- effective review: 14
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,31 @@ job_id: jobg8-2668577
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (11)
+## REVIEW (14)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Bennett and Game Recruitment LTD
+location: cheadle hulme
+source: WhatJobs
+job_id: whatjobs-47a458a03e863b3b4138b2d97afa08881f3d014dc01a848b8fdafa6d8410120d
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Bennett and Game Recruitment LTD
+location: manchester
+source: WhatJobs
+job_id: whatjobs-7b0fd00da176e6622dbe8b3c202c6bfecbd80bcc6bfd6e285ce5d689f818f9d1
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
 
 ---
 action: 
@@ -143,6 +167,18 @@ company: Future Recruitment Ltd - Agency - Permanent
 location: Cheadle
 source: JobG8
 job_id: jobg8-23643_225925510
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Accountable Recruitment
+location: cheadle, cheshire
+source: WhatJobs
+job_id: whatjobs-4214f5e7e8bb6558c7217cc1542b6bafe464f6f600d6b7b4722c9a13ce2c848e
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

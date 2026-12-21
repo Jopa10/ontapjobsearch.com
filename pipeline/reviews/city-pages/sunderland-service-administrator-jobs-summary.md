@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 103
+- automatic review: 104
 - automatic exclude: 0
 - effective include: 3
-- effective review: 103
+- effective review: 104
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: nhs-5797190
 reason: Exact approved Sunderland workplace.
 ---
 
-## REVIEW (103)
+## REVIEW (104)
 
 ---
 action: 
@@ -203,18 +203,6 @@ company: Personnel Solutions (Midlands) Ltd - Agency - Permanent
 location: Gateshead
 source: JobG8
 job_id: jobg8-23643_225911892
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator/Receptionist
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Darlington, DL3 6HX
-source: NHS Jobs
-job_id: nhs-5770248
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1003,6 +991,18 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Executive
+company: Castle View Personnel
+location: durham
+source: WhatJobs
+job_id: whatjobs-329008974ee9015329f4bc6a6ecc7ab2606e715fb13243323c60dc8409c6a71e
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Executive
 company: Hays Accounts and Finance - Agency - Permanent
 location: Yorkshire
 source: JobG8
@@ -1031,6 +1031,18 @@ company: BMC Recruitment Group Ltd - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225885790
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Practice Administrator
+company: Gas House Lane Surgery
+location: Morpeth, NE61 1JX
+source: NHS Jobs
+job_id: nhs-5751941
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

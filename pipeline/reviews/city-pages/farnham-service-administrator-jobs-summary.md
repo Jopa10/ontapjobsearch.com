@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 156
+- automatic review: 157
 - automatic exclude: 0
 - effective include: 1
-- effective review: 156
+- effective review: 157
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: teaching-vacancies-attendance-officer-weydon-school
 reason: Exact approved Farnham workplace.
 ---
 
-## REVIEW (156)
+## REVIEW (157)
 
 ---
 action: 
@@ -294,30 +294,6 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Bank Receptionist
-company: The Hythe Medical Centre
-location: Staines, TW18 3HN, Staines, Tw18 1XD
-source: NHS Jobs
-job_id: nhs-5771507
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Billing Administrator (Hybrid / SC Clearance)
-company: Ernest Gordon Recruitment
-location: redhill, surrey
-source: WhatJobs
-job_id: whatjobs-39b783eb4284a8b4f8fef447c0c42d0be921fddb14584ce79a9420a2327aeb56
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Billing Administrator (Hybrid / SC Clearance)
 company: Ernest Gordon Recruitment Limited - Agency - Permanent
 location: Surrey
@@ -426,6 +402,18 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Careers and Placements Administrator
+company: Windsor Forest Colleges
+location: egham
+source: WhatJobs
+job_id: whatjobs-7154cb43693f6b2e19b1f4675292d8fa3747c25e9fa44c9375da74007264632a
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Carer Community Engagement Coordinator
 company: Action for Carers - Agency - Permanent
 location: Surrey
@@ -442,7 +430,7 @@ title: Claims Administrator
 company: Enterprise Mobility - Company - Permanent
 location: Egham
 source: JobG8
-job_id: jobg8-2662180
+job_id: jobg8-2692677
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1026,6 +1014,18 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Mtech Shared Services Administrator
+company: Pilgrim's Europe
+location: guildford
+source: WhatJobs
+job_id: whatjobs-66868885c38bb4e5fbaca0aa06baa3b19611d8719eb6d0fba94ffdb976999ffa
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Faith Recruitment - Agency - Permanent
 location: Guildford
@@ -1067,6 +1067,18 @@ company: Michael Page - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225947395
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Oncology Marketing Undergraduate
+company: Pfizer
+location: tadworth, surrey
+source: WhatJobs
+job_id: whatjobs-285166739bc60c2c6160ee486cf3d1a868dfa0977f9738e7ddf726de6d54036f
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1271,6 +1283,18 @@ company: First Recruitment Group - Agency - Contract
 location: Surrey
 source: JobG8
 job_id: jobg8-23643_225902443
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Publisher & Campaign Manager
+company: Ecruit
+location: guildford
+source: WhatJobs
+job_id: whatjobs-9dc6b921f1f2d5d8230eec436e37a0f39b16df8ab48113fe7310a1bbd33e3d4f
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1727,18 +1751,6 @@ company: North West Surrey Integrated Care Services
 location: Woking, GU22 7HS, WEYBRIDGE, KT13 8DW
 source: NHS Jobs
 job_id: nhs-5792185
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Administrator
-company: Surrey and Borders Partnership NHS Foundation Trust
-location: Guildford, GU2 7LX
-source: NHS Jobs
-job_id: nhs-5773501
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/gloucester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 8
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 49
+- automatic include: 9
+- automatic review: 48
 - automatic exclude: 0
-- effective include: 8
-- effective review: 49
+- effective include: 9
+- effective review: 48
 - effective exclude: 0
 
-## INCLUDE (8)
+## INCLUDE (9)
 
 ---
 action: 
@@ -112,6 +112,18 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Residential Conveyancing Paralegal
+company: TSR Legal - South West
+location: gloucester
+source: WhatJobs
+job_id: whatjobs-7b83fbb41277fb5f8c3be04161ea928e1c8cb9928ff2e029610b6dccceaee315
+reason: Exact approved Gloucester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales Support Coordinator
 company: i2i Recruitment - Agency - Permanent
 location: Gloucester
@@ -120,7 +132,7 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (49)
+## REVIEW (48)
 
 ---
 action: 
@@ -683,18 +695,6 @@ company: Expert Employment - Agency - Temporary
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225902158
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Ward Clerk
-company: Gloucestershire Health and Care NHS Foundation Trust
-location: Tewkesbury, GL20 5QN
-source: NHS Jobs
-job_id: nhs-5772338
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

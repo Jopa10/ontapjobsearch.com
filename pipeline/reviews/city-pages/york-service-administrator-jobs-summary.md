@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 19
-- automatic exclude: 18
+- automatic review: 26
+- automatic exclude: 25
 - effective include: 16
-- effective review: 19
-- effective exclude: 18
+- effective review: 26
+- effective exclude: 25
 
 ## INCLUDE (16)
 
@@ -69,18 +69,6 @@ company: Morson Vital - Agency - Contract
 location: York
 source: JobG8
 job_id: jobg8-23643_225863018
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator - Receptionist
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: York, YO10 3JB
-source: NHS Jobs
-job_id: nhs-5770143
 reason: Approved York catchment.
 ---
 
@@ -152,7 +140,7 @@ title: Legal Secretary
 company: KD Recruitment Limited
 location: york
 source: WhatJobs
-job_id: whatjobs-91eebba3a806b6f3bc5acecf697575ae6df8c0689e3c3d743d08d1e1ad542820
+job_id: whatjobs-41b003b74e2a03766ca7b21543e5e5c348d77a5e0832c7cd82170a852004d077
 reason: Approved York catchment.
 ---
 
@@ -197,6 +185,18 @@ action:
 decision: include
 automatic_decision: include
 title: Secretary
+company: Capital Outsourcing Group Limited - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-108447945
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Secretary
 company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: York
 source: JobG8
@@ -216,7 +216,7 @@ job_id: jobg8-23643_225940821
 reason: Approved York catchment.
 ---
 
-## REVIEW (19)
+## REVIEW (26)
 
 ---
 action: 
@@ -239,6 +239,18 @@ company: Unity Resourcing Ltd - Agency - Permanent
 location: Pickering
 source: JobG8
 job_id: jobg8-23643_225881711
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Pratap Partnership Ltd
+location: malton
+source: WhatJobs
+job_id: whatjobs-86462c4c7bcfae4f859113786f79f23d097999b6e35b3c235cfabf76c063916b
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -294,6 +306,18 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: JLA Limited
+location: thirsk
+source: WhatJobs
+job_id: whatjobs-3aa7202f5d917b9818f44586871588192ec748b105457e9f87721bae69b4f7ca
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Administrator
 company: Unity Resourcing Ltd - Agency - Permanent
 location: Ripon
@@ -330,6 +354,30 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: HR Administrator
+company: Si Recruitment Limited
+location: thirsk
+source: WhatJobs
+job_id: whatjobs-027fbfdd840a85dfdd866640869be9c0b482e9faabc7ae2d2b60a71fc6fb341a
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Hr Coordinator
+company: Bloor Homes - Business Support
+location: richmond
+source: WhatJobs
+job_id: whatjobs-5e7354ece09fefb031c81d5511e820d0da1f6b29cf2957477836db4c0cce9152
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Complii - Agency - Permanent
 location: Knaresborough
@@ -347,6 +395,30 @@ company: Malton School
 location: Malton
 source: Teaching Vacancies
 job_id: teaching-vacancies-pastoral-administrator-malton-school
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Administrator
+company: Optimum Recruitment Group Limited
+location: well
+source: WhatJobs
+job_id: whatjobs-30e44e17caaa1ea7d77ac5b51967a738d2564be037addd9ac29c3e55e095e5d0
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Administrator
+company: Si Recruitment Limited
+location: ripon
+source: WhatJobs
+job_id: whatjobs-f8117364cdb17eae5b2b95d18b4fbd7c2720a31f7b75c20259b6340cd473ea8d
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -439,6 +511,18 @@ action:
 decision: review
 automatic_decision: review
 title: Temporary Part Time Bookkeeper
+company: Pratap Partnership Ltd
+location: malton
+source: WhatJobs
+job_id: whatjobs-426275680b27189f0939cc6424ae43c3632c690853c71525a459ead768ca694b
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Part Time Bookkeeper
 company: Pratap Partnership Ltd - Agency - Temporary
 location: Malton
 source: JobG8
@@ -446,7 +530,19 @@ job_id: jobg8-108473362
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (18)
+## EXCLUDE (25)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Persimmon Homes
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-d49d4de7bf11062f4822334073fbe2deeef3c47a4a1730f5aec0f7fe12874308
+reason: Broad county/region label; not York-city evidence.
+---
 
 ---
 action: 
@@ -457,6 +553,18 @@ company: Travail Employment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225941763
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Semi-Senior
+company: Si Recruitment Limited
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-0af5176c5f23fbb98a239b27ecdd5b9875934dad952779c1badd430486ae24ba
 reason: Separate employment market.
 ---
 
@@ -608,6 +716,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Payroll Administrator
+company: Adler & Allan Ltd
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-820d12458381d3073196a631590d97a4c3d145ebb1e45b48169b3eff6dddb929
+reason: Broad county/region label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: People Operations Coordinator
 company: KD Recruitment - Agency - Permanent
 location: Scarborough
@@ -632,6 +752,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Provisioning Coordinator
+company: Redcentric
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-511b3e4e396e1cc60a224c132d1af6c2e41cca7ec4f7a1dd29619acd04537ea2
+reason: Broad county/region label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: Si Recruitment Limited
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-bf7274cd30d53f680f089f2782e8361a7088629a744c96fe1520eafa288d2de8
+reason: Broad county/region label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist Administrator
 company: Braeburn Primary and Nursery Academy
 location: Scarborough
@@ -644,12 +788,36 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Sales Ledger Assistant
+company: Si Recruitment Limited
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-0cdff99c137d5bcb71cb73d3163f7eb27f26f5997f36d8ac9ca2a607cda60980
+reason: Broad county/region label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: School Services Administrator
 company: Harrogate Grammar School
 location: Harrogate
 source: Teaching Vacancies
 job_id: teaching-vacancies-school-services-administrator-harrogate-grammar-school
 reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Secretary
+company: Capital Outsourcing Group Limited
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-4a5daf4577066a460a039455a5a284e20cd3a05b6c318638c376b5a0e7e1eb54
+reason: Broad county/region label; not York-city evidence.
 ---
 
 ---

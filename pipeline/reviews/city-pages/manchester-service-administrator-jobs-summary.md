@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 101
+- Effective included jobs: 102
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 101
-- automatic review: 3
+- automatic include: 102
+- automatic review: 2
 - automatic exclude: 4
-- effective include: 101
-- effective review: 3
+- effective include: 102
+- effective review: 2
 - effective exclude: 4
 
-## INCLUDE (101)
+## INCLUDE (102)
 
 ---
 action: 
@@ -177,18 +177,6 @@ company: Jobwise Ltd - Agency - Temporary
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225945958
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Manchester University NHS Foundation Trust
-location: Manchester, M22 4NY
-source: NHS Jobs
-job_id: nhs-5790154
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -393,6 +381,18 @@ company: Hays Accounts and Finance - Agency - Contract
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225935114
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller- 12 Month FTC
+company: Hologic
+location: manchester
+source: WhatJobs
+job_id: whatjobs-3eebbf8fbacec5eb83ac981eb4b220bd5d9dfa4e970598e357326fc9b9bef62e
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1144,11 +1144,11 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Service Delivery Coordinator - HMRC Manchester
-company: Sodexo - Company - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225940570
+title: Senior Paid Social Executive
+company: Nextech Group Limited
+location: manchester
+source: WhatJobs
+job_id: whatjobs-cef4e3960c7b4aeb8ce1f29c326ceab5614df665745f153461dc7227e4502e94
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1156,11 +1156,23 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Service Planner
-company: MURVILLE CONSULTANCY LIMITED
+title: Senior PPC Specialist
+company: Forward Role
 location: manchester
 source: WhatJobs
-job_id: whatjobs-69d5967d9a07c5f45b8e04a4f4727f272a26b5216699ef72ddace2dc586954fc
+job_id: whatjobs-1016f86d2d5895e80e7630fbc3090eed47fe43bd291bbcb2a27df575a15ea346
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Delivery Coordinator - HMRC Manchester
+company: Sodexo - Company - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-23643_225940570
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1236,19 +1248,7 @@ job_id: teaching-vacancies-trust-hr-administrator-droylsden-academy
 reason: Approved conservative Manchester launch catchment.
 ---
 
-## REVIEW (3)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Clerk - Subcontract Ledger Team
-company: Network Plus
-location: walkden
-source: WhatJobs
-job_id: whatjobs-0aeff91ea2095ada0a01eae5c7409a2b545db9e1bdec4b4603320178f3748f5b
-reason: No approved Manchester catchment rule matched; local review required.
----
+## REVIEW (2)
 
 ---
 action: 

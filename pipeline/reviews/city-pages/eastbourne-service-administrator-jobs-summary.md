@@ -4,7 +4,7 @@
 - Live route: `/eastbourne/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 52
-- automatic exclude: 26
-- effective include: 4
-- effective review: 52
-- effective exclude: 26
+- automatic include: 5
+- automatic review: 54
+- automatic exclude: 29
+- effective include: 5
+- effective review: 54
+- effective exclude: 29
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -52,6 +52,18 @@ reason: Exact approved Eastbourne workplace.
 action: 
 decision: include
 automatic_decision: include
+title: QMS Coordinator
+company: Redline Group Ltd
+location: eastbourne
+source: WhatJobs
+job_id: whatjobs-f43170111c8f5221050bc29c9ae31e1e9cc6d0fa73f0c0ba06eae21d30497ee0
+reason: Exact approved Eastbourne workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist and Administrative Assistant
 company: Oakwood Primary Academy
 location: Eastbourne
@@ -72,7 +84,7 @@ job_id: teaching-vacancies-trust-receptionist-admin-assistant
 reason: Exact approved Eastbourne workplace.
 ---
 
-## REVIEW (52)
+## REVIEW (54)
 
 ---
 action: 
@@ -132,6 +144,18 @@ location: Sussex
 source: JobG8
 job_id: jobg8-108475458
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Care UK
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-b6d5de89977b0cc474c219288fe7b542cb0885212296ce3790d200cdd04b3bb5
+reason: No approved Eastbourne employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -606,6 +630,18 @@ reason: The stated location is broader or less specific than the approved Eastbo
 action: 
 decision: review
 automatic_decision: review
+title: Senior Care Home Administrator
+company: Sussex Housing and Care
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-d282b56e60333ac5b2e680dd516c719fc6aeae3ffc43efb0c6efd4dc90a30792
+reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor
 company: Reed - Agency - Permanent
 location: Sussex
@@ -698,7 +734,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Eastbourne employment market and needs review.
 ---
 
-## EXCLUDE (26)
+## EXCLUDE (29)
 
 ---
 action: 
@@ -745,6 +781,18 @@ company: Hatched Recruitment Group - Agency - Temporary
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225939333
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator (Secretarial and Admin)
+company: Guidant Global
+location: hove
+source: WhatJobs
+job_id: whatjobs-a9707350c85da1c31506851b139e93f84c387b222f5bf0540e4d80ab62841a38
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 
@@ -944,6 +992,18 @@ reason: The stated workplace belongs outside the approved Eastbourne employment 
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Resourcing Coordinator
+company: Newrest-All Limited
+location: crawley
+source: WhatJobs
+job_id: whatjobs-716829f9ea5933d66d0bb395b6df9fcd3700d7a6ebff9b29597608ee7149d30b
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Safeguarding Support Administrator
 company: Varndean College
 location: Brighton
@@ -973,6 +1033,18 @@ company: Get-Recruited (UK) Ltd - Agency - Permanent
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225870688
+reason: The stated workplace belongs outside the approved Eastbourne employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Sales Ledger Credit Controller
+company: The Recruitment Group
+location: brighton and hove
+source: WhatJobs
+job_id: whatjobs-415d64457aa56a1d5789ed5d97a7f6f444f258bc569475155e0433b58f708069
 reason: The stated workplace belongs outside the approved Eastbourne employment market.
 ---
 

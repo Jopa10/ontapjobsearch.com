@@ -125,6 +125,18 @@ action:
 decision: include
 automatic_decision: include
 title: Administrator
+company: Aspire People Limited - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2678358
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
 company: University College Birmingham - Company - Permanent
 location: Birmingham
 source: JobG8
@@ -741,18 +753,6 @@ company: Operose Health
 location: Birmingham, B64 6JN
 source: NHS Jobs
 job_id: nhs-5745873
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales and Marketing Coordinator
-company: Fairfield School of Business Ltd
-location: birmingham
-source: WhatJobs
-job_id: whatjobs-44f35f958b639f5dfd4f7d5fa30b294b9cb83e1a6a7ac33fb843ccf608a9183d
 reason: Approved conservative Birmingham launch catchment.
 ---
 

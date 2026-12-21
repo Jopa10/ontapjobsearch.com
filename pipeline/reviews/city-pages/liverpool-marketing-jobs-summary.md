@@ -4,8 +4,8 @@
 - Live route: `/liverpool/marketing-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 5
-- Threshold currently met: no
+- Effective included jobs: 6
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
+- automatic include: 6
 - automatic review: 0
-- automatic exclude: 0
-- effective include: 5
+- automatic exclude: 1
+- effective include: 6
 - effective review: 0
-- effective exclude: 0
+- effective exclude: 1
 
-## INCLUDE (5)
+## INCLUDE (6)
 
 ---
 action: 
@@ -52,11 +52,11 @@ reason: Exact approved Liverpool workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Nutrition Marketing Student
-company: Vitaflo International Ltd
+title: Paid Media Specialist
+company: Zachary Daniels Ltd
 location: liverpool
 source: WhatJobs
-job_id: whatjobs-cf4677936f89e3b56433623544a3b0e4a8e1b21cab3127a0b76a9e46d69573af
+job_id: whatjobs-04cae5247a77b2e318c3f9a100b4e72a9f913f383ddbfbd554faf4f2f859df4d
 reason: Exact approved Liverpool workplace.
 ---
 
@@ -84,6 +84,30 @@ job_id: jobg8-23643_225918982
 reason: Exact approved Liverpool workplace.
 ---
 
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Ppc Executive
+company: Aspire Recruitment
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-aa5c04ce8873b371733a0ae9ea28079c70fe61dfca4a7b9245b3958eafc61eff
+reason: Exact approved Liverpool workplace.
+---
+
 ## REVIEW (0)
 
-## EXCLUDE (0)
+## EXCLUDE (1)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior PPC Executive
+company: Aspire Recruitment
+location: edge
+source: WhatJobs
+job_id: whatjobs-b667719db4ffdf404672562ee7e521667680d742a75dcf4e2f5874dfddca4db2
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---

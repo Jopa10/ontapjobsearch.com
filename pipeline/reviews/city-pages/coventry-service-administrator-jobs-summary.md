@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
+- automatic include: 17
 - automatic review: 7
-- automatic exclude: 64
-- effective include: 18
+- automatic exclude: 65
+- effective include: 17
 - effective review: 7
-- effective exclude: 64
+- effective exclude: 65
 
-## INCLUDE (18)
+## INCLUDE (17)
 
 ---
 action: 
@@ -105,18 +105,6 @@ company: SolviT Recruitment Ltd - Agency - Temporary
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225939879
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller (B2B)
-company: SolviT Recruitment Ltd
-location: coventry
-source: WhatJobs
-job_id: whatjobs-688ec37b4e74387af4e416da6efe193d9cbad4a74e5898de2eaa4485c49c2aac
 reason: Approved Coventry catchment.
 ---
 
@@ -326,7 +314,7 @@ job_id: jobg8-23643_225872949
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (64)
+## EXCLUDE (65)
 
 ---
 action: 
@@ -385,18 +373,6 @@ company: Higham Lane School
 location: Nuneaton
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-higham-lane-school
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administration Assistant
-company: The Revel Surgery
-location: Rugby, CV23 0LU
-source: NHS Jobs
-job_id: nhs-5750442
 reason: Separate employment market.
 ---
 
@@ -801,6 +777,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Payroll Officer
+company: RECfinancial
+location: royal leamington spa
+source: WhatJobs
+job_id: whatjobs-2b3507443374fcca65ab65f59672e5855325a576a681a9db947da4ffada0a17b
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Officer
 company: RECfinancial - Agency - Permanent
 location: Warwickshire
 source: JobG8
@@ -1004,6 +992,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Service Advisor
+company: GROUP 1 AUTOMOTIVE - Company - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-108472530
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Service Advisor - Mercedes-Benz Stratford Upon-Avon
 company: Group 1 Automotive - Company - Permanent
 location: Warwickshire
@@ -1020,7 +1020,7 @@ title: Service Advisor - Mercedes-Benz Stratford Upon-Avon
 company: Group 1 Automotive - Company - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2661687
+job_id: jobg8-2692486
 reason: Separate employment market.
 ---
 

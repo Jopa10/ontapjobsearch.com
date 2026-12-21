@@ -6,7 +6,6 @@ include,jobg8-23643_225894881,Business Development Executive,TalentTech Recruitm
 include,jobg8-23643_225902399,Credit Controller,Hays Accounts and Finance - Agency - Permanent,Coventry,JobG8,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
 include,jobg8-23643_225868628,Credit Controller,SF Partners - Agency - Permanent,Coventry,JobG8,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
 include,jobg8-23643_225939879,Credit Controller ( immediate start ),SolviT Recruitment Ltd - Agency - Temporary,Coventry,JobG8,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
-include,whatjobs-688ec37b4e74387af4e416da6efe193d9cbad4a74e5898de2eaa4485c49c2aac,Credit Controller (B2B),SolviT Recruitment Ltd,coventry,WhatJobs,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
 include,jobg8-23643_225903474,Customer Account Executive,DCV Technologies - Agency - Contract,Coventry,JobG8,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
 include,jobg8-23643_225923982,Funeral Co-ordinator,Opus People Solutions Ltd - Agency - Temporary,Coventry,JobG8,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
 include,jobg8-23643_225945823,Hire Desk Co-Ordinator,Clements - Agency - Permanent,Coventry,JobG8,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
@@ -29,7 +28,6 @@ exclude,jobg8-23643_225897875,Accounts Assistant,SF Partners - Agency - Temporar
 exclude,jobg8-23643_225943437,Accounts Payable,Gleeson Recruitment Group - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225885999,Activities Coordinator - Care Home,Barchester Healthcare - Company - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,teaching-vacancies-administration-assistant-higham-lane-school,Administration Assistant,Higham Lane School,Nuneaton,Teaching Vacancies,exclude,exclude,Separate employment market.,nuneaton,coventry-service-administrator-jobs
-exclude,nhs-5750442,Administration Assistant,The Revel Surgery,"Rugby, CV23 0LU",NHS Jobs,exclude,exclude,Separate employment market.,rugby,coventry-service-administrator-jobs
 exclude,jobg8-23643_225869327,Administrator,Personnel Solutions (Midlands) Ltd - Agency - Temporary,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225031670,Administrator,Plum Personnel - Agency - Contract,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225930028,Administrator,The Supply Register - Agency - Temporary,Stratford-Upon-Avon,JobG8,exclude,exclude,Separate employment market.,stratford-upon-avon,coventry-service-administrator-jobs
@@ -63,6 +61,7 @@ exclude,jobg8-23643_225909954,Office Administrator,Arden Personnel - Agency - Pe
 exclude,jobg8-23643_225798165,Office Support Coordinator,Auctoro Recruitment - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225861993,Part time Accounts Assistant,Four Squared Recruitment Ltd - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225917545,Payroll Officer,Portfolio Payroll Limited - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
+exclude,whatjobs-2b3507443374fcca65ab65f59672e5855325a576a681a9db947da4ffada0a17b,Payroll Officer,RECfinancial,royal leamington spa,WhatJobs,exclude,exclude,Separate employment market.,leamington,coventry-service-administrator-jobs
 exclude,jobg8-23643_225948428,Payroll Officer,RECfinancial - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225931078,Payroll Officer,ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225886503,Purchase Ledger Coordinator,Rise Technical Recruitment - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
@@ -80,8 +79,9 @@ exclude,jobg8-23643_225906119,School Receptionist,Aspire People - Agency - Tempo
 exclude,jobg8-23643_225946856,Senior Administrator,Provit Recruitment - Agency - Temporary,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225883533,Senior Business Development Executive,VIQU Energy Limited - Agency - Permanent,Leamington Spa,JobG8,exclude,exclude,Separate employment market.,leamington,coventry-service-administrator-jobs
 exclude,jobg8-23643_225935250,Senior Recruitment Partner,Vectis Recruitment - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
+exclude,jobg8-108472530,Service Advisor,GROUP 1 AUTOMOTIVE - Company - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225942205,Service Advisor - Mercedes-Benz Stratford Upon-Avon,Group 1 Automotive - Company - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
-exclude,jobg8-2661687,Service Advisor - Mercedes-Benz Stratford Upon-Avon,Group 1 Automotive - Company - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
+exclude,jobg8-2692486,Service Advisor - Mercedes-Benz Stratford Upon-Avon,Group 1 Automotive - Company - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225925200,Service Coordinator,YG Engineering Ltd - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225885624,Strategic Accounts Coordinator,Siamo Recruitment a division of Siamo Group - Agency - Temporary,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225925455,Supply Chain Coordinator,Asset Appointments - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 58
+- automatic review: 61
 - automatic exclude: 0
 - effective include: 5
-- effective review: 58
+- effective review: 61
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5791169
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (58)
+## REVIEW (61)
 
 ---
 action: 
@@ -215,6 +215,42 @@ company: Aspire People - Agency - Temporary
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225950125
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People Limited - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2678398
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People Limited - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2678400
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Aspire People Limited - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2679056
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

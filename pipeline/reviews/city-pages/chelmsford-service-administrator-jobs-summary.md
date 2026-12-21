@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 78
+- automatic review: 79
 - automatic exclude: 0
 - effective include: 3
-- effective review: 78
+- effective review: 79
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: nhs-5772715
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (78)
+## REVIEW (79)
 
 ---
 action: 
@@ -258,6 +258,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Commercial Assistant
+company: Just Recruitment Group Ltd
+location: witham
+source: WhatJobs
+job_id: whatjobs-b5697d93a3b1a45da7397db48dc2584224337532c58ee0cf7878c89d82718fc0
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Commercial Property Legal Secretary
 company: The Recruiter Specialists Ltd - Agency - Permanent
 location: Essex
@@ -287,6 +299,18 @@ company: Reed Specialist Recruitment - Agency - Temporary
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225867673
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Frontier Agriculture Limited
+location: north hykeham
+source: WhatJobs
+job_id: whatjobs-52ab3a7d9afff7a2ff8f260885410b956106e74f71c21058732e49b95aee5242
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -491,18 +515,6 @@ company: Time Appointments - Agency - Permanent
 location: Rayleigh
 source: JobG8
 job_id: jobg8-23643_225925763
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Litigation Secretary
-company: JS Legal Recruitment Ltd - Agency - Permanent
-location: Southend-On-Sea
-source: JobG8
-job_id: jobg8-23643_225861217
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

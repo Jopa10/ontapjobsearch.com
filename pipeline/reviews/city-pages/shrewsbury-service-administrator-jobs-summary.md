@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 29
+- automatic include: 10
+- automatic review: 37
 - automatic exclude: 0
-- effective include: 9
-- effective review: 29
+- effective include: 10
+- effective review: 37
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (10)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Prince Personnel Limited
 location: shrewsbury
 source: WhatJobs
 job_id: whatjobs-4c01ab1c21f22294600e986e3b7f3e4dbd3e42676cc9483bad314f3597fb6113
+reason: Exact approved Shrewsbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Hays
+location: shrewsbury
+source: WhatJobs
+job_id: whatjobs-67bce9f0eb1826ef4ad40ee0b515daf571fee2e897ae493e3a192e93ef424e84
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -132,7 +144,7 @@ job_id: jobg8-23643_225937027
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (29)
+## REVIEW (37)
 
 ---
 action: 
@@ -246,6 +258,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Brand Manager
+company: Muller Dairy
+location: market drayton
+source: WhatJobs
+job_id: whatjobs-3d924ccfe3870afe584f93ee226ad0d485ae0d9dd5f35f4bbd0f28b3a583a528
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Care Home Administrator
 company: Barchester Healthcare
 location: Church Stretton, SY6 7AA
@@ -263,6 +287,18 @@ company: Muller Dairy
 location: market drayton
 source: WhatJobs
 job_id: whatjobs-8a7f1bae81132d01ca2f00316f9152220d56df833c4b1e5311f488478420b46e
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Muller Dairy
+location: donnington
+source: WhatJobs
+job_id: whatjobs-65784d6a724d3e5b5c21792cccc1918c605f42b5313798032ea16a93383d0e57
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -354,6 +390,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Hr And Payroll Coordinator
+company: Instaloft Ltd
+location: telford
+source: WhatJobs
+job_id: whatjobs-b4aeaae869a26be8b8707d5c4cc34d9825699b461b40498299dcffa01f4dd273
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Assistant
 company: Pertemps London - Agency - Permanent
 location: Shropshire
@@ -390,6 +438,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Operations Support Co-ordinator
+company: Road to Logistics - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-23643_225951569
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Time Accounts Administrator
 company: Office Angels - Agency - Permanent
 location: Wellington
@@ -407,6 +467,18 @@ company: Office Angels - Agency - Permanent
 location: Wellington
 source: JobG8
 job_id: jobg8-23643_225898891
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part-Time Accounts And Office Administrator
+company: Prince Personnel Limited
+location: church stretton
+source: WhatJobs
+job_id: whatjobs-22147d0c49dbef2413afe1d63bcb25d4d4f3c7db124eeb2459ea941b035f7896
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -474,11 +546,47 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Senior Brand Manager
+company: Muller Dairy
+location: market drayton
+source: WhatJobs
+job_id: whatjobs-1d805dee75d2662de7792e191cad5df1cca06f20247766782b2cfe5f0d371069
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service & Account Co-ordinator - Technical Equipment
 company: Kinetic PLC - Agency - Temporary
 location: Shropshire
 source: JobG8
 job_id: jobg8-23643_225898030
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Social Media And Community Manager
+company: Muller Dairy
+location: market drayton
+source: WhatJobs
+job_id: whatjobs-09f100cae09331ab55ae6dcd5d853b1cf60e34b8a44afc0d60e434814c12d24e
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Social Media Content Manager
+company: Muller Dairy
+location: market drayton
+source: WhatJobs
+job_id: whatjobs-26c29a2a06653f8ab74e9b22be045dbd4b99abb04180f856bad5238bee432eae
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

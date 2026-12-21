@@ -4,7 +4,7 @@
 - Live route: `/dartford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 15
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 75
-- automatic exclude: 28
-- effective include: 15
-- effective review: 75
-- effective exclude: 28
+- automatic include: 13
+- automatic review: 76
+- automatic exclude: 30
+- effective include: 13
+- effective review: 76
+- effective exclude: 30
 
-## INCLUDE (15)
+## INCLUDE (13)
 
 ---
 action: 
@@ -57,18 +57,6 @@ company: Attega Group Ltd - Agency - Permanent
 location: Dartford
 source: JobG8
 job_id: jobg8-23643_225914248
-reason: Exact approved Dartford workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrative Assistant
-company: Kent and Medway Mental Health NHS Trust
-location: Dartford, Kent, DA2 6PB
-source: NHS Jobs
-job_id: nhs-5795126
 reason: Exact approved Dartford workplace.
 ---
 
@@ -192,19 +180,7 @@ job_id: nhs-5744526
 reason: Exact approved Dartford workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Weekend Administrator
-company: Stannah Management Services
-location: dartford
-source: WhatJobs
-job_id: whatjobs-cfdf396d3fd1d516931b4222a79358e606390ce9867308cbd5aa8cb70b1b032c
-reason: Exact approved Dartford workplace.
----
-
-## REVIEW (75)
+## REVIEW (76)
 
 ---
 action: 
@@ -618,6 +594,18 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
+title: Learning & Development Coordinator (9 Month Contract)
+company: Superior Healthcare
+location: whitstable
+source: WhatJobs
+job_id: whatjobs-40ccaaf44ebb8825124a7553b761558b34df09943944a94f7ff20efa756b0106
+reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Secretary
 company: Brachers - Agency - Permanent
 location: Kent
@@ -1018,7 +1006,7 @@ title: Service Advisor
 company: Prima Hatfield Associates - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2664163
+job_id: jobg8-2693870
 reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
 ---
 
@@ -1106,7 +1094,7 @@ job_id: nhs-5799205
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (28)
+## EXCLUDE (30)
 
 ---
 action: 
@@ -1177,6 +1165,18 @@ company: The Best Connection - Agency - Permanent
 location: Maidstone
 source: JobG8
 job_id: jobg8-23643_225897031
+reason: The stated workplace belongs outside the approved Dartford employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Chartered Company Secretary / Corporate Governance Specialist
+company: Fresh People Ltd
+location: canterbury
+source: WhatJobs
+job_id: whatjobs-af0a0a691b74f56d72a81d17b0f9346b6eaea07268b53756a7ed30187e79677b
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 
@@ -1345,6 +1345,18 @@ company: Office Angels - Agency - Permanent
 location: Tunbridge Wells
 source: JobG8
 job_id: jobg8-23643_225933607
+reason: The stated workplace belongs outside the approved Dartford employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Part Time Credit Controller
+company: Farrer Barnes
+location: canterbury
+source: WhatJobs
+job_id: whatjobs-a78ea2178b2f6502c4b3075927503dacb63fd093166b50cbf0b7cb03a1b0faca
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/bournemouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 41
+- automatic include: 11
+- automatic review: 45
 - automatic exclude: 0
-- effective include: 10
-- effective review: 41
+- effective include: 11
+- effective review: 45
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (11)
 
 ---
 action: 
@@ -92,7 +92,7 @@ title: Ecommerce Manager
 company: CV SCREEN LTD.
 location: bournemouth
 source: WhatJobs
-job_id: whatjobs-a49357fbf3b14a0052affeedf89c17cf4d5254d71b3ed7d765ac667dafea0ae3
+job_id: whatjobs-2ce11da37941aef505fcf4cfeed4a73ad363043aa84dd1f07c9d700ee5b55169
 reason: Exact approved Bournemouth workplace.
 ---
 
@@ -105,6 +105,18 @@ company: Two Six Recruitment Limited - Agency - Permanent
 location: Bournemouth
 source: JobG8
 job_id: jobg8-2562545
+reason: Exact approved Bournemouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll and Pension Administrator
+company: Jigsaw Specialist Recruitment
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-684a75f0f297beaac6d000d0c88b5ce3ddcc9382592f7e2858374e8e4dadcd26
 reason: Exact approved Bournemouth workplace.
 ---
 
@@ -144,7 +156,7 @@ job_id: nhs-5793731
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (45)
 
 ---
 action: 
@@ -270,6 +282,18 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Careers Coordinator
+company: Kingston College
+location: dorset
+source: WhatJobs
+job_id: whatjobs-c600c8d83262ece6730484fe8d72966dd1432fb4150e8b31ad5a9ae62fcc1150
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Contact Centre Advisor
 company: Stonewater - Agency - Permanent
 location: Dorset
@@ -330,18 +354,6 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Facilities Administrator
-company: Mainstay Facilities
-location: wimborne
-source: WhatJobs
-job_id: whatjobs-2e718953137b75e15bee3cf644a153b389106dcc2ccd80b0a036c8f0fa257b68
-reason: No exact Bournemouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Assistant
 company: Rubicon Recruitment - Agency - Permanent
 location: Dorset
@@ -378,11 +390,35 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: IT Administrator - Poole - Up to £27,000
+company: Bond Williams Limited
+location: wallisdown
+source: WhatJobs
+job_id: whatjobs-586a6abdf9920400e7046763b304595600fe003922e25aff96c3fcc5aa91a8ab
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Maintenance Administrator
 company: Vent Group - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-23643_225877156
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Executive
+company: Pure Human Resources Ltd
+location: broadstone
+source: WhatJobs
+job_id: whatjobs-724080a0e4fc117b8350e7a2b176a350ed82ea7dc14cdd29e79135875c3a38dc
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -407,6 +443,18 @@ company: ASPIRE JOBS LIMITED
 location: moor crichel
 source: WhatJobs
 job_id: whatjobs-6c6a93da53a042b2b9d87a3ac98748987d05dfdb936b29caac2b6f74f683195e
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Lead And Office Administrator
+company: Aspire Jobs Limited
+location: wimborne
+source: WhatJobs
+job_id: whatjobs-71eff4da76c71ff19eb7b91b1e6328e178b233fc7e0349be3a6284e98ee3eecd
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -440,9 +488,9 @@ decision: review
 automatic_decision: review
 title: Operations Coordinator
 company: Adler & Allan Ltd
-location: blandford forum
+location: shaftesbury
 source: WhatJobs
-job_id: whatjobs-a86d7508f20cfb51f1511d8cf403e750668b5b08bec2ad87a82ae33ec06718e7
+job_id: whatjobs-e07c2fbc2975707f04a799d04af13a892a824ec028faef974518374754ca62aa
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -455,6 +503,18 @@ company: Resource Recruitment - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-23643_225914995
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Procurement Administrator
+company: Agincare Group - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-108474893
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

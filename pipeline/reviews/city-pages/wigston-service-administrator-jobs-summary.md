@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 84
+- automatic review: 89
 - automatic exclude: 0
 - effective include: 1
-- effective review: 84
+- effective review: 89
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: jobg8-23643_225892281
 reason: Exact approved Wigston workplace.
 ---
 
-## REVIEW (84)
+## REVIEW (89)
 
 ---
 action: 
@@ -318,6 +318,18 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Care Rota Coordinator / Scheduler
+company: New Horizons Care
+location: harborough district
+source: WhatJobs
+job_id: whatjobs-b251dfa0ef6c42e471499c3c0156a0b5b40e721fc0e6986d4578d5ba5a76d7f4
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Careers Co-ordinator & Administrator
 company: Thomas Estley Community College
 location: Leicester
@@ -335,6 +347,18 @@ company: Gleeson Recruitment Group - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225946262
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Brand Manager
+company: Refresco Drinks UK Limited
+location: castle donington
+source: WhatJobs
+job_id: whatjobs-5642414c71ba3e6e50634fbdde662ebbc36d6baaf75d7e0346b52a48b9697dbe
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -443,18 +467,6 @@ company: Universal Business Team - Agency - Permanent
 location: Loughborough
 source: JobG8
 job_id: jobg8-23643_225912097
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Administrator - Engineering
-company: Office Angels - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225861189
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -611,6 +623,18 @@ company: The Portfolio Group - Agency - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225936834
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Coordinator
+company: Bloor Homes - Business Support
+location: appleby parva
+source: WhatJobs
+job_id: whatjobs-11b8de0110efe94c3a3dbf91596b43482c87c464cb9d42bb98e917bd2ffe53fb
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -846,6 +870,18 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Receptionist
+company: DHU Healthcare
+location: market harborough
+source: WhatJobs
+job_id: whatjobs-add50b67bb5abc39613cefa6a66490070722426cf9dd348108b74468988150ec
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Recruitment Administrator
 company: Loughborough College
 location: Loughborough
@@ -1014,11 +1050,35 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Senior Media Planner/Buyer
+company: Nextech Group Limited
+location: leicester
+source: WhatJobs
+job_id: whatjobs-71df2db21a88e1820639ac01034faf70e90b976531f1472ca36b21d4ccaf9175
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor
 company: The Solution Auto - Agency - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-2636570
+reason: No exact Wigston workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Operations Coordinator
+company: Otis
+location: leicester
+source: WhatJobs
+job_id: whatjobs-a7d5aa225e8c17ae1e1bb02d3372666fe8d1b4dab0ad2192294818c019749123
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

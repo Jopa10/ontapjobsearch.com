@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 16
 - automatic review: 3
-- automatic exclude: 27
+- automatic exclude: 28
 - effective include: 16
 - effective review: 3
-- effective exclude: 27
+- effective exclude: 28
 
 ## INCLUDE (16)
 
@@ -188,7 +188,7 @@ title: Marketing Executive
 company: Inspire Education Group
 location: peterborough
 source: WhatJobs
-job_id: whatjobs-a5980f4c3074677ca3a11963f1130e94b2c83d2aaa7e74931d45639e05b15924
+job_id: whatjobs-a28c2685f760880a9d11f581d32fb6f5503c4cbd1500b086caecfa7b7e462c7c
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -254,7 +254,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (27)
+## EXCLUDE (28)
 
 ---
 action: 
@@ -505,6 +505,18 @@ company: Pure Resourcing Solutions Limited - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-23643_225924557
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: Peasgood & Skeates
+location: cambridge
+source: WhatJobs
+job_id: whatjobs-a61fe4b3ae53c6c1f1ce098ebb3db3decd2ff9aadcb75921448cd2470646a485
 reason: Separate employment market.
 ---
 

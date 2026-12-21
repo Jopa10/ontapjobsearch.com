@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 23
+- Effective included jobs: 24
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 23
+- automatic include: 24
 - automatic review: 1
 - automatic exclude: 0
-- effective include: 23
+- effective include: 24
 - effective review: 1
 - effective exclude: 0
 
-## INCLUDE (23)
+## INCLUDE (24)
 
 ---
 action: 
@@ -152,7 +152,7 @@ title: Credit Controller
 company: Morwell Talent Solutions
 location: cardiff
 source: WhatJobs
-job_id: whatjobs-e1d7834e61051ff164bc5474cb23fa8a65810092090e64693e72f072ff1e2d66
+job_id: whatjobs-7bf080a6900a3e569d1f42db7f33d0f87fbff52ad3c1b071c2295ee09d97c392
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -261,6 +261,18 @@ company: Identify Solutions - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225947331
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Practice Bookkeeper
+company: Bowen Eldridge Recruitment
+location: cardiff
+source: WhatJobs
+job_id: whatjobs-41fdb566539924d43d2d53d11321ee8f4873710ceedfeee34afff9aea10de974
 reason: Approved conservative Cardiff launch catchment.
 ---
 

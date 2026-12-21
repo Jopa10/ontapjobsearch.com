@@ -45,6 +45,7 @@ review,jobg8-23643_225941231,Part-Time Administrator,KES Solutions UK - Agency -
 review,jobg8-23643_225923752,Payroll Executive,Adaptive Careers - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-23643_225917785,Payroll Executive,Hays Accounts and Finance - Agency - Permanent,Yorkshire,JobG8,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
 review,jobg8-23643_225885790,PR & Communications Specialist,BMC Recruitment Group Ltd - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
+review,nhs-5751941,Practice Administrator,Gas House Lane Surgery,"Morpeth, NE61 1JX",NHS Jobs,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
 review,nhs-5793128,Receptionist,Northumbria Healthcare NHS Foundation Trust,"North Shields, NE29 8NH",NHS Jobs,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
 review,jobg8-23643_225396751,Recruitment Resourcer,CDM Recruitment - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-23643_225932938,Recruitment Resourcer,Daniel Owen Ltd - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
@@ -60,7 +61,6 @@ exclude,jobg8-23643_225887652,Administration Assistant,Hawkes Fire - Agency - Pe
 exclude,teaching-vacancies-administrative-assistant-947f8da8-4a29-497d-8ed2-d54b62187345,Administrative Assistant,St Teresa's Catholic Primary School,Hartlepool,Teaching Vacancies,exclude,exclude,Outside Newcastle catchment.,hartlepool,newcastle-service-administrator
 exclude,jobg8-23643_225864117,Administrator,Interaction Recruitment - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,nhs-5760306,Administrator,Moorlands Surgery,"Darlington, DL3 9JP",NHS Jobs,exclude,exclude,Separate employment market.,darlington,newcastle-service-administrator
-exclude,nhs-5770248,Administrator/Receptionist,Tees Esk and Wear Valleys NHS Foundation Trust,"Darlington, DL3 6HX",NHS Jobs,exclude,exclude,Separate employment market.,darlington,newcastle-service-administrator
 exclude,whatjobs-f35d8522cb8581a4ef755dd22df22e4477185a3edeac28bd6e74760e1bf6ac45,Bookkeeper,SI RECRUITMENT LIMITED,darlington,WhatJobs,exclude,exclude,Separate employment market.,darlington,newcastle-service-administrator
 exclude,jobg8-20279_65394-066f05823cf8bf40ed9253a1639c6d9e,Call Centre Agent - Uncapped Commission,EE - Company - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-20279_65394-623586e78356e60d8ccf3dfe971f5bda,Call Centre Agent - Uncapped Commission,EE - Company - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
@@ -96,6 +96,7 @@ exclude,jobg8-23643_225921738,Internal Sales Coordinator,Westray Recruitment Con
 exclude,jobg8-23643_225871090,Internal Sales Support,Blue Moon Recruitment - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,nhs-5792091,Medical Receptionist / Care Navigator,Norton Medical Centre,"Durham, TS20 2UZ",NHS Jobs,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,nhs-5791535,Medical Receptionist/Administrator,Whinfield Medical Practice,"Darlington, DL1 3RT",NHS Jobs,exclude,exclude,Separate employment market.,darlington,newcastle-service-administrator
+exclude,whatjobs-329008974ee9015329f4bc6a6ecc7ab2606e715fb13243323c60dc8409c6a71e,Payroll Executive,Castle View Personnel,durham,WhatJobs,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-23643_225916975,Payroll Officer,Transaction Recruitment - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,nhs-5797116,Personal Assistant,North East & North Cumbria ICB,"Sunderland, SR5 3XB",NHS Jobs,exclude,exclude,Separate employment market.,sunderland,newcastle-service-administrator
 exclude,nhs-5797190,Personal Assistant,North East & North Cumbria ICB,"Sunderland, SR5 3XB",NHS Jobs,exclude,exclude,Separate employment market.,sunderland,newcastle-service-administrator

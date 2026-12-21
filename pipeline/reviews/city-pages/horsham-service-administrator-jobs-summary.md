@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 52
-- automatic exclude: 27
+- automatic review: 54
+- automatic exclude: 31
 - effective include: 3
-- effective review: 52
-- effective exclude: 27
+- effective review: 54
+- effective exclude: 31
 
 ## INCLUDE (3)
 
@@ -60,7 +60,7 @@ job_id: jobg8-23643_225868146
 reason: Exact approved Horsham workplace.
 ---
 
-## REVIEW (52)
+## REVIEW (54)
 
 ---
 action: 
@@ -120,6 +120,18 @@ location: Sussex
 source: JobG8
 job_id: jobg8-108475458
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Care UK
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-b6d5de89977b0cc474c219288fe7b542cb0885212296ce3790d200cdd04b3bb5
+reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -594,6 +606,18 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
+title: Senior Care Home Administrator
+company: Sussex Housing and Care
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-d282b56e60333ac5b2e680dd516c719fc6aeae3ffc43efb0c6efd4dc90a30792
+reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor
 company: Reed - Agency - Permanent
 location: Sussex
@@ -686,7 +710,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
-## EXCLUDE (27)
+## EXCLUDE (31)
 
 ---
 action: 
@@ -745,6 +769,18 @@ company: Hatched Recruitment Group - Agency - Temporary
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225939333
+reason: The stated workplace belongs outside the approved Horsham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator (Secretarial and Admin)
+company: Guidant Global
+location: hove
+source: WhatJobs
+job_id: whatjobs-a9707350c85da1c31506851b139e93f84c387b222f5bf0540e4d80ab62841a38
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 
@@ -896,6 +932,18 @@ reason: The stated workplace belongs outside the approved Horsham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: QMS Coordinator
+company: Redline Group Ltd
+location: eastbourne
+source: WhatJobs
+job_id: whatjobs-f43170111c8f5221050bc29c9ae31e1e9cc6d0fa73f0c0ba06eae21d30497ee0
+reason: The stated workplace belongs outside the approved Horsham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist
 company: Hastings & Rother Healthcare
 location: St. Leonards-on-sea, TN37 6BG, Hastings, TN34 3DW, St. Leonards-on-sea, TN38 9PA
@@ -932,6 +980,18 @@ reason: The stated workplace belongs outside the approved Horsham employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Resourcing Coordinator
+company: Newrest-All Limited
+location: crawley
+source: WhatJobs
+job_id: whatjobs-716829f9ea5933d66d0bb395b6df9fcd3700d7a6ebff9b29597608ee7149d30b
+reason: The stated workplace belongs outside the approved Horsham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Safeguarding Support Administrator
 company: Varndean College
 location: Brighton
@@ -961,6 +1021,18 @@ company: Get-Recruited (UK) Ltd - Agency - Permanent
 location: Crawley
 source: JobG8
 job_id: jobg8-23643_225870688
+reason: The stated workplace belongs outside the approved Horsham employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Sales Ledger Credit Controller
+company: The Recruitment Group
+location: brighton and hove
+source: WhatJobs
+job_id: whatjobs-415d64457aa56a1d5789ed5d97a7f6f444f258bc569475155e0433b58f708069
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 

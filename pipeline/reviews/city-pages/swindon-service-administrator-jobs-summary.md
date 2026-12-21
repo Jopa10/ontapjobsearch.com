@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 33
+- automatic include: 11
+- automatic review: 31
 - automatic exclude: 0
-- effective include: 12
-- effective review: 33
+- effective include: 11
+- effective review: 31
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (11)
 
 ---
 action: 
@@ -124,18 +124,6 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Operations Coordinator
-company: phs Group
-location: swindon
-source: WhatJobs
-job_id: whatjobs-ca10e4926b61f36b3a6e4af6faa67bbb913336f5a3226645c2caebf1df684a05
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Public Health Nursing Business Support Administrator
 company: Connect2Swindon - Agency - Temporary
 location: Swindon
@@ -168,7 +156,7 @@ job_id: jobg8-23643_225869362
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (33)
+## REVIEW (31)
 
 ---
 action: 
@@ -262,7 +250,7 @@ title: Administrator (6 week internship)
 company: M Group
 location: melksham
 source: WhatJobs
-job_id: whatjobs-210a74e805f5669bef9f630dc74817b92c9c353a448f07d77dd288a79a48b1ec
+job_id: whatjobs-eac713cfae537cd048858385b66969bb7b0b032739b8b3baeaf0460a5d36319a
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -287,18 +275,6 @@ company: The Solution Auto - Agency - Permanent
 location: Salisbury
 source: JobG8
 job_id: jobg8-2686814
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant Accountant
-company: Hays
-location: trowbridge
-source: WhatJobs
-job_id: whatjobs-d0d2d946fd5ab65991c1b347da7be099bfd3ec0ea72b33b7c6ace4e45987a719
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -402,18 +378,6 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: HSSU Coordinator
-company: Ramsay Health Care
-location: tidworth
-source: WhatJobs
-job_id: whatjobs-cb8bee271c605ed870c576ce66fba4c1ff17177f9f902e6e3a5bb6d965d122c4
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Assistant (Commercial Property)
 company: Thrive Group - Agency - Permanent
 location: Chippenham
@@ -442,7 +406,7 @@ title: Marketing Coordinator
 company: Turning Point
 location: trowbridge
 source: WhatJobs
-job_id: whatjobs-f88235838239748dcf51591eea4c8e73f61bf83f5cf57586e3645161d0572945
+job_id: whatjobs-2dbaeeda29ee5557eacc43bec9fddcfa66c26fca08cfe1c7b01d4d6c1e150fb2
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 

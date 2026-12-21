@@ -4,7 +4,7 @@
 - Live route: `/southampton/support-worker`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 13
-- automatic exclude: 11
-- effective include: 10
-- effective review: 13
-- effective exclude: 11
+- automatic include: 9
+- automatic review: 14
+- automatic exclude: 10
+- effective include: 9
+- effective review: 14
+- effective exclude: 10
 
-## INCLUDE (10)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Care Assistant
-company: Hamberley Care Management Limited - Company - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225861146
-reason: Approved Southampton catchment.
----
+## INCLUDE (9)
 
 ---
 action: 
@@ -144,7 +132,7 @@ job_id: jobg8-23643_225864158
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (13)
+## REVIEW (14)
 
 ---
 action: 
@@ -302,7 +290,19 @@ job_id: jobg8-23643_225943120
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (11)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Waking Night Support Worker
+company: SeeAbility - Agency - Permanent
+location: Tadley
+source: JobG8
+job_id: jobg8-108481452
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+## EXCLUDE (10)
 
 ---
 action: 
@@ -349,18 +349,6 @@ company: Nurseplus UK Ltd - Agency - Temporary
 location: Fareham
 source: JobG8
 job_id: jobg8-23643_225874318
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Night Care Assistant
-company: Hamberley Care Management Limited - Company - Permanent
-location: Eastleigh
-source: JobG8
-job_id: jobg8-23643_225861138
 reason: Separate employment market.
 ---
 

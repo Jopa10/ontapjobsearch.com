@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 32
-- automatic exclude: 97
+- automatic review: 33
+- automatic exclude: 96
 - effective include: 5
-- effective review: 32
-- effective exclude: 97
+- effective review: 33
+- effective exclude: 96
 
 ## INCLUDE (5)
 
@@ -84,7 +84,7 @@ job_id: whatjobs-02ecbf673de699c7998e7be7a1844cf8133e3ba351f68d7a903233bf5661876
 reason: Exact approved Halifax workplace.
 ---
 
-## REVIEW (32)
+## REVIEW (33)
 
 ---
 action: 
@@ -222,18 +222,6 @@ reason: No approved Halifax employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Ramsay Health Care
-location: bingley
-source: WhatJobs
-job_id: whatjobs-a4e4f2c21df8c80919f7e9fd96d87fa68f262b6c367f971201137c3f3758681a
-reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Design & Advertising Executive
 company: Michael Page - Agency - Permanent
 location: Yorkshire
@@ -354,6 +342,18 @@ reason: No approved Halifax employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Operations Coordinator
+company: Total Spectrum
+location: west yorkshire
+source: WhatJobs
+job_id: whatjobs-e8732f9e5a107be06a10399630b827eb4b96af33fdbfc00ede2e78975deafa6c
+reason: The stated location is broader or less specific than the approved Halifax employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Patient Growth Coordinator
 company: The People Advisory - Agency - Permanent
 location: Otley
@@ -395,6 +395,18 @@ company: Checkmate Fire Solutions Ltd - Agency - Permanent
 location: Elland
 source: JobG8
 job_id: jobg8-23643_225611616
+reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: hireful
+location: wetherby
+source: WhatJobs
+job_id: whatjobs-4dda9827da77f71836dbcde4e470956a23a4c0b755180ea91a7ad3ab8f61c8a9
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -450,11 +462,11 @@ reason: No approved Halifax employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Senior Bookkeeper
-company: Bennett and Game Recruitment LTD - Agency - Permanent
-location: Liversedge
-source: JobG8
-job_id: jobg8-23643_225848164
+title: Social Commerce Content Creator & Live Presenter
+company: EVO Group
+location: normanton
+source: WhatJobs
+job_id: whatjobs-1aaa2090eca7082c3eb28c762652a19c8589f3933069b63aac5964c9689f717b
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -464,13 +476,13 @@ decision: review
 automatic_decision: review
 title: Social Commerce Content Creator & Live Presenter
 company: EVO Group
-location: normanton
+location: west yorkshire
 source: WhatJobs
-job_id: whatjobs-1aaa2090eca7082c3eb28c762652a19c8589f3933069b63aac5964c9689f717b
-reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
+job_id: whatjobs-a88e52963617c019171c11b9151393a79330153a2a7758d9dbd9fc0e485847f3
+reason: The stated location is broader or less specific than the approved Halifax employment market and needs review.
 ---
 
-## EXCLUDE (97)
+## EXCLUDE (96)
 
 ---
 action: 
@@ -528,19 +540,7 @@ title: Activities Coordinator
 company: Exemplar Health Care
 location: castleford
 source: WhatJobs
-job_id: whatjobs-75097f26782004a989177bb79d4425234f89ed3faffc5e812c7a4067ff03db14
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Activities Coordinator
-company: Exemplar Health Care - Company - Permanent
-location: Castleford
-source: JobG8
-job_id: jobg8-108472316
+job_id: whatjobs-9a33db071fdfe4c656e4bd1fc4aa907618693056efd40c3acde4c2e75da501db
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -649,18 +649,6 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Leeds
 source: JobG8
 job_id: jobg8-23643_225913367
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Affiliate Marketing Lead
-company: Hackajob Ltd
-location: leeds
-source: WhatJobs
-job_id: whatjobs-9fa06a3cf5ad0d24592d1f5bdc387dc9ad3a9cb715359535cd92ac945dbd0a16
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -1100,11 +1088,35 @@ reason: The stated workplace belongs outside the approved Halifax employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: German Speaking Credit Controller
+company: Beyond Talent Solutions Limited
+location: leeds
+source: WhatJobs
+job_id: whatjobs-960ef48ac0f8b82f9f6ebca278334609e8d929209c80e122b661ea9a1b56559f
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: GP Receptionist
 company: FARROW MEDICAL CENTRE
 location: Bradford, BD3 0HX
 source: NHS Jobs
 job_id: nhs-5759642
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Head of Technical SEO
+company: Robert Walters
+location: leeds
+source: WhatJobs
+job_id: whatjobs-6c2584b404b5bf66320e8193a26ebe7f66c1d27ea239c0f4cf6cd10e7eb37603
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -1489,18 +1501,6 @@ company: Evolve Selection - Agency - Permanent
 location: Wakefield
 source: JobG8
 job_id: jobg8-23643_225004750
-reason: The stated workplace belongs outside the approved Halifax employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Recruitment Compliance Manager
-company: Michelle Waterworth Recruitment - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-23643_225861266
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 

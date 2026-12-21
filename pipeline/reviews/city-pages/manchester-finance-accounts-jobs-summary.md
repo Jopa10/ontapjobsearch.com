@@ -4,7 +4,7 @@
 - Live route: `/manchester/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
+- automatic include: 21
 - automatic review: 0
-- automatic exclude: 2
-- effective include: 20
+- automatic exclude: 1
+- effective include: 21
 - effective review: 0
-- effective exclude: 2
+- effective exclude: 1
 
-## INCLUDE (20)
+## INCLUDE (21)
 
 ---
 action: 
@@ -129,6 +129,18 @@ company: Hays Accounts and Finance - Agency - Contract
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225935114
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller- 12 Month FTC
+company: Hologic
+location: manchester
+source: WhatJobs
+job_id: whatjobs-3eebbf8fbacec5eb83ac981eb4b220bd5d9dfa4e970598e357326fc9b9bef62e
 reason: Exact approved Manchester workplace.
 ---
 
@@ -266,19 +278,7 @@ reason: Exact approved Manchester workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (2)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Payable Clerk - Subcontract Ledger Team
-company: Network Plus
-location: walkden
-source: WhatJobs
-job_id: whatjobs-0aeff91ea2095ada0a01eae5c7409a2b545db9e1bdec4b4603320178f3748f5b
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
+## EXCLUDE (1)
 
 ---
 action: 

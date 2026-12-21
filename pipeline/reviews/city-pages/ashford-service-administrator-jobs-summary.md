@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 115
+- automatic review: 116
 - automatic exclude: 0
 - effective include: 3
-- effective review: 115
+- effective review: 116
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: teaching-vacancies-finance-officer-the-norton-knatchbull-school-ashford-
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (115)
+## REVIEW (116)
 
 ---
 action: 
@@ -131,18 +131,6 @@ company: Attega Group Ltd - Agency - Permanent
 location: Dartford
 source: JobG8
 job_id: jobg8-23643_225914248
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrative Assistant
-company: Kent and Medway Mental Health NHS Trust
-location: Dartford, Kent, DA2 6PB
-source: NHS Jobs
-job_id: nhs-5795126
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -323,6 +311,18 @@ company: Connect2Kent - Agency - Temporary
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225902711
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Chartered Company Secretary / Corporate Governance Specialist
+company: Fresh People Ltd
+location: canterbury
+source: WhatJobs
+job_id: whatjobs-af0a0a691b74f56d72a81d17b0f9346b6eaea07268b53756a7ed30187e79677b
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -690,6 +690,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Learning & Development Coordinator (9 Month Contract)
+company: Superior Healthcare
+location: whitstable
+source: WhatJobs
+job_id: whatjobs-40ccaaf44ebb8825124a7553b761558b34df09943944a94f7ff20efa756b0106
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Secretary
 company: Brachers - Agency - Permanent
 location: Kent
@@ -875,6 +887,18 @@ company: TPF Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225941662
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part Time Credit Controller
+company: Farrer Barnes
+location: canterbury
+source: WhatJobs
+job_id: whatjobs-a78ea2178b2f6502c4b3075927503dacb63fd093166b50cbf0b7cb03a1b0faca
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1318,7 +1342,7 @@ title: Service Advisor
 company: Prima Hatfield Associates - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2664163
+job_id: jobg8-2693870
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1415,18 +1439,6 @@ company: Prima Hatfield Associates - Agency - Permanent
 location: Maidstone
 source: JobG8
 job_id: jobg8-2633148
-reason: No exact Ashford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Weekend Administrator
-company: Stannah Management Services
-location: dartford
-source: WhatJobs
-job_id: whatjobs-cfdf396d3fd1d516931b4222a79358e606390ce9867308cbd5aa8cb70b1b032c
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 

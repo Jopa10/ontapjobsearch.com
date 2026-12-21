@@ -4,7 +4,7 @@
 - Live route: `/southampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 8
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
-- automatic review: 95
-- automatic exclude: 45
-- effective include: 8
-- effective review: 95
-- effective exclude: 45
+- automatic include: 9
+- automatic review: 98
+- automatic exclude: 44
+- effective include: 9
+- effective review: 98
+- effective exclude: 44
 
-## INCLUDE (8)
+## INCLUDE (9)
 
 ---
 action: 
@@ -64,11 +64,35 @@ reason: Approved Southampton catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Careers Coordinator
+company: AWD online
+location: southampton
+source: WhatJobs
+job_id: whatjobs-434f1c356b7c5cfe9ae03c5c33dc4b7e4f1b91b82461fe13aff654e69c75b2ea
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: HR Assistant
 company: CMA Recruitment Group - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-23643_225899152
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: HSSU Coordinator
+company: Ramsay Health Care
+location: southampton
+source: WhatJobs
+job_id: whatjobs-1656d9f1cd2ca563e4b683f57f583c9e61f54a561afac3f315fd3ed50dd7a6e7
 reason: Approved Southampton catchment.
 ---
 
@@ -100,18 +124,6 @@ reason: Approved Southampton catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Ward Clerk
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Southampton, SO16 4XE
-source: NHS Jobs
-job_id: nhs-5774199
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Workplace Experience Co-ordinator
 company: Sodexo - Company - Permanent
 location: Southampton
@@ -120,7 +132,7 @@ job_id: jobg8-23643_225948966
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (95)
+## REVIEW (98)
 
 ---
 action: 
@@ -558,6 +570,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Fee-Earning Employment Paralegal
+company: TSR Legal - Wales
+location: gosport
+source: WhatJobs
+job_id: whatjobs-a3f50923d8610f6c5753816eed93a669b5005e9528c6972f078725331a94a69c
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance & Administration Assistant
 company: Venture Recruitment Partners - Agency - Permanent
 location: Hampshire
@@ -611,6 +635,18 @@ company: Workshop Recruitment - Agency - Contract
 location: Not Specified
 source: JobG8
 job_id: jobg8-23643_225926232
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Governance and Reporting Coordinator
+company: AWE Plc
+location: pamber green
+source: WhatJobs
+job_id: whatjobs-bb5cf98ec850c598fa8e2093a6b5f052f55fe241b852413e623a2f472e89bd1b
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -803,6 +839,30 @@ company: Michael Page - Agency - Temporary
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225863943
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part Time Purchase Ledger
+company: Cluett Reeve
+location: whiteley
+source: WhatJobs
+job_id: whatjobs-9367683500673d780ee9db1aff34321557d14240bcb503b7d8c30fab56326be8
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part-Time Bookkeeper
+company: CMA Recruitment Group - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225951554
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1230,18 +1290,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Ward Clerk
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Havant, PO9 2JJ
-source: NHS Jobs
-job_id: nhs-5773243
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Weekend Receptionist
 company: Barchester Healthcare - Company - Permanent
 location: Hampshire
@@ -1262,7 +1310,7 @@ job_id: jobg8-23643_225900062
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (45)
+## EXCLUDE (44)
 
 ---
 action: 
@@ -1508,6 +1556,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Ecommerce Specialist
+company: GARMIN (EUROPE) LIMITED
+location: eastleigh
+source: WhatJobs
+job_id: whatjobs-1a9383aa6889141801653e59e2d244880b2912ad45b8c5b76368f41896d3b10a
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Examinations Officer
 company: Brighton Hill Community School
 location: Basingstoke
@@ -1544,35 +1604,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Finance Assistant
-company: CMA Recruitment Group - Agency - Temporary
-location: Portsmouth
-source: JobG8
-job_id: jobg8-23643_225861255
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Freight Coordinator
 company: WR Logistics - Agency - Permanent
 location: Eastleigh
 source: JobG8
 job_id: jobg8-23643_225911839
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: HR Administrator
-company: Reality HR
-location: basingstoke
-source: WhatJobs
-job_id: whatjobs-e4ba4f75acf5b05467fe51fd4229f8a52d693d9b2e27e3537fe23772e0045ce8
 reason: Separate employment market.
 ---
 
@@ -1692,7 +1728,19 @@ title: Part Time Purchase Ledger
 company: Cluett Reeve
 location: fareham
 source: WhatJobs
-job_id: whatjobs-da1b0e7a0ba2eaaefbc6626ef432504d77a21e7e8ca7d98d1ea6140d731baef0
+job_id: whatjobs-d72af55d4b195040fd26341865b1b8c29581c417a9dcffcbc82ea2f689faa899
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Executive
+company: 1to1 Group Limited
+location: basingstoke and deane district
+source: WhatJobs
+job_id: whatjobs-ec877f82f3000d6f780ce7904c2a9fffcb07ecfa4c4a3fe62d247186e2c36d9a
 reason: Separate employment market.
 ---
 
@@ -1705,18 +1753,6 @@ company: 1to1 Group Limited - Agency - Temporary
 location: Basingstoke
 source: JobG8
 job_id: jobg8-108452533
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: PPC Professional
-company: Cluett Reeve
-location: eastleigh
-source: WhatJobs
-job_id: whatjobs-8aa4f405184d8a61880a4706e98e32a472186f3d7a7935ceee119a67736e706c
 reason: Separate employment market.
 ---
 

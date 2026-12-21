@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 47
+- automatic include: 13
+- automatic review: 46
 - automatic exclude: 0
-- effective include: 12
-- effective review: 47
+- effective include: 13
+- effective review: 46
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: RG Setsquare - Agency - Contract
 location: Northampton
 source: JobG8
 job_id: jobg8-23643_225943836
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: DRIVE Domestic Abuse Perpetrator Panel Coordinator
+company: Total Spectrum
+location: northampton
+source: WhatJobs
+job_id: whatjobs-5f694c61dd19be5255f44e0424b9ec5aa2ab25c64ed27e9f75fe4a8297ee9e32
 reason: Exact approved Northampton workplace.
 ---
 
@@ -168,7 +180,7 @@ job_id: jobg8-23643_225883306
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (47)
+## REVIEW (46)
 
 ---
 action: 
@@ -227,18 +239,6 @@ company: Provit Recruitment - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225913129
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Branch Administrator
-company: Stannah Management Services
-location: brackley
-source: WhatJobs
-job_id: whatjobs-184def0f4360c0738d53622e91f6e3cf4aa1999c52b52fcec594995aaf8d703a
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -498,11 +498,11 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Part-time Quality Administrator (22 hours)
-company: Impact Recruitment Services - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-23643_225944591
+title: Part-Time Quality Administrator
+company: SATRA Technology
+location: borough of kettering
+source: WhatJobs
+job_id: whatjobs-b718b20eba027fd6fbfbb4a6f109cb33cdc689fb3e2dc544b1a2a74a503ca840
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -510,11 +510,11 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Patient Services Administrator
-company: Lakeside Healthcare Group
-location: Corby, NN17 2UR
-source: NHS Jobs
-job_id: nhs-5772451
+title: Part-time Quality Administrator (22 hours)
+company: Impact Recruitment Services - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-23643_225944591
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -574,7 +574,7 @@ title: Procurement Administrator (Helicopters)
 company: Ernest Gordon Recruitment Limited - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2662034
+job_id: jobg8-2692614
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 9
+- automatic review: 10
 - automatic exclude: 0
 - effective include: 16
-- effective review: 9
+- effective review: 10
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -216,7 +216,7 @@ job_id: jobg8-23643_225918281
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (9)
+## REVIEW (10)
 
 ---
 action: 
@@ -239,6 +239,18 @@ company: Cottingham High School
 location: Cottingham
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-cottingham-high-school-cottingham-east-yorkshire
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BOM Administrator
+company: Consortium Professional Recruitment
+location: hessle
+source: WhatJobs
+job_id: whatjobs-ab5e41584f152353071daaa2be736ab67edcc9d77ca6b8b9f9391b2b10293287
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -320,9 +332,9 @@ decision: review
 automatic_decision: review
 title: Planning Administrator
 company: Staffline Operations
-location: north dalton
+location: driffield
 source: WhatJobs
-job_id: whatjobs-22483d4e777d54f54c7e747b16d585fc526be9e80ea5152b2d21f3d2804087db
+job_id: whatjobs-fc960ec1de1ece9f6e4d7283a2cbea899eb24c2c2e21180251390f3f8caf4143
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

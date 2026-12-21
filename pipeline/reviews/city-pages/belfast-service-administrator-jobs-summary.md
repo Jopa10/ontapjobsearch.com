@@ -4,7 +4,7 @@
 - Live route: `/belfast/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 3
+- automatic include: 10
+- automatic review: 4
 - automatic exclude: 0
-- effective include: 11
-- effective review: 3
+- effective include: 10
+- effective review: 4
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -100,18 +100,6 @@ reason: Approved conservative Belfast launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: HR Administrator
-company: Hackajob Ltd
-location: belfast
-source: WhatJobs
-job_id: whatjobs-a41bbb048bfe8057d08ff55c72eec0b195ef2e7cc52be72824285803f2b5a69a
-reason: Approved conservative Belfast launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Office Assistant - Part time
 company: Affinity People - Agency - Permanent
 location: Belfast
@@ -156,7 +144,7 @@ job_id: jobg8-23643_225929613
 reason: Approved conservative Belfast launch catchment.
 ---
 
-## REVIEW (3)
+## REVIEW (4)
 
 ---
 action: 
@@ -179,6 +167,18 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Antrim
 source: JobG8
 job_id: jobg8-23643_225941970
+reason: No approved Belfast catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BIM Coordinator (MEP)
+company: Hays
+location: newtownabbey
+source: WhatJobs
+job_id: whatjobs-86f6820eb4effced9d3fcd562722539921282c68e0f77cd5184ec704652bfe16
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 

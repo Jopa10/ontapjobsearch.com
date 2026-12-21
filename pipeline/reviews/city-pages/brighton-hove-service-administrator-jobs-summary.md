@@ -4,7 +4,7 @@
 - Live route: `/brighton-hove/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 10
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 53
-- automatic exclude: 19
-- effective include: 10
-- effective review: 53
-- effective exclude: 19
+- automatic include: 12
+- automatic review: 55
+- automatic exclude: 21
+- effective include: 12
+- effective review: 55
+- effective exclude: 21
 
-## INCLUDE (10)
+## INCLUDE (12)
 
 ---
 action: 
@@ -57,6 +57,18 @@ company: Hatched Recruitment Group - Agency - Temporary
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225939333
+reason: Approved Brighton & Hove catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator (Secretarial and Admin)
+company: Guidant Global
+location: hove
+source: WhatJobs
+job_id: whatjobs-a9707350c85da1c31506851b139e93f84c387b222f5bf0540e4d80ab62841a38
 reason: Approved Brighton & Hove catchment.
 ---
 
@@ -136,6 +148,18 @@ reason: Approved Brighton & Hove catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Sales Ledger Credit Controller
+company: The Recruitment Group
+location: brighton and hove
+source: WhatJobs
+job_id: whatjobs-415d64457aa56a1d5789ed5d97a7f6f444f258bc569475155e0433b58f708069
+reason: Approved Brighton & Hove catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Telesales Executive
 company: Michael Page - Agency - Permanent
 location: Hove
@@ -144,7 +168,7 @@ job_id: jobg8-23643_225931220
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (53)
+## REVIEW (55)
 
 ---
 action: 
@@ -204,6 +228,18 @@ location: Sussex
 source: JobG8
 job_id: jobg8-108475458
 reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Care UK
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-b6d5de89977b0cc474c219288fe7b542cb0885212296ce3790d200cdd04b3bb5
+reason: No approved Brighton & Hove catchment rule matched; local review required.
 ---
 
 ---
@@ -690,6 +726,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Senior Care Home Administrator
+company: Sussex Housing and Care
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-d282b56e60333ac5b2e680dd516c719fc6aeae3ffc43efb0c6efd4dc90a30792
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor
 company: Reed - Agency - Permanent
 location: Sussex
@@ -782,7 +830,7 @@ job_id: jobg8-23643_225931154
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (19)
+## EXCLUDE (21)
 
 ---
 action: 
@@ -932,6 +980,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: QMS Coordinator
+company: Redline Group Ltd
+location: eastbourne
+source: WhatJobs
+job_id: whatjobs-f43170111c8f5221050bc29c9ae31e1e9cc6d0fa73f0c0ba06eae21d30497ee0
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist
 company: Hastings & Rother Healthcare
 location: St. Leonards-on-sea, TN37 6BG, Hastings, TN34 3DW, St. Leonards-on-sea, TN38 9PA
@@ -961,6 +1021,18 @@ company: Morgan Mckinley (Crawley) - Agency - Permanent
 location: East Grinstead
 source: JobG8
 job_id: jobg8-23643_225912354
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Resourcing Coordinator
+company: Newrest-All Limited
+location: crawley
+source: WhatJobs
+job_id: whatjobs-716829f9ea5933d66d0bb395b6df9fcd3700d7a6ebff9b29597608ee7149d30b
 reason: Separate employment market.
 ---
 

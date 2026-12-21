@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 39
+- automatic review: 38
 - automatic exclude: 0
 - effective include: 5
-- effective review: 39
+- effective review: 38
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: teaching-vacancies-school-administrator-thurleigh-primary-school
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (39)
+## REVIEW (38)
 
 ---
 action: 
@@ -143,18 +143,6 @@ company: R&V Recruitment Ltd - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-23643_225898459
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administration Assistant
-company: East of England Community Health and Care NHS Trust (Cambridge)
-location: Dunstable, LU5 4JD
-source: NHS Jobs
-job_id: nhs-5769986
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -358,7 +346,7 @@ title: Group Company Secretary
 company: Gedu Global
 location: luton
 source: WhatJobs
-job_id: whatjobs-10eb60faae0ebd22a9d79eb43b27146eb8ff7bbcbf370a1ec7c89089c6f6b3ef
+job_id: whatjobs-1eeecde72b4789f7cadf7731890760dba288b32f315fb6df63d7168dec562a35
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

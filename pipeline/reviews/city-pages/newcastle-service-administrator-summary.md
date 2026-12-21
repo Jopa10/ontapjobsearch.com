@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 19
-- automatic review: 37
+- automatic review: 38
 - automatic exclude: 50
 - effective include: 19
-- effective review: 37
+- effective review: 38
 - effective exclude: 50
 
 ## INCLUDE (19)
@@ -252,7 +252,7 @@ job_id: jobg8-23643_225921327
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (37)
+## REVIEW (38)
 
 ---
 action: 
@@ -582,6 +582,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Practice Administrator
+company: Gas House Lane Surgery
+location: Morpeth, NE61 1JX
+source: NHS Jobs
+job_id: nhs-5751941
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Receptionist
 company: Northumbria Healthcare NHS Foundation Trust
 location: North Shields, NE29 8NH
@@ -757,18 +769,6 @@ company: Moorlands Surgery
 location: Darlington, DL3 9JP
 source: NHS Jobs
 job_id: nhs-5760306
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator/Receptionist
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: Darlington, DL3 6HX
-source: NHS Jobs
-job_id: nhs-5770248
 reason: Separate employment market.
 ---
 
@@ -1189,6 +1189,18 @@ company: Whinfield Medical Practice
 location: Darlington, DL1 3RT
 source: NHS Jobs
 job_id: nhs-5791535
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Executive
+company: Castle View Personnel
+location: durham
+source: WhatJobs
+job_id: whatjobs-329008974ee9015329f4bc6a6ecc7ab2606e715fb13243323c60dc8409c6a71e
 reason: Separate employment market.
 ---
 

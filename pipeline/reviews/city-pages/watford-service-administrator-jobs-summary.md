@@ -4,7 +4,7 @@
 - Live route: `/watford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
+- Effective included jobs: 2
 - Threshold currently met: no
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
-- automatic review: 70
+- automatic include: 2
+- automatic review: 74
 - automatic exclude: 0
-- effective include: 3
-- effective review: 70
+- effective include: 2
+- effective review: 74
 - effective exclude: 0
 
-## INCLUDE (3)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Coordination Centre Administrator
-company: Rennie Grove Peace Hospice Care
-location: Watford, WD17 3PH
-source: NHS Jobs
-job_id: nhs-5763680
-reason: Exact approved Watford workplace.
----
+## INCLUDE (2)
 
 ---
 action: 
@@ -60,7 +48,7 @@ job_id: jobg8-23643_225874408
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (70)
+## REVIEW (74)
 
 ---
 action: 
@@ -239,6 +227,18 @@ company: Tate - Agency - Permanent
 location: Stevenage
 source: JobG8
 job_id: jobg8-23643_225949199
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Brand Marketing Executive
+company: Stapletons Tyre Service
+location: letchworth
+source: WhatJobs
+job_id: whatjobs-864e46cc62d933cd67e4bf104f96207457312ad4b1b7b29d9051be31816c1d19
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -546,6 +546,18 @@ reason: No approved Watford employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: HR Service Coordinator
+company: VolkerWessels UK
+location: hoddesdon
+source: WhatJobs
+job_id: whatjobs-d2811fe5f5b1f96d9053e69d476b43cfd32fd3adedf14516998f8b5bebf0beb8
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Insurance Administrator
 company: Asset Resourcing Limited - Agency - Permanent
 location: Hertfordshire
@@ -599,6 +611,18 @@ company: Allstaff - Agency - Permanent
 location: Harpenden
 source: JobG8
 job_id: jobg8-23643_225845754
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior Telesales Executive / Junior Recruitment Consultant
+company: Vacancy - Agency - Temporary
+location: Royston
+source: JobG8
+job_id: jobg8-108475186
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -708,6 +732,18 @@ location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225864200
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: EUROPEAN TYRE ENTERPRISE LIMITED
+location: letchworth
+source: WhatJobs
+job_id: whatjobs-f4ccca3601ea06eb2d0573b90dc7224d381cc4326dbdaabb366b08050a567e3e
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

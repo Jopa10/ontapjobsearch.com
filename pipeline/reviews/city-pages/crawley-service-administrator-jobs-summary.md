@@ -4,7 +4,7 @@
 - Live route: `/crawley/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 53
-- automatic exclude: 22
-- effective include: 7
-- effective review: 53
-- effective exclude: 22
+- automatic include: 8
+- automatic review: 55
+- automatic exclude: 25
+- effective include: 8
+- effective review: 55
+- effective exclude: 25
 
-## INCLUDE (7)
+## INCLUDE (8)
 
 ---
 action: 
@@ -76,6 +76,18 @@ reason: Exact approved Crawley workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Resourcing Coordinator
+company: Newrest-All Limited
+location: crawley
+source: WhatJobs
+job_id: whatjobs-716829f9ea5933d66d0bb395b6df9fcd3700d7a6ebff9b29597608ee7149d30b
+reason: Exact approved Crawley workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales Executive
 company: Get-Recruited (UK) Ltd - Agency - Permanent
 location: Crawley
@@ -108,7 +120,7 @@ job_id: jobg8-23643_225864082
 reason: Exact approved Crawley workplace.
 ---
 
-## REVIEW (53)
+## REVIEW (55)
 
 ---
 action: 
@@ -168,6 +180,18 @@ location: Sussex
 source: JobG8
 job_id: jobg8-108475458
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Care UK
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-b6d5de89977b0cc474c219288fe7b542cb0885212296ce3790d200cdd04b3bb5
+reason: No approved Crawley employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -654,6 +678,18 @@ reason: The stated location is broader or less specific than the approved Crawle
 action: 
 decision: review
 automatic_decision: review
+title: Senior Care Home Administrator
+company: Sussex Housing and Care
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-d282b56e60333ac5b2e680dd516c719fc6aeae3ffc43efb0c6efd4dc90a30792
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Service Advisor
 company: Reed - Agency - Permanent
 location: Sussex
@@ -746,7 +782,7 @@ job_id: jobg8-23643_225931154
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
-## EXCLUDE (22)
+## EXCLUDE (25)
 
 ---
 action: 
@@ -793,6 +829,18 @@ company: Hatched Recruitment Group - Agency - Temporary
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225939333
+reason: The stated workplace belongs outside the approved Crawley employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administrator (Secretarial and Admin)
+company: Guidant Global
+location: hove
+source: WhatJobs
+job_id: whatjobs-a9707350c85da1c31506851b139e93f84c387b222f5bf0540e4d80ab62841a38
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 
@@ -944,6 +992,18 @@ reason: The stated workplace belongs outside the approved Crawley employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: QMS Coordinator
+company: Redline Group Ltd
+location: eastbourne
+source: WhatJobs
+job_id: whatjobs-f43170111c8f5221050bc29c9ae31e1e9cc6d0fa73f0c0ba06eae21d30497ee0
+reason: The stated workplace belongs outside the approved Crawley employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist
 company: Hastings & Rother Healthcare
 location: St. Leonards-on-sea, TN37 6BG, Hastings, TN34 3DW, St. Leonards-on-sea, TN38 9PA
@@ -985,6 +1045,18 @@ company: First Recruitment Services - Agency - Permanent
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225810399
+reason: The stated workplace belongs outside the approved Crawley employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Sales Ledger Credit Controller
+company: The Recruitment Group
+location: brighton and hove
+source: WhatJobs
+job_id: whatjobs-415d64457aa56a1d5789ed5d97a7f6f444f258bc569475155e0433b58f708069
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

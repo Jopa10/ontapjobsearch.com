@@ -4,7 +4,7 @@
 - Live route: `/leicester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 15
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 70
+- automatic include: 17
+- automatic review: 73
 - automatic exclude: 0
-- effective include: 15
-- effective review: 70
+- effective include: 17
+- effective review: 73
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (17)
 
 ---
 action: 
@@ -204,7 +204,31 @@ job_id: jobg8-23643_225888658
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (70)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Media Planner/Buyer
+company: Nextech Group Limited
+location: leicester
+source: WhatJobs
+job_id: whatjobs-71df2db21a88e1820639ac01034faf70e90b976531f1472ca36b21d4ccaf9175
+reason: Exact approved Leicester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Operations Coordinator
+company: Otis
+location: leicester
+source: WhatJobs
+job_id: whatjobs-a7d5aa225e8c17ae1e1bb02d3372666fe8d1b4dab0ad2192294818c019749123
+reason: Exact approved Leicester workplace.
+---
+
+## REVIEW (73)
 
 ---
 action: 
@@ -450,11 +474,35 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Care Rota Coordinator / Scheduler
+company: New Horizons Care
+location: harborough district
+source: WhatJobs
+job_id: whatjobs-b251dfa0ef6c42e471499c3c0156a0b5b40e721fc0e6986d4578d5ba5a76d7f4
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Cash Allocation/Accounts Receivable
 company: Gleeson Recruitment Group - Agency - Temporary
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225946262
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Brand Manager
+company: Refresco Drinks UK Limited
+location: castle donington
+source: WhatJobs
+job_id: whatjobs-5642414c71ba3e6e50634fbdde662ebbc36d6baaf75d7e0346b52a48b9697dbe
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -570,18 +618,6 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Administrator - Engineering
-company: Office Angels - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-23643_225861189
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Customer Service Coordinator (Aftercare Residential Sales)
 company: Dove & Hawk - Agency - Permanent
 location: Leicestershire
@@ -683,6 +719,18 @@ company: The Portfolio Group - Agency - Permanent
 location: Leicestershire
 source: JobG8
 job_id: jobg8-23643_225936834
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR Coordinator
+company: Bloor Homes - Business Support
+location: appleby parva
+source: WhatJobs
+job_id: whatjobs-11b8de0110efe94c3a3dbf91596b43482c87c464cb9d42bb98e917bd2ffe53fb
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -887,6 +935,18 @@ company: DHU Healthcare
 location: Market Harborough, LE16 7BN
 source: NHS Jobs
 job_id: nhs-5800285
+reason: No exact Leicester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: DHU Healthcare
+location: market harborough
+source: WhatJobs
+job_id: whatjobs-add50b67bb5abc39613cefa6a66490070722426cf9dd348108b74468988150ec
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 16
+- automatic review: 18
 - automatic exclude: 0
 - effective include: 6
-- effective review: 16
+- effective review: 18
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: teaching-vacancies-vi-support-administrator
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (16)
+## REVIEW (18)
 
 ---
 action: 
@@ -142,7 +142,7 @@ title: Chemical Operations Coordinator
 company: Li Ca Scientific Recruitment
 location: knutsford
 source: WhatJobs
-job_id: whatjobs-6988cacf8c8ef3c5d2ca8cd18cc4da64a8a8ac3c85773815e355f82c7c423670
+job_id: whatjobs-5cc2c892965e18e9c87acda53c4f72ebcc0f8b7d1156b29eddf834b1c7cda253
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -287,6 +287,30 @@ company: Hays Business Support - Agency - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-23643_225918140
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Administrator
+company: ECS Recruitment Consultants Ltd
+location: wilmslow
+source: WhatJobs
+job_id: whatjobs-5f4bf8c87923794979757a6e3b1e53a1c217d65dd4b84e226a8f0d9eeb2ecba2
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Planner
+company: MURVILLE CONSULTANCY LIMITED
+location: knutsford
+source: WhatJobs
+job_id: whatjobs-4c3b9a5d24d004ea62564f19a05ae016b6ec419d83c5aba8826f69106f80c6b5
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

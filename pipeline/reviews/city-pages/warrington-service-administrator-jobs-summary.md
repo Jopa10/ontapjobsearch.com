@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 22
+- Effective included jobs: 24
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,38 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 22
-- automatic review: 12
+- automatic include: 24
+- automatic review: 13
 - automatic exclude: 4
-- effective include: 22
-- effective review: 12
+- effective include: 24
+- effective review: 13
 - effective exclude: 4
 
-## INCLUDE (22)
+## INCLUDE (24)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Activities Coordinator
+company: Exemplar Health Care
+location: warrington
+source: WhatJobs
+job_id: whatjobs-c711ea0004ebf02467c712f68729ed39bb8a190c92b6857237c5b426a5620fdb
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Management Accountant
+company: Robert Walters
+location: warrington, cheshire
+source: WhatJobs
+job_id: whatjobs-30d2ec31b47c23b5b8723beb58f3faa248d5b90eef6112975b564cdc08a03ea2
+reason: Approved conservative Warrington launch catchment.
+---
 
 ---
 action: 
@@ -129,18 +153,6 @@ company: EE - Company - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-20279_65265-ecde51dab00e54d27ce575427a4ba514
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Design Coordinator
-company: United Infrastructure Ltd
-location: warrington
-source: WhatJobs
-job_id: whatjobs-c27a9945f6f443d3f32b1e25356b224994008dda34a9ff1807865db63e44617e
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -288,7 +300,31 @@ job_id: jobg8-23643_225941143
 reason: Approved conservative Warrington launch catchment.
 ---
 
-## REVIEW (12)
+---
+action: 
+decision: include
+automatic_decision: include
+title: SHEQ Coordinator
+company: Building Careers UK Ltd
+location: warrington
+source: WhatJobs
+job_id: whatjobs-102efc707ed3625cf688c5ceb031db1056d5432880f1d5adb08949da21acd2a1
+reason: Approved conservative Warrington launch catchment.
+---
+
+## REVIEW (13)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Exemplar Health Care
+location: woolston
+source: WhatJobs
+job_id: whatjobs-9ebbeff28012b29a8bfebdde947956143ecb527137443bc7478a6adf54904ab6
+reason: No approved Warrington catchment rule matched; local review required.
+---
 
 ---
 action: 

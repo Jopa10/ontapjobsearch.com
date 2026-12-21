@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 50
+- automatic review: 64
 - automatic exclude: 0
 - effective include: 3
-- effective review: 50
+- effective review: 64
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c5
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (50)
+## REVIEW (64)
 
 ---
 action: 
@@ -103,6 +103,18 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: Persimmon Homes
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-d49d4de7bf11062f4822334073fbe2deeef3c47a4a1730f5aec0f7fe12874308
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: Persimmon Homes - Agency - Permanent
 location: York
 source: JobG8
@@ -119,6 +131,18 @@ company: Travail Employment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225941763
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Semi-Senior
+company: Si Recruitment Limited
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-0af5176c5f23fbb98a239b27ecdd5b9875934dad952779c1badd430486ae24ba
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -162,18 +186,6 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Administrator - Receptionist
-company: Tees Esk and Wear Valleys NHS Foundation Trust
-location: York, YO10 3JB
-source: NHS Jobs
-job_id: nhs-5770143
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: B2B Marketing Executive
 company: Get Recruited (UK) Ltd
 location: northallerton
@@ -191,6 +203,18 @@ company: Get-Recruited (UK) Ltd - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225921078
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Pratap Partnership Ltd
+location: malton
+source: WhatJobs
+job_id: whatjobs-86462c4c7bcfae4f859113786f79f23d097999b6e35b3c235cfabf76c063916b
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -330,6 +354,18 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: JLA Limited
+location: thirsk
+source: WhatJobs
+job_id: whatjobs-3aa7202f5d917b9818f44586871588192ec748b105457e9f87721bae69b4f7ca
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Customer Service Administrator
 company: Unity Resourcing Ltd - Agency - Permanent
 location: Ripon
@@ -390,6 +426,30 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: HR Administrator
+company: Si Recruitment Limited
+location: thirsk
+source: WhatJobs
+job_id: whatjobs-027fbfdd840a85dfdd866640869be9c0b482e9faabc7ae2d2b60a71fc6fb341a
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Hr Coordinator
+company: Bloor Homes - Business Support
+location: richmond
+source: WhatJobs
+job_id: whatjobs-5e7354ece09fefb031c81d5511e820d0da1f6b29cf2957477836db4c0cce9152
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Assistant - Residential Property
 company: Search Consultancy Ltd - Agency - Permanent
 location: York
@@ -418,7 +478,7 @@ title: Legal Secretary
 company: KD Recruitment Limited
 location: york
 source: WhatJobs
-job_id: whatjobs-91eebba3a806b6f3bc5acecf697575ae6df8c0689e3c3d743d08d1e1ad542820
+job_id: whatjobs-41b003b74e2a03766ca7b21543e5e5c348d77a5e0832c7cd82170a852004d077
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -486,11 +546,47 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Payroll Administrator
+company: Adler & Allan Ltd
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-820d12458381d3073196a631590d97a4c3d145ebb1e45b48169b3eff6dddb929
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Provisioning Coordinator
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-2471566
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Provisioning Coordinator
+company: Redcentric
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-511b3e4e396e1cc60a224c132d1af6c2e41cca7ec4f7a1dd29619acd04537ea2
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Administrator
+company: Optimum Recruitment Group Limited
+location: well
+source: WhatJobs
+job_id: whatjobs-30e44e17caaa1ea7d77ac5b51967a738d2564be037addd9ac29c3e55e095e5d0
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -511,10 +607,34 @@ action:
 decision: review
 automatic_decision: review
 title: Purchase Ledger Administrator
+company: Si Recruitment Limited
+location: ripon
+source: WhatJobs
+job_id: whatjobs-f8117364cdb17eae5b2b95d18b4fbd7c2720a31f7b75c20259b6340cd473ea8d
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Administrator
 company: SI RECRUITMENT LIMITED - Agency - Permanent
 location: Ripon
 source: JobG8
 job_id: jobg8-108378783
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Clerk
+company: Si Recruitment Limited
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-bf7274cd30d53f680f089f2782e8361a7088629a744c96fe1520eafa288d2de8
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -558,6 +678,18 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Sales Ledger Assistant
+company: Si Recruitment Limited
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-0cdff99c137d5bcb71cb73d3163f7eb27f26f5997f36d8ac9ca2a607cda60980
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Support Administrator
 company: Unity Resourcing Ltd - Agency - Permanent
 location: Knaresborough
@@ -575,6 +707,30 @@ company: Harrogate Grammar School
 location: Harrogate
 source: Teaching Vacancies
 job_id: teaching-vacancies-school-services-administrator-harrogate-grammar-school
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Secretary
+company: Capital Outsourcing Group Limited
+location: north yorkshire
+source: WhatJobs
+job_id: whatjobs-4a5daf4577066a460a039455a5a284e20cd3a05b6c318638c376b5a0e7e1eb54
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Secretary
+company: Capital Outsourcing Group Limited - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-108447945
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -647,6 +803,18 @@ company: Hays Business Support - Agency - Temporary
 location: Knaresborough
 source: JobG8
 job_id: jobg8-23643_225940985
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Part Time Bookkeeper
+company: Pratap Partnership Ltd
+location: malton
+source: WhatJobs
+job_id: whatjobs-426275680b27189f0939cc6424ae43c3632c690853c71525a459ead768ca694b
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

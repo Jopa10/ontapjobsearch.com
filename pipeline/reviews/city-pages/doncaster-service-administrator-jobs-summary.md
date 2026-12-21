@@ -4,7 +4,7 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
+- automatic include: 17
 - automatic review: 12
-- automatic exclude: 37
-- effective include: 16
+- automatic exclude: 36
+- effective include: 17
 - effective review: 12
-- effective exclude: 37
+- effective exclude: 36
 
-## INCLUDE (16)
+## INCLUDE (17)
 
 ---
 action: 
@@ -81,6 +81,18 @@ company: EE - Company - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-20279_63174-73862c8b83139033e4e4a8b6efca9a33
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Contact Centre Advisor - Maternity Cover
+company: EE
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-884385dd4e6544b85176e836da4e9c33b76b566554360aa6129caf9165310a5d
 reason: Approved Doncaster catchment.
 ---
 
@@ -362,7 +374,7 @@ job_id: jobg8-23643_225907693
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
-## EXCLUDE (37)
+## EXCLUDE (36)
 
 ---
 action: 
@@ -466,18 +478,6 @@ decision: exclude
 automatic_decision: exclude
 title: Clerical Officer
 company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S5 7AU
-source: NHS Jobs
-job_id: nhs-5786968
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Clerical Officer
-company: Sheffield Teaching Hospitals NHS Foundation Trust
 location: Sheffield, S10 2JF
 source: NHS Jobs
 job_id: nhs-5792760
@@ -505,6 +505,18 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_224831378
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: CRM / Email Marketing Executive
+company: Oscar Associates (UK) Limited
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-fa00699f3d894dce7ad821bcaf60532d66abf990159069c0f2a1c66ac932197c
 reason: Separate employment market.
 ---
 
@@ -541,18 +553,6 @@ company: Veolia - Agency - Contract
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225877144
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Exams Administrator
-company: The Sheffield College
-location: sheffield
-source: WhatJobs
-job_id: whatjobs-ba44e197c3f0c9b31463e27a6408073915fee3384d410552971bef939c20e2ae
 reason: Separate employment market.
 ---
 
@@ -752,18 +752,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Sales and Marketing Coordinator
-company: Fairfield School of Business Ltd
-location: sheffield
-source: WhatJobs
-job_id: whatjobs-09f0f34cab6cff41dac567f048aa9db3147af50944e3aa696b5fc04e20b18395
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Sales Office Co-ordinator
 company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
@@ -793,6 +781,18 @@ company: 4Recruitment Services - Agency - Contract
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225877202
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Student Health Enablement Coordinator - Maternity Cover
+company: The Sheffield College
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-c18827b7d792101d59b5dcd0e69088c1c2fac516f14266dbe86113944fbc75e3
 reason: Separate employment market.
 ---
 

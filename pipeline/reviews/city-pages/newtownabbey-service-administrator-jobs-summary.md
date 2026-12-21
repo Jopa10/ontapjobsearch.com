@@ -4,7 +4,7 @@
 - Live route: `/newtownabbey/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 0
+- Effective included jobs: 1
 - Threshold currently met: no
 
 ## How to review
@@ -15,16 +15,28 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 0
-- automatic review: 14
+- automatic include: 1
+- automatic review: 13
 - automatic exclude: 0
-- effective include: 0
-- effective review: 14
+- effective include: 1
+- effective review: 13
 - effective exclude: 0
 
-## INCLUDE (0)
+## INCLUDE (1)
 
-## REVIEW (14)
+---
+action: 
+decision: include
+automatic_decision: include
+title: BIM Coordinator (MEP)
+company: Hays
+location: newtownabbey
+source: WhatJobs
+job_id: whatjobs-86f6820eb4effced9d3fcd562722539921282c68e0f77cd5184ec704652bfe16
+reason: Exact approved Newtownabbey workplace.
+---
+
+## REVIEW (13)
 
 ---
 action: 
@@ -131,18 +143,6 @@ company: Pontoon - Agency - Temporary
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225947221
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Administrator
-company: Hackajob Ltd
-location: belfast
-source: WhatJobs
-job_id: whatjobs-a41bbb048bfe8057d08ff55c72eec0b195ef2e7cc52be72824285803f2b5a69a
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

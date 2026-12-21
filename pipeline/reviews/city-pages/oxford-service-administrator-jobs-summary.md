@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
-- automatic review: 20
+- automatic include: 11
+- automatic review: 26
 - automatic exclude: 29
-- effective include: 13
-- effective review: 20
+- effective include: 11
+- effective review: 26
 - effective exclude: 29
 
-## INCLUDE (13)
+## INCLUDE (11)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Oxford Health NHS Trust
 location: Abingdon, Oxford, OX14 1AG
 source: NHS Jobs
 job_id: nhs-5776718
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant Patient Pathway Administrator
-company: Oxford University Hospitals NHS Foundation Trust
-location: Oxford, OX3 7LE
-source: NHS Jobs
-job_id: nhs-5772722
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -168,19 +156,7 @@ job_id: nhs-5796563
 reason: Approved conservative Oxford launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Support Coordinator
-company: Creative Support
-location: oxford
-source: WhatJobs
-job_id: whatjobs-13e917483e6977bb5c186a3086f038e7417489bf35ca71b651fa26215035bdfc
-reason: Approved conservative Oxford launch catchment.
----
-
-## REVIEW (20)
+## REVIEW (26)
 
 ---
 action: 
@@ -210,11 +186,47 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Administrator
+company: Rapier
+location: bicester
+source: WhatJobs
+job_id: whatjobs-1ada1d4b3b4abd455cc6646f62023099f0538abfc0a3b48070199567bde1396a
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Alternate Weekend Receptionist Rush Court
+company: Elizabeth Finn Homes Limited
+location: wallingford
+source: WhatJobs
+job_id: whatjobs-9a1e7ebe6f84b3646a34c5f168d233b6058e8e341c011a37c17088d4753de88d
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Cover and General Administrator
 company: Bartholomew School
 location: Witney
 source: Teaching Vacancies
 job_id: teaching-vacancies-cover-and-general-administrator-bartholomew-school
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Irecruit4
+location: witney
+source: WhatJobs
+job_id: whatjobs-379f76686ebae6fd976bc18b4d94868af79b4690ca439ef9dd96abb3eb2c095f
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -246,11 +258,11 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: HR Administrator
-company: Sagoss Group
-location: henley on thames
-source: WhatJobs
-job_id: whatjobs-3ae54b9009bba3b992873a0b36190c32e11b971800771d3b1109e8b86ae5a9d4
+title: Inclusion Administrator
+company: Faringdon Community College
+location: Faringdon
+source: Teaching Vacancies
+job_id: teaching-vacancies-inclusion-administrator-819c3c60-8927-40f6-9f71-2ca0025c149c
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -258,11 +270,11 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Inclusion Administrator
-company: Faringdon Community College
-location: Faringdon
-source: Teaching Vacancies
-job_id: teaching-vacancies-inclusion-administrator-819c3c60-8927-40f6-9f71-2ca0025c149c
+title: Learning and Development Coordinator
+company: Cameo Consultancy (Recruitment) Limited
+location: banbury
+source: WhatJobs
+job_id: whatjobs-2546c085ade9a997b0924e9836ae8db52586592ac62b9d40bab44fcf286922f7
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -330,11 +342,35 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: QHSF Administrator
+company: Pertemps Reading
+location: hailey
+source: WhatJobs
+job_id: whatjobs-555d9dc82c08f9cc065562304d5746a8761fe161d04cbfaf2eb2cdc36d38023b
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Safeguarding Administrator - Maternity Cover
 company: Faringdon Community College
 location: Faringdon
 source: Teaching Vacancies
 job_id: teaching-vacancies-safeguarding-administrator-maternity-cover
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales & Marketing Support FTC
+company: Michael Page - Agency - Contract
+location: Banbury
+source: JobG8
+job_id: jobg8-23643_225951571
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -359,6 +395,18 @@ company: Planet Recruitment - Agency - Permanent
 location: Abingdon
 source: JobG8
 job_id: jobg8-23643_225870636
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Ledger Credit Controller
+company: The Recruitment Group
+location: burford
+source: WhatJobs
+job_id: whatjobs-bab901002a1e57a3ca3811b0fd3f61e516ef1d07874fe077bb722ec9ffcf1870
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 

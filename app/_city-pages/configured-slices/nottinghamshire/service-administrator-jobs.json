@@ -1372,5 +1372,26 @@
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
     "posted_date_basis": "source"
+  },
+  {
+    "title": "Resource Coordinator",
+    "job_id": "whatjobs-a8fb22ff7a4471025810f9064f4dec1f4aa6ca7d6b7a49c62e03d093dfd787e5",
+    "region": "Nottinghamshire",
+    "source": "WhatJobs",
+    "company": "NET Nottingham Trams",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "nottingham",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4323397__4280?utm_source=4280&utm_medium=feed&keyword=Resource-Coordinator&location=nottingham&geoID=294",
+    "salary_max": "34999.0",
+    "salary_min": "34999.0",
+    "description": "Resource Coordinator\n\nSalary: £ 31,120.89 to £32,758.83 when fully trained\n\nFull-time (40 hours) | Permanent | Shift-based | Nottingham\n\nAre you a highly organised problem-solver who thrives in a fast-paced environment? Do you enjoy planning, coordinating, and ensuring everything runs smoothly? If so, this could be the perfect opportunity for you.\n\nNottingham Trams Ltd is looking for an experienced Reso...\n\nWHJS1_UKTJ",
+    "posted_date": "2026-12-20",
+    "salary_text": "£34999 per year",
+    "closing_date": "",
+    "salary_period": "annual",
+    "advertiser_name": "NET Nottingham Trams",
+    "employment_type": "Permanent Contract",
+    "posted_date_basis": "source"
   }
 ]

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 65
+- automatic review: 68
 - automatic exclude: 0
 - effective include: 8
-- effective review: 65
+- effective review: 68
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225941935
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (65)
+## REVIEW (68)
 
 ---
 action: 
@@ -270,6 +270,18 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
+title: Brand Marketing Executive
+company: Stapletons Tyre Service
+location: letchworth
+source: WhatJobs
+job_id: whatjobs-864e46cc62d933cd67e4bf104f96207457312ad4b1b7b29d9051be31816c1d19
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Support Coordinator
 company: Irwin & Colton - Agency - Permanent
 location: Hertfordshire
@@ -335,18 +347,6 @@ company: Eclectic Recruitment - Agency - Permanent
 location: Hertford
 source: JobG8
 job_id: jobg8-23643_225888118
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Coordination Centre Administrator
-company: Rennie Grove Peace Hospice Care
-location: Watford, WD17 3PH
-source: NHS Jobs
-job_id: nhs-5763680
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -558,6 +558,18 @@ reason: No exact Hemel Hempstead workplace matched; local geographic review is r
 action: 
 decision: review
 automatic_decision: review
+title: HR Service Coordinator
+company: VolkerWessels UK
+location: hoddesdon
+source: WhatJobs
+job_id: whatjobs-d2811fe5f5b1f96d9053e69d476b43cfd32fd3adedf14516998f8b5bebf0beb8
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Insurance Administrator
 company: Asset Resourcing Limited - Agency - Permanent
 location: Hertfordshire
@@ -611,6 +623,18 @@ company: Allstaff - Agency - Permanent
 location: Harpenden
 source: JobG8
 job_id: jobg8-23643_225845754
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Junior Telesales Executive / Junior Recruitment Consultant
+company: Vacancy - Agency - Temporary
+location: Royston
+source: JobG8
+job_id: jobg8-108475186
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -731,6 +755,18 @@ company: HR GO Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-23643_225864200
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: EUROPEAN TYRE ENTERPRISE LIMITED
+location: letchworth
+source: WhatJobs
+job_id: whatjobs-f4ccca3601ea06eb2d0573b90dc7224d381cc4326dbdaabb366b08050a567e3e
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

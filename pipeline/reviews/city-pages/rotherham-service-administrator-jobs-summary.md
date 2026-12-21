@@ -236,18 +236,6 @@ decision: review
 automatic_decision: review
 title: Clerical Officer
 company: Sheffield Teaching Hospitals NHS Foundation Trust
-location: Sheffield, S5 7AU
-source: NHS Jobs
-job_id: nhs-5786968
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Clerical Officer
-company: Sheffield Teaching Hospitals NHS Foundation Trust
 location: Sheffield, S10 2JF
 source: NHS Jobs
 job_id: nhs-5792760
@@ -263,6 +251,18 @@ company: PSR Solutions - Agency - Contract
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225907655
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Contact Centre Advisor - Maternity Cover
+company: EE
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-884385dd4e6544b85176e836da4e9c33b76b566554360aa6129caf9165310a5d
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -287,6 +287,18 @@ company: Sue Ross Recruitment Ltd - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_224831378
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: CRM / Email Marketing Executive
+company: Oscar Associates (UK) Limited
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-fa00699f3d894dce7ad821bcaf60532d66abf990159069c0f2a1c66ac932197c
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -383,18 +395,6 @@ company: Belmont Recruitment - Agency - Contract
 location: Yorkshire
 source: JobG8
 job_id: jobg8-23643_225893757
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Exams Administrator
-company: The Sheffield College
-location: sheffield
-source: WhatJobs
-job_id: whatjobs-ba44e197c3f0c9b31463e27a6408073915fee3384d410552971bef939c20e2ae
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -714,18 +714,6 @@ reason: No exact Rotherham workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Sales and Marketing Coordinator
-company: Fairfield School of Business Ltd
-location: sheffield
-source: WhatJobs
-job_id: whatjobs-09f0f34cab6cff41dac567f048aa9db3147af50944e3aa696b5fc04e20b18395
-reason: No exact Rotherham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Executive
 company: Austin Banks - Agency - Permanent
 location: Doncaster
@@ -779,6 +767,18 @@ company: 4Recruitment Services - Agency - Contract
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225877202
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Student Health Enablement Coordinator - Maternity Cover
+company: The Sheffield College
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-c18827b7d792101d59b5dcd0e69088c1c2fac516f14266dbe86113944fbc75e3
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 55
+- Effective included jobs: 56
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 55
+- automatic include: 56
 - automatic review: 5
 - automatic exclude: 4
-- effective include: 55
+- effective include: 56
 - effective review: 5
 - effective exclude: 4
 
-## INCLUDE (55)
+## INCLUDE (56)
 
 ---
 action: 
@@ -88,18 +88,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Administration Assistant (SCITT)
-company: Cabot Learning Federation
-location: Bristol
-source: Teaching Vacancies
-job_id: teaching-vacancies-administration-assistant-scitt
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Administrator
 company: Sirona care & health CIC
 location: Bristol, BS6 6AU
@@ -117,18 +105,6 @@ company: Sirona care & health CIC
 location: Bristol, BS16 1EQ
 source: NHS Jobs
 job_id: nhs-5797679
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator / Administration Assistant
-company: AWD online
-location: bristol
-source: WhatJobs
-job_id: whatjobs-fd5490878f47ec7580fd238575b6aa11c1707a26bc2d23a2be9cb311b018e93b
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -472,6 +448,18 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Personal Injury Paralegal
+company: Yolk Recruitment Limited
+location: bristol
+source: WhatJobs
+job_id: whatjobs-4f5d178b2717a6fd7eb05798a936ea794698445887d62e65dbbf36f5a024cdc6
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Practice Administrator
 company: Armada Family Practice
 location: Bristol, BS14 0SU
@@ -604,11 +592,35 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Senior Paralegal | Catastrophic Injury
+company: TSR Legal - South West
+location: bristol
+source: WhatJobs
+job_id: whatjobs-47443e95ef4ac4fd4dc15bf76cdf148838621a9cbaa3be6ab5231b6b9f5f4170
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Senior Service Coordinator
 company: Veolia - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225875906
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Coordinator
+company: Jones Lang LaSalle Limited
+location: bristol
+source: WhatJobs
+job_id: whatjobs-4359ebc71f85ec7aae5957fb8b9a8e9845015e0ed670e772a7b64b167b9ea6eb
 reason: Approved conservative Bristol launch catchment.
 ---
 
