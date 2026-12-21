@@ -1,6 +1,6 @@
 # Service-admin manual review
 
-feed_date: 2026-12-20
+feed_date: 2026-12-21
 
 Edit only the `action:` line in each block:
 
@@ -403,12 +403,6 @@ job_id: 23643_225941487
 
 ---
 action:
-SELECTED | Yorkshire - West | Liversedge | £30000 - £35000 per year (Flexi Hours) [JobG8 salary fields] | Senior Bookkeeper
-job_id: 23643_225848164
----
-
----
-action:
 SELECTED | Yorkshire - West | Bradford | £27000 - £29000 per year [JobG8 salary fields] | key account coordinator - freight forwarding
 job_id: 23643_224879760
 ---
@@ -457,12 +451,6 @@ job_id: 2672318
 
 ---
 action:
-SELECTED | Yorkshire - West | Castleford | £13.71 per hour [JobG8 salary fields] | Activities Coordinator
-job_id: 108472316
----
-
----
-action:
 SELECTED | Yorkshire - West | Leeds | £14.50 - £15.00 per hour [extracted from description] | Operations Administrator (Flexible Hours)
 job_id: 2681185
 ---
@@ -497,12 +485,6 @@ job_id: 23643_225924678
 action:
 POSS - YORKSHIRE - WEST | Yorkshire - West | Wakefield | £44500 per year [JobG8 salary fields] | Offender Service Manager
 job_id: 23643_225923607
----
-
----
-action:
-POSS - YORKSHIRE - WEST | Yorkshire - West | Leeds | £45000 per year [JobG8 salary fields] | Junior Project Coordinator
-job_id: 2569252
 ---
 
 ## SOUTH YORKSHIRE — SELECTED
@@ -705,18 +687,6 @@ job_id: 23643_225950250
 action:
 POSS - YORKSHIRE - SOUTH | Yorkshire - South | Sheffield | £45000 per year [JobG8 salary fields] | Service Controller
 job_id: 108376413
----
-
----
-action:
-POSS - YORKSHIRE - SOUTH | Yorkshire - South | Sheffield | £45000 per year [JobG8 salary fields] | Junior Project Coordinator
-job_id: 2569253
----
-
----
-action:
-POSS - YORKSHIRE - SOUTH | Yorkshire - South | Doncaster | £45000 per year [JobG8 salary fields] | Junior Project Coordinator
-job_id: 2569282
 ---
 
 ## NORTH EAST — SELECTED
@@ -1107,19 +1077,7 @@ POSS - NORTH EAST | North East - County Durham & Darlington/Hartlepool | County 
 job_id: 23643_225881721
 ---
 
----
-action:
-POSS - NORTH EAST | North East - Tyneside, Wearside & Northumberland | Tyne And Wear | £45000 per year [JobG8 salary fields] | Junior Project Coordinator
-job_id: 2569283
----
-
 ## LONDON — SELECTED
-
----
-action:
-SELECTED | London | London | no salary in JobG8 salary fields; no supported salary amount found in description | Sales and Customer Service Advisor
-job_id: 23643_225861297
----
 
 ---
 action:
@@ -1665,12 +1623,6 @@ job_id: 23643_225898755
 action:
 SELECTED | London | London | no salary in JobG8 salary fields; no supported salary amount found in description | HR Coordinator (Reporting & Analytics)
 job_id: 23643_225899416
----
-
----
-action:
-SELECTED | London | London | £30000 - £50000 per year [JobG8 salary fields] | Trainee Learning and Development Coordinator
-job_id: 2542540
 ---
 
 ---
@@ -2287,12 +2239,6 @@ job_id: 23643_225934761
 
 ---
 action:
-SELECTED | London | Sutton | no salary in JobG8 salary fields; no supported salary amount found in description | PAC Care Coordinator
-job_id: 2646214
----
-
----
-action:
 SELECTED | London | London | £16.47 - £21.74 per hour [JobG8 salary fields] | Contract Support/Facilities Administrator - Liverpool Street
 job_id: 23643_225935955
 ---
@@ -2445,18 +2391,6 @@ job_id: 23643_225941956
 action:
 SELECTED | London | London | £33000 - £34000 per year [JobG8 salary fields] | Planner
 job_id: 23643_225941685
----
-
----
-action:
-SELECTED | London | Barnet | £30000 - £32000 per year [JobG8 salary fields] | Office Administrator
-job_id: 2660460
----
-
----
-action:
-SELECTED | London | Sutton | £32000 per year [JobG8 salary fields] | Claims Administrator
-job_id: 2660048
 ---
 
 ---
@@ -2747,6 +2681,18 @@ SELECTED | London | London | £29,443 per year [extracted from description] | Tr
 job_id: 2683073
 ---
 
+---
+action:
+SELECTED | London | Sutton | £32000 per year [JobG8 salary fields] | Claims Administrator
+job_id: 2691778
+---
+
+---
+action:
+SELECTED | London | Barnet | £30000 - £32000 per year [JobG8 salary fields] | Office Administrator
+job_id: 2692013
+---
+
 ## LONDON — POSSIBLES
 
 ---
@@ -2847,12 +2793,6 @@ job_id: 23643_225899574
 
 ---
 action:
-POSS - LONDON | London | London | £45000 per year [JobG8 salary fields] | Junior Project Coordinator
-job_id: 2566085
----
-
----
-action:
 POSS - LONDON | London | London | £22 per hour [JobG8 salary fields] | Complaints Handler
 job_id: 23643_225924952
 ---
@@ -2877,35 +2817,11 @@ job_id: 23643_225856114
 
 ---
 action:
-POSS - LONDON | London | Uxbridge | £45000 per year [JobG8 salary fields] | Junior Project Coordinator
-job_id: 2566087
----
-
----
-action:
-POSS - LONDON | London | Romford | £45000 per year [JobG8 salary fields] | Junior Project Coordinator
-job_id: 2566086
----
-
----
-action:
-POSS - LONDON | London | Croydon | £45000 per year [JobG8 salary fields] | Junior Project Coordinator
-job_id: 2566088
----
-
----
-action:
 POSS - LONDON | London | Morden | £21.65 per hour [JobG8 salary fields] | Early Help Support Coordinator
 job_id: 23643_225921523
 ---
 
 ## HAMPSHIRE — SELECTED
-
----
-action:
-SELECTED | Hampshire | Hampshire | £12.71 per hour [JobG8 salary fields] | Finance Assistant
-job_id: 23643_225861255
----
 
 ---
 action:
@@ -3483,6 +3399,12 @@ SELECTED | Hampshire | Hampshire | no salary in JobG8 salary fields; no supporte
 job_id: 2685279
 ---
 
+---
+action:
+SELECTED | Hampshire | Hampshire | £16 - £20 per hour [JobG8 salary fields] | Part-Time Bookkeeper
+job_id: 23643_225951554
+---
+
 ## HAMPSHIRE — POSSIBLES
 
 ---
@@ -3501,12 +3423,6 @@ job_id: 23643_225907631
 action:
 POSS - HAMPSHIRE | Hampshire | Hampshire | £22 per hour [JobG8 salary fields] | Stage 1 Complaints Administrator
 job_id: 23643_225911492
----
-
----
-action:
-POSS - HAMPSHIRE | Hampshire | Hampshire | £45000 per year [JobG8 salary fields] | Junior Project Coordinator
-job_id: 2566090
 ---
 
 ## SURREY — SELECTED
@@ -4017,12 +3933,6 @@ job_id: 23643_225941635
 
 ---
 action:
-SELECTED | Surrey | Surrey | no salary in JobG8 salary fields; no supported salary amount found in description | Claims Administrator
-job_id: 2662180
----
-
----
-action:
 SELECTED | Surrey | Surrey | £36000 per year [JobG8 salary fields] | Service Advisor
 job_id: 2658373
 ---
@@ -4105,6 +4015,12 @@ SELECTED | Surrey | Surrey | no salary in JobG8 salary fields; no supported sala
 job_id: 2687548
 ---
 
+---
+action:
+SELECTED | Surrey | Surrey | no salary in JobG8 salary fields; no supported salary amount found in description | Claims Administrator
+job_id: 2692677
+---
+
 ## SURREY — POSSIBLES
 
 ---
@@ -4117,12 +4033,6 @@ job_id: 23643_225905229
 action:
 POSS - SURREY | Surrey | Surrey | £45000 - £50000 per year [JobG8 salary fields] | Personal Assistant
 job_id: 23643_225942046
----
-
----
-action:
-POSS - SURREY | Surrey | Surrey | £45000 per year [JobG8 salary fields] | Junior Project Coordinator
-job_id: 2566091
 ---
 
 ## KENT — SELECTED
@@ -4489,12 +4399,6 @@ job_id: 23643_225941010
 
 ---
 action:
-SELECTED | Kent | Kent | £34000 per year [JobG8 salary fields] | Service Advisor
-job_id: 2664163
----
-
----
-action:
 SELECTED | Kent | Kent | £35000 - £45000 per year [JobG8 salary fields] | Bid Administrator
 job_id: 23643_225846648
 ---
@@ -4563,6 +4467,12 @@ job_id: 23643_225950078
 action:
 SELECTED | Kent | Kent | no salary in JobG8 salary fields; no supported salary amount found in description | Complex Care Coordinator
 job_id: 108431710
+---
+
+---
+action:
+SELECTED | Kent | Kent | £34000 per year [JobG8 salary fields] | Service Advisor
+job_id: 2693870
 ---
 
 ## KENT — POSSIBLES
@@ -5230,12 +5140,6 @@ job_id: 23643_225939879
 
 ---
 action:
-SELECTED | West Midlands - Coventry & Warwickshire | Warwickshire | £31307 per year | Service Advisor - Mercedes-Benz Stratford Upon-Avon
-job_id: 2661687
----
-
----
-action:
 SELECTED | West Midlands - Coventry & Warwickshire | Warwickshire | £13.45 per hour | Administrator
 job_id: 23643_225031670
 ---
@@ -5294,18 +5198,24 @@ SELECTED | West Midlands - Coventry & Warwickshire | Warwickshire |  | Jaguar La
 job_id: 2686811
 ---
 
+---
+action:
+SELECTED | West Midlands - Coventry & Warwickshire | Warwickshire | £31307 per year | Service Advisor - Mercedes-Benz Stratford Upon-Avon
+job_id: 2692486
+---
+
+---
+action:
+SELECTED | West Midlands - Coventry & Warwickshire | Warwickshire | £31,307 per annum | Service Advisor
+job_id: 108472530
+---
+
 ## COVENTRY & WARWICKSHIRE — POSSIBLES
 
 ---
 action:
 POSS - COVENTRY & WARWICKSHIRE | West Midlands - Coventry & Warwickshire | Warwickshire | £42000 per year | Job description Service Advisor - Mercedes-Benz Stratford Upon Avon
 job_id: 2670819
----
-
----
-action:
-POSS - COVENTRY & WARWICKSHIRE | West Midlands - Coventry & Warwickshire | Warwickshire | £45000 per year | Junior Project Coordinator
-job_id: 2569236
 ---
 ## BEDFORDSHIRE — SELECTED
 
@@ -5495,12 +5405,6 @@ job_id: 23643_225930258
 action:
 POSS - BEDFORDSHIRE | Bedfordshire | Bedfordshire | £19.47 - £20.46 per hour (PAYE rate) | Legal Assistant - Debt Recovery
 job_id: 23643_225948835
----
-
----
-action:
-POSS - BEDFORDSHIRE | Bedfordshire | Bedfordshire | £45000 per year | Junior Project Coordinator
-job_id: 2569226
 ---
 
 ## BERKSHIRE — SELECTED
@@ -5739,18 +5643,24 @@ SELECTED | Berkshire | Berkshire |  | Audi Trainee Service Advisor
 job_id: 2688525
 ---
 
+---
+action:
+SELECTED | Berkshire | Berkshire | £35000 per year | Service Controller
+job_id: 108477060
+---
+
+---
+action:
+SELECTED | Berkshire | Berkshire | £28000 - £30000 per year (Company Benefits) | Office Coordinator
+job_id: 23643_225951587
+---
+
 ## BERKSHIRE — POSSIBLES
 
 ---
 action:
 POSS - BERKSHIRE | Berkshire | Berkshire | £30000 - £35000 per year (Plus Benefits) | Bookkeeper / Office Manager
 job_id: 23643_225902455
----
-
----
-action:
-POSS - BERKSHIRE | Berkshire | Berkshire | £45000 per year | Junior Project Coordinator
-job_id: 2566232
 ---
 
 ## BRISTOL & BATH — SELECTED
@@ -5991,12 +5901,6 @@ POSS - BRISTOL & BATH | Bristol & Bath | Bristol | £21 - £24 per hour | HR Adm
 job_id: 23643_225888790
 ---
 
----
-action:
-POSS - BRISTOL & BATH | Bristol & Bath | Bristol | £45000 per year | Junior Project Coordinator
-job_id: 2569228
----
-
 ## BUCKINGHAMSHIRE — SELECTED
 
 ---
@@ -6199,12 +6103,6 @@ job_id: 23643_225941447
 
 ---
 action:
-SELECTED | Buckinghamshire | Buckinghamshire | £35000 - £40000 per year (Hybrid, Electric car allowance) | Senior Bookkeeper
-job_id: 23643_225849202
----
-
----
-action:
 SELECTED | Buckinghamshire | Buckinghamshire | £26,500 per year | Customer Service Coordinator - Hybrid
 job_id: 23643_225945001
 ---
@@ -6263,12 +6161,6 @@ job_id: 23643_225950846
 action:
 POSS - BUCKINGHAMSHIRE | Buckinghamshire | Buckinghamshire | £45000 per year | Service Advisor
 job_id: 2567098
----
-
----
-action:
-POSS - BUCKINGHAMSHIRE | Buckinghamshire | Buckinghamshire | £45000 per year | Junior Project Coordinator
-job_id: 2566093
 ---
 
 ## CAMBRIDGESHIRE — SELECTED
@@ -6823,6 +6715,12 @@ SELECTED | Cumbria - North | Carlisle | Competitive | Sales Showroom Coordinator
 job_id: 23643_225927817
 ---
 
+---
+action:
+SELECTED | Cumbria - North | Carlisle | Competitive + Benefits | Sales Showroom Coordinator
+job_id: 108456964
+---
+
 ## CUMBRIA - NORTH — POSSIBLES
 
 _No jobs in this group._
@@ -7039,24 +6937,12 @@ SELECTED | Derbyshire | Derby | £26500 - £28000 per year | Supply Chain Admini
 job_id: 23643_225951421
 ---
 
----
-action:
-SELECTED | Derbyshire | Derbyshire |  | HR Coordinator
-job_id: 108469989
----
-
 ## DERBYSHIRE — POSSIBLES
 
 ---
 action:
 POSS - DERBYSHIRE | Derbyshire | Derbyshire | £35000 - £45000 per year (+ Benefits) | HR Manager
 job_id: 23643_225939935
----
-
----
-action:
-POSS - DERBYSHIRE | Derbyshire | Derbyshire | £45000 per year | Junior Project Coordinator
-job_id: 2569241
 ---
 
 ## DEVON — SELECTED
@@ -7445,6 +7331,12 @@ SELECTED | Dorset | Dorset | £29000 - £32000 per year (great benefits) | Accou
 job_id: 23643_225946517
 ---
 
+---
+action:
+SELECTED | Dorset | Dorset | £ | Procurement Administrator
+job_id: 108474893
+---
+
 ## DORSET — POSSIBLES
 
 ---
@@ -7465,19 +7357,7 @@ POSS - DORSET | Dorset | Dorset | £40000 per year | P0328 - Stores & Logistics 
 job_id: 23643_225895414
 ---
 
----
-action:
-POSS - DORSET | Dorset | Dorset | £45000 per year | Junior Project Coordinator
-job_id: 2569229
----
-
 ## ESSEX — SELECTED
-
----
-action:
-SELECTED | Essex | Essex | £30000 - £32000 per year (Pension , Death in service) | Litigation Secretary
-job_id: 23643_225861217
----
 
 ---
 action:
@@ -7827,18 +7707,6 @@ job_id: 23643_225912133
 action:
 POSS - ESSEX | Essex | Essex | £24000 - £27000 per year | Part Time HR Manager
 job_id: 23643_225883706
----
-
----
-action:
-POSS - ESSEX | Essex | Essex | £45000 per year | Junior Project Coordinator
-job_id: 2566282
----
-
----
-action:
-POSS - ESSEX | Essex | Essex | £45000 per year | Junior Project Coordinator
-job_id: 2569227
 ---
 
 ## GLOUCESTERSHIRE — SELECTED
@@ -8487,11 +8355,7 @@ job_id: 23643_225950904
 
 ## GREATER MANCHESTER - MANCHESTER & SALFORD — POSSIBLES
 
----
-action:
-POSS - GREATER MANCHESTER - MANCHESTER & SALFORD | Greater Manchester - Manchester & Salford | Manchester | £45000 per year | Junior Project Coordinator
-job_id: 2569249
----
+_No jobs in this group._
 
 ## GREATER MANCHESTER - NORTH — SELECTED
 
@@ -8535,12 +8399,6 @@ job_id: 23643_225704898
 action:
 SELECTED | Greater Manchester - North | Rochdale | £32000 per year | Service Advisor
 job_id: 23643_225907641
----
-
----
-action:
-SELECTED | Greater Manchester - North | Radcliffe | £26,890.5 per year | Service Coordinator
-job_id: 108392426
 ---
 
 ---
@@ -9149,12 +9007,6 @@ POSS - HERTFORDSHIRE | Hertfordshire | Hertfordshire | £35000 - £45000 per yea
 job_id: 23643_225910459
 ---
 
----
-action:
-POSS - HERTFORDSHIRE | Hertfordshire | Hertfordshire | £45000 per year | Junior Project Coordinator
-job_id: 2566233
----
-
 ## LANCASHIRE - BLACKPOOL & FYLDE — SELECTED
 
 ---
@@ -9186,12 +9038,6 @@ job_id: 108433731
 _No jobs in this group._
 
 ## LANCASHIRE - CENTRAL — SELECTED
-
----
-action:
-SELECTED | Lancashire - Central | Penwortham | £24000 - £28000 per year | Administrator
-job_id: 23643_225861015
----
 
 ---
 action:
@@ -9273,12 +9119,6 @@ POSS - LANCASHIRE - CENTRAL | Lancashire - Central | Penwortham | £39055 - £42
 job_id: 23643_225933428
 ---
 
----
-action:
-POSS - LANCASHIRE - CENTRAL | Lancashire - Central | Chorley | £45000 per year | Junior Project Coordinator
-job_id: 2569251
----
-
 ## LANCASHIRE - EAST — SELECTED
 
 ---
@@ -9352,12 +9192,6 @@ job_id: 23643_225948812
 _No jobs in this group._
 
 ## LEICESTERSHIRE — SELECTED
-
----
-action:
-SELECTED | Leicestershire | Leicestershire | £30000 - £32000 per year (free parking) | Customer Service Administrator - Engineering
-job_id: 23643_225861189
----
 
 ---
 action:
@@ -9663,12 +9497,6 @@ job_id: 23643_225905380
 
 ---
 action:
-POSS - LEICESTERSHIRE | Leicestershire | Leicestershire | £45000 per year | Junior Project Coordinator
-job_id: 2569240
----
-
----
-action:
 POSS - LEICESTERSHIRE | Leicestershire | Leicestershire | £40000 per year | HGV Parts Coordinator
 job_id: 108457532
 ---
@@ -9837,6 +9665,12 @@ SELECTED | Lincolnshire | Lincolnshire | £35000 per year | Supply Chain Coordin
 job_id: 23643_225951272
 ---
 
+---
+action:
+SELECTED | Lincolnshire | Lincolnshire | £35000 per year | Product Development Coordinator
+job_id: 108481151
+---
+
 ## LINCOLNSHIRE — POSSIBLES
 
 ---
@@ -9927,12 +9761,6 @@ job_id: 23643_225940568
 
 ---
 action:
-SELECTED | Merseyside - Liverpool | Liverpool | £34,668 per year | Digital Support Service Coordinator
-job_id: 2673216
----
-
----
-action:
 SELECTED | Merseyside - Liverpool | Liverpool | £32,205 per year | Senior Coordinator
 job_id: 2683081
 ---
@@ -9943,12 +9771,6 @@ job_id: 2683081
 action:
 POSS - MERSEYSIDE - LIVERPOOL | Merseyside - Liverpool | Liverpool | £38000 per year | Financial Coordinator
 job_id: 23643_225908630
----
-
----
-action:
-POSS - MERSEYSIDE - LIVERPOOL | Merseyside - Liverpool | Liverpool | £45000 per year | Junior Project Coordinator
-job_id: 2569250
 ---
 
 ## MERSEYSIDE - ST HELENS & KNOWSLEY — SELECTED
@@ -10011,6 +9833,12 @@ job_id: 20279_65265-33b10852bd2db322dffeba8ddca6d9ba
 action:
 SELECTED | Merseyside - St Helens & Knowsley | Newton-le-willows |  | Call Centre Operator - Uncapped Commission
 job_id: 20279_65265-8ac0fcb0e5416920a68c27ada2d949b4
+---
+
+---
+action:
+SELECTED | Merseyside - St Helens & Knowsley | St. Helens | £34999 per year | Youth-Led Social Action Coordinator
+job_id: 108479172
 ---
 
 ## MERSEYSIDE - ST HELENS & KNOWSLEY — POSSIBLES
@@ -10363,6 +10191,12 @@ SELECTED | North Wales - East | Ruthin | £15.07 per hour | Customer Services / 
 job_id: 23643_225951217
 ---
 
+---
+action:
+SELECTED | North Wales - East | Conwy | £30000 - £40000 per year (+ Benefits + Career) | Scheduler/Logistics Coordinator
+job_id: 23643_225951561
+---
+
 ## NORTH WALES - EAST — POSSIBLES
 
 _No jobs in this group._
@@ -10545,12 +10379,6 @@ job_id: 23643_225940143
 
 ---
 action:
-SELECTED | Northamptonshire | Northamptonshire | £28,000 - £30,000 per year | Procurement Administrator (Helicopters)
-job_id: 2662034
----
-
----
-action:
 SELECTED | Northamptonshire | Northamptonshire | £12.71 per hour | Admin Officer (Northampton)
 job_id: 23643_225943836
 ---
@@ -10583,6 +10411,12 @@ job_id: 23643_225947167
 action:
 SELECTED | Northamptonshire | Northamptonshire | £15253 per year | Part time Quality Administrator
 job_id: 23643_225948700
+---
+
+---
+action:
+SELECTED | Northamptonshire | Northamptonshire | £28,000 - £30,000 per year | Procurement Administrator (Helicopters)
+job_id: 2692614
 ---
 
 ## NORTHAMPTONSHIRE — POSSIBLES
@@ -10669,12 +10503,6 @@ POSS - NORTHERN IRELAND - EAST | Northern Ireland - East | Belfast | £21.34 per
 job_id: 23643_225897299
 ---
 
----
-action:
-POSS - NORTHERN IRELAND - EAST | Northern Ireland - East | Belfast | £45000 per year | Junior Project Coordinator
-job_id: 2569371
----
-
 ## NORTHERN IRELAND - WEST — SELECTED
 
 ---
@@ -10717,6 +10545,12 @@ job_id: 23643_225915358
 action:
 SELECTED | Northern Ireland - West | Omagh | £35000 per year | Senior Accounts Assistant- Full time or Part time
 job_id: 108402142
+---
+
+---
+action:
+SELECTED | Northern Ireland - West | Craigavon |  | Payroll Administrator
+job_id: 108469114
 ---
 
 ## NORTHERN IRELAND - WEST — POSSIBLES
@@ -10971,24 +10805,12 @@ SELECTED | Nottinghamshire | Nottinghamshire | £27,000 per year | Service Advis
 job_id: 2687552
 ---
 
----
-action:
-SELECTED | Nottinghamshire | Nottinghamshire | £35000 per year | Sales Coordinator
-job_id: 108477774
----
-
 ## NOTTINGHAMSHIRE — POSSIBLES
 
 ---
 action:
 POSS - NOTTINGHAMSHIRE | Nottinghamshire | Nottinghamshire | £10000 per year (/month) | Part Time HR Manager
 job_id: 23643_225934967
----
-
----
-action:
-POSS - NOTTINGHAMSHIRE | Nottinghamshire | Nottinghamshire | £45000 per year | Junior Project Coordinator
-job_id: 2569239
 ---
 
 ---
@@ -11247,6 +11069,12 @@ POSS - OXFORDSHIRE | Oxfordshire | Oxfordshire | £40000 - £45000 per year (Acc
 job_id: 23643_225897529
 ---
 
+---
+action:
+POSS - OXFORDSHIRE | Oxfordshire | Oxfordshire | Competitive | HR Manager
+job_id: 23643_225951615
+---
+
 ## SCOTLAND CENTRAL - EDINBURGH & LOTHIANS — SELECTED
 
 ---
@@ -11353,11 +11181,7 @@ job_id: 23643_225949139
 
 ## SCOTLAND CENTRAL - EDINBURGH & LOTHIANS — POSSIBLES
 
----
-action:
-POSS - SCOTLAND CENTRAL - EDINBURGH & LOTHIANS | Scotland Central - Edinburgh & Lothians | Edinburgh | £45000 per year | Junior Project Coordinator
-job_id: 2569350
----
+_No jobs in this group._
 
 ## SCOTLAND CENTRAL - FALKIRK & STIRLING — SELECTED
 
@@ -11711,12 +11535,6 @@ POSS - SCOTLAND WEST - GLASGOW | Scotland West - Glasgow | Glasgow | £44069 - �
 job_id: 23643_225925693
 ---
 
----
-action:
-POSS - SCOTLAND WEST - GLASGOW | Scotland West - Glasgow | Glasgow | £45000 per year | Junior Project Coordinator
-job_id: 2569349
----
-
 ## SCOTLAND WEST - LANARKSHIRE — SELECTED
 
 ---
@@ -11879,6 +11697,12 @@ job_id: 108401110
 action:
 SELECTED | Shropshire | Shropshire | £16000 - £18000 per year | Administrator - Part Time
 job_id: 23643_225947991
+---
+
+---
+action:
+SELECTED | Shropshire | Shropshire | £34000 per year | Operations Support Co-ordinator
+job_id: 23643_225951569
 ---
 
 ## SHROPSHIRE — POSSIBLES
@@ -12081,6 +11905,12 @@ job_id: 23643_225949234
 action:
 SELECTED | Somerset | Somerset | £34000 - £40000 per year (Weekly pay (pro rata)) | Procurement Coordinator
 job_id: 23643_225949958
+---
+
+---
+action:
+SELECTED | Somerset | Somerset | £27594 per year | Careers and Work Placement Coordinator
+job_id: 108473830
 ---
 
 ## SOMERSET — POSSIBLES
@@ -12375,13 +12205,27 @@ SELECTED | Staffordshire | Staffordshire | £14.5 - £16 per hour | Administrato
 job_id: 23643_225950125
 ---
 
-## STAFFORDSHIRE — POSSIBLES
+---
+action:
+SELECTED | Staffordshire | Staffordshire |  | Administrator
+job_id: 2679056
+---
 
 ---
 action:
-POSS - STAFFORDSHIRE | Staffordshire | Staffordshire | £45000 per year | Junior Project Coordinator
-job_id: 2569237
+SELECTED | Staffordshire | Staffordshire |  | Administrator
+job_id: 2678400
 ---
+
+---
+action:
+SELECTED | Staffordshire | Staffordshire |  | Administrator
+job_id: 2678398
+---
+
+## STAFFORDSHIRE — POSSIBLES
+
+_No jobs in this group._
 
 ## SUFFOLK — SELECTED
 
@@ -12863,11 +12707,7 @@ job_id: 23643_225950580
 
 ## WALES SOUTH - SWANSEA BAY — POSSIBLES
 
----
-action:
-POSS - WALES SOUTH - SWANSEA BAY | Wales South - Swansea Bay | Port Talbot | £45000 per year | Junior Project Coordinator
-job_id: 2569234
----
+_No jobs in this group._
 
 ## WALES SOUTH - VALLEYS — SELECTED
 
@@ -12961,12 +12801,6 @@ job_id: 23643_225947377
 action:
 POSS - WALES SOUTH - VALLEYS | Wales South - Valleys | Caerphilly | £30000 per year | Payroll Manager
 job_id: 108479371
----
-
----
-action:
-POSS - WALES SOUTH - VALLEYS | Wales South - Valleys | Caerphilly | £45000 per year | Junior Project Coordinator
-job_id: 2569230
 ---
 
 ## WEST MIDLANDS - BIRMINGHAM & SOLIHULL — SELECTED
@@ -13313,6 +13147,12 @@ SELECTED | West Midlands - Birmingham & Solihull | Sutton Coldfield | £14.5 - �
 job_id: 23643_225950166
 ---
 
+---
+action:
+SELECTED | West Midlands - Birmingham & Solihull | Birmingham |  | Administrator
+job_id: 2678358
+---
+
 ## WEST MIDLANDS - BIRMINGHAM & SOLIHULL — POSSIBLES
 
 ---
@@ -13325,12 +13165,6 @@ job_id: 23643_225943434
 action:
 POSS - WEST MIDLANDS - BIRMINGHAM & SOLIHULL | West Midlands - Birmingham & Solihull | Shirley | Dependent on experience | Executive Assistant
 job_id: 23643_225917167
----
-
----
-action:
-POSS - WEST MIDLANDS - BIRMINGHAM & SOLIHULL | West Midlands - Birmingham & Solihull | Birmingham | £45000 per year | Junior Project Coordinator
-job_id: 2569235
 ---
 
 ## WEST MIDLANDS - BLACK COUNTRY — SELECTED
@@ -13567,6 +13401,12 @@ job_id: 23643_225950147
 action:
 SELECTED | West Midlands - Black Country | Wolverhampton | £14.5 - £16 per hour | Administrator
 job_id: 23643_225949964
+---
+
+---
+action:
+SELECTED | West Midlands - Black Country | Wolverhampton |  | Administrator
+job_id: 2679037
 ---
 
 ## WEST MIDLANDS - BLACK COUNTRY — POSSIBLES
@@ -13907,11 +13747,7 @@ job_id: 23643_225949817
 
 ## WORCESTERSHIRE — POSSIBLES
 
----
-action:
-POSS - WORCESTERSHIRE | Worcestershire | Worcestershire | £45000 per year | Junior Project Coordinator
-job_id: 2569238
----
+_No jobs in this group._
 
 ## YORKSHIRE - EAST — SELECTED
 
@@ -14235,6 +14071,12 @@ job_id: 20279_65394-9c8b9344f69da66805f176f7927a982d
 action:
 SELECTED | Yorkshire - North | Bedale | £26,116 per year | Contact Centre Agent - Uncapped Commission
 job_id: 20279_65394-8f9083ae222b7413b1f822de042e5d43
+---
+
+---
+action:
+SELECTED | Yorkshire - North | York | £25500 per year | Secretary
+job_id: 108447945
 ---
 
 ## YORKSHIRE - NORTH — POSSIBLES

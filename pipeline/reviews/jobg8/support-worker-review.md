@@ -1,6 +1,6 @@
 # Support-worker manual review
 
-feed_date: 2026-12-20
+feed_date: 2026-12-21
 
 Edit only the `action:` line in each block:
 
@@ -133,12 +133,6 @@ job_id: 23643_225872846
 action:
 SELECTED | Yorkshire - South | Doncaster | £27000 - £28000 per year | Support Worker
 job_id: 23643_225879087
----
-
----
-action:
-SELECTED | Yorkshire - South | Doncaster | £13.76 - £14.82 per hour | Children's Residential Support Worker
-job_id: 108465513
 ---
 
 ## SOUTH YORKSHIRE — POSSIBLES
@@ -275,12 +269,6 @@ job_id: 23643_225864355
 
 ---
 action:
-SELECTED | North East - County Durham & Darlington/Hartlepool | Darlington | £13.91 per hour | Care Assistant - Complex Care
-job_id: 23643_225871152
----
-
----
-action:
 SELECTED | North East - County Durham & Darlington/Hartlepool | Darlington | £95 - £120 per daily | Care Assistant - Complex Needs
 job_id: 23643_225873176
 ---
@@ -312,12 +300,6 @@ job_id: 23643_225944355
 ---
 
 ## NORTH EAST - COUNTY DURHAM & DARLINGTON/HARTLEPOOL — POSSIBLES
-
----
-action:
-POSS - NE - Co Durham & Dar/Htlpl | North East - County Durham & Darlington/Hartlepool | Darlington | £12.85 per hour | Female Support Worker (Driver)
-job_id: 108450439
----
 
 ---
 action:
@@ -543,12 +525,6 @@ SELECTED | Sussex | Brighton | £14 - £16 per hour | Support Worker
 job_id: 23643_222307132
 ---
 
----
-action:
-SELECTED | Sussex | Bognor Regis | £14 - £15 per hour (holiday pay) | Domiciliary Care Assistant
-job_id: 108463431
----
-
 ## SUSSEX — POSSIBLES
 
 _No jobs in this group._
@@ -582,18 +558,6 @@ job_id: 23643_225942341
 ---
 
 ## HAMPSHIRE — SELECTED
-
----
-action:
-SELECTED | Hampshire | Southampton | £13.65 per hour | Care Assistant
-job_id: 23643_225861146
----
-
----
-action:
-SELECTED | Hampshire | Eastleigh | £13.65 per hour | Night Care Assistant
-job_id: 23643_225861138
----
 
 ---
 action:
@@ -787,6 +751,12 @@ SELECTED | Hampshire | Alton | £13.31 - £24.61 per hour | Healthcare Assistant
 job_id: 23643_225948161
 ---
 
+---
+action:
+SELECTED | Hampshire | Tadley | £27456 per year | Waking Night Support Worker
+job_id: 108481452
+---
+
 ## HAMPSHIRE — POSSIBLES
 
 ---
@@ -977,12 +947,6 @@ job_id: 23643_225907896
 
 ---
 action:
-SELECTED | Dorset | Verwood | £13.8 per hour | Care Assistant
-job_id: 23643_225861148
----
-
----
-action:
 SELECTED | Dorset | Dorset | £12.71 per hour (Flexible shifts) | Support Worker
 job_id: 23643_225867001
 ---
@@ -1111,18 +1075,6 @@ job_id: 108462536
 action:
 SELECTED | Dorset | Dorset | £13.15 per hour | Support Worker
 job_id: 23643_225661054
----
-
----
-action:
-SELECTED | Dorset | Poole | £13.84 - £16.16 per hour | Night Care Assistant
-job_id: 108476924
----
-
----
-action:
-SELECTED | Dorset | Bournemouth | £12.71 per hour (PAYE) | HEALTHCARE & SUPPORT WORKER
-job_id: 23643_225860993
 ---
 
 ## DORSET — POSSIBLES
@@ -1554,18 +1506,6 @@ job_id: 23643_225871413
 ---
 
 ## LONDON — SELECTED
-
----
-action:
-SELECTED | London | London | £14.06 per hour | Care Assistant
-job_id: 23643_225861125
----
-
----
-action:
-SELECTED | London | London | £14 - £16 per hour | Domiciliary Care Worker
-job_id: 23643_225861162
----
 
 ---
 action:
@@ -2175,14 +2115,8 @@ job_id: 23643_225949444
 
 ---
 action:
-SELECTED | London | London | £30,784.00 per annum | support worker
-job_id: 2683072
----
-
----
-action:
-SELECTED | London | London | £30,784.00 per annum | Support Worker FTC (Maternity Cover)
-job_id: 2682968
+SELECTED | London | London | £12.71 - £13.1 per hour | Home Care Worker
+job_id: 23643_225951602
 ---
 
 ## LONDON — POSSIBLES
@@ -2565,18 +2499,6 @@ SELECTED | Oxfordshire | Wantage | £90 - £110 per daily | Autism Support Worke
 job_id: 23643_225928689
 ---
 
----
-action:
-SELECTED | Oxfordshire | Oxford | £15.24 per hour (plus benefits) | Care Assistant
-job_id: 108480064
----
-
----
-action:
-SELECTED | Oxfordshire | Didcot | £26696 per year | Support Worker
-job_id: 108420488
----
-
 ## OXFORDSHIRE — POSSIBLES
 
 ---
@@ -2598,18 +2520,6 @@ job_id: 23643_225907898
 ---
 
 ## SURREY — SELECTED
-
----
-action:
-SELECTED | Surrey | Hindhead | £15.45 per hour | Care Assistant
-job_id: 23643_225861140
----
-
----
-action:
-SELECTED | Surrey | Dorking | £15.45 per hour | Care Assistant
-job_id: 23643_225861135
----
 
 ---
 action:
@@ -2651,12 +2561,6 @@ job_id: 23643_225888427
 action:
 SELECTED | Surrey | Epsom | £17 - £17.5 per hour | Care Assistant - Complex Care
 job_id: 23643_225907933
----
-
----
-action:
-SELECTED | Surrey | Camberley | £13.15 - £15 per hour (£13.15 weekdays, £15.00 weekends + paid tr) | Care Assistant - Camberley
-job_id: 108428900
 ---
 
 ---
@@ -2753,6 +2657,12 @@ job_id: 23643_225645554
 action:
 SELECTED | Surrey | Cranleigh | £32624 per year | Residential Childcare Support Worker
 job_id: 108372711
+---
+
+---
+action:
+SELECTED | Surrey | Leatherhead | £28763 per year | Male Support Worker
+job_id: 108481584
 ---
 
 ## SURREY — POSSIBLES
