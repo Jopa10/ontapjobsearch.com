@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-20
-review_fingerprint: d17542073f0862544a14eb1efe42ca4e8ed40696074d50b962647b3be2d20adc
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: a64f187dff70a28d488cc08cf015e2975e316d4e90f89554226121bd517b262a
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 16
-- Selected: 6
-- POSS awaiting decision: 2
+- Selected: 7
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 8
 
@@ -64,6 +64,21 @@ factual_fingerprint: d89040aadb10d0afdff690d7fd47d8c63759d77a447d1ce11c9e1c84e26
 source: Teaching Vacancies
 source_job_id: examinations-officer-brighton-hill-community-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/examinations-officer-brighton-hill-community-school
+---
+
+---
+action: 
+SELECTED | Hampshire | Alton, South East, GU34 2BZ | £26,018.00 - £27,111.00 Annually (FTE) | Finance Assistant
+employer: Amery Hill School
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 707519cdb2f2617e79652492053f56ae8f223343635d9385446529cf4aa17a00
+source: Teaching Vacancies
+source_job_id: finance-assistant-amery-hill-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-amery-hill-school
 ---
 
 ---
@@ -126,21 +141,6 @@ factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9af
 source: Teaching Vacancies
 source_job_id: admin-assistant-bordon-infant-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
----
-
----
-action: 
-POSS | Hampshire | Alton, South East, GU34 2BZ | £26,018.00 - £27,111.00 Annually (FTE) | Finance Assistant
-employer: Amery Hill School
-closing_date: 2027-01-11T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 707519cdb2f2617e79652492053f56ae8f223343635d9385446529cf4aa17a00
-source: Teaching Vacancies
-source_job_id: finance-assistant-amery-hill-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-amery-hill-school
 ---
 
 ## EXCLUDED BY REVIEW

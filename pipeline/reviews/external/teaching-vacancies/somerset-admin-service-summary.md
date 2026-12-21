@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Somerset
 
-review_date: 2026-12-20
+review_date: 2026-12-21
 review_fingerprint: 50a94524b01b8e3d72b4dba72cf19d1094f17c39c3542daa8e7409b73f391996
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Somerset
 slice_category: admin_service
 slice_status: LIVE

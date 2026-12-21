@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-20
+review_date: 2026-12-21
 review_fingerprint: 574812853f5fa7ad102334580473630760b30397c8b1d3384168cf752923c809
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
+- Records: 14
 - Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 9
 
 ## SELECTED
 
@@ -111,7 +111,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-adminis
 - [Enrichment Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/enrichment-co-ordinator-cedar-mount-academy) — Insufficient admin/service evidence.
 - [Head of Human Resources](https://teaching-vacancies.service.gov.uk/jobs/head-of-human-resources-loreto-college) — Excluded senior/management title.
 - [Headteacher's PA](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-saint-paul-s-catholic-high-school) — Out-of-scope occupation: teacher, headteacher.
-- [Level 2 Academy Admin](https://teaching-vacancies.service.gov.uk/jobs/level-2-academy-admin) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-the-orchards) — Excluded senior/management title.
 - [Project Coordinator: Early Years Stronger Practice Hub](https://teaching-vacancies.service.gov.uk/jobs/project-coordinator-early-years-stronger-practice-hub-bright-futures-educational-trust) — Insufficient admin/service evidence.
 

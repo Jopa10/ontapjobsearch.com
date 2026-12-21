@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-20
-review_fingerprint: e9918f27f035cda975ae16904ff10e4dc6c66777e3c86922d37b55bca4ee8111
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: 3f5c559ea947603585d5bf4e846f769b26161996547223617d29632ca286b974
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
+- Records: 17
 - Selected: 2
-- POSS awaiting decision: 4
+- POSS awaiting decision: 5
 - Excluded: 0
 - Hard pass: 10
 
@@ -111,6 +111,21 @@ factual_fingerprint: d43114ed1675f3b657bb344673bbfe6670a964e6f6cd7c34eb34a6bb89c
 source: Teaching Vacancies
 source_job_id: office-administrator-019d0e2c-babe-4ef9-ae0c-8ce11a0932c9
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-019d0e2c-babe-4ef9-ae0c-8ce11a0932c9
+---
+
+---
+action: 
+POSS | Buckinghamshire | Milton Keynes, South East, MK11 4BA | £26,847.00 Annually (FTE) C1 £26, 847 full time equivalent | Reception and Business Support
+employer: Fairfields Primary School
+closing_date: 2027-01-04T23:59:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 42d35ede6f2c5c40391444903ea6b9e37d2f661504f7a0d9ba09cb1a2a6b843b
+source: Teaching Vacancies
+source_job_id: reception-and-business-support-d6327778-2c7d-46dc-8050-df4db9801830
+source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-business-support-d6327778-2c7d-46dc-8050-df4db9801830
 ---
 
 ## EXCLUDED BY REVIEW

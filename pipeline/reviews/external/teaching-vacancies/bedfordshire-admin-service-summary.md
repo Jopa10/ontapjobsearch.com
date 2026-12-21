@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-20
-review_fingerprint: 2133a18b23f8ab04ff4196e6349c232422273954a16012abfe32b263d47c2d99
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: 4fe823bf4f0e4845fc6eb2dd4a5b8571eade18bd365c77eb93926c67e76a1f4e
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 17
-- Selected: 5
+- Records: 16
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 11
@@ -49,21 +49,6 @@ factual_fingerprint: 88515785fe488a38c85d214873c63ec0a54157a919eb9cb141f22c02200
 source: Teaching Vacancies
 source_job_id: business-support-assistant-fe4c1a13-3244-4d95-94e7-394d54fc72a8
 source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-assistant-fe4c1a13-3244-4d95-94e7-394d54fc72a8
----
-
----
-action: 
-SELECTED | Bedfordshire | Luton, LU3 3QN | £21,494.00 - £23,298.00 Annually (Actual) L4 pts 9 - 14 pro rata'd | HR Administrator
-employer: Chiltern Learning Trust
-closing_date: 2027-01-07T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 41a694f4fa3ae049db1190bc127d9581edbb112d52a5724f845e58db4cd2c4f6
-source: Teaching Vacancies
-source_job_id: hr-administrator-6ae8e310-15f8-40d3-90e9-c3a15231c4df
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-6ae8e310-15f8-40d3-90e9-c3a15231c4df
 ---
 
 ---

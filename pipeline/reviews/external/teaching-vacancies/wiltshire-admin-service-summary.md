@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-20
-review_fingerprint: a399d263ad88b69f89b974d18c06e1f36f4988b590fdb0fa8f750b51a454c28e
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: 21f69cf32690651f59a0fbef2aed422e18da1385b55c719d9fb8f1d7ae4ba915
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 6
+- Records: 16
+- Selected: 7
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 8
 
 ## SELECTED
 
@@ -83,6 +83,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-preshut
 
 ---
 action: 
+SELECTED | Wiltshire | Swindon, South West, SN3 1ER | £26,847.00 - £27,709.00 Annually (FTE) | Administrator to SLT and Student Support Team
+employer: Lawn Manor Academy
+closing_date: 2027-01-09T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 28d9940396b83f531bb49ef0a338618978a14a0defccf2b3c45fc61591478c2c
+source: Teaching Vacancies
+source_job_id: administrator-to-slt-and-student-support-team-lawn-manor-academy-swindon
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-to-slt-and-student-support-team-lawn-manor-academy-swindon
+---
+
+---
+action: 
 SELECTED | Wiltshire | Bradford-on-Avon, South West, BA15 1DZ | Between £26,847 and £27,709 depending on experience | Progress Coach and Interventions Administrator
 employer: St Laurence School
 closing_date: 2027-01-07T09:00:00+00:00
@@ -135,6 +150,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/261207-finance-assist
 ## HARD_PASS
 
 - [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-2c92a9ed-8748-4391-a9dd-3c01c3134615) — Insufficient admin/service evidence.
+- [Assistant Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/assistant-management-accountant-ascend-learning-trust) — Insufficient admin/service evidence.
 - [Head of Financial Planning & Analysis](https://teaching-vacancies.service.gov.uk/jobs/head-of-financial-planning-analysis) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-963ea3f8-dc48-4b46-9860-85dac1e38c39) — Insufficient admin/service evidence.
 - [Operations Assistant / Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/operations-assistant-administration-officer) — Insufficient admin/service evidence.

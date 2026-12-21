@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Staffordshire
 
-review_date: 2026-12-20
+review_date: 2026-12-21
 review_fingerprint: 097f2f2b41ba6b2604cc6249e49fd253f2f710c8eda738f915b89d1632f72249
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Staffordshire
 slice_category: admin_service
 slice_status: LIVE

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-12-20
-review_fingerprint: a26be21f5fc72c1d3a3c54f58abc2779ffecb7f0858368828559f9b502414ea4
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: 4f6141b26d4f11959dab8cc679f1b2963fb471dab7be476e7a7565e33ad150b7
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 2
+- Records: 16
+- Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 12
@@ -34,6 +34,21 @@ factual_fingerprint: b175a1029bfd29abd1e6bb608a960fbc18ae7dd32802d38230cf63b894e
 source: Teaching Vacancies
 source_job_id: administrative-assistant-947f8da8-4a29-497d-8ed2-d54b62187345
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-947f8da8-4a29-497d-8ed2-d54b62187345
+---
+
+---
+action: 
+SELECTED | North East | Newcastle-upon-Tyne, North East, NE3 2JH | £27,274.00 - £28,153.00 (actual salary £23,393 - £24,147) | Administrative Assistant Level 3 (Attendance)
+employer: Gosforth Academy
+closing_date: 2027-01-12T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 679c5b14ce613d408aa12ca6dac8e2c5b575e8b1dd1bd20fc5c60b67cffa8cc8
+source: Teaching Vacancies
+source_job_id: administrative-assistant-level-3-attendance
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-level-3-attendance
 ---
 
 ---

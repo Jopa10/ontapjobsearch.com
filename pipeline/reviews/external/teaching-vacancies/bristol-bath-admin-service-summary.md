@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bristol & Bath
 
-review_date: 2026-12-20
-review_fingerprint: befb7979439dcbd3f3f52d5553d4b66352021b4f095f5fc9499886130bd5e839
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: 42dc2d25f44aaa2f6d617539a99abff8fd13cb535a2a6629bda763c3eeebec29
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Bristol & Bath
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
-- Selected: 7
+- Records: 12
+- Selected: 6
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 4
@@ -34,21 +34,6 @@ factual_fingerprint: fb708a93c9d280cc1877b5450848bb1712adc96e728c3db07cbdbd3c204
 source: Teaching Vacancies
 source_job_id: administration-assistant-pastoral
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-pastoral
----
-
----
-action: 
-SELECTED | Bristol & Bath | Bristol, BS15 4JT | £24,124 - £26,293 | Administration Assistant (SCITT)
-employer: Cabot Learning Federation
-closing_date: 2026-12-20T23:59:59+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 24423fd8f3edb5370aa8c4fb8308d47be26b0a5f15c2907e1364f6c42d6a39cd
-source: Teaching Vacancies
-source_job_id: administration-assistant-scitt
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-scitt
 ---
 
 ---

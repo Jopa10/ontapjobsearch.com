@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-12-20
-review_fingerprint: f9582a68e49c9be44233393f265ab58946a7cc9f4bad3af70567de55c32df9ed
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: 1137221734c15d94683a31e1bbd861da9ee44926136b6589ca64643aa65864fe
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
+- Records: 16
 - Selected: 6
-- POSS awaiting decision: 2
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 7
 
@@ -141,6 +141,21 @@ factual_fingerprint: 16352c30b93fedf7e5b694dc70d6fd08c020448a1f68b27cf30ee399af7
 source: Teaching Vacancies
 source_job_id: inclusion-assistant-re-advertisement
 source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-re-advertisement
+---
+
+---
+action: 
+POSS | Derbyshire | Chesterfield, East Midlands, S43 4QG | £22,853.00 - £23,958.00 Annually (Actual) Grade 2: £22,853 - £23,958 actual salary per annum pro rata (£26,016 - £27,274 FTE) | Receptionist
+employer: Heritage High School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6de8f987c9681eea9eec50cb9bfc07067842982775ebbb0dad70f1627cf2bdc2
+source: Teaching Vacancies
+source_job_id: receptionist-41f9c8ed-0d69-4731-9489-804cfc4ff094
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-41f9c8ed-0d69-4731-9489-804cfc4ff094
 ---
 
 ## EXCLUDED BY REVIEW

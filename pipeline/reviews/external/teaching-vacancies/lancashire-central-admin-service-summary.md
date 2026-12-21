@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - Central
 
-review_date: 2026-12-20
-review_fingerprint: c8d8accf14c90cd1968a87271c09e35db08207b95014ddde19f982bbe56c6471
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: c61d434f850158a7f3f5bb2d754d803de092e5fb7ffab1753709c77374033dd6
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Lancashire - Central
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 6
-- Selected: 3
+- Records: 7
+- Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 3
@@ -64,6 +64,21 @@ factual_fingerprint: c3e0877e64c524060580ad0500147487c9c57fb57c482c3a9d80c4f06a1
 source: Teaching Vacancies
 source_job_id: receptionist-administrative-assistant-southlands-high-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrative-assistant-southlands-high-school
+---
+
+---
+action: 
+SELECTED | Lancashire - Central | Preston, North West, PR2 6SJ | £26,016.00 - £26,847.00 Annually (FTE) £14,566 - £15,032 Pro-rata salary | School Business Support Assistant (Part-Time)
+employer: St Maria Goretti Catholic Primary School, Preston
+closing_date: 2027-01-11T12:00:00+00:00
+reason: Clear admin/service title: business support assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 578f648b121615db511e2f866cca81d6956f1ce6f3c617808d0531902875aa6e
+source: Teaching Vacancies
+source_job_id: school-business-support-assistant-part-time-st-maria-goretti-catholic-primary-school-preston
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-business-support-assistant-part-time-st-maria-goretti-catholic-primary-school-preston
 ---
 
 ## POSS — choose SELECT or EXCLUDE

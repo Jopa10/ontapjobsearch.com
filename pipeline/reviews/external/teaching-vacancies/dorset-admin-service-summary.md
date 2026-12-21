@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-20
+review_date: 2026-12-21
 review_fingerprint: d6ae5eb6539a19184100894f8a0a1d31dc93bbf837284142309ed60a420eb430
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 11
 - Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 4
+- Hard pass: 5
 
 ## SELECTED
 
@@ -120,6 +120,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-oak-acad
 ## HARD_PASS
 
 - [Administration Officer with responsibility for Finance](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-with-responsibility-for-finance) — Insufficient admin/service evidence.
+- [Business Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-the-bishop-of-winchester-academy-bournemouth-dorset) — No usable numeric salary.
 - [Executive Business Manager](https://teaching-vacancies.service.gov.uk/jobs/executive-business-manager-manorside-academy) — Excluded senior/management title.
 - [Finance and HR Administrator](https://teaching-vacancies.service.gov.uk/jobs/finance-and-hr-administrator-archbishop-wake-church-of-england-primary-school) — No usable numeric salary.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-sturminster-newton-high-school) — Excluded senior/management title.

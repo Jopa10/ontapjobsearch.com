@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-20
-review_fingerprint: 75e52d9fcb28a47ea59f4056322fc0ae63272d9ff9b8dad31768b54d0b9f2a28
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: 25df327c9211151a6d7f0a4515efec1e10b122a4ba9800b74fdaf0638c99c35c
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
-- Selected: 5
+- Records: 14
+- Selected: 6
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 3
+- Hard pass: 6
 
 ## SELECTED
 
@@ -83,6 +83,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/executive-personal-as
 
 ---
 action: 
+SELECTED | Suffolk | Bury St Edmunds, East of England, IP33 3YU | £26,017 - £26,847 per annum (Dependent on qualifications and experience) | Inclusive Learning Administrator
+employer: Abbeygate Sixth Form College
+closing_date: 2027-01-04T08:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e665e112dff82b037db0fe152b4187f9a256ffc86ef07c87beb0cd3018392777
+source: Teaching Vacancies
+source_job_id: inclusive-learning-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusive-learning-administrator
+---
+
+---
+action: 
 SELECTED | Suffolk | Ipswich, East of England, IP2 0NR | £26,016.00 - £26,847.00 Annually (FTE) Grade 3, Point 4 to Point 6 | School Administrator Maternity cover
 employer: The Oaks Primary School
 closing_date: 2026-12-31T23:59:00+00:00
@@ -135,8 +150,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 ## HARD_PASS
 
 - [Administration Assistant - Trips and Visits](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-trips-and-visits) — No usable numeric salary.
+- [Business Development Executive](https://teaching-vacancies.service.gov.uk/jobs/business-development-executive-74cf9b4f-3a4c-427f-8d02-01dbe82d42ba) — Insufficient admin/service evidence.
 - [Curriculum and Capacity Planning Lead](https://teaching-vacancies.service.gov.uk/jobs/curriculum-and-capacity-planning-lead) — Excluded senior/management title.
+- [Customer Service Advisor - Reception](https://teaching-vacancies.service.gov.uk/jobs/customer-service-advisor-reception) — Insufficient admin/service evidence.
 - [HR Assistant Apprentice](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-apprentice-955a6ae7-fad2-43ce-b390-b65349b1cbe1) — Insufficient admin/service evidence.
+- [Payroll and Pensions Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/payroll-and-pensions-co-ordinator-eastern-education-group-trust) — Insufficient admin/service evidence.
 
 ## Safety boundary
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - South
 
-review_date: 2026-12-20
+review_date: 2026-12-21
 review_fingerprint: 22c0c7d7dfc05cbf96322dce117f277ff3a315a76646dfa8a886515f4b9cb099
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Greater Manchester - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 10
+- Records: 13
 - Selected: 2
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 10
 
 ## SELECTED
 
@@ -76,11 +76,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-the-
 
 - [Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ashton-on-mersey-school) — No usable numeric salary.
 - [Casual Committee Clerk](https://teaching-vacancies.service.gov.uk/jobs/casual-committee-clerk-2c0e344b-9431-4a5e-a1e6-417d843c8bbf) — No usable numeric salary.
+- [Department Technician](https://teaching-vacancies.service.gov.uk/jobs/department-technician-alder-community-high-school) — Out-of-scope occupation: technician.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-ashton-on-mersey-school) — No usable numeric salary.
 - [Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-officer-ashton-on-mersey-school) — No usable numeric salary.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-ashton-on-mersey-school) — No usable numeric salary.
 - [HR Business Partner (Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-maternity-cover-ashton-on-mersey-school) — No usable numeric salary.
+- [Librarian and Study Centre Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/librarian-and-study-centre-co-ordinator-alder-community-high-school) — Insufficient admin/service evidence.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-sale-high-school) — Excluded senior/management title.
+- [School Receptionist](https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-alder-community-high-school-hyde-cheshire) — No usable numeric salary.
 
 ## Safety boundary
 

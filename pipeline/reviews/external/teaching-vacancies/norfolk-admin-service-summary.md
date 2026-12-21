@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-20
-review_fingerprint: 53623b6114901e53fec044203d2cceb7db2a5835b9863057513f0dc69102c986
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: b1a468b1758c721f5a13ab75a320dcf63e502ff578cda1a3a66eed46ea5e1abb
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 5
+- Records: 15
+- Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 8
@@ -94,6 +94,21 @@ factual_fingerprint: c31e73b3970dfd0fb068c988325836aa24860046fc32a2c5fa6415befcd
 source: Teaching Vacancies
 source_job_id: school-receptionist-clenchwarton-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-clenchwarton-primary-school
+---
+
+---
+action: 
+SELECTED | Norfolk | King's Lynn, East of England, PE32 1TA | £3,976 actual pa | School Secretary
+employer: Narborough Church of England Primary Academy
+closing_date: 2027-01-11T00:00:00+00:00
+reason: Clear admin/service title: school secretary, secretary
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 08da7839d904bfe0e80a2082772e704d9fff4ebfeb770da746086b33a40b9970
+source: Teaching Vacancies
+source_job_id: school-secretary-narborough-church-of-england-primary-academy-king-s-lynn-norfolk
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-secretary-narborough-church-of-england-primary-academy-king-s-lynn-norfolk
 ---
 
 ## POSS — choose SELECT or EXCLUDE

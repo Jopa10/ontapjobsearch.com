@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-20
+review_date: 2026-12-21
 review_fingerprint: 1a918066cfa4f1c7ded79e3aac1f0d049a5d9e44f4cf5c69e8a5b43849777cc6
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -213,7 +213,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-office-assitan
 - [Governance Clerk](https://teaching-vacancies.service.gov.uk/jobs/governance-clerk-lord-williams-s-school-thame-oxfordshire) — Insufficient admin/service evidence.
 - [HR Advisor (Projects)](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-projects-river-learning-trust) — Insufficient admin/service evidence.
 - [HR Business Partner](https://teaching-vacancies.service.gov.uk/jobs/hr-business-partner-cambrian-learning-trust-faringdon-not-recorded) — Insufficient admin/service evidence.
-- [School Services Manager](https://teaching-vacancies.service.gov.uk/jobs/school-services-manager-8fb08698-fe15-4599-b5cd-848adfb3636b) — Excluded senior/management title.
+- [School Services Manager](https://teaching-vacancies.service.gov.uk/jobs/school-services-manager-38ceaae4-7130-43c4-ae75-25d19ec2e8d1) — Excluded senior/management title.
 - [School Transport – Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/school-transport-minibus-driver-orion-academy) — Insufficient admin/service evidence.
 - [Trustee – Business Operations (Finance and Resources Committee)](https://teaching-vacancies.service.gov.uk/jobs/trustee-business-operations-finance-and-resources-committee) — No usable numeric salary.
 

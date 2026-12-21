@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Devon
 
-review_date: 2026-12-20
-review_fingerprint: 91350c67d195dacb29bdaae547fd30f3b921614a4d5984046021f58286cf8993
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: ad056c099c8ee7534281ec002eae1e15a5aa5b19c2fdb1a9dffa24fb49f099c5
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Devon
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 19
-- Selected: 5
+- Records: 21
+- Selected: 6
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 14
+- Hard pass: 15
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Devon | Dawlish, South West, EX7 0BY | £12,483.00 Annually (Actual) 20 hours per week, 39 weeks per year (term time only). Scale 3, £26,847 to £27,274 per annum (full-time equivalent) | Administrative Assistant
+employer: Dawlish College
+closing_date: 2027-01-07T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 15f5f012d21336f8da96e791ba3c82d9d0edf54d1f8e026a648fffec8d4b05ef
+source: Teaching Vacancies
+source_job_id: administrative-assistant-dawlish-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-dawlish-college
+---
 
 ---
 action: 
@@ -118,6 +133,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administ
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-morley-meadow-primary-school-plymouth) — Excluded senior/management title.
 - [Office Manager - Administration Support Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-administration-support-manager) — Excluded senior/management title.
 - [Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-assistant-d63ca99f-c067-4a02-b400-60c7083c9ba3) — No usable numeric salary.
+- [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-ivybridge-community-college-ivybridge-devon) — Excluded senior/management title.
 - [Senior HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-advisor-the-ted-wragg-multi-academy-trust) — Excluded senior/management title.
 - [Trainee Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/trainee-management-accountant) — Insufficient admin/service evidence.
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-20
-review_fingerprint: b3c0cef388498afbed93be3056cf6259666f996eeccc17fe5c10693273e6301f
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: fc51c3857abddf468c9829eec635619d7ac1e14ebac8b6987361b42f075a0b64
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 86
+- Records: 88
 - Selected: 22
 - POSS awaiting decision: 17
 - Excluded: 0
-- Hard pass: 47
+- Hard pass: 49
 
 ## SELECTED
 
@@ -430,21 +430,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-co
 
 ---
 action: 
-POSS | London | Enfield, London, EN1 4RQ | £27,799 - £28,454 Inclusive of London Weighting | Customer Support Services & Reception Assistant
-employer: Capel Manor College
-closing_date: 2026-12-20T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 44ca0550aacb0f92c6e7d760fb17c725d2fd49e3ce7ec2667177584c3e9ec470
-source: Teaching Vacancies
-source_job_id: customer-support-services-reception-assistant
-source_url: https://teaching-vacancies.service.gov.uk/jobs/customer-support-services-reception-assistant
----
-
----
-action: 
 POSS | London | London, SE28 8AT | £30,408.00 - £32,655.00 Annually (Actual) | Finance Assistant
 employer: Polymat
 closing_date: 2027-01-03T23:59:00+00:00
@@ -501,6 +486,21 @@ factual_fingerprint: cac6cecd31e64a1ae1205b0708e9a29a48fbfeb812abd46be9bb27a1148
 source: Teaching Vacancies
 source_job_id: finance-officer-langley-park-school-for-boys
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langley-park-school-for-boys
+---
+
+---
+action: 
+POSS | London | London, London, NW6 6HJ | £31,083 - £34,857 FTE per year | Finance Officer (Maternity Cover)
+employer: Ark Franklin Primary Academy
+closing_date: 2027-12-21T16:00:11+00:00
+reason: Part-time finance requires actual earnings/hours and qualification checks
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: cbc89879b64ad08de1653becf4d8570615204e4a72fa5f89e107a394caca87b0
+source: Teaching Vacancies
+source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
 ---
 
 ---
@@ -628,10 +628,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Deputy Financial Controller](https://teaching-vacancies.service.gov.uk/jobs/deputy-financial-controller-lion-academy-trust) — Insufficient admin/service evidence.
 - [EA to the CEO & Senior Directors](https://teaching-vacancies.service.gov.uk/jobs/ea-to-the-ceo-senior-directors) — Excluded senior/management title.
 - [Employee Relations Specialist (x2)](https://teaching-vacancies.service.gov.uk/jobs/employee-relations-specialist-x2) — Salary over £50k.
-- [Employer Engagement Advisor](https://teaching-vacancies.service.gov.uk/jobs/employer-engagement-advisor-capel-manor-college) — Insufficient admin/service evidence.
 - [Exams and Data Officer](https://teaching-vacancies.service.gov.uk/jobs/exams-and-data-officer-oasis-academy-silvertown) — No usable numeric salary.
 - [Exams Assistant](https://teaching-vacancies.service.gov.uk/jobs/exams-assistant-carshalton-high-school-for-girls) — Insufficient admin/service evidence.
 - [Finance & HR Support Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-hr-support-officer) — No usable numeric salary.
+- [Finance and Admissions Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-and-admissions-assistant-john-perry-primary-school-dagenham-essex) — Insufficient admin/service evidence.
 - [Finance Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-rutlish-school) — No usable numeric salary.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-feec0708-8cac-454f-8890-7daafb1d5429) — Salary over £50k.
 - [First Aider and Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/first-aider-and-administration-assistant) — Insufficient admin/service evidence.
@@ -644,19 +644,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-phoenix-school) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [Human Resources Business Partner](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-1d4d8f5a-3a5d-43df-b956-d4423a726932) — Insufficient admin/service evidence.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-0d08602f-c6fd-4185-aa7e-f2fb3fe4c442) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-c2353e7d-2246-4529-b52f-6076ca24581d) — Excluded senior/management title.
 - [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
 - [People Manager](https://teaching-vacancies.service.gov.uk/jobs/people-manager-oasis-community-learning) — Excluded senior/management title.
 - [Receptionist](https://teaching-vacancies.service.gov.uk/jobs/receptionist-harris-federation) — Confirmed JobG8 duplicate.
 - [Safer Recruitment Compliance Manager](https://teaching-vacancies.service.gov.uk/jobs/safer-recruitment-compliance-manager) — Excluded senior/management title.
+- [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-newbury-park-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-arts-and-media-school-islington) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-nightingale-community-academy) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-regina-coeli-catholic-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-sherwood-school) — Excluded senior/management title.
 - [School Services Assistant](https://teaching-vacancies.service.gov.uk/jobs/school-services-assistant-gladstone-park-primary-school) — Insufficient admin/service evidence.
+- [Senior Business Engagement Executive](https://teaching-vacancies.service.gov.uk/jobs/senior-business-engagement-executive) — Excluded senior/management title.
 - [Senior Human Resources Business Partner (Part-Time)](https://teaching-vacancies.service.gov.uk/jobs/senior-human-resources-business-partner-part-time) — Excluded senior/management title.
 - [Site Assistant](https://teaching-vacancies.service.gov.uk/jobs/site-assistant-marian-vian-primary-school) — Insufficient admin/service evidence.
 - [Website Content and Communications Manager](https://teaching-vacancies.service.gov.uk/jobs/website-content-and-communications-manager) — Excluded senior/management title.

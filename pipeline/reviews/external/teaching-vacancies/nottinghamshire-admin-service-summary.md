@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-12-20
-review_fingerprint: c2a68ef831236df21efe1fba72d38d2e5ce5c0d640707c8560da4ae579b414da
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: d48481dd29a8cadb3a3e08d3a06b169547a861d8e2c767968000d7074f661973
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -182,7 +182,7 @@ reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: bcb9b0de93af7ad74a98d10c01275cda4ab5c45eb3eb211d59861687505c39bb
+factual_fingerprint: ddb18796de0a5f895cc30d7a37b354972137065329adbb8a3a84aad5298d8d1f
 source: Teaching Vacancies
 source_job_id: receptionist-all-saints-catholic-voluntary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-all-saints-catholic-voluntary-academy

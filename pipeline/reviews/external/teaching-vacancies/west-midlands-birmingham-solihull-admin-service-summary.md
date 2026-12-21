@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Birmingham & Solihull
 
-review_date: 2026-12-20
-review_fingerprint: 4c7ac67ecaeb9613c9bdfd1cf7d48ca3a669faa84b487437f09168640f549398
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: fbd613604c0b51f4a8218d34917f439474d6009b755aa2901f3407b0e46cf8c2
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: West Midlands - Birmingham & Solihull
 slice_category: admin_service
 slice_status: LIVE
@@ -128,14 +128,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-offi
 
 ---
 action: 
-SELECTED | West Midlands - Birmingham & Solihull | Sutton Coldfield, West Midlands, B74 2NH | £23,030.00 - £23,396.00 Annually (Actual) | Central Services Administrator
+SELECTED | West Midlands - Birmingham & Solihull | Sutton Coldfield, West Midlands, B74 2NH | £23,786.33 - £24,164.36 Annually (Actual) | Central Services Administrator
 employer: Bishop Vesey's Grammar School
 closing_date: 2027-01-04T12:00:00+00:00
 reason: Clear admin/service title: administrator
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 28e7666808b93eb6ed649576ecb2a791efe7088b7fc0974ea5c1534a9531958a
+factual_fingerprint: 372a8914f979f6dd4a3b848fa568e73dece0ab77d46d21044b496c8a188536b3
 source: Teaching Vacancies
 source_job_id: central-services-administrator-bishop-vesey-s-grammar-school-sutton-coldfield-west-midlands
 source_url: https://teaching-vacancies.service.gov.uk/jobs/central-services-administrator-bishop-vesey-s-grammar-school-sutton-coldfield-west-midlands

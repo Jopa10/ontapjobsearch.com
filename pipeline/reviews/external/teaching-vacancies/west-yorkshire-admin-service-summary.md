@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-20
-review_fingerprint: d7aae323c06084c15da3610eeb8b15e47971d81c80d8ebee2492011dcdd8e284
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: 587bff152ad2cbe99706bc637f93f4a29e6914430d2cfb0410f9609c6ae5d0e1
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 60
-- Selected: 18
+- Records: 64
+- Selected: 19
 - POSS awaiting decision: 13
 - Excluded: 0
-- Hard pass: 29
+- Hard pass: 32
 
 ## SELECTED
 
@@ -291,6 +291,21 @@ source_job_id: receptionist-administrator-e1996982-db9e-411d-a00a-c892f0dc095f
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-e1996982-db9e-411d-a00a-c892f0dc095f
 ---
 
+---
+action: 
+SELECTED | Yorkshire - West | Halifax, Yorkshire and the Humber, HX4 8LS | £21,008.00 Annually (Actual) Term time, plus 5 days | School Administrator
+employer: West Vale Academy
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 0ce1a3a910622db05f12588d2133f11ac98b9eb26a79b0a7bedc43307fad7098
+source: Teaching Vacancies
+source_job_id: school-administrator-west-vale-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-west-vale-academy
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -494,24 +509,27 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 
 ## HARD_PASS
 
+- [Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-holycroft-primary-school) — No usable numeric salary.
 - [Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/administration-officer-thornhill-community-academy-a-share-academy) — Insufficient admin/service evidence.
 - [Data and Exams Assistant (7698)](https://teaching-vacancies.service.gov.uk/jobs/data-and-exams-assistant-7698-the-elland-academy) — Insufficient admin/service evidence.
 - [Data Compliance Officer (8043)](https://teaching-vacancies.service.gov.uk/jobs/data-compliance-officer-8043) — Insufficient admin/service evidence.
+- [Deputy SENDCo](https://teaching-vacancies.service.gov.uk/jobs/deputy-sendco-belle-vue-girls-academy) — Insufficient admin/service evidence.
 - [Exam Invigilator](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilator-leeds-city-academy-leeds-west-yorkshire) — No usable numeric salary.
 - [Exam Invigilators](https://teaching-vacancies.service.gov.uk/jobs/exam-invigilators-ossett-academy-and-sixth-form-college) — No usable numeric salary.
 - [FE Admissions Manager](https://teaching-vacancies.service.gov.uk/jobs/fe-admissions-manager) — Excluded senior/management title.
+- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-dixons-academies-trust-bradford-not-recorded) — Salary over £50k.
 - [Finance Manager - Central Trust and External Partners](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-central-trust-and-external-partners) — Excluded senior/management title.
 - [Head of HR](https://teaching-vacancies.service.gov.uk/jobs/head-of-hr-south-pennine-academies-elland-not-recorded) — Excluded senior/management title.
 - [HR Administration Support](https://teaching-vacancies.service.gov.uk/jobs/hr-administration-support) — Insufficient admin/service evidence.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-35069324-09e1-4340-965b-200143cf5c70) — Insufficient admin/service evidence.
 - [Human Resources Assistant](https://teaching-vacancies.service.gov.uk/jobs/human-resources-assistant-white-rose-academies-trust) — Insufficient admin/service evidence.
-- [Human Resources Business Partner (Central HR Team)](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-central-hr-team-b55206d0-76f0-4888-a689-a37af52e0913) — Salary over £50k.
 - [Information Governance Coordinator](https://teaching-vacancies.service.gov.uk/jobs/information-governance-coordinator-dixons-academies-trust) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-397c2f2d-ad90-4166-84b6-608e3f6de121) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-beckfoot-priestthorpe-primary-school-nursery) — Excluded senior/management title.
 - [Operations Lead](https://teaching-vacancies.service.gov.uk/jobs/operations-lead-burley-oaks-primary-school) — Excluded senior/management title.
 - [PA and Office Manager (8028)](https://teaching-vacancies.service.gov.uk/jobs/pa-and-office-manager-8028) — Excluded senior/management title.
 - [PA to Principal & Office Manager](https://teaching-vacancies.service.gov.uk/jobs/pa-to-principal-office-manager-outwood-academy-freeston-normanton) — Excluded senior/management title.
+- [Procurement Lead Officer](https://teaching-vacancies.service.gov.uk/jobs/procurement-lead-officer-the-gorse-academies-trust) — Excluded senior/management title.
 - [Purchase to Pay Assistant](https://teaching-vacancies.service.gov.uk/jobs/purchase-to-pay-assistant-dixons-academies-trust) — Insufficient admin/service evidence.
 - [Receptionist / Administrator](https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-lawnswood-school-leeds-west-yorkshire) — No usable numeric salary.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-st-augustine-s-cofe-school) — Excluded senior/management title.

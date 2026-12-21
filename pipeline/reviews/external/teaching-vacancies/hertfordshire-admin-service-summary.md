@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hertfordshire
 
-review_date: 2026-12-20
-review_fingerprint: 1b46638199abf0abec33e72f43946ec1befa48bdc3c86673fdeb8ff83bb53950
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: ff1d168c13eda47137e7239e60cba33f451e44dae4a8c61edabd9b58364ccb74
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Hertfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
+- Records: 15
 - Selected: 5
-- POSS awaiting decision: 1
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 10
 
@@ -98,20 +98,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/careers-administrator
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Hertfordshire | Hatfield, East of England, AL9 7BN | £26,847.00 - £28,154.00 Annually (FTE) Pay Range: H4 (SCP 6 - 9) | Administrative & Reprographics Assistant
-employer: Chancellor's School
-closing_date: 2026-12-21T09:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 3f3264f3984cc6fbcf1c66880f5be308b70809ecdf93a7dfc885d1bfa4caf2d8
-source: Teaching Vacancies
-source_job_id: administrative-reprographics-assistant-chancellor-s-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-reprographics-assistant-chancellor-s-school
----
+- None.
 
 ## EXCLUDED BY REVIEW
 

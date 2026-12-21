@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-20
-review_fingerprint: 15e7bdcb047da01ecfe888cf41796669d7e4ef9b07a0c78fcc12390765c83021
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: f914599a9e5fcefd0c582b1e5dce548ca2abea26a9226cee7788288e539de178
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 35
-- Selected: 6
-- POSS awaiting decision: 7
+- Records: 38
+- Selected: 7
+- POSS awaiting decision: 8
 - Excluded: 0
-- Hard pass: 22
+- Hard pass: 23
 
 ## SELECTED
 
@@ -64,6 +64,21 @@ factual_fingerprint: 3c65134d42ec27a7e8512de47d5d0e762c537b11d1ea0a3e8bb413afc27
 source: Teaching Vacancies
 source_job_id: administrative-assistant-stocksbridge-junior-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-stocksbridge-junior-school
+---
+
+---
+action: 
+SELECTED | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN4 6AH | £33,673.00 - £36,581.00 Annually (FTE) Grade G Points 20 to 24 (£33673 to £36581 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £29,351.35 | PA/HR and Exams Officer(8154)
+employer: St Wilfrid's Academy, Doncaster
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: exams officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 520affbcd251194ca781b3e79984b00a8f1d560315a8cdae71f99a19a3c7416a
+source: Teaching Vacancies
+source_job_id: pa-hr-and-exams-officer-8154
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-hr-and-exams-officer-8154
 ---
 
 ---
@@ -141,6 +156,21 @@ factual_fingerprint: 3dd435b44875b0be4431673fc43d269ab33fbc1213b17db1391e40b6aa7
 source: Teaching Vacancies
 source_job_id: hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
+---
+
+---
+action: 
+POSS | Yorkshire - South | Sheffield, Yorkshire and the Humber, S2 1SN | £32,043.00 - £32,043.00 Annually (FTE) | HR Administrator
+employer: Sheffield Park Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 4a5924b593e966c85f067d3731b5de70924c3018258322a3b674022dec336930
+source: Teaching Vacancies
+source_job_id: hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec
 ---
 
 ---
@@ -233,10 +263,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordi
 - [Data Officer](https://teaching-vacancies.service.gov.uk/jobs/data-officer-king-edward-vii-school) — No usable numeric salary.
 - [Exams Team Leader](https://teaching-vacancies.service.gov.uk/jobs/exams-team-leader-d0de6644-ca57-4dbf-a5fb-bb70df913bc0) — Excluded senior/management title.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-place-partnership-a-multi-academy-trust-rotherham-not-recorded) — Insufficient admin/service evidence.
+- [Finance Graduate (Fixed Term Contract)](https://teaching-vacancies.service.gov.uk/jobs/finance-graduate-fixed-term-contract) — Insufficient admin/service evidence.
 - [Finance Manager (Fixed Term Maternity Cover)](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-fixed-term-maternity-cover-astrea-academy-trust-sheffield-not-recorded) — Excluded senior/management title.
+- [Head of Finance](https://teaching-vacancies.service.gov.uk/jobs/head-of-finance-astrea-academy-trust) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-mercia-learning-trust) — No usable numeric salary.
 - [Human Resources (HR) Business Partner](https://teaching-vacancies.service.gov.uk/jobs/human-resources-hr-business-partner) — Salary over £50k.
-- [Multi-Site Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/multi-site-operations-manager) — Excluded senior/management title.
 - [Personal Assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-bradfield-secondary-school-sheffield-south-yorkshire) — No usable numeric salary.
 - [Pupil Premium Extracurricular Visits Coordinator](https://teaching-vacancies.service.gov.uk/jobs/pupil-premium-extracurricular-visits-coordinator-10875bd0-8b05-4810-8076-69124cf16f42) — No usable numeric salary.
 - [Safeguarding and Welfare Officer](https://teaching-vacancies.service.gov.uk/jobs/safeguarding-and-welfare-officer-537e56f3-c515-411f-83c9-869f99e6e728) — Insufficient admin/service evidence.

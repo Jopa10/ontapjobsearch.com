@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - North
 
-review_date: 2026-12-20
+review_date: 2026-12-21
 review_fingerprint: ed8d9c73cfe9a46d4aa00c67b9f0cbfc4ba0fc9412cb465990178d49963530a8
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: Lancashire - North
 slice_category: admin_service
 slice_status: UNREGISTERED

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-20
-review_fingerprint: 34d7eea1fc52b7481c4f07b5af54ea92d44fb43e8dde90704df213ac69ed2ef8
-routing_manifest_sha256: 36b5ac51f1e81ae9a561492df583a47fad7459a589eca07df1ca57682a8efb7a
+review_date: 2026-12-21
+review_fingerprint: f4f4e572f81456b7a6ab95bc5c282ef20db9ba23d5cdacd1afa253913a68241a
+routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 6
+- Records: 17
+- Selected: 7
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 8
 
 ## SELECTED
 
@@ -49,6 +49,21 @@ factual_fingerprint: 34a3d96653bbd7bcba3fc2942843c40c0a76b3b104507e2f6dddce1bc3e
 source: Teaching Vacancies
 source_job_id: administrative-assistant-maternity-cover-fallings-park-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-maternity-cover-fallings-park-primary-school
+---
+
+---
+action: 
+SELECTED | West Midlands - Black Country | Walsall, West Midlands, WS9 0RF | £27,710.10 Annually (Actual) Starting actual salary: £27,710.10 (FTE £32,216) | Attendance Officer
+employer: Barr Beacon School
+closing_date: 2027-01-08T23:59:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f088c80294b195d6ec54227e8d78aae4a1244f4e85c7542f28e16cf4f8aa1eb1
+source: Teaching Vacancies
+source_job_id: attendance-officer-barr-beacon-school-walsall-west-midlands
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-barr-beacon-school-walsall-west-midlands
 ---
 
 ---
@@ -151,6 +166,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-cheslyn-
 
 - [2 day Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/2-day-personal-care-assistant) — Insufficient admin/service evidence.
 - [Data Manager (including Timetabling)](https://teaching-vacancies.service.gov.uk/jobs/data-manager-including-timetabling) — Excluded senior/management title.
+- [Headteacher’s PA](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-smestow-academy) — Out-of-scope occupation: teacher, headteacher.
 - [Occupational Health Nurse – 0.6](https://teaching-vacancies.service.gov.uk/jobs/occupational-health-nurse-0-6) — Out-of-scope occupation: nurse.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-tameside-primary-academy) — Excluded senior/management title.
 - [Resources Manager](https://teaching-vacancies.service.gov.uk/jobs/resources-manager-queen-mary-s-grammar-school) — Excluded senior/management title.
