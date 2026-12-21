@@ -1,11 +1,13 @@
 # Ontap System Overview
 
-**Last updated:** 19 December 2026
+**Last updated:** 21 December 2026
 **Status:** Production/site baseline reconciled on 31 October 2026; activation register updated through 14 December 2026; Neon Preview verification updated through 21 November 2026. Production publishing uses a verified Neon snapshot, with the GitHub files available as a fallback. External service settings and current live deployment require separate verification. The 25/day JobG8 part-time Indexing API priority is active on main. Daily Job Listing URL performance is collected automatically for the weekly Google report.
 
 This is the short owner view of how Ontap is organised. It mirrors the five canonical system buckets in `SYSTEM_MAP.md`.
 
 ## Recent canonical changes
+
+- 21 December 2026 — **Occupation discovery pilot (owner approved):** eight permanent UK occupation landing pages (Accounts Assistant, Receptionist, Credit Controller, Finance Assistant, Payroll, Office Administrator, Bookkeeper and Paralegal), plus London-only Receptionist, Document Controller and Paralegal trials. The shared title and governed-region filters in `lib/occupation-pages.ts` derive views from canonical deduplicated, already-published core-family jobs at build time. No feed-selection, quota, database, or publication-schedule changes. Pages use existing vacancy URLs, counts, daily update status, collection/item-list schema, Browse Jobs links and sitemap discovery. Empty pages remain accessible with truthful zero-supply messaging; monitor ChatGPT landing sessions, new users and Apply clicks before expanding. Normal verified publish only.
 
 - 19 December 2026 — **Core-four discovery improvements:** owner-approved regional cross-family links and clearer Finance, Legal and Marketing listing titles/descriptions. Six permanent exact-city family pages: Finance in Manchester, Birmingham and Nottingham; Marketing in Manchester, Birmingham and Liverpool. Each met six current unique family jobs on at least two of 16–19 December's four daily reports; no Legal city qualified. New routes use existing approved regional parent data, no office-family supplementation, the existing active-city derivation and sitemap, and refresh through the next normal verified publication. No existing URL, selection, feed or publication schedule changes. Compare OpenAI SearchBot requests, GA4 ChatGPT landing sessions and Apply events for three weeks after publication.
 
@@ -191,6 +193,8 @@ Dated one-off recovery/failure reports are not part of the permanent working tre
 Compiler Modules 1/2/3 remain legitimate analysis tools.
 
 ## 3. Website / UX
+
+21 December 2026 — **Occupation discovery pilot (owner approved):** eight permanent UK occupation landing pages (Accounts Assistant, Receptionist, Credit Controller, Finance Assistant, Payroll, Office Administrator, Bookkeeper and Paralegal), plus London-only Receptionist, Document Controller and Paralegal trials. The shared title and governed-region filters in `lib/occupation-pages.ts` derive views from canonical deduplicated, already-published core-family jobs at build time. No feed-selection, quota, database, or publication-schedule changes. Pages use existing vacancy URLs, counts, daily update status, collection/item-list schema, Browse Jobs links and sitemap discovery. Empty pages remain accessible with truthful zero-supply messaging; monitor ChatGPT landing sessions, new users and Apply clicks before expanding. Normal verified publish only.
 
 JobG8 advert salary is displayed from its structured salary fields first. When those are empty, Service Admin can recover a clear hourly rate stated in the description, such as `12.71ph`; unrelated numbers and adverts with no pay remain blank.
 
