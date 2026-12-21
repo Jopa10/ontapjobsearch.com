@@ -2,9 +2,10 @@
 
 The frozen boundary covers practical transactional office-finance work below
 £50,000: accounts/finance support, AP/AR, ledgers, credit control,
-bookkeeping, billing/invoicing and payroll operations. Qualified accountancy,
-senior/managerial work, advisers, analysts, specialists and financial-services
-or wealth work remain outside. Only register rows explicitly marked LIVE are
+bookkeeping, billing/invoicing and payroll operations. Accessible junior, graduate and trainee accounting/finance work also qualifies
+where the duties or funded professional training establish occupational fit.
+Qualified accountancy, unrelated specialists, financial-services sales/advice
+and wealth work remain outside. Only register rows explicitly marked LIVE are
 generated, and a slice needs six current jobs to publish.
 """
 from __future__ import annotations
@@ -84,6 +85,79 @@ def _based_in_conflict(description: str, region: str, lookup: list[tuple[str, st
     return None
 
 
+
+# Finance-only interpretation: completed professional qualifications remain a
+# barrier, but explicit study, part-qualified and optional qualification phrases
+# are not evidence of a requirement to already hold the qualification.
+_PROFESSIONAL_BODY = r"(?:ACCA|ACA|CIMA)(?:\s*(?:/|,|or|and)\s*(?:ACCA|ACA|CIMA))*"
+_DEVELOPMENT_QUALIFICATION_RE = re.compile(
+    r"\b(?:studying|working|training|study|work|train|progressing|progress)\s+"
+    r"(?:towards?|for)\s+(?:an?\s+)?"
+    r"(?:professional\s+qualification\s+(?:in|such as)\s+)?"
+    + _PROFESSIONAL_BODY + r"\b"
+    r"|\bpart[- ]qualified(?:\s+(?:in|with))?\s+" + _PROFESSIONAL_BODY + r"\b"
+    r"|\b" + _PROFESSIONAL_BODY + r"\s+(?:study support|training provided|"
+    r"desirable|preferred|advantageous|optional)\b", re.I,
+)
+
+
+def _mandatory_finance_qualification(description: str) -> bool:
+    text = _DEVELOPMENT_QUALIFICATION_RE.sub(" ", description)
+    return bool(MANDATORY_PROFESSIONAL_QUALIFICATION_RE.search(text))
+
+
+# Limited to the agreed early-career occupation, not merely a junior-looking
+# word or cheap pay. The final shared salary gate still applies to every job.
+_ENTRY_FINANCE_TITLE = re.compile(
+    r"\b(?:graduate|trainee|junior|apprentice)\s+"
+    r"(?:(?:commercial|management|financial|cost|practice|client)\s+){0,3}accountant\b"
+    r"|\bpart[- ]qualified\s+(?:(?:management|financial|cost)\s+)?accountant\b"
+    r"|\b(?:graduate|trainee|junior)\s+auditor\b"
+    r"|\b(?:assistant\s+(?:(?:commercial|management|financial|cost|group|ledger)\s+){0,2}accountant"
+    r"|management accountant assistant)\b"
+    r"|\b(?:graduate|trainee|junior|apprentice)\s+(?:finance|financial|accounting|accounts?)\s+"
+    r"(?:analyst|assistant|administrator|officer|technician|trainee|apprentice)\b"
+    r"|\b(?:finance|financial|accounting|accountancy|accounts?)(?:\s+operations)?\s+"
+    r"(?:graduate|trainee|apprentice(?:ship)?)\b"
+    r"|\b(?:graduate|trainee|junior|apprentice)\s+(?:audit|tax)\s+(?:assistant|associate|trainee|apprentice|graduate)\b"
+    r"|\b(?:audit|tax)\s+(?:graduate|trainee|apprentice(?:ship)?)\b"
+    r"|\b(?:graduate|trainee|junior|apprentice)\s+(?:finance|accounting|accountancy)\s+(?:scheme|programme|program|pathway)\b"
+    r"|\baccountancy\s+pathway\s+trainee\s+programme\b", re.I,
+)
+_ENTRY_FINANCE_OUT = re.compile(
+    r"\b(?:senior|semi[- ]?senior|lead|leader|manager|director|head|chief|principal|partner|"
+    r"broker|recruitment|sales executive|account manager|account handler|account executive|"
+    r"financial planning|financial advis(?:er|or)|wealth|investment|banking|mortgage|insurance|"
+    r"pensions?|financial crime|financial controller|finance controller|systems analyst|"
+    r"tutor|trainer|consultant|teacher|solicitor)\b", re.I,
+)
+_ENTRY_FINANCE_DUTIES = re.compile(
+    r"\b(?:reconcil\w*|invoic\w*|ledgers?|bookkeeping|payroll|payment runs?|"
+    r"accounts payable|accounts receivable|management accounts|financial report\w*|"
+    r"revenue report\w*|financial statements?|month[- ]end|journals?|financial analysis|"
+    r"budget\w*|forecast\w*|VAT returns?|tax returns?|audit testing|audit files?|"
+    r"balance sheets?|financial transactions?|financial records?|accounting records?)\b", re.I,
+)
+_ENTRY_FINANCE_TRAINING = re.compile(
+    r"\b(?:study support|fully funded|employer[- ]funded|paid apprenticeship|"
+    r"training provided|professional qualification|studying towards|working towards|"
+    r"part[- ]qualified|accountancy degree|accounting degree|finance degree)\b", re.I,
+)
+
+
+def _entry_finance_candidate(title: str, description: str) -> bool:
+    # Progression wording is evidence of the junior role, not an existing
+    # chartered-accountant title. Do not strip arbitrary title qualifiers.
+    title = re.sub(r"\s*\(\s*progression to (?:a )?(?:chartered )?accountant\s*\)", "", title, flags=re.I)
+    if not _ENTRY_FINANCE_TITLE.search(title) or _ENTRY_FINANCE_OUT.search(title):
+        return False
+    from .service_admin_pipeline_core import LANGUAGE_REQUIRED_TITLE_RE
+    if LANGUAGE_REQUIRED_TITLE_RE.search(title) or re.search(r"\b(?<!part-)(?<!part )qualified\b", title, re.I):
+        return False
+    # Either practical duties or clear vocational development must be stated.
+    return bool(_ENTRY_FINANCE_DUTIES.search(description) or _ENTRY_FINANCE_TRAINING.search(description))
+
+
 def classify(
     title: str,
     description: str,
@@ -96,18 +170,20 @@ def classify(
     cfg = cfg or _load_config()
     if family_salary_ceiling_exceeded(description, period, salary_min, salary_max):
         return False, "salary maximum over £50k"
-    if MANDATORY_PROFESSIONAL_QUALIFICATION_RE.search(description) or LANGUAGE_REQUIRED_DESCRIPTION_RE.search(description):
+    if _mandatory_finance_qualification(description) or LANGUAGE_REQUIRED_DESCRIPTION_RE.search(description):
         return False, 'mandatory professional qualification or language'
     if operational_title_family(title) == 'finance_accounts':
         pay = family_salary_assessment(description, period, salary_min, salary_max, region)
         if (not pay.corrupt and salary_backed_title(title,pay.annual_lower_gbp,pay.annual_upper_gbp,max(40000,pay.review_threshold_gbp))):
             return True, 'salary-backed operational finance title'
+    if _entry_finance_candidate(title, description):
+        return True, 'approved early-career finance title with practical duties or professional training'
     if re.search(
         r"\baccountants?\b|\baccounts?\s+(?:senior|semi[-\s]?senior)\b",
         title,
         re.IGNORECASE,
     ):
-        return False, "accountant roles are excluded regardless of working hours"
+        return False, "accountant title outside approved operational or early-career boundary"
     parsed_lo,parsed_hi,explicit_period=explicit_salary_fields(salary_min,salary_max)
     if explicit_period:
         pay=assess_salary(salary_min=salary_min,salary_max=salary_max,salary_period=period,salary_text='',region=region,thresholds=SALARY_THRESHOLDS,family='admin_service')
