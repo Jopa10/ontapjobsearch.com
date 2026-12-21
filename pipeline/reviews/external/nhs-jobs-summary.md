@@ -2,15 +2,27 @@
 
 review_date: 2026-12-21
 
-- Open Administrative & Clerical rows reviewed: 1940
+- Open Administrative & Clerical rows reviewed: 1936
 - Auto/remembered selected: 312
 - Selected HC Tier A: 162
 - Selected HC Tier B: 150
-- POSS awaiting decision: 1510
+- POSS awaiting decision: 1506
 - Excluded: 0
 - HARD_PASS: 118
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | — | Greenwich, SE18 3RG | £55524.00 to £62652.00 | Greenwich Neighbourhoods Communications Manager
+source_job_id: 5801355
+title: Greenwich Neighbourhoods Communications Manager
+employer: Oxleas NHS Foundation Trust
+region: 
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9277-26-00134
+factual_fingerprint: c84f981ee943094e9bfe32060bee884bd32cf236618a3ee3b543b72adef5cdaf
+---
 
 ---
 action:
@@ -322,18 +334,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0220-26-00002HA
 factual_fingerprint: c1709931e455aba91def952850f69b90f1938889b520cdd839828fdbd6ce40eb
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - South | ashton under lyne, OL6 9RW | £28392.00 to £31157.00 | Property Administrator
-source_job_id: 5794081
-title: Property Administrator
-employer: Tameside and Glossop Integrated Care NHS Foundation Trust
-region: Greater Manchester - South
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9245-26-00045
-factual_fingerprint: 35455e602d928daab101b6db65613f62a86d7e817f235b8223242304fd243fde
 ---
 
 ---
@@ -4706,18 +4706,6 @@ factual_fingerprint: c24ec984e418701d93abb83295bc58e592163338f9e95ecdc52ee97abcf
 
 ---
 action:
-POSS | NHS Jobs | — | Northfield, B31 2AP | £25272.00 | Therapy Services Admin Assistant
-source_job_id: 5794685
-title: Therapy Services Admin Assistant
-employer: The Royal Orthopaedic Hospital NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9303-26-00010
-factual_fingerprint: e7fb1a58d7964e8d66caf09044acb177e7576a96e0fc956ea476294584a438b1
----
-
----
-action:
 POSS | NHS Jobs | Staffordshire | Stafford, ST19 9BQ, Stafford, ST19 9BQ, Stafford, ST19 9NB | Negotiable | Receptionist / Care Coordinator
 source_job_id: 5794263
 title: Receptionist / Care Coordinator
@@ -5650,18 +5638,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/A5226-26-00010
 factual_fingerprint: 344ccf9d0b37fd33b0b8b820d3d2814a46fe686ae664a0f842c7d3f5f03982ea
----
-
----
-action:
-POSS | NHS Jobs | Derbyshire | Derby, DE22 3NE | £28392.00 to £31157.00 | Macmillan Information Centre Assistant
-source_job_id: 5792751
-title: Macmillan Information Centre Assistant
-employer: University Hospitals of Derby and Burton NHS Foundation Trust
-region: Derbyshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9320-26-00105
-factual_fingerprint: 3ae29388938dcb651217327ac4ef3fcad14c41ae5f11f613c484cede31eb2b66
 ---
 
 ---
@@ -7450,18 +7426,6 @@ region: Lincolnshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9818-26-00035
 factual_fingerprint: 4070f087a21e1e40aa29e63f8f0751a4f2ac00ee17e24d4699622f10587eab40
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - South | Ashton-under-lyne, OL6 7SR, Ashton-under-lyne, OL6 6PR | £45237.00 to £51633.00 | Practice Manager - Tameside
-source_job_id: 5789879
-title: Practice Manager - Tameside
-employer: Gtd Healthcare
-region: Greater Manchester - South
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/U0061-26-00018
-factual_fingerprint: 18ef2a5a47108ae428cc7e4595e3d0700585ad113016ede3666801f9694a6013
 ---
 
 ---
@@ -11734,18 +11698,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00216
 factual_fingerprint: 50f10a991f536b9ce8bdaa286a437076b6856dbf8de34b8c81bdda52919745b5
----
-
----
-action:
-POSS | NHS Jobs | North East | Newcastle upon Tyne, NE3 3XT | £25760.00 to £27476.00 | Disclosures Processor - Administration Officer
-source_job_id: 5781978
-title: Disclosures Processor - Administration Officer
-employer: Cumbria, Northumberland, Tyne and wear (CNTW) NHS Foundation Trust
-region: North East
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9263-26-00100
-factual_fingerprint: 5f7ed7f371a03ab0092f47ed363101c30874a56ca06ba68cd1396c190224ee60
 ---
 
 ---

@@ -1047,9 +1047,6 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9327-26-00094",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1069,9 +1066,6 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0014-26-00149",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -1091,52 +1085,6 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0132-26-00140",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "job_id": "nhs-5772338",
-    "source": "NHS Jobs",
-    "title": "Ward Clerk",
-    "company": "Gloucestershire Health and Care NHS Foundation Trust",
-    "advertiser_name": "Gloucestershire Health and Care NHS Foundation Trust",
-    "location": "Tewkesbury, GL20 5QN",
-    "region": "Gloucestershire",
-    "salary": "£25272.00",
-    "employment_type": "Permanent",
-    "posted_date": "2026-12-04T15:56:20.833832229",
-    "closing_date": "2026-12-20",
-    "description": "We are looking to recruit a Ward Clerk to join our team at Tewkesbury Hospital. This vacancy is to join the team as part of job share with current person in post. The successful candidate will be required to work either Mondays and Fridays or Thursday and Friday each week. A Ward Clerk is pivotal to the smooth running of our inpatient services undertaking a range of administrative duties to support the Ward Manager and their clinical team, providing the best possible care for patients. We are looking for an organised person, who enjoys working in a busy Ward environment. The ability to prioritise their workload to meet the requirements of the hospital is an integral part of the role. You will possess outstanding interpersonal and communication skills, with a polite telephone manner. You will need to be computer literate, with experience of clinical systems, be able to work efficiently using your own initiative and as part of a team. You will provide professional reception duties, dealing with patients enquires and assisting visitors, plus undertake a variety of administration tasks using various databases and hospital systems. Please see personal specification and job description for details of ward clerk role and specific requirements for job This role is not eligible for sponsorship as per the Governments UK VISA and Immigration Rules and Regulations. For more information please visit https://www.gov.uk/browse/visas-immigration/work-visas To support compliance with UK immigration requirements, all applicants who require a visa to work in the UK must disclose their visa history in full. This includes current and previous sponsors, dates of sponsorship, visa category, and any changes of employment. If you are on a Graduate or Dependant Visa, please disclose the expiry date on your application. Incomplete information may mean we are unable to consider your application",
-    "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9327-26-00054",
-    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/C9327-26-00054",
-    "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Access Arrangement Coordinator (PT, 13hrs)",
-    "job_id": "whatjobs-05431a9948aad1de2f29f96d010e441968d563e33bc7398051a86490bceebd76",
-    "region": "Gloucestershire",
-    "source": "WhatJobs",
-    "company": "Lift Schools",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "stroud",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___747_31402867__4280?utm_source=4280&utm_medium=feed&keyword=Access-Arrangement-Coordinator&location=stroud&geoID=737",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "Are you passionate about making sure every young person has a fair chance to show what they can do? We're looking for an Exam Access Arrangements Co-ordinator to help us create the right conditions for all students to succeed.\n\nThis is a great opportunity to work closely with our SEND and Inclusion team, bringing people together to identify and coordinate the support students need during exams click apply for full job details",
-    "posted_date": "2026-12-19",
-    "salary_text": "",
-    "closing_date": "",
-    "salary_period": "",
-    "advertiser_name": "Lift Schools",
-    "employment_type": "",
     "posted_date_basis": "source"
   }
 ]

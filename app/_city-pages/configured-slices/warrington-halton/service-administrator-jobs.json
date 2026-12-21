@@ -869,9 +869,6 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1131-26-00002",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
     "posted_date_basis": "source"
   },
   {
@@ -891,30 +888,6 @@
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A1548-26-00000",
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
-  },
-  {
-    "title": "Design Coordinator",
-    "job_id": "whatjobs-c27a9945f6f443d3f32b1e25356b224994008dda34a9ff1807865db63e44617e",
-    "region": "Cheshire - Warrington & Halton",
-    "source": "WhatJobs",
-    "company": "United Infrastructure Ltd",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "location": "warrington",
-    "apply_url": "https://uk.whatjobs.com/coopob__cpl___5784_177003__4280?utm_source=4280&utm_medium=feed&keyword=Design-Coordinator&location=warrington&geoID=354",
-    "salary_max": "",
-    "salary_min": "",
-    "description": "Purpose of the Role To coordinate the delivery of engineering design information across multiple projects, ensuring designs are fully integrated, issued on programme and aligned with project requirements. Key Responsibilities Coordinate multidisciplinary design activities. Manage design programmes and deliverables. Chair design coordination meetings. Maintain design trackers and document control. Liaise with clients, consultants and contractors. Ensure design reviews are completed on time. Coordinate responses to technical queries. Manage design changes and revisions. Support project planning and procurement activities. Ensure compliance with company design management procedures. Assist in resolving design clashes and constructability issues. Support project handover and as-built documentation. Experience Engineering or construction background. Experience coordinating multidisciplinary design teams. Experience with Gas industry standards and GDN specifications Knowledge of IGEM standards Knowledge of G17 and or G35 specifications Knowledge of BIM and common data environments. Excellent organisational and communication skills. Understanding of project lifecycle and design management.\nTPBN1_UKTJ",
-    "posted_date": "2026-12-18",
-    "salary_text": "",
-    "closing_date": "",
-    "salary_period": "",
-    "advertiser_name": "United Infrastructure Ltd",
-    "employment_type": "",
     "posted_date_basis": "source"
   }
 ]
