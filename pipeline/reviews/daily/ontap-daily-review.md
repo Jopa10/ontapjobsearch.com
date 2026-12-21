@@ -3,10 +3,10 @@
 > **NOT READY TO REVIEW — waiting for: NEJobs, VONNE, Teaching Vacancies**
 > Do not start reviewing yet. Rebuild this review after those source refreshes complete.
 
-review_date: 2026-12-20
-generated_at: 2026-12-20T08:00:47+00:00
+review_date: 2026-12-21
+generated_at: 2026-12-21T07:57:48+00:00
 
-**211 job(s) await a human decision; 0 already answered (211 review rows).**
+**178 job(s) await a human decision; 0 already answered (178 review rows).**
 
 Edit only each `action:` line:
 - `action: sel` (or `action: select`) = include the vacancy.
@@ -21,15 +21,15 @@ Edit only each `action:` line:
 
 | Source | Status | Review date | Needs review | Note |
 |---|---|---|---:|---|
-| JobG8 | OK | 2026-12-20 | 211 | — |
+| JobG8 | OK | 2026-12-21 | 178 | — |
 | NEJobs | STALE | 2026-09-18 | 0 | — |
-| VONNE | STALE | 2026-12-19 | 0 | — |
-| Teaching Vacancies | STALE | 2026-12-19 | 0 | — |
-| NHS Jobs | OK | 2026-12-20 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
+| VONNE | STALE | 2026-12-20 | 0 | — |
+| Teaching Vacancies | STALE | 2026-12-20 | 0 | — |
+| NHS Jobs | OK | 2026-12-21 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
 
 > **Attention:** one or more active source reviews are stale or missing. Those sources contribute no jobs to this file and must not be treated as zero inventory.
 
-## JobG8 — 211 to review
+## JobG8 — 178 to review
 
 ---
 action:
@@ -47,24 +47,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
 hub_fingerprint: ac20727015a3a6e2fc15c06851dacc9ae10a4123c99afe99f0135147d721218b
----
-
----
-action:
-POSS | JobG8 | Bedfordshire | Bedfordshire | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569226
-title: Junior Project Coordinator
-employer: 
-location: Bedfordshire
-region: Bedfordshire
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 37847ff450522b0f2fff6f17d286a85bdb5fc21687981a407476388fffa049ae
 ---
 
 ---
@@ -101,24 +83,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - salary-backed office management function; manual review required: part-time manager role requires owner review
 source_url: 
 hub_fingerprint: 3c51d3f5a4fb744d3c62c1ce6a4686cf1053b0190e2bbec51245ae34399d5414
----
-
----
-action:
-POSS | JobG8 | Berkshire | Berkshire | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2566232
-title: Junior Project Coordinator
-employer: 
-location: Berkshire
-region: Berkshire
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: ab8cc858248f6edabfdb1fa7760b851bfeb88a2e00d66d9be03f38ec0cf6909e
 ---
 
 ---
@@ -267,42 +231,6 @@ hub_fingerprint: e666df3ac7bb09e00d8f56b2de8e38509db7371148229a29846537396490086
 
 ---
 action:
-POSS | JobG8 | Bristol & Bath | Bristol | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569228
-title: Junior Project Coordinator
-employer: 
-location: Bristol
-region: Bristol & Bath
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: ace4776d8a2646b735d6be142f4469b1a0176cf129f8fe75961ad1d4f4ac5024
----
-
----
-action:
-POSS | JobG8 | Buckinghamshire | Buckinghamshire | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2566093
-title: Junior Project Coordinator
-employer: 
-location: Buckinghamshire
-region: Buckinghamshire
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 89d2c360e6261a16170399fcc1451bd8ca6b08985f6e6790418be99d63ff9afc
----
-
----
-action:
 POSS | JobG8 | Buckinghamshire | Buckinghamshire | £45000 per year | Service Advisor
 source_key: jobg8
 source: JobG8
@@ -429,24 +357,6 @@ hub_fingerprint: d6d630532f0a5c6ea562dcaa96bcfdfad534344ac810dc285029e52d3194a32
 
 ---
 action:
-POSS | JobG8 | Derbyshire | Derbyshire | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569241
-title: Junior Project Coordinator
-employer: 
-location: Derbyshire
-region: Derbyshire
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 9d99ee415aebd1c2da7c43902528bb463e965531301d347bd1de48221fd064e6
----
-
----
-action:
 POSS | JobG8 | Dorset | Bournemouth | £21 - £23 per hour | Recovery Worker
 source_key: jobg8
 source: JobG8
@@ -479,24 +389,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 8905f5686bf3442c13921de8e8df976f6054c2ad4db2ae71f919a1d8e6a75805
----
-
----
-action:
-POSS | JobG8 | Dorset | Dorset | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569229
-title: Junior Project Coordinator
-employer: 
-location: Dorset
-region: Dorset
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 97309c141968825382905415589b4d468bdfb02629ae506bb091c49fa2f7192d
 ---
 
 ---
@@ -645,42 +537,6 @@ hub_fingerprint: 57af5414d1b173020258cc345aff7f753f2c6b813c1270adefeb9f4580c3264
 
 ---
 action:
-POSS | JobG8 | Essex | Essex | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2566282
-title: Junior Project Coordinator
-employer: 
-location: Essex
-region: Essex
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 6644b265d34530b99c38eb16f8ede967d52d5ed41373ce9a2215a20596408e55
----
-
----
-action:
-POSS | JobG8 | Essex | Essex | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569227
-title: Junior Project Coordinator
-employer: 
-location: Essex
-region: Essex
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: eb5cc9d566cfb06f65c561ed2d9b0aab45d5900f7058252f7638c3e1ad2b99b4
----
-
----
-action:
 POSS | JobG8 | Essex | Essex | £17.5 per hour | Learning Support Assistant
 source_key: jobg8
 source: JobG8
@@ -807,24 +663,6 @@ hub_fingerprint: 5b8f18759bc5afd7e3b43cb6069c82d436b6c76a8c89a738a0d42d597219008
 
 ---
 action:
-POSS | JobG8 | Greater Manchester - Manchester & Salford | Manchester | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569249
-title: Junior Project Coordinator
-employer: 
-location: Manchester
-region: Greater Manchester - Manchester & Salford
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 94435af3dffb4fd1d314894035c37bd60036ae0916cc37f9d407b37670321a07
----
-
----
-action:
 POSS | JobG8 | Greater Manchester - Manchester & Salford | Manchester | £97 - £115 per daily | Learning Support Assistant
 source_key: jobg8
 source: JobG8
@@ -911,24 +749,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 413b2a8daa35aa32af444ed6576a34b51107e54be8b670d437a8dcd30e6364cb
----
-
----
-action:
-POSS | JobG8 | Hampshire | Hampshire | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2566090
-title: Junior Project Coordinator
-employer: 
-location: Hampshire
-region: Hampshire
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: be6b33e4d0b70d494b640bd22c3686d5433a598c3e0984783e573535c0fffdcc
 ---
 
 ---
@@ -1037,24 +857,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - Owner-reviewed adverts confirm corporate executive office support; manual review required: description appears to make specialist qualifications or substantial prior experience mandatory
 source_url: 
 hub_fingerprint: 0e155f724f28b22a49f93fad788d441e20f560c7db44f7e0c9a32c910de23efe
----
-
----
-action:
-POSS | JobG8 | Hertfordshire | Hertfordshire | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2566233
-title: Junior Project Coordinator
-employer: 
-location: Hertfordshire
-region: Hertfordshire
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 6a7ccf3753c69fd55f64f93e30436d0b582fe5916df1ff44f50de5acb37358d1
 ---
 
 ---
@@ -1203,24 +1005,6 @@ hub_fingerprint: 3d6ad501a24141ff749fabd7cbe16f6614b8f9962d80178de149b664f77b4df
 
 ---
 action:
-POSS | JobG8 | Lancashire - Central | Chorley | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569251
-title: Junior Project Coordinator
-employer: 
-location: Chorley
-region: Lancashire - Central
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 504be2715d2d404bab7bcd2e060952447d087af2cb309b5e4f4f6eb10750c81f
----
-
----
-action:
 POSS | JobG8 | Lancashire - Central | Penwortham | £39055 - £42455 per year (37 hours per week, full year) | IT Service Delivery Manager
 source_key: jobg8
 source: JobG8
@@ -1253,24 +1037,6 @@ closing_date:
 reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £40,000 exceeds regional review point £37,000
 source_url: 
 hub_fingerprint: ac8f1ba0674a69c42a13da29e16a0e6baceac96777cf47e0bd30f8f6b400bfe2
----
-
----
-action:
-POSS | JobG8 | Leicestershire | Leicestershire | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569240
-title: Junior Project Coordinator
-employer: 
-location: Leicestershire
-region: Leicestershire
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 5ce9ae4d7ae3db4c88a80acdd44af2ae2663793210eda1dcf1f8c3463624456c
 ---
 
 ---
@@ -1505,24 +1271,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: d756388333ec8e0b6ae1a52d2ec18b77803da44f5ce8d938fadb6177509bf736
----
-
----
-action:
-POSS | JobG8 | London | Croydon | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2566088
-title: Junior Project Coordinator
-employer: 
-location: Croydon
-region: London
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 8c47992e927bcf47e4b77d353438a10da6b1fa53cec6eda4a3a12d82e3ee533b
 ---
 
 ---
@@ -1901,24 +1649,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 1153de7582bb06589c391f3a03aab09b21475863ad8e8fae818207cc1e5cc970
----
-
----
-action:
-POSS | JobG8 | London | London | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2566085
-title: Junior Project Coordinator
-employer: 
-location: London
-region: London
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 608fca150219f9b0a9181de2f87f8f1bd75d294e59a49d2c933fd8e72dbba6e6
 ---
 
 ---
@@ -2337,24 +2067,6 @@ hub_fingerprint: a48ca0a6330a6de7df4d7ebe8372afa2d1a1344f4d74c2002c3743b7f72183f
 
 ---
 action:
-POSS | JobG8 | London | Romford | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2566086
-title: Junior Project Coordinator
-employer: 
-location: Romford
-region: London
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 91d93df8e68200579028824c0697e28bb45aea2ed1f2c29cbd4b5e285b785b2a
----
-
----
-action:
 POSS | JobG8 | London | Southwark | £100 - £110 per daily | Behaviour Support Worker
 source_key: jobg8
 source: JobG8
@@ -2369,24 +2081,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 0ddc817112ac65bdb5b108d8f9b09077ec1c20f86db5329941294600453fc623
----
-
----
-action:
-POSS | JobG8 | London | Uxbridge | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2566087
-title: Junior Project Coordinator
-employer: 
-location: Uxbridge
-region: London
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 6062d8cbe7dd4dc957be8d43c7be5ee922f35798b8922c7cda57450d9fe770e7
 ---
 
 ---
@@ -2445,24 +2139,6 @@ hub_fingerprint: 5506c1c161970c690f37af55578ba8c1e0948c83d915c3645b0d13cf7f1e450
 
 ---
 action:
-POSS | JobG8 | Merseyside - Liverpool | Liverpool | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569250
-title: Junior Project Coordinator
-employer: 
-location: Liverpool
-region: Merseyside - Liverpool
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: ccec4ced80facbf27ec62f0f5d0b6d64b7a35b2a8e7cc2e77f005b06801fcba8
----
-
----
-action:
 POSS | JobG8 | Merseyside - St Helens & Knowsley | St. Helens | £19 per hour (PAYE) | Domestic Abuse Coordinator
 source_key: jobg8
 source: JobG8
@@ -2517,24 +2193,6 @@ hub_fingerprint: c3bb3a0a24edeaeea24926c6ceab46fa9c99e52fb833acf2bcbbe94cfaadf52
 
 ---
 action:
-POSS | JobG8 | North East - County Durham & Darlington/Hartlepool | Darlington | £12.85 per hour | Female Support Worker (Driver)
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 108450439
-title: Female Support Worker (Driver)
-employer: 
-location: Darlington
-region: North East - County Durham & Darlington/Hartlepool
-salary: £12.85 per hour
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: 0a7b785ee875523fef7ce58f7dc7b2a405f55479ce15a87fe7bf6d6e07cd013f
----
-
----
-action:
 POSS | JobG8 | North East - County Durham & Darlington/Hartlepool | Durham | £82.62 - £120 per daily | Learning Support Assistant
 source_key: jobg8
 source: JobG8
@@ -2585,24 +2243,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 153140a88a18a39c9b5e7b9d2f97921639b57e1663344f7d06a40930f4aa8042
----
-
----
-action:
-POSS | JobG8 | North East - Tyneside, Wearside & Northumberland | Tyne And Wear | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569283
-title: Junior Project Coordinator
-employer: 
-location: Tyne And Wear
-region: North East - Tyneside, Wearside & Northumberland
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 4ccab877734b68aecb8122a3cb017e5af3ac863e26890cb7b304b147a37b1874
 ---
 
 ---
@@ -2679,24 +2319,6 @@ hub_fingerprint: 7a15608c5d0b0044bc4962e77affba3129a796aef160eae3e5c5b91048e9f29
 
 ---
 action:
-POSS | JobG8 | Northern Ireland - East | Belfast | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569371
-title: Junior Project Coordinator
-employer: 
-location: Belfast
-region: Northern Ireland - East
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 3534f227a0af6b8bfe98a4b207633b40f98594457746406ea22b8a3231d6c891
----
-
----
-action:
 POSS | JobG8 | Nottinghamshire | Nottingham | £15.5 - £16.75 per hour (Weekly) | Support Worker Supported Living
 source_key: jobg8
 source: JobG8
@@ -2711,24 +2333,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 7fad25d681e9e58c4a66f3429aa6ae7ba94d809b5add0221c16f3edf3b241e88
----
-
----
-action:
-POSS | JobG8 | Nottinghamshire | Nottinghamshire | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569239
-title: Junior Project Coordinator
-employer: 
-location: Nottinghamshire
-region: Nottinghamshire
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 57604f110c96966b46f8c6dcb5b5c8e2decbed592b5f60f401cb99bb469c0392
 ---
 
 ---
@@ -2895,20 +2499,20 @@ hub_fingerprint: 5a36a91362673e69f36d6ad7c94b838982a525959aaed291477bf2c4fa9ee89
 
 ---
 action:
-POSS | JobG8 | Scotland Central - Edinburgh & Lothians | Edinburgh | £45000 per year | Junior Project Coordinator
+POSS | JobG8 | Oxfordshire | Oxfordshire | Competitive | HR Manager
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2569350
-title: Junior Project Coordinator
+source_job_id: 23643_225951615
+title: HR Manager
 employer: 
-location: Edinburgh
-region: Scotland Central - Edinburgh & Lothians
-salary: £45000 per year
+location: Oxfordshire
+region: Oxfordshire
+salary: Competitive
 closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
 source_url: 
-hub_fingerprint: 97595894f254156363226a22a0e5d86683ad6306359043db6ced5ab7e2d97d5c
+hub_fingerprint: df7fd5cba5b0264abcfd3acfbb54dab817c7a38f340350cdb3449e86f88849fe
 ---
 
 ---
@@ -2963,24 +2567,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - owner-approved ordinary office role; manual review required: Office/finance role salary over £40k
 source_url: 
 hub_fingerprint: 5b2fecc14af799310321863056d6a1c86a9582a2b11a01e16c1c36addd9d663b
----
-
----
-action:
-POSS | JobG8 | Scotland West - Glasgow | Glasgow | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569349
-title: Junior Project Coordinator
-employer: 
-location: Glasgow
-region: Scotland West - Glasgow
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 09b3aa5cebe991df594220808fbc6ca840f1e1895613f7d107753b1bc95b2540
 ---
 
 ---
@@ -3071,24 +2657,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - Owner-reviewed adverts confirm corporate executive office support; manual review required: annualised upper salary £45,000 exceeds regional review point £37,000
 source_url: 
 hub_fingerprint: 0be874fe09e180fa017250a4153e6a323122c81056557cc933331dc48321a05c
----
-
----
-action:
-POSS | JobG8 | Staffordshire | Staffordshire | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569237
-title: Junior Project Coordinator
-employer: 
-location: Staffordshire
-region: Staffordshire
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: b61d49fc1d442ed82c4602b975a7ddfa3a2bbed73cb93074fa89be2cc81b7c3e
 ---
 
 ---
@@ -3237,24 +2805,6 @@ hub_fingerprint: 5ab893f60ffd1e0bd48df2757cf42c2a2d41a234f6a479fe8db29ced1c6abd2
 
 ---
 action:
-POSS | JobG8 | Surrey | Surrey | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2566091
-title: Junior Project Coordinator
-employer: 
-location: Surrey
-region: Surrey
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: c33cf452240d9750f8f9398cc780b822c4014b34af0a0a6a6380a1c91eb9b265
----
-
----
-action:
 POSS | JobG8 | Surrey | Surrey | £45000 - £50000 per year | Personal Assistant
 source_key: jobg8
 source: JobG8
@@ -3363,42 +2913,6 @@ hub_fingerprint: bd4b6bcb02259cdef19af5edcd279c9a0aec3f07d5927fe28d88e53edb69717
 
 ---
 action:
-POSS | JobG8 | Wales South - Swansea Bay | Port Talbot | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569234
-title: Junior Project Coordinator
-employer: 
-location: Port Talbot
-region: Wales South - Swansea Bay
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 9dbcdbfb3fabc567b2f1e43267247a58892dc92488877af7caad12669b0017ad
----
-
----
-action:
-POSS | JobG8 | Wales South - Valleys | Caerphilly | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569230
-title: Junior Project Coordinator
-employer: 
-location: Caerphilly
-region: Wales South - Valleys
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 61498fd4758a76d741d873b503746292f41d29c66ebdfdb0c327d375d52895d0
----
-
----
-action:
 POSS | JobG8 | Wales South - Valleys | Caerphilly | £30000 per year | Payroll Manager
 source_key: jobg8
 source: JobG8
@@ -3435,24 +2949,6 @@ hub_fingerprint: ac24811cae4b1a4945e78ac2b34ae28dd2565091b33a7e65e94bcfeae47c295
 
 ---
 action:
-POSS | JobG8 | West Midlands - Birmingham & Solihull | Birmingham | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569235
-title: Junior Project Coordinator
-employer: 
-location: Birmingham
-region: West Midlands - Birmingham & Solihull
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 9d1f9dcac676758addbd8798818ad6efbdc93b339f8d53859e4001074845423e
----
-
----
-action:
 POSS | JobG8 | West Midlands - Birmingham & Solihull | Shirley | Dependent on experience | Executive Assistant
 source_key: jobg8
 source: JobG8
@@ -3485,24 +2981,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: service advisor; manual review required: Office/finance role salary over £40k
 source_url: 
 hub_fingerprint: af68286ae34a2cc95e3dea521e05f46a9e20e1639eefe576080f70a4bcb8e083
----
-
----
-action:
-POSS | JobG8 | West Midlands - Coventry & Warwickshire | Warwickshire | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569236
-title: Junior Project Coordinator
-employer: 
-location: Warwickshire
-region: West Midlands - Coventry & Warwickshire
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 0cccae65faa5bf7606e146fe1e1ef82c639baee4a3bad03ccaa7d4fbd48936f9
 ---
 
 ---
@@ -3561,24 +3039,6 @@ hub_fingerprint: cb4188b5f60995c445c5589c9e5d64a275ffe798f282de961a2cacb0718bb7a
 
 ---
 action:
-POSS | JobG8 | Worcestershire | Worcestershire | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569238
-title: Junior Project Coordinator
-employer: 
-location: Worcestershire
-region: Worcestershire
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 35e5094041d88824b1c0024cdd2eadbacd8bfea5b658c7605cbcf34af0926d24
----
-
----
-action:
 POSS | JobG8 | Yorkshire - East | Hull | £45000 - £48000 per year (Pro Rata) | Payroll Operations Lead
 source_key: jobg8
 source: JobG8
@@ -3611,42 +3071,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 45cf388e540149a3a9d69678b5132b56bc97f512bce9d7bc642884de89865975
----
-
----
-action:
-POSS | JobG8 | Yorkshire - South | Doncaster | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569282
-title: Junior Project Coordinator
-employer: 
-location: Doncaster
-region: Yorkshire - South
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: f3e9344fd54b3b76aa01294239796117b9f10aa1bacbe24585f6c8e0a35a4dd5
----
-
----
-action:
-POSS | JobG8 | Yorkshire - South | Sheffield | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569253
-title: Junior Project Coordinator
-employer: 
-location: Sheffield
-region: Yorkshire - South
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 0070179a76fa221960160682da48fb9c228a2e27d6e50d0138a0e65a2d16746c
 ---
 
 ---
@@ -3737,24 +3161,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: c788c19a9ef7cc2016201ff1853a61b5f6e6d4498c45dfc95dce95b9ce1c71aa
----
-
----
-action:
-POSS | JobG8 | Yorkshire - West | Leeds | £45000 per year | Junior Project Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2569252
-title: Junior Project Coordinator
-employer: 
-location: Leeds
-region: Yorkshire - West
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: cde2c295a01ead544b17cd17fb954d0296ee2a2fe3d22ae03d7c4c3f8570dac7
 ---
 
 ---
