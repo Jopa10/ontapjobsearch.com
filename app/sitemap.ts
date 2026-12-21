@@ -9,6 +9,8 @@ import { getPublishedJobs } from '@/lib/published-jobs'
 import { getPublishedDynamicSlices } from '@/lib/configured-job-slices'
 import { broadCityDefinitions, getBroadCityJobs } from '@/lib/broad-city-pages'
 
+import { occupationPages, selectOccupationJobs } from '@/lib/occupation-pages'
+
 const siteUrl = 'https://www.ontapjobsearch.com'
 
 const baseRoutes = [
@@ -61,6 +63,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const configuredRoutes = getPublishedDynamicSlices().map((slice) => slice.route)
   const routes = [
     ...baseRoutes,
+    ...occupationPages.map(page => page.route),
     ...cityRoutes.filter((route) => !baseRoutes.includes(route)),
     ...broadCityRoutes.filter((route) => !baseRoutes.includes(route) && !cityRoutes.includes(route)),
     ...configuredRoutes.filter(
@@ -83,7 +86,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = routes.map((route) => {
     const city = activeCities.find(({ definition }) => definition.route === route)
     const broadCity = broadCities.find(({ definition }) => definition.route === route)
-    const routeDates = city
+    const occupation = occupationPages.find(page => page.route === route)
+    const routeDates = occupation ? selectOccupationJobs(jobs, occupation).map(job => dateFrom(job.posted_date)).filter((date): date is Date => Boolean(date)) : city
       ? city.jobs
           .map((job) => dateFrom(typeof job.posted_date === 'string' ? job.posted_date : ''))
           .filter((date): date is Date => Boolean(date))

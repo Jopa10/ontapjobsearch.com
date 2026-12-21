@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { occupationPages } from "@/lib/occupation-pages";
 import { getCoreRegionalFamilyLinks } from "@/lib/configured-job-slices";
 import AiTipsCard from "@/components/AiTipsCard";
 import { getAiTipsSourceForJsonPath } from "@/lib/ai-tips-sources";
@@ -335,6 +336,12 @@ export default function JobSlicePage({
   const isAdminServicePage = jsonPath.some((part) =>
     /(?:^|-)service-administrator-jobs\.json$/.test(part)
   );
+  const occupationFamily = isAdminServicePage ? "admin_service" :
+    currentFamily === "finance-accounts-jobs" ? "finance_accounts" :
+    currentFamily === "paralegal-jobs" ? "legal_assistant_paralegal" : "";
+  const occupationLinks = occupationPages
+    .filter(page => page.family === occupationFamily && (!page.london || regionalSlug === "london"))
+    .map(page => ({ href: page.route, label: page.heading }));
   const adminLocation = title.split(" Jobs in ")[1] || region;
   const adminCoverage = cityBreadcrumb && /catchment|local employment market/i.test(introText || "")
     ? `${adminLocation} and nearby areas`
@@ -488,6 +495,12 @@ export default function JobSlicePage({
           {!relatedPages && familyLinks.length ? (
             <div style={{ marginTop: 14 }}>
               <BrowseLinksPanel browseLinks={{ heading: "Other job types in this area", compact: true, links: familyLinks }} />
+            </div>
+          ) : null}
+
+          {occupationLinks.length ? (
+            <div style={{ marginTop: 14 }}>
+              <BrowseLinksPanel browseLinks={{ heading: "Browse jobs by occupation", compact: true, links: occupationLinks }} />
             </div>
           ) : null}
 

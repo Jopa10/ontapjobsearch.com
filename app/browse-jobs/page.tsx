@@ -8,6 +8,9 @@ import {
 import { getPublishedDynamicSlices } from '@/lib/configured-job-slices';
 import { broadCityDefinitions, getBroadCityJobs, getBroadCityPositioning } from '@/lib/broad-city-pages';
 
+import { occupationPages, selectOccupationJobs } from '@/lib/occupation-pages';
+import { getPublishedJobs } from '@/lib/published-jobs';
+
 const canonicalUrl = 'https://www.ontapjobsearch.com/browse-jobs';
 
 export const metadata: Metadata = {
@@ -88,6 +91,19 @@ const broadCityCards: BrowseCard[] = broadCityDefinitions
   .sort((left, right) => left.title.localeCompare(right.title, 'en-GB'));
 
 const jobSections: BrowseSection[] = [
+  {
+    id: 'occupation-jobs',
+    heading: 'Jobs by occupation',
+    intro: 'Browse specific occupations across the UK and selected London job searches.',
+    cards: occupationPages.map(page => {
+      const count = selectOccupationJobs(getPublishedJobs(), page).length;
+      return {
+        title: page.heading, href: page.route, description: page.description,
+        status: `${count} current job${count === 1 ? '' : 's'}`,
+        statusClassName: count > 0 ? activeStatusClassName : pausedStatusClassName,
+      };
+    }),
+  },
   {
     id: 'town-city-jobs',
     heading: 'Office jobs by town or city',

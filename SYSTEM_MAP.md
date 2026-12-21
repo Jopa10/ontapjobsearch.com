@@ -1,6 +1,6 @@
 # Ontap System Map
 
-**Last updated:** 19 December 2026
+**Last updated:** 21 December 2026
 **Status:** Production architecture reconciled on 31 October 2026; activation register updated through 14 December 2026; Neon Preview verification updated through 21 November 2026. Production publishing normally rebuilds from a verified Neon snapshot and can fall back to the committed GitHub files. External service settings and current live deployment require separate verification. Google Indexing API's 25/day JobG8 part-time priority is active on main. The daily Google Job Listing performance capture runs at 18:15 UTC and stores settled URL-level clicks and impressions in Production Neon.
 
 - 21 September 2026 — **Nearby-location analytics now explains incomplete location attempts and reliably measures restored preferences:** client events that occur before GA4 initialises wait for the shared analytics-ready signal instead of being dropped. Unsuccessful geolocation attempts now distinguish unsupported browsers, permission denial, unavailable positions, timeouts and nearby-API failures; manual-town attempts and saved-location refresh failures are measured separately. Existing `saved_location_return` and `saved_location_results_loaded` events remain the proof of remembered-location reuse.
@@ -8,6 +8,8 @@
 This is the authoritative technical map of the persistent Ontap system. It is organised into five canonical buckets. Facts not verified from the repository are marked `UNKNOWN / NEEDS AUDIT` rather than inferred from chat history.
 
 ## Recent canonical changes
+
+- 21 December 2026 — **Occupation discovery pilot (owner approved):** eight permanent UK occupation landing pages (Accounts Assistant, Receptionist, Credit Controller, Finance Assistant, Payroll, Office Administrator, Bookkeeper and Paralegal), plus London-only Receptionist, Document Controller and Paralegal trials. The shared title and governed-region filters in `lib/occupation-pages.ts` derive views from canonical deduplicated, already-published core-family jobs at build time. No feed-selection, quota, database, or publication-schedule changes. Pages use existing vacancy URLs, counts, daily update status, collection/item-list schema, Browse Jobs links and sitemap discovery. Empty pages remain accessible with truthful zero-supply messaging; monitor ChatGPT landing sessions, new users and Apply clicks before expanding. Normal verified publish only.
 
 - 19 December 2026 — **Core-four discovery improvements:** owner-approved regional cross-family links and clearer Finance, Legal and Marketing listing titles/descriptions. Six permanent exact-city family pages: Finance in Manchester, Birmingham and Nottingham; Marketing in Manchester, Birmingham and Liverpool. Each met six current unique family jobs on at least two of 16–19 December's four daily reports; no Legal city qualified. New routes use existing approved regional parent data, no office-family supplementation, the existing active-city derivation and sitemap, and refresh through the next normal verified publication. No existing URL, selection, feed or publication schedule changes. Compare OpenAI SearchBot requests, GA4 ChatGPT landing sessions and Apply events for three weeks after publication.
 
@@ -161,6 +163,8 @@ Compiler Modules 1, 2 and 3 remain legitimate specialist/manual analysis workflo
 Report lifecycle is recurring operational reporting / deliberate specialist analysis / one-off diagnostics in Actions artifacts or Git history.
 
 ## 3. Website / UX
+
+21 December 2026 — **Occupation discovery pilot (owner approved):** eight permanent UK occupation landing pages (Accounts Assistant, Receptionist, Credit Controller, Finance Assistant, Payroll, Office Administrator, Bookkeeper and Paralegal), plus London-only Receptionist, Document Controller and Paralegal trials. The shared title and governed-region filters in `lib/occupation-pages.ts` derive views from canonical deduplicated, already-published core-family jobs at build time. No feed-selection, quota, database, or publication-schedule changes. Pages use existing vacancy URLs, counts, daily update status, collection/item-list schema, Browse Jobs links and sitemap discovery. Empty pages remain accessible with truthful zero-supply messaging; monitor ChatGPT landing sessions, new users and Apply clicks before expanding. Normal verified publish only.
 
 **Permanent general town/city positioning (owner approved 2 December 2026):** all existing and future general `/[city]/jobs` pages use `Office Jobs in [Location]` as the heading and CollectionPage name, `Office, Admin & Finance Jobs in [Location] | Ontap` as the SEO title, and descriptions covering admin, reception, accounts, legal assistant and marketing vacancies. Browse Jobs uses the same positioning. The register contained 48 permanent routes on 2 December; no route, canonical, sitemap, job selection, nearby eligibility, occupation-specific page, homepage or location tile changes. Apply through the normal verified publication; this is a permanent policy, not a trial.
 
