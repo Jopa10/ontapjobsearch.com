@@ -7,6 +7,9 @@ export type IndexingLane =
   | 'recent_skipped';
 export type NotificationType = 'URL_UPDATED' | 'URL_DELETED';
 
+export type CommercialBucket = 'early_career' | 'finance' | 'admin' | 'legal' | 'marketing';
+export const COMMERCIAL_ALLOCATIONS: Record<CommercialBucket, number> = { early_career: 50, finance: 45, admin: 40, legal: 25, marketing: 15 };
+
 export type IndexingCandidate = {
   url: string;
   type: NotificationType;
@@ -16,6 +19,11 @@ export type IndexingCandidate = {
   postedDate: string;
   qualityScore: number;
   deletionRisk: number;
+  commercialBucket?: CommercialBucket;
+  employerPriority?: number;
+  financeEarlyCareer?: boolean;
+  preferredSalary?: boolean;
+  partTime?: boolean;
   titlePriority?: 0 | 1 | 2;
   titleFit?: number;
   partTimeJobG8Priority?: boolean;
@@ -28,6 +36,7 @@ export type AttemptSummary = {
   type: NotificationType;
   lane: IndexingLane;
   source?: IndexingSource;
+  commercialBucket?: CommercialBucket;
   partTimeJobG8Priority?: boolean;
 };
 
@@ -66,7 +75,7 @@ export type SelectionConfig = {
   selectionDate?: string;
   newNonJobg8Reserve: number;
   deletionReserve: number;
-  partTimeJobG8DailyLimit: number;
+  partTimeJobG8DailyLimit?: number;
   whatJobsDailyLimit?: number;
 };
 
@@ -138,118 +147,76 @@ export function compareWindowCandidates(left: IndexingCandidate, right: Indexing
   return compareCandidates(left, right);
 }
 
+/** Commercial trial: allocations are targets, not ceilings; protect the shared ledger. */
+function compareCommercial(left: IndexingCandidate, right: IndexingCandidate, date?: string): number {
+  if (date) {
+    const recent = (item: IndexingCandidate) => eligibleNewListingAge(item.postedDate, date) && !!item.postedDate;
+    const delta = Number(recent(right)) - Number(recent(left));
+    if (delta) return delta;
+  }
+  return (right.employerPriority ?? 0) - (left.employerPriority ?? 0) ||
+    Number(right.financeEarlyCareer === true) - Number(left.financeEarlyCareer === true) ||
+    (right.titlePriority ?? 0) - (left.titlePriority ?? 0) ||
+    (right.titleFit ?? 0) - (left.titleFit ?? 0) ||
+    (right.qualityScore - left.qualityScore) ||
+    Number(right.preferredSalary === true) - Number(left.preferredSalary === true) ||
+    Number(right.popularPartTimeMarket === true) - Number(left.popularPartTimeMarket === true) ||
+    Number(left.partTime === true) - Number(right.partTime === true) ||
+    right.postedDate.localeCompare(left.postedDate) ||
+    left.url.localeCompare(right.url);
+}
+
+export function isWhatJobsIndexingUrl(url: string): boolean {
+  return /\/whatjobs-[0-9a-f]{64}(?:[/?#]|$)/i.test(url);
+}
+
 export function selectIndexingCandidates(
   candidates: IndexingCandidate[],
   previousAttempts: AttemptSummary[],
   config: SelectionConfig
 ): IndexingCandidate[] {
-  const attemptedKeys = new Set(
-    previousAttempts.map((attempt) => attemptKey(attempt.type, attempt.url))
-  );
-  const selectedKeys = new Set<string>();
+  const used = new Set(previousAttempts.map(a => attemptKey(a.type, a.url)));
   const selected: IndexingCandidate[] = [];
-  const isWhatJobsUrl = (url: string) => /\/job\/whatjobs-[0-9a-f]{64}(?:[/?#]|$)/i.test(url) || /\/whatjobs-[0-9a-f]{64}(?:[/?#]|$)/i.test(url);
-  const whatJobsCap = config.whatJobsDailyLimit ?? 10;
-  const previousWhatJobs = previousAttempts.filter(a => a.type === 'URL_UPDATED' && isWhatJobsUrl(a.url)).length;
-  const previousDeletions = previousAttempts.filter((attempt) => attempt.type === 'URL_DELETED').length;
-  const previousNonJobG8 = previousAttempts.filter(
-    (attempt) => attempt.source ? attempt.source !== 'jobg8' : attempt.lane === 'new_non_jobg8'
-  ).length;
-
-  const available = candidates
-    .filter((candidate) => !attemptedKeys.has(attemptKey(candidate.type, candidate.url)))
-    .sort((left, right) => config.selectionDate ? compareWindowCandidates(left, right, config.selectionDate) : compareCandidates(left, right));
-  const remainingDaily = () =>
-    Math.max(0, config.dailyQuota - previousAttempts.length - selected.length);
-
-  function takeLane(lane: IndexingLane, count: number) {
-    if (count <= 0 || remainingDaily() <= 0) return;
-    let taken = 0;
-    for (const candidate of available) {
-      if (candidate.lane !== lane || selectedKeys.has(attemptKey(candidate.type, candidate.url))) {
-        continue;
-      }
+  const available = candidates.filter(c => !used.has(attemptKey(c.type, c.url)));
+  const remaining = () => Math.max(0, config.dailyQuota - previousAttempts.length - selected.length);
+  const take = (pool: IndexingCandidate[], limit: number) => {
+    let count = 0;
+    for (const candidate of pool) {
+      if (count >= limit || remaining() <= 0) break;
+      const key = attemptKey(candidate.type, candidate.url);
+      if (used.has(key)) continue;
+      used.add(key);
       selected.push(candidate);
-      selectedKeys.add(attemptKey(candidate.type, candidate.url));
-      taken += 1;
-      if (taken >= count) break;
-      if (remainingDaily() <= 0) break;
+      count++;
     }
+  };
+
+  take(available.filter(c => c.type === 'URL_DELETED').sort(compareCandidates),
+    Math.max(0, config.deletionReserve - previousAttempts.filter(a => a.type === 'URL_DELETED').length));
+
+  // WhatJobs has five protected trial slots, always within the existing overall non-JobG8 cap.
+  const previousNonJobG8 = previousAttempts.filter(a => a.source ? a.source !== 'jobg8' : a.lane === 'new_non_jobg8').length;
+  const nonJobG8Remaining = () => Math.max(0, config.newNonJobg8Reserve - previousNonJobG8 -
+    selected.filter(c => c.source !== 'jobg8' && c.type === 'URL_UPDATED').length);
+  const whatJobsRemaining = Math.max(0, (config.whatJobsDailyLimit ?? 5) -
+    previousAttempts.filter(a => a.type === 'URL_UPDATED' && isWhatJobsIndexingUrl(a.url)).length);
+  const sort = (a: IndexingCandidate, b: IndexingCandidate) => compareCommercial(a, b, config.selectionDate);
+  const updates = available.filter(c => c.type === 'URL_UPDATED');
+  const commercial = updates.filter(c => c.source === 'jobg8').sort(sort);
+  const whatJobs = updates.filter(c => c.source !== 'jobg8' && isWhatJobsIndexingUrl(c.url)).sort(sort);
+  // Reserve available WhatJobs capacity while selecting targets; use it after targets.
+  const trialSlots = Math.min(whatJobsRemaining, nonJobG8Remaining(), new Set(whatJobs.map(c => c.url)).size, remaining());
+  for (const [bucket, target] of Object.entries(COMMERCIAL_ALLOCATIONS)) {
+    const prior = previousAttempts.filter(a => a.type === 'URL_UPDATED' && a.source === 'jobg8' && a.commercialBucket === bucket).length;
+    take(commercial.filter(c => c.commercialBucket === bucket), Math.max(0, Math.min(target - prior, remaining() - trialSlots)));
   }
-
-  // Deletions retain a fixed allowance and are processed before updates.
-  takeLane('deletion', Math.max(0, config.deletionReserve - previousDeletions));
-
-  // Give the part-time JobG8 daily slice first claim after deletions. Within
-  // the pending queue, process fresh candidates first, then newest skipped batches first; within a batch,
-  // title priority comes before existing popular-market preference, then posted date.
-  const isPartTimeJobG8 = (candidate: IndexingCandidate) =>
-    candidate.source === 'jobg8' &&
-    candidate.type === 'URL_UPDATED' &&
-    candidate.partTimeJobG8Priority === true;
-  const partTimeAttemptCount = previousAttempts.filter(
-    (attempt) => attempt.source === 'jobg8' &&
-      attempt.type === 'URL_UPDATED' &&
-      attempt.partTimeJobG8Priority === true
-  ).length;
-  const partTimeCandidates = available
-    .filter(isPartTimeJobG8)
-    .sort((left, right) => {
-      const leftQueueDate = left.partTimeQueueDate ?? '';
-      const rightQueueDate = right.partTimeQueueDate ?? '';
-      if (leftQueueDate && rightQueueDate && leftQueueDate !== rightQueueDate)
-        return rightQueueDate.localeCompare(leftQueueDate);
-      if (leftQueueDate !== rightQueueDate) return leftQueueDate ? 1 : -1;
-      const priority = compareTitleAndMarket(left, right);
-      if (priority) return priority;
-      return compareCandidates(left, right);
-    });
-  const partTimeRemaining = Math.max(0, config.partTimeJobG8DailyLimit - partTimeAttemptCount);
-  const partTimeCandidateKeys = new Set(
-    partTimeCandidates.map((candidate) => attemptKey(candidate.type, candidate.url))
-  );
-  let selectedPartTime = 0;
-  for (const candidate of partTimeCandidates) {
-    if (selectedPartTime >= partTimeRemaining || remainingDaily() <= 0) break;
-    selected.push(candidate);
-    selectedKeys.add(attemptKey(candidate.type, candidate.url));
-    selectedPartTime += 1;
-  }
-
-  // JobG8 is the commercial priority. Every available JobG8 candidate can use
-  // the remaining quota; its old 160-slot reserve is a minimum, not a ceiling.
-  const isJobG8 = (candidate: IndexingCandidate) => candidate.source === 'jobg8';
-  for (const candidate of available) {
-    if (!isJobG8(candidate) || candidate.lane === 'deletion' ||
-        partTimeCandidateKeys.has(attemptKey(candidate.type, candidate.url)) ||
-        selectedKeys.has(attemptKey(candidate.type, candidate.url))) continue;
-    if (remainingDaily() <= 0) break;
-    selected.push(candidate);
-    selectedKeys.add(attemptKey(candidate.type, candidate.url));
-  }
-
-  // Non-paying sources are capped at 10% of the 200-call daily allowance.
-  // Unused JobG8 capacity is never released to them.
-  const nonJobG8Remaining = Math.max(0, config.newNonJobg8Reserve - previousNonJobG8);
-  for (const candidate of available) {
-    if (isJobG8(candidate) || candidate.lane === 'deletion' || selectedKeys.has(attemptKey(candidate.type, candidate.url))) continue;
-    if (remainingDaily() <= 0 || selected.filter((item) => !isJobG8(item) && item.lane !== 'deletion').length >= nonJobG8Remaining) break;
-    if (isWhatJobsUrl(candidate.url) && previousWhatJobs + selected.filter(i => i.type === 'URL_UPDATED' && isWhatJobsUrl(i.url)).length >= whatJobsCap) continue;
-    selected.push(candidate);
-    selectedKeys.add(attemptKey(candidate.type, candidate.url));
-  }
-
-  // The 25-slot part-time slice is a priority, not a hard ceiling when
-  // the ordinary allocations leave quota unused. Preserve queue ordering
-  // and never displace any candidate selected by the existing rules.
-  for (const candidate of partTimeCandidates) {
-    if (remainingDaily() <= 0) break;
-    const key = attemptKey(candidate.type, candidate.url);
-    if (selectedKeys.has(key)) continue;
-    selected.push(candidate);
-    selectedKeys.add(key);
-  }
-
+  take(whatJobs, trialSlots);
+  // Unfilled family/early-career slots return to JobG8; no dedicated part-time allocation.
+  take(commercial, remaining());
+  // Preserve existing NHS/other fallback, never expand the shared cap, and never exceed the WhatJobs cap.
+  const fallback = updates.filter(c => c.source !== 'jobg8' && !isWhatJobsIndexingUrl(c.url))
+    .sort((a,b) => config.selectionDate ? compareWindowCandidates(a,b,config.selectionDate) : compareCandidates(a,b));
+  take(fallback, nonJobG8Remaining());
   return selected;
 }
 
@@ -297,6 +264,29 @@ export function quotaPartTime(job: Pick<QuotaJob,'title'|'work_pattern'|'employm
   return /\bpart[\s-]*time\b/i.test([job.work_pattern,job.employment_type].join(' '));
 }
 
+export function isEarlyCareerTitle(title: string): boolean {
+  const t = title.toLowerCase().replace(/[–—-]/g, ' ');
+  return /\b(?:graduate|trainee|junior|entry level|school leaver|apprentice|apprenticeship|assistant accountant)\b/.test(t);
+}
+
+export function commercialBucket(job: QuotaJob): CommercialBucket | undefined {
+  const family = primaryIndexingFamily(job);
+  if (!family) return undefined;
+  if (isEarlyCareerTitle(job.title)) return 'early_career';
+  if (family === 'Finance / Accounts') return 'finance';
+  if (family === 'Legal Assistant / Paralegal') return 'legal';
+  if (family === 'Marketing') return 'marketing';
+  return 'admin';
+}
+
+export function preferredSalaryBand(job: Pick<QuotaJob, 'salary_min'|'salary_max'|'salary_period'>): boolean {
+  const raw = (job.salary_min || job.salary_max || '').replace(/[,£]/g, '');
+  const unit = (job.salary_period || '').toLowerCase();
+  const multiplier = /hour|^hr$/.test(unit) ? 1950 : /day|daily/.test(unit) ? 260 : /week/.test(unit) ? 52 : /month/.test(unit) ? 12 : /annual|year|annum/.test(unit) ? 1 : 0;
+  const salary = Number(raw) * multiplier;
+  return salary >= 23000 && salary <= 35000;
+}
+
 export function quotaTitleFit(title:string):number {
   return /\b(?:administrator|administrative assistant|executive assistant|receptionist|accounts? assistant|accounts? payable|accounts? receivable|credit controller|bookkeeper|payroll administrator|purchase ledger|finance assistant|legal assistant|legal secretary|paralegal|conveyancing assistant|marketing assistant|marketing executive|marketing coordinator)\b/i.test(title) ? 1 : 0;
 }
@@ -304,14 +294,12 @@ export function quotaTitleFit(title:string):number {
 export function quotaEligible(job:QuotaJob):boolean {
   if (!primaryIndexingFamily(job)) return false;
   const t=job.title.replace(/[–—-]/g,' ');
-  // Narrow exception for the owner-approved Graduate Finance Assistant title only.
-  if (/\bgraduate\b/i.test(t) && !/\bgraduate finance assistant\b/i.test(t)) return false;
   if (/\b(?:senior|head of|marketing manager|marketing project manager|brand manager|customer service advisors?|service desk|helpdesk|recovery worker|wellbeing coordinator|support worker|engineering lead|principal engineer|software developer|web developer|service advisor|drivers?)\b/i.test(t)) return false;
   if (/\b(?:speaking|language required|bilingual)\b/i.test(t)) return false;
   if (/\b(?:manager|director)\b/i.test(t) && /\b(?:marketing|brand|digital|ecommerce|e commerce|social media|seo|ppc)\b/i.test(t)) return false;
   const annual=(n:number,period:string)=> n * (/hour|^hr$/i.test(period)?1950:/day|daily/i.test(period)?260:/week/i.test(period)?52:/month/i.test(period)?12:1);
   const raw=(job.salary_min || job.salary_max || '').replace(/[,£]/g,'');
-  if (raw && Number.isFinite(Number(raw)) && annual(Number(raw),job.salary_period||'')>=45000) return false;
+  if (raw && Number.isFinite(Number(raw)) && annual(Number(raw),job.salary_period||'')>50000) return false;
   // Only explicit salary-labelled amounts, or currency amounts in the title.
   const amount=/(?:£\s*|GBP\s*)(\d[\d,]*(?:\.\d+)?)(k\b)?(?:\s*(?:-|–|to)\s*£?\s*\d[\d,.]*k?)?\s*(per\s+(?:hour|day|week|month|annum|year)|\/(?:hr|hour|day|week|month)|p\.?a\.?|hourly|daily|a year)?/gi;
   const description=(job.description||'').replace(/<[^>]*>/g,' ');
@@ -320,7 +308,7 @@ export function quotaEligible(job:QuotaJob):boolean {
     for (const m of source.matchAll(amount)) {
       const n=Number(m[1].replace(/,/g,''))*(m[2]?1000:1);
       const unit=(m[3]||'').replace(/^per\s+|^\//i,'');
-      if (annual(n,unit)>=45000) return false;
+      if (annual(n,unit)>50000) return false;
     }
   }
   return true;

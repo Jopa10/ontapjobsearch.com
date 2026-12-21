@@ -175,3 +175,19 @@ test('valid expiry is emitted and invalid expiry fails closed', () => {
   );
   assert.equal(invalid, null);
 });
+
+test('explicit employer salary range and factual employment type are emitted', () => {
+  const schema=buildJobPostingSchema(job(), 'https://example.com/jobs/job-1');
+  assert.deepEqual(schema?.baseSalary, {'@type':'MonetaryAmount',currency:'GBP',value:{'@type':'QuantitativeValue',unitText:'YEAR',minValue:25000,maxValue:28000}});
+  assert.equal(schema?.employmentType,'FULL_TIME');
+  const hourly=buildJobPostingSchema(job({salary_text:'£14.50 per hour',salary_min:'14.50',salary_max:'14.50',salary_period:'Hourly',work_pattern:'Part Time',employment_type:'Temporary'}),'https://example.com/jobs/job-1');
+  assert.deepEqual(hourly?.baseSalary,{'@type':'MonetaryAmount',currency:'GBP',value:{'@type':'QuantitativeValue',unitText:'HOUR',value:14.5}});
+  assert.deepEqual(hourly?.employmentType,['PART_TIME','TEMPORARY']);
+});
+test('unknown, estimated, ambiguous or conflicting visible salary is omitted; permanent alone is not full time',()=>{
+  for(const salary_text of ['','Competitive','£25,000 - £28,000 per year pro rata','£25,000 OTE','£26,000 per annum','£25,000 - £28,000']){
+    const schema=buildJobPostingSchema(job({salary_text,work_pattern:'',employment_type:'Permanent'}),'https://example.com/jobs/job-1');
+    assert.equal(schema?.baseSalary,undefined,salary_text);
+    assert.equal(schema?.employmentType,undefined);
+  }
+});
