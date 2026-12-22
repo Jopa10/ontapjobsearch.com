@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Remove owner-excluded JobG8 Accountant titles from every live app JSON page."""
+"""Remove JobG8 Accountant rows that fail the shared Finance policy."""
 
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ def atomic_write(path: Path, content: str) -> None:
 
 
 def enforce_exclusion(app_dir: Path) -> dict[str, int]:
-    """Filter JobG8 Accountant rows from all JSON array pages under ``app_dir``."""
+    """Filter ineligible JobG8 Accountant rows from all JSON array pages under ``app_dir``."""
     removed_by_file: dict[str, int] = {}
     if not app_dir.is_dir():
         raise ValueError(f"app directory does not exist: {app_dir}")
@@ -64,12 +64,12 @@ def main() -> int:
     removed = enforce_exclusion(args.app_dir)
     total = sum(removed.values())
     if not total:
-        print("No JobG8 Accountant titles found in live app JSON pages.")
+        print("No ineligible JobG8 Accountant rows found in live app JSON pages.")
         return 0
 
     for path, count in removed.items():
-        print(f"Removed {count} JobG8 Accountant title(s) from {path}")
-    print(f"Removed {total} JobG8 Accountant title(s) from live app JSON pages.")
+        print(f"Removed {count} ineligible JobG8 Accountant row(s) from {path}")
+    print(f"Removed {total} ineligible JobG8 Accountant row(s) from live app JSON pages.")
     return 0
 
 
