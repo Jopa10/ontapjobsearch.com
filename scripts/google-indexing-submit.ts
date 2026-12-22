@@ -2,11 +2,13 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import Papa from 'papaparse';
+import { Pool } from 'pg';
 import { cleanEmployerName, employerFactLabel } from '../lib/job-facts';
 import { buildJobPostingSchema, explicitBaseSalary } from '../lib/job-posting-schema';
 import { getPublishedJobs, type PublishedJob } from '../lib/published-jobs';
 import {
   attemptKey,
+  applyDeletionVisibility,
   createDeletionCandidate,
   daysAgo,
   pacificDate,
@@ -101,6 +103,7 @@ type RunStatus = 'noop' | 'dry-run' | 'success' | 'partial' | 'failure';
 type PriorityAuditEntry = { url: string; title: string | null; source: IndexingSource; reason: string; postedDate: string; firstSkippedDate?: string; priority: number | null };
 type RunReport = {
   commercialBuckets: Record<string, number>;
+  deletionVisibility: DeletionVisibilityReport;
   priorityAudit: { counts: Record<string, number>; entries: PriorityAuditEntry[] };
   status: RunStatus;
   mode: 'live' | 'dry-run';
@@ -398,8 +401,10 @@ function buildCandidates(
     priorityAuditEntries.push({ url, title: item?.job.title ?? null, source: item?.source ?? skipped?.source ?? 'unknown',
       reason, postedDate: item?.postedDate ?? skipped?.postedDate ?? '', firstSkippedDate: skipped?.firstSkippedDate, priority });
   };
+  // A live vacancy with incomplete schema is not an expired vacancy.
+  const publishedUrls = new Set(getPublishedJobs().map(job => jobUrl(job.job_id)));
   for (const url of Object.keys(state.submitted)) {
-    if (current.has(url)) continue;
+    if (current.has(url) || publishedUrls.has(url)) continue;
     if (migratedFromV1) {
       delete state.submitted[url];
       delete state.observed[url];
@@ -550,8 +555,56 @@ function reportAndLog(report: RunReport) {
   console.log(`Candidates by source: ${JSON.stringify(report.candidateSources)}`);
   console.log(`Selected by source: ${JSON.stringify(report.selectedSources)}`);
   console.log(`Selected by commercial allocation: ${JSON.stringify(report.commercialBuckets)}`);
+  console.log(`Deletion visibility evidence: ${JSON.stringify(report.deletionVisibility)}`);
   console.log('Dedicated part-time priority removed; part-time jobs compete in ordinary occupational allocations.');
   console.log(report.message);
+}
+
+type DeletionVisibilityReport = {
+  status: 'available' | 'stale' | 'unavailable' | 'no_candidates';
+  settledThrough: string | null;
+  pending: number;
+  eligible: number;
+  deferred: number;
+  selected?: Array<{url: string; clicks: number; impressions: number; lastVisibleDate: string}>;
+};
+
+async function loadDeletionVisibility(candidates: IndexingCandidate[], date: string): Promise<DeletionVisibilityReport> {
+  const pending = candidates.filter(c => c.type === 'URL_DELETED').length;
+  const report: DeletionVisibilityReport = {status:'no_candidates',settledThrough:null,pending,eligible:0,deferred:pending};
+  if (!pending) return report;
+  const url = process.env.ONTAP_NEON_PROD_DAILY_WRITE_URL?.trim();
+  if (!url) {
+    console.warn('Deletion evidence unavailable: no Neon connection; defer removals and release quota to JobG8.');
+    return {...report,status:'unavailable'};
+  }
+  const pool = new Pool({connectionString:url,max:1,connectionTimeoutMillis:10000,statement_timeout:15000});
+  try {
+    const from = daysAgo(date,14), through = daysAgo(date,3);
+    const result = await pool.query<{latest_date:string|null}>(
+      'SELECT max(report_date)::text AS latest_date FROM ontap_shadow.google_job_listing_daily_totals WHERE report_date <= $1::date', [through]);
+    const latest = result.rows[0]?.latest_date ?? null;
+    report.settledThrough = latest;
+    if (!latest || latest < daysAgo(date,5)) {
+      console.warn('Deletion evidence stale or missing; defer removals and release quota to JobG8.');
+      return {...report,status:'stale'};
+    }
+    const {rows} = await pool.query<{url:string;report_date:string;clicks:number;impressions:number}>(
+      `SELECT p.page_url AS url, p.report_date::text AS report_date, p.clicks, p.impressions
+       FROM ontap_shadow.google_job_listing_daily_pages p
+       JOIN ontap_shadow.google_job_listing_daily_totals t USING (report_date)
+       WHERE p.report_date BETWEEN $1::date AND $2::date AND p.impressions > 0`, [from,latest]);
+    const eligible = applyDeletionVisibility(candidates, rows.map(r=>({
+      url:r.url,reportDate:r.report_date,clicks:Number(r.clicks),impressions:Number(r.impressions)
+    })),date);
+    return {...report,status:'available',eligible,deferred:pending-eligible};
+  } catch {
+    // Never print connection details or block the commercial submissions.
+    console.warn('Deletion evidence query unavailable; defer removals and release quota to JobG8.');
+    return {...report,status:'unavailable'};
+  } finally {
+    await pool.end().catch(()=>undefined);
+  }
 }
 
 async function main() {
@@ -572,6 +625,7 @@ async function main() {
     prepared.migrationFresh,
     prepared.migratedFromV1
   );
+  const deletionVisibility = await loadDeletionVisibility(built.candidates,date);
   const policyAttempts: AttemptSummary[] = state.day.attempts.map((attempt) => ({
     ...attempt,
     commercialBucket: attempt.commercialBucket ?? (current.get(attempt.url)?.job ? commercialBucket(current.get(attempt.url)!.job) : undefined),
@@ -638,6 +692,7 @@ async function main() {
   }, {}), entries: priorityEntries };
   const base = {
     priorityAudit,
+    deletionVisibility: {...deletionVisibility, selected: selected.flatMap(c => c.type === 'URL_DELETED' && c.deletionVisibility ? [{url:c.url, ...c.deletionVisibility}] : [])},
     commercialBuckets: selected.reduce<Record<string,number>>((counts,c) => {
       const key = c.type === 'URL_DELETED' ? 'deletion' : c.source === 'jobg8' ? (c.commercialBucket ?? 'unclassified') : c.url.includes('/whatjobs-') ? 'whatjobs' : c.source;
       counts[key] = (counts[key] ?? 0) + 1;
