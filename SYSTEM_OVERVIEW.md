@@ -7,6 +7,8 @@ This is the short owner view of how Ontap is organised. It mirrors the five cano
 
 ## Recent canonical changes
 
+- 22 December 2026 — **Owner daily one-page publication overview (proposed):** after the normal verified morning deployment and regional report, generate and email a single landscape A4 PDF showing unique vacancies, regions, cities, dedicated core-family pages, separate Off (general office) pages, occupations and London. Grey dash means no page, red means empty live page. Uses the existing private Brevo configuration and one email per UK publication date; no ChatGPT usage or extra website deployment. The PDF is also available in Actions for seven days. Delivery failure never blocks publication; verify the first normal run.
+
 - 22 December 2026 — **AI and the future of office jobs:** owner-approved editorial article at `/ai-at-work/ai-and-the-future-of-office-jobs` links the latest US research to practical UK office tasks and Ontap’s November advert snapshot. Linked from the AI at Work hub and sitemap; article and breadcrumb schema; no change to vacancy selection, inventory or indexing policy. Verify availability after the authorised deployment.
 
 **22 December 2026 — evidence-led deletion allocation:** retain a maximum of 20 removals within the 200 Pacific-day notifications, but only submit previously notified vacancies absent from the complete published inventory when settled Google Job Listing page metrics in Production Neon show positive impressions strictly after the first missing date, within the trailing 14 Pacific calendar days (through day minus 3). Rank by clicks, most recent visibility, then impressions, existing missing-expiry risk and URL. If metrics are unavailable or latest settled capture is older than five days, defer all deletions rather than spending quota blindly; unused deletion slots flow to eligible JobG8. The queue remains tracked and no historical state is purged; recent impressions indicate visibility on the report date, not confirmed current index membership. New selection is independent of supplier feeds and publication. Report pending, eligible, deferred, evidence status and date; verify the next scheduled indexing run.
@@ -270,6 +272,8 @@ Ontap remains positioned around useful job discovery for ordinary workers in an 
 NHS/public-sector inventory is an advantage for switchers and existing sector workers, but it must remain subordinate to the overall Ontap proposition. Generic regional discovery should not be swamped by NHS: the hard 20% source ceiling and the 4+1 display rhythm both enforce that principle. The London sector-view trial surfaces explicit NHS/public/charity interest without changing the underlying generic-page source ceiling, canonical URL or server-rendered inventory.
 
 ## 5. Operations / infrastructure
+
+The owner daily A4 PDF is generated separately after verified morning publication and emailed once per day using the existing private Brevo sender. The four family columns distinguish dedicated pages from Off (general office pages). A copy is kept for seven days in GitHub Actions. Failed PDF/email delivery is independent of successful website publication.
 
 Temporary GitHub progress-check errors are retried against the existing publication job, allowing successful output to proceed automatically to deployment. A genuinely failed job or prolonged loss of status still stops the shared release; this does not rerun the feed or start duplicate builds.
 

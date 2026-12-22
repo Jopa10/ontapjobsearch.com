@@ -28,6 +28,8 @@ permissions:
 jobs:
   build-overview:
     runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.deployed.outputs.sha }}
 
     steps:
       - name: Verify the referenced production deployment succeeded
@@ -212,3 +214,129 @@ jobs:
             echo
             sed -n '1,150p' pipeline/reports-daily/daily-region-overview.md
           } >> "$GITHUB_STEP_SUMMARY"
+
+  owner-publication-dashboard:
+    name: Email owner single-page publication overview
+    needs: build-overview
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.deployment_run_id != '' && needs.build-overview.result == 'success' }}
+    continue-on-error: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    environment: ontap-brevo-private-test
+    permissions:
+      actions: read
+      contents: read
+    env:
+      VERIFIED_SHA: ${{ needs.build-overview.outputs.sha }}
+      DEPLOYMENT_RUN_ID: ${{ inputs.deployment_run_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Verify current morning receipt and reserve only unsent dates
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$DEPLOYMENT_RUN_ID" =~ ^[0-9]+$ ]]
+          [[ "$VERIFIED_SHA" =~ ^[0-9a-f]{40}$ ]]
+          gh run view "$DEPLOYMENT_RUN_ID" --json name,headBranch,conclusion,status,createdAt > "$RUNNER_TEMP/dashboard-deploy.json"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from pipeline.scripts.jobg8_daily_cycle import eligible_deployment, london_now
+          from pipeline.scripts.verify_overview_production import resolve
+          now = london_now()
+          if not eligible_deployment(json.loads(Path(os.environ["RUNNER_TEMP"], "dashboard-deploy.json").read_text()), now):
+              raise SystemExit("Not an eligible current morning publication")
+          resolve(expected=os.environ["VERIFIED_SHA"])
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print("date="+now.date().isoformat(), file=out)
+          PY
+          day="$(TZ=Europe/London date +%F)"
+          name="ontap-owner-publication-dashboard-$day"
+          prior="$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/artifacts" -f name="$name" --jq '.total_count')"
+          [[ "$prior" =~ ^[0-9]+$ ]]
+          if [ "$prior" != 0 ]; then
+            echo "Owner dashboard already reserved today; no repeat email." >> "$GITHUB_STEP_SUMMARY"
+            echo "send=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "send=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Preserve verified report and reporting-only tools
+        if: steps.gate.outputs.send == 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/owner-dashboard"
+          cp pipeline/reports-daily/daily-region-overview.md "$RUNNER_TEMP/owner-dashboard/report.md"
+          cp pipeline/scripts/owner_publication_dashboard.py pipeline/scripts/send_owner_publication_dashboard.py pipeline/scripts/verify_overview_production.py "$RUNNER_TEMP/owner-dashboard/"
+          cp scripts/owner-publication-counts.ts "$RUNNER_TEMP/owner-dashboard/"
+          git checkout --detach "$VERIFIED_SHA"
+          cp "$RUNNER_TEMP/owner-dashboard/owner-publication-counts.ts" scripts/owner-publication-counts.ts
+          python - <<'PY'
+          from pathlib import Path
+          from pipeline.scripts.jobg8_daily_cycle import load_state, valid_morning_marker, london_now
+          if not valid_morning_marker(load_state(Path("pipeline/reports-daily/jobg8-daily-cycle-state.json")), london_now().date().isoformat()):
+              raise SystemExit("No valid morning feed marker in deployed inventory")
+          PY
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.send == 'true'
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.send == 'true'
+        with:
+          node-version: '24'
+      - name: Generate and validate private A4 PDF
+        if: steps.gate.outputs.send == 'true'
+        env:
+          REPORT_DATE: ${{ steps.gate.outputs.date }}
+        run: |
+          set -euo pipefail
+          started=$SECONDS
+          python -m pip install reportlab pypdf
+          npm exec --yes --package=tsx -- tsx scripts/generate-search-index.ts
+          npm exec --yes --package=tsx -- tsx scripts/owner-publication-counts.ts "$RUNNER_TEMP/owner-dashboard/counts.json"
+          target="$RUNNER_TEMP/owner-dashboard/Ontap-Daily-Publication-Overview-$REPORT_DATE.pdf"
+          python "$RUNNER_TEMP/owner-dashboard/owner_publication_dashboard.py" --report "$RUNNER_TEMP/owner-dashboard/report.md" --counts "$RUNNER_TEMP/owner-dashboard/counts.json" --date "$REPORT_DATE" --sha "$VERIFIED_SHA" --output "$target"
+          python - "$target" <<'PY'
+          from pypdf import PdfReader
+          import sys
+          pdf=PdfReader(sys.argv[1])
+          assert len(pdf.pages)==1
+          page=pdf.pages[0]
+          assert abs(float(page.mediabox.width)-841.89)<1 and abs(float(page.mediabox.height)-595.28)<1
+          PY
+          python "$RUNNER_TEMP/owner-dashboard/send_owner_publication_dashboard.py" --pdf "$target" --date "$REPORT_DATE" --dry-run
+          python "$RUNNER_TEMP/owner-dashboard/verify_overview_production.py" --check-sha "$VERIFIED_SHA"
+          echo "Owner PDF generation took $((SECONDS-started)) seconds, including dependencies and inventory." >> "$GITHUB_STEP_SUMMARY"
+
+      # A private date-named artifact is an at-most-once reservation. No
+      # automatic retry after an uncertain Brevo send; the PDF remains downloadable.
+      - name: Store PDF and claim today's delivery
+        if: steps.gate.outputs.send == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ontap-owner-publication-dashboard-${{ steps.gate.outputs.date }}
+          path: ${{ runner.temp }}/owner-dashboard/Ontap-Daily-Publication-Overview-${{ steps.gate.outputs.date }}.pdf
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Email only the approved owner
+        if: steps.gate.outputs.send == 'true'
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          REPORT_DATE: ${{ steps.gate.outputs.date }}
+        run: |
+          set -euo pipefail
+          [[ "$(TZ=Europe/London date +%F)" == "$REPORT_DATE" ]]
+          python "$RUNNER_TEMP/owner-dashboard/verify_overview_production.py" --check-sha "$VERIFIED_SHA"
+          python "$RUNNER_TEMP/owner-dashboard/send_owner_publication_dashboard.py" --pdf "$RUNNER_TEMP/owner-dashboard/Ontap-Daily-Publication-Overview-$REPORT_DATE.pdf" --date "$REPORT_DATE"
+          echo "Owner dashboard accepted for delivery by Brevo." >> "$GITHUB_STEP_SUMMARY"
+

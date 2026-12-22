@@ -1,0 +1,62 @@
+import base64
+from datetime import date
+from pathlib import Path
+import tempfile
+import unittest
+from pypdf import PdfReader
+from scripts.owner_publication_dashboard import parse_report, render
+from scripts.send_owner_publication_dashboard import payload, RECIPIENT
+
+DAY=date(2026,12,22)
+SHA="a"*40
+REPORT=f"""# Ontap daily regional overview
+
+Production source commit: `{SHA}`
+Generated: 2026-12-22T08:20:47+00:00
+
+## SITEWIDE RECONCILIATION
+| Unique live jobs | 7 |
+| Unique JobG8 jobs | 6 |
+| Unique non-JobG8 jobs | 1 |
+
+## PAGES
+| Detail | City | Chesterfield | All roles | /chesterfield/jobs | 1 | | Yes |
+| Detail | City | Altrincham | admin and office jobs | /altrincham/service-administrator-jobs | 1 | 4 | Yes |
+| Detail | City | Redditch | All roles | /redditch/jobs | 1 | | Yes |
+
+## LIVE
+| Region | Service admin | Support worker | Sales advisor | Paralegal | Marketing | Finance / Accounts | HR / Recruitment | CS / Contact centre |
+| Cheshire | 4 | | | | | CHECK | | |
+
+## HEADLINE
+| Live slice placements | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+"""
+COUNTS={"total":7,"broad":{"/chesterfield/jobs":3,"/redditch/jobs":0},
+        "dedicated":{"/altrincham/service-administrator-jobs":4},"occupations":[{"name":"Accounts Assistant","london":False,"count":1}],"london":[]}
+
+class DashboardTest(unittest.TestCase):
+    def test_distinguishes_page_absent_empty_and_broad(self):
+        d=parse_report(REPORT,COUNTS,DAY,SHA)
+        cities=dict(d["cities"])
+        self.assertEqual(cities["Chesterfield"],[None,None,None,None,3])
+        self.assertEqual(cities["Altrincham"],[4,None,None,None,None])
+        self.assertEqual(cities["Redditch"],[None,None,None,None,0])
+        self.assertEqual(d["regions"][0][1],[4,"CHECK",None,None])
+    def test_fail_closed(self):
+        for report,counts,day,sha in [(REPORT,COUNTS,DAY,"b"*40),(REPORT,COUNTS,date(2026,12,21),SHA),
+            (REPORT,{**COUNTS,"total":8},DAY,SHA),(REPORT,{**COUNTS,"broad":{}},DAY,SHA)]:
+            with self.assertRaises(ValueError):parse_report(report,counts,day,sha)
+    def test_pdf_and_private_payload(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/"Ontap-Daily-Publication-Overview-2026-12-22.pdf"
+            render(parse_report(REPORT,COUNTS,DAY,SHA),path)
+            pdf=PdfReader(path)
+            self.assertEqual(len(pdf.pages),1)
+            self.assertAlmostEqual(float(pdf.pages[0].mediabox.width),841.89,places=1)
+            self.assertAlmostEqual(float(pdf.pages[0].mediabox.height),595.28,places=1)
+            self.assertIn("Chesterfield",pdf.pages[0].extract_text())
+            body=payload(path,DAY)
+            self.assertEqual(body["to"],[{"email":RECIPIENT}])
+            self.assertEqual(base64.b64decode(body["attachment"][0]["content"]),path.read_bytes())
+            self.assertEqual(body["headers"],payload(path,DAY)["headers"])
+if __name__=="__main__":unittest.main()

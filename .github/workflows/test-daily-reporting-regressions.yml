@@ -11,6 +11,11 @@ on:
       - 'pipeline/scripts/live_job_source_counter.py'
       - 'pipeline/scripts/published_job_daily_ledger.py'
       - 'pipeline/scripts/build_verified_region_overview.py'
+      - '.github/workflows/build-daily-region-overview.yml'
+      - 'pipeline/scripts/owner_publication_dashboard.py'
+      - 'pipeline/scripts/send_owner_publication_dashboard.py'
+      - 'pipeline/tests/test_owner_publication_dashboard.py'
+      - 'scripts/owner-publication-counts.ts'
       - 'pipeline/tests/test_owner_daily_status.py'
       - 'pipeline/tests/test_published_job_daily_ledger.py'
       - 'tests/test_live_job_source_counter.py'
@@ -32,8 +37,8 @@ jobs:
           node-version: '24'
       - name: Run isolated reporting and status regressions
         run: |
-          python -m pip install pytest openpyxl
-          PYTHONPATH=.:pipeline python -m pytest -q tests/test_live_job_source_counter.py pipeline/tests/test_published_job_daily_ledger.py pipeline/tests/test_owner_daily_status.py
+          python -m pip install pytest openpyxl reportlab pypdf
+          PYTHONPATH=.:pipeline python -m pytest -q tests/test_live_job_source_counter.py pipeline/tests/test_published_job_daily_ledger.py pipeline/tests/test_owner_daily_status.py pipeline/tests/test_owner_publication_dashboard.py
 
       - name: Build canonical inventory from the PR checkout only
         run: npm exec --yes --package=tsx -- tsx scripts/generate-search-index.ts
@@ -64,3 +69,20 @@ jobs:
           assert actual == dict(expected), (actual, expected)
           print(f"PASS: {len(jobs)} canonical vacancies and every provider count reconcile")
           PY
+
+      - name: Exercise owner dashboard counts using actual website functions (no email)
+        run: |
+          set -euo pipefail
+          npm exec --yes --package=tsx -- tsx scripts/owner-publication-counts.ts "$RUNNER_TEMP/owner-dashboard-counts.json"
+          python - "$RUNNER_TEMP/owner-dashboard-counts.json" <<'PY'
+          import json, sys
+          from pathlib import Path
+          data = json.loads(Path(sys.argv[1]).read_text())
+          jobs = json.loads(Path("generated/published-jobs.json").read_text())
+          broad = json.loads(Path("pipeline/city_pages/broad-city-page-register.json").read_text())
+          assert data["total"] == len(jobs)
+          assert set(data["broad"]) == {r["route"] for r in broad if r["lifecycle_state"] == "active"}
+          assert all(isinstance(n, int) and n >= 0 for n in data["broad"].values())
+          assert data["occupations"] and len(data["london"]) == 5
+          PY
+
