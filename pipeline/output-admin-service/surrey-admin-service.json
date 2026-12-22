@@ -2151,11 +2151,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3024-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3024-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5789505",
@@ -2173,11 +2169,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4411-26-00002",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4411-26-00002",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5781983",
@@ -2195,11 +2187,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3047-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A3047-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5774757",
@@ -2217,11 +2205,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00319",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00319",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5771679",
@@ -2239,11 +2223,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00302",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/L0034-26-00302",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5546948",
@@ -2261,11 +2241,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5706-26-0006",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5706-26-0006",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5730660",
@@ -2283,11 +2259,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5037-26-0000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A5037-26-0000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "A"
   },
   {
     "job_id": "nhs-5792185",
@@ -2305,11 +2277,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0050-26-00003",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0050-26-00003",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   },
   {
     "job_id": "nhs-5775214",
@@ -2327,11 +2295,7 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4478-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4478-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   },
   {
     "job_id": "nhs-5755320",
@@ -2349,10 +2313,6 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00401",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/E0177-26-00401",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B",
-    "advertiser_type": "",
-    "work_pattern": "",
-    "salary_period": "",
-    "posted_date_basis": "source"
+    "hc_tier": "B"
   }
 ]

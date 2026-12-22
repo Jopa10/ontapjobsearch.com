@@ -2,13 +2,13 @@
 
 review_date: 2026-12-22
 
-- Open Administrative & Clerical rows reviewed: 2014
+- Open Administrative & Clerical rows reviewed: 2011
 - Auto/remembered selected: 315
 - Selected HC Tier A: 166
 - Selected HC Tier B: 149
-- POSS awaiting decision: 1581
+- POSS awaiting decision: 1579
 - Excluded: 0
-- HARD_PASS: 118
+- HARD_PASS: 117
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
 
@@ -962,18 +962,6 @@ factual_fingerprint: b5265346710dd48c20c4bba8bad17197565477f17c68d07d9dc8fd63a2b
 
 ---
 action:
-POSS | NHS Jobs | — | Tooting, SW17 0QT | £34186.00 to £37389.00 | Plastic Surgery Skin Navigator
-source_job_id: 5803105
-title: Plastic Surgery Skin Navigator
-employer: St George's University Hospitals NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9200-26-00119
-factual_fingerprint: e45b274a0990b58f8ebe4c361d5b6eaec7bcae1ef38be3e59962271b735ec3fb
----
-
----
-action:
 POSS | NHS Jobs | West Midlands - Birmingham & Solihull | Birmingham, B15 1NT | £57528.00 to £64750.00 | Band 8a Senior Finance Business Partner
 source_job_id: 5803102
 title: Band 8a Senior Finance Business Partner
@@ -1689,7 +1677,7 @@ employer: Betsi Cadwaladr University Health Board
 region: North Wales - East
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00315
-factual_fingerprint: 250d81e4a56744d0cef18a801bde530484af162465bcbf81c28ac5aa18dd08a4
+factual_fingerprint: 6f03030bdb6f89159c9701f24ece00008e563dabd6aebd8affa907015f876b46
 ---
 
 ---
@@ -6346,18 +6334,6 @@ region: Yorkshire - South
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9272-26-00039
 factual_fingerprint: 7760b6a31deebd9864998bb159a84099bcf86f8fe25927af5d38f53e693445f2
----
-
----
-action:
-POSS | NHS Jobs | Hertfordshire | watford, WD18 0HB | £27106.00 to £28850.00 | Band 3- Administrator, Cardiac Catheter Lab
-source_job_id: 5792966
-title: Band 3- Administrator, Cardiac Catheter Lab
-employer: West Hertfordshire Teaching Hospitals NHS Trust
-region: Hertfordshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9360-26-00051
-factual_fingerprint: c5ef321c2368388b3d32cb1365a2d8bc00740834d5ff575adc90f61ea10d4c9a
 ---
 
 ---
