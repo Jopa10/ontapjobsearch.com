@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
   createDeletionCandidate,
+  applyDeletionVisibility,
   pacificDate,
   selectIndexingCandidates,
   isCoreIndexingFamily,
@@ -29,6 +30,7 @@ function candidates(lane: IndexingLane, count: number): IndexingCandidate[] {
     postedDate: `2026-09-${String(30 - (index % 20)).padStart(2, '0')}`,
     qualityScore: 12 - (index % 3),
     deletionRisk: lane === 'deletion' ? 3 : 0,
+    ...(lane === 'deletion' ? {missingSinceDate:'2026-12-10', deletionVisibility:{clicks:0, impressions:1, lastVisibleDate:'2026-12-19'}} : {}),
   }));
 }
 
@@ -60,9 +62,9 @@ test('keeps deletion notifications queued until Google accepts them', () => {
   );
   assert.equal(nextDay.observed.missingSinceDate, '2026-10-09');
   assert.equal(nextDay.candidate.type, 'URL_DELETED');
-  assert.deepEqual(selectIndexingCandidates([nextDay.candidate], [], config), [
-    nextDay.candidate,
-  ]);
+  assert.deepEqual(selectIndexingCandidates([nextDay.candidate], [], config), []);
+  assert.equal(applyDeletionVisibility([nextDay.candidate], [{url,reportDate:'2026-10-10',clicks:0,impressions:1}], '2026-10-13'),1);
+  assert.deepEqual(selectIndexingCandidates([nextDay.candidate], [], config), [nextDay.candidate]);
 });
 
 test('uses JobG8 capacity first and caps non-JobG8 jobs at 20', () => {
@@ -269,4 +271,45 @@ test('genuine graduate and trainee roles across core families compete in one buc
   assert.equal(quotaEligible({title:'Graduate Finance Assistant',category:cat,salary_min:'45000',salary_period:'Annual'}),true);
   assert.equal(preferredSalaryBand({salary_min:'30000',salary_period:'Annual'}),true);
   assert.equal(preferredSalaryBand({salary_min:'30000',salary_period:''}),false);
+});
+
+test('only recently visible URLs after disappearance consume deletion slots',()=>{
+  const [a,b,c,d,e,f]=candidates('deletion',6);
+  const rows=[
+    {url:a.url,reportDate:'2026-12-18',clicks:0,impressions:3},
+    {url:b.url,reportDate:'2026-12-17',clicks:1,impressions:2},
+    {url:b.url,reportDate:'2026-12-19',clicks:1,impressions:4},
+    {url:c.url,reportDate:'2026-12-10',clicks:3,impressions:5}, // same day: ambiguous
+    {url:d.url,reportDate:'2026-12-09',clicks:3,impressions:5}, // before removal
+    {url:e.url,reportDate:'2026-12-21',clicks:3,impressions:5}, // not settled
+    {url:f.url,reportDate:'2026-12-19',clicks:0,impressions:0},
+  ];
+  const pending=[a,b,c,d,e,f];
+  assert.equal(applyDeletionVisibility(pending,rows,'2026-12-22'),2);
+  assert.deepEqual(b.deletionVisibility,{clicks:2,impressions:6,lastVisibleDate:'2026-12-19'});
+  const pool=[...pending,...candidates('new_jobg8',250)];
+  const selected=selectIndexingCandidates(pool,[],config);
+  assert.deepEqual(selected.filter(x=>x.type==='URL_DELETED').map(x=>x.url),[b.url,a.url]);
+  assert.equal(selected.filter(x=>x.type==='URL_UPDATED').length,198);
+  assert.equal(selected.length,200);
+});
+
+test('missing visibility evidence releases all deletion capacity; old queue is not discarded',()=>{
+  const pending=candidates('deletion',30);
+  assert.equal(applyDeletionVisibility(pending,[],'2026-12-22'),0);
+  const selected=selectIndexingCandidates([...pending,...candidates('new_jobg8',250)],[],config);
+  assert.equal(selected.filter(x=>x.type==='URL_DELETED').length,0);
+  assert.equal(selected.length,200);
+  assert.equal(pending.length,30);
+});
+
+test('deletion evidence beyond the fourteen-day window is ignored, with daily cap and prior attempts honoured',()=>{
+  const pending=candidates('deletion',30).map(c=>({...c,missingSinceDate:'2026-11-01'}));
+  const rows=pending.map((c,i)=>({url:c.url,reportDate:i===0?'2026-12-07':'2026-12-19',clicks:0,impressions:i+1}));
+  assert.equal(applyDeletionVisibility(pending,rows,'2026-12-22'),29);
+  const prior=selectIndexingCandidates(pending,[],{...config,deletionReserve:5});
+  const selected=selectIndexingCandidates([...pending,...candidates('new_jobg8',250)],prior,config);
+  assert.equal(selected.filter(x=>x.type==='URL_DELETED').length,15);
+  assert.equal(prior.length+selected.length,200);
+  assert.ok(selected.every(c=>c.url!==pending[0].url));
 });

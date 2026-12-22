@@ -19,6 +19,8 @@ export type IndexingCandidate = {
   postedDate: string;
   qualityScore: number;
   deletionRisk: number;
+  missingSinceDate?: string;
+  deletionVisibility?: { clicks: number; impressions: number; lastVisibleDate: string };
   commercialBucket?: CommercialBucket;
   employerPriority?: number;
   financeEarlyCareer?: boolean;
@@ -66,6 +68,7 @@ export function createDeletionCandidate(
       postedDate: '',
       qualityScore: 0,
       deletionRisk: submitted.hasValidThrough ? 1 : 3,
+      missingSinceDate: retainedObservation.missingSinceDate,
     },
   };
 }
@@ -147,6 +150,34 @@ export function compareWindowCandidates(left: IndexingCandidate, right: Indexing
   return compareCandidates(left, right);
 }
 
+// Recent, settled Search Console Job Listing rows: evidence after the first
+// missing date, not a claim that the URL is currently indexed.
+export type DeletionVisibilityRow = { url: string; reportDate: string; clicks: number; impressions: number };
+export function applyDeletionVisibility(candidates: IndexingCandidate[], rows: DeletionVisibilityRow[], date: string): number {
+  const pending = new Map(candidates.filter(c => c.type === 'URL_DELETED').map(c => [c.url,c]));
+  for (const c of pending.values()) delete c.deletionVisibility;
+  for (const row of rows) {
+    const c = pending.get(row.url);
+    if (!c?.missingSinceDate || row.reportDate <= c.missingSinceDate ||
+        row.reportDate < daysAgo(date, 14) || row.reportDate > daysAgo(date, 3) ||
+        !Number.isFinite(row.impressions) || row.impressions <= 0 ||
+        !Number.isFinite(row.clicks) || row.clicks < 0) continue;
+    const previous = c.deletionVisibility;
+    c.deletionVisibility = {
+      clicks: (previous?.clicks ?? 0) + row.clicks,
+      impressions: (previous?.impressions ?? 0) + row.impressions,
+      lastVisibleDate: !previous || previous.lastVisibleDate < row.reportDate ? row.reportDate : previous.lastVisibleDate,
+    };
+  }
+  return [...pending.values()].filter(c => c.deletionVisibility).length;
+}
+
+function compareDeletionVisibility(a: IndexingCandidate, b: IndexingCandidate): number {
+  const l = a.deletionVisibility!, r = b.deletionVisibility!;
+  return r.clicks - l.clicks || r.lastVisibleDate.localeCompare(l.lastVisibleDate) ||
+    r.impressions - l.impressions || compareCandidates(a,b);
+}
+
 /** Commercial trial: allocations are targets, not ceilings; protect the shared ledger. */
 function compareCommercial(left: IndexingCandidate, right: IndexingCandidate, date?: string): number {
   if (date) {
@@ -191,7 +222,7 @@ export function selectIndexingCandidates(
     }
   };
 
-  take(available.filter(c => c.type === 'URL_DELETED').sort(compareCandidates),
+  take(available.filter(c => c.type === 'URL_DELETED' && c.deletionVisibility && c.deletionVisibility.impressions > 0).sort(compareDeletionVisibility),
     Math.max(0, config.deletionReserve - previousAttempts.filter(a => a.type === 'URL_DELETED').length));
 
   // WhatJobs has five protected trial slots, always within the existing overall non-JobG8 cap.

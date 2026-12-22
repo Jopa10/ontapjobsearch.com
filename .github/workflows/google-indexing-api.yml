@@ -177,11 +177,10 @@ jobs:
           GOOGLE_INDEXING_SMOKE_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.smoke_test && 'true' || 'false' }}
           GOOGLE_INDEXING_DAILY_QUOTA: '200'
           GOOGLE_INDEXING_NEW_NON_JOBG8_RESERVE: '20'
+          # Maximum only; spend on recently visible expired URLs, return unused slots to JobG8.
           GOOGLE_INDEXING_DELETION_RESERVE: '20'
+          ONTAP_NEON_PROD_DAILY_WRITE_URL: ${{ secrets.ONTAP_NEON_PROD_DAILY_WRITE_URL }}
           GOOGLE_INDEXING_SKIPPED_WINDOW_DAYS: '7'
-          # New JobG8 part-time URLs have a 25/day priority slice. Fresh candidates first,
-          # then newest pending batches; within each batch, popular markets then
-          # newest posted/first-seen dates are selected. Overflow stays queued.
           # Non-JobG8 new URLs remain capped at 20 submissions/day.
           GOOGLE_INDEXING_RUN_REPORT: ${{ runner.temp }}/google-indexing-run.json
           GOOGLE_INDEXING_ANALYTICS_PATH: ${{ runner.temp }}/google-indexing-attempts.jsonl
@@ -274,6 +273,7 @@ jobs:
               [{data: 'Allowance remaining', header: true}, String(report?.allowanceRemaining ?? 'unknown')],
               [{data: 'Selected lanes', header: true}, report?.selected ? JSON.stringify(report.selected) : 'unknown'],
               [{data: 'Commercial allocation selected', header: true}, report?.commercialBuckets ? JSON.stringify(report.commercialBuckets) : 'unknown'],
+              [{data: 'Deletion visibility evidence', header: true}, report?.deletionVisibility ? JSON.stringify(report.deletionVisibility) : 'unknown'],
               [{data: 'Live by source', header: true}, report?.liveBySource ? JSON.stringify(report.liveBySource) : 'unknown'],
               [{data: 'Candidates by source', header: true}, report?.candidateSources ? JSON.stringify(report.candidateSources) : 'unknown'],
               [{data: 'Selected by source', header: true}, report?.selectedSources ? JSON.stringify(report.selectedSources) : 'unknown'],

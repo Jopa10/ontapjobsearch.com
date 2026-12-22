@@ -10,6 +10,7 @@ on:
       - 'tests/google-indexing-policy.test.ts'
       - 'database/shadow/006_google_indexing_published_families.sql'
       - 'database/shadow/005_google_indexing_submissions.sql'
+      - 'database/shadow/004_google_job_listing_daily_pages.sql'
       - '.github/workflows/google-indexing-api.yml'
       - '.github/workflows/replay-google-indexing-analytics.yml'
       - '.github/workflows/test-google-indexing-analytics.yml'
@@ -53,6 +54,10 @@ jobs:
             const c = new Client({connectionString:process.env.ONTAP_NEON_PROD_DAILY_WRITE_URL});
             await c.connect();
             await c.query("CREATE SCHEMA ontap_shadow; CREATE ROLE ontap_prod_daily_writer LOGIN PASSWORD 'writer_test'; GRANT USAGE ON SCHEMA ontap_shadow TO ontap_prod_daily_writer");
+            await c.query(fs.readFileSync('database/shadow/004_google_job_listing_daily_pages.sql','utf8'));
+            const settled = new Date(Date.now()-3*86400000).toLocaleDateString('en-CA',{timeZone:'America/Los_Angeles'});
+            await c.query('INSERT INTO ontap_shadow.google_job_listing_daily_totals (report_date,clicks,impressions,page_count,page_clicks_sum,page_impressions_sum,pages_reconcile) VALUES ($1,1,3,1,1,3,true)',[settled]);
+            await c.query('INSERT INTO ontap_shadow.google_job_listing_daily_pages (report_date,page_url,clicks,impressions) VALUES ($1,$2,1,3)',[settled,'https://example.test/jobs/deletion-evidence']);
             await c.query(fs.readFileSync('database/shadow/005_google_indexing_submissions.sql','utf8'));
             await c.query(fs.readFileSync('database/shadow/006_google_indexing_published_families.sql','utf8'));
             const {rows: grants} = await c.query("SELECT has_schema_privilege('ontap_prod_daily_writer','ontap_shadow','CREATE') AS schema_create, has_table_privilege('ontap_prod_daily_writer','ontap_shadow.google_indexing_submissions','DELETE') AS table_delete");
@@ -63,6 +68,13 @@ jobs:
             fs.writeFileSync(process.env.GOOGLE_INDEXING_ANALYTICS_PATH, rows.map(x=>JSON.stringify(x)).join('\n')+'\n');
           })().catch(e=>{console.error(e);process.exitCode=1});
           JS
+      - name: Verify settled visibility read as restricted writer (no Google calls)
+        env:
+          ONTAP_NEON_PROD_DAILY_WRITE_URL: postgresql://ontap_prod_daily_writer:writer_test@localhost:5432/analytics_test
+          GOOGLE_INDEXING_RUN_REPORT: /tmp/indexing-visibility-test.json
+        run: |
+          npx tsx scripts/google-indexing-submit.ts --dry-run
+          node -e "const r=require('/tmp/indexing-visibility-test.json'); if(r.deletionVisibility.pending && r.deletionVisibility.status !== 'available') throw Error('Settled evidence read failed'); if(r.selected.deletion !== 0) throw Error('Unmatched fixture must not consume removal quota'); if(r.attempted !== 0) throw Error('Dry run attempted notifications')"
       - uses: actions/upload-artifact@v4
         id: fixture
         with:
