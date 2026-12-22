@@ -1,447 +1,176 @@
 ﻿feed_date,decision,region,title,town,salary_text,manual_override,manual_select,job_id
-2026-12-21,SELECTED,Yorkshire - West,Health Care Assistant,Wakefield,£12.71 - £14 per hour,,,23643_225861961
-2026-12-21,SELECTED,Yorkshire - West,Home Care Assistant,Huddersfield,£13.82 per hour,,,23643_225759371
-2026-12-21,SELECTED,Yorkshire - West,Home Care Assistant,Wakefield,£13.82 per hour,,,23643_225759306
-2026-12-21,SELECTED,Yorkshire - West,Carer Support Worker,Bradford,£12.7 - £12.8 per hour,,,23643_225898527
-2026-12-21,SELECTED,Yorkshire - West,Healthcare Assistant,Huddersfield,"£12.71 per hour (Holiday pay, pension and weekly pay)",,,23643_225904120
-2026-12-21,SELECTED,Yorkshire - West,Complex Care Support Worker - Night or Day,Liversedge,£13 - £18 per hour,,,23643_225927729
-2026-12-21,SELECTED,Yorkshire - West,Support Worker,Bradford,£12.71 - £17.16 per hour (Negotiable),,,23643_225933292
-2026-12-21,SELECTED,Yorkshire - West,Children's Residential Support Worker,Holmfirth,£13.76 - £14.82 per hour,,,108464390
-2026-12-21,SELECTED,Yorkshire - West,Floating Support Worker,Bradford,"£25,585 - £31,239 per annum",,,2665508
-2026-12-21,SELECTED,Yorkshire - West,Support worker,Halifax,£95 - £110 per daily (rate depends on experience and role),,,23643_225948831
-2026-12-21,POSS - YORKSHIRE - WEST,Yorkshire - West,Communication Support Worker,Huddersfield,£30 per hour,,,23643_225898282
-2026-12-21,POSS - YORKSHIRE - WEST,Yorkshire - West,Learning Support Assistant,Wakefield,£95 - £110 per daily,,,23643_225884504
-2026-12-21,POSS - YORKSHIRE - WEST,Yorkshire - West,Behaviour Support Worker,Wakefield,£95 - £120 per daily,,,23643_225897656
-2026-12-21,POSS - YORKSHIRE - WEST,Yorkshire - West,Behaviour Support Worker,Halifax,£95 - £120 per daily,,,23643_225871655
-2026-12-21,SELECTED,Yorkshire - South,Home Care Assistant,Doncaster,£13.65 per hour,,,23643_225759185
-2026-12-21,SELECTED,Yorkshire - South,Home Care Assistant,Brinsworth,£13.65 per hour,,,23643_225759237
-2026-12-21,SELECTED,Yorkshire - South,Night Support worker,Barnsley,£12.71 - £15.82 per hour,,,23643_225865784
-2026-12-21,SELECTED,Yorkshire - South,Casual Children's Residential Support Workers,Brinsworth,£12.71 - £17 per hour,,,23643_225755003
-2026-12-21,SELECTED,Yorkshire - South,Waking Night Rehabilitation Support Worker,Brinsworth,£13.45 per hour,,,23643_225872846
-2026-12-21,SELECTED,Yorkshire - South,Support Worker,Doncaster,£27000 - £28000 per year,,,23643_225879087
-2026-12-21,POSS - YORKSHIRE - SOUTH,Yorkshire - South,Housing Support Worker,Doncaster,£13.6 - £17.55 per hour,,,23643_225946628
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Support Worker Young People,Blyth,£12.85 - £14.2 per hour,,,23643_225864345
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Domiciliary Care Worker,Tyne And Wear,£14.25 - £16 per hour,,,23643_225865950
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Care Assistant - Bank - Care Home,Ashington,£14.8 per hour,,,23643_225866032
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Health Care Assistant,Newcastle Upon Tyne,£12.75 per hour,,,23643_225868399
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Healthcare Assistant,Alnwick,£14.24 - £20.5 per hour (Rates | Weekly),,,23643_225724946
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Domiciliary Care Worker,Wallsend,£25000 - £26000 per year,,,23643_225869280
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Care Assistant,Hebburn,£12.75 per hour,,,23643_225887210
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Support Worker (Valid PMVA Required),Newcastle Upon Tyne,£12 - £14 per hour,,,23643_225888841
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Night Care Assistant,Ashington,£13.21 per hour,,,23643_225892826
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Female Enabling Support Worker,Newcastle Upon Tyne,£13.45 per hour,,,23643_225893261
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Night Care Assistant,Washington,£14.5 per hour,,,23643_225801182
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Childrens Residential Support Worker,Cramlington,£13.5 per hour,,,108087762
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Outreach Worker,Whitley Bay,"£26,436 per annum",,,2583453
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Care Assistant - Bank - Care Home,Bedlington,£15.07 per hour,,,23643_225895448
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Night Care Assistant,Bedlington,£13.45 per hour,,,23643_225892830
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Regional Care Assistant,Bedlington,£14.21 per hour,,,23643_225941151
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Care Assistant - Care Home,Bedlington,£13.45 per hour,,,23643_225941152
-2026-12-21,SELECTED,"North East - Tyneside, Wearside & Northumberland",Healthcare Assistant,Corbridge,£14.27 per hour,,,23643_225943251
-2026-12-21,SELECTED,North East - County Durham & Darlington/Hartlepool,Support Worker Young People,Durham,£12.85 - £14.2 per hour,,,23643_225864365
-2026-12-21,SELECTED,North East - County Durham & Darlington/Hartlepool,Support Worker Young People,Hartlepool,£12.85 - £14.2 per hour,,,23643_225864355
-2026-12-21,SELECTED,North East - County Durham & Darlington/Hartlepool,Care Assistant - Complex Needs,Darlington,£95 - £120 per daily,,,23643_225873176
-2026-12-21,SELECTED,North East - County Durham & Darlington/Hartlepool,Healthcare Assistant,Newton Aycliffe,£12.71 per hour,,,23643_225904093
-2026-12-21,SELECTED,North East - County Durham & Darlington/Hartlepool,Regional Care Assistant,County Durham,£14.21 per hour,,,23643_225943924
-2026-12-21,POSS - NE - Tyneside/Wearside/N'land,"North East - Tyneside, Wearside & Northumberland",Healthcare Assistant,Newcastle Upon Tyne,£16 - £19 per hour (TBC),,,23643_225874331
-2026-12-21,POSS - NE - Tyneside/Wearside/N'land,"North East - Tyneside, Wearside & Northumberland",Learning Support Assistant,South Shields,£92.5 - £120 per hour,,,23643_225944355
-2026-12-21,POSS - NE - Co Durham & Dar/Htlpl,North East - County Durham & Darlington/Hartlepool,Care Assistant - Bank - Care Home,Darlington,£15.58 per hour,,,23643_225912672
-2026-12-21,POSS - NE - Co Durham & Dar/Htlpl,North East - County Durham & Darlington/Hartlepool,Learning Support Assistant,Durham,£82.62 - £120 per daily,,,23643_225919064
-2026-12-21,SELECTED,Sussex,Support Worker,Sussex,£12.71 - £12.8 per hour (Support Worker),,,23643_225868524
-2026-12-21,SELECTED,Sussex,Agency Family Support Worker/Brighton/GBP15-18p/h,Brighton,£15 - £18 per hour,,,23643_225872270
-2026-12-21,SELECTED,Sussex,Rehabilitation Support Worker,Peacehaven,£12.71 - £17.1 per hour,,,23643_225872245
-2026-12-21,SELECTED,Sussex,Agency Family Support Worker/ Eastbourne/GBP15-18 p/h,Brighton,£15 - £18 per hour,,,23643_225874618
-2026-12-21,SELECTED,Sussex,Support Worker,Hastings,£15 - £21 per hour,,,23643_225877481
-2026-12-21,SELECTED,Sussex,Support Worker,Brighton,£15 - £21 per hour,,,23643_225877502
-2026-12-21,SELECTED,Sussex,Residential Support Worker,Hastings,£12.75 per hour,,,23643_225467693
-2026-12-21,SELECTED,Sussex,Female Community Care Assistant,Hove,£13.45 - £14.75 per hour,,,23643_225883715
-2026-12-21,SELECTED,Sussex,Care Assistant - Care Home,Sussex,£14.79 per hour,,,23643_225884536
-2026-12-21,SELECTED,Sussex,Care Assistant,Hailsham,£13.39 per hour,,,23643_225889920
-2026-12-21,SELECTED,Sussex,Enabling Support Worker,Eastbourne,£12.75 per hour,,,23643_225893103
-2026-12-21,SELECTED,Sussex,Adult Support Worker,Lancing,£13.68 - £28.22 per hour,,,23643_225899215
-2026-12-21,SELECTED,Sussex,Care Assistant - Complex Care,Crawley,£17 - £17.5 per hour,,,23643_225908153
-2026-12-21,SELECTED,Sussex,Care Assistant - Complex Care,Eastbourne,£15 - £15.5 per hour,,,23643_225908058
-2026-12-21,SELECTED,Sussex,Aspiring Family Support Worker,Haywards Heath,£102 - £110 per daily,,,23643_225908094
-2026-12-21,SELECTED,Sussex,Care Assistant - Complex Care,Battle,£17 - £17.5 per hour,,,23643_225911456
-2026-12-21,SELECTED,Sussex,Domiciliary Care Assistant,Crawley,£14 - £14.5 per hour,,,23643_225888980
-2026-12-21,SELECTED,Sussex,Support Worker,Eastbourne,£12.85 - £18.4 per hour,,,23643_225919290
-2026-12-21,SELECTED,Sussex,Healthcare Assistant,Hastings,£12.85 - £18.4 per hour,,,23643_225919699
-2026-12-21,SELECTED,Sussex,Healthcare Assistant,Eastbourne,£12.85 - £18.4 per hour,,,23643_225919607
-2026-12-21,SELECTED,Sussex,Healthcare Assistant/Support Worker Worthing,Worthing,£12.85 - £18.4 per hour (Holiday),,,23643_225920378
-2026-12-21,SELECTED,Sussex,Female Healthcare Assistant,Sussex,£12.85 - £18.4 per hour (Holiday),,,23643_225920836
-2026-12-21,SELECTED,Sussex,Healthcare Assistant,Worthing,£13.5 - £15 per hour,,,23643_225928163
-2026-12-21,SELECTED,Sussex,Female Support Worker,Peacehaven,£16.5 per hour (Benefits + holiday pay),,,108419904
-2026-12-21,SELECTED,Sussex,Care Assistant - Bank - Care Home,Southwick,£14.8 per hour,,,23643_225897855
-2026-12-21,SELECTED,Sussex,Healthcare Assistant - Cannulation Skills,Sussex,£17 per hour,,,23643_225938815
-2026-12-21,SELECTED,Sussex,Night Care Assistant,Sussex,£14.5 per hour,,,23643_225938103
-2026-12-21,SELECTED,Sussex,Paediatric Care Assistant - Complex Care,Worthing,£17 - £17.5 per hour,,,23643_225943315
-2026-12-21,SELECTED,Sussex,Support Worker,Sussex,£12.21 - £13.5 per hour,,,23643_225943726
-2026-12-21,SELECTED,Sussex,Residential Support Worker - Children's Residential Home,Hailsham,£13.82 - £17.29 per hour,,,23643_225949876
-2026-12-21,SELECTED,Sussex,Residential Support Worker - Children's Residential Home,Uckfield,£13.82 - £17.29 per hour,,,23643_225949877
-2026-12-21,SELECTED,Sussex,Residential Support Worker - Children's Residential Home,Hastings,£13.82 - £17.29 per hour,,,23643_225949878
-2026-12-21,SELECTED,Sussex,Residential Support Worker - Children's Residential Home,Battle,£13.82 - £17.29 per hour,,,23643_225949879
-2026-12-21,SELECTED,Sussex,Care Assistant - Care Home,Southwick,£13.21 per hour,,,23643_225949776
-2026-12-21,SELECTED,Sussex,Support Worker,Brighton,£14 - £16 per hour,,,23643_222307132
-2026-12-21,SELECTED,Cumbria - South,Childrens Residential Support Worker,Appleby-in-westmorland,£,,,108474143
-2026-12-21,SELECTED,Cumbria - South,Childrens Residential Support Worker,Kirkby Stephen,£,,,108474148
-2026-12-21,POSS - CUMBRIA - SOUTH,Cumbria - South,Childrens Residential Support Worker,Appleby-in-westmorland,£32211 - £34811 per year,,,23643_225942344
-2026-12-21,POSS - CUMBRIA - SOUTH,Cumbria - South,Childrens Residential Support Worker,Kirkby Stephen,£32211 - £34811 per year,,,23643_225942341
-2026-12-21,SELECTED,Hampshire,Support Worker - Help People Live More Independently,Southampton,£13.5 - £16.8 per hour,,,23643_225864158
-2026-12-21,SELECTED,Hampshire,Healthcare Assistant,Lyndhurst,£12.82 per hour,,,23643_223548398
-2026-12-21,SELECTED,Hampshire,Support Worker,Portsmouth,£12.71 - £12.8 per hour (Support Worker),,,23643_225868667
-2026-12-21,SELECTED,Hampshire,Health Care Assistant - Complex Care - Children,Southampton,£16 - £23 per hour,,,23643_225873365
-2026-12-21,SELECTED,Hampshire,Homecare Assistant,Hampshire,£13.5 - £16 per hour,,,23643_225874405
-2026-12-21,SELECTED,Hampshire,Homecare Assistant,Fareham,£14.57 - £21.29 per hour (ex;Medical),,,23643_225874318
-2026-12-21,SELECTED,Hampshire,Domiciliary Homecare Worker,Hampshire,£13.5 - £16 per hour,,,23643_225874474
-2026-12-21,SELECTED,Hampshire,Childrens Support Worker,Southampton,£32290 - £35210 per year,,,23643_225670771
-2026-12-21,SELECTED,Hampshire,Support Worker,Tadley,£25850 per year,,,23643_225880731
-2026-12-21,SELECTED,Hampshire,Care Assistant,Basingstoke,£13.5 - £22 per hour,,,23643_225896963
-2026-12-21,SELECTED,Hampshire,Care Assistant/Support Workers,Southampton,£13.5 - £22 per hour,,,23643_225896545
-2026-12-21,SELECTED,Hampshire,Care Assistant,Portsmouth,£13.5 - £22 per hour,,,23643_225896972
-2026-12-21,SELECTED,Hampshire,Relief Healthcare Support Worker / Portsmouth,Portsmouth,£12.71 - £13 per hour,,,23643_225896902
-2026-12-21,SELECTED,Hampshire,Care Worker,Basingstoke,£17 per hour,,,23643_225904266
-2026-12-21,SELECTED,Hampshire,Emergency Bed Support Worker,Southampton,"£26,986 per annum",,,2583364
-2026-12-21,SELECTED,Hampshire,Support Worker,Southampton,£13.5 - £14.5 per hour,,,23643_225914861
-2026-12-21,SELECTED,Hampshire,Support Worker ( Agency ),Southampton,£12.71 - £14.4 per hour,,,23643_225917664
-2026-12-21,SELECTED,Hampshire,Care Assistant,Totton,£13.05 per hour,,,23643_225919689
-2026-12-21,SELECTED,Hampshire,Children and Families Support Worker,Southampton,£12.85 - £18.4 per hour (Holiday Pay),,,23643_225919023
-2026-12-21,SELECTED,Hampshire,Female Healthcare Asst/Support Worker Waterlooville,Hampshire,£12.85 - £18.4 per hour (Holiday),,,23643_225920255
-2026-12-21,SELECTED,Hampshire,Healthcare Assistant/Support Worker Emsworth,Emsworth,£12.85 - £18.4 per hour (Holiday),,,23643_225919955
-2026-12-21,SELECTED,Hampshire,Children's Support Worker,Southampton,£12.75 - £13 per hour,,,23643_225921487
-2026-12-21,SELECTED,Hampshire,Specialist Care Support Worker,Winchester,£13 - £13.15 per hour,,,108454840
-2026-12-21,SELECTED,Hampshire,Healthcare Assistant,Waterlooville,£13 - £13.2 per hour,,,23643_225933738
-2026-12-21,SELECTED,Hampshire,Post 16 Support worker,Fareham,£26000 - £28000 per year,,,23643_225938565
-2026-12-21,SELECTED,Hampshire,Night Care Assistant,Hampshire,£13.79 per hour,,,23643_225889369
-2026-12-21,SELECTED,Hampshire,Care Assistant - Bank - Care Home,Hampshire,£15.35 per hour,,,23643_225889368
-2026-12-21,SELECTED,Hampshire,Support Worker,Alton,£12.85 - £18.4 per hour (weekly pay),,,23643_225943120
-2026-12-21,SELECTED,Hampshire,Support Worker - Part Time Hours,Andover,£13.06 per hour,,,23643_225943668
-2026-12-21,SELECTED,Hampshire,Support Worker - Full Time,Andover,£13.06 per hour,,,23643_225943648
-2026-12-21,SELECTED,Hampshire,Specialist Care Support Worker,Totton,£13 - £13.15 per hour,,,108467809
-2026-12-21,SELECTED,Hampshire,Healthcare Assistant,Alton,£13.31 - £24.61 per hour,,,23643_225948161
-2026-12-21,SELECTED,Hampshire,Waking Night Support Worker,Tadley,£27456 per year,,,108481452
-2026-12-21,POSS - HAMPSHIRE,Hampshire,Learning Support Assistant,Portsmouth,£96 - £105 per daily,,,23643_225096597
-2026-12-21,POSS - HAMPSHIRE,Hampshire,Learning Support Assistant,Romsey,£95 - £100 per daily,,,23643_225902070
-2026-12-21,POSS - HAMPSHIRE,Hampshire,Learning Support Assistant,Emsworth,£17915 per year (Actual starting salary),,,23643_225929069
-2026-12-21,SELECTED,Berkshire,"Health Care Assistant - Bracknell, RG12",Bracknell,£12.71 - £15 per hour,,,23643_225197233
-2026-12-21,SELECTED,Berkshire,Health Care Assistant,Slough,£13.5 - £15 per hour,,,23643_221686664
-2026-12-21,SELECTED,Berkshire,Classroom Support Worker - Maidenhead,Maidenhead,£90 - £105 per daily,,,23643_225880393
-2026-12-21,SELECTED,Berkshire,Bank Support Worker,Berkshire,£15 per hour (Benefits includes exclusive discounts etc),,,23643_225897988
-2026-12-21,SELECTED,Berkshire,Support Worker,Maidenhead,£12.8 - £13.2 per hour (Holiday pay accrued on top),,,23643_225703936
-2026-12-21,SELECTED,Berkshire,Mental Health Support Worker,Maidenhead,£90 - £100 per daily,,,23643_225907884
-2026-12-21,SELECTED,Berkshire,Autism Support Worker - Slough,Slough,£90 - £100 per daily,,,23643_225907890
-2026-12-21,SELECTED,Berkshire,Mental Health Support Worker- Maidenhead,Maidenhead,£93 - £110 per daily,,,23643_225916677
-2026-12-21,SELECTED,Berkshire,Mental Health Support Worker- Reading,Reading,£93 - £110 per daily,,,23643_225916718
-2026-12-21,SELECTED,Berkshire,Care Assistant,Slough,£14.15 per hour (+ Mileage & Benefits),,,23643_225765913
-2026-12-21,SELECTED,Berkshire,Agency Family Support Worker/Wokingham/£15-18p/h,Wokingham,£15 - £18 per hour,,,23643_225924009
-2026-12-21,SELECTED,Berkshire,Family Support Worker/Reading/£15-18p/h,Reading,£15 - £18 per hour,,,23643_225924043
-2026-12-21,SELECTED,Berkshire,Part Time Care Assistant,Windsor,£14.6 - £31.4 per hour (plus 35p per mile),,,23643_225927412
-2026-12-21,SELECTED,Berkshire,Emotional Support Worker - Maidenhead,Maidenhead,£90 - £110 per daily,,,23643_225928682
-2026-12-21,SELECTED,Berkshire,Behaviour Support Worker - Slough,Slough,£90 - £100 per daily,,,23643_225928684
-2026-12-21,SELECTED,Berkshire,Youth Support Worker - Slough,Slough,£83 - £100 per daily,,,23643_225928687
-2026-12-21,SELECTED,Berkshire,Care Assistant - Bank - Care Home,Wokingham,£14.8 per hour,,,23643_225935263
-2026-12-21,SELECTED,Berkshire,Support Worker,Newbury,£12.71 - £13.82 per hour,,,23643_225943722
-2026-12-21,SELECTED,Berkshire,Residential Support Worker - Children's Residential Home,Maidenhead,£14.5 per hour,,,23643_225945906
-2026-12-21,SELECTED,Berkshire,Emotional Support Worker,Maidenhead,£90 - £110 per daily,,,23643_225951394
-2026-12-21,POSS - BERKSHIRE,Berkshire,Complex Care Workers,Reading,£19 - £28 per hour,,,23643_225473061
-2026-12-21,POSS - BERKSHIRE,Berkshire,Waking Night Support Worker,Bracknell,£31200 - £32300 per year,,,23643_225432422
-2026-12-21,POSS - BERKSHIRE,Berkshire,Recovery Worker,Wokingham,£20 - £24 per hour,,,23643_225927319
-2026-12-21,POSS - BERKSHIRE,Berkshire,Learning Support Assistant,Slough,£95 - £110 per daily (PAYE),,,23643_225865428
-2026-12-21,POSS - BERKSHIRE,Berkshire,Learning Support Assistant,Maidenhead,£22225 - £23795 per year,,,23643_225945684
-2026-12-21,POSS - BERKSHIRE,Berkshire,Learning Support Assistant,Berkshire,£17.5 per hour,,,23643_225936495
-2026-12-21,POSS - BERKSHIRE,Berkshire,Learning Support Assistant,Windsor,£90 - £100 per daily,,,23643_225907896
-2026-12-21,SELECTED,Dorset,Support Worker,Dorset,£12.71 per hour (Flexible shifts),,,23643_225867001
-2026-12-21,SELECTED,Dorset,Healthcare Assistant,Bournemouth,£12.71 per hour (Flexible shifts),,,23643_225866745
-2026-12-21,SELECTED,Dorset,Healthcare Assistant,Dorset,£12.71 per hour (Flexible shifts),,,23643_225867036
-2026-12-21,SELECTED,Dorset,Residential Childcare Worker,Dorset,£12.75 - £13.15 per hour (holiday),,,23643_225867420
-2026-12-21,SELECTED,Dorset,Support Worker,Bournemouth,£12.71 per hour (Flexible shifts),,,23643_225866701
-2026-12-21,SELECTED,Dorset,Family Support Worker,Bournemouth,£12.75 per hour,,,23643_225874639
-2026-12-21,SELECTED,Dorset,Support worker - Blandford Forum,Blandford Forum,£12.85 - £18.4 per hour (Holiday Pay),,,23643_225894056
-2026-12-21,SELECTED,Dorset,Care Assistant/ Support Worker,Dorset,£13.5 - £22 per hour,,,23643_225897357
-2026-12-21,SELECTED,Dorset,Care Assistant,Dorset,"£12.8 - £13.1 per hour (Holiday Pay, Bank Holiday)",,,23643_225804461
-2026-12-21,SELECTED,Dorset,Support Worker Teen Supported Accommodation,Bournemouth,£12.75 - £13.25 per hour,,,23643_225908613
-2026-12-21,SELECTED,Dorset,Care Assistant,Poole,£13.39 per hour,,,23643_225909570
-2026-12-21,SELECTED,Dorset,Care Assistant,Dorchester,£14 - £15 per hour (Travel Time and Mileage Paid),,,23643_225911264
-2026-12-21,SELECTED,Dorset,Care Assistant - Care Home,Ferndown,£13.81 per hour,,,23643_225922423
-2026-12-21,SELECTED,Dorset,Night Care Assistant,Ferndown,£15.06 per hour,,,23643_225925170
-2026-12-21,SELECTED,Dorset,Domestic Care Assistant,Dorchester,£13999 per year,,,108458879
-2026-12-21,SELECTED,Dorset,Night Care Assistant,Dorset,£14.7 per hour,,,23643_225840106
-2026-12-21,SELECTED,Dorset,Night Support Worker,Poole,£27800 per year,,,23643_225935907
-2026-12-21,SELECTED,Dorset,Offender Support Worker,Poole,£27800 per year,,,23643_225935936
-2026-12-21,SELECTED,Dorset,Residential Childcare Support Worker,Dorchester,£12.79 - £14.5 per hour,,,108408513
-2026-12-21,SELECTED,Dorset,Care Assistant - Care Home,Dorset,£14.7 per hour,,,23643_225917010
-2026-12-21,SELECTED,Dorset,Waking Night Support Worker,Sturminster Newton,£13999 per year,,,108462536
-2026-12-21,SELECTED,Dorset,Support Worker,Dorset,£13.15 per hour,,,23643_225661054
-2026-12-21,POSS - DORSET,Dorset,Recovery Worker,Bournemouth,£21 - £23 per hour,,,23643_225810515
-2026-12-21,POSS - DORSET,Dorset,Care Assistant - Bank - Care Home,Dorset,£16.47 per hour,,,23643_225840110
-2026-12-21,POSS - DORSET,Dorset,Care Assistant - Bank - Care Home,Ferndown,£15.47 per hour,,,23643_225754044
-2026-12-21,SELECTED,Essex,Health Care Assistant,Essex,£12.75 per hour,,,23643_223328227
-2026-12-21,SELECTED,Essex,Children's Residential Support Worker,Tiptree,£15 per hour,,,23643_225873544
-2026-12-21,SELECTED,Essex,Complex Care Healthcare Assistant,Essex,"£15 - £18 per hour (Referral Bonus, Weekly Pay)",,,23643_225888269
-2026-12-21,SELECTED,Essex,Behaviour Support Assistant,Tiptree,£93 - £105 per daily,,,23643_225892656
-2026-12-21,SELECTED,Essex,Agency Family Support Worker/ Clacton-On-Sea/£15-18 p/h,Clacton-on-sea,£15 - £18 per hour,,,23643_225897207
-2026-12-21,SELECTED,Essex,Adult Mental Health Support Worker - Colchester,Colchester,£26298 per year,,,23643_225902289
-2026-12-21,SELECTED,Essex,Residential Support Worker x6,Waltham Abbey,£14 per hour (+ £50 per sleep),,,23643_225592962
-2026-12-21,SELECTED,Essex,1:1 SUPPORT WORKER,Canvey Island,£12.85 - £17.5 per hour,,,23643_225917205
-2026-12-21,SELECTED,Essex,Wellbeing Practitioner / Pastoral Support Worker,Grays,£100 - £140 per daily (based on experience and pay type),,,23643_225918364
-2026-12-21,SELECTED,Essex,HEALTHCARE ASSISTANT / SUPPORT WORKER,Colchester,£15.25 per hour,,,23643_225923416
-2026-12-21,SELECTED,Essex,Children'S Residential Support Worker,Colchester,£13.5 - £15.5 per hour,,,23643_225926421
-2026-12-21,SELECTED,Essex,Support Worker,Rayleigh,£12.85 - £17.5 per hour,,,23643_225934038
-2026-12-21,SELECTED,Essex,Support Worker,Colchester,£12.85 - £17.5 per hour,,,23643_225934002
-2026-12-21,SELECTED,Essex,Support Worker,Clacton-on-sea,£12.85 - £17.5 per hour,,,23643_225933633
-2026-12-21,SELECTED,Essex,Youth Support Worker,Colchester,£12.85 - £17.5 per hour,,,23643_225934137
-2026-12-21,SELECTED,Essex,Youth Support Worker,Clacton-on-sea,£12.85 - £17.5 per hour,,,23643_225934260
-2026-12-21,SELECTED,Essex,Children'S Residential Support Worker,Tiptree,£28392 - £33025 per year,,,23643_224867152
-2026-12-21,SELECTED,Essex,Children's Residential Support Worker,Essex,£28392 - £33025 per year,,,23643_225769389
-2026-12-21,SELECTED,Essex,Support Worker,Harlow,£13 - £17 per hour,,,23643_225950635
-2026-12-21,POSS - ESSEX,Essex,Support Worker,Colchester,£16 per hour,,,23643_225934266
-2026-12-21,POSS - ESSEX,Essex,Learning Support Assistant,Chelmsford,£100 - £120 per daily,,,23643_225903699
-2026-12-21,POSS - ESSEX,Essex,Learning Support Assistant,Essex,£17.5 per hour,,,23643_225879815
-2026-12-21,POSS - ESSEX,Essex,Learning Support Assistant,Essex,£90 - £100 per daily,,,23643_225894427
-2026-12-21,POSS - ESSEX,Essex,Learning Support Assistant,Essex,£93 - £100 per daily,,,23643_225917222
-2026-12-21,POSS - ESSEX,Essex,Learning Support Assistant,Essex,£95 - £105 per daily,,,23643_225944360
-2026-12-21,POSS - ESSEX,Essex,Learning Support Assistant,Canvey Island,£93.86 - £99.86 per daily,,,23643_225947889
-2026-12-21,POSS - ESSEX,Essex,Learning Support Assistant,Epping,£100 - £120 per daily,,,23643_225934082
-2026-12-21,POSS - ESSEX,Essex,Learning Support Assistant,Rochford,£93.86 - £99.86 per daily,,,23643_225947941
-2026-12-21,SELECTED,Greater Manchester - Manchester & Salford,Healthcare Assistant,Manchester,£12.71 per hour,,,23643_225865318
-2026-12-21,SELECTED,Greater Manchester - Manchester & Salford,Care Assistant - Care Home,Salford,£14 per hour,,,23643_225886001
-2026-12-21,SELECTED,Greater Manchester - Manchester & Salford,Inclusion Support Worker,Salford,£112 - £113 per daily,,,23643_225889948
-2026-12-21,SELECTED,Greater Manchester - Manchester & Salford,Children'S Residential Support Worker,Manchester,£12.71 - £15 per hour (rates | Weekly P),,,23643_225892863
-2026-12-21,SELECTED,Greater Manchester - Manchester & Salford,Health Care Assistant,Manchester,£12.71 - £14 per hour,,,23643_225893596
-2026-12-21,SELECTED,Greater Manchester - Manchester & Salford,Night Care Assistant,Salford,£14 per hour,,,23643_225897019
-2026-12-21,SELECTED,Greater Manchester - Manchester & Salford,Care Assistant - Bank - Care Home,Salford,£14 per hour,,,23643_225897022
-2026-12-21,SELECTED,Greater Manchester - Manchester & Salford,Night Care Assistant - Bank,Salford,£14 per hour,,,23643_225906002
-2026-12-21,SELECTED,Greater Manchester - Manchester & Salford,Support Worker (Home Care experience),Manchester,"£27144 - £37440 per year (Pension, Holidays)",,,23643_225917974
-2026-12-21,SELECTED,Greater Manchester - Manchester & Salford,Support Worker,Salford,£112 - £113 per daily,,,23643_225923292
-2026-12-21,SELECTED,Greater Manchester - Manchester & Salford,Family Support Workers,Salford,£17.52 - £17.91 per hour,,,23643_225942369
-2026-12-21,POSS - GREATER MANCHESTER - MANCHESTER & SALFORD,Greater Manchester - Manchester & Salford,Young Persons Support Worker,Salford,£18 - £19 per hour,,,23643_225933604
-2026-12-21,POSS - GREATER MANCHESTER - MANCHESTER & SALFORD,Greater Manchester - Manchester & Salford,Family Support Worker,Manchester,£18.82 per hour,,,23643_225917185
-2026-12-21,POSS - GREATER MANCHESTER - MANCHESTER & SALFORD,Greater Manchester - Manchester & Salford,Pastoral Support Worker,Manchester,"£100 - £120 per daily (DOE, paid PAYE)",,,23643_225939699
-2026-12-21,POSS - GREATER MANCHESTER - MANCHESTER & SALFORD,Greater Manchester - Manchester & Salford,Learning Support Assistant,Manchester,£97 - £115 per daily,,,23643_225948337
-2026-12-21,SELECTED,Kent,Support Worker,Tonbridge,£25000 - £25845 per year,,,23643_225327602
-2026-12-21,SELECTED,Kent,Support Worker,Tunbridge Wells,£25775 per year,,,23643_225862262
-2026-12-21,SELECTED,Kent,Health Care Assistant,Kent,£12.75 - £13.5 per hour,,,23643_225866365
-2026-12-21,SELECTED,Kent,Care Assistant,Sevenoaks,£14.06 per hour,,,23643_225871268
-2026-12-21,SELECTED,Kent,Waking Night Residential Support Worker - Clifton House,Chatham,£12.71 - £14.25 per hour,,,23643_225893046
-2026-12-21,SELECTED,Kent,Carer Support Worker,Maidstone,£12.7 - £12.8 per hour,,,23643_225898501
-2026-12-21,SELECTED,Kent,Healthcare Assistant,Ashford,£16 - £19 per hour (TBC),,,23643_225916755
-2026-12-21,SELECTED,Kent,Care Assistant,Dartford,£12.8 per hour (+ Mileage & Benefits),,,23643_225762090
-2026-12-21,SELECTED,Kent,Health Care Assistant,Broadstairs,£12.85 - £19 per hour,,,23643_225924622
-2026-12-21,SELECTED,Kent,Children Support Worker,Kent,£13.15 - £19 per hour,,,23643_225924617
-2026-12-21,SELECTED,Kent,Support worker,Kent,£12.85 - £18.4 per hour (weekly pay),,,23643_225924613
-2026-12-21,SELECTED,Kent,Healthcare Assistant,Deal,£12.85 - £18.4 per hour,,,23643_225929526
-2026-12-21,SELECTED,Kent,Support Worker,Kent,£12.71 - £17.16 per hour (Negotiable),,,23643_225933343
-2026-12-21,SELECTED,Kent,Support Worker,Canterbury,£12.71 - £17.16 per hour (Negotiable),,,23643_225933334
-2026-12-21,SELECTED,Kent,Post 16 Support worker,Canterbury,£26000 - £28000 per year,,,23643_225938593
-2026-12-21,SELECTED,Kent,Care Assistant - Bank - Care Home,Kent,£15.35 per hour,,,23643_225897859
-2026-12-21,SELECTED,Kent,Community Home Care Worker,Kent,£13.5 - £14 per hour,,,23643_225942657
-2026-12-21,SELECTED,Kent,Night Care Assistant,Rochester,£13.21 per hour,,,23643_225949780
-2026-12-21,POSS - KENT,Kent,Housing Support Worker,Northfleet,£13.85 per hour (+ Benefits),,,23643_225864529
-2026-12-21,POSS - KENT,Kent,Living care worker,Kent,£750 to £850 per week,,,23643_225920675
-2026-12-21,POSS - KENT,Kent,Children support worker - weekends,Kent,£19.00 per hour,,,23643_225920576
-2026-12-21,POSS - KENT,Kent,Healthcare Assistant,Kent,£18.50 per hour,,,23643_225924616
-2026-12-21,POSS - KENT,Kent,Learning Support Assistant,Gillingham,£90 - £115 per daily,,,23643_225871413
-2026-12-21,SELECTED,London,Health Care Assistant,Uxbridge,£12.71 - £14 per hour,,,23643_225761590
-2026-12-21,SELECTED,London,Support Worker,Hounslow,£13 - £15 per hour,,,23643_225337070
-2026-12-21,SELECTED,London,Support Worker FTC (Maternity Cover),London,"£30784 per year (Leave, pension, healthcare)",,,23643_225864752
-2026-12-21,SELECTED,London,Healthcare Assistant - Full Time,City,£12.71 - £14.04 per hour (Paid Travel Time & Mileage),,,23643_223446686
-2026-12-21,SELECTED,London,Domiciliary Healthcare Assistant,City,£12.71 - £14.04 per hour (Travel Time & Milage Allowance),,,23643_221101393
-2026-12-21,SELECTED,London,Support Worker - Adult & Children's Services,City,£12.71 - £15 per hour,,,23643_225100005
-2026-12-21,SELECTED,London,Complex Needs Support Worker,City,£100 - £118 per daily,,,23643_225865121
-2026-12-21,SELECTED,London,Bank support worker,Holloway,"£14.8 per hour (Annual Leave, benefits, discount)",,,23643_225868679
-2026-12-21,SELECTED,London,Healthcare Assistant,Hounslow,£12.71 per hour,,,23643_225866832
-2026-12-21,SELECTED,London,Healthcare Assistant,City,£16 - £19 per hour (TBC),,,23643_225867406
-2026-12-21,SELECTED,London,ASD Support Worker,London,£100 - £117 per daily,,,23643_225866671
-2026-12-21,SELECTED,London,Domicilary Care Assistant,London,£14 per hour,,,23643_225870075
-2026-12-21,SELECTED,London,Support Workers -Learning Disabilities,Uxbridge,£12.71 per hour (Weekly pay),,,23643_225744499
-2026-12-21,SELECTED,London,Care Assistant,City,£13.08 per hour,,,23643_225871277
-2026-12-21,SELECTED,London,Healthcare Assistant,London,£12.75 per hour,,,23643_213900981
-2026-12-21,SELECTED,London,Outreach Rehabilitation Support Worker,City,£13.45 per hour,,,23643_225872806
-2026-12-21,SELECTED,London,Bank Support Workers,London,"£14.8 per hour (Healthcare, discount, pension)",,,23643_225875048
-2026-12-21,SELECTED,London,Support Worker,London,£14.5 - £17 per hour (Excellent training and Career progressio),,,23643_225874033
-2026-12-21,SELECTED,London,Substance Misuse Health Care Assistant,Sutton,£25760 - £27476 per year,,,23643_225878571
-2026-12-21,SELECTED,London,Support Worker Supported Living,City,£15.5 - £16.75 per hour (Weekly),,,23643_225881943
-2026-12-21,SELECTED,London,Healthcare Assistant,City,£17.93 - £23.62 per hour,,,23643_225883889
-2026-12-21,SELECTED,London,Behaviour Support Assistant,City,£93 - £110 per daily,,,23643_225884027
-2026-12-21,SELECTED,London,Experienced Care Assistant,City,"£14.75 per hour (Full Training, Mileage, Pension)",,,23643_225886473
-2026-12-21,SELECTED,London,Mental Health Support Worker,City,£20982 per year,,,23643_225887317
-2026-12-21,SELECTED,London,Behaviour Support Assistant,Romford,£90 - £118 per daily,,,23643_225886597
-2026-12-21,SELECTED,London,Support Worker,Croydon,£100 - £110 per daily,,,23643_225887087
-2026-12-21,SELECTED,London,Healthcare Assistant,City,£14.24 - £19.05 per hour,,,23643_225782962
-2026-12-21,SELECTED,London,Support Worker,City,£12.71 - £14.5 per hour,,,23643_225769399
-2026-12-21,SELECTED,London,Healthcare Assistant Support Worker,London,£12.71 - £13 per hour (Incentive (Based on Performance)),,,23643_225888070
-2026-12-21,SELECTED,London,Domiciliary Care Assistant,Hammersmith And Fulham,£13.5 - £15 per hour,,,23643_225890770
-2026-12-21,SELECTED,London,Enhanced Support Worker,London,"£15600 per year (Leave, benefits, discount)",,,23643_225893390
-2026-12-21,SELECTED,London,Community Care Worker,City,£13 - £14.05 per hour,,,23643_225891495
-2026-12-21,SELECTED,London,Care Assistant,London,£13.25 per hour,,,23643_225894127
-2026-12-21,SELECTED,London,Support worker,London,"£30784 per year (Leave, benefits, discount)",,,23643_225894140
-2026-12-21,SELECTED,London,Health Care Assistant,London,£12.75 per hour (Paid Breaks),,,23643_225894695
-2026-12-21,SELECTED,London,Learning Support Worker,London,£14.61 - £22.32 per hour (Temporary contract (on-going via agen),,,23643_225894528
-2026-12-21,SELECTED,London,Agency Family Support Worker/Lambeth Borough,Lambeth,£14 - £17 per hour,,,23643_225893980
-2026-12-21,SELECTED,London,Support Worker,City,£12.71 - £14 per hour,,,23643_225694522
-2026-12-21,SELECTED,London,Carer Support Worker,City,£12.7 - £12.8 per hour,,,23643_225898483
-2026-12-21,SELECTED,London,Female Experienced Support Worker / HCA - Complex Care,London,£13 per hour,,,23643_225897204
-2026-12-21,SELECTED,London,Support Worker -Swindon and Wiltshire - £16-£20 per Hour,City,£16 - £20 per hour,,,23643_225900638
-2026-12-21,SELECTED,London,Residential Support Worker (Children's Home),London,£14 - £15 per hour,,,23643_225903037
-2026-12-21,SELECTED,London,Support Worker / Healthcare Assistant - Swindon,City,£13.5 - £22 per hour,,,23643_225680522
-2026-12-21,SELECTED,London,Learning Support Worker - Urgent requirement,London,£114 - £129 per daily,,,23643_225903044
-2026-12-21,SELECTED,London,Specialist Support Worker,London,"£31593 per year (Leave, benefits, discount)",,,23643_225906763
-2026-12-21,SELECTED,London,Support Worker,London,£12.71 - £16.77 per hour,,,23643_225905564
-2026-12-21,SELECTED,London,Children's Residential Support Worker - Waking Nights,City,£15.5 - £16.5 per hour,,,23643_225913453
-2026-12-21,SELECTED,London,Communication Support Worker - DHI,City,£100 - £140 per daily (Weekly Payroll),,,23643_225913062
-2026-12-21,SELECTED,London,Welsh-Speaking Child Support Worker,City,£90 - £110 per daily,,,23643_225913185
-2026-12-21,SELECTED,London,Specialist Child Support Worker - Cardiff,City,£16.11 - £17.11 per hour,,,23643_225913211
-2026-12-21,SELECTED,London,Autism Support Worker,London,£100 - £105 per daily,,,23643_225912983
-2026-12-21,SELECTED,London,Support Worker,City,£14.52 per hour,,,23643_225913779
-2026-12-21,SELECTED,London,Children's Residential Support Worker,City,£13.5 - £13.75 per hour (Plus Overtime (+£2 per hour)),,,23643_225914714
-2026-12-21,SELECTED,London,Support Worker / Health Care Assistant,City,£12.85 - £14.2 per hour,,,23643_225915138
-2026-12-21,SELECTED,London,Support Worker ( Female Only ),City,£16.22 - £19.28 per hour,,,23643_225764291
-2026-12-21,SELECTED,London,Healthcare Assistant,City,£95 - £105 per daily (PAYE),,,23643_225917049
-2026-12-21,SELECTED,London,Family Support Worker,City,£18 per hour,,,23643_225917600
-2026-12-21,SELECTED,London,Male Support Worker,London,£86 - £105 per daily,,,23643_225919331
-2026-12-21,SELECTED,London,Care Assistant,City,£12.71 per hour (Flexible shifts),,,23643_225921556
-2026-12-21,SELECTED,London,Support Worker,City,£12.71 per hour (Flexible shifts),,,23643_225921631
-2026-12-21,SELECTED,London,Behaviour Support Assistant,City,£95 - £125 per daily,,,23643_225920029
-2026-12-21,SELECTED,London,Night Support worker,London,£30784 per year (Benefits include 25 days Annual Leave etc),,,23643_225923115
-2026-12-21,SELECTED,London,Support Worker,London,£14.8 - £15.8 per hour,,,23643_224892244
-2026-12-21,SELECTED,London,Support Worker,London,£12.75 - £14.25 per hour (partial mileage paid),,,23643_224664705
-2026-12-21,SELECTED,London,Support Worker,London,£13 - £15 per hour,,,23643_225797388
-2026-12-21,SELECTED,London,Specialist Behavioural Support worker,London,£18470 per year (Benefits include 25 days Annual Leave),,,23643_225923493
-2026-12-21,SELECTED,London,Support Worker,City,£14.52 per hour,,,23643_225926228
-2026-12-21,SELECTED,London,Children's Residential Support Worker,City,£27316 - £28526 per year,,,23643_225831255
-2026-12-21,SELECTED,London,Bank Support Worker,London,£12.33 - £13.15 per hour (Exclusive discounts and cashback etc),,,23643_225924242
-2026-12-21,SELECTED,London,Children's Residential Support Worker,City,£26000 - £30000 per year,,,23643_225924591
-2026-12-21,SELECTED,London,Support Worker,City,£12.71 - £15 per hour,,,23643_225728278
-2026-12-21,SELECTED,London,Children'S Residential Support Worker - Waking Nights,London,£14 - £16 per hour,,,23643_225926418
-2026-12-21,SELECTED,London,Support Worker,Hounslow,£12.71 - £14 per hour,,,23643_225927520
-2026-12-21,SELECTED,London,Support Worker,Hillingdon,£13 - £15 per hour,,,23643_225709255
-2026-12-21,SELECTED,London,Specialist Support Worker -GMH Southwark,London,"£31993 per year (Healthcare, discount, pension)",,,23643_225927969
-2026-12-21,SELECTED,London,Healthcare Assistant,City,£12.71 per hour (+ Holiday pay),,,23643_225930311
-2026-12-21,SELECTED,London,Support Worker,London,£12.75 - £15 per hour,,,23643_225931116
-2026-12-21,SELECTED,London,Support Worker - Supported Living Services,City,"£12.74 per hour (Full Training,Pension)",,,23643_225933035
-2026-12-21,SELECTED,London,Waking Night Support Worker,London,£23088 per year (Benefits include 25 days Annual Leave etc),,,23643_225932060
-2026-12-21,SELECTED,London,Autism Learning Support Worker,London,£115 - £125 per daily,,,23643_225478438
-2026-12-21,SELECTED,London,Support Worker,City,£12.71 - £17.16 per hour (Negotiable),,,23643_225933275
-2026-12-21,SELECTED,London,Learning Support Worker,London,£129 per daily,,,23643_225934648
-2026-12-21,SELECTED,London,Children's Residential Support Worker,City,£13.50 per hour,,,23643_225936683
-2026-12-21,SELECTED,London,Family Support Worker,London,£28808 per year,,,23643_225936542
-2026-12-21,SELECTED,London,Support Worker,City,£12.71 - £15 per hour,,,23643_225842727
-2026-12-21,SELECTED,London,Support Worker,City,£12.71 - £15 per hour,,,23643_225842753
-2026-12-21,SELECTED,London,"Early Help Support Worker (children, young people & families)",City,£15 - £18 per hour,,,23643_225928376
-2026-12-21,SELECTED,London,Residential Childrens Support Worker,Edmonton,£27000 - £30000 per year,,,23643_225938342
-2026-12-21,SELECTED,London,Autism and Epilepsy Support Worker,City,"£13.45 per hour (Full Training,Pension)",,,23643_225939912
-2026-12-21,SELECTED,London,Residential Support Worker,London,£27000 - £31000 per year,,,23643_225942396
-2026-12-21,SELECTED,London,Care Assistant,Croydon,£12.71 - £14 per hour,,,23643_225943040
-2026-12-21,SELECTED,London,Support Worker,London,£12 - £13 per hour,,,23643_225942094
-2026-12-21,SELECTED,London,Support Worker - Cardiff,City,£14.44 per hour,,,23643_225944170
-2026-12-21,SELECTED,London,Casual Care Assistant,London,£13.21 per hour,,,23643_225945703
-2026-12-21,SELECTED,London,Support Worker,London,£12.71 - £12.75 per hour,,,23643_225930062
-2026-12-21,SELECTED,London,Support Worker,Hounslow,"£13 - £14 per hour (Paid Annual Leave, Blue Light Card)",,,23643_225729053
-2026-12-21,SELECTED,London,Support Worker,City,£12.85 - £13.2 per hour,,,23643_223958780
-2026-12-21,SELECTED,London,Support Worker,City,£12.85 - £13.2 per hour,,,23643_225467743
-2026-12-21,SELECTED,London,Domiciliary Care Worker,City,£13.5 - £14.1 per hour,,,23643_225211316
-2026-12-21,SELECTED,London,Care Assistants,London,£13 - £14.5 per hour,,,23643_225948916
-2026-12-21,SELECTED,London,Personal Care Assistant (PCA),Brent,£15.5 - £16.5 per hour,,,23643_225949444
-2026-12-21,SELECTED,London,Home Care Worker,London,£12.71 - £13.1 per hour,,,23643_225951602
-2026-12-21,POSS - LONDON,London,Buddy / Support Worker KT2,London,£18 - £19.5 per hour,,,23643_225871526
-2026-12-21,POSS - LONDON,London,Support Worker / PA W9,London,£39104 per year,,,23643_225879947
-2026-12-21,POSS - LONDON,London,Social Care Worker,London,£19 per hour,,,23643_225404276
-2026-12-21,POSS - LONDON,London,Housing Support Officer,London,£25 - £27 per hour,,,23643_225900005
-2026-12-21,POSS - LONDON,London,Personal Assistant to the Executive Team,London,£38000 - £43000 per year,,,23643_225937673
-2026-12-21,POSS - LONDON,London,Adults Support Worker,London,£19 per hour,,,23643_225947721
-2026-12-21,POSS - LONDON,London,Rehabilitation Support Worker,City,£20 - £25 per hour,,,23643_225882243
-2026-12-21,POSS - LONDON,London,Housing Support Worker,City,£27976 per year,,,23643_225936902
-2026-12-21,POSS - LONDON,London,Specialist Support Workers,Wembley,£18 - £20 per hour,,,23643_225882265
-2026-12-21,POSS - LONDON,London,Housing Support Worker,Hillingdon,£20 - £24 per hour,,,23643_225895240
-2026-12-21,POSS - LONDON,London,Recovery Worker,City,£21 - £23 per hour,,,23643_225371677
-2026-12-21,POSS - LONDON,London,Recovery Worker,City,£22 - £23 per hour,,,23643_225497631
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,London,£99 - £115 per daily,,,23643_225871491
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,London,£120 - £130 per daily,,,23643_225896244
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,London,£100 - £120 per daily,,,23643_225925834
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,London,£95 - £130 per daily,,,23643_225744702
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,London,£90 - £100 per daily,,,23643_225933348
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,London,£114 - £129 per daily,,,23643_225934634
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,London,£100 - £120 per daily,,,23643_225939080
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,London,£450 - £525 per weekly,,,23643_225939744
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,London,£100 - £110 per daily,,,23643_225943049
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,London,£100 - £120 per daily,,,23643_225948561
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,London,£100 - £120 per daily,,,23643_225950714
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,Uxbridge,£90 - £95 per daily,,,23643_225949875
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,City,£90 - £110 per daily,,,23643_225880110
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,City,£16 - £17.5 per hour,,,23643_225915081
-2026-12-21,POSS - LONDON,London,Behaviour Support Worker,Bexley,£110 - £125 per daily,,,23643_225893481
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,Lambeth,£95 - £115 per daily,,,23643_225924122
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,Harrow,£105 - £140 per daily,,,23643_225900015
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,Harrow,£100 - £110 per daily,,,23643_225948541
-2026-12-21,POSS - LONDON,London,Behaviour support worker,Hackney,£100 - £110 per daily,,,23643_225901173
-2026-12-21,POSS - LONDON,London,Behaviour Support Worker,Southwark,£100 - £110 per daily,,,23643_225915202
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,Borehamwood,£85.5 - £110 per daily,,,23643_225920748
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,Brent,£80 - £100 per daily,,,23643_225925459
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,City Of Westminster,£95 - £110 per daily (Depending on experience),,,23643_225927929
-2026-12-21,POSS - LONDON,London,Learning Support Assistant,Newham,£95 - £115 per daily,,,23643_225951283
-2026-12-21,SELECTED,Nottinghamshire,Outreach Rehabilitation Support Worker,Mansfield,£13.45 per hour,,,23643_225872824
-2026-12-21,SELECTED,Nottinghamshire,Specialist Support Worker - Autism & Learning Disabilities,Nottinghamshire,£13.49 - £14.4 per hour,,,23643_225661422
-2026-12-21,SELECTED,Nottinghamshire,Support Worker (Home Care experience),Nottingham,"£27144 - £39936 per year (Pension, Holidays)",,,23643_225917998
-2026-12-21,SELECTED,Nottinghamshire,Support Worker,Nottingham,£12.71 - £14.5 per hour,,,23643_225720657
-2026-12-21,SELECTED,Nottinghamshire,Children's Residential Care Worker,Nottingham,£29232 per year,,,23643_225911744
-2026-12-21,SELECTED,Nottinghamshire,Children'S Residential Support Worker,Nottingham,£13 - £14 per hour,,,23643_225918998
-2026-12-21,SELECTED,Nottinghamshire,Care Assistant - Nights,Nottingham,£14.01 per hour,,,23643_225926624
-2026-12-21,SELECTED,Nottinghamshire,Children's Residential Care Worker,Nottinghamshire,£29232 per year,,,23643_225941895
-2026-12-21,SELECTED,Nottinghamshire,Autism Support Worker,Nottingham,£13.53 per hour,,,23643_222544519
-2026-12-21,SELECTED,Nottinghamshire,Autism Support Worker,Retford,£26040 per year,,,23643_223285154
-2026-12-21,SELECTED,Nottinghamshire,Autism Support Worker,Worksop,£26040 per year,,,23643_223246718
-2026-12-21,SELECTED,Nottinghamshire,Support Worker- Young persons,Newark,£25371 per year,,,108468693
-2026-12-21,POSS - NOTTINGHAMSHIRE,Nottinghamshire,Support Worker Supported Living,Nottingham,£15.5 - £16.75 per hour (Weekly),,,23643_225881949
-2026-12-21,POSS - NOTTINGHAMSHIRE,Nottinghamshire,Support Worker Supported Living,Nottinghamshire,£15.5 - £16.75 per hour (Weekly),,,23643_225881997
-2026-12-21,POSS - NOTTINGHAMSHIRE,Nottinghamshire,Learning Support Assistant,Sutton-in-ashfield,£95 - £110 per daily,,,23643_225931878
-2026-12-21,SELECTED,Oxfordshire,Care Assistant,Oxford,£15.24 per hour,,,23643_225871281
-2026-12-21,SELECTED,Oxfordshire,Healthcare Assistant,Hook Norton,£13 per hour,,,23643_225883472
-2026-12-21,SELECTED,Oxfordshire,Mental Health Support Worker- Witney,Witney,£93 - £110 per daily,,,23643_225880392
-2026-12-21,SELECTED,Oxfordshire,Mental Health Support Worker - Oxford,Oxford,£90 - £100 per daily,,,23643_225897421
-2026-12-21,SELECTED,Oxfordshire,Support Worker,Henley-on-thames,£26455 - £28500 per year (Excellent pension scheme),,,23643_224191576
-2026-12-21,SELECTED,Oxfordshire,Autism Support Worker - Oxford,Oxford,£90 - £100 per daily,,,23643_225907895
-2026-12-21,SELECTED,Oxfordshire,Behaviour Support Assistant - Oxford,Oxford,£85 - £100 per daily,,,23643_225906546
-2026-12-21,SELECTED,Oxfordshire,Support Worker,Hook Norton,£14.06 per hour,,,23643_225921082
-2026-12-21,SELECTED,Oxfordshire,Support Worker,Oxford,£12.71 - £15 per hour,,,23643_225728855
-2026-12-21,SELECTED,Oxfordshire,Emotional Support Worker - Wantage,Wantage,£90 - £100 per daily,,,23643_225928685
-2026-12-21,SELECTED,Oxfordshire,Autism Support Worker - Wantage,Wantage,£90 - £110 per daily,,,23643_225928689
-2026-12-21,POSS - OXFORDSHIRE,Oxfordshire,Housing Support Officer,Oxford,£30000 - £31000 per year,,,23643_225871373
-2026-12-21,POSS - OXFORDSHIRE,Oxfordshire,Hourly Care Assistant,Oxford,£16.25 per hour,,,23643_225890891
-2026-12-21,POSS - OXFORDSHIRE,Oxfordshire,Learning Support Assistant,Kidlington,£90 - £100 per daily,,,23643_225907898
-2026-12-21,SELECTED,Surrey,Residential Support Worker,Surrey,£15 per hour,,,23643_225865954
-2026-12-21,SELECTED,Surrey,Support Worker,Knaphill,£12.75 per hour,,,23643_225867217
-2026-12-21,SELECTED,Surrey,Female Support Worker,Fetcham,£14 - £16 per hour,,,23643_225879517
-2026-12-21,SELECTED,Surrey,Support Worker,Chertsey,£25850 per year,,,23643_225880714
-2026-12-21,SELECTED,Surrey,Learning Support Worker,Surrey,£25000 - £26000 per year,,,23643_225881869
-2026-12-21,SELECTED,Surrey,Healthcare Assistant,Dorking,£14.2 - £14.3 per hour,,,23643_225888427
-2026-12-21,SELECTED,Surrey,Care Assistant - Complex Care,Epsom,£17 - £17.5 per hour,,,23643_225907933
-2026-12-21,SELECTED,Surrey,Support Worker,Horley,£17 per hour,,,23643_225722624
-2026-12-21,SELECTED,Surrey,Care Assistant,Fetcham,£13.75 - £15.75 per hour (+ Mileage & Benefits),,,23643_225762091
-2026-12-21,SELECTED,Surrey,Community Care Worker,Guildford,£14.62 - £30.39 per hour (mileage),,,23643_225923241
-2026-12-21,SELECTED,Surrey,Support Worker - Brain Injury Rehabilitation,Surrey,£12.75 - £14.25 per hour (partial mileage paid),,,23643_225923586
-2026-12-21,SELECTED,Surrey,ASD Support Worker,Epsom,£90 - £105 per daily,,,23643_225923713
-2026-12-21,SELECTED,Surrey,ASD Support Worker,Surrey,£90 - £105 per daily,,,23643_225923671
-2026-12-21,SELECTED,Surrey,ASD Support Worker,Camberley,£90 - £105 per daily,,,23643_225923606
-2026-12-21,SELECTED,Surrey,Care Assistant - Care Home,Epsom,£13.5 per hour,,,23643_225939142
-2026-12-21,SELECTED,Surrey,Care Assistant - Bank - Care Home,Surrey,£15.5 per hour,,,23643_225883911
-2026-12-21,SELECTED,Surrey,Care Assistant - Bank - Care Home,Oxted,£14.8 per hour,,,23643_225897852
-2026-12-21,SELECTED,Surrey,Childrens Residential Support Worker,Knaphill,£12.85 - £18.4 per hour (weekly pay),,,23643_225942903
-2026-12-21,SELECTED,Surrey,Residential Support Worker,Redhill,£33809 - £34500 per year,,,23643_225851150
-2026-12-21,SELECTED,Surrey,Support Worker,Whyteleafe,£14 - £16 per hour,,,23643_217540138
-2026-12-21,SELECTED,Surrey,Care Assistant,Surrey,"£12.93 - £14.16 per hour (Pension, uniform)",,,23643_225922407
-2026-12-21,SELECTED,Surrey,Support Worker,Camberley,"£13 - £14 per hour (Paid Annual Leave, Blue Light Card)",,,23643_225645554
-2026-12-21,SELECTED,Surrey,Residential Childcare Support Worker,Cranleigh,£32624 per year,,,108372711
-2026-12-21,SELECTED,Surrey,Male Support Worker,Leatherhead,£28763 per year,,,108481584
-2026-12-21,POSS - SURREY,Surrey,Housing Support Worker,Guildford,£12.85 - £18.4 per hour (weekly pay* Higher rate for Bank Holi),,,23643_225938462
-2026-12-21,POSS - SURREY,Surrey,Waking Night Support Worker GU22,Knaphill,£18.5 - £20.5 per hour,,,23643_225812877
-2026-12-21,POSS - SURREY,Surrey,Learning Support Assistant,Dorking,"£92 - £100 per daily (Flexible work, pension)",,,23643_225869755
-2026-12-21,POSS - SURREY,Surrey,Learning Support Assistant,Camberley,£90 - £100 per daily,,,23643_225903735
-2026-12-21,POSS - SURREY,Surrey,Learning Support Assistant,Haslemere,£95 - £100 per daily,,,23643_225915425
-2026-12-21,POSS - SURREY,Surrey,Learning Support Assistant,Oxted,£95 - £100 per daily,,,23643_225928549
-2026-12-21,SELECTED,Wiltshire,Healthcare assistant - South Wiltshire,Salisbury,£12.85 - £18.4 per hour (Holiday Pay),,,23643_225894113
-2026-12-21,SELECTED,Wiltshire,Child Support Worker - Chippenham,Chippenham,£95 - £110 per daily,,,23643_225895657
-2026-12-21,SELECTED,Wiltshire,Care Assistant - Care Home,Trowbridge,£14.46 per hour,,,23643_225897842
-2026-12-21,SELECTED,Wiltshire,Support Worker,Trowbridge,£14.5 - £16.2 per hour,,,23643_222679858
-2026-12-21,SELECTED,Wiltshire,Care Assistant,Trowbridge,£13.5 - £22 per hour,,,23643_225947541
-2026-12-21,POSS - WILTSHIRE,Wiltshire,Care Assistant - Bank - Care Home,Trowbridge,£16.2 per hour,,,23643_225895021
-2026-12-21,POSS - WILTSHIRE,Wiltshire,Care Assistant - Bank - Care Home,Wiltshire,£15.47 per hour,,,23643_225867563
-2026-12-21,POSS - WILTSHIRE,Wiltshire,Learning Support Assistant,Salisbury,£92.63 - £110 per daily,,,23643_225938422
+2026-12-22,SELECTED,Yorkshire - West,Support Worker,Bradford,£12.71 - £17.16 per hour (Negotiable),,,23643_225933292
+2026-12-22,SELECTED,Yorkshire - West,Children's Residential Support Worker,Holmfirth,£13.76 - £14.82 per hour,,,108464390
+2026-12-22,SELECTED,Yorkshire - West,Floating Support Worker,Bradford,"£25,585 - £31,239 per annum",,,2665508
+2026-12-22,SELECTED,Yorkshire - West,Support worker,Halifax,£95 - £110 per daily (rate depends on experience and role),,,23643_225948831
+2026-12-22,SELECTED,Yorkshire - West,Health Care Support Worker,Bradford,£13.15 Per Hour,,,2697718
+2026-12-22,SELECTED,Yorkshire - West,Support Worker,Huddersfield,£13.15 Per Hour,,,2684036
+2026-12-22,SELECTED,Yorkshire - South,Female Waking Night Support Worker,Doncaster,£12.85 per hour,,,108481793
+2026-12-22,SELECTED,Yorkshire - South,Mental Health Support Worker,Sheffield,£13.15 Per Hour,,,2675618
+2026-12-22,SELECTED,Yorkshire - South,Bank Support Worker,Sheffield,£13.00 Per Hour,,,2653540
+2026-12-22,POSS - YORKSHIRE - SOUTH,Yorkshire - South,Housing Support Worker,Doncaster,£13.6 - £17.55 per hour,,,23643_225946628
+2026-12-22,SELECTED,"North East - Tyneside, Wearside & Northumberland",Night Care Assistant,Washington,£14.5 per hour,,,23643_225801182
+2026-12-22,SELECTED,"North East - Tyneside, Wearside & Northumberland",Childrens Residential Support Worker,Cramlington,£13.5 per hour,,,108087762
+2026-12-22,SELECTED,"North East - Tyneside, Wearside & Northumberland",Outreach Worker,Whitley Bay,"£26,436 per annum",,,2583453
+2026-12-22,SELECTED,"North East - Tyneside, Wearside & Northumberland",Care Assistant - Bank - Care Home,Bedlington,£15.07 per hour,,,23643_225895448
+2026-12-22,SELECTED,"North East - Tyneside, Wearside & Northumberland",Night Care Assistant,Bedlington,£13.45 per hour,,,23643_225892830
+2026-12-22,SELECTED,"North East - Tyneside, Wearside & Northumberland",Regional Care Assistant,Bedlington,£14.21 per hour,,,23643_225941151
+2026-12-22,SELECTED,"North East - Tyneside, Wearside & Northumberland",Care Assistant - Care Home,Bedlington,£13.45 per hour,,,23643_225941152
+2026-12-22,SELECTED,"North East - Tyneside, Wearside & Northumberland",Healthcare Assistant,Corbridge,£14.27 per hour,,,23643_225943251
+2026-12-22,SELECTED,"North East - Tyneside, Wearside & Northumberland",Healthcare Assistant,Corbridge,£14.27 per hour,,,2693858
+2026-12-22,SELECTED,North East - County Durham & Darlington/Hartlepool,Regional Care Assistant,County Durham,£14.21 per hour,,,23643_225943924
+2026-12-22,POSS - NE - Tyneside/Wearside/N'land,"North East - Tyneside, Wearside & Northumberland",Relief Worker - Care Assistant,Washington,£15.40 per hour,,,2704511
+2026-12-22,POSS - NE - Tyneside/Wearside/N'land,"North East - Tyneside, Wearside & Northumberland",Learning Support Assistant,South Shields,£92.5 - £120 per hour,,,23643_225944355
+2026-12-22,POSS - NE - Co Durham & Dar/Htlpl,North East - County Durham & Darlington/Hartlepool,Care Assistant - Bank - Care Home,Darlington,£15.58 per hour,,,23643_225912672
+2026-12-22,SELECTED,Sussex,Support Worker,Sussex,£12.71 - £12.8 per hour (Support Worker),,,23643_225868524
+2026-12-22,SELECTED,Sussex,Agency Family Support Worker/Brighton/GBP15-18p/h,Brighton,£15 - £18 per hour,,,23643_225872270
+2026-12-22,SELECTED,Sussex,Rehabilitation Support Worker,Peacehaven,£12.71 - £17.1 per hour,,,23643_225872245
+2026-12-22,SELECTED,Sussex,Agency Family Support Worker/ Eastbourne/GBP15-18 p/h,Brighton,£15 - £18 per hour,,,23643_225874618
+2026-12-22,SELECTED,Sussex,Support Worker,Hastings,£15 - £21 per hour,,,23643_225877481
+2026-12-22,SELECTED,Sussex,Support Worker,Brighton,£15 - £21 per hour,,,23643_225877502
+2026-12-22,SELECTED,Sussex,Residential Support Worker,Hastings,£12.75 per hour,,,23643_225467693
+2026-12-22,SELECTED,Sussex,Female Community Care Assistant,Hove,£13.45 - £14.75 per hour,,,23643_225883715
+2026-12-22,SELECTED,Sussex,Care Assistant - Care Home,Sussex,£14.79 per hour,,,23643_225884536
+2026-12-22,SELECTED,Sussex,Care Assistant,Hailsham,£13.39 per hour,,,23643_225889920
+2026-12-22,SELECTED,Sussex,Enabling Support Worker,Eastbourne,£12.75 per hour,,,23643_225893103
+2026-12-22,SELECTED,Sussex,Adult Support Worker,Lancing,£13.68 - £28.22 per hour,,,23643_225899215
+2026-12-22,SELECTED,Sussex,Care Assistant - Complex Care,Crawley,£17 - £17.5 per hour,,,23643_225908153
+2026-12-22,SELECTED,Sussex,Care Assistant - Complex Care,Eastbourne,£15 - £15.5 per hour,,,23643_225908058
+2026-12-22,SELECTED,Sussex,Aspiring Family Support Worker,Haywards Heath,£102 - £110 per daily,,,23643_225908094
+2026-12-22,SELECTED,Sussex,Care Assistant - Complex Care,Battle,£17 - £17.5 per hour,,,23643_225911456
+2026-12-22,SELECTED,Sussex,Domiciliary Care Assistant,Crawley,£14 - £14.5 per hour,,,23643_225888980
+2026-12-22,SELECTED,Sussex,Support Worker,Eastbourne,£12.85 - £18.4 per hour,,,23643_225919290
+2026-12-22,SELECTED,Sussex,Healthcare Assistant,Hastings,£12.85 - £18.4 per hour,,,23643_225919699
+2026-12-22,SELECTED,Sussex,Healthcare Assistant,Eastbourne,£12.85 - £18.4 per hour,,,23643_225919607
+2026-12-22,SELECTED,Sussex,Healthcare Assistant/Support Worker Worthing,Worthing,£12.85 - £18.4 per hour (Holiday),,,23643_225920378
+2026-12-22,SELECTED,Sussex,Female Healthcare Assistant,Sussex,£12.85 - £18.4 per hour (Holiday),,,23643_225920836
+2026-12-22,SELECTED,Sussex,Healthcare Assistant,Worthing,£13.5 - £15 per hour,,,23643_225928163
+2026-12-22,SELECTED,Sussex,Care Assistant - Bank - Care Home,Southwick,£14.8 per hour,,,23643_225897855
+2026-12-22,SELECTED,Sussex,Healthcare Assistant - Cannulation Skills,Sussex,£17 per hour,,,23643_225938815
+2026-12-22,SELECTED,Sussex,Night Care Assistant,Sussex,£14.5 per hour,,,23643_225938103
+2026-12-22,SELECTED,Sussex,Paediatric Care Assistant - Complex Care,Worthing,£17 - £17.5 per hour,,,23643_225943315
+2026-12-22,SELECTED,Sussex,Support Worker,Sussex,£12.21 - £13.5 per hour,,,23643_225943726
+2026-12-22,SELECTED,Sussex,Residential Support Worker - Children's Residential Home,Hailsham,£13.82 - £17.29 per hour,,,23643_225949876
+2026-12-22,SELECTED,Sussex,Residential Support Worker - Children's Residential Home,Uckfield,£13.82 - £17.29 per hour,,,23643_225949877
+2026-12-22,SELECTED,Sussex,Residential Support Worker - Children's Residential Home,Hastings,£13.82 - £17.29 per hour,,,23643_225949878
+2026-12-22,SELECTED,Sussex,Residential Support Worker - Children's Residential Home,Battle,£13.82 - £17.29 per hour,,,23643_225949879
+2026-12-22,SELECTED,Sussex,Care Assistant - Care Home,Southwick,£13.21 per hour,,,23643_225949776
+2026-12-22,SELECTED,Sussex,Support Worker,Brighton,£14 - £16 per hour,,,23643_222307132
+2026-12-22,SELECTED,Sussex,Day Care Assistant,Littlehampton,£13.67 - £16.12 per hour,,,2685908
+2026-12-22,SELECTED,Sussex,Healthcare Assistant,Worthing,£13.50 - £15.00 per hour,,,2686386
+2026-12-22,SELECTED,Sussex,Night Care Assistant,Littlehampton,£13.67 - £16.12 per hour,,,2676443
+2026-12-22,SELECTED,Cumbria - South,Childrens Residential Support Worker,Appleby-in-westmorland,£,,,108474143
+2026-12-22,SELECTED,Cumbria - South,Childrens Residential Support Worker,Kirkby Stephen,£,,,108474148
+2026-12-22,POSS - CUMBRIA - SOUTH,Cumbria - South,Childrens Residential Support Worker,Appleby-in-westmorland,£32211 - £34811 per year,,,23643_225942344
+2026-12-22,POSS - CUMBRIA - SOUTH,Cumbria - South,Childrens Residential Support Worker,Kirkby Stephen,£32211 - £34811 per year,,,23643_225942341
+2026-12-22,SELECTED,Hampshire,Emergency Bed Support Worker,Southampton,"£26,986 per annum",,,2583364
+2026-12-22,SELECTED,Hampshire,Specialist Care Support Worker,Winchester,£13 - £13.15 per hour,,,108454840
+2026-12-22,SELECTED,Hampshire,Healthcare Assistant,Waterlooville,£13 - £13.2 per hour,,,23643_225933738
+2026-12-22,SELECTED,Hampshire,Post 16 Support worker,Fareham,£26000 - £28000 per year,,,23643_225938565
+2026-12-22,SELECTED,Hampshire,Night Care Assistant,Hampshire,£13.79 per hour,,,23643_225889369
+2026-12-22,SELECTED,Hampshire,Care Assistant - Bank - Care Home,Hampshire,£15.35 per hour,,,23643_225889368
+2026-12-22,SELECTED,Hampshire,Support Worker,Alton,£12.85 - £18.4 per hour (weekly pay),,,23643_225943120
+2026-12-22,SELECTED,Hampshire,Support Worker - Part Time Hours,Andover,£13.06 per hour,,,23643_225943668
+2026-12-22,SELECTED,Hampshire,Support Worker - Full Time,Andover,£13.06 per hour,,,23643_225943648
+2026-12-22,SELECTED,Hampshire,Specialist Care Support Worker,Totton,£13 - £13.15 per hour,,,108467809
+2026-12-22,SELECTED,Hampshire,Healthcare Assistant,Alton,£13.31 - £24.61 per hour,,,23643_225948161
+2026-12-22,SELECTED,Hampshire,Waking Night Support Worker,Tadley,£27456 per year,,,108481452
+2026-12-22,SELECTED,Hampshire,Healthcare Assistant,Waterlooville,£13.00 - £13.20 per hour,,,2679534
+2026-12-22,SELECTED,Hampshire,Care Assistant,Waterlooville,£12.71 per hour,,,2658228
+2026-12-22,SELECTED,Berkshire,Youth Support Worker - Slough,Slough,£83 - £100 per daily,,,23643_225928687
+2026-12-22,SELECTED,Berkshire,Care Assistant - Bank - Care Home,Wokingham,£14.8 per hour,,,23643_225935263
+2026-12-22,SELECTED,Berkshire,Support Worker,Newbury,£12.71 - £13.82 per hour,,,23643_225943722
+2026-12-22,SELECTED,Berkshire,Residential Support Worker - Children's Residential Home,Maidenhead,£14.5 per hour,,,23643_225945906
+2026-12-22,SELECTED,Berkshire,Emotional Support Worker,Maidenhead,£90 - £110 per daily,,,23643_225951394
+2026-12-22,SELECTED,Berkshire,Part Time Care Assistant,Windsor,£14.60 - £31.40 per hour,,,2685291
+2026-12-22,POSS - BERKSHIRE,Berkshire,Complex Care Workers,Reading,£19 - £28 per hour,,,23643_225473061
+2026-12-22,POSS - BERKSHIRE,Berkshire,Learning Support Assistant,Berkshire,£17.5 per hour,,,23643_225936495
+2026-12-22,POSS - BERKSHIRE,Berkshire,Learning Support Assistant,Maidenhead,£22225 - £23795 per year,,,23643_225945684
+2026-12-22,SELECTED,Dorset,Domestic Care Assistant,Dorchester,£13999 per year,,,108458879
+2026-12-22,SELECTED,Dorset,Night Care Assistant,Dorset,£14.7 per hour,,,23643_225840106
+2026-12-22,SELECTED,Dorset,Night Support Worker,Poole,£27800 per year,,,23643_225935907
+2026-12-22,SELECTED,Dorset,Offender Support Worker,Poole,£27800 per year,,,23643_225935936
+2026-12-22,SELECTED,Dorset,Care Assistant - Care Home,Dorset,£14.7 per hour,,,23643_225917010
+2026-12-22,SELECTED,Dorset,Support Worker,Dorset,£13.15 per hour,,,23643_225661054
+2026-12-22,POSS - DORSET,Dorset,Care Assistant - Bank - Care Home,Dorset,£16.47 per hour,,,23643_225840110
+2026-12-22,SELECTED,Essex,Support Worker,Rayleigh,£12.85 - £17.5 per hour,,,23643_225934038
+2026-12-22,SELECTED,Essex,Support Worker,Colchester,£12.85 - £17.5 per hour,,,23643_225934002
+2026-12-22,SELECTED,Essex,Support Worker,Clacton-on-sea,£12.85 - £17.5 per hour,,,23643_225933633
+2026-12-22,SELECTED,Essex,Youth Support Worker,Colchester,£12.85 - £17.5 per hour,,,23643_225934137
+2026-12-22,SELECTED,Essex,Youth Support Worker,Clacton-on-sea,£12.85 - £17.5 per hour,,,23643_225934260
+2026-12-22,SELECTED,Essex,Children'S Residential Support Worker,Tiptree,£28392 - £33025 per year,,,23643_224867152
+2026-12-22,SELECTED,Essex,Children's Residential Support Worker,Essex,£28392 - £33025 per year,,,23643_225769389
+2026-12-22,SELECTED,Essex,Support Worker,Harlow,£13 - £17 per hour,,,23643_225950635
+2026-12-22,POSS - ESSEX,Essex,Support Worker,Colchester,£16 per hour,,,23643_225934266
+2026-12-22,POSS - ESSEX,Essex,Learning Support Assistant,Epping,£100 - £120 per daily,,,23643_225934082
+2026-12-22,POSS - ESSEX,Essex,Learning Support Assistant,Essex,£95 - £105 per daily,,,23643_225944360
+2026-12-22,POSS - ESSEX,Essex,Learning Support Assistant,Canvey Island,£93.86 - £99.86 per daily,,,23643_225947889
+2026-12-22,POSS - ESSEX,Essex,Learning Support Assistant,Rochford,£93.86 - £99.86 per daily,,,23643_225947941
+2026-12-22,SELECTED,Greater Manchester - Manchester & Salford,Family Support Workers,Salford,£17.52 - £17.91 per hour,,,23643_225942369
+2026-12-22,SELECTED,Greater Manchester - Manchester & Salford,Floating Support Worker,Manchester,"£28,031.56 per annum",,,2689903
+2026-12-22,POSS - GREATER MANCHESTER - MANCHESTER & SALFORD,Greater Manchester - Manchester & Salford,Young Persons Support Worker,Salford,£18 - £19 per hour,,,23643_225933604
+2026-12-22,POSS - GREATER MANCHESTER - MANCHESTER & SALFORD,Greater Manchester - Manchester & Salford,Pastoral Support Worker,Manchester,"£100 - £120 per daily (DOE, paid PAYE)",,,23643_225939699
+2026-12-22,POSS - GREATER MANCHESTER - MANCHESTER & SALFORD,Greater Manchester - Manchester & Salford,Learning Support Assistant,Manchester,£97 - £115 per daily,,,23643_225948337
+2026-12-22,SELECTED,Kent,Support Worker,Kent,£12.71 - £17.16 per hour (Negotiable),,,23643_225933343
+2026-12-22,SELECTED,Kent,Support Worker,Canterbury,£12.71 - £17.16 per hour (Negotiable),,,23643_225933334
+2026-12-22,SELECTED,Kent,Post 16 Support worker,Canterbury,£26000 - £28000 per year,,,23643_225938593
+2026-12-22,SELECTED,Kent,Care Assistant - Bank - Care Home,Kent,£15.35 per hour,,,23643_225897859
+2026-12-22,SELECTED,Kent,Community Home Care Worker,Kent,£13.5 - £14 per hour,,,23643_225942657
+2026-12-22,SELECTED,Kent,Night Care Assistant,Rochester,£13.21 per hour,,,23643_225949780
+2026-12-22,SELECTED,London,Support Worker,City,£12.71 - £17.16 per hour (Negotiable),,,23643_225933275
+2026-12-22,SELECTED,London,Learning Support Worker,London,£129 per daily,,,23643_225934648
+2026-12-22,SELECTED,London,Children's Residential Support Worker,City,£13.50 per hour,,,23643_225936683
+2026-12-22,SELECTED,London,Family Support Worker,London,£28808 per year,,,23643_225936542
+2026-12-22,SELECTED,London,Support Worker,City,£12.71 - £15 per hour,,,23643_225842727
+2026-12-22,SELECTED,London,Support Worker,City,£12.71 - £15 per hour,,,23643_225842753
+2026-12-22,SELECTED,London,"Early Help Support Worker (children, young people & families)",City,£15 - £18 per hour,,,23643_225928376
+2026-12-22,SELECTED,London,Residential Childrens Support Worker,Edmonton,£27000 - £30000 per year,,,23643_225938342
+2026-12-22,SELECTED,London,Autism and Epilepsy Support Worker,City,"£13.45 per hour (Full Training,Pension)",,,23643_225939912
+2026-12-22,SELECTED,London,Residential Support Worker,London,£27000 - £31000 per year,,,23643_225942396
+2026-12-22,SELECTED,London,Care Assistant,Croydon,£12.71 - £14 per hour,,,23643_225943040
+2026-12-22,SELECTED,London,Support Worker,London,£12 - £13 per hour,,,23643_225942094
+2026-12-22,SELECTED,London,Support Worker - Cardiff,City,£14.44 per hour,,,23643_225944170
+2026-12-22,SELECTED,London,Casual Care Assistant,London,£13.21 per hour,,,23643_225945703
+2026-12-22,SELECTED,London,Support Worker,London,£12.71 - £12.75 per hour,,,23643_225930062
+2026-12-22,SELECTED,London,Support Worker,Hounslow,"£13 - £14 per hour (Paid Annual Leave, Blue Light Card)",,,23643_225729053
+2026-12-22,SELECTED,London,Support Worker,City,£12.85 - £13.2 per hour,,,23643_223958780
+2026-12-22,SELECTED,London,Support Worker,City,£12.85 - £13.2 per hour,,,23643_225467743
+2026-12-22,SELECTED,London,Domiciliary Care Worker,City,£13.5 - £14.1 per hour,,,23643_225211316
+2026-12-22,SELECTED,London,Care Assistants,London,£13 - £14.5 per hour,,,23643_225948916
+2026-12-22,SELECTED,London,Personal Care Assistant (PCA),Brent,£15.5 - £16.5 per hour,,,23643_225949444
+2026-12-22,SELECTED,London,Home Care Worker,London,£12.71 - £13.1 per hour,,,23643_225951602
+2026-12-22,SELECTED,London,Community Care Assistant,Bromley,£14.25 per hour,,,2677379
+2026-12-22,SELECTED,London,Specialist Support Worker,London,"£33,180.78 per annum",,,2704475
+2026-12-22,POSS - LONDON,London,Personal Assistant to the Executive Team,London,£38000 - £43000 per year,,,23643_225937673
+2026-12-22,POSS - LONDON,London,Adults Support Worker,London,£19 per hour,,,23643_225947721
+2026-12-22,POSS - LONDON,London,Housing Support Worker,City,£27976 per year,,,23643_225936902
+2026-12-22,POSS - LONDON,London,Learning Support Assistant,London,£90 - £100 per daily,,,23643_225933348
+2026-12-22,POSS - LONDON,London,Learning Support Assistant,London,£114 - £129 per daily,,,23643_225934634
+2026-12-22,POSS - LONDON,London,Learning Support Assistant,London,£100 - £120 per daily,,,23643_225939080
+2026-12-22,POSS - LONDON,London,Learning Support Assistant,London,£450 - £525 per weekly,,,23643_225939744
+2026-12-22,POSS - LONDON,London,Learning Support Assistant,London,£100 - £110 per daily,,,23643_225943049
+2026-12-22,POSS - LONDON,London,Learning Support Assistant,London,£100 - £120 per daily,,,23643_225948561
+2026-12-22,POSS - LONDON,London,Learning Support Assistant,London,£100 - £120 per daily,,,23643_225950714
+2026-12-22,POSS - LONDON,London,Learning Support Assistant,Uxbridge,£90 - £95 per daily,,,23643_225949875
+2026-12-22,POSS - LONDON,London,Learning Support Assistant,Harrow,£100 - £110 per daily,,,23643_225948541
+2026-12-22,POSS - LONDON,London,Learning Support Assistant,Newham,£95 - £115 per daily,,,23643_225951283
+2026-12-22,SELECTED,Nottinghamshire,Children's Residential Care Worker,Nottinghamshire,£29232 per year,,,23643_225941895
+2026-12-22,SELECTED,Nottinghamshire,Autism Support Worker,Nottingham,£13.53 per hour,,,23643_222544519
+2026-12-22,SELECTED,Nottinghamshire,Autism Support Worker,Retford,£26040 per year,,,23643_223285154
+2026-12-22,SELECTED,Nottinghamshire,Autism Support Worker,Worksop,£26040 per year,,,23643_223246718
+2026-12-22,SELECTED,Nottinghamshire,Support Worker- Young persons,Newark,£25371 per year,,,108468693
+2026-12-22,SELECTED,Nottinghamshire,Regional Bank Support Worker (across the East Midlands),Mansfield,£14.56 per hour,,,2687464
+2026-12-22,SELECTED,Oxfordshire,Health Care Assistant,Wallingford,£12.71 per hour,,,2695925
+2026-12-22,SELECTED,Surrey,Care Assistant - Care Home,Epsom,£13.5 per hour,,,23643_225939142
+2026-12-22,SELECTED,Surrey,Care Assistant - Bank - Care Home,Surrey,£15.5 per hour,,,23643_225883911
+2026-12-22,SELECTED,Surrey,Care Assistant - Bank - Care Home,Oxted,£14.8 per hour,,,23643_225897852
+2026-12-22,SELECTED,Surrey,Childrens Residential Support Worker,Knaphill,£12.85 - £18.4 per hour (weekly pay),,,23643_225942903
+2026-12-22,SELECTED,Surrey,Residential Support Worker,Redhill,£33809 - £34500 per year,,,23643_225851150
+2026-12-22,SELECTED,Surrey,Support Worker,Whyteleafe,£14 - £16 per hour,,,23643_217540138
+2026-12-22,SELECTED,Surrey,Care Assistant,Surrey,"£12.93 - £14.16 per hour (Pension, uniform)",,,23643_225922407
+2026-12-22,SELECTED,Surrey,Support Worker,Camberley,"£13 - £14 per hour (Paid Annual Leave, Blue Light Card)",,,23643_225645554
+2026-12-22,POSS - SURREY,Surrey,Housing Support Worker,Guildford,£12.85 - £18.4 per hour (weekly pay* Higher rate for Bank Holi),,,23643_225938462
+2026-12-22,SELECTED,Wiltshire,Care Assistant,Trowbridge,£15 - £22 per hour,,,23643_225947541
+2026-12-22,SELECTED,Wiltshire,Health Care Assistant,Salisbury,£12.71 per hour,,,2701542
+2026-12-22,POSS - WILTSHIRE,Wiltshire,Care Assistant - Bank - Care Home,Wiltshire,£15.47 per hour,,,23643_225867563
+2026-12-22,POSS - WILTSHIRE,Wiltshire,Learning Support Assistant,Salisbury,£92.63 - £110 per daily,,,23643_225938422
