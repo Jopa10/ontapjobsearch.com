@@ -40,8 +40,7 @@ jobs:
               except ValueError: return {"dimension":dim,"filter":extra,"error":"json"}
               rows=next((x.get("rows",[]) for x in data.get("topLists",[]) if x.get("dimension")==dim),[])
               return {"dimension":dim,"filter":extra,"stats":data.get("stats"),"rows":[{"value":x.get("value"),"total":x.get("total")} for x in rows]}
-          tasks=[("bot",[]),("country",[]),("path",[]),("bot",["--country","US"]),("path",["--bot","googlebot"]),("path",["--bot","oai-searchbot"]),("path",["--bot","meta-webindexer"])]
-          if "user-agent" in help_text: tasks.append(("userAgent",["--country","US"]))
+          tasks=[("user-agent",["--country","US"]),("asn",["--country","US"]),("unknown-bot",["--country","US"]),("path",["--bot","bingbot"])]
           with ThreadPoolExecutor(max_workers=4) as pool:
               for row in pool.map(check,tasks):
                   print("CRAWL",json.dumps(row),flush=True)
