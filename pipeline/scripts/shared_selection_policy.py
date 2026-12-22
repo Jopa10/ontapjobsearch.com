@@ -285,11 +285,21 @@ def listing_date_allowed(posted, as_of):
     return 0 <= (end-start).days <= LISTING_MAX_AGE_DAYS
 
 _PAY_N = r"(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?"
-_PAY_P = r"(?:per\s+(?:hour|hr|year|annum|day|week|month)|hourly|annually|daily|weekly|monthly)"
-_PAY_RANGE = re.compile(r"^\s*(?:£|GBP)\s*("+_PAY_N+r")\s*(?:-|–|—|to)\s*(?:£|GBP)?\s*("+_PAY_N+r")\s*("+_PAY_P+r")\s*$",re.I)
-_PAY_UP_TO = re.compile(r"^\s*up to\s*(?:£|GBP)\s*("+_PAY_N+r")\s*("+_PAY_P+r")\s*$",re.I)
+_PAY_P = r"(?:per\s+(?:hour|hr|year|annum|day|week|month)|hourly(?:\s+rate)?|annually|daily|weekly|monthly)"
+_PAY_PREFIX = r"^\s*(?:pay:\s*)?"
+# Only ignore known non-monetary suffixes. Never discard another amount,
+# OTE, allowances, or arbitrary trailing text which could change the pay basis.
+_PAY_SUFFIX = r"(?:\s*(?:\+|,)\s*(?:benefits(?:\s+package)?|excellent benefits|company benefits|none|benefits null))?\s*$"
+_PAY_RANGE = re.compile(_PAY_PREFIX + r"(?:from\s+)?(?:£|GBP)\s*("+_PAY_N+r")\s*(?:-|–|—|to)\s*(?:£|GBP)?\s*("+_PAY_N+r")\s*("+_PAY_P+r")"+_PAY_SUFFIX,re.I)
+_PAY_UP_TO = re.compile(_PAY_PREFIX + r"up to\s*(?:£|GBP)\s*("+_PAY_N+r")\s*("+_PAY_P+r")"+_PAY_SUFFIX,re.I)
+_PAY_SINGLE = re.compile(_PAY_PREFIX + r"(?:£|GBP)\s*("+_PAY_N+r")\s*("+_PAY_P+r")"+_PAY_SUFFIX,re.I)
 def explicit_salary_fields(lo,hi):
-    """Recognise only complete GBP ranges / ceilings, never infer mixed rates."""
+    """Normalise explicit GBP salary phrases identically for both suppliers.
+
+    Accept a fixed rate, complete range or explicit ceiling only. Keep
+    separately supplied numeric endpoints, unknown pay wording, conflicting
+    amounts and mixed-rate phrases untouched for the existing safeguards.
+    """
     a,b=str(lo or "").strip(),str(hi or "").strip()
     if a and b and a.casefold()!=b.casefold():
         return lo,hi,""
@@ -301,9 +311,15 @@ def explicit_salary_fields(lo,hi):
             return lo,hi,""
     else:
         m=_PAY_UP_TO.fullmatch(phrase)
-        if not m: return lo,hi,""
-        upper,p=m.groups()
-        lower=""
+        if m:
+            upper,p=m.groups()
+            lower=""
+        else:
+            m=_PAY_SINGLE.fullmatch(phrase)
+            if not m: return lo,hi,""
+            upper,p=m.groups()
+            lower=upper
     p=re.sub(r"^per\s+","",p.casefold())
+    p=re.sub(r"\s+rate$","",p)
     period={"hour":"hourly","hr":"hourly","year":"annual","annum":"annual","annually":"annual","day":"daily","week":"weekly","month":"monthly"}.get(p,p)
     return lower,upper,period
