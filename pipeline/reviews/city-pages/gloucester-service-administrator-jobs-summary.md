@@ -16,13 +16,25 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 48
+- automatic review: 63
 - automatic exclude: 0
 - effective include: 9
-- effective review: 48
+- effective review: 63
 - effective exclude: 0
 
 ## INCLUDE (9)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant - MM223
+company: Anderson Recruitment Ltd - Agency - Permanent
+location: Gloucester
+source: JobG8
+job_id: jobg8-2684832
+reason: Exact approved Gloucester workplace.
+---
 
 ---
 action: 
@@ -112,18 +124,6 @@ reason: Exact approved Gloucester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Residential Conveyancing Paralegal
-company: TSR Legal - South West
-location: gloucester
-source: WhatJobs
-job_id: whatjobs-7b83fbb41277fb5f8c3be04161ea928e1c8cb9928ff2e029610b6dccceaee315
-reason: Exact approved Gloucester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales Support Coordinator
 company: i2i Recruitment - Agency - Permanent
 location: Gloucester
@@ -132,19 +132,7 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (48)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Access Arrangement Coordinator (PT, 13hrs)
-company: Lift Schools
-location: stroud
-source: WhatJobs
-job_id: whatjobs-05431a9948aad1de2f29f96d010e441968d563e33bc7398051a86490bceebd76
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
+## REVIEW (63)
 
 ---
 action: 
@@ -198,6 +186,18 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Admin Assistant (Entry-Level)
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2691594
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Administrator
 company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
 location: Gloucestershire
@@ -227,6 +227,42 @@ company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225872239
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Natalie Wells Recruitment - Agency - Permanent
+location: Cirencester
+source: JobG8
+job_id: jobg8-2690464
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Shearer Associates - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-23643_225953591
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Autograph Recruitment Ltd - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2660191
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -282,6 +318,18 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Administrator (Part-Time)
+company: Adecco - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2658500
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator - 4on4off
 company: Personnel Solutions (Midlands) Ltd - Agency - Temporary
 location: Gloucestershire
@@ -323,6 +371,18 @@ company: Morgan McKinley (South West) - Agency - Contract
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225925150
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Management Accountant
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2690277
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -402,11 +462,35 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: Morgan McKinley - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2658879
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Controller (Automotive/Agricultural)
 company: Ernest Gordon Recruitment Limited - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225924870
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller (Automotive/Agricultural)
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2679818
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -443,6 +527,18 @@ company: SGS Forest High School
 location: Cinderford
 source: Teaching Vacancies
 job_id: teaching-vacancies-data-exams-officer-sgs-forest-high-school
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Digital Marketing Specialist
+company: Anderson Recruitment Ltd - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2682594
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -570,6 +666,18 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Operational Administrator
+company: Robert Half - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2692065
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Operations Administrator
 company: CKB Recruitment Ltd - Agency - Permanent
 location: Gloucestershire
@@ -594,11 +702,59 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Part-time Accounts Payable Officer
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2703341
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Administrator
 company: Ashley Rees Associates - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225913482
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Ashley Rees Associates - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2689219
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator - Hybrid
+company: Anderson Recruitment Ltd - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2697704
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll assistant
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2676007
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -654,6 +810,18 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Senior Communications Executive
+company: Usay Compare - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2696080
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Senior Finance Officer
 company: Ashley Rees Associates - Agency - Permanent
 location: Cheltenham
@@ -695,6 +863,18 @@ company: Expert Employment - Agency - Temporary
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225902158
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Visitor Marketing Officer
+company: Wildfowl & Wetland Trust - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2697455
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

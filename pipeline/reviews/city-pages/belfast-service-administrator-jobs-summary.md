@@ -4,7 +4,7 @@
 - Live route: `/belfast/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 10
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 4
+- automatic include: 14
+- automatic review: 3
 - automatic exclude: 0
-- effective include: 10
-- effective review: 4
+- effective include: 14
+- effective review: 3
 - effective exclude: 0
 
-## INCLUDE (10)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Administrator
-company: Hays Accounts and Finance - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225901459
-reason: Approved conservative Belfast launch catchment.
----
+## INCLUDE (14)
 
 ---
 action: 
@@ -64,11 +52,35 @@ reason: Approved conservative Belfast launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Band 3 Clerical Officer
+company: Brook Street - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2690040
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Business Support Administrator
 company: Hatched Recruitment Group - Agency - Contract
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225942122
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Client Onboarding Officer
+company: Fieldfisher - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2681690
 reason: Approved conservative Belfast launch catchment.
 ---
 
@@ -93,6 +105,18 @@ company: Pontoon - Agency - Temporary
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225947221
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Financial Services Administrator
+company: Brook Street - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2637405
 reason: Approved conservative Belfast launch catchment.
 ---
 
@@ -125,10 +149,10 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll & Time Administrator
-company: Morson Edge - Agency - Temporary
+company: Morson Edge - Agency - Permanent
 location: Belfast
 source: JobG8
-job_id: jobg8-23643_225915188
+job_id: jobg8-2691576
 reason: Approved conservative Belfast launch catchment.
 ---
 
@@ -144,17 +168,53 @@ job_id: jobg8-23643_225929613
 reason: Approved conservative Belfast launch catchment.
 ---
 
-## REVIEW (4)
+---
+action: 
+decision: include
+automatic_decision: include
+title: PR & Communications - Senior Manager
+company: Fieldfisher - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2643152
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2685461
+reason: Approved conservative Belfast launch catchment.
+---
+
+## REVIEW (3)
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Payable Administrator
-company: Douglas & Grahame
-location: carrickfergus
-source: WhatJobs
-job_id: whatjobs-a74ad32ac924fa74a740f8e98a39914aa665e67d64306cec6934ef77698e5bcc
+title: Accounts Administrator
+company: Reed - Agency - Permanent
+location: Newtownards
+source: JobG8
+job_id: jobg8-2654969
+reason: No approved Belfast catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Lisburn
+source: JobG8
+job_id: jobg8-2698850
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 
@@ -167,30 +227,6 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Antrim
 source: JobG8
 job_id: jobg8-23643_225941970
-reason: No approved Belfast catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: BIM Coordinator (MEP)
-company: Hays
-location: newtownabbey
-source: WhatJobs
-job_id: whatjobs-86f6820eb4effced9d3fcd562722539921282c68e0f77cd5184ec704652bfe16
-reason: No approved Belfast catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Administrator
-company: OBR Executive Search - Agency - Permanent
-location: Lisburn
-source: JobG8
-job_id: jobg8-23643_225865938
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 

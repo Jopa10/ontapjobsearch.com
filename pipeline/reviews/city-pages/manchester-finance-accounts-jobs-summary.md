@@ -4,7 +4,7 @@
 - Live route: `/manchester/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 21
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,96 +15,24 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
+- automatic include: 11
 - automatic review: 0
-- automatic exclude: 1
-- effective include: 21
+- automatic exclude: 25
+- effective include: 11
 - effective review: 0
-- effective exclude: 1
+- effective exclude: 25
 
-## INCLUDE (21)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Jane Gorse Recruitment Limited - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225777276
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Assistant
-company: Hays Accounts and Finance - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225900933
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Receivable
-company: Reed Specialist Recruitment - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225879468
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Receivable
-company: Spring Supply Chain - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225886511
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Billing Administrator
-company: Gibson Hollyhomes - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225872523
-reason: Exact approved Manchester workplace.
----
+## INCLUDE (11)
 
 ---
 action: 
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: Hays Accounts and Finance - Agency - Permanent
+company: NC Associates - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-23643_225902272
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Reed Specialist Recruitment - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225879338
+job_id: jobg8-2688929
 reason: Exact approved Manchester workplace.
 ---
 
@@ -136,11 +64,23 @@ reason: Exact approved Manchester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller- 12 Month FTC
-company: Hologic
-location: manchester
-source: WhatJobs
-job_id: whatjobs-3eebbf8fbacec5eb83ac981eb4b220bd5d9dfa4e970598e357326fc9b9bef62e
+title: Finance Administrator
+company: Cherry Professional - Relationship Led Recruitment - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-2699784
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Administrator
+company: Platinum Recruitment Group - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-2686865
 reason: Exact approved Manchester workplace.
 ---
 
@@ -153,18 +93,6 @@ company: The Portfolio Group - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225932765
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Graduate Finance Assistant
-company: Forrest Recruitment - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225883720
 reason: Exact approved Manchester workplace.
 ---
 
@@ -196,18 +124,6 @@ reason: Exact approved Manchester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Advisor
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225865660
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Coordinator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Manchester
@@ -232,30 +148,6 @@ reason: Exact approved Manchester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Purchase Ledger Assistant
-company: Hays Accounts and Finance - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225920171
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger Clerk
-company: The Portfolio Group - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225870389
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales Ledger Clerk
 company: Search Consultancy Ltd - Agency - Contract
 location: Manchester
@@ -264,30 +156,306 @@ job_id: jobg8-23643_225932471
 reason: Exact approved Manchester workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior Accounts Payable
-company: Aspire Recruitment - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225903649
-reason: Exact approved Manchester workplace.
----
-
 ## REVIEW (0)
 
-## EXCLUDE (1)
+## EXCLUDE (25)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2703498
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Receivable
+company: Recruitment Solutions (North West) Ltd - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2686252
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Receivable
+company: Reed - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2698718
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Accountant
+company: Reed - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2685111
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Management Accountant
+company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2690699
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Billing Administrator
+company: Gem Partnership Ltd - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2687338
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Billing Co-ordinator
+company: Robert Walters - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2697901
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Control Associate
+company: Robert Walters - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2644646
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
 
 ---
 action: 
 decision: exclude
 automatic_decision: exclude
 title: Credit Controller
-company: Belinda Roberts Ltd - Agency - Permanent
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2650600
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Michael Page Finance - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2703617
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Recruitment Solutions (North West) Ltd - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2684965
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Reed - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2684348
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: RG Consultancy Ltd - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2685590
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Robert Walters - Agency - Permanent
+location: Eccles
+source: JobG8
+job_id: jobg8-2648965
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: The Portfolio Group - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2701812
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller - 6 Month FTC
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2682776
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller - B2C
+company: Robert Walters - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2686042
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Assistant
+company: The Portfolio Group - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2677120
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Assistant - 3m FTC - Hybrid
+company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Salford
 source: JobG8
-job_id: jobg8-23643_225772826
+job_id: jobg8-2682760
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance Manager
+company: Crystal Ball Ltd - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2699886
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Junior Finance Analyst (FP&A)
+company: Randstad Delivery (GBS) - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2694706
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator
+company: Portfolio Payroll - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2685190
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator/Coordinator
+company: Reed - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2643358
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Coordinator
+company: DCS Recruitment - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2691995
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Coordinator
+company: Portfolio Payroll - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2688454
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

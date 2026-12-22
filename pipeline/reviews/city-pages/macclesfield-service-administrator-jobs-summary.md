@@ -4,8 +4,8 @@
 - Live route: `/macclesfield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
-- Threshold currently met: yes
+- Effective included jobs: 2
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
-- automatic review: 18
+- automatic include: 2
+- automatic review: 15
 - automatic exclude: 0
-- effective include: 6
-- effective review: 18
+- effective include: 2
+- effective review: 15
 - effective exclude: 0
 
-## INCLUDE (6)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: HR Administrator
-company: Hays Business Support - Agency - Contract
-location: Macclesfield
-source: JobG8
-job_id: jobg8-23643_225888025
-reason: Exact approved Macclesfield workplace.
----
+## INCLUDE (2)
 
 ---
 action: 
@@ -52,42 +40,6 @@ reason: Exact approved Macclesfield workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Sharepoint Administrator
-company: Belcan - Agency - Permanent
-location: Macclesfield
-source: JobG8
-job_id: jobg8-23643_225894787
-reason: Exact approved Macclesfield workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Support Administrator
-company: Peaks & Plains Housing Trust
-location: macclesfield
-source: WhatJobs
-job_id: whatjobs-968a0ec1b21070a55460976315ae20bcd6062b87b5cd35cd84379d5f2ed96150
-reason: Exact approved Macclesfield workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Temporary School Admin (Spring Term)
-company: Premier Education Ltd - Agency - Temporary
-location: Macclesfield
-source: JobG8
-job_id: jobg8-23643_225921152
-reason: Exact approved Macclesfield workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: VI Support Administrator
 company: The Fallibroome Academy
 location: Macclesfield
@@ -96,7 +48,31 @@ job_id: teaching-vacancies-vi-support-administrator
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (18)
+## REVIEW (15)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Axon Moore Group Ltd - Agency - Permanent
+location: Alderley Edge
+source: JobG8
+job_id: jobg8-2655460
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: RG Consultancy Ltd - Agency - Permanent
+location: Crewe
+source: JobG8
+job_id: jobg8-2644863
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -114,71 +90,59 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Call Centre Agent - Uncapped Commission
-company: EE - Company - Permanent
-location: Knutsford
-source: JobG8
-job_id: jobg8-20279_65265-ca303eac9d601a8b4b3e2629f842f6a8
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator - Uncapped Commission
-company: EE - Company - Permanent
-location: Knutsford
-source: JobG8
-job_id: jobg8-20279_65265-d1c6bd5673f826e43797e1c92de24d69
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Chemical Operations Coordinator
-company: Li Ca Scientific Recruitment
-location: knutsford
-source: WhatJobs
-job_id: whatjobs-5cc2c892965e18e9c87acda53c4f72ebcc0f8b7d1156b29eddf834b1c7cda253
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent - Uncapped Commission
-company: EE - Company - Permanent
-location: Knutsford
-source: JobG8
-job_id: jobg8-20279_65265-bce180f9075237062f9ba04857f8e0b6
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor - Uncapped Commission
-company: EE - Company - Permanent
-location: Knutsford
-source: JobG8
-job_id: jobg8-20279_65265-5f053ed6bc220092db88c81c1fa679dd
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
+title: Assistant Management Accountant
 company: Forrest Recruitment - Agency - Permanent
+location: Cheshire
+source: JobG8
+job_id: jobg8-23643_225929090
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Control Clerk
+company: Michael Page Finance - Agency - Permanent
+location: Crewe
+source: JobG8
+job_id: jobg8-2688712
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Accountable Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
-job_id: jobg8-23643_225871932
+job_id: jobg8-2696694
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Adaptable Recruitment - Agency - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-2693503
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant - Sales Ledger
+company: Axon Moore Group Ltd - Agency - Permanent
+location: Knutsford
+source: JobG8
+job_id: jobg8-2699853
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -222,30 +186,6 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist
-company: Rope Green Medical Centre
-location: Crewe, CW2 5DA
-source: NHS Jobs
-job_id: nhs-5773249
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Office Coordinator
-company: Forrest Recruitment - Agency - Permanent
-location: Wilmslow
-source: JobG8
-job_id: jobg8-23643_225905181
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Pastoral Administrator and Bridge Supervisor
 company: Eaton Bank Academy
 location: Congleton
@@ -270,11 +210,11 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Sales Advisor - Uncapped Commission
-company: EE - Company - Permanent
+title: Purchase Ledger Clerk
+company: Adaptable Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
-job_id: jobg8-20279_65265-a687a195cf015d3630943b2bd1c205d0
+job_id: jobg8-2697695
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -282,35 +222,11 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Sales Coordinator
-company: Hays Business Support - Agency - Permanent
-location: Knutsford
+title: Purchase Ledger Clerk
+company: Kenneth Brian Associates Limited - Agency - Permanent
+location: Wilmslow
 source: JobG8
-job_id: jobg8-23643_225918140
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Administrator
-company: ECS Recruitment Consultants Ltd
-location: wilmslow
-source: WhatJobs
-job_id: whatjobs-5f4bf8c87923794979757a6e3b1e53a1c217d65dd4b84e226a8f0d9eeb2ecba2
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Planner
-company: MURVILLE CONSULTANCY LIMITED
-location: knutsford
-source: WhatJobs
-job_id: whatjobs-4c3b9a5d24d004ea62564f19a05ae016b6ec419d83c5aba8826f69106f80c6b5
+job_id: jobg8-2686676
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

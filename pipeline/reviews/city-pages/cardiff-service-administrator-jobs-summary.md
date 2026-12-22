@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 24
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 24
-- automatic review: 1
+- automatic include: 16
+- automatic review: 0
 - automatic exclude: 0
-- effective include: 24
-- effective review: 1
+- effective include: 16
+- effective review: 0
 - effective exclude: 0
 
-## INCLUDE (24)
+## INCLUDE (16)
 
 ---
 action: 
@@ -41,46 +41,10 @@ action:
 decision: include
 automatic_decision: include
 title: Accounts Assistant (Hybrid)
-company: Yolk Recruitment - Agency - Permanent
+company: Yolk Recruitment Ltd - Agency - Permanent
 location: Cardiff
 source: JobG8
-job_id: jobg8-23643_225906290
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Bank Imaging Administrator
-company: Spire Healthcare - Company - Contract
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225870095
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Bank Outpatients Administrator
-company: Spire Healthcare - Company - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225905506
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Business Support Officer
-company: BRC - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225925655
+job_id: jobg8-2660203
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -124,18 +88,6 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Client Services Call Co-ordinator
-company: Vista Retail Support Ltd t/ Vista A TRG Company
-location: cardiff
-source: WhatJobs
-job_id: whatjobs-1740a2b215ace07a89927124d9b70b3dd7c7c40b62800c215f4b9d3b9012840d
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Contact Centre Agent
 company: EE - Company - Permanent
 location: Cardiff
@@ -149,10 +101,10 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: Morwell Talent Solutions
-location: cardiff
-source: WhatJobs
-job_id: whatjobs-7bf080a6900a3e569d1f42db7f33d0f87fbff52ad3c1b071c2295ee09d97c392
+company: Môrwell Talent Solutions - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-2680406
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -172,6 +124,18 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Credit Controller
+company: Reed - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-2698010
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Advisor
 company: EE - Company - Permanent
 location: Cardiff
@@ -184,59 +148,11 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Advisor
-company: Pontoon - Agency - Temporary
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225917943
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Document Controller
 company: Fawkes & Reece London - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-23643_225932953
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: JT Search - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225910592
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Yolk Recruitment - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225864828
-reason: Approved conservative Cardiff launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Officer
-company: BRC - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225925653
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -268,11 +184,11 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Practice Bookkeeper
-company: Bowen Eldridge Recruitment
-location: cardiff
-source: WhatJobs
-job_id: whatjobs-41fdb566539924d43d2d53d11321ee8f4873710ceedfeee34afff9aea10de974
+title: Part Time Secretary
+company: Pertemps Cardiff - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-2685803
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -280,11 +196,11 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: School Administrator / Office Assistant - Primary Schools
-company: Aspire People - Agency - Temporary
+title: Secretary
+company: Pertemps Cardiff - Agency - Permanent
 location: Cardiff
 source: JobG8
-job_id: jobg8-23643_225880362
+job_id: jobg8-2685707
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -292,38 +208,14 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Security Receptionist
-company: Momentum Security Recruitment - Agency - Permanent
+title: Service Advisor
+company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Cardiff
 source: JobG8
-job_id: jobg8-23643_225908421
+job_id: jobg8-2700236
 reason: Approved conservative Cardiff launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Coordinator
-company: Veolia - Agency - Permanent
-location: Cardiff
-source: JobG8
-job_id: jobg8-23643_225929171
-reason: Approved conservative Cardiff launch catchment.
----
-
-## REVIEW (1)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Admin Assistant - Casual / Bank
-company: British Pregnancy Advisory Service (BPAS)
-location: PENARTH, CF64 2XX
-source: NHS Jobs
-job_id: nhs-5774844
-reason: No approved Cardiff catchment rule matched; local review required.
----
+## REVIEW (0)
 
 ## EXCLUDE (0)

@@ -4,7 +4,7 @@
 - Live route: `/birmingham/marketing-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,24 +15,24 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
+- automatic include: 6
 - automatic review: 0
-- automatic exclude: 1
-- effective include: 7
+- automatic exclude: 2
+- effective include: 6
 - effective review: 0
-- effective exclude: 1
+- effective exclude: 2
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
 decision: include
 automatic_decision: include
-title: Bid & Marketing Coordinator
-company: Bell Cornwall Recruitment - Agency - Permanent
+title: HubSpot CRM Executive
+company: Jenkins Recruitment Solutions Ltd - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_225892152
+job_id: jobg8-2691690
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -40,11 +40,11 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Digital Marketing Manager
-company: Kairos Recruitment - Agency - Permanent
+title: Internal Communications & Employee Engagement Lead
+company: HCRG Care Group - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_225888074
+job_id: jobg8-2686576
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -52,11 +52,11 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Marketing Executive/Manager
-company: Alma Personnel - Agency - Permanent
+title: Marketing Executive
+company: PYVITAL LTD - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_225922126
+job_id: jobg8-2692557
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -64,23 +64,11 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Paid Media Specialist
-company: Rise Technical Recruitment - Agency - Permanent
+title: Marketing Manager
+company: Jarmy Recruitment Ltd - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_225925683
-reason: Exact approved Birmingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paid Social Specialist
-company: Rise Technical Recruitment - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225925697
+job_id: jobg8-2676484
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -89,10 +77,10 @@ action:
 decision: include
 automatic_decision: include
 title: Senior Marketing Officer
-company: University College Birmingham - Company - Contract
+company: University College Birmingham - Company - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_225913006
+job_id: jobg8-2663750
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -100,26 +88,38 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Seo Manager
-company: ADA Recruitment & Talent - Agency - Permanent
+title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
+company: Qualify Nation Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_225924361
+job_id: jobg8-2685462
 reason: Exact approved Birmingham workplace.
 ---
 
 ## REVIEW (0)
 
-## EXCLUDE (1)
+## EXCLUDE (2)
 
 ---
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Student Engagement Officer
-company: Solihull College & University Centre - Agency - Permanent
-location: West Midlands
+title: Digital Marketing Manager
+company: Tirebuck Recruitment - Agency - Permanent
+location: Solihull
 source: JobG8
-job_id: jobg8-23643_225868059
+job_id: jobg8-2685069
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Assistant
+company: Morgan Parkes Recruitment Limited - Agency - Permanent
+location: Solihull
+source: JobG8
+job_id: jobg8-2691631
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

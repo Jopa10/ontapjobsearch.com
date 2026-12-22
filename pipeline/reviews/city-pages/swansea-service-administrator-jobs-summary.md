@@ -4,7 +4,7 @@
 - Live route: `/swansea/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,50 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 8
+- automatic include: 10
+- automatic review: 6
 - automatic exclude: 0
-- effective include: 14
-- effective review: 8
+- effective include: 10
+- effective review: 6
 - effective exclude: 0
 
-## INCLUDE (14)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Autograph Specialist Recruitment - Agency - Permanent
-location: Swansea
-source: JobG8
-job_id: jobg8-23643_225917053
-reason: Exact approved Swansea workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: BMW Service Advisor
-company: Sytner - Company - Permanent
-location: Swansea
-source: JobG8
-job_id: jobg8-23643_225865165
-reason: Exact approved Swansea workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Bookkeeper - Swansea
-company: Autograph Specialist Recruitment - Agency - Permanent
-location: Swansea
-source: JobG8
-job_id: jobg8-23643_225916887
-reason: Exact approved Swansea workplace.
----
+## INCLUDE (10)
 
 ---
 action: 
@@ -124,11 +88,11 @@ reason: Exact approved Swansea workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Office Administrator / Sales Support
-company: Hays Business Support - Agency - Permanent
+title: Finance Officer
+company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Swansea
 source: JobG8
-job_id: jobg8-23643_225926832
+job_id: jobg8-2687277
 reason: Exact approved Swansea workplace.
 ---
 
@@ -136,11 +100,11 @@ reason: Exact approved Swansea workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll & HR Officer
-company: Hoop Recruitment - Agency - Permanent
+title: Financial Administrator
+company: Pertemps Cardiff - Agency - Permanent
 location: Swansea
 source: JobG8
-job_id: jobg8-23643_225916631
+job_id: jobg8-2698258
 reason: Exact approved Swansea workplace.
 ---
 
@@ -148,23 +112,11 @@ reason: Exact approved Swansea workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Reception - Swansea
-company: Office Angels - Agency - Temporary
+title: Part-Time Finance Officer
+company: Môrwell Talent Solutions - Agency - Permanent
 location: Swansea
 source: JobG8
-job_id: jobg8-23643_225863486
-reason: Exact approved Swansea workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist/Administrator
-company: Hays Business Support - Agency - Temporary
-location: Swansea
-source: JobG8
-job_id: jobg8-23643_225907121
+job_id: jobg8-2700225
 reason: Exact approved Swansea workplace.
 ---
 
@@ -192,19 +144,7 @@ job_id: jobg8-2597678
 reason: Exact approved Swansea workplace.
 ---
 
-## REVIEW (8)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Autograph Specialist Recruitment - Agency - Permanent
-location: Bridgend
-source: JobG8
-job_id: jobg8-23643_225916910
-reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
----
+## REVIEW (6)
 
 ---
 action: 
@@ -270,23 +210,11 @@ reason: No approved Swansea employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: School Administrator
-company: TeacherActive - Agency - Temporary
-location: Neath
-source: JobG8
-job_id: jobg8-23643_225865739
-reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School First Aider & Administrator
-company: Suppleo Recruitment Ltd - Agency - Permanent
+title: Office Manager
+company: Robert Half - Agency - Permanent
 location: Bridgend
 source: JobG8
-job_id: jobg8-23643_225898670
+job_id: jobg8-2681003
 reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -4,8 +4,8 @@
 - Live route: `/southampton/support-worker`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 9
-- Threshold currently met: yes
+- Effective included jobs: 1
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,62 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 14
-- automatic exclude: 10
-- effective include: 9
-- effective review: 14
-- effective exclude: 10
+- automatic include: 1
+- automatic review: 9
+- automatic exclude: 4
+- effective include: 1
+- effective review: 9
+- effective exclude: 4
 
-## INCLUDE (9)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Care Assistant/Support Workers
-company: R&V Recruitment Ltd - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225896545
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Children and Families Support Worker
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225919023
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Children's Support Worker
-company: First For Support - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225921487
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Childrens Support Worker
-company: Vetro Recruitment - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225670771
-reason: Approved Southampton catchment.
----
+## INCLUDE (1)
 
 ---
 action: 
@@ -84,65 +36,17 @@ job_id: jobg8-2583364
 reason: Approved Southampton catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Health Care Assistant - Complex Care - Children
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225873365
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Support Worker
-company: First For Support - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225914861
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Support Worker ( Agency )
-company: AA Euro Group - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225917664
-reason: Approved Southampton catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Support Worker - Help People Live More Independently
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Southampton
-source: JobG8
-job_id: jobg8-23643_225864158
-reason: Approved Southampton catchment.
----
-
-## REVIEW (14)
+## REVIEW (9)
 
 ---
 action: 
 decision: review
 automatic_decision: review
 title: Care Assistant
-company: Care First UK Recruitment Solutions - Agency - Permanent
-location: Totton
+company: Caring Homes Group - Agency - Permanent
+location: Waterlooville
 source: JobG8
-job_id: jobg8-23643_225919689
+job_id: jobg8-2658228
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -155,30 +59,6 @@ company: Barchester Healthcare - Company - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225889368
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Domiciliary Homecare Worker
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225874474
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Female Healthcare Asst/Support Worker Waterlooville
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225920255
 reason: Broad location; review before city inclusion.
 ---
 
@@ -199,11 +79,11 @@ action:
 decision: review
 automatic_decision: review
 title: Healthcare Assistant
-company: Connect2Hampshire - Agency - Temporary
-location: Alton
+company: Avon Search & Selection Ltd - Agency - Permanent
+location: Waterlooville
 source: JobG8
-job_id: jobg8-23643_225948161
-reason: Broad location; review before city inclusion.
+job_id: jobg8-2679534
+reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ---
@@ -211,34 +91,10 @@ action:
 decision: review
 automatic_decision: review
 title: Healthcare Assistant
-company: Excelsis Healthcare Recruitment - Agency - Permanent
-location: Lyndhurst
+company: Connect2Hampshire - Agency - Temporary
+location: Alton
 source: JobG8
-job_id: jobg8-23643_223548398
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Healthcare Assistant/Support Worker Emsworth
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Emsworth
-source: JobG8
-job_id: jobg8-23643_225919955
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Homecare Assistant
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225874405
+job_id: jobg8-23643_225948161
 reason: Broad location; review before city inclusion.
 ---
 
@@ -271,18 +127,6 @@ action:
 decision: review
 automatic_decision: review
 title: Support Worker
-company: Key Health - Agency - Permanent
-location: Tadley
-source: JobG8
-job_id: jobg8-23643_225880731
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Support Worker
 company: Nurseplus UK Ltd - Agency - Temporary
 location: Alton
 source: JobG8
@@ -302,55 +146,7 @@ job_id: jobg8-108481452
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (10)
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Care Assistant
-company: R&V Recruitment Ltd - Agency - Permanent
-location: Basingstoke
-source: JobG8
-job_id: jobg8-23643_225896963
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Care Assistant
-company: R&V Recruitment Ltd - Agency - Permanent
-location: Portsmouth
-source: JobG8
-job_id: jobg8-23643_225896972
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Care Worker
-company: Red Sector Recruitment Limited - Agency - Contract
-location: Basingstoke
-source: JobG8
-job_id: jobg8-23643_225904266
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Homecare Assistant
-company: Nurseplus UK Ltd - Agency - Temporary
-location: Fareham
-source: JobG8
-job_id: jobg8-23643_225874318
-reason: Separate employment market.
----
+## EXCLUDE (4)
 
 ---
 action: 
@@ -368,35 +164,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Relief Healthcare Support Worker / Portsmouth
-company: AA Euro Group - Agency - Temporary
-location: Portsmouth
-source: JobG8
-job_id: jobg8-23643_225896902
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Specialist Care Support Worker
 company: SCA Care - Agency - Permanent
 location: Winchester
 source: JobG8
 job_id: jobg8-108454840
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Support Worker
-company: Kingdom People - Agency - Temporary
-location: Portsmouth
-source: JobG8
-job_id: jobg8-23643_225868667
 reason: Separate employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/plymouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,24 +15,24 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 52
+- automatic include: 5
+- automatic review: 40
 - automatic exclude: 0
-- effective include: 14
-- effective review: 52
+- effective include: 5
+- effective review: 40
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (5)
 
 ---
 action: 
 decision: include
 automatic_decision: include
-title: Administrator
-company: Build Recruitment - Agency - Temporary
+title: Accounts Assistant
+company: Trial Balance Consulting - Agency - Permanent
 location: Plymouth
 source: JobG8
-job_id: jobg8-23643_225872817
+job_id: jobg8-2696452
 reason: Exact approved Plymouth workplace.
 ---
 
@@ -52,54 +52,6 @@ reason: Exact approved Plymouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Business Support Administrator
-company: Randstad Delivery - Agency - Contract
-location: Plymouth
-source: JobG8
-job_id: jobg8-23643_225865840
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Buying Admin Assistant
-company: Zachary Daniels Recruitment - Agency - Permanent
-location: Plymouth
-source: JobG8
-job_id: jobg8-23643_225904042
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: DK Recruitment Ltd
-location: plymouth
-source: WhatJobs
-job_id: whatjobs-4d29862eb2a78094cfd440a4843a1508da1d4f04cccb6379480bd207ee1aa253
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller Part-time
-company: Yolk Recruitment - Agency - Permanent
-location: Plymouth
-source: JobG8
-job_id: jobg8-23643_225869458
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Dental Receptionist
 company: Livewell Southwest
 location: PLYMOUTH, PL4 8NF
@@ -112,47 +64,11 @@ reason: Exact approved Plymouth workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Dental Receptionist
-company: Livewell Southwest
-location: PLYMOUTH, PL4 8NF
-source: NHS Jobs
-job_id: nhs-5794985
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Administrator
-company: Pontoon - Agency - Temporary
+title: Finance Assistant
+company: Reed - Agency - Permanent
 location: Plymouth
 source: JobG8
-job_id: jobg8-23643_225915161
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Graduate Buying Admin Assistant
-company: Zachary Daniels Ltd
-location: plymouth
-source: WhatJobs
-job_id: whatjobs-82286d494898991e1f766a1d3e766c3b9dc942b0110e40a9e1a826f0676a9ee0
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Graduate Buying Admin Assistant
-company: Zachary Daniels Recruitment - Agency - Permanent
-location: Plymouth
-source: JobG8
-job_id: jobg8-23643_225912559
+job_id: jobg8-2652886
 reason: Exact approved Plymouth workplace.
 ---
 
@@ -168,31 +84,7 @@ job_id: teaching-vacancies-learning-support-administrator-city-college-plymouth
 reason: Exact approved Plymouth workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Office Administrator
-company: Randstad Delivery - Agency - Contract
-location: Plymouth
-source: JobG8
-job_id: jobg8-23643_225865789
-reason: Exact approved Plymouth workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Part Time Credit Controller – 20 hours per week
-company: TQR
-location: plymouth
-source: WhatJobs
-job_id: whatjobs-5c261fe79fce807b275c0af681309566ed46ac8ae2fdee1cceb975a749cd074f
-reason: Exact approved Plymouth workplace.
----
-
-## REVIEW (52)
+## REVIEW (40)
 
 ---
 action: 
@@ -210,11 +102,83 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant
+company: Ashley Rees Associates - Agency - Permanent
+location: Exeter
+source: JobG8
+job_id: jobg8-2675366
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Isca Recruitment Ltd - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2704340
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Lloyd Barnes Recruitment - Agency - Permanent
+location: Okehampton
+source: JobG8
+job_id: jobg8-2675408
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Exeter
+source: JobG8
+job_id: jobg8-2635812
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Newton Abbot
+source: JobG8
+job_id: jobg8-2635815
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Trial Balance Consulting - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2678929
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Assistant (30 Hours)
 company: Office Angels - Agency - Permanent
 location: Cullompton
 source: JobG8
-job_id: jobg8-23643_225894794
+job_id: jobg8-2636683
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -223,10 +187,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Senior
-company: Lockhart Recruitment - Agency - Permanent
+company: Trial Balance Consulting - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-23643_225925502
+job_id: jobg8-2647945
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -234,11 +198,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Administration Assistant
-company: The Supply Register - Agency - Temporary
+title: Accounts Senior
+company: Trial Balance Consulting - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-23643_225921162
+job_id: jobg8-2677031
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -246,11 +210,23 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Lockhart Recruitment - Agency - Contract
-location: Exmouth
+title: Accounts Senior
+company: Trial Balance Consulting - Agency - Permanent
+location: Devon
 source: JobG8
-job_id: jobg8-23643_225904187
+job_id: jobg8-2697705
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Trial Balance Consulting - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2697711
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -270,11 +246,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Administrator - 30 hours a week
-company: Hays Business Support - Agency - Temporary
+title: Block Management & Legal Assistant
+company: AMR - Specialist Property Recruiters - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-23643_225947016
+job_id: jobg8-2691473
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -282,11 +258,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Business Development Executive
-company: Cooper Golding - Agency - Permanent
-location: Barnstaple
+title: Bureau Payroll Assistant
+company: Trial Balance Consulting - Agency - Permanent
+location: Tiverton
 source: JobG8
-job_id: jobg8-23643_225905751
+job_id: jobg8-2633279
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -306,30 +282,6 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Business Support Administrator
-company: Devon Partnership NHS Trust
-location: Newton Abbot, TQ12 4PH
-source: NHS Jobs
-job_id: nhs-5784511
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Care Coordinator
-company: Nurseplus UK Ltd - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225929597
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Care Home Administrator
 company: Nurse Seekers - Agency - Permanent
 location: Devon
@@ -342,11 +294,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: DK Recruitment - Agency - Permanent
+title: Care Home Administrator
+company: Nurse Seekers - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-23643_225867076
+job_id: jobg8-2677670
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -367,10 +319,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Mego Employment Limited
-location: newton abbot
-source: WhatJobs
-job_id: whatjobs-bb3d30a6eed1a56e0428721f8a211931d9988ed1e1d2a9418c7278ba2b23ebe6
+company: Pivotal Partnerships - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-23643_225931400
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -379,10 +331,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Pivotal Partnerships - Agency - Permanent
+company: Reed - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-23643_225931400
+job_id: jobg8-2703912
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -395,66 +347,6 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225949212
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller - Part Time
-company: Mego Employment Limited
-location: devon
-source: WhatJobs
-job_id: whatjobs-7b751a4edb12015be231b8f99137322978d7f8212c1ad4a3e708d57b2aa12b65
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service & Account Support Administrator
-company: Pivotal Partnerships - Agency - Permanent
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225884605
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Hawk 3 Talent Solutions - Agency - Permanent
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225903772
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: Pivotal Partnerships - Agency - Permanent
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225895513
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Coordinator
-company: Cavanna Homes - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225925152
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -498,11 +390,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Finance Clerk
-company: Office Angels - Agency - Temporary
+title: Finance Assistant
+company: Adecco - Agency - Permanent
 location: Exeter
 source: JobG8
-job_id: jobg8-23643_225893118
+job_id: jobg8-2692045
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -522,23 +414,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Graduate Buying Admin Assistant
-company: Zachary Daniels Ltd
-location: devonport
-source: WhatJobs
-job_id: whatjobs-85f7640d8438056e7c1bc734b54330dc790f33bf33ab155c7dbd1cc97aa16e07
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Interim Accounts Payable Opportunity - Could go Perm
-company: Hays Accounts and Finance - Agency - Temporary
+title: Lettings Administrator
+company: AMR - Specialist Property Recruiters - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-23643_225883123
+job_id: jobg8-2691476
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -546,11 +426,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Legal PA
-company: Office Angels - Agency - Permanent
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225869835
+title: Mental Health Act Administrator and Medical Secretary
+company: Elysium Healthcare
+location: Cullompton, EX15 1EA
+source: NHS Jobs
+job_id: nhs-5801878
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -558,35 +438,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Legal Secretary Private Client
-company: HARBRON RECRUIT Ltd
-location: cullompton
-source: WhatJobs
-job_id: whatjobs-b9a457be58f1705b6a15ea420eee06186a7d22e37d766ddd6726dd75e2200773
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Secretary Private Client
-company: HARBRON RECRUIT Ltd
-location: united kingdom of great britain and northern ireland, uk
-source: WhatJobs
-job_id: whatjobs-c1d8468d0fc2510b88ec1a87e4b4383774e7f48cce9e98e355cd53521a9dd050
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Office Administrator
-company: Rock Solid Processing Ltd - Agency - Permanent
+title: Payroll Assistant
+company: Butler Rose - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-23643_225899087
+job_id: jobg8-2684799
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -594,11 +450,23 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Office Manager
-company: Elite Staffing Solutions - Agency - Permanent
+title: PR & Communications Coordinator
+company: North Devon Homes - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2642156
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Private Client Paralegal
+company: G2 Legal Limited - Agency - Permanent
 location: Tiverton
 source: JobG8
-job_id: jobg8-23643_225893289
+job_id: jobg8-2650340
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -606,47 +474,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Operations Administrator
-company: ATA Recruitment - Agency - Permanent
-location: Newton Abbot
-source: JobG8
-job_id: jobg8-23643_225874312
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Operations Administrator
-company: Mansell Recruitment Group - Agency - Permanent
+title: Purchase Ledger Clerk
+company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-23643_225872187
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part Time Accounts Assistant
-company: Office Angels - Agency - Permanent
-location: Cullompton
-source: JobG8
-job_id: jobg8-23643_225879064
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Project Coordinator
-company: Cooper Golding - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225890598
+job_id: jobg8-2639771
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -678,47 +510,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist/Administrator
-company: Isca Medical Practice
-location: Exeter, EX1 2DW
-source: NHS Jobs
-job_id: nhs-5483004
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Residential Property Paralegal
-company: TSR Legal
-location: united kingdom of great britain and northern ireland, uk
-source: WhatJobs
-job_id: whatjobs-60d8f4e13805c6df94f398422eaf7d1cc4038908e0043a87ad1302fae4c9d572
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Pivotal Partnerships - Agency - Permanent
-location: Devon
+title: Senior Bookkeeper and Payroller
+company: Michael Page Finance - Agency - Permanent
+location: Newton Abbot
 source: JobG8
-job_id: jobg8-23643_225931403
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Scheduling Co-ordinator
-company: Universal Fire & Security - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-23643_225767515
+job_id: jobg8-2635838
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -762,59 +558,11 @@ reason: No exact Plymouth workplace matched; local geographic review is required
 action: 
 decision: review
 automatic_decision: review
-title: Service Advisor
-company: Auto Skills UK - Agency - Permanent
+title: Tax and Trusts Administrator
+company: G2 Legal Limited - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-23643_225893609
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: Tru Talent - Agency - Permanent
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225885502
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Slot Administrator
-company: Royal Devon University Healthcare NHS Foundation Trust
-location: Exeter, EX2 5DW
-source: NHS Jobs
-job_id: nhs-5773857
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Office Administrator
-company: Office Angels - Agency - Temporary
-location: Exeter
-source: JobG8
-job_id: jobg8-23643_225925937
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Works Coordinator
-company: NORTH DEVON HOMES LTD
-location: barnstaple
-source: WhatJobs
-job_id: whatjobs-778218fbe0dea6c0b1b42ebb2e83e5d4faa7dfe15ac9c6d7ed2c8116fb25122d
+job_id: jobg8-2635949
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 26
-- automatic exclude: 29
-- effective include: 11
-- effective review: 26
-- effective exclude: 29
+- automatic include: 10
+- automatic review: 17
+- automatic exclude: 28
+- effective include: 10
+- effective review: 17
+- effective exclude: 28
 
-## INCLUDE (11)
+## INCLUDE (10)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Payable Clerk
+company: In2 Consult - Agency - Permanent
+location: Oxford
+source: JobG8
+job_id: jobg8-2689765
+reason: Approved conservative Oxford launch catchment.
+---
 
 ---
 action: 
@@ -45,18 +57,6 @@ company: Oxford University Hospitals NHS Foundation Trust
 location: Oxford, OX3 9DU
 source: NHS Jobs
 job_id: nhs-5786627
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Business Support Officer - Property Services
-company: Graham Rose - Agency - Temporary
-location: Oxford
-source: JobG8
-job_id: jobg8-23643_225899579
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -89,34 +89,22 @@ action:
 decision: include
 automatic_decision: include
 title: Finance Assistant
+company: Robert Half - Agency - Permanent
+location: Oxford
+source: JobG8
+job_id: jobg8-2648211
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Assistant
 company: Tuthill - Agency - Permanent
 location: Oxford
 source: JobG8
 job_id: jobg8-2675464
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Legal Assistant - Oxford
-company: Blue Legal - Agency - Permanent
-location: Oxford
-source: JobG8
-job_id: jobg8-23643_225870928
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist
-company: 4Recruitment Services - Agency - Temporary
-location: Oxford
-source: JobG8
-job_id: jobg8-23643_225910354
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -156,17 +144,41 @@ job_id: nhs-5796563
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (26)
+## REVIEW (17)
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Berry Recruitment - Agency - Permanent
-location: Didcot
+title: Accounts Assistant
+company: Adecco - Agency - Permanent
+location: Kidlington
 source: JobG8
-job_id: jobg8-23643_225901854
+job_id: jobg8-2685335
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Receivable Officer
+company: Robert Half - Agency - Permanent
+location: Thame
+source: JobG8
+job_id: jobg8-2693291
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: TPF Recruitment - Agency - Permanent
+location: Henley-On-Thames
+source: JobG8
+job_id: jobg8-2680903
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -186,30 +198,6 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Rapier
-location: bicester
-source: WhatJobs
-job_id: whatjobs-1ada1d4b3b4abd455cc6646f62023099f0538abfc0a3b48070199567bde1396a
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Alternate Weekend Receptionist Rush Court
-company: Elizabeth Finn Homes Limited
-location: wallingford
-source: WhatJobs
-job_id: whatjobs-9a1e7ebe6f84b3646a34c5f168d233b6058e8e341c011a37c17088d4753de88d
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Cover and General Administrator
 company: Bartholomew School
 location: Witney
@@ -222,23 +210,11 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Irecruit4
-location: witney
-source: WhatJobs
-job_id: whatjobs-379f76686ebae6fd976bc18b4d94868af79b4690ca439ef9dd96abb3eb2c095f
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant R
-company: Morson Edge - Agency - Contract
+title: Finance Assistant
+company: Morson Edge - Agency - Permanent
 location: Harwell
 source: JobG8
-job_id: jobg8-23643_225927999
+job_id: jobg8-2693289
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -246,11 +222,11 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: H&S Administrator (ISO 9001)
-company: Ernest Gordon Recruitment
-location: abingdon
-source: WhatJobs
-job_id: whatjobs-67ed7935f08d5540c9e4126e874d6fb37e32f32a71d4b49d869207230ef52eaf
+title: Finance Assistant
+company: The Employment Network - Agency - Permanent
+location: Kidlington
+source: JobG8
+job_id: jobg8-2689777
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -263,18 +239,6 @@ company: Faringdon Community College
 location: Faringdon
 source: Teaching Vacancies
 job_id: teaching-vacancies-inclusion-administrator-819c3c60-8927-40f6-9f71-2ca0025c149c
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Learning and Development Coordinator
-company: Cameo Consultancy (Recruitment) Limited
-location: banbury
-source: WhatJobs
-job_id: whatjobs-2546c085ade9a997b0924e9836ae8db52586592ac62b9d40bab44fcf286922f7
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -295,34 +259,10 @@ action:
 decision: review
 automatic_decision: review
 title: Marketing Executive
-company: Reed Specialist Recruitment - Agency - Permanent
+company: Reed - Agency - Permanent
 location: Kidlington
 source: JobG8
-job_id: jobg8-23643_225915717
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Motorsport Planning Coordinator
-company: Pirelli Motorsport
-location: didcot
-source: WhatJobs
-job_id: whatjobs-222d62d6739b354be21335686cfb8d7c37719bd21da94d06927fe3fa4bd52ffc
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part Time Telesales Agent/Lead Generator
-company: Elite-HR - Agency - Permanent
-location: Ambrosden
-source: JobG8
-job_id: jobg8-23643_224510532
+job_id: jobg8-2691990
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -343,10 +283,10 @@ action:
 decision: review
 automatic_decision: review
 title: QHSF Administrator
-company: Pertemps Reading
-location: hailey
-source: WhatJobs
-job_id: whatjobs-555d9dc82c08f9cc065562304d5746a8761fe161d04cbfaf2eb2cdc36d38023b
+company: Reading Industrial Pertemps - Agency - Permanent
+location: Wallingford
+source: JobG8
+job_id: jobg8-2659791
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -378,54 +318,6 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Sales Administrator
-company: MP Jobs Ltd t/a MP Recruitment Group - Agency - Permanent
-location: Abingdon
-source: JobG8
-job_id: jobg8-23643_225916220
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Administrator
-company: Planet Recruitment - Agency - Permanent
-location: Abingdon
-source: JobG8
-job_id: jobg8-23643_225870636
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Ledger Credit Controller
-company: The Recruitment Group
-location: burford
-source: WhatJobs
-job_id: whatjobs-bab901002a1e57a3ca3811b0fd3f61e516ef1d07874fe077bb722ec9ffcf1870
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Support Coordinator
-company: Berry Recruitment - Agency - Permanent
-location: Didcot
-source: JobG8
-job_id: jobg8-23643_225874169
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: School Administrator
 company: Carterton Primary School
 location: Carterton
@@ -450,18 +342,6 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Store Sales Administrator
-company: Planet Recruitment - Agency - Permanent
-location: Abingdon
-source: JobG8
-job_id: jobg8-23643_225913514
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Temporary Customer Relationship Administrator
 company: Planet Recruitment - Agency - Temporary
 location: Didcot
@@ -470,17 +350,53 @@ job_id: jobg8-23643_225943486
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (29)
+## EXCLUDE (28)
 
 ---
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Administrator
-company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Temporary
+title: Accounts Assistant
+company: Essential Employment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225896135
+job_id: jobg8-2654975
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Assistant
+company: Reed - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2689844
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Receivable Clerk
+company: Page Group - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2702589
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Semi-Senior
+company: TPF Recruitment - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2680905
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -512,11 +428,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Communications Assistant
-company: Diocese of Oxford - Agency - Contract
+title: Client Services Administrator
+company: CKB Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225919124
+job_id: jobg8-2698824
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -524,11 +440,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Credit Control/Sales Ledger
-company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Permanent
+title: Communications Assistant
+company: NFP People Limited - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225874616
+job_id: jobg8-2696064
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -548,11 +464,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Events & Marketing Executive
-company: Headliners Recruitment - Agency - Permanent
+title: Digital Marketing Executive, Meta Ads, Google Ads, Oxford, COR7681
+company: Corriculo Ltd - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225876924
+job_id: jobg8-2680031
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -560,23 +476,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Executive Assistant / HR Administrator
-company: Sagoss - Agency - Permanent
+title: Finance Officer (Donor Programmes)
+company: Robertson Bell - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225869880
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Assistant
-company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Temporary
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225914537
+job_id: jobg8-2695889
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -608,11 +512,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Marketing Executive
-company: Gigaclear - Agency - Permanent
+title: Marketing Assistant
+company: Robert Half - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225868508
+job_id: jobg8-2645932
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -624,19 +528,7 @@ title: Marketing Executive
 company: Plus One Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225915394
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Medication Administrator
-company: Care Outlook Ltd - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225894221
+job_id: jobg8-2701057
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -657,22 +549,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Mortgage Administrator
-company: Better People - Agency - Permanent
+company: Better People Ltd - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225877148
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Office Administrator
-company: Focus Resourcing - Agency - Temporary
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225924396
+job_id: jobg8-2698639
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -692,11 +572,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll & HR Administrator
-company: Morson Edge - Agency - Contract
+title: Operations Coordinator (Finance, Power BI, Zendesk)
+company: Partnerscale - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225899702
+job_id: jobg8-2693922
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -704,11 +584,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Project & Procurement Assistant
-company: One Way Resourcing - Agency - Permanent
+title: Private Client Paralegal
+company: IPS Group - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225701204
+job_id: jobg8-2701820
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -716,11 +596,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Purchase/Sales Administrator
-company: Gill Cooke Personnel Ltd T/A The Recruitment Group - Agency - Temporary
+title: Programme Finance Officer (Remote)
+company: Robertson Bell - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225896677
+job_id: jobg8-2682612
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -728,11 +608,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Purchasing Administrator
-company: Vibe Recruit - Agency - Permanent
+title: Property Manager/Administrator
+company: PSIXTY UK LTD - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225912588
+job_id: jobg8-2645873
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -740,23 +620,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: QHSE Administrator
-company: Rise Technical Recruitment - Agency - Permanent
+title: Property Paralegal
+company: Reed - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225925892
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Receptionist and Facilities Coordinator
-company: Michael Page - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225900086
+job_id: jobg8-2688409
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -769,6 +637,18 @@ company: iO Associates - Agency - Contract
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-108472948
+reason: Broad county location; not Oxford-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior Marketing Executive (Temporary contract - Minimum 3-month Assignment)
+company: Reed - Agency - Permanent
+location: Oxfordshire
+source: JobG8
+job_id: jobg8-2690941
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -800,22 +680,10 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Temporary Customer Relationship Administrator
-company: Berry Recruitment - Agency - Temporary
+title: Web and Communications Manager
+company: Merton College - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-23643_225906971
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Temporary Project Administrator
-company: Berry Recruitment - Agency - Temporary
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225902052
+job_id: jobg8-2704947
 reason: Broad county location; not Oxford-city evidence.
 ---
