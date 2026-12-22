@@ -37,6 +37,13 @@ export default function AiAtWorkPage() {
         </p>
       </header>
 
+      <section aria-labelledby="ai-future-office-jobs" className="mb-8 rounded-2xl border border-blue-100 bg-blue-50 p-6">
+        <p className="mb-2 text-sm font-semibold text-blue-700">Research and insights · 22 December 2026</p>
+        <h2 id="ai-future-office-jobs" className="mb-3 text-2xl font-bold text-slate-950">AI and the future of office jobs</h2>
+        <p className="mb-4 max-w-3xl leading-7 text-slate-700">What recent US studies and Ontap’s UK advert research tell us about recruitment, office experience and the kinds of work AI can support.</p>
+        <Link href="/ai-at-work/ai-and-the-future-of-office-jobs" className="font-bold text-blue-700 underline underline-offset-4 hover:text-blue-900">Read the article →</Link>
+      </section>
+
       <div className="grid gap-5 sm:grid-cols-2">
         <article className="flex flex-col overflow-hidden rounded-2xl border border-blue-100 bg-white shadow-sm">
           <p className="bg-blue-50 px-6 py-4 text-sm font-bold uppercase tracking-wider text-blue-700">Practical help</p>
