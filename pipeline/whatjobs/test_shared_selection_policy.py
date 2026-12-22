@@ -88,3 +88,67 @@ def test_pay_ceiling_remains_a_ceiling_in_display():
     from scripts import service_admin_pipeline_core as core
     row=pd.Series({core.COL['salary_min']:'',core.COL['salary_max']:'13.99',core.COL['salary_period']:'hourly', '/Job/SalaryIsCeiling':'true'})
     assert core.build_salary_details(row)[0]=='Up to £13.99 per hour'
+
+
+@pytest.mark.parametrize("phrase,lo,hi", [
+    ("£13.02 per hour","13.02","13.02"),
+    ("£15 - £20 per hour + Benefits","15","20"),
+    ("From £14.24 to £14.25 per hour","14.24","14.25"),
+    ("£13 per hour + None","13","13"),
+    ("Pay: £15.10 per hour","15.10","15.10"),
+    ("£17.28 hourly rate","17.28","17.28"),
+    ("£13 - £14 per hour","13","14"),
+    ("Up to £13.99 per hour","","13.99"),
+])
+def test_explicit_gbp_phrase_salary_parity(phrase,lo,hi,monkeypatch):
+    from pathlib import Path
+    import pandas as pd
+    from scripts.shared_selection_policy import explicit_salary_fields
+    from scripts.pipeline_refinement import assess_salary,load_salary_thresholds
+    from scripts import service_admin_pipeline_core as core
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parent))
+    from whatjobs.select_trial import salary_basis
+    # JobG8 receives original field(s), WhatJobs receives normalized endpoints.
+    assert explicit_salary_fields(phrase,phrase)==(lo,hi,"hourly")
+    period,basis=salary_basis(lo,hi,{"hourly"},"",verify_description_amount=True)
+    assert (period,basis)==("hourly","structured_confirmed")
+    common=dict(salary_text="",region="London",thresholds=load_salary_thresholds())
+    raw=assess_salary(salary_min=phrase,salary_max=phrase,salary_period="",**common)
+    normalized=assess_salary(salary_min=lo,salary_max=hi,salary_period=period,**common)
+    assert raw==normalized
+    assert raw.annual_lower_gbp==pytest.approx(float(lo or hi)*1950)
+    assert raw.annual_upper_gbp==pytest.approx(float(hi)*1950)
+    assert assess_salary(salary_min=phrase,salary_max=phrase,salary_period="annual",**common).corrupt
+    row=pd.Series({core.COL["salary_min"]:phrase,core.COL["salary_max"]:phrase,
+                   core.COL["salary_period"]:"",core.COL["salary_additional"]:""})
+    assert core.build_salary_details(row)[0].endswith(" per hour")
+    assert core.build_salary_details(row)[0].startswith("Up to ") == (not lo)
+
+
+@pytest.mark.parametrize("phrase", [
+    "£15.5 - £16.0 per hour + Salary up to £29000",
+    "£15 per hour + £500 per week",
+    "£30,000 OTE","USD 25000","£250","£20 - £15 per hour",
+    "From £13.33 per hour","£15 per hour + commission","£15 per hour + bonus",
+])
+def test_malformed_or_ambiguous_phrase_stays_uninterpreted(phrase,monkeypatch):
+    from pathlib import Path
+    from scripts.shared_selection_policy import explicit_salary_fields
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parent))
+    from whatjobs.select_trial import salary_basis
+    assert explicit_salary_fields(phrase,phrase)==(phrase,phrase,"")
+    assert salary_basis(phrase,phrase,set(),"")[0]==""
+
+
+def test_gbp_phrase_conflict_and_hard_ceiling(monkeypatch):
+    from pathlib import Path
+    from scripts.shared_selection_policy import explicit_salary_fields,family_salary_ceiling_exceeded
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parent))
+    from whatjobs.select_trial import salary_basis
+    assert explicit_salary_fields("£13 per hour","£20 per hour")[2]==""
+    assert explicit_salary_fields("13000","15000")==("13000","15000","")
+    assert salary_basis("13","13",{"hourly"},"Salary £20 per hour",verify_description_amount=True)==("","description_amount_mismatch")
+    assert salary_basis("13","13",{"hourly"},"Salary £26,000 per year",verify_description_amount=True)[0]==""
+    assert salary_basis("13","13",{"hourly"},"Salary £13 per hour",verify_description_amount=True)[0]=="hourly"
+    assert family_salary_ceiling_exceeded("","","£35 per hour","£35 per hour")
+    assert not family_salary_ceiling_exceeded("","","£13 per hour","£13 per hour")

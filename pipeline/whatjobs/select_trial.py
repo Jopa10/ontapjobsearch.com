@@ -39,7 +39,7 @@ def canonical_period(s):
     s=re.sub(r'\s+',' ',s.strip().casefold())
     s=re.sub(r'^(?:per|an?|each)\s+','',s)
     return {'p.a.':'annual','p.a':'annual','pa':'annual','ph':'hourly','p/h':'hourly','pd':'daily','p/d':'daily','pw':'weekly','p/w':'weekly','pm':'monthly','p/m':'monthly'}.get(s) or period(s)
-def salary_basis(lo,hi,explicit,description):
+def salary_basis(lo,hi,explicit,description,*,verify_description_amount=False):
     lo,hi=normalize_salary_field(lo),normalize_salary_field(hi)
     lv,hv=amount(lo),amount(hi)
     numbers={v for v in (lv,hv) if v is not None}
@@ -60,6 +60,11 @@ def salary_basis(lo,hi,explicit,description):
         p=next(iter(explicit))
         if matches and matches!={p}: return '', 'conflicting_periods'
         if advert_periods and advert_periods!={p}: return '', 'conflicting_advert_period'
+        # Normalised free-text salary fields must not silently override an
+        # explicitly different rate in the advert. Existing numeric metadata
+        # precedence remains unchanged.
+        if verify_description_amount and advert_periods and not matches:
+            return '', 'description_amount_mismatch'
         return p,'structured_confirmed'
     if len(matches)==1:
         p=next(iter(matches))
@@ -238,7 +243,7 @@ def main():
                         lo_v,hi_v=amount(lo),amount(hi)
                         explicit={canonical_period(v) for v in leaves('salaryperiod')+leaves('salarytype')}-{''}
                         if field_period: explicit.add(field_period)
-                        pay_period,basis=salary_basis(lo,hi,explicit,description)
+                        pay_period,basis=salary_basis(lo,hi,explicit,description,verify_description_amount=bool(field_period))
                         basis_by_id[jid]=basis
                         stats['salary_basis_'+basis]+=1
                         if not pay_period and (lo or hi): holds.add(jid)
