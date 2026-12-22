@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-21
-review_fingerprint: 3c70d7852d9fcb1ab76795f099a6761e856aacb0ee5b5181bb5844d372c60721
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: 8d76b2123b82b00861d0353cd8c934723f4cc73540fb24643eb3a459d7f45e4b
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 19
-- Selected: 8
-- POSS awaiting decision: 3
+- Selected: 9
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 8
 
@@ -128,6 +128,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-an
 
 ---
 action: 
+SELECTED | Cambridgeshire | Peterborough, East of England, PE1 4DZ | £17,836.00 - £18,402.00 Annually (Actual) Grade 4 FTE £25,614-£26,427 | Receptionist
+employer: Greater Peterborough UTC
+closing_date: 2027-01-07T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1812ca6fede205f46d2068a276d3a6a617e98aeedb2bd562254c031955ec1fdf
+source: Teaching Vacancies
+source_job_id: receptionist-greater-peterborough-utc
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-greater-peterborough-utc
+---
+
+---
+action: 
 SELECTED | Cambridgeshire | Cambridge, East of England, CB1 1EH | £22,355.00 - £23,440.00 Annually (Actual) Term Time Only | Receptionist/Administrator
 employer: Parkside Community College
 closing_date: 2027-01-11T09:00:00+00:00
@@ -156,21 +171,6 @@ factual_fingerprint: a658e5f777bb5afe8af501c638f2066e82c984d82e21c3fbf6125cbf2fe
 source: Teaching Vacancies
 source_job_id: legal-support-officer-meridian-trust
 source_url: https://teaching-vacancies.service.gov.uk/jobs/legal-support-officer-meridian-trust
----
-
----
-action: 
-POSS | Cambridgeshire | Peterborough, East of England, PE1 4DZ | £17,836.00 - £18,402.00 Annually (Actual) Grade 4 FTE £25,614-£26,427 | Receptionist
-employer: Greater Peterborough UTC
-closing_date: 2027-01-07T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 1812ca6fede205f46d2068a276d3a6a617e98aeedb2bd562254c031955ec1fdf
-source: Teaching Vacancies
-source_job_id: receptionist-greater-peterborough-utc
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-greater-peterborough-utc
 ---
 
 ---

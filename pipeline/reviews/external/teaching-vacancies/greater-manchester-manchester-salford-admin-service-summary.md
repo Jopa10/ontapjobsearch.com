@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-21
+review_date: 2026-12-22
 review_fingerprint: 574812853f5fa7ad102334580473630760b30397c8b1d3384168cf752923c809
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
+- Records: 15
 - Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 10
 
 ## SELECTED
 
@@ -109,6 +109,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-adminis
 - [Data and Examinations Assistant](https://teaching-vacancies.service.gov.uk/jobs/data-and-examinations-assistant-william-hulme-s-grammar-school) — Insufficient admin/service evidence.
 - [Data and Examinations Manager](https://teaching-vacancies.service.gov.uk/jobs/data-and-examinations-manager-cedar-mount-academy) — Excluded senior/management title.
 - [Enrichment Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/enrichment-co-ordinator-cedar-mount-academy) — Insufficient admin/service evidence.
+- [Finance Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-children-of-success-schools-trust) — No usable numeric salary.
 - [Head of Human Resources](https://teaching-vacancies.service.gov.uk/jobs/head-of-human-resources-loreto-college) — Excluded senior/management title.
 - [Headteacher's PA](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-saint-paul-s-catholic-high-school) — Out-of-scope occupation: teacher, headteacher.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-the-orchards) — Excluded senior/management title.

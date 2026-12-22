@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Dorset
 
-review_date: 2026-12-21
-review_fingerprint: d6ae5eb6539a19184100894f8a0a1d31dc93bbf837284142309ed60a420eb430
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: 5446b6faa7c930330d7ad36751d873e5af18eb8a29e50344c72332ef9934cd42
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Dorset
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 5
+- Records: 13
+- Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 6
 
 ## SELECTED
 
@@ -83,6 +83,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 ---
 action: 
+SELECTED | Dorset | Bournemouth, South West, BH11 9JJ | £14,896.00 Annually (Actual) | Receptionist
+employer: Oak Academy
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7f08762dce9cbed7ea293ef1b3825340be69e3a4cbfe8de02da231379819c3a2
+source: Teaching Vacancies
+source_job_id: receptionist-oak-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-oak-academy
+---
+
+---
+action: 
 SELECTED | Dorset | Shaftesbury, South West, SP7 8ER | £20,894.00 - £21,910.00 Annually (Actual) Grade 6, Point 6 - 9 (subject to experience) | School Administrator
 employer: Shaftesbury School
 closing_date: 2027-01-11T09:00:00+00:00
@@ -100,17 +115,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ---
 action: 
-POSS | Dorset | Bournemouth, South West, BH11 9JJ | £14,896.00 Annually (Actual) | Receptionist
-employer: Oak Academy
-closing_date: 2027-01-10T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
+POSS | Dorset | Bournemouth, South West, BH10 4EX | £18.00 Hourly (£35,100 FTE) Minimum guaranteed annual salary: £2,160 plus holiday pay | Cluster Governance Clerk - Bournemouth Poole and Weymouth Secondaries
+employer: Glenmoor Academy
+closing_date: 2027-01-08T12:00:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 7f08762dce9cbed7ea293ef1b3825340be69e3a4cbfe8de02da231379819c3a2
+factual_fingerprint: 89a23da85814f36148102c40f9933cc81764eb7ad35e8dcfea0b612eac8042e2
 source: Teaching Vacancies
-source_job_id: receptionist-oak-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-oak-academy
+source_job_id: cluster-governance-clerk-bournemouth-poole-and-weymouth-secondaries
+source_url: https://teaching-vacancies.service.gov.uk/jobs/cluster-governance-clerk-bournemouth-poole-and-weymouth-secondaries
 ---
 
 ## EXCLUDED BY REVIEW
@@ -123,6 +138,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-oak-acad
 - [Business Administration Apprentice](https://teaching-vacancies.service.gov.uk/jobs/business-administration-apprentice-the-bishop-of-winchester-academy-bournemouth-dorset) — No usable numeric salary.
 - [Executive Business Manager](https://teaching-vacancies.service.gov.uk/jobs/executive-business-manager-manorside-academy) — Excluded senior/management title.
 - [Finance and HR Administrator](https://teaching-vacancies.service.gov.uk/jobs/finance-and-hr-administrator-archbishop-wake-church-of-england-primary-school) — No usable numeric salary.
+- [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-wey-valley-academy) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-sturminster-newton-high-school) — Excluded senior/management title.
 
 ## Safety boundary

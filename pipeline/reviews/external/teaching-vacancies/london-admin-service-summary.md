@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-21
-review_fingerprint: fc51c3857abddf468c9829eec635619d7ac1e14ebac8b6987361b42f075a0b64
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: 4de5c90feb5ac8f53894f51ddeae9be1d371ae5dc47d799166344a94f762dee3
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 88
-- Selected: 22
-- POSS awaiting decision: 17
+- Records: 89
+- Selected: 26
+- POSS awaiting decision: 15
 - Excluded: 0
-- Hard pass: 49
+- Hard pass: 48
 
 ## SELECTED
 
@@ -64,6 +64,21 @@ factual_fingerprint: 0f36cb7d592a8d13b6e1a15186e7a7af6d6bbf5a06a73d7f56432fbdd1b
 source: Teaching Vacancies
 source_job_id: administrative-assistant-attendance-officer-ff7d65e5-49cb-4f0e-acf4-82edd74913e4
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-attendance-officer-ff7d65e5-49cb-4f0e-acf4-82edd74913e4
+---
+
+---
+action: 
+SELECTED | London | London, London, E1 4SD | £33,034.00 - £34,483.00 Annually (Actual) SCALE 4 (7-10) | Administrative Assistant – Reception
+employer: Mulberry Stepney Green Mathematics and Computing College
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 99dd4cf932eddd0578bc9cbd717f59985d5666e72442635e3aca77f655cae683
+source: Teaching Vacancies
+source_job_id: administrative-assistant-reception-mulberry-stepney-green-mathematics-and-computing-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-reception-mulberry-stepney-green-mathematics-and-computing-college
 ---
 
 ---
@@ -248,6 +263,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to
 
 ---
 action: 
+SELECTED | London | London, London, SW11 6BF | £30,222 - £31,976 per year | Receptionist
+employer: Ark Bolingbroke Academy
+closing_date: 2027-01-04T00:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b98b77e3091387713f7e7ed42b6d331a3942daf0e4c6ad16621142849aa5fbd1
+source: Teaching Vacancies
+source_job_id: receptionist-ark-bolingbroke-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-ark-bolingbroke-academy
+---
+
+---
+action: 
 SELECTED | London | Hayes, London, UB3 1JA | £23,878.00 - £24,220.00 Annually (Actual) | Receptionist & Administration Assistant
 employer: Lake Farm Park Academy
 closing_date: 2027-01-31T12:00:00+00:00
@@ -259,6 +289,21 @@ factual_fingerprint: 0e601cc23a9adcf6b5c55283842e1447d8cda49f6fda6582bb129fea070
 source: Teaching Vacancies
 source_job_id: receptionist-administration-assistant-lake-farm-park-academy-hayes-middlesex
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administration-assistant-lake-farm-park-academy-hayes-middlesex
+---
+
+---
+action: 
+SELECTED | London | London, London, N17 6AR | £28,441.00 - £29,683.00 Annually (Actual) | Receptionist / Administrative Assistant
+employer: The Grove
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6ef452ce228dd3dfccf1e2c691ab910b1ac1afeed7e5d9450e0c2a7e19c379c1
+source: Teaching Vacancies
+source_job_id: receptionist-administrative-assistant-776847d0-4392-4d2b-8b91-2350d7bc2a55
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrative-assistant-776847d0-4392-4d2b-8b91-2350d7bc2a55
 ---
 
 ---
@@ -289,6 +334,21 @@ factual_fingerprint: 45c868b1c5102cce3297a5ed4f82178ead622aede13d16785833a022fbb
 source: Teaching Vacancies
 source_job_id: receptionist-administrative-assistant-beecroft-garden-primary-london
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrative-assistant-beecroft-garden-primary-london
+---
+
+---
+action: 
+SELECTED | London | Romford, RM6 4TR | £31,284.00 - £32,653.00 Annually (FTE) OUTL4 (SCP 7-10) | Recruitment Administrator
+employer: Astrum Multi Academy Trust
+closing_date: 2027-01-06T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 2473a92812d179fdf8a729a4e7d660d44c0827309c45da936abfae32211eb398
+source: Teaching Vacancies
+source_job_id: recruitment-administrator-astrum-multi-academy-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-administrator-astrum-multi-academy-trust
 ---
 
 ---
@@ -492,12 +552,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 action: 
 POSS | London | London, London, NW6 6HJ | £31,083 - £34,857 FTE per year | Finance Officer (Maternity Cover)
 employer: Ark Franklin Primary Academy
-closing_date: 2027-12-21T16:00:11+00:00
+closing_date: 2027-12-22T14:00:12+00:00
 reason: Part-time finance requires actual earnings/hours and qualification checks
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: cbc89879b64ad08de1653becf4d8570615204e4a72fa5f89e107a394caca87b0
+factual_fingerprint: ac2fa1617ad0661f15de32f86394f63f88f697cb29d8a81dc913825cc5bd40d6
 source: Teaching Vacancies
 source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
@@ -520,47 +580,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-administrato
 
 ---
 action: 
-POSS | London | London, London, SW11 6BF | £30,222 - £31,976 per year | Receptionist
-employer: Ark Bolingbroke Academy
-closing_date: 2027-01-04T00:00:00+00:00
+POSS | London | Croydon, CR0 2RD | £28,860 - £32,000 | Receptionist
+employer: Harris Federation
+closing_date: 2027-01-11T23:59:00+00:00
 reason: Possible JobG8 duplicate requires review
 jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: b98b77e3091387713f7e7ed42b6d331a3942daf0e4c6ad16621142849aa5fbd1
+factual_fingerprint: 5da2322e05b2ecd07b5c043abd14a3095ba27390f3e5dc5c3ba970743b48183c
 source: Teaching Vacancies
-source_job_id: receptionist-ark-bolingbroke-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-ark-bolingbroke-academy
----
-
----
-action: 
-POSS | London | London, London, N17 6AR | £28,441.00 - £29,683.00 Annually (Actual) | Receptionist / Administrative Assistant
-employer: The Grove
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6ef452ce228dd3dfccf1e2c691ab910b1ac1afeed7e5d9450e0c2a7e19c379c1
-source: Teaching Vacancies
-source_job_id: receptionist-administrative-assistant-776847d0-4392-4d2b-8b91-2350d7bc2a55
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrative-assistant-776847d0-4392-4d2b-8b91-2350d7bc2a55
----
-
----
-action: 
-POSS | London | Romford, RM6 4TR | £31,284.00 - £32,653.00 Annually (FTE) OUTL4 (SCP 7-10) | Recruitment Administrator
-employer: Astrum Multi Academy Trust
-closing_date: 2027-01-06T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 2473a92812d179fdf8a729a4e7d660d44c0827309c45da936abfae32211eb398
-source: Teaching Vacancies
-source_job_id: recruitment-administrator-astrum-multi-academy-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/recruitment-administrator-astrum-multi-academy-trust
+source_job_id: receptionist-harris-federation
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-harris-federation
 ---
 
 ---
@@ -598,8 +628,8 @@ action:
 POSS | London | London, SE14 5SF | £34,029.00 - £40,153.00 Annually (FTE) | Trust Finance Officer
 employer: Haberdashers' Aske's Federation Trust
 closing_date: 2026-12-31T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
+reason: Office/finance salary over £40k
+jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
 factual_fingerprint: ea87142657215e354e240b3716c1d3395831bcbe374cd2a1d8eeb581925ce5e6
@@ -644,20 +674,19 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR Manager](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-phoenix-school) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [Human Resources Business Partner](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-1d4d8f5a-3a5d-43df-b956-d4423a726932) — Insufficient admin/service evidence.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-0d08602f-c6fd-4185-aa7e-f2fb3fe4c442) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-adef7ff8-3edf-4ebb-990f-3ee46b2409b3) — Excluded senior/management title.
 - [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
 - [People Manager](https://teaching-vacancies.service.gov.uk/jobs/people-manager-oasis-community-learning) — Excluded senior/management title.
-- [Receptionist](https://teaching-vacancies.service.gov.uk/jobs/receptionist-harris-federation) — Confirmed JobG8 duplicate.
 - [Safer Recruitment Compliance Manager](https://teaching-vacancies.service.gov.uk/jobs/safer-recruitment-compliance-manager) — Excluded senior/management title.
 - [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-newbury-park-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-arts-and-media-school-islington) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-nightingale-community-academy) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-regina-coeli-catholic-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-the-sherwood-school) — Excluded senior/management title.
-- [School Services Assistant](https://teaching-vacancies.service.gov.uk/jobs/school-services-assistant-gladstone-park-primary-school) — Insufficient admin/service evidence.
+- [Senior Administrative and Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-administrative-and-finance-officer-beddington-infants-school) — Excluded senior/management title.
 - [Senior Business Engagement Executive](https://teaching-vacancies.service.gov.uk/jobs/senior-business-engagement-executive) — Excluded senior/management title.
 - [Senior Human Resources Business Partner (Part-Time)](https://teaching-vacancies.service.gov.uk/jobs/senior-human-resources-business-partner-part-time) — Excluded senior/management title.
 - [Site Assistant](https://teaching-vacancies.service.gov.uk/jobs/site-assistant-marian-vian-primary-school) — Insufficient admin/service evidence.

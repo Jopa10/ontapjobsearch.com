@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Leicestershire
 
-review_date: 2026-12-21
-review_fingerprint: 4b13f08138e1d746c5232a94837b580d39514e0ce23c5845e844e275dd603bd6
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: 343dd2598c2c0bd2074155bc4f3e04674ed559cba29d3bfcb5dfa7a1a2537c26
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Leicestershire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 14
-- Selected: 8
-- POSS awaiting decision: 2
+- Selected: 7
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 4
 
@@ -83,21 +83,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/careers-co-ordinator-
 
 ---
 action: 
-SELECTED | Leicestershire | Leicester, East Midlands, LE1 7RJ | The salary will be on the Sixth Form Colleges’ Support Staff pay scale 7 – 10 which ranges from £26,859 to £28,704 with the starting salary for this post being £26,859 per annum. | Finance Assistant
-employer: WQE and Regent College Group
-closing_date: 2027-01-10T15:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 57fa06a06e35afaf1f3665a24b32be44e6bed4ceaaf34ac143bb38cbee5f37b1
-source: Teaching Vacancies
-source_job_id: finance-assistant-wqe-and-regent-college-group
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-wqe-and-regent-college-group
----
-
----
-action: 
 SELECTED | Leicestershire | Loughborough, East Midlands, LE12 9DB | £18,847.00 - £19,771.00 Annually (Actual) | Inclusion Administrator (SEND)
 employer: Iveshead School
 closing_date: 2027-01-18T23:59:00+00:00
@@ -156,6 +141,21 @@ factual_fingerprint: 00fa91fa97de984eafd55524105d6c88ab0f263bad2c9742e20b96dfac9
 source: Teaching Vacancies
 source_job_id: exams-and-data-officer-charnwood-college
 source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-and-data-officer-charnwood-college
+---
+
+---
+action: 
+POSS | Leicestershire | Leicester, East Midlands, LE1 7RJ | The salary will be on the Sixth Form Colleges’ Support Staff pay scale 7 – 10 which ranges from £26,859 to £28,704 with the starting salary for this post being £26,859 per annum. | Finance Assistant
+employer: WQE and Regent College Group
+closing_date: 2027-01-10T15:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 57fa06a06e35afaf1f3665a24b32be44e6bed4ceaaf34ac143bb38cbee5f37b1
+source: Teaching Vacancies
+source_job_id: finance-assistant-wqe-and-regent-college-group
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-wqe-and-regent-college-group
 ---
 
 ---

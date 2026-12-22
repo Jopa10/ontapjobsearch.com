@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-21
-review_fingerprint: 1a918066cfa4f1c7ded79e3aac1f0d049a5d9e44f4cf5c69e8a5b43849777cc6
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: 7c33644da3646be7b0dd1cfc7f4f74cfd62be6aa9c255f916a8b11851a433dd7
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 19
-- Selected: 6
-- POSS awaiting decision: 6
+- Selected: 8
+- POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 7
 
@@ -53,6 +53,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrat
 
 ---
 action: 
+SELECTED | Oxfordshire | Witney, South East, OX28 5JZ | £26,847.00 - £29,542.00 Annually (FTE) Actual salary £24,435 - £26,888 | Office Administrator
+employer: Our Lady of Lourdes Catholic Primary School, Witney
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Clear admin/service title: administrator, office administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 0e11d49314e5bca1f5a78a4cdccfc2f738797d6e792cf1e33623cb276f93119a
+source: Teaching Vacancies
+source_job_id: office-administrator-fbbfa4a9-0038-4a4a-a262-6457e0e04bc6
+source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-fbbfa4a9-0038-4a4a-a262-6457e0e04bc6
+---
+
+---
+action: 
 SELECTED | Oxfordshire | Witney, South East, OX29 4AP | £26,016.00 - £26,427.00 Annually (FTE) Actual Salary £17,687 - £17,966 dependant on experience | Part-time Receptionist
 employer: Bartholomew School
 closing_date: 2027-01-04T12:00:00+00:00
@@ -64,6 +79,21 @@ factual_fingerprint: 44004604a4078eff22b2c34c92faed1013cf4ddb250323a7ae4044115ce
 source: Teaching Vacancies
 source_job_id: part-time-receptionist-bartholomew-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/part-time-receptionist-bartholomew-school
+---
+
+---
+action: 
+SELECTED | Oxfordshire | Wantage, South East, OX12 0GR | £26,016.00 - £26,427.00 Annually (FTE) £15076- £15,315 | Receptionist
+employer: St Johns CofE Academy
+closing_date: 2027-01-08T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 72d652dd3dd0c83a3f0b519d8f0ed0cb3b575e5a2d990a17d7fc4d721f2ceb9e
+source: Teaching Vacancies
+source_job_id: receptionist-st-johns-cofe-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-johns-cofe-academy
 ---
 
 ---
@@ -156,36 +186,6 @@ factual_fingerprint: f3e4ac1e735615e0fdb1d99108c61d24f949c816fb3888f36dfca86f530
 source: Teaching Vacancies
 source_job_id: finance-assistant-carterton-community-college
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-carterton-community-college
----
-
----
-action: 
-POSS | Oxfordshire | Witney, South East, OX28 5JZ | £26,847.00 - £29,542.00 Annually (FTE) Actual salary £24,435 - £26,888 | Office Administrator
-employer: Our Lady of Lourdes Catholic Primary School, Witney
-closing_date: 2027-01-11T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 0e11d49314e5bca1f5a78a4cdccfc2f738797d6e792cf1e33623cb276f93119a
-source: Teaching Vacancies
-source_job_id: office-administrator-fbbfa4a9-0038-4a4a-a262-6457e0e04bc6
-source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-fbbfa4a9-0038-4a4a-a262-6457e0e04bc6
----
-
----
-action: 
-POSS | Oxfordshire | Wantage, South East, OX12 0GR | £26,016.00 - £26,427.00 Annually (FTE) £15076- £15,315 | Receptionist
-employer: St Johns CofE Academy
-closing_date: 2027-01-08T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 72d652dd3dd0c83a3f0b519d8f0ed0cb3b575e5a2d990a17d7fc4d721f2ceb9e
-source: Teaching Vacancies
-source_job_id: receptionist-st-johns-cofe-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-st-johns-cofe-academy
 ---
 
 ---

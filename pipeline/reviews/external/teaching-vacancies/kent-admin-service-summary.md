@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Kent
 
-review_date: 2026-12-21
-review_fingerprint: c06258d5a2080c8f7d4354fb917267b4137b6de2b6bd3e41d2f77384d108c892
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: d37388bbb7c829ee5e2f0535f9166474d842ba66a3ffd3d20bdead3d66f6d9ff
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Kent
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 11
-- Selected: 6
-- POSS awaiting decision: 1
+- Selected: 7
+- POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 4
 
@@ -98,6 +98,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-maritime
 
 ---
 action: 
+SELECTED | Kent | Gravesend, South East, DA11 8AQ | £6,379.00 - £6,570.00 Annually (Actual) Kent Scheme Grade C | Receptionist & Administrator
+employer: Northfleet School for Girls
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b2cb502bfb444ae87122143c43a4a2a7c13e7cbcc48eebcdf11852fc5e5527cd
+source: Teaching Vacancies
+source_job_id: receptionist-administrator-northfleet-school-for-girls
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-northfleet-school-for-girls
+---
+
+---
+action: 
 SELECTED | Kent | Chatham, South East, ME4 6NR | Support Staff Pay Group 2 £22,365 - £24,962 (£25,905 - £28,925 FTE) | Receptionist and Administrative Assistant
 employer: New Horizons Children's Academy
 closing_date: 2027-01-03T23:59:00+00:00
@@ -113,20 +128,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-admi
 
 ## POSS — choose SELECT or EXCLUDE
 
----
-action: 
-POSS | Kent | Gravesend, South East, DA11 8AQ | £6,379.00 - £6,570.00 Annually (Actual) Kent Scheme Grade C | Receptionist & Administrator
-employer: Northfleet School for Girls
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: b2cb502bfb444ae87122143c43a4a2a7c13e7cbcc48eebcdf11852fc5e5527cd
-source: Teaching Vacancies
-source_job_id: receptionist-administrator-northfleet-school-for-girls
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-northfleet-school-for-girls
----
+- None.
 
 ## EXCLUDED BY REVIEW
 

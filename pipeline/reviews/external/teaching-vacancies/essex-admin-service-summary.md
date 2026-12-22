@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-21
-review_fingerprint: cef1cc9ba3df394738a7a41e7374214be4acdb56fcd2ae685b7e7860ea70d7cc
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: 36ae17ad0342e7286b7654a8a41a3f28d6a20e4e979a4a9cde88eec4b9580817
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
-- Selected: 3
+- Records: 16
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 11
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Essex | Grays, East of England, RM16 2SS | £17,477.00 - £18,934.00 Annually (Actual) | Administration Assistant
+employer: Deneholm Primary School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 881378b7b7d913fa3a3986570360d2e6735ff39b64dcaa0bc029ed2c8cf1665a
+source: Teaching Vacancies
+source_job_id: administration-assistant-deneholm-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-deneholm-primary-school
+---
 
 ---
 action: 
@@ -70,17 +85,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to
 
 ---
 action: 
-POSS | Essex | Grays, East of England, RM16 2SS | £17,477.00 - £18,934.00 Annually (Actual) | Administration Assistant
-employer: Deneholm Primary School
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
+POSS | Essex | Brentwood, CM13 2HG | £29,361.00 - £30,776.00 Annually (FTE) | Operational Support Assistant
+employer: Discovery Educational Trust
+closing_date: 2027-01-08T12:00:00+00:00
+reason: Administrative duties evidenced in description
+jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 881378b7b7d913fa3a3986570360d2e6735ff39b64dcaa0bc029ed2c8cf1665a
+factual_fingerprint: 22202ac2362e6c47e42cc1ca3dedfe5f15e572673d5d6b8ac880641d2c1de5a1
 source: Teaching Vacancies
-source_job_id: administration-assistant-deneholm-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-deneholm-primary-school
+source_job_id: operational-support-assistant-discovery-educational-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/operational-support-assistant-discovery-educational-trust
 ---
 
 ## EXCLUDED BY REVIEW

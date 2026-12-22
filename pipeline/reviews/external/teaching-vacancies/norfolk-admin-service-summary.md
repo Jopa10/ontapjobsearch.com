@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-21
+review_date: 2026-12-22
 review_fingerprint: b1a468b1758c721f5a13ab75a320dcf63e502ff578cda1a3a66eed46ea5e1abb
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 15
+- Records: 16
 - Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -140,6 +140,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/apprenticeship-data-o
 - [Project Coordinator (CETEC)](https://teaching-vacancies.service.gov.uk/jobs/project-coordinator-cetec) — No usable numeric salary.
 - [SEND Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/send-administration-assistant-wymondham-college-wymondham-norfolk) — Insufficient admin/service evidence.
 - [SEND Administrator](https://teaching-vacancies.service.gov.uk/jobs/send-administrator-king-s-lynn-academy) — No usable numeric salary.
+- [Senior Examinations and Achievements Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-examinations-and-achievements-officer) — Excluded senior/management title.
 - [Shell Project Coordinator](https://teaching-vacancies.service.gov.uk/jobs/shell-project-coordinator) — No usable numeric salary.
 - [Strategic Talent Development Partner](https://teaching-vacancies.service.gov.uk/jobs/strategic-talent-development-partner) — No usable numeric salary.
 

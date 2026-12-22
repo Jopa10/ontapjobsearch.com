@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Nottinghamshire
 
-review_date: 2026-12-21
-review_fingerprint: d48481dd29a8cadb3a3e08d3a06b169547a861d8e2c767968000d7074f661973
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: ab24b7130fde3965420faf9a9eec91be110e5ab3229a6db20083c4a7205eda9d
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Nottinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 21
-- Selected: 5
-- POSS awaiting decision: 6
+- Records: 23
+- Selected: 9
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 12
 
 ## SELECTED
 
@@ -64,6 +64,66 @@ factual_fingerprint: 9da7d9afe30e5322b81df14116259e6dbd15cd083658609a956afdc0fe3
 source: Teaching Vacancies
 source_job_id: administrator-secondary-site-nottingham-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-secondary-site-nottingham-academy
+---
+
+---
+action: 
+SELECTED | Nottinghamshire | Nottingham, East Midlands, NG8 2FT | £25,666.00 - £27,970.00 Annually (FTE) | Finance Administrator
+employer: Fernwood School
+closing_date: 2027-01-18T09:00:00+00:00
+reason: Clear admin/service title: administrator, finance administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: b2b7189e5da09c2692ea7e388f1dbfa251e09cecbbfa2bbb02d5d36472e65e6a
+source: Teaching Vacancies
+source_job_id: finance-administrator-fernwood-school-nottingham-nottinghamshire
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administrator-fernwood-school-nottingham-nottinghamshire
+---
+
+---
+action: 
+SELECTED | Nottinghamshire | Mansfield, East Midlands, NG19 8QA | £9,634.00 - £10,100.00 Annually (Actual) Grade 2: £9,634 - £10,100 per annum (£26,016 - £27,274 FTE) | Receptionist
+employer: The Manor Academy
+closing_date: 2027-01-03T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 1c291d95ddeefe43d2d6e597019729cd4e6eaabace3999a281779e29824e4b18
+source: Teaching Vacancies
+source_job_id: receptionist-2bc00f76-59ea-4621-907f-23618be7d88d
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-2bc00f76-59ea-4621-907f-23618be7d88d
+---
+
+---
+action: 
+SELECTED | Nottinghamshire | Nottingham, East Midlands, NG10 4WT | £21,567.00 - £22,610.00 Annually (Actual) Grade 2: £21,567 - £22,610 actual salary per annum pro rata (£25,185 - £26,403 FTE) | Receptionist
+employer: Wilsthorpe School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 27ad1ffdbf0b87e9c835bf5f2700878a253b5bedf51c2d46f5448e2bdf774683
+source: Teaching Vacancies
+source_job_id: receptionist-419f4bcb-6243-452b-beba-feec8444718c
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-419f4bcb-6243-452b-beba-feec8444718c
+---
+
+---
+action: 
+SELECTED | Nottinghamshire | Mansfield, East Midlands, NG19 6BW | £8,359.00 - £8,624.00 Annually (Actual) | Receptionist
+employer: All Saints' Catholic Voluntary Academy
+closing_date: 2027-01-08T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: ddb18796de0a5f895cc30d7a37b354972137065329adbb8a3a84aad5298d8d1f
+source: Teaching Vacancies
+source_job_id: receptionist-all-saints-catholic-voluntary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-all-saints-catholic-voluntary-academy
 ---
 
 ---
@@ -128,66 +188,6 @@ source_job_id: administrator-the-bramble-academy-mansfield-nottinghamshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-the-bramble-academy-mansfield-nottinghamshire
 ---
 
----
-action: 
-POSS | Nottinghamshire | Nottingham, East Midlands, NG8 2FT | £25,666.00 - £27,970.00 Annually (FTE) | Finance Administrator
-employer: Fernwood School
-closing_date: 2027-01-18T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: b2b7189e5da09c2692ea7e388f1dbfa251e09cecbbfa2bbb02d5d36472e65e6a
-source: Teaching Vacancies
-source_job_id: finance-administrator-fernwood-school-nottingham-nottinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-administrator-fernwood-school-nottingham-nottinghamshire
----
-
----
-action: 
-POSS | Nottinghamshire | Mansfield, East Midlands, NG19 8QA | £9,634.00 - £10,100.00 Annually (Actual) Grade 2: £9,634 - £10,100 per annum (£26,016 - £27,274 FTE) | Receptionist
-employer: The Manor Academy
-closing_date: 2027-01-03T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 1c291d95ddeefe43d2d6e597019729cd4e6eaabace3999a281779e29824e4b18
-source: Teaching Vacancies
-source_job_id: receptionist-2bc00f76-59ea-4621-907f-23618be7d88d
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-2bc00f76-59ea-4621-907f-23618be7d88d
----
-
----
-action: 
-POSS | Nottinghamshire | Nottingham, East Midlands, NG10 4WT | £21,567.00 - £22,610.00 Annually (Actual) Grade 2: £21,567 - £22,610 actual salary per annum pro rata (£25,185 - £26,403 FTE) | Receptionist
-employer: Wilsthorpe School
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 27ad1ffdbf0b87e9c835bf5f2700878a253b5bedf51c2d46f5448e2bdf774683
-source: Teaching Vacancies
-source_job_id: receptionist-419f4bcb-6243-452b-beba-feec8444718c
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-419f4bcb-6243-452b-beba-feec8444718c
----
-
----
-action: 
-POSS | Nottinghamshire | Mansfield, East Midlands, NG19 6BW | £8,359.00 - £8,624.00 Annually (Actual) | Receptionist
-employer: All Saints' Catholic Voluntary Academy
-closing_date: 2027-01-08T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: ddb18796de0a5f895cc30d7a37b354972137065329adbb8a3a84aad5298d8d1f
-source: Teaching Vacancies
-source_job_id: receptionist-all-saints-catholic-voluntary-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-all-saints-catholic-voluntary-academy
----
-
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -195,8 +195,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-all-sain
 ## HARD_PASS
 
 - [Attendance Liaison Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-liaison-officer-the-trinity-catholic-school-a-voluntary-academy) — Insufficient admin/service evidence.
+- [Attendance Officer](https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-b30c9942-b027-4e66-ae05-a61e2087ed97) — No usable numeric salary.
 - [Business Team Leader](https://teaching-vacancies.service.gov.uk/jobs/business-team-leader-horizons-academy) — Excluded senior/management title.
 - [Family Support Worker](https://teaching-vacancies.service.gov.uk/jobs/family-support-worker-the-trinity-catholic-school-a-voluntary-academy) — Insufficient admin/service evidence.
+- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-168012b5-021c-494c-8058-366c6eb40b36) — No usable numeric salary.
 - [Fundraising Manager](https://teaching-vacancies.service.gov.uk/jobs/fundraising-manager-diverse-academies-trust) — Excluded senior/management title.
 - [Healthcare Assistant / Administrator](https://teaching-vacancies.service.gov.uk/jobs/healthcare-assistant-administrator-23e41970-931b-4372-ab51-f339433fe0f4) — No usable numeric salary.
 - [Inclusion Administrator](https://teaching-vacancies.service.gov.uk/jobs/inclusion-administrator-outwood-academy-portland-worksop-nottinghamshire) — No usable numeric salary.

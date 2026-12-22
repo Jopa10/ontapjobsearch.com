@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-12-21
+review_date: 2026-12-22
 review_fingerprint: 49e2022eec03318fac8e657838fa0b4b47a1b933592fd1aa499567d003b671d6
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 17
+- Records: 18
 - Selected: 8
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -169,7 +169,8 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/assistant-governance-
 - [Cover lead](https://teaching-vacancies.service.gov.uk/jobs/cover-lead-88be7642-b453-41ab-8314-63e75f41b432) — Excluded senior/management title.
 - [Finance and Admin Assistant](https://teaching-vacancies.service.gov.uk/jobs/finance-and-admin-assistant-richard-lander-school) — No usable numeric salary.
 - [Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/minibus-driver-104babdb-863b-4900-8121-25129beb540f) — No usable numeric salary.
-- [People Lead](https://teaching-vacancies.service.gov.uk/jobs/people-lead-8d36343c-6dc8-401f-95c9-f83ea6db4ae2) — Excluded senior/management title.
+- [People Lead](https://teaching-vacancies.service.gov.uk/jobs/people-lead-fdcbcb29-9c31-4d7e-9b22-3fb648291eef) — Excluded senior/management title.
+- [Personal care & accessibility assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-accessibility-assistant) — Insufficient admin/service evidence.
 - [Receptionist Administrator](https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-mounts-bay-academy) — No usable numeric salary.
 - [Specialist Administrator - Attendance](https://teaching-vacancies.service.gov.uk/jobs/specialist-administrator-mounts-bay-academy-penzance-cornwall) — No usable numeric salary.
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - North
 
-review_date: 2026-12-21
-review_fingerprint: 1528a4de96140c281e90f76e99b701ead6135460899078f4aa266b7cb4be2754
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: 98785990887f415baf22c87c5861db35f1cde327a288c8d9cf9c79c09d0e0cc4
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Greater Manchester - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
-- Selected: 3
+- Records: 12
+- Selected: 4
 - POSS awaiting decision: 0
 - Excluded: 0
 - Hard pass: 8
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Greater Manchester - North | Bury, North West, BL8 3LY | Grade 4, SCP 13-16 - £26,017 – £26,847 FTE | Admin Assistant (Receptonist)
+employer: Tottington High School
+closing_date: 2027-01-05T09:00:59+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5258ae2f876a54aff221860aaada5b8e27cb8a543c1fe67c8587202b4a8bf904
+source: Teaching Vacancies
+source_job_id: admin-assistant-receptonist
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-receptonist
+---
 
 ---
 action: 

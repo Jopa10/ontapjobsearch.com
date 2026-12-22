@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-21
-review_fingerprint: f4f4e572f81456b7a6ab95bc5c282ef20db9ba23d5cdacd1afa253913a68241a
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: 1c0e6217ece40a528a25be2452022fd3d46a5018a64c07ed53685e288f305a0a
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 17
-- Selected: 7
-- POSS awaiting decision: 2
+- Selected: 8
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 8
 
@@ -113,6 +113,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-admin-assist
 
 ---
 action: 
+SELECTED | West Midlands - Black Country | Walsall, West Midlands, WS6 7JQ | £22,477.00 - £23,564.00 Annually (Actual) | Receptionist
+employer: Cheslyn Hay Academy
+closing_date: 2027-01-04T16:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a2346c0f10374ccfd0db94df659837134c4db438d25905471c29a832b27069a4
+source: Teaching Vacancies
+source_job_id: receptionist-cheslyn-hay-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-cheslyn-hay-academy
+---
+
+---
+action: 
 SELECTED | West Midlands - Black Country | Oldbury, West Midlands, B68 9PA | £22,030.00 - £22,376.00 Annually (Actual) NJC Salary Scale 3 - 4 | Safeguarding and Wellbeing Administrator
 employer: Bristnall Hall Academy
 closing_date: 2027-01-04T09:00:00+00:00
@@ -141,21 +156,6 @@ factual_fingerprint: 2e8a76c722bb6759b9aaaf43fe1b0dc867e927c3a99faa5e3266ca0cc97
 source: Teaching Vacancies
 source_job_id: payroll-officer-full-time-and-part-time-considered
 source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-officer-full-time-and-part-time-considered
----
-
----
-action: 
-POSS | West Midlands - Black Country | Walsall, West Midlands, WS6 7JQ | £22,477.00 - £23,564.00 Annually (Actual) | Receptionist
-employer: Cheslyn Hay Academy
-closing_date: 2027-01-04T16:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a2346c0f10374ccfd0db94df659837134c4db438d25905471c29a832b27069a4
-source: Teaching Vacancies
-source_job_id: receptionist-cheslyn-hay-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-cheslyn-hay-academy
 ---
 
 ## EXCLUDED BY REVIEW

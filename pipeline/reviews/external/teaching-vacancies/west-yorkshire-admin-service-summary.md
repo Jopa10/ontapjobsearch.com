@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-21
-review_fingerprint: 587bff152ad2cbe99706bc637f93f4a29e6914430d2cfb0410f9609c6ae5d0e1
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: 513d849a71a2b67817d5a6edc59ac3ce90c43d516e50c704cefd52330504bdfc
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 64
-- Selected: 19
-- POSS awaiting decision: 13
+- Records: 65
+- Selected: 24
+- POSS awaiting decision: 9
 - Excluded: 0
 - Hard pass: 32
 
@@ -38,6 +38,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assist
 
 ---
 action: 
+SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS17 5DJ | £25,614.00 - £26,847.00 Annually (FTE) £13.28 - £13.92 per hour | Administration Assistant
+employer: Manor Wood Primary School
+closing_date: 2027-01-08T09:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: a40185fa462bb8e3a4f5a3191f61d9af47ee91d40a113480222ee431f5eb4a65
+source: Teaching Vacancies
+source_job_id: administration-assistant-manor-wood-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-manor-wood-primary-school
+---
+
+---
+action: 
 SELECTED | Yorkshire - West | Batley, WF17 0BJ | £12,142.00 Annually (Actual) Grade 5 | Administration Assistant (Community Spaces)
 employer: Batley Multi Academy Trust
 closing_date: 2027-01-04T09:00:00+00:00
@@ -49,6 +64,36 @@ factual_fingerprint: 1367b2ac6521f6d45fccac97f5d0b3adbf8419b4ae9512ac8c0243f6449
 source: Teaching Vacancies
 source_job_id: administration-assistant-community-spaces
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-community-spaces
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS27 0LZ | B1 (SCP4-6) £26,016 - £26,846 Actual Salary: £22,376 - £23,090 | Administrative Assistant
+employer: Bruntcliffe Academy
+closing_date: 2027-12-18T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 820305a4b398093795d1bf0b538cfe4b709b8e1c0581142b073574b9b8b747ad
+source: Teaching Vacancies
+source_job_id: administrative-assistant-bruntcliffe-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-bruntcliffe-academy
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS10 4HU | £20,839.00 - £21,842.00 Annually (Actual) A3-B1, SCP 3-6 (£25,614 - £26,846 per annum FTE) | Administrative Assistant
+employer: Middleton Primary School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administrative assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 24e126f135c377453ddf851733cbccd59dc4c563511538d7ff2ec181e1d7c8fc
+source: Teaching Vacancies
+source_job_id: administrative-assistant-middleton-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-middleton-primary-school
 ---
 
 ---
@@ -79,6 +124,21 @@ factual_fingerprint: 71025b4116656ebea49b3fdb30d0282b52a7cd1d9cee97d99f5ab1247c7
 source: Teaching Vacancies
 source_job_id: attendance-admissions-officer-highfield-school-ossett-west-yorkshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-admissions-officer-highfield-school-ossett-west-yorkshire
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Huddersfield, Yorkshire and the Humber, HD2 2JT | £25,583.00 - £25,989.00 Annually (FTE) Kirklees Grade 5 | Business Support Officer
+employer: All Saints Catholic College
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Clear admin/service title: business support officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 22fbd545017f677d5cce36107fef15c6e3ecac9830a93af8e362246454ccb3eb
+source: Teaching Vacancies
+source_job_id: business-support-officer-730515fe-0008-4a73-995a-3143228a533f
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-730515fe-0008-4a73-995a-3143228a533f
 ---
 
 ---
@@ -169,6 +229,21 @@ factual_fingerprint: 6a8cdc99908b049e11ed487c6c375fc3eee6cab112a80a501d8add2f451
 source: Teaching Vacancies
 source_job_id: office-administrator-with-responsibility-for-attendance-and-first-aid-lady-royd-primary-school-bradford
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-with-responsibility-for-attendance-and-first-aid-lady-royd-primary-school-bradford
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Elland, HX5 0RY | £27,269.00 Annually (Actual) Scale 5, Point 12 (£29,542 FTE) | Operations Administrator
+employer: Great Heights Academy Trust
+closing_date: 2027-01-05T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: dc0c95b466ed04a33e7a8a7aa781371b6353c30e3bf7c7d73b4f83f91b514e0b
+source: Teaching Vacancies
+source_job_id: operations-administrator-great-heights-academy-trust
+source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-administrator-great-heights-academy-trust
 ---
 
 ---
@@ -325,36 +400,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-thorn
 
 ---
 action: 
-POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS27 0LZ | B1 (SCP4-6) £26,016 - £26,846 Actual Salary: £22,376 - £23,090 | Administrative Assistant
-employer: Bruntcliffe Academy
-closing_date: 2027-12-18T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 820305a4b398093795d1bf0b538cfe4b709b8e1c0581142b073574b9b8b747ad
-source: Teaching Vacancies
-source_job_id: administrative-assistant-bruntcliffe-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-bruntcliffe-academy
----
-
----
-action: 
-POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS10 4HU | £20,839.00 - £21,842.00 Annually (Actual) A3-B1, SCP 3-6 (£25,614 - £26,846 per annum FTE) | Administrative Assistant
-employer: Middleton Primary School
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 24e126f135c377453ddf851733cbccd59dc4c563511538d7ff2ec181e1d7c8fc
-source: Teaching Vacancies
-source_job_id: administrative-assistant-middleton-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-middleton-primary-school
----
-
----
-action: 
 POSS | Yorkshire - West | Halifax, Yorkshire and the Humber, HX2 0BA | £24,231.00 - £25,828.00 Annually (Actual) Scale 4, SCP 7-11 (FTE £27,274 - £29,071), Term Time Plus 10 Days, 37 Hours Per Week | Administrator
 employer: The Halifax Academy
 closing_date: 2027-01-04T09:00:00+00:00
@@ -370,26 +415,11 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-e6314fd
 
 ---
 action: 
-POSS | Yorkshire - West | Huddersfield, Yorkshire and the Humber, HD2 2JT | £25,583.00 - £25,989.00 Annually (FTE) Kirklees Grade 5 | Business Support Officer
-employer: All Saints Catholic College
-closing_date: 2027-01-05T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 22fbd545017f677d5cce36107fef15c6e3ecac9830a93af8e362246454ccb3eb
-source: Teaching Vacancies
-source_job_id: business-support-officer-730515fe-0008-4a73-995a-3143228a533f
-source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-730515fe-0008-4a73-995a-3143228a533f
----
-
----
-action: 
 POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS9 0JY | £13,475.00 - £14,618.00 Annually (Actual) Band C1. SCP 12 - 17 FTE: £29,542 - £32,046 per annum | Finance Administrator
 employer: Meadowfield Primary School
 closing_date: 2027-01-06T09:00:00+00:00
-reason: Part-time finance requires actual earnings/hours and qualification checks
-jobg8_check: NO_MATCH
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
 slice_status: LIVE
 migration_status: NEW_REVIEW
 factual_fingerprint: 2c3c4500c496129ee05488e0b29f55f994e9aae6e6af3fca5375190cc32b49ad
@@ -426,21 +456,6 @@ factual_fingerprint: be8452f02411a2fd056f2f32b214d8dcd4df2cceb9d35de92b892cb4e0f
 source: Teaching Vacancies
 source_job_id: governance-professional-x2-job-share
 source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-professional-x2-job-share
----
-
----
-action: 
-POSS | Yorkshire - West | Elland, HX5 0RY | £27,269.00 Annually (Actual) Scale 5, Point 12 (£29,542 FTE) | Operations Administrator
-employer: Great Heights Academy Trust
-closing_date: 2027-01-05T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: dc0c95b466ed04a33e7a8a7aa781371b6353c30e3bf7c7d73b4f83f91b514e0b
-source: Teaching Vacancies
-source_job_id: operations-administrator-great-heights-academy-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/operations-administrator-great-heights-academy-trust
 ---
 
 ---

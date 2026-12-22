@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-21
-review_fingerprint: f914599a9e5fcefd0c582b1e5dce548ca2abea26a9226cee7788288e539de178
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: 108d113c619ffcaa59bffea21e23a6838629df4f336cb376abef14d077e67075
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 38
-- Selected: 7
-- POSS awaiting decision: 8
+- Selected: 11
+- POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 23
 
@@ -64,6 +64,36 @@ factual_fingerprint: 3c65134d42ec27a7e8512de47d5d0e762c537b11d1ea0a3e8bb413afc27
 source: Teaching Vacancies
 source_job_id: administrative-assistant-stocksbridge-junior-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-stocksbridge-junior-school
+---
+
+---
+action: 
+SELECTED | Yorkshire - South | Sheffield, S9 4LR | £31,015.00 - £33,673.00 Annually (Actual) Grade 5 SCP 15 to 20 | HR Administrator
+employer: Chorus Education Trust
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 3dd435b44875b0be4431673fc43d269ab33fbc1213b17db1391e40b6aa783e05
+source: Teaching Vacancies
+source_job_id: hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
+---
+
+---
+action: 
+SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S2 1SN | £32,043.00 - £32,043.00 Annually (FTE) | HR Administrator
+employer: Sheffield Park Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 4a5924b593e966c85f067d3731b5de70924c3018258322a3b674022dec336930
+source: Teaching Vacancies
+source_job_id: hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec
 ---
 
 ---
@@ -126,6 +156,36 @@ source_job_id: receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a
 ---
 
+---
+action: 
+SELECTED | Yorkshire - South | Rotherham, Yorkshire and the Humber, S60 4AG | SCP 5 - 6 £26,427 - £26,847 | School Administrator
+employer: Whiston Worrygoose Junior and Infant School
+closing_date: 2027-01-08T23:59:59+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6dbd7080aef37ad460efbf327a42ac570f992c515924137170ed45f3ab7d6457
+source: Teaching Vacancies
+source_job_id: school-administrator-whiston-worrygoose-junior-and-infant-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-whiston-worrygoose-junior-and-infant-school
+---
+
+---
+action: 
+SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S26 4SF | £23,199.00 - £23,315.00 Annually (Actual) Band D Points 6 - 7. Based on full time salary of £26,340 - £26,472 - pay award pending. (plus an additional 1 week of pay if the appointee has 5 years or more continuous service with the Local Authority) | SEND Administrator
+employer: Aston Academy
+closing_date: 2027-01-11T23:59:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 278eca793372957698275d28cdd999b8e5f1c8be8f096630ca81127b9d3936bf
+source: Teaching Vacancies
+source_job_id: send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
+source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
+---
+
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -145,36 +205,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-officer-meynell
 
 ---
 action: 
-POSS | Yorkshire - South | Sheffield, S9 4LR | £31,015.00 - £33,673.00 Annually (Actual) Grade 5 SCP 15 to 20 | HR Administrator
-employer: Chorus Education Trust
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 3dd435b44875b0be4431673fc43d269ab33fbc1213b17db1391e40b6aa783e05
-source: Teaching Vacancies
-source_job_id: hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-76734f7c-3279-40cc-a668-2ae6ecd2f9a1
----
-
----
-action: 
-POSS | Yorkshire - South | Sheffield, Yorkshire and the Humber, S2 1SN | £32,043.00 - £32,043.00 Annually (FTE) | HR Administrator
-employer: Sheffield Park Academy
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 4a5924b593e966c85f067d3731b5de70924c3018258322a3b674022dec336930
-source: Teaching Vacancies
-source_job_id: hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec
-source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec
----
-
----
-action: 
 POSS | Yorkshire - South | Sheffield, Yorkshire and the Humber, S12 3AB | £12,998.02 | Office Administrator
 employer: Birley Primary Academy
 closing_date: 2027-01-05T09:00:00+00:00
@@ -190,21 +220,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-
 
 ---
 action: 
-POSS | Yorkshire - South | Rotherham, Yorkshire and the Humber, S60 4AG | SCP 5 - 6 £26,427 - £26,847 | School Administrator
-employer: Whiston Worrygoose Junior and Infant School
-closing_date: 2027-01-08T23:59:59+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6dbd7080aef37ad460efbf327a42ac570f992c515924137170ed45f3ab7d6457
-source: Teaching Vacancies
-source_job_id: school-administrator-whiston-worrygoose-junior-and-infant-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-whiston-worrygoose-junior-and-infant-school
----
-
----
-action: 
 POSS | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN12 3LZ | £30,515.00 - £33,119.00 Annually (FTE) Grade F Points 14 to 19 (£30,515 to £33,119 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £22,215.66. | SEN Support Officer (SENSO) (7956)
 employer: Morley Place Academy
 closing_date: 2027-01-08T23:59:00+00:00
@@ -216,21 +231,6 @@ factual_fingerprint: cbd83a71230468e811fca2f9fd826350d0066475d1a077689175c5b2984
 source: Teaching Vacancies
 source_job_id: sen-support-officer-senso-7956-morley-place-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-senso-7956-morley-place-academy
----
-
----
-action: 
-POSS | Yorkshire - South | Sheffield, Yorkshire and the Humber, S26 4SF | £23,199.00 - £23,315.00 Annually (Actual) Band D Points 6 - 7. Based on full time salary of £26,340 - £26,472 - pay award pending. (plus an additional 1 week of pay if the appointee has 5 years or more continuous service with the Local Authority) | SEND Administrator
-employer: Aston Academy
-closing_date: 2027-01-11T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 278eca793372957698275d28cdd999b8e5f1c8be8f096630ca81127b9d3936bf
-source: Teaching Vacancies
-source_job_id: send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
-source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-aa7fd2ca-797a-49b8-881c-a28b286209de
 ---
 
 ---

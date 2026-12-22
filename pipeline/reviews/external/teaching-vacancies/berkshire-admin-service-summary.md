@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Berkshire
 
-review_date: 2026-12-21
-review_fingerprint: 88118e1d7104987719020e8c02dcb0c291efdb2185abb3a0e01ef9f8a4889129
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: 7ed36aa1d00aacea1986c5a0c4a3e7cbd1885d672bb41b9c543a7ca6e4654a48
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Berkshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 19
+- Records: 20
 - Selected: 6
-- POSS awaiting decision: 0
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 13
 
@@ -113,7 +113,20 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/welfare-assistant-adm
 
 ## POSS — choose SELECT or EXCLUDE
 
-- None.
+---
+action: 
+POSS | Berkshire | Wokingham, South East, RG41 5LP | £9,457.00 Annually (Actual) Grade 4 SCP 7-11. Working 15 hours per week. Working Term Time only plus 5 INSET days. Plus SEN allowance | Finance Assistant
+employer: Oak Tree School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a91a143f988127729a82473738fbb2fb5d999b7ca3b77d6551127d6a3bb751f2
+source: Teaching Vacancies
+source_job_id: finance-assistant-oak-tree-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-assistant-oak-tree-school
+---
 
 ## EXCLUDED BY REVIEW
 

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-21
-review_fingerprint: 21f69cf32690651f59a0fbef2aed422e18da1385b55c719d9fb8f1d7ae4ba915
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+review_date: 2026-12-22
+review_fingerprint: e21543257bf7edf2214196a254a70a8e032274ebd8efe9ee28b89b79ceaf93cd
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,9 +13,9 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
+- Records: 17
 - Selected: 7
-- POSS awaiting decision: 1
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 8
 
@@ -141,6 +141,21 @@ factual_fingerprint: 76212cacad108c926be9c6d6ee1df6e27c310e9148d06bc027f194f32bd
 source: Teaching Vacancies
 source_job_id: 261207-finance-assistant
 source_url: https://teaching-vacancies.service.gov.uk/jobs/261207-finance-assistant
+---
+
+---
+action: 
+POSS | Wiltshire | Swindon, SN1 2LB | £31,525.00 - £35,570.00 Annually (Actual) | HR Operations Officer
+employer: The White Horse Federation
+closing_date: 2027-01-05T23:59:00+00:00
+reason: Borderline school administration title: operations officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e26366bc77c9747d6472f6a9ec1a0586c0791d470f072edb4b5b942f0d015d08
+source: Teaching Vacancies
+source_job_id: hr-operations-officer-7424ff98-38c4-4e1b-bc83-ac4e218ec756
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-operations-officer-7424ff98-38c4-4e1b-bc83-ac4e218ec756
 ---
 
 ## EXCLUDED BY REVIEW

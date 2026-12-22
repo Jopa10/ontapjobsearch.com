@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-12-21
+review_date: 2026-12-22
 review_fingerprint: 93d35f12d47dd0a8b73dc2a8660f620af87d3f8d0d337fa6ba76f80105ffa207
-routing_manifest_sha256: c1235069486982c32c98041b747927684cdcacb53d10790b6fe759009bbd2fa0
+routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
