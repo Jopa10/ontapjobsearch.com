@@ -18,6 +18,7 @@ const baseRoutes = [
   '/browse-jobs',
   '/about',
   '/ai-at-work',
+  '/ai-at-work/ai-and-the-future-of-office-jobs',
   '/ai-at-work/reception-and-office-admin',
   '/ai-at-work/accounts-and-finance-admin',
   '/ai-at-work/ai-job-advert-watch',

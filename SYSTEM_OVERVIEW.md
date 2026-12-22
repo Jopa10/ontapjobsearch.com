@@ -7,6 +7,8 @@ This is the short owner view of how Ontap is organised. It mirrors the five cano
 
 ## Recent canonical changes
 
+- 22 December 2026 — **AI and the future of office jobs:** owner-approved editorial article at `/ai-at-work/ai-and-the-future-of-office-jobs` links the latest US research to practical UK office tasks and Ontap’s November advert snapshot. Linked from the AI at Work hub and sitemap; article and breadcrumb schema; no change to vacancy selection, inventory or indexing policy. Verify availability after the authorised deployment.
+
 **22 December 2026 — evidence-led deletion allocation:** retain a maximum of 20 removals within the 200 Pacific-day notifications, but only submit previously notified vacancies absent from the complete published inventory when settled Google Job Listing page metrics in Production Neon show positive impressions strictly after the first missing date, within the trailing 14 Pacific calendar days (through day minus 3). Rank by clicks, most recent visibility, then impressions, existing missing-expiry risk and URL. If metrics are unavailable or latest settled capture is older than five days, defer all deletions rather than spending quota blindly; unused deletion slots flow to eligible JobG8. The queue remains tracked and no historical state is purged; recent impressions indicate visibility on the report date, not confirmed current index membership. New selection is independent of supplier feeds and publication. Report pending, eligible, deferred, evidence status and date; verify the next scheduled indexing run.
 
 - 22 December 2026 — **Shared salary-format normalisation (owner approved):** JobG8 and WhatJobs already call the same explicit GBP salary-field helper. Recognise fixed rates, complete ranges, `From` ranges, ceilings and tightly allowlisted non-monetary suffixes (e.g. `+ Benefits`, `+ None`), preserving explicit periods, endpoints and existing structured numeric fields. Conflicting textual salary evidence in WhatJobs remains held; mixed rates, OTE, foreign/ambiguous currencies and unknown suffixes are not normalised. All existing salary thresholds, selection, freshness, geography, dedupe and commercial rules remain unchanged. Default to investigating both supplier paths before proposing shared corrections; supplier-specific changes require genuine feed-format differences. Targeted regression testing and next normal publication only; no replay or guaranteed uplift.
@@ -258,6 +260,8 @@ The registers reconciled on 31 October contain **66 active permanent family-city
 Existing established public routes remain stable unless there is a concrete business reason to change them.
 
 ## 4. Content / positioning
+
+The AI at Work article `/ai-at-work/ai-and-the-future-of-office-jobs` discusses slower hiring, varied office roles, practical examples of task automation versus human expertise, and the possibility that job descriptions lag workplace AI adoption. It links to the November advert snapshot and original studies.
 
 The `/ai-at-work` hub groups practical tips, course reviews, AI Job Advert Watch and role-specific guidance under one crawlable entrance. Its first `AI advice by job type` guide covers reception and office administration; accounts and finance remains the next planned article. Existing tips source/return tracking stays intact.
 
