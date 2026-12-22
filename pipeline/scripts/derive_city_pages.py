@@ -278,7 +278,7 @@ def classify_job(job: dict[str, Any], config: CityConfig) -> tuple[str, str, str
         return (
             "exclude",
             "jobg8_accountant_title",
-            "JobG8 Accountant titles are always excluded.",
+            "Accountant role does not meet the shared Finance selection policy.",
         )
 
     location = normalise(job.get("location"))
