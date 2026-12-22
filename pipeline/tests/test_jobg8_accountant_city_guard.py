@@ -84,6 +84,43 @@ class JobG8AccountantCityGuardTests(unittest.TestCase):
             )
         )
 
+    def test_approved_finance_titles_survive_city_and_publication_guards(self) -> None:
+        fixtures = (
+            ("Entry-Level Assistant Accountant", "£38000 - £42000 per year", "London"),
+            ("Junior Accountant", "£25000 - £30000 per year", "London"),
+            ("Audit Junior / Trainee Accountant", "£25000 - £28000 per year", "Northamptonshire"),
+            ("Junior Accountant - Part Time", "£15 per hour", "Sussex"),
+            ("Trainee Accountant", "Competitive", "Sussex"),
+            ("BMW Assistant Accountant", "", "West Midlands - Black Country"),
+        )
+        rows = []
+        for index, (title, salary, region) in enumerate(fixtures):
+            row = job(str(index), title)
+            row.update(description="Prepare journals, reconcile accounts and support month-end reporting. Study support provided.",
+                       salary_text=salary, region=region)
+            self.assertFalse(is_jobg8_accountant_title(row), title)
+            self.assertEqual(derive_rows([row], city_config(), prior_actions={})[0]["automatic_decision"], "include")
+            rows.append(row)
+        with tempfile.TemporaryDirectory() as directory:
+            page = Path(directory) / "jobs.json"
+            page.write_text(json.dumps(rows), encoding="utf-8")
+            self.assertEqual(enforce_exclusion(Path(directory)), {})
+            self.assertEqual(json.loads(page.read_text()), rows)
+
+    def test_safeguards_cannot_be_bypassed_by_annotation(self) -> None:
+        for title, desc, salary in (
+            ("Financial Accountant", "Prepare journals.", "£30000 per year"),
+            ("Assistant Accountant", "Prepare journals. ACCA qualification is essential.", "£30000 per year"),
+            ("Junior Accountant", "Prepare journals.", "£55000 per year"),
+            ("Trainee Accountant", "You must pay for your own training course. Prepare journals.", ""),
+            ("Junior Accountant", "No relevant duties stated.", ""),
+            ("Junior Accountant", "Prepare journals.", "£48000 per year"),
+        ):
+            row = job("fixture", title)
+            row.update(description=desc, salary_text=salary, region="Sussex",
+                       finance_accounts_family_reason="approved early-career finance title with practical duties or professional training")
+            self.assertTrue(is_jobg8_accountant_title(row), title + " " + salary)
+
     def test_city_page_hard_fail_cannot_be_overridden_by_manual_select(self) -> None:
         row = job("2164756", "Assistant Accountant")
         rows = derive_rows(
