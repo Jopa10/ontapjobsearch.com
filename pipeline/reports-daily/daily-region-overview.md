@@ -1,8 +1,8 @@
 # Ontap daily regional overview
 
-Production source commit: `f03b07fb416c8f02beb7d7db5a73843c4a87e363`
+Production source commit: `f26c29ba1f91b96cf853bc1d0636f39a0796b056`
 
-Generated: 2026-12-22T08:20:47+00:00
+Generated: 2026-12-22T17:20:29+00:00
 
 [Download this overview as Excel](./daily-region-overview.xlsx)
 
@@ -105,19 +105,20 @@ Each dated column shows Ontap jobs classified/published in that JobG8 classifica
 
 ## PAGES
 
-**Published/indexable URLs: 3,771** — 3,369 individual job pages, 264 regional/category pages, 130 city pages and 8 core pages.
+**Published/indexable URLs: 3,772** — 3,369 individual job pages, 265 regional/category pages, 130 city pages and 8 core pages.
 
 | Level | Page type | Area | Family | URL | Page count | Live jobs | In sitemap |
 |---|---|---|---|---|---:|---:|---|
-| Summary | All published/indexable URLs | Sitewide |  |  | 3,771 |  | Yes |
+| Summary | All published/indexable URLs | Sitewide |  |  | 3,772 |  | Yes |
 | Summary | Individual job | Sitewide |  | /jobs/[id] | 3,369 | 3,369 | Yes |
-| Summary | Regional/category | Sitewide |  | Multiple | 264 |  | Yes |
+| Summary | Regional/category | Sitewide |  | Multiple | 265 |  | Yes |
 | Summary | City | Sitewide |  | Multiple | 130 |  | Yes |
 | Summary | Core | Sitewide |  | Multiple | 8 |  | Yes |
 | Detail | Core | Sitewide |  | / | 1 |  | Yes |
 | Detail | Core | Sitewide |  | /browse-jobs | 1 |  | Yes |
 | Detail | Core | Sitewide |  | /about | 1 |  | Yes |
 | Detail | Regional/category | Ai At Work | Ai At Work | /ai-at-work | 1 |  | Yes |
+| Detail | Regional/category | Ai At Work | Ai And The Future Of Office Jobs | /ai-at-work/ai-and-the-future-of-office-jobs | 1 |  | Yes |
 | Detail | Regional/category | Ai At Work | Reception And Office Admin | /ai-at-work/reception-and-office-admin | 1 |  | Yes |
 | Detail | Regional/category | Ai At Work | Accounts And Finance Admin | /ai-at-work/accounts-and-finance-admin | 1 |  | Yes |
 | Detail | Regional/category | Ai At Work | Ai Job Advert Watch | /ai-at-work/ai-job-advert-watch | 1 |  | Yes |
