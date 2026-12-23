@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T08:58:34.816Z",
+  "updatedAt": "2026-12-23T09:45:31.012Z",
   "submitted": {
     "https://www.ontapjobsearch.com/jobs/1402269534": {
       "fingerprint": "b60adfc224a647c42ddf4b494f5102379112487a7482d5834df4a68b36025867",
@@ -74397,7 +74397,7 @@
       "hasValidThrough": false
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-1ada1d4b3b4abd455cc6646f62023099f0538abfc0a3b48070199567bde1396a": {
-      "fingerprint": "1b274d717a932b829edbbc551904f3bc7a2f99df9630b55d2704ced65907039d",
+      "fingerprint": "b6be95e06e3ec2908394cc025e03a941ca00f1d6b232ad6ff2233d7505ebe8a1",
       "source": "other",
       "submittedAt": "2026-12-21T08:27:25.131Z",
       "hasValidThrough": false
@@ -74445,7 +74445,7 @@
       "hasValidThrough": false
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-694e800ab8ef56accfa9ae12169075803fb60ca4ed7c96ac16870c92aa64d415": {
-      "fingerprint": "d52fb4ae31e9d3e37a67a303d16bffb36944b3595cfafe6f2df955c159ca5b6b",
+      "fingerprint": "46ff4313825bb9d1b4f81b0f2904fed15bde8113e913ea55dc1f2c80114aca91",
       "source": "other",
       "submittedAt": "2026-12-20T08:25:30.191Z",
       "hasValidThrough": false
@@ -74493,13 +74493,13 @@
       "hasValidThrough": false
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-a9707350c85da1c31506851b139e93f84c387b222f5bf0540e4d80ab62841a38": {
-      "fingerprint": "79da08c41a1fc835049865dbe849728bf72e1aade8bca32d6611544156780938",
+      "fingerprint": "1fbcdfc54cd1a6d9e4ffa965aa0eceddf541bc19eb419c16ae473166a61eb44a",
       "source": "other",
       "submittedAt": "2026-12-21T08:27:25.373Z",
       "hasValidThrough": false
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-aca72fb8fb76bfa60ec0d2562e77e94d5c30fb7b3d51b0a859be3cec577aeaa6": {
-      "fingerprint": "dbda62ad7d511038ff99c68e0b9ff5cceaac7e62463f6ebd853d460535ba11a9",
+      "fingerprint": "2d51aec109729af2b91649d26c8537df9309317f89d1ff7fde8706f7e6b630f3",
       "source": "other",
       "submittedAt": "2026-12-20T08:25:30.610Z",
       "hasValidThrough": false
@@ -156010,6 +156010,11 @@
       "source": "other",
       "firstObservedDate": "2026-10-01"
     },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-001e844f22b1d74bd8a3b86a0fbd2342f813059d0667b9428644725f96a9470b": {
+      "fingerprint": "7daf511686058390e14c439b8d87f00b5f868a1a04ddbfdca19f2254868d8cb2",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
     "https://www.ontapjobsearch.com/jobs/whatjobs-026aa707e1ee88f8e38c1c0497ae87873e5622a15249688231352598d149c47a": {
       "fingerprint": "66c51d11a67122a0419277384d6302c04278c590e5736c9722c388a34aa6b236",
       "source": "other",
@@ -156028,17 +156033,62 @@
       "firstObservedDate": "2026-12-18",
       "missingSinceDate": "2026-12-19"
     },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-0515c0482345527d396c915f26c9353da1f25f8f648916bf4ff98a3be0a3fdac": {
+      "fingerprint": "72b2f44aa495a5f411594bfaf811153098a7726683f8de820de21e074d4a36a7",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-060336ed99d12ef8fd78ce80923b0d52a43005b49ce21f16eb62b496f725f2c6": {
+      "fingerprint": "5fbfc7938d9bbed30d6f42373b964b353683ee201135171a2d23cb8f1772d361",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-0630cffaf6005a7f2d24e5be51eff6e728878a8808f4b12ef6fa0614bd72cb06": {
+      "fingerprint": "37952d773c83db636b7130cfcab32f65f92887044b1718584814c008cea44dd1",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-0757f8d5e5071c000540c0c4012e7fd0dba164b30385b6e4dda1f401cd9f2371": {
+      "fingerprint": "9c63f3d354cfac2520f35619c2c2adcf520f64cb268baaaae99501f017603670",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
     "https://www.ontapjobsearch.com/jobs/whatjobs-087957453973ef3a467e360f3a8dec5848c6330f70260eb29f1b8ea41c78b11d": {
       "fingerprint": "915048d3ffbf731c07c020ab16ab520927972042c8207e4e87152e6aff415d5e",
       "source": "other",
       "firstObservedDate": "2026-12-18",
       "missingSinceDate": "2026-12-19"
     },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-08ec52a4d2b13a11251b1c0fe14ef7b07e309e9313084cb3016135c3f084fe55": {
+      "fingerprint": "7c64fce2ff0b057918253a8b614236dc469afebf48b7d32c63940873e149ecdf",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
     "https://www.ontapjobsearch.com/jobs/whatjobs-0af36df8043efbfe227adf6d2bdfe3eea90378e7baa71c6dd5e106d93a93f08a": {
       "fingerprint": "752f81d42512390b10df65600cb02453aa0b9521acd49b91a415cc132798fede",
       "source": "other",
       "firstObservedDate": "2026-12-18",
       "missingSinceDate": "2026-12-19"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-0ba0fd6d3ac88aa46b5b8e5e6e5d8a4664965eb1b41b173296bb0e9d7dc76b92": {
+      "fingerprint": "54cd0084ddaf6bc015a4b9d7da4106613b7aca8f261acb1da18b274975bc556b",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-0f5cb9e9299b167e4b701af59ab2e0d5633f591cc3de2e2428acdb53eb4df5e0": {
+      "fingerprint": "55bc3a6e02c4e6745252cc180e86a4876f72ba2670bd4717cfe05b9bc39da994",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-106341f883b96d9d3cd72d85e2c277f1db64bdedef9f3da31a177f97980bf91f": {
+      "fingerprint": "5ecd6da8b50123befce3b14e371c7e9c7cd1bf68d7ba102f63eb03e5aa20b7d2",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-12b478dc7b00ed37a02e0e772d988ec16ff4383472f281408e85b492aa39403d": {
+      "fingerprint": "26834f8ce7701670a3b91cdba197132bfc63ce4b354bb2b013cbaab6cef478db",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-12de00cdccd22152a194b450d6c9faea2a73bdf9f210d705d4c81bf2a643e65d": {
       "fingerprint": "f6df74ef1686bcb4643ff655e5a7cd7996270dc5ff04dbdf45e51b84f12fd681",
@@ -156052,6 +156102,21 @@
       "firstObservedDate": "2026-12-18",
       "missingSinceDate": "2026-12-19"
     },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-146ea7ccad47649bcf08e82e517bc3448e100e2776072d34bbf20e1a95617cf6": {
+      "fingerprint": "c0eac752b600d720cde624fd2017d79c638189c33555117341674199497efc95",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-1496a21a96f94f61a759482d6ba702a84433686a98a28abf074a74891cde38f5": {
+      "fingerprint": "31c46830c9c515e2de6ea3bc474f45afb8327a87ed0e923422baf3582182dac0",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-14fc1db8d13b81a100502b21e8d4b1ea89aa5ce22caa5bb38c0b74328c2becb5": {
+      "fingerprint": "d1158ccda7aebdf54346d0d0c1f5e54ca2b8ee54987528aceef36b5ae18c8940",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
     "https://www.ontapjobsearch.com/jobs/whatjobs-1a645fc3ac997b1bbd6c4b168d5f0dd3501a2d70ba3b81d844ee1eac2d4aa076": {
       "fingerprint": "d8581843593cd97039b29ea2ec255a6f8d1124e25efadcbcad065f5af1ffb85f",
       "source": "other",
@@ -156059,10 +156124,24 @@
       "missingSinceDate": "2026-12-19"
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-1ada1d4b3b4abd455cc6646f62023099f0538abfc0a3b48070199567bde1396a": {
-      "fingerprint": "1b274d717a932b829edbbc551904f3bc7a2f99df9630b55d2704ced65907039d",
+      "fingerprint": "b6be95e06e3ec2908394cc025e03a941ca00f1d6b232ad6ff2233d7505ebe8a1",
       "source": "other",
-      "firstObservedDate": "2026-12-21",
-      "missingSinceDate": "2026-12-22"
+      "firstObservedDate": "2026-12-21"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-1b2be4297b8c4b55836f7e32b094189775123ed3af30484ee5dd0cb543bb46e7": {
+      "fingerprint": "b6442bee67f2cfedc3053d2f1bf2162d7738bdfbb967fe5bb622e21a42be0c4d",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-1c8b26b9552496e8a52ea773422cd510523c860d1a73b59a7b384c1d6ad4b123": {
+      "fingerprint": "90d5ae04c535a2f14e1c416da8a61bc6f92e531ebd54d602af1fdf6bf06ded26",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-1ccc6541b18324ba66438127b79d8626da3ec20db79bdf60238919d23aecacb8": {
+      "fingerprint": "0e662bca942e0c8d9fbe98fc5b3c4985d3fd93509d54748e019690dd9b103899",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-1ce02775a7e021aead152fc8805a6c4623c62c66390241169559c28829c6113b": {
       "fingerprint": "a4acd441172ca4c03f6ba576b0d8c5e62d1acce79cb16f914e893eab75cdedd0",
@@ -156071,10 +156150,9 @@
       "missingSinceDate": "2026-12-19"
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-208aadcb39fe732f03b8ff86174102ad89c2d5140f0c764f26bd69efdd7def8f": {
-      "fingerprint": "715f9659f76a5869bffd948e229cfaab048f748dfc6114c53d9cd72cf38c20d8",
+      "fingerprint": "6d9e79dc61395f6709f7f028c2d5ff0db3d9a725f74046791e71d3451dde8dad",
       "source": "other",
-      "firstObservedDate": "2026-12-20",
-      "missingSinceDate": "2026-12-22"
+      "firstObservedDate": "2026-12-20"
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-210a74e805f5669bef9f630dc74817b92c9c353a448f07d77dd288a79a48b1ec": {
       "fingerprint": "30da222862ddf49bd5422aa33102ef59b536f395cd33b3682c5c898b6c5dc57b",
@@ -156082,11 +156160,26 @@
       "firstObservedDate": "2026-12-20",
       "missingSinceDate": "2026-12-21"
     },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-21654cae1570fe28d03c9f2ca273ea66dfb3f7cdacd468a1458507b266e3d826": {
+      "fingerprint": "e4dedcdf3209194440ae4d99fe05a5f6a2780a47f9a9bac8c9162d46517ec762",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
     "https://www.ontapjobsearch.com/jobs/whatjobs-22147d0c49dbef2413afe1d63bcb25d4d4f3c7db124eeb2459ea941b035f7896": {
       "fingerprint": "703ec422460d573624b699cb8ebb9f60782db6ccf81f725cd68b78f4a03cf72d",
       "source": "other",
       "firstObservedDate": "2026-12-21",
       "missingSinceDate": "2026-12-22"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-22184d0533215896d408c953f6e5ec43fbbbd6cf27be936e3566518a3d67b532": {
+      "fingerprint": "b8ab10cfd6b678edffa91a0d87aeeaf68a5d6c9998d64dfb3caadb3c98ee4ac7",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-222d62d6739b354be21335686cfb8d7c37719bd21da94d06927fe3fa4bd52ffc": {
+      "fingerprint": "1d42b3603537e8699db03cb9a7133820ce8570874871cff4e53993b33e899a35",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-255994c76494b53b249521d9cad931e44cfcce46276caebc4eb887c9b39e627e": {
       "fingerprint": "9c316f07d1e3bb90e73297335e3936981e2442040e64685a295d5682f6eca19c",
@@ -156100,17 +156193,111 @@
       "firstObservedDate": "2026-12-18",
       "missingSinceDate": "2026-12-19"
     },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-289d3f890362499f5a2f0e43a6e5d5a2c56bebe4d7056e672b9c6aa162334376": {
+      "fingerprint": "36fd359fa49229eb8748e06ad4093046079b8cdd2b005fa2c66ba7962e94e010",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-2af6c653fb092f61f72b260b310ae128ff45ecc58f3e8e32001d8c42bd9f6568": {
+      "fingerprint": "4d10b7aea695353b728e99aef1eab63178bc12dc2cf778e2ec4ca8c2e6f01117",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-2d2e66502d0c148b1e4532a45db3da2a58cec241a8314c0cad789d032db535ee": {
+      "fingerprint": "5808e1e0f53e190ec1e91407c56aaee888a81476fccef6c6e5dd00ba11e65ceb",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-2e65360880f1430a21eae5eec3c8f513c5a96fb81f6aa4cbaf95079ef218667d": {
+      "fingerprint": "9505ad457c3d2d883e55dadf1b541491a910fd3fa33aa4e2b991681f8d15e094",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-300866ab2b1b13296398e264bdf680a35a73dd8a7ed9b9108fc72bced58212a9": {
+      "fingerprint": "2d633bd024c41976e118a3a47e9eef995dc3fd80ff133c3e862b26a06b0a966b",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-371549cb966ac4ccadc48afe58a182d3af8d3f5f35bf6c0ff9a483592e434207": {
+      "fingerprint": "48d7613231d60136f84cb89e9b1c0a35e5d573b6b7b70ebd59f5c7c1489f405c",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-3fe415c010eca32251fad0dae60b66bcc70620bfd5aef972592a36eda52e94fa": {
+      "fingerprint": "b58662eae5bf5824e64927e7c9c8bfa8b4ee96a04a733d46bcfe0e8c12cc7944",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-416f5b278cbdd15fbb3ef1a7cbd070deb35e107afd9c7764ffe1870164005346": {
+      "fingerprint": "9b545fcd90dda150d66b3492a385fc1825505468a7c9d548d4c5a9615e0faca3",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-445b839e035ed16afefd7dad704bc98a33b42e08d8ffaa0dbc5b89684f6609c0": {
+      "fingerprint": "0728eb637355c8838fe9edcea1e40162136b93a7c867b68f41c2c92ab6fb5cd8",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-45819ff0d25843d532a844a9d05a9fd484634ceb64f28bbfa266cc458345f808": {
+      "fingerprint": "e8ff575671bcd96e0b0d0d152d2264a8d48b76ed68231c590230b867fd3881e2",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-46bcad385a93e9b05ae30a9ff409f635d9f4f4e13d2a49033f3aa86b5ede52a5": {
+      "fingerprint": "63ecfe468a5358f64b0639952713a92848e50f3dc732e2d0ef6bf6a848b01bc8",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-4719038838ddad86d8aeb430b21ea795c89679fa705f8fd223ce43982a75e23d": {
+      "fingerprint": "6ee57c6a1bca6db273e3f4a00ad86c6476fde1e9f4d28c4a8a482a72940f369d",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-478167b5cdcabc0935f8faa79436655437e0bbfdca5f8424bf6a22d3069265d6": {
+      "fingerprint": "fcaa5c64b93116c34ff0596c387ad035d178bf27d558c133bad830d970046f66",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-4ad304506a31a73885dbd19c4ac53160b4b405e0b1837b633c07015c7083be19": {
+      "fingerprint": "aaee78a06aded47f809bfe5560287eaff98e65999e37421c1d339b5a8ea438b6",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-5065f311be1effc75f15f76ccaddaf3ba696d1f004c09fbaaf7f437eacc45923": {
+      "fingerprint": "fea36f12640f925a74c23de2ee40847b57010c75e369e49cf5a3022807b72e06",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
     "https://www.ontapjobsearch.com/jobs/whatjobs-5d2907237c929814d029e9bfbb36d3aa5d91c5ea9ac179cbbcff453018694dcc": {
       "fingerprint": "e35397789893f54ecb94e59d564930b2e3149627a8b2504d29caa323ea35c119",
       "source": "other",
       "firstObservedDate": "2026-12-18",
       "missingSinceDate": "2026-12-19"
     },
-    "https://www.ontapjobsearch.com/jobs/whatjobs-694e800ab8ef56accfa9ae12169075803fb60ca4ed7c96ac16870c92aa64d415": {
-      "fingerprint": "d52fb4ae31e9d3e37a67a303d16bffb36944b3595cfafe6f2df955c159ca5b6b",
+    "https://www.ontapjobsearch.com/jobs/whatjobs-655cf2be2e6925b3dbb789c842a3d583115f63fb75f464d275047b0af4b582a6": {
+      "fingerprint": "c0aeb36048f00f68ad9c6436f71c35746bf85f74c18e88255bd2c6621fd44363",
       "source": "other",
-      "firstObservedDate": "2026-12-19",
-      "missingSinceDate": "2026-12-22"
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-674f243073522e125fa156aca1fc648cc467f6852d584550b30d41b1d22245f6": {
+      "fingerprint": "2ec3f58bb3d37754919bdd12764a9a915d220cbe9aea842d0625cbede9f5333b",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-67bce9f0eb1826ef4ad40ee0b515daf571fee2e897ae493e3a192e93ef424e84": {
+      "fingerprint": "14cd6c4aa81a55473c33278e0e9e38db8f8da42be17d6e92c1fddf2b90c2703b",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-684a75f0f297beaac6d000d0c88b5ce3ddcc9382592f7e2858374e8e4dadcd26": {
+      "fingerprint": "002f69ea66eeb51a8a741476dd12e57d29d46b1b72038006f22e7b54c54f7629",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-694e800ab8ef56accfa9ae12169075803fb60ca4ed7c96ac16870c92aa64d415": {
+      "fingerprint": "46ff4313825bb9d1b4f81b0f2904fed15bde8113e913ea55dc1f2c80114aca91",
+      "source": "other",
+      "firstObservedDate": "2026-12-19"
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-6c6a93da53a042b2b9d87a3ac98748987d05dfdb936b29caac2b6f74f683195e": {
       "fingerprint": "178c418f6721a9be8510ed86664c35ea8ab4622f30d8ef482f93664d630f7e0f",
@@ -156118,11 +156305,26 @@
       "firstObservedDate": "2026-12-19",
       "missingSinceDate": "2026-12-22"
     },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-6e2f8d2cefe3bec366173ef222597c2422f8502f7d817fccbc8d919a774951a0": {
+      "fingerprint": "be958caf3ee6aa29c088003fce864c6e0e4c9d937e2ba265d2f408b9eda1550b",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
     "https://www.ontapjobsearch.com/jobs/whatjobs-71eff4da76c71ff19eb7b91b1e6328e178b233fc7e0349be3a6284e98ee3eecd": {
       "fingerprint": "30b716ef7f2799600effe394485a86d76e3be723b97ddb8e7965bf36db9e5f96",
       "source": "other",
       "firstObservedDate": "2026-12-21",
       "missingSinceDate": "2026-12-22"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-72dcf83f03da6f3fb1de2cbc56062c1581d3ee2fef020374d65b25319950f29b": {
+      "fingerprint": "5d6a9ac448c3b2560ed0e2a3763d2d045fb6b74e493b063ac9b5cf01c2cfa0b0",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-766ec4036ef49d0080736a8bb94e8e0ea9cd10b654edc5e0b5930613d1bbd540": {
+      "fingerprint": "579bb6bc7d746b2c2aa3eb6f9ad102510a1a163898c0f487d9f991d88ec5a7a2",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-76ea4b2ebddf917fc23c58069b458fd4e4e7d2fc6675ca9d12881528608ad081": {
       "fingerprint": "2c544bdadea6903ca7b15704792e65491e200f71f770a9f370cc042a934721fa",
@@ -156130,17 +156332,87 @@
       "firstObservedDate": "2026-12-19",
       "missingSinceDate": "2026-12-19"
     },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-7800296753cf048c95039d1147670ffc42338931e1b891afe1aeb1a33bac1c7a": {
+      "fingerprint": "ce7abb150753547218b90f8a592641ccea02a5bdbf13b98918afeaaeedc281b1",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-7834ff2730bc5f067c51ff128f0d2d91109c6e56530316851ae1431ba7f891d2": {
+      "fingerprint": "e7779310883112625fe0c51a56e1c81ea69696945e9b2d2b901ae1c57a30b687",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-7a5251b0a0982730778acbd723649be209027203ae51f6ac80f531c18a3c6590": {
+      "fingerprint": "92334f18e76bff41f998624e0c99c535a76d6bcec8220262f7e2ea3281415c05",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-7c8e4447ac397b676cc9224b1c4c67f611022ffdc48932baa20f1c66d62ec425": {
+      "fingerprint": "19bb2ad93e1c12d5ab5b311cd03b241ebda05272147073dcc49de5d259b8ec16",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-7f4ccbb97e7cbd409757747cb79777b8c52ffe44d70b3371e90f4de8d7a2821f": {
+      "fingerprint": "1acb89feb329018a39c7f4c2ba5e491bfbfc8f1e7fe62710c45663694b5ee3b5",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-8685c0a6c0156fcc36b82e00f3785382934d44c96c5d4d6db501a36463658dc7": {
+      "fingerprint": "f8a8185910acaa3e5a12c5d52382ef3191e30ec6f41d59ce5fc2699af87c4659",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-86f6820eb4effced9d3fcd562722539921282c68e0f77cd5184ec704652bfe16": {
+      "fingerprint": "08b781643bc95706a32f80c4390ffa8b4268b798a9756875df5874e4f9492353",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-87e42089c30fac25633634fae72724bfac3589e3923fb62d0d243dbd25b1ac5b": {
+      "fingerprint": "d02a2016c121a8a320dabc73f2bfd5256def79c1501d7314b1f1c155ff4f93e9",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-87fa20fbb8b4adbc5c7db65b497ca24b1dc4c780e6964d5a279d57d4d156aeb4": {
+      "fingerprint": "d55cd3a1fd7d861563ac1a95e36665801421965bedc218dad0fdc66a6fdcc55f",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-92b4eff40276febd2cfcdee3f8a1063fd7d65e64df6646030f61d0851cee2805": {
+      "fingerprint": "f0d56f5283171b50be5a1ea2618ed2360a55fbbf43f7b3ac576dce6ef919369e",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
     "https://www.ontapjobsearch.com/jobs/whatjobs-9a1e7ebe6f84b3646a34c5f168d233b6058e8e341c011a37c17088d4753de88d": {
       "fingerprint": "ac35ca827b152b4e1c2ee1ecfb725b8d60c7dd1199ee4d9704be77ab927d4a38",
       "source": "other",
       "firstObservedDate": "2026-12-21",
       "missingSinceDate": "2026-12-22"
     },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-9ab35b383c44c1bf6468afb9f4e3e82de4df9d04e5e0d833b383738016f8ae50": {
+      "fingerprint": "fd0ec9fb2724ee52df44c6ea577564f69761e760b9d7b9f13a74e7ed4a6f6ea9",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-9bebbe065bad6fbd24ccb89ce51042b79bc8578696dfc8784453391f95343cc6": {
+      "fingerprint": "17a9586e3ed82459bc3766065af964bc01b859842258c90e74016ea8515f2345",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
     "https://www.ontapjobsearch.com/jobs/whatjobs-9c706a767df9fc245aa4c2fe2427de78d141e1f794572fca4a0c78263a4674e6": {
       "fingerprint": "afcf2e03e85fb0c2f4e2efc906d1c1d7bf01872ac033d9bf123988ebac431b96",
       "source": "other",
       "firstObservedDate": "2026-12-19",
       "missingSinceDate": "2026-12-19"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-9e2782fb7bdf6f2e1f4f4653dc80a567b35ef7ec1c294cd994d4ece4f06cfd08": {
+      "fingerprint": "0e7f8c9f9b6d743c49bc2cb299819cc621ec18a0ace870a2c21551fbdf574496",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-9fb3f13cb479d1308f7080446240fe8a9bcde73604b55e731e6b2954335479b1": {
+      "fingerprint": "d133e173b348ca4a0b49e4a9c47aaef00cf793c42baa872a53494ba4a5075871",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-a61fe4b3ae53c6c1f1ce098ebb3db3decd2ff9aadcb75921448cd2470646a485": {
       "fingerprint": "f7695a07915f633102c7a61758654e9cfcbd1dfc5c6d131e1cb471d8f62041d2",
@@ -156154,17 +156426,35 @@
       "firstObservedDate": "2026-12-21",
       "missingSinceDate": "2026-12-22"
     },
-    "https://www.ontapjobsearch.com/jobs/whatjobs-a9707350c85da1c31506851b139e93f84c387b222f5bf0540e4d80ab62841a38": {
-      "fingerprint": "79da08c41a1fc835049865dbe849728bf72e1aade8bca32d6611544156780938",
+    "https://www.ontapjobsearch.com/jobs/whatjobs-a7d5aa225e8c17ae1e1bb02d3372666fe8d1b4dab0ad2192294818c019749123": {
+      "fingerprint": "3f4a9d46bcee9836a2264da713cbf4c48f83a174d60799478277c6f39b72ce13",
       "source": "other",
-      "firstObservedDate": "2026-12-21",
-      "missingSinceDate": "2026-12-22"
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-a9707350c85da1c31506851b139e93f84c387b222f5bf0540e4d80ab62841a38": {
+      "fingerprint": "1fbcdfc54cd1a6d9e4ffa965aa0eceddf541bc19eb419c16ae473166a61eb44a",
+      "source": "other",
+      "firstObservedDate": "2026-12-21"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-a9a91dc937fb07df16ac95109b6bf6c3eb54b8bde4c1bacbffc6c96500083838": {
+      "fingerprint": "3aee829ebfefc7d8ea86fc2dfb5fc4ef621f865881ff92fd0c925b2db01ff74a",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-aaa5285762b253c1591151f08ff7cfe243bc286eb4cf2ea6d0693ca1d5d9a90e": {
+      "fingerprint": "c6bbe6b03cb17680d4bf43cc9c7edbb0540313fab8e32450475eeb4c680b7f1a",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-aca72fb8fb76bfa60ec0d2562e77e94d5c30fb7b3d51b0a859be3cec577aeaa6": {
-      "fingerprint": "dbda62ad7d511038ff99c68e0b9ff5cceaac7e62463f6ebd853d460535ba11a9",
+      "fingerprint": "2d51aec109729af2b91649d26c8537df9309317f89d1ff7fde8706f7e6b630f3",
       "source": "other",
-      "firstObservedDate": "2026-12-19",
-      "missingSinceDate": "2026-12-22"
+      "firstObservedDate": "2026-12-19"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-ad8846503880207d3f1076304fb09278ac284cc7193be394862eb93ba77793bb": {
+      "fingerprint": "a30cdfeabb4a04c650e1df74e628a315d7a51851d82a98c1321e21d17e381b16",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
     },
     "https://www.ontapjobsearch.com/jobs/whatjobs-add50b67bb5abc39613cefa6a66490070722426cf9dd348108b74468988150ec": {
       "fingerprint": "ca05d46370170564175d2cd41430101503aeaf1619d7c084927e8385c9ffa388",
@@ -156172,17 +156462,162 @@
       "firstObservedDate": "2026-12-21",
       "missingSinceDate": "2026-12-22"
     },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-ae98378aa9a1c7e303ca4329e00876c14a8cbf9b96def2a40a84b7d812acf718": {
+      "fingerprint": "ed1b6d9236814281c2c8c9a3f4ae07dfa441e974b9415da2b6e92669841d5d90",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-afdfd9bc2fa79e404410fa046638372e5c131c4e2378f4893103fcd66e9c6de7": {
+      "fingerprint": "b34846ab3371a92c5d62851b9a3628fea363742bad7bc35648300d24b2c9374c",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-b662b90a81f83e8f580821a6e6d1f5a3572d8b518041deed72e69e01fe2b15c6": {
+      "fingerprint": "eabe006eef899beac6f98557b3c3d4aef31893c0eae4799678f6c355c5d32aa9",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-b67eb1ae68d43b930c82bc6ea6160bd1d266a9999b6e6bc8ca3785a96c624fd3": {
+      "fingerprint": "ce1d3cb335a5679edc24c82ca3caa94f1a820a9be921765eb7ab5540cd41f0e4",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-b8ed34a1d53753ce4d0f70fae07db4dce4291f425ee1ac14298ff07b153883ce": {
+      "fingerprint": "c7d67b204ecb179d1a20a501d295f959ba29f54cee02df5d5b5ca0c3a207c18b",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-bf4d7c69d6aa66f41b45f68526acef24546a353aa2b588c13277205b56965bb7": {
+      "fingerprint": "ac0dca2038ec15572d03bd83ae4f1ad885353f0236324dde92f196521c6ccb01",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
     "https://www.ontapjobsearch.com/jobs/whatjobs-c369c781e8dab9c60233a5a89055dece5bb9319daede8801b0a0199d490f5665": {
       "fingerprint": "d2c783122b083975b830b634bac28e9005698639431e42380ecb342c115c2ff4",
       "source": "other",
       "firstObservedDate": "2026-12-21",
       "missingSinceDate": "2026-12-22"
     },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-c5b0c846e934d12495608218e830af358f7c56974283639231a3e14dcdb36ee4": {
+      "fingerprint": "4001c2c635f8f68d5f7aa75473c13bcb341a9adcbcaf49cb6fe9e81d8b1d5794",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-c613771ae7393710c33c2a0a9c87d60bec2b6f6cb978ff64be00b70928b922b9": {
+      "fingerprint": "7e0bcd3e75347dead6682d0d88abf7172397d13556a6f492aa94dcb464103c3b",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-c61d9da38bb8e1f043713300e0fc2121b1670cb674b81f4fb5e9330b05f8030f": {
+      "fingerprint": "7a72bd23ea85ac27f49589892080a35a34b476f7ebcb24b57b0098a6efc0b599",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-c7b433c6a4076e761137fa8984ddc969e1bb7af4793e0a143a213b8cf310681a": {
+      "fingerprint": "21ab750a6d86570ee7026bf0c9c3473163220a49569551ecfb015735d059ad0f",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-cd35db27fc1c425d5bd9de396d644ae91b20864c78f98429c787f7deb8e4d49a": {
+      "fingerprint": "91c1724fee0f9be13b6af8b53f060e6123c8630b6cc1afa9df368ede97abe014",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-d121520b2771a9acb7537ae5a9fb662891644cf75b09391405c911c38789a407": {
+      "fingerprint": "8ef7df3fe4294cbbdb8162cc12eda997b9aa7fb0a24eccbfb015ae51d32c0602",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-d5ef3eb943174016a812dbb1e563894824df5feac4ba0ddb9dc264e67a2bc7ad": {
+      "fingerprint": "6f55daa70f1121dda99c7bbe2db7b8f2bcb5697a6050e7244aae44df4f1191fe",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-d969278fc0b98109b4a697e534f3e1eb39e3b3c04b51b95d25d21859dfcb3efb": {
+      "fingerprint": "e7010edad6570992cd798236563b95120b8e9987351165cfcb78182f16fde2ff",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-d9af2a0ebd67ed68a4a5068e18a7bfe9abb8aa9f01a802677c75c95b858a5704": {
+      "fingerprint": "2dea28f9655e595543681fc60cbe6dbb45c6b3b3146485764f31c4ef9ff15e30",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-d9fafa4d24dbdcfb09795ee3e5f4dc37a7772aea2391bb75272b1ff8c12c7bc9": {
+      "fingerprint": "cc70f45e70f00f5d6c5972ecb81ee7200f679367bbd955d37a355dbb9974c826",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-dcfb408d13d1779cb7059047f2a885849a3b0c57f1c5019c6d4c753373a2db33": {
+      "fingerprint": "53a3315bb38160defd789a76873111a1351d53174e899c425e7d9362120cbe97",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-dd35764bc3a856cb938620592f33362884f22d9b6b412a7dd7b13fc62c824a31": {
+      "fingerprint": "a4fa9cd20568e917874205548acdcb135f5a1ddf1741f0b64f3002906117d6f3",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-dd62892842e9cca8a34eed538f8348b656497997071c182583efb9053c4ca631": {
+      "fingerprint": "f6ff1e9bd6bf3272e7dbdbee76a8edfb68f917dd39ae040845bea300c83c84cf",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-dd7351455310e1b38a2b9976e8a45a128e41f5b12eedfa04a2f5dea94cb5bfb7": {
+      "fingerprint": "434b3f5777da099bcff337b1f024da7ec3db01f8bc278e9b675c25acc3651bf4",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-e3b6f14c6b102277a3c978e75de93a0ca8dff2ce20a537e845bf4c9a5e3d07aa": {
+      "fingerprint": "817c2a33e045b0e72e99e7137d62d6e13fd2ef184d76e93e1a149748fe700a0b",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-e41fc043ee4c7bbe0f8813a8687313e4e30536fe705033b7e68df037e2f576f9": {
+      "fingerprint": "538b3930bbf396a5b0c830bce1a408f73367fc9a1109e514e0807011862ebc77",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-e60084915f17def3b9c268952f9f1a51bac8d1d01c049c1102027cbe6aa5b994": {
+      "fingerprint": "aae9c493ecf5ce23858fbb8ff6a429827b6485ea56a400e19aad63c598859eca",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-e7a44dfb51545d7fbfeda983032e12e383b25499b471e9a550108fea74128c79": {
+      "fingerprint": "262b1a83229d7743665fd532e421dbd3361d7d4a0cf0d83b5224012701c6f62d",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-e97b8ef874ae12e9f60bfc73a527550880568f4f57e6be7510bcf3581e9c5d14": {
+      "fingerprint": "21906562f7c12b1db789bdf36f3882eb12446bebd8ec5d282cb76c8885e5d9d2",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
     "https://www.ontapjobsearch.com/jobs/whatjobs-eac713cfae537cd048858385b66969bb7b0b032739b8b3baeaf0460a5d36319a": {
       "fingerprint": "2db0a16bf74602279fb27fa565874baf04a6783bd22e4ff710caef62f68c93ea",
       "source": "other",
       "firstObservedDate": "2026-12-21",
       "missingSinceDate": "2026-12-22"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-f456d85e8a3c2a6775f3a844c73df469423229d6440d16a7a6097acf3a85f7aa": {
+      "fingerprint": "15f8852a49a090a9d8f43964fe06a905a5aa35f682b7c82a590e59b5fcce2284",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-f4dbc9b9174099cd05601ed4c4dc7df49d6cd8de8239a530a950f82e104de5da": {
+      "fingerprint": "5decaccddefb5f79d5eb325d55553e5e5ea87fc04372683574b0f8486ef399ee",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-fd04d2a73b5ebdf376e673cd80b1a636b08511907f453df5b3f8d413d4120b45": {
+      "fingerprint": "30e780f7c3900c51e87f978a935cbb5ee0e775acdc9fca96776a2d6d028cfbfd",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-fe6b69ab22614c136c7edbaeafed1b958fd492877cfde1b30ba9cd1a20e5a57b": {
+      "fingerprint": "bd154258b2cbc15bd7cb5c2e4596b22be4bbf704ea22345945c738d4186065a4",
+      "source": "other",
+      "firstObservedDate": "2026-12-23"
     }
   },
   "day": {
@@ -168958,6 +169393,710 @@
       "postedDate": "2026-12-23",
       "qualityScore": 12,
       "originalLane": "new_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-001e844f22b1d74bd8a3b86a0fbd2342f813059d0667b9428644725f96a9470b": {
+      "fingerprint": "7daf511686058390e14c439b8d87f00b5f868a1a04ddbfdca19f2254868d8cb2",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-0515c0482345527d396c915f26c9353da1f25f8f648916bf4ff98a3be0a3fdac": {
+      "fingerprint": "72b2f44aa495a5f411594bfaf811153098a7726683f8de820de21e074d4a36a7",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-060336ed99d12ef8fd78ce80923b0d52a43005b49ce21f16eb62b496f725f2c6": {
+      "fingerprint": "5fbfc7938d9bbed30d6f42373b964b353683ee201135171a2d23cb8f1772d361",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-0630cffaf6005a7f2d24e5be51eff6e728878a8808f4b12ef6fa0614bd72cb06": {
+      "fingerprint": "37952d773c83db636b7130cfcab32f65f92887044b1718584814c008cea44dd1",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-0757f8d5e5071c000540c0c4012e7fd0dba164b30385b6e4dda1f401cd9f2371": {
+      "fingerprint": "9c63f3d354cfac2520f35619c2c2adcf520f64cb268baaaae99501f017603670",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-08ec52a4d2b13a11251b1c0fe14ef7b07e309e9313084cb3016135c3f084fe55": {
+      "fingerprint": "7c64fce2ff0b057918253a8b614236dc469afebf48b7d32c63940873e149ecdf",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-0ba0fd6d3ac88aa46b5b8e5e6e5d8a4664965eb1b41b173296bb0e9d7dc76b92": {
+      "fingerprint": "54cd0084ddaf6bc015a4b9d7da4106613b7aca8f261acb1da18b274975bc556b",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-0f5cb9e9299b167e4b701af59ab2e0d5633f591cc3de2e2428acdb53eb4df5e0": {
+      "fingerprint": "55bc3a6e02c4e6745252cc180e86a4876f72ba2670bd4717cfe05b9bc39da994",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-106341f883b96d9d3cd72d85e2c277f1db64bdedef9f3da31a177f97980bf91f": {
+      "fingerprint": "5ecd6da8b50123befce3b14e371c7e9c7cd1bf68d7ba102f63eb03e5aa20b7d2",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-12b478dc7b00ed37a02e0e772d988ec16ff4383472f281408e85b492aa39403d": {
+      "fingerprint": "26834f8ce7701670a3b91cdba197132bfc63ce4b354bb2b013cbaab6cef478db",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-146ea7ccad47649bcf08e82e517bc3448e100e2776072d34bbf20e1a95617cf6": {
+      "fingerprint": "c0eac752b600d720cde624fd2017d79c638189c33555117341674199497efc95",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 12,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-1496a21a96f94f61a759482d6ba702a84433686a98a28abf074a74891cde38f5": {
+      "fingerprint": "31c46830c9c515e2de6ea3bc474f45afb8327a87ed0e923422baf3582182dac0",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-20",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-14fc1db8d13b81a100502b21e8d4b1ea89aa5ce22caa5bb38c0b74328c2becb5": {
+      "fingerprint": "d1158ccda7aebdf54346d0d0c1f5e54ca2b8ee54987528aceef36b5ae18c8940",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-1b2be4297b8c4b55836f7e32b094189775123ed3af30484ee5dd0cb543bb46e7": {
+      "fingerprint": "b6442bee67f2cfedc3053d2f1bf2162d7738bdfbb967fe5bb622e21a42be0c4d",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-1c8b26b9552496e8a52ea773422cd510523c860d1a73b59a7b384c1d6ad4b123": {
+      "fingerprint": "90d5ae04c535a2f14e1c416da8a61bc6f92e531ebd54d602af1fdf6bf06ded26",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 12,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-1ccc6541b18324ba66438127b79d8626da3ec20db79bdf60238919d23aecacb8": {
+      "fingerprint": "0e662bca942e0c8d9fbe98fc5b3c4985d3fd93509d54748e019690dd9b103899",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-19",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-21654cae1570fe28d03c9f2ca273ea66dfb3f7cdacd468a1458507b266e3d826": {
+      "fingerprint": "e4dedcdf3209194440ae4d99fe05a5f6a2780a47f9a9bac8c9162d46517ec762",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-22184d0533215896d408c953f6e5ec43fbbbd6cf27be936e3566518a3d67b532": {
+      "fingerprint": "b8ab10cfd6b678edffa91a0d87aeeaf68a5d6c9998d64dfb3caadb3c98ee4ac7",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 17,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-222d62d6739b354be21335686cfb8d7c37719bd21da94d06927fe3fa4bd52ffc": {
+      "fingerprint": "1d42b3603537e8699db03cb9a7133820ce8570874871cff4e53993b33e899a35",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 12,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-289d3f890362499f5a2f0e43a6e5d5a2c56bebe4d7056e672b9c6aa162334376": {
+      "fingerprint": "36fd359fa49229eb8748e06ad4093046079b8cdd2b005fa2c66ba7962e94e010",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-2af6c653fb092f61f72b260b310ae128ff45ecc58f3e8e32001d8c42bd9f6568": {
+      "fingerprint": "4d10b7aea695353b728e99aef1eab63178bc12dc2cf778e2ec4ca8c2e6f01117",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-2d2e66502d0c148b1e4532a45db3da2a58cec241a8314c0cad789d032db535ee": {
+      "fingerprint": "5808e1e0f53e190ec1e91407c56aaee888a81476fccef6c6e5dd00ba11e65ceb",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-2e65360880f1430a21eae5eec3c8f513c5a96fb81f6aa4cbaf95079ef218667d": {
+      "fingerprint": "9505ad457c3d2d883e55dadf1b541491a910fd3fa33aa4e2b991681f8d15e094",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-300866ab2b1b13296398e264bdf680a35a73dd8a7ed9b9108fc72bced58212a9": {
+      "fingerprint": "2d633bd024c41976e118a3a47e9eef995dc3fd80ff133c3e862b26a06b0a966b",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-371549cb966ac4ccadc48afe58a182d3af8d3f5f35bf6c0ff9a483592e434207": {
+      "fingerprint": "48d7613231d60136f84cb89e9b1c0a35e5d573b6b7b70ebd59f5c7c1489f405c",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-3fe415c010eca32251fad0dae60b66bcc70620bfd5aef972592a36eda52e94fa": {
+      "fingerprint": "b58662eae5bf5824e64927e7c9c8bfa8b4ee96a04a733d46bcfe0e8c12cc7944",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-416f5b278cbdd15fbb3ef1a7cbd070deb35e107afd9c7764ffe1870164005346": {
+      "fingerprint": "9b545fcd90dda150d66b3492a385fc1825505468a7c9d548d4c5a9615e0faca3",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-445b839e035ed16afefd7dad704bc98a33b42e08d8ffaa0dbc5b89684f6609c0": {
+      "fingerprint": "0728eb637355c8838fe9edcea1e40162136b93a7c867b68f41c2c92ab6fb5cd8",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-19",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-45819ff0d25843d532a844a9d05a9fd484634ceb64f28bbfa266cc458345f808": {
+      "fingerprint": "e8ff575671bcd96e0b0d0d152d2264a8d48b76ed68231c590230b867fd3881e2",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-19",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-46bcad385a93e9b05ae30a9ff409f635d9f4f4e13d2a49033f3aa86b5ede52a5": {
+      "fingerprint": "63ecfe468a5358f64b0639952713a92848e50f3dc732e2d0ef6bf6a848b01bc8",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 12,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-4719038838ddad86d8aeb430b21ea795c89679fa705f8fd223ce43982a75e23d": {
+      "fingerprint": "6ee57c6a1bca6db273e3f4a00ad86c6476fde1e9f4d28c4a8a482a72940f369d",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-478167b5cdcabc0935f8faa79436655437e0bbfdca5f8424bf6a22d3069265d6": {
+      "fingerprint": "fcaa5c64b93116c34ff0596c387ad035d178bf27d558c133bad830d970046f66",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-4ad304506a31a73885dbd19c4ac53160b4b405e0b1837b633c07015c7083be19": {
+      "fingerprint": "aaee78a06aded47f809bfe5560287eaff98e65999e37421c1d339b5a8ea438b6",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-5065f311be1effc75f15f76ccaddaf3ba696d1f004c09fbaaf7f437eacc45923": {
+      "fingerprint": "fea36f12640f925a74c23de2ee40847b57010c75e369e49cf5a3022807b72e06",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-655cf2be2e6925b3dbb789c842a3d583115f63fb75f464d275047b0af4b582a6": {
+      "fingerprint": "c0aeb36048f00f68ad9c6436f71c35746bf85f74c18e88255bd2c6621fd44363",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-674f243073522e125fa156aca1fc648cc467f6852d584550b30d41b1d22245f6": {
+      "fingerprint": "2ec3f58bb3d37754919bdd12764a9a915d220cbe9aea842d0625cbede9f5333b",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-20",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-67bce9f0eb1826ef4ad40ee0b515daf571fee2e897ae493e3a192e93ef424e84": {
+      "fingerprint": "14cd6c4aa81a55473c33278e0e9e38db8f8da42be17d6e92c1fddf2b90c2703b",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-20",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-684a75f0f297beaac6d000d0c88b5ce3ddcc9382592f7e2858374e8e4dadcd26": {
+      "fingerprint": "002f69ea66eeb51a8a741476dd12e57d29d46b1b72038006f22e7b54c54f7629",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-20",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-6e2f8d2cefe3bec366173ef222597c2422f8502f7d817fccbc8d919a774951a0": {
+      "fingerprint": "be958caf3ee6aa29c088003fce864c6e0e4c9d937e2ba265d2f408b9eda1550b",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 12,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-72dcf83f03da6f3fb1de2cbc56062c1581d3ee2fef020374d65b25319950f29b": {
+      "fingerprint": "5d6a9ac448c3b2560ed0e2a3763d2d045fb6b74e493b063ac9b5cf01c2cfa0b0",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-766ec4036ef49d0080736a8bb94e8e0ea9cd10b654edc5e0b5930613d1bbd540": {
+      "fingerprint": "579bb6bc7d746b2c2aa3eb6f9ad102510a1a163898c0f487d9f991d88ec5a7a2",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-7800296753cf048c95039d1147670ffc42338931e1b891afe1aeb1a33bac1c7a": {
+      "fingerprint": "ce7abb150753547218b90f8a592641ccea02a5bdbf13b98918afeaaeedc281b1",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 12,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-7834ff2730bc5f067c51ff128f0d2d91109c6e56530316851ae1431ba7f891d2": {
+      "fingerprint": "e7779310883112625fe0c51a56e1c81ea69696945e9b2d2b901ae1c57a30b687",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-7a5251b0a0982730778acbd723649be209027203ae51f6ac80f531c18a3c6590": {
+      "fingerprint": "92334f18e76bff41f998624e0c99c535a76d6bcec8220262f7e2ea3281415c05",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-7c8e4447ac397b676cc9224b1c4c67f611022ffdc48932baa20f1c66d62ec425": {
+      "fingerprint": "19bb2ad93e1c12d5ab5b311cd03b241ebda05272147073dcc49de5d259b8ec16",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-7f4ccbb97e7cbd409757747cb79777b8c52ffe44d70b3371e90f4de8d7a2821f": {
+      "fingerprint": "1acb89feb329018a39c7f4c2ba5e491bfbfc8f1e7fe62710c45663694b5ee3b5",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-20",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-8685c0a6c0156fcc36b82e00f3785382934d44c96c5d4d6db501a36463658dc7": {
+      "fingerprint": "f8a8185910acaa3e5a12c5d52382ef3191e30ec6f41d59ce5fc2699af87c4659",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-20",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-86f6820eb4effced9d3fcd562722539921282c68e0f77cd5184ec704652bfe16": {
+      "fingerprint": "08b781643bc95706a32f80c4390ffa8b4268b798a9756875df5874e4f9492353",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-19",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-87e42089c30fac25633634fae72724bfac3589e3923fb62d0d243dbd25b1ac5b": {
+      "fingerprint": "d02a2016c121a8a320dabc73f2bfd5256def79c1501d7314b1f1c155ff4f93e9",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-87fa20fbb8b4adbc5c7db65b497ca24b1dc4c780e6964d5a279d57d4d156aeb4": {
+      "fingerprint": "d55cd3a1fd7d861563ac1a95e36665801421965bedc218dad0fdc66a6fdcc55f",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 12,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-92b4eff40276febd2cfcdee3f8a1063fd7d65e64df6646030f61d0851cee2805": {
+      "fingerprint": "f0d56f5283171b50be5a1ea2618ed2360a55fbbf43f7b3ac576dce6ef919369e",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 12,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-9ab35b383c44c1bf6468afb9f4e3e82de4df9d04e5e0d833b383738016f8ae50": {
+      "fingerprint": "fd0ec9fb2724ee52df44c6ea577564f69761e760b9d7b9f13a74e7ed4a6f6ea9",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-9bebbe065bad6fbd24ccb89ce51042b79bc8578696dfc8784453391f95343cc6": {
+      "fingerprint": "17a9586e3ed82459bc3766065af964bc01b859842258c90e74016ea8515f2345",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-9e2782fb7bdf6f2e1f4f4653dc80a567b35ef7ec1c294cd994d4ece4f06cfd08": {
+      "fingerprint": "0e7f8c9f9b6d743c49bc2cb299819cc621ec18a0ace870a2c21551fbdf574496",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 17,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-9fb3f13cb479d1308f7080446240fe8a9bcde73604b55e731e6b2954335479b1": {
+      "fingerprint": "d133e173b348ca4a0b49e4a9c47aaef00cf793c42baa872a53494ba4a5075871",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-a7d5aa225e8c17ae1e1bb02d3372666fe8d1b4dab0ad2192294818c019749123": {
+      "fingerprint": "3f4a9d46bcee9836a2264da713cbf4c48f83a174d60799478277c6f39b72ce13",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-20",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-a9a91dc937fb07df16ac95109b6bf6c3eb54b8bde4c1bacbffc6c96500083838": {
+      "fingerprint": "3aee829ebfefc7d8ea86fc2dfb5fc4ef621f865881ff92fd0c925b2db01ff74a",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-aaa5285762b253c1591151f08ff7cfe243bc286eb4cf2ea6d0693ca1d5d9a90e": {
+      "fingerprint": "c6bbe6b03cb17680d4bf43cc9c7edbb0540313fab8e32450475eeb4c680b7f1a",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-ad8846503880207d3f1076304fb09278ac284cc7193be394862eb93ba77793bb": {
+      "fingerprint": "a30cdfeabb4a04c650e1df74e628a315d7a51851d82a98c1321e21d17e381b16",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-ae98378aa9a1c7e303ca4329e00876c14a8cbf9b96def2a40a84b7d812acf718": {
+      "fingerprint": "ed1b6d9236814281c2c8c9a3f4ae07dfa441e974b9415da2b6e92669841d5d90",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-19",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-afdfd9bc2fa79e404410fa046638372e5c131c4e2378f4893103fcd66e9c6de7": {
+      "fingerprint": "b34846ab3371a92c5d62851b9a3628fea363742bad7bc35648300d24b2c9374c",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-b662b90a81f83e8f580821a6e6d1f5a3572d8b518041deed72e69e01fe2b15c6": {
+      "fingerprint": "eabe006eef899beac6f98557b3c3d4aef31893c0eae4799678f6c355c5d32aa9",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-b67eb1ae68d43b930c82bc6ea6160bd1d266a9999b6e6bc8ca3785a96c624fd3": {
+      "fingerprint": "ce1d3cb335a5679edc24c82ca3caa94f1a820a9be921765eb7ab5540cd41f0e4",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-b8ed34a1d53753ce4d0f70fae07db4dce4291f425ee1ac14298ff07b153883ce": {
+      "fingerprint": "c7d67b204ecb179d1a20a501d295f959ba29f54cee02df5d5b5ca0c3a207c18b",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 12,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-bf4d7c69d6aa66f41b45f68526acef24546a353aa2b588c13277205b56965bb7": {
+      "fingerprint": "ac0dca2038ec15572d03bd83ae4f1ad885353f0236324dde92f196521c6ccb01",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-18",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-c5b0c846e934d12495608218e830af358f7c56974283639231a3e14dcdb36ee4": {
+      "fingerprint": "4001c2c635f8f68d5f7aa75473c13bcb341a9adcbcaf49cb6fe9e81d8b1d5794",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-c613771ae7393710c33c2a0a9c87d60bec2b6f6cb978ff64be00b70928b922b9": {
+      "fingerprint": "7e0bcd3e75347dead6682d0d88abf7172397d13556a6f492aa94dcb464103c3b",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-c61d9da38bb8e1f043713300e0fc2121b1670cb674b81f4fb5e9330b05f8030f": {
+      "fingerprint": "7a72bd23ea85ac27f49589892080a35a34b476f7ebcb24b57b0098a6efc0b599",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-19",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-c7b433c6a4076e761137fa8984ddc969e1bb7af4793e0a143a213b8cf310681a": {
+      "fingerprint": "21ab750a6d86570ee7026bf0c9c3473163220a49569551ecfb015735d059ad0f",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-cd35db27fc1c425d5bd9de396d644ae91b20864c78f98429c787f7deb8e4d49a": {
+      "fingerprint": "91c1724fee0f9be13b6af8b53f060e6123c8630b6cc1afa9df368ede97abe014",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-d121520b2771a9acb7537ae5a9fb662891644cf75b09391405c911c38789a407": {
+      "fingerprint": "8ef7df3fe4294cbbdb8162cc12eda997b9aa7fb0a24eccbfb015ae51d32c0602",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-d5ef3eb943174016a812dbb1e563894824df5feac4ba0ddb9dc264e67a2bc7ad": {
+      "fingerprint": "6f55daa70f1121dda99c7bbe2db7b8f2bcb5697a6050e7244aae44df4f1191fe",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-20",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-d969278fc0b98109b4a697e534f3e1eb39e3b3c04b51b95d25d21859dfcb3efb": {
+      "fingerprint": "e7010edad6570992cd798236563b95120b8e9987351165cfcb78182f16fde2ff",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 12,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-d9af2a0ebd67ed68a4a5068e18a7bfe9abb8aa9f01a802677c75c95b858a5704": {
+      "fingerprint": "2dea28f9655e595543681fc60cbe6dbb45c6b3b3146485764f31c4ef9ff15e30",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-d9fafa4d24dbdcfb09795ee3e5f4dc37a7772aea2391bb75272b1ff8c12c7bc9": {
+      "fingerprint": "cc70f45e70f00f5d6c5972ecb81ee7200f679367bbd955d37a355dbb9974c826",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-dcfb408d13d1779cb7059047f2a885849a3b0c57f1c5019c6d4c753373a2db33": {
+      "fingerprint": "53a3315bb38160defd789a76873111a1351d53174e899c425e7d9362120cbe97",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-19",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-dd35764bc3a856cb938620592f33362884f22d9b6b412a7dd7b13fc62c824a31": {
+      "fingerprint": "a4fa9cd20568e917874205548acdcb135f5a1ddf1741f0b64f3002906117d6f3",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-19",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-dd62892842e9cca8a34eed538f8348b656497997071c182583efb9053c4ca631": {
+      "fingerprint": "f6ff1e9bd6bf3272e7dbdbee76a8edfb68f917dd39ae040845bea300c83c84cf",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-19",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-dd7351455310e1b38a2b9976e8a45a128e41f5b12eedfa04a2f5dea94cb5bfb7": {
+      "fingerprint": "434b3f5777da099bcff337b1f024da7ec3db01f8bc278e9b675c25acc3651bf4",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-e3b6f14c6b102277a3c978e75de93a0ca8dff2ce20a537e845bf4c9a5e3d07aa": {
+      "fingerprint": "817c2a33e045b0e72e99e7137d62d6e13fd2ef184d76e93e1a149748fe700a0b",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-e41fc043ee4c7bbe0f8813a8687313e4e30536fe705033b7e68df037e2f576f9": {
+      "fingerprint": "538b3930bbf396a5b0c830bce1a408f73367fc9a1109e514e0807011862ebc77",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-e60084915f17def3b9c268952f9f1a51bac8d1d01c049c1102027cbe6aa5b994": {
+      "fingerprint": "aae9c493ecf5ce23858fbb8ff6a429827b6485ea56a400e19aad63c598859eca",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-e7a44dfb51545d7fbfeda983032e12e383b25499b471e9a550108fea74128c79": {
+      "fingerprint": "262b1a83229d7743665fd532e421dbd3361d7d4a0cf0d83b5224012701c6f62d",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-e97b8ef874ae12e9f60bfc73a527550880568f4f57e6be7510bcf3581e9c5d14": {
+      "fingerprint": "21906562f7c12b1db789bdf36f3882eb12446bebd8ec5d282cb76c8885e5d9d2",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-f456d85e8a3c2a6775f3a844c73df469423229d6440d16a7a6097acf3a85f7aa": {
+      "fingerprint": "15f8852a49a090a9d8f43964fe06a905a5aa35f682b7c82a590e59b5fcce2284",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-21",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-f4dbc9b9174099cd05601ed4c4dc7df49d6cd8de8239a530a950f82e104de5da": {
+      "fingerprint": "5decaccddefb5f79d5eb325d55553e5e5ea87fc04372683574b0f8486ef399ee",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 9,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-fd04d2a73b5ebdf376e673cd80b1a636b08511907f453df5b3f8d413d4120b45": {
+      "fingerprint": "30e780f7c3900c51e87f978a935cbb5ee0e775acdc9fca96776a2d6d028cfbfd",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-19",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
+    },
+    "https://www.ontapjobsearch.com/jobs/whatjobs-fe6b69ab22614c136c7edbaeafed1b958fd492877cfde1b30ba9cd1a20e5a57b": {
+      "fingerprint": "bd154258b2cbc15bd7cb5c2e4596b22be4bbf704ea22345945c738d4186065a4",
+      "source": "other",
+      "firstSkippedDate": "2026-12-23",
+      "postedDate": "2026-12-22",
+      "qualityScore": 14,
+      "originalLane": "new_non_jobg8"
     }
   }
 }
