@@ -8,7 +8,7 @@ Use `action: approve` to launch that city page, or leave `action:` blank to hold
 Do not edit the technical city-page register; it is generated from this approval.
 A city appears here only after the opportunity process marks it READY FOR APPROVAL.
 
-## READY FOR APPROVAL (6)
+## READY FOR APPROVAL (7)
 
 ---
 action: 
@@ -18,7 +18,18 @@ region: kent
 slice: service-administrator-jobs
 current_jobs: 9
 qualifying_runs: 7/3
-last_pipeline_runs: 9, 10, 10, 10, 10, 9, 9
+last_pipeline_runs: 10, 10, 10, 10, 9, 9, 9
+---
+
+---
+action: 
+status: READY FOR APPROVAL
+city: Durham
+region: north-east
+slice: service-administrator-jobs
+current_jobs: 7
+qualifying_runs: 3/3
+last_pipeline_runs: 4, 5, 5, 5, 7, 7, 7
 ---
 
 ---
@@ -29,7 +40,7 @@ region: surrey
 slice: service-administrator-jobs
 current_jobs: 6
 qualifying_runs: 6/3
-last_pipeline_runs: 6, 6, 6, 6, 5, 6, 6
+last_pipeline_runs: 6, 6, 6, 5, 6, 6, 6
 ---
 
 ---
@@ -38,9 +49,9 @@ status: READY FOR APPROVAL
 city: Guildford
 region: surrey
 slice: service-administrator-jobs
-current_jobs: 6
+current_jobs: 7
 qualifying_runs: 6/3
-last_pipeline_runs: 11, 10, 10, 9, 5, 6, 6
+last_pipeline_runs: 10, 10, 9, 5, 6, 6, 6
 ---
 
 ---
@@ -51,7 +62,7 @@ region: surrey
 slice: service-administrator-jobs
 current_jobs: 6
 qualifying_runs: 7/3
-last_pipeline_runs: 7, 7, 7, 7, 6, 6, 6
+last_pipeline_runs: 7, 7, 7, 6, 6, 6, 6
 ---
 
 ---
@@ -73,5 +84,5 @@ region: west-yorkshire
 slice: service-administrator-jobs
 current_jobs: 9
 qualifying_runs: 7/3
-last_pipeline_runs: 8, 9, 9, 9, 7, 9, 9
+last_pipeline_runs: 9, 9, 9, 7, 9, 9, 9
 ---
