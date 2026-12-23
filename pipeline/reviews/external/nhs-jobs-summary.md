@@ -2,15 +2,51 @@
 
 review_date: 2026-12-23
 
-- Open Administrative & Clerical rows reviewed: 2136
-- Auto/remembered selected: 327
+- Open Administrative & Clerical rows reviewed: 2134
+- Auto/remembered selected: 328
 - Selected HC Tier A: 171
-- Selected HC Tier B: 156
-- POSS awaiting decision: 1688
+- Selected HC Tier B: 157
+- POSS awaiting decision: 1685
 - Excluded: 0
 - HARD_PASS: 121
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
+
+---
+action:
+POSS | NHS Jobs | Derbyshire | Derby, DE22 3NE | £25760.00 to £27476.00 | Pathway Coordinator - Endoscopy
+source_job_id: 5807749
+title: Pathway Coordinator - Endoscopy
+employer: University Hospitals of Derby and Burton NHS Foundation Trust
+region: Derbyshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9320-26-00147
+factual_fingerprint: e67c9b936599a8044fa093675883b8f6da1571cbbf48aae4da478350b448ddb3
+---
+
+---
+action:
+POSS | NHS Jobs | Derbyshire | Derby, DE1 2QY | £25760.00 to £27476.00 | Pathway Co-Ordinator / Medical Secretary
+source_job_id: 5807731
+title: Pathway Co-Ordinator / Medical Secretary
+employer: University Hospitals of Derby and Burton NHS Foundation Trust
+region: Derbyshire
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9320-26-00145
+factual_fingerprint: ae4ff32058527a0e515d427ed7143d0e051cafe5ecf41ba15ab919e7af578211
+---
+
+---
+action:
+POSS | NHS Jobs | — | Lancashire, FY3 8NU | £29110.00 | Hospital Administrator
+source_job_id: 5807702
+title: Hospital Administrator
+employer: Cygnet Health Care
+region: 
+reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
+source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E0233-26-00267
+factual_fingerprint: a3d7b833d5903e8bac77c941fa38b8cf2b9275fe7af48cf444447e6923392872
+---
 
 ---
 action:
@@ -58,18 +94,6 @@ region: Hampshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/L0014-26-00277
 factual_fingerprint: 8053367d5f3e17a33748d0d24e4d12f50093d3bb05997c8e569fd0c59c53499f
----
-
----
-action:
-POSS | NHS Jobs | — | Portland, DT5 1BB | £29870.00 | Recruitment Advisor
-source_job_id: 5807310
-title: Recruitment Advisor
-employer: Agincare
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/L0014-26-00274
-factual_fingerprint: de07943054b7e648d0e56cd757a2b255db87af6642ce921f95fdcb08b55c50e9
 ---
 
 ---
@@ -141,7 +165,7 @@ employer: Manchester University NHS Foundation Trust
 region: 
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00485
-factual_fingerprint: 14ee43e8c24faf0f70fa223ef6df128e63d95885a5059e44b4a9832f8fa8baaf
+factual_fingerprint: 68bb2eaa654ec51619415f0ba4ca13d880cd23a963a9bdfd8ec56e88bc96f8c6
 ---
 
 ---
@@ -3098,18 +3122,6 @@ factual_fingerprint: 20affff71ebd49b9e3a896aae944394712ca927e8091057df4e5f5262b6
 
 ---
 action:
-POSS | NHS Jobs | West Midlands - Birmingham & Solihull | Birmingham, B29 6JB | £25272.00 | Band 2 Receptionist - FTB Oaklands Centre
-source_job_id: 5801578
-title: Band 2 Receptionist - FTB Oaklands Centre
-employer: Birmingham and Solihull Mental Health NHS Foundation Trust
-region: West Midlands - Birmingham & Solihull
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9436-26-00073
-factual_fingerprint: e6694e105d208d1d10d07f420fe1c92e95e44708efb3d833f8c24f0a099fbba1
----
-
----
-action:
 POSS | NHS Jobs | Cheshire - Warrington & Halton | Runcorn, WA7 1TW | £25760.00 to £27476.00 | 0 - 19 Administrator
 source_job_id: 5803780
 title: 0 - 19 Administrator
@@ -4725,7 +4737,7 @@ employer: Bristol NHS Foundation Trust
 region: Bristol & Bath
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9387-26-00383
-factual_fingerprint: e760a6cedffcee8f8cdde5b2e64fdb9c5fedc6e8bb4489043f9df103dda5ae87
+factual_fingerprint: e8520d09a04628913a4c224071de456721da842ce40ffb1abdcbf0fe44865edb
 ---
 
 ---
@@ -8606,18 +8618,6 @@ factual_fingerprint: d8b330f67234da884b19a561f0ee3712fe9d3662c9b0dbfdc36a734044f
 
 ---
 action:
-POSS | NHS Jobs | — | NORTH LINCOLNSHIRE, DN16 2JX | £26299.62 to £27476.00 | ***NORTH LINCS ADMIN ASSISTANTS BAND 2 & 3 - RECRUITMENT CAMPAIGN***
-source_job_id: 5794216
-title: ***NORTH LINCS ADMIN ASSISTANTS BAND 2 & 3 - RECRUITMENT CAMPAIGN***
-employer: Rotherham Doncaster and South Humber NHSFT
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9376-26-00069
-factual_fingerprint: 413e8f8e4cdf5164798bf2dc415ec84f4ddc89d0734d00159007e4e0578ac378
----
-
----
-action:
 POSS | NHS Jobs | North East | Newcastle Upon Tyne, NE3 3XT | £25760.00 to £27476.00 | Pharmacy Administration Officer
 source_job_id: 5795719
 title: Pharmacy Administration Officer
@@ -9878,18 +9878,6 @@ factual_fingerprint: 5b203e9c9586121d3121099334bc00d4356c3f1a05c6df44286a4944456
 
 ---
 action:
-POSS | NHS Jobs | London | London, SE13 6LH | £25760.00 to £27476.00 | Assistant Medical Education Officer
-source_job_id: 5794126
-title: Assistant Medical Education Officer
-employer: Lewisham and Greenwich NHS Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9197-26-00075
-factual_fingerprint: 6855d955d24c77892d67fd945b0987289b0fb78635d3050a5e00fe6954c082fa
----
-
----
-action:
 POSS | NHS Jobs | Hertfordshire | Radlett, WD7 9HQ | £27106.00 to £28850.00 | CYPMHS DBT Administrator
 source_job_id: 5793147
 title: CYPMHS DBT Administrator
@@ -10522,18 +10510,6 @@ region: Merseyside - Sefton
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9409-26-00116
 factual_fingerprint: 919f9998d6fd450df6433591a5e392a9f662b4258572436196d32c75e0730988
----
-
----
-action:
-POSS | NHS Jobs | Derbyshire | Derby, DE22 3NE | £25760.00 to £27476.00 | Pathway Coordinator
-source_job_id: 5792758
-title: Pathway Coordinator
-employer: University Hospitals of Derby and Burton NHS Foundation Trust
-region: Derbyshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9320-26-00107
-factual_fingerprint: 29ac9c32b34526bcf6359eba8577fd4daef4abd2fbb0634b3e0d5ef940152d9c
 ---
 
 ---
@@ -16522,18 +16498,6 @@ region: North Wales - East
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/H9050-26-00203
 factual_fingerprint: 6cb52406098ad3c28fdca033e7215bb3a7039570400ad0f5a2930a4704314ccb
----
-
----
-action:
-POSS | NHS Jobs | Buckinghamshire | Milton Keynes, MK6 5LD | £49387.00 to £64750.00 | Trainee Transformation Programme Manager
-source_job_id: 5779394
-title: Trainee Transformation Programme Manager
-employer: Milton Keynes University Hospital NHS Foundation Trust
-region: Buckinghamshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9430-26-00034
-factual_fingerprint: 2812fc4d13fdd5d91c76a3b47723504a2a2b297c77ddfa88269f3cbc5a946430
 ---
 
 ---
