@@ -237,6 +237,7 @@ jobs:
         run: |
           python -m unittest discover -s tests -p 'test_derive_city_pages.py' -v
           python -m unittest discover -s tests -p 'test_jobg8_accountant_city_guard.py' -v
+          python -m unittest discover -s tests -p 'test_publication_guard_removals.py' -v
           python -m unittest discover -s tests -p 'test_active_city_page_persistence.py' -v
 
       - name: Derive and publish city pages
@@ -408,3 +409,4 @@ jobs:
             app/_city-pages/
           if-no-files-found: warn
           retention-days: 30
+
