@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 19
-- automatic exclude: 26
+- automatic review: 22
+- automatic exclude: 30
 - effective include: 13
-- effective review: 19
-- effective exclude: 26
+- effective review: 22
+- effective exclude: 30
 
 ## INCLUDE (13)
 
@@ -92,7 +92,7 @@ title: Conveyancing Assistant
 company: Clayton Legal - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2674991
+job_id: jobg8-2706465
 reason: Approved York catchment.
 ---
 
@@ -180,7 +180,7 @@ job_id: jobg8-23643_225940821
 reason: Approved York catchment.
 ---
 
-## REVIEW (19)
+## REVIEW (22)
 
 ---
 action: 
@@ -190,7 +190,7 @@ title: Accounts Assistant/ MTD Specialist
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Richmond
 source: JobG8
-job_id: jobg8-2699911
+job_id: jobg8-2711650
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -282,6 +282,30 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: HR Administrator (Manufacturing)
+company: Ernest Gordon Recruitment Limited - Agency - Permanent
+location: Thirsk
+source: JobG8
+job_id: jobg8-2595672
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Assistant / Secretary
+company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
+location: Bedale
+source: JobG8
+job_id: jobg8-2593894
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: Complii - Agency - Permanent
 location: Knaresborough
@@ -299,6 +323,18 @@ company: Malton School
 location: Malton
 source: Teaching Vacancies
 job_id: teaching-vacancies-pastoral-administrator-malton-school
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Property Paralegal
+company: G2 Legal Limited - Agency - Permanent
+location: Surrey
+source: JobG8
+job_id: jobg8-2581215
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -366,6 +402,18 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Service Administrator
+company: Ripon Farm Services - Agency - Permanent
+location: Tadcaster
+source: JobG8
+job_id: jobg8-2581936
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Temporary Digital Marketing Executive/ Marketing Coordinator
 company: Hays Business Support - Agency - Temporary
 location: Knaresborough
@@ -398,19 +446,7 @@ job_id: jobg8-2693560
 reason: No approved York catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Part Time Bookkeeper
-company: Pratap Partnership Ltd - Agency - Temporary
-location: Malton
-source: JobG8
-job_id: jobg8-108473362
-reason: No approved York catchment rule matched; local review required.
----
-
-## EXCLUDE (26)
+## EXCLUDE (30)
 
 ---
 action: 
@@ -422,18 +458,6 @@ location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225941763
 reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Semi-Senior
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-108239318
-reason: Broad regional label; not York-city evidence.
 ---
 
 ---
@@ -644,6 +668,18 @@ reason: Broad regional label; not York-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Litigation Paralegal
+company: qed legal - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2709077
+reason: Broad regional label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Marketing Manager
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Yorkshire
@@ -680,11 +716,47 @@ reason: Broad regional label; not York-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Provisioning Coordinator
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Harrogate
+title: Practice Receptionist
+company: Beech Tree Surgery
+location: Selby, YO8 9AJ
+source: NHS Jobs
+job_id: nhs-5806642
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: Ripon Farm Services - Agency - Permanent
+location: Yorkshire
 source: JobG8
-job_id: jobg8-2471566
+job_id: jobg8-2582397
+reason: Broad regional label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: SI RECRUITMENT LIMITED - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-108441707
+reason: Broad regional label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: York and Scarborough Teaching Hospitals NHS Foundation Trust
+location: Harrogate, HG2 7SX
+source: NHS Jobs
+job_id: nhs-5804414
 reason: Separate employment market.
 ---
 
@@ -698,6 +770,18 @@ location: Scarborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3
 reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Sales Ledger Assistant
+company: Si Recruitment - Agency - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2576285
+reason: Broad regional label; not York-city evidence.
 ---
 
 ---
@@ -720,6 +804,6 @@ title: Service Advisor
 company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Selby
 source: JobG8
-job_id: jobg8-2675636
+job_id: jobg8-2707011
 reason: Separate employment market.
 ---

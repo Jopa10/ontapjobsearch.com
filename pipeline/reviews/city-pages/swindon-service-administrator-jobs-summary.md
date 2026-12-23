@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,38 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 27
+- automatic include: 12
+- automatic review: 30
 - automatic exclude: 0
-- effective include: 9
-- effective review: 27
+- effective include: 12
+- effective review: 30
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (12)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Receivable
+company: Robert Half - Agency - Permanent
+location: Swindon
+source: JobG8
+job_id: jobg8-2712632
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Receivable Assistant
+company: Robert Half - Agency - Permanent
+location: Swindon
+source: JobG8
+job_id: jobg8-2703292
+reason: Exact approved Swindon workplace.
+---
 
 ---
 action: 
@@ -100,6 +124,18 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Purchase Ledger Clerk
+company: Robert Half - Agency - Permanent
+location: Swindon
+source: JobG8
+job_id: jobg8-2588384
+reason: Exact approved Swindon workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist
 company: New Court Surgery
 location: Swindon, SN4 7AX
@@ -128,11 +164,11 @@ title: Train Planner
 company: Ford & Stanley Select - Agency - Permanent
 location: Swindon
 source: JobG8
-job_id: jobg8-23643_225869362
+job_id: jobg8-23643_225958258
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (27)
+## REVIEW (30)
 
 ---
 action: 
@@ -155,6 +191,30 @@ company: Office Angels - Agency - Permanent
 location: Wiltshire
 source: JobG8
 job_id: jobg8-2685115
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant / Office Administrator
+company: Accountability Recruitment - Agency - Permanent
+location: Salisbury
+source: JobG8
+job_id: jobg8-2628986
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Trial Balance Consulting - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-2692627
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -222,6 +282,18 @@ reason: No approved Swindon employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Assistant Management Accountant
+company: Ascend Learning Trust - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-2696812
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Commercial Property Legal Assistant
 company: Yolk Recruitment Ltd - Agency - Permanent
 location: Wiltshire
@@ -263,18 +335,6 @@ company: Walsh Employment - Agency - Permanent
 location: Marlborough
 source: JobG8
 job_id: jobg8-2696398
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Assistant (Commercial Property)
-company: Thrive Group - Agency - Permanent
-location: Chippenham
-source: JobG8
-job_id: jobg8-23643_225936078
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -334,7 +394,7 @@ title: Office Manager
 company: Premier Jobs UK Limited - Agency - Permanent
 location: Wiltshire
 source: JobG8
-job_id: jobg8-2682065
+job_id: jobg8-2714506
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -456,6 +516,18 @@ location: Trowbridge
 source: JobG8
 job_id: jobg8-23643_225945439
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Wellbeing Coordinator
+company: Caring Homes Group - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-2590550
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
 ## EXCLUDE (0)

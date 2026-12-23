@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 2
+- automatic review: 3
 - automatic exclude: 0
 - effective include: 13
-- effective review: 2
+- effective review: 3
 - effective exclude: 0
 
 ## INCLUDE (13)
@@ -92,7 +92,7 @@ title: Junior Planner (Trainee)
 company: IDEX Consulting Ltd - Agency - Permanent
 location: Edinburgh
 source: JobG8
-job_id: jobg8-2678194
+job_id: jobg8-2710230
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -180,7 +180,19 @@ job_id: jobg8-2655454
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (2)
+## REVIEW (3)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Simply Solutions - Agency - Permanent
+location: Livingston
+source: JobG8
+job_id: jobg8-2585235
+reason: No approved Edinburgh catchment rule matched; local review required.
+---
 
 ---
 action: 

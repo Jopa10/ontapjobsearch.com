@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 14
 - automatic review: 42
-- automatic exclude: 49
-- effective include: 13
+- automatic exclude: 57
+- effective include: 14
 - effective review: 42
-- effective exclude: 49
+- effective exclude: 57
 
-## INCLUDE (13)
+## INCLUDE (14)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Audit & Accounts Assistant
+company: Reed - Agency - Permanent
+location: Newcastle
+source: JobG8
+job_id: jobg8-2713703
+reason: Approved Newcastle catchment.
+---
 
 ---
 action: 
@@ -56,7 +68,7 @@ title: Clinical Negligence New Enquiry Call Handler
 company: Thompsons Solicitors - Agency - Permanent
 location: Newcastle
 source: JobG8
-job_id: jobg8-2677343
+job_id: jobg8-2709803
 reason: Approved Newcastle catchment.
 ---
 
@@ -172,11 +184,11 @@ reason: Approved Newcastle catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Senior Customer Care Administrator
-company: Northumbria Healthcare NHS Foundation Trust
-location: Newcastle upon Tyne, NE20 9SD
-source: NHS Jobs
-job_id: nhs-5781727
+title: Strategic Planner
+company: BMC Recruitment Group - Agency - Permanent
+location: Newcastle
+source: JobG8
+job_id: jobg8-2594144
 reason: Approved Newcastle catchment.
 ---
 
@@ -236,10 +248,10 @@ decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
 company: Nigel Wright Group - Agency - Permanent
-location: Northumberland
+location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2675640
-reason: No approved Newcastle catchment rule matched; local review required.
+job_id: jobg8-2703865
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -248,10 +260,10 @@ decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
 company: Nigel Wright Group - Agency - Permanent
-location: Tyne And Wear
+location: Northumberland
 source: JobG8
-job_id: jobg8-2703865
-reason: Broad location; review before city inclusion.
+job_id: jobg8-2707014
+reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
 ---
@@ -270,18 +282,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Activities Coordinator - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Washington
-source: JobG8
-job_id: jobg8-23643_225801188
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Admin assistant
 company: CJ Facilities Management LTD - Agency - Temporary
 location: Tyne And Wear
@@ -294,12 +294,12 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Administration Assistant
-company: Cumbria, Northumberland, Tyne and wear (CNTW) NHS Foundation Trust
-location: Morpeth, NE61 2BP
+title: Admin Assistant - Care Home
+company: Barchester Healthcare
+location: Peterlee, SR8 5UP
 source: NHS Jobs
-job_id: nhs-5781624
-reason: Broad location; review before city inclusion.
+job_id: nhs-5801214
+reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
 ---
@@ -318,12 +318,12 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Assistant Finance Business Partner
-company: Nigel Wright Group - Agency - Permanent
-location: Tyne And Wear
+title: Bookkeeper
+company: RW TALENT SOLUTIONS LTD - Agency - Permanent
+location: Yorkshire
 source: JobG8
-job_id: jobg8-2690613
-reason: Broad location; review before city inclusion.
+job_id: jobg8-2567787
+reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
 ---
@@ -335,18 +335,6 @@ company: qed legal - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2699519
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Digital Designer
-company: Nigel Wright Group - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2642517
 reason: Broad location; review before city inclusion.
 ---
 
@@ -406,7 +394,7 @@ title: Finance Administrator
 company: Robert Walters - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2677786
+job_id: jobg8-2709757
 reason: Broad location; review before city inclusion.
 ---
 
@@ -430,7 +418,7 @@ title: Finance Assistant
 company: Sellick Partnership - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2680810
+job_id: jobg8-2713283
 reason: Broad location; review before city inclusion.
 ---
 
@@ -454,7 +442,7 @@ title: Finance Coordinator
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2675926
+job_id: jobg8-2707384
 reason: Broad location; review before city inclusion.
 ---
 
@@ -466,7 +454,7 @@ title: Graduate Paralegal - Housing Disrepair
 company: Standard 8 - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2681987
+job_id: jobg8-2714430
 reason: Broad location; review before city inclusion.
 ---
 
@@ -490,7 +478,7 @@ title: Marketing Manager
 company: MTrec Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2680953
+job_id: jobg8-2713470
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -499,10 +487,10 @@ action:
 decision: review
 automatic_decision: review
 title: Medical Receptionist
-company: Grangewood Surgery
-location: Houghton le Spring, DH4 4RB
+company: Queens Road Surgery
+location: Consett, DH8 0BW
 source: NHS Jobs
-job_id: nhs-5789921
+job_id: nhs-5806947
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -586,7 +574,7 @@ title: Personal Injury Paralegal (EL/PL)
 company: IPS Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2676395
+job_id: jobg8-2708276
 reason: Broad location; review before city inclusion.
 ---
 
@@ -618,23 +606,23 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger/Accounts Assistant -Hebburn -Temporary Ongoing
-company: Office Angels - Agency - Permanent
-location: Hebburn
+title: PR & Communications Specialist
+company: BMC Recruitment Group - Agency - Permanent
+location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2701455
-reason: No approved Newcastle catchment rule matched; local review required.
+job_id: jobg8-2616694
+reason: Broad location; review before city inclusion.
 ---
 
 ---
 action: 
 decision: review
 automatic_decision: review
-title: Receptionist
-company: Northumbria Healthcare NHS Foundation Trust
-location: North Shields, NE29 8NH
-source: NHS Jobs
-job_id: nhs-5793128
+title: Purchase Ledger/Accounts Assistant -Hebburn -Temporary Ongoing
+company: Office Angels - Agency - Permanent
+location: Hebburn
+source: JobG8
+job_id: jobg8-2701455
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -666,6 +654,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: School Administrator
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2699966
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Site Administrator
 company: We Are Footprint - Agency - Contract
 location: Northumberland
@@ -678,15 +678,27 @@ reason: No approved Newcastle catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Temporary Marketing Communications Executive - North Tyneside
+company: Office Angels - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2587360
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2685474
+job_id: jobg8-2705802
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (49)
+## EXCLUDE (57)
 
 ---
 action: 
@@ -708,7 +720,7 @@ title: Accounts Assistant
 company: KCR Solutions - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2676184
+job_id: jobg8-2707043
 reason: Separate employment market.
 ---
 
@@ -721,6 +733,42 @@ company: Reed - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2697070
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Assistant
+company: RW TALENT SOLUTIONS LTD - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2589943
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Darlington Hybrid
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2712383
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Admin Assistant / Receptionist
+company: County Durham & Darlington NHS Foundation Trust
+location: DURHAM, DH1 5TW
+source: NHS Jobs
+job_id: nhs-5805718
 reason: Separate employment market.
 ---
 
@@ -745,6 +793,18 @@ company: MTrec Recruitment - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2692508
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Accountant
+company: KCR Solutions - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2653085
 reason: Separate employment market.
 ---
 
@@ -908,6 +968,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Clinical Team Administrator
+company: Tees Esk and Wear Valleys NHS Foundation Trust
+location: Durham, DH1 5YA
+source: NHS Jobs
+job_id: nhs-5806540
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Contact Centre Agent - Uncapped Commission
 company: EE - Company - Permanent
 location: County Durham
@@ -973,6 +1045,18 @@ company: EE - Company - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-20279_65394-e659797164f9e010c2418e4d2a5286d2
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Control
+company: Nigel Wright Group - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2595111
 reason: Separate employment market.
 ---
 
@@ -1068,7 +1152,7 @@ title: Finance Administrator
 company: KCR Solutions - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2676183
+job_id: jobg8-2707042
 reason: Separate employment market.
 ---
 
@@ -1125,6 +1209,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Marketing Executive
+company: Kevin Edward Consultancy - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2630345
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Executive
 company: Reed - Agency - Permanent
 location: County Durham
 source: JobG8
@@ -1136,24 +1232,12 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Medical Receptionist / Care Navigator
-company: Norton Medical Centre
-location: Durham, TS20 2UZ
-source: NHS Jobs
-job_id: nhs-5792091
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Medical Receptionist/Administrator
-company: Whinfield Medical Practice
-location: Darlington, DL1 3RT
+company: The Headland Medical Centre
+location: Hartlepool, TS24 0NZ
 source: NHS Jobs
-job_id: nhs-5791535
-reason: Separate employment market.
+job_id: nhs-5806973
+reason: Outside Newcastle catchment.
 ---
 
 ---
@@ -1232,6 +1316,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Purchase Ledger Assistant
+company: Si Recruitment - Agency - Permanent
+location: County Durham
+source: JobG8
+job_id: jobg8-2543825
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Receptionist
 company: County Durham & Darlington NHS Foundation Trust
 location: CHESTER LE STREET, DH3 3AT
@@ -1273,5 +1369,17 @@ company: County Durham & Darlington NHS Foundation Trust
 location: DURHAM, DH1 5TW
 source: NHS Jobs
 job_id: nhs-5795423
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Team Administrator
+company: Tees Esk and Wear Valleys NHS Foundation Trust
+location: Durham, DH1 5RD
+source: NHS Jobs
+job_id: nhs-5806067
 reason: Separate employment market.
 ---

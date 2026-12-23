@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 76
+- Effective included jobs: 91
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 76
-- automatic review: 10
-- automatic exclude: 15
-- effective include: 76
-- effective review: 10
-- effective exclude: 15
+- automatic include: 91
+- automatic review: 13
+- automatic exclude: 16
+- effective include: 91
+- effective review: 13
+- effective exclude: 16
 
-## INCLUDE (76)
+## INCLUDE (91)
 
 ---
 action: 
@@ -32,7 +32,7 @@ title: Accounts Assistant
 company: AD Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2700091
+job_id: jobg8-2715393
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -65,6 +65,18 @@ action:
 decision: include
 automatic_decision: include
 title: Accounts Assistant
+company: Mitchell Adam - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2706198
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Birmingham
 source: JobG8
@@ -81,6 +93,18 @@ company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2645407
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant Credit Control - Immediate Starts!
+company: Sterling Recruitment Solutions Ltd - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2532366
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -136,6 +160,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Accounts Payable/Accounts Receivable- Interim
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2625897
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Ad Hoc Workplace Assistant
 company: Search Consultancy Ltd - Agency - Contract
 location: Birmingham
@@ -184,6 +220,18 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Assistant Accountant
+company: Robert Half - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2701660
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Assistant Management Accountant
 company: Michael Page - Agency - Temporary
 location: Birmingham
@@ -200,7 +248,19 @@ title: Assistant Management Accountant
 company: Michael Page Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2679892
+job_id: jobg8-2712029
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Management Accountant
+company: Mitchell Adam - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2630874
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -213,6 +273,18 @@ company: Robert Half - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2699552
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Management Accountant
+company: SF Partners - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2601332
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -237,6 +309,18 @@ company: Lakey Lane Primary School
 location: Birmingham
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-lakey-lane-primary-school-birmingham-west-midlands
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Billing Administrator
+company: Gibson Hollyhomes - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2577482
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -308,7 +392,31 @@ title: Conveyancing Administrator
 company: Clayton Legal - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2675118
+job_id: jobg8-2706627
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Conveyancing Legal Assistant
+company: G2 Legal Limited - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2575881
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Corporate Legal Assistant
+company: G2 Legal Limited - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2576038
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -376,6 +484,30 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Credit Controller - Immediate Start
+company: Mitchell Adam - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2625310
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Debt Recovery Paralegal
+company: G2 Legal Limited - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2578532
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Document Controller - Adaptations
 company: Henley Chase - Agency - Permanent
 location: Birmingham
@@ -393,6 +525,18 @@ company: Office Angels - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-23643_225949835
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Events & Marketing Assistant
+company: Katie Bard (Angela Mortimer Plc) - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2634168
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -500,7 +644,7 @@ title: Interim Finance Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2680824
+job_id: jobg8-2713295
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -548,7 +692,7 @@ title: Marketing Manager
 company: Jarmy Recruitment Ltd - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2676484
+job_id: jobg8-2708223
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -664,6 +808,30 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Part-time Credit Controller
+company: Mitchell Adam - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2707774
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Part-time Finance Assistant
+company: Mitchell Adam - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2707781
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Officer
 company: Portfolio Payroll - Agency - Permanent
 location: Birmingham
@@ -765,6 +933,18 @@ company: Operose Health
 location: Birmingham, B64 6JN
 source: NHS Jobs
 job_id: nhs-5745873
+reason: Approved conservative Birmingham launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Resource Planner
+company: Absolute Interpreting and Translations - Company - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-108490076
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -896,7 +1076,7 @@ title: Senior Partnerships Coordinator
 company: Sellick Partnership - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2675398
+job_id: jobg8-2706856
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -908,7 +1088,7 @@ title: Sourcing Administrator
 company: Reed - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2698906
+job_id: jobg8-2708087
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -932,11 +1112,11 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2685462
+job_id: jobg8-2705790
 reason: Approved conservative Birmingham launch catchment.
 ---
 
-## REVIEW (10)
+## REVIEW (13)
 
 ---
 action: 
@@ -1050,6 +1230,30 @@ reason: Broad regional location; review before Birmingham inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Part Qualified Accountant
+company: Gleeson Recruitment Group - Agency - Permanent
+location: West Midlands
+source: JobG8
+job_id: jobg8-23643_225939706
+reason: Broad regional location; review before Birmingham inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part Qualified Accountant
+company: Gleeson Recruitment Group - Agency - Permanent
+location: West Midlands
+source: JobG8
+job_id: jobg8-2690597
+reason: Broad regional location; review before Birmingham inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Personal Assistant
 company: Rullion Managed Services - Agency - Contract
 location: Shirley
@@ -1058,7 +1262,19 @@ job_id: jobg8-23643_225941964
 reason: No approved Birmingham catchment rule matched; local review required.
 ---
 
-## EXCLUDE (15)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Porsche Assistant Accountant
+company: Sytner Group - Agency - Permanent
+location: West Midlands
+source: JobG8
+job_id: jobg8-2701450
+reason: Broad regional location; review before Birmingham inclusion.
+---
+
+## EXCLUDE (16)
 
 ---
 action: 
@@ -1093,6 +1309,18 @@ company: Tirebuck Recruitment - Agency - Permanent
 location: Solihull
 source: JobG8
 job_id: jobg8-2636453
+reason: Separate exact-city market at launch.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable
+company: Mitchell Adam - Agency - Permanent
+location: Solihull
+source: JobG8
+job_id: jobg8-2708798
 reason: Separate exact-city market at launch.
 ---
 
@@ -1140,7 +1368,7 @@ title: Credit Controller
 company: SF Partners - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2675963
+job_id: jobg8-2707415
 reason: Separate exact-city market at launch.
 ---
 
@@ -1164,7 +1392,7 @@ title: Finance & Data Administrator - Temporary Role
 company: Katie Bard & Angela Mortimer Plc - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2682082
+job_id: jobg8-2714749
 reason: Separate exact-city market at launch.
 ---
 
@@ -1224,7 +1452,7 @@ title: Purchase Ledger Clerk
 company: Trinity House Group - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2680785
+job_id: jobg8-2713257
 reason: Separate exact-city market at launch.
 ---
 

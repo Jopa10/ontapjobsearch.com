@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 6
 - automatic review: 0
-- automatic exclude: 10
+- automatic exclude: 15
 - effective include: 6
 - effective review: 0
-- effective exclude: 10
+- effective exclude: 15
 
 ## INCLUDE (6)
 
@@ -32,7 +32,7 @@ title: Brand Campaign Executive
 company: AJ Bell - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2684752
+job_id: jobg8-2715508
 reason: Exact approved Manchester workplace.
 ---
 
@@ -98,7 +98,7 @@ reason: Exact approved Manchester workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (10)
+## EXCLUDE (15)
 
 ---
 action: 
@@ -133,6 +133,42 @@ company: Michael Page Business Support - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2687815
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Assistant
+company: Platinum Recruitment Group - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2581951
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Executive
+company: Greys Specialist Recruitment - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2591791
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Manager (Commercial)
+company: MCR Property Group - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2634309
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -188,6 +224,18 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Senior Marketing Executive
+company: MCR Property Group - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2634289
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: SEO Manager
 company: Mandeville Recruitment Group - Agency - Permanent
 location: Lancashire
@@ -212,10 +260,22 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Technical SEO
+company: Oscar Technology - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2593647
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2685473
+job_id: jobg8-2705801
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

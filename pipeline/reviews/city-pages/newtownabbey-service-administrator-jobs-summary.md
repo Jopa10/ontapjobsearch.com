@@ -16,15 +16,27 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 17
+- automatic review: 16
 - automatic exclude: 0
 - effective include: 0
-- effective review: 17
+- effective review: 16
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (17)
+## REVIEW (16)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Administration
+company: Reed - Agency - Permanent
+location: Antrim
+source: JobG8
+job_id: jobg8-2706490
+reason: No exact Newtownabbey workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -90,18 +102,6 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Band 3 Clerical Officer
-company: Brook Street - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-2690040
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Business Support Administrator
 company: Hatched Recruitment Group - Agency - Contract
 location: Belfast
@@ -143,18 +143,6 @@ company: Pontoon - Agency - Temporary
 location: Belfast
 source: JobG8
 job_id: jobg8-23643_225947221
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Financial Services Administrator
-company: Brook Street - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-2637405
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -226,7 +214,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Belfast
 source: JobG8
-job_id: jobg8-2685461
+job_id: jobg8-2705789
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

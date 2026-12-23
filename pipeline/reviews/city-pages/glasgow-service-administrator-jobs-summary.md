@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 26
+- Effective included jobs: 28
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 26
-- automatic review: 5
+- automatic include: 28
+- automatic review: 6
 - automatic exclude: 0
-- effective include: 26
-- effective review: 5
+- effective include: 28
+- effective review: 6
 - effective exclude: 0
 
-## INCLUDE (26)
+## INCLUDE (28)
 
 ---
 action: 
@@ -44,7 +44,7 @@ title: Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2676917
+job_id: jobg8-2708518
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -136,6 +136,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Call Centre Agent - Outbound Sales
+company: Optical Express - Company - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2628299
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Call Centre Operator
 company: EE - Company - Permanent
 location: Glasgow
@@ -220,11 +232,35 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Design Delivery Coordinator
+company: BAM UK & Ireland - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-108316371
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Officer
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2625727
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Finance Officer - Glasgow - Part-Time
 company: Three Bridges Recruitment LTD - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2682248
+job_id: jobg8-2715033
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -249,18 +285,6 @@ company: Reed - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2698956
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Legacy Administration Officer
-company: Breast Cancer Now - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2705029
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -336,7 +360,7 @@ job_id: jobg8-23643_225740556
 reason: Approved conservative Glasgow launch catchment.
 ---
 
-## REVIEW (5)
+## REVIEW (6)
 
 ---
 action: 
@@ -347,6 +371,18 @@ company: qed legal - Agency - Permanent
 location: Lanarkshire
 source: JobG8
 job_id: jobg8-2683968
+reason: No approved Glasgow catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: External Affairs Officer
+company: SGN - Agency - Permanent
+location: Lanarkshire
+source: JobG8
+job_id: jobg8-2714193
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 
@@ -394,7 +430,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Lanarkshire
 source: JobG8
-job_id: jobg8-2685468
+job_id: jobg8-2705796
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

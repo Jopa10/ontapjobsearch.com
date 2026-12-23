@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 3
-- automatic exclude: 56
-- effective include: 11
-- effective review: 3
-- effective exclude: 56
+- automatic include: 10
+- automatic review: 6
+- automatic exclude: 63
+- effective include: 10
+- effective review: 6
+- effective exclude: 63
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -69,18 +69,6 @@ company: Sytner - Company - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225950611
-reason: Approved Coventry catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller ( immediate start )
-company: SolviT Recruitment Ltd - Agency - Temporary
-location: Coventry
-source: JobG8
-job_id: jobg8-23643_225939879
 reason: Approved Coventry catchment.
 ---
 
@@ -156,7 +144,7 @@ job_id: jobg8-23643_225879883
 reason: Approved Coventry catchment.
 ---
 
-## REVIEW (3)
+## REVIEW (6)
 
 ---
 action: 
@@ -167,6 +155,18 @@ company: Woodside CofE Primary School
 location: Atherstone
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-assistant-woodside-cofe-primary-school
+reason: No approved Coventry catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Macildowie Recruitment and Retention - Agency - Permanent
+location: Atherstone
+source: JobG8
+job_id: jobg8-2598313
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
@@ -194,7 +194,31 @@ job_id: nhs-5787999
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (56)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Accounts Assistant
+company: Macildowie Recruitment and Retention - Agency - Permanent
+location: Atherstone
+source: JobG8
+job_id: jobg8-2598099
+reason: No approved Coventry catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Trainee Accounts Administrator
+company: SF Partners - Agency - Permanent
+location: Bidford-On-Avon
+source: JobG8
+job_id: jobg8-2578040
+reason: No approved Coventry catchment rule matched; local review required.
+---
+
+## EXCLUDE (63)
 
 ---
 action: 
@@ -224,11 +248,23 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Accounts Administrator
+company: INFORM RECRUITMENT LTD - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2617947
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Accounts Assistant
 company: AD Finance - Agency - Permanent
 location: Leamington Spa
 source: JobG8
-job_id: jobg8-2699905
+job_id: jobg8-2710096
 reason: Separate employment market.
 ---
 
@@ -240,19 +276,7 @@ title: Accounts Assistant
 company: Flora Partners - Agency - Permanent
 location: Nuneaton
 source: JobG8
-job_id: jobg8-2678012
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Assistant
-company: Mitchell Adam - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2675560
+job_id: jobg8-2710260
 reason: Separate employment market.
 ---
 
@@ -265,6 +289,18 @@ company: Mitchell Adam - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2687369
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Mitchell Adam - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2706940
 reason: Separate employment market.
 ---
 
@@ -300,7 +336,7 @@ title: Accounts Assistant - 12-Month Contract
 company: Lord Accounting & Finance - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2680821
+job_id: jobg8-2713292
 reason: Separate employment market.
 ---
 
@@ -348,7 +384,7 @@ title: Accounts Payable Assistant
 company: Mitchell Adam - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2675428
+job_id: jobg8-2706775
 reason: Separate employment market.
 ---
 
@@ -360,7 +396,7 @@ title: Accounts Payable Clerk
 company: Manpower - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2683180
+job_id: jobg8-2715519
 reason: Separate employment market.
 ---
 
@@ -452,11 +488,35 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Clerical Assistant
+company: South Warwickshire University NHS Foundation Trust
+location: Rugby, CV21 3SR
+source: NHS Jobs
+job_id: nhs-5803716
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Conveyancing Paralegal
 company: SJC Partners - Agency - Permanent
 location: Nuneaton
 source: JobG8
 job_id: jobg8-2697732
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Controller
+company: Michael Page Finance - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2713888
 reason: Separate employment market.
 ---
 
@@ -529,6 +589,18 @@ company: Historic Coventry Trust - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2665540
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Finance administrator
+company: Michael Page Finance - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2625333
 reason: Separate employment market.
 ---
 
@@ -632,6 +704,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Part Qualified Management Accountant
+company: Mitchell Adam - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2709608
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Part-Time Accounts Assistant
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2580124
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Part-Time Bookkeeper
 company: 3 Point Recruitment - Agency - Permanent
 location: Leamington Spa
@@ -685,6 +781,18 @@ company: ROSE & YOUNG RECRUITMENT LTD - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2691427
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Coordinator
+company: Rise Technical Recruitment Limited - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2626388
 reason: Separate employment market.
 ---
 
@@ -852,7 +960,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2685466
+job_id: jobg8-2705794
 reason: Separate employment market.
 ---
 

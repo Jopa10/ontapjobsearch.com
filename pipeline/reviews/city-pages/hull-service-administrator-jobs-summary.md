@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 9
+- automatic include: 13
+- automatic review: 11
 - automatic exclude: 0
-- effective include: 11
-- effective review: 9
+- effective include: 13
+- effective review: 11
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (13)
 
 ---
 action: 
@@ -100,6 +100,18 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service Assistant
+company: Riverside Group - Agency - Permanent
+location: Hull
+source: JobG8
+job_id: jobg8-2712643
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Exams Officer
 company: Holderness Academy
 location: Hull
@@ -116,7 +128,7 @@ title: Purchase Ledger Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Hull
 source: JobG8
-job_id: jobg8-2681972
+job_id: jobg8-2714539
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -129,6 +141,18 @@ company: St James' Church of England Academy
 location: Hull
 source: Teaching Vacancies
 job_id: teaching-vacancies-school-administrator-st-james-church-of-england-academy-hull
+reason: Approved conservative Hull launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Administration Assistant
+company: Humber Teaching NHS Foundation Trust
+location: Hull, HU6 8QG
+source: NHS Jobs
+job_id: nhs-5785206
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -156,7 +180,7 @@ job_id: jobg8-2660395
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (9)
+## REVIEW (11)
 
 ---
 action: 
@@ -234,11 +258,35 @@ reason: Broad regional location; review before Hull inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Credit Controller
+company: PRATAP PARTNERSHIP LTD - Agency - Permanent
+location: Beverley
+source: JobG8
+job_id: jobg8-2619872
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Administrator
 company: Elevation Recruitment Group - Agency - Permanent
 location: Goole
 source: JobG8
 job_id: jobg8-2660800
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Administrator
+company: Si Recruitment - Agency - Permanent
+location: Goole
+source: JobG8
+job_id: jobg8-2577229
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

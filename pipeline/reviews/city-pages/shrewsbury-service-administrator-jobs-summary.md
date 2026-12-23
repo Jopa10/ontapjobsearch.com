@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 21
+- automatic include: 12
+- automatic review: 25
 - automatic exclude: 0
-- effective include: 11
-- effective review: 21
+- effective include: 12
+- effective review: 25
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (12)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Shrewsbury
 source: JobG8
 job_id: jobg8-2654715
+reason: Exact approved Shrewsbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Shrewsbury
+source: JobG8
+job_id: jobg8-2709409
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -156,7 +168,7 @@ job_id: jobg8-23643_225937027
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (21)
+## REVIEW (25)
 
 ---
 action: 
@@ -198,11 +210,23 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant (Sales Ledger)
+company: Office Angels - Agency - Permanent
+location: Wellington
+source: JobG8
+job_id: jobg8-2592676
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Payable Assistant
 company: Morson Edge - Agency - Permanent
 location: Shropshire
 source: JobG8
-job_id: jobg8-2682623
+job_id: jobg8-2715098
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -246,6 +270,42 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Assistant Accountant
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-2635211
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Seymour John - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-2578523
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Management Accountant
+company: Prince Personnel Limited - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-108307913
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Attendance Officer
 company: William Brookes School
 location: Much Wenlock
@@ -262,7 +322,7 @@ title: Brand Manager
 company: Muller UK & Ireland - Company - Permanent
 location: Shropshire
 source: JobG8
-job_id: jobg8-2677697
+job_id: jobg8-2710634
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -294,11 +354,23 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Logistics Co-Ordinator
-company: KAG Recruitment Consultancy - Agency - Permanent
+title: Finance Administrator
+company: HARILEY SOLUTIONS LTD - Agency - Permanent
+location: Telford
+source: JobG8
+job_id: jobg8-2597103
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Manager
+company: FindCore - Agency - Permanent
 location: Oswestry
 source: JobG8
-job_id: jobg8-23643_225870083
+job_id: jobg8-2592904
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -395,18 +467,6 @@ company: The Marches School
 location: Oswestry
 source: Teaching Vacancies
 job_id: teaching-vacancies-reception-administrator-the-marches-school
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Social Media and Community Manager
-company: Muller UK & Ireland - Company - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-2636415
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

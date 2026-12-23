@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 65
+- automatic review: 74
 - automatic exclude: 0
 - effective include: 5
-- effective review: 65
+- effective review: 74
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,19 @@ job_id: jobg8-2696082
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (65)
+## REVIEW (74)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Administrator
+company: INFORM RECRUITMENT LTD - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2617947
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -94,7 +106,7 @@ title: Accounts Assistant
 company: AD Finance - Agency - Permanent
 location: Leamington Spa
 source: JobG8
-job_id: jobg8-2699905
+job_id: jobg8-2710096
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -118,19 +130,7 @@ title: Accounts Assistant
 company: Flora Partners - Agency - Permanent
 location: Nuneaton
 source: JobG8
-job_id: jobg8-2678012
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Mitchell Adam - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2675560
+job_id: jobg8-2710260
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -143,6 +143,18 @@ company: Mitchell Adam - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2687369
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Mitchell Adam - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2706940
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -178,7 +190,7 @@ title: Accounts Assistant - 12-Month Contract
 company: Lord Accounting & Finance - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2680821
+job_id: jobg8-2713292
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -226,7 +238,7 @@ title: Accounts Payable Assistant
 company: Mitchell Adam - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2675428
+job_id: jobg8-2706775
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -238,7 +250,7 @@ title: Accounts Payable Clerk
 company: Manpower - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2683180
+job_id: jobg8-2715519
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -318,6 +330,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Assistant Accountant
+company: Macildowie Recruitment and Retention - Agency - Permanent
+location: Atherstone
+source: JobG8
+job_id: jobg8-2598313
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Assistant Finance Manager
 company: Blusource - Agency - Permanent
 location: Nuneaton
@@ -378,6 +402,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Clerical Assistant
+company: South Warwickshire University NHS Foundation Trust
+location: Rugby, CV21 3SR
+source: NHS Jobs
+job_id: nhs-5803716
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Conveyancing Paralegal
 company: SJC Partners - Agency - Permanent
 location: Nuneaton
@@ -391,10 +427,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Transaction Recruitment - Agency - Temporary
+company: Michael Page Finance - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-23643_225949634
+job_id: jobg8-2713888
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -402,11 +438,11 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller ( immediate start )
-company: SolviT Recruitment Ltd - Agency - Temporary
-location: Coventry
+title: Credit Controller
+company: Transaction Recruitment - Agency - Temporary
+location: Warwickshire
 source: JobG8
-job_id: jobg8-23643_225939879
+job_id: jobg8-23643_225949634
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -455,6 +491,18 @@ company: Historic Coventry Trust - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2665540
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance administrator
+company: Michael Page Finance - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2625333
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -570,6 +618,30 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Part Qualified Management Accountant
+company: Mitchell Adam - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2709608
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part-Time Accounts Assistant
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2580124
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part-Time Bookkeeper
 company: 3 Point Recruitment - Agency - Permanent
 location: Leamington Spa
@@ -630,6 +702,18 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Purchase Ledger Coordinator
+company: Rise Technical Recruitment Limited - Agency - Permanent
+location: Warwickshire
+source: JobG8
+job_id: jobg8-2626388
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Purchase Ledger Executive
 company: Mitchell Adam - Agency - Permanent
 location: Rugby
@@ -683,6 +767,18 @@ company: Reed - Agency - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-2645447
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Accounts Assistant
+company: Macildowie Recruitment and Retention - Agency - Permanent
+location: Atherstone
+source: JobG8
+job_id: jobg8-2598099
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -846,11 +942,23 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Trainee Accounts Administrator
+company: SF Partners - Agency - Permanent
+location: Bidford-On-Avon
+source: JobG8
+job_id: jobg8-2578040
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2685466
+job_id: jobg8-2705794
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

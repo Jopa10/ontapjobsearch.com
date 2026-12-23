@@ -4,8 +4,8 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
-- Threshold currently met: no
+- Effective included jobs: 4
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
+- automatic include: 4
 - automatic review: 8
 - automatic exclude: 0
-- effective include: 3
+- effective include: 4
 - effective review: 8
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (4)
 
 ---
 action: 
@@ -52,6 +52,18 @@ reason: Exact approved Worcester workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Finance Assistant
+company: Counted Recruitment - Agency - Permanent
+location: Worcester
+source: JobG8
+job_id: jobg8-2578718
+reason: Exact approved Worcester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Receptionist/Administration Assistant
 company: Herefordshire and Worcestershire Health and Care NHS Trust
 location: Worcester, WR5 1JG
@@ -70,7 +82,7 @@ title: Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Kidderminster
 source: JobG8
-job_id: jobg8-2677062
+job_id: jobg8-2708873
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

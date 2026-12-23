@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 21
+- Effective included jobs: 37
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 21
-- automatic review: 15
+- automatic include: 37
+- automatic review: 16
 - automatic exclude: 0
-- effective include: 21
-- effective review: 15
+- effective include: 37
+- effective review: 16
 - effective exclude: 0
 
-## INCLUDE (21)
+## INCLUDE (37)
 
 ---
 action: 
@@ -77,6 +77,18 @@ action:
 decision: include
 automatic_decision: include
 title: Bookkeeper
+company: Blusource - Agency - Permanent
+location: Lincoln
+source: JobG8
+job_id: jobg8-2713921
+reason: Exact approved Lincoln workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bookkeeper
 company: TC Group - Agency - Permanent
 location: Lincolnshire
 source: JobG8
@@ -88,11 +100,11 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller
-company: Frontier Agriculture Limited - Agency - Permanent
+title: Conveyancing Assistant - Flexible working 1 office day per week.
+company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-108477900
+job_id: jobg8-2625528
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -117,6 +129,54 @@ company: Chase and Holland Recruitment Ltd - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-2695450
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Ledger Assistant Accountant
+company: SF Partners - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2702683
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Legal Assistant
+company: G2 Legal Limited - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2634095
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Legal Assistant Commercial Property
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2624696
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Marketing and Events Administrator
+company: Appoint Consulting ltd - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2633667
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -160,11 +220,131 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Paralegal/Fee Earner - Commercial Property
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2625701
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal/Fee Earner - Conveyancing
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2625152
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal/Fee Earner - Corporate & Commercial
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2625697
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal/Fee Earner - Family
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2625534
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2625705
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2628969
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2628970
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2628972
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2628973
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Administrator
 company: Appoint Consulting ltd - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-2639141
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Administrator
+company: Blusource - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-2575875
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -214,6 +394,18 @@ location: Lincolnshire
 source: JobG8
 job_id: jobg8-23643_225932619
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales Ledger Controller
+company: PRATAP PARTNERSHIP LTD - Agency - Permanent
+location: Lincoln
+source: JobG8
+job_id: jobg8-2602101
+reason: Exact approved Lincoln workplace.
 ---
 
 ---
@@ -276,7 +468,7 @@ job_id: jobg8-23643_225935661
 reason: Exact approved Lincoln workplace.
 ---
 
-## REVIEW (15)
+## REVIEW (16)
 
 ---
 action: 
@@ -359,6 +551,18 @@ company: Blusource - Agency - Permanent
 location: Louth
 source: JobG8
 job_id: jobg8-2660398
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: BTG Recruitment - Agency - Permanent
+location: Grantham
+source: JobG8
+job_id: jobg8-2597676
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

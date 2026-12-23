@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 9
+- automatic review: 8
 - automatic exclude: 4
 - effective include: 1
-- effective review: 9
+- effective review: 8
 - effective exclude: 4
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: jobg8-2583364
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (9)
+## REVIEW (8)
 
 ---
 action: 
@@ -82,7 +82,7 @@ title: Healthcare Assistant
 company: Avon Search & Selection Ltd - Agency - Permanent
 location: Waterlooville
 source: JobG8
-job_id: jobg8-2679534
+job_id: jobg8-2711745
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -131,18 +131,6 @@ company: Nurseplus UK Ltd - Agency - Temporary
 location: Alton
 source: JobG8
 job_id: jobg8-23643_225943120
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Waking Night Support Worker
-company: SeeAbility - Agency - Permanent
-location: Tadley
-source: JobG8
-job_id: jobg8-108481452
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 18
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 7
-- automatic exclude: 28
-- effective include: 14
-- effective review: 7
-- effective exclude: 28
+- automatic include: 18
+- automatic review: 8
+- automatic exclude: 54
+- effective include: 18
+- effective review: 8
+- effective exclude: 54
 
-## INCLUDE (14)
+## INCLUDE (18)
 
 ---
 action: 
@@ -124,11 +124,47 @@ reason: Approved conservative Peterborough launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Conveyancing Legal Assistant
+company: Reed - Agency - Permanent
+location: Peterborough
+source: JobG8
+job_id: jobg8-2630109
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
+company: ALH Recruitment Ltd - Agency - Permanent
+location: Peterborough
+source: JobG8
+job_id: jobg8-2601243
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Credit Controller
 company: Infinity Recruitment Consultancy Ltd - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-2635372
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Assistant
+company: Exact Sourcing Ltd - Agency - Permanent
+location: Peterborough
+source: JobG8
+job_id: jobg8-2589174
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -153,6 +189,18 @@ company: hireful - Company - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-23643_225933953
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Legal Assistant Commercial Property
+company: Reed - Agency - Permanent
+location: Peterborough
+source: JobG8
+job_id: jobg8-2627884
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -192,7 +240,7 @@ job_id: jobg8-2701193
 reason: Approved conservative Peterborough launch catchment.
 ---
 
-## REVIEW (7)
+## REVIEW (8)
 
 ---
 action: 
@@ -226,7 +274,19 @@ title: Company Secretary
 company: Reed - Agency - Permanent
 location: St. Ives
 source: JobG8
-job_id: jobg8-2680935
+job_id: jobg8-2713453
+reason: No approved Peterborough catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Conveyancing Legal Assistant
+company: Reed - Agency - Permanent
+location: Ely
+source: JobG8
+job_id: jobg8-2630113
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
@@ -278,7 +338,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (28)
+## EXCLUDE (54)
 
 ---
 action: 
@@ -300,7 +360,7 @@ title: Accounts Payable Administrator
 company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Huntingdon
 source: JobG8
-job_id: jobg8-2676168
+job_id: jobg8-2707998
 reason: Separate employment market.
 ---
 
@@ -312,7 +372,7 @@ title: Accounts Payable Assistant
 company: Broster Buchanan - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2680009
+job_id: jobg8-2712186
 reason: Separate employment market.
 ---
 
@@ -325,18 +385,6 @@ company: Reed - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-2693165
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrator
-company: Cambridgeshire and Peterborough NHS Foundation Trust
-location: Cambridge, CB2 0QQ
-source: NHS Jobs
-job_id: nhs-5788382
 reason: Separate employment market.
 ---
 
@@ -360,7 +408,7 @@ title: Agricultural Property Paralegal
 company: Clayton Legal - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2675114
+job_id: jobg8-2706484
 reason: Separate employment market.
 ---
 
@@ -373,6 +421,30 @@ company: eNL Legal Recruitment - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-2692798
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Accountant
+company: Blusource - Agency - Permanent
+location: Huntingdon
+source: JobG8
+job_id: jobg8-2701550
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Accountant
+company: LGS Vision Recruitment - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2598105
 reason: Separate employment market.
 ---
 
@@ -428,6 +500,102 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Conveyancing - Flexible Working - Fee Earner/Paralegal
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2624991
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Conveyancing Assistant/Paralegal
+company: REED - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2625693
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Conveyancing Legal Assistant
+company: Reed - Agency - Permanent
+location: Huntingdon
+source: JobG8
+job_id: jobg8-2630108
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Conveyancing Legal Assistant
+company: Reed - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-2630112
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Conveyancing Paralegal
+company: Law Staff Limited - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2634098
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Conveyancing Paralegal/Assistant
+company: Clear Legal & Financial Recruitment - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2501234
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Conveyancing Paralegal/Fee Earner Hybrid Working
+company: REED - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2629410
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Family Paralegal
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2626169
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Finance and Administration Officer
 company: EA FIRST LTD - Agency - Permanent
 location: Cambridge
@@ -464,11 +632,47 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: German Speaking Marketing Executive
+company: Euro London - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2631885
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Legal Administrator
 company: Reed - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-2699307
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Legal Secretary - Excellent Benefits & Environment
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2630107
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Legal Secretary - Flexible Options
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2625866
 reason: Separate employment market.
 ---
 
@@ -512,6 +716,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Marketing Manager
+company: Reed - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-2709250
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Marketing Officer-Retention
 company: CBM UK - Agency - Permanent
 location: Cambridgeshire
@@ -548,6 +764,150 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Paralegal/Fee Earner - Commercial Property
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2625698
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paralegal/Fee Earner - Commercial Property
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2625699
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paralegal/Fee Earner - Conveyancing
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2630103
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paralegal/Fee Earner - Conveyancing
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2631410
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paralegal/Fee Earner - Corporate & Commercial
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2625694
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paralegal/Fee Earner - Corporate & Commercial
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2625695
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paralegal/Fee Earner - Family
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2625531
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paralegal/Fee Earner - Family
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2625532
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2625537
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2625538
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2625704
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2628965
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Payroll Administrator
 company: Pure Resourcing Solutions - Agency - Permanent
 location: Cambridge
@@ -564,7 +924,19 @@ title: Payroll Assistant
 company: Pure Resourcing Solutions - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2678938
+job_id: jobg8-2710869
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Private Client Paralegal
+company: Reed - Agency - Permanent
+location: Cambridgeshire
+source: JobG8
+job_id: jobg8-2625536
 reason: Separate employment market.
 ---
 

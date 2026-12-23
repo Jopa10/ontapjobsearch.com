@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 31
+- automatic include: 13
+- automatic review: 38
 - automatic exclude: 0
-- effective include: 10
-- effective review: 31
+- effective include: 13
+- effective review: 38
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (13)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Debbie Burbage Recruitment - Agency - Permanent
+location: Northampton
+source: JobG8
+job_id: jobg8-2576747
+reason: Exact approved Northampton workplace.
+---
 
 ---
 action: 
@@ -45,6 +57,30 @@ company: RG Setsquare - Agency - Contract
 location: Northampton
 source: JobG8
 job_id: jobg8-23643_225943836
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Audit Junior / Trainee Accountant
+company: Oasis Business Personnel Ltd - Agency - Permanent
+location: Northampton
+source: JobG8
+job_id: jobg8-2710986
+reason: Exact approved Northampton workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Growth & Digital Marketing Consultant
+company: Macildowie Recruitment and Retention - Agency - Permanent
+location: Northampton
+source: JobG8
+job_id: jobg8-2603655
 reason: Exact approved Northampton workplace.
 ---
 
@@ -144,7 +180,7 @@ job_id: teaching-vacancies-send-administrator-moulton-primary-school-northampton
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (31)
+## REVIEW (38)
 
 ---
 action: 
@@ -155,6 +191,18 @@ company: Michael Page Finance - Agency - Permanent
 location: Corby
 source: JobG8
 job_id: jobg8-2695910
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Broster Buchanan - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2713000
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -190,7 +238,7 @@ title: Assistant Accountant
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Daventry
 source: JobG8
-job_id: jobg8-2682340
+job_id: jobg8-2714712
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -214,7 +262,7 @@ title: Bookkeeper
 company: ADAPRO TALENT PARTNERS LTD - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2675968
+job_id: jobg8-2707458
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -234,6 +282,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Bookkeeper / Accounts Assistant
+company: 360-Recruitment - Agency - Permanent
+location: Corby
+source: JobG8
+job_id: jobg8-2713599
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Commercial Administrator
 company: PSR Solutions - Agency - Contract
 location: Northamptonshire
@@ -246,11 +306,23 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Conveyancing Legal Assistant
+company: Reed - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2630110
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Credit Controller
 company: Warner Recruitment Limited - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2676480
+job_id: jobg8-2708219
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -330,6 +402,18 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: HR & Payroll Admin
+company: Macildowie Recruitment and Retention - Agency - Permanent
+location: Daventry
+source: JobG8
+job_id: jobg8-2594922
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Logistics Planner - Nights 4 on 4 off
 company: Barker Ross - Agency - Contract
 location: Corby
@@ -383,6 +467,18 @@ company: Impact Recruitment Services - Agency - Permanent
 location: Northamptonshire
 source: JobG8
 job_id: jobg8-23643_225944591
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll & Business Administrator
+company: Oasis Business Personnel Ltd - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2479082
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -462,11 +558,35 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Receptionist
+company: Parklands Surgery
+location: Rushden, NN10 9EB
+source: NHS Jobs
+job_id: nhs-5792256
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Sales Executive
 company: Wallace Hind Selection LTD - Agency - Permanent
 location: Irchester
 source: JobG8
 job_id: jobg8-23643_225940116
+reason: No exact Northampton workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Ledger Assistant
+company: Oasis Business Personnel Ltd - Agency - Permanent
+location: Northamptonshire
+source: JobG8
+job_id: jobg8-2479080
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

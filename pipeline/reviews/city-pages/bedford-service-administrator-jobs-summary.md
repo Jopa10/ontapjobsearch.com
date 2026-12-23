@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 22
+- automatic include: 9
+- automatic review: 27
 - automatic exclude: 0
-- effective include: 7
-- effective review: 22
+- effective include: 9
+- effective review: 27
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (9)
 
 ---
 action: 
@@ -76,6 +76,18 @@ reason: Exact approved Bedford workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Purchase Ledger Expenses Clerk
+company: Allstaff Recruitment - Agency - Permanent
+location: Bedford
+source: JobG8
+job_id: jobg8-2601873
+reason: Exact approved Bedford workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: School Administrator
 company: Thurleigh Primary School
 location: Bedford
@@ -108,7 +120,19 @@ job_id: jobg8-2677511
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (22)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Team Administrator
+company: East London NHS Foundation Trust
+location: BEDFORD, MK40 2NT
+source: NHS Jobs
+job_id: nhs-5799860
+reason: Exact approved Bedford workplace.
+---
+
+## REVIEW (27)
 
 ---
 action: 
@@ -163,10 +187,10 @@ action:
 decision: review
 automatic_decision: review
 title: Bookkeeper
-company: Bennett and Game Recruitment LTD - Agency - Permanent
+company: Hello Recruitment Associates Ltd - Agency - Permanent
 location: Leighton Buzzard
 source: JobG8
-job_id: jobg8-23643_225852511
+job_id: jobg8-2658037
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -174,11 +198,11 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper
-company: Hello Recruitment Associates Ltd - Agency - Permanent
-location: Leighton Buzzard
+title: Bookkeeper - Accountancy Practice
+company: Abacus Consulting - Agency - Permanent
+location: Bedfordshire
 source: JobG8
-job_id: jobg8-2658037
+job_id: jobg8-2554432
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -203,6 +227,30 @@ company: GEMINI RECRUITMENT SERVICES LTD - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-2689398
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Client Bookkeeper - Luton
+company: Pro-Finance - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-2577244
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Conveyancing Legal Assistant
+company: Reed - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-2630111
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -258,6 +306,18 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Finance Assistant
+company: Think Accountancy and Finance - Agency - Permanent
+location: Luton
+source: JobG8
+job_id: jobg8-2580703
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant - PART TIME
 company: Reed - Agency - Permanent
 location: Bedfordshire
@@ -306,11 +366,35 @@ reason: No exact Bedford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Paralegal/Fee Earner - Private Client
+company: Reed - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-2625702
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Payroll Administrator
 company: Oasis Business Personnel Ltd - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-2686523
+reason: No exact Bedford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Practice Bookkeeper - Dunstable
+company: Pro-Finance - Agency - Permanent
+location: Bedfordshire
+source: JobG8
+job_id: jobg8-2585853
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

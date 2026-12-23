@@ -4,7 +4,7 @@
 - Live route: `/nottingham/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
+- automatic include: 5
 - automatic review: 0
-- automatic exclude: 8
-- effective include: 4
+- automatic exclude: 11
+- effective include: 5
 - effective review: 0
-- effective exclude: 8
+- effective exclude: 11
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -52,6 +52,18 @@ reason: Exact approved Nottingham workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Accounts Receivable Assistant
+company: SF Partners - Agency - Permanent
+location: Nottingham
+source: JobG8
+job_id: jobg8-2579868
+reason: Exact approved Nottingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Interim Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Nottingham
@@ -74,7 +86,7 @@ reason: Exact approved Nottingham workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (8)
+## EXCLUDE (11)
 
 ---
 action: 
@@ -92,11 +104,47 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Accounts Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Nottinghamshire
+source: JobG8
+job_id: jobg8-2625753
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Accountant
+company: Elevation Recruitment Group - Agency - Permanent
+location: Nottinghamshire
+source: JobG8
+job_id: jobg8-2714024
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Assistant Management Accountant
 company: SF Partners - Agency - Permanent
 location: Nottinghamshire
 source: JobG8
-job_id: jobg8-2682858
+job_id: jobg8-2715367
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Credit Control Clerk
+company: Distinct Recruitment - Agency - Permanent
+location: Mansfield
+source: JobG8
+job_id: jobg8-2713068
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

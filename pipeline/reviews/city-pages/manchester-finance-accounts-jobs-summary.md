@@ -4,7 +4,7 @@
 - Live route: `/manchester/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
+- automatic include: 12
 - automatic review: 0
-- automatic exclude: 25
-- effective include: 11
+- automatic exclude: 33
+- effective include: 12
 - effective review: 0
-- effective exclude: 25
+- effective exclude: 33
 
-## INCLUDE (11)
+## INCLUDE (12)
 
 ---
 action: 
@@ -113,6 +113,18 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll Administrator
+company: Consula Group LTD - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-2588685
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Administrator
 company: Portfolio Payroll Limited - Agency - Permanent
 location: Manchester
 source: JobG8
@@ -158,7 +170,31 @@ reason: Exact approved Manchester workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (25)
+## EXCLUDE (33)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Recruitment Solutions (North West) Ltd - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2706910
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Robert Walters - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2704179
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
 
 ---
 action: 
@@ -212,6 +248,18 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Assistant Accountant / Bookkeeper
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2691945
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Assistant Management Accountant
 company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
 location: Lancashire
@@ -224,11 +272,35 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Assistant Management Accountant
+company: Nigel Wright Group - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2701043
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Billing Administrator
 company: Gem Partnership Ltd - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2687338
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Billing Administrator
+company: Gibson Hollyhomes - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2577471
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -344,11 +416,23 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Credit Controller (Part Time)
+company: Dot Partners - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2513274
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Credit Controller - 6 Month FTC
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2682776
+job_id: jobg8-2715172
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -372,7 +456,7 @@ title: Finance Assistant
 company: The Portfolio Group - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2677120
+job_id: jobg8-2708933
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -384,7 +468,7 @@ title: Finance Assistant - 3m FTC - Hybrid
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Salford
 source: JobG8
-job_id: jobg8-2682760
+job_id: jobg8-2715181
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -409,6 +493,18 @@ company: Randstad Delivery (GBS) - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2694706
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Part-Qualified Management Accountant
+company: Platinum Recruitment Group - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2632762
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -457,5 +553,17 @@ company: Portfolio Payroll - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2688454
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Accounts Assistant
+company: Belinda Roberts Ltd - Agency - Permanent
+location: Swinton
+source: JobG8
+job_id: jobg8-2476915
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

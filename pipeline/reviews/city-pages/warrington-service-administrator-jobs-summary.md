@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
+- automatic include: 13
 - automatic review: 5
 - automatic exclude: 1
-- effective include: 11
+- effective include: 13
 - effective review: 5
 - effective exclude: 1
 
-## INCLUDE (11)
+## INCLUDE (13)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Reed - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-2699135
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Management Accountant
+company: Robert Walters - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2691440
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -81,6 +93,18 @@ company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-2664248
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Logistics Coordinator
+company: Reed - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2681808
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -202,7 +226,7 @@ title: Payroll Senior Administrator
 company: Butler Rose - Agency - Permanent
 location: Widnes
 source: JobG8
-job_id: jobg8-2678311
+job_id: jobg8-2710368
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 

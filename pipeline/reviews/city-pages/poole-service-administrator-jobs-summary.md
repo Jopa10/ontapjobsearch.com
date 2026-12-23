@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 38
+- automatic include: 16
+- automatic review: 41
 - automatic exclude: 0
-- effective include: 14
-- effective review: 38
+- effective include: 16
+- effective review: 41
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (16)
 
 ---
 action: 
@@ -81,6 +81,18 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-2701734
+reason: Exact approved Poole workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant - Poole - up to &;28,000 + good bens
+company: Bond Williams - Agency - Permanent
+location: Poole
+source: JobG8
+job_id: jobg8-2711886
 reason: Exact approved Poole workplace.
 ---
 
@@ -160,6 +172,18 @@ reason: Exact approved Poole workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Patient Safety Administrator
+company: Dorset HealthCare University NHS Foundation Trust
+location: Poole, BH17 0RL
+source: NHS Jobs
+job_id: nhs-5806606
+reason: Exact approved Poole workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Clerk
 company: McGinnis Loy Associates Ltd - Agency - Permanent
 location: Poole
@@ -192,7 +216,7 @@ job_id: jobg8-23643_225925987
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (38)
+## REVIEW (41)
 
 ---
 action: 
@@ -226,7 +250,7 @@ title: Accounts Assistant - ready to step into a software space?
 company: HYERED LIMITED - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2681216
+job_id: jobg8-2713813
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -286,7 +310,19 @@ title: Assistant Accountant
 company: Michael Page Finance - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2677998
+job_id: jobg8-2710001
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Michael Page Finance - Agency - Permanent
+location: Ferndown
+source: JobG8
+job_id: jobg8-2601474
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -382,7 +418,7 @@ title: Digital Performance Producer
 company: RNLI - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2680710
+job_id: jobg8-2713321
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -414,11 +450,35 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Junior Accountant - Payroll & Finance - REMOTE - up to &;42,000
+company: Bond Williams - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2689774
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Accounts Assistant
 company: Reed - Agency - Permanent
 location: Ferndown
 source: JobG8
 job_id: jobg8-2675007
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Cashier / Accounts Assistant
+company: Jobshop UK Limited - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2604200
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

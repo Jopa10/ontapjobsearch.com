@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 0
+- automatic include: 20
+- automatic review: 1
 - automatic exclude: 0
-- effective include: 16
-- effective review: 0
+- effective include: 20
+- effective review: 1
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (20)
 
 ---
 action: 
@@ -40,11 +40,35 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-2712671
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Accounts Assistant (Hybrid)
 company: Yolk Recruitment Ltd - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-2660203
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Accountant (Hybrid)
+company: Yolk Recruitment Ltd - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-2696176
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -104,7 +128,7 @@ title: Credit Controller
 company: Môrwell Talent Solutions - Agency - Permanent
 location: Cardiff
 source: JobG8
-job_id: jobg8-2680406
+job_id: jobg8-2712975
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -216,6 +240,42 @@ job_id: jobg8-2700236
 reason: Approved conservative Cardiff launch catchment.
 ---
 
-## REVIEW (0)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Technical Support Administrator/Technical Project Coordinator
+company: Proman UK - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-2701078
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Vehicle Logistics Planner
+company: Reed - Agency - Permanent
+location: Cardiff
+source: JobG8
+job_id: jobg8-2706505
+reason: Approved conservative Cardiff launch catchment.
+---
+
+## REVIEW (1)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Billing Clerk
+company: Robert Half - Agency - Permanent
+location: South Glamorgan
+source: JobG8
+job_id: jobg8-2591544
+reason: No approved Cardiff catchment rule matched; local review required.
+---
 
 ## EXCLUDE (0)

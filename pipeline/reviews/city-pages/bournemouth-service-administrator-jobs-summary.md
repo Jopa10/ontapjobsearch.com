@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 43
+- automatic review: 48
 - automatic exclude: 0
 - effective include: 9
-- effective review: 43
+- effective review: 48
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: nhs-5793731
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (43)
+## REVIEW (48)
 
 ---
 action: 
@@ -210,11 +210,23 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Assistant - Poole - up to &;28,000 + good bens
+company: Bond Williams - Agency - Permanent
+location: Poole
+source: JobG8
+job_id: jobg8-2711886
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Accounts Assistant - ready to step into a software space?
 company: HYERED LIMITED - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2681216
+job_id: jobg8-2713813
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -274,7 +286,19 @@ title: Assistant Accountant
 company: Michael Page Finance - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2677998
+job_id: jobg8-2710001
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Bookkeeper
+company: Michael Page Finance - Agency - Permanent
+location: Ferndown
+source: JobG8
+job_id: jobg8-2601474
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -322,7 +346,7 @@ title: Digital Performance Producer
 company: RNLI - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2680710
+job_id: jobg8-2713321
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -366,11 +390,35 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: Junior Accountant - Payroll & Finance - REMOTE - up to &;42,000
+company: Bond Williams - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2689774
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Legal Accounts Assistant
 company: Reed - Agency - Permanent
 location: Ferndown
 source: JobG8
 job_id: jobg8-2675007
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Cashier / Accounts Assistant
+company: Jobshop UK Limited - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2604200
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 
@@ -443,6 +491,18 @@ company: University Hospitals Dorset NHS Foundation Trust
 location: Poole, BH12 5AG
 source: NHS Jobs
 job_id: nhs-5799644
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Patient Safety Administrator
+company: Dorset HealthCare University NHS Foundation Trust
+location: Poole, BH17 0RL
+source: NHS Jobs
+job_id: nhs-5806606
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/southampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 62
-- automatic exclude: 19
-- effective include: 12
-- effective review: 62
-- effective exclude: 19
+- automatic include: 15
+- automatic review: 67
+- automatic exclude: 23
+- effective include: 15
+- effective review: 67
+- effective exclude: 23
 
-## INCLUDE (12)
+## INCLUDE (15)
 
 ---
 action: 
@@ -45,6 +45,18 @@ company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
 location: Southampton, SO16 4GX
 source: NHS Jobs
 job_id: nhs-5803807
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Management Accountant
+company: Michael Page Finance - Agency - Permanent
+location: Southampton
+source: JobG8
+job_id: jobg8-2633382
 reason: Approved Southampton catchment.
 ---
 
@@ -80,7 +92,7 @@ title: Complex Injury Paralegal
 company: Keoghs LLP - Agency - Permanent
 location: Southampton
 source: JobG8
-job_id: jobg8-2694944
+job_id: jobg8-2707525
 reason: Approved Southampton catchment.
 ---
 
@@ -100,11 +112,35 @@ reason: Approved Southampton catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Personal Assistant
-company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
-location: Southampton, SO14 0YG
-source: NHS Jobs
-job_id: nhs-5786178
+title: Payroll Assistant
+company: Michael Page Finance - Agency - Permanent
+location: Southampton
+source: JobG8
+job_id: jobg8-2580093
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Clerk
+company: Michael Page Finance - Agency - Permanent
+location: Southampton
+source: JobG8
+job_id: jobg8-2704111
+reason: Approved Southampton catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Purchase Ledger Administrator
+company: Amour Recruitment - Agency - Permanent
+location: Southampton
+source: JobG8
+job_id: jobg8-2706375
 reason: Approved Southampton catchment.
 ---
 
@@ -168,7 +204,7 @@ job_id: jobg8-23643_225948966
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (62)
+## REVIEW (67)
 
 ---
 action: 
@@ -234,30 +270,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Activities Coordinator - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225853668
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Admin Assistant
-company: Denholm Industrial Services Ltd - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225754281
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator
 company: Victim Support - Agency - Permanent
 location: Hampshire
@@ -275,6 +287,18 @@ company: Office Angels - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225936867
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Sheridan Maine - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-2685422
 reason: Broad location; review before city inclusion.
 ---
 
@@ -366,11 +390,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Counselling Coordinator
-company: Macular Society - Agency - Permanent
+title: Credit Controller
+company: Sheridan Maine - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2656457
+job_id: jobg8-2599778
 reason: Broad location; review before city inclusion.
 ---
 
@@ -454,7 +478,7 @@ title: Finance Administrator
 company: The Niche Partnership - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2681575
+job_id: jobg8-2714085
 reason: Broad location; review before city inclusion.
 ---
 
@@ -478,7 +502,7 @@ title: Finance Assistant
 company: The Niche Partnership - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2682257
+job_id: jobg8-2714770
 reason: Broad location; review before city inclusion.
 ---
 
@@ -491,6 +515,18 @@ company: CMD Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225932369
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Financial Services Administrator
+company: Premier Jobs UK Limited - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-2461915
 reason: Broad location; review before city inclusion.
 ---
 
@@ -558,6 +594,18 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Legal Secretary or Paralegal - Agricultural, Commercial & Residential Property
+company: 360 Recruitment - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-2592432
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Marketing & Communications Manager
 company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
@@ -574,7 +622,7 @@ title: Marketing & Communications Manager
 company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2679262
+job_id: jobg8-2711226
 reason: Broad location; review before city inclusion.
 ---
 
@@ -690,6 +738,18 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
+title: Private Client Paralegal
+company: Clear Legal & Financial Recruitment - Agency - Permanent
+location: Emsworth
+source: JobG8
+job_id: jobg8-2615739
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Project Coordinator
 company: Wild Recruitment - Agency - Permanent
 location: Hampshire
@@ -719,6 +779,30 @@ company: The Niche Partnership - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-2688025
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger and Finance Assistant
+company: Trescal Limited - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-2712149
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger Assistant
+company: CMA Recruitment Group - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-2626187
 reason: Broad location; review before city inclusion.
 ---
 
@@ -835,6 +919,18 @@ action:
 decision: review
 automatic_decision: review
 title: Service Advisor
+company: The Recruitment Solution (London) Ltd - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-2714988
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
 company: The Solution Auto - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -914,7 +1010,7 @@ job_id: jobg8-2696120
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (19)
+## EXCLUDE (23)
 
 ---
 action: 
@@ -937,6 +1033,18 @@ company: Sheridan Maine - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-2687304
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Receivable - French speaking
+company: CMA Recruitment Group - Agency - Permanent
+location: Fareham
+source: JobG8
+job_id: jobg8-2590952
 reason: Separate employment market.
 ---
 
@@ -1016,6 +1124,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Finance Administrator- Sage 200
+company: Office Angels - Agency - Permanent
+location: Andover
+source: JobG8
+job_id: jobg8-2603130
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Freight Coordinator
 company: WR Logistics - Agency - Permanent
 location: Eastleigh
@@ -1064,6 +1184,30 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Marketing Executive - Brand Services and Demand Generation
+company: 100% IT Recruitment Ltd - Agency - Permanent
+location: Basingstoke
+source: JobG8
+job_id: jobg8-2592474
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Executive - Vendor & Demand Generation
+company: 100% IT Recruitment Ltd - Agency - Permanent
+location: Basingstoke
+source: JobG8
+job_id: jobg8-2631571
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Operations Co-ordinator
 company: Amour Recruitment - Agency - Permanent
 location: Portsmouth
@@ -1080,7 +1224,7 @@ title: Part Time Purchase Ledger
 company: Cluett Reeve Ltd - Agency - Permanent
 location: Fareham
 source: JobG8
-job_id: jobg8-2678387
+job_id: jobg8-2710720
 reason: Separate employment market.
 ---
 
@@ -1092,7 +1236,7 @@ title: Payroll Administrator
 company: Sheridan Maine - Agency - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-2681644
+job_id: jobg8-2714344
 reason: Separate employment market.
 ---
 
@@ -1116,7 +1260,7 @@ title: Purchase Ledger
 company: CMA Recruitment Group - Agency - Permanent
 location: Fareham
 source: JobG8
-job_id: jobg8-2679454
+job_id: jobg8-2711668
 reason: Separate employment market.
 ---
 

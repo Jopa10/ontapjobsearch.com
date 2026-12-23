@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 35
+- automatic review: 39
 - automatic exclude: 0
 - effective include: 2
-- effective review: 35
+- effective review: 39
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: jobg8-23643_225949872
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (35)
+## REVIEW (39)
 
 ---
 action: 
@@ -71,6 +71,18 @@ company: Arnett UK - Agency - Contract
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225947920
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk
+company: Michael Page Finance - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-2634846
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -126,18 +138,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Administrative assistant
-company: Black Country Healthcare NHS Foundation Trust
-location: wednesbury, WS10 9JF
-source: NHS Jobs
-job_id: nhs-5795013
-reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrative Assistant (Maternity Cover)
 company: Fallings Park Primary School
 location: Wolverhampton
@@ -174,6 +174,30 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Administrator
+company: Mitchell Adam - Agency - Permanent
+location: Dudley
+source: JobG8
+job_id: jobg8-2713896
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Wednesbury
+source: JobG8
+job_id: jobg8-2635191
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Assistant Accountant
 company: Robert Half - Agency - Permanent
 location: Oldbury
@@ -198,6 +222,18 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: BMW Assistant Accountant
+company: Sytner Group - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-2639313
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: BMW Service Advisor
 company: Sytner - Company - Permanent
 location: Wolverhampton
@@ -214,7 +250,7 @@ title: BMW Service Advisor
 company: Sytner Group - Agency - Permanent
 location: Wolverhampton
 source: JobG8
-job_id: jobg8-2677712
+job_id: jobg8-2709845
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -306,18 +342,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: GP Receptionist
-company: Cannock Road Medical Practice
-location: Wolverhampton, WV11 2RF
-source: NHS Jobs
-job_id: nhs-5800424
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: HR Officer - Wolverhampton
 company: Equitas Group - Agency - Permanent
 location: Wolverhampton
@@ -354,11 +378,35 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Medical Receptionist / Admin
+company: Swanpool Medical Centre
+location: Tipton, DY4 0SZ
+source: NHS Jobs
+job_id: nhs-5806781
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Pastoral Admin Assistant
 company: Wolverhampton Girls' High School
 location: Wolverhampton
 source: Teaching Vacancies
 job_id: teaching-vacancies-pastoral-admin-assistant-wolverhampton-girls-high-school-wolverhampton-west-midlands
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Purchase Ledger
+company: Reed - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-2709897
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -390,18 +438,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Clerk
-company: Reed - Agency - Permanent
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-2702678
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Safeguarding and Wellbeing Administrator
 company: Bristnall Hall Academy
 location: Oldbury
@@ -426,11 +462,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Senior Administrator
-company: The Dudley Group NHS Foundation Trust
-location: Brierley Hill, DY5 1RU
+title: Senior Receptionist
+company: Bean Medical Practice
+location: West Bromwich, B71 3AS
 source: NHS Jobs
-job_id: nhs-5796773
+job_id: nhs-5807780
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -467,6 +503,18 @@ company: Black Country Healthcare NHS Foundation Trust
 location: Dudley, DY1 1RN
 source: NHS Jobs
 job_id: nhs-5802645
+reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Team Administrator
+company: Black Country Healthcare NHS Foundation Trust
+location: Oldbury, B69 1EJ
+source: NHS Jobs
+job_id: nhs-5806172
 reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
 ---
 

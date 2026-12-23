@@ -214,7 +214,7 @@ title: Office Manager
 company: Robert Half - Agency - Permanent
 location: Bridgend
 source: JobG8
-job_id: jobg8-2681003
+job_id: jobg8-2713518
 reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
 ---
 
