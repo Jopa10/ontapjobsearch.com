@@ -13,6 +13,7 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 from scripts import publish_verified_pages_live_config as configured
 from scripts.slice_catalog import category_meta
+from scripts.publication_guard_removals import reconcile_primary, verified_guard_removals
 from whatjobs.trial_policy import trial_advertiser_excluded
 
 ROOT=Path(__file__).resolve().parents[2]
@@ -29,13 +30,15 @@ def write(path,value):
     finally:
         tmp.unlink(missing_ok=True)
 
-def check_package(receipt,scope_rows,*,today,limit):
+def check_package(receipt,scope_rows,*,today,limit,verified_removals=None):
     assert receipt['date']==today.isoformat(), 'Stale supplier package'
     assert receipt['limit']==limit and limit in (250,500,750), 'Unexpected trial limit'
     assert re.fullmatch(r'[0-9a-f-]{36}',receipt['runId'])
     primary={s['scope']:s['jobg8_ids'] for s in receipt['primaryScopes']}
     actual={s:[r['job_id'] for r in rows if r['source']=='JobG8'] for s,rows in scope_rows.items()}
-    assert actual==primary, 'Current publisher JobG8 scope inventory changed'
+    removed=reconcile_primary(primary,actual,verified_removals or {})
+    if removed:
+        print('WHATJOBS_VERIFIED_GUARD_REMOVALS',json.dumps(removed,sort_keys=True))
     assert not any(r['source']=='WhatJobs' for rows in scope_rows.values() for r in rows), 'Unexpected incumbent WhatJobs data'
     existing={r['job_id'] for rows in scope_rows.values() for r in rows}
     seen=set(); added={s:[] for s in scope_rows}
@@ -112,7 +115,15 @@ def main():
     assert len(mappings)==len(configured.core.MAPPINGS)
     assert all(str(path).startswith('app/') and path.suffix=='.json' for path in mappings.values())
     scope_rows={scope:read(ROOT/path) for scope,path in mappings.items()}
-    additions=check_package(receipt,scope_rows,today=today,limit=args.limit)
+    primary={s['scope']:s['jobg8_ids'] for s in receipt['primaryScopes']}
+    verified_removals={}
+    for mapping in configured.core.MAPPINGS:
+        scope=f'{mapping.category}:{mapping.region}'
+        live_ids={r['job_id'] for r in scope_rows[scope] if r['source']=='JobG8'}
+        if set(primary.get(scope,()))-live_ids:
+            verified_removals[scope]=verified_guard_removals(ROOT/mapping.source,live_ids)
+    additions=check_package(receipt,scope_rows,today=today,limit=args.limit,
+                            verified_removals=verified_removals)
     old=read(ROOT/'generated/published-jobs.json')
     old_alias=read(ROOT/'generated/published-job-canonical-ids.json')
     with tempfile.TemporaryDirectory(prefix='whatjobs-publication-') as temp:
@@ -132,3 +143,4 @@ def main():
         changed=promote(ROOT,stage,mappings)
     print('WHATJOBS_PUBLICATION_STAGED',len(receipt['records']),'canonical additions;',changed,'verified local file changes')
 if __name__=='__main__': main()
+
