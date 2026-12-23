@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 15
+- automatic review: 16
 - automatic exclude: 0
 - effective include: 11
-- effective review: 15
+- effective review: 16
 - effective exclude: 0
 
 ## INCLUDE (11)
@@ -156,7 +156,7 @@ job_id: jobg8-2697871
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (15)
+## REVIEW (16)
 
 ---
 action: 
@@ -335,6 +335,18 @@ company: The Laurus Trust
 location: Cheadle
 source: Teaching Vacancies
 job_id: teaching-vacancies-trust-finance-administrator-the-laurus-trust
+reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Welding Coordinator
+company: Hyde Group Ltd
+location: dukinfield
+source: WhatJobs
+job_id: whatjobs-371549cb966ac4ccadc48afe58a182d3af8d3f5f35bf6c0ff9a483592e434207
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

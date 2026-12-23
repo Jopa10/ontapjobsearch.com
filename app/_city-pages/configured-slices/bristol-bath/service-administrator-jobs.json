@@ -1830,5 +1830,26 @@
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
     "posted_date_basis": "source"
+  },
+  {
+    "title": "Administrator",
+    "job_id": "whatjobs-afdfd9bc2fa79e404410fa046638372e5c131c4e2378f4893103fcd66e9c6de7",
+    "region": "Bristol & Bath",
+    "source": "WhatJobs",
+    "company": "JDR - Just Dynamic Recruitment",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "bristol",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4326535__4280?utm_source=4280&utm_medium=feed&keyword=Administrator&location=bristol&geoID=9617",
+    "salary_max": "14.45",
+    "salary_min": "",
+    "description": "WE ARE RECRUITING - ADMINISTRATOR\n\nJDR is currently recruiting for an Administrator to join our client's team in Avonmouth (BS11)!\n\nLocation: Avonmouth, BS11\nHours: Monday - Friday, 8am - 4pm\n\nRequirements:\n- Previous SAP experience is essential.\n- Good attention to detail.\n- Confident with administrative tasks.\n\nDuties will include:\n- Data entry.\n- Processing customer orders.\n- General administration duties.\n\nInterested? Ap...\n\nWHJS1_UKTJ",
+    "posted_date": "2026-12-22",
+    "salary_text": "Up to £14.45 per hour",
+    "closing_date": "",
+    "salary_period": "hourly",
+    "advertiser_name": "JDR - Just Dynamic Recruitment",
+    "employment_type": "Temporary Contract",
+    "posted_date_basis": "source"
   }
 ]

@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 18
 - automatic review: 8
-- automatic exclude: 54
+- automatic exclude: 55
 - effective include: 18
 - effective review: 8
-- effective exclude: 54
+- effective exclude: 55
 
 ## INCLUDE (18)
 
@@ -338,7 +338,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (54)
+## EXCLUDE (55)
 
 ---
 action: 
@@ -397,6 +397,18 @@ company: NHS Central East ICB
 location: Ely, Cambridge, CB7 4EA
 source: NHS Jobs
 job_id: nhs-5800902
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Agricultural Paralegal
+company: LJ Recruitment Limited
+location: huntingdon
+source: WhatJobs
+job_id: whatjobs-c613771ae7393710c33c2a0a9c87d60bec2b6f6cb978ff64be00b70928b922b9
 reason: Separate employment market.
 ---
 

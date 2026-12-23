@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 11
+- automatic review: 13
 - automatic exclude: 0
 - effective include: 13
-- effective review: 11
+- effective review: 13
 - effective exclude: 0
 
 ## INCLUDE (13)
@@ -180,7 +180,7 @@ job_id: jobg8-2660395
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (11)
+## REVIEW (13)
 
 ---
 action: 
@@ -211,6 +211,18 @@ action:
 decision: review
 automatic_decision: review
 title: BOM Administrator
+company: Consortium Professional Recruitment
+location: hessle
+source: WhatJobs
+job_id: whatjobs-300866ab2b1b13296398e264bdf680a35a73dd8a7ed9b9108fc72bced58212a9
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BOM Administrator
 company: Consortium Professional Recruitment - Agency - Permanent
 location: Hessle
 source: JobG8
@@ -227,6 +239,18 @@ company: SaB Consulting Yorkshire Limited - Agency - Permanent
 location: Beverley
 source: JobG8
 job_id: jobg8-23643_225731702
+reason: No approved Hull catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Commercial Administrator
+company: Consortium Professional Recruitment
+location: driffield, north humberside
+source: WhatJobs
+job_id: whatjobs-12b478dc7b00ed37a02e0e772d988ec16ff4383472f281408e85b492aa39403d
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

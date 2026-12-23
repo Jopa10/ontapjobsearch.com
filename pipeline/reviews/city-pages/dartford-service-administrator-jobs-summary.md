@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 89
-- automatic exclude: 37
+- automatic review: 91
+- automatic exclude: 38
 - effective include: 10
-- effective review: 89
-- effective exclude: 37
+- effective review: 91
+- effective exclude: 38
 
 ## INCLUDE (10)
 
@@ -144,7 +144,7 @@ job_id: nhs-5744526
 reason: Exact approved Dartford workplace.
 ---
 
-## REVIEW (89)
+## REVIEW (91)
 
 ---
 action: 
@@ -882,6 +882,18 @@ reason: The stated location is broader or less specific than the approved Dartfo
 action: 
 decision: review
 automatic_decision: review
+title: Office Manager
+company: Get Staffed Online Recruitment
+location: swanley, kent
+source: WhatJobs
+job_id: whatjobs-1ccc6541b18324ba66438127b79d8626da3ec20db79bdf60238919d23aecacb8
+reason: The stated location is broader or less specific than the approved Dartford employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Time Bookkeeper & Payroll Assistant
 company: TPF Recruitment - Agency - Permanent
 location: Kent
@@ -1086,6 +1098,18 @@ reason: No approved Dartford employment-market rule matched the stated location;
 action: 
 decision: review
 automatic_decision: review
+title: Sales Ledger Clerk
+company: Divalentinecalver Recruitment Ltd
+location: tonbridge
+source: WhatJobs
+job_id: whatjobs-7f4ccbb97e7cbd409757747cb79777b8c52ffe44d70b3371e90f4de8d7a2821f
+reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Scheduling Administrator
 company: Netbox Recruitment - Agency - Permanent
 location: Kent
@@ -1214,7 +1238,7 @@ job_id: nhs-5799205
 reason: No approved Dartford employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (37)
+## EXCLUDE (38)
 
 ---
 action: 
@@ -1273,6 +1297,18 @@ company: Kent and Medway Mental Health NHS Trust
 location: Ashford, Kent, TN25 4BY
 source: NHS Jobs
 job_id: nhs-5798401
+reason: The stated workplace belongs outside the approved Dartford employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Management Accountant
+company: Command Recruitment
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-4ad304506a31a73885dbd19c4ac53160b4b405e0b1837b633c07015c7083be19
 reason: The stated workplace belongs outside the approved Dartford employment market.
 ---
 

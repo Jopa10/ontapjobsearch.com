@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 88
+- automatic review: 89
 - automatic exclude: 0
 - effective include: 3
-- effective review: 88
+- effective review: 89
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: jobg8-2712528
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (88)
+## REVIEW (89)
 
 ---
 action: 
@@ -611,6 +611,18 @@ company: Mission 4 Recruitment Ltd - Agency - Permanent
 location: St. Albans
 source: JobG8
 job_id: jobg8-2684226
+reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Places for People
+location: hoddesdon
+source: WhatJobs
+job_id: whatjobs-e3b6f14c6b102277a3c978e75de93a0ca8dff2ce20a537e845bf4c9a5e3d07aa
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 

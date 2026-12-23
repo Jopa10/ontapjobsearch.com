@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 7
 - automatic review: 0
-- automatic exclude: 2
+- automatic exclude: 3
 - effective include: 7
 - effective review: 0
-- effective exclude: 2
+- effective exclude: 3
 
 ## INCLUDE (7)
 
@@ -110,7 +110,7 @@ reason: Exact approved Birmingham workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (2)
+## EXCLUDE (3)
 
 ---
 action: 
@@ -133,5 +133,17 @@ company: Morgan Parkes Recruitment Limited - Agency - Permanent
 location: Solihull
 source: JobG8
 job_id: jobg8-2691631
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Project Manager
+company: Keystream Group Limited
+location: london
+source: WhatJobs
+job_id: whatjobs-ac79cbce84c7cd3010200a3bab0b71730a9d155af39dabca3f81507ff437a952
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

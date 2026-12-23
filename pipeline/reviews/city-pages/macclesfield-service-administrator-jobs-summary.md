@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 20
+- automatic review: 22
 - automatic exclude: 0
 - effective include: 2
-- effective review: 20
+- effective review: 22
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: teaching-vacancies-vi-support-administrator
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (20)
+## REVIEW (22)
 
 ---
 action: 
@@ -143,6 +143,18 @@ company: Reed - Agency - Permanent
 location: Nantwich
 source: JobG8
 job_id: jobg8-2713895
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Chemical Operations Coordinator
+company: Li Ca Scientific Recruitment
+location: knutsford
+source: WhatJobs
+job_id: whatjobs-9bebbe065bad6fbd24ccb89ce51042b79bc8578696dfc8784453391f95343cc6
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -287,6 +299,18 @@ company: Kenneth Brian Associates Limited - Agency - Permanent
 location: Wilmslow
 source: JobG8
 job_id: jobg8-2686676
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Senior Administrator
+company: ECS Recruitment Consultants Ltd
+location: wilmslow
+source: WhatJobs
+job_id: whatjobs-5f4bf8c87923794979757a6e3b1e53a1c217d65dd4b84e226a8f0d9eeb2ecba2
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

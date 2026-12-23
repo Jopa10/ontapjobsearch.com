@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 14
 - automatic review: 42
-- automatic exclude: 57
+- automatic exclude: 58
 - effective include: 14
 - effective review: 42
-- effective exclude: 57
+- effective exclude: 58
 
 ## INCLUDE (14)
 
@@ -698,7 +698,7 @@ job_id: jobg8-2705802
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (57)
+## EXCLUDE (58)
 
 ---
 action: 
@@ -721,6 +721,18 @@ company: KCR Solutions - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2707043
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: LUXE Recruitment Ltd
+location: darlington
+source: WhatJobs
+job_id: whatjobs-655cf2be2e6925b3dbb789c842a3d583115f63fb75f464d275047b0af4b582a6
 reason: Separate employment market.
 ---
 

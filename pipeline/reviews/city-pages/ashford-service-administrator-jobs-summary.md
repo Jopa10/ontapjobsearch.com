@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 131
+- automatic review: 134
 - automatic exclude: 0
 - effective include: 5
-- effective review: 131
+- effective review: 134
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: teaching-vacancies-finance-officer-the-norton-knatchbull-school-ashford-
 reason: Exact approved Ashford workplace.
 ---
 
-## REVIEW (131)
+## REVIEW (134)
 
 ---
 action: 
@@ -299,6 +299,18 @@ company: Office Angels - Agency - Permanent
 location: Tonbridge
 source: JobG8
 job_id: jobg8-2628996
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Management Accountant
+company: Command Recruitment
+location: maidstone
+source: WhatJobs
+job_id: whatjobs-4ad304506a31a73885dbd19c4ac53160b4b405e0b1837b633c07015c7083be19
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 
@@ -1074,6 +1086,18 @@ reason: No exact Ashford workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Office Manager
+company: Get Staffed Online Recruitment
+location: swanley, kent
+source: WhatJobs
+job_id: whatjobs-1ccc6541b18324ba66438127b79d8626da3ec20db79bdf60238919d23aecacb8
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: PA to the Chair, CEO and CFO
 company: Office Angels - Agency - Permanent
 location: Tunbridge Wells
@@ -1451,6 +1475,18 @@ company: DivalentineCalver Recruitment - Agency - Permanent
 location: Tonbridge
 source: JobG8
 job_id: jobg8-23643_225941982
+reason: No exact Ashford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Ledger Clerk
+company: Divalentinecalver Recruitment Ltd
+location: tonbridge
+source: WhatJobs
+job_id: whatjobs-7f4ccbb97e7cbd409757747cb79777b8c52ffe44d70b3371e90f4de8d7a2821f
 reason: No exact Ashford workplace matched; local geographic review is required.
 ---
 

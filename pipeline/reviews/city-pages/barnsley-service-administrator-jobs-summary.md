@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 3
 - automatic review: 15
-- automatic exclude: 46
+- automatic exclude: 51
 - effective include: 3
 - effective review: 15
-- effective exclude: 46
+- effective exclude: 51
 
 ## INCLUDE (3)
 
@@ -242,7 +242,19 @@ job_id: jobg8-2705806
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (46)
+## EXCLUDE (51)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Beyond Talent Solutions Limited
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-ae98378aa9a1c7e303ca4329e00876c14a8cbf9b96def2a40a84b7d812acf718
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -277,6 +289,18 @@ company: Michael Page Finance - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2691956
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Clerk
+company: Beyond Talent Solutions Limited
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-45819ff0d25843d532a844a9d05a9fd484634ceb64f28bbfa266cc458345f808
 reason: Separate employment market.
 ---
 
@@ -549,6 +573,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: E-Commerce Marketing Assistant
+company: Back 2 Work
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-694e800ab8ef56accfa9ae12169075803fb60ca4ed7c96ac16870c92aa64d415
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: E-Commerce Marketing Assistant
 company: Back TO Work - Agency - Permanent
 location: Sheffield
 source: JobG8
@@ -680,6 +716,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Payroll Controls Officer
+company: Lynx Employment Services Ltd
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-106341f883b96d9d3cd72d85e2c277f1db64bdedef9f3da31a177f97980bf91f
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Payroll Controls Officer - Local Authority
 company: Reed - Agency - Permanent
 location: Sheffield
@@ -781,6 +829,18 @@ company: Hamilton Woods - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225934908
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Student Health Enablement Coordinator - Maternity Cover
+company: The Sheffield College
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-22184d0533215896d408c953f6e5ec43fbbbd6cf27be936e3566518a3d67b532
 reason: Separate employment market.
 ---
 

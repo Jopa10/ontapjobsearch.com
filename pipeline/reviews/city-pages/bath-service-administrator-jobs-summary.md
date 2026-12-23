@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 100
+- automatic review: 102
 - automatic exclude: 0
 - effective include: 10
-- effective review: 100
+- effective review: 102
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225909310
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (100)
+## REVIEW (102)
 
 ---
 action: 
@@ -335,6 +335,18 @@ company: Hanham Woods Academy
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-pastoral
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: JDR - Just Dynamic Recruitment
+location: bristol
+source: WhatJobs
+job_id: whatjobs-afdfd9bc2fa79e404410fa046638372e5c131c4e2378f4893103fcd66e9c6de7
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -851,6 +863,18 @@ company: LJ Recruitment - Agency - Permanent
 location: Somerset
 source: JobG8
 job_id: jobg8-2709208
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Legal Secretary
+company: LJ Recruitment Limited
+location: bristol
+source: WhatJobs
+job_id: whatjobs-5065f311be1effc75f15f76ccaddaf3ba696d1f004c09fbaaf7f437eacc45923
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

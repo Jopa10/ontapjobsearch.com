@@ -4,7 +4,7 @@
 - Live route: `/warwick/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 74
+- automatic include: 6
+- automatic review: 75
 - automatic exclude: 0
-- effective include: 5
-- effective review: 74
+- effective include: 6
+- effective review: 75
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (6)
 
 ---
 action: 
@@ -76,6 +76,18 @@ reason: Exact approved Warwick workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Home Administrator
+company: Runwood Care Homes
+location: warwick
+source: WhatJobs
+job_id: whatjobs-dd62892842e9cca8a34eed538f8348b656497997071c182583efb9053c4ca631
+reason: Exact approved Warwick workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Sales Account Manager
 company: Live Recruitment - Agency - Permanent
 location: Warwick
@@ -84,7 +96,7 @@ job_id: jobg8-2696082
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (74)
+## REVIEW (75)
 
 ---
 action: 
@@ -647,6 +659,18 @@ company: 3 Point Recruitment - Agency - Permanent
 location: Leamington Spa
 source: JobG8
 job_id: jobg8-2686357
+reason: No exact Warwick workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Coordinator
+company: Macfarlane Packaging
+location: coventry
+source: WhatJobs
+job_id: whatjobs-7a5251b0a0982730778acbd723649be209027203ae51f6ac80f531c18a3c6590
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

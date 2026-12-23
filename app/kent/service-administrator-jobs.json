@@ -2251,5 +2251,26 @@
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
     "posted_date_basis": "source"
+  },
+  {
+    "title": "Office Manager",
+    "job_id": "whatjobs-1ccc6541b18324ba66438127b79d8626da3ec20db79bdf60238919d23aecacb8",
+    "region": "Kent",
+    "source": "WhatJobs",
+    "company": "Get Staffed Online Recruitment",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "swanley, kent",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4321421__4280?utm_source=4280&utm_medium=feed&keyword=Office-Manager&location=swanley-kent&geoID=541",
+    "salary_max": "25999.0",
+    "salary_min": "25999.0",
+    "description": "Our client is a well-established charity which, for the last 25 years, has been enabling individuals to have 'bigger voices and better lives'.\n\nTheir approach is person-centred, empowering and rights-focussed. They place a strong value on supporting people to be as independent as possible.\n\nThey believe that being fair, valuing diversity and involving people are extremely important. These are their va...\n\nWHJS1_UKTJ",
+    "posted_date": "2026-12-19",
+    "salary_text": "£25999 per year",
+    "closing_date": "",
+    "salary_period": "annual",
+    "advertiser_name": "Get Staffed Online Recruitment",
+    "employment_type": "Permanent Contract",
+    "posted_date_basis": "source"
   }
 ]

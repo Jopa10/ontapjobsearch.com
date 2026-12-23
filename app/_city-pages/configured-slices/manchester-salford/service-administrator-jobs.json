@@ -1405,5 +1405,26 @@
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
     "posted_date_basis": "source"
+  },
+  {
+    "title": "Service Planner",
+    "job_id": "whatjobs-d9af2a0ebd67ed68a4a5068e18a7bfe9abb8aa9f01a802677c75c95b858a5704",
+    "region": "Greater Manchester - Manchester & Salford",
+    "source": "WhatJobs",
+    "company": "MURVILLE CONSULTANCY LIMITED",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "manchester",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4325903__4280?utm_source=4280&utm_medium=feed&keyword=Service-Planner&location=manchester&geoID=19285",
+    "salary_max": "35000.0",
+    "salary_min": "35000.0",
+    "description": "Job description:\n\nMy client is a multi-discipline engineering group. Due to their continued growth they are seeking a highly motivated and detail-oriented Service Planner to join their FM team.\n\nJob Description\n\nThe Coordinator is responsible for managing and coordinating reactive maintenance requests to ensure repairs are completed efficiently, safely, and within agreed service level agreements (SLAs)....\n\nWHJS1_UKTJ",
+    "posted_date": "2026-12-22",
+    "salary_text": "£35000 per year",
+    "closing_date": "",
+    "salary_period": "annual",
+    "advertiser_name": "MURVILLE CONSULTANCY LIMITED",
+    "employment_type": "Permanent Contract",
+    "posted_date_basis": "source"
   }
 ]

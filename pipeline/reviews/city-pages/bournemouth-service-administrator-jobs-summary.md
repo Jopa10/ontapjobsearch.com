@@ -4,7 +4,7 @@
 - Live route: `/bournemouth/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 48
+- automatic include: 11
+- automatic review: 50
 - automatic exclude: 0
-- effective include: 9
-- effective review: 48
+- effective include: 11
+- effective review: 50
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (11)
 
 ---
 action: 
@@ -100,11 +100,35 @@ reason: Exact approved Bournemouth workplace.
 action: 
 decision: include
 automatic_decision: include
+title: HR Administrator
+company: Jigsaw Specialist Recruitment
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-14fc1db8d13b81a100502b21e8d4b1ea89aa5ce22caa5bb38c0b74328c2becb5
+reason: Exact approved Bournemouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Operations Administrator - Building and Maintenance
 company: Two Six Recruitment Limited - Agency - Permanent
 location: Bournemouth
 source: JobG8
 job_id: jobg8-2562545
+reason: Exact approved Bournemouth workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll and Pension Administrator
+company: Jigsaw Specialist Recruitment
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-684a75f0f297beaac6d000d0c88b5ce3ddcc9382592f7e2858374e8e4dadcd26
 reason: Exact approved Bournemouth workplace.
 ---
 
@@ -132,7 +156,7 @@ job_id: nhs-5793731
 reason: Exact approved Bournemouth workplace.
 ---
 
-## REVIEW (48)
+## REVIEW (50)
 
 ---
 action: 
@@ -390,6 +414,18 @@ reason: No exact Bournemouth workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
+title: IT Administrator - Poole - Up to £27,000
+company: Bond Williams Limited
+location: poole, dorset
+source: WhatJobs
+job_id: whatjobs-c5b0c846e934d12495608218e830af358f7c56974283639231a3e14dcdb36ee4
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior Accountant - Payroll & Finance - REMOTE - up to &;42,000
 company: Bond Williams - Agency - Permanent
 location: Dorset
@@ -467,6 +503,18 @@ company: RGB Recruitment - Agency - Permanent
 location: Poole
 source: JobG8
 job_id: jobg8-23643_225933411
+reason: No exact Bournemouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Administrator
+company: Morson Edge Professional Services
+location: dorset
+source: WhatJobs
+job_id: whatjobs-d5ef3eb943174016a812dbb1e563894824df5feac4ba0ddb9dc264e67a2bc7ad
 reason: No exact Bournemouth workplace matched; local geographic review is required.
 ---
 

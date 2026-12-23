@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 25
+- automatic include: 14
+- automatic review: 28
 - automatic exclude: 0
-- effective include: 12
-- effective review: 25
+- effective include: 14
+- effective review: 28
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (14)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Hays
+location: shrewsbury
+source: WhatJobs
+job_id: whatjobs-67bce9f0eb1826ef4ad40ee0b515daf571fee2e897ae493e3a192e93ef424e84
+reason: Exact approved Shrewsbury workplace.
+---
 
 ---
 action: 
@@ -45,6 +57,18 @@ company: Reed - Agency - Permanent
 location: Shrewsbury
 source: JobG8
 job_id: jobg8-2709409
+reason: Exact approved Shrewsbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Senior
+company: Addington Ball Recruitment Ltd
+location: shrewsbury
+source: WhatJobs
+job_id: whatjobs-e339aa43c2369e1383ec1d40e5d7280b2c7fdd34236e724014a5962f82a8c85a
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -168,7 +192,7 @@ job_id: jobg8-23643_225937027
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (25)
+## REVIEW (28)
 
 ---
 action: 
@@ -258,6 +282,18 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Administrator
+company: Prince Personnel Limited
+location: market drayton
+source: WhatJobs
+job_id: whatjobs-2d2e66502d0c148b1e4532a45db3da2a58cec241a8314c0cad789d032db535ee
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator - Part Time
 company: Proactive Personnel Ltd - Agency - Permanent
 location: Shropshire
@@ -335,6 +371,18 @@ company: Barchester Healthcare
 location: Church Stretton, SY6 7AA
 source: NHS Jobs
 job_id: nhs-5765913
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Muller Dairy
+location: trench
+source: WhatJobs
+job_id: whatjobs-679c4f8db825fb5409ddd39052615026871208f6cfd3149a374a41f46c5594cd
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -455,6 +503,18 @@ company: Rise Technical Recruitment Limited - Agency - Permanent
 location: Shropshire
 source: JobG8
 job_id: jobg8-2693828
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll HR Officer
+company: Prince Personnel Limited
+location: donnington
+source: WhatJobs
+job_id: whatjobs-9e2782fb7bdf6f2e1f4f4653dc80a567b35ef7ec1c294cd994d4ece4f06cfd08
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

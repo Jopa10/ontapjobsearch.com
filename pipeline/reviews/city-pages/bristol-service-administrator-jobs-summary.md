@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 83
+- Effective included jobs: 85
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 83
+- automatic include: 85
 - automatic review: 17
 - automatic exclude: 10
-- effective include: 83
+- effective include: 85
 - effective review: 17
 - effective exclude: 10
 
-## INCLUDE (83)
+## INCLUDE (85)
 
 ---
 action: 
@@ -141,6 +141,18 @@ company: Hanham Woods Academy
 location: Bristol
 source: Teaching Vacancies
 job_id: teaching-vacancies-administration-assistant-pastoral
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: JDR - Just Dynamic Recruitment
+location: bristol
+source: WhatJobs
+job_id: whatjobs-afdfd9bc2fa79e404410fa046638372e5c131c4e2378f4893103fcd66e9c6de7
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -597,6 +609,18 @@ company: Sytner Group - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2687247
+reason: Approved conservative Bristol launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Legal Secretary
+company: LJ Recruitment Limited
+location: bristol
+source: WhatJobs
+job_id: whatjobs-5065f311be1effc75f15f76ccaddaf3ba696d1f004c09fbaaf7f437eacc45923
 reason: Approved conservative Bristol launch catchment.
 ---
 

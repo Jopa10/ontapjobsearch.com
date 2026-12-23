@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 83
+- automatic review: 84
 - automatic exclude: 0
 - effective include: 8
-- effective review: 83
+- effective review: 84
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225941935
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (83)
+## REVIEW (84)
 
 ---
 action: 
@@ -623,6 +623,18 @@ company: Mission 4 Recruitment Ltd - Agency - Permanent
 location: St. Albans
 source: JobG8
 job_id: jobg8-2684226
+reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Finance Assistant
+company: Places for People
+location: hoddesdon
+source: WhatJobs
+job_id: whatjobs-e3b6f14c6b102277a3c978e75de93a0ca8dff2ce20a537e845bf4c9a5e3d07aa
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

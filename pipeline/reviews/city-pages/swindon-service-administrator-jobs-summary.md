@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 30
+- automatic review: 31
 - automatic exclude: 0
 - effective include: 12
-- effective review: 30
+- effective review: 31
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225958258
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (30)
+## REVIEW (31)
 
 ---
 action: 
@@ -384,6 +384,18 @@ location: Wiltshire
 source: JobG8
 job_id: jobg8-2696292
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Coordinator
+company: Turning Point
+location: trowbridge
+source: WhatJobs
+job_id: whatjobs-1c8b26b9552496e8a52ea773422cd510523c860d1a73b59a7b384c1d6ad4b123
+reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---

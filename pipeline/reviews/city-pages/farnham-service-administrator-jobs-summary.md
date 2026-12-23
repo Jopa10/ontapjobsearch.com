@@ -4,8 +4,8 @@
 - Live route: `/farnham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
-- Threshold currently met: no
+- Effective included jobs: 4
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
-- automatic review: 148
+- automatic include: 4
+- automatic review: 150
 - automatic exclude: 0
-- effective include: 3
-- effective review: 148
+- effective include: 4
+- effective review: 150
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (4)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Activities Coordinator
+company: Agincare Group
+location: farnham, surrey
+source: WhatJobs
+job_id: whatjobs-a9a91dc937fb07df16ac95109b6bf6c3eb54b8bde4c1bacbffc6c96500083838
+reason: Exact approved Farnham workplace.
+---
 
 ---
 action: 
@@ -60,7 +72,7 @@ job_id: jobg8-2681629
 reason: Exact approved Farnham workplace.
 ---
 
-## REVIEW (148)
+## REVIEW (150)
 
 ---
 action: 
@@ -474,6 +486,18 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Complaints Administrator - Guildford, UK
+company: Guidant Global
+location: guildford
+source: WhatJobs
+job_id: whatjobs-e97b8ef874ae12e9f60bfc73a527550880568f4f57e6be7510bcf3581e9c5d14
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Contract Support Administrator
 company: 4way Recruitment - Agency - Permanent
 location: Surrey
@@ -731,6 +755,18 @@ company: Focus Resourcing - Agency - Permanent
 location: Egham
 source: JobG8
 job_id: jobg8-23643_225938381
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Facilities Coordinator
+company: Focus Resourcing Group
+location: egham
+source: WhatJobs
+job_id: whatjobs-cd35db27fc1c425d5bd9de396d644ae91b20864c78f98429c787f7deb8e4d49a
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 

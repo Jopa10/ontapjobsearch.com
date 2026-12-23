@@ -4,8 +4,8 @@
 - Live route: `/halifax/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 5
-- Threshold currently met: no
+- Effective included jobs: 6
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 47
-- automatic exclude: 106
-- effective include: 5
-- effective review: 47
-- effective exclude: 106
+- automatic include: 6
+- automatic review: 50
+- automatic exclude: 109
+- effective include: 6
+- effective review: 50
+- effective exclude: 109
 
-## INCLUDE (5)
+## INCLUDE (6)
 
 ---
 action: 
@@ -65,6 +65,18 @@ action:
 decision: include
 automatic_decision: include
 title: Marketing and Sales Administrator
+company: Get Recruited (UK) Ltd
+location: halifax, west yorkshire
+source: WhatJobs
+job_id: whatjobs-478167b5cdcabc0935f8faa79436655437e0bbfdca5f8424bf6a22d3069265d6
+reason: Exact approved Halifax workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Marketing and Sales Administrator
 company: Get Recruited (UK) Ltd - Agency - Permanent
 location: Halifax
 source: JobG8
@@ -84,7 +96,7 @@ job_id: jobg8-2641712
 reason: Exact approved Halifax workplace.
 ---
 
-## REVIEW (47)
+## REVIEW (50)
 
 ---
 action: 
@@ -283,6 +295,18 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
+company: JLA Limited
+location: sowerby bridge
+source: WhatJobs
+job_id: whatjobs-d969278fc0b98109b4a697e534f3e1eb39e3b3c04b51b95d25d21859dfcb3efb
+reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
 company: JLA Limited - Agency - Permanent
 location: Sowerby Bridge
 source: JobG8
@@ -456,6 +480,18 @@ location: Yorkshire
 source: JobG8
 job_id: jobg8-2670407
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketplace Administrator
+company: EVO Group
+location: normanton, west yorkshire
+source: WhatJobs
+job_id: whatjobs-f456d85e8a3c2a6775f3a844c73df469423229d6440d16a7a6097acf3a85f7aa
+reason: The stated location is broader or less specific than the approved Halifax employment market and needs review.
 ---
 
 ---
@@ -642,6 +678,18 @@ reason: No approved Halifax employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Social Commerce Content Creator & Live Presenter
+company: EVO Group
+location: normanton, west yorkshire
+source: WhatJobs
+job_id: whatjobs-b662b90a81f83e8f580821a6e6d1f5a3572d8b518041deed72e69e01fe2b15c6
+reason: The stated location is broader or less specific than the approved Halifax employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Social Media Manager
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
@@ -650,7 +698,7 @@ job_id: jobg8-2685355
 reason: No approved Halifax employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (106)
+## EXCLUDE (109)
 
 ---
 action: 
@@ -733,6 +781,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2706999
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Activities Coordinator
+company: Exemplar Health Care
+location: castleford
+source: WhatJobs
+job_id: whatjobs-c7b433c6a4076e761137fa8984ddc969e1bb7af4793e0a143a213b8cf310681a
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -853,6 +913,18 @@ company: Fin Search Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2687756
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Assistant Accountant
+company: Pratap Partnership Ltd
+location: castleford
+source: WhatJobs
+job_id: whatjobs-766ec4036ef49d0080736a8bb94e8e0ea9cd10b654edc5e0b5930613d1bbd540
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 
@@ -1357,6 +1429,18 @@ company: HW Finance - Agency - Permanent
 location: Wakefield
 source: JobG8
 job_id: jobg8-2711972
+reason: The stated workplace belongs outside the approved Halifax employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Head of Technical SEO
+company: Robert Walters
+location: leeds
+source: WhatJobs
+job_id: whatjobs-4c68c2061b7a59e61b44e26ee7d3aab4b447e4ac7e4bd54915ac50f458c6fff4
 reason: The stated workplace belongs outside the approved Halifax employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 27
+- Effective included jobs: 30
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 27
+- automatic include: 30
 - automatic review: 15
-- automatic exclude: 22
-- effective include: 27
+- automatic exclude: 24
+- effective include: 30
 - effective review: 15
-- effective exclude: 22
+- effective exclude: 24
 
-## INCLUDE (27)
+## INCLUDE (30)
 
 ---
 action: 
@@ -221,6 +221,18 @@ action:
 decision: include
 automatic_decision: include
 title: E-Commerce Marketing Assistant
+company: Back 2 Work
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-694e800ab8ef56accfa9ae12169075803fb60ca4ed7c96ac16870c92aa64d415
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: E-Commerce Marketing Assistant
 company: Back TO Work - Agency - Permanent
 location: Sheffield
 source: JobG8
@@ -273,6 +285,18 @@ company: Elevation Recruitment Group - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2714208
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Controls Officer
+company: Lynx Employment Services Ltd
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-106341f883b96d9d3cd72d85e2c277f1db64bdedef9f3da31a177f97980bf91f
 reason: Approved Sheffield catchment.
 ---
 
@@ -345,6 +369,18 @@ company: Hamilton Woods - Agency - Temporary
 location: Sheffield
 source: JobG8
 job_id: jobg8-23643_225934908
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Student Health Enablement Coordinator - Maternity Cover
+company: The Sheffield College
+location: sheffield
+source: WhatJobs
+job_id: whatjobs-22184d0533215896d408c953f6e5ec43fbbbd6cf27be936e3566518a3d67b532
 reason: Approved Sheffield catchment.
 ---
 
@@ -530,7 +566,19 @@ job_id: jobg8-2705806
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (22)
+## EXCLUDE (24)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Beyond Talent Solutions Limited
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-ae98378aa9a1c7e303ca4329e00876c14a8cbf9b96def2a40a84b7d812acf718
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -553,6 +601,18 @@ company: Reed - Agency - Permanent
 location: Barnsley
 source: JobG8
 job_id: jobg8-2699545
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Payable Clerk
+company: Beyond Talent Solutions Limited
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-45819ff0d25843d532a844a9d05a9fd484634ceb64f28bbfa266cc458345f808
 reason: Separate employment market.
 ---
 

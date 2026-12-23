@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 29
+- automatic review: 30
 - automatic exclude: 0
 - effective include: 5
-- effective review: 29
+- effective review: 30
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5805870
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (29)
+## REVIEW (30)
 
 ---
 action: 
@@ -407,6 +407,18 @@ company: March Group Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-23643_225941867
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Training & Quality Coordinator
+company: RECRUIT123 LIMITED
+location: lichfield
+source: WhatJobs
+job_id: whatjobs-bf4d7c69d6aa66f41b45f68526acef24546a353aa2b588c13277205b56965bb7
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

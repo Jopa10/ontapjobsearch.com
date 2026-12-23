@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 97
+- automatic review: 102
 - automatic exclude: 0
 - effective include: 8
-- effective review: 97
+- effective review: 102
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: jobg8-23643_225932341
 reason: Exact approved Portsmouth workplace.
 ---
 
-## REVIEW (97)
+## REVIEW (102)
 
 ---
 action: 
@@ -203,6 +203,18 @@ company: TPF Recruitment - Agency - Permanent
 location: Waterlooville
 source: JobG8
 job_id: jobg8-2689395
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Agincare Group
+location: hayling island
+source: WhatJobs
+job_id: whatjobs-b67eb1ae68d43b930c82bc6ea6160bd1d266a9999b6e6bc8ca3785a96c624fd3
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -486,6 +498,18 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Ecommerce Specialist
+company: GARMIN (EUROPE) LIMITED
+location: eastleigh, hampshire
+source: WhatJobs
+job_id: whatjobs-2af6c653fb092f61f72b260b310ae128ff45ecc58f3e8e32001d8c42bd9f6568
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Education Delivery Coordinator, Alternative Provision Hampshire (home-based) £30,000 - £35,000 basic OTE £50,000 - £65,000 in year one
 company: AP Education - Agency - Permanent
 location: Hampshire
@@ -623,6 +647,18 @@ company: WR Logistics - Agency - Permanent
 location: Totton
 source: JobG8
 job_id: jobg8-23643_225947760
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Governance and Reporting Coordinator
+company: AWE Plc
+location: tadley
+source: WhatJobs
+job_id: whatjobs-e60084915f17def3b9c268952f9f1a51bac8d1d01c049c1102027cbe6aa5b994
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 
@@ -822,11 +858,35 @@ reason: No exact Portsmouth workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Part Time Payroll Administrator
+company: Cluett Reeve
+location: waterlooville
+source: WhatJobs
+job_id: whatjobs-7c8e4447ac397b676cc9224b1c4c67f611022ffdc48932baa20f1c66d62ec425
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part Time Payroll Officer
 company: Cluett Reeve Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-2691444
+reason: No exact Portsmouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part Time Purchase Ledger
+company: Cluett Reeve
+location: fareham
+source: WhatJobs
+job_id: whatjobs-0515c0482345527d396c915f26c9353da1f25f8f648916bf4ff98a3be0a3fdac
 reason: No exact Portsmouth workplace matched; local geographic review is required.
 ---
 

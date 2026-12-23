@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 110
+- automatic review: 111
 - automatic exclude: 0
 - effective include: 3
-- effective review: 110
+- effective review: 111
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -60,7 +60,7 @@ job_id: nhs-5772715
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (110)
+## REVIEW (111)
 
 ---
 action: 
@@ -527,6 +527,18 @@ company: Robert Half - Agency - Permanent
 location: Harlow
 source: JobG8
 job_id: jobg8-2692779
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Rutherford Briant Recruitment Services Limited
+location: basildon
+source: WhatJobs
+job_id: whatjobs-0757f8d5e5071c000540c0c4012e7fd0dba164b30385b6e4dda1f401cd9f2371
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

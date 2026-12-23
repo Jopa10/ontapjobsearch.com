@@ -4,7 +4,7 @@
 - Live route: `/aylesbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 78
+- automatic include: 5
+- automatic review: 82
 - automatic exclude: 0
-- effective include: 4
-- effective review: 78
+- effective include: 5
+- effective review: 82
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -52,6 +52,18 @@ reason: Exact approved Aylesbury workplace.
 action: 
 decision: include
 automatic_decision: include
+title: AI and Digital Automation Coordinator (Graduate)
+company: Fairhive Homes Limited
+location: aylesbury
+source: WhatJobs
+job_id: whatjobs-04b887d98cdab2065742be547967c67882b3dce353e06b027b19ed1f3f5bcb97
+reason: Exact approved Aylesbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Medical Receptionist
 company: Primary Care Management Solutions Ltd
 location: Aylesbury, HP21 8TR
@@ -72,7 +84,7 @@ job_id: jobg8-2640918
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (78)
+## REVIEW (82)
 
 ---
 action: 
@@ -198,6 +210,18 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Activities Coordinator
+company: Agincare Group
+location: amersham
+source: WhatJobs
+job_id: whatjobs-2e65360880f1430a21eae5eec3c8f513c5a96fb81f6aa4cbaf95079ef218667d
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: AI and Digital Automation Coordinator (Graduate)
 company: Fairhive Homes - Agency - Permanent
 location: Buckinghamshire
@@ -275,6 +299,18 @@ company: Aspire Personnel Ltd - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2700749
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Channel Marketing Manager (9 Month FTC)
+company: Softcat
+location: marlow
+source: WhatJobs
+job_id: whatjobs-727593c2a2afb709181e4f8c1db0c338e083fee8b00b04766a2cd54afee6422b
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -539,6 +575,18 @@ company: Wade Macdonald - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2691800
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: French Accounts Assistant - Temp to Perm
+company: Marc Daniels
+location: wooburn
+source: WhatJobs
+job_id: whatjobs-b8ed34a1d53753ce4d0f70fae07db4dce4291f425ee1ac14298ff07b153883ce
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -887,6 +935,18 @@ company: Purbeck Health Centre
 location: Milton Keynes, MK14 6BL
 source: NHS Jobs
 job_id: nhs-5802790
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Recruitment & HR Administrator
+company: Bucks & Berks Recruitment PLC
+location: high wycombe
+source: WhatJobs
+job_id: whatjobs-1496a21a96f94f61a759482d6ba702a84433686a98a28abf074a74891cde38f5
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

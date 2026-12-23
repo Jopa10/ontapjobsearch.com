@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 15
-- automatic review: 67
-- automatic exclude: 23
+- automatic review: 70
+- automatic exclude: 25
 - effective include: 15
-- effective review: 67
-- effective exclude: 23
+- effective review: 70
+- effective exclude: 25
 
 ## INCLUDE (15)
 
@@ -204,7 +204,7 @@ job_id: jobg8-23643_225948966
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (67)
+## REVIEW (70)
 
 ---
 action: 
@@ -263,6 +263,18 @@ company: TPF Recruitment - Agency - Permanent
 location: Waterlooville
 source: JobG8
 job_id: jobg8-2689395
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Coordinator
+company: Agincare Group
+location: hayling island
+source: WhatJobs
+job_id: whatjobs-b67eb1ae68d43b930c82bc6ea6160bd1d266a9999b6e6bc8ca3785a96c624fd3
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -546,6 +558,18 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Governance and Reporting Coordinator
+company: AWE Plc
+location: tadley
+source: WhatJobs
+job_id: whatjobs-e60084915f17def3b9c268952f9f1a51bac8d1d01c049c1102027cbe6aa5b994
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: HR And Payroll Administrator
 company: Cluett Reeve Ltd - Agency - Permanent
 location: Hampshire
@@ -684,6 +708,18 @@ location: Hampshire
 source: JobG8
 job_id: jobg8-2684961
 reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Part Time Payroll Administrator
+company: Cluett Reeve
+location: waterlooville
+source: WhatJobs
+job_id: whatjobs-7c8e4447ac397b676cc9224b1c4c67f611022ffdc48932baa20f1c66d62ec425
+reason: No approved Southampton catchment rule matched; local review required.
 ---
 
 ---
@@ -1010,7 +1046,7 @@ job_id: jobg8-2696120
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (23)
+## EXCLUDE (25)
 
 ---
 action: 
@@ -1105,6 +1141,18 @@ company: CMA Recruitment Group - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-2639324
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Ecommerce Specialist
+company: GARMIN (EUROPE) LIMITED
+location: eastleigh, hampshire
+source: WhatJobs
+job_id: whatjobs-2af6c653fb092f61f72b260b310ae128ff45ecc58f3e8e32001d8c42bd9f6568
 reason: Separate employment market.
 ---
 
@@ -1213,6 +1261,18 @@ company: Amour Recruitment - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225946322
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Part Time Purchase Ledger
+company: Cluett Reeve
+location: fareham
+source: WhatJobs
+job_id: whatjobs-0515c0482345527d396c915f26c9353da1f25f8f648916bf4ff98a3be0a3fdac
 reason: Separate employment market.
 ---
 

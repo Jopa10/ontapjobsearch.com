@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 4
+- automatic review: 5
 - automatic exclude: 0
 - effective include: 12
-- effective review: 4
+- effective review: 5
 - effective exclude: 0
 
 ## INCLUDE (12)
@@ -168,7 +168,7 @@ job_id: jobg8-2705789
 reason: Approved conservative Belfast launch catchment.
 ---
 
-## REVIEW (4)
+## REVIEW (5)
 
 ---
 action: 
@@ -215,6 +215,18 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Antrim
 source: JobG8
 job_id: jobg8-23643_225941970
+reason: No approved Belfast catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: BIM Coordinator (MEP)
+company: Hays
+location: newtownabbey
+source: WhatJobs
+job_id: whatjobs-86f6820eb4effced9d3fcd562722539921282c68e0f77cd5184ec704652bfe16
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 

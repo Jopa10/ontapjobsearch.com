@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 12
 - automatic review: 22
-- automatic exclude: 31
+- automatic exclude: 34
 - effective include: 12
 - effective review: 22
-- effective exclude: 31
+- effective exclude: 34
 
 ## INCLUDE (12)
 
@@ -434,7 +434,7 @@ job_id: jobg8-2693560
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (31)
+## EXCLUDE (34)
 
 ---
 action: 
@@ -445,6 +445,18 @@ company: Edwards & Pearce - Doncaster - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2702142
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Accounts Assistant
+company: Edwards & Pearce Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-aaa5285762b253c1591151f08ff7cfe243bc286eb4cf2ea6d0693ca1d5d9a90e
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -469,6 +481,18 @@ company: Persimmon Homes - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-108457593
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: B2B Marketing Executive
+company: Get Recruited (UK) Ltd
+location: northallerton
+source: WhatJobs
+job_id: whatjobs-fd04d2a73b5ebdf376e673cd80b1a636b08511907f453df5b3f8d413d4120b45
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -613,6 +637,18 @@ company: AP Education - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-23643_225938829
+reason: The stated workplace belongs outside the approved Harrogate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Financial Services Administrator
+company: Capital Outsourcing Group Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-e41fc043ee4c7bbe0f8813a8687313e4e30536fe705033b7e68df037e2f576f9
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

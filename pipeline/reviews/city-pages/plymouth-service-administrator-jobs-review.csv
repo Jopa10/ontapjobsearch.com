@@ -1,6 +1,7 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-2696452,Accounts Assistant,Trial Balance Consulting - Agency - Permanent,Plymouth,JobG8,include,include,Exact approved Plymouth workplace.,exact:plymouth,plymouth-service-administrator-jobs
 include,teaching-vacancies-attendance-administrator-learning-academies-trust,Attendance Administrator,Learning Academies Trust,Plymouth,Teaching Vacancies,include,include,Exact approved Plymouth workplace.,exact:plymouth,plymouth-service-administrator-jobs
+include,whatjobs-4d29862eb2a78094cfd440a4843a1508da1d4f04cccb6379480bd207ee1aa253,Credit Controller,DK Recruitment Ltd,plymouth,WhatJobs,include,include,Exact approved Plymouth workplace.,exact:plymouth,plymouth-service-administrator-jobs
 include,nhs-5793513,Dental Receptionist,Livewell Southwest,"PLYMOUTH, PL4 8NF",NHS Jobs,include,include,Exact approved Plymouth workplace.,exact:plymouth,plymouth-service-administrator-jobs
 include,nhs-5794985,Dental Receptionist,Livewell Southwest,"PLYMOUTH, PL4 8NF",NHS Jobs,include,include,Exact approved Plymouth workplace.,exact:plymouth,plymouth-service-administrator-jobs
 include,jobg8-2652886,Finance Assistant,Reed - Agency - Permanent,Plymouth,JobG8,include,include,Exact approved Plymouth workplace.,exact:plymouth,plymouth-service-administrator-jobs

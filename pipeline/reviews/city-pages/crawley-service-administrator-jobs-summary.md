@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 12
-- automatic review: 100
-- automatic exclude: 38
+- automatic review: 101
+- automatic exclude: 40
 - effective include: 12
-- effective review: 100
-- effective exclude: 38
+- effective review: 101
+- effective exclude: 40
 
 ## INCLUDE (12)
 
@@ -168,7 +168,7 @@ job_id: jobg8-23643_225870688
 reason: Exact approved Crawley workplace.
 ---
 
-## REVIEW (100)
+## REVIEW (101)
 
 ---
 action: 
@@ -1206,6 +1206,18 @@ reason: No approved Crawley employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Senior Care Home Administrator
+company: Sussex Housing and Care
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-d282b56e60333ac5b2e680dd516c719fc6aeae3ffc43efb0c6efd4dc90a30792
+reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Senior Conveyancing Paralegal
 company: Recruitment Solutions - Agency - Permanent
 location: Sussex
@@ -1370,7 +1382,7 @@ job_id: jobg8-2695444
 reason: The stated location is broader or less specific than the approved Crawley employment market and needs review.
 ---
 
-## EXCLUDE (38)
+## EXCLUDE (40)
 
 ---
 action: 
@@ -1460,11 +1472,35 @@ reason: The stated workplace belongs outside the approved Crawley employment mar
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Administrator (Secretarial and Admin)
+company: Guidant Global
+location: hove
+source: WhatJobs
+job_id: whatjobs-a9707350c85da1c31506851b139e93f84c387b222f5bf0540e4d80ab62841a38
+reason: The stated workplace belongs outside the approved Crawley employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Administrator / Receptionist
 company: South Downs Health and Care Ltd (SDHC)
 location: Eastbourne, BN20 7SS
 source: NHS Jobs
 job_id: nhs-5790365
+reason: The stated workplace belongs outside the approved Crawley employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bank Activities Coordinator
+company: Agincare Group
+location: littlehampton
+source: WhatJobs
+job_id: whatjobs-e7a44dfb51545d7fbfeda983032e12e383b25499b471e9a550108fea74128c79
 reason: The stated workplace belongs outside the approved Crawley employment market.
 ---
 

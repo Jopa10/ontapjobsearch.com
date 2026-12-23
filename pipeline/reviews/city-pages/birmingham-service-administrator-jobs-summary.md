@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 91
-- automatic review: 13
+- automatic review: 14
 - automatic exclude: 16
 - effective include: 91
-- effective review: 13
+- effective review: 14
 - effective exclude: 16
 
 ## INCLUDE (91)
@@ -1116,7 +1116,7 @@ job_id: jobg8-2705790
 reason: Approved conservative Birmingham launch catchment.
 ---
 
-## REVIEW (13)
+## REVIEW (14)
 
 ---
 action: 
@@ -1224,6 +1224,18 @@ location: West Midlands
 source: JobG8
 job_id: jobg8-2703499
 reason: Broad regional location; review before Birmingham inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Project Manager
+company: Keystream Group Limited
+location: london
+source: WhatJobs
+job_id: whatjobs-ac79cbce84c7cd3010200a3bab0b71730a9d155af39dabca3f81507ff437a952
+reason: No approved Birmingham catchment rule matched; local review required.
 ---
 
 ---

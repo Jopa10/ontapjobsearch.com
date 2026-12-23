@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 13
-- automatic review: 5
+- automatic review: 6
 - automatic exclude: 1
 - effective include: 13
-- effective review: 5
+- effective review: 6
 - effective exclude: 1
 
 ## INCLUDE (13)
@@ -180,7 +180,19 @@ job_id: jobg8-23643_225941143
 reason: Approved conservative Warrington launch catchment.
 ---
 
-## REVIEW (5)
+## REVIEW (6)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Semi-Senior
+company: Accountable Recruitment
+location: widnes
+source: WhatJobs
+job_id: whatjobs-ec27e7e00dcbacc383e52787efc760a75af078e9e407101b65e4c70e9d9a4145
+reason: No approved Warrington catchment rule matched; local review required.
+---
 
 ---
 action: 

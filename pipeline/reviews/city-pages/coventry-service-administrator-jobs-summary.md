@@ -4,7 +4,7 @@
 - Live route: `/coventry/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 10
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
+- automatic include: 11
 - automatic review: 6
-- automatic exclude: 63
-- effective include: 10
+- automatic exclude: 64
+- effective include: 11
 - effective review: 6
-- effective exclude: 63
+- effective exclude: 64
 
-## INCLUDE (10)
+## INCLUDE (11)
 
 ---
 action: 
@@ -81,6 +81,18 @@ company: Clements - Agency - Permanent
 location: Coventry
 source: JobG8
 job_id: jobg8-23643_225945823
+reason: Approved Coventry catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Payroll Coordinator
+company: Macfarlane Packaging
+location: coventry
+source: WhatJobs
+job_id: whatjobs-7a5251b0a0982730778acbd723649be209027203ae51f6ac80f531c18a3c6590
 reason: Approved Coventry catchment.
 ---
 
@@ -218,7 +230,7 @@ job_id: jobg8-2578040
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
-## EXCLUDE (63)
+## EXCLUDE (64)
 
 ---
 action: 
@@ -613,6 +625,18 @@ company: Reed - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2698767
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Home Administrator
+company: Runwood Care Homes
+location: warwick
+source: WhatJobs
+job_id: whatjobs-dd62892842e9cca8a34eed538f8348b656497997071c182583efb9053c4ca631
 reason: Separate employment market.
 ---
 

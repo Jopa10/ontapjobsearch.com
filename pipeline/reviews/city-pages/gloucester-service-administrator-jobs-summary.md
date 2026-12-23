@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 15
-- automatic review: 72
+- automatic review: 74
 - automatic exclude: 0
 - effective include: 15
-- effective review: 72
+- effective review: 74
 - effective exclude: 0
 
 ## INCLUDE (15)
@@ -204,7 +204,19 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (72)
+## REVIEW (74)
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Access Arrangement Coordinator (PT, 13hrs)
+company: Lift Schools
+location: stroud
+source: WhatJobs
+job_id: whatjobs-05431a9948aad1de2f29f96d010e441968d563e33bc7398051a86490bceebd76
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
 
 ---
 action: 
@@ -539,6 +551,18 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Cheltenham
 source: JobG8
 job_id: jobg8-23643_225935447
+reason: No exact Gloucester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Collections Coordinator
+company: Anderson Recruitment
+location: mitcheldean
+source: WhatJobs
+job_id: whatjobs-4719038838ddad86d8aeb430b21ea795c89679fa705f8fd223ce43982a75e23d
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

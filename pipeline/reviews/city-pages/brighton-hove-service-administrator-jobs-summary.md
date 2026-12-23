@@ -4,7 +4,7 @@
 - Live route: `/brighton-hove/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 15
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 100
-- automatic exclude: 35
-- effective include: 15
-- effective review: 100
-- effective exclude: 35
+- automatic include: 16
+- automatic review: 101
+- automatic exclude: 36
+- effective include: 16
+- effective review: 101
+- effective exclude: 36
 
-## INCLUDE (15)
+## INCLUDE (16)
 
 ---
 action: 
@@ -57,6 +57,18 @@ company: Hatched Recruitment Group - Agency - Temporary
 location: Brighton
 source: JobG8
 job_id: jobg8-23643_225939333
+reason: Approved Brighton & Hove catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator (Secretarial and Admin)
+company: Guidant Global
+location: hove
+source: WhatJobs
+job_id: whatjobs-a9707350c85da1c31506851b139e93f84c387b222f5bf0540e4d80ab62841a38
 reason: Approved Brighton & Hove catchment.
 ---
 
@@ -204,7 +216,7 @@ job_id: jobg8-23643_225931220
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (100)
+## REVIEW (101)
 
 ---
 action: 
@@ -1242,6 +1254,18 @@ reason: No approved Brighton & Hove catchment rule matched; local review require
 action: 
 decision: review
 automatic_decision: review
+title: Senior Care Home Administrator
+company: Sussex Housing and Care
+location: haywards heath
+source: WhatJobs
+job_id: whatjobs-d282b56e60333ac5b2e680dd516c719fc6aeae3ffc43efb0c6efd4dc90a30792
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Senior Conveyancing Paralegal
 company: Recruitment Solutions - Agency - Permanent
 location: Sussex
@@ -1406,7 +1430,7 @@ job_id: jobg8-2695444
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (35)
+## EXCLUDE (36)
 
 ---
 action: 
@@ -1501,6 +1525,18 @@ company: South Downs Health and Care Ltd (SDHC)
 location: Eastbourne, BN20 7SS
 source: NHS Jobs
 job_id: nhs-5790365
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Bank Activities Coordinator
+company: Agincare Group
+location: littlehampton
+source: WhatJobs
+job_id: whatjobs-e7a44dfb51545d7fbfeda983032e12e383b25499b471e9a550108fea74128c79
 reason: Separate employment market.
 ---
 

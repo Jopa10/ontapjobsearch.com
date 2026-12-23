@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 16
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 41
+- automatic include: 17
+- automatic review: 44
 - automatic exclude: 0
-- effective include: 16
-- effective review: 41
+- effective include: 17
+- effective review: 44
 - effective exclude: 0
 
-## INCLUDE (16)
+## INCLUDE (17)
 
 ---
 action: 
@@ -124,6 +124,18 @@ reason: Exact approved Poole workplace.
 action: 
 decision: include
 automatic_decision: include
+title: IT Administrator - Poole - Up to £27,000
+company: Bond Williams Limited
+location: poole, dorset
+source: WhatJobs
+job_id: whatjobs-c5b0c846e934d12495608218e830af358f7c56974283639231a3e14dcdb36ee4
+reason: Exact approved Poole workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Marketing Executive
 company: Talent Guardian - Agency - Permanent
 location: Poole
@@ -216,7 +228,7 @@ job_id: jobg8-23643_225925987
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (41)
+## REVIEW (44)
 
 ---
 action: 
@@ -450,6 +462,18 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: HR Administrator
+company: Jigsaw Specialist Recruitment
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-14fc1db8d13b81a100502b21e8d4b1ea89aa5ce22caa5bb38c0b74328c2becb5
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Junior Accountant - Payroll & Finance - REMOTE - up to &;42,000
 company: Bond Williams - Agency - Permanent
 location: Dorset
@@ -498,6 +522,18 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Operations Administrator
+company: Morson Edge Professional Services
+location: dorset
+source: WhatJobs
+job_id: whatjobs-d5ef3eb943174016a812dbb1e563894824df5feac4ba0ddb9dc264e67a2bc7ad
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Operations Administrator - Building and Maintenance
 company: Two Six Recruitment Limited - Agency - Permanent
 location: Bournemouth
@@ -527,6 +563,18 @@ company: Sheridan Maine - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-2643625
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll and Pension Administrator
+company: Jigsaw Specialist Recruitment
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-684a75f0f297beaac6d000d0c88b5ce3ddcc9382592f7e2858374e8e4dadcd26
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

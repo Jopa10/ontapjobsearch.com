@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 16
+- automatic review: 19
 - automatic exclude: 35
 - effective include: 9
-- effective review: 16
+- effective review: 19
 - effective exclude: 35
 
 ## INCLUDE (9)
@@ -132,7 +132,7 @@ job_id: nhs-5796563
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (16)
+## REVIEW (19)
 
 ---
 action: 
@@ -179,6 +179,18 @@ company: Practice Plus Group - Health in Justice
 location: Bicester, OX25 1PZ
 source: NHS Jobs
 job_id: nhs-5788942
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Rapier
+location: bicester
+source: WhatJobs
+job_id: whatjobs-1ada1d4b3b4abd455cc6646f62023099f0538abfc0a3b48070199567bde1396a
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -246,6 +258,18 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Motorsport Planning Coordinator
+company: Pirelli Motorsport
+location: didcot
+source: WhatJobs
+job_id: whatjobs-222d62d6739b354be21335686cfb8d7c37719bd21da94d06927fe3fa4bd52ffc
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part-time Receptionist
 company: Bartholomew School
 location: Witney
@@ -287,6 +311,18 @@ company: Michael Page - Agency - Contract
 location: Banbury
 source: JobG8
 job_id: jobg8-23643_225951571
+reason: No approved Oxford catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Sales Ledger Credit Controller
+company: The Recruitment Group
+location: burford
+source: WhatJobs
+job_id: whatjobs-28bcb72bc693a6916f98fa9c78cf49a0e92f57d8ba3874127c08517ea24f020a
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 

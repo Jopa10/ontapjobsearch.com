@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 15
 - automatic review: 22
-- automatic exclude: 30
-- effective include: 13
+- automatic exclude: 31
+- effective include: 15
 - effective review: 22
-- effective exclude: 30
+- effective exclude: 31
 
-## INCLUDE (13)
+## INCLUDE (15)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Edwards & Pearce - Doncaster - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2702142
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Assistant
+company: Edwards & Pearce Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-aaa5285762b253c1591151f08ff7cfe243bc286eb4cf2ea6d0693ca1d5d9a90e
 reason: Approved York catchment.
 ---
 
@@ -105,6 +117,18 @@ company: AP Education - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-23643_225938829
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Financial Services Administrator
+company: Capital Outsourcing Group Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-e41fc043ee4c7bbe0f8813a8687313e4e30536fe705033b7e68df037e2f576f9
 reason: Approved York catchment.
 ---
 
@@ -446,7 +470,7 @@ job_id: jobg8-2693560
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (30)
+## EXCLUDE (31)
 
 ---
 action: 
@@ -457,6 +481,18 @@ company: Travail Employment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225941763
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: B2B Marketing Executive
+company: Get Recruited (UK) Ltd
+location: northallerton
+source: WhatJobs
+job_id: whatjobs-fd04d2a73b5ebdf376e673cd80b1a636b08511907f453df5b3f8d413d4120b45
 reason: Separate employment market.
 ---
 

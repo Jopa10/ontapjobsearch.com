@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 15
 - automatic review: 3
 - automatic exclude: 0
-- effective include: 13
+- effective include: 15
 - effective review: 3
 - effective exclude: 0
 
-## INCLUDE (13)
+## INCLUDE (15)
 
 ---
 action: 
@@ -33,6 +33,18 @@ company: Three Bridges Recruitment LTD - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-2682244
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrator
+company: Clark Contracts Limited
+location: edinburgh
+source: WhatJobs
+job_id: whatjobs-d9fafa4d24dbdcfb09795ee3e5f4dc37a7772aea2391bb75272b1ff8c12c7bc9
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -81,6 +93,18 @@ company: IDEX Consulting Ltd - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-2635541
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: IDVA Service Control Coordinator
+company: HMRC
+location: edinburgh
+source: WhatJobs
+job_id: whatjobs-18e965be044472f4cdebaa201271fa1a259925c0eac11bc5fb2bd30c49fcd4a1
 reason: Approved conservative Edinburgh launch catchment.
 ---
 

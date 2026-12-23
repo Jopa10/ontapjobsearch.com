@@ -1,9 +1,11 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-2682244,Accounts Assistant,Three Bridges Recruitment LTD - Agency - Permanent,Edinburgh,JobG8,include,include,Approved conservative Edinburgh launch catchment.,edinburgh,edinburgh-service-administrator-jobs
+include,whatjobs-d9fafa4d24dbdcfb09795ee3e5f4dc37a7772aea2391bb75272b1ff8c12c7bc9,Administrator,Clark Contracts Limited,edinburgh,WhatJobs,include,include,Approved conservative Edinburgh launch catchment.,edinburgh,edinburgh-service-administrator-jobs
 include,jobg8-23643_225211705,Credit Controller,Anderson Knight - Agency - Contract,Edinburgh,JobG8,include,include,Approved conservative Edinburgh launch catchment.,edinburgh,edinburgh-service-administrator-jobs
 include,jobg8-2662569,Credit Controller,ICONIC RESOURCING LTD - Agency - Permanent,Edinburgh,JobG8,include,include,Approved conservative Edinburgh launch catchment.,edinburgh,edinburgh-service-administrator-jobs
 include,jobg8-23643_225949139,Customer Service Advisor,Pontoon - Agency - Temporary,Edinburgh,JobG8,include,include,Approved conservative Edinburgh launch catchment.,edinburgh,edinburgh-service-administrator-jobs
 include,jobg8-2635541,Financial Services Administrator,IDEX Consulting Ltd - Agency - Permanent,Edinburgh,JobG8,include,include,Approved conservative Edinburgh launch catchment.,edinburgh,edinburgh-service-administrator-jobs
+include,whatjobs-18e965be044472f4cdebaa201271fa1a259925c0eac11bc5fb2bd30c49fcd4a1,IDVA Service Control Coordinator,HMRC,edinburgh,WhatJobs,include,include,Approved conservative Edinburgh launch catchment.,edinburgh,edinburgh-service-administrator-jobs
 include,jobg8-2710230,Junior Planner (Trainee),IDEX Consulting Ltd - Agency - Permanent,Edinburgh,JobG8,include,include,Approved conservative Edinburgh launch catchment.,edinburgh,edinburgh-service-administrator-jobs
 include,jobg8-23643_225939931,Lab assistant/ Administrator,Stem Recruitment - Agency - Temporary,Edinburgh,JobG8,include,include,Approved conservative Edinburgh launch catchment.,edinburgh,edinburgh-service-administrator-jobs
 include,jobg8-2643598,Legal PA / Secretary,Creideas - Agency - Permanent,Edinburgh,JobG8,include,include,Approved conservative Edinburgh launch catchment.,edinburgh,edinburgh-service-administrator-jobs

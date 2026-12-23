@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 64
+- automatic review: 67
 - automatic exclude: 0
 - effective include: 1
-- effective review: 64
+- effective review: 67
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c5
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (64)
+## REVIEW (67)
 
 ---
 action: 
@@ -47,6 +47,18 @@ company: Edwards & Pearce - Doncaster - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2702142
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: Edwards & Pearce Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-aaa5285762b253c1591151f08ff7cfe243bc286eb4cf2ea6d0693ca1d5d9a90e
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -95,6 +107,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Richmond
 source: JobG8
 job_id: jobg8-2711650
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: B2B Marketing Executive
+company: Get Recruited (UK) Ltd
+location: northallerton
+source: WhatJobs
+job_id: whatjobs-fd04d2a73b5ebdf376e673cd80b1a636b08511907f453df5b3f8d413d4120b45
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -371,6 +395,18 @@ company: Elevation Recruitment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-2655474
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Financial Services Administrator
+company: Capital Outsourcing Group Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-e41fc043ee4c7bbe0f8813a8687313e4e30536fe705033b7e68df037e2f576f9
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

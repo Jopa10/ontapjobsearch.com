@@ -4,7 +4,7 @@
 - Live route: `/cardiff/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 23
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
+- automatic include: 23
 - automatic review: 1
 - automatic exclude: 0
-- effective include: 20
+- effective include: 23
 - effective review: 1
 - effective exclude: 0
 
-## INCLUDE (20)
+## INCLUDE (23)
 
 ---
 action: 
@@ -105,6 +105,18 @@ company: EE - Company - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-20279_65757-85269a08ed0b6ec178c60afb43d9fa54
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Client Services Call Co-ordinator
+company: Vista Retail Support Ltd t/ Vista A TRG Company
+location: cardiff
+source: WhatJobs
+job_id: whatjobs-0ba0fd6d3ac88aa46b5b8e5e6e5d8a4664965eb1b41b173296bb0e9d7dc76b92
 reason: Approved conservative Cardiff launch catchment.
 ---
 
@@ -208,11 +220,35 @@ reason: Approved conservative Cardiff launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Office Manager
+company: TSR Legal - Wales
+location: cardiff
+source: WhatJobs
+job_id: whatjobs-416f5b278cbdd15fbb3ef1a7cbd070deb35e107afd9c7764ffe1870164005346
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Part Time Secretary
 company: Pertemps Cardiff - Agency - Permanent
 location: Cardiff
 source: JobG8
 job_id: jobg8-2685803
+reason: Approved conservative Cardiff launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Practice Bookkeeper
+company: Bowen Eldridge Recruitment
+location: cardiff
+source: WhatJobs
+job_id: whatjobs-87e42089c30fac25633634fae72724bfac3589e3923fb62d0d243dbd25b1ac5b
 reason: Approved conservative Cardiff launch catchment.
 ---
 

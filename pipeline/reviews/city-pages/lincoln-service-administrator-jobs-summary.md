@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 37
+- Effective included jobs: 38
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 37
-- automatic review: 16
+- automatic include: 38
+- automatic review: 17
 - automatic exclude: 0
-- effective include: 37
-- effective review: 16
+- effective include: 38
+- effective review: 17
 - effective exclude: 0
 
-## INCLUDE (37)
+## INCLUDE (38)
 
 ---
 action: 
@@ -364,6 +364,18 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Product Development Coordinator
+company: Branston Potatoes
+location: lincoln
+source: WhatJobs
+job_id: whatjobs-001e844f22b1d74bd8a3b86a0fbd2342f813059d0667b9428644725f96a9470b
+reason: Exact approved Lincoln workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Production Planning Administrator
 company: Round Peg Solutions - Agency - Permanent
 location: Lincolnshire
@@ -468,7 +480,7 @@ job_id: jobg8-23643_225935661
 reason: Exact approved Lincoln workplace.
 ---
 
-## REVIEW (16)
+## REVIEW (17)
 
 ---
 action: 
@@ -479,6 +491,18 @@ company: Benjamin Edwards - Agency - Permanent
 location: Grimsby
 source: JobG8
 job_id: jobg8-2640478
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Accomplish Today Limited
+location: louth
+source: WhatJobs
+job_id: whatjobs-4835026f8da90c11efb8d7883f8a91ca39ec0153a21766b6b3e9f1330c9e162b
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

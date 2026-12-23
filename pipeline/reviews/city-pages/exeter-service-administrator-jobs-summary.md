@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 11
-- automatic review: 44
+- automatic review: 45
 - automatic exclude: 0
 - effective include: 11
-- effective review: 44
+- effective review: 45
 - effective exclude: 0
 
 ## INCLUDE (11)
@@ -156,7 +156,7 @@ job_id: nhs-5800756
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (44)
+## REVIEW (45)
 
 ---
 action: 
@@ -359,6 +359,18 @@ company: Nurse Seekers - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2709820
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: DK Recruitment Ltd
+location: plymouth
+source: WhatJobs
+job_id: whatjobs-4d29862eb2a78094cfd440a4843a1508da1d4f04cccb6379480bd207ee1aa253
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

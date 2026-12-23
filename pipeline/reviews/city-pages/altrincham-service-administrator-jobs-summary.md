@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 19
+- automatic review: 20
 - automatic exclude: 0
 - effective include: 7
-- effective review: 19
+- effective review: 20
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-2700919
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (19)
+## REVIEW (20)
 
 ---
 action: 
@@ -335,6 +335,18 @@ company: The Laurus Trust
 location: Cheadle
 source: Teaching Vacancies
 job_id: teaching-vacancies-trust-finance-administrator-the-laurus-trust
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Welding Coordinator
+company: Hyde Group Ltd
+location: dukinfield
+source: WhatJobs
+job_id: whatjobs-371549cb966ac4ccadc48afe58a182d3af8d3f5f35bf6c0ff9a483592e434207
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

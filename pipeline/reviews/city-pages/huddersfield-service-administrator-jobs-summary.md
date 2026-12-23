@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 50
-- automatic exclude: 103
+- automatic review: 55
+- automatic exclude: 105
 - effective include: 5
-- effective review: 50
-- effective exclude: 103
+- effective review: 55
+- effective exclude: 105
 
 ## INCLUDE (5)
 
@@ -84,7 +84,7 @@ job_id: nhs-5782055
 reason: Approved Huddersfield catchment.
 ---
 
-## REVIEW (50)
+## REVIEW (55)
 
 ---
 action: 
@@ -150,6 +150,18 @@ reason: No approved Huddersfield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Activities Coordinator
+company: Exemplar Health Care
+location: castleford
+source: WhatJobs
+job_id: whatjobs-c7b433c6a4076e761137fa8984ddc969e1bb7af4793e0a143a213b8cf310681a
+reason: No approved Huddersfield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administration Assistant (Community Spaces)
 company: Batley Multi Academy Trust
 location: Batley
@@ -167,6 +179,18 @@ company: Headstar - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2701873
+reason: No approved Huddersfield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: Pratap Partnership Ltd
+location: castleford
+source: WhatJobs
+job_id: whatjobs-766ec4036ef49d0080736a8bb94e8e0ea9cd10b654edc5e0b5930613d1bbd540
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
@@ -287,6 +311,18 @@ company: Crossroads Truck & Bus Limited - Agency - Permanent
 location: Batley
 source: JobG8
 job_id: jobg8-2692138
+reason: No approved Huddersfield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: JLA Limited
+location: sowerby bridge
+source: WhatJobs
+job_id: whatjobs-d969278fc0b98109b4a697e534f3e1eb39e3b3c04b51b95d25d21859dfcb3efb
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
@@ -486,6 +522,18 @@ reason: No approved Huddersfield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Marketplace Administrator
+company: EVO Group
+location: normanton, west yorkshire
+source: WhatJobs
+job_id: whatjobs-f456d85e8a3c2a6775f3a844c73df469423229d6440d16a7a6097acf3a85f7aa
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Office Administrator
 company: West Riding Recruitment - Agency - Permanent
 location: Ossett
@@ -678,6 +726,18 @@ reason: No approved Huddersfield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Social Commerce Content Creator & Live Presenter
+company: EVO Group
+location: normanton, west yorkshire
+source: WhatJobs
+job_id: whatjobs-b662b90a81f83e8f580821a6e6d1f5a3572d8b518041deed72e69e01fe2b15c6
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Social Media Manager
 company: Elevation Recruitment Group - Agency - Permanent
 location: Yorkshire
@@ -686,7 +746,7 @@ job_id: jobg8-2685355
 reason: No approved Huddersfield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (103)
+## EXCLUDE (105)
 
 ---
 action: 
@@ -1388,6 +1448,18 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Head of Technical SEO
+company: Robert Walters
+location: leeds
+source: WhatJobs
+job_id: whatjobs-4c68c2061b7a59e61b44e26ee7d3aab4b447e4ac7e4bd54915ac50f458c6fff4
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Insurance Administrator
 company: Get Recruited (UK) Ltd - Agency - Permanent
 location: Leeds
@@ -1417,6 +1489,18 @@ company: The People Pod - Agency - Permanent
 location: Leeds
 source: JobG8
 job_id: jobg8-2658902
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing and Sales Administrator
+company: Get Recruited (UK) Ltd
+location: halifax, west yorkshire
+source: WhatJobs
+job_id: whatjobs-478167b5cdcabc0935f8faa79436655437e0bbfdca5f8424bf6a22d3069265d6
 reason: Separate employment market.
 ---
 

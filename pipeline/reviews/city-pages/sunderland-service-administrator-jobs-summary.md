@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 111
+- automatic review: 112
 - automatic exclude: 0
 - effective include: 2
-- effective review: 111
+- effective review: 112
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: nhs-5797190
 reason: Exact approved Sunderland workplace.
 ---
 
-## REVIEW (111)
+## REVIEW (112)
 
 ---
 action: 
@@ -83,6 +83,18 @@ company: KCR Solutions - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2707043
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
+company: LUXE Recruitment Ltd
+location: darlington
+source: WhatJobs
+job_id: whatjobs-655cf2be2e6925b3dbb789c842a3d583115f63fb75f464d275047b0af4b582a6
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

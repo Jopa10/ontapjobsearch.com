@@ -391,5 +391,26 @@
     "switchability": "OPEN_SWITCH",
     "hc_tier": "B",
     "posted_date_basis": "source"
+  },
+  {
+    "title": "IT Administrator - Poole - Up to £27,000",
+    "job_id": "whatjobs-c5b0c846e934d12495608218e830af358f7c56974283639231a3e14dcdb36ee4",
+    "region": "Dorset",
+    "source": "WhatJobs",
+    "company": "Bond Williams Limited",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "poole, dorset",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4325036__4280?utm_source=4280&utm_medium=feed&keyword=IT-Administrator&location=poole-dorset&geoID=10",
+    "salary_max": "27000.0",
+    "salary_min": "27000.0",
+    "description": "We're looking for an IT Administrator to join a professional services business in Poole, providing day-to-day technical support and helping maintain the smooth running of its IT systems and infrastructure.\nKey Responsibilities:\n- Provide helpdesk support, troubleshooting hardware, software, phones, and printers\n- Set up, configure and deploy PCs and other IT equipment\n- Manage user accounts, access permissi...\n\nWHJS1_UKTJ",
+    "posted_date": "2026-12-22",
+    "salary_text": "£27000 per year",
+    "closing_date": "",
+    "salary_period": "annual",
+    "advertiser_name": "Bond Williams Limited",
+    "employment_type": "Permanent Contract",
+    "posted_date_basis": "source"
   }
 ]

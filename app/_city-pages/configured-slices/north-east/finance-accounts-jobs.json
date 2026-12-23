@@ -694,5 +694,26 @@
     "work_pattern": "Not Specified",
     "salary_period": "Annual",
     "posted_date_basis": "ontap_first_published"
+  },
+  {
+    "title": "Accounts Assistant",
+    "job_id": "whatjobs-655cf2be2e6925b3dbb789c842a3d583115f63fb75f464d275047b0af4b582a6",
+    "region": "North East",
+    "source": "WhatJobs",
+    "company": "LUXE Recruitment Ltd",
+    "country": "UK",
+    "category": "Finance / Accounts",
+    "location": "darlington",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4326287__4280?utm_source=4280&utm_medium=feed&keyword=Accounts-Assistant&location=darlington&geoID=9152",
+    "salary_max": "29000.0",
+    "salary_min": "29000.0",
+    "description": "Location: Darlington\nSalary: £27,000 - £29,000\nHours: 37.5 hours per week - Monday to Friday\n\nWe are currently recruiting for an Accounts Assistant to join a successful and growing business in Darlington. This is a varied opportunity to support the day-to-day running of a busy finance department, covering purchase ledger, invoice processing, account reconciliations, billing and credit control support....\n\nWHJS1_UKTJ",
+    "posted_date": "2026-12-22",
+    "salary_text": "£29000 per year",
+    "closing_date": "",
+    "salary_period": "annual",
+    "advertiser_name": "LUXE Recruitment Ltd",
+    "employment_type": "Permanent Contract",
+    "posted_date_basis": "source"
   }
 ]

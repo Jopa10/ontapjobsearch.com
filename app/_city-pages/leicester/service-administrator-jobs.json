@@ -105,6 +105,27 @@
     "posted_date_basis": "source"
   },
   {
+    "title": "Document Controller",
+    "job_id": "whatjobs-ad8846503880207d3f1076304fb09278ac284cc7193be394862eb93ba77793bb",
+    "region": "Leicestershire",
+    "source": "WhatJobs",
+    "company": "Saxton Recruitment LTD",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "leicester",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4325670__4280?utm_source=4280&utm_medium=feed&keyword=Document-Controller&location=leicester&geoID=255",
+    "salary_max": "35000.0",
+    "salary_min": "35000.0",
+    "description": "Document Controller - Tier 1 Building Contractor\n\nAre you a Document Controller ready for a new challenge working with a Tier 1 contractor delivering high-profile projects across the East Midlands? This is an excellent opportunity for a Document Controller to join one of the UK's most respected Tier 1 contractors delivering landmark schemes valued between £10m and £100m.\n\nWhy Apply?\n\nWith a turnover exc...\n\nWHJS1_UKTJ",
+    "posted_date": "2026-12-22",
+    "salary_text": "£35000 per year",
+    "closing_date": "",
+    "salary_period": "annual",
+    "advertiser_name": "Saxton Recruitment LTD",
+    "employment_type": "Permanent Contract",
+    "posted_date_basis": "source"
+  },
+  {
     "job_id": "teaching-vacancies-finance-assistant-wqe-and-regent-college-group",
     "title": "Finance Assistant",
     "company": "WQE and Regent College Group",
@@ -303,5 +324,26 @@
     "work_pattern": "Not Specified",
     "salary_period": "Hourly",
     "posted_date_basis": "ontap_first_published"
+  },
+  {
+    "title": "Service Operations Coordinator",
+    "job_id": "whatjobs-a7d5aa225e8c17ae1e1bb02d3372666fe8d1b4dab0ad2192294818c019749123",
+    "region": "Leicestershire",
+    "source": "WhatJobs",
+    "company": "Otis",
+    "country": "UK",
+    "category": "Admin/Service – Office Support",
+    "location": "leicester",
+    "apply_url": "https://uk.whatjobs.com/coopob__cpl___638_4323238__4280?utm_source=4280&utm_medium=feed&keyword=Service-Operations-Coordinator&location=leicester&geoID=255",
+    "salary_max": "",
+    "salary_min": "",
+    "description": "Role Overview\nOn a typical day you will:\n- Complete daily analysis for all shutdown lifts both new and existing across each region within the UK\n- Provide daily updates to both field operations and customers for shutdown status\n- Provide additional support to both field operations and customers when service is delayed\n- Complete daily reviews for open calls to ensure they are closed correctly within the agre...\n\nWHJS1_UKTJ",
+    "posted_date": "2026-12-20",
+    "salary_text": "",
+    "closing_date": "",
+    "salary_period": "",
+    "advertiser_name": "Otis",
+    "employment_type": "Permanent Contract",
+    "posted_date_basis": "source"
   }
 ]

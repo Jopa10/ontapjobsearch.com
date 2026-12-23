@@ -1,4 +1,5 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
+include,whatjobs-ae98378aa9a1c7e303ca4329e00876c14a8cbf9b96def2a40a84b7d812acf718,Accounts Assistant,Beyond Talent Solutions Limited,doncaster,WhatJobs,include,include,Approved Doncaster catchment.,doncaster,doncaster-service-administrator-jobs
 include,teaching-vacancies-admin-assistant-the-mcauley-catholic-high-school-doncaster-south-yorkshire,Admin Assistant,The McAuley Catholic High School,Doncaster,Teaching Vacancies,include,include,Approved Doncaster catchment.,doncaster,doncaster-service-administrator-jobs
 include,teaching-vacancies-administration-assistant-6f6163cf-9767-477a-86df-bba876aba53a,Administration Assistant,Kingfisher Primary Academy,Doncaster,Teaching Vacancies,include,include,Approved Doncaster catchment.,doncaster,doncaster-service-administrator-jobs
 include,jobg8-20279_63174-89740a075c6163b74ea2c52702062e5d,Call Centre Agent,EE - Company - Permanent,Doncaster,JobG8,include,include,Approved Doncaster catchment.,doncaster,doncaster-service-administrator-jobs
@@ -32,6 +33,7 @@ exclude,jobg8-2692855,Accounts Assistant,Elevation Recruitment Group - Agency - 
 exclude,jobg8-2695442,Accounts Assistant,PRATAP PARTNERSHIP LTD - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,jobg8-2699545,Accounts Assistant,Reed - Agency - Permanent,Barnsley,JobG8,exclude,exclude,Separate employment market.,barnsley,doncaster-service-administrator-jobs
 exclude,jobg8-2691956,Accounts Coordinator Interim,Michael Page Finance - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
+exclude,whatjobs-45819ff0d25843d532a844a9d05a9fd484634ceb64f28bbfa266cc458345f808,Accounts Payable Clerk,Beyond Talent Solutions Limited,rotherham,WhatJobs,exclude,exclude,Separate employment market.,rotherham,doncaster-service-administrator-jobs
 exclude,jobg8-2693864,Accounts Payable Clerk,Hays Specialist Recruitment Limited - Agency - Permanent,Rotherham,JobG8,exclude,exclude,Separate employment market.,rotherham,doncaster-service-administrator-jobs
 exclude,teaching-vacancies-administrative-assistant-stocksbridge-junior-school,Administrative Assistant,Stocksbridge Junior School,Sheffield,Teaching Vacancies,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,jobg8-23643_225945429,Aftermarket Administrator,Connected Search Group - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
@@ -46,6 +48,7 @@ exclude,jobg8-23643_224831378,Conveyancing Paralegal/ Legal Assistant,Sue Ross R
 exclude,jobg8-2691142,Credit Controller,B. Braun Medical Limited - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,jobg8-2579368,Credit Controller,Sharp Consultancy - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,jobg8-2638993,Debt Recovery Paralegal,CRA Consulting - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
+exclude,whatjobs-694e800ab8ef56accfa9ae12169075803fb60ca4ed7c96ac16870c92aa64d415,E-Commerce Marketing Assistant,Back 2 Work,sheffield,WhatJobs,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,jobg8-23643_225944912,E-Commerce Marketing Assistant,Back TO Work - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,nhs-5752538,GP Practice Receptionist,York Road Surgery,"Rotherham, S65 1PW",NHS Jobs,exclude,exclude,Separate employment market.,rotherham,doncaster-service-administrator-jobs
 exclude,nhs-5762062,GP Receptionist,Sloan Medical Centre,"Sheffield, S8 0YH, Sheffield, S141AB",NHS Jobs,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
@@ -55,6 +58,7 @@ exclude,jobg8-23643_225941768,Marketing Executive,Sue Ross Recruitment Ltd - Age
 exclude,jobg8-2713740,Part Time Payroll Administrator,Elevation Recruitment Group - Agency - Permanent,Rotherham,JobG8,exclude,exclude,Separate employment market.,rotherham,doncaster-service-administrator-jobs
 exclude,jobg8-2714208,Part Time Purchase Ledger Clerk,Elevation Recruitment Group - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,jobg8-2697753,Part Time Receptionist,TeacherActive - Agency - Permanent,Rotherham,JobG8,exclude,exclude,Separate employment market.,rotherham,doncaster-service-administrator-jobs
+exclude,whatjobs-106341f883b96d9d3cd72d85e2c277f1db64bdedef9f3da31a177f97980bf91f,Payroll Controls Officer,Lynx Employment Services Ltd,sheffield,WhatJobs,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,jobg8-2684268,Payroll Controls Officer - Local Authority,Reed - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,jobg8-2691452,Payroll Specialist,CRA Consulting - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,jobg8-2698276,Polish speaking E-Commerce Executive,French Selection UK - Agency - Permanent,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
@@ -63,3 +67,4 @@ exclude,teaching-vacancies-receptionist-admin-assistant-31009fe4-5772-4936-8c25-
 exclude,teaching-vacancies-receptionist-administrator-679cebdf-3983-4e98-9e3a-07a18c3f430a,Receptionist & Administrator,Sheffield Park Academy,Sheffield,Teaching Vacancies,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
 exclude,nhs-5800108,Receptionist/Administrator,The Rotherham NHS Foundation Trust,"Rotherham, S60 2ud",NHS Jobs,exclude,exclude,Separate employment market.,rotherham,doncaster-service-administrator-jobs
 exclude,jobg8-23643_225934908,Repairs Administrator,Hamilton Woods - Agency - Temporary,Sheffield,JobG8,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs
+exclude,whatjobs-22184d0533215896d408c953f6e5ec43fbbbd6cf27be936e3566518a3d67b532,Student Health Enablement Coordinator - Maternity Cover,The Sheffield College,sheffield,WhatJobs,exclude,exclude,Separate employment market.,sheffield,doncaster-service-administrator-jobs

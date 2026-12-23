@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 72
+- Effective included jobs: 75
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 72
+- automatic include: 75
 - automatic review: 42
 - automatic exclude: 2
-- effective include: 72
+- effective include: 75
 - effective review: 42
 - effective exclude: 2
 
-## INCLUDE (72)
+## INCLUDE (75)
 
 ---
 action: 
@@ -580,6 +580,18 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Marketing Operations Specialist - 12 Month Fixed Term Contract
+company: Hologic
+location: manchester
+source: WhatJobs
+job_id: whatjobs-9fb3f13cb479d1308f7080446240fe8a9bcde73604b55e731e6b2954335479b1
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Medical Receptionist
 company: North Trafford Group Practice
 location: Manchester, M32 0PA, Manchester, M160LW
@@ -849,6 +861,30 @@ company: William Hulme's Grammar School
 location: Manchester
 source: Teaching Vacancies
 job_id: teaching-vacancies-send-administrator-william-hulme-s-grammar-school-manchester
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior PPC Specialist
+company: Forward Role
+location: manchester
+source: WhatJobs
+job_id: whatjobs-f0b992254edda8103f123e709b8278eabf16c81dfe2f5359af8fdf2dde458464
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Service Planner
+company: MURVILLE CONSULTANCY LIMITED
+location: manchester
+source: WhatJobs
+job_id: whatjobs-d9af2a0ebd67ed68a4a5068e18a7bfe9abb8aa9f01a802677c75c95b858a5704
 reason: Approved conservative Manchester launch catchment.
 ---
 
