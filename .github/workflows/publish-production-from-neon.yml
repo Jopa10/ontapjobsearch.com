@@ -86,7 +86,10 @@ jobs:
         run: npm ci --prefix database/shadow/harness --ignore-scripts --no-audit --no-fund
 
       - name: Install publisher build dependency
-        run: python -m pip install --disable-pip-version-check openpyxl==3.1.5
+        run: python -m pip install --disable-pip-version-check openpyxl==3.1.5 pandas
+
+      - name: Test verified guard removal reconciliation
+        run: node --test database/shadow/harness/publisher-guard-removals.test.mjs
 
       - name: Prepare a reference from the already-published GitHub inventories
         id: source
@@ -335,3 +338,4 @@ jobs:
           path: ${{ runner.temp }}/ontap-production-neon-readback.json
           if-no-files-found: ignore
           retention-days: 30
+

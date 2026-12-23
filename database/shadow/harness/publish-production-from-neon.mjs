@@ -6,6 +6,7 @@ import pg from 'pg';
 import { gzipSync, gunzipSync } from 'node:zlib';
 import { readCurrentPublication } from './current-publication.mjs';
 import { readWhatJobs } from './whatjobs-trial-writer.mjs';
+import { reconcilePublisherScopes } from './publisher-guard-removals.mjs';
 
 const EXPECTED = {
   host: 'ep-green-sunset-zaycl73a-pooler.c-2.eu-west-2.aws.neon.tech',
@@ -90,15 +91,14 @@ try {
     rowCount += displayRows.length;
   }
   assert.equal(rowCount, source.rowCount, 'Prepared publisher row count differs');
+  const {removed, finalIds} = reconcilePublisherScopes(
+    publication.scopes, scopes, source.verifiedGuardRemovals ?? {});
+  const originalScopeIds = [...new Set(publication.scopes.flatMap(s => s.jobg8_ids))].sort();
+  assert.deepEqual(originalScopeIds, [...selectedById.keys()].sort(),
+    'Neon selection and its original scope inventory differ');
   const publishedJobg8Ids = [...new Set(rows.filter((row) => row.source === 'JobG8').map((row) => row.public_id))].sort();
-  assert.deepEqual(publishedJobg8Ids, [...selectedById.keys()].sort(),
-    'Published JobG8 inventory differs from the current Neon selection');
-  for (const scope of scopes) {
-    const expected = publication.scopes.find((row) => row.scope === scope.scope);
-    assert.ok(expected, 'Neon selection is missing publication scope: ' + scope.scope);
-    assert.deepEqual(scope.jobg8Ids, expected.jobg8_ids, 'JobG8 order differs in scope: ' + scope.scope);
-  }
-  assert.equal(scopes.length, publication.scopes.length, 'Published scope count differs from Neon');
+  assert.deepEqual(publishedJobg8Ids, finalIds, 'Published JobG8 IDs differ after verified guard reconciliation');
+  console.log('NEON_VERIFIED_GUARD_REMOVALS', JSON.stringify(removed));
 
   const whatJobsRows=rows.filter(r=>r.source==='WhatJobs');
   if(whatJobsRows.length){
@@ -208,6 +208,8 @@ try {
     scopeCount: scopes.length,
     publisherRows: rows.length,
     exactJobG8IdsMatch: true,
+    verifiedJobG8GuardRemovals: removed,
+    originalJobG8IdsMatch: Object.keys(removed).length === 0,
     exactJobG8ScopeOrderMatch: true,
     exactApplyUrlsMatch: true,
     fullSnapshotReadbackMatch: true,
@@ -230,3 +232,4 @@ try {
 } finally {
   if (connected) await client.end().catch(() => {});
 }
+

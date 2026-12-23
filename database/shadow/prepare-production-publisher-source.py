@@ -14,6 +14,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pipeline"))
 from scripts import publish_verified_pages_live_config as configured  # noqa: E402
+from scripts.publication_guard_removals import verified_guard_removals  # noqa: E402
 
 
 def main() -> int:
@@ -24,6 +25,7 @@ def main() -> int:
     scopes: dict[str, list[dict]] = {}
     source_counts: Counter[str] = Counter()
     seen_scopes: set[str] = set()
+    guard_removals: dict[str, list[str]] = {}
 
     for mapping in configured.core.MAPPINGS:
         scope = f"{mapping.category}:{mapping.region}"
@@ -56,6 +58,9 @@ def main() -> int:
             source_counts[source] += 1
             display_rows.append(row)
         scopes[scope] = display_rows
+        removed = verified_guard_removals(ROOT / mapping.source, ids)
+        if removed:
+            guard_removals[scope] = removed
 
     if len(scopes) < 200:
         raise SystemExit(f"Incomplete LIVE publisher scope set: {len(scopes)}")
@@ -69,6 +74,7 @@ def main() -> int:
                 "rowCount": sum(map(len, scopes.values())),
                 "sourceCounts": dict(sorted(source_counts.items())),
                 "scopes": scopes,
+                "verifiedGuardRemovals": guard_removals,
             },
             ensure_ascii=False,
             separators=(",", ":"),
@@ -92,3 +98,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
