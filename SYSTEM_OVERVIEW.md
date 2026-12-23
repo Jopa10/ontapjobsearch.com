@@ -1,11 +1,13 @@
 # Ontap System Overview
 
-**Last updated:** 22 December 2026
+**Last updated:** 23 December 2026
 **Status:** Production/site baseline reconciled on 31 October 2026; activation register updated through 14 December 2026; Neon Preview verification updated through 21 November 2026. Production publishing uses a verified Neon snapshot, with the GitHub files available as a fallback. External service settings and current live deployment require separate verification. The 21 December owner-approved commercial indexing trial replaces the dedicated part-time priority (effective on next verified deployment after merge). Daily Job Listing URL performance is collected automatically for the weekly Google report.
 
 This is the short owner view of how Ontap is organised. It mirrors the five canonical system buckets in `SYSTEM_MAP.md`.
 
 ## Recent canonical changes
+
+**23 December 2026 — indexing visibility access correction:** the Google submission job now uses the existing protected Neon environment to read recent visibility for expired vacancies. On 23 December the missing credential caused a safe fallback to 200 successful commercial submissions. No change to quota, selection or publication; verify the next normal run.
 
 - 22 December 2026 — **Owner daily one-page publication overview (proposed):** after the normal verified morning deployment and regional report, generate and email a single landscape A4 PDF showing unique vacancies, regions, cities, dedicated core-family pages, separate Off (general office) pages, occupations and London. Grey dash means no page, red means empty live page. Uses the existing private Brevo configuration and one email per UK publication date; no ChatGPT usage or extra website deployment. The PDF is also available in Actions for seven days. Delivery failure never blocks publication; verify the first normal run.
 
