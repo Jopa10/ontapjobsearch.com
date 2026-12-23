@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - Manchester & Salford
 
-review_date: 2026-12-22
+review_date: 2026-12-23
 review_fingerprint: 574812853f5fa7ad102334580473630760b30397c8b1d3384168cf752923c809
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Greater Manchester - Manchester & Salford
 slice_category: admin_service
 slice_status: LIVE

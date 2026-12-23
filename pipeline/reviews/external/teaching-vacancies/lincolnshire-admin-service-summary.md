@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-22
+review_date: 2026-12-23
 review_fingerprint: ee734d81d706046f0d44c655a1f971484d0c88fc1871d18de9b2aa7c5e74ce48
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 23
+- Records: 24
 - Selected: 6
 - POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 13
+- Hard pass: 14
 
 ## SELECTED
 
@@ -186,6 +186,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sen-support-officer-s
 - [Exams & Data Manager](https://teaching-vacancies.service.gov.uk/jobs/exams-data-manager-stamford-welland-academy) — Excluded senior/management title.
 - [Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/finance-manager-e6664367-3eb0-42c0-9724-283bf6ac70a0) — Excluded senior/management title.
 - [HR Advisor](https://teaching-vacancies.service.gov.uk/jobs/hr-advisor-lincolnshire-gateway-academies-trust) — Insufficient admin/service evidence.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-st-bernadette-s-catholic-primary-voluntary-academy) — Excluded senior/management title.
 - [Purchase Ledger Clerk](https://teaching-vacancies.service.gov.uk/jobs/purchase-ledger-clerk-the-priory-federation-of-academies-lincoln-not-recorded) — Insufficient admin/service evidence.
 - [School Business Manager & Chief Financial Officer](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-chief-financial-officer-kesteven-and-grantham-girls-school-grantham-lincolnshire) — Excluded senior/management title.
 - [SEND Admin](https://teaching-vacancies.service.gov.uk/jobs/send-admin-sir-robert-pattinson-academy-lincoln-lincolnshire) — No usable numeric salary.

@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Norfolk
 
-review_date: 2026-12-22
-review_fingerprint: b1a468b1758c721f5a13ab75a320dcf63e502ff578cda1a3a66eed46ea5e1abb
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+review_date: 2026-12-23
+review_fingerprint: 7e2a6e402fcae6b2d44950f33ef3023eb0a7de211e3c994804722bcf86135126
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Norfolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 6
+- Records: 15
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 9
@@ -79,21 +79,6 @@ factual_fingerprint: 9a516abf7a3965bb7ccf72fb588135b2a58d71b7ee872613431a1780a26
 source: Teaching Vacancies
 source_job_id: school-nursery-administrator-nelson-infant-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-nursery-administrator-nelson-infant-school
----
-
----
-action: 
-SELECTED | Norfolk | King's Lynn, East of England, PE34 4DT | Scale C point 5 £13.69/hour Approx. £22,600 (Please note salary will be pro rata £26,427/ year FTE based on a 37-hour week) | School Receptionist
-employer: Clenchwarton Primary School
-closing_date: 2026-12-23T00:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c31e73b3970dfd0fb068c988325836aa24860046fc32a2c5fa6415befcd7bda9
-source: Teaching Vacancies
-source_job_id: school-receptionist-clenchwarton-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-clenchwarton-primary-school
 ---
 
 ---

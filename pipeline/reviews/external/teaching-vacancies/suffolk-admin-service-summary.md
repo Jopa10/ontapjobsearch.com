@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-22
-review_fingerprint: 25df327c9211151a6d7f0a4515efec1e10b122a4ba9800b74fdaf0638c99c35c
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+review_date: 2026-12-23
+review_fingerprint: 75e52d9fcb28a47ea59f4056322fc0ae63272d9ff9b8dad31768b54d0b9f2a28
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -14,10 +14,10 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 14
-- Selected: 6
+- Selected: 5
 - POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 6
+- Hard pass: 7
 
 ## SELECTED
 
@@ -83,21 +83,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/executive-personal-as
 
 ---
 action: 
-SELECTED | Suffolk | Bury St Edmunds, East of England, IP33 3YU | £26,017 - £26,847 per annum (Dependent on qualifications and experience) | Inclusive Learning Administrator
-employer: Abbeygate Sixth Form College
-closing_date: 2027-01-04T08:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: e665e112dff82b037db0fe152b4187f9a256ffc86ef07c87beb0cd3018392777
-source: Teaching Vacancies
-source_job_id: inclusive-learning-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusive-learning-administrator
----
-
----
-action: 
 SELECTED | Suffolk | Ipswich, East of England, IP2 0NR | £26,016.00 - £26,847.00 Annually (FTE) Grade 3, Point 4 to Point 6 | School Administrator Maternity cover
 employer: The Oaks Primary School
 closing_date: 2026-12-31T23:59:00+00:00
@@ -155,6 +140,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Customer Service Advisor - Reception](https://teaching-vacancies.service.gov.uk/jobs/customer-service-advisor-reception) — Insufficient admin/service evidence.
 - [HR Assistant Apprentice](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-apprentice-955a6ae7-fad2-43ce-b390-b65349b1cbe1) — Insufficient admin/service evidence.
 - [Payroll and Pensions Co-ordinator](https://teaching-vacancies.service.gov.uk/jobs/payroll-and-pensions-co-ordinator-eastern-education-group-trust) — Insufficient admin/service evidence.
+- [Trust Business Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-business-manager-05c9409c-8f05-491f-b623-293c3a9f8716) — Excluded senior/management title.
 
 ## Safety boundary
 

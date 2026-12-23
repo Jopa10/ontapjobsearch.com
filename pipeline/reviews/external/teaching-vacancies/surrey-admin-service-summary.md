@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-22
+review_date: 2026-12-23
 review_fingerprint: d45d7463b83abd3db863e75e5389ff4d983f305ffcea62966e27f0e97516a94c
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 26
+- Records: 28
 - Selected: 12
 - POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 12
 
 ## SELECTED
 
@@ -274,8 +274,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-adminstrator-sun
 - [Head of People (Human Resources)](https://teaching-vacancies.service.gov.uk/jobs/head-of-people-human-resources) — Excluded senior/management title.
 - [HR Project Lead](https://teaching-vacancies.service.gov.uk/jobs/hr-project-lead-inclusive-education-trust) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-thamesmead-school) — Excluded senior/management title.
+- [People Casework Advisor](https://teaching-vacancies.service.gov.uk/jobs/people-casework-advisor) — Insufficient admin/service evidence.
 - [Recruitment Advisor](https://teaching-vacancies.service.gov.uk/jobs/recruitment-advisor-east-surrey-college) — Insufficient admin/service evidence.
 - [Regional Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/regional-finance-manager-005d0b25-737f-4cc0-be15-230deb3dcdf4) — Excluded senior/management title.
+- [Regional People Partner](https://teaching-vacancies.service.gov.uk/jobs/regional-people-partner-the-beacon-school-banstead-surrey) — Salary over £50k.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-connaught-junior-school-bagshot-surrey) — Excluded senior/management title.
 - [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-south-farnham-educational-trust) — Excluded senior/management title.
 - [Sports Facilities and Lettings Assistant (Weekends)](https://teaching-vacancies.service.gov.uk/jobs/sports-facilities-and-lettings-assistant-weekends) — Insufficient admin/service evidence.

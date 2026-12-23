@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-22
-review_fingerprint: 4fe823bf4f0e4845fc6eb2dd4a5b8571eade18bd365c77eb93926c67e76a1f4e
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+review_date: 2026-12-23
+review_fingerprint: fd0b467017045db591fb2d56f94a4a0e70a7964b723300ca92aa9e92b4577ae3
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 4
+- Records: 17
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 11
@@ -34,6 +34,21 @@ factual_fingerprint: de125977defcb741e8032ef2f07e3e63bbe20a800ae1f7dc8e39724f65f
 source: Teaching Vacancies
 source_job_id: admissions-and-attendance-officer-lakeview-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admissions-and-attendance-officer-lakeview-school
+---
+
+---
+action: 
+SELECTED | Bedfordshire | Bedford, East of England, MK45 2NU | £22,859.00 - £23,594.00 Annually (Actual) | Attendance Officer
+employer: Redborne Upper School and Community College
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: attendance officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: c70a341651705a9df86fbed5842fbfb403fedc6890c74fa8c92efa6b791e113f
+source: Teaching Vacancies
+source_job_id: attendance-officer-ae602d79-1093-45da-8d04-c8c96416a611
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-ae602d79-1093-45da-8d04-c8c96416a611
 ---
 
 ---

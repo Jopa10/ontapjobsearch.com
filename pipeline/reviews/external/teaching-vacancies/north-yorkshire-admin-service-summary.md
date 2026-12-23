@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - North
 
-review_date: 2026-12-22
+review_date: 2026-12-23
 review_fingerprint: 6d83c65a822d4092681b836bf4e0eabce3015a05a9f35bfac4e7a92ec72ab055
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Yorkshire - North
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 11
+- Records: 12
 - Selected: 6
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 5
+- Hard pass: 6
 
 ## SELECTED
 
@@ -123,6 +123,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-services-admin
 
 - [Administrator](https://teaching-vacancies.service.gov.uk/jobs/administrator-scarborough-overdale-community-primary-school) — No usable numeric salary.
 - [Business Support](https://teaching-vacancies.service.gov.uk/jobs/business-support-springwater-academy) — Insufficient admin/service evidence.
+- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-pathfinder-multi-academy-trust) — Insufficient admin/service evidence.
 - [Senior Administrator](https://teaching-vacancies.service.gov.uk/jobs/senior-administrator-73a5f63c-7ed6-4ba0-b757-bba84afb460e) — Excluded senior/management title.
 - [Trust Finance Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-finance-manager-pathfinder-multi-academy-trust-york-not-recorded) — Excluded senior/management title.
 - [Trust Payroll Officer](https://teaching-vacancies.service.gov.uk/jobs/trust-payroll-officer-pathfinder-multi-academy-trust) — Insufficient admin/service evidence.

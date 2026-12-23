@@ -12,14 +12,14 @@ Edit only the `action:` line in each unresolved block:
 
 ## TOTALS
 
-- All routed roles: **840**
-- REVIEW NOW (LIVE regions): **815**
-- EDITABLE NOW (no remembered action): **815**
+- All routed roles: **855**
+- REVIEW NOW (LIVE regions): **830**
+- EDITABLE NOW (no remembered action): **830**
 - REMEMBERED / RESOLVED: **0**
 - DEFERRED - REGION NOT LIVE: **25**
-- SELECTED: **303**
-- POSS: **79**
-- HARD PASS / EXCLUDED: **433**
+- SELECTED: **306**
+- POSS: **78**
+- HARD PASS / EXCLUDED: **446**
 
 ## BEDFORDSHIRE — SELECTED
 
@@ -32,6 +32,17 @@ reason: Clear admin/service title: attendance officer
 factual_fingerprint: de125977defcb741e8032ef2f07e3e63bbe20a800ae1f7dc8e39724f65f95d31
 source_job_id: admissions-and-attendance-officer-lakeview-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admissions-and-attendance-officer-lakeview-school
+---
+
+---
+action:
+SELECTED | Bedfordshire | Bedford, East of England, MK45 2NU | £22,859.00 - £23,594.00 Annually (Actual) | Attendance Officer
+employer: Redborne Upper School and Community College
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Clear admin/service title: attendance officer
+factual_fingerprint: c70a341651705a9df86fbed5842fbfb403fedc6890c74fa8c92efa6b791e113f
+source_job_id: attendance-officer-ae602d79-1093-45da-8d04-c8c96416a611
+source_url: https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-ae602d79-1093-45da-8d04-c8c96416a611
 ---
 
 ---
@@ -220,17 +231,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-recruitment-admini
 
 ---
 action:
-SELECTED | Bristol & Bath | Bristol, South West, BS5 0TJ | £26,847.00 Annually (FTE) | School Administrator
-employer: St Nicholas of Tolentine Catholic Primary School
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Clear admin/service title: administrator
-factual_fingerprint: a87ed85ddc1a5327d99c581452211e5761dd6abce3ec1164ab825073fbcef04b
-source_job_id: school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
----
-
----
-action:
 SELECTED | Bristol & Bath | Bristol, South West, BS7 8HP | £26,847.00 - £27,269.00 Annually (FTE) | School Administrator (School Office Level 2)
 employer: St Bonaventure's Catholic Primary School
 closing_date: 2027-01-08T12:00:00+00:00
@@ -241,6 +241,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 ---
 
 ## BRISTOL & BATH — POSSIBLES
+
+---
+action:
+POSS | Bristol & Bath | Bristol, South West, BS5 0TJ | £26,847.00 Annually (FTE) | School Administrator
+employer: St Nicholas of Tolentine Catholic Primary School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+factual_fingerprint: a87ed85ddc1a5327d99c581452211e5761dd6abce3ec1164ab825073fbcef04b
+source_job_id: school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
+---
 
 ---
 action:
@@ -300,17 +311,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-kents-h
 ---
 
 ## BUCKINGHAMSHIRE — POSSIBLES
-
----
-action:
-POSS | Buckinghamshire | Aylesbury, HP21 8PE | £27,807.00 - £32,283.00 Annually (Actual) Bucks Pay Range 3/4 – actual salary £27,807 to £32,283 (equivalent to £29,114 to £33,735 for full time) | Human Resources Officer (Employee Relations)
-employer: Insignis Academy Trust
-closing_date: 2027-01-03T12:00:00+00:00
-reason: Administrative duties evidenced in description
-factual_fingerprint: fd6ca627bcb712d44b761ae74fbb767bf3f0703ef0e39a3927e16f98a08c6467
-source_job_id: human-resources-officer-employee-relations-insignis-academy-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-officer-employee-relations-insignis-academy-trust
----
 
 ---
 action:
@@ -668,6 +668,17 @@ reason: Clear admin/service title: admin assistant
 factual_fingerprint: 90f37172c34a1dfe82bdb296311a002a7bfd855bfe025ff8eb91e3bad86262e6
 source_job_id: admin-assistant-student-services-reception-support-murray-park-community-school-derby-derbyshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-student-services-reception-support-murray-park-community-school-derby-derbyshire
+---
+
+---
+action:
+SELECTED | Derbyshire | Derby, East Midlands, DE22 1AU | £13,434.00 - £13,860.00 Annually (Actual) Band 2, SCP 3 - 5 | Administration Assistant
+employer: St Mary's Catholic Voluntary Academy
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Clear admin/service title: administration assistant
+factual_fingerprint: f18460c29e0d78e44dd94467c3621abfe3be7d42f21276e5abe2ef0ff6d2b171
+source_job_id: administration-assistant-st-mary-s-catholic-voluntary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-st-mary-s-catholic-voluntary-academy
 ---
 
 ---
@@ -1178,6 +1189,17 @@ _No jobs in this group._
 
 ---
 action:
+SELECTED | Hampshire | Bordon, South East, GU35 0JB | £13,328.80 Annually (Actual) | Admin Assistant
+employer: Bordon Infant School
+closing_date: 2027-01-02T23:59:00+00:00
+reason: Clear admin/service title: admin assistant
+factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9afe7010
+source_job_id: admin-assistant-bordon-infant-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
+---
+
+---
+action:
 SELECTED | Hampshire | Portsmouth, South East, PO2 7BJ | £8,829.09 Annually (Actual) | Administrative Assistant
 employer: The Flying Bull Academy
 closing_date: 2026-12-24T23:59:00+00:00
@@ -1243,17 +1265,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-study-supe
 ---
 
 ## HAMPSHIRE — POSSIBLES
-
----
-action:
-POSS | Hampshire | Bordon, South East, GU35 0JB | £13,328.80 Annually (Actual) | Admin Assistant
-employer: Bordon Infant School
-closing_date: 2027-01-02T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9afe7010
-source_job_id: admin-assistant-bordon-infant-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
----
 
 ---
 action:
@@ -2187,9 +2198,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 action:
 POSS | London | London, London, NW6 6HJ | £31,083 - £34,857 FTE per year | Finance Officer (Maternity Cover)
 employer: Ark Franklin Primary Academy
-closing_date: 2027-12-22T14:00:12+00:00
+closing_date: 2027-12-23T14:00:09+00:00
 reason: Part-time finance requires actual earnings/hours and qualification checks
-factual_fingerprint: ac2fa1617ad0661f15de32f86394f63f88f697cb29d8a81dc913825cc5bd40d6
+factual_fingerprint: 29efc64307b14ba9f429319b98567b38980c08f7c6108eedeef1d42ffde728e6
 source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
 ---
@@ -2364,17 +2375,6 @@ reason: Clear admin/service title: administrator
 factual_fingerprint: 9a516abf7a3965bb7ccf72fb588135b2a58d71b7ee872613431a1780a26b3f7d
 source_job_id: school-nursery-administrator-nelson-infant-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/school-nursery-administrator-nelson-infant-school
----
-
----
-action:
-SELECTED | Norfolk | King's Lynn, East of England, PE34 4DT | Scale C point 5 £13.69/hour Approx. £22,600 (Please note salary will be pro rata £26,427/ year FTE based on a 37-hour week) | School Receptionist
-employer: Clenchwarton Primary School
-closing_date: 2026-12-23T00:00:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-factual_fingerprint: c31e73b3970dfd0fb068c988325836aa24860046fc32a2c5fa6415befcd7bda9
-source_job_id: school-receptionist-clenchwarton-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-receptionist-clenchwarton-primary-school
 ---
 
 ---
@@ -2952,17 +2952,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/executive-personal-as
 
 ---
 action:
-SELECTED | Suffolk | Bury St Edmunds, East of England, IP33 3YU | £26,017 - £26,847 per annum (Dependent on qualifications and experience) | Inclusive Learning Administrator
-employer: Abbeygate Sixth Form College
-closing_date: 2027-01-04T08:00:00+00:00
-reason: Clear admin/service title: administrator
-factual_fingerprint: e665e112dff82b037db0fe152b4187f9a256ffc86ef07c87beb0cd3018392777
-source_job_id: inclusive-learning-administrator
-source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusive-learning-administrator
----
-
----
-action:
 SELECTED | Suffolk | Ipswich, East of England, IP2 0NR | £26,016.00 - £26,847.00 Annually (FTE) Grade 3, Point 4 to Point 6 | School Administrator Maternity cover
 employer: The Oaks Primary School
 closing_date: 2026-12-31T23:59:00+00:00
@@ -3209,6 +3198,17 @@ reason: Owner-approved reception/finance role within salary limit
 factual_fingerprint: c87888c79e1194d0a7a3347ae4859e862012e50f4788a96d005ffda691226ac4
 source_job_id: receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
+---
+
+---
+action:
+SELECTED | Sussex | Brighton, South East, BN1 6WQ | £29,636 per annum | Safeguarding Support Administrator
+employer: Varndean College
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: c41a016ee98d1d3799dc679b7cd326a21c039747d6d6cb5f67d37b192ccf3060
+source_job_id: safeguarding-support-administrator-varndean-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-support-administrator-varndean-college
 ---
 
 ---
@@ -3992,6 +3992,17 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-7d07
 
 ---
 action:
+SELECTED | Yorkshire - South | Sheffield, S9 4WG | £27,275.00 - £28,608.00 Annually (Actual) | HR People Administrator - Fixed Term
+employer: Astrea Academy Trust
+closing_date: 2027-01-06T12:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: 85b6332ce1b58a19de0f64a314bd654a9e5b87910d88d305933147abdc06509a
+source_job_id: hr-people-administrator-fixed-term
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-people-administrator-fixed-term
+---
+
+---
+action:
 SELECTED | Yorkshire - South | Doncaster, Yorkshire and the Humber, DN4 6AH | £33,673.00 - £36,581.00 Annually (FTE) Grade G Points 20 to 24 (£33673 to £36581 Full Time Equivalent) subject to pro rata. The minimum actual pro rata salary per annum for this job starts at £29,351.35 | PA/HR and Exams Officer(8154)
 employer: St Wilfrid's Academy, Doncaster
 closing_date: 2027-01-10T23:59:00+00:00
@@ -4190,6 +4201,17 @@ reason: Clear admin/service title: business support officer
 factual_fingerprint: 22fbd545017f677d5cce36107fef15c6e3ecac9830a93af8e362246454ccb3eb
 source_job_id: business-support-officer-730515fe-0008-4a73-995a-3143228a533f
 source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-730515fe-0008-4a73-995a-3143228a533f
+---
+
+---
+action:
+SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD8 9AR | £27,709 to £29,071 per annum (Pro rata £25,666 to £26,928 per annum) | Business Support Officer
+employer: Eden Boys' Leadership Academy, Bradford
+closing_date: 2027-01-14T23:59:00+00:00
+reason: Clear admin/service title: business support officer
+factual_fingerprint: 611490eeed426b618afc345d26e832dec1d642e8c7ee9bb60b63b018f3974923
+source_job_id: business-support-officer-eden-boys-leadership-academy-bradford
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-eden-boys-leadership-academy-bradford
 ---
 
 ---

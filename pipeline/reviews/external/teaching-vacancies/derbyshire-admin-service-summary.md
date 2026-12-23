@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-12-22
-review_fingerprint: 1137221734c15d94683a31e1bbd861da9ee44926136b6589ca64643aa65864fe
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+review_date: 2026-12-23
+review_fingerprint: f0cca12286a73f58bfb76f064531638d34fa926c3f5b21cbb4220c5ea4601f86
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 6
+- Records: 18
+- Selected: 7
 - POSS awaiting decision: 3
 - Excluded: 0
-- Hard pass: 7
+- Hard pass: 8
 
 ## SELECTED
 
@@ -34,6 +34,21 @@ factual_fingerprint: 90f37172c34a1dfe82bdb296311a002a7bfd855bfe025ff8eb91e3bad86
 source: Teaching Vacancies
 source_job_id: admin-assistant-student-services-reception-support-murray-park-community-school-derby-derbyshire
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-student-services-reception-support-murray-park-community-school-derby-derbyshire
+---
+
+---
+action: 
+SELECTED | Derbyshire | Derby, East Midlands, DE22 1AU | £13,434.00 - £13,860.00 Annually (Actual) Band 2, SCP 3 - 5 | Administration Assistant
+employer: St Mary's Catholic Voluntary Academy
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: f18460c29e0d78e44dd94467c3621abfe3be7d42f21276e5abe2ef0ff6d2b171
+source: Teaching Vacancies
+source_job_id: administration-assistant-st-mary-s-catholic-voluntary-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-st-mary-s-catholic-voluntary-academy
 ---
 
 ---
@@ -169,6 +184,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-41f9c8ed
 - [Examinations Manager](https://teaching-vacancies.service.gov.uk/jobs/examinations-manager-derby-college) — Excluded senior/management title.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-e0e16cb6-ba92-4e37-b6de-864782e45712) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-ashwood-spencer-academy-derby-derbyshire) — Excluded senior/management title.
+- [Operations Manager and PA](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-and-pa) — Excluded senior/management title.
 - [School Business Assistant (Finance)](https://teaching-vacancies.service.gov.uk/jobs/school-business-assistant-finance-lady-manners-school-bakewell-derbyshire) — Insufficient admin/service evidence.
 - [SEND Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/send-administration-assistant-f1213147-895b-4699-89d4-41c14e57be51) — Insufficient admin/service evidence.
 

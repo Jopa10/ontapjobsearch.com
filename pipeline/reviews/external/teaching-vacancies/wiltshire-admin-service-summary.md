@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-22
+review_date: 2026-12-23
 review_fingerprint: e21543257bf7edf2214196a254a70a8e032274ebd8efe9ee28b89b79ceaf93cd
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -165,7 +165,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-operations-officer
 ## HARD_PASS
 
 - [Admin Officer](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-2c92a9ed-8748-4391-a9dd-3c01c3134615) — Insufficient admin/service evidence.
-- [Assistant Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/assistant-management-accountant-ascend-learning-trust) — Insufficient admin/service evidence.
+- [Assistant Management Accountant](https://teaching-vacancies.service.gov.uk/jobs/assistant-management-accountant-ascend-learning-trust) — Confirmed JobG8 duplicate.
 - [Head of Financial Planning & Analysis](https://teaching-vacancies.service.gov.uk/jobs/head-of-financial-planning-analysis) — Excluded senior/management title.
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-963ea3f8-dc48-4b46-9860-85dac1e38c39) — Insufficient admin/service evidence.
 - [Operations Assistant / Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/operations-assistant-administration-officer) — Insufficient admin/service evidence.

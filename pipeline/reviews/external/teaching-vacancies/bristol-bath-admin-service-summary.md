@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bristol & Bath
 
-review_date: 2026-12-22
-review_fingerprint: edb6682203e52927e2404b8380b3a62ab18d49e62c67a9842edbeb878457cfcf
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+review_date: 2026-12-23
+review_fingerprint: 42dc2d25f44aaa2f6d617539a99abff8fd13cb535a2a6629bda763c3eeebec29
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Bristol & Bath
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 12
-- Selected: 7
-- POSS awaiting decision: 1
+- Selected: 6
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 4
 
@@ -98,21 +98,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-recruitment-admini
 
 ---
 action: 
-SELECTED | Bristol & Bath | Bristol, South West, BS5 0TJ | £26,847.00 Annually (FTE) | School Administrator
-employer: St Nicholas of Tolentine Catholic Primary School
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: a87ed85ddc1a5327d99c581452211e5761dd6abce3ec1164ab825073fbcef04b
-source: Teaching Vacancies
-source_job_id: school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
-source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
----
-
----
-action: 
 SELECTED | Bristol & Bath | Bristol, South West, BS7 8HP | £26,847.00 - £27,269.00 Annually (FTE) | School Administrator (School Office Level 2)
 employer: St Bonaventure's Catholic Primary School
 closing_date: 2027-01-08T12:00:00+00:00
@@ -127,6 +112,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 ---
 
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Bristol & Bath | Bristol, South West, BS5 0TJ | £26,847.00 Annually (FTE) | School Administrator
+employer: St Nicholas of Tolentine Catholic Primary School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: a87ed85ddc1a5327d99c581452211e5761dd6abce3ec1164ab825073fbcef04b
+source: Teaching Vacancies
+source_job_id: school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
+source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-st-nicholas-of-tolentine-catholic-primary-school-bristol
+---
 
 ---
 action: 

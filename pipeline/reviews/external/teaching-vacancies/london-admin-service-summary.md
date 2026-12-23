@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-22
-review_fingerprint: 4de5c90feb5ac8f53894f51ddeae9be1d371ae5dc47d799166344a94f762dee3
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+review_date: 2026-12-23
+review_fingerprint: 1827581e50529f572c5543bdfde3cbab2d66eb229f936cb72421ed6002d77938
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 89
+- Records: 91
 - Selected: 26
 - POSS awaiting decision: 15
 - Excluded: 0
-- Hard pass: 48
+- Hard pass: 50
 
 ## SELECTED
 
@@ -552,12 +552,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 action: 
 POSS | London | London, London, NW6 6HJ | £31,083 - £34,857 FTE per year | Finance Officer (Maternity Cover)
 employer: Ark Franklin Primary Academy
-closing_date: 2027-12-22T14:00:12+00:00
+closing_date: 2027-12-23T14:00:09+00:00
 reason: Part-time finance requires actual earnings/hours and qualification checks
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: ac2fa1617ad0661f15de32f86394f63f88f697cb29d8a81dc913825cc5bd40d6
+factual_fingerprint: 29efc64307b14ba9f429319b98567b38980c08f7c6108eedeef1d42ffde728e6
 source: Teaching Vacancies
 source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
@@ -645,11 +645,13 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 ## HARD_PASS
 
 - [0.6 Tutor Coordinator – Acting and Theatre](https://teaching-vacancies.service.gov.uk/jobs/0-6-tutor-coordinator-acting-and-theatre) — No usable numeric salary.
+- [0.6 Tutor Coordinator – Painting and Drawing](https://teaching-vacancies.service.gov.uk/jobs/0-6-tutor-coordinator-painting-and-drawing) — No usable numeric salary.
 - [Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-st-gregory-s-catholic-science-college) — No usable numeric salary.
 - [Attendance Manager](https://teaching-vacancies.service.gov.uk/jobs/attendance-manager-981da960-089e-41f3-a1bb-738857fdfcf6) — Excluded senior/management title.
 - [Building and Facilities Manager](https://teaching-vacancies.service.gov.uk/jobs/building-and-facilities-manager-galleywall-primary-city-of-london-academy) — Excluded senior/management title.
 - [Clerk to the Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-governors-chessington-school) — Insufficient admin/service evidence.
 - [Clerk to the Local Advisory Boards/Governing Bodies](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-local-advisory-boards-governing-bodies-chessington-school) — Insufficient admin/service evidence.
+- [Communications & Digital Media Intern](https://teaching-vacancies.service.gov.uk/jobs/communications-digital-media-intern-haberdashers-aske-s-federation-trust-london-not-recorded) — No usable numeric salary.
 - [Communications and Administration Officer](https://teaching-vacancies.service.gov.uk/jobs/communications-and-administration-officer) — Insufficient admin/service evidence.
 - [Communications and Events Assistant](https://teaching-vacancies.service.gov.uk/jobs/communications-and-events-assistant) — Insufficient admin/service evidence.
 - [Communications Development Officer](https://teaching-vacancies.service.gov.uk/jobs/communications-development-officer-saint-john-southworth-catholic-academy-trust) — Insufficient admin/service evidence.
@@ -675,7 +677,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [Human Resources Business Partner](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-1d4d8f5a-3a5d-43df-b956-d4423a726932) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-adef7ff8-3edf-4ebb-990f-3ee46b2409b3) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-e7bc8de9-db24-46fc-89bd-0be42d97d68b) — Excluded senior/management title.
 - [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
@@ -690,7 +692,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Senior Business Engagement Executive](https://teaching-vacancies.service.gov.uk/jobs/senior-business-engagement-executive) — Excluded senior/management title.
 - [Senior Human Resources Business Partner (Part-Time)](https://teaching-vacancies.service.gov.uk/jobs/senior-human-resources-business-partner-part-time) — Excluded senior/management title.
 - [Site Assistant](https://teaching-vacancies.service.gov.uk/jobs/site-assistant-marian-vian-primary-school) — Insufficient admin/service evidence.
-- [Website Content and Communications Manager](https://teaching-vacancies.service.gov.uk/jobs/website-content-and-communications-manager) — Excluded senior/management title.
+- [Website Content and Communications Manager](https://teaching-vacancies.service.gov.uk/jobs/website-content-and-communications-manager) — Confirmed JobG8 duplicate.
 - [Whole School Administrator](https://teaching-vacancies.service.gov.uk/jobs/whole-school-administrator) — No usable numeric salary.
 
 ## Safety boundary

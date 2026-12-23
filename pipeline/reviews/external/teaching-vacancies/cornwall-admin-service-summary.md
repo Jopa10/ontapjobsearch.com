@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-12-22
+review_date: 2026-12-23
 review_fingerprint: 49e2022eec03318fac8e657838fa0b4b47a1b933592fd1aa499567d003b671d6
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
+- Records: 19
 - Selected: 8
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 9
+- Hard pass: 10
 
 ## SELECTED
 
@@ -171,6 +171,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/assistant-governance-
 - [Minibus Driver](https://teaching-vacancies.service.gov.uk/jobs/minibus-driver-104babdb-863b-4900-8121-25129beb540f) — No usable numeric salary.
 - [People Lead](https://teaching-vacancies.service.gov.uk/jobs/people-lead-fdcbcb29-9c31-4d7e-9b22-3fb648291eef) — Excluded senior/management title.
 - [Personal care & accessibility assistant](https://teaching-vacancies.service.gov.uk/jobs/personal-care-accessibility-assistant) — Insufficient admin/service evidence.
+- [Reading Mentor](https://teaching-vacancies.service.gov.uk/jobs/reading-mentor-launceston-college-launceston-cornwall) — No usable numeric salary.
 - [Receptionist Administrator](https://teaching-vacancies.service.gov.uk/jobs/receptionist-administrator-mounts-bay-academy) — No usable numeric salary.
 - [Specialist Administrator - Attendance](https://teaching-vacancies.service.gov.uk/jobs/specialist-administrator-mounts-bay-academy-penzance-cornwall) — No usable numeric salary.
 

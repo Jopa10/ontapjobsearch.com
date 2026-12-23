@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-22
-review_fingerprint: 108d113c619ffcaa59bffea21e23a6838629df4f336cb376abef14d077e67075
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+review_date: 2026-12-23
+review_fingerprint: ee5522e835deeb6e1240950d71a0c40029c4f45cad6d8b86007a5a9929e0a143
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 38
-- Selected: 11
+- Records: 40
+- Selected: 12
 - POSS awaiting decision: 4
 - Excluded: 0
-- Hard pass: 23
+- Hard pass: 24
 
 ## SELECTED
 
@@ -94,6 +94,21 @@ factual_fingerprint: 4a5924b593e966c85f067d3731b5de70924c3018258322a3b674022dec3
 source: Teaching Vacancies
 source_job_id: hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-administrator-7d07ee7c-6b3a-4b19-8f2c-e934b785b4ec
+---
+
+---
+action: 
+SELECTED | Yorkshire - South | Sheffield, S9 4WG | £27,275.00 - £28,608.00 Annually (Actual) | HR People Administrator - Fixed Term
+employer: Astrea Academy Trust
+closing_date: 2027-01-06T12:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 85b6332ce1b58a19de0f64a314bd654a9e5b87910d88d305933147abdc06509a
+source: Teaching Vacancies
+source_job_id: hr-people-administrator-fixed-term
+source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-people-administrator-fixed-term
 ---
 
 ---
@@ -255,6 +270,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/work-placement-coordi
 ## HARD_PASS
 
 - [029 - Administration Manager](https://teaching-vacancies.service.gov.uk/jobs/029-administration-manager) — Excluded senior/management title.
+- [Admin Officer - Front of House](https://teaching-vacancies.service.gov.uk/jobs/admin-officer-front-of-house) — Insufficient admin/service evidence.
 - [Attendance & Admissions Manager](https://teaching-vacancies.service.gov.uk/jobs/attendance-admissions-manager-westfield-school-sheffield) — Excluded senior/management title.
 - [Business Support Manager](https://teaching-vacancies.service.gov.uk/jobs/business-support-manager-hucklow-primary-school) — Excluded senior/management title.
 - [Business Support Manager](https://teaching-vacancies.service.gov.uk/jobs/business-support-manager-minerva-learning-trust) — Excluded senior/management title.

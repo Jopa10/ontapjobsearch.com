@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-22
-review_fingerprint: 513d849a71a2b67817d5a6edc59ac3ce90c43d516e50c704cefd52330504bdfc
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+review_date: 2026-12-23
+review_fingerprint: ad94bfc9db8441e1fe7136ceb6b726f7a257cfd9c65e7f57a38eadb46d3f45ba
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 65
-- Selected: 24
+- Records: 66
+- Selected: 25
 - POSS awaiting decision: 9
 - Excluded: 0
 - Hard pass: 32
@@ -139,6 +139,21 @@ factual_fingerprint: 22fbd545017f677d5cce36107fef15c6e3ecac9830a93af8e362246454c
 source: Teaching Vacancies
 source_job_id: business-support-officer-730515fe-0008-4a73-995a-3143228a533f
 source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-730515fe-0008-4a73-995a-3143228a533f
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Bradford, Yorkshire and the Humber, BD8 9AR | £27,709 to £29,071 per annum (Pro rata £25,666 to £26,928 per annum) | Business Support Officer
+employer: Eden Boys' Leadership Academy, Bradford
+closing_date: 2027-01-14T23:59:00+00:00
+reason: Clear admin/service title: business support officer
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 611490eeed426b618afc345d26e832dec1d642e8c7ee9bb60b63b018f3974923
+source: Teaching Vacancies
+source_job_id: business-support-officer-eden-boys-leadership-academy-bradford
+source_url: https://teaching-vacancies.service.gov.uk/jobs/business-support-officer-eden-boys-leadership-academy-bradford
 ---
 
 ---

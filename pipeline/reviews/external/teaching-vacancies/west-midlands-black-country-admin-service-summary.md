@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-22
+review_date: 2026-12-23
 review_fingerprint: 1c0e6217ece40a528a25be2452022fd3d46a5018a64c07ed53685e288f305a0a
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 17
+- Records: 18
 - Selected: 8
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 8
+- Hard pass: 9
 
 ## SELECTED
 
@@ -166,6 +166,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/payroll-officer-full-
 
 - [2 day Personal Care Assistant](https://teaching-vacancies.service.gov.uk/jobs/2-day-personal-care-assistant) — Insufficient admin/service evidence.
 - [Data Manager (including Timetabling)](https://teaching-vacancies.service.gov.uk/jobs/data-manager-including-timetabling) — Excluded senior/management title.
+- [Executive Assistant and Office Manager](https://teaching-vacancies.service.gov.uk/jobs/executive-assistant-and-office-manager-the-ladder-school-walsall) — Excluded senior/management title.
 - [Headteacher’s PA](https://teaching-vacancies.service.gov.uk/jobs/headteacher-s-pa-smestow-academy) — Out-of-scope occupation: teacher, headteacher.
 - [Occupational Health Nurse – 0.6](https://teaching-vacancies.service.gov.uk/jobs/occupational-health-nurse-0-6) — Out-of-scope occupation: nurse.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-tameside-primary-academy) — Excluded senior/management title.

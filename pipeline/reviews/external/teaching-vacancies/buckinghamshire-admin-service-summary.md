@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-22
-review_fingerprint: 7cc40e333a7bf4790445e347cdf146118dae5ff211bbcfab415ee9593192d849
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+review_date: 2026-12-23
+review_fingerprint: 876bf9356ed56163fba133a73468212b55ef01bc2c4ff38705b72c29e9de7db5
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 17
+- Records: 18
 - Selected: 4
-- POSS awaiting decision: 3
+- POSS awaiting decision: 2
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 12
 
 ## SELECTED
 
@@ -85,21 +85,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/exams-officer-kents-h
 
 ---
 action: 
-POSS | Buckinghamshire | Aylesbury, HP21 8PE | £27,807.00 - £32,283.00 Annually (Actual) Bucks Pay Range 3/4 – actual salary £27,807 to £32,283 (equivalent to £29,114 to £33,735 for full time) | Human Resources Officer (Employee Relations)
-employer: Insignis Academy Trust
-closing_date: 2027-01-03T12:00:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: fd6ca627bcb712d44b761ae74fbb767bf3f0703ef0e39a3927e16f98a08c6467
-source: Teaching Vacancies
-source_job_id: human-resources-officer-employee-relations-insignis-academy-trust
-source_url: https://teaching-vacancies.service.gov.uk/jobs/human-resources-officer-employee-relations-insignis-academy-trust
----
-
----
-action: 
 POSS | Buckinghamshire | High Wycombe, South East, HP15 7UB | £21,628.00 - £23,200.00 Annually (Actual) Salary – Bucks Pay Range 3 £21,628 - £23,200 (full time equivalent £29,114 - £31,230) | Office Administrator
 employer: Sir William Ramsay School
 closing_date: 2027-01-05T12:00:00+00:00
@@ -142,8 +127,10 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-busines
 - [Director of HR](https://teaching-vacancies.service.gov.uk/jobs/director-of-hr-wycombe-high-school) — Excluded senior/management title.
 - [Examination Manager](https://teaching-vacancies.service.gov.uk/jobs/examination-manager-holmer-green-senior-school-high-wycombe-buckinghamshire) — Excluded senior/management title.
 - [Personal Assistant to the Executive Headteacher](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-the-executive-headteacher) — No usable numeric salary.
+- [Project Coordinator: DigiTEC](https://teaching-vacancies.service.gov.uk/jobs/project-coordinator-digitec) — Insufficient admin/service evidence.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-elizabeth-woodville-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-hanslope-primary-school) — Excluded senior/management title.
+- [Senior Project Manager: DigiTEC](https://teaching-vacancies.service.gov.uk/jobs/senior-project-manager-digitec) — Excluded senior/management title.
 
 ## Safety boundary
 

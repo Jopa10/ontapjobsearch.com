@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-22
-review_fingerprint: d17542073f0862544a14eb1efe42ca4e8ed40696074d50b962647b3be2d20adc
-routing_manifest_sha256: 0c24f7640c29e07f5288ca215979e6dba96e12d24ce4ed109e97cb8649801034
+review_date: 2026-12-23
+review_fingerprint: b1d2e8d570ae5167fd3aa6914fb96a82573a08738c4716375e23cba1630dc511
+routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,12 +14,27 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 16
-- Selected: 6
-- POSS awaiting decision: 2
+- Selected: 7
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 8
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Hampshire | Bordon, South East, GU35 0JB | £13,328.80 Annually (Actual) | Admin Assistant
+employer: Bordon Infant School
+closing_date: 2027-01-02T23:59:00+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9afe7010
+source: Teaching Vacancies
+source_job_id: admin-assistant-bordon-infant-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
+---
 
 ---
 action: 
@@ -112,21 +127,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-study-supe
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Hampshire | Bordon, South East, GU35 0JB | £13,328.80 Annually (Actual) | Admin Assistant
-employer: Bordon Infant School
-closing_date: 2027-01-02T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9afe7010
-source: Teaching Vacancies
-source_job_id: admin-assistant-bordon-infant-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
----
 
 ---
 action: 
