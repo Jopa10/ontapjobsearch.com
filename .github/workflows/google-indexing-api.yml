@@ -36,6 +36,8 @@ concurrency:
 jobs:
   submit-job-urls:
     name: Submit eligible job URLs to Google
+    # Use the existing protected environment for the deletion-visibility read.
+    environment: neon-prod-daily-shadow
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
 
