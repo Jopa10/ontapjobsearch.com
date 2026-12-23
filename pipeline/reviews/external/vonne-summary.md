@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-12-22
-review_fingerprint: 9acb1ba094e7d87d74bf808c8659901896ad5a7bb3baea06d35f24928ba71cdd
+review_date: 2026-12-23
+review_fingerprint: 3103b57cdf618f5c3b8e417c32ef5786612be66b568da2fedf68f6a28be363f9
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,9 +10,9 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-22T14:29:51+00:00
+Run generated: 2026-12-23T14:13:12+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 602
+JobG8 comparison rows: 739
 Approved NEJobs comparison rows: 0
 
 ## Funnel
@@ -22,14 +22,14 @@ Approved NEJobs comparison rows: 0
 - Detail failures/listing fallbacks: 0
 - Obvious hard passes not detail-fetched: 12
 - Tees Valley explicitly excluded: 0
-- Outside or unmapped geography excluded: 1
+- Outside or unmapped geography excluded: 2
 - Generic/derived geography rows requiring review: 2
-- Retained target candidates: 14
+- Retained target candidates: 13
 
 ## Outcomes
 - HC: 1
 - POSS: 4
-- HARD_PASS: 9
+- HARD_PASS: 8
 - Final selected after remembered/manual actions: 1
 - Final POSS awaiting decision: 4
 - Manually excluded: 0
@@ -115,9 +115,8 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173853
 - [Delivery / Collections Driver (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173874) — out-of-scope VONNE occupation.
 - [eBay Sales Assistant (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173872) — insufficient service-admin evidence.
 - [English Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173859) — insufficient service-admin evidence.
-- [Inclusion Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173847) — out-of-scope VONNE occupation.
 - [Independent Advocate](https://www.vonne.org.uk/vonne-jobs-details?cid=173863) — insufficient service-admin evidence.
-- [Individual Giving Manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173850) — out-of-scope VONNE occupation.
+- [Key Support Worker](https://www.vonne.org.uk/vonne-jobs-details?cid=173879) — out-of-scope VONNE occupation.
 - [Maths Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173858) — insufficient service-admin evidence.
 - [Supervisor (South Shields) (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173873) — insufficient service-admin evidence.
 
