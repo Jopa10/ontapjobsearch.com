@@ -150,23 +150,11 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Chemical Operations Coordinator
-company: Li Ca Scientific Recruitment
-location: knutsford
-source: WhatJobs
-job_id: whatjobs-9bebbe065bad6fbd24ccb89ce51042b79bc8578696dfc8784453391f95343cc6
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Control Clerk
 company: Michael Page Finance - Agency - Permanent
 location: Crewe
 source: JobG8
-job_id: jobg8-2688712
+job_id: jobg8-2722231
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -191,6 +179,18 @@ company: Adaptable Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
 job_id: jobg8-2693503
+reason: No exact Macclesfield workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: ADAPTABLE RECRUITMENT LTD
+location: knutsford
+source: WhatJobs
+job_id: whatjobs-5a5d4689bccfe9d4837be1814c6d3d4089581d463db49358999ad272062799ae
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -298,7 +298,7 @@ title: Purchase Ledger Clerk
 company: Kenneth Brian Associates Limited - Agency - Permanent
 location: Wilmslow
 source: JobG8
-job_id: jobg8-2686676
+job_id: jobg8-2719805
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -306,11 +306,11 @@ reason: No exact Macclesfield workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Senior Administrator
-company: ECS Recruitment Consultants Ltd
-location: wilmslow
+title: Service Planner
+company: MURVILLE CONSULTANCY LIMITED
+location: knutsford
 source: WhatJobs
-job_id: whatjobs-5f4bf8c87923794979757a6e3b1e53a1c217d65dd4b84e226a8f0d9eeb2ecba2
+job_id: whatjobs-ba2058aea08b81dd9cd99ae63761c0a0acb526190fd8471c389f8525413e23a5
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

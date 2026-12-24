@@ -40,11 +40,11 @@ reason: Exact approved Liverpool workplace.
 action: 
 decision: include
 automatic_decision: include
-title: International eCommerce & Marketing Executive
-company: The Language Business - Language Recruitment Specialists - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2579134
+title: Senior PPC Executive
+company: Aspire Recruitment
+location: liverpool
+source: WhatJobs
+job_id: whatjobs-151476adeaab7e2dfae9037b93d08caf85a5116c98cb6fc630ea0d1ec76b1f53
 reason: Exact approved Liverpool workplace.
 ---
 

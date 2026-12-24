@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 18
+- Effective included jobs: 20
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 18
-- automatic review: 8
-- automatic exclude: 55
-- effective include: 18
-- effective review: 8
-- effective exclude: 55
+- automatic include: 20
+- automatic review: 9
+- automatic exclude: 54
+- effective include: 20
+- effective review: 9
+- effective exclude: 54
 
-## INCLUDE (18)
+## INCLUDE (20)
 
 ---
 action: 
@@ -32,7 +32,7 @@ title: Accounts Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Peterborough
 source: JobG8
-job_id: jobg8-2689110
+job_id: jobg8-2722563
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -149,6 +149,18 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
+company: CWC Recruitment Ltd - Agency - Permanent
+location: Peterborough
+source: JobG8
+job_id: jobg8-2723197
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
 company: Infinity Recruitment Consultancy Ltd - Agency - Permanent
 location: Peterborough
 source: JobG8
@@ -208,6 +220,18 @@ reason: Approved conservative Peterborough launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Marketing Executive
+company: Inspire Education Group
+location: peterborough
+source: WhatJobs
+job_id: whatjobs-41e49048f2492a765af05a96ef2ae8ea618bf5d5783841717b235d6abf3f5726
+reason: Approved conservative Peterborough launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Medical Receptionist/ Administrator
 company: Dr Laliwala and Partners
 location: Peterborough, PE5 7AF
@@ -224,7 +248,7 @@ title: Quality & Training Co-Ordinator
 company: Diligenta - Agency - Permanent
 location: Peterborough
 source: JobG8
-job_id: jobg8-2687528
+job_id: jobg8-2721231
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -240,7 +264,7 @@ job_id: jobg8-2701193
 reason: Approved conservative Peterborough launch catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (9)
 
 ---
 action: 
@@ -251,6 +275,18 @@ company: CEH Recruitment Limited - Agency - Permanent
 location: St. Ives
 source: JobG8
 job_id: jobg8-2702152
+reason: No approved Peterborough catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Administrator
+company: Infinity Recruitment Consultancy Ltd - Agency - Permanent
+location: St. Ives
+source: JobG8
+job_id: jobg8-2721887
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
@@ -298,7 +334,7 @@ title: Finance Assistant
 company: Heap & Co - Agency - Permanent
 location: Ely
 source: JobG8
-job_id: jobg8-2689895
+job_id: jobg8-2723215
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
@@ -322,7 +358,7 @@ title: Financial Services Administrator
 company: EA FIRST LTD - Agency - Permanent
 location: Ely
 source: JobG8
-job_id: jobg8-2685429
+job_id: jobg8-2718269
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
@@ -338,7 +374,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (55)
+## EXCLUDE (54)
 
 ---
 action: 
@@ -397,18 +433,6 @@ company: NHS Central East ICB
 location: Ely, Cambridge, CB7 4EA
 source: NHS Jobs
 job_id: nhs-5800902
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Agricultural Paralegal
-company: LJ Recruitment Limited
-location: huntingdon
-source: WhatJobs
-job_id: whatjobs-c613771ae7393710c33c2a0a9c87d60bec2b6f6cb978ff64be00b70928b922b9
 reason: Separate employment market.
 ---
 
@@ -608,23 +632,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Finance and Administration Officer
-company: EA FIRST LTD - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-2685162
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Finance Assistant
 company: Heap & Co - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2689767
+job_id: jobg8-2723153
 reason: Separate employment market.
 ---
 
@@ -768,7 +780,7 @@ title: paralegal
 company: Kingsgate Recruitment Ltd - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2684837
+job_id: jobg8-2717468
 reason: Separate employment market.
 ---
 
@@ -936,7 +948,7 @@ title: Payroll Assistant
 company: Pure Resourcing Solutions - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2710869
+job_id: jobg8-2716994
 reason: Separate employment market.
 ---
 
@@ -973,6 +985,18 @@ company: qed legal - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-2693827
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: School Administrator
+company: Tradewind Recruitment - Agency - Permanent
+location: Cambridge
+source: JobG8
+job_id: jobg8-2588523
 reason: Separate employment market.
 ---
 

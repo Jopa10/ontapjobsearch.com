@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 30
+- automatic review: 32
 - automatic exclude: 0
 - effective include: 5
-- effective review: 30
+- effective review: 32
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: nhs-5805870
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (30)
+## REVIEW (32)
 
 ---
 action: 
@@ -167,6 +167,18 @@ company: Gleeson Recruitment Group - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-2697175
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Clerk - temp to perm
+company: Gleeson Recruitment Group - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-2719985
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -391,6 +403,18 @@ action:
 decision: review
 automatic_decision: review
 title: Service Advisor
+company: Perfect Placement - Agency - Permanent
+location: Staffordshire
+source: JobG8
+job_id: jobg8-23643_225919075
+reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Service Advisor
 company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
@@ -414,11 +438,11 @@ reason: No exact Stoke-on-trent workplace matched; local geographic review is re
 action: 
 decision: review
 automatic_decision: review
-title: Training & Quality Coordinator
-company: RECRUIT123 LIMITED
-location: lichfield
-source: WhatJobs
-job_id: whatjobs-bf4d7c69d6aa66f41b45f68526acef24546a353aa2b588c13277205b56965bb7
+title: Team Administrator
+company: North Staffordshire Combined Healthcare Trust
+location: Stoke on Trent, ST6 5UD
+source: NHS Jobs
+job_id: nhs-5809801
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

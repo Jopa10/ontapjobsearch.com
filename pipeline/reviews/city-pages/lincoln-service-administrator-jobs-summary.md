@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 38
+- Effective included jobs: 41
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 38
-- automatic review: 17
+- automatic include: 41
+- automatic review: 18
 - automatic exclude: 0
-- effective include: 38
-- effective review: 17
+- effective include: 41
+- effective review: 18
 - effective exclude: 0
 
-## INCLUDE (38)
+## INCLUDE (41)
 
 ---
 action: 
@@ -34,6 +34,18 @@ location: Lincolnshire
 source: JobG8
 job_id: jobg8-2691891
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Accounts Senior
+company: Accomplish Today Limited
+location: lincoln
+source: WhatJobs
+job_id: whatjobs-f3c4a11e7675f0ee8f48a408986ac3b6731bc23b43842ecd77774c9249d54e83
+reason: Exact approved Lincoln workplace.
 ---
 
 ---
@@ -68,7 +80,7 @@ title: Bookkeeper
 company: Appoint Consulting ltd - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2687367
+job_id: jobg8-2720135
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -113,6 +125,18 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
+company: Frontier Agriculture Limited
+location: lincoln
+source: WhatJobs
+job_id: whatjobs-a7a80f47fd6dff2c130b098fed60edd250d40030a42e576aecaeefc6687c7d5c
+reason: Exact approved Lincoln workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Lincolnshire
 source: JobG8
@@ -130,6 +154,18 @@ location: Lincolnshire
 source: JobG8
 job_id: jobg8-2695450
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Finance Assistant & Office Administrator
+company: DBCharles Recruitment Limited - Agency - Permanent
+location: Lincoln
+source: JobG8
+job_id: jobg8-2722195
+reason: Exact approved Lincoln workplace.
 ---
 
 ---
@@ -340,23 +376,11 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Administrator
-company: Blusource - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-2575875
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Coordinator
 company: Reed - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2685935
+job_id: jobg8-2718892
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -364,11 +388,11 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
-title: Product Development Coordinator
-company: Branston Potatoes
+title: Production Planning Administrator
+company: Round Peg Solutions
 location: lincoln
 source: WhatJobs
-job_id: whatjobs-001e844f22b1d74bd8a3b86a0fbd2342f813059d0667b9428644725f96a9470b
+job_id: whatjobs-0ab4390f888be6e62f9b20af664727b658e038559460ca9fd3246b294e88bc23
 reason: Exact approved Lincoln workplace.
 ---
 
@@ -448,6 +472,18 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Supply Chain & Procurement Coordinator
+company: Elevation Recruitment Group - Agency - Permanent
+location: Lincoln
+source: JobG8
+job_id: jobg8-2640880
+reason: Exact approved Lincoln workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Supply Chain Administrator
 company: Round Peg Solutions - Agency - Permanent
 location: Lincolnshire
@@ -480,7 +516,7 @@ job_id: jobg8-23643_225935661
 reason: Exact approved Lincoln workplace.
 ---
 
-## REVIEW (17)
+## REVIEW (18)
 
 ---
 action: 
@@ -498,11 +534,11 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Senior
-company: Accomplish Today Limited
-location: louth
+title: Activities Coordinator
+company: Exemplar Health Care
+location: immingham
 source: WhatJobs
-job_id: whatjobs-4835026f8da90c11efb8d7883f8a91ca39ec0153a21766b6b3e9f1330c9e162b
+job_id: whatjobs-1cc0836982405a6cb0b7eeec522762560acb64160dae42112a5a95acc6c34b8c
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -539,6 +575,18 @@ company: ARC Group - Agency - Permanent
 location: Grantham
 source: JobG8
 job_id: jobg8-23643_225937086
+reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administrator
+company: Navigo Health and Social Care CIC
+location: Grimsby, DN32 0QE
+source: NHS Jobs
+job_id: nhs-5810487
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -654,11 +702,11 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Service Coordinator (Forklift/Plant Hire)
-company: Interaction - Northampton - Agency - Permanent
-location: Grantham
-source: JobG8
-job_id: jobg8-108442010
+title: Service Scheduler / Service Planner / Service Coordinator
+company: MDE Consultants Ltd
+location: grantham
+source: WhatJobs
+job_id: whatjobs-816e8c7f5bf9659756c5822b1490c04407d0a157b720b9178b9c34c0c0b72d31
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

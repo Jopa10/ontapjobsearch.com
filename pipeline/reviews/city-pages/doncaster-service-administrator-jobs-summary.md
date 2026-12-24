@@ -4,7 +4,7 @@
 - Live route: `/doncaster/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 17
 - Threshold currently met: yes
 
 ## How to review
@@ -15,24 +15,24 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
+- automatic include: 17
 - automatic review: 15
 - automatic exclude: 40
-- effective include: 14
+- effective include: 17
 - effective review: 15
 - effective exclude: 40
 
-## INCLUDE (14)
+## INCLUDE (17)
 
 ---
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Assistant
-company: Beyond Talent Solutions Limited
-location: doncaster
-source: WhatJobs
-job_id: whatjobs-ae98378aa9a1c7e303ca4329e00876c14a8cbf9b96def2a40a84b7d812acf718
+title: Accounts Receivable Officer
+company: PRATAP PARTNERSHIP LTD - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-2718619
 reason: Approved Doncaster catchment.
 ---
 
@@ -137,6 +137,18 @@ action:
 decision: include
 automatic_decision: include
 title: Logistics Coordinator
+company: Elevation Recruitment Group - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-2617369
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Logistics Coordinator
 company: Questech Recruitment Ltd - Agency - Contract
 location: Doncaster
 source: JobG8
@@ -184,11 +196,35 @@ reason: Approved Doncaster catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Recruitment Account Coordinator - FTC
+company: Staffline Operations
+location: doncaster
+source: WhatJobs
+job_id: whatjobs-b5fee1bebeb724d4aceb4c2c7934f2a68065b6f993c17b75af1d6eec2ca342ce
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Supply Chain & Logistics Coordinator
 company: Michael Page - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-23643_225923336
+reason: Approved Doncaster catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Supply Chain & Logistics Coordinator
+company: Michael Page Procurement & Supply Chain - Agency - Permanent
+location: Doncaster
+source: JobG8
+job_id: jobg8-2608202
 reason: Approved Doncaster catchment.
 ---
 
@@ -441,18 +477,6 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Accounts Payable Clerk
-company: Beyond Talent Solutions Limited
-location: rotherham
-source: WhatJobs
-job_id: whatjobs-45819ff0d25843d532a844a9d05a9fd484634ceb64f28bbfa266cc458345f808
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Payable Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Rotherham
 source: JobG8
@@ -493,18 +517,6 @@ company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2697720
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Billing Administrator
-company: Gibson Hollyhomes - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2577494
 reason: Separate employment market.
 ---
 
@@ -596,18 +608,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Credit Controller
-company: Sharp Consultancy - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2579368
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Debt Recovery Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Sheffield
@@ -621,10 +621,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: E-Commerce Marketing Assistant
-company: Back 2 Work
-location: sheffield
-source: WhatJobs
-job_id: whatjobs-694e800ab8ef56accfa9ae12169075803fb60ca4ed7c96ac16870c92aa64d415
+company: Back TO Work - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-23643_225944912
 reason: Separate employment market.
 ---
 
@@ -632,11 +632,23 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: E-Commerce Marketing Assistant
-company: Back TO Work - Agency - Permanent
-location: Sheffield
+title: Education Administration
+company: Reed - Agency - Permanent
+location: Rotherham
 source: JobG8
-job_id: jobg8-23643_225944912
+job_id: jobg8-2660170
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: EHCP Coordinator / Officer
+company: Reed - Agency - Permanent
+location: Rotherham
+source: JobG8
+job_id: jobg8-2668379
 reason: Separate employment market.
 ---
 
@@ -673,18 +685,6 @@ company: Barnsley Healthcare Federation
 location: Barnsley, S71 5PN
 source: NHS Jobs
 job_id: nhs-5803278
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Legal secretary
-company: CRA Consulting - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2575890
 reason: Separate employment market.
 ---
 
@@ -740,11 +740,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Controls Officer
-company: Lynx Employment Services Ltd
-location: sheffield
-source: WhatJobs
-job_id: whatjobs-106341f883b96d9d3cd72d85e2c277f1db64bdedef9f3da31a177f97980bf91f
+title: Payroll Controls Officer - Local Authority
+company: Reed - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2716410
 reason: Separate employment market.
 ---
 
@@ -752,11 +752,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Controls Officer - Local Authority
-company: Reed - Agency - Permanent
-location: Sheffield
-source: JobG8
-job_id: jobg8-2684268
+title: Payroll Officer
+company: Beyond Talent Solutions Limited
+location: rotherham
+source: WhatJobs
+job_id: whatjobs-9bc1f932819f53a4851da8e4cdc237aeaa6344b681702c8856567af81a99674b
 reason: Separate employment market.
 ---
 
@@ -781,6 +781,42 @@ company: French Selection UK - Agency - Permanent
 location: Sheffield
 source: JobG8
 job_id: jobg8-2698276
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: PRATAP PARTNERSHIP LTD - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2721298
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger Clerk
+company: Sharp Consultancy - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2722173
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Receptionist
+company: Hays Specialist Recruitment Limited - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2659150
 reason: Separate employment market.
 ---
 
@@ -852,6 +888,6 @@ title: Student Health Enablement Coordinator - Maternity Cover
 company: The Sheffield College
 location: sheffield
 source: WhatJobs
-job_id: whatjobs-22184d0533215896d408c953f6e5ec43fbbbd6cf27be936e3566518a3d67b532
+job_id: whatjobs-046aae092965e8dd50c0278ccad4e9898521cdd75eeed930dc2f26c3d35145d8
 reason: Separate employment market.
 ---

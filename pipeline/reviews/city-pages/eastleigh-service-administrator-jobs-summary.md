@@ -4,7 +4,7 @@
 - Live route: `/eastleigh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 2
+- Effective included jobs: 1
 - Threshold currently met: no
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
-- automatic review: 70
-- automatic exclude: 38
-- effective include: 2
-- effective review: 70
-- effective exclude: 38
+- automatic include: 1
+- automatic review: 69
+- automatic exclude: 40
+- effective include: 1
+- effective review: 69
+- effective exclude: 40
 
-## INCLUDE (2)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Ecommerce Specialist
-company: GARMIN (EUROPE) LIMITED
-location: eastleigh, hampshire
-source: WhatJobs
-job_id: whatjobs-2af6c653fb092f61f72b260b310ae128ff45ecc58f3e8e32001d8c42bd9f6568
-reason: Exact approved Eastleigh workplace.
----
+## INCLUDE (1)
 
 ---
 action: 
@@ -48,7 +36,7 @@ job_id: jobg8-23643_225911839
 reason: Exact approved Eastleigh workplace.
 ---
 
-## REVIEW (70)
+## REVIEW (69)
 
 ---
 action: 
@@ -82,7 +70,7 @@ title: Accounts Assistant
 company: The Niche Partnership - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2688050
+job_id: jobg8-2721626
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -106,7 +94,7 @@ title: Accounts Senior
 company: TPF Recruitment - Agency - Permanent
 location: Waterlooville
 source: JobG8
-job_id: jobg8-2689395
+job_id: jobg8-2722837
 reason: No approved Eastleigh employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -114,12 +102,12 @@ reason: No approved Eastleigh employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Activities Coordinator
-company: Agincare Group
-location: hayling island
-source: WhatJobs
-job_id: whatjobs-b67eb1ae68d43b930c82bc6ea6160bd1d266a9999b6e6bc8ca3785a96c624fd3
-reason: No approved Eastleigh employment-market rule matched the stated location; local geographic review is required.
+title: Administrator
+company: LV Logistics - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-23643_225928108
+reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
 ---
@@ -178,7 +166,7 @@ title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2684253
+job_id: jobg8-2716673
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -190,7 +178,7 @@ title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2688045
+job_id: jobg8-2721622
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -203,6 +191,18 @@ company: ACS Automotive Recruitment - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-23643_225949873
+reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Careers Coordinator / Community Engagement Coordinator
+company: AWD online - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-2659748
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -310,7 +310,7 @@ title: Finance Administrator
 company: Reed - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2684332
+job_id: jobg8-2716798
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -322,7 +322,7 @@ title: Finance Administrator
 company: Reed - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2686849
+job_id: jobg8-2719937
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -378,18 +378,6 @@ reason: The stated location is broader or less specific than the approved Eastle
 action: 
 decision: review
 automatic_decision: review
-title: Financial Services Administrator
-company: Premier Jobs UK Limited - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2461915
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Freight Operations Coordinator
 company: WR Logistics - Agency - Permanent
 location: Totton
@@ -402,12 +390,12 @@ reason: No approved Eastleigh employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Governance and Reporting Coordinator
-company: AWE Plc
-location: tadley
-source: WhatJobs
-job_id: whatjobs-e60084915f17def3b9c268952f9f1a51bac8d1d01c049c1102027cbe6aa5b994
-reason: No approved Eastleigh employment-market rule matched the stated location; local geographic review is required.
+title: Fundraising Grants & Projects Administrator
+company: Enham Trust - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-108490761
+reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
 ---
@@ -498,36 +486,12 @@ reason: The stated location is broader or less specific than the approved Eastle
 action: 
 decision: review
 automatic_decision: review
-title: Marketing and Innovation Assistant
-company: Carrington West - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225936957
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Coordinator
 company: Tate Winchester - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-2692002
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Mortgage Administrator
-company: LJ Recruitment - Agency - Permanent
-location: Gosport
-source: JobG8
-job_id: jobg8-2670568
-reason: No approved Eastleigh employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -550,20 +514,8 @@ title: paralegal
 company: Kingsgate Recruitment Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2684961
+job_id: jobg8-2717617
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Part Time Payroll Administrator
-company: Cluett Reeve
-location: waterlooville
-source: WhatJobs
-job_id: whatjobs-7c8e4447ac397b676cc9224b1c4c67f611022ffdc48932baa20f1c66d62ec425
-reason: No approved Eastleigh employment-market rule matched the stated location; local geographic review is required.
 ---
 
 ---
@@ -738,6 +690,30 @@ reason: No approved Eastleigh employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
+title: Recruitment Lead
+company: All Care - Agency - Permanent
+location: Hedge End
+source: JobG8
+job_id: jobg8-108488675
+reason: No approved Eastleigh employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Admin Assistant
+company: Prospero Teaching - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-2668340
+reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: School Admin Assistant
 company: Prospero Teaching Southampton - Agency - Contract
 location: Hampshire
@@ -890,7 +866,7 @@ job_id: jobg8-2696120
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
-## EXCLUDE (38)
+## EXCLUDE (40)
 
 ---
 action: 
@@ -912,7 +888,7 @@ title: Accounts Assistant
 company: Sheridan Maine - Agency - Permanent
 location: Portsmouth
 source: JobG8
-job_id: jobg8-2687304
+job_id: jobg8-2720072
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1100,6 +1076,18 @@ reason: The stated workplace belongs outside the approved Eastleigh employment m
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Fundraising Grants & Projects Administrator
+company: Enham Trust
+location: andover
+source: WhatJobs
+job_id: whatjobs-34d874b0b9660406d27dea78ba4391ee9fb7faa31dcec677647a587622200ea2
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: HR Co-Ordinator
 company: Huntress - Bracknell - Agency - Permanent
 location: Aldershot
@@ -1117,6 +1105,18 @@ company: Liberty HR Recruitment - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-23643_225943774
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Logistics Co-Ordinator
+company: HR GO Recruitment - Agency - Permanent
+location: Southampton
+source: JobG8
+job_id: jobg8-2587110
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1149,6 +1149,18 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Marketing Executive - Vendor & Demand Generation
+company: 100% IT Recruitment Ltd
+location: basingstoke
+source: WhatJobs
+job_id: whatjobs-36806b88e1ecd00d50b515077cf1636eae7499308c76e14198f57913b9352040
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Marketing Executive - Vendor & Demand Generation
 company: 100% IT Recruitment Ltd - Agency - Permanent
 location: Basingstoke
 source: JobG8
@@ -1173,10 +1185,10 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Part Time Purchase Ledger
-company: Cluett Reeve
-location: fareham
-source: WhatJobs
-job_id: whatjobs-0515c0482345527d396c915f26c9353da1f25f8f648916bf4ff98a3be0a3fdac
+company: Cluett Reeve Ltd - Agency - Permanent
+location: Fareham
+source: JobG8
+job_id: jobg8-2710720
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1184,11 +1196,11 @@ reason: The stated workplace belongs outside the approved Eastleigh employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Part Time Purchase Ledger
-company: Cluett Reeve Ltd - Agency - Permanent
-location: Fareham
+title: Payroll Administrator
+company: Portfolio Payroll - Agency - Permanent
+location: Basingstoke
 source: JobG8
-job_id: jobg8-2710720
+job_id: jobg8-2722346
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1208,35 +1220,11 @@ reason: The stated workplace belongs outside the approved Eastleigh employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Southampton
-source: JobG8
-job_id: jobg8-2580093
-reason: The stated workplace belongs outside the approved Eastleigh employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Payroll Clerk
 company: Michael Page Finance - Agency - Permanent
 location: Southampton
 source: JobG8
 job_id: jobg8-2704111
-reason: The stated workplace belongs outside the approved Eastleigh employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Payroll Executive
-company: 1to1 Group Limited - Agency - Temporary
-location: Basingstoke
-source: JobG8
-job_id: jobg8-108452533
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1285,6 +1273,18 @@ company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
 location: Portsmouth, PO3 6AD
 source: NHS Jobs
 job_id: nhs-5801733
+reason: The stated workplace belongs outside the approved Eastleigh employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Senior Administrator
+company: Colten Care Limited
+location: winchester
+source: WhatJobs
+job_id: whatjobs-a81112064ee8de1474e45988e08edcafda357dff7408604d659823b2d3ccccc4
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 

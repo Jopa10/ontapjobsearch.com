@@ -4,7 +4,7 @@
 - Live route: `/birmingham/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 33
+- Effective included jobs: 35
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 33
+- automatic include: 35
 - automatic review: 0
-- automatic exclude: 12
-- effective include: 33
+- automatic exclude: 13
+- effective include: 35
 - effective review: 0
-- effective exclude: 12
+- effective exclude: 13
 
-## INCLUDE (33)
+## INCLUDE (35)
 
 ---
 action: 
@@ -184,6 +184,30 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Assistant Accountant
+company: Sheridan Maine - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2718977
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Management Accountant
+company: Flora Partners - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2719920
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Assistant Management Accountant
 company: Michael Page - Agency - Temporary
 location: Birmingham
@@ -237,18 +261,6 @@ company: SF Partners - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2601332
-reason: Exact approved Birmingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Billing Administrator
-company: Gibson Hollyhomes - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2577482
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -376,11 +388,23 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Payroll Coordinator
+company: Michael Page Finance - Agency - Permanent
+location: Birmingham
+source: JobG8
+job_id: jobg8-2718219
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Officer
 company: Portfolio Payroll - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2688708
+job_id: jobg8-2722227
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -422,7 +446,7 @@ reason: Exact approved Birmingham workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (12)
+## EXCLUDE (13)
 
 ---
 action: 
@@ -476,11 +500,23 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Accounts Payable Supervisor
+company: Transaction Recruitment - Agency - Permanent
+location: Solihull
+source: JobG8
+job_id: jobg8-23643_225930338
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Accounts Semi Senior
 company: Rekroot - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2689864
+job_id: jobg8-2723189
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/swansea/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 6
+- automatic include: 11
+- automatic review: 7
 - automatic exclude: 0
-- effective include: 10
-- effective review: 6
+- effective include: 11
+- effective review: 7
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (11)
 
 ---
 action: 
@@ -92,7 +92,7 @@ title: Finance Officer
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Swansea
 source: JobG8
-job_id: jobg8-2687277
+job_id: jobg8-2720046
 reason: Exact approved Swansea workplace.
 ---
 
@@ -124,6 +124,18 @@ reason: Exact approved Swansea workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Payroll Clerk
+company: MHA - Agency - Permanent
+location: Swansea
+source: JobG8
+job_id: jobg8-2723332
+reason: Exact approved Swansea workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Senior Payroll Administrator
 company: JGA Recruitment - Agency - Permanent
 location: Swansea
@@ -144,7 +156,7 @@ job_id: jobg8-2597678
 reason: Exact approved Swansea workplace.
 ---
 
-## REVIEW (6)
+## REVIEW (7)
 
 ---
 action: 
@@ -215,6 +227,18 @@ company: Robert Half - Agency - Permanent
 location: Bridgend
 source: JobG8
 job_id: jobg8-2713518
+reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Toolroom Coordinator
+company: Coppice Alupack Ltd
+location: bridgend
+source: WhatJobs
+job_id: whatjobs-292928569c9b42a195113511457f02db54e9cfc6ecaf4224ef6d56fddffd8e3e
 reason: No approved Swansea employment-market rule matched the stated location; local geographic review is required.
 ---
 

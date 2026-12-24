@@ -16,25 +16,13 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 132
+- automatic review: 141
 - automatic exclude: 0
 - effective include: 7
-- effective review: 132
+- effective review: 141
 - effective exclude: 0
 
 ## INCLUDE (7)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant Management Accountant
-company: Command Recruitment
-location: maidstone
-source: WhatJobs
-job_id: whatjobs-4ad304506a31a73885dbd19c4ac53160b4b405e0b1837b633c07015c7083be19
-reason: Exact approved Maidstone workplace.
----
 
 ---
 action: 
@@ -100,6 +88,18 @@ reason: Exact approved Maidstone workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Supply Chain Coordinator
+company: Michael Page Finance - Agency - Permanent
+location: Maidstone
+source: JobG8
+job_id: jobg8-2587877
+reason: Exact approved Maidstone workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Warranty Administrator
 company: Prima Hatfield Associates - Agency - Permanent
 location: Maidstone
@@ -108,7 +108,7 @@ job_id: jobg8-2633148
 reason: Exact approved Maidstone workplace.
 ---
 
-## REVIEW (132)
+## REVIEW (141)
 
 ---
 action: 
@@ -118,7 +118,19 @@ title: Accountancy Administrator Xero Essential &;32k
 company: Office Angels - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2689413
+job_id: jobg8-2722855
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accountancy Administrator Xero Essential £32k
+company: Office Angels - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-23643_225930181
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -131,6 +143,18 @@ company: Kingdom People - Agency - Permanent
 location: Staplehurst
 source: JobG8
 job_id: jobg8-2711004
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts and Admin Assistant
+company: Elbrus Partners Limited - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2710960
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -167,18 +191,6 @@ company: Rainsford Contracts - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-23643_225918504
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: RIGHT MATCH RECRUITMENT GROUP LIMITED - Agency - Permanent
-location: Dartford
-source: JobG8
-job_id: jobg8-2580357
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -226,7 +238,7 @@ title: Accounts Payable/Payroll Assistant
 company: JMF Associates - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2688890
+job_id: jobg8-2722411
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -642,6 +654,18 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: European Freight Coordinator
+company: Michael Page - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2649640
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Facilities Administrator
 company: MidKent College - Agency - Permanent
 location: Kent
@@ -739,18 +763,6 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
-company: Office Angels - Agency - Permanent
-location: Tonbridge
-source: JobG8
-job_id: jobg8-2629584
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
 company: Reed - Agency - Permanent
 location: Hythe
 source: JobG8
@@ -802,7 +814,7 @@ title: Finance Support Officer
 company: rated traders ltd - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2687533
+job_id: jobg8-2721236
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -870,6 +882,18 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Learning & Development Coordinator (9 month contract)
+company: Superior Healthcare
+location: whitstable
+source: WhatJobs
+job_id: whatjobs-4aef8cdcec152f2e6e0d5a0fc8955292f41735402088b600af58fd36b90bb517
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Leasehold Enfranchisement Paralegal
 company: Clear Legal & Financial Recruitment - Agency - Permanent
 location: Gillingham
@@ -918,6 +942,18 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Litigation Paralegal
+company: GerrardWhite - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2718244
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Logistics Administrator
 company: Pearson Whiffin Recruitment Ltd - Agency - Permanent
 location: Kent
@@ -935,6 +971,18 @@ company: Pearson Whiffin Recruitment Ltd - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2695754
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Logistics Coordinator
+company: Reed - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2718646
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1122,11 +1170,11 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Office Manager
-company: Get Staffed Online Recruitment
-location: swanley, kent
-source: WhatJobs
-job_id: whatjobs-1ccc6541b18324ba66438127b79d8626da3ec20db79bdf60238919d23aecacb8
+title: PA to the Chair, CEO and CFO
+company: Office Angels - Agency - Permanent
+location: Tunbridge Wells
+source: JobG8
+job_id: jobg8-23643_225933607
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1134,11 +1182,11 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: PA to the Chair, CEO and CFO
-company: Office Angels - Agency - Permanent
-location: Tunbridge Wells
+title: Paralegal
+company: Julie Rose Recruitment - Agency - Permanent
+location: Kent
 source: JobG8
-job_id: jobg8-23643_225933607
+job_id: jobg8-2721898
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1243,6 +1291,18 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Advisor
+company: Farrer Barnes - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-108435607
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Payroll Advisor
 company: Sirius Search HR Recruitment - Agency - Permanent
 location: Canterbury
 source: JobG8
@@ -1326,11 +1386,35 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Private Client Legal Secretary
+company: TN Recruits - Agency - Permanent
+location: Tonbridge
+source: JobG8
+job_id: jobg8-2717300
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Private Client Legal Secretary - Sevenoaks
 company: qed legal - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2684871
+job_id: jobg8-2717498
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Project Coordinator
+company: Insight Select Ltd - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2673634
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1495,10 +1579,10 @@ action:
 decision: review
 automatic_decision: review
 title: Sales Ledger Clerk
-company: Divalentinecalver Recruitment Ltd
-location: tonbridge
-source: WhatJobs
-job_id: whatjobs-7f4ccbb97e7cbd409757747cb79777b8c52ffe44d70b3371e90f4de8d7a2821f
+company: Michael Page Finance - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2717332
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1626,11 +1710,23 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Tax Trainee
-company: TN Recruits - Agency - Permanent
-location: Sevenoaks
+title: Supply Chain Coordinator
+company: DivalentineCalver Recruitment Ltd - Agency - Permanent
+location: Tonbridge
 source: JobG8
-job_id: jobg8-2580735
+job_id: jobg8-2599321
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Supply Chain Coordinator
+company: Reed - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2612305
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1643,6 +1739,18 @@ company: AEM Limited - Agency - Temporary
 location: Ramsgate
 source: JobG8
 job_id: jobg8-23643_225943358
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Term Time School Finance Officer
+company: Farrer Barnes Limited - Agency - Permanent
+location: Tonbridge
+source: JobG8
+job_id: jobg8-2722538
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 

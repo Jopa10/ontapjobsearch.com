@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
-- automatic review: 6
-- automatic exclude: 1
-- effective include: 13
-- effective review: 6
-- effective exclude: 1
+- automatic include: 14
+- automatic review: 5
+- automatic exclude: 2
+- effective include: 14
+- effective review: 5
+- effective exclude: 2
 
-## INCLUDE (13)
+## INCLUDE (14)
 
 ---
 action: 
@@ -80,7 +80,7 @@ title: Estimating Technical Administrator
 company: PHS Group Limited - Company - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2684717
+job_id: jobg8-2717265
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -93,6 +93,18 @@ company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-2664248
+reason: Approved conservative Warrington launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Logistics Coordinator
+company: Adecco - Agency - Permanent
+location: Warrington
+source: JobG8
+job_id: jobg8-2667866
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -180,19 +192,7 @@ job_id: jobg8-23643_225941143
 reason: Approved conservative Warrington launch catchment.
 ---
 
-## REVIEW (6)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Semi-Senior
-company: Accountable Recruitment
-location: widnes
-source: WhatJobs
-job_id: whatjobs-ec27e7e00dcbacc383e52787efc760a75af078e9e407101b65e4c70e9d9a4145
-reason: No approved Warrington catchment rule matched; local review required.
----
+## REVIEW (5)
 
 ---
 action: 
@@ -254,7 +254,7 @@ job_id: jobg8-2663202
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (1)
+## EXCLUDE (2)
 
 ---
 action: 
@@ -265,5 +265,17 @@ company: Hamilton Jones Consulting - Agency - Permanent
 location: Runcorn
 source: JobG8
 job_id: jobg8-2692476
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Operations Support Administrator
+company: Reed - Agency - Permanent
+location: Runcorn
+source: JobG8
+job_id: jobg8-2644557
 reason: Separate employment market.
 ---

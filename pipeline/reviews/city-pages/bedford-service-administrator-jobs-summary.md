@@ -4,7 +4,7 @@
 - Live route: `/bedford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 9
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 9
-- automatic review: 27
+- automatic include: 8
+- automatic review: 25
 - automatic exclude: 0
-- effective include: 9
-- effective review: 27
+- effective include: 8
+- effective review: 25
 - effective exclude: 0
 
-## INCLUDE (9)
+## INCLUDE (8)
 
 ---
 action: 
@@ -120,19 +120,7 @@ job_id: jobg8-2677511
 reason: Exact approved Bedford workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Team Administrator
-company: East London NHS Foundation Trust
-location: BEDFORD, MK40 2NT
-source: NHS Jobs
-job_id: nhs-5799860
-reason: Exact approved Bedford workplace.
----
-
-## REVIEW (27)
+## REVIEW (25)
 
 ---
 action: 
@@ -226,19 +214,7 @@ title: Children Law Paralegal
 company: GEMINI RECRUITMENT SERVICES LTD - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2689398
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Client Bookkeeper - Luton
-company: Pro-Finance - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-2577244
+job_id: jobg8-2722840
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -298,19 +274,7 @@ title: Family Law Paralegal
 company: GEMINI RECRUITMENT SERVICES LTD - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2689269
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
-company: Think Accountancy and Finance - Agency - Permanent
-location: Luton
-source: JobG8
-job_id: jobg8-2580703
+job_id: jobg8-2722704
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -334,7 +298,7 @@ title: Finance Officer - Rents and Income
 company: Robertson Bell - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2688210
+job_id: jobg8-2721754
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 
@@ -382,7 +346,7 @@ title: Payroll Administrator
 company: Oasis Business Personnel Ltd - Agency - Permanent
 location: Bedfordshire
 source: JobG8
-job_id: jobg8-2686523
+job_id: jobg8-2719610
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

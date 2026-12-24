@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 39
+- automatic review: 42
 - automatic exclude: 0
 - effective include: 2
-- effective review: 39
+- effective review: 42
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: jobg8-23643_225949872
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (39)
+## REVIEW (42)
 
 ---
 action: 
@@ -118,7 +118,19 @@ title: Accounts Semi Senior
 company: Rekroot - Agency - Permanent
 location: Dudley
 source: JobG8
-job_id: jobg8-2689335
+job_id: jobg8-2721316
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Admin Officer - Wolverhampton
+company: Equitas Group - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-23643_225928591
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -342,6 +354,18 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: GP Receptionist
+company: Cannock Road Medical Practice
+location: Wolverhampton, WV11 2RF
+source: NHS Jobs
+job_id: nhs-5800424
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: HR Officer - Wolverhampton
 company: Equitas Group - Agency - Permanent
 location: Wolverhampton
@@ -390,6 +414,18 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Operations Assistant
+company: Reed - Agency - Permanent
+location: Wolverhampton
+source: JobG8
+job_id: jobg8-2607626
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Pastoral Admin Assistant
 company: Wolverhampton Girls' High School
 location: Wolverhampton
@@ -418,7 +454,7 @@ title: Purchase Ledger Clerk
 company: Greenwell Gleeson - Agency - Permanent
 location: Wolverhampton
 source: JobG8
-job_id: jobg8-2688435
+job_id: jobg8-2721953
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

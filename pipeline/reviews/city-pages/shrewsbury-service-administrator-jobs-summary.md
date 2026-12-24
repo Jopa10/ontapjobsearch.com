@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,24 +15,24 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 28
+- automatic include: 15
+- automatic review: 31
 - automatic exclude: 0
-- effective include: 14
-- effective review: 28
+- effective include: 15
+- effective review: 31
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (15)
 
 ---
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Assistant
-company: Hays
+title: Accounts and Administration Manager
+company: Prince Personnel Limited
 location: shrewsbury
 source: WhatJobs
-job_id: whatjobs-67bce9f0eb1826ef4ad40ee0b515daf571fee2e897ae493e3a192e93ef424e84
+job_id: whatjobs-e6a2903f1f631bd1f483b068ef5084210c9414234b85264f8c6ebf84c5f301f9
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -69,6 +69,18 @@ company: Addington Ball Recruitment Ltd
 location: shrewsbury
 source: WhatJobs
 job_id: whatjobs-e339aa43c2369e1383ec1d40e5d7280b2c7fdd34236e724014a5962f82a8c85a
+reason: Exact approved Shrewsbury workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Administrative Assistant
+company: Midlands Partnership NHS Foundation Trust
+location: Shrewsbury, SY1 4RQ
+source: NHS Jobs
+job_id: nhs-5809052
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -164,7 +176,7 @@ title: Mortgage Administrator
 company: GCB Recruitment - Agency - Permanent
 location: Shrewsbury
 source: JobG8
-job_id: jobg8-2689143
+job_id: jobg8-2722595
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -192,7 +204,7 @@ job_id: jobg8-23643_225937027
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (28)
+## REVIEW (31)
 
 ---
 action: 
@@ -282,18 +294,6 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Administrator
-company: Prince Personnel Limited
-location: market drayton
-source: WhatJobs
-job_id: whatjobs-2d2e66502d0c148b1e4532a45db3da2a58cec241a8314c0cad789d032db535ee
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Administrator - Part Time
 company: Proactive Personnel Ltd - Agency - Permanent
 location: Shropshire
@@ -318,11 +318,11 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Assistant Accountant
-company: Seymour John - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-2578523
+title: Assistant Management Accountant
+company: Prince Personnel Limited
+location: telford
+source: WhatJobs
+job_id: whatjobs-bbc5a06447c4a646112f138350980bfdb1e9b0fc63a9b16092f29314f24aa4c2
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -355,6 +355,18 @@ action:
 decision: review
 automatic_decision: review
 title: Brand Manager
+company: Muller Dairy
+location: market drayton
+source: WhatJobs
+job_id: whatjobs-88713e98e8ceee97a3574ad5bf21a057050a524dc2df57dcdd2b63873bef9925
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Brand Manager
 company: Muller UK & Ireland - Company - Permanent
 location: Shropshire
 source: JobG8
@@ -379,10 +391,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Muller Dairy
-location: trench
-source: WhatJobs
-job_id: whatjobs-679c4f8db825fb5409ddd39052615026871208f6cfd3149a374a41f46c5594cd
+company: Muller Dairy - Company - Permanent
+location: Telford
+source: JobG8
+job_id: jobg8-108401110
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -391,10 +403,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Muller Dairy - Company - Permanent
-location: Telford
-source: JobG8
-job_id: jobg8-108401110
+company: Prince Personnel Limited
+location: telford
+source: WhatJobs
+job_id: whatjobs-5eea00249d53deb520446b123283a26bf0b5d5b05ece51e77527a044dcefa0d4
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -407,6 +419,18 @@ company: HARILEY SOLUTIONS LTD - Agency - Permanent
 location: Telford
 source: JobG8
 job_id: jobg8-2597103
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: HR and Payroll Coordinator
+company: Instaloft Ltd
+location: telford
+source: WhatJobs
+job_id: whatjobs-15b297d7a3fecf370aa05a808cb743882b3ad4779edc4bf26fe13f122baa93cf
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -510,11 +534,11 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Payroll HR Officer
-company: Prince Personnel Limited
-location: donnington
-source: WhatJobs
-job_id: whatjobs-9e2782fb7bdf6f2e1f4f4653dc80a567b35ef7ec1c294cd994d4ece4f06cfd08
+title: Reception Administrator
+company: The Marches School
+location: Oswestry
+source: Teaching Vacancies
+job_id: teaching-vacancies-reception-administrator-the-marches-school
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -522,11 +546,35 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Reception Administrator
-company: The Marches School
-location: Oswestry
-source: Teaching Vacancies
-job_id: teaching-vacancies-reception-administrator-the-marches-school
+title: Senior Brand Manager
+company: Muller Dairy
+location: market drayton
+source: WhatJobs
+job_id: whatjobs-4a6b1a696a6d3bc159812dd6f1308b6a56b563560d5db17207afce24840737f8
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Social Media and Community Manager
+company: Muller Dairy
+location: market drayton
+source: WhatJobs
+job_id: whatjobs-7547431ab764f7ed663b3194a63e1428bef2cd58a2d75387239d0366da4f1dff
+reason: No exact Shrewsbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Social Media Content Manager
+company: Muller Dairy
+location: market drayton
+source: WhatJobs
+job_id: whatjobs-99d45f894806374950350423893fb0679d2a94c46b36f81046f3d5c96081a158
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

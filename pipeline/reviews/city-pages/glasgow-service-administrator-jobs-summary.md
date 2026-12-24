@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 28
+- Effective included jobs: 31
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 28
+- automatic include: 31
 - automatic review: 6
 - automatic exclude: 0
-- effective include: 28
+- effective include: 31
 - effective review: 6
 - effective exclude: 0
 
-## INCLUDE (28)
+## INCLUDE (31)
 
 ---
 action: 
@@ -76,6 +76,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Activities Coordinator
+company: Lowry Recruitment Ltd
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-b782137e1ad99b1038522f1bdb957639bb8a750385ba0f539c38f735f61dbebb
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Administrator
 company: Randstad Construction and Property - Agency - Temporary
 location: Glasgow
@@ -92,7 +104,19 @@ title: Bookkeeper
 company: Creideas - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2688228
+job_id: jobg8-23643_225929467
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Bookkeeper
+company: Creideas - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2721771
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -200,7 +224,7 @@ title: Credit Controller
 company: ICONIC RESOURCING LTD - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2685310
+job_id: jobg8-2718090
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -304,18 +328,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Project Administrator
-company: ERSG Ltd - Agency - Contract
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225943699
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Purchase Ledger Clerk (Temp)
 company: Michael Page - Agency - Temporary
 location: Glasgow
@@ -360,6 +372,30 @@ job_id: jobg8-23643_225740556
 reason: Approved conservative Glasgow launch catchment.
 ---
 
+---
+action: 
+decision: include
+automatic_decision: include
+title: Senior Payroll Assistant
+company: Search Consultancy Ltd - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-23643_225929484
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Streetworks Coordinator
+company: IQA Elecnor Group
+location: glasgow
+source: WhatJobs
+job_id: whatjobs-f942fe4302c41641ac03894f8b696b78e2e10c6cf269eb0a25dbab5c046698d1
+reason: Approved conservative Glasgow launch catchment.
+---
+
 ## REVIEW (6)
 
 ---
@@ -370,7 +406,7 @@ title: Banking & Finance Paralegal Central Belt
 company: qed legal - Agency - Permanent
 location: Lanarkshire
 source: JobG8
-job_id: jobg8-2683968
+job_id: jobg8-2716408
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 
@@ -406,7 +442,7 @@ title: Residential Conveyancing Paralegal
 company: qed legal - Agency - Permanent
 location: Lanarkshire
 source: JobG8
-job_id: jobg8-2684037
+job_id: jobg8-2716530
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

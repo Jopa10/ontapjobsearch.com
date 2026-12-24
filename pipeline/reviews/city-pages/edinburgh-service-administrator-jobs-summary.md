@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 15
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 3
+- automatic include: 14
+- automatic review: 4
 - automatic exclude: 0
-- effective include: 15
-- effective review: 3
+- effective include: 14
+- effective review: 4
 - effective exclude: 0
 
-## INCLUDE (15)
+## INCLUDE (14)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Three Bridges Recruitment LTD - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-2682244
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Clark Contracts Limited
-location: edinburgh
-source: WhatJobs
-job_id: whatjobs-d9fafa4d24dbdcfb09795ee3e5f4dc37a7772aea2391bb75272b1ff8c12c7bc9
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -100,18 +88,6 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: IDVA Service Control Coordinator
-company: HMRC
-location: edinburgh
-source: WhatJobs
-job_id: whatjobs-18e965be044472f4cdebaa201271fa1a259925c0eac11bc5fb2bd30c49fcd4a1
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Junior Planner (Trainee)
 company: IDEX Consulting Ltd - Agency - Permanent
 location: Edinburgh
@@ -129,6 +105,18 @@ company: Stem Recruitment - Agency - Temporary
 location: Edinburgh
 source: JobG8
 job_id: jobg8-23643_225939931
+reason: Approved conservative Edinburgh launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Legal PA / Secretary
+company: Creideas
+location: edinburgh
+source: WhatJobs
+job_id: whatjobs-127dc81afd43219cb675717bea7ea898e6197513a0265246988a0325e2b28768
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -204,7 +192,7 @@ job_id: jobg8-2655454
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
-## REVIEW (3)
+## REVIEW (4)
 
 ---
 action: 
@@ -226,7 +214,7 @@ title: paralegal
 company: Kingsgate Recruitment Ltd - Agency - Permanent
 location: Midlothian
 source: JobG8
-job_id: jobg8-2684947
+job_id: jobg8-2717603
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 
@@ -239,6 +227,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Dalkeith
 source: JobG8
 job_id: jobg8-2645450
+reason: No approved Edinburgh catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Streetworks Coordinator
+company: The Clancy Group - Agency - Permanent
+location: Livingston
+source: JobG8
+job_id: jobg8-2599577
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

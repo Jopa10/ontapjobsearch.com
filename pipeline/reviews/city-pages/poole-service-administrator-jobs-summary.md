@@ -4,7 +4,7 @@
 - Live route: `/poole/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 17
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 17
-- automatic review: 44
+- automatic include: 16
+- automatic review: 47
 - automatic exclude: 0
-- effective include: 17
-- effective review: 44
+- effective include: 16
+- effective review: 47
 - effective exclude: 0
 
-## INCLUDE (17)
+## INCLUDE (16)
 
 ---
 action: 
@@ -124,18 +124,6 @@ reason: Exact approved Poole workplace.
 action: 
 decision: include
 automatic_decision: include
-title: IT Administrator - Poole - Up to £27,000
-company: Bond Williams Limited
-location: poole, dorset
-source: WhatJobs
-job_id: whatjobs-c5b0c846e934d12495608218e830af358f7c56974283639231a3e14dcdb36ee4
-reason: Exact approved Poole workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Marketing Executive
 company: Talent Guardian - Agency - Permanent
 location: Poole
@@ -200,19 +188,7 @@ title: Payroll Clerk
 company: McGinnis Loy Associates Ltd - Agency - Permanent
 location: Poole
 source: JobG8
-job_id: jobg8-2684169
-reason: Exact approved Poole workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Account Manager
-company: ACS Performance - Agency - Permanent
-location: Poole
-source: JobG8
-job_id: jobg8-108470100
+job_id: jobg8-2716570
 reason: Exact approved Poole workplace.
 ---
 
@@ -228,7 +204,19 @@ job_id: jobg8-23643_225925987
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (44)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Sales Project Coordinator
+company: Streamline Search Ltd - Agency - Permanent
+location: Poole
+source: JobG8
+job_id: jobg8-2613214
+reason: Exact approved Poole workplace.
+---
+
+## REVIEW (47)
 
 ---
 action: 
@@ -354,11 +342,35 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Brand Support Manager
+company: Rubicon Recruitment - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-2717030
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Business Operations Coordinator
 company: Dovetail Recruitment Ltd - Agency - Permanent
 location: Christchurch
 source: JobG8
 job_id: jobg8-2594019
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Business Support Administrator
+company: Team Jobs - Commercial - Agency - Permanent
+location: Dorset
+source: JobG8
+job_id: jobg8-23643_225929113
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -438,6 +450,18 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Ecommerce Manager
+company: CV SCREEN LTD.
+location: bournemouth
+source: WhatJobs
+job_id: whatjobs-ba732b38f1bd6155ba6e355a976272babd0edb7fb41d2e1b03036e6c17b76738
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant
 company: Adecco - Agency - Permanent
 location: Dorset
@@ -462,11 +486,11 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: HR Administrator
-company: Jigsaw Specialist Recruitment
+title: Internal Communications and Channels Specialist
+company: Vitality Corporate Services Limited
 location: bournemouth
 source: WhatJobs
-job_id: whatjobs-14fc1db8d13b81a100502b21e8d4b1ea89aa5ce22caa5bb38c0b74328c2becb5
+job_id: whatjobs-eb63cea56e55566a80ee57e1f0851e91daf4b103a53ed0a80142cf32afe71303
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -478,7 +502,7 @@ title: Junior Accountant - Payroll & Finance - REMOTE - up to &;42,000
 company: Bond Williams - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2689774
+job_id: jobg8-2723160
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -522,11 +546,11 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Operations Administrator
-company: Morson Edge Professional Services
-location: dorset
+title: Medical Lead and Office Administrator
+company: ASPIRE JOBS LIMITED
+location: broadstone
 source: WhatJobs
-job_id: whatjobs-d5ef3eb943174016a812dbb1e563894824df5feac4ba0ddb9dc264e67a2bc7ad
+job_id: whatjobs-5c201458d90b8e42bdaf1ce4d3880b7210a2ee751a3ffe980d1a8b275e8b2f76
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -539,6 +563,18 @@ company: Two Six Recruitment Limited - Agency - Permanent
 location: Bournemouth
 source: JobG8
 job_id: jobg8-2562545
+reason: No exact Poole workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Coordinator
+company: Adler & Allan Ltd
+location: shaftesbury
+source: WhatJobs
+job_id: whatjobs-70c3c134c2e6f77e7302aab531e287dda2708dc95ae2d8422a32a1f877eb8b03
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -563,18 +599,6 @@ company: Sheridan Maine - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-2643625
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll and Pension Administrator
-company: Jigsaw Specialist Recruitment
-location: bournemouth
-source: WhatJobs
-job_id: whatjobs-684a75f0f297beaac6d000d0c88b5ce3ddcc9382592f7e2858374e8e4dadcd26
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

@@ -4,8 +4,8 @@
 - Live route: `/worcester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
-- Threshold currently met: yes
+- Effective included jobs: 2
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 8
+- automatic include: 2
+- automatic review: 11
 - automatic exclude: 0
-- effective include: 4
-- effective review: 8
+- effective include: 2
+- effective review: 11
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (2)
 
 ---
 action: 
@@ -30,9 +30,9 @@ decision: include
 automatic_decision: include
 title: Administrator
 company: Herefordshire and Worcestershire Health and Care NHS Trust
-location: Worcester, WR1 1AE
+location: Worcester, WR5 1JR
 source: NHS Jobs
-job_id: nhs-5795896
+job_id: nhs-5809646
 reason: Exact approved Worcester workplace.
 ---
 
@@ -48,31 +48,7 @@ job_id: jobg8-2695306
 reason: Exact approved Worcester workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: Counted Recruitment - Agency - Permanent
-location: Worcester
-source: JobG8
-job_id: jobg8-2578718
-reason: Exact approved Worcester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist/Administration Assistant
-company: Herefordshire and Worcestershire Health and Care NHS Trust
-location: Worcester, WR5 1JG
-source: NHS Jobs
-job_id: nhs-5787344
-reason: Exact approved Worcester workplace.
----
-
-## REVIEW (8)
+## REVIEW (11)
 
 ---
 action: 
@@ -138,11 +114,47 @@ reason: No exact Worcester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Logistics Coordinator
+company: AMCO - Agency - Permanent
+location: Redditch
+source: JobG8
+job_id: jobg8-2591734
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Marketing Coordinator
+company: Reed - Agency - Permanent
+location: Evesham
+source: JobG8
+job_id: jobg8-2720073
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part-Time Student Receptionist/Main Receptionist
 company: South Bromsgrove High
 location: Bromsgrove
 source: Teaching Vacancies
 job_id: teaching-vacancies-part-time-student-receptionist-main-receptionist-south-bromsgrove-high
+reason: No exact Worcester workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Receptionist
+company: Elysium Healthcare
+location: Redditch, B975PD
+source: NHS Jobs
+job_id: nhs-5806492
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

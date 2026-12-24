@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 8
 - automatic review: 0
-- automatic exclude: 15
+- automatic exclude: 14
 - effective include: 8
 - effective review: 0
-- effective exclude: 15
+- effective exclude: 14
 
 ## INCLUDE (8)
 
@@ -76,18 +76,6 @@ reason: Exact approved Manchester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Marketing Operations Specialist - 12 Month Fixed Term Contract
-company: Hologic
-location: manchester
-source: WhatJobs
-job_id: whatjobs-9fb3f13cb479d1308f7080446240fe8a9bcde73604b55e731e6b2954335479b1
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Paid Media Lead
 company: Zachary Daniels - Agency - Permanent
 location: Manchester
@@ -116,13 +104,25 @@ title: Senior PPC Specialist
 company: Forward Role
 location: manchester
 source: WhatJobs
-job_id: whatjobs-f0b992254edda8103f123e709b8278eabf16c81dfe2f5359af8fdf2dde458464
+job_id: whatjobs-f203928da2fb7e66a671c1d0c680bcbe4fd1c49f178461e91079657998a06384
+reason: Exact approved Manchester workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: SEO Manager
+company: Robert Walters
+location: manchester
+source: WhatJobs
+job_id: whatjobs-bd0cb44133dbb5162bb85d21ebb976b58665b780aec08933027489e9f83c683f
 reason: Exact approved Manchester workplace.
 ---
 
 ## REVIEW (0)
 
-## EXCLUDE (15)
+## EXCLUDE (14)
 
 ---
 action: 
@@ -156,19 +156,7 @@ title: E-Commerce Executive
 company: Michael Page Business Support - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2687815
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Assistant
-company: Platinum Recruitment Group - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2581951
+job_id: jobg8-2721383
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -228,7 +216,7 @@ title: Performance Marketing Manager
 company: Crystal Ball Ltd - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2689306
+job_id: jobg8-2722737
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -264,7 +252,7 @@ title: SEO Manager
 company: Mandeville Recruitment Group - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2685368
+job_id: jobg8-2718355
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

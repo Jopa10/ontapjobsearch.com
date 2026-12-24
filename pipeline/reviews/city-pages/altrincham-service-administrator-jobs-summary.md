@@ -32,7 +32,7 @@ title: Accounts Assistant
 company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2696684
+job_id: jobg8-2721703
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -44,7 +44,7 @@ title: Client Services Administrator
 company: recruitment22 - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2686863
+job_id: jobg8-2719949
 reason: Exact approved Altrincham workplace.
 ---
 
@@ -246,6 +246,18 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Operations Administrator
+company: Reed - Agency - Permanent
+location: Trafford
+source: JobG8
+job_id: jobg8-2608285
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Part-time Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Stockport
@@ -335,18 +347,6 @@ company: The Laurus Trust
 location: Cheadle
 source: Teaching Vacancies
 job_id: teaching-vacancies-trust-finance-administrator-the-laurus-trust
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Welding Coordinator
-company: Hyde Group Ltd
-location: dukinfield
-source: WhatJobs
-job_id: whatjobs-371549cb966ac4ccadc48afe58a182d3af8d3f5f35bf6c0ff9a483592e434207
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

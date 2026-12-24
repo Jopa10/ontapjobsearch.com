@@ -4,8 +4,8 @@
 - Live route: `/nottingham/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 5
-- Threshold currently met: no
+- Effective included jobs: 6
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
+- automatic include: 6
 - automatic review: 0
 - automatic exclude: 11
-- effective include: 5
+- effective include: 6
 - effective review: 0
 - effective exclude: 11
 
-## INCLUDE (5)
+## INCLUDE (6)
 
 ---
 action: 
@@ -52,11 +52,23 @@ reason: Exact approved Nottingham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Receivable Assistant
-company: SF Partners - Agency - Permanent
+title: Assistant Accountant -12mnth FTC
+company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Nottingham
 source: JobG8
-job_id: jobg8-2579868
+job_id: jobg8-2718819
+reason: Exact approved Nottingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Credit Controller - Italian Speaking
+company: Advancing People Limited
+location: nottingham
+source: WhatJobs
+job_id: whatjobs-7c2e28ea22aab3e1ab5455b53cdd28a5eef0554a7f8de78af713b6c5c6c80ab2
 reason: Exact approved Nottingham workplace.
 ---
 
@@ -96,7 +108,7 @@ title: Accounts Assistant
 company: HARKAYE CORE TALENT LIMITED - Agency - Permanent
 location: Mansfield
 source: JobG8
-job_id: jobg8-2685765
+job_id: jobg8-2718666
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

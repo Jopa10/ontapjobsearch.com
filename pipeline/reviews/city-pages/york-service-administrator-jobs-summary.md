@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 15
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 22
-- automatic exclude: 31
-- effective include: 15
-- effective review: 22
-- effective exclude: 31
+- automatic include: 16
+- automatic review: 20
+- automatic exclude: 32
+- effective include: 16
+- effective review: 20
+- effective exclude: 32
 
-## INCLUDE (15)
+## INCLUDE (16)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Edwards & Pearce - Doncaster - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2702142
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Edwards & Pearce Limited
-location: york
-source: WhatJobs
-job_id: whatjobs-aaa5285762b253c1591151f08ff7cfe243bc286eb4cf2ea6d0693ca1d5d9a90e
 reason: Approved York catchment.
 ---
 
@@ -124,11 +112,11 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Financial Services Administrator
-company: Capital Outsourcing Group Limited
-location: york
-source: WhatJobs
-job_id: whatjobs-e41fc043ee4c7bbe0f8813a8687313e4e30536fe705033b7e68df037e2f576f9
+title: EHCP Coordinator / Officer
+company: Reed - Agency - Permanent
+location: York
+source: JobG8
+job_id: jobg8-2668380
 reason: Approved York catchment.
 ---
 
@@ -148,11 +136,35 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Legal Secretary
+company: KD Recruitment Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-c90c21fb827cb26f7e5a8db179f47c3e7465ee0688fdb333b23c85249fae2a24
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Payroll Administrator
 company: Butler Rose - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2697746
+reason: Approved York catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Purchase Ledger Administrator
+company: Optimum Recruitment Group Limited
+location: york
+source: WhatJobs
+job_id: whatjobs-51ea59181e3b6ec8324a7dd24ab013b8034ea0c96370636b722692379a826a69
 reason: Approved York catchment.
 ---
 
@@ -204,7 +216,7 @@ job_id: jobg8-23643_225940821
 reason: Approved York catchment.
 ---
 
-## REVIEW (22)
+## REVIEW (20)
 
 ---
 action: 
@@ -227,18 +239,6 @@ company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-2697049
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Pratap Partnership Ltd - Agency - Temporary
-location: Malton
-source: JobG8
-job_id: jobg8-108475804
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -318,18 +318,6 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Legal Assistant / Secretary
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Bedale
-source: JobG8
-job_id: jobg8-2593894
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Office Administrator
 company: Complii - Agency - Permanent
 location: Knaresborough
@@ -347,18 +335,6 @@ company: Malton School
 location: Malton
 source: Teaching Vacancies
 job_id: teaching-vacancies-pastoral-administrator-malton-school
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Property Paralegal
-company: G2 Legal Limited - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-2581215
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -390,11 +366,35 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Purchase Ledger Clerk
+company: SI RECRUITMENT LIMITED
+location: ripon
+source: WhatJobs
+job_id: whatjobs-2ae7abe56629af50d07929458ddc7ec38e46437d116edfa18737aad9384ce4cb
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Safeguarding/Vulnerable Learner Administrator.
 company: Tadcaster Grammar School
 location: Tadcaster
 source: Teaching Vacancies
 job_id: teaching-vacancies-safeguarding-vulnerable-learner-administrator
+reason: No approved York catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Admin Officer
+company: Tradewind Recruitment - Agency - Permanent
+location: Richmond
+source: JobG8
+job_id: jobg8-2503419
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -419,18 +419,6 @@ company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-2695202
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Administrator
-company: Ripon Farm Services - Agency - Permanent
-location: Tadcaster
-source: JobG8
-job_id: jobg8-2581936
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -470,7 +458,7 @@ job_id: jobg8-2693560
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (31)
+## EXCLUDE (32)
 
 ---
 action: 
@@ -488,11 +476,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: B2B Marketing Executive
-company: Get Recruited (UK) Ltd
-location: northallerton
+title: Accounts Semi-Senior
+company: SI RECRUITMENT LIMITED
+location: harrogate
 source: WhatJobs
-job_id: whatjobs-fd04d2a73b5ebdf376e673cd80b1a636b08511907f453df5b3f8d413d4120b45
+job_id: whatjobs-0afb8a09bad93416e33661630f5d2dc5ce47ed8458371f4f10acc461976e25d9
 reason: Separate employment market.
 ---
 
@@ -516,7 +504,7 @@ title: Billing Assistant
 company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2688060
+job_id: jobg8-2721636
 reason: Broad regional label; not York-city evidence.
 ---
 
@@ -624,7 +612,7 @@ title: Employment Law Paralegal
 company: qed legal - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2685217
+job_id: jobg8-2718140
 reason: Separate employment market.
 ---
 
@@ -649,18 +637,6 @@ company: Reed - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-2685090
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Legal Assistant (Conveyancing)
-company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
-location: Harrogate
-source: JobG8
-job_id: jobg8-2689719
 reason: Separate employment market.
 ---
 
@@ -720,8 +696,20 @@ title: Marketing Manager
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2687844
+job_id: jobg8-2721410
 reason: Broad regional label; not York-city evidence.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Payroll Administrator
+company: Adler & Allan Ltd
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-f9edb59d1c65b6f4c4079f1c658dcc26aac073dca0306ac3b1b1b5d76f0eedef
+reason: Separate employment market.
 ---
 
 ---
@@ -764,12 +752,12 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Purchase Ledger Clerk
-company: Ripon Farm Services - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2582397
-reason: Broad regional label; not York-city evidence.
+title: Provisioning Coordinator
+company: Redcentric
+location: harrogate
+source: WhatJobs
+job_id: whatjobs-b99489de8e2876ff21c66858d96d745e8c871d2c68731215aaf3fce6e0294a20
+reason: Separate employment market.
 ---
 
 ---
@@ -813,11 +801,11 @@ action:
 decision: exclude
 automatic_decision: exclude
 title: Sales Ledger Assistant
-company: Si Recruitment - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2576285
-reason: Broad regional label; not York-city evidence.
+company: SI RECRUITMENT LIMITED
+location: northallerton
+source: WhatJobs
+job_id: whatjobs-d0efdbd2bf83c32ffee7792d3113bea9210dd986060e917bf212e9621cb1affa
+reason: Separate employment market.
 ---
 
 ---
@@ -841,5 +829,17 @@ company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Selby
 source: JobG8
 job_id: jobg8-2707011
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Service Advisor - Multi Franchise
+company: Decidebloom Limited t/a Stoneacre - Agency - Permanent
+location: Scarborough
+source: JobG8
+job_id: jobg8-108489000
 reason: Separate employment market.
 ---

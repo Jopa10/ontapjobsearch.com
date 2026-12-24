@@ -4,7 +4,7 @@
 - Live route: `/birmingham/marketing-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 7
+- Effective included jobs: 8
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
+- automatic include: 8
 - automatic review: 0
-- automatic exclude: 3
-- effective include: 7
+- automatic exclude: 2
+- effective include: 8
 - effective review: 0
-- effective exclude: 3
+- effective exclude: 2
 
-## INCLUDE (7)
+## INCLUDE (8)
 
 ---
 action: 
@@ -88,6 +88,18 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Regional Marketing Manager
+company: Safestyle
+location: birmingham
+source: WhatJobs
+job_id: whatjobs-82abe9e8914d610b68f69c1656434db7ff208c78e4f7b5e6f6cbd9a9fbee288c
+reason: Exact approved Birmingham workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Senior Marketing Officer
 company: University College Birmingham - Company - Permanent
 location: Birmingham
@@ -110,7 +122,7 @@ reason: Exact approved Birmingham workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (3)
+## EXCLUDE (2)
 
 ---
 action: 
@@ -120,7 +132,7 @@ title: Digital Marketing Manager
 company: Tirebuck Recruitment - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2685069
+job_id: jobg8-2717721
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -133,17 +145,5 @@ company: Morgan Parkes Recruitment Limited - Agency - Permanent
 location: Solihull
 source: JobG8
 job_id: jobg8-2691631
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Project Manager
-company: Keystream Group Limited
-location: london
-source: WhatJobs
-job_id: whatjobs-ac79cbce84c7cd3010200a3bab0b71730a9d155af39dabca3f81507ff437a952
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

@@ -4,7 +4,7 @@
 - Live route: `/exeter/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 45
+- automatic include: 12
+- automatic review: 48
 - automatic exclude: 0
-- effective include: 11
-- effective review: 45
+- effective include: 12
+- effective review: 48
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (12)
 
 ---
 action: 
@@ -69,18 +69,6 @@ company: Royal Devon University Healthcare NHS Foundation Trust
 location: Exeter, EX1 3RB
 source: NHS Jobs
 job_id: nhs-5782134
-reason: Exact approved Exeter workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Business Support Administrator
-company: Devon Partnership NHS Trust
-location: Exeter, EX1 3PQ
-source: NHS Jobs
-job_id: nhs-5771975
 reason: Exact approved Exeter workplace.
 ---
 
@@ -136,6 +124,30 @@ reason: Exact approved Exeter workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Receptionist Bank Care Home
+company: Barchester Healthcare
+location: Exeter, EX1 3ZU
+source: NHS Jobs
+job_id: nhs-5809420
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Residential Property Paralegal
+company: TSR Legal
+location: exeter
+source: WhatJobs
+job_id: whatjobs-80c4a425552db69ee7ea567b69c84e57b9d0ab8b7a845ccfa0d30671278a9266
+reason: Exact approved Exeter workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Service Administrator
 company: Royal Devon University Healthcare NHS Foundation Trust
 location: Exeter, EX2 5DW
@@ -156,7 +168,7 @@ job_id: nhs-5800756
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (45)
+## REVIEW (48)
 
 ---
 action: 
@@ -342,6 +354,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Business Support Administrator
+company: Devon Partnership NHS Trust
+location: Newton Abbot, TQ12 4PH, PAIGNTON, TQ3 2DW
+source: NHS Jobs
+job_id: nhs-5808237
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Care Home Administrator
 company: Nurse Seekers - Agency - Permanent
 location: Devon
@@ -370,7 +394,7 @@ title: Credit Controller
 company: DK Recruitment Ltd
 location: plymouth
 source: WhatJobs
-job_id: whatjobs-4d29862eb2a78094cfd440a4843a1508da1d4f04cccb6379480bd207ee1aa253
+job_id: whatjobs-55dbc837dd279836934e10f75284982fbc3252fcc7edb97e8802e177d1bf2a21
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -383,6 +407,18 @@ company: DK Recruitment Ltd - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-108375734
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Credit Controller
+company: Isca Recruitment Ltd - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2722189
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -431,30 +467,6 @@ company: Seetec - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-23643_225946424
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Dental Receptionist
-company: Livewell Southwest
-location: PLYMOUTH, PL4 8NF
-source: NHS Jobs
-job_id: nhs-5793513
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Dental Receptionist
-company: Livewell Southwest
-location: PLYMOUTH, PL4 8NF
-source: NHS Jobs
-job_id: nhs-5794985
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -522,6 +534,18 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Legal Secretary Private Client
+company: HARBRON RECRUIT Ltd
+location: cullompton
+source: WhatJobs
+job_id: whatjobs-cb7782df792feb31ab56476a0160a01fc604eacd550c8513a8ac58d72d321da7
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Lettings Administrator
 company: AMR - Specialist Property Recruiters - Agency - Permanent
 location: Devon
@@ -534,11 +558,35 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
+title: Medical Receptionist/Administrator
+company: Oakside Surgery
+location: Plymouth, PL5 3PY, PLYMOUTH, PL5 4DU
+source: NHS Jobs
+job_id: nhs-5809948
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Mental Health Act Administrator and Medical Secretary
 company: Elysium Healthcare
 location: Cullompton, EX15 1EA
 source: NHS Jobs
 job_id: nhs-5801878
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Operations Assistant
+company: Wolseley
+location: plymouth
+source: WhatJobs
+job_id: whatjobs-d6c6093cacf9acf7c67b428404115827a3756e79efd6ade9cf78e25fef0c9d3f
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -690,11 +738,11 @@ reason: No exact Exeter workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Temporary Accounts Assistant
-company: Trial Balance Consulting - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-2575883
+title: Works Coordinator
+company: NORTH DEVON HOMES LTD
+location: barnstaple
+source: WhatJobs
+job_id: whatjobs-4937724567524473b4cb8d624938522ad9064c0cf2fd28214eac5965e5b85b55
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 8
-- automatic exclude: 4
+- automatic review: 9
+- automatic exclude: 6
 - effective include: 1
-- effective review: 8
-- effective exclude: 4
+- effective review: 9
+- effective exclude: 6
 
 ## INCLUDE (1)
 
@@ -36,7 +36,7 @@ job_id: jobg8-2583364
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (8)
+## REVIEW (9)
 
 ---
 action: 
@@ -134,7 +134,31 @@ job_id: jobg8-23643_225943120
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (4)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Support Worker
+company: SeeAbility - Agency - Permanent
+location: Tadley
+source: JobG8
+job_id: jobg8-108481419
+reason: No approved Southampton catchment rule matched; local review required.
+---
+
+## EXCLUDE (6)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: ASD Support Worker
+company: Academics - Agency - Permanent
+location: Aldershot
+source: JobG8
+job_id: jobg8-2608530
+reason: Separate employment market.
+---
 
 ---
 action: 
@@ -157,6 +181,18 @@ company: SCA Care - Agency - Permanent
 location: Winchester
 source: JobG8
 job_id: jobg8-108454840
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Support Worker
+company: Red 5 People Ltd - Agency - Permanent
+location: Portsmouth
+source: JobG8
+job_id: jobg8-2655889
 reason: Separate employment market.
 ---
 

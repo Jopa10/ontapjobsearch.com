@@ -4,7 +4,7 @@
 - Live route: `/belfast/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 5
+- automatic include: 13
+- automatic review: 7
 - automatic exclude: 0
-- effective include: 12
-- effective review: 5
+- effective include: 13
+- effective review: 7
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (13)
 
 ---
 action: 
@@ -100,6 +100,18 @@ reason: Approved conservative Belfast launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Legal Billing Assistant
+company: Fieldfisher - Agency - Permanent
+location: Belfast
+source: JobG8
+job_id: jobg8-2708144
+reason: Approved conservative Belfast launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Office Assistant - Part time
 company: Affinity People - Agency - Permanent
 location: Belfast
@@ -168,7 +180,7 @@ job_id: jobg8-2705789
 reason: Approved conservative Belfast launch catchment.
 ---
 
-## REVIEW (5)
+## REVIEW (7)
 
 ---
 action: 
@@ -210,6 +222,30 @@ reason: No approved Belfast catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Accounts Payable Administrator
+company: Douglas & Grahame
+location: carrickfergus
+source: WhatJobs
+job_id: whatjobs-a73e3f4c797aeb60bc0a31c521840250ee0461b64e654bc94a162f938408142a
+reason: No approved Belfast catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Administrator
+company: Douglas & Grahame - Agency - Temporary
+location: Carrickfergus
+source: JobG8
+job_id: jobg8-108477409
+reason: No approved Belfast catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator
 company: Rise Technical Recruitment - Agency - Permanent
 location: Antrim
@@ -222,11 +258,11 @@ reason: No approved Belfast catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: BIM Coordinator (MEP)
-company: Hays
-location: newtownabbey
-source: WhatJobs
-job_id: whatjobs-86f6820eb4effced9d3fcd562722539921282c68e0f77cd5184ec704652bfe16
+title: Assistant Accountant
+company: Reed - Agency - Permanent
+location: Ballymena
+source: JobG8
+job_id: jobg8-2695435
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 

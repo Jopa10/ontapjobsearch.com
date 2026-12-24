@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 3
-- automatic review: 111
+- automatic review: 120
 - automatic exclude: 0
 - effective include: 3
-- effective review: 111
+- effective review: 120
 - effective exclude: 0
 
 ## INCLUDE (3)
@@ -32,7 +32,7 @@ title: Marketing Executive
 company: Rutherford Briant - Agency - Permanent
 location: Chelmsford
 source: JobG8
-job_id: jobg8-2685166
+job_id: jobg8-2717853
 reason: Exact approved Chelmsford workplace.
 ---
 
@@ -60,7 +60,7 @@ job_id: nhs-5772715
 reason: Exact approved Chelmsford workplace.
 ---
 
-## REVIEW (111)
+## REVIEW (120)
 
 ---
 action: 
@@ -115,6 +115,18 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
+company: Reed - Agency - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-2718159
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Assistant
 company: Sterling Recruitment Solutions Ltd - Agency - Permanent
 location: Essex
 source: JobG8
@@ -155,6 +167,18 @@ company: Reed - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-2713760
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Administration Assistant
+company: Office Angels - Agency - Permanent
+location: Ongar
+source: JobG8
+job_id: jobg8-23643_225929099
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -238,7 +262,7 @@ title: Assistant Accountant
 company: HR GO Recruitment - Agency - Permanent
 location: Harlow
 source: JobG8
-job_id: jobg8-2688586
+job_id: jobg8-2722131
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -318,6 +342,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Car Service Centre Service Advisor
+company: ACS Automotive Recruitment - Agency - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-23643_225929255
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Civil Litigation Paralegal
 company: JS Legal Recruitment Ltd - Agency - Permanent
 location: Essex
@@ -346,7 +382,7 @@ title: Commercial Property Legal Secretary
 company: The Recruiter Specialists Group Ltd - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2686816
+job_id: jobg8-2719898
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -534,30 +570,6 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Rutherford Briant Recruitment Services Limited
-location: basildon
-source: WhatJobs
-job_id: whatjobs-0757f8d5e5071c000540c0c4012e7fd0dba164b30385b6e4dda1f401cd9f2371
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Venn Group - Agency - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-2582425
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Controller 6 Month FTC
 company: MacKenzie King - Agency - Permanent
 location: Colchester
@@ -642,6 +654,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: European Road Freight Administrator
+company: Noble Recruiting - Agency - Permanent
+location: Basildon
+source: JobG8
+job_id: jobg8-2617249
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Executive Assistant
 company: Pure Resourcing Solutions Limited - Agency - Permanent
 location: Essex
@@ -678,11 +702,23 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Finance Assistant
+company: Reed - Agency - Permanent
+location: Southend-On-Sea
+source: JobG8
+job_id: jobg8-2652351
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Finance Assistant/Credit Controller
 company: Adecco - Agency - Permanent
 location: Southend-On-Sea
 source: JobG8
-job_id: jobg8-2685705
+job_id: jobg8-2718571
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -846,6 +882,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Logistics Coordinator / Controller ( Steel, Construction)
+company: Success Recruit Ltd - Agency - Permanent
+location: Canvey Island
+source: JobG8
+job_id: jobg8-2625302
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Major Works Sales Executive
 company: Professional Technical Ltd - Agency - Permanent
 location: Basildon
@@ -874,7 +922,7 @@ title: Marketing Executive (Graphic Design)
 company: Adecco - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2686521
+job_id: jobg8-2719608
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -899,6 +947,18 @@ company: TIME Appointments Ltd - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-2691659
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Ocean Freight Coordinator - Basildon or Manchester
+company: Red Recruit Ltd - Agency - Permanent
+location: Basildon
+source: JobG8
+job_id: jobg8-2664544
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -1134,6 +1194,18 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Port Coordinator
+company: Reed - Agency - Permanent
+location: Basildon
+source: JobG8
+job_id: jobg8-2643763
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Private Client Fee Earner/ Paralegal
 company: Reed - Agency - Permanent
 location: Essex
@@ -1302,11 +1374,35 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: School Administrator
+company: Remedy Recruitment Group - Agency - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-2672139
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: School Office Administrator
 company: Remedy Education - Agency - Contract
 location: Essex
 source: JobG8
 job_id: jobg8-23643_225941715
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: School Office Administrator
+company: Remedy Recruitment Group - Agency - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-2660519
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -1343,6 +1439,18 @@ company: Proman UK - Agency - Permanent
 location: Essex
 source: JobG8
 job_id: jobg8-2579688
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Education Administrator
+company: Office Angels - Agency - Permanent
+location: Essex
+source: JobG8
+job_id: jobg8-2594750
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
