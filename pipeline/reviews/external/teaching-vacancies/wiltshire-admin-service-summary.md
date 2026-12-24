@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Wiltshire
 
-review_date: 2026-12-23
-review_fingerprint: e21543257bf7edf2214196a254a70a8e032274ebd8efe9ee28b89b79ceaf93cd
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+review_date: 2026-12-24
+review_fingerprint: db5899a6916d07632b125c99d83ee3e41f039e2ac69e3bb7306b7c0f2fe623ef
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: Wiltshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 17
-- Selected: 7
-- POSS awaiting decision: 2
+- Selected: 6
+- POSS awaiting decision: 3
 - Excluded: 0
 - Hard pass: 8
 
@@ -111,21 +111,6 @@ source_job_id: progress-coach-and-interventions-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/progress-coach-and-interventions-administrator
 ---
 
----
-action: 
-SELECTED | Wiltshire | Swindon, South West, SN4 7HG | £26,016.00 - £26,847.00 Annually (FTE) Actual Salary: £21,923-£22,623 (DOE) pro rata | Receptionist and Administrator
-employer: Royal Wootton Bassett Academy
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 5600e71be8de8efcc5b0f5f81f32a2f692e8867ae56a2139e91f4c749ce65b5a
-source: Teaching Vacancies
-source_job_id: receptionist-and-administrator-royal-wootton-bassett-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrator-royal-wootton-bassett-academy
----
-
 ## POSS — choose SELECT or EXCLUDE
 
 ---
@@ -156,6 +141,21 @@ factual_fingerprint: e26366bc77c9747d6472f6a9ec1a0586c0791d470f072edb4b5b942f0d0
 source: Teaching Vacancies
 source_job_id: hr-operations-officer-7424ff98-38c4-4e1b-bc83-ac4e218ec756
 source_url: https://teaching-vacancies.service.gov.uk/jobs/hr-operations-officer-7424ff98-38c4-4e1b-bc83-ac4e218ec756
+---
+
+---
+action: 
+POSS | Wiltshire | Swindon, South West, SN4 7HG | £26,016.00 - £26,847.00 Annually (FTE) Actual Salary: £21,923-£22,623 (DOE) pro rata | Receptionist and Administrator
+employer: Royal Wootton Bassett Academy
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 5600e71be8de8efcc5b0f5f81f32a2f692e8867ae56a2139e91f4c749ce65b5a
+source: Teaching Vacancies
+source_job_id: receptionist-and-administrator-royal-wootton-bassett-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrator-royal-wootton-bassett-academy
 ---
 
 ## EXCLUDED BY REVIEW

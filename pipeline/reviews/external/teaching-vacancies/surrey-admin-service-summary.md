@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-23
-review_fingerprint: d45d7463b83abd3db863e75e5389ff4d983f305ffcea62966e27f0e97516a94c
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+review_date: 2026-12-24
+review_fingerprint: 739026eeef09b9ccdff9057c8ac98a25af8024c7661502a9c77ce99a1a2eb128
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 28
-- Selected: 12
+- Records: 27
+- Selected: 11
 - POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 12
@@ -139,21 +139,6 @@ factual_fingerprint: 56e29974088402133a32efec139502a70118be82e7d856e2fb60e5229bc
 source: Teaching Vacancies
 source_job_id: quality-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/quality-administrator
----
-
----
-action: 
-SELECTED | Surrey | Guildford, South East, GU5 0HX | £24,644.00 Annually (FTE) GST pay scale B: £16,395 Pro rata | Receptionist/Office Administrator
-employer: Bramley CofE Infant School and Nursery
-closing_date: 2026-12-23T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 5ccd324aac2a4a1a10b98156894fd9d0ca907f86425e5025b3f03ae8e203ff40
-source: Teaching Vacancies
-source_job_id: receptionist-office-administrator-bramley-cofe-infant-school-and-nursery-guildford-surrey
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-office-administrator-bramley-cofe-infant-school-and-nursery-guildford-surrey
 ---
 
 ---

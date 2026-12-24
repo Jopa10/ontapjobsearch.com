@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-23
-review_fingerprint: 36ae17ad0342e7286b7654a8a41a3f28d6a20e4e979a4a9cde88eec4b9580817
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+review_date: 2026-12-24
+review_fingerprint: a3e6882686de7781e7f7f9accdbcc82be3e6884022338beea1a754919af5154f
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -14,27 +14,12 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 16
-- Selected: 4
-- POSS awaiting decision: 1
+- Selected: 3
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 11
 
 ## SELECTED
-
----
-action: 
-SELECTED | Essex | Grays, East of England, RM16 2SS | £17,477.00 - £18,934.00 Annually (Actual) | Administration Assistant
-employer: Deneholm Primary School
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Clear admin/service title: administration assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 881378b7b7d913fa3a3986570360d2e6735ff39b64dcaa0bc029ed2c8cf1665a
-source: Teaching Vacancies
-source_job_id: administration-assistant-deneholm-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-deneholm-primary-school
----
 
 ---
 action: 
@@ -82,6 +67,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to
 ---
 
 ## POSS — choose SELECT or EXCLUDE
+
+---
+action: 
+POSS | Essex | Grays, East of England, RM16 2SS | £17,477.00 - £18,934.00 Annually (Actual) | Administration Assistant
+employer: Deneholm Primary School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 881378b7b7d913fa3a3986570360d2e6735ff39b64dcaa0bc029ed2c8cf1665a
+source: Teaching Vacancies
+source_job_id: administration-assistant-deneholm-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-deneholm-primary-school
+---
 
 ---
 action: 

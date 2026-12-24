@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
-review_date: 2026-12-23
-review_fingerprint: d19e2492e438ec58370a529208dfe32b5f538fce41b885f9812319922cfbfeb2
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+review_date: 2026-12-24
+review_fingerprint: 656d813dd09a887ac0a7de38710ab49ced125ef4b52d057cae40902527da5b22
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 9
-- Selected: 5
+- Records: 8
+- Selected: 4
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 3
@@ -64,21 +64,6 @@ factual_fingerprint: c87888c79e1194d0a7a3347ae4859e862012e50f4788a96d005ffda6912
 source: Teaching Vacancies
 source_job_id: receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
----
-
----
-action: 
-SELECTED | Sussex | Brighton, South East, BN1 6WQ | £29,636 per annum | Safeguarding Support Administrator
-employer: Varndean College
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: c41a016ee98d1d3799dc679b7cd326a21c039747d6d6cb5f67d37b192ccf3060
-source: Teaching Vacancies
-source_job_id: safeguarding-support-administrator-varndean-college
-source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-support-administrator-varndean-college
 ---
 
 ---

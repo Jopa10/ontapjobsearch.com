@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cornwall
 
-review_date: 2026-12-23
+review_date: 2026-12-24
 review_fingerprint: 49e2022eec03318fac8e657838fa0b4b47a1b933592fd1aa499567d003b671d6
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: Cornwall
 slice_category: admin_service
 slice_status: LIVE

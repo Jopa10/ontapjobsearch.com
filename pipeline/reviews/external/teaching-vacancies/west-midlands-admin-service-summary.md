@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands
 
-review_date: 2026-12-23
+review_date: 2026-12-24
 review_fingerprint: 4748b9f60f414a78b91719600c0bf71dc617ec385b7b8495a1e6bf02aed67667
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: West Midlands
 slice_category: admin_service
 slice_status: UNREGISTERED

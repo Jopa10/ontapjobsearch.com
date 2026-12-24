@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — West Midlands - Black Country
 
-review_date: 2026-12-23
+review_date: 2026-12-24
 review_fingerprint: 1c0e6217ece40a528a25be2452022fd3d46a5018a64c07ed53685e288f305a0a
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: West Midlands - Black Country
 slice_category: admin_service
 slice_status: LIVE

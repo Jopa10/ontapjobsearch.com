@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-23
+review_date: 2026-12-24
 review_fingerprint: 75e52d9fcb28a47ea59f4056322fc0ae63272d9ff9b8dad31768b54d0b9f2a28
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE

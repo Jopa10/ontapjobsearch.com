@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Buckinghamshire
 
-review_date: 2026-12-23
-review_fingerprint: 876bf9356ed56163fba133a73468212b55ef01bc2c4ff38705b72c29e9de7db5
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+review_date: 2026-12-24
+review_fingerprint: 53e0d8da80eeb0af5769cabbd939712f5d93d63289c4dc1ecd00cd93af8c0519
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: Buckinghamshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,28 +13,13 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 18
-- Selected: 4
-- POSS awaiting decision: 2
+- Records: 17
+- Selected: 3
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 12
+- Hard pass: 13
 
 ## SELECTED
-
----
-action: 
-SELECTED | Buckinghamshire | Newport Pagnell, South East, MK16 0BJ | £22,462.23 - £23,948.23 Annually (Actual) NJC 8-12 | Administrator
-employer: E-Act Ousedale School
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: aa9278a07535f73ff5a19c7fae3d72f84d6f5f943a4b4835f854a80a669b5614
-source: Teaching Vacancies
-source_job_id: administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-e-act-ousedale-school-newport-pagnell-buckinghamshire
----
 
 ---
 action: 
@@ -98,21 +83,6 @@ source_job_id: office-administrator-019d0e2c-babe-4ef9-ae0c-8ce11a0932c9
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-019d0e2c-babe-4ef9-ae0c-8ce11a0932c9
 ---
 
----
-action: 
-POSS | Buckinghamshire | Milton Keynes, South East, MK11 4BA | £26,847.00 Annually (FTE) C1 £26, 847 full time equivalent | Reception and Business Support
-employer: Fairfields Primary School
-closing_date: 2027-01-04T23:59:00+00:00
-reason: Administrative duties evidenced in description
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 42d35ede6f2c5c40391444903ea6b9e37d2f661504f7a0d9ba09cb1a2a6b843b
-source: Teaching Vacancies
-source_job_id: reception-and-business-support-d6327778-2c7d-46dc-8050-df4db9801830
-source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-business-support-d6327778-2c7d-46dc-8050-df4db9801830
----
-
 ## EXCLUDED BY REVIEW
 
 - None.
@@ -128,6 +98,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/reception-and-busines
 - [Examination Manager](https://teaching-vacancies.service.gov.uk/jobs/examination-manager-holmer-green-senior-school-high-wycombe-buckinghamshire) — Excluded senior/management title.
 - [Personal Assistant to the Executive Headteacher](https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to-the-executive-headteacher) — No usable numeric salary.
 - [Project Coordinator: DigiTEC](https://teaching-vacancies.service.gov.uk/jobs/project-coordinator-digitec) — Insufficient admin/service evidence.
+- [Reception and Business Support](https://teaching-vacancies.service.gov.uk/jobs/reception-and-business-support-692edfbd-34ad-4c17-aa5c-384507cf6856) — Insufficient admin/service evidence.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-elizabeth-woodville-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-hanslope-primary-school) — Excluded senior/management title.
 - [Senior Project Manager: DigiTEC](https://teaching-vacancies.service.gov.uk/jobs/senior-project-manager-digitec) — Excluded senior/management title.

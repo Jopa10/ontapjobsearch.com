@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - South
 
-review_date: 2026-12-23
+review_date: 2026-12-24
 review_fingerprint: 2300b4631897354f169bffff84d62b612928ebafe2807f56136c861818c5038a
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: Greater Manchester - South
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 13
+- Records: 14
 - Selected: 3
 - POSS awaiting decision: 0
 - Excluded: 0
-- Hard pass: 10
+- Hard pass: 11
 
 ## SELECTED
 
@@ -79,6 +79,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-adminis
 - [Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-ashton-on-mersey-school) — No usable numeric salary.
 - [Casual Committee Clerk](https://teaching-vacancies.service.gov.uk/jobs/casual-committee-clerk-2c0e344b-9431-4a5e-a1e6-417d843c8bbf) — No usable numeric salary.
 - [Department Technician](https://teaching-vacancies.service.gov.uk/jobs/department-technician-alder-community-high-school) — Out-of-scope occupation: technician.
+- [Executive Assistant to CEO](https://teaching-vacancies.service.gov.uk/jobs/executive-assistant-to-ceo-the-true-learning-partnership) — Insufficient admin/service evidence.
 - [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-ashton-on-mersey-school) — No usable numeric salary.
 - [Finance Officer](https://teaching-vacancies.service.gov.uk/jobs/finance-officer-ashton-on-mersey-school) — No usable numeric salary.
 - [HR Assistant](https://teaching-vacancies.service.gov.uk/jobs/hr-assistant-ashton-on-mersey-school) — No usable numeric salary.

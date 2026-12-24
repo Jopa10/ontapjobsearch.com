@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - South
 
-review_date: 2026-12-23
-review_fingerprint: ee5522e835deeb6e1240950d71a0c40029c4f45cad6d8b86007a5a9929e0a143
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+review_date: 2026-12-24
+review_fingerprint: 5ce3575a9543d8f5974d9693d15f8e5bf8e3c99d64c67a811fb9e07177c234a8
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: Yorkshire - South
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 40
-- Selected: 12
-- POSS awaiting decision: 4
+- Selected: 11
+- POSS awaiting decision: 5
 - Excluded: 0
 - Hard pass: 24
 
@@ -128,21 +128,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-hr-and-exams-offic
 
 ---
 action: 
-SELECTED | Yorkshire - South | Sheffield, Yorkshire and the Humber, S20 1HQ | £26,427.00 - £26,847.00 Annually (FTE) Grade 3 SCP 5 to 6 (Actual salary £22,729 - £23,091) | Receptionist
-employer: Westfield School
-closing_date: 2027-01-03T23:59:00+00:00
-reason: Owner-approved reception/finance role within salary limit
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 71c272ea3b9142fea9983041a449f99663dbc7288abfcc113e5220eb84657c8a
-source: Teaching Vacancies
-source_job_id: receptionist-westfield-school-sheffield
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-westfield-school-sheffield
----
-
----
-action: 
 SELECTED | Yorkshire - South | Rotherham, S65 2JW | £22,971.00 - £23,336.00 Annually (Actual) Temporary with a view to permanent following successful probation period | Receptionist & Admin Assistant
 employer: Willow Tree Academy
 closing_date: 2027-01-15T12:00:00+00:00
@@ -231,6 +216,21 @@ factual_fingerprint: e561e6aeca3a942e938aba34bff95c541e5278f35424bfd5df97351d5e1
 source: Teaching Vacancies
 source_job_id: office-administrator-birley-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/office-administrator-birley-primary-academy
+---
+
+---
+action: 
+POSS | Yorkshire - South | Sheffield, Yorkshire and the Humber, S20 1HQ | £26,427.00 - £26,847.00 Annually (FTE) Grade 3 SCP 5 to 6 (Actual salary £22,729 - £23,091) | Receptionist
+employer: Westfield School
+closing_date: 2027-01-03T23:59:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 71c272ea3b9142fea9983041a449f99663dbc7288abfcc113e5220eb84657c8a
+source: Teaching Vacancies
+source_job_id: receptionist-westfield-school-sheffield
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-westfield-school-sheffield
 ---
 
 ---

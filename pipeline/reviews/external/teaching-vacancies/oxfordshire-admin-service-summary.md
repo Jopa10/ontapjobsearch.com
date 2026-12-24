@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Oxfordshire
 
-review_date: 2026-12-23
+review_date: 2026-12-24
 review_fingerprint: 7c33644da3646be7b0dd1cfc7f4f74cfd62be6aa9c255f916a8b11851a433dd7
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: Oxfordshire
 slice_category: admin_service
 slice_status: LIVE

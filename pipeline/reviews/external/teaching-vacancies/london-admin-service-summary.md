@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-23
-review_fingerprint: 1827581e50529f572c5543bdfde3cbab2d66eb229f936cb72421ed6002d77938
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+review_date: 2026-12-24
+review_fingerprint: 61f05d8809f20dfb05f2e2989575eecb81fdbf7dae5d5c65546f998e377ca33d
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 91
+- Records: 93
 - Selected: 26
-- POSS awaiting decision: 15
+- POSS awaiting decision: 16
 - Excluded: 0
-- Hard pass: 50
+- Hard pass: 51
 
 ## SELECTED
 
@@ -233,6 +233,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/music-department-admi
 
 ---
 action: 
+SELECTED | London | London, London, N5 2EQ | £40,753.00 - £42,008.00 Annually (Actual) Term Time + 2 Weeks plus Local Government Pension | PA to the Principal
+employer: City of London Academy Highbury Grove
+closing_date: 2027-01-07T09:00:00+00:00
+reason: Clear admin/service title: pa to
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6eed68ee8f23820f6c96720f6af0ea4b9d8d7ca947af9770945aa883152b4629
+source: Teaching Vacancies
+source_job_id: pa-to-the-principal-city-of-london-academy-highbury-grove
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-the-principal-city-of-london-academy-highbury-grove
+---
+
+---
+action: 
 SELECTED | London | Romford, London, RM3 0TS | £22,581.00 - £23,566.00 Annually (Actual) Scale 4, points 7-10 | Pastoral Administrative Assistant
 employer: Redden Court School
 closing_date: 2027-01-11T09:00:00+00:00
@@ -379,21 +394,6 @@ factual_fingerprint: 01eccf9fba70cf2fa1f485f888854b43a96715b21c7f1bd6a6d0fadac46
 source: Teaching Vacancies
 source_job_id: research-school-school-communications-administrator
 source_url: https://teaching-vacancies.service.gov.uk/jobs/research-school-school-communications-administrator
----
-
----
-action: 
-SELECTED | London | Enfield, London, EN2 8GH | £28,286.00 - £29,961.00 Annually (Actual) NJC 8-12 | Sixth Form Administrator
-employer: Wren Academy Enfield
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Clear admin/service title: administrator
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 753e49c04b124b108281a7b0f42de3be5d3080c85ff9c5bb92a873ad88fd8e7d
-source: Teaching Vacancies
-source_job_id: sixth-form-administrator-wren-academy-enfield-enfield
-source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administrator-wren-academy-enfield-enfield
 ---
 
 ---
@@ -550,14 +550,14 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 
 ---
 action: 
-POSS | London | London, London, NW6 6HJ | £31,083 - £34,857 FTE per year | Finance Officer (Maternity Cover)
+POSS | London | London, London, NW6 6HJ | £15,738 - £17,652 Actual per year | Finance Officer (Maternity Cover)
 employer: Ark Franklin Primary Academy
-closing_date: 2027-12-23T14:00:09+00:00
+closing_date: 2027-12-24T14:00:09+00:00
 reason: Part-time finance requires actual earnings/hours and qualification checks
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 29efc64307b14ba9f429319b98567b38980c08f7c6108eedeef1d42ffde728e6
+factual_fingerprint: 2ca0faaa0c1444d32675159a9ee9dac1a6b1083876cb3f99ad34e0b4a8d99b98
 source: Teaching Vacancies
 source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
@@ -610,6 +610,21 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrative-s
 
 ---
 action: 
+POSS | London | Enfield, London, EN2 8GH | £28,286.00 - £29,961.00 Annually (Actual) NJC 8-12 | Sixth Form Administrator
+employer: Wren Academy Enfield
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Possible JobG8 duplicate requires review
+jobg8_check: POSSIBLE_DUPLICATE
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 753e49c04b124b108281a7b0f42de3be5d3080c85ff9c5bb92a873ad88fd8e7d
+source: Teaching Vacancies
+source_job_id: sixth-form-administrator-wren-academy-enfield-enfield
+source_url: https://teaching-vacancies.service.gov.uk/jobs/sixth-form-administrator-wren-academy-enfield-enfield
+---
+
+---
+action: 
 POSS | London | Bromley, London, BR2 9EH | £26,008.00 - £26,760.00 Annually (Actual) NJC Scale 3 Points 5 - 7 | Sixth Form Attendance & Administration Assistant
 employer: Orion Ravensbourne
 closing_date: 2026-12-31T12:00:00+00:00
@@ -649,6 +664,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [Administrative Assistant](https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-st-gregory-s-catholic-science-college) — No usable numeric salary.
 - [Attendance Manager](https://teaching-vacancies.service.gov.uk/jobs/attendance-manager-981da960-089e-41f3-a1bb-738857fdfcf6) — Excluded senior/management title.
 - [Building and Facilities Manager](https://teaching-vacancies.service.gov.uk/jobs/building-and-facilities-manager-galleywall-primary-city-of-london-academy) — Excluded senior/management title.
+- [Business Lead (Finance)](https://teaching-vacancies.service.gov.uk/jobs/business-lead-finance) — Excluded senior/management title.
 - [Clerk to the Governors](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-governors-chessington-school) — Insufficient admin/service evidence.
 - [Clerk to the Local Advisory Boards/Governing Bodies](https://teaching-vacancies.service.gov.uk/jobs/clerk-to-the-local-advisory-boards-governing-bodies-chessington-school) — Insufficient admin/service evidence.
 - [Communications & Digital Media Intern](https://teaching-vacancies.service.gov.uk/jobs/communications-digital-media-intern-haberdashers-aske-s-federation-trust-london-not-recorded) — No usable numeric salary.
@@ -677,12 +693,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [Human Resources Business Partner](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-1d4d8f5a-3a5d-43df-b956-d4423a726932) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-e7bc8de9-db24-46fc-89bd-0be42d97d68b) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-a7b275d2-c303-4d43-986a-aea3d81d6de5) — Excluded senior/management title.
 - [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.
 - [People Manager](https://teaching-vacancies.service.gov.uk/jobs/people-manager-oasis-community-learning) — Excluded senior/management title.
-- [Safer Recruitment Compliance Manager](https://teaching-vacancies.service.gov.uk/jobs/safer-recruitment-compliance-manager) — Excluded senior/management title.
+- [Safer Recruitment Compliance Manager](https://teaching-vacancies.service.gov.uk/jobs/safer-recruitment-compliance-manager) — Confirmed JobG8 duplicate.
 - [School Business Lead](https://teaching-vacancies.service.gov.uk/jobs/school-business-lead-newbury-park-primary-school) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-arts-and-media-school-islington) — Excluded senior/management title.
 - [School Business Manager](https://teaching-vacancies.service.gov.uk/jobs/school-business-manager-nightingale-community-academy) — Excluded senior/management title.

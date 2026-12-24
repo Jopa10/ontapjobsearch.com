@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Greater Manchester - North
 
-review_date: 2026-12-23
+review_date: 2026-12-24
 review_fingerprint: 98785990887f415baf22c87c5861db35f1cde327a288c8d9cf9c79c09d0e0cc4
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: Greater Manchester - North
 slice_category: admin_service
 slice_status: LIVE

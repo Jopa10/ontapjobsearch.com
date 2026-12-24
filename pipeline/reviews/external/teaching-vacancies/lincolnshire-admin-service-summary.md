@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lincolnshire
 
-review_date: 2026-12-23
-review_fingerprint: ee734d81d706046f0d44c655a1f971484d0c88fc1871d18de9b2aa7c5e74ce48
-routing_manifest_sha256: 62538a3a6ac25d89e842e9203db779752854a0e263c0a07576bafc99191eeaac
+review_date: 2026-12-24
+review_fingerprint: 59ef99a26b93345d36822173eacae8f10331d5f4ef8ab793a00a5e28748b3f28
+routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
 ontap_region: Lincolnshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 24
-- Selected: 6
+- Records: 25
+- Selected: 7
 - POSS awaiting decision: 4
 - Excluded: 0
 - Hard pass: 14
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Lincolnshire | Grantham, East Midlands, NG33 4NT | £26,016.00 Annually (FTE) NJC4 : £26,016pa FTE : £22,851.91pa pro rata | Administration Assistant
+employer: Charles Read Academy
+closing_date: 2027-01-24T23:59:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 880ef33bd1024410cba3666ea15e9a5938ca5fc330775d3cc18d83fa553acf45
+source: Teaching Vacancies
+source_job_id: administration-assistant-charles-read-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-charles-read-academy
+---
 
 ---
 action: 
