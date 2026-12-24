@@ -33,10 +33,27 @@ def parse_report(text, data, day, sha):
     match = re.search(r"^Generated: (.+)$", text, re.M)
     if not match or datetime.fromisoformat(match.group(1)).astimezone(ZoneInfo("Europe/London")).date() != day:
         raise ValueError("Report is not today's publication")
-    summary = dict(row for row in table_rows(section(text, "SITEWIDE RECONCILIATION")) if len(row)==2)
+    sitewide = section(text, "SITEWIDE RECONCILIATION")
+    summary = dict(row for row in table_rows(sitewide) if len(row)==2)
     total, jobg8, non = [count(summary[k]) for k in ("Unique live jobs", "Unique JobG8 jobs", "Unique non-JobG8 jobs")]
     if total != data["total"] or jobg8 + non != total:
         raise ValueError("Canonical unique inventory does not reconcile")
+    # Provider rows count unique published jobs, not overlapping slice placements.
+    provider_heading = "### Provider breakdown\n"
+    if provider_heading not in sitewide:
+        raise ValueError("Missing canonical provider breakdown")
+    rows = table_rows(sitewide.split(provider_heading, 1)[1])
+    if not rows or rows[0][:2] != ["Provider", "Unique live jobs"]:
+        raise ValueError("Missing canonical provider table header")
+    providers = {}
+    for row in rows[1:]:
+        if len(row) != 4 or not row[0] or row[0] in providers or not isinstance(count(row[1]), int):
+            raise ValueError("Invalid or duplicate provider count")
+        providers[row[0]] = count(row[1])
+    if sum(providers.values()) != total or providers.get("JobG8", 0) != jobg8:
+        raise ValueError("Canonical provider counts do not reconcile")
+    whatjobs = providers.get("WhatJobs", 0)
+    other = non - whatjobs
     regions = []
     for row in table_rows(section(text, "LIVE")):
         if len(row)!=9 or row[0]=="Region": continue
@@ -70,7 +87,7 @@ def parse_report(text, data, day, sha):
     for row in table_rows(section(text,"HEADLINE")):
         if len(row)==9 and row[0]=="Live slice placements":
             legacy = [(label,row[i]) for label,i in (("Support",2),("Sales",3),("HR",7),("Customer Service",8))]
-    return {"day":day, "sha":sha, "total":total, "jobg8":jobg8, "non":non,
+    return {"day":day, "sha":sha, "total":total, "jobg8":jobg8, "non":non, "whatjobs":whatjobs, "other":other,
             "regions":regions, "cities":sorted(cities.items(),key=lambda x:x[0].casefold()),
             "city_routes":len(city_routes), "uk":[(r["name"],r["count"]) for r in data["occupations"] if not r["london"]],
             "london":[(r["name"],r["count"]) for r in data["london"]]+[(r["name"],r["count"]) for r in data["occupations"] if r["london"]],
@@ -107,10 +124,13 @@ def render(d, output):
     txt(W-m,H-21,d["day"].strftime("%A %d %B %Y"),10,True,navy,"right")
     txt(W-m,H-33,"Verified morning production • "+d["sha"][:12],7.5,False,muted,"right")
     top=H-39; sh=35
-    vals=[(d["total"],"unique live vacancies"),(d["jobg8"],"JobG8"),(d["non"],"non-JobG8"),
-          (len(d["regions"]),"core-family regions"),(len(d["cities"]),"cities / towns")]
-    for x,(v,label) in zip(xs,vals):
-        rect(x,top-sh,cw,sh,"#E9F0F3"); txt(x+8,top-17,f"{v:,}",16,True,navy); txt(x+8,top-28,label,7.9,False,muted)
+    vals=[(d["total"],"unique live vacancies"),(d["jobg8"],"JobG8"),(d["whatjobs"],"WhatJobs"),
+          (d["other"],"Other sources"),(len(d["regions"]),"core-family regions"),(len(d["cities"]),"cities / towns")]
+    # Only the headline cards use six columns. Retain the existing five-column coverage matrix.
+    cardw = (W - 2*m - (len(vals)-1)*gap) / len(vals)
+    for i,(v,label) in enumerate(vals):
+        x = m + i*(cardw+gap)
+        rect(x,top-sh,cardw,sh,"#E9F0F3"); txt(x+8,top-17,f"{v:,}",16,True,navy); txt(x+8,top-28,label,7.9,False,muted)
     title_y=top-sh-17; y0=title_y-5
     txt(xs[0],title_y,f"REGIONS  /  {len(d['regions'])} active core-family markets",9.4,True,navy)
     txt(xs[2],title_y,f"CITIES & TOWNS  /  {len(d['cities'])} locations · {d['city_routes']} city routes (all families)",9.4,True,navy)
