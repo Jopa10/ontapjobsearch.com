@@ -16,8 +16,16 @@ Generated: 2026-12-22T08:20:47+00:00
 
 ## SITEWIDE RECONCILIATION
 | Unique live jobs | 7 |
-| Unique JobG8 jobs | 6 |
-| Unique non-JobG8 jobs | 1 |
+| Unique JobG8 jobs | 5 |
+| Unique non-JobG8 jobs | 2 |
+
+### Provider breakdown
+
+| Provider | Unique live jobs | Jobs on 2+ slices | Extra slice placements |
+|---|---:|---:|---:|
+| JobG8 | 5 | 1 | 1 |
+| WhatJobs | 1 | 1 | 1 |
+| NHS Jobs | 1 | 0 | 0 |
 
 ## PAGES
 | Detail | City | Chesterfield | All roles | /chesterfield/jobs | 1 | | Yes |
@@ -42,6 +50,17 @@ class DashboardTest(unittest.TestCase):
         self.assertEqual(cities["Altrincham"],[4,None,None,None,None])
         self.assertEqual(cities["Redditch"],[None,None,None,None,0])
         self.assertEqual(d["regions"][0][1],[4,"CHECK",None,None])
+    def test_provider_counts_are_exclusive_and_reconcile(self):
+        d=parse_report(REPORT,COUNTS,DAY,SHA)
+        self.assertEqual((d['total'],d['jobg8'],d['whatjobs'],d['other']),(7,5,1,1))
+        no_whatjobs=REPORT.replace('| WhatJobs | 1 | 1 | 1 |\n','').replace('| NHS Jobs | 1 |','| NHS Jobs | 2 |')
+        d=parse_report(no_whatjobs,COUNTS,DAY,SHA)
+        self.assertEqual((d['whatjobs'],d['other']),(0,2))
+        for invalid in (REPORT.replace('### Provider breakdown','### Missing breakdown'),
+                        REPORT.replace('| WhatJobs | 1 |','| WhatJobs | 3 |'),
+                        REPORT.replace('| WhatJobs | 1 | 1 | 1 |','| NHS Jobs | 1 | 1 | 1 |'),
+                        REPORT.replace('| JobG8 | 5 |','| JobG8 | 4 |').replace('| NHS Jobs | 1 |','| NHS Jobs | 2 |')):
+            with self.assertRaises(ValueError):parse_report(invalid,COUNTS,DAY,SHA)
     def test_fail_closed(self):
         for report,counts,day,sha in [(REPORT,COUNTS,DAY,"b"*40),(REPORT,COUNTS,date(2026,12,21),SHA),
             (REPORT,{**COUNTS,"total":8},DAY,SHA),(REPORT,{**COUNTS,"broad":{}},DAY,SHA)]:
@@ -54,7 +73,12 @@ class DashboardTest(unittest.TestCase):
             self.assertEqual(len(pdf.pages),1)
             self.assertAlmostEqual(float(pdf.pages[0].mediabox.width),841.89,places=1)
             self.assertAlmostEqual(float(pdf.pages[0].mediabox.height),595.28,places=1)
-            self.assertIn("Chesterfield",pdf.pages[0].extract_text())
+            content=pdf.pages[0].extract_text()
+            self.assertIn("Chesterfield",content)
+            self.assertIn("WhatJobs",content)
+            self.assertIn("Other sources",content)
+            self.assertIn("core-family regions",content)
+            self.assertIn("cities / towns",content)
             body=payload(path,DAY)
             self.assertEqual(RECIPIENT,"jobs@ontapjobsearch.com")
             self.assertEqual(body["to"],[{"email":"jobs@ontapjobsearch.com"}])
