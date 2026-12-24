@@ -8,7 +8,7 @@ from pathlib import Path
 import urllib.request
 import uuid
 
-RECIPIENT = "jpbt801@gmail.com"
+RECIPIENT = "jobs@ontapjobsearch.com"
 SENDER = "jobs@ontapjobsearch.com"
 
 def payload(pdf: Path, day: date):
@@ -20,7 +20,7 @@ def payload(pdf: Path, day: date):
         "subject": f"Ontap daily publication overview - {day:%d %B %Y}",
         "textContent": "Today's verified publication overview is attached (one landscape A4 page).",
         "attachment": [{"name": pdf.name, "content": base64.b64encode(pdf.read_bytes()).decode("ascii")}],
-        "headers": {"idempotencyKey": str(uuid.uuid5(uuid.NAMESPACE_URL, f"ontap-owner-publication-dashboard:{day}"))},
+        "headers": {"idempotencyKey": str(uuid.uuid5(uuid.NAMESPACE_URL, f"ontap-owner-publication-dashboard:{day}:{RECIPIENT}"))},
     }
 
 def main():
