@@ -1,0 +1,62 @@
+# One-time owner-authorized correction for the 24 December recipient.
+# Deliberately no schedule, manual dispatch or retry.
+name: Correct 24 December owner dashboard delivery
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/resend-owner-dashboard-2026-12-24.yml'
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: owner-dashboard-correction-2026-12-24
+  cancel-in-progress: false
+jobs:
+  resend:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    environment: ontap-brevo-private-test
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Confirm one-time correction eligibility
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$(TZ=Europe/London date +%F)" == "2026-12-24" ]]
+          gh run view 51546000326 --json name,conclusion,headBranch --jq '.name == "Build daily regional overview" and .conclusion == "success" and .headBranch == "main"' | grep -qx true
+          prior="$(gh api --method GET "repos/$GITHUB_REPOSITORY/actions/artifacts" -f name="ontap-owner-dashboard-correction-2026-12-24" --jq '.total_count')"
+          [[ "$prior" == 0 ]]
+          python - <<'PY'
+          from pipeline.scripts.send_owner_publication_dashboard import RECIPIENT
+          assert RECIPIENT == "jobs@ontapjobsearch.com"
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: ontap-owner-publication-dashboard-2026-12-24
+          run-id: 51546000326
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: ${{ runner.temp }}/original-dashboard
+      - name: Validate original attachment without sending
+        run: |
+          python pipeline/scripts/send_owner_publication_dashboard.py --pdf "$RUNNER_TEMP/original-dashboard/Ontap-Daily-Publication-Overview-2026-12-24.pdf" --date 2026-12-24 --dry-run
+      - name: Reserve the one authorized corrective email
+        uses: actions/upload-artifact@v4
+        with:
+          name: ontap-owner-dashboard-correction-2026-12-24
+          path: ${{ runner.temp }}/original-dashboard/Ontap-Daily-Publication-Overview-2026-12-24.pdf
+          if-no-files-found: error
+          retention-days: 7
+      - name: Resend the original PDF to the approved mailbox
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: |
+          set -euo pipefail
+          [[ "$(TZ=Europe/London date +%F)" == "2026-12-24" ]]
+          python pipeline/scripts/send_owner_publication_dashboard.py --pdf "$RUNNER_TEMP/original-dashboard/Ontap-Daily-Publication-Overview-2026-12-24.pdf" --date 2026-12-24
+          echo "Original 24 December owner dashboard accepted for delivery to jobs@ontapjobsearch.com." >> "$GITHUB_STEP_SUMMARY"
