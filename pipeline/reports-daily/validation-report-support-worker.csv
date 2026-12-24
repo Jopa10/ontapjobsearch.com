@@ -1,12 +1,12 @@
 ﻿metric,value
-total rows input,26499
-total rows included,154
-total rows dropped,26309
-title classification count - HIGH_CONFIDENCE,387
-title classification count - ELASTIC_FIT,161
-title classification count - REVIEW_CONTEXT_DEPENDENT,69
-title classification count - HARD_PASS,12482
-title classification count - OUT_OF_SCOPE,13400
+total rows input,31220
+total rows included,174
+total rows dropped,30999
+title classification count - HIGH_CONFIDENCE,424
+title classification count - ELASTIC_FIT,165
+title classification count - REVIEW_CONTEXT_DEPENDENT,134
+title classification count - HARD_PASS,15781
+title classification count - OUT_OF_SCOPE,14716
 selection scenario - Yorkshire - West,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
 selection message - Yorkshire - West,"Yorkshire - West selection complete: 7 selected after HIGH_CONFIDENCE, Leeds ELASTIC_FIT, and other ELASTIC_FIT roles."
 credible total - Yorkshire - West,7
@@ -14,31 +14,31 @@ high confidence count - Yorkshire - West,6
 anchor elastic count - Yorkshire - West,0
 other elastic count - Yorkshire - West,1
 total rows output - Yorkshire - West,7
-job_id included - Yorkshire - West,23643_225933292; 2665508; 2697718; 2474072; 23643_225948831; 2684036; 108464390
+job_id included - Yorkshire - West,23643_225933292; 2665508; 2697718; 2474072; 23643_225948831; 2716529; 108464390
 selection scenario - Yorkshire - South,SCENARIO_4_BELOW_PUBLISH_THRESHOLD
-selection message - Yorkshire - South,Yorkshire - South selection below publish threshold: 4/6 credible roles. Do not publish/refresh this slice from this run.
-credible total - Yorkshire - South,4
-high confidence count - Yorkshire - South,3
+selection message - Yorkshire - South,Yorkshire - South selection below publish threshold: 5/6 credible roles. Do not publish/refresh this slice from this run.
+credible total - Yorkshire - South,5
+high confidence count - Yorkshire - South,4
 anchor elastic count - Yorkshire - South,1
 other elastic count - Yorkshire - South,0
-total rows output - Yorkshire - South,4
-job_id included - Yorkshire - South,2706996; 2710824; 2653540; 2709405
+total rows output - Yorkshire - South,5
+job_id included - Yorkshire - South,2706996; 2710824; 2653540; 2709405; 2718978
 selection scenario - North East,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - North East,"North East selection complete: 10 selected after HIGH_CONFIDENCE, Newcastle Upon Tyne ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - North East,10
+selection message - North East,"North East selection complete: 7 selected after HIGH_CONFIDENCE, Newcastle Upon Tyne ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - North East,7
 high confidence count - North East,6
 anchor elastic count - North East,0
-other elastic count - North East,4
-total rows output - North East,10
-job_id included - North East,2635056; 23643_225941151; 23643_225941152; 23643_225943251; 2693858; 23643_225943924; 23643_225801182; 108087762; 23643_225895448; 23643_225892830
+other elastic count - North East,1
+total rows output - North East,7
+job_id included - North East,2635056; 23643_225941151; 23643_225943251; 2693858; 23643_225943924; 108489778; 23643_225801182
 selection scenario - Sussex,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
 selection message - Sussex,"Sussex selection complete: 38 selected after HIGH_CONFIDENCE, Brighton ELASTIC_FIT, and other ELASTIC_FIT roles."
 credible total - Sussex,38
-high confidence count - Sussex,31
+high confidence count - Sussex,32
 anchor elastic count - Sussex,0
-other elastic count - Sussex,7
+other elastic count - Sussex,6
 total rows output - Sussex,38
-job_id included - Sussex,23643_225872270; 23643_225874618; 23643_225877502; 23643_222307132; 23643_225872245; 23643_225877481; 23643_225919699; 23643_225949878; 23643_225883715; 23643_225884536; 23643_225920836; 23643_225938815; 23643_225943726; 23643_225868524; 23643_225889920; 23643_225949876; 23643_225893103; 23643_225919290; 23643_225919607; 23643_225899215; 23643_225888980; 23643_225908094; 23643_225949879; 23643_225920378; 23643_225928163; 23643_225943315; 2686386; 23643_225949776; 23643_225949877; 2685908; 2598971; 23643_225467693; 23643_225938103; 23643_225908058; 23643_225908153; 23643_225911456; 23643_225897855; 2708183
+job_id included - Sussex,23643_225877502; 23643_222307132; 23643_225872270; 23643_225874618; 23643_225877481; 23643_225919699; 23643_225949878; 23643_225883715; 23643_225884536; 23643_225920836; 23643_225938815; 23643_225943726; 23643_225959396; 23643_225889920; 23643_225949876; 23643_225893103; 23643_225919290; 23643_225919607; 23643_225899215; 23643_225888980; 23643_225908094; 2556053; 23643_225949879; 23643_225920378; 23643_225928163; 23643_225943315; 2719477; 23643_225949877; 23643_225949776; 2718866; 2598971; 23643_225872245; 23643_225467693; 23643_225938103; 23643_225908058; 23643_225908153; 23643_225911456; 2708183
 selection scenario - Cumbria - South,SCENARIO_4_BELOW_PUBLISH_THRESHOLD
 selection message - Cumbria - South,Cumbria - South selection below publish threshold: 2/6 credible roles. Do not publish/refresh this slice from this run.
 credible total - Cumbria - South,2
@@ -48,21 +48,21 @@ other elastic count - Cumbria - South,2
 total rows output - Cumbria - South,2
 job_id included - Cumbria - South,108474143; 108474148
 selection scenario - Hampshire,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - Hampshire,"Hampshire selection complete: 13 selected after HIGH_CONFIDENCE, Southampton ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - Hampshire,13
-high confidence count - Hampshire,11
+selection message - Hampshire,"Hampshire selection complete: 16 selected after HIGH_CONFIDENCE, Southampton ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Hampshire,16
+high confidence count - Hampshire,14
 anchor elastic count - Hampshire,0
 other elastic count - Hampshire,2
-total rows output - Hampshire,13
-job_id included - Hampshire,2583364; 108454840; 23643_225933738; 2658228; 2711745; 23643_225938565; 23643_225943120; 23643_225948161; 23643_225943668; 23643_225943648; 108467809; 23643_225889369; 23643_225889368
+total rows output - Hampshire,16
+job_id included - Hampshire,2583364; 108454840; 23643_225933738; 2658228; 2711745; 23643_225938565; 23643_225943120; 23643_225948161; 23643_225943668; 23643_225943648; 108467809; 2655889; 2608530; 108481419; 23643_225889369; 23643_225889368
 selection scenario - Berkshire,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - Berkshire,"Berkshire selection complete: 8 selected after HIGH_CONFIDENCE, Reading ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - Berkshire,8
-high confidence count - Berkshire,7
+selection message - Berkshire,"Berkshire selection complete: 14 selected after HIGH_CONFIDENCE, Reading ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Berkshire,14
+high confidence count - Berkshire,13
 anchor elastic count - Berkshire,0
 other elastic count - Berkshire,1
-total rows output - Berkshire,8
-job_id included - Berkshire,23643_225928687; 23643_225943722; 23643_225945906; 23643_225951394; 2708306; 2685369; 2685291; 23643_225935263
+total rows output - Berkshire,14
+job_id included - Berkshire,2591153; 23643_225928687; 2619268; 2619260; 2555669; 23643_225943722; 23643_225945906; 23643_225951394; 2708306; 2685369; 2555663; 2619263; 2718073; 23643_225935263
 selection scenario - Dorset,SCENARIO_4_BELOW_PUBLISH_THRESHOLD
 selection message - Dorset,Dorset selection below publish threshold: 5/6 credible roles. Do not publish/refresh this slice from this run.
 credible total - Dorset,5
@@ -74,11 +74,11 @@ job_id included - Dorset,108458879; 23643_225935936; 23643_225661054; 2601498; 2
 selection scenario - Essex,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
 selection message - Essex,"Essex selection complete: 9 selected after HIGH_CONFIDENCE, Chelmsford ELASTIC_FIT, and other ELASTIC_FIT roles."
 credible total - Essex,9
-high confidence count - Essex,4
+high confidence count - Essex,5
 anchor elastic count - Essex,0
-other elastic count - Essex,5
+other elastic count - Essex,4
 total rows output - Essex,9
-job_id included - Essex,23643_225934038; 23643_225934002; 23643_225933633; 23643_225950635; 23643_225934137; 23643_225934260; 23643_224867152; 23643_225769389; 2525805
+job_id included - Essex,23643_225934038; 23643_225934002; 23643_225933633; 23643_225950635; 108489551; 23643_225934137; 23643_225934260; 23643_224867152; 23643_225769389
 selection scenario - Greater Manchester - Manchester & Salford,SCENARIO_4_BELOW_PUBLISH_THRESHOLD
 selection message - Greater Manchester - Manchester & Salford,Greater Manchester - Manchester & Salford selection below publish threshold: 2/6 credible roles. Do not publish/refresh this slice from this run.
 credible total - Greater Manchester - Manchester & Salford,2
@@ -86,23 +86,23 @@ high confidence count - Greater Manchester - Manchester & Salford,2
 anchor elastic count - Greater Manchester - Manchester & Salford,0
 other elastic count - Greater Manchester - Manchester & Salford,0
 total rows output - Greater Manchester - Manchester & Salford,2
-job_id included - Greater Manchester - Manchester & Salford,2689903; 23643_225942369
+job_id included - Greater Manchester - Manchester & Salford,2723223; 23643_225942369
 selection scenario - Kent,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - Kent,"Kent selection complete: 6 selected after HIGH_CONFIDENCE, Maidstone ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - Kent,6
-high confidence count - Kent,4
+selection message - Kent,"Kent selection complete: 8 selected after HIGH_CONFIDENCE, Maidstone ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Kent,8
+high confidence count - Kent,5
 anchor elastic count - Kent,0
-other elastic count - Kent,2
-total rows output - Kent,6
-job_id included - Kent,23643_225933343; 23643_225942657; 23643_225933334; 23643_225938593; 23643_225897859; 23643_225949780
+other elastic count - Kent,3
+total rows output - Kent,8
+job_id included - Kent,23643_225933343; 23643_225942657; 23643_225933334; 23643_225938593; 2608558; 23643_225897859; 23643_225949780; 108490747
 selection scenario - London,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - London,"London selection complete: 28 selected after HIGH_CONFIDENCE, London ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - London,28
+selection message - London,"London selection complete: 29 selected after HIGH_CONFIDENCE, London ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - London,29
 high confidence count - London,21
 anchor elastic count - London,4
-other elastic count - London,3
-total rows output - London,28
-job_id included - London,23643_225942094; 23643_225945703; 23643_225930062; 23643_225948916; 23643_225951602; 2704475; 2715670; 2715651; 23643_225934648; 23643_225936542; 23643_225942396; 2701269; 23643_225933275; 23643_225842727; 23643_225842753; 23643_225928376; 23643_225939912; 23643_225944170; 23643_223958780; 23643_225467743; 23643_225211316; 23643_225943040; 23643_225729053; 23643_225949444; 2709186; 23643_225936683; 23643_225938342; 2708673
+other elastic count - London,4
+total rows output - London,29
+job_id included - London,23643_225942094; 23643_225945703; 23643_225930062; 23643_225948916; 23643_225951602; 2704475; 2715670; 2715651; 23643_225934648; 23643_225936542; 23643_225942396; 2701269; 23643_225933275; 23643_225842727; 23643_225842753; 23643_225928376; 23643_225939912; 23643_225944170; 23643_223958780; 23643_225467743; 23643_225211316; 23643_225943040; 23643_225729053; 23643_225949444; 2709186; 23643_225936683; 23643_225938342; 2708673; 2503609
 selection scenario - Nottinghamshire,SCENARIO_4_BELOW_PUBLISH_THRESHOLD
 selection message - Nottinghamshire,Nottinghamshire selection below publish threshold: 5/6 credible roles. Do not publish/refresh this slice from this run.
 credible total - Nottinghamshire,5
@@ -111,27 +111,27 @@ anchor elastic count - Nottinghamshire,0
 other elastic count - Nottinghamshire,0
 total rows output - Nottinghamshire,5
 job_id included - Nottinghamshire,23643_222544519; 23643_225941895; 23643_223285154; 23643_223246718; 2687464
-selection scenario - Oxfordshire,SCENARIO_4_BELOW_PUBLISH_THRESHOLD
-selection message - Oxfordshire,Oxfordshire selection below publish threshold: 2/6 credible roles. Do not publish/refresh this slice from this run.
-credible total - Oxfordshire,2
-high confidence count - Oxfordshire,2
+selection scenario - Oxfordshire,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
+selection message - Oxfordshire,"Oxfordshire selection complete: 6 selected after HIGH_CONFIDENCE, Oxford ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Oxfordshire,6
+high confidence count - Oxfordshire,5
 anchor elastic count - Oxfordshire,0
-other elastic count - Oxfordshire,0
-total rows output - Oxfordshire,2
-job_id included - Oxfordshire,2695925; 2581937
+other elastic count - Oxfordshire,1
+total rows output - Oxfordshire,6
+job_id included - Oxfordshire,2616050; 2555677; 2695925; 2619266; 2619265; 2555666
 selection scenario - Surrey,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
-selection message - Surrey,"Surrey selection complete: 11 selected after HIGH_CONFIDENCE, Guildford ELASTIC_FIT, and other ELASTIC_FIT roles."
-credible total - Surrey,11
-high confidence count - Surrey,7
+selection message - Surrey,"Surrey selection complete: 14 selected after HIGH_CONFIDENCE, Guildford ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Surrey,14
+high confidence count - Surrey,11
 anchor elastic count - Surrey,0
-other elastic count - Surrey,4
-total rows output - Surrey,11
-job_id included - Surrey,23643_225939142; 23643_225922407; 23643_217540138; 23643_225645554; 2631426; 2593642; 2475473; 23643_225883911; 23643_225897852; 23643_225942903; 23643_225851150
-selection scenario - Wiltshire,SCENARIO_4_BELOW_PUBLISH_THRESHOLD
-selection message - Wiltshire,Wiltshire selection below publish threshold: 4/6 credible roles. Do not publish/refresh this slice from this run.
-credible total - Wiltshire,4
-high confidence count - Wiltshire,4
+other elastic count - Surrey,3
+total rows output - Surrey,14
+job_id included - Surrey,2723198; 23643_225939142; 2608620; 23643_225922407; 23643_217540138; 23643_225645554; 2608528; 2631426; 2593642; 2475473; 2608555; 23643_225883911; 23643_225942903; 23643_225851150
+selection scenario - Wiltshire,SCENARIO_3_COMPLETE_WITH_OTHER_ELASTIC
+selection message - Wiltshire,"Wiltshire selection complete: 7 selected after HIGH_CONFIDENCE, Swindon ELASTIC_FIT, and other ELASTIC_FIT roles."
+credible total - Wiltshire,7
+high confidence count - Wiltshire,6
 anchor elastic count - Wiltshire,0
-other elastic count - Wiltshire,0
-total rows output - Wiltshire,4
-job_id included - Wiltshire,2629706; 2701542; 108477728; 23643_225947541
+other elastic count - Wiltshire,1
+total rows output - Wiltshire,7
+job_id included - Wiltshire,2629706; 2701542; 2721444; 23643_225947541; 2607747; 2524211; 108490423
