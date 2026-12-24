@@ -3,10 +3,10 @@
 > **NOT READY TO REVIEW — waiting for: NEJobs, VONNE, Teaching Vacancies**
 > Do not start reviewing yet. Rebuild this review after those source refreshes complete.
 
-review_date: 2026-12-23
-generated_at: 2026-12-23T08:04:11+00:00
+review_date: 2026-12-24
+generated_at: 2026-12-24T07:53:28+00:00
 
-**114 job(s) await a human decision; 0 already answered (114 review rows).**
+**131 job(s) await a human decision; 0 already answered (131 review rows).**
 
 Edit only each `action:` line:
 - `action: sel` (or `action: select`) = include the vacancy.
@@ -21,15 +21,15 @@ Edit only each `action:` line:
 
 | Source | Status | Review date | Needs review | Note |
 |---|---|---|---:|---|
-| JobG8 | OK | 2026-12-23 | 114 | — |
+| JobG8 | OK | 2026-12-24 | 131 | — |
 | NEJobs | STALE | 2026-09-18 | 0 | — |
-| VONNE | STALE | 2026-12-22 | 0 | — |
-| Teaching Vacancies | STALE | 2026-12-22 | 0 | — |
-| NHS Jobs | OK | 2026-12-23 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
+| VONNE | STALE | 2026-12-23 | 0 | — |
+| Teaching Vacancies | STALE | 2026-12-23 | 0 | — |
+| NHS Jobs | OK | 2026-12-24 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
 
 > **Attention:** one or more active source reviews are stale or missing. Those sources contribute no jobs to this file and must not be treated as zero inventory.
 
-## JobG8 — 114 to review
+## JobG8 — 131 to review
 
 ---
 action:
@@ -37,7 +37,7 @@ POSS | JobG8 | Bedfordshire | Bedfordshire | £35000 - £37000 per year | Credit
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2689568
+source_job_id: 23643_225930258
 title: Credit Control & Billing Manager
 employer: 
 location: Bedfordshire
@@ -46,7 +46,25 @@ salary: £35000 - £37000 per year
 closing_date: 
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: 37cef2c753f34d71d4a00e2edb7373156dbc3166524a0be15819d639aec742cd
+hub_fingerprint: ac20727015a3a6e2fc15c06851dacc9ae10a4123c99afe99f0135147d721218b
+---
+
+---
+action:
+POSS | JobG8 | Bedfordshire | Bedfordshire | £35000 - £37000 per year | Credit Control & Billing Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2723010
+title: Credit Control & Billing Manager
+employer: 
+location: Bedfordshire
+region: Bedfordshire
+salary: £35000 - £37000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+source_url: 
+hub_fingerprint: b91b0ec691026bdf28cdad4555977a6e20bc3628875f45529e253b9a6af49ffd
 ---
 
 ---
@@ -177,20 +195,20 @@ hub_fingerprint: 1445bdb1e9028e621816f8d191632d81095451f2989a9daff82f12b7d36c659
 
 ---
 action:
-POSS | JobG8 | Bristol & Bath | Bristol | £50000 per year | Credit Control Supervisor
+POSS | JobG8 | Berkshire | Windsor | £90 - £100 per daily | Learning Support Assistant
 source_key: jobg8
 source: JobG8
-category: admin_service
-source_job_id: 2575108
-title: Credit Control Supervisor
+category: support_worker
+source_job_id: 2555670
+title: Learning Support Assistant
 employer: 
-location: Bristol
-region: Bristol & Bath
-salary: £50000 per year
+location: Windsor
+region: Berkshire
+salary: £90 - £100 per daily
 closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: actual part-time annual earnings over £40k
+reason: JobG8 selector marked this vacancy POSS
 source_url: 
-hub_fingerprint: fa33d16399d3ea56e0d9baa5fc030499a265b505eb0852dee6c2bd3467ac7fdd
+hub_fingerprint: 3354c0d24c492317b9bac471c683aa1915a7cf36fec1bac38f1da1f0d21954ff
 ---
 
 ---
@@ -289,7 +307,7 @@ POSS | JobG8 | Cambridgeshire | Cambridge | £38000 - £43000 per year | Payroll
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2689852
+source_job_id: 2723181
 title: Payroll Manager - Part-Time or Full-Time
 employer: 
 location: Cambridge
@@ -298,7 +316,7 @@ salary: £38000 - £43000 per year
 closing_date: 
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: f7a30ee8a97e1ddf83de075f9483cef4cf4298ce189585391f8e9addd4ccf0e3
+hub_fingerprint: 3fe068144fdcea219b21e7da3465bb940302f523da6b1a49fe1d3830b7a71d35
 ---
 
 ---
@@ -411,24 +429,6 @@ hub_fingerprint: 29015f1de05a5dcac77889982d2fbac1965118345cb5176fd8cfc7b466137e8
 
 ---
 action:
-POSS | JobG8 | Dorset | Dorset | £40000 per year | Stores & Logistics Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 23643_225868439
-title: Stores & Logistics Coordinator
-employer: 
-location: Dorset
-region: Dorset
-salary: £40000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £40,000 exceeds regional review point £37,000
-source_url: 
-hub_fingerprint: 52a07d2d7750134c35d8fb41ba62e98ce5b0f94f0ea5b1465691cf4faf07a5f8
----
-
----
-action:
 POSS | JobG8 | Essex | Canvey Island | £93.86 - £99.86 per daily | Learning Support Assistant
 source_key: jobg8
 source: JobG8
@@ -443,6 +443,24 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 8e7a00a4dd58607c907ff7e5bff55ad111851ecc65ef81cbdbab72a1d52f9ab2
+---
+
+---
+action:
+POSS | JobG8 | Essex | Colchester | £95 - £110 per daily | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 2575991
+title: Learning Support Assistant
+employer: 
+location: Colchester
+region: Essex
+salary: £95 - £110 per daily
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: c3c73d2649f454c4f9db53a5210256ceb15b963e713af48a005896844cde8957
 ---
 
 ---
@@ -501,6 +519,24 @@ hub_fingerprint: 3c2f1e0b0d0e899d53cbc1f757d643262b65bfe7fabc8605864c928fdd646a6
 
 ---
 action:
+POSS | JobG8 | Essex | Essex | £35000 per year | Logistics Administrator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2592426
+title: Logistics Administrator
+employer: 
+location: Essex
+region: Essex
+salary: £35000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - Logistics administration is eligible unless specialist logistics expertise is mandatory; manual review required: description appears to make specialist qualifications or substantial prior experience mandatory
+source_url: 
+hub_fingerprint: 4f6c0809a1f96be3758c44a498267d335b29b741ee002cb6803b9ad9e26fba57
+---
+
+---
+action:
 POSS | JobG8 | Essex | Rochford | £93.86 - £99.86 per daily | Learning Support Assistant
 source_key: jobg8
 source: JobG8
@@ -515,6 +551,24 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 02830aacf344539219de717c2469583ccaa691050e70673ba40542589efb4288
+---
+
+---
+action:
+POSS | JobG8 | Greater Manchester - Manchester & Salford | Manchester | £25 per hour | British Sign Language (BSL) Support Worker / Communication Support Worker (Level 3 Minimum)
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 2590749
+title: British Sign Language (BSL) Support Worker / Communication Support Worker (Level 3 Minimum)
+employer: 
+location: Manchester
+region: Greater Manchester - Manchester & Salford
+salary: £25 per hour
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: c8d136535ccc83ed444e4905598453b7ef98150749eb1be2f659798ce61890e2
 ---
 
 ---
@@ -627,6 +681,42 @@ hub_fingerprint: dad8b43084d05e0a2ae815a11b787783fab18e7cad21f33e200f9dfc5d70d4d
 
 ---
 action:
+POSS | JobG8 | Hampshire | Winchester | £105 per daily | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 2578659
+title: Learning Support Assistant
+employer: 
+location: Winchester
+region: Hampshire
+salary: £105 per daily
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 9c7e02ac711b03840e9680569398d64d79a52b05dcf72ba9844c99546c59862a
+---
+
+---
+action:
+POSS | JobG8 | Hertfordshire | Hertfordshire | £30000 - £35000 per year | Logistics Administrator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2640577
+title: Logistics Administrator
+employer: 
+location: Hertfordshire
+region: Hertfordshire
+salary: £30000 - £35000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - Logistics administration is eligible unless specialist logistics expertise is mandatory; manual review required: description appears to make specialist qualifications or substantial prior experience mandatory
+source_url: 
+hub_fingerprint: 17731f022fa78a91a7ad2d0f2394f842ba2051e31b5d48da8d7a6d3cfb8c1bf5
+---
+
+---
+action:
 POSS | JobG8 | Lancashire - Central | Penwortham | £39055 - £42455 per year (37 hours per week, full year) | IT Service Delivery Manager
 source_key: jobg8
 source: JobG8
@@ -641,6 +731,24 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
 hub_fingerprint: ac9e4ccbf8fd261ae0d8016e65f403264d67cd9aa78a9f351fdc4ffa72967d9d
+---
+
+---
+action:
+POSS | JobG8 | Leicestershire | Leicestershire | £40000 per year | Facilities & Procurement Coordinator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2722336
+title: Facilities & Procurement Coordinator
+employer: 
+location: Leicestershire
+region: Leicestershire
+salary: £40000 per year
+closing_date: 
+reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £40,000 exceeds regional review point £37,000
+source_url: 
+hub_fingerprint: eaa84cfc9814b9bdf682c7d85cf98f4840b0c9602d60a21940a71afae7be247f
 ---
 
 ---
@@ -677,6 +785,24 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: salary over £40k under normal selection rules
 source_url: 
 hub_fingerprint: c0e3e5516f732b78a7fd52665b5c347ae240ab110a8977d23a6e694334f79fd6
+---
+
+---
+action:
+POSS | JobG8 | London | Bromley | £110 - £125 per daily | Behaviour Support Worker
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 2671864
+title: Behaviour Support Worker
+employer: 
+location: Bromley
+region: London
+salary: £110 - £125 per daily
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 00dd243cee1d8fcd96d3c30bc3a6091137aa3e37ce8d1186f11dc94f101c0f5e
 ---
 
 ---
@@ -933,24 +1059,6 @@ hub_fingerprint: 3f62e1f21d928af4e5df0eea2348452205bb664df2e6e02d469b72b0dbbf5df
 
 ---
 action:
-POSS | JobG8 | London | London | — | Finance Manager
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2577495
-title: Finance Manager
-employer: 
-location: London
-region: London
-salary: 
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
-source_url: 
-hub_fingerprint: 0512cae1169b49901128715371bda9d6b13a96052440f991c1c0d31beda6aae4
----
-
----
-action:
 POSS | JobG8 | London | London | £42000 - £45000 per year | Finance Manager
 source_key: jobg8
 source: JobG8
@@ -969,24 +1077,6 @@ hub_fingerprint: 49ac7bc663369bd276dca90077db06254b334715f5a142a04bcd097526a39d1
 
 ---
 action:
-POSS | JobG8 | London | London | — | Finance Manager
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2684459
-title: Finance Manager
-employer: 
-location: London
-region: London
-salary: 
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
-source_url: 
-hub_fingerprint: 2bc78d597e6f470b6334710cc0058c88b1a4fd239660bea18c5dfb914d51aaf0
----
-
----
-action:
 POSS | JobG8 | London | London | £41,440 per year | Finance Manager
 source_key: jobg8
 source: JobG8
@@ -1001,6 +1091,24 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
 hub_fingerprint: f47db303538b1db707ce4a103d1d8edc5e56fee0fdbd928a77ef443e327e3742
+---
+
+---
+action:
+POSS | JobG8 | London | London | — | Finance Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2716949
+title: Finance Manager
+employer: 
+location: London
+region: London
+salary: 
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
+source_url: 
+hub_fingerprint: e4fbd2a0e960d9703029370ba5459be394cb5ee46573ba0121e0e53a8a27849a
 ---
 
 ---
@@ -1149,6 +1257,42 @@ hub_fingerprint: f23cc6dc6291bbc84c93a6e9d2dfaf3dcbbe24abec33a2c00201f8b1e89245d
 
 ---
 action:
+POSS | JobG8 | London | London | £100 - £117 per daily | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 2612905
+title: Learning Support Assistant
+employer: 
+location: London
+region: London
+salary: £100 - £117 per daily
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 2b831510ba98f64d5fd9550eebfec2a6049e4e730b96a610a90782bd6e773ac9
+---
+
+---
+action:
+POSS | JobG8 | London | London | £120 per daily | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 2644110
+title: Learning Support Assistant
+employer: 
+location: London
+region: London
+salary: £120 per daily
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 289047f0b3167cfb137150a9760da77d5db6df52d0a7ebcda69ae410dffba18f
+---
+
+---
+action:
 POSS | JobG8 | London | London | £28000 - £30000 per year | Logistics Administrator
 source_key: jobg8
 source: JobG8
@@ -1163,6 +1307,24 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - Logistics administration is eligible unless specialist logistics expertise is mandatory; manual review required: description appears to make specialist qualifications or substantial prior experience mandatory
 source_url: 
 hub_fingerprint: 0030f77508d4a15493e77d0a6447d5221919ac8946b5ef269f9c3d26fe407f3d
+---
+
+---
+action:
+POSS | JobG8 | London | London | £28000 - £30000 per year | Logistics Administrator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2677886
+title: Logistics Administrator
+employer: 
+location: London
+region: London
+salary: £28000 - £30000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - Logistics administration is eligible unless specialist logistics expertise is mandatory; manual review required: description appears to make specialist qualifications or substantial prior experience mandatory
+source_url: 
+hub_fingerprint: 428ee743cc4498226f977708f83995742999a0979b9cdc88b607b0cbb8110d7d
 ---
 
 ---
@@ -1217,24 +1379,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: financial controller duties need specialist/seniority review; part-time earnings are unclear
 source_url: 
 hub_fingerprint: 1119d6f225e26e01efb8373225a89b846976a814559bca56d586123dada1e240
----
-
----
-action:
-POSS | JobG8 | London | London | — | Part-Time Finance Manager
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 2578513
-title: Part-Time Finance Manager
-employer: 
-location: London
-region: London
-salary: 
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
-source_url: 
-hub_fingerprint: 9ee98d4b808c3d8084623bb03ed062944391b0488596a51e5983936676d9b207
 ---
 
 ---
@@ -1419,6 +1563,24 @@ hub_fingerprint: 65252a43b9b4aef1e460c9eee3ec75a5b8c954c0ad9cf651b4192fd822bbfca
 
 ---
 action:
+POSS | JobG8 | London | Wandsworth | £95 - £115 per daily | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 2617370
+title: Learning Support Assistant
+employer: 
+location: Wandsworth
+region: London
+salary: £95 - £115 per daily
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 86232d70f4dc9da0a16ad1b75d5a745428d5008141e73fcef974575228d0d7ad
+---
+
+---
+action:
 POSS | JobG8 | London | Wandsworth | £92.59 to £125 per day | Learning Support Assistant
 source_key: jobg8
 source: JobG8
@@ -1563,6 +1725,24 @@ hub_fingerprint: 8810a75bf7f6f8a861acea9e6c2e5d180c008bf369c457e5a5c839faf123841
 
 ---
 action:
+POSS | JobG8 | Northamptonshire | Northamptonshire | £13.50 Per Hour | Logistics Administrator
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2639708
+title: Logistics Administrator
+employer: 
+location: Northamptonshire
+region: Northamptonshire
+salary: £13.50 Per Hour
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - Logistics administration is eligible unless specialist logistics expertise is mandatory; manual review required: description appears to make specialist qualifications or substantial prior experience mandatory
+source_url: 
+hub_fingerprint: fd196e58331821bf031594c618731d9a78904b31bca50be6e9e5b2c1a8af32db
+---
+
+---
+action:
 POSS | JobG8 | Nottinghamshire | Nottinghamshire | £10000 per year (/month) | Part Time HR Manager
 source_key: jobg8
 source: JobG8
@@ -1613,6 +1793,24 @@ closing_date:
 reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £45,000 exceeds regional review point £37,000
 source_url: 
 hub_fingerprint: 7212ca7e12434751df88d61525afcdd95808d14709ba33dfcd46271c1a983a39
+---
+
+---
+action:
+POSS | JobG8 | Oxfordshire | Kidlington | £90 - £100 per daily | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 2555667
+title: Learning Support Assistant
+employer: 
+location: Kidlington
+region: Oxfordshire
+salary: £90 - £100 per daily
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: 0695368968770ff08efb94197b594521951107a4e5aa30737fa2cea0e5885e9b
 ---
 
 ---
@@ -1671,6 +1869,24 @@ hub_fingerprint: 523ea1534d333616a01a3ea25bbf83f0236838c6b4d4450fe0f8e2083ebf428
 
 ---
 action:
+POSS | JobG8 | Scotland West - Ayrshire | Prestwick | £47000 per year | Service Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 108489631
+title: Service Manager
+employer: 
+location: Prestwick
+region: Scotland West - Ayrshire
+salary: £47000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+source_url: 
+hub_fingerprint: 90f8e2ad3cb1fb087ec26e495ea0777c71168720a49f4c0cc85788423682b293
+---
+
+---
+action:
 POSS | JobG8 | Shropshire | Wellington | £35000 per year | Part Time Finance & Office Manager
 source_key: jobg8
 source: JobG8
@@ -1693,7 +1909,7 @@ POSS | JobG8 | Shropshire | Wellington | £35000 per year | Part Time Finance Ma
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2689415
+source_job_id: 23643_225930183
 title: Part Time Finance Manager
 employer: 
 location: Wellington
@@ -1702,7 +1918,25 @@ salary: £35000 per year
 closing_date: 
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: 780fb298a56d610ca474e01b821570d58c6afd5e3994a511328fb1578aec15f0
+hub_fingerprint: 6c4e663b8d3cf9baead300dd4f551f0b6300b9ca798c2c2540e07bdaee01edfc
+---
+
+---
+action:
+POSS | JobG8 | Shropshire | Wellington | £35000 per year | Part Time Finance Manager
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2722857
+title: Part Time Finance Manager
+employer: 
+location: Wellington
+region: Shropshire
+salary: £35000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
+source_url: 
+hub_fingerprint: f72e2b0e9d2493510062837066212bce478c4ca85a6ce185172b5e18df98baec
 ---
 
 ---
@@ -1739,6 +1973,60 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: a86bf17d1bb5c5784d3e8e11dc74f669c832f6062727899ce37cbe87b65e6555
+---
+
+---
+action:
+POSS | JobG8 | Surrey | Guildford | £17.50 per hour | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 2649327
+title: Learning Support Assistant
+employer: 
+location: Guildford
+region: Surrey
+salary: £17.50 per hour
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: c2804fa3de380ab012383742ad99d3a5ee7b731463543fee93f3f13bc04410ec
+---
+
+---
+action:
+POSS | JobG8 | Surrey | Leatherhead | £23600 - £25272 per year | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 2611020
+title: Learning Support Assistant
+employer: 
+location: Leatherhead
+region: Surrey
+salary: £23600 - £25272 per year
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: c50dc732c432ce77cb828049db59541b2062f1c2cca7130bfdf77216d3c291dd
+---
+
+---
+action:
+POSS | JobG8 | Surrey | Oxted | £95 - £100 per daily | Learning Support Assistant
+source_key: jobg8
+source: JobG8
+category: support_worker
+source_job_id: 2619077
+title: Learning Support Assistant
+employer: 
+location: Oxted
+region: Surrey
+salary: £95 - £100 per daily
+closing_date: 
+reason: JobG8 selector marked this vacancy POSS
+source_url: 
+hub_fingerprint: dc3410f018e5379480d0b438c3b6136a3d78efd83ff84a72c23b7cabd374c584
 ---
 
 ---
@@ -1923,6 +2211,24 @@ hub_fingerprint: ac24811cae4b1a4945e78ac2b34ae28dd2565091b33a7e65e94bcfeae47c295
 
 ---
 action:
+POSS | JobG8 | West Midlands - Black Country | Walsall | — | Finance Manager (Part Time)
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 2717737
+title: Finance Manager (Part Time)
+employer: 
+location: Walsall
+region: West Midlands - Black Country
+salary: 
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
+source_url: 
+hub_fingerprint: 37babd520a5c56419fdbb25997ece828d3c95c98b2e33d96d1c3f2cd7f352308
+---
+
+---
+action:
 POSS | JobG8 | West Midlands - Coventry & Warwickshire | Warwickshire | £22 - £24 per hour | Interim Finance Coordinator
 source_key: jobg8
 source: JobG8
@@ -1955,24 +2261,6 @@ closing_date:
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
 hub_fingerprint: 511f8f5f306a4beb475819e0e6f308e67505f982cec5e4f25facb040286298d5
----
-
----
-action:
-POSS | JobG8 | Wiltshire | Wiltshire | £15.47 per hour | Care Assistant - Bank - Care Home
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 23643_225867563
-title: Care Assistant - Bank - Care Home
-employer: 
-location: Wiltshire
-region: Wiltshire
-salary: £15.47 per hour
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: cb4188b5f60995c445c5589c9e5d64a275ffe798f282de961a2cacb0718bb7a4
 ---
 
 ---
@@ -2045,6 +2333,24 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - Engineer scheduling, customer service and maintenance coordination are administrative.; manual review required: annualised upper salary £45,000 exceeds regional review point £37,000
 source_url: 
 hub_fingerprint: eaaec064395fdf0e4136feee59b7ad13470a661d7146fb44b1ee6b6eee2c64ca
+---
+
+---
+action:
+POSS | JobG8 | Yorkshire - West | Holmfirth | £45000 per year | EMPLOYERS AGENT/CONTRACT ADMINISTRATOR
+source_key: jobg8
+source: JobG8
+category: admin_service
+source_job_id: 108489060
+title: EMPLOYERS AGENT/CONTRACT ADMINISTRATOR
+employer: 
+location: Holmfirth
+region: Yorkshire - West
+salary: £45000 per year
+closing_date: 
+reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: administrator; manual review required: Office/finance role salary over £40k
+source_url: 
+hub_fingerprint: 9ad77fb09d4f38f7b31dc42af96a9ea183a4b208d07fce7999a85b4c814cdef3
 ---
 
 ---
