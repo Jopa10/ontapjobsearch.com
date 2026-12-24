@@ -275,7 +275,7 @@ NHS/public-sector inventory is an advantage for switchers and existing sector wo
 
 ## 5. Operations / infrastructure
 
-The owner daily A4 PDF is generated separately after verified morning publication and emailed once per day using the existing private Brevo sender. The four family columns distinguish dedicated pages from Off (general office pages). A copy is kept for seven days in GitHub Actions. Failed PDF/email delivery is independent of successful website publication.
+The owner daily A4 PDF is generated separately after verified morning publication and emailed once per day to `jobs@ontapjobsearch.com` using the existing private Brevo sender (recipient corrected on 24 December 2026). The one-time owner-authorized corrective resend uses only the original 24 December verified PDF artifact, with a separate at-most-once claim; it does not rerun publication. The four family columns distinguish dedicated pages from Off (general office pages). A copy is kept for seven days in GitHub Actions. Failed PDF/email delivery is independent of successful website publication.
 
 Temporary GitHub progress-check errors are retried against the existing publication job, allowing successful output to proceed automatically to deployment. A genuinely failed job or prolonged loss of status still stops the shared release; this does not rerun the feed or start duplicate builds.
 
