@@ -13,6 +13,7 @@ import { getActiveCityPageForJob } from "@/lib/city-page-data";
 import { sourceLabel } from "@/lib/job-facts";
 import { buildJobPostingSchema } from "@/lib/job-posting-schema";
 import { getJobPath } from "@/lib/job-path";
+import { getMatchingOccupationPages } from "@/lib/occupation-pages";
 import {
   getCanonicalPublishedJobId,
   getPublishedJob,
@@ -128,6 +129,7 @@ export default async function JobPage({ params }: PageProps) {
   const applicationSource = isExternalSource(job.source) ? sourceLabel(job.source) : "";
   const transferableFit = getTransferableFit(job.job_id);
   const publishedJobs = getPublishedJobs();
+  const occupationLinks = getMatchingOccupationPages(job);
   const cityPage = getActiveCityPageForJob(job.job_id);
   const sameRegionJobs = publishedJobs.filter(
     (candidate) =>
@@ -176,6 +178,15 @@ export default async function JobPage({ params }: PageProps) {
 
       <nav aria-label="More job listings" style={{ marginBottom: 18 }}>
         <ListingLinks primary={primaryListing} secondary={secondaryListing} />
+        {occupationLinks.length > 0 && (
+          <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+            {occupationLinks.map(page => (
+              <Link key={page.route} href={page.route} className="font-medium text-blue-700 hover:underline">
+                More {page.label} jobs{page.london ? " in London" : " across the UK"}
+              </Link>
+            ))}
+          </div>
+        )}
       </nav>
 
       <div className={`${styles.contentGrid} ${!hasDiscoveryJobs ? styles.noDiscoveryGrid : ""}`}>
