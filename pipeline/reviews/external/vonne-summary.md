@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-12-23
-review_fingerprint: 3103b57cdf618f5c3b8e417c32ef5786612be66b568da2fedf68f6a28be363f9
+review_date: 2026-12-24
+review_fingerprint: aa4f5d1f7780898ca83055f3431caa6952a174977ab51c05fde3b79f82d8fe84
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,17 +10,17 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-23T14:13:12+00:00
+Run generated: 2026-12-24T14:15:18+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 739
+JobG8 comparison rows: 672
 Approved NEJobs comparison rows: 0
 
 ## Funnel
 - VONNE listings read: 15
-- Detail-page candidates: 3
-- Detail pages fetched successfully: 3
+- Detail-page candidates: 2
+- Detail pages fetched successfully: 2
 - Detail failures/listing fallbacks: 0
-- Obvious hard passes not detail-fetched: 12
+- Obvious hard passes not detail-fetched: 13
 - Tees Valley explicitly excluded: 0
 - Outside or unmapped geography excluded: 2
 - Generic/derived geography rows requiring review: 2
@@ -28,10 +28,10 @@ Approved NEJobs comparison rows: 0
 
 ## Outcomes
 - HC: 1
-- POSS: 4
-- HARD_PASS: 8
+- POSS: 3
+- HARD_PASS: 9
 - Final selected after remembered/manual actions: 1
-- Final POSS awaiting decision: 4
+- Final POSS awaiting decision: 3
 - Manually excluded: 0
 ## Detail diagnostics
 - No unresolved detail-page failures.
@@ -92,32 +92,20 @@ vacancy_fingerprint: 24e1d2e2e85bcf89b373f75f8ea3b7e5a5614008b89cdfd96d4d0a798ba
 source_job_id: 173876
 source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173876
 ---
----
-action:
-POSS | North East - Tyneside, Wearside & Northumberland | Northumberland | £30,000 to 32,000 Per Annum | Youth Programme Coordinator
-employer: YMCA Northumberland
-closing_date: Friday, January 22, 2027 - 17:00
-geography: CONFIRMED — location: approved location fallback
-reason: annualised upper salary £32,000 exceeds North East review point £30,000
-source: VONNE
-tracking_key: vonne-173853
-vacancy_fingerprint: 1a35c7d9970fdb9b4576795a097515e000dc4526e9cc3abdcc60c2b9c6680076
-source_job_id: 173853
-source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173853
----
 ## EXCLUDED BY REVIEW
 
 - None.
 
 ## HARD_PASS
 
-- [Children & Young People’s Outreach Counsellor/Play Therapist (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173851) — insufficient service-admin evidence.
 - [Delivery / Collections Driver (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173874) — out-of-scope VONNE occupation.
 - [eBay Sales Assistant (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173872) — insufficient service-admin evidence.
 - [English Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173859) — insufficient service-admin evidence.
 - [Independent Advocate](https://www.vonne.org.uk/vonne-jobs-details?cid=173863) — insufficient service-admin evidence.
 - [Key Support Worker](https://www.vonne.org.uk/vonne-jobs-details?cid=173879) — out-of-scope VONNE occupation.
 - [Maths Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173858) — insufficient service-admin evidence.
+- [Outreach Worker (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173881) — out-of-scope VONNE occupation.
+- [Senior Business and Finance manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173882) — out-of-scope VONNE occupation.
 - [Supervisor (South Shields) (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173873) — insufficient service-admin evidence.
 
 ## Safety boundary
