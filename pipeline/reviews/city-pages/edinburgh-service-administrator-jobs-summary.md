@@ -4,7 +4,7 @@
 - Live route: `/edinburgh/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
+- automatic include: 11
 - automatic review: 4
 - automatic exclude: 0
-- effective include: 14
+- effective include: 11
 - effective review: 4
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (11)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Three Bridges Recruitment LTD - Agency - Permanent
 location: Edinburgh
 source: JobG8
 job_id: jobg8-2682244
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Anderson Knight - Agency - Contract
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225211705
 reason: Approved conservative Edinburgh launch catchment.
 ---
 
@@ -113,18 +101,6 @@ action:
 decision: include
 automatic_decision: include
 title: Legal PA / Secretary
-company: Creideas
-location: edinburgh
-source: WhatJobs
-job_id: whatjobs-127dc81afd43219cb675717bea7ea898e6197513a0265246988a0325e2b28768
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Legal PA / Secretary
 company: Creideas - Agency - Permanent
 location: Edinburgh
 source: JobG8
@@ -160,18 +136,6 @@ reason: Approved conservative Edinburgh launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Legal Assistant
-company: Office Angels - Agency - Permanent
-location: Edinburgh
-source: JobG8
-job_id: jobg8-23643_225937280
-reason: Approved conservative Edinburgh launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Coordinator
 company: Reed - Agency - Permanent
 location: Edinburgh
@@ -199,10 +163,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Assistant
-company: Simply Solutions - Agency - Permanent
+company: Reed - Agency - Permanent
 location: Livingston
 source: JobG8
-job_id: jobg8-2585235
+job_id: jobg8-2726976
 reason: No approved Edinburgh catchment rule matched; local review required.
 ---
 

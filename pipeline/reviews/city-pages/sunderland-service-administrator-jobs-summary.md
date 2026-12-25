@@ -4,7 +4,7 @@
 - Live route: `/sunderland/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 2
+- Effective included jobs: 0
 - Threshold currently met: no
 
 ## How to review
@@ -15,40 +15,16 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
-- automatic review: 161
+- automatic include: 0
+- automatic review: 107
 - automatic exclude: 0
-- effective include: 2
-- effective review: 161
+- effective include: 0
+- effective review: 107
 - effective exclude: 0
 
-## INCLUDE (2)
+## INCLUDE (0)
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Personal Assistant
-company: North East & North Cumbria ICB
-location: Sunderland, SR5 3XB
-source: NHS Jobs
-job_id: nhs-5797116
-reason: Exact approved Sunderland workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Personal Assistant
-company: North East & North Cumbria ICB
-location: Sunderland, SR5 3XB
-source: NHS Jobs
-job_id: nhs-5797190
-reason: Exact approved Sunderland workplace.
----
-
-## REVIEW (161)
+## REVIEW (107)
 
 ---
 action: 
@@ -83,18 +59,6 @@ company: KCR Solutions - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2707043
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: SI RECRUITMENT LIMITED
-location: seaton delaval
-source: WhatJobs
-job_id: whatjobs-d0117692c24a893de55f5fc0c4e549167b7bf4beeb9612e0957015de89fcfc66
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -166,7 +130,7 @@ title: Accounts Payable Assistant
 company: Norton Rose Fulbright LLP - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2690404
+job_id: jobg8-2727768
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -179,18 +143,6 @@ company: Reed - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2697070
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: RW TALENT SOLUTIONS LTD - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2589943
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -215,30 +167,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2712383
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Coordinator
-company: Exemplar Health Care
-location: newcastle upon tyne
-source: WhatJobs
-job_id: whatjobs-abbc83b2cd7dbe9bbbc7617232d6798657ada2f9b96b99461089d2694c09d29b
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Admin assistant
-company: CJ Facilities Management LTD - Agency - Temporary
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225938988
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -354,150 +282,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Bookkeeper
-company: SI RECRUITMENT LIMITED
-location: darlington
-source: WhatJobs
-job_id: whatjobs-2288ed185a13450a7375ae2ce30a2688b7903865f86d599efd141c390a80eaf8
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-14ed80d091f0fb71e92c86010d5a3182
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-20fc350b6789c39cd18ccac91ac57148
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-2d6e64b23b0ce48f6b159ac15e45402e
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-33210dbc92626a35bffe42114b330ff3
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-3c79e0d2d8b9dc829f1439ebfbd69827
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-5e8fd437c2acaed207d238cf1b10801c
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-698a92f99cf89eb23ba18f264114428f
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-89740a075c6163b74ea2c52702062e5d
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-8a1a3115f2a3a8d81cb3d4b82beceb79
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-8bb4b73a68aaaf346f4a919e26e44f12
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-deab967b99c6e63d0dd459a12179664a
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Call Centre Agent - Uncapped Commission
 company: EE - Company - Permanent
 location: County Durham
@@ -563,138 +347,6 @@ company: EE - Company - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-20279_65394-a47c7dbc1675ab42ce122010a0e0e0f1
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-0dc834e990c9af3799011e2ebb0fc687
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-5eabb6aaa6c5dac84023535f868d0408
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-66639f8323c007f7dc9fbe6bba756b48
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-73862c8b83139033e4e4a8b6efca9a33
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-9e0925ea7011aabd1d54e5dea129a8dc
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-a2e2a028139730a5ef289161f72b755f
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-a6e2ad7cee3c43ab7465fc57eabd4302
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-bbd8f3ecb6935e720a2d5c3d16688989
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-c1a6ac509cb9c4268f3a1776a95bcbae
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-d981bcbe71d3685b877d6079499a3efa
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-e4ee71039bd31be98b939fb7f674e2f2
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -834,138 +486,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-274537a8c8f64b291278ed309ad39199
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-33ae573bb155210411f372c9d91f6158
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-3718a736a0687d2f5641b4cf254429ac
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-7a7e76d52c9040e914f50eb1adbbf613
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-87702a1e673975e9bbf89c3879ce0d96
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-97145bde79d4715fedcbeec5440b2d7f
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-b63960d4b5dd52aa15bb6dd10e1e6082
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-b84827dfe56f1cdb62c773823ebeb739
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-d24d3d6916a209e15b1680693740da2f
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-d4d35e2bbb6c679f616e4c8b02eb2ef5
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Newcastle upon Tyne
-source: JobG8
-job_id: jobg8-20279_64242-fe2d4c4f1fcad2f2bfa762c2a07144fd
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Contact Centre Agent - Uncapped Commission
 company: EE - Company - Permanent
 location: County Durham
@@ -1031,30 +551,6 @@ company: EE - Company - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-20279_65394-e659797164f9e010c2418e4d2a5286d2
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Control
-company: Nigel Wright Group - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2595111
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Customer Service Advisor
-company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
-location: Newcastle
-source: JobG8
-job_id: jobg8-23643_225934313
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1134,18 +630,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Customer Service Representative
-company: Randstad Technologies Recruitment - Agency - Contract
-location: Newcastle Upon Tyne
-source: JobG8
-job_id: jobg8-23643_225932125
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Direct Marketing Executive
 company: Executive Compass - Agency - Permanent
 location: Tyne And Wear
@@ -1162,7 +646,7 @@ title: Direct Marketing Executive
 company: Executive Compass - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2692324
+job_id: jobg8-2726952
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1255,34 +739,10 @@ action:
 decision: review
 automatic_decision: review
 title: Finance Assistant
-company: Penn Gregory Recruitment Ltd - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-23643_225932513
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant
 company: Sellick Partnership - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2713283
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Coordinator
-company: Hays Accounts and Finance - Agency - Contract
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225932314
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1343,18 +803,6 @@ company: Standard 8 - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2714430
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Helpdesk Administrator
-company: Branta Consulting Limited - Agency - Permanent
-location: Newcastle Upon Tyne
-source: JobG8
-job_id: jobg8-23643_225932892
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1435,18 +883,6 @@ action:
 decision: review
 automatic_decision: review
 title: Marketing Manager
-company: MTrec Technical
-location: middlesbrough
-source: WhatJobs
-job_id: whatjobs-3bdb4963a77602ea7cb27a4c890627f12eff097bd5b726da44ae6407002a36a6
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Manager
 company: Reed - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
@@ -1459,10 +895,10 @@ action:
 decision: review
 automatic_decision: review
 title: Medical Receptionist
-company: Betts Avenue Medical Centre
-location: Newcastle Upon Tyne, NE15 6TQ
+company: Blackhall and Peterlee Practice
+location: Hartlepool, TS27 4LQ, Peterlee, SR8 5PU
 source: NHS Jobs
-job_id: nhs-5769343
+job_id: nhs-5812742
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1475,18 +911,6 @@ company: Bridge and Monkseaton Medical Practice
 location: Whitley Bay, NE25 9PH, Newcastle Upon Tyne, NE27 0HJ
 source: NHS Jobs
 job_id: nhs-5803707
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Receptionist
-company: Grangewood Surgery
-location: Houghton le Spring, DH4 4RB
-source: NHS Jobs
-job_id: nhs-5789921
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1518,35 +942,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist / Care Navigator
-company: Norton Medical Centre
-location: Durham, TS20 2UZ
-source: NHS Jobs
-job_id: nhs-5792091
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Medical Receptionist/Administrator
 company: The Headland Medical Centre
 location: Hartlepool, TS24 0NZ
 source: NHS Jobs
 job_id: nhs-5806973
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Medical Receptionist/Administrator
-company: Whinfield Medical Practice
-location: Darlington, DL1 3RT
-source: NHS Jobs
-job_id: nhs-5791535
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1758,18 +1158,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Practice Administrator
-company: Gas House Lane Surgery
-location: Morpeth, NE61 1JX
-source: NHS Jobs
-job_id: nhs-5751941
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Assistant
 company: Si Recruitment - Agency - Permanent
 location: County Durham
@@ -1854,18 +1242,6 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Recruitment Resourcer
-company: Daniel Owen Ltd - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-23643_225932938
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Safeguarding Support Administrator
 company: Caedmon Community Primary School
 location: Gateshead
@@ -1878,47 +1254,11 @@ reason: No exact Sunderland workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Sales Advisor
-company: EE - Company - Permanent
-location: Cramlington
-source: JobG8
-job_id: jobg8-20279_64242-8a947d76c6803dd88116d68f668dce22
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: School Administrator
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2699966
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Site Administrator
-company: We Are Footprint - Agency - Contract
-location: Northumberland
-source: JobG8
-job_id: jobg8-23643_225815942
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Strategic Planner
-company: BMC Recruitment Group - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-2594144
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1943,18 +1283,6 @@ company: Tees Esk and Wear Valleys NHS Foundation Trust
 location: Durham, DH1 5RD
 source: NHS Jobs
 job_id: nhs-5806067
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Marketing Communications Executive - North Tyneside
-company: Office Angels - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2587360
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

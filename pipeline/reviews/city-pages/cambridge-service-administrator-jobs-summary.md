@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 48
+- Effective included jobs: 47
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 48
+- automatic include: 47
 - automatic review: 9
-- automatic exclude: 26
-- effective include: 48
+- automatic exclude: 21
+- effective include: 47
 - effective review: 9
-- effective exclude: 26
+- effective exclude: 21
 
-## INCLUDE (48)
+## INCLUDE (47)
 
 ---
 action: 
@@ -56,7 +56,7 @@ title: Accounts Payable Assistant
 company: Reed - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2693165
+job_id: jobg8-2727683
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -92,7 +92,7 @@ title: Agricultural Property Paralegal
 company: eNL Legal Recruitment - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2692798
+job_id: jobg8-2727308
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -297,18 +297,6 @@ company: Oculus Legal Group - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-2699607
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Maintenance Administrator
-company: Coyle Personnel - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-23643_225939197
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -710,7 +698,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (26)
+## EXCLUDE (21)
 
 ---
 action: 
@@ -848,18 +836,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Commercial Administrator
-company: Lovell - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225896855
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Conveyancing Legal Assistant
 company: Reed - Agency - Permanent
 location: Huntingdon
@@ -920,18 +896,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Finance Assistant
-company: Exact Sourcing Ltd - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-2589174
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Financial Planning Administrator
 company: Vero Hr - Agency - Permanent
 location: Peterborough
@@ -944,47 +908,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Internal Sales Executive
-company: hireful - Company - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225933953
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Legal Assistant Commercial Property
 company: Reed - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-2627884
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Executive
-company: Inspire Education Group
-location: peterborough
-source: WhatJobs
-job_id: whatjobs-41e49048f2492a765af05a96ef2ae8ea618bf5d5783841717b235d6abf3f5726
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Medical Receptionist
-company: Hicks Group practice
-location: Huntingdon, PE29 3EZ, HUNTINGDON, PE29 2JH
-source: NHS Jobs
-job_id: nhs-4186221
 reason: Separate employment market.
 ---
 

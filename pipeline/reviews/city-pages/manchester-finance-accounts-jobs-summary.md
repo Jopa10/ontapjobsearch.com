@@ -4,8 +4,8 @@
 - Live route: `/manchester/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 13
-- Threshold currently met: yes
+- Effective included jobs: 5
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 5
 - automatic review: 0
-- automatic exclude: 33
-- effective include: 13
+- automatic exclude: 32
+- effective include: 5
 - effective review: 0
-- effective exclude: 33
+- effective exclude: 32
 
-## INCLUDE (13)
+## INCLUDE (5)
 
 ---
 action: 
@@ -33,42 +33,6 @@ company: NC Associates - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2722449
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Search Consultancy Ltd - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225932634
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller - 6 Month FTC
-company: Hays Accounts and Finance - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225935114
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller- 12 Month FTC
-company: Hologic
-location: manchester
-source: WhatJobs
-job_id: whatjobs-dfa0704727ff52d1653dc5349a58e3004d8e8bb13a6651e8f2dd3aefb8dae46a
 reason: Exact approved Manchester workplace.
 ---
 
@@ -100,47 +64,11 @@ reason: Exact approved Manchester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Assistant
-company: The Portfolio Group - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225932765
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Part-Time Payroll Administrator
 company: Eclectic Recruitment - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-23643_225950904
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Administrator
-company: Consula Group LTD - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-2588685
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225936340
 reason: Exact approved Manchester workplace.
 ---
 
@@ -156,33 +84,9 @@ job_id: jobg8-23643_225938238
 reason: Exact approved Manchester workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger Assistant
-company: Axon Moore - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225932646
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Ledger Clerk
-company: Search Consultancy Ltd - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225932471
-reason: Exact approved Manchester workplace.
----
-
 ## REVIEW (0)
 
-## EXCLUDE (33)
+## EXCLUDE (32)
 
 ---
 action: 
@@ -236,18 +140,6 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Accounts Receivable
-company: Reed - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2698718
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Assistant Accountant
 company: Reed - Agency - Permanent
 location: Lancashire
@@ -264,7 +156,7 @@ title: Assistant Accountant / Bookkeeper
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2691945
+job_id: jobg8-2726440
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -276,7 +168,7 @@ title: Assistant Management Accountant
 company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2690699
+job_id: jobg8-2725119
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

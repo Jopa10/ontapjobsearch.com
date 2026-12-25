@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
-- automatic review: 20
-- automatic exclude: 32
-- effective include: 16
-- effective review: 20
-- effective exclude: 32
+- automatic include: 14
+- automatic review: 19
+- automatic exclude: 28
+- effective include: 14
+- effective review: 19
+- effective exclude: 28
 
-## INCLUDE (16)
+## INCLUDE (14)
 
 ---
 action: 
@@ -136,35 +136,11 @@ reason: Approved York catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Legal Secretary
-company: KD Recruitment Limited
-location: york
-source: WhatJobs
-job_id: whatjobs-c90c21fb827cb26f7e5a8db179f47c3e7465ee0688fdb333b23c85249fae2a24
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Administrator
 company: Butler Rose - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2697746
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger Administrator
-company: Optimum Recruitment Group Limited
-location: york
-source: WhatJobs
-job_id: whatjobs-51ea59181e3b6ec8324a7dd24ab013b8034ea0c96370636b722692379a826a69
 reason: Approved York catchment.
 ---
 
@@ -216,7 +192,7 @@ job_id: jobg8-23643_225940821
 reason: Approved York catchment.
 ---
 
-## REVIEW (20)
+## REVIEW (19)
 
 ---
 action: 
@@ -298,19 +274,7 @@ title: Delegate Engagement Manager
 company: Job Box Recruitment Limited - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2691048
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Administrator (Manufacturing)
-company: Ernest Gordon Recruitment Limited - Agency - Permanent
-location: Thirsk
-source: JobG8
-job_id: jobg8-2595672
+job_id: jobg8-2725319
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -359,18 +323,6 @@ company: JHE & Partners - Agency - Permanent
 location: Skipton
 source: JobG8
 job_id: jobg8-2701572
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: SI RECRUITMENT LIMITED
-location: ripon
-source: WhatJobs
-job_id: whatjobs-2ae7abe56629af50d07929458ddc7ec38e46437d116edfa18737aad9384ce4cb
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -442,7 +394,7 @@ title: Temporary Digital Marketing Executive/ Marketing Coordinator
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Knaresborough
 source: JobG8
-job_id: jobg8-2691610
+job_id: jobg8-2726005
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -454,11 +406,23 @@ title: Temporary Part Time Bookkeeper
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Malton
 source: JobG8
-job_id: jobg8-2693560
+job_id: jobg8-2727923
 reason: No approved York catchment rule matched; local review required.
 ---
 
-## EXCLUDE (32)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Part Time Bookkeeper
+company: Pratap Partnership Ltd - Agency - Temporary
+location: Malton
+source: JobG8
+job_id: jobg8-108473362
+reason: No approved York catchment rule matched; local review required.
+---
+
+## EXCLUDE (28)
 
 ---
 action: 
@@ -469,18 +433,6 @@ company: Travail Employment Group - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-23643_225941763
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Accounts Semi-Senior
-company: SI RECRUITMENT LIMITED
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-0afb8a09bad93416e33661630f5d2dc5ce47ed8458371f4f10acc461976e25d9
 reason: Separate employment market.
 ---
 
@@ -516,7 +468,7 @@ title: Bookkeeper
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2692076
+job_id: jobg8-2726658
 reason: Separate employment market.
 ---
 
@@ -576,7 +528,7 @@ title: Corporate & Commercial Paralegal
 company: qed legal - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2691526
+job_id: jobg8-2726035
 reason: Broad regional label; not York-city evidence.
 ---
 
@@ -704,23 +656,11 @@ reason: Broad regional label; not York-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Administrator
-company: Adler & Allan Ltd
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-f9edb59d1c65b6f4c4079f1c658dcc26aac073dca0306ac3b1b1b5d76f0eedef
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Payroll Assistant
 company: Headstar - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2694084
+job_id: jobg8-2728179
 reason: Separate employment market.
 ---
 
@@ -745,18 +685,6 @@ company: Beech Tree Surgery
 location: Selby, YO8 9AJ
 source: NHS Jobs
 job_id: nhs-5806642
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Provisioning Coordinator
-company: Redcentric
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-b99489de8e2876ff21c66858d96d745e8c871d2c68731215aaf3fce6e0294a20
 reason: Separate employment market.
 ---
 
@@ -793,18 +721,6 @@ company: Braeburn Primary and Nursery Academy
 location: Scarborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c595750d25a3
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Ledger Assistant
-company: SI RECRUITMENT LIMITED
-location: northallerton
-source: WhatJobs
-job_id: whatjobs-d0efdbd2bf83c32ffee7792d3113bea9210dd986060e917bf212e9621cb1affa
 reason: Separate employment market.
 ---
 

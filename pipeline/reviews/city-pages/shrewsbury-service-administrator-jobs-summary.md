@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 15
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 15
-- automatic review: 31
+- automatic include: 10
+- automatic review: 22
 - automatic exclude: 0
-- effective include: 15
-- effective review: 31
+- effective include: 10
+- effective review: 22
 - effective exclude: 0
 
-## INCLUDE (15)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts and Administration Manager
-company: Prince Personnel Limited
-location: shrewsbury
-source: WhatJobs
-job_id: whatjobs-e6a2903f1f631bd1f483b068ef5084210c9414234b85264f8c6ebf84c5f301f9
-reason: Exact approved Shrewsbury workplace.
----
+## INCLUDE (10)
 
 ---
 action: 
@@ -57,18 +45,6 @@ company: Reed - Agency - Permanent
 location: Shrewsbury
 source: JobG8
 job_id: jobg8-2709409
-reason: Exact approved Shrewsbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Senior
-company: Addington Ball Recruitment Ltd
-location: shrewsbury
-source: WhatJobs
-job_id: whatjobs-e339aa43c2369e1383ec1d40e5d7280b2c7fdd34236e724014a5962f82a8c85a
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -116,7 +92,7 @@ title: Client Payroll Specialist (Part time)
 company: Carter Jonas - Agency - Permanent
 location: Shrewsbury
 source: JobG8
-job_id: jobg8-2692865
+job_id: jobg8-2727378
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -128,31 +104,7 @@ title: Credit Controller
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Shrewsbury
 source: JobG8
-job_id: jobg8-2693947
-reason: Exact approved Shrewsbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Administrator (Part-Time)
-company: Hayley Dexis - Agency - Permanent
-location: Shrewsbury
-source: JobG8
-job_id: jobg8-23643_225934312
-reason: Exact approved Shrewsbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: International Sales Executive - USA & Canada
-company: Thomas Lee Recruitment - Agency - Permanent
-location: Shrewsbury
-source: JobG8
-job_id: jobg8-23643_225844395
+job_id: jobg8-2728094
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -192,19 +144,7 @@ job_id: jobg8-2700443
 reason: Exact approved Shrewsbury workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger Clerk
-company: Seymour John Ltd - Agency - Permanent
-location: Shrewsbury
-source: JobG8
-job_id: jobg8-23643_225937027
-reason: Exact approved Shrewsbury workplace.
----
-
-## REVIEW (31)
+## REVIEW (22)
 
 ---
 action: 
@@ -238,19 +178,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Telford
 source: JobG8
-job_id: jobg8-2699180
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant (Sales Ledger)
-company: Office Angels - Agency - Permanent
-location: Wellington
-source: JobG8
-job_id: jobg8-2592676
+job_id: jobg8-2725766
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -319,18 +247,6 @@ action:
 decision: review
 automatic_decision: review
 title: Assistant Management Accountant
-company: Prince Personnel Limited
-location: telford
-source: WhatJobs
-job_id: whatjobs-bbc5a06447c4a646112f138350980bfdb1e9b0fc63a9b16092f29314f24aa4c2
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant Management Accountant
 company: Prince Personnel Limited - Agency - Permanent
 location: Shropshire
 source: JobG8
@@ -347,18 +263,6 @@ company: William Brookes School
 location: Much Wenlock
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-d0713985-2f13-47be-936c-2a3e313c655b
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Brand Manager
-company: Muller Dairy
-location: market drayton
-source: WhatJobs
-job_id: whatjobs-88713e98e8ceee97a3574ad5bf21a057050a524dc2df57dcdd2b63873bef9925
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -402,11 +306,11 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: Prince Personnel Limited
-location: telford
-source: WhatJobs
-job_id: whatjobs-5eea00249d53deb520446b123283a26bf0b5d5b05ece51e77527a044dcefa0d4
+title: Digital Marketing Coordinator
+company: Lingen Davies Cancer Support - Agency - Permanent
+location: Shropshire
+source: JobG8
+job_id: jobg8-2723425
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -419,30 +323,6 @@ company: HARILEY SOLUTIONS LTD - Agency - Permanent
 location: Telford
 source: JobG8
 job_id: jobg8-2597103
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR and Payroll Coordinator
-company: Instaloft Ltd
-location: telford
-source: WhatJobs
-job_id: whatjobs-15b297d7a3fecf370aa05a808cb743882b3ad4779edc4bf26fe13f122baa93cf
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Manager
-company: FindCore - Agency - Permanent
-location: Oswestry
-source: JobG8
-job_id: jobg8-2592904
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -510,18 +390,6 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Patient Administrator
-company: Cambrian Medical Centre
-location: Oswestry, SY11 1GA
-source: NHS Jobs
-job_id: nhs-5772010
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll & HR Officer
 company: Rise Technical Recruitment Limited - Agency - Permanent
 location: Shropshire
@@ -539,42 +407,6 @@ company: The Marches School
 location: Oswestry
 source: Teaching Vacancies
 job_id: teaching-vacancies-reception-administrator-the-marches-school
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Brand Manager
-company: Muller Dairy
-location: market drayton
-source: WhatJobs
-job_id: whatjobs-4a6b1a696a6d3bc159812dd6f1308b6a56b563560d5db17207afce24840737f8
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Social Media and Community Manager
-company: Muller Dairy
-location: market drayton
-source: WhatJobs
-job_id: whatjobs-7547431ab764f7ed663b3194a63e1428bef2cd58a2d75387239d0366da4f1dff
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Social Media Content Manager
-company: Muller Dairy
-location: market drayton
-source: WhatJobs
-job_id: whatjobs-99d45f894806374950350423893fb0679d2a94c46b36f81046f3d5c96081a158
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

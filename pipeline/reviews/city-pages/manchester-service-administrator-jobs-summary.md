@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 85
+- Effective included jobs: 63
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 85
-- automatic review: 41
+- automatic include: 63
+- automatic review: 37
 - automatic exclude: 2
-- effective include: 85
-- effective review: 41
+- effective include: 63
+- effective review: 37
 - effective exclude: 2
 
-## INCLUDE (85)
+## INCLUDE (63)
 
 ---
 action: 
@@ -100,18 +100,6 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Admin assistant
-company: CJ Facilities Management LTD - Agency - Temporary
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225938968
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Administration Assistant
 company: Levenshulme Medical Practice
 location: Manchester, M19 3BX
@@ -160,18 +148,6 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Bond Administrator
-company: LWC Drinks - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225928060
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Brand Campaign Executive
 company: AJ Bell - Agency - Permanent
 location: Manchester
@@ -201,18 +177,6 @@ company: G2 Legal Limited - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2675261
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Commercial Marketing Manager
-company: Michael Page - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225935927
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -329,34 +293,10 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: Search Consultancy Ltd - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225932634
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
 company: The Portfolio Group - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2701812
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller - 6 Month FTC
-company: Hays Accounts and Finance - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225935114
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -388,18 +328,6 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Credit Controller- 12 Month FTC
-company: Hologic
-location: manchester
-source: WhatJobs
-job_id: whatjobs-dfa0704727ff52d1653dc5349a58e3004d8e8bb13a6651e8f2dd3aefb8dae46a
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Criminal Defence Paralegal
 company: IPS Group - Agency - Permanent
 location: Manchester
@@ -424,47 +352,11 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Document Controller
-company: NMS Recruit Ltd t/a Russell Taylor Group - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225928697
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: E-Commerce Executive
-company: Michael Page - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225937795
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: EHCP Coordinator / Officer
 company: Reed - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2668382
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: European Road Freight Operations Coordinator
-company: Liberty Sky Recruitment - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225880075
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -512,18 +404,6 @@ title: Finance Assistant
 company: The Portfolio Group - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-23643_225932765
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Assistant
-company: The Portfolio Group - Agency - Permanent
-location: Manchester
-source: JobG8
 job_id: jobg8-2708933
 reason: Approved conservative Manchester launch catchment.
 ---
@@ -544,35 +424,23 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Fleet Coordinator
-company: Jobwise Ltd - Agency - Temporary
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225878626
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Graduate Executive Assistant & Projects Coordinator
-company: WR Logistics - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225928702
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Insolvency Administrator
 company: FRP Group - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2683708
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Instrument Pricing Administrator
+company: AJ Bell - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-2725952
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -604,18 +472,6 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Marketing Account Manager
-company: Cottrell Moore Ltd - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225933307
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Medical Receptionist
 company: North Trafford Group Practice
 location: Manchester, M32 0PA, Manchester, M160LW
@@ -633,18 +489,6 @@ company: Walkden Medical Centre
 location: Manchester, M28 3AT
 source: NHS Jobs
 job_id: nhs-5788310
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Motor Claims Handler - FNOL
-company: IPS Group - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-2593876
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -693,18 +537,6 @@ company: Clayton Legal - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2712055
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Paralegal
-company: Consula Group LTD - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-2587665
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -773,34 +605,10 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll Administrator
-company: Consula Group LTD - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-2588685
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Administrator
 company: Portfolio Payroll - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2717877
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Administrator
-company: Portfolio Payroll Limited - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225936340
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -844,23 +652,11 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: PPC Manager
-company: The Portfolio Group - Agency - Permanent
+title: Production Administrator
+company: home - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-23643_225939072
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger Assistant
-company: Axon Moore - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225932646
+job_id: jobg8-2723422
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -885,18 +681,6 @@ company: Stevenson Whyte - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2642370
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Ledger Clerk
-company: Search Consultancy Ltd - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225932471
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -964,59 +748,11 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Senior Insolvency Administrator
-company: DECIPHER CONSULTING RECRUITMENT LIMITED
-location: manchester
-source: WhatJobs
-job_id: whatjobs-f2f7f672ddbb389c18bb9905b7ec41993b3a499250449b92b0303d92986d40d7
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior PPC Specialist
-company: Forward Role
-location: manchester
-source: WhatJobs
-job_id: whatjobs-f203928da2fb7e66a671c1d0c680bcbe4fd1c49f178461e91079657998a06384
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: SEO Manager
-company: Robert Walters
-location: manchester
-source: WhatJobs
-job_id: whatjobs-bd0cb44133dbb5162bb85d21ebb976b58665b780aec08933027489e9f83c683f
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Student Services Co-ordinator
 company: Navitas - Agency - Permanent
 location: Manchester
 source: JobG8
 job_id: jobg8-2604303
-reason: Approved conservative Manchester launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Temporary Administrator
-company: Search Consultancy Ltd - Agency - Contract
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225936798
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -1044,7 +780,7 @@ job_id: jobg8-2701195
 reason: Approved conservative Manchester launch catchment.
 ---
 
-## REVIEW (41)
+## REVIEW (37)
 
 ---
 action: 
@@ -1074,18 +810,6 @@ reason: No approved Manchester catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Receivable
-company: Reed - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2698718
-reason: No approved Manchester catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Assistant Accountant
 company: Reed - Agency - Permanent
 location: Lancashire
@@ -1102,7 +826,7 @@ title: Assistant Accountant / Bookkeeper
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2691945
+job_id: jobg8-2726440
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 
@@ -1114,7 +838,7 @@ title: Assistant Management Accountant
 company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2690699
+job_id: jobg8-2725119
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 
@@ -1290,18 +1014,6 @@ reason: No approved Manchester catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Executive
-company: Greys Specialist Recruitment - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2591791
-reason: No approved Manchester catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager (Commercial)
 company: MCR Property Group - Agency - Permanent
 location: Lancashire
@@ -1355,18 +1067,6 @@ company: Kingsgate Recruitment Ltd - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2717664
-reason: No approved Manchester catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Paralegal
-company: The Asbestos Law Partnership LLP - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2595191
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 
@@ -1510,19 +1210,7 @@ title: Social Media Manager
 company: The Portfolio Group - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2694076
-reason: No approved Manchester catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Technical SEO
-company: Oscar Technology - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2593647
+job_id: jobg8-2728172
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 

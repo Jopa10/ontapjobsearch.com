@@ -4,7 +4,7 @@
 - Live route: `/harrogate/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 20
-- automatic exclude: 34
-- effective include: 14
-- effective review: 20
-- effective exclude: 34
+- automatic include: 11
+- automatic review: 19
+- automatic exclude: 31
+- effective include: 11
+- effective review: 19
+- effective exclude: 31
 
-## INCLUDE (14)
+## INCLUDE (11)
 
 ---
 action: 
@@ -40,23 +40,11 @@ reason: Exact approved Harrogate workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Semi-Senior
-company: SI RECRUITMENT LIMITED
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-0afb8a09bad93416e33661630f5d2dc5ce47ed8458371f4f10acc461976e25d9
-reason: Exact approved Harrogate workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Bookkeeper
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2692076
+job_id: jobg8-2726658
 reason: Exact approved Harrogate workplace.
 ---
 
@@ -136,35 +124,11 @@ reason: Exact approved Harrogate workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Administrator
-company: Adler & Allan Ltd
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-f9edb59d1c65b6f4c4079f1c658dcc26aac073dca0306ac3b1b1b5d76f0eedef
-reason: Exact approved Harrogate workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Assistant
 company: Headstar - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2694084
-reason: Exact approved Harrogate workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Provisioning Coordinator
-company: Redcentric
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-b99489de8e2876ff21c66858d96d745e8c871d2c68731215aaf3fce6e0294a20
+job_id: jobg8-2728179
 reason: Exact approved Harrogate workplace.
 ---
 
@@ -192,7 +156,7 @@ job_id: teaching-vacancies-school-services-administrator-harrogate-grammar-schoo
 reason: Exact approved Harrogate workplace.
 ---
 
-## REVIEW (20)
+## REVIEW (19)
 
 ---
 action: 
@@ -274,19 +238,7 @@ title: Delegate Engagement Manager
 company: Job Box Recruitment Limited - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2691048
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Administrator (Manufacturing)
-company: Ernest Gordon Recruitment Limited - Agency - Permanent
-location: Thirsk
-source: JobG8
-job_id: jobg8-2595672
+job_id: jobg8-2725319
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -335,18 +287,6 @@ company: JHE & Partners - Agency - Permanent
 location: Skipton
 source: JobG8
 job_id: jobg8-2701572
-reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: SI RECRUITMENT LIMITED
-location: ripon
-source: WhatJobs
-job_id: whatjobs-2ae7abe56629af50d07929458ddc7ec38e46437d116edfa18737aad9384ce4cb
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -418,7 +358,7 @@ title: Temporary Digital Marketing Executive/ Marketing Coordinator
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Knaresborough
 source: JobG8
-job_id: jobg8-2691610
+job_id: jobg8-2726005
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -430,11 +370,23 @@ title: Temporary Part Time Bookkeeper
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Malton
 source: JobG8
-job_id: jobg8-2693560
+job_id: jobg8-2727923
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
-## EXCLUDE (34)
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Part Time Bookkeeper
+company: Pratap Partnership Ltd - Agency - Temporary
+location: Malton
+source: JobG8
+job_id: jobg8-108473362
+reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
+---
+
+## EXCLUDE (31)
 
 ---
 action: 
@@ -576,7 +528,7 @@ title: Corporate & Commercial Paralegal
 company: qed legal - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2691526
+job_id: jobg8-2726035
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -637,18 +589,6 @@ company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2690606
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Legal Secretary
-company: KD Recruitment Limited
-location: york
-source: WhatJobs
-job_id: whatjobs-c90c21fb827cb26f7e5a8db179f47c3e7465ee0688fdb333b23c85249fae2a24
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -728,18 +668,6 @@ reason: The stated workplace belongs outside the approved Harrogate employment m
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Purchase Ledger Administrator
-company: Optimum Recruitment Group Limited
-location: york
-source: WhatJobs
-job_id: whatjobs-51ea59181e3b6ec8324a7dd24ab013b8034ea0c96370636b722692379a826a69
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Purchase Ledger Clerk
 company: SI RECRUITMENT LIMITED - Agency - Permanent
 location: Yorkshire
@@ -769,18 +697,6 @@ company: Haxby Road Primary Academy
 location: York
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-administrator-1da4461d-18d1-455d-a44a-b4ef88539c08
-reason: The stated workplace belongs outside the approved Harrogate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Ledger Assistant
-company: SI RECRUITMENT LIMITED
-location: northallerton
-source: WhatJobs
-job_id: whatjobs-d0efdbd2bf83c32ffee7792d3113bea9210dd986060e917bf212e9621cb1affa
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

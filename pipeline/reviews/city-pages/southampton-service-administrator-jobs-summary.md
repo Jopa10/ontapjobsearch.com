@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 15
-- automatic review: 69
-- automatic exclude: 26
+- automatic review: 59
+- automatic exclude: 18
 - effective include: 15
-- effective review: 69
-- effective exclude: 26
+- effective review: 59
+- effective exclude: 18
 
 ## INCLUDE (15)
 
@@ -204,7 +204,7 @@ job_id: jobg8-23643_225948966
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (69)
+## REVIEW (59)
 
 ---
 action: 
@@ -271,34 +271,10 @@ action:
 decision: review
 automatic_decision: review
 title: Administrator
-company: LV Logistics - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225928108
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
 company: Victim Support - Agency - Permanent
 location: Hampshire
 source: JobG8
 job_id: jobg8-2704972
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator + parking + flex on hours
-company: Office Angels - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225936867
 reason: Broad location; review before city inclusion.
 ---
 
@@ -366,11 +342,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Careers Coordinator / Community Engagement Coordinator
-company: AWD online - Agency - Permanent
+title: Care Coordinator
+company: Agincare Group - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2659748
+job_id: jobg8-108497055
 reason: Broad location; review before city inclusion.
 ---
 
@@ -378,11 +354,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Communications Manager
-company: Proclinical - Agency - Contract
+title: Careers Coordinator / Community Engagement Coordinator
+company: AWD online - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-23643_225934828
+job_id: jobg8-2659748
 reason: Broad location; review before city inclusion.
 ---
 
@@ -442,7 +418,7 @@ title: Digital Marketing Executive
 company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2692172
+job_id: jobg8-2726783
 reason: Broad location; review before city inclusion.
 ---
 
@@ -450,23 +426,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Document Controller
-company: Wild Recruitment - Agency - Permanent
+title: Engagement Centre Assistant
+company: Compassion UK - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-23643_225934637
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Education Delivery Coordinator, Alternative Provision Hampshire (home-based) £30,000 - £35,000 basic OTE £50,000 - £65,000 in year one
-company: AP Education - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225901274
+job_id: jobg8-108490484
 reason: Broad location; review before city inclusion.
 ---
 
@@ -534,18 +498,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Finance Manager
-company: CMD Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225932369
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Freight Operations Coordinator
 company: WR Logistics - Agency - Permanent
 location: Totton
@@ -574,7 +526,7 @@ title: HR And Payroll Administrator
 company: Cluett Reeve Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2691513
+job_id: jobg8-2725901
 reason: Broad location; review before city inclusion.
 ---
 
@@ -618,30 +570,6 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Legal Secretary or Paralegal - Agricultural, Commercial & Residential Property
-company: 360 Recruitment - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2592432
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing & Communications Manager
-company: Hartley Resourcing - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225933775
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing & Communications Manager
 company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
@@ -666,18 +594,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Network Scheduler
-company: Eaton - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108318556
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: paralegal
 company: Kingsgate Recruitment Ltd - Agency - Permanent
 location: Hampshire
@@ -694,7 +610,7 @@ title: Part Time Payroll Officer
 company: Cluett Reeve Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2691444
+job_id: jobg8-2725807
 reason: Broad location; review before city inclusion.
 ---
 
@@ -834,35 +750,11 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Clerk
-company: The Niche Partnership - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2698695
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Receptionist
 company: Robert May's School
 location: Hook
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-robert-may-s-school
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Recruitment Lead
-company: All Care - Agency - Permanent
-location: Hedge End
-source: JobG8
-job_id: jobg8-108488675
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -912,18 +804,6 @@ location: Brockenhurst
 source: Teaching Vacancies
 job_id: teaching-vacancies-send-administrator-brockenhurst-college
 reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior HR Assistant
-company: Hartley Resourcing - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225933754
-reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -1034,7 +914,7 @@ job_id: jobg8-2696120
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (26)
+## EXCLUDE (18)
 
 ---
 action: 
@@ -1064,18 +944,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Accounts Receivable - French speaking
-company: CMA Recruitment Group - Agency - Permanent
-location: Fareham
-source: JobG8
-job_id: jobg8-2590952
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Admin Assistant - Bank - Care Home
 company: Barchester Healthcare
 location: Winchester, SO21 2RT
@@ -1093,18 +961,6 @@ company: Barchester Healthcare
 location: Fareham, PO14 2NF
 source: NHS Jobs
 job_id: nhs-5778812
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Administrative Assistant
-company: The Flying Bull Academy
-location: Portsmouth
-source: Teaching Vacancies
-job_id: teaching-vacancies-administrative-assistant-the-flying-bull-academy
 reason: Separate employment market.
 ---
 
@@ -1160,42 +1016,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Freight Coordinator
-company: WR Logistics - Agency - Permanent
-location: Eastleigh
-source: JobG8
-job_id: jobg8-23643_225911839
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Fundraising Grants & Projects Administrator
-company: Enham Trust
-location: andover
-source: WhatJobs
-job_id: whatjobs-34d874b0b9660406d27dea78ba4391ee9fb7faa31dcec677647a587622200ea2
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: HR Co-Ordinator
-company: Huntress - Bracknell - Agency - Permanent
-location: Aldershot
-source: JobG8
-job_id: jobg8-23643_225932122
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: HR Coordinator
 company: Liberty HR Recruitment - Agency - Permanent
 location: Portsmouth
@@ -1225,18 +1045,6 @@ company: 100% IT Recruitment Ltd - Agency - Permanent
 location: Basingstoke
 source: JobG8
 job_id: jobg8-2592474
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Executive - Vendor & Demand Generation
-company: 100% IT Recruitment Ltd
-location: basingstoke
-source: WhatJobs
-job_id: whatjobs-36806b88e1ecd00d50b515077cf1636eae7499308c76e14198f57913b9352040
 reason: Separate employment market.
 ---
 
@@ -1296,7 +1104,7 @@ title: Payroll Administrator
 company: Sheridan Maine - Agency - Permanent
 location: Basingstoke
 source: JobG8
-job_id: jobg8-2714344
+job_id: jobg8-2726663
 reason: Separate employment market.
 ---
 
@@ -1321,29 +1129,5 @@ company: Hampshire and Isle of Wight Healthcare NHS Foundation Trust
 location: Portsmouth, PO3 6AD
 source: NHS Jobs
 job_id: nhs-5801733
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Senior Administrator
-company: Colten Care Limited
-location: winchester
-source: WhatJobs
-job_id: whatjobs-a81112064ee8de1474e45988e08edcafda357dff7408604d659823b2d3ccccc4
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Vehicle Support Coordinator
-company: Lloyd Recruitment - Epsom - Agency - Permanent
-location: Portsmouth
-source: JobG8
-job_id: jobg8-23643_225932341
 reason: Separate employment market.
 ---

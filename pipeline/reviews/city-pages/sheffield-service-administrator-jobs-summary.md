@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 28
+- Effective included jobs: 26
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 28
-- automatic review: 15
-- automatic exclude: 29
-- effective include: 28
-- effective review: 15
-- effective exclude: 29
+- automatic include: 26
+- automatic review: 17
+- automatic exclude: 22
+- effective include: 26
+- effective review: 17
+- effective exclude: 22
 
-## INCLUDE (28)
+## INCLUDE (26)
 
 ---
 action: 
@@ -56,7 +56,7 @@ title: Accounts Coordinator Interim
 company: Michael Page Finance - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2691956
+job_id: jobg8-2726451
 reason: Approved Sheffield catchment.
 ---
 
@@ -176,7 +176,7 @@ title: Credit Controller
 company: B. Braun Medical Limited - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2691142
+job_id: jobg8-2725442
 reason: Approved Sheffield catchment.
 ---
 
@@ -260,7 +260,7 @@ title: Payroll Specialist
 company: CRA Consulting - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2691452
+job_id: jobg8-2725815
 reason: Approved Sheffield catchment.
 ---
 
@@ -336,31 +336,7 @@ job_id: teaching-vacancies-receptionist-administrator-679cebdf-3983-4e98-9e3a-07
 reason: Approved Sheffield catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Repairs Administrator
-company: Hamilton Woods - Agency - Temporary
-location: Sheffield
-source: JobG8
-job_id: jobg8-23643_225934908
-reason: Approved Sheffield catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Student Health Enablement Coordinator - Maternity Cover
-company: The Sheffield College
-location: sheffield
-source: WhatJobs
-job_id: whatjobs-046aae092965e8dd50c0278ccad4e9898521cdd75eeed930dc2f26c3d35145d8
-reason: Approved Sheffield catchment.
----
-
-## REVIEW (15)
+## REVIEW (17)
 
 ---
 action: 
@@ -370,7 +346,7 @@ title: Accounts Receivable Interim
 company: Michael Page Finance - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2691964
+job_id: jobg8-2726459
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -486,11 +462,35 @@ reason: No approved Sheffield catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Marketing Executive
+company: PHS Group Limited - Company - Permanent
+location: Yorkshire
+source: JobG8
+job_id: jobg8-2727753
+reason: No approved Sheffield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Marketing Manager
 company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2698902
+job_id: jobg8-2725097
+reason: No approved Sheffield catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Medical Receptionist
+company: Mexborough Health Centre
+location: Mexborough, S64 0BY
+source: NHS Jobs
+job_id: nhs-5810928
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
@@ -542,7 +542,7 @@ job_id: jobg8-2705806
 reason: No approved Sheffield catchment rule matched; local review required.
 ---
 
-## EXCLUDE (29)
+## EXCLUDE (22)
 
 ---
 action: 
@@ -576,7 +576,7 @@ title: Accounts Payable Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Rotherham
 source: JobG8
-job_id: jobg8-2693864
+job_id: jobg8-2728057
 reason: Separate employment market.
 ---
 
@@ -620,30 +620,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-20279_63174-89740a075c6163b74ea2c52702062e5d
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-20279_63174-73862c8b83139033e4e4a8b6efca9a33
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Care Navigator/Receptionist
 company: The Edlington Practice
 location: Doncaster, DN12 1BW
@@ -661,30 +637,6 @@ company: CRA Consulting - Agency - Permanent
 location: Doncaster
 source: JobG8
 job_id: jobg8-2638988
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-20279_63174-d24d3d6916a209e15b1680693740da2f
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Customer Service Advisor
-company: EE - Company - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-20279_63174-153faf593eb64b88272f45adeaa28d87
 reason: Separate employment market.
 ---
 
@@ -812,30 +764,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Payroll Officer
-company: Beyond Talent Solutions Limited
-location: rotherham
-source: WhatJobs
-job_id: whatjobs-9bc1f932819f53a4851da8e4cdc237aeaa6344b681702c8856567af81a99674b
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchase Ledger Clerk (hybrid)
-company: Michael Page Finance - Agency - Permanent
-location: Doncaster
-source: JobG8
-job_id: jobg8-2587347
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Receptionist & Admin Assistant
 company: Willow Tree Academy
 location: Rotherham
@@ -853,18 +781,6 @@ company: The Rotherham NHS Foundation Trust
 location: Rotherham, S60 2ud
 source: NHS Jobs
 job_id: nhs-5800108
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Recruitment Account Coordinator - FTC
-company: Staffline Operations
-location: doncaster
-source: WhatJobs
-job_id: whatjobs-b5fee1bebeb724d4aceb4c2c7934f2a68065b6f993c17b75af1d6eec2ca342ce
 reason: Separate employment market.
 ---
 

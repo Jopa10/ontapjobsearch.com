@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 22
+- automatic review: 16
 - automatic exclude: 0
 - effective include: 2
-- effective review: 22
+- effective review: 16
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: teaching-vacancies-vi-support-administrator
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (22)
+## REVIEW (16)
 
 ---
 action: 
@@ -95,30 +95,6 @@ company: Adelaide School
 location: Crewe
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-assistant-adelaide-school
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant Accountant
-company: Time Recruitment - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2592245
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant Management Accountant
-company: Forrest Recruitment - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-23643_225929090
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -178,43 +154,7 @@ title: Credit Controller
 company: Adaptable Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
-job_id: jobg8-2693503
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: ADAPTABLE RECRUITMENT LTD
-location: knutsford
-source: WhatJobs
-job_id: whatjobs-5a5d4689bccfe9d4837be1814c6d3d4089581d463db49358999ad272062799ae
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Time Recruitment - Agency - Permanent
-location: Wilmslow
-source: JobG8
-job_id: jobg8-2592249
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant - Sales Ledger
-company: Axon Moore Group Ltd - Agency - Permanent
-location: Knutsford
-source: JobG8
-job_id: jobg8-2699853
+job_id: jobg8-2727893
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -299,18 +239,6 @@ company: Kenneth Brian Associates Limited - Agency - Permanent
 location: Wilmslow
 source: JobG8
 job_id: jobg8-2719805
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Planner
-company: MURVILLE CONSULTANCY LIMITED
-location: knutsford
-source: WhatJobs
-job_id: whatjobs-ba2058aea08b81dd9cd99ae63761c0a0acb526190fd8471c389f8525413e23a5
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 31
+- Effective included jobs: 23
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 31
-- automatic review: 6
+- automatic include: 23
+- automatic review: 5
 - automatic exclude: 0
-- effective include: 31
-- effective review: 6
+- effective include: 23
+- effective review: 5
 - effective exclude: 0
 
-## INCLUDE (31)
+## INCLUDE (23)
 
 ---
 action: 
@@ -76,42 +76,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Activities Coordinator
-company: Lowry Recruitment Ltd
-location: glasgow
-source: WhatJobs
-job_id: whatjobs-b782137e1ad99b1038522f1bdb957639bb8a750385ba0f539c38f735f61dbebb
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator
-company: Randstad Construction and Property - Agency - Temporary
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225936119
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Bookkeeper
-company: Creideas - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225929467
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Bookkeeper
 company: Creideas - Agency - Permanent
 location: Glasgow
@@ -148,35 +112,11 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Call Centre Agent
-company: EE - Company - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-20279_65372-89740a075c6163b74ea2c52702062e5d
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Call Centre Agent - Outbound Sales
 company: Optical Express - Company - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2628299
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Call Centre Operator
-company: EE - Company - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-20279_65372-73862c8b83139033e4e4a8b6efca9a33
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -208,18 +148,6 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Contact Centre Agent
-company: EE - Company - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-20279_65372-d24d3d6916a209e15b1680693740da2f
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Credit Controller
 company: ICONIC RESOURCING LTD - Agency - Permanent
 location: Glasgow
@@ -232,35 +160,23 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Customer Service Advisor
-company: EE - Company - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-20279_65372-153faf593eb64b88272f45adeaa28d87
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor - Banking
-company: CCA Recruitment Group - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225934429
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Design Delivery Coordinator
 company: BAM UK & Ireland - Agency - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-108316371
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Document Controller
+company: Reed - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2720541
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -328,6 +244,18 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Office Coordinator
+company: Reed - Agency - Permanent
+location: Glasgow
+source: JobG8
+job_id: jobg8-2720536
+reason: Approved conservative Glasgow launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Purchase Ledger Clerk (Temp)
 company: Michael Page - Agency - Temporary
 location: Glasgow
@@ -364,39 +292,15 @@ reason: Approved conservative Glasgow launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Senior Administrator
-company: Creideas - Agency - Permanent
+title: Site Administrator
+company: Reed - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-23643_225740556
+job_id: jobg8-2720535
 reason: Approved conservative Glasgow launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior Payroll Assistant
-company: Search Consultancy Ltd - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-23643_225929484
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Streetworks Coordinator
-company: IQA Elecnor Group
-location: glasgow
-source: WhatJobs
-job_id: whatjobs-f942fe4302c41641ac03894f8b696b78e2e10c6cf269eb0a25dbab5c046698d1
-reason: Approved conservative Glasgow launch catchment.
----
-
-## REVIEW (6)
+## REVIEW (5)
 
 ---
 action: 
@@ -430,7 +334,7 @@ title: Purchase Ledger Clerk (Temp)
 company: Michael Page Business Support - Agency - Permanent
 location: Lanarkshire
 source: JobG8
-job_id: jobg8-2692330
+job_id: jobg8-2725894
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 
@@ -443,18 +347,6 @@ company: qed legal - Agency - Permanent
 location: Lanarkshire
 source: JobG8
 job_id: jobg8-2716530
-reason: No approved Glasgow catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Advisor
-company: EE - Company - Permanent
-location: Not Specified
-source: JobG8
-job_id: jobg8-20279_65372
 reason: No approved Glasgow catchment rule matched; local review required.
 ---
 

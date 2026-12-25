@@ -4,7 +4,7 @@
 - Live route: `/birmingham/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 35
+- Effective included jobs: 31
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 35
+- automatic include: 31
 - automatic review: 0
-- automatic exclude: 13
-- effective include: 35
+- automatic exclude: 12
+- effective include: 31
 - effective review: 0
-- effective exclude: 13
+- effective exclude: 12
 
-## INCLUDE (35)
+## INCLUDE (31)
 
 ---
 action: 
@@ -44,7 +44,7 @@ title: Accounts Assistant
 company: EA FIRST LTD - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2691939
+job_id: jobg8-2726434
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -140,7 +140,7 @@ title: Accounts Payable Assistant
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2691344
+job_id: jobg8-2725705
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -209,18 +209,6 @@ action:
 decision: include
 automatic_decision: include
 title: Assistant Management Accountant
-company: Michael Page - Agency - Temporary
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225933846
-reason: Exact approved Birmingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant Management Accountant
 company: Michael Page Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
@@ -268,18 +256,6 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Bookkeeper & Accounts Preparation Accountant
-company: WORKFORCE STAFFING LTD - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-108378788
-reason: Exact approved Birmingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Construction Bookkeeper
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
@@ -293,10 +269,10 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Control - interim
-company: Gleeson Recruitment Group - Agency - Temporary
+company: Gleeson Recruitment Group - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-23643_225937197
+job_id: jobg8-2719505
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -321,18 +297,6 @@ company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2643614
-reason: Exact approved Birmingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: SF Partners - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225934058
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -412,18 +376,6 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Payroll Officer
-company: Portfolio Payroll Limited - Agency - Contract
-location: Birmingham
-source: JobG8
-job_id: jobg8-23643_225929810
-reason: Exact approved Birmingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Senior Accounts Payable Clerk
 company: Robert Walters - Agency - Permanent
 location: Birmingham
@@ -446,7 +398,7 @@ reason: Exact approved Birmingham workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (13)
+## EXCLUDE (12)
 
 ---
 action: 
@@ -500,18 +452,6 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Accounts Payable Supervisor
-company: Transaction Recruitment - Agency - Permanent
-location: Solihull
-source: JobG8
-job_id: jobg8-23643_225930338
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Accounts Semi Senior
 company: Rekroot - Agency - Permanent
 location: Solihull
@@ -528,7 +468,7 @@ title: Credit Controller
 company: SF Partners - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-23643_225932367
+job_id: jobg8-2707415
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -541,18 +481,6 @@ company: Mitchell Adam - Agency - Permanent
 location: West Midlands
 source: JobG8
 job_id: jobg8-2703499
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Income Billing Officer
-company: Opus People Solutions Ltd - Agency - Temporary
-location: Solihull
-source: JobG8
-job_id: jobg8-23643_225931827
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -576,7 +504,7 @@ title: Part Qualified Accountant
 company: Gleeson Recruitment Group - Agency - Permanent
 location: West Midlands
 source: JobG8
-job_id: jobg8-2690597
+job_id: jobg8-2724537
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -589,6 +517,18 @@ company: Sytner Group - Agency - Permanent
 location: West Midlands
 source: JobG8
 job_id: jobg8-2701450
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Purchase Ledger
+company: Mitchell Adam - Agency - Permanent
+location: Solihull
+source: JobG8
+job_id: jobg8-2724461
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

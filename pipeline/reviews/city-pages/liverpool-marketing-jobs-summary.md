@@ -4,7 +4,7 @@
 - Live route: `/liverpool/marketing-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 2
+- Effective included jobs: 1
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
+- automatic include: 1
 - automatic review: 0
 - automatic exclude: 1
-- effective include: 2
+- effective include: 1
 - effective review: 0
 - effective exclude: 1
 
-## INCLUDE (2)
+## INCLUDE (1)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Transform Lives Company - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-2673260
-reason: Exact approved Liverpool workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior PPC Executive
-company: Aspire Recruitment
-location: liverpool
-source: WhatJobs
-job_id: whatjobs-151476adeaab7e2dfae9037b93d08caf85a5116c98cb6fc630ea0d1ec76b1f53
 reason: Exact approved Liverpool workplace.
 ---
 

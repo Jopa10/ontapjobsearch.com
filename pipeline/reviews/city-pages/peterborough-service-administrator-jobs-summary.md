@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 20
+- Effective included jobs: 16
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 20
+- automatic include: 16
 - automatic review: 9
-- automatic exclude: 54
-- effective include: 20
+- automatic exclude: 52
+- effective include: 16
 - effective review: 9
-- effective exclude: 54
+- effective exclude: 52
 
-## INCLUDE (20)
+## INCLUDE (16)
 
 ---
 action: 
@@ -112,18 +112,6 @@ reason: Approved conservative Peterborough launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Commercial Administrator
-company: Lovell - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225896855
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Conveyancing Legal Assistant
 company: Reed - Agency - Permanent
 location: Peterborough
@@ -172,18 +160,6 @@ reason: Approved conservative Peterborough launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Finance Assistant
-company: Exact Sourcing Ltd - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-2589174
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Financial Planning Administrator
 company: Vero Hr - Agency - Permanent
 location: Peterborough
@@ -196,35 +172,11 @@ reason: Approved conservative Peterborough launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Internal Sales Executive
-company: hireful - Company - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-23643_225933953
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Legal Assistant Commercial Property
 company: Reed - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-2627884
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Marketing Executive
-company: Inspire Education Group
-location: peterborough
-source: WhatJobs
-job_id: whatjobs-41e49048f2492a765af05a96ef2ae8ea618bf5d5783841717b235d6abf3f5726
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -374,7 +326,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (54)
+## EXCLUDE (52)
 
 ---
 action: 
@@ -420,7 +372,7 @@ title: Accounts Payable Assistant
 company: Reed - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2693165
+job_id: jobg8-2727683
 reason: Separate employment market.
 ---
 
@@ -456,7 +408,7 @@ title: Agricultural Property Paralegal
 company: eNL Legal Recruitment - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
-job_id: jobg8-2692798
+job_id: jobg8-2727308
 reason: Separate employment market.
 ---
 
@@ -716,18 +668,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Maintenance Administrator
-company: Coyle Personnel - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-23643_225939197
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Marketing Executive
 company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Cambridgeshire
@@ -757,18 +697,6 @@ company: CBM UK - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-2683043
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Medical Receptionist
-company: Hicks Group practice
-location: Huntingdon, PE29 3EZ, HUNTINGDON, PE29 2JH
-source: NHS Jobs
-job_id: nhs-4186221
 reason: Separate employment market.
 ---
 

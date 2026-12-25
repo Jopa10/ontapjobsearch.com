@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 92
+- Effective included jobs: 85
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 92
+- automatic include: 85
 - automatic review: 20
-- automatic exclude: 10
-- effective include: 92
+- automatic exclude: 9
+- effective include: 85
 - effective review: 20
-- effective exclude: 10
+- effective exclude: 9
 
-## INCLUDE (92)
+## INCLUDE (85)
 
 ---
 action: 
@@ -345,18 +345,6 @@ company: The Recruitment Solution (London) Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-2721962
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: The Recruitment Solution - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225929628
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -712,18 +700,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Part Time Accounts Assistant
-company: Reed - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2698713
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Part-Qualified Management Accountant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Bristol
@@ -928,18 +904,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Route Planner
-company: TD Recruitment - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225880558
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Sales / Sales Support
 company: Etre Professional Ltd - Agency - Permanent
 location: Bristol
@@ -976,18 +940,6 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: School Administrator
-company: TeacherActive - Agency - Temporary
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225934673
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: School Administrator (School Office Level 2)
 company: St Bonaventure's Catholic Primary School
 location: Bristol
@@ -1000,47 +952,11 @@ reason: Approved conservative Bristol launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Senior Paralegal | Catastrophic Injury
-company: TSR Legal - South West
-location: bristol
-source: WhatJobs
-job_id: whatjobs-ef94cc143f2def3b1a9943172be1c8ca026f404204e89f5f44f5ef2fb99b310c
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Coordinator
-company: Jones Lang LaSalle Limited - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-108455992
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Shipping coordinator
 company: Travail Employment Group - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225925505
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Stores & Dispatch Coordinator
-company: Seismic Recruitment - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225913048
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -1370,7 +1286,7 @@ job_id: jobg8-2705792
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
-## EXCLUDE (10)
+## EXCLUDE (9)
 
 ---
 action: 
@@ -1417,18 +1333,6 @@ company: Reed - Agency - Permanent
 location: Bath
 source: JobG8
 job_id: jobg8-2697740
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Part Time Site Administrator
-company: Bucks & Berks Recruitment PLC
-location: bath
-source: WhatJobs
-job_id: whatjobs-8436a43d6cb25d4e3e4fd5713ff472b4b4ed546f79e9d1367652395b666c580d
 reason: Separate employment market.
 ---
 

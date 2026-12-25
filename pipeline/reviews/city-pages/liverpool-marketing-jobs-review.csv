@@ -1,4 +1,3 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
 include,jobg8-2673260,Engagement and Employment Coach,Transform Lives Company - Agency - Permanent,Liverpool,JobG8,include,include,Exact approved Liverpool workplace.,exact:liverpool,liverpool-marketing-jobs
-include,whatjobs-151476adeaab7e2dfae9037b93d08caf85a5116c98cb6fc630ea0d1ec76b1f53,Senior PPC Executive,Aspire Recruitment,liverpool,WhatJobs,include,include,Exact approved Liverpool workplace.,exact:liverpool,liverpool-marketing-jobs
 exclude,jobg8-2705800,Trainee Digital Marketing Manager No experience needed (Ref: 6901),Qualify Nation Recruitment - Agency - Permanent,Merseyside,JobG8,exclude,exclude,Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.,fallback,liverpool-marketing-jobs

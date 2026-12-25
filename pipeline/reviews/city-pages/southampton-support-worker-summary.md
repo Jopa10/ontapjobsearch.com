@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 9
+- automatic review: 6
 - automatic exclude: 6
 - effective include: 1
-- effective review: 9
+- effective review: 6
 - effective exclude: 6
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: jobg8-2583364
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (9)
+## REVIEW (6)
 
 ---
 action: 
@@ -47,30 +47,6 @@ company: Caring Homes Group - Agency - Permanent
 location: Waterlooville
 source: JobG8
 job_id: jobg8-2658228
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Care Assistant - Bank - Care Home
-company: Barchester Healthcare - Company - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225889368
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Healthcare Assistant
-company: Avon Search & Selection - Agency - Permanent
-location: Waterlooville
-source: JobG8
-job_id: jobg8-23643_225933738
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -102,18 +78,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Night Care Assistant
-company: Barchester Healthcare - Company - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-23643_225889369
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Specialist Care Support Worker
 company: SCA Care - Agency - Permanent
 location: Totton
@@ -138,11 +102,11 @@ reason: No approved Southampton catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Support Worker
+title: Waking Night Support Worker
 company: SeeAbility - Agency - Permanent
 location: Tadley
 source: JobG8
-job_id: jobg8-108481419
+job_id: jobg8-108481452
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -157,18 +121,6 @@ company: Academics - Agency - Permanent
 location: Aldershot
 source: JobG8
 job_id: jobg8-2608530
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Post 16 Support worker
-company: Sakura Care Ltd - Agency - Permanent
-location: Fareham
-source: JobG8
-job_id: jobg8-23643_225938565
 reason: Separate employment market.
 ---
 
@@ -193,6 +145,18 @@ company: Red 5 People Ltd - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-2655889
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Support Worker - Full Time
+company: Enham Trust - Agency - Permanent
+location: Andover
+source: JobG8
+job_id: jobg8-108488780
 reason: Separate employment market.
 ---
 

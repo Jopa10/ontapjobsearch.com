@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 66
+- automatic review: 59
 - automatic exclude: 0
 - effective include: 2
-- effective review: 66
+- effective review: 59
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: jobg8-108489000
 reason: Exact approved Scarborough workplace.
 ---
 
-## REVIEW (66)
+## REVIEW (59)
 
 ---
 action: 
@@ -114,18 +114,6 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Accounts Semi-Senior
-company: SI RECRUITMENT LIMITED
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-0afb8a09bad93416e33661630f5d2dc5ce47ed8458371f4f10acc461976e25d9
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: B2B Marketing Executive
 company: Get Recruited (UK) Ltd - Agency - Permanent
 location: Yorkshire
@@ -154,7 +142,7 @@ title: Bookkeeper
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2692076
+job_id: jobg8-2726658
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -298,7 +286,7 @@ title: Corporate & Commercial Paralegal
 company: qed legal - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2691526
+job_id: jobg8-2726035
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -334,7 +322,7 @@ title: Delegate Engagement Manager
 company: Job Box Recruitment Limited - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2691048
+job_id: jobg8-2725319
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -426,18 +414,6 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: HR Administrator (Manufacturing)
-company: Ernest Gordon Recruitment Limited - Agency - Permanent
-location: Thirsk
-source: JobG8
-job_id: jobg8-2595672
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Legal Assistant (Private Client)
 company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
@@ -455,18 +431,6 @@ company: IMPRESSION RECRUITMENT LIMITED - Agency - Permanent
 location: Harrogate
 source: JobG8
 job_id: jobg8-2702157
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Legal Secretary
-company: KD Recruitment Limited
-location: york
-source: WhatJobs
-job_id: whatjobs-c90c21fb827cb26f7e5a8db179f47c3e7465ee0688fdb333b23c85249fae2a24
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -535,18 +499,6 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll Administrator
-company: Adler & Allan Ltd
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-f9edb59d1c65b6f4c4079f1c658dcc26aac073dca0306ac3b1b1b5d76f0eedef
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
 company: Butler Rose - Agency - Permanent
 location: York
 source: JobG8
@@ -562,7 +514,7 @@ title: Payroll Assistant
 company: Headstar - Agency - Permanent
 location: Harrogate
 source: JobG8
-job_id: jobg8-2694084
+job_id: jobg8-2728179
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -594,30 +546,6 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Provisioning Coordinator
-company: Redcentric
-location: harrogate
-source: WhatJobs
-job_id: whatjobs-b99489de8e2876ff21c66858d96d745e8c871d2c68731215aaf3fce6e0294a20
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Administrator
-company: Optimum Recruitment Group Limited
-location: york
-source: WhatJobs
-job_id: whatjobs-51ea59181e3b6ec8324a7dd24ab013b8034ea0c96370636b722692379a826a69
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger Administrator
 company: SI RECRUITMENT LIMITED - Agency - Permanent
 location: Ripon
@@ -635,18 +563,6 @@ company: JHE & Partners - Agency - Permanent
 location: Skipton
 source: JobG8
 job_id: jobg8-2701572
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: SI RECRUITMENT LIMITED
-location: ripon
-source: WhatJobs
-job_id: whatjobs-2ae7abe56629af50d07929458ddc7ec38e46437d116edfa18737aad9384ce4cb
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -695,18 +611,6 @@ company: Tadcaster Grammar School
 location: Tadcaster
 source: Teaching Vacancies
 job_id: teaching-vacancies-safeguarding-vulnerable-learner-administrator
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Ledger Assistant
-company: SI RECRUITMENT LIMITED
-location: northallerton
-source: WhatJobs
-job_id: whatjobs-d0efdbd2bf83c32ffee7792d3113bea9210dd986060e917bf212e9621cb1affa
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -826,7 +730,7 @@ title: Temporary Digital Marketing Executive/ Marketing Coordinator
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Knaresborough
 source: JobG8
-job_id: jobg8-2691610
+job_id: jobg8-2726005
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -838,7 +742,19 @@ title: Temporary Part Time Bookkeeper
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Malton
 source: JobG8
-job_id: jobg8-2693560
+job_id: jobg8-2727923
+reason: No exact Scarborough workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Temporary Part Time Bookkeeper
+company: Pratap Partnership Ltd - Agency - Temporary
+location: Malton
+source: JobG8
+job_id: jobg8-108473362
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 

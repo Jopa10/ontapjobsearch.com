@@ -4,7 +4,7 @@
 - Live route: `/warrington/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
+- automatic include: 12
 - automatic review: 5
 - automatic exclude: 2
-- effective include: 14
+- effective include: 12
 - effective review: 5
 - effective exclude: 2
 
-## INCLUDE (14)
+## INCLUDE (12)
 
 ---
 action: 
@@ -56,7 +56,7 @@ title: Assistant Management Accountant
 company: Robert Walters - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2691440
+job_id: jobg8-2725803
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -124,18 +124,6 @@ reason: Approved conservative Warrington launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Office Manager
-company: Caval Limited - Agency - Temporary
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225938002
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Payroll Administrator
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Warrington
@@ -177,18 +165,6 @@ company: Flannery Plant - Agency - Permanent
 location: Warrington
 source: JobG8
 job_id: jobg8-23643_225947549
-reason: Approved conservative Warrington launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Administrator
-company: Hoot Recruit - Agency - Permanent
-location: Warrington
-source: JobG8
-job_id: jobg8-23643_225941143
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -264,7 +240,7 @@ title: Finance Assistant
 company: Hamilton Jones Consulting - Agency - Permanent
 location: Runcorn
 source: JobG8
-job_id: jobg8-2692476
+job_id: jobg8-2727100
 reason: Separate employment market.
 ---
 

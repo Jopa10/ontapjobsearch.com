@@ -4,7 +4,7 @@
 - Live route: `/stockport/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 16
+- automatic include: 10
+- automatic review: 14
 - automatic exclude: 0
-- effective include: 11
-- effective review: 16
+- effective include: 10
+- effective review: 14
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: St Philip's Catholic Primary School, a Voluntary Academy
 location: Stockport
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-data-finance-officer
-reason: Exact approved Stockport workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Air & Ocean Freight Coordinator (Freight Forwarding)
-company: Ernest Gordon Recruitment Limited - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225883258
 reason: Exact approved Stockport workplace.
 ---
 
@@ -156,7 +144,7 @@ job_id: jobg8-2697871
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (16)
+## REVIEW (14)
 
 ---
 action: 
@@ -234,11 +222,11 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Document Controller
-company: Conrad Consulting Ltd - Agency - Permanent
+title: Financial Services Administrator
+company: NJR Recruitment - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-23643_225935035
+job_id: jobg8-2662537
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -246,11 +234,11 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Financial Services Administrator
-company: NJR Recruitment - Agency - Permanent
-location: Altrincham
-source: JobG8
-job_id: jobg8-2662537
+title: Medical Records Clerk
+company: Tameside and Glossop Integrated Care NHS Foundation Trust
+location: Ashton-Under-Lyne, OL6 9RW
+source: NHS Jobs
+job_id: nhs-5810971
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -294,18 +282,6 @@ reason: No approved Stockport employment-market rule matched the stated location
 action: 
 decision: review
 automatic_decision: review
-title: Payroll and Finance Administrator (12 Month FTC)
-company: 360 Resourcing Solutions - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2589724
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Planner
 company: Liberty Gas Group - Company - Permanent
 location: Trafford Park
@@ -323,18 +299,6 @@ company: Forrest Recruitment - Agency - Permanent
 location: Urmston
 source: JobG8
 job_id: jobg8-23643_225928989
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Administrator
-company: Tradewind Recruitment - Agency - Temporary
-location: Tameside
-source: JobG8
-job_id: jobg8-23643_225890040
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/altrincham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 7
+- Effective included jobs: 6
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 7
-- automatic review: 20
+- automatic include: 6
+- automatic review: 18
 - automatic exclude: 0
-- effective include: 7
-- effective review: 20
+- effective include: 6
+- effective review: 18
 - effective exclude: 0
 
-## INCLUDE (7)
+## INCLUDE (6)
 
 ---
 action: 
@@ -64,18 +64,6 @@ reason: Exact approved Altrincham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Document Controller
-company: Conrad Consulting Ltd - Agency - Permanent
-location: Altrincham
-source: JobG8
-job_id: jobg8-23643_225935035
-reason: Exact approved Altrincham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Financial Services Administrator
 company: NJR Recruitment - Agency - Permanent
 location: Altrincham
@@ -108,7 +96,7 @@ job_id: jobg8-2700919
 reason: Exact approved Altrincham workplace.
 ---
 
-## REVIEW (20)
+## REVIEW (18)
 
 ---
 action: 
@@ -174,18 +162,6 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Air & Ocean Freight Coordinator (Freight Forwarding)
-company: Ernest Gordon Recruitment Limited - Agency - Permanent
-location: Stockport
-source: JobG8
-job_id: jobg8-23643_225883258
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Controller
 company: Accountable Recruitment - Agency - Permanent
 location: Stockport
@@ -234,6 +210,18 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
+title: Medical Records Clerk
+company: Tameside and Glossop Integrated Care NHS Foundation Trust
+location: Ashton-Under-Lyne, OL6 9RW
+source: NHS Jobs
+job_id: nhs-5810971
+reason: No exact Altrincham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Occupational Health Administrator
 company: Stockport NHS Foundation Trust
 location: Stockport, SK2 7JE
@@ -270,18 +258,6 @@ reason: No exact Altrincham workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Payroll and Finance Administrator (12 Month FTC)
-company: 360 Resourcing Solutions - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2589724
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Planner
 company: Liberty Gas Group - Company - Permanent
 location: Trafford Park
@@ -311,18 +287,6 @@ company: Forrest Recruitment - Agency - Permanent
 location: Urmston
 source: JobG8
 job_id: jobg8-23643_225928989
-reason: No exact Altrincham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Administrator
-company: Tradewind Recruitment - Agency - Temporary
-location: Tameside
-source: JobG8
-job_id: jobg8-23643_225890040
 reason: No exact Altrincham workplace matched; local geographic review is required.
 ---
 

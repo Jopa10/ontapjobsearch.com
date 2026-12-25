@@ -4,8 +4,8 @@
 - Live route: `/manchester/marketing-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 8
-- Threshold currently met: yes
+- Effective included jobs: 2
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 8
+- automatic include: 2
 - automatic review: 0
-- automatic exclude: 14
-- effective include: 8
+- automatic exclude: 12
+- effective include: 2
 - effective review: 0
-- effective exclude: 14
+- effective exclude: 12
 
-## INCLUDE (8)
+## INCLUDE (2)
 
 ---
 action: 
@@ -40,42 +40,6 @@ reason: Exact approved Manchester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Commercial Marketing Manager
-company: Michael Page - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225935927
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: E-Commerce Executive
-company: Michael Page - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225937795
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Marketing Account Manager
-company: Cottrell Moore Ltd - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225933307
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Paid Media Lead
 company: Zachary Daniels - Agency - Permanent
 location: Manchester
@@ -84,45 +48,9 @@ job_id: jobg8-2694250
 reason: Exact approved Manchester workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: PPC Manager
-company: The Portfolio Group - Agency - Permanent
-location: Manchester
-source: JobG8
-job_id: jobg8-23643_225939072
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior PPC Specialist
-company: Forward Role
-location: manchester
-source: WhatJobs
-job_id: whatjobs-f203928da2fb7e66a671c1d0c680bcbe4fd1c49f178461e91079657998a06384
-reason: Exact approved Manchester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: SEO Manager
-company: Robert Walters
-location: manchester
-source: WhatJobs
-job_id: whatjobs-bd0cb44133dbb5162bb85d21ebb976b58665b780aec08933027489e9f83c683f
-reason: Exact approved Manchester workplace.
----
-
 ## REVIEW (0)
 
-## EXCLUDE (14)
+## EXCLUDE (12)
 
 ---
 action: 
@@ -157,18 +85,6 @@ company: Michael Page Business Support - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2721383
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Marketing Executive
-company: Greys Specialist Recruitment - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2591791
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -264,19 +180,7 @@ title: Social Media Manager
 company: The Portfolio Group - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2694076
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Technical SEO
-company: Oscar Technology - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2593647
+job_id: jobg8-2728172
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

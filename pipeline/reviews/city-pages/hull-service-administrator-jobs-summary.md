@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 11
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 12
+- automatic include: 11
+- automatic review: 10
 - automatic exclude: 0
-- effective include: 12
-- effective review: 12
+- effective include: 11
+- effective review: 10
 - effective exclude: 0
 
-## INCLUDE (12)
+## INCLUDE (11)
 
 ---
 action: 
@@ -81,18 +81,6 @@ company: Amour Recruitment - Agency - Permanent
 location: Hull
 source: JobG8
 job_id: jobg8-23643_225943314
-reason: Approved conservative Hull launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: Axon Moore - Agency - Temporary
-location: Hull
-source: JobG8
-job_id: jobg8-23643_225932287
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -168,7 +156,7 @@ job_id: jobg8-2660395
 reason: Approved conservative Hull launch catchment.
 ---
 
-## REVIEW (12)
+## REVIEW (10)
 
 ---
 action: 
@@ -203,18 +191,6 @@ company: Consortium Professional Recruitment - Agency - Permanent
 location: Hessle
 source: JobG8
 job_id: jobg8-2684791
-reason: No approved Hull catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Business Support Administrator
-company: SaB Consulting Yorkshire Limited - Agency - Permanent
-location: Beverley
-source: JobG8
-job_id: jobg8-23643_225731702
 reason: No approved Hull catchment rule matched; local review required.
 ---
 
@@ -299,18 +275,6 @@ company: Headstar - Agency - Permanent
 location: Yorkshire
 source: JobG8
 job_id: jobg8-2638423
-reason: No approved Hull catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Administration Assistant
-company: Humber Teaching NHS Foundation Trust
-location: Driffield, YO25 6AP
-source: NHS Jobs
-job_id: nhs-5806624
 reason: No approved Hull catchment rule matched; local review required.
 ---
 

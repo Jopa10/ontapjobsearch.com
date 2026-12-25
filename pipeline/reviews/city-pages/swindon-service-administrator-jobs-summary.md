@@ -4,7 +4,7 @@
 - Live route: `/swindon/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 13
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
-- automatic review: 35
+- automatic include: 9
+- automatic review: 26
 - automatic exclude: 0
-- effective include: 13
-- effective review: 35
+- effective include: 9
+- effective review: 26
 - effective exclude: 0
 
-## INCLUDE (13)
+## INCLUDE (9)
 
 ---
 action: 
@@ -57,42 +57,6 @@ company: Robert Half - Agency - Permanent
 location: Swindon
 source: JobG8
 job_id: jobg8-2703292
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Administrator Part Time
-company: Keko Personnel Limited - Agency - Permanent
-location: Swindon
-source: JobG8
-job_id: jobg8-23643_225930173
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Collections Analyst / Credit Controller
-company: Quality Start - Agency - Contract
-location: Swindon
-source: JobG8
-job_id: jobg8-23643_225525171
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Collections Analyst / Credit Controller
-company: Quality Start - Agency - Contract
-location: Swindon
-source: JobG8
-job_id: jobg8-23643_225525172
 reason: Exact approved Swindon workplace.
 ---
 
@@ -136,18 +100,6 @@ reason: Exact approved Swindon workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Purchase Ledger Clerk
-company: Robert Half - Agency - Permanent
-location: Swindon
-source: JobG8
-job_id: jobg8-2588384
-reason: Exact approved Swindon workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Receptionist
 company: New Court Surgery
 location: Swindon, SN4 7AX
@@ -180,7 +132,7 @@ job_id: jobg8-23643_225958258
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (35)
+## REVIEW (26)
 
 ---
 action: 
@@ -226,7 +178,7 @@ title: Accounts Senior
 company: Trial Balance Consulting - Agency - Permanent
 location: Wiltshire
 source: JobG8
-job_id: jobg8-2692627
+job_id: jobg8-2727178
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -263,30 +215,6 @@ company: Preshute Church of England Primary School
 location: Marlborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-administrator-preshute-church-of-england-primary-school
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator (6 week internship)
-company: M Group
-location: melksham
-source: WhatJobs
-job_id: whatjobs-6c80466c4f549435d7191f7d139936700a86a27be91ddd90abe81d8ea649233b
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Aftersales Customer Support Advisor
-company: The Solution Auto - Agency - Permanent
-location: Salisbury
-source: JobG8
-job_id: jobg8-23643_225937456
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -335,18 +263,6 @@ company: Reed - Agency - Permanent
 location: Trowbridge
 source: JobG8
 job_id: jobg8-2717089
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Irecruit4
-location: devizes
-source: WhatJobs
-job_id: whatjobs-2970464e8ab971ca5b9f6526bf713faf1d486172090aff469eee9cffc6eb69b7
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -414,18 +330,6 @@ reason: No approved Swindon employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Legal Secretary (commercial property)
-company: Thrive Group - Agency - Permanent
-location: Chippenham
-source: JobG8
-job_id: jobg8-23643_225935982
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Administrator
 company: Bechtle UK - Company - Permanent
 location: Wiltshire
@@ -486,35 +390,11 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: Private Client Paralegal
-company: Thrive Group - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-23643_225945571
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Progress Coach and Interventions Administrator
 company: St Laurence School
 location: Bradford-on-Avon
 source: Teaching Vacancies
 job_id: teaching-vacancies-progress-coach-and-interventions-administrator
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist - Part time
-company: Thrive Group - Agency - Permanent
-location: Chippenham
-source: JobG8
-job_id: jobg8-23643_225945568
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -558,47 +438,11 @@ reason: The stated location is broader or less specific than the approved Swindo
 action: 
 decision: review
 automatic_decision: review
-title: Service Advisor
-company: Thrive Group - Agency - Permanent
-location: Corsham
-source: JobG8
-job_id: jobg8-23643_225945440
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Urgent Care Coordinator(Non clinical) - Chippenham (OOH, Weekend & Overnight shifts, up to 30hrs/wk)
 company: HealthHero - Agency - Permanent
 location: Wiltshire
 source: JobG8
 job_id: jobg8-2657710
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Warranty Administrator
-company: Thrive Group - Agency - Permanent
-location: Trowbridge
-source: JobG8
-job_id: jobg8-23643_225945439
-reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Wellbeing Coordinator
-company: Caring Homes Group - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-2590550
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 

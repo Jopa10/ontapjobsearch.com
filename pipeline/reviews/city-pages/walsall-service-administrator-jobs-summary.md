@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 42
+- automatic review: 36
 - automatic exclude: 0
 - effective include: 2
-- effective review: 42
+- effective review: 36
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: jobg8-23643_225949872
 reason: Exact approved Walsall workplace.
 ---
 
-## REVIEW (42)
+## REVIEW (36)
 
 ---
 action: 
@@ -94,7 +94,7 @@ title: Accounts Payable Clerk - temp
 company: Gleeson Recruitment Group - Agency - Permanent
 location: West Midlands
 source: JobG8
-job_id: jobg8-2693709
+job_id: jobg8-2727991
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -119,18 +119,6 @@ company: Rekroot - Agency - Permanent
 location: Dudley
 source: JobG8
 job_id: jobg8-2721316
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Admin Officer - Wolverhampton
-company: Equitas Group - Agency - Permanent
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-23643_225928591
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -282,18 +270,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: CAD Administrator
-company: Conrad Consulting Ltd - Agency - Permanent
-location: Kingswinford
-source: JobG8
-job_id: jobg8-23643_225934339
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Controller
 company: Morson Edge - Agency - Permanent
 location: Wolverhampton
@@ -354,30 +330,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: GP Receptionist
-company: Cannock Road Medical Practice
-location: Wolverhampton, WV11 2RF
-source: NHS Jobs
-job_id: nhs-5800424
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: HR Officer - Wolverhampton
-company: Equitas Group - Agency - Permanent
-location: Wolverhampton
-source: JobG8
-job_id: jobg8-23643_225928593
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Immediate Start Accounts Assistant
 company: Mitchell Adam - Agency - Permanent
 location: Dudley
@@ -402,18 +354,6 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Medical Receptionist / Admin
-company: Swanpool Medical Centre
-location: Tipton, DY4 0SZ
-source: NHS Jobs
-job_id: nhs-5806781
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Operations Assistant
 company: Reed - Agency - Permanent
 location: Wolverhampton
@@ -431,6 +371,18 @@ company: Wolverhampton Girls' High School
 location: Wolverhampton
 source: Teaching Vacancies
 job_id: teaching-vacancies-pastoral-admin-assistant-wolverhampton-girls-high-school-wolverhampton-west-midlands
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Practice Receptionist
+company: Whitmore Reans Health Centre
+location: Wolverhampton, WV6 0QL
+source: NHS Jobs
+job_id: nhs-5812745
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -466,7 +418,7 @@ title: Purchase Ledger Clerk
 company: Reed - Agency - Permanent
 location: Dudley
 source: JobG8
-job_id: jobg8-2697876
+job_id: jobg8-2725758
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -486,35 +438,11 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Sales Administrator
-company: Trinity Commercial - Agency - Contract
-location: Dudley
-source: JobG8
-job_id: jobg8-23643_225938812
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Senior Receptionist
 company: Bean Medical Practice
 location: West Bromwich, B71 3AS
 source: NHS Jobs
 job_id: nhs-5807780
-reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Co-Ordinator
-company: Black Cat Recruitment Ltd - Agency - Permanent
-location: Wednesbury
-source: JobG8
-job_id: jobg8-23643_225936003
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

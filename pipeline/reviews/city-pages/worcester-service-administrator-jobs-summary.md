@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 11
+- automatic review: 10
 - automatic exclude: 0
 - effective include: 2
-- effective review: 11
+- effective review: 10
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: jobg8-2695306
 reason: Exact approved Worcester workplace.
 ---
 
-## REVIEW (11)
+## REVIEW (10)
 
 ---
 action: 
@@ -155,18 +155,6 @@ company: Elysium Healthcare
 location: Redditch, B975PD
 source: NHS Jobs
 job_id: nhs-5806492
-reason: No exact Worcester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: School Administrator
-company: Smile Education Recruitment - Agency - Temporary
-location: Worcestershire
-source: JobG8
-job_id: jobg8-23643_225939988
 reason: No exact Worcester workplace matched; local geographic review is required.
 ---
 

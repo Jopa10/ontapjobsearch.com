@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 20
+- automatic review: 15
 - automatic exclude: 0
 - effective include: 0
-- effective review: 20
+- effective review: 15
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (20)
+## REVIEW (15)
 
 ---
 action: 
@@ -67,34 +67,10 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Payable Administrator
-company: Douglas & Grahame
-location: carrickfergus
-source: WhatJobs
-job_id: whatjobs-a73e3f4c797aeb60bc0a31c521840250ee0461b64e654bc94a162f938408142a
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Administrator
 company: Douglas & Grahame - Agency - Temporary
 location: Carrickfergus
 source: JobG8
 job_id: jobg8-108477409
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: CBSbutler Holdings Limited trading as CBSbutler - Agency - Contract
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225935446
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -119,18 +95,6 @@ company: Rise Technical Recruitment - Agency - Permanent
 location: Antrim
 source: JobG8
 job_id: jobg8-23643_225941970
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant Accountant
-company: Reed - Agency - Permanent
-location: Ballymena
-source: JobG8
-job_id: jobg8-2695435
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -186,18 +150,6 @@ reason: No exact Newtownabbey workplace matched; local geographic review is requ
 action: 
 decision: review
 automatic_decision: review
-title: Legal Billing Assistant
-company: Fieldfisher - Agency - Permanent
-location: Belfast
-source: JobG8
-job_id: jobg8-2708144
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Office Assistant - Part time
 company: Affinity People - Agency - Permanent
 location: Belfast
@@ -227,18 +179,6 @@ company: Morson Edge - Agency - Permanent
 location: Belfast
 source: JobG8
 job_id: jobg8-2691576
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Inventum Group (Formally Wells Tobias) - Agency - Temporary
-location: Belfast
-source: JobG8
-job_id: jobg8-23643_225929613
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

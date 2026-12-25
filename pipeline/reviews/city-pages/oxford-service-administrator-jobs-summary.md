@@ -4,7 +4,7 @@
 - Live route: `/oxford/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 19
-- automatic exclude: 35
-- effective include: 11
-- effective review: 19
-- effective exclude: 35
+- automatic include: 9
+- automatic review: 18
+- automatic exclude: 33
+- effective include: 9
+- effective review: 18
+- effective exclude: 33
 
-## INCLUDE (11)
+## INCLUDE (9)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: In2 Consult - Agency - Permanent
 location: Oxford
 source: JobG8
 job_id: jobg8-2723151
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant Patient Pathway Administrator
-company: Oxford University Hospitals NHS Foundation Trust
-location: Oxford, OX3 9DU
-source: NHS Jobs
-job_id: nhs-5786627
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -144,19 +132,7 @@ job_id: nhs-5796563
 reason: Approved conservative Oxford launch catchment.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Web and Communications Manager
-company: Merton College
-location: oxford
-source: WhatJobs
-job_id: whatjobs-ab5aa394e23dfcb1e14af1f8d58a5fd01cd51584285ab69f39aa7f434fddd2ab
-reason: Approved conservative Oxford launch catchment.
----
-
-## REVIEW (19)
+## REVIEW (18)
 
 ---
 action: 
@@ -178,7 +154,7 @@ title: Accounts Receivable Officer
 company: Robert Half - Agency - Permanent
 location: Thame
 source: JobG8
-job_id: jobg8-2693291
+job_id: jobg8-2727770
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -238,7 +214,7 @@ title: Finance Assistant
 company: Morson Edge - Agency - Permanent
 location: Harwell
 source: JobG8
-job_id: jobg8-2693289
+job_id: jobg8-2727767
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -251,18 +227,6 @@ company: The Employment Network - Agency - Permanent
 location: Kidlington
 source: JobG8
 job_id: jobg8-2723163
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Assistant R
-company: Morson Edge - Agency - Contract
-location: Harwell
-source: JobG8
-job_id: jobg8-23643_225927999
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -307,10 +271,10 @@ action:
 decision: review
 automatic_decision: review
 title: QHSF Administrator
-company: Pertemps Reading
-location: wallingford
-source: WhatJobs
-job_id: whatjobs-4bf9b1fc96cdb9b921c7c6fe40714b36249275d011c44cb0465ca73bf5de7727
+company: Reading Industrial Pertemps - Agency - Permanent
+location: Wallingford
+source: JobG8
+job_id: jobg8-2659791
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -318,11 +282,11 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: QHSF Administrator
-company: Reading Industrial Pertemps - Agency - Permanent
-location: Wallingford
-source: JobG8
-job_id: jobg8-2659791
+title: Receptionist/Administrator
+company: Oxford Health NHS Trust
+location: Witney, OX28 6JJ
+source: NHS Jobs
+job_id: nhs-5811317
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -366,11 +330,11 @@ reason: No approved Oxford catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Temporary Customer Relationship Administrator
-company: Planet Recruitment - Agency - Temporary
-location: Didcot
-source: JobG8
-job_id: jobg8-23643_225943486
+title: Ward Clerk
+company: Oxford Health NHS Trust
+location: Witney, OX28 1HL
+source: NHS Jobs
+job_id: nhs-5811682
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -386,7 +350,7 @@ job_id: jobg8-2696042
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (35)
+## EXCLUDE (33)
 
 ---
 action: 
@@ -512,11 +476,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Digital Marketing Executive, Meta Ads, Google Ads, Oxford, COR7681
-company: Corriculo Ltd - Agency - Permanent
+title: Digital Communications Officer
+company: International Mission To Jewish People - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2712210
+job_id: jobg8-2723411
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -524,11 +488,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Events & Marketing Executive
-company: Headliners Recruitment - Agency - Permanent
+title: Digital Marketing Executive, Meta Ads, Google Ads, Oxford, COR7681
+company: Corriculo Ltd - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2587645
+job_id: jobg8-2712210
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -776,34 +740,10 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Service Advisor (Premium Brand)
-company: Performance Resourcing - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-23643_225932925
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Temporary Customer Administrator
 company: Berry Recruitment - Agency - Temporary
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-23643_225948263
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Timesheet Administrator
-company: Robert Half - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2589463
 reason: Broad county location; not Oxford-city evidence.
 ---

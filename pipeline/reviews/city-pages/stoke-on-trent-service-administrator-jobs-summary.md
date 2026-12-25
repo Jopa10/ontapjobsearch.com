@@ -4,8 +4,8 @@
 - Live route: `/stoke-on-trent/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 5
-- Threshold currently met: yes
+- Effective included jobs: 3
+- Threshold currently met: no
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
-- automatic review: 32
+- automatic include: 3
+- automatic review: 27
 - automatic exclude: 0
-- effective include: 5
-- effective review: 32
+- effective include: 3
+- effective review: 27
 - effective exclude: 0
 
-## INCLUDE (5)
+## INCLUDE (3)
 
 ---
 action: 
@@ -40,35 +40,11 @@ reason: Exact approved Stoke-on-trent workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Business Administrator
-company: Forrest Recruitment - Agency - Permanent
-location: Stoke-On-Trent
+title: New Business Sales Executive
+company: HR Careers & Nationwide Recruitment Service Ltd - Agency - Permanent
+location: Stoke-on-trent
 source: JobG8
-job_id: jobg8-23643_225937904
-reason: Exact approved Stoke-on-trent workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Executive Assistant & HR Administrator
-company: Seymour John Ltd - Agency - Permanent
-location: Stoke-On-Trent
-source: JobG8
-job_id: jobg8-23643_225933332
-reason: Exact approved Stoke-on-trent workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Medical Receptionist/Administrator
-company: Talke Clinic
-location: Stoke-on-trent, ST7 1QQ
-source: NHS Jobs
-job_id: nhs-5791169
+job_id: jobg8-108479914
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
@@ -84,7 +60,7 @@ job_id: nhs-5805870
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
-## REVIEW (32)
+## REVIEW (27)
 
 ---
 action: 
@@ -95,18 +71,6 @@ company: Adecco - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-2710039
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: accounts admin
-company: Siamo Recruitment a division of Siamo Group - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-23643_225935952
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -142,7 +106,7 @@ title: Accounts Assistant
 company: Blusource - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2691047
+job_id: jobg8-2725318
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -310,7 +274,7 @@ title: Finance Officer
 company: Trinity House Group - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2692344
+job_id: jobg8-2726972
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -323,18 +287,6 @@ company: Mitchell Adam - Agency - Permanent
 location: Staffordshire
 source: JobG8
 job_id: jobg8-2655263
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Insolvency Case Administrator
-company: Bell Cornwall Recruitment - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-23643_225937176
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -403,18 +355,6 @@ action:
 decision: review
 automatic_decision: review
 title: Service Advisor
-company: Perfect Placement - Agency - Permanent
-location: Staffordshire
-source: JobG8
-job_id: jobg8-23643_225919075
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
 company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
@@ -443,30 +383,6 @@ company: North Staffordshire Combined Healthcare Trust
 location: Stoke on Trent, ST6 5UD
 source: NHS Jobs
 job_id: nhs-5809801
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Warehouse Admin
-company: Supreme Recruitment Services Limited - Agency - Temporary
-location: Staffordshire
-source: JobG8
-job_id: jobg8-23643_225874434
-reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Workflow Administrator
-company: Aldergate Medical Practice
-location: Tamworth, B79 8BH
-source: NHS Jobs
-job_id: nhs-5725342
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
