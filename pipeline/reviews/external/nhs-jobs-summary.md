@@ -2,11 +2,11 @@
 
 review_date: 2026-12-25
 
-- Open Administrative & Clerical rows reviewed: 2319
+- Open Administrative & Clerical rows reviewed: 2317
 - Auto/remembered selected: 348
 - Selected HC Tier A: 177
 - Selected HC Tier B: 171
-- POSS awaiting decision: 1850
+- POSS awaiting decision: 1848
 - Excluded: 0
 - HARD_PASS: 121
 
@@ -573,7 +573,7 @@ employer: Manchester University NHS Foundation Trust
 region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00496
-factual_fingerprint: bde2ec536831c61ca7cf0b5851d9e03bd70dfb7718f413969993294ef0879874
+factual_fingerprint: 3c718fb20dc5fcabb1bf67a4d5c9d65a4b0a04606a1f411934ce9a0288a225ce
 ---
 
 ---
@@ -585,7 +585,7 @@ employer: Manchester University NHS Foundation Trust
 region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9349-26-00495
-factual_fingerprint: fd673e42fb7a9b4109ec61ec903b6c9a3572a921ceecb4b52da8eb7c0bba8221
+factual_fingerprint: 1681d1ed6978fa7952aeaadbfd2a0afdbe46474dd6f535d576f98a7c1b27b6ef
 ---
 
 ---
@@ -3166,18 +3166,6 @@ region: Leicestershire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9358-26-00101
 factual_fingerprint: b4f80d34c2ddc9588c942a9ac89dfe7ccec2f3843a1e9a79b53b05b6c59ba629
----
-
----
-action:
-POSS | NHS Jobs | — | Tooting, SW17 0QT | £34186.00 to £37389.00 | Bowel Cancer Screening Administrator
-source_job_id: 5809123
-title: Bowel Cancer Screening Administrator
-employer: St George's University Hospitals NHS Foundation Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9200-26-00123
-factual_fingerprint: 9447b3137e265fe444ba3e9626eb30c9749f37fed74b44b6ff2d7e3fc6fabf35
 ---
 
 ---
@@ -5866,18 +5854,6 @@ region: Yorkshire - West
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9298-26-00184
 factual_fingerprint: 54098001ae22a7b6f7a9fa891c3a733b9bb3a293a1190d3a775b1b9b8aa21d1c
----
-
----
-action:
-POSS | NHS Jobs | — | Pembury, TN24QJ | £25272.00 | Admin Support Clerk
-source_job_id: 5805408
-title: Admin Support Clerk
-employer: Maidstone and Tunbridge Wells NHS Trust
-region: 
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9359-26-00043
-factual_fingerprint: 838f340122b2c6858817e311726e69aa16af7ae34ec7c6d78eac7117e8aa505f
 ---
 
 ---
