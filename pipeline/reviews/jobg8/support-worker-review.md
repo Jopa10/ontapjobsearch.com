@@ -1,6 +1,6 @@
 # Support-worker manual review
 
-feed_date: 2026-12-24
+feed_date: 2026-12-25
 
 Edit only the `action:` line in each block:
 
@@ -10,12 +10,6 @@ Edit only the `action:` line in each block:
 - Manual edits are matched by `job_id`.
 
 ## WEST YORKSHIRE — SELECTED
-
----
-action:
-SELECTED | Yorkshire - West | Bradford | £12.71 - £17.16 per hour (Negotiable) | Support Worker
-job_id: 23643_225933292
----
 
 ---
 action:
@@ -105,26 +99,8 @@ job_id: 23643_225946628
 
 ---
 action:
-SELECTED | North East - Tyneside, Wearside & Northumberland | Washington | £14.5 per hour | Night Care Assistant
-job_id: 23643_225801182
----
-
----
-action:
-SELECTED | North East - Tyneside, Wearside & Northumberland | Bedlington | £14.21 per hour | Regional Care Assistant
-job_id: 23643_225941151
----
-
----
-action:
 SELECTED | North East - Tyneside, Wearside & Northumberland | Corbridge | £14.27 per hour | Healthcare Assistant
 job_id: 23643_225943251
----
-
----
-action:
-SELECTED | North East - Tyneside, Wearside & Northumberland | Corbridge | £14.27 per hour | Healthcare Assistant
-job_id: 2693858
 ---
 
 ---
@@ -133,13 +109,13 @@ SELECTED | North East - Tyneside, Wearside & Northumberland | Newcastle Upon Tyn
 job_id: 2635056
 ---
 
-## NORTH EAST - COUNTY DURHAM & DARLINGTON/HARTLEPOOL — SELECTED
-
 ---
 action:
-SELECTED | North East - County Durham & Darlington/Hartlepool | County Durham | £14.21 per hour | Regional Care Assistant
-job_id: 23643_225943924
+SELECTED | North East - Tyneside, Wearside & Northumberland | Corbridge | £14.27 per hour | Healthcare Assistant
+job_id: 2728051
 ---
+
+## NORTH EAST - COUNTY DURHAM & DARLINGTON/HARTLEPOOL — SELECTED
 
 ---
 action:
@@ -151,37 +127,15 @@ job_id: 108489778
 
 ---
 action:
-POSS - NE - Tyneside/Wearside/N'land | North East - Tyneside, Wearside & Northumberland | Washington | £15.40 per hour | Relief Worker - Care Assistant
-job_id: 2704511
----
-
----
-action:
 POSS - NE - Tyneside/Wearside/N'land | North East - Tyneside, Wearside & Northumberland | South Shields | £92.5 - £120 per hour | Learning Support Assistant
 job_id: 23643_225944355
 ---
 
 ## NORTH EAST - COUNTY DURHAM & DARLINGTON/HARTLEPOOL — POSSIBLES
 
----
-action:
-POSS - NE - Co Durham & Dar/Htlpl | North East - County Durham & Darlington/Hartlepool | Darlington | £15.58 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225912672
----
+_No jobs in this group._
 
 ## SUSSEX — SELECTED
-
----
-action:
-SELECTED | Sussex | Hastings | £15 - £21 per hour | Support Worker
-job_id: 23643_225877481
----
-
----
-action:
-SELECTED | Sussex | Brighton | £15 - £21 per hour | Support Worker
-job_id: 23643_225877502
----
 
 ---
 action:
@@ -193,12 +147,6 @@ job_id: 23643_225467693
 action:
 SELECTED | Sussex | Hove | £13.45 - £14.75 per hour | Female Community Care Assistant
 job_id: 23643_225883715
----
-
----
-action:
-SELECTED | Sussex | Sussex | £14.79 per hour | Care Assistant - Care Home
-job_id: 23643_225884536
 ---
 
 ---
@@ -293,12 +241,6 @@ job_id: 23643_225938815
 
 ---
 action:
-SELECTED | Sussex | Sussex | £14.5 per hour | Night Care Assistant
-job_id: 23643_225938103
----
-
----
-action:
 SELECTED | Sussex | Worthing | £17 - £17.5 per hour | Paediatric Care Assistant - Complex Care
 job_id: 23643_225943315
 ---
@@ -307,36 +249,6 @@ job_id: 23643_225943315
 action:
 SELECTED | Sussex | Sussex | £12.21 - £13.5 per hour | Support Worker
 job_id: 23643_225943726
----
-
----
-action:
-SELECTED | Sussex | Hailsham | £13.82 - £17.29 per hour | Residential Support Worker - Children's Residential Home
-job_id: 23643_225949876
----
-
----
-action:
-SELECTED | Sussex | Uckfield | £13.82 - £17.29 per hour | Residential Support Worker - Children's Residential Home
-job_id: 23643_225949877
----
-
----
-action:
-SELECTED | Sussex | Hastings | £13.82 - £17.29 per hour | Residential Support Worker - Children's Residential Home
-job_id: 23643_225949878
----
-
----
-action:
-SELECTED | Sussex | Battle | £13.82 - £17.29 per hour | Residential Support Worker - Children's Residential Home
-job_id: 23643_225949879
----
-
----
-action:
-SELECTED | Sussex | Southwick | £13.21 per hour | Care Assistant - Care Home
-job_id: 23643_225949776
 ---
 
 ---
@@ -365,20 +277,8 @@ job_id: 2556053
 
 ---
 action:
-SELECTED | Sussex | Brighton | £15 - £18 per hour | Agency Family Support Worker/Brighton/GBP15-18p/h
-job_id: 23643_225872270
----
-
----
-action:
 SELECTED | Sussex | Sussex | £13 - £13.5 per hour | Support Worker / Care Assistant
 job_id: 23643_225959396
----
-
----
-action:
-SELECTED | Sussex | Peacehaven | £12.71 - £17.1 per hour | Rehabilitation Support Worker
-job_id: 23643_225872245
 ---
 
 ---
@@ -395,8 +295,14 @@ job_id: 2718866
 
 ---
 action:
-SELECTED | Sussex | Brighton | £15 - £18 per hour | Agency Family Support Worker/ Eastbourne/GBP15-18 p/h
-job_id: 23643_225874618
+SELECTED | Sussex | Hastings | £15 - £21 per hour | Support Worker
+job_id: 23643_225877481
+---
+
+---
+action:
+SELECTED | Sussex | Brighton | £15 - £21 per hour | Support Worker
+job_id: 23643_225877502
 ---
 
 ## SUSSEX — POSSIBLES
@@ -443,30 +349,6 @@ job_id: 2583364
 action:
 SELECTED | Hampshire | Winchester | £13 - £13.15 per hour | Specialist Care Support Worker
 job_id: 108454840
----
-
----
-action:
-SELECTED | Hampshire | Waterlooville | £13 - £13.2 per hour | Healthcare Assistant
-job_id: 23643_225933738
----
-
----
-action:
-SELECTED | Hampshire | Fareham | £26000 - £28000 per year | Post 16 Support worker
-job_id: 23643_225938565
----
-
----
-action:
-SELECTED | Hampshire | Hampshire | £13.79 per hour | Night Care Assistant
-job_id: 23643_225889369
----
-
----
-action:
-SELECTED | Hampshire | Hampshire | £15.35 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225889368
 ---
 
 ---
@@ -525,8 +407,14 @@ job_id: 2608530
 
 ---
 action:
-SELECTED | Hampshire | Tadley | £25740 per year | Support Worker
-job_id: 108481419
+SELECTED | Hampshire | Tadley | £27456 per year | Waking Night Support Worker
+job_id: 108481452
+---
+
+---
+action:
+SELECTED | Hampshire | Andover | £13.06 per hour | Support Worker - Full Time
+job_id: 108488780
 ---
 
 ## HAMPSHIRE — POSSIBLES
@@ -538,18 +426,6 @@ job_id: 2578659
 ---
 
 ## BERKSHIRE — SELECTED
-
----
-action:
-SELECTED | Berkshire | Slough | £83 - £100 per daily | Youth Support Worker - Slough
-job_id: 23643_225928687
----
-
----
-action:
-SELECTED | Berkshire | Wokingham | £14.8 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225935263
----
 
 ---
 action:
@@ -633,12 +509,6 @@ job_id: 23643_225473061
 
 ---
 action:
-POSS - BERKSHIRE | Berkshire | Berkshire | £17.5 per hour | Learning Support Assistant
-job_id: 23643_225936495
----
-
----
-action:
 POSS - BERKSHIRE | Berkshire | Maidenhead | £22225 - £23795 per year | Learning Support Assistant
 job_id: 23643_225945684
 ---
@@ -659,18 +529,6 @@ job_id: 108458879
 
 ---
 action:
-SELECTED | Dorset | Poole | £27800 per year | Night Support Worker
-job_id: 23643_225935907
----
-
----
-action:
-SELECTED | Dorset | Poole | £27800 per year | Offender Support Worker
-job_id: 23643_225935936
----
-
----
-action:
 SELECTED | Dorset | Dorset | £13.15 per hour | Support Worker
 job_id: 23643_225661054
 ---
@@ -681,6 +539,18 @@ SELECTED | Dorset | Christchurch | £12.71 per hour | Care Assistant
 job_id: 2601498
 ---
 
+---
+action:
+SELECTED | Dorset | Dorchester | £13999 per year | Weekend Domestic Care Assistant
+job_id: 108476043
+---
+
+---
+action:
+SELECTED | Dorset | Bournemouth | £12.79 - £14.5 per hour | Residential Childcare Support Worker
+job_id: 108473406
+---
+
 ## DORSET — POSSIBLES
 
 _No jobs in this group._
@@ -689,77 +559,11 @@ _No jobs in this group._
 
 ---
 action:
-SELECTED | Essex | Rayleigh | £12.85 - £17.5 per hour | Support Worker
-job_id: 23643_225934038
----
-
----
-action:
-SELECTED | Essex | Colchester | £12.85 - £17.5 per hour | Support Worker
-job_id: 23643_225934002
----
-
----
-action:
-SELECTED | Essex | Clacton-on-sea | £12.85 - £17.5 per hour | Support Worker
-job_id: 23643_225933633
----
-
----
-action:
-SELECTED | Essex | Colchester | £12.85 - £17.5 per hour | Youth Support Worker
-job_id: 23643_225934137
----
-
----
-action:
-SELECTED | Essex | Clacton-on-sea | £12.85 - £17.5 per hour | Youth Support Worker
-job_id: 23643_225934260
----
-
----
-action:
-SELECTED | Essex | Tiptree | £28392 - £33025 per year | Children'S Residential Support Worker
-job_id: 23643_224867152
----
-
----
-action:
-SELECTED | Essex | Essex | £28392 - £33025 per year | Children's Residential Support Worker
-job_id: 23643_225769389
----
-
----
-action:
 SELECTED | Essex | Harlow | £13 - £17 per hour | Support Worker
 job_id: 23643_225950635
 ---
 
----
-action:
-SELECTED | Essex | Braintree | £24853 per year | Support Worker (Braintree)
-job_id: 108489551
----
-
 ## ESSEX — POSSIBLES
-
----
-action:
-POSS - ESSEX | Essex | Colchester | £16 per hour | Support Worker
-job_id: 23643_225934266
----
-
----
-action:
-POSS - ESSEX | Essex | Colchester | £95 - £110 per daily | Learning Support Assistant
-job_id: 2575991
----
-
----
-action:
-POSS - ESSEX | Essex | Epping | £100 - £120 per daily | Learning Support Assistant
-job_id: 23643_225934082
----
 
 ---
 action:
@@ -777,6 +581,12 @@ job_id: 23643_225947889
 action:
 POSS - ESSEX | Essex | Rochford | £93.86 - £99.86 per daily | Learning Support Assistant
 job_id: 23643_225947941
+---
+
+---
+action:
+POSS - ESSEX | Essex | Colchester | £95 - £110 per daily | Learning Support Assistant
+job_id: 2575991
 ---
 
 ## GREATER MANCHESTER - MANCHESTER & SALFORD — SELECTED
@@ -803,12 +613,6 @@ job_id: 2590749
 
 ---
 action:
-POSS - GREATER MANCHESTER - MANCHESTER & SALFORD | Greater Manchester - Manchester & Salford | Salford | £18 - £19 per hour | Young Persons Support Worker
-job_id: 23643_225933604
----
-
----
-action:
 POSS - GREATER MANCHESTER - MANCHESTER & SALFORD | Greater Manchester - Manchester & Salford | Manchester | £100 - £120 per daily (DOE, paid PAYE) | Pastoral Support Worker
 job_id: 23643_225939699
 ---
@@ -823,38 +627,8 @@ job_id: 23643_225948337
 
 ---
 action:
-SELECTED | Kent | Kent | £12.71 - £17.16 per hour (Negotiable) | Support Worker
-job_id: 23643_225933343
----
-
----
-action:
-SELECTED | Kent | Canterbury | £12.71 - £17.16 per hour (Negotiable) | Support Worker
-job_id: 23643_225933334
----
-
----
-action:
-SELECTED | Kent | Canterbury | £26000 - £28000 per year | Post 16 Support worker
-job_id: 23643_225938593
----
-
----
-action:
-SELECTED | Kent | Kent | £15.35 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225897859
----
-
----
-action:
 SELECTED | Kent | Kent | £13.5 - £14 per hour | Community Home Care Worker
 job_id: 23643_225942657
----
-
----
-action:
-SELECTED | Kent | Rochester | £13.21 per hour | Night Care Assistant
-job_id: 23643_225949780
 ---
 
 ---
@@ -874,48 +648,6 @@ job_id: 108490747
 _No jobs in this group._
 
 ## LONDON — SELECTED
-
----
-action:
-SELECTED | London | City | £12.71 - £17.16 per hour (Negotiable) | Support Worker
-job_id: 23643_225933275
----
-
----
-action:
-SELECTED | London | London | £129 per daily | Learning Support Worker
-job_id: 23643_225934648
----
-
----
-action:
-SELECTED | London | City | £13.50 per hour | Children's Residential Support Worker
-job_id: 23643_225936683
----
-
----
-action:
-SELECTED | London | London | £28808 per year | Family Support Worker
-job_id: 23643_225936542
----
-
----
-action:
-SELECTED | London | City | £12.71 - £15 per hour | Support Worker
-job_id: 23643_225842727
----
-
----
-action:
-SELECTED | London | City | £12.71 - £15 per hour | Support Worker
-job_id: 23643_225842753
----
-
----
-action:
-SELECTED | London | City | £15 - £18 per hour | Early Help Support Worker (children, young people & families)
-job_id: 23643_225928376
----
 
 ---
 action:
@@ -1033,12 +765,6 @@ job_id: 2709186
 
 ---
 action:
-SELECTED | London | London | £30,784.00 per annum | Support worker
-job_id: 2715670
----
-
----
-action:
 SELECTED | London | London | £30,784.00 per annum | LSFRC Support Worker
 job_id: 2715651
 ---
@@ -1049,43 +775,13 @@ SELECTED | London | Romford | £90 - £115 per daily | Behaviour Support Assista
 job_id: 2503609
 ---
 
+---
+action:
+SELECTED | London | London | £16.95 per hour | Relief Worker - Care Assistant
+job_id: 2726670
+---
+
 ## LONDON — POSSIBLES
-
----
-action:
-POSS - LONDON | London | London | £38000 - £43000 per year | Personal Assistant to the Executive Team
-job_id: 23643_225937673
----
-
----
-action:
-POSS - LONDON | London | London | £19 per hour | Adults Support Worker
-job_id: 23643_225947721
----
-
----
-action:
-POSS - LONDON | London | City | £27976 per year | Housing Support Worker
-job_id: 23643_225936902
----
-
----
-action:
-POSS - LONDON | London | London | £90 - £100 per daily | Learning Support Assistant
-job_id: 23643_225933348
----
-
----
-action:
-POSS - LONDON | London | London | £114 - £129 per daily | Learning Support Assistant
-job_id: 23643_225934634
----
-
----
-action:
-POSS - LONDON | London | London | £100 - £120 per daily | Learning Support Assistant
-job_id: 23643_225939080
----
 
 ---
 action:
@@ -1197,6 +893,12 @@ SELECTED | Nottinghamshire | Mansfield | £14.56 per hour | Regional Bank Suppor
 job_id: 2687464
 ---
 
+---
+action:
+SELECTED | Nottinghamshire | Newark | £13.15 per hour | Support Worker
+job_id: 2727337
+---
+
 ## NOTTINGHAMSHIRE — POSSIBLES
 
 _No jobs in this group._
@@ -1239,6 +941,12 @@ SELECTED | Oxfordshire | Abingdon | £90 - £100 per daily | Behaviour Support A
 job_id: 2555666
 ---
 
+---
+action:
+SELECTED | Oxfordshire | Oxford | £90 - £110 per daily | Mental Health Assistant - Oxford
+job_id: 108423725
+---
+
 ## OXFORDSHIRE — POSSIBLES
 
 ---
@@ -1248,18 +956,6 @@ job_id: 2555667
 ---
 
 ## SURREY — SELECTED
-
----
-action:
-SELECTED | Surrey | Epsom | £13.5 per hour | Care Assistant - Care Home
-job_id: 23643_225939142
----
-
----
-action:
-SELECTED | Surrey | Surrey | £15.5 per hour | Care Assistant - Bank - Care Home
-job_id: 23643_225883911
----
 
 ---
 action:
@@ -1299,12 +995,6 @@ job_id: 2631426
 
 ---
 action:
-SELECTED | Surrey | Leatherhead | £14.00 per hour | Female Support Worker
-job_id: 2593642
----
-
----
-action:
 SELECTED | Surrey | Caterham | £14.50 per hour | Female Healthcare Assistant
 job_id: 2475473
 ---
@@ -1333,6 +1023,12 @@ SELECTED | Surrey | Guildford | £28,031.56 per annum | Floating Support Worker
 job_id: 2723198
 ---
 
+---
+action:
+SELECTED | Surrey | Cranleigh | £32624 per year | Residential Childcare Support Worker
+job_id: 108489969
+---
+
 ## SURREY — POSSIBLES
 
 ---
@@ -1349,14 +1045,14 @@ job_id: 2649327
 
 ---
 action:
-POSS - SURREY | Surrey | Leatherhead | £23600 - £25272 per year | Learning Support Assistant
-job_id: 2611020
+POSS - SURREY | Surrey | Oxted | £95 - £100 per daily | Learning Support Assistant
+job_id: 2619077
 ---
 
 ---
 action:
-POSS - SURREY | Surrey | Oxted | £95 - £100 per daily | Learning Support Assistant
-job_id: 2619077
+POSS - SURREY | Surrey | Leatherhead | £23600 - £25272 per year | Learning Support Assistant
+job_id: 2611020
 ---
 
 ## WILTSHIRE — SELECTED
@@ -1381,12 +1077,6 @@ job_id: 2629706
 
 ---
 action:
-SELECTED | Wiltshire | Calne | £13.36 per hour | Nights Support Worker
-job_id: 108490423
----
-
----
-action:
 SELECTED | Wiltshire | Trowbridge | £95 - £110 per daily | Child Support Worker - Trowbridge
 job_id: 2607747
 ---
@@ -1405,11 +1095,7 @@ job_id: 2721444
 
 ## WILTSHIRE — POSSIBLES
 
----
-action:
-POSS - WILTSHIRE | Wiltshire | Salisbury | £92.63 - £110 per daily | Learning Support Assistant
-job_id: 23643_225938422
----
+_No jobs in this group._
 
 <!-- ONTAP_PERSISTENT_DECISIONS_V1
 {"decisions":{"05843b40-34ac-40a5-8f4c-e146dd6988e1":{"action":"select","decided_on":"2026-08-14"},"107658496":{"action":"select","decided_on":"2026-08-19","employer":"Priority Recruitment Services","title":"Female Support Worker","town":"Sussex"},"107699707":{"action":"select","decided_on":"2026-08-26","employer":"Paragon Home Healthcare","title":"Day Care Assistant","town":"London"},"107728647":{"action":"select","decided_on":"2026-08-26","employer":"Routes Healthcare (North)","title":"Complex Care Assistant","town":"Yorkshire"},"107728806":{"action":"select","decided_on":"2026-08-27","employer":"Routes Healthcare (North)","title":"Complex Care Assistant","town":"Yorkshire"},"107751768":{"action":"select","decided_on":"2026-08-14"},"107751975":{"action":"select","decided_on":"2026-08-15","employer":"Ask Jules","title":"Care Assistant to a Psychology University Student","town":"London"},"107769225":{"action":"select","decided_on":"2026-08-15","employer":"Ask Jules","title":"Live-in Care Assistant for a Business and Management Graduate","town":"Surrey"},"107797487":{"action":"select","decided_on":"2026-09-10","employer":"Ask Jules","title":"Live-In Personal Care Assistants for a University Student in Leeds","town":"Yorkshire"},"107823167":{"action":"select","decided_on":"2026-08-26","employer":"Ask Jules","title":"Live-in Personal Care Assistant History & Politics Student","town":"Middlesex"},"107832011":{"action":"exclude","decided_on":"2026-08-21","employer":"Medgen Ltd","title":"Mental Health Support Worker","town":"Wiltshire"},"107837858":{"action":"select","decided_on":"2026-09-24","employer":"Advantage Angels Ltd","title":"Healthcare Assistant","town":"Oxfordshire"},"107840646":{"action":"exclude","decided_on":"2026-08-27","employer":"Ask Jules","title":"Live in Care Assistant to 3rd year Biology Uni Student","town":"Oxfordshire"},"107840835":{"action":"exclude","decided_on":"2026-09-24","employer":"Advantage Angels Ltd","title":"Healthcare Assistant - Travelling Role","town":"Surrey"},"107854069":{"action":"select","decided_on":"2026-08-26","employer":"Superior Healthcare","title":"Complex Care Assistant","town":"Sussex"},"107854750":{"action":"select","decided_on":"2026-09-24","employer":"Advantage Angels Ltd","title":"Healthcare Assistant","town":"Kent"},"107856243":{"action":"select","decided_on":"2026-09-24","employer":"Advantage Angels Ltd","title":"Healthcare Assistant","town":"Isle of Wight"},"107856311":{"action":"select","decided_on":"2026-09-24","employer":"Advantage Angels Ltd","title":"Healthcare Assistant","town":"Yorkshire"},"107863056":{"action":"select","decided_on":"2026-09-24","employer":"Advantage Angels Ltd","title":"Healthcare Assistant","town":"Sussex"},"107879735":{"action":"select","decided_on":"2026-09-26","employer":"Advantage Angels Ltd","title":"Healthcare Assistant","town":"Wiltshire"},"107900179":{"action":"select","decided_on":"2026-08-27","employer":"Ask Jules","title":"Personal Care Assistant to a Business Management graduate","town":"Surrey"},"107949996":{"action":"exclude","decided_on":"2026-09-17","employer":"Niyaa People","title":"Housing Support Officer","town":"Wiltshire"},"107964852":{"action":"select","decided_on":"2026-10-06","employer":"Ask Jules","title":"Personal Assistant to an Adult at Home Salisbury","town":"Wiltshire"},"107978779":{"action":"select","decided_on":"2026-09-19","employer":"Active Care Group","title":"Support Worker Waking Nights","town":"Wiltshire"},"107983453":{"action":"select","decided_on":"2026-10-06","employer":"Ask Jules","title":"Hourly Care Assistant for a Physically Disabled Adult- Salisbury","town":"Wiltshire"},"108024728":{"action":"select","decided_on":"2026-09-26","employer":"Advantage Angels Ltd","title":"Healthcare Assistant","town":"Sussex"},"108025922":{"action":"exclude","decided_on":"2026-09-26","employer":"Medgen Ltd","title":"Mental Health Support Worker","town":"Wiltshire"},"1401784261":{"action":"select","decided_on":"2026-08-14"},"1401784339":{"action":"exclude","decided_on":"2026-08-30","employer":"Hampshire County Council","title":"Care Assistant (Older Adults)","town":"Hampshire"},"1401784414":{"action":"exclude","decided_on":"2026-08-30","employer":"Hampshire County Council","title":"Children's Home Support Worker","town":"Hampshire"},"1401784888":{"action":"select","decided_on":"2026-09-03","employer":"Hampshire County Council","title":"Support Worker (Out of Hours)","town":"Hampshire"},"1401784900":{"action":"select","decided_on":"2026-09-03","employer":"Hampshire County Council","title":"Secure Children's Home Support Worker","town":"Hampshire"},"1401785505":{"action":"select","decided_on":"2026-09-26","employer":"Hampshire County Council","title":"Children's Home Support Worker","town":"Hampshire"},"1401785578":{"action":"select","decided_on":"2026-09-30","employer":"Hampshire County Council","title":"Secure Children's Home Support Worker","town":"Hampshire"},"1401785747":{"action":"exclude","decided_on":"2026-10-08","employer":"Hampshire County Council","title":"Fostering Support Worker","town":"Hampshire"},"1401785773":{"action":"select","decided_on":"2026-10-20","employer":"Hampshire County Council","title":"Children's Home Support Worker","town":"Hampshire"},"1401786041":{"action":"select","decided_on":"2026-10-25","employer":"Hampshire County Council","title":"Child and Family Support Worker","town":"Hampshire"},"1785507":{"action":"select","decided_on":"2026-08-25","employer":"Reed","title":"Communication Support Worker","town":"Surrey"},"1785508":{"action":"select","decided_on":"2026-08-25","employer":"Reed","title":"Communication Support Worker","town":"Surrey"},"1786559":{"action":"exclude","decided_on":"2026-08-25","employer":"RMS Recruitment Ltd","title":"Temp Personal Assistant","town":"London"},"1820000":{"action":"select","decided_on":"2026-09-22","employer":"QUALITEACH EDUCATION GROUP LTD","title":"Learning Support Assistant","town":"London"},"1823089":{"action":"select","decided_on":"2026-09-22","employer":"Reeson Education","title":"Learning Support Assistant","town":"London"},"1834903":{"action":"select","decided_on":"2026-09-08","employer":"Remedy Recruitment Group","title":"Family Support Worker","town":"London"},"1843702":{"action":"select","decided_on":"2026-09-08","employer":"Office Angels","title":"Personal Assistant/ FOH - Graduate","town":"London"},"1873145":{"action":"exclude","decided_on":"2026-09-09","employer":"Engage Education","title":"Bank Staff Complex Needs Support Worker","town":"Yorkshire"},"1875238":{"action":"select","decided_on":"2026-09-22","employer":"Prospero Teaching","title":"Learning Support Assistant","town":"Hampshire"},"1881025":{"action":"select","decided_on":"2026-09-22","employer":"Academics","title":"Pastoral Support Worker","town":"Wiltshire"},"1939256":{"action":"select","decided_on":"2026-09-22","employer":"Randstad Care","title":"Care Home Support Worker - &;23p/h","town":"Tyne And Wear"},"1961257":{"action":"select","decided_on":"2026-09-19","employer":"LB Barking and Dagenham","title":"Early Language & Communication Support Worker","town":"Essex"},"1986485":{"action":"select","decided_on":"2026-10-06","employer":"The Care Collection","title":"Home Care Assistant","town":"Yorkshire"},"2022335":{"action":"select","decided_on":"2026-09-26","employer":"Long Term Futures","title":"Learning Support Assistant","town":"London"},"2028441":{"action":"select","decided_on":"2026-09-26","employer":"Reeson Education","title":"Learning Support Assistant","town":"London"},"2041406":{"action":"select","decided_on":"2026-10-06","employer":"Remedy Recruitment Group","title":"Family Support Worker","town":"London"},"2041628":{"action":"select","decided_on":"2026-10-06","employer":"QUALITEACH EDUCATION GROUP LTD","title":"Learning Support Assistant","town":"London"},"2044237":{"action":"select","decided_on":"2026-10-06","employer":"TLTP Education","title":"Learning Support Assistant","town":"London"},"2044609":{"action":"select","decided_on":"2026-10-06","employer":"Reed","title":"Learning Support Assistant","town":"Middlesex"},"2045863":{"action":"select","decided_on":"2026-10-06","employer":"TLTP Education","title":"Pastoral Support Worker","town":"Middlesex"},"2048175":{"action":"select","decided_on":"2026-10-06","employer":"Reed","title":"Learning Support Assistant","town":"Kent"},"2048687":{"action":"select","decided_on":"2026-10-06","employer":"Veritas Education Recruitment Ltd","title":"Learning Support Assistant","town":"Essex"},"2049697":{"action":"select","decided_on":"2026-09-05","employer":"First Choice Selection Services","title":"Children's Residential Support Worker - Belfast","town":"Belfast"},"2052552":{"action":"select","decided_on":"2026-09-12","employer":"First Choice Selection Services","title":"Support Worker - Belfast","town":"Belfast"},"2055208":{"action":"select","decided_on":"2026-10-06","employer":"The Supply Register Ltd","title":"Learning Support Assistant","town":"Tyne And Wear"},"2058341":{"action":"select","decided_on":"2026-10-06","employer":"Swalcliffe Park School","title":"Learning Support Assistant","town":"Oxfordshire"},"2071005":{"action":"exclude","decided_on":"2026-10-06","employer":"Engage Education","title":"Behaviour Support Worker","town":"Yorkshire"},"2075798":{"action":"select","decided_on":"2026-10-06","employer":"Remedy Recruitment Group","title":"Learning Support Assistant","town":"London"},"23643_221016439":{"action":"select","decided_on":"2026-10-20","employer":"Kenwood Recruitment Solutions Ltd","title":"Housing Support Worker","town":"Birmingham"},"23643_224986550":{"action":"select","decided_on":"2026-09-05","employer":"Ashberry Recruitment","title":"Housing Support Worker","town":"Manchester"},"23643_225046457":{"action":"select","decided_on":"2026-10-20","employer":"CareStaff 24","title":"Homecare Support Worker (Domiciliary Care)","town":"Sussex"},"23643_225134809":{"action":"select","decided_on":"2026-08-18","employer":"opal carers ltd","title":"Support Care Workers - Camberley","town":"Surrey"},"23643_225493355":{"action":"select","decided_on":"2026-08-14"},"23643_225519021":{"action":"exclude","decided_on":"2026-08-30","employer":"Reed Specialist Recruitment","title":"Housing Support Worker","town":"Yorkshire"},"23643_225534852":{"action":"select","decided_on":"2026-09-03","employer":"Town & Country Housing Group","title":"Housing Support Worker (Casual)","town":"Kent"},"23643_225550189":{"action":"select","decided_on":"2026-10-20","employer":"Newcross Healthcare","title":"Support Worker","town":"Wiltshire"},"23643_225550225":{"action":"select","decided_on":"2026-10-20","employer":"Newcross Healthcare","title":"Care Assistant","town":"Wiltshire"},"23643_225572316":{"action":"select","decided_on":"2026-09-05","employer":"Supporting Futures Consulting Ltd","title":"Reconnect+ Support Worker","town":"London"},"23643_225574825":{"action":"select","decided_on":"2026-09-08","employer":"Philosophy Education","title":"Learning Support Worker","town":"London"},"23643_225630640":{"action":"exclude","decided_on":"2026-10-20","employer":"BDS (Northern) Limited","title":"Housing Support Worker","town":"Yorkshire"},"23643_225639600":{"action":"exclude","decided_on":"2026-10-20","employer":"Red Sector Recruitment Limited","title":"Recovery Worker","town":"Sussex"},"23643_225640721":{"action":"exclude","decided_on":"2026-10-20","employer":"Language Business","title":"Italian speaking Personal Assistant to CEO","town":"London"},"23643_225655669":{"action":"select","decided_on":"2026-10-20","employer":"Nurseplus UK Ltd","title":"Children's Support Worker","town":"Sussex"},"23643_225660074":{"action":"select","decided_on":"2026-10-20","employer":"Remedy Education","title":"Family Support Worker","town":"London"},"23643_225660582":{"action":"select","decided_on":"2026-10-20","employer":"TeacherActive","title":"Learning Support Assistant","town":"Wiltshire"},"23643_225665294":{"action":"select","decided_on":"2026-10-20","employer":"Michael Page","title":"6 Month FTC Personal Assistant","town":"Sussex"},"23643_225675058":{"action":"exclude","decided_on":"2026-10-20","employer":"BDS (Northern) Limited","title":"Housing Support Worker","town":"County Durham"},"23643_225678003":{"action":"select","decided_on":"2026-10-20","employer":"Nurseplus UK Ltd","title":"Healthcare Assistant","town":"Sussex"},"23643_225686112":{"action":"select","decided_on":"2026-10-20","employer":"Alpesh Patel","title":"Complex Care Support Worker - Child","town":"Birmingham"},"23643_225686534":{"action":"exclude","decided_on":"2026-10-20","employer":"Hamilton Woods","title":"Housing Support Officer","town":"London"},"23643_225710192":{"action":"select","decided_on":"2026-10-20","employer":"Barchester Healthcare","title":"Care Assistant - Bank - Care Home","town":"Wiltshire"},"23643_225710763":{"action":"select","decided_on":"2026-10-20","employer":"Aster Group","title":"Night Care Assistant","town":"London"},"23643_225712948":{"action":"select","decided_on":"2026-10-25","employer":"HR 4 Case Management","title":"Female Bank Rehabilitation Support Worker","town":"Cumbria"},"23643_225713768":{"action":"select","decided_on":"2026-10-20","employer":"Barchester Healthcare","title":"Care Assistant - Bank - Care Home","town":"Wiltshire"},"23643_225715163":{"action":"select","decided_on":"2026-10-20","employer":"CER Education Recruitment","title":"Learning Support Assistant","town":"London"},"23643_225720618":{"action":"exclude","decided_on":"2026-10-20","employer":"Red Sector Recruitment Limited","title":"Recovery Worker","town":"Nottinghamshire"},"23643_225720631":{"action":"exclude","decided_on":"2026-10-20","employer":"Red Sector Recruitment Limited","title":"Recovery Worker","town":"Swindon"},"23643_225721722":{"action":"select","decided_on":"2026-10-20","employer":"Office Angels","title":"Temporary Personal Assistant/ Relief Receptionist","town":"London"},"23643_225724515":{"action":"select","decided_on":"2026-10-20","employer":"Nurseplus UK Ltd","title":"Support Worker","town":"Sussex"},"23643_225732489":{"action":"exclude","decided_on":"2026-10-20","employer":"Hatched Recruitment Group","title":"Housing Support Officer","town":"Yorkshire"},"23643_225733726":{"action":"exclude","decided_on":"2026-10-20","employer":"4Recruitment Services","title":"Housing Support Worker","town":"Yorkshire"},"23643_225734849":{"action":"exclude","decided_on":"2026-10-20","employer":"Red Sector Recruitment Limited","title":"Recovery Worker","town":"Yorkshire"},"23643_225734860":{"action":"exclude","decided_on":"2026-10-20","employer":"Red Sector Recruitment Limited","title":"Recovery Worker","town":"Yorkshire"},"23643_225734874":{"action":"exclude","decided_on":"2026-10-20","employer":"Red Sector Recruitment Limited","title":"Recovery Worker","town":"Sheffield"},"23643_225735003":{"action":"exclude","decided_on":"2026-10-20","employer":"Care4ocus","title":"Complex care worker","town":"London"},"23643_225735406":{"action":"select","decided_on":"2026-10-20","employer":"Avon Search & Selection","title":"Healthcare Assistant","town":"Yorkshire"},"23643_225736598":{"action":"select","decided_on":"2026-10-20","employer":"Reeson Education","title":"Learning Support Assistant","town":"London"},"23643_225762327":{"action":"select","decided_on":"2026-10-26","employer":"Homecare First","title":"Care Support Worker","town":"Hertfordshire"},"58c3e926-cf9b-4aae-a931-e1c867a7b221":{"action":"select","decided_on":"2026-08-14"},"61318ff3-8530-4604-9b2f-3445400107a3":{"action":"exclude","decided_on":"2026-08-18","employer":"Love Success Recruitment","title":"Permanent Part-time Private Personal Assistant - Cotswolds","town":"Wiltshire"},"62ac8011-cb52-461e-bd72-7273b61cb640":{"action":"select","decided_on":"2026-08-14"},"b0026c42-2444-46d8-8c8d-840b9df2e664":{"action":"exclude","decided_on":"2026-08-15","employer":"Dovetail & Slate","title":"Communication Support Worker","town":"London"},"dfd8c7b5-d8b9-4691-9c8d-2e2ebc1ab1e7":{"action":"select","decided_on":"2026-08-14"}},"version":1}
