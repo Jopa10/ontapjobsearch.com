@@ -1,7 +1,7 @@
 # VONNE ETL proof-of-concept review
 
-review_date: 2026-12-24
-review_fingerprint: aa4f5d1f7780898ca83055f3431caa6952a174977ab51c05fde3b79f82d8fe84
+review_date: 2026-12-25
+review_fingerprint: 5306877df66db88228491c47c27d9a619855e1bcdea508ef3e1e8d24b87005b2
 
 This implementation is review-only. It has no approved-JSON or publishing mode.
 
@@ -10,9 +10,9 @@ Edit only the `action:` line in editable blocks:
 - `action: exclude` rejects a POSS vacancy or removes an HC vacancy.
 - Actions are remembered while the same vacancy review facts remain unchanged; this review still does not publish anything.
 
-Run generated: 2026-12-24T14:15:18+00:00
+Run generated: 2026-12-25T14:12:19+00:00
 Listing input: https://www.vonne.org.uk/vonne-jobs
-JobG8 comparison rows: 672
+JobG8 comparison rows: 662
 Approved NEJobs comparison rows: 0
 
 ## Funnel
@@ -28,10 +28,10 @@ Approved NEJobs comparison rows: 0
 
 ## Outcomes
 - HC: 1
-- POSS: 3
-- HARD_PASS: 9
+- POSS: 4
+- HARD_PASS: 8
 - Final selected after remembered/manual actions: 1
-- Final POSS awaiting decision: 3
+- Final POSS awaiting decision: 4
 - Manually excluded: 0
 ## Detail diagnostics
 - No unresolved detail-page failures.
@@ -53,6 +53,19 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173869
 ---
 ## POSS — choose SELECT or EXCLUDE
 
+---
+action:
+POSS | North East - County Durham & Darlington/Hartlepool | Durham | £30,150 Pro Rata | Key Support Worker
+employer: Hummingbird Key Support Worker
+closing_date: 06 January 2027
+geography: CONFIRMED — location: exact area
+reason: possible cross-source duplicate requires review
+source: VONNE
+tracking_key: vonne-173879
+vacancy_fingerprint: 4f9c410495f28b81a216c22f8a1b65892b81a0216983437aafc51be661a206b4
+source_job_id: 173879
+source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173879
+---
 ---
 action:
 POSS | North East - County Durham & Darlington/Hartlepool | Flexible | £ Per Annum | Macmillan Welfare Benefits Adviser
@@ -102,7 +115,6 @@ source_url: https://www.vonne.org.uk/vonne-jobs-details?cid=173876
 - [eBay Sales Assistant (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173872) — insufficient service-admin evidence.
 - [English Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173859) — insufficient service-admin evidence.
 - [Independent Advocate](https://www.vonne.org.uk/vonne-jobs-details?cid=173863) — insufficient service-admin evidence.
-- [Key Support Worker](https://www.vonne.org.uk/vonne-jobs-details?cid=173879) — out-of-scope VONNE occupation.
 - [Maths Functional Skills Tutor (Maternity Cover)](https://www.vonne.org.uk/vonne-jobs-details?cid=173858) — insufficient service-admin evidence.
 - [Outreach Worker (Part Time)](https://www.vonne.org.uk/vonne-jobs-details?cid=173881) — out-of-scope VONNE occupation.
 - [Senior Business and Finance manager](https://www.vonne.org.uk/vonne-jobs-details?cid=173882) — out-of-scope VONNE occupation.
