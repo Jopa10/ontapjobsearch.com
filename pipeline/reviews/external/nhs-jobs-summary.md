@@ -2,11 +2,11 @@
 
 review_date: 2026-12-25
 
-- Open Administrative & Clerical rows reviewed: 2322
+- Open Administrative & Clerical rows reviewed: 2319
 - Auto/remembered selected: 348
 - Selected HC Tier A: 177
 - Selected HC Tier B: 171
-- POSS awaiting decision: 1853
+- POSS awaiting decision: 1850
 - Excluded: 0
 - HARD_PASS: 121
 
@@ -5402,18 +5402,6 @@ factual_fingerprint: b3960ef2b3dc87920ade16cb1f5323f7a0d6e57eb547fbc37f49468150e
 
 ---
 action:
-POSS | NHS Jobs | Berkshire | Reading, RG30 4SH | £28392.00 to £31157.00 | Business Support and Finance Administrator
-source_job_id: 5806240
-title: Business Support and Finance Administrator
-employer: Berkshire Healthcare Foundation Trust
-region: Berkshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9371-26-00102
-factual_fingerprint: a0eb090f93f1d6e3318e261fa34d02bec3cdad2212ea8bb3db2c58fc960fa30a
----
-
----
-action:
 POSS | NHS Jobs | London | London, N2 8BG | £35000.00 to £45000.00 | Senior Operations Manager
 source_job_id: 5804828
 title: Senior Operations Manager
@@ -8846,18 +8834,6 @@ factual_fingerprint: 5cbcd63c0ab8205ed85ce4477dfcec3f93e28eee48837fa3eee0c42f4c4
 
 ---
 action:
-POSS | NHS Jobs | London | London, N19 5NF | £31554.00 to £33270.00 | Senior/Dispatch Porter
-source_job_id: 5799794
-title: Senior/Dispatch Porter
-employer: Whittington Hospital NHS Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9220-26-00080
-factual_fingerprint: 0b0ade7fbede178557853b198818ce5c494b98377038cde1d934ad65185d352d
----
-
----
-action:
 POSS | NHS Jobs | Gloucestershire | Gloucester, GL2 9QJ | £31049.00 to £37796.00 | County Business Manager - Gloucestershire
 source_job_id: 5801153
 title: County Business Manager - Gloucestershire
@@ -9106,18 +9082,6 @@ region: Worcestershire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9365-26-00071
 factual_fingerprint: 45118a480aeef4f5ad33aa2fb595964badd4a01800df75a73337e720892f5fa9
----
-
----
-action:
-POSS | NHS Jobs | West Midlands - Coventry & Warwickshire | Nuneaton, CV10 7DJ | £28392.00 to £31157.00 | MDT Coordinator
-source_job_id: 5800604
-title: MDT Coordinator
-employer: George Eliot Hospital NHS Trust
-region: West Midlands - Coventry & Warwickshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9230-26-00037
-factual_fingerprint: 51488f058dec86140fb5eaabf314405f89a55ac8c9aafd5c34df4e75095cda04
 ---
 
 ---
