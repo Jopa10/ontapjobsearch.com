@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Sussex
 
-review_date: 2026-12-24
-review_fingerprint: 656d813dd09a887ac0a7de38710ab49ced125ef4b52d057cae40902527da5b22
-routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
+review_date: 2026-12-25
+review_fingerprint: fa84ea76cb6591769fd76688476aae541f13e504f210754993d32584d22c5e6a
+routing_manifest_sha256: 0a9c955216c464133c5a35a3faa957daabb0b8215b1c0829bf90c9f59ef8e5e0
 ontap_region: Sussex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 8
-- Selected: 4
+- Records: 9
+- Selected: 5
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 3
@@ -34,6 +34,21 @@ factual_fingerprint: e0325f7fb29cef2b412c01a3dbd98a4fdda42e82e3914ea712b578bdae4
 source: Teaching Vacancies
 source_job_id: administration-and-finance-assistant-moulsecoomb-primary-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-and-finance-assistant-moulsecoomb-primary-school
+---
+
+---
+action: 
+SELECTED | Sussex | Worthing, South East, BN14 8AH | £34,761.00 Annually (Actual) | PA to Headteacher
+employer: Bohunt School Worthing
+closing_date: 2027-01-15T12:00:00+00:00
+reason: Clear admin/service title: pa to
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 7fc54fe8ec59fd95882cdc644d80c5f86e611a0356b34d8f0d0d0b2e5aafe671
+source: Teaching Vacancies
+source_job_id: pa-to-headteacher-bohunt-school-worthing
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-headteacher-bohunt-school-worthing
 ---
 
 ---

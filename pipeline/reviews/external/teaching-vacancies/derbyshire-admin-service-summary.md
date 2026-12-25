@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Derbyshire
 
-review_date: 2026-12-24
-review_fingerprint: f0cca12286a73f58bfb76f064531638d34fa926c3f5b21cbb4220c5ea4601f86
-routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
+review_date: 2026-12-25
+review_fingerprint: 03ff9d01653dcb03e9d73fb1361076844cd8a1afeb37975a49b9161221dcb223
+routing_manifest_sha256: 0a9c955216c464133c5a35a3faa957daabb0b8215b1c0829bf90c9f59ef8e5e0
 ontap_region: Derbyshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,8 +14,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 18
-- Selected: 7
-- POSS awaiting decision: 3
+- Selected: 8
+- POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 8
 
@@ -79,6 +79,21 @@ factual_fingerprint: 376644d3c35a54d030668efbb321cf97c12cbe7653a0fafd39c6d5e0cbe
 source: Teaching Vacancies
 source_job_id: pa-to-the-headteacher-city-of-derby-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/pa-to-the-headteacher-city-of-derby-academy
+---
+
+---
+action: 
+SELECTED | Derbyshire | Chesterfield, East Midlands, S43 4QG | £22,853.00 - £23,958.00 Annually (Actual) Grade 2: £22,853 - £23,958 actual salary per annum pro rata (£26,016 - £27,274 FTE) | Receptionist
+employer: Heritage High School
+closing_date: 2027-01-10T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 6de8f987c9681eea9eec50cb9bfc07067842982775ebbb0dad70f1627cf2bdc2
+source: Teaching Vacancies
+source_job_id: receptionist-41f9c8ed-0d69-4731-9489-804cfc4ff094
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-41f9c8ed-0d69-4731-9489-804cfc4ff094
 ---
 
 ---
@@ -156,21 +171,6 @@ factual_fingerprint: 16352c30b93fedf7e5b694dc70d6fd08c020448a1f68b27cf30ee399af7
 source: Teaching Vacancies
 source_job_id: inclusion-assistant-re-advertisement
 source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusion-assistant-re-advertisement
----
-
----
-action: 
-POSS | Derbyshire | Chesterfield, East Midlands, S43 4QG | £22,853.00 - £23,958.00 Annually (Actual) Grade 2: £22,853 - £23,958 actual salary per annum pro rata (£26,016 - £27,274 FTE) | Receptionist
-employer: Heritage High School
-closing_date: 2027-01-10T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 6de8f987c9681eea9eec50cb9bfc07067842982775ebbb0dad70f1627cf2bdc2
-source: Teaching Vacancies
-source_job_id: receptionist-41f9c8ed-0d69-4731-9489-804cfc4ff094
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-41f9c8ed-0d69-4731-9489-804cfc4ff094
 ---
 
 ## EXCLUDED BY REVIEW

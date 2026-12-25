@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Hampshire
 
-review_date: 2026-12-24
-review_fingerprint: b1d2e8d570ae5167fd3aa6914fb96a82573a08738c4716375e23cba1630dc511
-routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
+review_date: 2026-12-25
+review_fingerprint: 2c148361f7a3de0fbb34c251d1daddbf94e6d0b6c6058a83d99f053ff27f74ac
+routing_manifest_sha256: 0a9c955216c464133c5a35a3faa957daabb0b8215b1c0829bf90c9f59ef8e5e0
 ontap_region: Hampshire
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 7
+- Records: 15
+- Selected: 6
 - POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 8
@@ -34,21 +34,6 @@ factual_fingerprint: 809efe7701efe5cdd1052c9a006575d30767d086ad29e780ed7b5e3c9af
 source: Teaching Vacancies
 source_job_id: admin-assistant-bordon-infant-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-bordon-infant-school
----
-
----
-action: 
-SELECTED | Hampshire | Portsmouth, South East, PO2 7BJ | £8,829.09 Annually (Actual) | Administrative Assistant
-employer: The Flying Bull Academy
-closing_date: 2026-12-24T23:59:00+00:00
-reason: Clear admin/service title: administrative assistant
-jobg8_check: NO_MATCH
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: f7330b0350afbaad051cbb724657d94b0271ee8731ff570617d78fbac3fbaeb7
-source: Teaching Vacancies
-source_job_id: administrative-assistant-the-flying-bull-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrative-assistant-the-flying-bull-academy
 ---
 
 ---

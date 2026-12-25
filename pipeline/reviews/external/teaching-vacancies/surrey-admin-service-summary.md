@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Surrey
 
-review_date: 2026-12-24
+review_date: 2026-12-25
 review_fingerprint: 739026eeef09b9ccdff9057c8ac98a25af8024c7661502a9c77ce99a1a2eb128
-routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
+routing_manifest_sha256: 0a9c955216c464133c5a35a3faa957daabb0b8215b1c0829bf90c9f59ef8e5e0
 ontap_region: Surrey
 slice_category: admin_service
 slice_status: LIVE

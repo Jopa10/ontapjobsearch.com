@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - East
 
-review_date: 2026-12-24
+review_date: 2026-12-25
 review_fingerprint: 70196769142d7b7b41adfb21e6f6e96b36dfa0b3878971438d117eb3bc0e50ab
-routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
+routing_manifest_sha256: 0a9c955216c464133c5a35a3faa957daabb0b8215b1c0829bf90c9f59ef8e5e0
 ontap_region: Yorkshire - East
 slice_category: admin_service
 slice_status: LIVE

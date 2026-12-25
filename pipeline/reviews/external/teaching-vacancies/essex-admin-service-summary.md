@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Essex
 
-review_date: 2026-12-24
-review_fingerprint: a3e6882686de7781e7f7f9accdbcc82be3e6884022338beea1a754919af5154f
-routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
+review_date: 2026-12-25
+review_fingerprint: 36ae17ad0342e7286b7654a8a41a3f28d6a20e4e979a4a9cde88eec4b9580817
+routing_manifest_sha256: 0a9c955216c464133c5a35a3faa957daabb0b8215b1c0829bf90c9f59ef8e5e0
 ontap_region: Essex
 slice_category: admin_service
 slice_status: LIVE
@@ -13,13 +13,28 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 16
-- Selected: 3
-- POSS awaiting decision: 2
+- Records: 15
+- Selected: 4
+- POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 11
+- Hard pass: 10
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Essex | Grays, East of England, RM16 2SS | £17,477.00 - £18,934.00 Annually (Actual) | Administration Assistant
+employer: Deneholm Primary School
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administration assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 881378b7b7d913fa3a3986570360d2e6735ff39b64dcaa0bc029ed2c8cf1665a
+source: Teaching Vacancies
+source_job_id: administration-assistant-deneholm-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-deneholm-primary-school
+---
 
 ---
 action: 
@@ -70,21 +85,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-to
 
 ---
 action: 
-POSS | Essex | Grays, East of England, RM16 2SS | £17,477.00 - £18,934.00 Annually (Actual) | Administration Assistant
-employer: Deneholm Primary School
-closing_date: 2027-01-04T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 881378b7b7d913fa3a3986570360d2e6735ff39b64dcaa0bc029ed2c8cf1665a
-source: Teaching Vacancies
-source_job_id: administration-assistant-deneholm-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administration-assistant-deneholm-primary-school
----
-
----
-action: 
 POSS | Essex | Brentwood, CM13 2HG | £29,361.00 - £30,776.00 Annually (FTE) | Operational Support Assistant
 employer: Discovery Educational Trust
 closing_date: 2027-01-08T12:00:00+00:00
@@ -107,7 +107,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/operational-support-a
 - [Attendance and Inclusion Administration Assistant](https://teaching-vacancies.service.gov.uk/jobs/attendance-and-inclusion-administration-assistant) — Insufficient admin/service evidence.
 - [Business Manager](https://teaching-vacancies.service.gov.uk/jobs/business-manager-bournemouth-park-academy) — Excluded senior/management title.
 - [Exams Assistant](https://teaching-vacancies.service.gov.uk/jobs/exams-assistant-belfairs-academy) — Insufficient admin/service evidence.
-- [Finance Business Partner](https://teaching-vacancies.service.gov.uk/jobs/finance-business-partner-bmat-education-harlow-not-recorded) — Salary over £50k.
 - [Head of People and HR](https://teaching-vacancies.service.gov.uk/jobs/head-of-people-and-hr-tenacitas-trust) — Excluded senior/management title.
 - [HR Manager (fixed term contract from 01.04.27)](https://teaching-vacancies.service.gov.uk/jobs/hr-manager-fixed-term-contract-from-01-04-27-southend-high-school-for-boys) — Excluded senior/management title.
 - [Senior HR Officer](https://teaching-vacancies.service.gov.uk/jobs/senior-hr-officer-plume-school-maldon-essex) — Excluded senior/management title.

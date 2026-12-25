@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-24
-review_fingerprint: ad94bfc9db8441e1fe7136ceb6b726f7a257cfd9c65e7f57a38eadb46d3f45ba
-routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
+review_date: 2026-12-25
+review_fingerprint: ae5688ce65a877a1e7c721b85cdefaace2bbe0504e06898e42af3f54afcf3d16
+routing_manifest_sha256: 0a9c955216c464133c5a35a3faa957daabb0b8215b1c0829bf90c9f59ef8e5e0
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE
@@ -14,12 +14,27 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 66
-- Selected: 25
-- POSS awaiting decision: 9
+- Selected: 29
+- POSS awaiting decision: 5
 - Excluded: 0
 - Hard pass: 32
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Yorkshire - West | Dewsbury, Yorkshire and the Humber, WF12 0HE | £20,222.00 - £20,543.00 Annually (Actual) Band C SCP 5-6 | Admin Assistant
+employer: Thornhill Community Academy, A Share Academy
+closing_date: 2027-01-06T23:59:00+00:00
+reason: Clear admin/service title: admin assistant
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 28e69e200a684245ec78c48ea9772088c873ed735373ae2635ee63cf5a14d1fb
+source: Teaching Vacancies
+source_job_id: admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
+source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
+---
 
 ---
 action: 
@@ -323,6 +338,51 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/personal-assistant-pa
 
 ---
 action: 
+SELECTED | Yorkshire - West | Wakefield, Yorkshire and the Humber, WF1 2DH | £28,316 to £29,754 | Receptionist
+employer: Heart of Yorkshire Education Group
+closing_date: 2027-01-08T23:59:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 38b6191b82a2cfe967511bb43fe22f16a1995c46100bf7026fa62afe15e67537
+source: Teaching Vacancies
+source_job_id: receptionist-heart-of-yorkshire-education-group
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-heart-of-yorkshire-education-group
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS6 2LG | £22,951.00 - £23,684.00 Annually (Actual) 37 hours per week, term time only plus 10 days | Receptionist
+employer: Leeds City Academy
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 82d58efd63eb103be10fb8252b67765922e45f747bc361bab14b27f15c85ea85
+source: Teaching Vacancies
+source_job_id: receptionist-leeds-city-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-leeds-city-academy
+---
+
+---
+action: 
+SELECTED | Yorkshire - West | Halifax, Yorkshire and the Humber, HX2 0BA | £23,479.00 - £23,852.00 Annually (FTE) | Receptionist
+employer: The Halifax Academy
+closing_date: 2027-01-05T12:00:00+00:00
+reason: Owner-approved reception/finance role within salary limit
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: NEW_REVIEW
+factual_fingerprint: 03a1985ea3314a1e36325d1b78cabfb04932d5ef623a79020a63a9c5ee03511a
+source: Teaching Vacancies
+source_job_id: receptionist-the-halifax-academy
+source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-halifax-academy
+---
+
+---
+action: 
 SELECTED | Yorkshire - West | Leeds, Yorkshire and the Humber, LS1 5AS | Salary: A1-A3 (SCP 1-4) £25,291 - £26,016 Actual Salary: £22,868 - £23,523 | Receptionist & Administration Support
 employer: Leeds Mathematics School
 closing_date: 2027-12-17T15:00:00+00:00
@@ -400,21 +460,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/school-administrator-
 
 ---
 action: 
-POSS | Yorkshire - West | Dewsbury, Yorkshire and the Humber, WF12 0HE | £20,222.00 - £20,543.00 Annually (Actual) Band C SCP 5-6 | Admin Assistant
-employer: Thornhill Community Academy, A Share Academy
-closing_date: 2027-01-06T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 28e69e200a684245ec78c48ea9772088c873ed735373ae2635ee63cf5a14d1fb
-source: Teaching Vacancies
-source_job_id: admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
-source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-thornhill-community-academy-a-share-academy-dewsbury
----
-
----
-action: 
 POSS | Yorkshire - West | Halifax, Yorkshire and the Humber, HX2 0BA | £24,231.00 - £25,828.00 Annually (Actual) Scale 4, SCP 7-11 (FTE £27,274 - £29,071), Term Time Plus 10 Days, 37 Hours Per Week | Administrator
 employer: The Halifax Academy
 closing_date: 2027-01-04T09:00:00+00:00
@@ -471,51 +516,6 @@ factual_fingerprint: be8452f02411a2fd056f2f32b214d8dcd4df2cceb9d35de92b892cb4e0f
 source: Teaching Vacancies
 source_job_id: governance-professional-x2-job-share
 source_url: https://teaching-vacancies.service.gov.uk/jobs/governance-professional-x2-job-share
----
-
----
-action: 
-POSS | Yorkshire - West | Wakefield, Yorkshire and the Humber, WF1 2DH | £28,316 to £29,754 | Receptionist
-employer: Heart of Yorkshire Education Group
-closing_date: 2027-01-08T23:59:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 38b6191b82a2cfe967511bb43fe22f16a1995c46100bf7026fa62afe15e67537
-source: Teaching Vacancies
-source_job_id: receptionist-heart-of-yorkshire-education-group
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-heart-of-yorkshire-education-group
----
-
----
-action: 
-POSS | Yorkshire - West | Leeds, Yorkshire and the Humber, LS6 2LG | £22,951.00 - £23,684.00 Annually (Actual) 37 hours per week, term time only plus 10 days | Receptionist
-employer: Leeds City Academy
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 82d58efd63eb103be10fb8252b67765922e45f747bc361bab14b27f15c85ea85
-source: Teaching Vacancies
-source_job_id: receptionist-leeds-city-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-leeds-city-academy
----
-
----
-action: 
-POSS | Yorkshire - West | Halifax, Yorkshire and the Humber, HX2 0BA | £23,479.00 - £23,852.00 Annually (FTE) | Receptionist
-employer: The Halifax Academy
-closing_date: 2027-01-05T12:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: NEW_REVIEW
-factual_fingerprint: 03a1985ea3314a1e36325d1b78cabfb04932d5ef623a79020a63a9c5ee03511a
-source: Teaching Vacancies
-source_job_id: receptionist-the-halifax-academy
-source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-the-halifax-academy
 ---
 
 ---

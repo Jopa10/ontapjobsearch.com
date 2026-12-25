@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Northamptonshire
 
-review_date: 2026-12-24
-review_fingerprint: 93d35f12d47dd0a8b73dc2a8660f620af87d3f8d0d337fa6ba76f80105ffa207
-routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
+review_date: 2026-12-25
+review_fingerprint: 401f33901c33a9b01f10cfe2f62d7ca1148b8c560c1633bb167daef33cba8261
+routing_manifest_sha256: 0a9c955216c464133c5a35a3faa957daabb0b8215b1c0829bf90c9f59ef8e5e0
 ontap_region: Northamptonshire
 slice_category: admin_service
 slice_status: LIVE
@@ -14,12 +14,27 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 ## Counts
 
 - Records: 16
-- Selected: 3
-- POSS awaiting decision: 2
+- Selected: 4
+- POSS awaiting decision: 1
 - Excluded: 0
 - Hard pass: 11
 
 ## SELECTED
+
+---
+action: 
+SELECTED | Northamptonshire | Kettering, East Midlands, NN14 1HD | £26,846.00 - £27,274.00 Annually (FTE) Will be pro-rata | Administrator
+employer: Isham Church of England Primary School
+closing_date: 2027-01-04T09:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: 9508885b8dc8416b40296e4328ca82f7073dbff1a4e51a6e651d33949b264e24
+source: Teaching Vacancies
+source_job_id: administrator-isham-church-of-england-primary-school
+source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-isham-church-of-england-primary-school
+---
 
 ---
 action: 
@@ -67,21 +82,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/send-administrator-mo
 ---
 
 ## POSS — choose SELECT or EXCLUDE
-
----
-action: 
-POSS | Northamptonshire | Kettering, East Midlands, NN14 1HD | £26,846.00 - £27,274.00 Annually (FTE) Will be pro-rata | Administrator
-employer: Isham Church of England Primary School
-closing_date: 2027-01-04T09:00:00+00:00
-reason: Possible JobG8 duplicate requires review
-jobg8_check: POSSIBLE_DUPLICATE
-slice_status: LIVE
-migration_status: 
-factual_fingerprint: 9508885b8dc8416b40296e4328ca82f7073dbff1a4e51a6e651d33949b264e24
-source: Teaching Vacancies
-source_job_id: administrator-isham-church-of-england-primary-school
-source_url: https://teaching-vacancies.service.gov.uk/jobs/administrator-isham-church-of-england-primary-school
----
 
 ---
 action: 

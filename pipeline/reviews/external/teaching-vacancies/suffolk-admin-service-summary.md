@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Suffolk
 
-review_date: 2026-12-24
-review_fingerprint: 75e52d9fcb28a47ea59f4056322fc0ae63272d9ff9b8dad31768b54d0b9f2a28
-routing_manifest_sha256: 9d6ebcb97184fdc196d46a28b6acd3c366d16b678cf2ea3a0d11108ddbaa6eb9
+review_date: 2026-12-25
+review_fingerprint: 25df327c9211151a6d7f0a4515efec1e10b122a4ba9800b74fdaf0638c99c35c
+routing_manifest_sha256: 0a9c955216c464133c5a35a3faa957daabb0b8215b1c0829bf90c9f59ef8e5e0
 ontap_region: Suffolk
 slice_category: admin_service
 slice_status: LIVE
@@ -13,8 +13,8 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 14
-- Selected: 5
+- Records: 15
+- Selected: 6
 - POSS awaiting decision: 2
 - Excluded: 0
 - Hard pass: 7
@@ -79,6 +79,21 @@ factual_fingerprint: 9c6e7321e381816af3c36f4152b8bc4b1d37cddff95823df3cd8e9e527a
 source: Teaching Vacancies
 source_job_id: executive-personal-assistant-eastern-education-group-trust-bury-st-edmunds-not-recorded
 source_url: https://teaching-vacancies.service.gov.uk/jobs/executive-personal-assistant-eastern-education-group-trust-bury-st-edmunds-not-recorded
+---
+
+---
+action: 
+SELECTED | Suffolk | Bury St Edmunds, East of England, IP33 3YU | £26,017 - £26,847 per annum (Dependent on qualifications and experience) | Inclusive Learning Administrator
+employer: Abbeygate Sixth Form College
+closing_date: 2027-01-04T08:00:00+00:00
+reason: Clear admin/service title: administrator
+jobg8_check: NO_MATCH
+slice_status: LIVE
+migration_status: 
+factual_fingerprint: e665e112dff82b037db0fe152b4187f9a256ffc86ef07c87beb0cd3018392777
+source: Teaching Vacancies
+source_job_id: inclusive-learning-administrator
+source_url: https://teaching-vacancies.service.gov.uk/jobs/inclusive-learning-administrator
 ---
 
 ---
