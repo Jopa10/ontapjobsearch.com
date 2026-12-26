@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Merseyside - St Helens & Knowsley
 
-review_date: 2026-12-25
+review_date: 2026-12-26
 review_fingerprint: 9233dbaaece8a9389d1b5d312ad13a7a24ba5bc31909e2756317d4cdbaf65ccc
-routing_manifest_sha256: 0a9c955216c464133c5a35a3faa957daabb0b8215b1c0829bf90c9f59ef8e5e0
+routing_manifest_sha256: aca3c723f185ab6958f1cdad5dde982b58cabc2dc3b805d1d62df41ebb31950d
 ontap_region: Merseyside - St Helens & Knowsley
 slice_category: admin_service
 slice_status: LIVE

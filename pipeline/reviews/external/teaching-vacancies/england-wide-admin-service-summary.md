@@ -12,12 +12,12 @@ Edit only the `action:` line in each unresolved block:
 
 ## TOTALS
 
-- All routed roles: **856**
-- REVIEW NOW (LIVE regions): **831**
-- EDITABLE NOW (no remembered action): **831**
+- All routed roles: **858**
+- REVIEW NOW (LIVE regions): **833**
+- EDITABLE NOW (no remembered action): **833**
 - REMEMBERED / RESOLVED: **0**
 - DEFERRED - REGION NOT LIVE: **25**
-- SELECTED: **311**
+- SELECTED: **313**
 - POSS: **72**
 - HARD PASS / EXCLUDED: **448**
 
@@ -461,6 +461,17 @@ reason: Clear admin/service title: admin assistant
 factual_fingerprint: acb8d851439cec83fa35e0906aead300677b835a9055778b861eab69380fe42c
 source_job_id: admin-assistant-adelaide-school
 source_url: https://teaching-vacancies.service.gov.uk/jobs/admin-assistant-adelaide-school
+---
+
+---
+action:
+SELECTED | Cheshire - East | Congleton, North West, CW12 1NT | £19,080.71 - £20,337.88 Annually (Actual) Support \| SCP7 - SCP11 | Pastoral Administrator and Bridge Supervisor
+employer: Eaton Bank Academy
+closing_date: 2027-01-04T08:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: 98fe4ef61f4363c26f4c9d5acaa5b4f45d00be69ed003f0fc7ce4d74160c272c
+source_job_id: pastoral-administrator-and-bridge-supervisor
+source_url: https://teaching-vacancies.service.gov.uk/jobs/pastoral-administrator-and-bridge-supervisor
 ---
 
 ---
@@ -2178,9 +2189,9 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 action:
 POSS | London | London, London, NW6 6HJ | £15,738 - £17,652 Actual per year | Finance Officer (Maternity Cover)
 employer: Ark Franklin Primary Academy
-closing_date: 2027-12-25T14:00:09+00:00
+closing_date: 2027-12-26T13:00:09+00:00
 reason: Part-time finance requires actual earnings/hours and qualification checks
-factual_fingerprint: c8b9c572ae60533c59304a3a6a539c9319ab5286c8a75e9af26aaa6530a4bdb1
+factual_fingerprint: 138a2fb438ae9da34efa383f1cefed275b667b48511c400f94a5830a47c9852c
 source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
 ---
@@ -3200,6 +3211,17 @@ reason: Owner-approved reception/finance role within salary limit
 factual_fingerprint: c87888c79e1194d0a7a3347ae4859e862012e50f4788a96d005ffda691226ac4
 source_job_id: receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
 source_url: https://teaching-vacancies.service.gov.uk/jobs/receptionist-and-administrative-assistant-oakwood-primary-academy-eastbourne-east-sussex
+---
+
+---
+action:
+SELECTED | Sussex | Brighton, South East, BN1 6WQ | £29,636 per annum | Safeguarding Support Administrator
+employer: Varndean College
+closing_date: 2027-01-04T12:00:00+00:00
+reason: Clear admin/service title: administrator
+factual_fingerprint: c41a016ee98d1d3799dc679b7cd326a21c039747d6d6cb5f67d37b192ccf3060
+source_job_id: safeguarding-support-administrator-varndean-college
+source_url: https://teaching-vacancies.service.gov.uk/jobs/safeguarding-support-administrator-varndean-college
 ---
 
 ---
