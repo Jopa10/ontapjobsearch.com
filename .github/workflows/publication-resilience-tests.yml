@@ -1,0 +1,23 @@
+name: Publication resilience regression checks
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/**'
+      - 'scripts/test_publication_resilience.py'
+      - 'database/shadow/harness/publisher-guard-removals*'
+permissions:
+  contents: read
+jobs:
+  workflow-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install PyYAML==6.0.2
+      - run: python scripts/test_publication_resilience.py -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node --test database/shadow/harness/publisher-guard-removals.test.mjs

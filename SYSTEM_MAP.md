@@ -1,11 +1,17 @@
 # Ontap System Map
 
-**Last updated:** 23 December 2026
+**Last updated:** 26 December 2026
 **Status:** Production architecture reconciled on 31 October 2026; activation register updated through 14 December 2026; Neon Preview verification updated through 21 November 2026. Production publishing normally rebuilds from a verified Neon snapshot and can fall back to the committed GitHub files. External service settings and current live deployment require separate verification. The 21 December owner-approved commercial indexing trial replaces the dedicated part-time priority (effective on next verified deployment after merge). The daily Google Job Listing performance capture runs at 18:15 UTC and stores settled URL-level clicks and impressions in Production Neon.
 
 - 21 September 2026 — **Nearby-location analytics now explains incomplete location attempts and reliably measures restored preferences:** client events that occur before GA4 initialises wait for the shared analytics-ready signal instead of being dropped. Unsuccessful geolocation attempts now distinguish unsupported browsers, permission denial, unavailable positions, timeouts and nearby-API failures; manual-town attempts and saved-location refresh failures are measured separately. Existing `saved_location_return` and `saved_location_results_loaded` events remain the proof of remembered-location reuse.
 
 This is the authoritative technical map of the persistent Ontap system. It is organised into five canonical buckets. Facts not verified from the repository are marked `UNKNOWN / NEEDS AUDIT` rather than inferred from chat history.
+
+## Permanent publication resilience principle (owner approved 26 December 2026)
+
+Applies to both Ontap websites: reports, research, analytics, email delivery and diagnostic history may depend on a valid selection or verified publication, but neither selection nor publication may depend on their successful generation, storage or delivery. A diagnostic failure must be visible and independently recoverable without replaying publication. Required feed integrity, approved review decisions, vacancy validation, inventory parity, atomic publication, deployment verification and duplicate-cycle safeguards remain hard gates. Never publish an incomplete or unverified inventory to conceal a failure.
+
+UK implementation: independent JobG8 analytical reports restore the checksum-verified private archive using the exact completed selection commit; no raw feed is uploaded. Missing archives or superseded runs fail/skip reporting only. The verified-pages publisher stages regional, city and approved supplier inventory together and exposes one immutable commit SHA; the orchestrator passes that SHA through Neon or the GitHub-file fallback. Source counts, first-seen ledger and city opportunity history are generated downstream of verified deployment. Neon-specific installation/test failure selects the committed-file fallback, and the exact live SHA is checked before a redundant deployment. Review email follows automatic publish dispatch. Existing selection, salary, WhatJobs, freshness, geographical and commercial policies unchanged. Verify on the next normal daily publication; no same-day replay.
 
 ## Recent canonical changes
 

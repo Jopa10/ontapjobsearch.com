@@ -222,22 +222,33 @@ class LiveJobSourceCounterTests(unittest.TestCase):
                 collect_published_inventory(root / "app")
 
     def test_reports_follow_city_refresh_and_use_one_canonical_inventory(self) -> None:
-        workflow = (Path(__file__).resolve().parents[1] / ".github/workflows/publish-verified-pages.yml").read_text()
+        workflows = Path(__file__).resolve().parents[1] / ".github/workflows"
+        publisher = (workflows / "publish-verified-pages.yml").read_text()
+        reporter = (workflows / "verified-publication-analytical-reports.yml").read_text()
         ordered = [
             "name: Derive and publish city pages",
             "name: Enforce permanent active city pages",
             "name: Enforce JobG8 Accountant exclusion after city-page build",
             "name: Generate the same canonical website inventory",
-            "name: Build private live-job source report",
-            "name: Build daily newly-published job ledger",
-            "name: Commit city-page outputs and reconciled reports",
+            "name: Commit complete verified publication package",
         ]
-        positions = [workflow.index(label) for label in ordered]
+        positions = [publisher.index(label) for label in ordered]
         self.assertEqual(positions, sorted(positions))
-        self.assertEqual(workflow.count("--canonical | tee"), 2)
-        final_commit = workflow[positions[-1]:workflow.index("name: Upload downloadable live-job source report")]
-        self.assertIn('git add -- "$daily_report" "$history_report" "$new_jobs_report" "$first_seen_report"', final_commit)
-        self.assertNotIn("git add -A -- generated", final_commit)
+        self.assertNotIn("Build private live-job source report", publisher)
+        self.assertNotIn("Build daily newly-published job ledger", publisher)
+        ordered_reports = [
+            "Resolve verified deployed inventory",
+            "Generate canonical inventory from the exact deployed package",
+            "Build private live-job source report",
+            "Build daily newly-published job ledger",
+            "Save complete source counts and ledger",
+        ]
+        positions = [reporter.index(label) for label in ordered_reports]
+        self.assertEqual(positions, sorted(positions))
+        self.assertEqual(reporter.count("--canonical | tee"), 2)
+        self.assertNotIn("git add -A -- generated", publisher + reporter)
+        self.assertIn("verified-production-sha", reporter)
+        self.assertIn("git checkout --detach", reporter)
 
     def test_conflicting_sources_for_same_job_id_stop_the_report(self) -> None:
         with tempfile.TemporaryDirectory() as temp:

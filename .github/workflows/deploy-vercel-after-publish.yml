@@ -2,6 +2,11 @@ name: Deploy Ontap production after publish
 
 on:
   workflow_dispatch:
+    inputs:
+      expected_sha:
+        required: false
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -13,6 +18,7 @@ jobs:
     uses: ./.github/workflows/publish-production-from-neon.yml
     with:
       confirm_production_publish: PUBLISH_FROM_NEON
+      expected_sha: ${{ inputs.expected_sha }}
     secrets: inherit
 
   report-production-health:
@@ -41,6 +47,7 @@ jobs:
           retention-days: 7
 
       - name: Open or update stale-production issue
+        continue-on-error: true
         if: ${{ always() && (needs.publish-from-neon.result != 'success' || steps.upload_sha.outcome != 'success') }}
         env:
           GH_TOKEN: ${{ github.token }}
@@ -65,6 +72,7 @@ jobs:
           fi
 
       - name: Close stale-production issue after healthy deploy
+        continue-on-error: true
         if: ${{ always() && needs.publish-from-neon.result == 'success' && steps.upload_sha.outcome == 'success' }}
         env:
           GH_TOKEN: ${{ github.token }}
