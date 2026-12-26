@@ -190,31 +190,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "2698957",
-    "title": "Finance Assistant - PART TIME",
-    "company": "Reed - Agency - Permanent",
-    "location": "Bedfordshire",
-    "region": "Bedfordshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "",
-    "salary_max": "",
-    "salary_text": "£33,000 per year (FTE)",
-    "posted_date": "",
-    "description": "Reed Finance is delighted to be partnering with a respected, values-led organisation to recruit a Part-Time Finance Assistant on a 9-month fixed-term contract to provide maternity cover.\n\nWorking as part of a small and supportive finance team, this role will be responsible for a wide range of transactional finance duties, with a particular focus on supplier invoice processing, purchase ledger management, and Sage 50 accounting.\n\nDuties Include:\n- Processing supplier invoices and maintaining purchase ledger records.\n- Managing supplier queries and reconciling accounts.\n- Posting transactions and maintaining accurate records within Sage 50.\n- Assisting with bank reconciliations and month-end processes.\n- Processing expenses and supporting payment runs.\n- Maintaining finance records and supporting audit requirements.\n- Providing general administrative support to the finance function.\n\nRequirements:\n- Previous experience in a Finance Assistant, Accounts Assistant, or Purchase Ledger role.\n- Strong working knowledge of Sage 50.\n- Experience processing supplier invoices and managing purchase ledger activities.\n- Strong IT skills, including Excel and finance systems.\n- Excellent attention to detail, organisation, and communication skills.\n- Ability to work effectively within a small team environment.\n\nDesirable:\n- Experience within a charity or not-for-profit organisation.\n- AAT qualified or studying towards an accounting qualification.\n\nThe Business:\n\nOur client is a well-established organisation with a strong community focus and a reputation for making a positive impact. They offer a friendly, collaborative culture and the opportunity to contribute to a meaningful cause.\n\nSalary & Benefits:\n- £33,000 FTE (pro rata for 30 hours per week).\n- 9-month fixed-term contract.\n- Part-time position (30 hours per week).\n- Supportive working environment.\n- On-site parking.\n- Opportunity to gain experience within the charitable sector.\n\nI'm keen to speak with Finance Assistants, Accounts Assistants, and Purchase Ledger professionals who are looking for a varied role within a friendly and purpose-driven organisation.\n\nIf this opportunity sounds of interest, please submit your updated CV.",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?7PhVxzLSGdF9HM9lbKb93b6nz700fScMv",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Reed",
-    "advertiser_type": "Agency",
-    "work_pattern": "Part Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "2677511",
     "title": "Senior Credit Controller",
     "company": "Reed - Agency - Permanent",
@@ -505,7 +480,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4183-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4183-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5781333",
@@ -523,7 +502,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0472-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0472-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5784333",
@@ -541,6 +524,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00065",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00065",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
