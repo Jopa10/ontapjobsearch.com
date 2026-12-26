@@ -52,7 +52,7 @@ export default function Page() {
   const latestUpdate = getJobPageStatus(routeKey);
 
   return (
-    <JobSlicePage
+    <JobSlicePage promoteOccupationLinks
       jsonPath={["app", "london", "service-administrator-jobs.json"]}
       region="London"
       title="Admin, Office, Reception and Customer Service Jobs in London"

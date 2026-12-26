@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { buildFinanceTrial } from "../lib/finance-discovery-trial";
 import path from "node:path";
 import { buildPublishedJobSearchData } from "../lib/job-search";
 import { getPublishedCanonicalIds, getPublishedJobs } from "../lib/published-jobs-source";
@@ -32,3 +33,9 @@ fs.writeFileSync(signupJobsTarget, `${JSON.stringify(signupJobs)}\n`, "utf8");
 console.log(`Signup inventory: ${fs.statSync(signupJobsTarget).size} bytes vs ${fs.statSync(publishedJobsTarget).size} bytes full inventory.`);
 fs.writeFileSync(canonicalIdsTarget, `${JSON.stringify(getPublishedCanonicalIds())}\n`, "utf8");
 console.log(`Generated indexed search data with ${jobs.length} published jobs.`);
+
+// Build using the same canonical jobs as the site. Log only IDs/roles/regions,
+// not supplier tracking URLs, for the Monday matched-cohort report.
+const financeTrial = buildFinanceTrial(publishedJobs);
+fs.writeFileSync(path.join(process.cwd(), "generated", "finance-discovery-trial.json"), JSON.stringify(financeTrial) + "\n", "utf8");
+console.log("FINANCE_DISCOVERY_TRIAL " + JSON.stringify(financeTrial));

@@ -74,6 +74,7 @@ type JobSlicePageProps = {
   sidebarExtra?: ReactNode;
   hideSidebarOnMobile?: boolean;
   trainingItemLimit?: number;
+  promoteOccupationLinks?: boolean;
 };
 
 const careTraining: TrainingItem[] = [
@@ -306,6 +307,7 @@ export default function JobSlicePage({
   sidebarExtra,
   hideSidebarOnMobile = true,
   trainingItemLimit = 3,
+  promoteOccupationLinks = false,
 }: JobSlicePageProps) {
   const jobs = orderJobsForDisplay(getJobSliceJobs(jsonPath, region, jobFilter));
   const isSupportPage = jsonPath.some((part) => part.includes("support-worker"));
@@ -342,6 +344,12 @@ export default function JobSlicePage({
   const occupationLinks = occupationPages
     .filter(page => page.family === occupationFamily && (!page.london || regionalSlug === "london"))
     .map(page => ({ href: page.route, label: page.heading }));
+  // Explicitly enabled only on the four evidenced high-crawl Admin landing pages.
+  const promotedOccupationLinks = promoteOccupationLinks
+    ? [...occupationLinks, ...occupationPages
+        .filter(page => !page.london && ["accounts-assistant-jobs", "finance-assistant-jobs", "payroll-jobs", "paralegal-jobs"].includes(page.slug))
+        .map(page => ({ href: page.route, label: page.heading }))]
+    : [];
   const adminLocation = title.split(" Jobs in ")[1] || region;
   const adminCoverage = cityBreadcrumb && /catchment|local employment market/i.test(introText || "")
     ? `${adminLocation} and nearby areas`
@@ -468,6 +476,12 @@ export default function JobSlicePage({
             </div>
           ) : null}
 
+          {promotedOccupationLinks.length > 0 && (
+            <div style={{ marginBottom: 8 }}>
+              <BrowseLinksPanel browseLinks={{ heading: "Browse specific office roles", compact: true, links: promotedOccupationLinks }} />
+            </div>
+          )}
+
           {jobs.length ? (
             <JobViewSwitcher
               sectorFilterEnabled={sectorFilterEnabled}
@@ -498,7 +512,7 @@ export default function JobSlicePage({
             </div>
           ) : null}
 
-          {occupationLinks.length ? (
+          {!promoteOccupationLinks && occupationLinks.length ? (
             <div style={{ marginTop: 14 }}>
               <BrowseLinksPanel browseLinks={{ heading: "Browse jobs by occupation", compact: true, links: occupationLinks }} />
             </div>

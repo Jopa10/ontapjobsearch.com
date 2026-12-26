@@ -1,11 +1,13 @@
 # Ontap System Overview
 
-**Last updated:** 23 December 2026
+**Last updated:** 24 December 2026
 **Status:** Production/site baseline reconciled on 31 October 2026; activation register updated through 14 December 2026; Neon Preview verification updated through 21 November 2026. Production publishing uses a verified Neon snapshot, with the GitHub files available as a fallback. External service settings and current live deployment require separate verification. The 21 December owner-approved commercial indexing trial replaces the dedicated part-time priority (effective on next verified deployment after merge). Daily Job Listing URL performance is collected automatically for the weekly Google report.
 
 This is the short owner view of how Ontap is organised. It mirrors the five canonical system buckets in `SYSTEM_MAP.md`.
 
 ## Recent canonical changes
+
+- **24 December 2026 — UK AI vacancy discovery package (owner approved, pending verified publication):** matching vacancies link back to their occupation pages. Four established Admin pages (London, West Yorkshire, Manchester and Birmingham) surface occupation and relevant Finance/Legal links higher up. From 25–31 December Browse Jobs shows up to 20 newly published JobG8 Accounts Assistant, Finance Assistant and Payroll vacancies each day, with up to 20 comparable vacancies left under normal arrangements. Fewer pairs are used when supply is low; missing data simply hides the extra section. It disappears after the trial; the links remain. The Monday report compares crawler discovery within 24/48 hours, ChatGPT landing sessions and JobG8 Apply events, with initial seven-day and four-week commercial reviews. No supplier, indexing quota or publication schedule changes.
 
 **23 December 2026 — indexing visibility access correction:** the Google submission job now uses the existing protected Neon environment to read recent visibility for expired vacancies. On 23 December the missing credential caused a safe fallback to 200 successful commercial submissions. No change to quota, selection or publication; verify the next normal run.
 
@@ -207,6 +209,8 @@ Dated one-off recovery/failure reports are not part of the permanent working tre
 Compiler Modules 1/2/3 remain legitimate analysis tools.
 
 ## 3. Website / UX
+
+**24 December 2026 — UK AI vacancy discovery package (owner approved, pending verified publication):** matching vacancies link back to their occupation pages. Four established Admin pages (London, West Yorkshire, Manchester and Birmingham) surface occupation and relevant Finance/Legal links higher up. From 25–31 December Browse Jobs shows up to 20 newly published JobG8 Accounts Assistant, Finance Assistant and Payroll vacancies each day, with up to 20 comparable vacancies left under normal arrangements. Fewer pairs are used when supply is low; missing data simply hides the extra section. It disappears after the trial; the links remain. The Monday report compares crawler discovery within 24/48 hours, ChatGPT landing sessions and JobG8 Apply events, with initial seven-day and four-week commercial reviews. No supplier, indexing quota or publication schedule changes.
 
 21 December 2026 — **Occupation discovery pilot (owner approved):** eight permanent UK occupation landing pages (Accounts Assistant, Receptionist, Credit Controller, Finance Assistant, Payroll, Office Administrator, Bookkeeper and Paralegal), plus London-only Receptionist, Document Controller and Paralegal trials. The shared title and governed-region filters in `lib/occupation-pages.ts` derive views from canonical deduplicated, already-published core-family jobs at build time. No feed-selection, quota, database, or publication-schedule changes. Pages use existing vacancy URLs, counts, daily update status, collection/item-list schema, Browse Jobs links and sitemap discovery. Empty pages remain accessible with truthful zero-supply messaging; monitor ChatGPT landing sessions, new users and Apply clicks before expanding. Normal verified publish only.
 
