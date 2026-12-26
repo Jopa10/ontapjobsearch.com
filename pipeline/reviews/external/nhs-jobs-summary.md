@@ -2,11 +2,11 @@
 
 review_date: 2026-12-26
 
-- Open Administrative & Clerical rows reviewed: 2294
+- Open Administrative & Clerical rows reviewed: 2289
 - Auto/remembered selected: 345
-- Selected HC Tier A: 174
-- Selected HC Tier B: 171
-- POSS awaiting decision: 1829
+- Selected HC Tier A: 173
+- Selected HC Tier B: 172
+- POSS awaiting decision: 1824
 - Excluded: 0
 - HARD_PASS: 120
 
@@ -2702,30 +2702,6 @@ factual_fingerprint: defc26b8c1911ed61f0d7a33ad48ef4be06a135416c154ff54dd1b35101
 
 ---
 action:
-POSS | NHS Jobs | Berkshire | Slough, SL2 4HL | £12649.00 to £13463.00 | Outpatient Booking Officer
-source_job_id: 5809056
-title: Outpatient Booking Officer
-employer: Frimley Health NHS Foundation Trust
-region: Berkshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9151-26-00195
-factual_fingerprint: 26c63301f0e880991626712629f9560ca1f16ef5eaae75b23d8997b7bcf628ce
----
-
----
-action:
-POSS | NHS Jobs | Berkshire | Slough, SL1 4HL | £15902.00 to £16925.00 | Clinical Admin Officer - Obs & Gynae
-source_job_id: 5809054
-title: Clinical Admin Officer - Obs & Gynae
-employer: Frimley Health NHS Foundation Trust
-region: Berkshire
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9151-26-00194
-factual_fingerprint: 00e28baa8648da5e1f59d186ec537b634a5bd6ae5930d9821c7df604b41997a6
----
-
----
-action:
 POSS | NHS Jobs | Essex | Halstead, CO9 2DL | £25272.00 | Mobile Receptionist
 source_job_id: 5809496
 title: Mobile Receptionist
@@ -3514,18 +3490,6 @@ region: Cornwall
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9201-26-00169
 factual_fingerprint: af672e55edfb877f1ae6a7c435432330dc8640f511503d926f9f5b75e53b1004
----
-
----
-action:
-POSS | NHS Jobs | London | Sidcup, DA14 6LT | £30142.00 | Administrative and Clerical Officer (SPA) BEX
-source_job_id: 5808522
-title: Administrative and Clerical Officer (SPA) BEX
-employer: Oxleas NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9277-26-00149
-factual_fingerprint: 2c50638cf7e08417478e8ebdf1f51890a62fb67f48bf412d08619f1128e2c0b9
 ---
 
 ---
@@ -4342,18 +4306,6 @@ region: Buckinghamshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9434-26-00111
 factual_fingerprint: b35a7ccb55602520105f45e3ef2d2d355ac98006ff87dc2d70d3f2d16470cf0a
----
-
----
-action:
-POSS | NHS Jobs | West Midlands - Black Country | Wolverhampton, WV10 0QP | £49387.00 to £56515.00 | Strategic Procurement Manager - Special Projects
-source_job_id: 5807047
-title: Strategic Procurement Manager - Special Projects
-employer: University Hospital of North Midlands NHS Trust
-region: West Midlands - Black Country
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9205-26-00178
-factual_fingerprint: a21903dd3b9f780c9f1db0317e3b74a23365587b03348df645fc09b8e7b25563
 ---
 
 ---
@@ -9346,18 +9298,6 @@ region: Essex
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9390-26-00377
 factual_fingerprint: e4548a9f3c3a25a26deeb66483a1c3d1b4f0ad08cfeac7057ae9277c37a79587
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - Wigan & Bolton | Bolton, BL4 0JR | £39959.00 to £48117.00 | EPR Technical Configuration Analyst
-source_job_id: 5800028
-title: EPR Technical Configuration Analyst
-employer: Bolton NHS Foundation Trust
-region: Greater Manchester - Wigan & Bolton
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9241-26-00043
-factual_fingerprint: b932d62a134a8843b4094509d94d234076ee0f71bd820793ac9fb2e7e2a0ab2e
 ---
 
 ---
