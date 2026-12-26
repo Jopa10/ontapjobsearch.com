@@ -20,7 +20,7 @@ class ApplyPublishFallbackWorkflowTest(unittest.TestCase):
         script = "\n".join(line[10:] for line in script.splitlines())
         tail = 'shared_publish=false' + script.split('shared_publish=false', 1)[1]
         tail = tail.split('deployment_run_id="$LAST_RUN_ID"', 1)[0] + '\nfi\n'
-        for failure in ("nhs", "shared verified pages"):
+        for failure in ("nhs", "shared verified pages", "missing receipt", "invalid receipt"):
             with self.subTest(failure=failure), tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
                 plan = {"publish": [{"source": "jobg8", "shared_publish_after": True}, {"source": "nhs", "shared_publish_after": True}]}
@@ -33,6 +33,16 @@ dispatch_one() {
   echo "DISPATCH:$1"
   LAST_RUN_ID=123
   [ "$1" != "$FAILED_SOURCE" ]
+}
+gh() {
+  [ "$1 $2 $3" = "run download 123" ]
+  if [ "$FAILED_SOURCE" = "missing receipt" ]; then return 1; fi
+  mkdir -p "$RUNNER_TEMP/verified-pages"
+  if [ "$FAILED_SOURCE" = "invalid receipt" ]; then
+    printf 'invalid' > "$RUNNER_TEMP/verified-pages/verified-pages-sha.txt"
+  else
+    printf '%040d' 1 > "$RUNNER_TEMP/verified-pages/verified-pages-sha.txt"
+  fi
 }
 '''
                 result = subprocess.run(["bash", "-c", prefix + tail], env=env, text=True, capture_output=True)
