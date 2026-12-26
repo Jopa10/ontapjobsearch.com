@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 22
+- automatic review: 21
 - automatic exclude: 0
 - effective include: 10
-- effective review: 22
+- effective review: 21
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -140,11 +140,11 @@ title: Purchase Ledger Clerk
 company: Seymour John - Agency - Permanent
 location: Shrewsbury
 source: JobG8
-job_id: jobg8-2700443
+job_id: jobg8-2730517
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (22)
+## REVIEW (21)
 
 ---
 action: 
@@ -311,18 +311,6 @@ company: Lingen Davies Cancer Support - Agency - Permanent
 location: Shropshire
 source: JobG8
 job_id: jobg8-2723425
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Administrator
-company: HARILEY SOLUTIONS LTD - Agency - Permanent
-location: Telford
-source: JobG8
-job_id: jobg8-2597103
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

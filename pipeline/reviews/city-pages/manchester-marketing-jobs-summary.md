@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 2
 - automatic review: 0
-- automatic exclude: 12
+- automatic exclude: 11
 - effective include: 2
 - effective review: 0
-- effective exclude: 12
+- effective exclude: 11
 
 ## INCLUDE (2)
 
@@ -50,7 +50,7 @@ reason: Exact approved Manchester workplace.
 
 ## REVIEW (0)
 
-## EXCLUDE (12)
+## EXCLUDE (11)
 
 ---
 action: 
@@ -133,18 +133,6 @@ company: Crystal Ball Ltd - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2722737
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Senior Digital Content Officer
-company: Reed - Agency - Permanent
-location: Lancashire
-source: JobG8
-job_id: jobg8-2698918
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

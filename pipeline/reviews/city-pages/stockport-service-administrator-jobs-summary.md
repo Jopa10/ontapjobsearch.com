@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 14
+- automatic review: 13
 - automatic exclude: 0
 - effective include: 10
-- effective review: 14
+- effective review: 13
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -56,7 +56,7 @@ title: Credit Controller
 company: Accountable Recruitment - Agency - Permanent
 location: Stockport
 source: JobG8
-job_id: jobg8-2696100
+job_id: jobg8-2729620
 reason: Exact approved Stockport workplace.
 ---
 
@@ -144,19 +144,7 @@ job_id: jobg8-2697871
 reason: Exact approved Stockport workplace.
 ---
 
-## REVIEW (14)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts and Payroll Assistant
-company: Portfolio Payroll - Agency - Permanent
-location: Cheshire
-source: JobG8
-job_id: jobg8-2698857
-reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
----
+## REVIEW (13)
 
 ---
 action: 
@@ -274,7 +262,7 @@ title: Part Time Accounts/Purchase Ledger Assistant.
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Altrincham
 source: JobG8
-job_id: jobg8-2700919
+job_id: jobg8-2731149
 reason: No approved Stockport employment-market rule matched the stated location; local geographic review is required.
 ---
 

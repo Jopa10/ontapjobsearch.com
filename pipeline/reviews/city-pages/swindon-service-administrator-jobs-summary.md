@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 26
+- automatic review: 27
 - automatic exclude: 0
 - effective include: 9
-- effective review: 26
+- effective review: 27
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -56,7 +56,7 @@ title: Accounts Receivable Assistant
 company: Robert Half - Agency - Permanent
 location: Swindon
 source: JobG8
-job_id: jobg8-2703292
+job_id: jobg8-2732011
 reason: Exact approved Swindon workplace.
 ---
 
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225958258
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (26)
+## REVIEW (27)
 
 ---
 action: 
@@ -298,7 +298,7 @@ title: Legal Administrator
 company: Walsh Employment - Agency - Permanent
 location: Marlborough
 source: JobG8
-job_id: jobg8-2696398
+job_id: jobg8-2733002
 reason: No approved Swindon employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -431,6 +431,18 @@ company: Octane Recruitment - Agency - Permanent
 location: Wiltshire
 source: JobG8
 job_id: jobg8-108373087
+reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Team Coordinator
+company: Exponential-e - Agency - Permanent
+location: Wiltshire
+source: JobG8
+job_id: jobg8-2733385
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 

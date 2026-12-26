@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 35
-- automatic review: 15
+- automatic review: 13
 - automatic exclude: 0
 - effective include: 35
-- effective review: 15
+- effective review: 13
 - effective exclude: 0
 
 ## INCLUDE (35)
@@ -124,11 +124,35 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service Advisor
+company: Haig Legal Group Limited - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-108502047
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Customer Service Advisor
+company: Haig Legal Group Limited - Agency - Permanent
+location: Lincolnshire
+source: JobG8
+job_id: jobg8-108502234
+reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Finance & Projects Coordinator
 company: Chase and Holland Recruitment Ltd - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2695450
+job_id: jobg8-2729115
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -152,7 +176,7 @@ title: Ledger Assistant Accountant
 company: SF Partners - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2702683
+job_id: jobg8-2732050
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -376,30 +400,6 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
-title: Sales Ledger Controller
-company: PRATAP PARTNERSHIP LTD - Agency - Permanent
-location: Lincoln
-source: JobG8
-job_id: jobg8-2602101
-reason: Exact approved Lincoln workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Sales Ledger Controller
-company: Pratap Partnership Ltd - Agency - Temporary
-location: Lincoln
-source: JobG8
-job_id: jobg8-108392819
-reason: Exact approved Lincoln workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Service Advisor - BYD
 company: Stoneacre Motor Group. - Company - Permanent
 location: Lincolnshire
@@ -444,7 +444,7 @@ job_id: jobg8-23643_225951272
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
-## REVIEW (15)
+## REVIEW (13)
 
 ---
 action: 
@@ -522,18 +522,6 @@ reason: No approved Lincoln employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Finance Assistant
-company: BTG Recruitment - Agency - Permanent
-location: Grantham
-source: JobG8
-job_id: jobg8-2597676
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: GP Receptionist
 company: West Common Lane Teaching Practice
 location: Scunthorpe, DN17 1YH, Scunthorpe, DN16 2SZ
@@ -575,18 +563,6 @@ company: St George's Academy
 location: Sleaford
 source: Teaching Vacancies
 job_id: teaching-vacancies-recruitment-hr-administrator
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Representative (Office Based)
-company: Ernest Gordon Recruitment - Agency - Permanent
-location: Bourne
-source: JobG8
-job_id: jobg8-108379019
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

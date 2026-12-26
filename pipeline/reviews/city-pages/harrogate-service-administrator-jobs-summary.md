@@ -178,7 +178,7 @@ title: Bookkeeper
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Malton
 source: JobG8
-job_id: jobg8-2697049
+job_id: jobg8-2730036
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -286,7 +286,7 @@ title: Purchase Ledger CLerk
 company: JHE & Partners - Agency - Permanent
 location: Skipton
 source: JobG8
-job_id: jobg8-2701572
+job_id: jobg8-2731456
 reason: No approved Harrogate employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -636,7 +636,7 @@ title: Payroll Administrator
 company: Butler Rose - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2697746
+job_id: jobg8-2730566
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 
@@ -648,7 +648,7 @@ title: Payroll Officer
 company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2698008
+job_id: jobg8-2730675
 reason: The stated workplace belongs outside the approved Harrogate employment market.
 ---
 

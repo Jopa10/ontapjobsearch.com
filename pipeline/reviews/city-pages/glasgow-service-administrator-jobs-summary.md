@@ -4,7 +4,7 @@
 - Live route: `/glasgow/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 23
+- Effective included jobs: 21
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 23
+- automatic include: 21
 - automatic review: 5
 - automatic exclude: 0
-- effective include: 23
+- effective include: 21
 - effective review: 5
 - effective exclude: 0
 
-## INCLUDE (23)
+## INCLUDE (21)
 
 ---
 action: 
@@ -68,7 +68,7 @@ title: Accounts Payable Administrator
 company: Reed - Agency - Permanent
 location: Glasgow
 source: JobG8
-job_id: jobg8-2696026
+job_id: jobg8-2729663
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -117,18 +117,6 @@ company: Optical Express - Company - Permanent
 location: Glasgow
 source: JobG8
 job_id: jobg8-2628299
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Client Administrator
-company: Reed - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2698908
 reason: Approved conservative Glasgow launch catchment.
 ---
 
@@ -213,18 +201,6 @@ company: Search Consultancy Ltd - Agency - Contract
 location: Glasgow
 source: JobG8
 job_id: jobg8-23643_225944598
-reason: Approved conservative Glasgow launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Internal Sales Coordinator
-company: Reed - Agency - Permanent
-location: Glasgow
-source: JobG8
-job_id: jobg8-2698956
 reason: Approved conservative Glasgow launch catchment.
 ---
 

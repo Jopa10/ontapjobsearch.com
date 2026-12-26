@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 15
+- automatic review: 14
 - automatic exclude: 0
 - effective include: 0
-- effective review: 15
+- effective review: 14
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (15)
+## REVIEW (14)
 
 ---
 action: 
@@ -47,18 +47,6 @@ company: Reed - Agency - Permanent
 location: Newtownards
 source: JobG8
 job_id: jobg8-2654969
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Lisburn
-source: JobG8
-job_id: jobg8-2698850
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

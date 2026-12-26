@@ -130,7 +130,7 @@ title: Administration Assistant
 company: Haines Watts Wolverhampton Limited - Agency - Permanent
 location: Wolverhampton
 source: JobG8
-job_id: jobg8-2696690
+job_id: jobg8-2730518
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -202,7 +202,7 @@ title: Assistant Accountant
 company: Robert Half - Agency - Permanent
 location: Oldbury
 source: JobG8
-job_id: jobg8-2695886
+job_id: jobg8-2729587
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -322,7 +322,7 @@ title: Finance Assistant Accounts Payable
 company: SF Partners - Agency - Permanent
 location: Wolverhampton
 source: JobG8
-job_id: jobg8-2697348
+job_id: jobg8-2730285
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -346,7 +346,7 @@ title: Interim Finance Officer
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: West Midlands
 source: JobG8
-job_id: jobg8-2695360
+job_id: jobg8-2729085
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 

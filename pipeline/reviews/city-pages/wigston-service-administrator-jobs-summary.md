@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 46
+- automatic review: 43
 - automatic exclude: 0
 - effective include: 0
-- effective review: 46
+- effective review: 43
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (46)
+## REVIEW (43)
 
 ---
 action: 
@@ -35,18 +35,6 @@ company: SF Partners - Agency - Permanent
 location: Coalville
 source: JobG8
 job_id: jobg8-2658023
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2598119
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -178,7 +166,7 @@ title: Cash Allocation/Accounts Receivable
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2701371
+job_id: jobg8-2731353
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -202,7 +190,7 @@ title: Content Officer (Social)
 company: De Montfort University Leicester - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2695794
+job_id: jobg8-2729453
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -318,18 +306,6 @@ reason: No exact Wigston workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Insolvency Administrator
-company: Blusource - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-2605135
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Logistics Administrator
 company: Elix Sourcing Solutions - Agency - Temporary
 location: Leicestershire
@@ -358,7 +334,7 @@ title: New Homes Plot Sales Administrator
 company: Office Angels - Agency - Permanent
 location: Loughborough
 source: JobG8
-job_id: jobg8-2695022
+job_id: jobg8-2728967
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 
@@ -515,18 +491,6 @@ company: Market Harborough Church of England Academy
 location: Market Harborough
 source: Teaching Vacancies
 job_id: teaching-vacancies-sen-learning-support-assistant-and-sen-admin-assistant
-reason: No exact Wigston workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Payroll Assistant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-2601341
 reason: No exact Wigston workplace matched; local geographic review is required.
 ---
 

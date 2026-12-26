@@ -4,7 +4,7 @@
 - Live route: `/peterborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 16
+- Effective included jobs: 15
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 16
+- automatic include: 15
 - automatic review: 9
-- automatic exclude: 52
-- effective include: 16
+- automatic exclude: 50
+- effective include: 15
 - effective review: 9
-- effective exclude: 52
+- effective exclude: 50
 
-## INCLUDE (16)
+## INCLUDE (15)
 
 ---
 action: 
@@ -117,18 +117,6 @@ company: Reed - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-2630109
-reason: Approved conservative Peterborough launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
-company: ALH Recruitment Ltd - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-2601243
 reason: Approved conservative Peterborough launch catchment.
 ---
 
@@ -326,7 +314,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Peterborough catchment rule matched; local review required.
 ---
 
-## EXCLUDE (52)
+## EXCLUDE (50)
 
 ---
 action: 
@@ -421,18 +409,6 @@ company: Blusource - Agency - Permanent
 location: Huntingdon
 source: JobG8
 job_id: jobg8-2701550
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Assistant Accountant
-company: LGS Vision Recruitment - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2598105
 reason: Separate employment market.
 ---
 
@@ -589,18 +565,6 @@ company: Heap & Co - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-2723153
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Coordinator
-company: Pure Resourcing Solutions - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-2660606
 reason: Separate employment market.
 ---
 

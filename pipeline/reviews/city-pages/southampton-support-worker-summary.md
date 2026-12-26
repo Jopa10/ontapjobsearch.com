@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 1
 - automatic review: 6
-- automatic exclude: 6
+- automatic exclude: 5
 - effective include: 1
 - effective review: 6
-- effective exclude: 6
+- effective exclude: 5
 
 ## INCLUDE (1)
 
@@ -110,7 +110,7 @@ job_id: jobg8-108481452
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
-## EXCLUDE (6)
+## EXCLUDE (5)
 
 ---
 action: 
@@ -145,18 +145,6 @@ company: Red 5 People Ltd - Agency - Permanent
 location: Portsmouth
 source: JobG8
 job_id: jobg8-2655889
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Support Worker - Full Time
-company: Enham Trust - Agency - Permanent
-location: Andover
-source: JobG8
-job_id: jobg8-108488780
 reason: Separate employment market.
 ---
 

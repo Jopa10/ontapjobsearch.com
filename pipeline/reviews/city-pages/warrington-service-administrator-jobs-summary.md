@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 12
 - automatic review: 5
-- automatic exclude: 2
+- automatic exclude: 3
 - effective include: 12
 - effective review: 5
-- effective exclude: 2
+- effective exclude: 3
 
 ## INCLUDE (12)
 
@@ -32,7 +32,7 @@ title: Accounts Payable Administrator
 company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2703569
+job_id: jobg8-2732461
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -128,7 +128,7 @@ title: Payroll Administrator
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Warrington
 source: JobG8
-job_id: jobg8-2700911
+job_id: jobg8-2731142
 reason: Approved conservative Warrington launch catchment.
 ---
 
@@ -230,7 +230,19 @@ job_id: jobg8-2663202
 reason: No approved Warrington catchment rule matched; local review required.
 ---
 
-## EXCLUDE (2)
+## EXCLUDE (3)
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Administration Officer (Part-Time)
+company: Wellbeing Enterprises - Agency - Permanent
+location: Runcorn
+source: JobG8
+job_id: jobg8-2728658
+reason: Separate employment market.
+---
 
 ---
 action: 

@@ -68,7 +68,7 @@ title: Interim Accounts Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Nottingham
 source: JobG8
-job_id: jobg8-2701766
+job_id: jobg8-2731539
 reason: Exact approved Nottingham workplace.
 ---
 
@@ -80,7 +80,7 @@ title: Legal Aid Billing Coordinator
 company: Reed - Agency - Permanent
 location: Nottingham
 source: JobG8
-job_id: jobg8-2695879
+job_id: jobg8-2729580
 reason: Exact approved Nottingham workplace.
 ---
 
@@ -156,7 +156,7 @@ title: Finance Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Nottinghamshire
 source: JobG8
-job_id: jobg8-2702186
+job_id: jobg8-2731802
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

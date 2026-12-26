@@ -4,7 +4,7 @@
 - Live route: `/cambridge/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 47
+- Effective included jobs: 45
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 47
+- automatic include: 45
 - automatic review: 9
-- automatic exclude: 21
-- effective include: 47
+- automatic exclude: 20
+- effective include: 45
 - effective review: 9
-- effective exclude: 21
+- effective exclude: 20
 
-## INCLUDE (47)
+## INCLUDE (45)
 
 ---
 action: 
@@ -93,18 +93,6 @@ company: eNL Legal Recruitment - Agency - Permanent
 location: Cambridgeshire
 source: JobG8
 job_id: jobg8-2727308
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant Accountant
-company: LGS Vision Recruitment - Agency - Permanent
-location: Cambridgeshire
-source: JobG8
-job_id: jobg8-2598105
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -225,18 +213,6 @@ company: Heap & Co - Agency - Permanent
 location: Cambridge
 source: JobG8
 job_id: jobg8-2723153
-reason: Approved conservative Cambridge launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Finance Coordinator
-company: Pure Resourcing Solutions - Agency - Permanent
-location: Cambridge
-source: JobG8
-job_id: jobg8-2660606
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -698,7 +674,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (21)
+## EXCLUDE (20)
 
 ---
 action: 
@@ -853,18 +829,6 @@ company: Reed - Agency - Permanent
 location: Peterborough
 source: JobG8
 job_id: jobg8-2630109
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Credit Controller
-company: ALH Recruitment Ltd - Agency - Permanent
-location: Peterborough
-source: JobG8
-job_id: jobg8-2601243
 reason: Separate employment market.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 44
+- automatic review: 42
 - automatic exclude: 0
 - effective include: 10
-- effective review: 44
+- effective review: 42
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: nhs-5800756
 reason: Exact approved Exeter workplace.
 ---
 
-## REVIEW (44)
+## REVIEW (42)
 
 ---
 action: 
@@ -154,7 +154,7 @@ title: Accounts Assistant
 company: Isca Recruitment Ltd - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2704340
+job_id: jobg8-2732886
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -188,9 +188,9 @@ decision: review
 automatic_decision: review
 title: Accounts Assistant
 company: Trial Balance Consulting - Agency - Permanent
-location: Plymouth
+location: Devon
 source: JobG8
-job_id: jobg8-2696452
+job_id: jobg8-2710860
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -200,9 +200,9 @@ decision: review
 automatic_decision: review
 title: Accounts Assistant
 company: Trial Balance Consulting - Agency - Permanent
-location: Devon
+location: Plymouth
 source: JobG8
-job_id: jobg8-2710860
+job_id: jobg8-2729886
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -238,31 +238,31 @@ title: Accounts Senior
 company: Trial Balance Consulting - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2697705
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Senior
-company: Trial Balance Consulting - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-2697711
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Senior
-company: Trial Balance Consulting - Agency - Permanent
-location: Devon
-source: JobG8
 job_id: jobg8-2708979
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Trial Balance Consulting - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2730452
+reason: No exact Exeter workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Trial Balance Consulting - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2730458
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -299,18 +299,6 @@ company: AMR - Specialist Property Recruiters - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2691473
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Isca Recruitment Ltd - Agency - Permanent
-location: Crediton
-source: JobG8
-job_id: jobg8-2605127
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -406,7 +394,7 @@ title: Credit Controller
 company: Reed - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2703912
+job_id: jobg8-2732708
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 
@@ -515,18 +503,6 @@ company: Oakside Surgery
 location: Plymouth, PL5 3PY, PLYMOUTH, PL5 4DU
 source: NHS Jobs
 job_id: nhs-5809948
-reason: No exact Exeter workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Mental Health Act Administrator and Medical Secretary
-company: Elysium Healthcare
-location: Cullompton, EX15 1EA
-source: NHS Jobs
-job_id: nhs-5801878
 reason: No exact Exeter workplace matched; local geographic review is required.
 ---
 

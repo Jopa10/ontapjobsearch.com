@@ -44,7 +44,7 @@ title: Credit Controller
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Worcester
 source: JobG8
-job_id: jobg8-2695306
+job_id: jobg8-2729101
 reason: Exact approved Worcester workplace.
 ---
 

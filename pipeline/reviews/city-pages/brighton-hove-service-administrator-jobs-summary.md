@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 97
+- automatic review: 95
 - automatic exclude: 34
 - effective include: 16
-- effective review: 97
+- effective review: 95
 - effective exclude: 34
 
 ## INCLUDE (16)
@@ -216,7 +216,7 @@ job_id: jobg8-2712396
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (97)
+## REVIEW (95)
 
 ---
 action: 
@@ -250,7 +250,7 @@ title: Accounts Administrator
 company: Dennis and Robinson T/A Paula Rosa Manhattan - Agency - Permanent
 location: Lancing
 source: JobG8
-job_id: jobg8-2704095
+job_id: jobg8-2732777
 reason: No approved Brighton & Hove catchment rule matched; local review required.
 ---
 
@@ -358,7 +358,7 @@ title: Accounts Assistant - Accounta Payable
 company: Harvey John - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2697029
+job_id: jobg8-2730015
 reason: Broad location; review before city inclusion.
 ---
 
@@ -370,19 +370,7 @@ title: Accounts Assistant Hybrid-Working
 company: Harvey John - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2704038
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2604882
+job_id: jobg8-2732647
 reason: Broad location; review before city inclusion.
 ---
 
@@ -419,18 +407,6 @@ company: Practice Plus Group - Health in Justice
 location: Lewes, BN7 1EA
 source: NHS Jobs
 job_id: nhs-5802589
-reason: No approved Brighton & Hove catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator (Part Time)
-company: Practice Plus Group - Health in Justice
-location: Lewes, BN7 1EA
-source: NHS Jobs
-job_id: nhs-5788893
 reason: No approved Brighton & Hove catchment rule matched; local review required.
 ---
 
@@ -1318,7 +1294,7 @@ title: Temporary HR Administrator
 company: Michael Page Business Support - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2696734
+job_id: jobg8-2729948
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1452,7 +1428,7 @@ title: Accounts Assistant/Bookkeeper
 company: Reed - Agency - Permanent
 location: Crawley
 source: JobG8
-job_id: jobg8-2702047
+job_id: jobg8-2731621
 reason: Separate employment market.
 ---
 
@@ -1512,7 +1488,7 @@ title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Crawley
 source: JobG8
-job_id: jobg8-2702256
+job_id: jobg8-2731987
 reason: Separate employment market.
 ---
 
@@ -1596,7 +1572,7 @@ title: Corporate Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Eastbourne
 source: JobG8
-job_id: jobg8-2700909
+job_id: jobg8-2731139
 reason: Separate employment market.
 ---
 

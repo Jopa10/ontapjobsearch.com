@@ -4,7 +4,7 @@
 - Live route: `/swansea/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 6
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 6
+- automatic include: 5
 - automatic review: 2
 - automatic exclude: 0
-- effective include: 6
+- effective include: 5
 - effective review: 2
 - effective exclude: 0
 
-## INCLUDE (6)
+## INCLUDE (5)
 
 ---
 action: 
@@ -68,7 +68,7 @@ title: Part-Time Finance Officer
 company: Môrwell Talent Solutions - Agency - Permanent
 location: Swansea
 source: JobG8
-job_id: jobg8-2700225
+job_id: jobg8-2730881
 reason: Exact approved Swansea workplace.
 ---
 
@@ -81,18 +81,6 @@ company: JGA Recruitment - Agency - Permanent
 location: Swansea
 source: JobG8
 job_id: jobg8-23643_225950580
-reason: Exact approved Swansea workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Advisor
-company: Pembrook Resourcing - Agency - Permanent
-location: Swansea
-source: JobG8
-job_id: jobg8-2597678
 reason: Exact approved Swansea workplace.
 ---
 

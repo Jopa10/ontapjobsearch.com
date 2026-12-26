@@ -4,7 +4,7 @@
 - Live route: `/birmingham/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 31
+- Effective included jobs: 29
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 31
+- automatic include: 29
 - automatic review: 0
 - automatic exclude: 12
-- effective include: 31
+- effective include: 29
 - effective review: 0
 - effective exclude: 12
 
-## INCLUDE (31)
+## INCLUDE (29)
 
 ---
 action: 
@@ -76,18 +76,6 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2698868
-reason: Exact approved Birmingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Accounts Assistant & Credit Control
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
@@ -116,7 +104,7 @@ title: Accounts Payable Administrator
 company: Four Squared - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2698145
+job_id: jobg8-2730712
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -128,7 +116,7 @@ title: Accounts Payable Analyst
 company: AD Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2701819
+job_id: jobg8-2731705
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -176,7 +164,7 @@ title: Assistant Accountant
 company: Robert Half - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2701660
+job_id: jobg8-2731568
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -244,18 +232,6 @@ reason: Exact approved Birmingham workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Assistant Management Accountant
-company: SF Partners - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2601332
-reason: Exact approved Birmingham workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Construction Bookkeeper
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
@@ -284,7 +260,7 @@ title: Credit Controller
 company: Four Squared - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2698322
+job_id: jobg8-2730813
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -344,7 +320,7 @@ title: Office and Finance Coordiantor
 company: Kate+Co - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2704073
+job_id: jobg8-2732715
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -408,7 +384,7 @@ title: Accounts Administrator
 company: Mitchell Adam - Agency - Permanent
 location: West Midlands
 source: JobG8
-job_id: jobg8-2696692
+job_id: jobg8-2729906
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -420,7 +396,7 @@ title: Accounts Assistant
 company: Robert Half - Agency - Permanent
 location: West Midlands
 source: JobG8
-job_id: jobg8-2695860
+job_id: jobg8-2729565
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -480,7 +456,7 @@ title: Immediate Start Purchase Ledger Clerk
 company: Mitchell Adam - Agency - Permanent
 location: West Midlands
 source: JobG8
-job_id: jobg8-2703499
+job_id: jobg8-2732535
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -516,7 +492,7 @@ title: Porsche Assistant Accountant
 company: Sytner Group - Agency - Permanent
 location: West Midlands
 source: JobG8
-job_id: jobg8-2701450
+job_id: jobg8-2731493
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

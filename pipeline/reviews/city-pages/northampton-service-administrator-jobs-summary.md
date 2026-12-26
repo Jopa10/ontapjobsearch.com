@@ -4,7 +4,7 @@
 - Live route: `/northampton/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 12
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 35
+- automatic include: 10
+- automatic review: 31
 - automatic exclude: 0
-- effective include: 12
-- effective review: 35
+- effective include: 10
+- effective review: 31
 - effective exclude: 0
 
-## INCLUDE (12)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Payable Assistant
-company: Broster Buchanan - Agency - Permanent
-location: Northampton
-source: JobG8
-job_id: jobg8-2718875
-reason: Exact approved Northampton workplace.
----
+## INCLUDE (10)
 
 ---
 action: 
@@ -64,23 +52,11 @@ reason: Exact approved Northampton workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Growth & Digital Marketing Consultant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Northampton
-source: JobG8
-job_id: jobg8-2603655
-reason: Exact approved Northampton workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Partnerships Marketing Manager
 company: Proximity Recruitment - Agency - Permanent
 location: Northampton
 source: JobG8
-job_id: jobg8-2695996
+job_id: jobg8-2729643
 reason: Exact approved Northampton workplace.
 ---
 
@@ -168,7 +144,7 @@ job_id: teaching-vacancies-send-administrator-moulton-primary-school-northampton
 reason: Exact approved Northampton workplace.
 ---
 
-## REVIEW (35)
+## REVIEW (31)
 
 ---
 action: 
@@ -310,7 +286,7 @@ title: Finance Assistant
 company: Provit Recruitment - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2703202
+job_id: jobg8-2732415
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -358,7 +334,7 @@ title: Graduate Marketing Executive
 company: The Graduate - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2700949
+job_id: jobg8-2731235
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -450,35 +426,11 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Payroll & Business Administrator
-company: Oasis Business Personnel Ltd - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-2479082
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Payroll & HR Administrator
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Daventry
 source: JobG8
 job_id: jobg8-2658504
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll & HR Administrator
-company: Oasis Business Personnel Ltd - Agency - Permanent
-location: Daventry
-source: JobG8
-job_id: jobg8-2698431
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -534,18 +486,6 @@ reason: No exact Northampton workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Sales Ledger Assistant
-company: Oasis Business Personnel Ltd - Agency - Permanent
-location: Northamptonshire
-source: JobG8
-job_id: jobg8-2479080
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: SEND Administrator
 company: DSLV E-ACT Academy
 location: Daventry
@@ -562,19 +502,7 @@ title: Senior Digital Marketing Executive
 company: Proximity Recruitment - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2695885
-reason: No exact Northampton workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Supply Chain (Customs) Stock Administrator
-company: Adecco - Agency - Permanent
-location: Kettering
-source: JobG8
-job_id: jobg8-2477322
+job_id: jobg8-2729586
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 96
+- automatic review: 94
 - automatic exclude: 47
 - effective include: 4
-- effective review: 96
+- effective review: 94
 - effective exclude: 47
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-2719988
 reason: Exact approved Horsham workplace.
 ---
 
-## REVIEW (96)
+## REVIEW (94)
 
 ---
 action: 
@@ -106,7 +106,7 @@ title: Accounts Administrator
 company: Dennis and Robinson T/A Paula Rosa Manhattan - Agency - Permanent
 location: Lancing
 source: JobG8
-job_id: jobg8-2704095
+job_id: jobg8-2732777
 reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -214,7 +214,7 @@ title: Accounts Assistant - Accounta Payable
 company: Harvey John - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2697029
+job_id: jobg8-2730015
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -226,19 +226,7 @@ title: Accounts Assistant Hybrid-Working
 company: Harvey John - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2704038
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Michael Page Finance - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-2604882
+job_id: jobg8-2732647
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -275,18 +263,6 @@ company: Practice Plus Group - Health in Justice
 location: Lewes, BN7 1EA
 source: NHS Jobs
 job_id: nhs-5802589
-reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator (Part Time)
-company: Practice Plus Group - Health in Justice
-location: Lewes, BN7 1EA
-source: NHS Jobs
-job_id: nhs-5788893
 reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -1162,7 +1138,7 @@ title: Temporary HR Administrator
 company: Michael Page Business Support - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2696734
+job_id: jobg8-2729948
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -1296,7 +1272,7 @@ title: Accounts Assistant/Bookkeeper
 company: Reed - Agency - Permanent
 location: Crawley
 source: JobG8
-job_id: jobg8-2702047
+job_id: jobg8-2731621
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 
@@ -1392,7 +1368,7 @@ title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Crawley
 source: JobG8
-job_id: jobg8-2702256
+job_id: jobg8-2731987
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 
@@ -1476,7 +1452,7 @@ title: Corporate Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Eastbourne
 source: JobG8
-job_id: jobg8-2700909
+job_id: jobg8-2731139
 reason: The stated workplace belongs outside the approved Horsham employment market.
 ---
 

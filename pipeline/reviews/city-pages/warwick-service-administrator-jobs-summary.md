@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 65
+- automatic review: 62
 - automatic exclude: 0
 - effective include: 4
-- effective review: 65
+- effective review: 62
 - effective exclude: 0
 
 ## INCLUDE (4)
@@ -68,11 +68,11 @@ title: Sales Account Manager
 company: Live Recruitment - Agency - Permanent
 location: Warwick
 source: JobG8
-job_id: jobg8-2696082
+job_id: jobg8-2729603
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (65)
+## REVIEW (62)
 
 ---
 action: 
@@ -318,18 +318,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Assistant Accountant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Atherstone
-source: JobG8
-job_id: jobg8-2598313
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Assistant Finance Manager
 company: Blusource - Agency - Permanent
 location: Nuneaton
@@ -382,7 +370,7 @@ title: Conveyancing Paralegal
 company: SJC Partners - Agency - Permanent
 location: Nuneaton
 source: JobG8
-job_id: jobg8-2697732
+job_id: jobg8-2730552
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -455,18 +443,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2625333
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Administrator
-company: Reed - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2698767
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -707,18 +683,6 @@ company: Aspire People Limited - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2551857
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Accounts Assistant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Atherstone
-source: JobG8
-job_id: jobg8-2598099
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 11
 - automatic review: 17
-- automatic exclude: 37
+- automatic exclude: 38
 - effective include: 11
 - effective review: 17
-- effective exclude: 37
+- effective exclude: 38
 
 ## INCLUDE (11)
 
@@ -362,7 +362,7 @@ job_id: jobg8-2705806
 reason: No approved Doncaster catchment rule matched; local review required.
 ---
 
-## EXCLUDE (37)
+## EXCLUDE (38)
 
 ---
 action: 
@@ -468,7 +468,7 @@ title: Assistant Accountant
 company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2697720
+job_id: jobg8-2730501
 reason: Separate employment market.
 ---
 
@@ -492,7 +492,7 @@ title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2696372
+job_id: jobg8-2729842
 reason: Separate employment market.
 ---
 
@@ -637,6 +637,18 @@ company: Barnsley Healthcare Federation
 location: Barnsley, S71 5PN
 source: NHS Jobs
 job_id: nhs-5803278
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Income & Engagement Coordinator
+company: Bluebell Wood Children's Hospice - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2728690
 reason: Separate employment market.
 ---
 

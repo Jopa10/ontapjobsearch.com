@@ -4,7 +4,7 @@
 - Live route: `/sheffield/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 26
+- Effective included jobs: 27
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 26
+- automatic include: 27
 - automatic review: 17
 - automatic exclude: 22
-- effective include: 26
+- effective include: 27
 - effective review: 17
 - effective exclude: 22
 
-## INCLUDE (26)
+## INCLUDE (27)
 
 ---
 action: 
@@ -92,7 +92,7 @@ title: Assistant Accountant
 company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2697720
+job_id: jobg8-2730501
 reason: Approved Sheffield catchment.
 ---
 
@@ -116,7 +116,7 @@ title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2696372
+job_id: jobg8-2729842
 reason: Approved Sheffield catchment.
 ---
 
@@ -213,6 +213,18 @@ company: Sloan Medical Centre
 location: Sheffield, S8 0YH, Sheffield, S141AB
 source: NHS Jobs
 job_id: nhs-5762062
+reason: Approved Sheffield catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Income & Engagement Coordinator
+company: Bluebell Wood Children's Hospice - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2728690
 reason: Approved Sheffield catchment.
 ---
 

@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 3
 - automatic review: 17
-- automatic exclude: 45
+- automatic exclude: 46
 - effective include: 3
 - effective review: 17
-- effective exclude: 45
+- effective exclude: 46
 
 ## INCLUDE (3)
 
@@ -266,7 +266,7 @@ job_id: jobg8-2705806
 reason: No approved Barnsley catchment rule matched; local review required.
 ---
 
-## EXCLUDE (45)
+## EXCLUDE (46)
 
 ---
 action: 
@@ -384,7 +384,7 @@ title: Assistant Accountant
 company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2697720
+job_id: jobg8-2730501
 reason: Separate employment market.
 ---
 
@@ -408,7 +408,7 @@ title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2696372
+job_id: jobg8-2729842
 reason: Separate employment market.
 ---
 
@@ -565,6 +565,18 @@ company: Sloan Medical Centre
 location: Sheffield, S8 0YH, Sheffield, S141AB
 source: NHS Jobs
 job_id: nhs-5762062
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Income & Engagement Coordinator
+company: Bluebell Wood Children's Hospice - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2728690
 reason: Separate employment market.
 ---
 

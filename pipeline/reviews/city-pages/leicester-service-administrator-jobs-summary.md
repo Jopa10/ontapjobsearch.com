@@ -4,7 +4,7 @@
 - Live route: `/leicester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 11
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 35
+- automatic include: 9
+- automatic review: 34
 - automatic exclude: 0
-- effective include: 11
-- effective review: 35
+- effective include: 9
+- effective review: 34
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (9)
 
 ---
 action: 
@@ -124,18 +124,6 @@ reason: Exact approved Leicester workplace.
 action: 
 decision: include
 automatic_decision: include
-title: Insolvency Administrator
-company: Blusource - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-2605135
-reason: Exact approved Leicester workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Purchase Ledger Clerk
 company: SF Partners - Agency - Permanent
 location: Leicester
@@ -144,19 +132,7 @@ job_id: jobg8-23643_225939253
 reason: Exact approved Leicester workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Senior Payroll Assistant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Leicester
-source: JobG8
-job_id: jobg8-2601341
-reason: Exact approved Leicester workplace.
----
-
-## REVIEW (35)
+## REVIEW (34)
 
 ---
 action: 
@@ -167,18 +143,6 @@ company: SF Partners - Agency - Permanent
 location: Coalville
 source: JobG8
 job_id: jobg8-2658023
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2598119
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -250,7 +214,7 @@ title: Cash Allocation/Accounts Receivable
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2701371
+job_id: jobg8-2731353
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -274,7 +238,7 @@ title: Content Officer (Social)
 company: De Montfort University Leicester - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2695794
+job_id: jobg8-2729453
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -382,7 +346,7 @@ title: New Homes Plot Sales Administrator
 company: Office Angels - Agency - Permanent
 location: Loughborough
 source: JobG8
-job_id: jobg8-2695022
+job_id: jobg8-2728967
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

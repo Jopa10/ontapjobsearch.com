@@ -4,7 +4,7 @@
 - Live route: `/sunderland/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 0
+- Effective included jobs: 1
 - Threshold currently met: no
 
 ## How to review
@@ -15,16 +15,28 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 0
-- automatic review: 107
+- automatic include: 1
+- automatic review: 109
 - automatic exclude: 0
-- effective include: 0
-- effective review: 107
+- effective include: 1
+- effective review: 109
 - effective exclude: 0
 
-## INCLUDE (0)
+## INCLUDE (1)
 
-## REVIEW (107)
+---
+action: 
+decision: include
+automatic_decision: include
+title: Personal Assistant
+company: North East & North Cumbria ICB
+location: Sunderland, SR5 3XB
+source: NHS Jobs
+job_id: nhs-5797190
+reason: Exact approved Sunderland workplace.
+---
+
+## REVIEW (109)
 
 ---
 action: 
@@ -34,7 +46,7 @@ title: Accounts & Office Administrator Permanent based in Newburn
 company: Office Angels - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2696131
+job_id: jobg8-2729738
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -82,7 +94,7 @@ title: Accounts Payable Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2702471
+job_id: jobg8-2732086
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -104,9 +116,9 @@ decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
 company: Nigel Wright Group - Agency - Permanent
-location: Tyne And Wear
+location: Northumberland
 source: JobG8
-job_id: jobg8-2703865
+job_id: jobg8-2707014
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -116,9 +128,9 @@ decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
 company: Nigel Wright Group - Agency - Permanent
-location: Northumberland
+location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2707014
+job_id: jobg8-2732453
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -142,7 +154,7 @@ title: Accounts Payable Assistant
 company: Reed - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2697070
+job_id: jobg8-2730094
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -167,6 +179,54 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2712383
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Co-Ordinator
+company: Akari Care Ltd - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-108498434
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Co-Ordinator
+company: Akari Care Ltd - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-108498633
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Co-Ordinator
+company: Akari Care Ltd - Agency - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-108498653
+reason: No exact Sunderland workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Co-Ordinator
+company: Akari Care Ltd - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-108498660
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -263,18 +323,6 @@ company: Reed - Agency - Permanent
 location: Darlington
 source: JobG8
 job_id: jobg8-2639780
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: RW TALENT SOLUTIONS LTD - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2567787
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -658,7 +706,7 @@ title: E-Commerce Executive
 company: Sarah Minto Recruitment - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2701032
+job_id: jobg8-2731207
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -730,7 +778,7 @@ title: Finance Assistant
 company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2703168
+job_id: jobg8-2732261
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -755,18 +803,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2707384
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Finance Officer - Accounts Payable
-company: Reed - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2698849
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -862,7 +898,7 @@ title: Marketing Executive
 company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2702327
+job_id: jobg8-2732906
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1174,7 +1210,7 @@ title: Purchase Ledger/Accounts Assistant -Hebburn -Temporary Ongoing
 company: Office Angels - Agency - Permanent
 location: Hebburn
 source: JobG8
-job_id: jobg8-2701455
+job_id: jobg8-2731497
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

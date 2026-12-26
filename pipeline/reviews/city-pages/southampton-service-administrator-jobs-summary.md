@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 15
 - automatic review: 59
-- automatic exclude: 18
+- automatic exclude: 17
 - effective include: 15
 - effective review: 59
-- effective exclude: 18
+- effective exclude: 17
 
 ## INCLUDE (15)
 
@@ -92,7 +92,7 @@ title: Complex Injury Paralegal
 company: Keoghs LLP - Agency - Permanent
 location: Southampton
 source: JobG8
-job_id: jobg8-2707525
+job_id: jobg8-2731690
 reason: Approved Southampton catchment.
 ---
 
@@ -104,7 +104,7 @@ title: Credit Controller
 company: Michael Page Finance - Agency - Permanent
 location: Southampton
 source: JobG8
-job_id: jobg8-2703884
+job_id: jobg8-2732693
 reason: Approved Southampton catchment.
 ---
 
@@ -128,7 +128,7 @@ title: Payroll Clerk
 company: Michael Page Finance - Agency - Permanent
 location: Southampton
 source: JobG8
-job_id: jobg8-2704111
+job_id: jobg8-2732793
 reason: Approved Southampton catchment.
 ---
 
@@ -391,18 +391,6 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Sheridan Maine - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2599778
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: The Niche Partnership - Agency - Permanent
 location: Hampshire
 source: JobG8
@@ -504,6 +492,18 @@ location: Totton
 source: JobG8
 job_id: jobg8-23643_225947760
 reason: No approved Southampton catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Fundraising Data and Finance Administrator
+company: Enham Trust - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-108491340
+reason: Broad location; review before city inclusion.
 ---
 
 ---
@@ -814,7 +814,7 @@ title: Service Advisor
 company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2700223
+job_id: jobg8-2730879
 reason: Broad location; review before city inclusion.
 ---
 
@@ -910,11 +910,11 @@ title: Vendor Marketing Manager
 company: Salt Search - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2696120
+job_id: jobg8-2729680
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (18)
+## EXCLUDE (17)
 
 ---
 action: 
@@ -997,18 +997,6 @@ company: Brighton Hill Community School
 location: Basingstoke
 source: Teaching Vacancies
 job_id: teaching-vacancies-examinations-officer-brighton-hill-community-school
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Administrator- Sage 200
-company: Office Angels - Agency - Permanent
-location: Andover
-source: JobG8
-job_id: jobg8-2603130
 reason: Separate employment market.
 ---
 

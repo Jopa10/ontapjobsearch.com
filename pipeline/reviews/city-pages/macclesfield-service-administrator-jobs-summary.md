@@ -142,7 +142,7 @@ title: Credit Controller
 company: Accountable Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
-job_id: jobg8-2696694
+job_id: jobg8-2729908
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -226,7 +226,7 @@ title: Purchase Ledger Clerk
 company: Adaptable Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
-job_id: jobg8-2697695
+job_id: jobg8-2730443
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

@@ -180,7 +180,7 @@ title: Assistant Management Accountant
 company: Nigel Wright Group - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2701043
+job_id: jobg8-2731218
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -300,7 +300,7 @@ title: Credit Controller
 company: The Portfolio Group - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2701812
+job_id: jobg8-2731496
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -392,6 +392,18 @@ reason: Only an exact stated city locality is approved; no wider catchment or si
 action: 
 decision: exclude
 automatic_decision: exclude
+title: Office and Finance Administrator
+company: The Boaz Trust - Agency - Permanent
+location: Lancashire
+source: JobG8
+job_id: jobg8-2729111
+reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
 title: Part-Qualified Management Accountant
 company: Platinum Recruitment Group - Agency - Permanent
 location: Lancashire
@@ -445,18 +457,6 @@ company: Portfolio Payroll - Agency - Permanent
 location: Lancashire
 source: JobG8
 job_id: jobg8-2721971
-reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Purchase Ledger Accounts Assistant
-company: Belinda Roberts Ltd - Agency - Permanent
-location: Swinton
-source: JobG8
-job_id: jobg8-2476915
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

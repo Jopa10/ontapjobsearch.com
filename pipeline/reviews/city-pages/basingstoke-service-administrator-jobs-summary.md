@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 6
-- automatic review: 86
+- automatic review: 85
 - automatic exclude: 0
 - effective include: 6
-- effective review: 86
+- effective review: 85
 - effective exclude: 0
 
 ## INCLUDE (6)
@@ -96,7 +96,7 @@ job_id: jobg8-2726663
 reason: Exact approved Basingstoke workplace.
 ---
 
-## REVIEW (86)
+## REVIEW (85)
 
 ---
 action: 
@@ -394,7 +394,7 @@ title: Complex Injury Paralegal
 company: Keoghs LLP - Agency - Permanent
 location: Southampton
 source: JobG8
-job_id: jobg8-2707525
+job_id: jobg8-2731690
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -430,19 +430,7 @@ title: Credit Controller
 company: Michael Page Finance - Agency - Permanent
 location: Southampton
 source: JobG8
-job_id: jobg8-2703884
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Sheridan Maine - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-2599778
+job_id: jobg8-2732693
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -522,18 +510,6 @@ reason: No exact Basingstoke workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Finance Administrator- Sage 200
-company: Office Angels - Agency - Permanent
-location: Andover
-source: JobG8
-job_id: jobg8-2603130
-reason: No exact Basingstoke workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance and Purchasing Assistant
 company: Howett Thorpe - Agency - Permanent
 location: Hampshire
@@ -563,6 +539,18 @@ company: WR Logistics - Agency - Permanent
 location: Totton
 source: JobG8
 job_id: jobg8-23643_225947760
+reason: No exact Basingstoke workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Fundraising Data and Finance Administrator
+company: Enham Trust - Agency - Permanent
+location: Hampshire
+source: JobG8
+job_id: jobg8-108491340
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -766,7 +754,7 @@ title: Payroll Clerk
 company: Michael Page Finance - Agency - Permanent
 location: Southampton
 source: JobG8
-job_id: jobg8-2704111
+job_id: jobg8-2732793
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -982,7 +970,7 @@ title: Service Advisor
 company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2700223
+job_id: jobg8-2730879
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 
@@ -1114,7 +1102,7 @@ title: Vendor Marketing Manager
 company: Salt Search - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2696120
+job_id: jobg8-2729680
 reason: No exact Basingstoke workplace matched; local geographic review is required.
 ---
 

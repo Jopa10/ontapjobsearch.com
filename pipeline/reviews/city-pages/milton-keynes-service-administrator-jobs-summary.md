@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 14
+- Effective included jobs: 13
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
+- automatic include: 13
 - automatic review: 59
 - automatic exclude: 0
-- effective include: 14
+- effective include: 13
 - effective review: 59
 - effective exclude: 0
 
-## INCLUDE (14)
+## INCLUDE (13)
 
 ---
 action: 
@@ -117,18 +117,6 @@ company: Reed - Agency - Permanent
 location: Milton Keynes
 source: JobG8
 job_id: jobg8-2688674
-reason: Exact approved Milton Keynes workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll Administrator
-company: Oasis Business Personnel Ltd - Agency - Permanent
-location: Milton Keynes
-source: JobG8
-job_id: jobg8-2566031
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -346,7 +334,7 @@ title: Brand Account Coordinator
 company: Aspire Personnel Ltd - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2700749
+job_id: jobg8-2730977
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -358,7 +346,7 @@ title: Commercial Property Legal Secretary
 company: Reed - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2701683
+job_id: jobg8-2731577
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -370,7 +358,7 @@ title: Conveyancing Paralegal
 company: Reed - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2702337
+job_id: jobg8-2732002
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -574,7 +562,7 @@ title: French Accounts Assistant - Temp to Perm
 company: Marc Daniels - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2697821
+job_id: jobg8-2730605
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -586,7 +574,7 @@ title: Internal Communications Manager - Financial Services
 company: Reed - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2704498
+job_id: jobg8-2732935
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

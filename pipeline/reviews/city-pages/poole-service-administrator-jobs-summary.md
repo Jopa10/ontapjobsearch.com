@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 36
+- automatic review: 33
 - automatic exclude: 0
 - effective include: 16
-- effective review: 36
+- effective review: 33
 - effective exclude: 0
 
 ## INCLUDE (16)
@@ -80,7 +80,7 @@ title: Accounts Assistant - 12 month FTC
 company: CMA Recruitment Group - Agency - Permanent
 location: Poole
 source: JobG8
-job_id: jobg8-2701734
+job_id: jobg8-2731507
 reason: Exact approved Poole workplace.
 ---
 
@@ -216,7 +216,7 @@ job_id: jobg8-2613214
 reason: Exact approved Poole workplace.
 ---
 
-## REVIEW (36)
+## REVIEW (33)
 
 ---
 action: 
@@ -287,18 +287,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Dorset
 source: JobG8
 job_id: jobg8-2710001
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Michael Page Finance - Agency - Permanent
-location: Ferndown
-source: JobG8
-job_id: jobg8-2601474
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -462,18 +450,6 @@ reason: No exact Poole workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Legal Cashier / Accounts Assistant
-company: Jobshop UK Limited - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-2604200
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Operations Administrator - Building and Maintenance
 company: Two Six Recruitment Limited - Agency - Permanent
 location: Bournemouth
@@ -526,19 +502,7 @@ title: Payroll Officer
 company: Sheridan Maine - Agency - Permanent
 location: Weymouth
 source: JobG8
-job_id: jobg8-2700641
-reason: No exact Poole workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Procurement Administrator
-company: Agincare Group - Agency - Permanent
-location: Dorset
-source: JobG8
-job_id: jobg8-108474893
+job_id: jobg8-2731105
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

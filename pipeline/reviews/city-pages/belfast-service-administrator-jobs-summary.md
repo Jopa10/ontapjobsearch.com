@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 5
+- automatic review: 4
 - automatic exclude: 0
 - effective include: 10
-- effective review: 5
+- effective review: 4
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-2705789
 reason: Approved conservative Belfast launch catchment.
 ---
 
-## REVIEW (5)
+## REVIEW (4)
 
 ---
 action: 
@@ -167,18 +167,6 @@ company: Reed - Agency - Permanent
 location: Newtownards
 source: JobG8
 job_id: jobg8-2654969
-reason: No approved Belfast catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Lisburn
-source: JobG8
-job_id: jobg8-2698850
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 

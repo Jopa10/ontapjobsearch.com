@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 8
-- automatic review: 57
+- automatic review: 58
 - automatic exclude: 0
 - effective include: 8
-- effective review: 57
+- effective review: 58
 - effective exclude: 0
 
 ## INCLUDE (8)
@@ -120,7 +120,7 @@ job_id: nhs-5800108
 reason: Exact approved Rotherham workplace.
 ---
 
-## REVIEW (57)
+## REVIEW (58)
 
 ---
 action: 
@@ -262,7 +262,7 @@ title: Assistant Accountant
 company: Sharp Consultancy - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2697720
+job_id: jobg8-2730501
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -298,7 +298,7 @@ title: Bookkeeper
 company: Reed - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2696372
+job_id: jobg8-2729842
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -515,6 +515,18 @@ company: Ariya Neurocare - Agency - Permanent
 location: Brinsworth
 source: JobG8
 job_id: jobg8-23643_225937837
+reason: No exact Rotherham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Income & Engagement Coordinator
+company: Bluebell Wood Children's Hospice - Agency - Permanent
+location: Sheffield
+source: JobG8
+job_id: jobg8-2728690
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

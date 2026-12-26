@@ -106,7 +106,7 @@ title: Accounts Assistant
 company: Office Angels - Agency - Permanent
 location: Ongar
 source: JobG8
-job_id: jobg8-2701818
+job_id: jobg8-2731704
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -130,7 +130,7 @@ title: Accounts Assistant
 company: Sterling Recruitment Solutions Ltd - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2701931
+job_id: jobg8-2731641
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -250,6 +250,18 @@ title: Assistant Accountant
 company: HR GO Recruitment - Agency - Permanent
 location: Harlow
 source: JobG8
+job_id: jobg8-23643_225938384
+reason: No exact Chelmsford workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Assistant Accountant
+company: HR GO Recruitment - Agency - Permanent
+location: Harlow
+source: JobG8
 job_id: jobg8-2722131
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
@@ -262,7 +274,7 @@ title: Assistant Management Accountant
 company: Pure Resourcing Solutions - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2697415
+job_id: jobg8-2730384
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -274,7 +286,7 @@ title: Assistant Management Accountant
 company: Pure Resourcing Solutions - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2702726
+job_id: jobg8-2732120
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -670,7 +682,7 @@ title: FINANCE ASSISTANT
 company: Financial Staffing Solutions - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2704530
+job_id: jobg8-2732917
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 
@@ -906,18 +918,6 @@ reason: No exact Chelmsford workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Marketing Executive - FTC 18 months
-company: HR GO Recruitment - Agency - Permanent
-location: Essex
-source: JobG8
-job_id: jobg8-2604349
-reason: No exact Chelmsford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Marketing Manager
 company: TIME Appointments Ltd - Agency - Permanent
 location: Essex
@@ -1030,7 +1030,7 @@ title: PAYROLL ADMINISTRATOR
 company: Financial Staffing Solutions - Agency - Permanent
 location: Essex
 source: JobG8
-job_id: jobg8-2704472
+job_id: jobg8-2732904
 reason: No exact Chelmsford workplace matched; local geographic review is required.
 ---
 

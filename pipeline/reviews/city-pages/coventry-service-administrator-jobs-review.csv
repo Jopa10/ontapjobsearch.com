@@ -9,10 +9,8 @@ include,jobg8-2645447,Sales Administrator,Reed - Agency - Permanent,Coventry,Job
 include,jobg8-2721479,Senior Bookkeeper,Rekroot - Agency - Permanent,Coventry,JobG8,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
 include,teaching-vacancies-technical-services-team-administrator-exams-and-data,Technical Services Team Administrator (Exams and Data),Finham Park School,Coventry,Teaching Vacancies,include,include,Approved Coventry catchment.,coventry,coventry-service-administrator-jobs
 review,teaching-vacancies-admin-assistant-woodside-cofe-primary-school,Admin Assistant,Woodside CofE Primary School,Atherstone,Teaching Vacancies,review,review,No approved Coventry catchment rule matched; local review required.,fallback,coventry-service-administrator-jobs
-review,jobg8-2598313,Assistant Accountant,Macildowie Recruitment and Retention - Agency - Permanent,Atherstone,JobG8,review,review,No approved Coventry catchment rule matched; local review required.,fallback,coventry-service-administrator-jobs
 review,teaching-vacancies-attendance-officer-shipston-high-school-shipston-on-stour-warwickshire,Attendance Officer,Shipston High School,Shipston-on-Stour,Teaching Vacancies,review,review,No approved Coventry catchment rule matched; local review required.,fallback,coventry-service-administrator-jobs
 review,nhs-5787999,Receptionist,Shipston Medical Centre,"Shipston on Stour, CV36 4BQ, Shipston-on-stour, CV36 4AX",NHS Jobs,review,review,No approved Coventry catchment rule matched; local review required.,fallback,coventry-service-administrator-jobs
-review,jobg8-2598099,Senior Accounts Assistant,Macildowie Recruitment and Retention - Agency - Permanent,Atherstone,JobG8,review,review,No approved Coventry catchment rule matched; local review required.,fallback,coventry-service-administrator-jobs
 exclude,jobg8-2723182,Accounts & Finance Manager,Four Squared - Agency - Permanent,Warwick,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-2617947,Accounts Administrator,INFORM RECRUITMENT LTD - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-2710096,Accounts Assistant,AD Finance - Agency - Permanent,Leamington Spa,JobG8,exclude,exclude,Separate employment market.,leamington,coventry-service-administrator-jobs
@@ -33,7 +31,7 @@ exclude,jobg8-2621515,Administrator,The Supply Register Ltd - Agency - Permanent
 exclude,jobg8-2716917,Assistant Finance Manager,Blusource - Agency - Permanent,Nuneaton,JobG8,exclude,exclude,Separate employment market.,nuneaton,coventry-service-administrator-jobs
 exclude,jobg8-23643_225943787,Bookkeeper and Payroll Assistant,Workforce Staffing Ltd - Agency - Permanent,Warwick,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,nhs-5803716,Clerical Assistant,South Warwickshire University NHS Foundation Trust,"Rugby, CV21 3SR",NHS Jobs,exclude,exclude,Separate employment market.,rugby,coventry-service-administrator-jobs
-exclude,jobg8-2697732,Conveyancing Paralegal,SJC Partners - Agency - Permanent,Nuneaton,JobG8,exclude,exclude,Separate employment market.,nuneaton,coventry-service-administrator-jobs
+exclude,jobg8-2730552,Conveyancing Paralegal,SJC Partners - Agency - Permanent,Nuneaton,JobG8,exclude,exclude,Separate employment market.,nuneaton,coventry-service-administrator-jobs
 exclude,jobg8-2713888,Credit Controller,Michael Page Finance - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225949634,Credit Controller,Transaction Recruitment - Agency - Temporary,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225924658,Customer Relationship Co-ordinator,Davies Turner - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
@@ -41,7 +39,6 @@ exclude,jobg8-2655464,Customer Service Advisor,Reed - Agency - Permanent,Warwick
 exclude,nhs-5811609,ED Receptionist,George Eliot Hospital NHS Trust,"Nuneaton, CV10 7DJ",NHS Jobs,exclude,exclude,Separate employment market.,nuneaton,coventry-service-administrator-jobs
 exclude,jobg8-2665540,Events and Volunteer Coordinator,Historic Coventry Trust - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-2625333,Finance administrator,Michael Page Finance - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
-exclude,jobg8-2698767,Finance Administrator,Reed - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-2726242,General Administrator,Peter Knight Recruitment Ltd - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-2686578,Internal Communications & Employee Engagement Lead,HCRG Care Group - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-23643_225931369,Inventory & Supply Chain Coordinator,Asset Appointments - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
@@ -57,7 +54,7 @@ exclude,jobg8-2719534,PPC Manager,Thefutureworks - Agency - Permanent,Warwickshi
 exclude,jobg8-2626388,Purchase Ledger Coordinator,Rise Technical Recruitment Limited - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-2685247,Purchase Ledger Executive,Mitchell Adam - Agency - Permanent,Rugby,JobG8,exclude,exclude,Separate employment market.,rugby,coventry-service-administrator-jobs
 exclude,jobg8-23643_225942891,Recruitment Resourcer,Gleeson Recruitment Group - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
-exclude,jobg8-2696082,Sales Account Manager,Live Recruitment - Agency - Permanent,Warwick,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
+exclude,jobg8-2729603,Sales Account Manager,Live Recruitment - Agency - Permanent,Warwick,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-2551857,School Receptionist,Aspire People Limited - Agency - Permanent,Warwickshire,JobG8,exclude,exclude,Separate employment market.,warwick,coventry-service-administrator-jobs
 exclude,jobg8-2719099,Senior Accounts Assistant,Macildowie Recruitment and Retention - Agency - Permanent,Nuneaton,JobG8,exclude,exclude,Separate employment market.,nuneaton,coventry-service-administrator-jobs
 exclude,jobg8-2722125,Senior Accounts Assistant,Reed - Agency - Permanent,Rugby,JobG8,exclude,exclude,Separate employment market.,rugby,coventry-service-administrator-jobs

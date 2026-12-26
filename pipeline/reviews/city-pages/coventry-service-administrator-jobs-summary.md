@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 5
-- automatic exclude: 55
+- automatic review: 3
+- automatic exclude: 54
 - effective include: 9
-- effective review: 5
-- effective exclude: 55
+- effective review: 3
+- effective exclude: 54
 
 ## INCLUDE (9)
 
@@ -132,7 +132,7 @@ job_id: teaching-vacancies-technical-services-team-administrator-exams-and-data
 reason: Approved Coventry catchment.
 ---
 
-## REVIEW (5)
+## REVIEW (3)
 
 ---
 action: 
@@ -143,18 +143,6 @@ company: Woodside CofE Primary School
 location: Atherstone
 source: Teaching Vacancies
 job_id: teaching-vacancies-admin-assistant-woodside-cofe-primary-school
-reason: No approved Coventry catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Assistant Accountant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Atherstone
-source: JobG8
-job_id: jobg8-2598313
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
@@ -182,19 +170,7 @@ job_id: nhs-5787999
 reason: No approved Coventry catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Senior Accounts Assistant
-company: Macildowie Recruitment and Retention - Agency - Permanent
-location: Atherstone
-source: JobG8
-job_id: jobg8-2598099
-reason: No approved Coventry catchment rule matched; local review required.
----
-
-## EXCLUDE (55)
+## EXCLUDE (54)
 
 ---
 action: 
@@ -444,7 +420,7 @@ title: Conveyancing Paralegal
 company: SJC Partners - Agency - Permanent
 location: Nuneaton
 source: JobG8
-job_id: jobg8-2697732
+job_id: jobg8-2730552
 reason: Separate employment market.
 ---
 
@@ -529,18 +505,6 @@ company: Michael Page Finance - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-2625333
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Finance Administrator
-company: Reed - Agency - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-2698767
 reason: Separate employment market.
 ---
 
@@ -732,7 +696,7 @@ title: Sales Account Manager
 company: Live Recruitment - Agency - Permanent
 location: Warwick
 source: JobG8
-job_id: jobg8-2696082
+job_id: jobg8-2729603
 reason: Separate employment market.
 ---
 

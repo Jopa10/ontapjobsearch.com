@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 69
+- automatic review: 63
 - automatic exclude: 0
 - effective include: 10
-- effective review: 69
+- effective review: 63
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -144,7 +144,7 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (69)
+## REVIEW (63)
 
 ---
 action: 
@@ -463,34 +463,10 @@ action:
 decision: review
 automatic_decision: review
 title: Credit Controller
-company: Anderson Recruitment Ltd - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2601678
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
 company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225883091
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: i2i Recruitment Consultancy - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2603144
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -623,18 +599,6 @@ company: i2i Recruitment - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-23643_225882672
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Governance And Board Coordinator
-company: i2i Recruitment Consultancy - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-2603138
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -814,7 +778,7 @@ title: Payroll Administrator - Hybrid
 company: Anderson Recruitment Ltd - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2697704
+job_id: jobg8-2730451
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -827,18 +791,6 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Gloucestershire
 source: JobG8
 job_id: jobg8-2707744
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist
-company: i2i Recruitment - Agency - Temporary
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225879623
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -910,7 +862,7 @@ title: Senior Communications Executive
 company: Usay Compare - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2696080
+job_id: jobg8-2729601
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -930,35 +882,11 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Service Advisor
-company: Richard Abson Group - Agency - Permanent
-location: Cheltenham
-source: JobG8
-job_id: jobg8-2601230
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Visitor Marketing Officer
 company: Wildfowl & Wetland Trust - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2697455
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Warranty Administrator
-company: Wisteria Talent Ltd - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_223265437
+job_id: jobg8-2730406
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

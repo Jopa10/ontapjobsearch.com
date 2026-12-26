@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 49
+- automatic review: 47
 - automatic exclude: 0
 - effective include: 5
-- effective review: 49
+- effective review: 47
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -32,7 +32,7 @@ title: Accounts Assistant
 company: Trial Balance Consulting - Agency - Permanent
 location: Plymouth
 source: JobG8
-job_id: jobg8-2696452
+job_id: jobg8-2729886
 reason: Exact approved Plymouth workplace.
 ---
 
@@ -84,7 +84,7 @@ job_id: nhs-5809948
 reason: Exact approved Plymouth workplace.
 ---
 
-## REVIEW (49)
+## REVIEW (47)
 
 ---
 action: 
@@ -118,7 +118,7 @@ title: Accounts Assistant
 company: Isca Recruitment Ltd - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2704340
+job_id: jobg8-2732886
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -202,31 +202,31 @@ title: Accounts Senior
 company: Trial Balance Consulting - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2697705
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Senior
-company: Trial Balance Consulting - Agency - Permanent
-location: Devon
-source: JobG8
-job_id: jobg8-2697711
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Senior
-company: Trial Balance Consulting - Agency - Permanent
-location: Devon
-source: JobG8
 job_id: jobg8-2708979
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Trial Balance Consulting - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2730452
+reason: No exact Plymouth workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Senior
+company: Trial Balance Consulting - Agency - Permanent
+location: Devon
+source: JobG8
+job_id: jobg8-2730458
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -251,18 +251,6 @@ company: AMR - Specialist Property Recruiters - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2691473
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: Isca Recruitment Ltd - Agency - Permanent
-location: Crediton
-source: JobG8
-job_id: jobg8-2605127
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -358,7 +346,7 @@ title: Credit Controller
 company: Reed - Agency - Permanent
 location: Devon
 source: JobG8
-job_id: jobg8-2703912
+job_id: jobg8-2732708
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 
@@ -467,18 +455,6 @@ company: AMR - Specialist Property Recruiters - Agency - Permanent
 location: Devon
 source: JobG8
 job_id: jobg8-2691476
-reason: No exact Plymouth workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Mental Health Act Administrator and Medical Secretary
-company: Elysium Healthcare
-location: Cullompton, EX15 1EA
-source: NHS Jobs
-job_id: nhs-5801878
 reason: No exact Plymouth workplace matched; local geographic review is required.
 ---
 

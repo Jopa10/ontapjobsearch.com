@@ -4,7 +4,7 @@
 - Live route: `/bristol/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 85
+- Effective included jobs: 83
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 85
-- automatic review: 20
+- automatic include: 83
+- automatic review: 21
 - automatic exclude: 9
-- effective include: 85
-- effective review: 20
+- effective include: 83
+- effective review: 21
 - effective exclude: 9
 
-## INCLUDE (85)
+## INCLUDE (83)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: MDE Consultants Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225918556
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Robert Half - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2599787
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -428,7 +416,7 @@ title: Finance Administrator
 company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2704542
+job_id: jobg8-2732925
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -500,7 +488,7 @@ title: Finance Assistant
 company: Thrive Renewables plc - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2697540
+job_id: jobg8-2730048
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -513,18 +501,6 @@ company: Citizens Advice Bristol - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225883761
-reason: Approved conservative Bristol launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Grant Administrator
-company: Centre for Sustainable Energy - Agency - Contract
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225877648
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -668,7 +644,7 @@ title: Mobile Service Advisor - Hybrid Working
 company: The Recruitment Solution (London) Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2701648
+job_id: jobg8-2731556
 reason: Approved conservative Bristol launch catchment.
 ---
 
@@ -1044,7 +1020,7 @@ job_id: jobg8-23643_225945970
 reason: Approved conservative Bristol launch catchment.
 ---
 
-## REVIEW (20)
+## REVIEW (21)
 
 ---
 action: 
@@ -1102,7 +1078,7 @@ title: Accounts Payable Supervisor
 company: Alexander Mae HR - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2704482
+job_id: jobg8-2732933
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -1266,11 +1242,23 @@ reason: No approved Bristol catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
+title: Senior Communications Manager
+company: Caring in Bristol - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2728663
+reason: No approved Bristol catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: SEO Executive
 company: Digital Tonic - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2696113
+job_id: jobg8-2729630
 reason: No approved Bristol catchment rule matched; local review required.
 ---
 
@@ -1332,7 +1320,7 @@ title: Part time finance assistant
 company: Reed - Agency - Permanent
 location: Bath
 source: JobG8
-job_id: jobg8-2697740
+job_id: jobg8-2730560
 reason: Separate employment market.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 92
+- Effective included jobs: 90
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 92
+- automatic include: 90
 - automatic review: 11
 - automatic exclude: 15
-- effective include: 92
+- effective include: 90
 - effective review: 11
 - effective exclude: 15
 
-## INCLUDE (92)
+## INCLUDE (90)
 
 ---
 action: 
@@ -76,18 +76,6 @@ reason: Approved conservative Birmingham launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Accounts Assistant
-company: Reed - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2698868
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Accounts Assistant & Credit Control
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
@@ -116,7 +104,7 @@ title: Accounts Payable Administrator
 company: Four Squared - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2698145
+job_id: jobg8-2730712
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -128,7 +116,7 @@ title: Accounts Payable Analyst
 company: AD Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2701819
+job_id: jobg8-2731705
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -212,7 +200,7 @@ title: Assistant Accountant
 company: Robert Half - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2701660
+job_id: jobg8-2731568
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -273,18 +261,6 @@ company: Robert Half - Agency - Permanent
 location: Birmingham
 source: JobG8
 job_id: jobg8-2699552
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Assistant Management Accountant
-company: SF Partners - Agency - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-2601332
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -404,7 +380,7 @@ title: Credit Controller
 company: Four Squared - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2698322
+job_id: jobg8-2730813
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -548,7 +524,7 @@ title: Family Paralegal
 company: Reed - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2696563
+job_id: jobg8-2729951
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -620,7 +596,7 @@ title: Insolvency Administrator
 company: Ambition Europe Limited - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2703494
+job_id: jobg8-2732531
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -716,7 +692,7 @@ title: Office and Finance Coordiantor
 company: Kate+Co - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2704073
+job_id: jobg8-2732715
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -788,7 +764,7 @@ title: Paralegal - Real Estate
 company: Fieldfisher - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2702570
+job_id: jobg8-2732088
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1210,7 +1186,7 @@ title: Immediate Start Purchase Ledger Clerk
 company: Mitchell Adam - Agency - Permanent
 location: West Midlands
 source: JobG8
-job_id: jobg8-2703499
+job_id: jobg8-2732535
 reason: Broad regional location; review before Birmingham inclusion.
 ---
 
@@ -1258,7 +1234,7 @@ title: Porsche Assistant Accountant
 company: Sytner Group - Agency - Permanent
 location: West Midlands
 source: JobG8
-job_id: jobg8-2701450
+job_id: jobg8-2731493
 reason: Broad regional location; review before Birmingham inclusion.
 ---
 
@@ -1272,7 +1248,7 @@ title: Accounts Administrator
 company: Mitchell Adam - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2696692
+job_id: jobg8-2729906
 reason: Separate exact-city market at launch.
 ---
 
@@ -1284,7 +1260,7 @@ title: Accounts Assistant
 company: Robert Half - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2695860
+job_id: jobg8-2729565
 reason: Separate exact-city market at launch.
 ---
 

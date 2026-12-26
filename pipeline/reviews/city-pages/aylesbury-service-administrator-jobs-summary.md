@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 68
+- automatic review: 67
 - automatic exclude: 0
 - effective include: 5
-- effective review: 68
+- effective review: 67
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-2640918
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (68)
+## REVIEW (67)
 
 ---
 action: 
@@ -262,7 +262,7 @@ title: Brand Account Coordinator
 company: Aspire Personnel Ltd - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2700749
+job_id: jobg8-2730977
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -274,7 +274,7 @@ title: Commercial Property Legal Secretary
 company: Reed - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2701683
+job_id: jobg8-2731577
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -298,7 +298,7 @@ title: Conveyancing Paralegal
 company: Reed - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2702337
+job_id: jobg8-2732002
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -514,7 +514,7 @@ title: French Accounts Assistant - Temp to Perm
 company: Marc Daniels - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2697821
+job_id: jobg8-2730605
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -526,7 +526,7 @@ title: Internal Communications Manager - Financial Services
 company: Reed - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2704498
+job_id: jobg8-2732935
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -719,18 +719,6 @@ company: Clear Legal & Financial Recruitment - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
 job_id: jobg8-2708867
-reason: No exact Aylesbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: Oasis Business Personnel Ltd - Agency - Permanent
-location: Milton Keynes
-source: JobG8
-job_id: jobg8-2566031
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

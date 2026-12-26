@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
-- automatic review: 40
+- automatic include: 12
+- automatic review: 42
 - automatic exclude: 56
-- effective include: 11
-- effective review: 40
+- effective include: 12
+- effective review: 42
 - effective exclude: 56
 
-## INCLUDE (11)
+## INCLUDE (12)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Activities Co-Ordinator
+company: Akari Care Ltd - Agency - Permanent
+location: Newcastle Upon Tyne
+source: JobG8
+job_id: jobg8-108498653
+reason: Approved Newcastle catchment.
+---
 
 ---
 action: 
@@ -156,7 +168,7 @@ job_id: teaching-vacancies-safeguarding-support-administrator
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (40)
+## REVIEW (42)
 
 ---
 action: 
@@ -166,7 +178,7 @@ title: Accounts & Office Administrator Permanent based in Newburn
 company: Office Angels - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2696131
+job_id: jobg8-2729738
 reason: Broad location; review before city inclusion.
 ---
 
@@ -190,7 +202,7 @@ title: Accounts Payable Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2702471
+job_id: jobg8-2732086
 reason: Broad location; review before city inclusion.
 ---
 
@@ -212,18 +224,6 @@ decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
 company: Nigel Wright Group - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-2703865
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Nigel Wright Group - Agency - Permanent
 location: Northumberland
 source: JobG8
 job_id: jobg8-2707014
@@ -235,10 +235,58 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
+company: Nigel Wright Group - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-2732453
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Assistant
 company: Norton Rose Fulbright LLP - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2727768
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Co-Ordinator
+company: Akari Care Ltd - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-108498434
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Co-Ordinator
+company: Akari Care Ltd - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-108498633
+reason: Broad location; review before city inclusion.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Activities Co-Ordinator
+company: Akari Care Ltd - Agency - Permanent
+location: Tyne And Wear
+source: JobG8
+job_id: jobg8-108498660
 reason: Broad location; review before city inclusion.
 ---
 
@@ -264,18 +312,6 @@ location: Tyne And Wear
 source: JobG8
 job_id: jobg8-23643_225942763
 reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Bookkeeper
-company: RW TALENT SOLUTIONS LTD - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2567787
-reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
 ---
@@ -322,7 +358,7 @@ title: E-Commerce Executive
 company: Sarah Minto Recruitment - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2701032
+job_id: jobg8-2731207
 reason: Broad location; review before city inclusion.
 ---
 
@@ -358,7 +394,7 @@ title: Finance Assistant
 company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2703168
+job_id: jobg8-2732261
 reason: Broad location; review before city inclusion.
 ---
 
@@ -418,7 +454,7 @@ title: Marketing Executive
 company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2702327
+job_id: jobg8-2732906
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -586,7 +622,7 @@ title: Purchase Ledger/Accounts Assistant -Hebburn -Temporary Ongoing
 company: Office Angels - Agency - Permanent
 location: Hebburn
 source: JobG8
-job_id: jobg8-2701455
+job_id: jobg8-2731497
 reason: No approved Newcastle catchment rule matched; local review required.
 ---
 
@@ -672,7 +708,7 @@ title: Accounts Payable Assistant
 company: Reed - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2697070
+job_id: jobg8-2730094
 reason: Separate employment market.
 ---
 
@@ -1088,18 +1124,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Finance Officer - Accounts Payable
-company: Reed - Agency - Permanent
-location: County Durham
-source: JobG8
-job_id: jobg8-2698849
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Finance Resources Coordinator
 company: Diocese of Durham - Agency - Permanent
 location: Durham
@@ -1225,6 +1249,18 @@ company: Nigel Wright Group - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2720083
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Personal Assistant
+company: North East & North Cumbria ICB
+location: Sunderland, SR5 3XB
+source: NHS Jobs
+job_id: nhs-5797190
 reason: Separate employment market.
 ---
 

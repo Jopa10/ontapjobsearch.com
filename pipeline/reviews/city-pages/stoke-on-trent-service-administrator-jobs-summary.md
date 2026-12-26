@@ -4,7 +4,7 @@
 - Live route: `/stoke-on-trent/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 3
+- Effective included jobs: 2
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 3
+- automatic include: 2
 - automatic review: 27
 - automatic exclude: 0
-- effective include: 3
+- effective include: 2
 - effective review: 27
 - effective exclude: 0
 
-## INCLUDE (3)
+## INCLUDE (2)
 
 ---
 action: 
@@ -33,18 +33,6 @@ company: Painsley Catholic College
 location: Stoke-on-Trent
 source: Teaching Vacancies
 job_id: teaching-vacancies-administrative-assistant-first-aider-painsley-catholic-college
-reason: Exact approved Stoke-on-trent workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: New Business Sales Executive
-company: HR Careers & Nationwide Recruitment Service Ltd - Agency - Permanent
-location: Stoke-on-trent
-source: JobG8
-job_id: jobg8-108479914
 reason: Exact approved Stoke-on-trent workplace.
 ---
 
@@ -130,7 +118,7 @@ title: Accounts Payable Clerk - temp to perm
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2697175
+job_id: jobg8-2719985
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -142,7 +130,7 @@ title: Accounts Payable Clerk - temp to perm
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2719985
+job_id: jobg8-2730256
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -334,7 +322,7 @@ title: Purchase Ledger Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2703596
+job_id: jobg8-2732475
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -358,7 +346,7 @@ title: Service Advisor
 company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2697762
+job_id: jobg8-2730266
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

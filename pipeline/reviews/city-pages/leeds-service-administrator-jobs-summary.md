@@ -4,7 +4,7 @@
 - Live route: `/leeds/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 62
+- Effective included jobs: 61
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 62
-- automatic review: 42
+- automatic include: 61
+- automatic review: 39
 - automatic exclude: 42
-- effective include: 62
-- effective review: 42
+- effective include: 61
+- effective review: 39
 - effective exclude: 42
 
-## INCLUDE (62)
+## INCLUDE (61)
 
 ---
 action: 
@@ -32,7 +32,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2698775
+job_id: jobg8-2730575
 reason: Approved Leeds catchment.
 ---
 
@@ -128,7 +128,7 @@ title: Assistant Management Accountant
 company: Agility - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2697583
+job_id: jobg8-2730474
 reason: Approved Leeds catchment.
 ---
 
@@ -152,7 +152,7 @@ title: Claims Administration Assistant
 company: Avencia Consulting - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2704063
+job_id: jobg8-2732672
 reason: Approved Leeds catchment.
 ---
 
@@ -221,18 +221,6 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: Michael Page Finance - Agency - Permanent
-location: Leeds
-source: JobG8
-job_id: jobg8-2598625
-reason: Approved Leeds catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
 company: Sharp Consultancy - Agency - Permanent
 location: Leeds
 source: JobG8
@@ -248,7 +236,7 @@ title: Credit Controller
 company: Synergem Recruitment - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2700442
+job_id: jobg8-2730892
 reason: Approved Leeds catchment.
 ---
 
@@ -356,7 +344,7 @@ title: Finance and Operations Assistant
 company: Lucy Walker Recruitment Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2697021
+job_id: jobg8-2730007
 reason: Approved Leeds catchment.
 ---
 
@@ -440,7 +428,7 @@ title: Financial Administrator
 company: Adecco - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2701229
+job_id: jobg8-2731298
 reason: Approved Leeds catchment.
 ---
 
@@ -452,7 +440,7 @@ title: Insurance Administrator
 company: Get Recruited (UK) Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2695993
+job_id: jobg8-2729163
 reason: Approved Leeds catchment.
 ---
 
@@ -548,7 +536,7 @@ title: Payroll Assistant
 company: Reed - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2697975
+job_id: jobg8-2730670
 reason: Approved Leeds catchment.
 ---
 
@@ -768,7 +756,7 @@ job_id: jobg8-2702409
 reason: Approved Leeds catchment.
 ---
 
-## REVIEW (42)
+## REVIEW (39)
 
 ---
 action: 
@@ -803,18 +791,6 @@ company: pyramid8 - Agency - Permanent
 location: Pontefract
 source: JobG8
 job_id: jobg8-2718510
-reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Clerk
-company: Equals One - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-2604179
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -910,7 +886,7 @@ title: Complex Injury Paralegal
 company: Keoghs LLP - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2707523
+job_id: jobg8-2731688
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -934,7 +910,7 @@ title: Credit Control Coordinator
 company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Castleford
 source: JobG8
-job_id: jobg8-2704030
+job_id: jobg8-2732639
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1218,35 +1194,11 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Sales and PX Coordinator
-company: Avant Homes Ltd - Agency - Permanent
-location: Wetherby
-source: JobG8
-job_id: jobg8-108392828
-reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Sales Ledger
 company: Axon Moore Group Ltd - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2703486
-reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Sales Support Executive
-company: Cast UK Limited - Agency - Permanent
-location: Brighouse
-source: JobG8
-job_id: jobg8-2602968
+job_id: jobg8-2732523
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1488,7 +1440,7 @@ title: Credit Controller
 company: Reed - Agency - Permanent
 location: Bradford
 source: JobG8
-job_id: jobg8-2698012
+job_id: jobg8-2730679
 reason: Separate employment market.
 ---
 
@@ -1656,7 +1608,7 @@ title: Payroll Administrator
 company: Butler Rose - Agency - Permanent
 location: Huddersfield
 source: JobG8
-job_id: jobg8-2697450
+job_id: jobg8-2730401
 reason: Separate employment market.
 ---
 

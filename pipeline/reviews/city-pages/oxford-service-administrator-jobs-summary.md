@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 18
-- automatic exclude: 33
+- automatic review: 17
+- automatic exclude: 31
 - effective include: 9
-- effective review: 18
-- effective exclude: 33
+- effective review: 17
+- effective exclude: 31
 
 ## INCLUDE (9)
 
@@ -132,7 +132,7 @@ job_id: nhs-5796563
 reason: Approved conservative Oxford launch catchment.
 ---
 
-## REVIEW (18)
+## REVIEW (17)
 
 ---
 action: 
@@ -167,18 +167,6 @@ company: TPF Recruitment - Agency - Permanent
 location: Henley-On-Thames
 source: JobG8
 job_id: jobg8-2713572
-reason: No approved Oxford catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Administrator
-company: Practice Plus Group - Health in Justice
-location: Bicester, OX25 1PZ
-source: NHS Jobs
-job_id: nhs-5788942
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -350,7 +338,7 @@ job_id: jobg8-2696042
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (33)
+## EXCLUDE (31)
 
 ---
 action: 
@@ -384,7 +372,7 @@ title: Accounts Receivable Clerk
 company: Page Group - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2702589
+job_id: jobg8-2732117
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -416,35 +404,11 @@ reason: Broad county location; not Oxford-city evidence.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Bid Coordinator
-company: Ridge & Partners LLP - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-108393361
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Care Coordinator
 company: Care Outlook Ltd - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-108423753
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Client Services Administrator
-company: CKB Recruitment - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-2698824
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -528,7 +492,7 @@ title: Finance Officer (Donor Programmes)
 company: Robertson Bell - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2695889
+job_id: jobg8-2729589
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -564,7 +528,7 @@ title: Immediately Available Accounts Payable Assistant Temporary
 company: Reed - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2704323
+job_id: jobg8-2732837
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -588,7 +552,7 @@ title: Marketing Executive
 company: Plus One Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2701057
+job_id: jobg8-2731185
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -648,7 +612,7 @@ title: Private Client Paralegal
 company: IPS Group - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2701820
+job_id: jobg8-2731706
 reason: Broad county location; not Oxford-city evidence.
 ---
 

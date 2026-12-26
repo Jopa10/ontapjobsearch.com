@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 105
+- automatic review: 104
 - automatic exclude: 0
 - effective include: 9
-- effective review: 105
+- effective review: 104
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -68,7 +68,7 @@ title: Part time finance assistant
 company: Reed - Agency - Permanent
 location: Bath
 source: JobG8
-job_id: jobg8-2697740
+job_id: jobg8-2730560
 reason: Exact approved Bath workplace.
 ---
 
@@ -132,7 +132,7 @@ job_id: jobg8-2681680
 reason: Exact approved Bath workplace.
 ---
 
-## REVIEW (105)
+## REVIEW (104)
 
 ---
 action: 
@@ -167,18 +167,6 @@ company: MDE Consultants Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225918556
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Robert Half - Agency - Permanent
-location: Bristol
-source: JobG8
-job_id: jobg8-2599787
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -274,7 +262,7 @@ title: Accounts Payable Supervisor
 company: Alexander Mae HR - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2704482
+job_id: jobg8-2732933
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -634,7 +622,7 @@ title: Finance Administrator
 company: JANE GORSE RECRUITMENT LIMITED - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2704542
+job_id: jobg8-2732925
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -706,7 +694,7 @@ title: Finance Assistant
 company: Thrive Renewables plc - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2697540
+job_id: jobg8-2730048
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -719,18 +707,6 @@ company: Citizens Advice Bristol - Agency - Permanent
 location: Bristol
 source: JobG8
 job_id: jobg8-23643_225883761
-reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Grant Administrator
-company: Centre for Sustainable Energy - Agency - Contract
-location: Bristol
-source: JobG8
-job_id: jobg8-23643_225877648
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -958,7 +934,7 @@ title: Mobile Service Advisor - Hybrid Working
 company: The Recruitment Solution (London) Ltd - Agency - Permanent
 location: Bristol
 source: JobG8
-job_id: jobg8-2701648
+job_id: jobg8-2731556
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -1278,11 +1254,23 @@ reason: No approved Bath employment-market rule matched the stated location; loc
 action: 
 decision: review
 automatic_decision: review
+title: Senior Communications Manager
+company: Caring in Bristol - Agency - Permanent
+location: Gloucestershire
+source: JobG8
+job_id: jobg8-2728663
+reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: SEO Executive
 company: Digital Tonic - Agency - Permanent
 location: Somerset
 source: JobG8
-job_id: jobg8-2696113
+job_id: jobg8-2729630
 reason: No approved Bath employment-market rule matched the stated location; local geographic review is required.
 ---
 

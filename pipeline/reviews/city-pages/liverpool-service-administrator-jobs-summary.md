@@ -4,7 +4,7 @@
 - Live route: `/liverpool/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 27
+- Effective included jobs: 25
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 27
+- automatic include: 25
 - automatic review: 9
 - automatic exclude: 0
-- effective include: 27
+- effective include: 25
 - effective review: 9
 - effective exclude: 0
 
-## INCLUDE (27)
+## INCLUDE (25)
 
 ---
 action: 
@@ -68,7 +68,7 @@ title: Billing Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2700146
+job_id: jobg8-2730188
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -101,18 +101,6 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: Adaptable Recruitment - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2600928
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
 company: No1 Legal and Professional - Agency - Permanent
 location: Liverpool
 source: JobG8
@@ -128,7 +116,7 @@ title: Credit Controller
 company: RG Consultancy Ltd - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2703413
+job_id: jobg8-2732399
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -188,7 +176,7 @@ title: Junior Accounts Assistant
 company: Spotlightjobs - Agency - Permanent
 location: Liverpool
 source: JobG8
-job_id: jobg8-2704797
+job_id: jobg8-2733048
 reason: Approved conservative Liverpool launch catchment.
 ---
 
@@ -237,18 +225,6 @@ company: Adaptable Recruitment - Agency - Permanent
 location: Liverpool
 source: JobG8
 job_id: jobg8-2635692
-reason: Approved conservative Liverpool launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Purchase Ledger
-company: Adecco - Agency - Permanent
-location: Liverpool
-source: JobG8
-job_id: jobg8-2600609
 reason: Approved conservative Liverpool launch catchment.
 ---
 

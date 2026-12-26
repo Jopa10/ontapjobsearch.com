@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 141
+- automatic review: 137
 - automatic exclude: 0
 - effective include: 5
-- effective review: 141
+- effective review: 137
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-2721145
 reason: Exact approved Farnham workplace.
 ---
 
-## REVIEW (141)
+## REVIEW (137)
 
 ---
 action: 
@@ -118,7 +118,7 @@ title: Accounts Assistant
 company: Hedin Automotive Mercedes-Benz - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2703792
+job_id: jobg8-2732547
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -658,7 +658,7 @@ title: Digital Marketing & E-Commerce Specialist D2C WordPress & WooCommerce
 company: Reed - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2696321
+job_id: jobg8-2730128
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1038,18 +1038,6 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Junior PR Administrator
-company: Kenneth Brian Associates Limited - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-2601333
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: L&D Training Coordinator
 company: ASL Technical Ltd - Agency - Contract
 location: Surrey
@@ -1079,18 +1067,6 @@ company: Enterprise Mobility - Company - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-2690031
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Commuications Executive
-company: Robert Half - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-2598982
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1342,19 +1318,7 @@ title: Payroll Controller
 company: Fletcher George Recruitment Ltd - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2697691
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Officer
-company: Reed - Agency - Permanent
-location: Caterham
-source: JobG8
-job_id: jobg8-2698838
+job_id: jobg8-2730439
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1475,18 +1439,6 @@ company: The Molebridge Practice
 location: Leatherhead, KT22 7PZ, LEATHERHEAD, KT22 9LE
 source: NHS Jobs
 job_id: nhs-5546948
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Receptionist - Bank
-company: Avery Healthcare Group Ltd.
-location: Bagshot, GU19 5HN
-source: NHS Jobs
-job_id: nhs-5771679
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1638,23 +1590,11 @@ reason: No exact Farnham workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Senior Insurance Complaints Handler
-company: Insure Recruitment - Agency - Permanent
-location: Surrey
-source: JobG8
-job_id: jobg8-2600738
-reason: No exact Farnham workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Service Advisor
 company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Surrey
 source: JobG8
-job_id: jobg8-2696784
+job_id: jobg8-2729869
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1678,7 +1618,7 @@ title: Service Advisor
 company: The Recruitment Solution (London) Ltd - Agency - Permanent
 location: Staines
 source: JobG8
-job_id: jobg8-2701452
+job_id: jobg8-2731495
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
@@ -1775,6 +1715,18 @@ company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Surrey
 source: JobG8
 job_id: jobg8-2638257
+reason: No exact Farnham workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Transport Administrator / Planner
+company: Heathrow Personnel - Agency - Permanent
+location: Staines
+source: JobG8
+job_id: jobg8-2725540
 reason: No exact Farnham workplace matched; local geographic review is required.
 ---
 
