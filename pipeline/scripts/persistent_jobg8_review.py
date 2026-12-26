@@ -24,6 +24,7 @@ from typing import Any
 import pandas as pd
 
 from .pipeline_refinement import resolve_feed_date
+from .optional_reporting import atomic_report_file
 
 PIPELINE_ROOT = Path(__file__).resolve().parents[1]
 REPO_ROOT = PIPELINE_ROOT.parent
@@ -576,10 +577,9 @@ def refresh_exclusion_report() -> None:
         category: _load_category_store(category)
         for category in CATEGORY_FILES
     }
-    EXCLUSION_REPORT_PATH.write_text(
-        render_exclusion_report(category_decisions),
-        encoding="utf-8",
-    )
+    rendered = render_exclusion_report(category_decisions)
+    with atomic_report_file(EXCLUSION_REPORT_PATH, encoding="utf-8") as handle:
+        handle.write(rendered)
 
 
 def main(argv: list[str] | None = None) -> int:

@@ -394,6 +394,8 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_persistent_jobg8_review.py' -v
 
       - name: Refresh JobG8 exclusion list
+        continue-on-error: true
+        timeout-minutes: 1
         working-directory: pipeline
         run: python -m scripts.persistent_jobg8_review --refresh-exclusion-report
 

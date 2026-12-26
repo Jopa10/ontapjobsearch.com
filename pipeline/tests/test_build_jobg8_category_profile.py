@@ -55,23 +55,21 @@ class JobG8CategoryProfileTests(unittest.TestCase):
         self.assertEqual(by_category["Administration"]["published_count"], "1")
         self.assertEqual(by_category["Sales"]["published_count"], "1")
 
-    def test_review_apply_workflow_refreshes_profile_before_commit(self) -> None:
+    def test_category_profile_refresh_is_independent_of_publication(self) -> None:
         repo_root = Path(__file__).resolve().parents[2]
-        workflow = (
-            repo_root / ".github/workflows/apply-jobg8-review-decisions.yml"
-        ).read_text(encoding="utf-8")
+        workflows = repo_root / ".github/workflows"
+        apply = (workflows / "apply-jobg8-review-decisions.yml").read_text(encoding="utf-8")
+        self.assertNotIn("build_jobg8_category_profile", apply)
+        self.assertNotIn("jobg8-feed-category-profile.csv", apply)
 
-        refresh = workflow.index("Refresh same-feed JobG8 category profile")
-        commit = workflow.index("Commit applied review decisions")
-        self.assertLess(refresh, commit)
-        self.assertIn(
-            "--output pipeline/reports-daily/jobg8-feed-category-profile.csv",
-            workflow,
-        )
-        self.assertGreaterEqual(
-            workflow.count('"pipeline/reports-daily/jobg8-feed-category-profile.csv"'),
-            2,
-        )
+        overview = (workflows / "build-daily-region-overview.yml").read_text(encoding="utf-8")
+        refresh = overview.index("Refresh final reviewed JobG8 category profile after deployment")
+        self.assertLess(overview.index("Check out the exact deployed source commit"), refresh)
+        step = overview[refresh:overview.index("Set up Node for the public inventory generator", refresh)]
+        self.assertIn("continue-on-error: true", step)
+        self.assertIn("jobg8_parallel_reports.py restore", step)
+        self.assertIn("--output \"$RUNNER_TEMP/final-category-profile.csv\"", step)
+        self.assertIn("pipeline/reports-daily/jobg8-feed-category-profile.csv", step)
 
     def test_overview_rebuild_uses_verified_production_deployment(self) -> None:
         repo_root = Path(__file__).resolve().parents[2]
