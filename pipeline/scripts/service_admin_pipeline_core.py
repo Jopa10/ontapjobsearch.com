@@ -68,6 +68,11 @@ from typing import Any
 import pandas as pd
 
 try:
+    from .optional_reporting import atomic_report_file, optional_report
+except ImportError:
+    from optional_reporting import atomic_report_file, optional_report
+
+try:
     from .shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields, salary_allows_seniority_evaluation, RANK_ONLY_ADMIN_HITS, CORE_HARD_SALARY_MAX_GBP
 except ImportError:
     from shared_selection_policy import salary_backed_title, operational_title_family, listing_date_allowed, explicit_salary_fields, salary_allows_seniority_evaluation, RANK_ONLY_ADMIN_HITS, CORE_HARD_SALARY_MAX_GBP
@@ -2906,7 +2911,7 @@ def write_selection_summary_report(
             "message": status.get("message", ""),
         })
 
-    with summary_path.open("w", encoding="utf-8-sig", newline="") as f:
+    with atomic_report_file(summary_path, encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
@@ -2977,7 +2982,7 @@ def decision_report_sort_key(r: dict[str, Any]) -> tuple[int, int, int, int, str
 
 
 def write_decision_report(path: Path, rows: list[dict[str, Any]]) -> None:
-    with path.open("w", encoding="utf-8-sig", newline="") as f:
+    with atomic_report_file(path, encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=decision_report_fieldnames(), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
@@ -3280,7 +3285,6 @@ def write_outputs(
     manual_decisions: ManualDecisionState | None = None,
 ) -> tuple[bool, bool]:
     OUTPUT_DIR.mkdir(exist_ok=True)
-    REPORTS_DAILY_DIR.mkdir(exist_ok=True)
 
     manual_decisions = manual_decisions or ManualDecisionState(False, False, {}, set(), set())
 
@@ -3320,39 +3324,41 @@ def write_outputs(
     report_rows = [clean_record_strings(row) for row in report_rows]
 
     # Compact daily selection dashboard.
-    write_selection_summary_report(report_rows, region_status)
+    optional_report("selection summary", write_selection_summary_report, report_rows, region_status)
 
     # Short summary report
     report_path = REPORTS_DAILY_DIR / "validation-report-admin-service.csv"
-    dropped_count = sum(1 for r in report_rows if r["decision"] == "DROPPED")
-    included_count = sum(1 for r in report_rows if r["decision"] == "SELECTED")
+    def write_validation_report():
+        dropped_count = sum(1 for r in report_rows if r["decision"] == "DROPPED")
+        included_count = sum(1 for r in report_rows if r["decision"] == "SELECTED")
+        with atomic_report_file(report_path, encoding="utf-8-sig", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=["metric", "value"], lineterminator="\n")
+            writer.writeheader()
+            writer.writerow({"metric": "total rows input", "value": total_input})
+            writer.writerow({"metric": "total rows included", "value": included_count})
+            writer.writerow({"metric": "total rows dropped", "value": dropped_count})
+            for classification in ["HIGH_CONFIDENCE", "ELASTIC_FIT", "REVIEW_CONTEXT_DEPENDENT", "HARD_PASS", "OUT_OF_SCOPE"]:
+                writer.writerow({
+                    "metric": f"title classification count - {classification}",
+                    "value": sum(1 for r in report_rows if r.get("title_classification") == classification),
+                })
+            for region in OUTPUT_FILES:
+                status = region_status.get(region, {})
+                writer.writerow({"metric": f"selection scenario - {region}", "value": status.get("scenario", "")})
+                writer.writerow({"metric": f"selection message - {region}", "value": status.get("message", "")})
+                writer.writerow({"metric": f"credible total - {region}", "value": status.get("credible_total", "")})
+                writer.writerow({"metric": f"high confidence count - {region}", "value": status.get("high_confidence_count", "")})
+                writer.writerow({"metric": f"anchor elastic count - {region}", "value": status.get("anchor_elastic_count", "")})
+                writer.writerow({"metric": f"other elastic count - {region}", "value": status.get("other_elastic_count", "")})
+                writer.writerow({"metric": f"total rows output - {region}", "value": len(outputs[region])})
+                ids = "; ".join(item["job_id"] for item in outputs[region])
+                writer.writerow({"metric": f"job_id included - {region}", "value": ids})
 
-    with report_path.open("w", encoding="utf-8-sig", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=["metric", "value"], lineterminator="\n")
-        writer.writeheader()
-        writer.writerow({"metric": "total rows input", "value": total_input})
-        writer.writerow({"metric": "total rows included", "value": included_count})
-        writer.writerow({"metric": "total rows dropped", "value": dropped_count})
-        for classification in ["HIGH_CONFIDENCE", "ELASTIC_FIT", "REVIEW_CONTEXT_DEPENDENT", "HARD_PASS", "OUT_OF_SCOPE"]:
-            writer.writerow({
-                "metric": f"title classification count - {classification}",
-                "value": sum(1 for r in report_rows if r.get("title_classification") == classification),
-            })
-        for region in OUTPUT_FILES:
-            status = region_status.get(region, {})
-            writer.writerow({"metric": f"selection scenario - {region}", "value": status.get("scenario", "")})
-            writer.writerow({"metric": f"selection message - {region}", "value": status.get("message", "")})
-            writer.writerow({"metric": f"credible total - {region}", "value": status.get("credible_total", "")})
-            writer.writerow({"metric": f"high confidence count - {region}", "value": status.get("high_confidence_count", "")})
-            writer.writerow({"metric": f"anchor elastic count - {region}", "value": status.get("anchor_elastic_count", "")})
-            writer.writerow({"metric": f"other elastic count - {region}", "value": status.get("other_elastic_count", "")})
-            writer.writerow({"metric": f"total rows output - {region}", "value": len(outputs[region])})
-            ids = "; ".join(item["job_id"] for item in outputs[region])
-            writer.writerow({"metric": f"job_id included - {region}", "value": ids})
+    optional_report("validation statistics CSV", write_validation_report)
 
     # Full audit report: this is the one to review daily.
     sorted_decision_rows = sorted(report_rows, key=decision_report_sort_key)
-    write_decision_report(DECISION_REPORT_PATH, sorted_decision_rows)
+    optional_report("full decision audit CSV", write_decision_report, DECISION_REPORT_PATH, sorted_decision_rows)
 
     # Review sources for humans. The Markdown file is the GitHub-editable manual
     # source. It is regenerated in compact form while preserving explicit

@@ -4,6 +4,11 @@ on:
     paths:
       - '.github/workflows/**'
       - 'scripts/test_publication_resilience.py'
+      - 'pipeline/scripts/optional_reporting.py'
+      - 'pipeline/tests/test_optional_reporting.py'
+      - 'pipeline/scripts/service_admin_pipeline_core.py'
+      - 'pipeline/scripts/support_worker_pipeline.py'
+      - 'pipeline/scripts/persistent_jobg8_review.py'
       - 'database/shadow/harness/publisher-guard-removals*'
 permissions:
   contents: read
@@ -15,8 +20,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install PyYAML==6.0.2
+      - run: python -m pip install PyYAML==6.0.2 pandas openpyxl
       - run: python scripts/test_publication_resilience.py -v
+      - name: Inject diagnostic output failures without weakening review gates
+        working-directory: pipeline
+        run: python -m unittest discover -s tests -p test_optional_reporting.py -v
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
