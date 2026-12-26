@@ -114,19 +114,6 @@ jobs:
           echo "::error::Could not safely push daily review after 3 attempts."
           exit 1
 
-      - name: Email daily review
-        if: github.event_name == 'workflow_dispatch' || steps.cycle.outputs.cycle != 'unknown'
-        working-directory: pipeline
-        env:
-          ONTAP_REVIEW_EMAIL_TO: ${{ secrets.ONTAP_REVIEW_EMAIL_TO }}
-          ONTAP_REVIEW_EMAIL_FROM: ${{ secrets.ONTAP_REVIEW_EMAIL_FROM }}
-          ONTAP_SMTP_HOST: ${{ secrets.ONTAP_SMTP_HOST }}
-          ONTAP_SMTP_PORT: ${{ secrets.ONTAP_SMTP_PORT }}
-          ONTAP_SMTP_USERNAME: ${{ secrets.ONTAP_SMTP_USERNAME }}
-          ONTAP_SMTP_PASSWORD: ${{ secrets.ONTAP_SMTP_PASSWORD }}
-          ONTAP_SMTP_SSL: ${{ secrets.ONTAP_SMTP_SSL }}
-          ONTAP_REVIEW_URL: https://github.com/Jopa10/ontapjobsearch.com/blob/main/pipeline/reviews/daily/ontap-daily-review.md
-        run: python -m review_hub.email_review
 
       - name: Start automatic publish after morning review is saved
         if: >-
@@ -139,10 +126,25 @@ jobs:
         run: |
           set -euo pipefail
           if gh workflow run apply-publish-ontap-daily-review.yml --ref main -f approval=AUTOMATIC_FALLBACK; then
-            echo "Dispatched automatic publication after the morning review was committed and emailed."
+            echo "Dispatched automatic publication after the required morning review was committed."
           else
             echo "::warning::Could not dispatch automatic publication; the scheduled 11:45 safety net remains available."
           fi
+
+      - name: Email daily review
+        continue-on-error: true
+        if: github.event_name == 'workflow_dispatch' || steps.cycle.outputs.cycle != 'unknown'
+        working-directory: pipeline
+        env:
+          ONTAP_REVIEW_EMAIL_TO: ${{ secrets.ONTAP_REVIEW_EMAIL_TO }}
+          ONTAP_REVIEW_EMAIL_FROM: ${{ secrets.ONTAP_REVIEW_EMAIL_FROM }}
+          ONTAP_SMTP_HOST: ${{ secrets.ONTAP_SMTP_HOST }}
+          ONTAP_SMTP_PORT: ${{ secrets.ONTAP_SMTP_PORT }}
+          ONTAP_SMTP_USERNAME: ${{ secrets.ONTAP_SMTP_USERNAME }}
+          ONTAP_SMTP_PASSWORD: ${{ secrets.ONTAP_SMTP_PASSWORD }}
+          ONTAP_SMTP_SSL: ${{ secrets.ONTAP_SMTP_SSL }}
+          ONTAP_REVIEW_URL: https://github.com/Jopa10/ontapjobsearch.com/blob/main/pipeline/reviews/daily/ontap-daily-review.md
+        run: python -m review_hub.email_review
 
       - name: Workflow summary
         if: github.event_name == 'workflow_dispatch' || steps.cycle.outputs.cycle != 'unknown'

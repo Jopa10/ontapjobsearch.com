@@ -1,0 +1,164 @@
+name: Verified publication analytical reports
+on:
+  workflow_dispatch:
+    inputs:
+      deployment_run_id:
+        required: true
+        type: string
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: verified-publication-analytics
+  cancel-in-progress: false
+jobs:
+  reports:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Resolve verified deployed inventory
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOY_RUN: ${{ inputs.deployment_run_id }}
+        run: |
+          set -euo pipefail
+          [[ "$DEPLOY_RUN" =~ ^[0-9]+$ ]]
+          gh run view "$DEPLOY_RUN" --json name,headBranch,status,conclusion,updatedAt > "$RUNNER_TEMP/deployment.json"
+          python - <<'PYCODE'
+          import datetime, json, os
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          r=json.loads((Path(os.environ["RUNNER_TEMP"])/"deployment.json").read_text())
+          assert (r["name"],r["headBranch"],r["status"],r["conclusion"]) == ("Deploy Ontap production after publish","main","completed","success")
+          london=ZoneInfo("Europe/London")
+          assert datetime.datetime.fromisoformat(r["updatedAt"].replace("Z","+00:00")).astimezone(london).date()==datetime.datetime.now(london).date()
+          PYCODE
+          gh run download "$DEPLOY_RUN" --name verified-production-sha --dir "$RUNNER_TEMP/deployment"
+          sha="$(cat "$RUNNER_TEMP/deployment/verified-production-sha.txt")"
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          git merge-base --is-ancestor "$sha" HEAD
+          git checkout --detach "$sha"
+      - name: Install report dependencies
+        run: python -m pip install --upgrade pip pandas openpyxl
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Generate canonical inventory from the exact deployed package
+        run: npm exec --yes --package=tsx -- tsx scripts/generate-search-index.ts
+      - name: Build private live-job source report
+        id: live-count
+        run: |
+          set -euo pipefail
+          report_date="$(TZ=Europe/London date +%F)"
+          report_file="$(mktemp)"
+          python pipeline/scripts/live_job_source_counter.py \
+            --app-dir app \
+            --reports-dir pipeline/reports-daily \
+            --date "$report_date" --canonical | tee "$report_file"
+          cat "$report_file" >> "$GITHUB_STEP_SUMMARY"
+          echo "report_date=$report_date" >> "$GITHUB_OUTPUT"
+
+      - name: Test daily published job ledger
+        working-directory: pipeline
+        run: |
+          python -m unittest discover -s tests -p 'test_published_job_daily_ledger.py' -v
+
+      - name: Build daily newly-published job ledger
+        id: new-jobs
+        working-directory: pipeline
+        run: |
+          set -euo pipefail
+          report_file="$(mktemp)"
+          python -m scripts.published_job_daily_ledger \
+            --app-dir ../app \
+            --reports-dir reports-daily \
+            --date "${{ steps.live-count.outputs.report_date }}" --canonical | tee "$report_file"
+          cat "$report_file" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save complete source counts and ledger
+        env:
+          REPORT_DATE: ${{ steps.live-count.outputs.report_date }}
+        run: |
+          set -euo pipefail
+          git restore -- generated/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "pipeline/reports-daily/live-job-source-count-$REPORT_DATE.csv" pipeline/reports-daily/live-job-source-history.csv "pipeline/reports-daily/newly-published-jobs-$REPORT_DATE.csv" pipeline/reports-daily/published-job-first-seen-history.csv
+          if ! git diff --cached --quiet; then git commit -m "Record verified publication counts and ledger"; fi
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git diff --quiet HEAD origin/main -- app config/job-page-status.ts || { echo "::error::A newer inventory superseded this report."; exit 1; }
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
+
+      - name: Upload downloadable live-job source report
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-job-source-report-${{ steps.live-count.outputs.report_date }}
+          path: |
+            pipeline/reports-daily/live-job-source-count-${{ steps.live-count.outputs.report_date }}.csv
+            pipeline/reports-daily/live-job-source-history.csv
+            pipeline/reports-daily/newly-published-jobs-${{ steps.live-count.outputs.report_date }}.csv
+            pipeline/reports-daily/published-job-first-seen-history.csv
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Test city opportunity lifecycle
+        working-directory: pipeline
+        run: |
+          python -m unittest discover -s tests -p 'test_scan_city_opportunities.py' -v
+          python -m unittest discover -s tests -p 'test_city_opportunity_history.py' -v
+
+      - name: Record city opportunity pipeline history
+        working-directory: pipeline
+        run: |
+          set -euo pipefail
+          python -m scripts.scan_city_opportunities \
+            --threshold 6 \
+            --near-threshold 4 \
+            --output-json pipeline/reports/city-opportunities-current.json \
+            > /tmp/city-opportunity-base.md
+          python -m scripts.update_city_opportunity_history \
+            --current-json pipeline/reports/city-opportunities-current.json \
+            --history-json pipeline/reports/city-opportunity-history.json \
+            --output-md pipeline/reports/city-opportunities-current.md \
+            --record-snapshot \
+            --run-id "${GITHUB_RUN_ID}" \
+            --run-at "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          cat ../pipeline/reports/city-opportunities-current.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit only city opportunity diagnostics
+        run: |
+          set -euo pipefail
+          git add -- pipeline/reports/city-opportunities-current.md pipeline/reports/city-opportunities-current.json pipeline/reports/city-opportunity-history.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Record city opportunity history"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git diff --quiet HEAD origin/main -- app config/job-page-status.ts || { echo "::error::A newer inventory superseded this report."; exit 1; }
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 3
+          done
+          exit 1
+      - name: Upload city opportunity report
+        uses: actions/upload-artifact@v4
+        with:
+          name: city-opportunity-report
+          path: |
+            pipeline/reports/city-opportunities-current.json
+            pipeline/reports/city-opportunities-current.md
+            pipeline/reports/city-opportunity-history.json
+          if-no-files-found: error
+          retention-days: 30

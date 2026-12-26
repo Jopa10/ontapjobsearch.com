@@ -3,6 +3,10 @@ name: Publish Ontap from Neon (Production)
 on:
   workflow_call:
     inputs:
+      expected_sha:
+        required: false
+        type: string
+        default: ""
       confirm_production_publish:
         description: 'Caller must explicitly select the Neon Production publish path.'
         required: true
@@ -13,6 +17,10 @@ on:
         value: ${{ jobs.publish-production-from-neon.outputs.verified_sha }}
   workflow_dispatch:
     inputs:
+      expected_sha:
+        required: false
+        type: string
+        default: ""
       confirm_production_publish:
         description: 'Type PUBLISH_FROM_NEON to build from the verified Production Neon snapshot.'
         required: true
@@ -48,6 +56,7 @@ jobs:
           fetch-depth: 0
 
       - name: Require explicit Neon publish selection
+        id: authorized
         env:
           CONFIRM: ${{ inputs.confirm_production_publish }}
         run: |
@@ -63,36 +72,53 @@ jobs:
 
       - name: Capture expected production commit
         id: expected
+        env:
+          REQUESTED_SHA: ${{ inputs.expected_sha }}
         run: |
           set -euo pipefail
           git fetch origin main --quiet
-          expected_sha="$(git rev-parse origin/main)"
+          expected_sha="${REQUESTED_SHA:-$(git rev-parse origin/main)}"
+          [[ "$expected_sha" =~ ^[0-9a-f]{40}$ ]]
+          git merge-base --is-ancestor "$expected_sha" origin/main
+          git diff --quiet "$expected_sha" origin/main -- app config/job-page-status.ts || {
+            echo "::error::Refusing to deploy an inventory superseded on main."
+            exit 1
+          }
           git checkout --detach "$expected_sha"
           test "$(git rev-parse HEAD)" = "$expected_sha"
           echo "sha=$expected_sha" >> "$GITHUB_OUTPUT"
           echo "Expected source commit: $expected_sha" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Set up Node.js
+        id: node
         uses: actions/setup-node@v4
         with:
           node-version: '20'
 
       - name: Set up Python
+        id: python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: Install Neon harness dependencies
+        id: neon_deps
+        continue-on-error: true
         run: npm ci --prefix database/shadow/harness --ignore-scripts --no-audit --no-fund
 
       - name: Install publisher build dependency
+        id: python_deps
+        continue-on-error: true
         run: python -m pip install --disable-pip-version-check openpyxl==3.1.5 pandas
 
       - name: Test verified guard removal reconciliation
+        id: neon_tests
+        continue-on-error: true
         run: node --test database/shadow/harness/publisher-guard-removals.test.mjs
 
       - name: Prepare a reference from the already-published GitHub inventories
         id: source
+        if: steps.neon_deps.outcome == 'success' && steps.python_deps.outcome == 'success' && steps.neon_tests.outcome == 'success'
         continue-on-error: true
         run: |
           set -euo pipefail
@@ -213,13 +239,19 @@ jobs:
 
       - name: Deploy the committed GitHub-file build if Neon publish did not verify
         id: github_fallback
-        if: ${{ always() && inputs.confirm_production_publish == 'PUBLISH_FROM_NEON' && steps.verified.outcome != 'success' }}
+        if: ${{ always() && steps.authorized.outcome == 'success' && steps.expected.outcome == 'success' && steps.node.outcome == 'success' && steps.python.outcome == 'success' && steps.verified.outcome != 'success' }}
         env:
           EXPECTED_SHA: ${{ steps.expected.outputs.sha }}
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         run: |
           set -euo pipefail
           : "${VERCEL_TOKEN:?Repository secret VERCEL_TOKEN is missing}"
+          live_sha="$(curl --silent --show-error --fail --max-time 20 --header 'Cache-Control: no-cache' "https://www.ontapjobsearch.com/api/deployment-version?verify=$GITHUB_RUN_ID-fallback-check" | python -c 'import json,sys; print(json.load(sys.stdin).get("version",""))' 2>/dev/null || true)"
+          if [ "$live_sha" = "$EXPECTED_SHA" ]; then
+            echo "Exact package already live; skip redundant fallback deployment."
+            echo "already_live=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           git reset --hard "$EXPECTED_SHA"
           git clean -fdx
           rm -rf .vercel
@@ -242,6 +274,7 @@ jobs:
         env:
           EXPECTED_SHA: ${{ steps.expected.outputs.sha }}
           READBACK_REPORT: ${{ runner.temp }}/ontap-production-neon-readback.json
+          ALREADY_LIVE: ${{ steps.github_fallback.outputs.already_live }}
         run: |
           set -euo pipefail
           production_url="https://www.ontapjobsearch.com/api/deployment-version"
@@ -265,7 +298,7 @@ jobs:
                   receipt = json.loads(path.read_text())
               except (OSError, json.JSONDecodeError):
                   receipt = {}
-          receipt["publisherSource"] = "github_files_fallback"
+          receipt["publisherSource"] = "already_live_verified" if os.environ.get("ALREADY_LIVE") == "true" else "github_files_fallback"
           receipt["neonPublishAndVerification"] = "did_not_pass"
           receipt["vercelProductionDeployVerified"] = True
           receipt["verifiedProductionSha"] = os.environ["EXPECTED_SHA"]
@@ -327,10 +360,11 @@ jobs:
           if [ "${{ steps.verified.outcome }}" = "success" ]; then
             echo "Production was rebuilt and published from the verified Neon snapshot." >> "$GITHUB_STEP_SUMMARY"
           else
-            echo "::warning::Neon did not pass its publish/readback/parity/deploy verification. Production was deployed from the committed GitHub files instead." | tee -a "$GITHUB_STEP_SUMMARY"
+            echo "::warning::Neon did not pass its publish/readback/parity/deploy verification. The exact committed package was verified using the GitHub-file fallback path." | tee -a "$GITHUB_STEP_SUMMARY"
           fi
 
       - name: Upload Production Neon publish receipt
+        continue-on-error: true
         if: always()
         uses: actions/upload-artifact@v4
         with:

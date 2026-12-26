@@ -429,6 +429,10 @@ jobs:
                 if gh workflow run "$workflow" --ref main -f review_policy=withhold; then
                   dispatched=true
                 fi
+              elif [ "$workflow" = "deploy-vercel-after-publish.yml" ]; then
+                if gh workflow run "$workflow" --ref main -f "expected_sha=$verified_pages_sha"; then
+                  dispatched=true
+                fi
               elif [ "$approval" = "true" ]; then
                 if gh workflow run "$workflow" --ref main -f approval=PUBLISH; then
                   dispatched=true
@@ -514,8 +518,21 @@ jobs:
 
           if [ "$shared_publish" = "true" ]; then
             dispatch_one "shared verified pages" "publish-verified-pages.yml" "false"
+            gh run download "$LAST_RUN_ID" --name verified-pages-sha --dir "$RUNNER_TEMP/verified-pages"
+            verified_pages_sha="$(cat "$RUNNER_TEMP/verified-pages/verified-pages-sha.txt")"
+            [[ "$verified_pages_sha" =~ ^[0-9a-f]{40}$ ]]
             dispatch_one "production deployment" "deploy-vercel-after-publish.yml" "false"
             deployment_run_id="$LAST_RUN_ID"
+            # Reporting is now downstream of verified deployment. Neither its
+            # dispatch nor its completion can affect the live website.
+            reports_started_epoch="$(date -u +%s)"
+            if gh workflow run verified-publication-analytical-reports.yml --ref main -f "deployment_run_id=$deployment_run_id"; then
+              if ! wait_for_dispatched_run verified-publication-analytical-reports.yml "$reports_started_epoch"; then
+                echo "::warning::Analytical reporting failed after verified deployment; site remains live."
+              fi
+            else
+              echo "::warning::Analytical reporting dispatch failed; site remains live."
+            fi
             if gh workflow run google-indexing-api.yml --ref main -f "deployment_run_id=$deployment_run_id" -f dry_run=false -f smoke_test=false; then
               echo "Dispatched Google Indexing API after verified Production deployment $deployment_run_id."
             else

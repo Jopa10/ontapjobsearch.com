@@ -98,7 +98,22 @@ jobs:
         if: steps.deployed.outputs.rebuild == 'true'
         run: |
           set -euo pipefail
-          for path in pipeline/reports-daily/jobg8-feed-history.csv pipeline/reports-daily/daily-family-coverage-history.json; do
+          git fetch origin main --quiet
+          # The analytical reports are not part of the deployed commit. Accept
+          # only the exact completed JobG8 cycle that supplied this inventory.
+          git show origin/main:pipeline/reports-daily/jobg8-analytical-source.json > "$RUNNER_TEMP/analytical-source.json"
+          python - "$RUNNER_TEMP/analytical-source.json" <<'PYCODE'
+          import json,sys
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          sys.path.insert(0,"pipeline/scripts")
+          from jobg8_fast_path_evidence import latest_cycle
+          receipt=json.load(open(sys.argv[1]))
+          date=datetime.now(ZoneInfo("Europe/London")).date().isoformat()
+          expected=latest_cycle(json.load(open("pipeline/reports-daily/jobg8-daily-cycle-state.json")),date)
+          assert receipt["date"]==date and receipt["run_id"]==expected, "Current analytical reports not ready; hourly reporting recovery may retry."
+          PYCODE
+          for path in pipeline/reports-daily/jobg8-feed-history.csv pipeline/reports-daily/daily-family-coverage.csv pipeline/reports-daily/daily-family-coverage-history.json pipeline/reports-daily/jobg8-feed-category-profile.csv; do
             git show "origin/main:$path" > "$path"
           done
 
@@ -161,7 +176,7 @@ jobs:
           test -s pipeline/reports-daily/daily-family-coverage.csv
           test -s pipeline/reports-daily/jobg8-feed-history.csv
           grep -Eq 'JobG8 feed reconciliation: (PASS|FAIL)' pipeline/reports-daily/daily-region-overview.md
-          git restore -- generated/published-jobs-search.json
+          git restore -- generated/published-jobs-search.json pipeline/reports-daily/jobg8-feed-category-profile.csv
           unexpected="$(git diff --name-only | grep -Ev '^pipeline/reports-daily/(daily-region-overview\.(md|xlsx)|jobg8-feed-history\.csv|daily-family-coverage-history\.json|daily-family-coverage\.csv)$' || true)"
           if [ -n "$unexpected" ]; then
             echo "::error::Overview builder changed unexpected files:"
@@ -175,6 +190,7 @@ jobs:
           set -euo pipefail
           git fetch origin main --quiet
           python "$RUNNER_TEMP/verify-overview-production.py" --check-sha "${{ steps.deployed.outputs.sha }}"
+          git show origin/main:pipeline/reports-daily/jobg8-analytical-source.json | cmp - "$RUNNER_TEMP/analytical-source.json"
           # Put only generated outputs onto current main; never rebase old website data.
           mkdir -p "$RUNNER_TEMP/overview-output"
           for path in pipeline/reports-daily/daily-region-overview.md pipeline/reports-daily/daily-region-overview.xlsx pipeline/reports-daily/jobg8-feed-history.csv pipeline/reports-daily/daily-family-coverage.csv pipeline/reports-daily/daily-family-coverage-history.json; do
