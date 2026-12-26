@@ -172,7 +172,8 @@ jobs:
             --coverage pipeline/reports-daily/daily-family-coverage.csv \
             --published-output-dir pipeline/output-admin-service \
             --published-output-dir pipeline/output-support-worker \
-            --output pipeline/reports-daily/jobg8-feed-category-profile.csv
+            --output "$RUNNER_TEMP/final-category-profile.csv"
+          mv "$RUNNER_TEMP/final-category-profile.csv" pipeline/reports-daily/jobg8-feed-category-profile.csv
           rm -f "$RUNNER_TEMP/final-profile.zip" "$RUNNER_TEMP/final-profile.xlsx"
 
       - name: Set up Node for the public inventory generator

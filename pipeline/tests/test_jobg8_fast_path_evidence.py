@@ -88,9 +88,18 @@ class EvidenceTests(unittest.TestCase):
         self.assertLess(apply.index("Prepare guarded JobG8 reuse"),apply.index("Reattach approved external-source vacancies"))
         self.assertIn("python -m external_sources.compose_nhs_admin_daily --write",apply)
         self.assertIn("--fallback-output-dir",apply)
-        for step in ("Run service-admin pipeline","Run support-worker pipeline","Reattach approved external-source vacancies","Refresh same-feed JobG8 category profile"):
+        for step in ("Run service-admin pipeline","Run support-worker pipeline","Reattach approved external-source vacancies"):
             self.assertIn(step,apply)
+        self.assertNotIn("build_jobg8_category_profile",apply)
+        overview=(root/"build-daily-region-overview.yml").read_text()
+        self.assertIn("Refresh final reviewed JobG8 category profile after deployment",overview)
+        self.assertIn("build_jobg8_category_profile.py",overview)
+        self.assertIn("ref: ${{ steps.deployed.outputs.sha }}",overview)
+        self.assertIn("continue-on-error: true",overview.split("Refresh final reviewed JobG8 category profile after deployment",1)[1].split("run: |",1)[0])
         daily=(root/"run-full-jobg8-daily-process.yml").read_text()
+        for flow in (apply,daily):
+            refresh=flow.split("name: Refresh JobG8 exclusion list",1)[1].split("run:",1)[0]
+            self.assertIn("continue-on-error: true",refresh)
         self.assertLess(daily.index("Capture first selection receipt"),daily.index("Push JobG8 commits safely"))
         self.assertLess(daily.index("Push JobG8 commits safely"),daily.index("Upload metadata-only first selection receipt"))
         self.assertIn("path: ${{ runner.temp }}/fast-path-receipt/receipt.json",daily)
