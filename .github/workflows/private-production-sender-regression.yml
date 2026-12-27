@@ -10,6 +10,8 @@ on:
       - 'pipeline/scripts/read_neon_alert_preferences.mjs'
       - 'pipeline/scripts/record_neon_alert_sample.mjs'
       - 'pipeline/tests/test_send_cpc_job_alerts.py'
+      - 'pipeline/scripts/private_alert_candidate_report.py'
+      - 'pipeline/tests/test_private_alert_candidate_report.py'
       - 'pipeline/scripts/jobg8_daily_cycle.py'
       - 'pipeline/tests/test_jobg8_daily_cycle.py'
       - '.github/workflows/run-full-jobg8-daily-process.yml'
@@ -36,6 +38,7 @@ jobs:
         run: |
           python -m unittest discover -s tests -p 'test_send_cpc_job_alerts.py' -v
           python -m unittest tests.test_jobg8_daily_cycle -v
+          python -m unittest discover -s tests -p 'test_private_alert_candidate_report.py' -v
       - name: Check Neon helper syntax
         run: |
           node --check pipeline/scripts/record_neon_alert_sample.mjs
@@ -59,6 +62,13 @@ jobs:
           assert 'time.sleep(max(0,' in script
           assert 'workflow_run' not in workflow['on'], 'Single explicit dispatch avoids duplicate windows'
           assert 'valid_morning_marker' in script
+          assert 'private-alert-candidates' in script
+          assert 'published-inputs/pipeline/reports-daily/newly-published-jobs-' not in script
+          rebuild = next(s for s in workflow['jobs']['private-alert']['steps'] if s.get('name') == 'Rebuild private new-job candidates from the exact deployed inventory')
+          assert 'git -C published-inputs rev-parse HEAD' in rebuild['run']
+          assert 'scripts/generate-search-index.ts' in rebuild['run']
+          assert 'scripts.private_alert_candidate_report' in rebuild['run']
+          assert "inputs.mode != 'add_manual_jobs'" in rebuild['if']
           assert any('eligible_deployment' in s.get('run', '') for s in workflow['jobs']['private-alert']['steps'])
           live = yaml.load(Path('.github/workflows/send-cpc-job-alerts.yml').read_text(), Loader=yaml.BaseLoader)
           assert live['on']['workflow_dispatch']['inputs']['deployment_run_id']['required'] == 'true'
