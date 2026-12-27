@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type FormEvent, type MouseEvent } from "react";
-import { sessionReferralForApplyClick } from "@/lib/session-referral";
+import { googleAiUkDiagnosticEventName, sessionReferralForApplyClick } from "@/lib/session-referral";
 import { buildApplyClickParameters, type ApplyClickDetails } from "@/lib/apply-click-tracking";
 import { isCpcJobAlertEligible } from "@/lib/cpc-job-alerts";
 import { JOB_ALERT_CONSENT_TEXT } from "@/lib/job-alert-consent";
@@ -73,13 +73,17 @@ export default function ApplyButton({
   const trackClick = (eventName: string = "apply_click") => {
     const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
     if (typeof gtag !== "function") return;
-    gtag("event", eventName, {
+    const referral = sessionReferralForApplyClick(sessionStorage, document.referrer, window.location.search);
+    const parameters = {
       ...buildApplyClickParameters(
         { apply_url, job_id, title, employer, location, region, source, slice_path },
         window.location.pathname
       ),
-      ...sessionReferralForApplyClick(sessionStorage, document.referrer, window.location.search),
-    });
+      ...referral,
+    };
+    gtag("event", eventName, parameters);
+    const diagnostic = googleAiUkDiagnosticEventName(eventName, referral);
+    if (diagnostic) gtag("event", diagnostic, parameters);
   };
 
   const continueToEmployer = () => {
