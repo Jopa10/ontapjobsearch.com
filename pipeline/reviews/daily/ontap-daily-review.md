@@ -3,10 +3,10 @@
 > **NOT READY TO REVIEW — waiting for: NEJobs, VONNE, Teaching Vacancies**
 > Do not start reviewing yet. Rebuild this review after those source refreshes complete.
 
-review_date: 2026-12-26
-generated_at: 2026-12-26T08:00:28+00:00
+review_date: 2026-12-27
+generated_at: 2026-12-27T07:53:07+00:00
 
-**101 job(s) await a human decision; 0 already answered (101 review rows).**
+**94 job(s) await a human decision; 0 already answered (94 review rows).**
 
 Edit only each `action:` line:
 - `action: sel` (or `action: select`) = include the vacancy.
@@ -21,15 +21,15 @@ Edit only each `action:` line:
 
 | Source | Status | Review date | Needs review | Note |
 |---|---|---|---:|---|
-| JobG8 | OK | 2026-12-26 | 101 | — |
+| JobG8 | OK | 2026-12-27 | 94 | — |
 | NEJobs | STALE | 2026-09-18 | 0 | — |
-| VONNE | STALE | 2026-12-25 | 0 | — |
-| Teaching Vacancies | STALE | 2026-12-25 | 0 | — |
-| NHS Jobs | OK | 2026-12-26 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
+| VONNE | STALE | 2026-12-26 | 0 | — |
+| Teaching Vacancies | STALE | 2026-12-26 | 0 | — |
+| NHS Jobs | OK | 2026-12-27 | 0 | automatic Tier A/B publish; NHS POSS stays in the NHS-specific review and is optional |
 
 > **Attention:** one or more active source reviews are stale or missing. Those sources contribute no jobs to this file and must not be treated as zero inventory.
 
-## JobG8 — 101 to review
+## JobG8 — 94 to review
 
 ---
 action:
@@ -465,24 +465,6 @@ hub_fingerprint: 38ec97ea496259605c7e5301b8292a236bb15ab91dac4425785fb2c557ee3a6
 
 ---
 action:
-POSS | JobG8 | Hampshire | Andover | £13999 per year | Care Assistant - Female Only - Driver Only
-source_key: jobg8
-source: JobG8
-category: support_worker
-source_job_id: 108494445
-title: Care Assistant - Female Only - Driver Only
-employer: 
-location: Andover
-region: Hampshire
-salary: £13999 per year
-closing_date: 
-reason: JobG8 selector marked this vacancy POSS
-source_url: 
-hub_fingerprint: 8fb19f4774853c4226786e9539a148d1e7468f1d469d4383734bfeb123532c40
----
-
----
-action:
 POSS | JobG8 | Hampshire | Winchester | £105 per daily | Learning Support Assistant
 source_key: jobg8
 source: JobG8
@@ -537,24 +519,6 @@ hub_fingerprint: eaa84cfc9814b9bdf682c7d85cf98f4840b0c9602d60a21940a71afae7be247
 
 ---
 action:
-POSS | JobG8 | Leicestershire | Leicestershire | £40000 per year | HGV Parts Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 108457532
-title: HGV Parts Coordinator
-employer: 
-location: Leicestershire
-region: Leicestershire
-salary: £40000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £40,000 exceeds regional review point £37,000
-source_url: 
-hub_fingerprint: ac8f1ba0674a69c42a13da29e16a0e6baceac96777cf47e0bd30f8f6b400bfe2
----
-
----
-action:
 POSS | JobG8 | Leicestershire | Leicestershire | £45000 per year | Payroll Manager
 source_key: jobg8
 source: JobG8
@@ -595,7 +559,7 @@ POSS | JobG8 | London | Enfield | £50000 per year | Service Advisor
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2712011
+source_job_id: 2736808
 title: Service Advisor
 employer: 
 location: Enfield
@@ -604,7 +568,7 @@ salary: £50000 per year
 closing_date: 
 reason: manual review required: title classification: HIGH_CONFIDENCE - owner-approved ordinary office role; manual review required: Office/finance role salary over £40k
 source_url: 
-hub_fingerprint: b7c68a8d749500c87424cd46e851df51e68d9f3ea6510bc8ecc7a5e5b3bd108a
+hub_fingerprint: eca1a76c5e76386419ba6894196c74894663bc80ec5622a3090a4e3e1486d4dc
 ---
 
 ---
@@ -811,7 +775,7 @@ POSS | JobG8 | London | London | £50000 per year | HRIS Coordinator (Workday)
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2708500
+source_job_id: 2734764
 title: HRIS Coordinator (Workday)
 employer: 
 location: London
@@ -820,7 +784,7 @@ salary: £50000 per year
 closing_date: 
 reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £50,000 exceeds regional review point £42,000
 source_url: 
-hub_fingerprint: 24a296be0748a2d3a247bcd4b75b417a1d5ae7e687efe09f1b8fe46b886ee1b4
+hub_fingerprint: de5ef6ddfc4d636d4e96b15946dabe298b72294c078ee73cd0b229f0d6f9ad2b
 ---
 
 ---
@@ -991,7 +955,7 @@ POSS | JobG8 | London | London | — | Part Time Finance Manager
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2715070
+source_job_id: 2738668
 title: Part Time Finance Manager
 employer: 
 location: London
@@ -1000,7 +964,7 @@ salary:
 closing_date: 
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
 source_url: 
-hub_fingerprint: 68b0de103754fba66539a20cec1d8d0061432c0ad98e901989cc65945e60dcbe
+hub_fingerprint: f519d971cb4212d7941b2efc5804c0048bee5b3795b88e1c077c4775b74ec8ee
 ---
 
 ---
@@ -1207,7 +1171,7 @@ POSS | JobG8 | Norfolk | Norfolk | £30000 - £40000 per year | Payroll Speciali
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2710466
+source_job_id: 2735991
 title: Payroll Specialist / Payroll Manager
 employer: 
 location: Norfolk
@@ -1216,7 +1180,7 @@ salary: £30000 - £40000 per year
 closing_date: 
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
 source_url: 
-hub_fingerprint: b8e1b65465e3e10f3ac942c5dd5b1495b4111539f0f5549c7251dae7ac4eaeb2
+hub_fingerprint: c076890382882dbe56ea80c1e7a1e3a9783606699df4e8201509df4edaa8be3a
 ---
 
 ---
@@ -1289,24 +1253,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - Logistics administration is eligible unless specialist logistics expertise is mandatory; manual review required: description appears to make specialist qualifications or substantial prior experience mandatory
 source_url: 
 hub_fingerprint: fd196e58331821bf031594c618731d9a78904b31bca50be6e9e5b2c1a8af32db
----
-
----
-action:
-POSS | JobG8 | Nottinghamshire | Nottinghamshire | £45000 per year | Sales Coordinator
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 108471911
-title: Sales Coordinator
-employer: 
-location: Nottinghamshire
-region: Nottinghamshire
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £45,000 exceeds regional review point £37,000
-source_url: 
-hub_fingerprint: f5c1fa2a528bdca06553f640bcdfc9ea6ec40e8c3ebc45fd462499e8d194334f
 ---
 
 ---
@@ -1397,24 +1343,6 @@ closing_date:
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
 source_url: 
 hub_fingerprint: 73535d3508bbac3e110d82290aeddd768e8bee39a45680f4b56f77508e00a1a0
----
-
----
-action:
-POSS | JobG8 | Scotland West - Ayrshire | Prestwick | £47000 per year | Service Manager
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 108489631
-title: Service Manager
-employer: 
-location: Prestwick
-region: Scotland West - Ayrshire
-salary: £47000 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
-source_url: 
-hub_fingerprint: 90f8e2ad3cb1fb087ec26e495ea0777c71168720a49f4c0cc85788423682b293
 ---
 
 ---
@@ -1581,24 +1509,6 @@ hub_fingerprint: 5108b6fe3a36e93bc3c12a444d431b5abd5870ea8d003da46185fb35bf053e2
 
 ---
 action:
-POSS | JobG8 | Surrey | Surrey | £48000 per year | Service Advisor
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 108422742
-title: Service Advisor
-employer: 
-location: Surrey
-region: Surrey
-salary: £48000 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - owner-approved ordinary office role; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 437c7557875e8c032ce1a7781d5a72aeb468c6676b36e9245fe9a46b0b6c2a04
----
-
----
-action:
 POSS | JobG8 | Sussex | Sussex | £40000 per year | Intelligent Office / Dynamic Planner Technology training officer
 source_key: jobg8
 source: JobG8
@@ -1675,7 +1585,7 @@ POSS | JobG8 | Wales South - Valleys | Caerphilly | Competitive | Payroll Manage
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2708245
+source_job_id: 2734778
 title: Payroll Manager
 employer: 
 location: Caerphilly
@@ -1684,7 +1594,7 @@ salary: Competitive
 closing_date: 
 reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time earnings are unclear
 source_url: 
-hub_fingerprint: 8dfe50ba5f70f5ad2ef5d014a6ba5a82356967e9021d9574b882527574c55800
+hub_fingerprint: 50785bb286812d4a09a8549704c976aea404a44f713b23ef0887a388f91e4fe7
 ---
 
 ---
@@ -1729,7 +1639,7 @@ POSS | JobG8 | West Midlands - Coventry & Warwickshire | Warwickshire | £22 - �
 source_key: jobg8
 source: JobG8
 category: admin_service
-source_job_id: 2710705
+source_job_id: 2736088
 title: Interim Finance Coordinator
 employer: 
 location: Warwickshire
@@ -1738,7 +1648,7 @@ salary: £22 - £24 per hour
 closing_date: 
 reason: manual review required: title classification: ELASTIC_FIT - elastic-fit title pattern: coordinator; manual review required: annualised upper salary £46,800 exceeds regional review point £37,000
 source_url: 
-hub_fingerprint: 84a6ab4a545cb49d836080246b5ca8331986b7b247b7ff423abd0f198e7dd668
+hub_fingerprint: 33d202a955e2c76af047367b70bb05897f8f555bebfbfbf754bb1af43acf83f5
 ---
 
 ---
@@ -1779,24 +1689,6 @@ hub_fingerprint: 45cf388e540149a3a9d69678b5132b56bc97f512bce9d7bc642884de8986597
 
 ---
 action:
-POSS | JobG8 | Yorkshire - West | Holmfirth | £45000 per year | EMPLOYERS AGENT/CONTRACT ADMINISTRATOR
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 108489060
-title: EMPLOYERS AGENT/CONTRACT ADMINISTRATOR
-employer: 
-location: Holmfirth
-region: Yorkshire - West
-salary: £45000 per year
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - high-confidence title pattern: administrator; manual review required: Office/finance role salary over £40k
-source_url: 
-hub_fingerprint: 9ad77fb09d4f38f7b31dc42af96a9ea183a4b208d07fce7999a85b4c814cdef3
----
-
----
-action:
 POSS | JobG8 | Yorkshire - West | Huddersfield | £45000 per year | EMPLOYERS AGENT / CONTRACT ADMINISTRATOR
 source_key: jobg8
 source: JobG8
@@ -1815,29 +1707,11 @@ hub_fingerprint: 85a6a7d830ff6e11189b9ec736621d37649041c06285c2741b61498fdeef99f
 
 ---
 action:
-POSS | JobG8 | Yorkshire - West | Huddersfield | £22.37 per hour | Housing Manager - Older People's Support Service
-source_key: jobg8
-source: JobG8
-category: admin_service
-source_job_id: 108492767
-title: Housing Manager - Older People's Support Service
-employer: 
-location: Huddersfield
-region: Yorkshire - West
-salary: £22.37 per hour
-closing_date: 
-reason: manual review required: title classification: HIGH_CONFIDENCE - explicit part-time finance role rule; manual review required: part-time manager role requires owner review
-source_url: 
-hub_fingerprint: 27de4fe30aba929b926f83ce0de5348cc29fed60f105e91c234fd7ad673eebbc
----
-
----
-action:
 POSS | JobG8 | Yorkshire - West | Huddersfield | £15.40 per hour | Relief Worker - Care Assistant
 source_key: jobg8
 source: JobG8
 category: support_worker
-source_job_id: 2707097
+source_job_id: 2734409
 title: Relief Worker - Care Assistant
 employer: 
 location: Huddersfield
@@ -1846,7 +1720,7 @@ salary: £15.40 per hour
 closing_date: 
 reason: JobG8 selector marked this vacancy POSS
 source_url: 
-hub_fingerprint: cd8bbe0ace5b8b6b39f56915daa2ddbc396f486e8a21082bda9a110cef2c84d9
+hub_fingerprint: 4ea1afbcb1d73cd7b933dfcdae821f3ff3004f1a5d71abde91659d3bda1d2e8b
 ---
 
 ## NHS Jobs — 0 to review
