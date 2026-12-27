@@ -24,6 +24,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Install city derivation dependencies
+        run: python -m pip install pandas openpyxl
       - name: Compile approval manager
         run: python -m py_compile pipeline/scripts/manage_city_page_approvals.py
       - name: Run approval manager tests
@@ -31,8 +33,10 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_manage_city_page_approvals.py' -v
       - name: Exercise current READY approvals without committing them
         run: |
-          sed -i 's/^action: *$/action: approve/' pipeline/reviews/city-pages/city-page-approval-review.md
           cd pipeline
+          # Refresh from current inventory; stale human-review snapshots are not test fixtures.
+          python -m scripts.manage_city_page_approvals --refresh
+          sed -i 's/^action:.*$/action: approve/' reviews/city-pages/city-page-approval-review.md
           python -m scripts.manage_city_page_approvals --apply
           python -m scripts.derive_city_pages --publish
           python -m scripts.maintain_active_city_pages

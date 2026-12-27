@@ -1,9 +1,14 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from scripts.manage_city_page_approvals import (
     build_config,
+    apply_approvals,
+    DEFAULT_REGISTER,
+    DEFAULT_MARKET_REGISTER,
     candidate_from_parent,
     page_source,
     parse_review,
@@ -119,6 +124,34 @@ class CityPageApprovalTests(unittest.TestCase):
         self.assertIn("getCityPageDefinitionByRoute", source)
         self.assertIn("Admin and office jobs in Leeds", source)
 
+
+    def test_stale_approval_is_rejected_and_eligible_fixture_is_applied(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            register = root / DEFAULT_REGISTER
+            markets = root / DEFAULT_MARKET_REGISTER
+            register.parent.mkdir(parents=True, exist_ok=True)
+            markets.parent.mkdir(parents=True, exist_ok=True)
+            register.write_text("[]")
+            markets.write_text(json.dumps([{
+                "region_key": "test-region", "market_key": "test-town",
+                "display_name": "Test Town", "include_patterns": ["test town"],
+            }]))
+            source = root / "app/test-region/service-administrator-jobs.json"
+            source.parent.mkdir(parents=True)
+            approval = root / "review.md"
+            approval.write_text("---\naction: approve\nstatus: READY FOR APPROVAL\ncity: Test Town\nregion: test-region\nslice: service-administrator-jobs\n---\n")
+            route = root / "app/test-town/service-administrator-jobs/page.tsx"
+            with patch("scripts.manage_city_page_approvals.collect_candidates", return_value={}):
+                source.write_text(json.dumps([{"location": "Test Town"}] * 5))
+                with self.assertRaisesRegex(ValueError, "fallen below 6"):
+                    apply_approvals(root, approval)
+                self.assertFalse(route.exists())
+                self.assertEqual(json.loads(register.read_text()), [])
+                source.write_text(json.dumps([{"location": "Test Town"}] * 6))
+                self.assertEqual(apply_approvals(root, approval), 1)
+                self.assertTrue(route.exists())
+                self.assertEqual(len(json.loads(register.read_text())), 1)
 
 if __name__ == "__main__":
     unittest.main()

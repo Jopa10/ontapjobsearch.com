@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { buildFinanceTrial } from "../lib/finance-discovery-trial";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { buildPublishedJobSearchData } from "../lib/job-search";
@@ -52,3 +53,9 @@ try {
 } finally {
   try { fs.rmSync(evidenceTemp, { force: true }); } catch { /* optional cleanup */ }
 }
+
+// Build using the same canonical jobs as the site. Log only IDs/roles/regions,
+// not supplier tracking URLs, for the Monday matched-cohort report.
+const financeTrial = buildFinanceTrial(publishedJobs);
+fs.writeFileSync(path.join(process.cwd(), "generated", "finance-discovery-trial.json"), JSON.stringify(financeTrial) + "\n", "utf8");
+console.log("FINANCE_DISCOVERY_TRIAL " + JSON.stringify(financeTrial));
