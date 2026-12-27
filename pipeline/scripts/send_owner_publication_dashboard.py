@@ -8,7 +8,7 @@ from pathlib import Path
 import urllib.request
 import uuid
 
-RECIPIENT = "jobs@ontapjobsearch.com"
+RECIPIENT = "john@ontapcreative.co.uk"
 SENDER = "jobs@ontapjobsearch.com"
 
 def payload(pdf: Path, day: date):
