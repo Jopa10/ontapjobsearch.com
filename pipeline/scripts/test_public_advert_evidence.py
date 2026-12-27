@@ -11,6 +11,42 @@ class PublicEvidenceTests(unittest.TestCase):
         self.assertIn("work_arrangement", fields)
         self.assertTrue(all(q in desc for rows in fields.values() for q in rows))
         self.assertEqual(payload(fields)["interpretation"], "unverified_excerpts_not_eligibility")
+    def test_untimed_experience_and_status(self):
+        desc = ("Previous experience in finance or accounts.\n"
+                "SAP or Sage experience would be beneficial but is not essential.\n"
+                "Ideally studying towards AAT Level 3.\n"
+                "AAT study support, including study materials.\n"
+                "Hybrid working of one day from home per week, subject to onboarding.")
+        fields = public_evidence(desc, evidence, include_criteria_status=True)
+        result = payload(fields)
+        self.assertEqual(set(result["fields"]), {"experience", "qualification", "work_arrangement"})
+        self.assertEqual(result["criteria_status"], {
+            "experience": ["unspecified", "not_essential"], "qualification": ["preferred"]})
+        self.assertEqual(len(result["fields"]["qualification"]), 1)
+        self.assertTrue(all(q in desc for rows in result["fields"].values() for q in rows))
+        self.assertIn("subject to onboarding", result["fields"]["work_arrangement"][0])
+        blob = render_html(fields).split('id="ontap-advert-evidence">')[1].split("</script>")[0]
+        self.assertEqual(json.loads(blob), result)
+
+    def test_explicit_criteria_and_no_inference(self):
+        desc = ("No previous experience required.\n"
+                "AAT is essential.\n"
+                "No formal qualifications required.\n"
+                "Previous payroll experience is desirable.\n"
+                "We have extensive experience.\n"
+                "Deliver a strong customer experience.\n"
+                "Salary depending on experience.")
+        result = payload(public_evidence(desc, evidence, True))
+        self.assertEqual(result["criteria_status"]["experience"], ["not_essential", "preferred"])
+        self.assertEqual(result["criteria_status"]["qualification"], ["required", "not_essential"])
+
+    def test_specific_work_patterns_not_crowded_out(self):
+        desc = ("Permanent position.\nTemporary role.\nFull-time position.\n"
+                "Hybrid working available.\nFully remote opportunity.\nPart-time opportunity.")
+        fields = public_evidence(desc, evidence)
+        self.assertEqual(fields["work_arrangement"], [
+            "Hybrid working available.", "Fully remote opportunity.", "Part-time opportunity."])
+
     def test_never_relabel_or_invent(self):
         def extractor(_):
             return {"qualification": [{"evidence":"Invented", "status":"required"}],
