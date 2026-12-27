@@ -69,4 +69,43 @@ class EvidenceTests(unittest.TestCase):
         self.assertNotIn('employer',evidence('Example Center for Rehabilitation and Healthcare is a 100-bed facility.'))
     def test_ignored_script_text(self):
         self.assertFalse(evidence('<script>RN license required</script><style>Part-time</style>'))
+    def test_non_candidate_credentials(self):
+        for line in ('High degree of accuracy in administration',
+                     'Understanding of customer certifications and payment reconciliations',
+                     'Provide care under the direction of licensed nursing staff',
+                     'The health system has 500 licensed beds'):
+            self.assertNotIn('qualification', evidence(line))
+        self.assertIn('qualification', evidence('NVQ Level 3 in Administration or equivalent experience.'))
+        self.assertIn('qualification', evidence('A relevant accountancy qualification, or be working towards one'))
+    def test_generic_facility_types(self):
+        for line in ('Work Environment: Dermatology Clinic / Outpatient Practice',
+                     'Administration Private Hospital Permanent Part-time 12hrs'):
+            self.assertNotIn('facility_mention', evidence(line))
+        self.assertIn('facility_mention', evidence('Location: Mercy Hospital Southeast, Cape Girardeau, MO'))
+    def test_role_duration_without_experience_keyword(self):
+        for line in ('Required: 1 year as a Registered Nurse.',
+                     "Preferably someone who has done women's health for at least one year.",
+                     'Our client is looking for a candidate with 1-2 years minimum within practice.'):
+            self.assertIn('experience', evidence(line))
+        self.assertNotIn('experience', evidence("With over 25 years' experience, we are dedicated to matching talented professionals."))
+    def test_extended_work_arrangements(self):
+        for line in ('Working hours are 8:30am to 5:00pm, Monday to Friday',
+                     'This is a fixed-term maternity cover contract.',
+                     'Seeking full-time Certified Registered Nurse Anesthetists.',
+                     'CRNA Opening Beverly, MAFull TimePermanent Position',
+                     'Status: Full-Time - 36 hours/week',
+                     'Anticipated Schedule: 3x12 Nights',
+                     'We are recruiting on a permanent basis.',
+                     'Full Time12 hour shifts Day Shift'):
+            self.assertIn('work_arrangement', evidence(line))
+    def test_glued_qualification_text(self):
+        line = 'Qualifications:Graduate of accredited CRNA programCurrent CRNA certificationEligible for Massachusetts licensureStrong clinical and communication skillsCompensation & Benefits:' + ' more detail' * 20
+        result = evidence(line)
+        self.assertTrue(any('Current CRNA certification' in z['evidence'] for z in result['qualification']))
+    def test_work_status_for_not_conditional(self):
+        self.assertEqual(evidence('Seeking full-time staff for our practice')['work_arrangement'][0]['status'],'stated')
+    def test_no_salary_or_employer_inference(self):
+        r=evidence('Status: Full Time. Salary available on request.')
+        self.assertNotIn('employer',r)
+        self.assertNotIn('salary',r)
 if __name__=='__main__':unittest.main()
