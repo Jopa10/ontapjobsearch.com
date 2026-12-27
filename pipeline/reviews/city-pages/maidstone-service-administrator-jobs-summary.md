@@ -32,7 +32,7 @@ title: Finance & Administration Coordinator
 company: Hiring People - Agency - Permanent
 location: Maidstone
 source: JobG8
-job_id: jobg8-2712551
+job_id: jobg8-2734940
 reason: Exact approved Maidstone workplace.
 ---
 
@@ -106,7 +106,7 @@ title: Accounts Administrator
 company: Kingdom People - Agency - Permanent
 location: Staplehurst
 source: JobG8
-job_id: jobg8-2711004
+job_id: jobg8-2736328
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -258,6 +258,18 @@ reason: No exact Maidstone workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Administrator
+company: Reed - Agency - Permanent
+location: Kent
+source: JobG8
+job_id: jobg8-2720290
+reason: No exact Maidstone workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Administrator/Receptionist
 company: Faversham Medical Group
 location: Faversham, ME13 8QR, Faversham, ME13 8FH
@@ -298,7 +310,7 @@ title: Assistant Accountant
 company: Elicay Recruitment Ltd - Agency - Permanent
 location: Swanley
 source: JobG8
-job_id: jobg8-2709573
+job_id: jobg8-2735474
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -454,7 +466,7 @@ title: Content Manager
 company: Reed - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2713400
+job_id: jobg8-2737118
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -622,7 +634,7 @@ title: Finance & Operations Coordinator
 company: Consortium Professional Recruitment - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2714744
+job_id: jobg8-2738418
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -682,7 +694,7 @@ title: Finance Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2713299
+job_id: jobg8-2737460
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -934,7 +946,7 @@ title: Marketing Administrator
 company: LHH Recruitment Solutions - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2712267
+job_id: jobg8-2729844
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -946,7 +958,7 @@ title: Marketing Administrator
 company: LHH Recruitment Solutions - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2729844
+job_id: jobg8-2736987
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -970,7 +982,7 @@ title: Marketing Coordinator - Great B2B Projects - Canterbury.
 company: Hawke Search - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2705667
+job_id: jobg8-2733460
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -982,7 +994,7 @@ title: Marketing Executive
 company: Recruitment Solutions - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2709583
+job_id: jobg8-2735484
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1090,7 +1102,7 @@ title: Part-time Accounts Assistant
 company: Farrer Barnes Limited - Agency - Permanent
 location: Rochester
 source: JobG8
-job_id: jobg8-2712575
+job_id: jobg8-2737070
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1139,18 +1151,6 @@ company: Portfolio Payroll - Agency - Permanent
 location: Kent
 source: JobG8
 job_id: jobg8-2699293
-reason: No exact Maidstone workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Advisor
-company: Farrer Barnes - Agency - Permanent
-location: Kent
-source: JobG8
-job_id: jobg8-108435607
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1318,7 +1318,7 @@ title: Reception
 company: Reed - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2709641
+job_id: jobg8-2735689
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1402,7 +1402,7 @@ title: Retail Social Media Manager
 company: Reed - Agency - Permanent
 location: Kent
 source: JobG8
-job_id: jobg8-2713415
+job_id: jobg8-2737687
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 
@@ -1594,7 +1594,7 @@ title: Trainee Payroll Admin - Fantastic Canterbury firm - Great Training....
 company: Hawke Search - Agency - Permanent
 location: Canterbury
 source: JobG8
-job_id: jobg8-2705676
+job_id: jobg8-2733475
 reason: No exact Maidstone workplace matched; local geographic review is required.
 ---
 

@@ -178,7 +178,7 @@ title: Administrator
 company: Mitchell Adam - Agency - Permanent
 location: Dudley
 source: JobG8
-job_id: jobg8-2713896
+job_id: jobg8-2738053
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -250,7 +250,7 @@ title: BMW Service Advisor
 company: Sytner Group - Agency - Permanent
 location: Wolverhampton
 source: JobG8
-job_id: jobg8-2709845
+job_id: jobg8-2735665
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -354,6 +354,18 @@ reason: No approved Walsall employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
+title: Medical Receptionist / Admin
+company: Swanpool Medical Centre
+location: Tipton, DY4 0SZ
+source: NHS Jobs
+job_id: nhs-5806781
+reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Operations Assistant
 company: Reed - Agency - Permanent
 location: Wolverhampton
@@ -394,7 +406,7 @@ title: Purchase Ledger
 company: Reed - Agency - Permanent
 location: Wolverhampton
 source: JobG8
-job_id: jobg8-2709897
+job_id: jobg8-2735818
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -444,18 +456,6 @@ location: West Bromwich, B71 3AS
 source: NHS Jobs
 job_id: nhs-5807780
 reason: No approved Walsall employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Team Administrator
-company: Black Country Healthcare NHS Foundation Trust
-location: Oldbury, B69 1EJ
-source: NHS Jobs
-job_id: nhs-5785208
-reason: The stated location is broader or less specific than the approved Walsall employment market and needs review.
 ---
 
 ---

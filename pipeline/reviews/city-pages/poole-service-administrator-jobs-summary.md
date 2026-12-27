@@ -92,7 +92,7 @@ title: Accounts Assistant - Poole - up to &;28,000 + good bens
 company: Bond Williams - Agency - Permanent
 location: Poole
 source: JobG8
-job_id: jobg8-2711886
+job_id: jobg8-2736890
 reason: Exact approved Poole workplace.
 ---
 
@@ -250,7 +250,7 @@ title: Accounts Assistant - ready to step into a software space?
 company: HYERED LIMITED - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2713813
+job_id: jobg8-2737781
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -286,7 +286,7 @@ title: Assistant Accountant
 company: Michael Page Finance - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2710001
+job_id: jobg8-2735773
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 
@@ -394,7 +394,7 @@ title: Digital Performance Producer
 company: RNLI - Agency - Permanent
 location: Dorset
 source: JobG8
-job_id: jobg8-2713321
+job_id: jobg8-2737487
 reason: No exact Poole workplace matched; local geographic review is required.
 ---
 

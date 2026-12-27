@@ -32,7 +32,7 @@ title: Accounts Assistant
 company: AD Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2715393
+job_id: jobg8-2738818
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -68,7 +68,7 @@ title: Accounts Assistant
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2706198
+job_id: jobg8-2733729
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -200,7 +200,7 @@ title: Assistant Management Accountant
 company: Michael Page Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2712029
+job_id: jobg8-2736826
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -308,7 +308,7 @@ title: Interim Finance Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2713295
+job_id: jobg8-2737456
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -420,7 +420,7 @@ title: Accounts Payable
 company: Mitchell Adam - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2708798
+job_id: jobg8-2735184
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -444,7 +444,7 @@ title: Credit Controller
 company: SF Partners - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2707415
+job_id: jobg8-2734361
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

@@ -4,7 +4,7 @@
 - Live route: `/warwick/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 4
+- Effective included jobs: 5
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 4
-- automatic review: 62
+- automatic include: 5
+- automatic review: 61
 - automatic exclude: 0
-- effective include: 4
-- effective review: 62
+- effective include: 5
+- effective review: 61
 - effective exclude: 0
 
-## INCLUDE (4)
+## INCLUDE (5)
 
 ---
 action: 
@@ -52,6 +52,18 @@ reason: Exact approved Warwick workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Customer Service Administrator - Deposit Specialist
+company: RA Bennett - Agency - Permanent
+location: Warwick
+source: JobG8
+job_id: jobg8-2733380
+reason: Exact approved Warwick workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Customer Service Advisor
 company: Reed - Agency - Permanent
 location: Warwick
@@ -72,7 +84,7 @@ job_id: jobg8-2729603
 reason: Exact approved Warwick workplace.
 ---
 
-## REVIEW (62)
+## REVIEW (61)
 
 ---
 action: 
@@ -118,7 +130,7 @@ title: Accounts Assistant
 company: Flora Partners - Agency - Permanent
 location: Nuneaton
 source: JobG8
-job_id: jobg8-2710260
+job_id: jobg8-2735869
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -178,7 +190,7 @@ title: Accounts Assistant - 12-Month Contract
 company: Lord Accounting & Finance - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2713292
+job_id: jobg8-2737453
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -238,7 +250,7 @@ title: Accounts Payable Clerk
 company: Manpower - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2715519
+job_id: jobg8-2738899
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -382,7 +394,7 @@ title: Credit Controller
 company: Michael Page Finance - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2713888
+job_id: jobg8-2737911
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -538,7 +550,7 @@ title: Part Qualified Management Accountant
 company: Mitchell Adam - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2709608
+job_id: jobg8-2735679
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 
@@ -738,18 +750,6 @@ reason: No exact Warwick workplace matched; local geographic review is required.
 action: 
 decision: review
 automatic_decision: review
-title: Service Advisor
-company: GROUP 1 AUTOMOTIVE - Company - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-108472530
-reason: No exact Warwick workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Service Advisor - Mercedes-Benz Stratford Upon-Avon
 company: Group 1 Automotive - Company - Permanent
 location: Warwickshire
@@ -814,7 +814,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2705794
+job_id: jobg8-2733521
 reason: No exact Warwick workplace matched; local geographic review is required.
 ---
 

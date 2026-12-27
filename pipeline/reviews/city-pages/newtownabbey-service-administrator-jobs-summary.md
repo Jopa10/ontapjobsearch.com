@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 14
+- automatic review: 12
 - automatic exclude: 0
 - effective include: 0
-- effective review: 14
+- effective review: 12
 - effective exclude: 0
 
 ## INCLUDE (0)
 
-## REVIEW (14)
+## REVIEW (12)
 
 ---
 action: 
@@ -34,7 +34,7 @@ title: Accounts Administration
 company: Reed - Agency - Permanent
 location: Antrim
 source: JobG8
-job_id: jobg8-2706490
+job_id: jobg8-2733880
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -47,18 +47,6 @@ company: Reed - Agency - Permanent
 location: Newtownards
 source: JobG8
 job_id: jobg8-2654969
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Administrator
-company: Douglas & Grahame - Agency - Temporary
-location: Carrickfergus
-source: JobG8
-job_id: jobg8-108477409
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 
@@ -151,18 +139,6 @@ action:
 decision: review
 automatic_decision: review
 title: Payroll & Time Administrator
-company: Guidant Global - Agency - Temporary
-location: Belfast
-source: JobG8
-job_id: jobg8-108463866
-reason: No exact Newtownabbey workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll & Time Administrator
 company: Morson Edge - Agency - Permanent
 location: Belfast
 source: JobG8
@@ -190,7 +166,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Belfast
 source: JobG8
-job_id: jobg8-2705789
+job_id: jobg8-2733516
 reason: No exact Newtownabbey workplace matched; local geographic review is required.
 ---
 

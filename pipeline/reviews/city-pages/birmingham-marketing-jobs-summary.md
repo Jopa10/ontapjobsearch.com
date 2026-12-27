@@ -80,7 +80,7 @@ title: Marketing Manager
 company: Jarmy Recruitment Ltd - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2708223
+job_id: jobg8-2734757
 reason: Exact approved Birmingham workplace.
 ---
 
@@ -104,7 +104,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2705790
+job_id: jobg8-2733517
 reason: Exact approved Birmingham workplace.
 ---
 

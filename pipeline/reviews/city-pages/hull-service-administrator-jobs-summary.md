@@ -4,7 +4,7 @@
 - Live route: `/hull/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 11
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 11
+- automatic include: 10
 - automatic review: 10
 - automatic exclude: 0
-- effective include: 11
+- effective include: 10
 - effective review: 10
 - effective exclude: 0
 
-## INCLUDE (11)
+## INCLUDE (10)
 
 ---
 action: 
@@ -64,18 +64,6 @@ reason: Approved conservative Hull launch catchment.
 action: 
 decision: include
 automatic_decision: include
-title: Care Coordinator
-company: Springfield Healthcare - Agency - Permanent
-location: Hull
-source: JobG8
-job_id: jobg8-108473411
-reason: Approved conservative Hull launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Credit Control Administrator
 company: Amour Recruitment - Agency - Permanent
 location: Hull
@@ -92,7 +80,7 @@ title: Customer Service Assistant
 company: Riverside Group - Agency - Permanent
 location: Hull
 source: JobG8
-job_id: jobg8-2712643
+job_id: jobg8-2737344
 reason: Approved conservative Hull launch catchment.
 ---
 
@@ -116,7 +104,7 @@ title: Purchase Ledger Clerk
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Hull
 source: JobG8
-job_id: jobg8-2714539
+job_id: jobg8-2738304
 reason: Approved conservative Hull launch catchment.
 ---
 

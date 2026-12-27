@@ -4,7 +4,7 @@
 - Live route: `/manchester/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 62
+- Effective included jobs: 64
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 62
+- automatic include: 64
 - automatic review: 34
 - automatic exclude: 2
-- effective include: 62
+- effective include: 64
 - effective review: 34
 - effective exclude: 2
 
-## INCLUDE (62)
+## INCLUDE (64)
 
 ---
 action: 
@@ -56,7 +56,7 @@ title: Accounts Assistant
 company: Recruitment Solutions (North West) Ltd - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2706910
+job_id: jobg8-2734241
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -136,6 +136,30 @@ reason: Approved conservative Manchester launch catchment.
 action: 
 decision: include
 automatic_decision: include
+title: Assistant Company Secretary
+company: AJ Bell - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-2733369
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Billing Administrator
+company: Gem Partnership Ltd - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-2733674
+reason: Approved conservative Manchester launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Billing Co-ordinator
 company: Robert Walters - Agency - Permanent
 location: Manchester
@@ -152,7 +176,7 @@ title: Brand Campaign Executive
 company: AJ Bell - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2715508
+job_id: jobg8-2738819
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -308,7 +332,7 @@ title: Credit Controller - 6 Month FTC
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2715172
+job_id: jobg8-2738710
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -332,7 +356,7 @@ title: Criminal Defence Paralegal
 company: IPS Group - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2708982
+job_id: jobg8-2735154
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -416,7 +440,7 @@ title: Finance Assistant
 company: The Portfolio Group - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2708933
+job_id: jobg8-2735107
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -548,7 +572,7 @@ title: Paralegal
 company: Clayton Legal - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2712055
+job_id: jobg8-2736851
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -596,7 +620,7 @@ title: Part-Time Payroll Administrator
 company: Eclectic Recruitment - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2714148
+job_id: jobg8-2738028
 reason: Approved conservative Manchester launch catchment.
 ---
 
@@ -934,7 +958,7 @@ title: Legal PA
 company: Fieldfisher - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2709152
+job_id: jobg8-2735271
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 
@@ -1174,7 +1198,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2705801
+job_id: jobg8-2733528
 reason: No approved Manchester catchment rule matched; local review required.
 ---
 
@@ -1188,7 +1212,7 @@ title: Finance Assistant - 3m FTC - Hybrid
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Salford
 source: JobG8
-job_id: jobg8-2715181
+job_id: jobg8-2738720
 reason: Separate exact-city market at launch.
 ---
 

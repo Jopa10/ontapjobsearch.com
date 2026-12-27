@@ -4,7 +4,7 @@
 - Live route: `/lincoln/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 35
+- Effective included jobs: 29
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 35
-- automatic review: 13
+- automatic include: 29
+- automatic review: 12
 - automatic exclude: 0
-- effective include: 35
-- effective review: 13
+- effective include: 29
+- effective review: 12
 - effective exclude: 0
 
-## INCLUDE (35)
+## INCLUDE (29)
 
 ---
 action: 
@@ -68,7 +68,7 @@ title: Bookkeeper
 company: Blusource - Agency - Permanent
 location: Lincoln
 source: JobG8
-job_id: jobg8-2713921
+job_id: jobg8-2738069
 reason: Exact approved Lincoln workplace.
 ---
 
@@ -80,7 +80,7 @@ title: Bookkeeper
 company: TC Group - Agency - Permanent
 location: Lincolnshire
 source: JobG8
-job_id: jobg8-2725796
+job_id: jobg8-2739131
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -101,46 +101,10 @@ action:
 decision: include
 automatic_decision: include
 title: Credit Controller
-company: Frontier Agriculture Limited - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-108477900
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Credit Controller
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Lincolnshire
 source: JobG8
 job_id: jobg8-2637311
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Haig Legal Group Limited - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-108502047
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Customer Service Advisor
-company: Haig Legal Group Limited - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-108502234
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
@@ -388,48 +352,12 @@ reason: The stated workplace matches the approved Lincoln employment-market patt
 action: 
 decision: include
 automatic_decision: include
-title: Production Planning Administrator
-company: Round Peg Solutions - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-108435350
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Advisor - BYD
-company: Stoneacre Motor Group. - Company - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-108389502
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
----
-
----
-action: 
-decision: include
-automatic_decision: include
 title: Supply Chain & Procurement Coordinator
 company: Elevation Recruitment Group - Agency - Permanent
 location: Lincoln
 source: JobG8
 job_id: jobg8-2640880
 reason: Exact approved Lincoln workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Supply Chain Administrator
-company: Round Peg Solutions - Agency - Permanent
-location: Lincolnshire
-source: JobG8
-job_id: jobg8-108455321
-reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
 ---
@@ -444,7 +372,7 @@ job_id: jobg8-23643_225951272
 reason: The stated workplace matches the approved Lincoln employment-market pattern `lincoln`.
 ---
 
-## REVIEW (13)
+## REVIEW (12)
 
 ---
 action: 
@@ -563,18 +491,6 @@ company: St George's Academy
 location: Sleaford
 source: Teaching Vacancies
 job_id: teaching-vacancies-recruitment-hr-administrator
-reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Coordinator (Forklift/Plant Hire)
-company: Interaction - Northampton - Agency - Permanent
-location: Grantham
-source: JobG8
-job_id: jobg8-108442010
 reason: No approved Lincoln employment-market rule matched the stated location; local geographic review is required.
 ---
 

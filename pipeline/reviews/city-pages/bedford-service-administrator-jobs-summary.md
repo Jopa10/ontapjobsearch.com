@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 22
+- automatic review: 21
 - automatic exclude: 0
 - effective include: 7
-- effective review: 22
+- effective review: 21
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-2677511
 reason: Exact approved Bedford workplace.
 ---
 
-## REVIEW (22)
+## REVIEW (21)
 
 ---
 action: 
@@ -143,18 +143,6 @@ company: Absolute Recruit - Agency - Permanent
 location: Bedfordshire
 source: JobG8
 job_id: jobg8-2640018
-reason: No exact Bedford workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activity Leader / Lifeguard Coordinator
-company: Active Luton - Agency - Permanent
-location: Bedfordshire
-source: JobG8
-job_id: jobg8-108469895
 reason: No exact Bedford workplace matched; local geographic review is required.
 ---
 

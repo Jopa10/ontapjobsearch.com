@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 9
 - automatic review: 17
-- automatic exclude: 31
+- automatic exclude: 29
 - effective include: 9
 - effective review: 17
-- effective exclude: 31
+- effective exclude: 29
 
 ## INCLUDE (9)
 
@@ -33,6 +33,18 @@ company: In2 Consult - Agency - Permanent
 location: Oxford
 source: JobG8
 job_id: jobg8-2723151
+reason: Approved conservative Oxford launch catchment.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Assistant Patient Pathway Administrator
+company: Oxford University Hospitals NHS Foundation Trust
+location: Oxford, OX3 9DU
+source: NHS Jobs
+job_id: nhs-5786627
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -80,19 +92,7 @@ title: Finance Assistant
 company: Tuthill - Agency - Permanent
 location: Oxford
 source: JobG8
-job_id: jobg8-2706809
-reason: Approved conservative Oxford launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Receptionist/Administrator
-company: Oxford University Hospitals NHS Foundation Trust
-location: Headington, Oxford, OX3 9DU
-source: NHS Jobs
-job_id: nhs-5810210
+job_id: jobg8-2734030
 reason: Approved conservative Oxford launch catchment.
 ---
 
@@ -166,7 +166,7 @@ title: Accounts Senior
 company: TPF Recruitment - Agency - Permanent
 location: Henley-On-Thames
 source: JobG8
-job_id: jobg8-2713572
+job_id: jobg8-2737654
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
@@ -338,7 +338,7 @@ job_id: jobg8-2696042
 reason: No approved Oxford catchment rule matched; local review required.
 ---
 
-## EXCLUDE (31)
+## EXCLUDE (29)
 
 ---
 action: 
@@ -384,7 +384,7 @@ title: Accounts Semi-Senior
 company: TPF Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2713574
+job_id: jobg8-2737656
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -397,18 +397,6 @@ company: RD Financial Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-2626180
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Care Coordinator
-company: Care Outlook Ltd - Agency - Permanent
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-108423753
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -456,7 +444,7 @@ title: Digital Marketing Executive, Meta Ads, Google Ads, Oxford, COR7681
 company: Corriculo Ltd - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2712210
+job_id: jobg8-2736929
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -480,7 +468,7 @@ title: Finance Assistant
 company: Page Group - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2713009
+job_id: jobg8-2737510
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -552,7 +540,7 @@ title: Marketing Executive
 company: Plus One Recruitment - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2731185
+job_id: jobg8-2734466
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -636,7 +624,7 @@ title: Programme Finance Officer (Remote)
 company: Robertson Bell - Agency - Permanent
 location: Oxfordshire
 source: JobG8
-job_id: jobg8-2715126
+job_id: jobg8-2738692
 reason: Broad county location; not Oxford-city evidence.
 ---
 
@@ -673,18 +661,6 @@ company: Page Group - Agency - Permanent
 location: Oxfordshire
 source: JobG8
 job_id: jobg8-2624727
-reason: Broad county location; not Oxford-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Sales Co-ordinator
-company: iO Associates - Agency - Contract
-location: Oxfordshire
-source: JobG8
-job_id: jobg8-108472948
 reason: Broad county location; not Oxford-city evidence.
 ---
 

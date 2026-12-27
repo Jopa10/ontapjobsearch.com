@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 2
-- automatic review: 16
+- automatic review: 15
 - automatic exclude: 0
 - effective include: 2
-- effective review: 16
+- effective review: 15
 - effective exclude: 0
 
 ## INCLUDE (2)
@@ -48,7 +48,7 @@ job_id: teaching-vacancies-vi-support-administrator
 reason: Exact approved Macclesfield workplace.
 ---
 
-## REVIEW (16)
+## REVIEW (15)
 
 ---
 action: 
@@ -58,7 +58,7 @@ title: Accounts Assistant
 company: Accountable Recruitment - Agency - Permanent
 location: Knutsford
 source: JobG8
-job_id: jobg8-2712116
+job_id: jobg8-2737011
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -118,7 +118,7 @@ title: Audit & Accounts Assistant
 company: Reed - Agency - Permanent
 location: Nantwich
 source: JobG8
-job_id: jobg8-2713895
+job_id: jobg8-2738052
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 
@@ -203,18 +203,6 @@ company: Eaton Bank Academy
 location: Congleton
 source: Teaching Vacancies
 job_id: teaching-vacancies-pastoral-administrator-and-bridge-supervisor
-reason: No exact Macclesfield workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Production Administrator
-company: Boughey - Agency - Permanent
-location: Nantwich
-source: JobG8
-job_id: jobg8-108465069
 reason: No exact Macclesfield workplace matched; local geographic review is required.
 ---
 

@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 7
-- automatic review: 69
+- automatic review: 67
 - automatic exclude: 0
 - effective include: 7
-- effective review: 69
+- effective review: 67
 - effective exclude: 0
 
 ## INCLUDE (7)
@@ -108,7 +108,7 @@ job_id: jobg8-23643_225941935
 reason: Exact approved Hemel Hempstead workplace.
 ---
 
-## REVIEW (69)
+## REVIEW (67)
 
 ---
 action: 
@@ -178,7 +178,7 @@ title: Accounts Assistant
 company: Tate Hitchin - Agency - Permanent
 location: Tring
 source: JobG8
-job_id: jobg8-2708563
+job_id: jobg8-2734947
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -202,7 +202,7 @@ title: Accounts Payable
 company: SRM RECRUITMENT LIMITED - Agency - Permanent
 location: Stevenage
 source: JobG8
-job_id: jobg8-2710816
+job_id: jobg8-2736304
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -382,7 +382,7 @@ title: Credit Controller
 company: Absolute Recruit - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2710032
+job_id: jobg8-2735804
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -550,7 +550,7 @@ title: Finance Team Leader
 company: Wade Macdonald - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2710268
+job_id: jobg8-2735876
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -610,7 +610,7 @@ title: Junior Payment Assistant
 company: HR GO Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2714901
+job_id: jobg8-2738507
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -622,19 +622,7 @@ title: Junior Private Client Assistant
 company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Harpenden
 source: JobG8
-job_id: jobg8-2711300
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Junior Telesales Executive / Junior Recruitment Consultant
-company: Vacancy - Agency - Temporary
-location: Royston
-source: JobG8
-job_id: jobg8-108475186
+job_id: jobg8-2736708
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -767,18 +755,6 @@ company: Robertson Bell - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2704723
-reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: European Tyre Enterprise Limited - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-108408555
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 
@@ -922,7 +898,7 @@ title: Senior Bookkeeper
 company: RecruitAbility Ltd - Agency - Permanent
 location: Bishop'S Stortford
 source: JobG8
-job_id: jobg8-2710006
+job_id: jobg8-2735778
 reason: No exact Hemel Hempstead workplace matched; local geographic review is required.
 ---
 

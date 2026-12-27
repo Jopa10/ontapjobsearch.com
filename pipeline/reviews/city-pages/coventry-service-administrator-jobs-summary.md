@@ -216,7 +216,7 @@ title: Accounts Assistant
 company: Flora Partners - Agency - Permanent
 location: Nuneaton
 source: JobG8
-job_id: jobg8-2710260
+job_id: jobg8-2735869
 reason: Separate employment market.
 ---
 
@@ -276,7 +276,7 @@ title: Accounts Assistant - 12-Month Contract
 company: Lord Accounting & Finance - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2713292
+job_id: jobg8-2737453
 reason: Separate employment market.
 ---
 
@@ -336,7 +336,7 @@ title: Accounts Payable Clerk
 company: Manpower - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2715519
+job_id: jobg8-2738899
 reason: Separate employment market.
 ---
 
@@ -432,7 +432,7 @@ title: Credit Controller
 company: Michael Page Finance - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2713888
+job_id: jobg8-2737911
 reason: Separate employment market.
 ---
 
@@ -457,6 +457,18 @@ company: Davies Turner - Agency - Permanent
 location: Warwickshire
 source: JobG8
 job_id: jobg8-23643_225924658
+reason: Separate employment market.
+---
+
+---
+action: 
+decision: exclude
+automatic_decision: exclude
+title: Customer Service Administrator - Deposit Specialist
+company: RA Bennett - Agency - Permanent
+location: Warwick
+source: JobG8
+job_id: jobg8-2733380
 reason: Separate employment market.
 ---
 
@@ -588,7 +600,7 @@ title: Part Qualified Management Accountant
 company: Mitchell Adam - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2709608
+job_id: jobg8-2735679
 reason: Separate employment market.
 ---
 
@@ -752,18 +764,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Service Advisor
-company: GROUP 1 AUTOMOTIVE - Company - Permanent
-location: Warwickshire
-source: JobG8
-job_id: jobg8-108472530
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Service Advisor - Mercedes-Benz Stratford Upon-Avon
 company: Group 1 Automotive - Company - Permanent
 location: Warwickshire
@@ -816,6 +816,6 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Warwickshire
 source: JobG8
-job_id: jobg8-2705794
+job_id: jobg8-2733521
 reason: Separate employment market.
 ---

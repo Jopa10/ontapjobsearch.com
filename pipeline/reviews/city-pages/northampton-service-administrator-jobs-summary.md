@@ -166,7 +166,7 @@ title: Accounts Assistant
 company: Broster Buchanan - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2713000
+job_id: jobg8-2737398
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -190,7 +190,7 @@ title: Assistant Accountant
 company: Macildowie Recruitment and Retention - Agency - Permanent
 location: Daventry
 source: JobG8
-job_id: jobg8-2714712
+job_id: jobg8-2738385
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -214,7 +214,7 @@ title: Bookkeeper
 company: ADAPRO TALENT PARTNERS LTD - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2707458
+job_id: jobg8-2734404
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -238,7 +238,7 @@ title: Bookkeeper / Accounts Assistant
 company: 360-Recruitment - Agency - Permanent
 location: Corby
 source: JobG8
-job_id: jobg8-2713599
+job_id: jobg8-2737843
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 
@@ -262,7 +262,7 @@ title: Credit Controller
 company: Warner Recruitment Limited - Agency - Permanent
 location: Northamptonshire
 source: JobG8
-job_id: jobg8-2708219
+job_id: jobg8-2734753
 reason: No exact Northampton workplace matched; local geographic review is required.
 ---
 

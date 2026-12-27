@@ -4,7 +4,7 @@
 - Live route: `/sunderland/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 1
+- Effective included jobs: 0
 - Threshold currently met: no
 
 ## How to review
@@ -15,28 +15,16 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 1
-- automatic review: 109
+- automatic include: 0
+- automatic review: 104
 - automatic exclude: 0
-- effective include: 1
-- effective review: 109
+- effective include: 0
+- effective review: 104
 - effective exclude: 0
 
-## INCLUDE (1)
+## INCLUDE (0)
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Personal Assistant
-company: North East & North Cumbria ICB
-location: Sunderland, SR5 3XB
-source: NHS Jobs
-job_id: nhs-5797190
-reason: Exact approved Sunderland workplace.
----
-
-## REVIEW (109)
+## REVIEW (104)
 
 ---
 action: 
@@ -70,7 +58,7 @@ title: Accounts Assistant
 company: KCR Solutions - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2707043
+job_id: jobg8-2733919
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -116,9 +104,9 @@ decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
 company: Nigel Wright Group - Agency - Permanent
-location: Northumberland
+location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2707014
+job_id: jobg8-2732453
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -128,9 +116,9 @@ decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
 company: Nigel Wright Group - Agency - Permanent
-location: Tyne And Wear
+location: Northumberland
 source: JobG8
-job_id: jobg8-2732453
+job_id: jobg8-2734158
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -178,55 +166,7 @@ title: Accounts Payable Darlington Hybrid
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2712383
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Co-Ordinator
-company: Akari Care Ltd - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-108498434
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Co-Ordinator
-company: Akari Care Ltd - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-108498633
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Co-Ordinator
-company: Akari Care Ltd - Agency - Permanent
-location: Newcastle Upon Tyne
-source: JobG8
-job_id: jobg8-108498653
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Co-Ordinator
-company: Akari Care Ltd - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-108498660
+job_id: jobg8-2737151
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -310,7 +250,7 @@ title: Audit & Accounts Assistant
 company: Reed - Agency - Permanent
 location: Newcastle
 source: JobG8
-job_id: jobg8-2713703
+job_id: jobg8-2737896
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -503,18 +443,6 @@ company: IDEX Consulting Ltd - Agency - Permanent
 location: Newcastle
 source: JobG8
 job_id: jobg8-2718719
-reason: No exact Sunderland workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Clinical Negligence New Enquiry Call Handler
-company: Thompsons Solicitors - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-2709803
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -754,7 +682,7 @@ title: Finance Administrator
 company: KCR Solutions - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2707042
+job_id: jobg8-2733806
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -790,7 +718,7 @@ title: Finance Assistant
 company: Sellick Partnership - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2713283
+job_id: jobg8-2737444
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -802,7 +730,7 @@ title: Finance Coordinator
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2707384
+job_id: jobg8-2734331
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1138,7 +1066,7 @@ title: Personal Injury Paralegal (EL/PL)
 company: IPS Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2708276
+job_id: jobg8-2734806
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 
@@ -1342,7 +1270,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2705802
+job_id: jobg8-2733529
 reason: No exact Sunderland workplace matched; local geographic review is required.
 ---
 

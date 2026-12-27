@@ -4,7 +4,7 @@
 - Live route: `/york/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 14
+- Effective included jobs: 12
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 14
-- automatic review: 19
-- automatic exclude: 28
-- effective include: 14
-- effective review: 19
-- effective exclude: 28
+- automatic include: 12
+- automatic review: 16
+- automatic exclude: 26
+- effective include: 12
+- effective review: 16
+- effective exclude: 26
 
-## INCLUDE (14)
+## INCLUDE (12)
 
 ---
 action: 
@@ -45,18 +45,6 @@ company: Headstar - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2645079
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Accounts Assistant
-company: Persimmon Homes - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-108457593
 reason: Approved York catchment.
 ---
 
@@ -92,7 +80,7 @@ title: Conveyancing Assistant
 company: Clayton Legal - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2706465
+job_id: jobg8-2733817
 reason: Approved York catchment.
 ---
 
@@ -161,18 +149,6 @@ action:
 decision: include
 automatic_decision: include
 title: Secretary
-company: Capital Outsourcing Group Limited - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-108447945
-reason: Approved York catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Secretary
 company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: York
 source: JobG8
@@ -192,7 +168,7 @@ job_id: jobg8-23643_225940821
 reason: Approved York catchment.
 ---
 
-## REVIEW (19)
+## REVIEW (16)
 
 ---
 action: 
@@ -306,18 +282,6 @@ reason: No approved York catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Administrator
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: Ripon
-source: JobG8
-job_id: jobg8-108378783
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger CLerk
 company: JHE & Partners - Agency - Permanent
 location: Skipton
@@ -347,18 +311,6 @@ company: Tradewind Recruitment - Agency - Permanent
 location: Richmond
 source: JobG8
 job_id: jobg8-2503419
-reason: No approved York catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Secretary
-company: Capital Outsourcing Group Limited - Agency - Permanent
-location: Malton
-source: JobG8
-job_id: jobg8-108447946
 reason: No approved York catchment rule matched; local review required.
 ---
 
@@ -410,19 +362,7 @@ job_id: jobg8-2727923
 reason: No approved York catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Part Time Bookkeeper
-company: Pratap Partnership Ltd - Agency - Temporary
-location: Malton
-source: JobG8
-job_id: jobg8-108473362
-reason: No approved York catchment rule matched; local review required.
----
-
-## EXCLUDE (28)
+## EXCLUDE (26)
 
 ---
 action: 
@@ -636,7 +576,7 @@ title: Litigation Paralegal
 company: qed legal - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2709077
+job_id: jobg8-2735385
 reason: Broad regional label; not York-city evidence.
 ---
 
@@ -692,18 +632,6 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Purchase Ledger Clerk
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-108441707
-reason: Broad regional label; not York-city evidence.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Receptionist
 company: York and Scarborough Teaching Hospitals NHS Foundation Trust
 location: Harrogate, HG2 7SX
@@ -744,18 +672,6 @@ title: Service Advisor
 company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Selby
 source: JobG8
-job_id: jobg8-2707011
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Service Advisor - Multi Franchise
-company: Decidebloom Limited t/a Stoneacre - Agency - Permanent
-location: Scarborough
-source: JobG8
-job_id: jobg8-108489000
+job_id: jobg8-2734155
 reason: Separate employment market.
 ---

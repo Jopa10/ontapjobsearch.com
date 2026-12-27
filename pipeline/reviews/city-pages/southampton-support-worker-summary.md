@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 6
-- automatic exclude: 5
+- automatic review: 4
+- automatic exclude: 4
 - effective include: 1
-- effective review: 6
-- effective exclude: 5
+- effective review: 4
+- effective exclude: 4
 
 ## INCLUDE (1)
 
@@ -36,7 +36,7 @@ job_id: jobg8-2583364
 reason: Approved Southampton catchment.
 ---
 
-## REVIEW (6)
+## REVIEW (4)
 
 ---
 action: 
@@ -58,7 +58,7 @@ title: Healthcare Assistant
 company: Avon Search & Selection Ltd - Agency - Permanent
 location: Waterlooville
 source: JobG8
-job_id: jobg8-2711745
+job_id: jobg8-2736664
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
@@ -78,18 +78,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Specialist Care Support Worker
-company: SCA Care - Agency - Permanent
-location: Totton
-source: JobG8
-job_id: jobg8-108467809
-reason: No approved Southampton catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Support Worker
 company: Nurseplus UK Ltd - Agency - Temporary
 location: Alton
@@ -98,19 +86,7 @@ job_id: jobg8-23643_225943120
 reason: No approved Southampton catchment rule matched; local review required.
 ---
 
----
-action: 
-decision: review
-automatic_decision: review
-title: Waking Night Support Worker
-company: SeeAbility - Agency - Permanent
-location: Tadley
-source: JobG8
-job_id: jobg8-108481452
-reason: No approved Southampton catchment rule matched; local review required.
----
-
-## EXCLUDE (5)
+## EXCLUDE (4)
 
 ---
 action: 
@@ -121,18 +97,6 @@ company: Academics - Agency - Permanent
 location: Aldershot
 source: JobG8
 job_id: jobg8-2608530
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Specialist Care Support Worker
-company: SCA Care - Agency - Permanent
-location: Winchester
-source: JobG8
-job_id: jobg8-108454840
 reason: Separate employment market.
 ---
 

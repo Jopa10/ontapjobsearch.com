@@ -1,9 +1,7 @@
 decision,job_id,title,company,location,source,automatic_decision,effective_decision,reason,matched_rule,city_key
-include,jobg8-108498653,Activities Co-Ordinator,Akari Care Ltd - Agency - Permanent,Newcastle Upon Tyne,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
-include,jobg8-2713703,Audit & Accounts Assistant,Reed - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
+include,jobg8-2737896,Audit & Accounts Assistant,Reed - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-2722136,Care Coordinator,Loomer Medical Ltd - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-2718719,Client Administrator,IDEX Consulting Ltd - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
-include,jobg8-2709803,Clinical Negligence New Enquiry Call Handler,Thompsons Solicitors - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-2699336,Finance & Operations Assistant,Halcion Express Ltd - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,jobg8-2618103,HR Administration Assistant,Reed - Agency - Permanent,Newcastle,JobG8,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
 include,nhs-5803707,Medical Receptionist,Bridge and Monkseaton Medical Practice,"Whitley Bay, NE25 9PH, Newcastle Upon Tyne, NE27 0HJ",NHS Jobs,include,include,Approved Newcastle catchment.,newcastle,newcastle-service-administrator
@@ -15,12 +13,9 @@ review,jobg8-2729738,Accounts & Office Administrator Permanent based in Newburn,
 review,jobg8-2641734,Accounts Payable,Nigel Wright Group - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2732086,Accounts Payable Assistant,Hays Specialist Recruitment Limited - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2652883,Accounts Payable Assistant,Michael Page Finance - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
-review,jobg8-2707014,Accounts Payable Assistant,Nigel Wright Group - Agency - Permanent,Northumberland,JobG8,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
 review,jobg8-2732453,Accounts Payable Assistant,Nigel Wright Group - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
+review,jobg8-2734158,Accounts Payable Assistant,Nigel Wright Group - Agency - Permanent,Northumberland,JobG8,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
 review,jobg8-2727768,Accounts Payable Assistant,Norton Rose Fulbright LLP - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
-review,jobg8-108498434,Activities Co-Ordinator,Akari Care Ltd - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
-review,jobg8-108498633,Activities Co-Ordinator,Akari Care Ltd - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
-review,jobg8-108498660,Activities Co-Ordinator,Akari Care Ltd - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,nhs-5801214,Admin Assistant - Care Home,Barchester Healthcare,"Peterlee, SR8 5UP",NHS Jobs,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
 review,jobg8-23643_225942763,Administrator,Barker Ross - Agency - Temporary,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2699519,Career Paralegal - Non Fee-earning - Newcastle,qed legal - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
@@ -30,8 +25,8 @@ review,jobg8-2731207,E-Commerce Executive,Sarah Minto Recruitment - Agency - Per
 review,jobg8-23643_225945870,Family Legal Secretary,Adkins & Cheurfi Recruitment - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2709757,Finance Administrator,Robert Walters - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2732261,Finance Assistant,Nigel Wright Group - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
-review,jobg8-2713283,Finance Assistant,Sellick Partnership - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
-review,jobg8-2707384,Finance Coordinator,Hays Specialist Recruitment Limited - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
+review,jobg8-2737444,Finance Assistant,Sellick Partnership - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
+review,jobg8-2734331,Finance Coordinator,Hays Specialist Recruitment Limited - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2714430,Graduate Paralegal - Housing Disrepair,Standard 8 - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2718822,Management Accountant/ Graduate Management Accountant,Nigel Wright Group - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2732906,Marketing Executive,Reed - Agency - Permanent,Yorkshire,JobG8,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
@@ -44,7 +39,7 @@ review,jobg8-23643_225944215,Outbound Sales Representative - Remote,Pertemps SSD
 review,jobg8-2717624,paralegal,Kingsgate Recruitment Ltd - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2689353,Paralegal,Nigel Wright Group - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-23643_225941231,Part-Time Administrator,KES Solutions UK - Agency - Temporary,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
-review,jobg8-2708276,Personal Injury Paralegal (EL/PL),IPS Group - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
+review,jobg8-2734806,Personal Injury Paralegal (EL/PL),IPS Group - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2698449,PPC Manager,Jackson Hogg - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2653806,PPC Manager,Ronald James - Agency - Permanent,County Down,JobG8,review,review,No approved Newcastle catchment rule matched; local review required.,fallback,newcastle-service-administrator
 review,jobg8-2616694,PR & Communications Specialist,BMC Recruitment Group - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
@@ -52,12 +47,12 @@ review,jobg8-2731497,Purchase Ledger/Accounts Assistant -Hebburn -Temporary Ongo
 review,jobg8-23643_225396751,Recruitment Resourcer,CDM Recruitment - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2699966,School Administrator,Hays Specialist Recruitment Limited - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 review,jobg8-2722072,Trainee Accounting & Finance Administrator,Nigel Wright Group - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
-review,jobg8-2705802,Trainee Digital Marketing Manager No experience needed (Ref: 6901),Qualify Nation Recruitment - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
+review,jobg8-2733529,Trainee Digital Marketing Manager No experience needed (Ref: 6901),Qualify Nation Recruitment - Agency - Permanent,Tyne And Wear,JobG8,review,review,Broad location; review before city inclusion.,tyne and wear,newcastle-service-administrator
 exclude,jobg8-2694115,Accounts Administration Assistant - Own Book Lending,Anglo Scottish Asset Finance - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
-exclude,jobg8-2707043,Accounts Assistant,KCR Solutions - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
+exclude,jobg8-2733919,Accounts Assistant,KCR Solutions - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-2730094,Accounts Payable Assistant,Reed - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-2717745,Accounts Payable Clerk,Paul Card Recruitment Ltd - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
-exclude,jobg8-2712383,Accounts Payable Darlington Hybrid,Hays Specialist Recruitment Limited - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
+exclude,jobg8-2737151,Accounts Payable Darlington Hybrid,Hays Specialist Recruitment Limited - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,nhs-5805718,Admin Assistant / Receptionist,County Durham & Darlington NHS Foundation Trust,"DURHAM, DH1 5TW",NHS Jobs,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,teaching-vacancies-administrative-assistant-947f8da8-4a29-497d-8ed2-d54b62187345,Administrative Assistant,St Teresa's Catholic Primary School,Hartlepool,Teaching Vacancies,exclude,exclude,Outside Newcastle catchment.,hartlepool,newcastle-service-administrator
 exclude,jobg8-2692508,Administrator,MTrec Recruitment - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
@@ -89,7 +84,7 @@ exclude,jobg8-20279_65394-73e1378a7ba1bcc0696a2e883603f889,Customer Service Advi
 exclude,jobg8-20279_65394-8ade62d654de35d8db4816c51337763f,Customer Service Advisor - Uncapped Commission,EE - Company - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-20279_65394-cab424fa5cc95f18db0b7504e6caae97,Customer Service Advisor - Uncapped Commission,EE - Company - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-2642360,Engineering Administrator,MTrec Recruitment - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
-exclude,jobg8-2707042,Finance Administrator,KCR Solutions - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
+exclude,jobg8-2733806,Finance Administrator,KCR Solutions - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-2622890,Finance Resources Coordinator,Diocese of Durham - Agency - Permanent,Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-2643845,Financial Services Administrator,Reed - Agency - Permanent,Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-2630345,Marketing Executive,Kevin Edward Consultancy - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
@@ -101,7 +96,6 @@ exclude,jobg8-2723291,Part-time Opportunity - PR & Marketing Manager - 2x days!,
 exclude,jobg8-2719584,Payroll Executive,Achieve Professionals - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-2693902,Payroll Executive,Hays Specialist Recruitment Limited - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,jobg8-2720083,Payroll Executive,Nigel Wright Group - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
-exclude,nhs-5797190,Personal Assistant,North East & North Cumbria ICB,"Sunderland, SR5 3XB",NHS Jobs,exclude,exclude,Separate employment market.,sunderland,newcastle-service-administrator
 exclude,jobg8-2543825,Purchase Ledger Assistant,Si Recruitment - Agency - Permanent,County Durham,JobG8,exclude,exclude,Separate employment market.,durham,newcastle-service-administrator
 exclude,nhs-5795354,Receptionist,County Durham & Darlington NHS Foundation Trust,"CHESTER LE STREET, DH3 3AT",NHS Jobs,exclude,exclude,Separate employment market.,context:durham,newcastle-service-administrator
 exclude,nhs-5795381,Receptionist,County Durham & Darlington NHS Foundation Trust,"BISHOP AUCKLAND, DL14 6AD",NHS Jobs,exclude,exclude,Separate employment market.,context:durham,newcastle-service-administrator

@@ -4,7 +4,7 @@
 - Live route: `/belfast/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 4
+- automatic include: 9
+- automatic review: 3
 - automatic exclude: 0
-- effective include: 10
-- effective review: 4
+- effective include: 9
+- effective review: 3
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (9)
 
 ---
 action: 
@@ -101,18 +101,6 @@ action:
 decision: include
 automatic_decision: include
 title: Payroll & Time Administrator
-company: Guidant Global - Agency - Temporary
-location: Belfast
-source: JobG8
-job_id: jobg8-108463866
-reason: Approved conservative Belfast launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Payroll & Time Administrator
 company: Morson Edge - Agency - Permanent
 location: Belfast
 source: JobG8
@@ -140,11 +128,11 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Belfast
 source: JobG8
-job_id: jobg8-2705789
+job_id: jobg8-2733516
 reason: Approved conservative Belfast launch catchment.
 ---
 
-## REVIEW (4)
+## REVIEW (3)
 
 ---
 action: 
@@ -154,7 +142,7 @@ title: Accounts Administration
 company: Reed - Agency - Permanent
 location: Antrim
 source: JobG8
-job_id: jobg8-2706490
+job_id: jobg8-2733880
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 
@@ -167,18 +155,6 @@ company: Reed - Agency - Permanent
 location: Newtownards
 source: JobG8
 job_id: jobg8-2654969
-reason: No approved Belfast catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Administrator
-company: Douglas & Grahame - Agency - Temporary
-location: Carrickfergus
-source: JobG8
-job_id: jobg8-108477409
 reason: No approved Belfast catchment rule matched; local review required.
 ---
 

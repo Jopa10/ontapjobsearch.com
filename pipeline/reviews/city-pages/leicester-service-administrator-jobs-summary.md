@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 34
+- automatic review: 33
 - automatic exclude: 0
 - effective include: 9
-- effective review: 34
+- effective review: 33
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -32,7 +32,7 @@ title: ACCOUNTS CLERK
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Leicester
 source: JobG8
-job_id: jobg8-2714561
+job_id: jobg8-2738364
 reason: Exact approved Leicester workplace.
 ---
 
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225939253
 reason: Exact approved Leicester workplace.
 ---
 
-## REVIEW (34)
+## REVIEW (33)
 
 ---
 action: 
@@ -294,18 +294,6 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Financial Services Administrator
-company: North Oak Recruitment Ltd - Agency - Permanent
-location: Leicestershire
-source: JobG8
-job_id: jobg8-2571628
-reason: No exact Leicester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Inclusion Administrator (SEND)
 company: Iveshead School
 location: Loughborough
@@ -402,11 +390,11 @@ reason: No exact Leicester workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
-title: Payroll Administrator
-company: This is Alexander Faraday Recruitment - Agency - Temporary
-location: Leicestershire
+title: Purchase Ledger Assistant
+company: Macildowie Recruitment and Retention - Agency - Permanent
+location: Shepshed
 source: JobG8
-job_id: jobg8-108357702
+job_id: jobg8-2735399
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -514,7 +502,7 @@ title: Temporary Accounts Payable
 company: Gleeson Recruitment Group - Agency - Permanent
 location: Coalville
 source: JobG8
-job_id: jobg8-2706447
+job_id: jobg8-2733800
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 
@@ -526,7 +514,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Leicestershire
 source: JobG8
-job_id: jobg8-2705799
+job_id: jobg8-2733526
 reason: No exact Leicester workplace matched; local geographic review is required.
 ---
 

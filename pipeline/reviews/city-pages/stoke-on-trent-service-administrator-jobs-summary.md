@@ -58,7 +58,7 @@ title: Accounting Specialist
 company: Adecco - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2710039
+job_id: jobg8-2735844
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 
@@ -310,7 +310,7 @@ title: Payroll Specialist (Part time)
 company: XPERT RECRUITMENT SOLUTIONS LIMITED - Agency - Permanent
 location: Staffordshire
 source: JobG8
-job_id: jobg8-2706624
+job_id: jobg8-2733909
 reason: No exact Stoke-on-trent workplace matched; local geographic review is required.
 ---
 

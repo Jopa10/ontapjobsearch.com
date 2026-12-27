@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 9
-- automatic review: 27
+- automatic review: 25
 - automatic exclude: 0
 - effective include: 9
-- effective review: 27
+- effective review: 25
 - effective exclude: 0
 
 ## INCLUDE (9)
@@ -44,7 +44,7 @@ title: Accounts Receivable
 company: Robert Half - Agency - Permanent
 location: Swindon
 source: JobG8
-job_id: jobg8-2712632
+job_id: jobg8-2737169
 reason: Exact approved Swindon workplace.
 ---
 
@@ -132,7 +132,7 @@ job_id: jobg8-23643_225958258
 reason: Exact approved Swindon workplace.
 ---
 
-## REVIEW (27)
+## REVIEW (25)
 
 ---
 action: 
@@ -346,7 +346,7 @@ title: Office Manager
 company: Premier Jobs UK Limited - Agency - Permanent
 location: Wiltshire
 source: JobG8
-job_id: jobg8-2714506
+job_id: jobg8-2738269
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 
@@ -407,30 +407,6 @@ company: Ascend Learning Trust - Agency - Permanent
 location: Wiltshire
 source: JobG8
 job_id: jobg8-2653049
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: Candidate Source - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-108490785
-reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Service Advisor
-company: Octane Recruitment - Agency - Permanent
-location: Wiltshire
-source: JobG8
-job_id: jobg8-108373087
 reason: The stated location is broader or less specific than the approved Swindon employment market and needs review.
 ---
 

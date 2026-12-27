@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 16
-- automatic review: 95
+- automatic review: 91
 - automatic exclude: 34
 - effective include: 16
-- effective review: 95
+- effective review: 91
 - effective exclude: 34
 
 ## INCLUDE (16)
@@ -216,7 +216,7 @@ job_id: jobg8-2712396
 reason: Approved Brighton & Hove catchment.
 ---
 
-## REVIEW (95)
+## REVIEW (91)
 
 ---
 action: 
@@ -414,18 +414,6 @@ reason: No approved Brighton & Hove catchment rule matched; local review require
 action: 
 decision: review
 automatic_decision: review
-title: ALS Apprenticeship Coordinator
-company: Chichester College Group - Company - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108491009
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Assistant Accountant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Sussex
@@ -442,7 +430,7 @@ title: Assistant Accountant
 company: Reed - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2712584
+job_id: jobg8-2735781
 reason: Broad location; review before city inclusion.
 ---
 
@@ -466,7 +454,7 @@ title: Bookkeeper 6-Month Contract
 company: Marks Sattin - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2710758
+job_id: jobg8-2736138
 reason: Broad location; review before city inclusion.
 ---
 
@@ -558,18 +546,6 @@ reason: Broad location; review before city inclusion.
 action: 
 decision: review
 automatic_decision: review
-title: Clinical Administrator
-company: Huntress - Crawley - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225882828
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Commercial Property Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Sussex
@@ -598,7 +574,7 @@ title: Commercial Property Paralegal
 company: TN Recruits - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2709237
+job_id: jobg8-2735402
 reason: Broad location; review before city inclusion.
 ---
 
@@ -622,7 +598,7 @@ title: Conveyancing Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2708113
+job_id: jobg8-2734852
 reason: Broad location; review before city inclusion.
 ---
 
@@ -694,7 +670,7 @@ title: CRM & Loyalty Manager
 company: Travail Employment Group - Burgess Hill - Agency - Permanent
 location: Haywards Heath
 source: JobG8
-job_id: jobg8-2712386
+job_id: jobg8-2737154
 reason: No approved Brighton & Hove catchment rule matched; local review required.
 ---
 
@@ -706,7 +682,7 @@ title: Customer Service Admin Assistant
 company: Specsavers - Company - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2713081
+job_id: jobg8-2737534
 reason: Broad location; review before city inclusion.
 ---
 
@@ -754,7 +730,7 @@ title: Digital Marketing Executive
 company: Reed - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2711157
+job_id: jobg8-2736553
 reason: Broad location; review before city inclusion.
 ---
 
@@ -834,18 +810,6 @@ reason: No approved Brighton & Hove catchment rule matched; local review require
 action: 
 decision: review
 automatic_decision: review
-title: Hospital Administrator
-company: Lloyd Recruitment - East Grinstead - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225883935
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Junior Accountant - Part Time
 company: Manpower - Agency - Permanent
 location: Sussex
@@ -863,18 +827,6 @@ company: First Recruitment Services - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225845508
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Assistant (Part-Time) ASAP Start
-company: Office Angels - Agency - Temporary
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225883685
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1102,7 +1054,7 @@ title: Property Legal Secretary
 company: TN Recruits - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2709238
+job_id: jobg8-2735403
 reason: Broad location; review before city inclusion.
 ---
 
@@ -1318,7 +1270,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2705791
+job_id: jobg8-2733518
 reason: Broad location; review before city inclusion.
 ---
 

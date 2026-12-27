@@ -16,15 +16,15 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 0
-- automatic review: 59
+- automatic review: 55
 - automatic exclude: 32
 - effective include: 0
-- effective review: 59
+- effective review: 55
 - effective exclude: 32
 
 ## INCLUDE (0)
 
-## REVIEW (59)
+## REVIEW (55)
 
 ---
 action: 
@@ -162,18 +162,6 @@ reason: The stated location is broader or less specific than the approved Eastle
 action: 
 decision: review
 automatic_decision: review
-title: Care Coordinator
-company: Agincare Group - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108497055
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Careers Coordinator / Community Engagement Coordinator
 company: AWD online - Agency - Permanent
 location: Hampshire
@@ -234,18 +222,6 @@ reason: The stated location is broader or less specific than the approved Eastle
 action: 
 decision: review
 automatic_decision: review
-title: Engagement Centre Assistant
-company: Compassion UK - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108490484
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Finance Administrator
 company: Reed - Agency - Permanent
 location: Hampshire
@@ -274,7 +250,7 @@ title: Finance Administrator
 company: The Niche Partnership - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2714085
+job_id: jobg8-2737971
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -298,7 +274,7 @@ title: Finance Assistant
 company: The Niche Partnership - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2714770
+job_id: jobg8-2738443
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -312,30 +288,6 @@ location: Totton
 source: JobG8
 job_id: jobg8-23643_225947760
 reason: No approved Eastleigh employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Fundraising Data and Finance Administrator
-company: Enham Trust - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108491340
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Fundraising Grants & Projects Administrator
-company: Enham Trust - Agency - Permanent
-location: Hampshire
-source: JobG8
-job_id: jobg8-108490761
-reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
 ---
@@ -394,7 +346,7 @@ title: Marketing & Communications Manager
 company: Hartley Resourcing - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2711226
+job_id: jobg8-2736422
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -526,7 +478,7 @@ title: Purchase Ledger and Finance Assistant
 company: Trescal Limited - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2712149
+job_id: jobg8-2737025
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -646,7 +598,7 @@ title: Service Advisor
 company: The Recruitment Solution (London) Ltd - Agency - Permanent
 location: Hampshire
 source: JobG8
-job_id: jobg8-2714988
+job_id: jobg8-2738660
 reason: The stated location is broader or less specific than the approved Eastleigh employment market and needs review.
 ---
 
@@ -984,7 +936,7 @@ title: Part Time Purchase Ledger
 company: Cluett Reeve Ltd - Agency - Permanent
 location: Fareham
 source: JobG8
-job_id: jobg8-2710720
+job_id: jobg8-2736102
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 
@@ -1044,7 +996,7 @@ title: Purchase Ledger Administrator
 company: Amour Recruitment - Agency - Permanent
 location: Southampton
 source: JobG8
-job_id: jobg8-2706375
+job_id: jobg8-2733877
 reason: The stated workplace belongs outside the approved Eastleigh employment market.
 ---
 

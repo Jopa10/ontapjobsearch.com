@@ -4,7 +4,7 @@
 - Live route: `/shrewsbury/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 10
+- Effective included jobs: 9
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 10
-- automatic review: 21
+- automatic include: 9
+- automatic review: 18
 - automatic exclude: 0
-- effective include: 10
-- effective review: 21
+- effective include: 9
+- effective review: 18
 - effective exclude: 0
 
-## INCLUDE (10)
+## INCLUDE (9)
 
 ---
 action: 
@@ -44,7 +44,7 @@ title: Accounts Assistant
 company: Reed - Agency - Permanent
 location: Shrewsbury
 source: JobG8
-job_id: jobg8-2709409
+job_id: jobg8-2735555
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -57,18 +57,6 @@ company: Midlands Partnership NHS Foundation Trust
 location: Shrewsbury, SY1 4RQ
 source: NHS Jobs
 job_id: nhs-5809052
-reason: Exact approved Shrewsbury workplace.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Client Payroll Specialist (Part time)
-company: Carter Jonas - Agency - Permanent
-location: Shrewsbury
-source: JobG8
-job_id: jobg8-108474436
 reason: Exact approved Shrewsbury workplace.
 ---
 
@@ -144,7 +132,7 @@ job_id: jobg8-2730517
 reason: Exact approved Shrewsbury workplace.
 ---
 
-## REVIEW (21)
+## REVIEW (18)
 
 ---
 action: 
@@ -202,18 +190,6 @@ title: Accounts Senior
 company: Addington Ball Recruitment Ltd - Agency - Permanent
 location: Shropshire
 source: JobG8
-job_id: jobg8-108372538
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Senior
-company: Addington Ball Recruitment Ltd - Agency - Permanent
-location: Shropshire
-source: JobG8
 job_id: jobg8-2695248
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
@@ -246,18 +222,6 @@ reason: No exact Shrewsbury workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Assistant Management Accountant
-company: Prince Personnel Limited - Agency - Permanent
-location: Shropshire
-source: JobG8
-job_id: jobg8-108307913
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Attendance Officer
 company: William Brookes School
 location: Much Wenlock
@@ -274,7 +238,7 @@ title: Brand Manager
 company: Muller UK & Ireland - Company - Permanent
 location: Shropshire
 source: JobG8
-job_id: jobg8-2710634
+job_id: jobg8-2736057
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 
@@ -287,18 +251,6 @@ company: Barchester Healthcare
 location: Church Stretton, SY6 7AA
 source: NHS Jobs
 job_id: nhs-5765913
-reason: No exact Shrewsbury workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: Muller Dairy - Company - Permanent
-location: Telford
-source: JobG8
-job_id: jobg8-108401110
 reason: No exact Shrewsbury workplace matched; local geographic review is required.
 ---
 

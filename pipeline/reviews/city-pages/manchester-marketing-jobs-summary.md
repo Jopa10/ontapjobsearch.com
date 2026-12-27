@@ -32,7 +32,7 @@ title: Brand Campaign Executive
 company: AJ Bell - Agency - Permanent
 location: Manchester
 source: JobG8
-job_id: jobg8-2715508
+job_id: jobg8-2738819
 reason: Exact approved Manchester workplace.
 ---
 
@@ -180,6 +180,6 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2705801
+job_id: jobg8-2733528
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---

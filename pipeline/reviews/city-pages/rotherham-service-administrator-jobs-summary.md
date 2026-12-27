@@ -286,7 +286,7 @@ title: BMW Purchase Ledger Clerk
 company: Sytner Group - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2712045
+job_id: jobg8-2736842
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -394,7 +394,7 @@ title: Corporate Paralegal
 company: CRA Consulting - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2710389
+job_id: jobg8-2735942
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -634,7 +634,7 @@ title: Paralegal
 company: Thompsons Solicitors - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2711076
+job_id: jobg8-2736149
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -646,7 +646,7 @@ title: Part Time Purchase Ledger Clerk
 company: Elevation Recruitment Group - Agency - Permanent
 location: Sheffield
 source: JobG8
-job_id: jobg8-2714208
+job_id: jobg8-2738211
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 
@@ -814,7 +814,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2705806
+job_id: jobg8-2733533
 reason: No exact Rotherham workplace matched; local geographic review is required.
 ---
 

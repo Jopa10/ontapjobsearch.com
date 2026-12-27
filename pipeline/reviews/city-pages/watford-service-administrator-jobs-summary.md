@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 1
-- automatic review: 75
+- automatic review: 73
 - automatic exclude: 0
 - effective include: 1
-- effective review: 75
+- effective review: 73
 - effective exclude: 0
 
 ## INCLUDE (1)
@@ -36,7 +36,7 @@ job_id: jobg8-2712528
 reason: Exact approved Watford workplace.
 ---
 
-## REVIEW (75)
+## REVIEW (73)
 
 ---
 action: 
@@ -118,7 +118,7 @@ title: Accounts Assistant
 company: Tate Hitchin - Agency - Permanent
 location: Tring
 source: JobG8
-job_id: jobg8-2708563
+job_id: jobg8-2734947
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -142,7 +142,7 @@ title: Accounts Payable
 company: SRM RECRUITMENT LIMITED - Agency - Permanent
 location: Stevenage
 source: JobG8
-job_id: jobg8-2710816
+job_id: jobg8-2736304
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -370,7 +370,7 @@ title: Credit Controller
 company: Absolute Recruit - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2710032
+job_id: jobg8-2735804
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -538,7 +538,7 @@ title: Finance Team Leader
 company: Wade Macdonald - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2710268
+job_id: jobg8-2735876
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -598,7 +598,7 @@ title: Junior Payment Assistant
 company: HR GO Recruitment - Agency - Permanent
 location: Hertfordshire
 source: JobG8
-job_id: jobg8-2714901
+job_id: jobg8-2738507
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -610,19 +610,7 @@ title: Junior Private Client Assistant
 company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Harpenden
 source: JobG8
-job_id: jobg8-2711300
-reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Junior Telesales Executive / Junior Recruitment Consultant
-company: Vacancy - Agency - Temporary
-location: Royston
-source: JobG8
-job_id: jobg8-108475186
+job_id: jobg8-2736708
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -755,18 +743,6 @@ company: Robertson Bell - Agency - Permanent
 location: Hertfordshire
 source: JobG8
 job_id: jobg8-2704723
-reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Payroll Administrator
-company: European Tyre Enterprise Limited - Agency - Permanent
-location: Hertfordshire
-source: JobG8
-job_id: jobg8-108408555
 reason: The stated location is broader or less specific than the approved Watford employment market and needs review.
 ---
 
@@ -910,7 +886,7 @@ title: Senior Bookkeeper
 company: RecruitAbility Ltd - Agency - Permanent
 location: Bishop'S Stortford
 source: JobG8
-job_id: jobg8-2710006
+job_id: jobg8-2735778
 reason: No approved Watford employment-market rule matched the stated location; local geographic review is required.
 ---
 

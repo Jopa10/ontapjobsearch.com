@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 10
-- automatic review: 63
+- automatic review: 59
 - automatic exclude: 0
 - effective include: 10
-- effective review: 63
+- effective review: 59
 - effective exclude: 0
 
 ## INCLUDE (10)
@@ -56,7 +56,7 @@ title: Finance Assistant - Excellent Opportunity!
 company: Anderson Recruitment Ltd - Agency - Permanent
 location: Gloucester
 source: JobG8
-job_id: jobg8-2714825
+job_id: jobg8-2738582
 reason: Exact approved Gloucester workplace.
 ---
 
@@ -144,19 +144,7 @@ job_id: jobg8-23643_225941230
 reason: Exact approved Gloucester workplace.
 ---
 
-## REVIEW (63)
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Access Arrangement Coordinator (PT, 13hrs)
-company: Lift Schools - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-108468821
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
+## REVIEW (59)
 
 ---
 action: 
@@ -442,7 +430,7 @@ title: Collections Coordinator
 company: Anderson Recruitment Ltd - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2708826
+job_id: jobg8-2735190
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -455,18 +443,6 @@ company: Noriker Power Ltd - Agency - Permanent
 location: Cheltenham
 source: JobG8
 job_id: jobg8-23643_225893333
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Credit Controller
-company: i2i Recruitment - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225883091
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -538,7 +514,7 @@ title: Digital Marketing Specialist
 company: Anderson Recruitment Ltd - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2715053
+job_id: jobg8-2738630
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -594,30 +570,6 @@ reason: No exact Gloucester workplace matched; local geographic review is requir
 action: 
 decision: review
 automatic_decision: review
-title: Governance and Board Coordinator
-company: i2i Recruitment - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225882672
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Governance Support Co-ordinator
-company: i2i Recruitment - Agency - Permanent
-location: Gloucestershire
-source: JobG8
-job_id: jobg8-23643_225883637
-reason: No exact Gloucester workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: HR and Payroll Assistant Vacancy - Central Team
 company: SEVERN FEDERATION ACADEMY TRUST - Agency - Permanent
 location: Lydney
@@ -634,7 +586,7 @@ title: Insurance Administrator
 company: i2i Recruitment Consultancy - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2713130
+job_id: jobg8-2737567
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 
@@ -790,7 +742,7 @@ title: Payroll assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Gloucestershire
 source: JobG8
-job_id: jobg8-2707744
+job_id: jobg8-2734532
 reason: No exact Gloucester workplace matched; local geographic review is required.
 ---
 

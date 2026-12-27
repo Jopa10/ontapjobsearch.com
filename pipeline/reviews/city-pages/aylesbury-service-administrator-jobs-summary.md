@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 5
-- automatic review: 67
+- automatic review: 68
 - automatic exclude: 0
 - effective include: 5
-- effective review: 67
+- effective review: 68
 - effective exclude: 0
 
 ## INCLUDE (5)
@@ -84,7 +84,7 @@ job_id: jobg8-2640918
 reason: Exact approved Aylesbury workplace.
 ---
 
-## REVIEW (67)
+## REVIEW (68)
 
 ---
 action: 
@@ -142,7 +142,7 @@ title: Accounts Payable
 company: Michael Page Finance - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2713526
+job_id: jobg8-2737604
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -166,7 +166,7 @@ title: Accounts Payable Clerk
 company: In2 Consult - Agency - Permanent
 location: High Wycombe
 source: JobG8
-job_id: jobg8-2715233
+job_id: jobg8-2738758
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -286,7 +286,7 @@ title: Commercial Property Paralegal
 company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Milton Keynes
 source: JobG8
-job_id: jobg8-2711102
+job_id: jobg8-2736510
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -430,7 +430,7 @@ title: Digital Marketing Executive
 company: ABL Recruitment - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2715511
+job_id: jobg8-2738900
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -522,6 +522,18 @@ reason: No exact Aylesbury workplace matched; local geographic review is require
 action: 
 decision: review
 automatic_decision: review
+title: Individual Giving Coordinator
+company: Toybox - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-2733760
+reason: No exact Aylesbury workplace matched; local geographic review is required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
 title: Internal Communications Manager - Financial Services
 company: Reed - Agency - Permanent
 location: Buckinghamshire
@@ -550,7 +562,7 @@ title: Legal Assistant - Corporate Team
 company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Milton Keynes
 source: JobG8
-job_id: jobg8-2711786
+job_id: jobg8-2736756
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -634,7 +646,7 @@ title: Marketing Executive - Creative and Brand
 company: ABL Recruitment - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2715764
+job_id: jobg8-2738905
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -670,7 +682,7 @@ title: Mortgage Administrator
 company: Premier Jobs UK Limited - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2714648
+job_id: jobg8-2738475
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 
@@ -754,7 +766,7 @@ title: Purchase Ledger
 company: Reed - Agency - Permanent
 location: Princes Risborough
 source: JobG8
-job_id: jobg8-2707076
+job_id: jobg8-2734220
 reason: No exact Aylesbury workplace matched; local geographic review is required.
 ---
 

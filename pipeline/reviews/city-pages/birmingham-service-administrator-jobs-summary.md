@@ -4,7 +4,7 @@
 - Live route: `/birmingham/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 90
+- Effective included jobs: 89
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 90
+- automatic include: 89
 - automatic review: 11
 - automatic exclude: 15
-- effective include: 90
+- effective include: 89
 - effective review: 11
 - effective exclude: 15
 
-## INCLUDE (90)
+## INCLUDE (89)
 
 ---
 action: 
@@ -32,7 +32,7 @@ title: Accounts Assistant
 company: AD Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2715393
+job_id: jobg8-2738818
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -68,7 +68,7 @@ title: Accounts Assistant
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2706198
+job_id: jobg8-2733729
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -236,7 +236,7 @@ title: Assistant Management Accountant
 company: Michael Page Finance - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2712029
+job_id: jobg8-2736826
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -356,7 +356,7 @@ title: Conveyancing Administrator
 company: Clayton Legal - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2706627
+job_id: jobg8-2733910
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -608,7 +608,7 @@ title: Interim Finance Assistant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2713295
+job_id: jobg8-2737456
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -656,7 +656,7 @@ title: Marketing Manager
 company: Jarmy Recruitment Ltd - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2708223
+job_id: jobg8-2734757
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -788,7 +788,7 @@ title: Part-time Credit Controller
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2707774
+job_id: jobg8-2734598
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -800,7 +800,7 @@ title: Part-time Finance Assistant
 company: Mitchell Adam - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2707781
+job_id: jobg8-2734679
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -897,18 +897,6 @@ company: St Francis Church of England Aided Primary School and Nursery
 location: Birmingham
 source: Teaching Vacancies
 job_id: teaching-vacancies-receptionist-st-francis-church-of-england-aided-primary-school-and-nursery
-reason: Approved conservative Birmingham launch catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Resource Planner
-company: Absolute Interpreting and Translations - Company - Permanent
-location: Birmingham
-source: JobG8
-job_id: jobg8-108490076
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1040,7 +1028,7 @@ title: Senior Partnerships Coordinator
 company: Sellick Partnership - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2706856
+job_id: jobg8-2734076
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1088,7 +1076,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Birmingham
 source: JobG8
-job_id: jobg8-2705790
+job_id: jobg8-2733517
 reason: Approved conservative Birmingham launch catchment.
 ---
 
@@ -1284,7 +1272,7 @@ title: Accounts Payable
 company: Mitchell Adam - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2708798
+job_id: jobg8-2735184
 reason: Separate exact-city market at launch.
 ---
 
@@ -1332,7 +1320,7 @@ title: Credit Controller
 company: SF Partners - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2707415
+job_id: jobg8-2734361
 reason: Separate exact-city market at launch.
 ---
 
@@ -1356,7 +1344,7 @@ title: Finance & Data Administrator - Temporary Role
 company: Katie Bard & Angela Mortimer Plc - Agency - Permanent
 location: Solihull
 source: JobG8
-job_id: jobg8-2714749
+job_id: jobg8-2738423
 reason: Separate exact-city market at launch.
 ---
 

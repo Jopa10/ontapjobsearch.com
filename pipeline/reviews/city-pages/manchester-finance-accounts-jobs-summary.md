@@ -4,8 +4,8 @@
 - Live route: `/manchester/finance-accounts-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 5
-- Threshold currently met: no
+- Effective included jobs: 6
+- Threshold currently met: yes
 
 ## How to review
 Edit only the `action:` line inside a job block.
@@ -15,14 +15,26 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 5
+- automatic include: 6
 - automatic review: 0
 - automatic exclude: 32
-- effective include: 5
+- effective include: 6
 - effective review: 0
 - effective exclude: 32
 
-## INCLUDE (5)
+## INCLUDE (6)
+
+---
+action: 
+decision: include
+automatic_decision: include
+title: Billing Administrator
+company: Gem Partnership Ltd - Agency - Permanent
+location: Manchester
+source: JobG8
+job_id: jobg8-2733674
+reason: Exact approved Manchester workplace.
+---
 
 ---
 action: 
@@ -96,7 +108,7 @@ title: Accounts Assistant
 company: Recruitment Solutions (North West) Ltd - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2706910
+job_id: jobg8-2734241
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -312,7 +324,7 @@ title: Credit Controller - 6 Month FTC
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2715172
+job_id: jobg8-2738710
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -336,7 +348,7 @@ title: Finance Assistant
 company: The Portfolio Group - Agency - Permanent
 location: Lancashire
 source: JobG8
-job_id: jobg8-2708933
+job_id: jobg8-2735107
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 
@@ -348,7 +360,7 @@ title: Finance Assistant - 3m FTC - Hybrid
 company: Adele Carr Recruitment Limited - Agency - Permanent
 location: Salford
 source: JobG8
-job_id: jobg8-2715181
+job_id: jobg8-2738720
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

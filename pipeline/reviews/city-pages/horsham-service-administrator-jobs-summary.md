@@ -16,10 +16,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 4
-- automatic review: 94
+- automatic review: 90
 - automatic exclude: 47
 - effective include: 4
-- effective review: 94
+- effective review: 90
 - effective exclude: 47
 
 ## INCLUDE (4)
@@ -72,7 +72,7 @@ job_id: jobg8-2719988
 reason: Exact approved Horsham workplace.
 ---
 
-## REVIEW (94)
+## REVIEW (90)
 
 ---
 action: 
@@ -270,18 +270,6 @@ reason: No approved Horsham employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: ALS Apprenticeship Coordinator
-company: Chichester College Group - Company - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-108491009
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Assistant Accountant
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Sussex
@@ -298,7 +286,7 @@ title: Assistant Accountant
 company: Reed - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2712584
+job_id: jobg8-2735781
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -322,7 +310,7 @@ title: Bookkeeper 6-Month Contract
 company: Marks Sattin - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2710758
+job_id: jobg8-2736138
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -414,18 +402,6 @@ reason: The stated location is broader or less specific than the approved Horsha
 action: 
 decision: review
 automatic_decision: review
-title: Clinical Administrator
-company: Huntress - Crawley - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225882828
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Commercial Property Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Sussex
@@ -454,7 +430,7 @@ title: Commercial Property Paralegal
 company: TN Recruits - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2709237
+job_id: jobg8-2735402
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -478,7 +454,7 @@ title: Conveyancing Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2708113
+job_id: jobg8-2734852
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -550,7 +526,7 @@ title: CRM & Loyalty Manager
 company: Travail Employment Group - Burgess Hill - Agency - Permanent
 location: Haywards Heath
 source: JobG8
-job_id: jobg8-2712386
+job_id: jobg8-2737154
 reason: No approved Horsham employment-market rule matched the stated location; local geographic review is required.
 ---
 
@@ -562,7 +538,7 @@ title: Customer Service Admin Assistant
 company: Specsavers - Company - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2713081
+job_id: jobg8-2737534
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -610,7 +586,7 @@ title: Digital Marketing Executive
 company: Reed - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2711157
+job_id: jobg8-2736553
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -678,18 +654,6 @@ reason: No approved Horsham employment-market rule matched the stated location; 
 action: 
 decision: review
 automatic_decision: review
-title: Hospital Administrator
-company: Lloyd Recruitment - East Grinstead - Agency - Permanent
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225883935
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Junior Accountant - Part Time
 company: Manpower - Agency - Permanent
 location: Sussex
@@ -707,18 +671,6 @@ company: First Recruitment Services - Agency - Permanent
 location: Sussex
 source: JobG8
 job_id: jobg8-23643_225845508
-reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Marketing Assistant (Part-Time) ASAP Start
-company: Office Angels - Agency - Temporary
-location: Sussex
-source: JobG8
-job_id: jobg8-23643_225883685
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -946,7 +898,7 @@ title: Property Legal Secretary
 company: TN Recruits - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2709238
+job_id: jobg8-2735403
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 
@@ -1162,7 +1114,7 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Sussex
 source: JobG8
-job_id: jobg8-2705791
+job_id: jobg8-2733518
 reason: The stated location is broader or less specific than the approved Horsham employment market and needs review.
 ---
 

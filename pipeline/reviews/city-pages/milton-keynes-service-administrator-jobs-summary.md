@@ -4,7 +4,7 @@
 - Live route: `/milton-keynes/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 13
+- Effective included jobs: 14
 - Threshold currently met: yes
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 13
+- automatic include: 14
 - automatic review: 59
 - automatic exclude: 0
-- effective include: 13
+- effective include: 14
 - effective review: 59
 - effective exclude: 0
 
-## INCLUDE (13)
+## INCLUDE (14)
 
 ---
 action: 
@@ -68,7 +68,7 @@ title: Commercial Property Paralegal
 company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Milton Keynes
 source: JobG8
-job_id: jobg8-2711102
+job_id: jobg8-2736510
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -88,11 +88,23 @@ reason: Exact approved Milton Keynes workplace.
 action: 
 decision: include
 automatic_decision: include
+title: Individual Giving Coordinator
+company: Toybox - Agency - Permanent
+location: Milton Keynes
+source: JobG8
+job_id: jobg8-2733760
+reason: Exact approved Milton Keynes workplace.
+---
+
+---
+action: 
+decision: include
+automatic_decision: include
 title: Legal Assistant - Corporate Team
 company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Milton Keynes
 source: JobG8
-job_id: jobg8-2711786
+job_id: jobg8-2736756
 reason: Exact approved Milton Keynes workplace.
 ---
 
@@ -202,7 +214,7 @@ title: Accounts Payable
 company: Michael Page Finance - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2713526
+job_id: jobg8-2737604
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -226,7 +238,7 @@ title: Accounts Payable Clerk
 company: In2 Consult - Agency - Permanent
 location: High Wycombe
 source: JobG8
-job_id: jobg8-2715233
+job_id: jobg8-2738758
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -490,7 +502,7 @@ title: Digital Marketing Executive
 company: ABL Recruitment - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2715511
+job_id: jobg8-2738900
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -646,7 +658,7 @@ title: Marketing Executive - Creative and Brand
 company: ABL Recruitment - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2715764
+job_id: jobg8-2738905
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -694,7 +706,7 @@ title: Mortgage Administrator
 company: Premier Jobs UK Limited - Agency - Permanent
 location: Buckinghamshire
 source: JobG8
-job_id: jobg8-2714648
+job_id: jobg8-2738475
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 
@@ -802,7 +814,7 @@ title: Purchase Ledger
 company: Reed - Agency - Permanent
 location: Princes Risborough
 source: JobG8
-job_id: jobg8-2707076
+job_id: jobg8-2734220
 reason: No exact Milton Keynes workplace matched; local geographic review is required.
 ---
 

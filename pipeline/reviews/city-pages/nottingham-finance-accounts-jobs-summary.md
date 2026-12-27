@@ -144,7 +144,7 @@ title: Credit Control Clerk
 company: Distinct Recruitment - Agency - Permanent
 location: Mansfield
 source: JobG8
-job_id: jobg8-2713068
+job_id: jobg8-2737522
 reason: Only an exact stated city locality is approved; no wider catchment or sibling-family supplements.
 ---
 

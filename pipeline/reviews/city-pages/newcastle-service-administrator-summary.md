@@ -4,7 +4,7 @@
 - Live route: `/newcastle/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 6
-- Effective included jobs: 12
+- Effective included jobs: 10
 - Threshold currently met: yes
 
 ## How to review
@@ -15,26 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 12
-- automatic review: 42
-- automatic exclude: 56
-- effective include: 12
-- effective review: 42
-- effective exclude: 56
+- automatic include: 10
+- automatic review: 39
+- automatic exclude: 55
+- effective include: 10
+- effective review: 39
+- effective exclude: 55
 
-## INCLUDE (12)
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Activities Co-Ordinator
-company: Akari Care Ltd - Agency - Permanent
-location: Newcastle Upon Tyne
-source: JobG8
-job_id: jobg8-108498653
-reason: Approved Newcastle catchment.
----
+## INCLUDE (10)
 
 ---
 action: 
@@ -44,7 +32,7 @@ title: Audit & Accounts Assistant
 company: Reed - Agency - Permanent
 location: Newcastle
 source: JobG8
-job_id: jobg8-2713703
+job_id: jobg8-2737896
 reason: Approved Newcastle catchment.
 ---
 
@@ -69,18 +57,6 @@ company: IDEX Consulting Ltd - Agency - Permanent
 location: Newcastle
 source: JobG8
 job_id: jobg8-2718719
-reason: Approved Newcastle catchment.
----
-
----
-action: 
-decision: include
-automatic_decision: include
-title: Clinical Negligence New Enquiry Call Handler
-company: Thompsons Solicitors - Agency - Permanent
-location: Newcastle
-source: JobG8
-job_id: jobg8-2709803
 reason: Approved Newcastle catchment.
 ---
 
@@ -168,7 +144,7 @@ job_id: teaching-vacancies-safeguarding-support-administrator
 reason: Approved Newcastle catchment.
 ---
 
-## REVIEW (42)
+## REVIEW (39)
 
 ---
 action: 
@@ -224,18 +200,6 @@ decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
 company: Nigel Wright Group - Agency - Permanent
-location: Northumberland
-source: JobG8
-job_id: jobg8-2707014
-reason: No approved Newcastle catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Payable Assistant
-company: Nigel Wright Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2732453
@@ -247,46 +211,22 @@ action:
 decision: review
 automatic_decision: review
 title: Accounts Payable Assistant
+company: Nigel Wright Group - Agency - Permanent
+location: Northumberland
+source: JobG8
+job_id: jobg8-2734158
+reason: No approved Newcastle catchment rule matched; local review required.
+---
+
+---
+action: 
+decision: review
+automatic_decision: review
+title: Accounts Payable Assistant
 company: Norton Rose Fulbright LLP - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
 job_id: jobg8-2727768
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Co-Ordinator
-company: Akari Care Ltd - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-108498434
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Co-Ordinator
-company: Akari Care Ltd - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-108498633
-reason: Broad location; review before city inclusion.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Activities Co-Ordinator
-company: Akari Care Ltd - Agency - Permanent
-location: Tyne And Wear
-source: JobG8
-job_id: jobg8-108498660
 reason: Broad location; review before city inclusion.
 ---
 
@@ -406,7 +346,7 @@ title: Finance Assistant
 company: Sellick Partnership - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2713283
+job_id: jobg8-2737444
 reason: Broad location; review before city inclusion.
 ---
 
@@ -418,7 +358,7 @@ title: Finance Coordinator
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2707384
+job_id: jobg8-2734331
 reason: Broad location; review before city inclusion.
 ---
 
@@ -574,7 +514,7 @@ title: Personal Injury Paralegal (EL/PL)
 company: IPS Group - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2708276
+job_id: jobg8-2734806
 reason: Broad location; review before city inclusion.
 ---
 
@@ -670,11 +610,11 @@ title: Trainee Digital Marketing Manager No experience needed (Ref: 6901)
 company: Qualify Nation Recruitment - Agency - Permanent
 location: Tyne And Wear
 source: JobG8
-job_id: jobg8-2705802
+job_id: jobg8-2733529
 reason: Broad location; review before city inclusion.
 ---
 
-## EXCLUDE (56)
+## EXCLUDE (55)
 
 ---
 action: 
@@ -696,7 +636,7 @@ title: Accounts Assistant
 company: KCR Solutions - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2707043
+job_id: jobg8-2733919
 reason: Separate employment market.
 ---
 
@@ -732,7 +672,7 @@ title: Accounts Payable Darlington Hybrid
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2712383
+job_id: jobg8-2737151
 reason: Separate employment market.
 ---
 
@@ -1116,7 +1056,7 @@ title: Finance Administrator
 company: KCR Solutions - Agency - Permanent
 location: County Durham
 source: JobG8
-job_id: jobg8-2707042
+job_id: jobg8-2733806
 reason: Separate employment market.
 ---
 
@@ -1249,18 +1189,6 @@ company: Nigel Wright Group - Agency - Permanent
 location: County Durham
 source: JobG8
 job_id: jobg8-2720083
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Personal Assistant
-company: North East & North Cumbria ICB
-location: Sunderland, SR5 3XB
-source: NHS Jobs
-job_id: nhs-5797190
 reason: Separate employment market.
 ---
 

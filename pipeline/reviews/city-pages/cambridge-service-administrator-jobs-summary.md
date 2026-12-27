@@ -17,10 +17,10 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 ## Counts
 - automatic include: 45
 - automatic review: 9
-- automatic exclude: 20
+- automatic exclude: 19
 - effective include: 45
 - effective review: 9
-- effective exclude: 20
+- effective exclude: 19
 
 ## INCLUDE (45)
 
@@ -80,7 +80,7 @@ title: Agricultural Property Paralegal
 company: Clayton Legal - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2706484
+job_id: jobg8-2733834
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -296,7 +296,7 @@ title: Marketing Manager
 company: Reed - Agency - Permanent
 location: Cambridge
 source: JobG8
-job_id: jobg8-2709250
+job_id: jobg8-2735511
 reason: Approved conservative Cambridge launch catchment.
 ---
 
@@ -674,7 +674,7 @@ job_id: jobg8-23643_225847106
 reason: No approved Cambridge catchment rule matched; local review required.
 ---
 
-## EXCLUDE (20)
+## EXCLUDE (19)
 
 ---
 action: 
@@ -696,7 +696,7 @@ title: Accounts Payable Administrator
 company: ACS Recruitment Solutions Ltd - Agency - Permanent
 location: Huntingdon
 source: JobG8
-job_id: jobg8-2707998
+job_id: jobg8-2734645
 reason: Separate employment market.
 ---
 
@@ -793,18 +793,6 @@ company: Hartford Junior School
 location: Huntingdon
 source: Teaching Vacancies
 job_id: teaching-vacancies-attendance-officer-and-office-administrator
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
-title: Business Sales Executive
-company: Interaction - Peterborough - Agency - Permanent
-location: Huntingdon
-source: JobG8
-job_id: jobg8-108468131
 reason: Separate employment market.
 ---
 

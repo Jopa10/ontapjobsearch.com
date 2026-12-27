@@ -16,11 +16,11 @@ JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are u
 
 ## Counts
 - automatic include: 61
-- automatic review: 39
-- automatic exclude: 42
+- automatic review: 37
+- automatic exclude: 41
 - effective include: 61
-- effective review: 39
-- effective exclude: 42
+- effective review: 37
+- effective exclude: 41
 
 ## INCLUDE (61)
 
@@ -44,7 +44,7 @@ title: Accounts Assistant
 company: Robert Half - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2706828
+job_id: jobg8-2734049
 reason: Approved Leeds catchment.
 ---
 
@@ -56,7 +56,7 @@ title: Accounts Receivable
 company: Hays Specialist Recruitment Limited - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2706999
+job_id: jobg8-2734143
 reason: Approved Leeds catchment.
 ---
 
@@ -368,7 +368,7 @@ title: Finance Assistant
 company: Huntress - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2706221
+job_id: jobg8-2733735
 reason: Approved Leeds catchment.
 ---
 
@@ -416,7 +416,7 @@ title: Finance Assistant (Cashbook)
 company: Sharp Consultancy - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2710931
+job_id: jobg8-2736284
 reason: Approved Leeds catchment.
 ---
 
@@ -596,7 +596,7 @@ title: Personal Injury Paralegal
 company: G2 Legal Limited - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2712257
+job_id: jobg8-2736979
 reason: Approved Leeds catchment.
 ---
 
@@ -608,7 +608,7 @@ title: Purchase Ledger
 company: Axon Moore Group Ltd - Agency - Permanent
 location: Leeds
 source: JobG8
-job_id: jobg8-2712946
+job_id: jobg8-2737294
 reason: Approved Leeds catchment.
 ---
 
@@ -756,7 +756,7 @@ job_id: jobg8-2702409
 reason: Approved Leeds catchment.
 ---
 
-## REVIEW (39)
+## REVIEW (37)
 
 ---
 action: 
@@ -850,7 +850,7 @@ title: Assistant Management Accountant
 company: Headstar - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2714763
+job_id: jobg8-2738436
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -930,18 +930,6 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: Credit Controller
-company: JLA Limited - Agency - Permanent
-location: Sowerby Bridge
-source: JobG8
-job_id: jobg8-108448424
-reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Credit Controller (hybrid)
 company: Michael Page Finance - Agency - Permanent
 location: Castleford
@@ -978,23 +966,11 @@ reason: No approved Leeds catchment rule matched; local review required.
 action: 
 decision: review
 automatic_decision: review
-title: German Speaking Credit Controller
-company: Beyond Talent Solutions Limited - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-108407993
-reason: No approved Leeds catchment rule matched; local review required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Group Accounts Assistant
 company: Michael Page Finance - Agency - Permanent
 location: Pontefract
 source: JobG8
-job_id: jobg8-2707377
+job_id: jobg8-2734324
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1162,7 +1138,7 @@ title: Purchase Ledger Clerk
 company: Headstar - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2714121
+job_id: jobg8-2738002
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1174,7 +1150,7 @@ title: Purchase Ledger Clerk
 company: Reed - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2714108
+job_id: jobg8-2737994
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
@@ -1226,7 +1202,7 @@ job_id: jobg8-2718133
 reason: No approved Leeds catchment rule matched; local review required.
 ---
 
-## EXCLUDE (42)
+## EXCLUDE (41)
 
 ---
 action: 
@@ -1296,7 +1272,7 @@ title: Activity Coordinator
 company: Cygnet - Agency - Permanent
 location: Bradford
 source: JobG8
-job_id: jobg8-2712134
+job_id: jobg8-2737014
 reason: Separate employment market.
 ---
 
@@ -1700,23 +1676,11 @@ reason: Separate employment market.
 action: 
 decision: exclude
 automatic_decision: exclude
-title: Service Administrator
-company: Bradford District Care NHS Foundation Trust
-location: Bradford, BD18 3LD
-source: NHS Jobs
-job_id: nhs-5806353
-reason: Separate employment market.
----
-
----
-action: 
-decision: exclude
-automatic_decision: exclude
 title: Temporary Purchase Ledger Clerk
 company: Sharp Consultancy - Agency - Permanent
 location: Bradford
 source: JobG8
-job_id: jobg8-2712083
+job_id: jobg8-2736997
 reason: Separate employment market.
 ---
 

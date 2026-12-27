@@ -4,7 +4,7 @@
 - Live route: `/scarborough/service-administrator-jobs`
 - Mode: `publish`
 - Minimum live-job threshold: 4
-- Effective included jobs: 2
+- Effective included jobs: 1
 - Threshold currently met: no
 
 ## How to review
@@ -15,14 +15,14 @@ Jobs are grouped include first, review second and exclude last, then alphabetica
 JobG8 identifiers are prefixed `jobg8-` in review files only; live job IDs are unchanged.
 
 ## Counts
-- automatic include: 2
-- automatic review: 59
+- automatic include: 1
+- automatic review: 53
 - automatic exclude: 0
-- effective include: 2
-- effective review: 59
+- effective include: 1
+- effective review: 53
 - effective exclude: 0
 
-## INCLUDE (2)
+## INCLUDE (1)
 
 ---
 action: 
@@ -36,19 +36,7 @@ job_id: teaching-vacancies-receptionist-administrator-2d0474b6-4764-4be7-b69a-c5
 reason: Exact approved Scarborough workplace.
 ---
 
----
-action: 
-decision: include
-automatic_decision: include
-title: Service Advisor - Multi Franchise
-company: Decidebloom Limited t/a Stoneacre - Agency - Permanent
-location: Scarborough
-source: JobG8
-job_id: jobg8-108489000
-reason: Exact approved Scarborough workplace.
----
-
-## REVIEW (59)
+## REVIEW (53)
 
 ---
 action: 
@@ -71,18 +59,6 @@ company: Headstar - Agency - Permanent
 location: York
 source: JobG8
 job_id: jobg8-2645079
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Accounts Assistant
-company: Persimmon Homes - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-108457593
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -274,7 +250,7 @@ title: Conveyancing Assistant
 company: Clayton Legal - Agency - Permanent
 location: York
 source: JobG8
-job_id: jobg8-2706465
+job_id: jobg8-2733817
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -454,7 +430,7 @@ title: Litigation Paralegal
 company: qed legal - Agency - Permanent
 location: Yorkshire
 source: JobG8
-job_id: jobg8-2709077
+job_id: jobg8-2735385
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -546,35 +522,11 @@ reason: No exact Scarborough workplace matched; local geographic review is requi
 action: 
 decision: review
 automatic_decision: review
-title: Purchase Ledger Administrator
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: Ripon
-source: JobG8
-job_id: jobg8-108378783
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
 title: Purchase Ledger CLerk
 company: JHE & Partners - Agency - Permanent
 location: Skipton
 source: JobG8
 job_id: jobg8-2731456
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Purchase Ledger Clerk
-company: SI RECRUITMENT LIMITED - Agency - Permanent
-location: Yorkshire
-source: JobG8
-job_id: jobg8-108441707
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -643,30 +595,6 @@ action:
 decision: review
 automatic_decision: review
 title: Secretary
-company: Capital Outsourcing Group Limited - Agency - Permanent
-location: York
-source: JobG8
-job_id: jobg8-108447945
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Secretary
-company: Capital Outsourcing Group Limited - Agency - Permanent
-location: Malton
-source: JobG8
-job_id: jobg8-108447946
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Secretary
 company: Capital Outsourcing Group Ltd - Agency - Permanent
 location: York
 source: JobG8
@@ -706,7 +634,7 @@ title: Service Advisor
 company: Perfect Placement Uk Ltd - Agency - Permanent
 location: Selby
 source: JobG8
-job_id: jobg8-2707011
+job_id: jobg8-2734155
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
@@ -743,18 +671,6 @@ company: PRATAP PARTNERSHIP LTD - Agency - Permanent
 location: Malton
 source: JobG8
 job_id: jobg8-2727923
-reason: No exact Scarborough workplace matched; local geographic review is required.
----
-
----
-action: 
-decision: review
-automatic_decision: review
-title: Temporary Part Time Bookkeeper
-company: Pratap Partnership Ltd - Agency - Temporary
-location: Malton
-source: JobG8
-job_id: jobg8-108473362
 reason: No exact Scarborough workplace matched; local geographic review is required.
 ---
 
