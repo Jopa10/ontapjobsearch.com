@@ -39,4 +39,34 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(evidence('CPR certification upon hire or obtain during orientation.')['qualification'][0]['status'],'conditional_or_conflict')
     def test_qualification_heading_not_evidence(self):
         self.assertNotIn('qualification',evidence('Education, Experience, and Licensure Requirements'))
+    def test_long_paragraph_preserves_sentence_and_required_specialty(self):
+        text=("We describe a very busy clinic and its many interesting responsibilities. "*8+
+              "An active state license and at least 1.5 years of dermatology experience are required.")
+        out=evidence(text)
+        self.assertEqual(out['experience'][0]['status'],'required')
+        self.assertIn('1.5 years of dermatology experience',out['experience'][0]['evidence'])
+    def test_year_range_specialty_and_or_alternatives(self):
+        for line in ('Minimum 2-3 years of pediatric clinical experience',
+                     '1+ year of cardiac surgery, critical care, or surgical experience preferred',
+                     'Two (2) years of NP / PA experience'):
+            self.assertIn('experience',evidence(line))
+    def test_supplier_company_history_not_candidate_experience(self):
+        self.assertNotIn('experience',evidence('Agency has 30 years of experience supporting hospitals.'))
+    def test_role_contract_formats(self):
+        for line in ('Type: Full-time and permanent','This is a full-time, permanent role.',
+                     'Location: Fully remote, with travel as required','London 3:2 Hybrid',
+                     'This is a 6 months contract with a possible extension or go permanent.'):
+            self.assertIn('work_arrangement',evidence(line))
+    def test_tentative_work_not_stated(self):
+        for line in ('Hours: Monday to Friday (TBC)','Contract: Temporary to Permanent',
+                     'Working pattern: Hybrid is not available'):
+            self.assertEqual(evidence(line)['work_arrangement'][0]['status'],'conditional')
+    def test_mixed_experience_preference_not_credential_preference(self):
+        out=evidence('Current RN license and three years of experience, preferably in cardiology.')
+        self.assertEqual(out['qualification'][0]['status'],'conditional_or_conflict')
+    def test_named_facility_only_mention(self):
+        self.assertEqual(evidence('Example Center for Rehabilitation and Healthcare is a 100-bed facility.')['facility_mention'][0]['status'],'mention_only')
+        self.assertNotIn('employer',evidence('Example Center for Rehabilitation and Healthcare is a 100-bed facility.'))
+    def test_ignored_script_text(self):
+        self.assertFalse(evidence('<script>RN license required</script><style>Part-time</style>'))
 if __name__=='__main__':unittest.main()
