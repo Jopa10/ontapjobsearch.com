@@ -141,4 +141,28 @@ class EvidenceTests(unittest.TestCase):
     def test_specific_experience_formats(self):
         for line in ('At least 3 years B2B marketing experience.', 'Must have 8 years+ experience within internal communications.', 'Preferred Experience: 1+ years', 'If you have 2+ years in marketing, apply today.'):
             self.assertIn('experience', evidence(line))
+    def test_standalone_weekdays_and_shift_times(self):
+        for line in ('Monday through Friday', 'Monday-Friday', 'Sun, Mon, Thurs, Fri',
+                     '7pm-7am', '7am - 7pm, 7pm - 7am', 'Monday - Friday (37.5 hours)',
+                     '4 days per week', '4 10-hour shifts'):
+            self.assertIn('work_arrangement', evidence(line), line)
+    def test_contracted_and_locum_patterns(self):
+        for line in ('This is a full-time direct hire opportunity.',
+                     'We are recruiting on a fulltime permanent basis.',
+                     'An initial 6-month contract.',
+                     '45 bed facility has an ongoing need for a Locum CRNA.',
+                     'Critical Care NP Locums Job in Idaho',
+                     'Part-Time Nurse Practitioner / Physician Assistant Opportunity',
+                     'Permanent European Freight Coordinator position based in Dartford.',
+                     'Permanent Flexible Schedule Specialty: Open'):
+            self.assertIn('work_arrangement', evidence(line), line)
+    def test_hybrid_and_remote_explicit(self):
+        for line in ('Hybrid Policy: 5 days in office', 'Manchester, five days in the office with sensible flexibility',
+                     'Setting: Remote', '100% REMOTE GENERAL RADIOLOGY', 'Flexible working within an office-based Leeds role.'):
+            self.assertIn('work_arrangement', evidence(line), line)
+    def test_schedule_not_benefit_assumption_or_ambiguous_number_range(self):
+        for line in ('Annual total cash compensation for this role assumes full-time employment (40 weekly hours) at full productivity.',
+                     'Candidates must be eligible to work in the UK full time without restriction.',
+                     '3-5', '10-12', 'Part-time employees receive paid holidays.'):
+            self.assertNotIn('work_arrangement', evidence(line), line)
 if __name__=='__main__':unittest.main()
