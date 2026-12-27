@@ -19,8 +19,12 @@ REMOTE_WORDS = (
 
 
 def load_rows(output_dir: Path) -> list[dict[str, Any]]:
+    return load_paths(sorted(output_dir.glob("*.json")))
+
+
+def load_paths(paths: list[Path]) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
-    for path in sorted(output_dir.glob("*.json")):
+    for path in paths:
         data = json.loads(path.read_text(encoding="utf-8"))
         if not isinstance(data, list):
             raise ValueError(f"{path} must contain a JSON array")
@@ -28,7 +32,7 @@ def load_rows(output_dir: Path) -> list[dict[str, Any]]:
             if not isinstance(row, dict):
                 raise ValueError(f"{path} contains a non-object row")
             copied = dict(row)
-            copied["_source_file"] = path.name
+            copied["_source_file"] = path.as_posix()
             rows.append(copied)
     return rows
 
@@ -110,11 +114,18 @@ def main() -> int:
         default=Path("output-admin-service"),
         help="Directory containing generated service-admin JSON files",
     )
+    parser.add_argument("--published-app", type=Path, help="Audit committed regional Admin JSON, including configured slices; not raw feed")
     parser.add_argument("--output", type=Path, help="Optional audit text file")
     parser.add_argument("--sample-size", type=int, default=10)
     args = parser.parse_args()
 
-    rows = load_rows(args.output_dir)
+    if args.published_app:
+        files = sorted(set(args.published_app.glob("*/service-administrator-jobs.json")) | set(args.published_app.glob("_city-pages/configured-slices/*/service-administrator-jobs.json")))
+        rows = load_paths(files)
+        if not rows:
+            raise ValueError("No committed Admin inventory to audit")
+    else:
+        rows = load_rows(args.output_dir)
     report = render_report(rows, max(args.sample_size, 1))
     print(report, end="")
     if args.output:

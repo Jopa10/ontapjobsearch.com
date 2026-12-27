@@ -28,7 +28,7 @@ permissions:
 
 jobs:
   hybrid-working-integration:
-    name: Pipeline, real-feed audit and frontend
+    name: Pipeline fixtures, published-inventory audit and frontend
     runs-on: ubuntu-latest
 
     steps:
@@ -63,21 +63,18 @@ jobs:
       - name: Run existing service-admin selection tests
         run: pytest -q tests/test_pipeline_possible_selection.py
 
-      - name: Run service-admin pipeline against current JobG8 input
-        working-directory: pipeline
-        run: python -m scripts.service_admin_pipeline_education
-
-      - name: Audit generated hybrid metadata
+      - name: Audit actual committed Admin inventory (raw feed remains private)
         working-directory: pipeline
         run: |
           python -m scripts.audit_hybrid_badges \
+            --published-app ../app \
             --output ../hybrid-working-audit.txt \
             --sample-size 12
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
           cache: npm
 
       - name: Install frontend packages
@@ -86,11 +83,16 @@ jobs:
       - name: Generate Prisma client
         run: npx prisma generate
 
+      - name: Generate canonical website data
+        run: npx tsx scripts/generate-search-index.ts
+
       - name: Run frontend component tests
         run: npm run test:frontend
 
       - name: Type-check frontend
-        run: npx tsc --noEmit
+        run: |
+          npx next typegen
+          npx tsc --noEmit
 
       - name: Lint frontend files
         run: |
@@ -102,15 +104,12 @@ jobs:
             tests/related-jobs.test.ts \
             "app/jobs/[id]/page.tsx"
 
-      - name: Upload real-feed audit and generated review outputs
+      - name: Upload published-inventory audit
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: hybrid-working-real-feed-audit
+          name: hybrid-working-published-inventory-audit
           path: |
             hybrid-working-audit.txt
-            pipeline/output-admin-service/*.json
-            pipeline/reports-daily/decision-report-admin-service.csv
-            pipeline/reviews/jobg8/service-admin-review.csv
           if-no-files-found: warn
           retention-days: 7

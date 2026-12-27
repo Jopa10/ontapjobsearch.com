@@ -10,6 +10,9 @@ import { broadCityDefinitions, getBroadCityJobs, getBroadCityPositioning } from 
 
 import { occupationPages, selectOccupationJobs } from '@/lib/occupation-pages';
 import { getPublishedJobs } from '@/lib/published-jobs';
+import { getJobPath } from '@/lib/job-path';
+import type { FinanceTrial } from '@/lib/finance-discovery-trial';
+import financeTrialData from '@/generated/finance-discovery-trial.json';
 
 const canonicalUrl = 'https://www.ontapjobsearch.com/browse-jobs';
 
@@ -263,6 +266,12 @@ function BrowseCardLink({ card }: { card: BrowseCard }) {
 }
 
 export default function Page() {
+  const financeTrial = financeTrialData as FinanceTrial;
+  const publishedById = new Map(getPublishedJobs().map(job => [job.job_id, job]));
+  const featuredJobs = financeTrial.pairs.flatMap(pair => {
+    const job = publishedById.get(pair.featured.job_id);
+    return job ? [job] : [];
+  });
   return (
     <main className="mx-auto max-w-5xl px-4 py-10 sm:px-6 lg:px-8">
       <h1 className="mb-3 text-3xl font-bold tracking-tight text-gray-900">Browse Jobs</h1>
@@ -272,6 +281,21 @@ export default function Page() {
       </p>
 
       <SavedLocationJobs />
+
+      {featuredJobs.length > 0 && (
+        <section aria-labelledby="latest-finance-heading" className="mb-8 rounded-xl border border-gray-200 bg-white p-4">
+          <h2 id="latest-finance-heading" className="text-xl font-semibold text-gray-900">New Finance &amp; Accounts jobs</h2>
+          <p className="mt-1 text-sm text-gray-600">Newly added Accounts Assistant, Finance Assistant and Payroll vacancies.</p>
+          <ul className="mt-3 grid gap-x-6 gap-y-2 sm:grid-cols-2">
+            {featuredJobs.map(job => (
+              <li key={job.job_id} className="border-b border-gray-100 py-1.5">
+                <a href={getJobPath(job.job_id)} className="font-medium text-blue-700 hover:underline">{job.title}</a>
+                <span className="block text-sm text-gray-600">{job.location}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <div className="grid gap-8">
         {jobSections.map((section) => (

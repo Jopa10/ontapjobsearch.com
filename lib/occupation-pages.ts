@@ -60,3 +60,8 @@ export function selectOccupationJobs<T extends OccupationJob>(jobs: readonly T[]
     return true;
   }).sort((a, b) => b.posted_date.localeCompare(a.posted_date) || a.job_id.localeCompare(b.job_id));
 }
+
+/** Same predicate as the occupation listings; links never change eligibility. */
+export function getMatchingOccupationPages(job: OccupationJob): OccupationPage[] {
+  return occupationPages.filter(page => isOccupationJob(job, page));
+}
