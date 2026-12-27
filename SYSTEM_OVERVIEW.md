@@ -1,11 +1,13 @@
 # Ontap System Overview
 
-**Last updated:** 23 December 2026
+**Last updated:** 27 December 2026
 **Status:** Production/site baseline reconciled on 31 October 2026; activation register updated through 14 December 2026; Neon Preview verification updated through 21 November 2026. Production publishing uses a verified Neon snapshot, with the GitHub files available as a fallback. External service settings and current live deployment require separate verification. The 21 December owner-approved commercial indexing trial replaces the dedicated part-time priority (effective on next verified deployment after merge). Daily Job Listing URL performance is collected automatically for the weekly Google report.
 
 This is the short owner view of how Ontap is organised. It mirrors the five canonical system buckets in `SYSTEM_MAP.md`.
 
 ## Recent canonical changes
+
+**27 December 2026 — owner-approved public advert evidence:** individual vacancy pages include optional server-rendered excerpts categorised as qualifications, experience, working arrangements and facility mentions, plus a matching `application/json` block (`ontap-advert-evidence`). The existing Python extractor consumes only the published description, verifies exact source wording, caps and escapes excerpts, and omits ambiguous/missing or contact/URL text. Excerpts are not verified requirements or employer identities, and never drive selection, Apply, salary, indexing or JobPosting schema. Build enrichment is bounded to 45 seconds and defaults to empty on failure; the complete normal inventory still publishes. Verify actual public pages after authorised deployment; AI-agent uptake is not established by serving this markup.
 
 **23 December 2026 — indexing visibility access correction:** the Google submission job now uses the existing protected Neon environment to read recent visibility for expired vacancies. On 23 December the missing credential caused a safe fallback to 200 successful commercial submissions. No change to quota, selection or publication; verify the next normal run.
 

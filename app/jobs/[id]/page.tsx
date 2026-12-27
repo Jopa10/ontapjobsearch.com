@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import ApplyButton from "@/components/ApplyButton";
 import BackToResults from "@/components/BackToResults";
 import JobDescription from "@/components/JobDescription";
+import { AdvertEvidence } from "@/components/AdvertEvidence";
 import JobFacts from "@/components/JobFacts";
 import JobPageSearch from "@/components/JobPageSearch";
 import MoreJobsNearby from "@/components/MoreJobsNearby";
@@ -258,6 +259,7 @@ export default async function JobPage({ params }: PageProps) {
             {isExternalSource(job.source) ? "Role overview" : "Job description"}
           </h2>
           <JobDescription value={job.description} source={job.source} />
+          <AdvertEvidence jobId={job.job_id} />
 
           {isExternalSource(job.source) ? (
             <div

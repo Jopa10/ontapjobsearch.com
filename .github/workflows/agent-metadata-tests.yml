@@ -5,6 +5,8 @@ on:
     paths:
       - 'pipeline/scripts/vacancy_metadata_pilot.py'
       - 'pipeline/scripts/test_vacancy_metadata_pilot.py'
+      - 'pipeline/scripts/public_advert_evidence.py'
+      - 'pipeline/scripts/test_public_advert_evidence.py'
       - '.github/workflows/agent-metadata-tests.yml'
 permissions:
   contents: read
@@ -19,4 +21,4 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: cd pipeline/scripts && python -m unittest test_vacancy_metadata_pilot.py -v
+      - run: cd pipeline/scripts && python -m unittest test_vacancy_metadata_pilot.py test_public_advert_evidence.py -v
