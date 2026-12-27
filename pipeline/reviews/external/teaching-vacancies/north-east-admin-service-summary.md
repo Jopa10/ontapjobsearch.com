@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — North East
 
-review_date: 2026-12-26
+review_date: 2026-12-27
 review_fingerprint: 4f6141b26d4f11959dab8cc679f1b2963fb471dab7be476e7a7565e33ad150b7
-routing_manifest_sha256: aca3c723f185ab6958f1cdad5dde982b58cabc2dc3b805d1d62df41ebb31950d
+routing_manifest_sha256: dff6d71d128096ff206ff61b5a0ff75769551862faa5da6cc8cb5e7378477041
 ontap_region: North East
 slice_category: admin_service
 slice_status: LIVE
@@ -13,11 +13,11 @@ CANDIDATE and UNREGISTERED slices remain unpublished regardless of actions.
 
 ## Counts
 
-- Records: 17
+- Records: 16
 - Selected: 3
 - POSS awaiting decision: 1
 - Excluded: 0
-- Hard pass: 13
+- Hard pass: 12
 
 ## SELECTED
 
@@ -100,7 +100,6 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/organisational-develo
 - [HR Adviser](https://teaching-vacancies.service.gov.uk/jobs/hr-adviser-prosper-learning-trust-newcastle-upon-tyne-not-recorded) — Insufficient admin/service evidence.
 - [Organisational Development and Staff Engagement Officer](https://teaching-vacancies.service.gov.uk/jobs/organisational-development-and-staff-engagement-officer) — Insufficient admin/service evidence.
 - [Payroll Partner](https://teaching-vacancies.service.gov.uk/jobs/payroll-partner-the-education-village-academy-trust) — Insufficient admin/service evidence.
-- [School Administrator](https://teaching-vacancies.service.gov.uk/jobs/school-administrator-marchbank-free-school) — No usable numeric salary.
 - [Trust HR Manager](https://teaching-vacancies.service.gov.uk/jobs/trust-hr-manager-framwellgate-school-durham) — Excluded senior/management title.
 
 ## Safety boundary

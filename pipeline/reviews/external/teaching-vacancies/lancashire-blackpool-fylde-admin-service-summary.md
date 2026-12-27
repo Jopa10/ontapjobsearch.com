@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Lancashire - Blackpool & Fylde
 
-review_date: 2026-12-26
+review_date: 2026-12-27
 review_fingerprint: 2bdcfa0948d97807f5be4cf261c0a117a418fceeacae7de16574e0e1814b1a8a
-routing_manifest_sha256: aca3c723f185ab6958f1cdad5dde982b58cabc2dc3b805d1d62df41ebb31950d
+routing_manifest_sha256: dff6d71d128096ff206ff61b5a0ff75769551862faa5da6cc8cb5e7378477041
 ontap_region: Lancashire - Blackpool & Fylde
 slice_category: admin_service
 slice_status: LIVE

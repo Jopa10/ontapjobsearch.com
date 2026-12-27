@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — London
 
-review_date: 2026-12-26
-review_fingerprint: 408cada4514436b6a52dca6649f3db4a549910223338e7a11ccd391f72085106
-routing_manifest_sha256: aca3c723f185ab6958f1cdad5dde982b58cabc2dc3b805d1d62df41ebb31950d
+review_date: 2026-12-27
+review_fingerprint: 90b7f4abbd4de04e2f9e587793cdf15f805e6cb141bf59c2e99d50524cd6f0b8
+routing_manifest_sha256: dff6d71d128096ff206ff61b5a0ff75769551862faa5da6cc8cb5e7378477041
 ontap_region: London
 slice_category: admin_service
 slice_status: LIVE
@@ -552,12 +552,12 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-langl
 action: 
 POSS | London | London, London, NW6 6HJ | £15,738 - £17,652 Actual per year | Finance Officer (Maternity Cover)
 employer: Ark Franklin Primary Academy
-closing_date: 2027-12-26T13:00:09+00:00
+closing_date: 2027-12-27T13:00:09+00:00
 reason: Part-time finance requires actual earnings/hours and qualification checks
 jobg8_check: NO_MATCH
 slice_status: LIVE
 migration_status: 
-factual_fingerprint: 138a2fb438ae9da34efa383f1cefed275b667b48511c400f94a5830a47c9852c
+factual_fingerprint: 2cd4e2657de3be6350006c875a4079ab6677372ac5a3b8e0c273e13af224754e
 source: Teaching Vacancies
 source_job_id: finance-officer-maternity-cover-ark-franklin-primary-academy
 source_url: https://teaching-vacancies.service.gov.uk/jobs/finance-officer-maternity-cover-ark-franklin-primary-academy
@@ -693,7 +693,7 @@ source_url: https://teaching-vacancies.service.gov.uk/jobs/trust-finance-officer
 - [HR Officer](https://teaching-vacancies.service.gov.uk/jobs/hr-officer-harris-academy-beulah-hill-london) — Insufficient admin/service evidence.
 - [Human Resources Business Partner](https://teaching-vacancies.service.gov.uk/jobs/human-resources-business-partner-1d4d8f5a-3a5d-43df-b956-d4423a726932) — Insufficient admin/service evidence.
 - [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-360ba185-fe87-4133-904d-331e9f629249) — Excluded senior/management title.
-- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-fac92b83-e004-43d0-8bca-32140d696c10) — Excluded senior/management title.
+- [Office Manager](https://teaching-vacancies.service.gov.uk/jobs/office-manager-5231a709-3c17-4511-85fa-67df364a677c) — Excluded senior/management title.
 - [Office Manager College Park School](https://teaching-vacancies.service.gov.uk/jobs/office-manager-college-park-school) — Excluded senior/management title.
 - [Operations Manager](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-deer-park-school) — Excluded senior/management title.
 - [Operations Manager- Maternity Cover](https://teaching-vacancies.service.gov.uk/jobs/operations-manager-maternity-cover) — Excluded senior/management title.

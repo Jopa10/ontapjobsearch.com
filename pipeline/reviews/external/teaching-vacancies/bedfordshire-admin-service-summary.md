@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Bedfordshire
 
-review_date: 2026-12-26
+review_date: 2026-12-27
 review_fingerprint: fd0b467017045db591fb2d56f94a4a0e70a7964b723300ca92aa9e92b4577ae3
-routing_manifest_sha256: aca3c723f185ab6958f1cdad5dde982b58cabc2dc3b805d1d62df41ebb31950d
+routing_manifest_sha256: dff6d71d128096ff206ff61b5a0ff75769551862faa5da6cc8cb5e7378477041
 ontap_region: Bedfordshire
 slice_category: admin_service
 slice_status: LIVE

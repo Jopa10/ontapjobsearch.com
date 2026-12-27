@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Yorkshire - West
 
-review_date: 2026-12-26
+review_date: 2026-12-27
 review_fingerprint: ae5688ce65a877a1e7c721b85cdefaace2bbe0504e06898e42af3f54afcf3d16
-routing_manifest_sha256: aca3c723f185ab6958f1cdad5dde982b58cabc2dc3b805d1d62df41ebb31950d
+routing_manifest_sha256: dff6d71d128096ff206ff61b5a0ff75769551862faa5da6cc8cb5e7378477041
 ontap_region: Yorkshire - West
 slice_category: admin_service
 slice_status: LIVE

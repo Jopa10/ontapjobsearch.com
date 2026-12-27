@@ -1,8 +1,8 @@
 # Teaching Vacancies regional review — Cambridgeshire
 
-review_date: 2026-12-26
+review_date: 2026-12-27
 review_fingerprint: 8d76b2123b82b00861d0353cd8c934723f4cc73540fb24643eb3a459d7f45e4b
-routing_manifest_sha256: aca3c723f185ab6958f1cdad5dde982b58cabc2dc3b805d1d62df41ebb31950d
+routing_manifest_sha256: dff6d71d128096ff206ff61b5a0ff75769551862faa5da6cc8cb5e7378477041
 ontap_region: Cambridgeshire
 slice_category: admin_service
 slice_status: LIVE
