@@ -43,6 +43,17 @@ jobs:
         run: |
           node --check pipeline/scripts/record_neon_alert_sample.mjs
           node --check pipeline/scripts/read_neon_alert_preferences.mjs
+      - name: Verify canonical generator in the sender's restricted deployment checkout
+        run: |
+          set -euo pipefail
+          npm ci --ignore-scripts
+          target="$RUNNER_TEMP/private-sparse-checkout"
+          mkdir -p "$target/pipeline"
+          cp -a app lib scripts config tsconfig.json package.json "$target/"
+          cp -a pipeline/config pipeline/registers "$target/pipeline/"
+          (cd "$target" && "$GITHUB_WORKSPACE/node_modules/.bin/tsx" scripts/generate-search-index.ts)
+          test -s "$target/generated/published-jobs.json"
+          test -s "$target/generated/published-job-canonical-ids.json"
       - name: Validate workflow and embedded Python
         run: |
           python -m pip install PyYAML==6.0.2
@@ -65,6 +76,8 @@ jobs:
           assert 'private-alert-candidates' in script
           assert 'published-inputs/pipeline/reports-daily/newly-published-jobs-' not in script
           rebuild = next(s for s in workflow['jobs']['private-alert']['steps'] if s.get('name') == 'Rebuild private new-job candidates from the exact deployed inventory')
+          checkout = next(s for s in workflow['jobs']['private-alert']['steps'] if s.get('name') == 'Read exact deployed job inventory')
+          assert all(path in checkout['with']['sparse-checkout'].splitlines() for path in ('app', 'lib', 'scripts', 'config', 'pipeline/config', 'pipeline/registers', 'pipeline/reports-daily'))
           assert 'git -C published-inputs rev-parse HEAD' in rebuild['run']
           assert 'scripts/generate-search-index.ts' in rebuild['run']
           assert 'scripts.private_alert_candidate_report' in rebuild['run']

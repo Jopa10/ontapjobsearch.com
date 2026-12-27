@@ -115,6 +115,7 @@ jobs:
             scripts
             config
             pipeline/config
+            pipeline/registers
             pipeline/reports-daily
       - name: Rebuild private new-job candidates from the exact deployed inventory
         if: inputs.mode != 'add_manual_jobs'
