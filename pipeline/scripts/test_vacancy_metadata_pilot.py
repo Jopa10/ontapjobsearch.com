@@ -108,4 +108,37 @@ class EvidenceTests(unittest.TestCase):
         r=evidence('Status: Full Time. Salary available on request.')
         self.assertNotIn('employer',r)
         self.assertNotIn('salary',r)
+    def test_more_credential_vocabulary(self):
+        for line in ('CIPD Level 3 desirable', 'A Levels or equivalent', 'Graduate of an accredited nursing program', 'Current ATLS and NRP certification required'):
+            self.assertIn('qualification', evidence(line))
+    def test_required_heading_is_not_evidence(self):
+        r=evidence('<p>Required Certifications &amp; Licensure</p><p>Current state license</p>')
+        self.assertEqual(len(r['qualification']),1)
+        self.assertEqual(r['qualification'][0]['status'],'required')
+    def test_glued_requirements_and_schedule(self):
+        text='Assignment DetailsStart dates to be confirmedRequirementsBoard Certified or Board Eligible in CardiologyFellowship-trained in CardiologyActive Illinois medical license required at submissionCurrent ACLS and BLS certifications required' + ' other information'*20
+        r=evidence(text)
+        self.assertTrue(any('Active Illinois medical license' in z['evidence'] for z in r['qualification']))
+        self.assertTrue(any('Current ACLS and BLS certifications' in z['evidence'] for z in r['qualification']))
+    def test_named_correctional_facility(self):
+        self.assertIn('facility_mention', evidence('Openings for registered nurses at Summit County Jail in Akron.'))
+        self.assertNotIn('facility_mention', evidence("Physician needed remotely for a Men's Clinic in South Carolina."))
+    def test_locum_and_explicit_schedule(self):
+        for line in ('Locum CRNA Southeast Montana', 'Our physician panel is comprised of independent contract reviewers (1099) compensated on a per-case basis.', 'Flexibility in scheduling - work as much or as little as you like!'):
+            self.assertIn('work_arrangement',evidence(line))
+    def test_conditional_credential_not_required(self):
+        self.assertEqual(evidence('Current RN license or ability to obtain')['qualification'][0]['status'],'conditional_or_conflict')
+    def test_expanded_explicit_role_patterns(self):
+        for line in ('Opportunity: Permanent', 'Your hours: 37 hours per week', 'Seeking a Psychiatrist for full-time W2 opportunity',
+                     'Schedule: Weekend 24-hr call', 'M-F, 9a-5p', 'Hybrid work is available after your probation period',
+                     'Flexible working arrangements', 'Temporary contract.'):
+            self.assertIn('work_arrangement', evidence(line))
+    def test_work_pattern_not_benefit_boilerplate(self):
+        self.assertNotIn('work_arrangement', evidence('Employees on a permanent or fixed-term contract are gifted an extra day of leave.'))
+    def test_role_specific_qualification_not_training_support(self):
+        self.assertIn('qualification', evidence('A relevant Paralegal qualification or accreditation would be advantageous.'))
+        self.assertNotIn('qualification', evidence('Award-winning learning and development offering and support to obtain professional qualifications.'))
+    def test_specific_experience_formats(self):
+        for line in ('At least 3 years B2B marketing experience.', 'Must have 8 years+ experience within internal communications.', 'Preferred Experience: 1+ years', 'If you have 2+ years in marketing, apply today.'):
+            self.assertIn('experience', evidence(line))
 if __name__=='__main__':unittest.main()
