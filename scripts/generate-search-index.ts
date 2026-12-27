@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { spawnSync } from "node:child_process";
 import { buildPublishedJobSearchData } from "../lib/job-search";
 import { getPublishedCanonicalIds, getPublishedJobs } from "../lib/published-jobs-source";
 
@@ -32,3 +33,22 @@ fs.writeFileSync(signupJobsTarget, `${JSON.stringify(signupJobs)}\n`, "utf8");
 console.log(`Signup inventory: ${fs.statSync(signupJobsTarget).size} bytes vs ${fs.statSync(publishedJobsTarget).size} bytes full inventory.`);
 fs.writeFileSync(canonicalIdsTarget, `${JSON.stringify(getPublishedCanonicalIds())}\n`, "utf8");
 console.log(`Generated indexed search data with ${jobs.length} published jobs.`);
+
+/* Nonessential evidence is a build-only adjunct, never a selection or publication gate.
+ * Start empty so failed/timeout extraction cannot retain today's previous evidence. */
+const evidenceTarget = path.join(process.cwd(), "generated", "published-job-advert-evidence.json");
+const evidenceTemp = evidenceTarget + ".tmp";
+fs.writeFileSync(evidenceTarget, "{}\n", "utf8");
+try {
+  const run = spawnSync("python3", [
+    "pipeline/scripts/public_advert_evidence.py", publishedJobsTarget, evidenceTemp,
+  ], { timeout: 45_000, stdio: "inherit" });
+  if (run.error || run.status !== 0) throw new Error("optional extractor unavailable or timed out");
+  const result: unknown = JSON.parse(fs.readFileSync(evidenceTemp, "utf8"));
+  if (!result || typeof result !== "object" || Array.isArray(result)) throw new Error("invalid evidence output");
+  fs.renameSync(evidenceTemp, evidenceTarget);
+} catch {
+  console.warn("Optional advert evidence unavailable; publishing complete vacancy inventory without excerpts.");
+} finally {
+  try { fs.rmSync(evidenceTemp, { force: true }); } catch { /* optional cleanup */ }
+}
