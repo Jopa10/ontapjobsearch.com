@@ -2,13 +2,13 @@
 
 review_date: 2026-12-27
 
-- Open Administrative & Clerical rows reviewed: 2277
-- Auto/remembered selected: 342
+- Open Administrative & Clerical rows reviewed: 2272
+- Auto/remembered selected: 341
 - Selected HC Tier A: 171
-- Selected HC Tier B: 171
-- POSS awaiting decision: 1818
+- Selected HC Tier B: 170
+- POSS awaiting decision: 1815
 - Excluded: 0
-- HARD_PASS: 117
+- HARD_PASS: 116
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
 
@@ -1894,18 +1894,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9391-26-00285
 factual_fingerprint: ca0df961f724c56899192ecc52cd80c6c17e56cbf2185865cc2fedc17c051280
----
-
----
-action:
-POSS | NHS Jobs | London | Orpington, BR6 8ND | £30630.00 to £32346.00 | Ward Clerk - AFAU
-source_job_id: 5810071
-title: Ward Clerk - AFAU
-employer: King's College Hospital NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9213-26-00127
-factual_fingerprint: 1a975b7c60c2aebe8decfc8c7c7978dd83a769261ab0fcd1a15adde58b097087
 ---
 
 ---
@@ -5266,18 +5254,6 @@ region: West Midlands - Black Country
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9253-26-00079
 factual_fingerprint: 2177cb202314de9c321dd74d2b4dea61cc1039a26cd6a633aaca1762ef2f6e30
----
-
----
-action:
-POSS | NHS Jobs | London | London, NW13AX | £34186.00 to £37389.00 | IPC ADMINISTRATION AND CLINICAL SUPPORT OFFICER
-source_job_id: 5806253
-title: IPC ADMINISTRATION AND CLINICAL SUPPORT OFFICER
-employer: Central and North West London NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9333-26-00169
-factual_fingerprint: 3f864156f27a22e7b159de824f39a5ef04a4f68e27adb430f7b25527c6b7e58f
 ---
 
 ---
@@ -11206,18 +11182,6 @@ region:
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00096
 factual_fingerprint: 293611467d775d91d10a224a347bc7f09457fda82ba74b7ec85d5f801798e7b8
----
-
----
-action:
-POSS | NHS Jobs | London | Sutton, SM2 5PT | £45953.00 to £54254.00 | Clinical Trial Manager
-source_job_id: 5797059
-title: Clinical Trial Manager
-employer: The Royal Marsden NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9282-26-00105
-factual_fingerprint: eb74c1fcabd09e5cf5b5034dc2c31f3e46d036086627379d2261cd3cbbcd159a
 ---
 
 ---
