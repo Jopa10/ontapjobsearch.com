@@ -21,4 +21,12 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(out['qualification'][0]['evidence'],'Board-certified or board-eligible physician')
     def test_mixed_status(self):
         self.assertEqual(evidence('RN license required, ACLS preferred')['qualification'][0]['status'],'conditional_or_conflict')
+    def test_generic_facility_not_named(self):
+        for line in ('Facility Type: Acute Care Hospital','Work Setting: Short Term Acute Care Hospital','150 Top Places to Work by Becker’s Hospital Review'):
+            self.assertNotIn('facility_mention',evidence(line))
+    def test_training_and_headings_not_requirements(self):
+        for line in ('Certification:', 'Paid Fellowship for inexperienced candidates','Licensing & Certification: DEA, state licensing and board certification costs covered'):
+            self.assertNotIn('qualification',evidence(line))
+    def test_generic_requirement_not_mandatory(self):
+        self.assertEqual(evidence('While specific requirements may vary, most locum NP positions prefer candidates with at least one year of experience')['experience'][0]['status'],'conditional_or_conflict')
 if __name__=='__main__':unittest.main()
