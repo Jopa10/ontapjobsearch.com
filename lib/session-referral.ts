@@ -5,10 +5,22 @@ export type SessionReferralParameters = {
   entry_referrer_host: string;
   entry_utm_source: string;
   entry_source_type: string;
+  entry_google_ai_uk?: 1;
 };
 
 type StoredSessionReferral = SessionReferralParameters & { last_activity: number };
 type StorageLike = Pick<Storage, "getItem" | "setItem">;
+
+export function isGoogleAiUkLanding(search: string): boolean {
+  return new URLSearchParams(search).get("googsrc") === "ai-uk";
+}
+
+// Diagnostic events are an overlapping subset, never replacement Apply events.
+export function googleAiUkDiagnosticEventName(eventName: string, parameters: SessionReferralParameters): string | undefined {
+  if (parameters.entry_google_ai_uk !== 1) return undefined;
+  if (eventName === "apply_click" || eventName === "apply_onward_click") return `google_ai_uk_${eventName}`;
+  return undefined;
+}
 
 export function buildSessionReferralParameters(referrer: string, search: string): SessionReferralParameters {
   let host = "(direct)";
@@ -21,10 +33,12 @@ export function buildSessionReferralParameters(referrer: string, search: string)
   }
   const utmSource = new URLSearchParams(search).get("utm_source")?.trim() || "(none)";
   const normalizedHost = host === "ontapjobsearch.com" || host.endsWith(".ontapjobsearch.com") ? "(internal)" : host;
+  const googleAiUk = isGoogleAiUkLanding(search);
   return {
     entry_referrer_host: normalizedHost,
     entry_utm_source: utmSource,
-    entry_source_type: utmSource !== "(none)" ? utmSource.toLowerCase() : normalizedHost,
+    entry_source_type: googleAiUk ? "google_ai_uk" : utmSource !== "(none)" ? utmSource.toLowerCase() : normalizedHost,
+    ...(googleAiUk ? { entry_google_ai_uk: 1 as const } : {}),
   };
 }
 
@@ -49,9 +63,11 @@ function writeStored(storage: StorageLike, value: StoredSessionReferral): void {
 
 export function initializeSessionReferral(storage: StorageLike, referrer: string, search: string, now = Date.now()): SessionReferralParameters {
   const stored = readStored(storage);
-  if (stored && now >= stored.last_activity && now - stored.last_activity < SESSION_REFERRAL_TIMEOUT_MS) {
+  if (stored && now >= stored.last_activity && now - stored.last_activity < SESSION_REFERRAL_TIMEOUT_MS &&
+      (!isGoogleAiUkLanding(search) || stored.entry_google_ai_uk === 1)) {
     writeStored(storage, { ...stored, last_activity: now });
-    return { entry_referrer_host: stored.entry_referrer_host, entry_utm_source: stored.entry_utm_source, entry_source_type: stored.entry_source_type };
+    return { entry_referrer_host: stored.entry_referrer_host, entry_utm_source: stored.entry_utm_source, entry_source_type: stored.entry_source_type,
+      ...(stored.entry_google_ai_uk === 1 ? { entry_google_ai_uk: 1 as const } : {}) };
   }
   const parameters = buildSessionReferralParameters(referrer, search);
   writeStored(storage, { ...parameters, last_activity: now });
