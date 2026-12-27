@@ -1,14 +1,14 @@
 # NHS Jobs admin/service review
 
-review_date: 2026-12-26
+review_date: 2026-12-27
 
-- Open Administrative & Clerical rows reviewed: 2289
-- Auto/remembered selected: 345
-- Selected HC Tier A: 173
-- Selected HC Tier B: 172
-- POSS awaiting decision: 1824
+- Open Administrative & Clerical rows reviewed: 2277
+- Auto/remembered selected: 342
+- Selected HC Tier A: 171
+- Selected HC Tier B: 171
+- POSS awaiting decision: 1818
 - Excluded: 0
-- HARD_PASS: 120
+- HARD_PASS: 117
 
 Edit only each `action:` line for POSS rows. Unchanged decisions are restored by the shared decision ledger.
 
@@ -1294,18 +1294,6 @@ region: Cambridgeshire
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9448-26-00052
 factual_fingerprint: c01352633c26cff4aa151f671c3ddddf26f19ac5d5682fa0101851eb9711ec08
----
-
----
-action:
-POSS | NHS Jobs | Yorkshire - West | Bradford, BD9 6DP | £25272.00 | Logistical Administrative Support
-source_job_id: 5811079
-title: Logistical Administrative Support
-employer: Bradford District Care NHS Foundation Trust
-region: Yorkshire - West
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9453-26-00044
-factual_fingerprint: 28dec4a2b78814278b02a7168c4a536bd199eaed47165afddb8359e3ab301a27
 ---
 
 ---
@@ -5282,18 +5270,6 @@ factual_fingerprint: 2177cb202314de9c321dd74d2b4dea61cc1039a26cd6a633aaca1762ef2
 
 ---
 action:
-POSS | NHS Jobs | London | London, SW17 0QT | £31066.00 | Admin & Clerical Assistant
-source_job_id: 5806309
-title: Admin & Clerical Assistant
-employer: St George's University Hospitals NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9200-26-00121
-factual_fingerprint: b7b3ad8669853efc2ebc39260d1d2e6e17bef287349bc4dda3453e64c34c5748
----
-
----
-action:
 POSS | NHS Jobs | London | London, NW13AX | £34186.00 to £37389.00 | IPC ADMINISTRATION AND CLINICAL SUPPORT OFFICER
 source_job_id: 5806253
 title: IPC ADMINISTRATION AND CLINICAL SUPPORT OFFICER
@@ -6814,18 +6790,6 @@ region: Greater Manchester - Manchester & Salford
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/G9907-26-00017
 factual_fingerprint: af80627032462952ed06f72ee6eb9b0e61de641063dbb6b86a89ecaa700fb3b0
----
-
----
-action:
-POSS | NHS Jobs | Lancashire - Central | Preston, PR2 8DY | £39959.00 to £48117.00 | Service Manager - Quality, Safety & Governance
-source_job_id: 5801130
-title: Service Manager - Quality, Safety & Governance
-employer: Lancashire Teaching Hospitals NHS Foundation Trust
-region: Lancashire - Central
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9438-26-00102
-factual_fingerprint: b1d973547f0c3f86fa5a5af0a1ea596c6124bffb02ec9e29f22308f71055e76f
 ---
 
 ---
@@ -8522,18 +8486,6 @@ factual_fingerprint: c905458d6e269e32b6f59c766b5587b467934c3e15266c8439226b72b51
 
 ---
 action:
-POSS | NHS Jobs | Merseyside - Liverpool | Liverpool, L7 8YE | £25272.00 | Patient Access Clerk
-source_job_id: 5801528
-title: Patient Access Clerk
-employer: Liverpool University Hospitals NHS Foundation Trust
-region: Merseyside - Liverpool
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9287-26-00222
-factual_fingerprint: 68ba50b0673278c280deb3cfc82c5fd37ee49d211f1aed402534e83c95a641f5
----
-
----
-action:
 POSS | NHS Jobs | London | London, W7 2PB | £63665.00 to £70887.00 | Clinical Psychologist
 source_job_id: 5801366
 title: Clinical Psychologist
@@ -8890,18 +8842,6 @@ region: Yorkshire - West
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/E9847-26-00038
 factual_fingerprint: cf8c54304e4d52d78dc5fb4c3fa12076bf7c874aaad4b1b2c2a4274307b0e5ed
----
-
----
-action:
-POSS | NHS Jobs | London | Sutton, SM2 5PT | £30630.00 to £32346.00 | Theatres Administrator
-source_job_id: 5800790
-title: Theatres Administrator
-employer: The Royal Marsden NHS Foundation Trust
-region: London
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9282-26-00114
-factual_fingerprint: 09f416489a8f4ac42fa9cf64be15725906cfa1b3658f609c2c3a1643ba109d01
 ---
 
 ---
@@ -13618,18 +13558,6 @@ region: London
 reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
 source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/C9337-26-00063
 factual_fingerprint: 3ffe4956b75227565588b10d36a3dd9389560cf6f0c9416e3bd7d62f67ca432e
----
-
----
-action:
-POSS | NHS Jobs | Greater Manchester - South | Central Office, Schools Hill, Cheadle, SK8 1JE | £49943.00 to £54496.00 | Head of Governance, Assurance and Portfolio Management
-source_job_id: 5753996
-title: Head of Governance, Assurance and Portfolio Management
-employer: Together Trust
-region: Greater Manchester - South
-reason: BRIDGEABLE: Unseen NHS Administrative & Clerical title; registry review required
-source_url: https://beta.jobs.nhs.uk/candidate/jobadvert/B0469-26-00000
-factual_fingerprint: 4652015a22d25cace52acea81462b16ed6d30e9db750ea519acff54b06b5a44a
 ---
 
 ---

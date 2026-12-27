@@ -415,31 +415,6 @@
     "posted_date_basis": ""
   },
   {
-    "job_id": "108469895",
-    "title": "Activity Leader / Lifeguard Coordinator",
-    "company": "Active Luton - Agency - Permanent",
-    "location": "Bedfordshire",
-    "region": "Bedfordshire",
-    "country": "UK",
-    "category": "Admin/Service – Office Support",
-    "employment_type": "Permanent",
-    "salary_min": "27878",
-    "salary_max": "27878",
-    "salary_text": "£27878 per year",
-    "posted_date": "",
-    "description": "Active Luton is a community wellbeing trust offering leisure and sport, health and wellbeing, community outreach, training and education and Luton's library services. We want to make sure everyone in Luton has the right access and opportunity to get active and improve wellbeing and quality of life.\n\nSalary: £27,878 per annum pro rata\nHours: full-time 37 hours per week\nLocation: Inspire: Luton Sports V click apply for full job details",
-    "apply_url": "https://www.jobg8.com/Traffic.aspx?7PhVxzLSGdFeh8fhL9acWiqaIr5QoSEiv",
-    "source": "JobG8",
-    "working_arrangement": "onsite_or_not_stated",
-    "working_arrangement_text": "",
-    "working_arrangement_evidence": "",
-    "advertiser_name": "Active Luton",
-    "advertiser_type": "Agency",
-    "work_pattern": "Full Time",
-    "salary_period": "Annual",
-    "posted_date_basis": ""
-  },
-  {
     "job_id": "23643_225854968",
     "title": "Document Controller",
     "company": "MPL Site Service (Heathrow) Limited - Agency - Permanent",
@@ -480,7 +455,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4183-26-00000",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A4183-26-00000",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5781333",
@@ -498,7 +477,11 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0472-26-00001",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/A0472-26-00001",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "A"
+    "hc_tier": "A",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   },
   {
     "job_id": "nhs-5784333",
@@ -516,6 +499,10 @@
     "source_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00065",
     "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/M0038-26-00065",
     "switchability": "OPEN_SWITCH",
-    "hc_tier": "B"
+    "hc_tier": "B",
+    "advertiser_type": "",
+    "work_pattern": "",
+    "salary_period": "",
+    "posted_date_basis": "source"
   }
 ]
