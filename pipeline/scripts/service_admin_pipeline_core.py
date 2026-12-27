@@ -1969,8 +1969,18 @@ def assess_part_time_role(
         stated_hours = float(title_hours.group("high") or title_hours.group("single"))
 
     explicitly_part_time = bool(PART_TIME_MARKER_RE.search(title + " " + text))
+    # A stated 35–37 hour week can still be explicitly advertised as full-time.
+    # In that narrow case, do not infer part-time solely from the 37.5-hour
+    # salary annualisation benchmark. Explicit part-time wording still wins.
+    plain_description = " ".join(re.sub(r"<[^>]+>", " ", description or "").split())
+    explicit_full_time = bool(re.search(
+        r"\b(?:this (?:is|will be) (?:a |an )?full[- ]?time (?:role|position|job)|"
+        r"(?:working pattern|work pattern|hours|contract type)\s*:\s*full[- ]?time)\b",
+        plain_description, re.IGNORECASE,
+    ) or re.fullmatch(r"full[- ]?time", (employment_type or "").strip(), re.IGNORECASE))
     if stated_hours is not None and stated_hours < 37.5:
-        explicitly_part_time = True
+        if not (explicit_full_time and stated_hours >= 35 and not explicitly_part_time):
+            explicitly_part_time = True
     if not explicitly_part_time or not eligible_title_re.search(title):
         return False, "", salary_assessment.annual_upper_gbp, ""
 
